@@ -1,157 +1,157 @@
 export const id = 238;
 export const ids = [238];
 export const modules = {
-  54084: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      loadGlbAsset: () => HZ,
-      loadGlbTree: () => EZ
+  53896: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      loadGlbAsset: () => JR,
+      loadGlbTree: () => ZR
     });
-    var eJ = cJ(39407),
-      sJ = cJ(119),
-      nJ = cJ(1220);
+    var fX = CX(39424),
+      aX = CX(148),
+      nX = CX(1293);
 
-    function WJ(JJ) {
-      return (0, sJ.isDiscordClient)() ? `https://${nJ.e.discordDomain}/${JJ.href}` : JJ.href
+    function AX(XX) {
+      return (0, aX.isDiscordClient)() ? `https://${nX.e.discordDomain}/${XX.href}` : XX.href
     }
-    const PJ = {
-      scriptUrl: WJ(new cJ.U(cJ(54089))),
-      wasmBinaryUrl: WJ(new cJ.U(cJ(54098)))
+    const oX = {
+      scriptUrl: AX(new CX.U(CX(53900))),
+      wasmBinaryUrl: AX(new CX.U(CX(53909)))
     };
-    var xJ = cJ(2414),
-      FJ = cJ(37563),
-      iJ = cJ.n(FJ);
+    var iX = CX(2480),
+      LX = CX(37540),
+      cX = CX.n(LX);
 
-    function hJ() {
-      return iJ()('(()=>{class JJ extends Error{}function ZJ(ZJ,cJ){const eJ=ZJ._malloc(cJ);if(0===eJ)throw new JJ(`Draco: the decoder\'s heap refused ${cJ} bytes`);return eJ}function cJ(cJ,eJ,sJ,nJ){let WJ=null,PJ=null,xJ=null;try{WJ=new cJ.Decoder,PJ=new cJ.DecoderBuffer,PJ.Init(eJ,eJ.byteLength);let FJ=0;const iJ=WJ.GetEncodedGeometryType(PJ);if(iJ===cJ.TRIANGULAR_MESH){const ZJ=new cJ.Mesh;xJ=ZJ;const eJ=WJ.DecodeBufferToMesh(PJ,ZJ);if(!eJ.ok()||0===ZJ.ptr)throw new JJ(eJ.error_msg());FJ=3*ZJ.num_faces()}else{if(iJ!==cJ.POINT_CLOUD)throw new JJ(`Draco: Cannot decode invalid geometry type ${iJ}`);{const ZJ=new cJ.PointCloud;xJ=ZJ;const eJ=WJ.DecodeBufferToPointCloud(PJ,ZJ);if(!eJ.ok()||!ZJ.ptr)throw new JJ(eJ.error_msg())}}const hJ=xJ.num_points();if(hJ!==nJ.vertices||FJ!==nJ.indices)throw new JJ(`Draco: decoded ${hJ} vertices and ${FJ} indices, the accessors declare ${nJ.vertices} and ${nJ.indices}`);const SJ=function(JJ){return{[JJ.DT_FLOAT32]:Float32Array,[JJ.DT_INT8]:Int8Array,[JJ.DT_INT16]:Int16Array,[JJ.DT_INT32]:Int32Array,[JJ.DT_UINT8]:Uint8Array,[JJ.DT_UINT16]:Uint16Array,[JJ.DT_UINT32]:Uint32Array}}(cJ),RJ=[];for(const ZJ of Object.keys(sJ)){const cJ=sJ[ZJ],eJ=nJ.components[ZJ],PJ=WJ.GetAttributeByUniqueId(xJ,cJ);if(!PJ||0===PJ.ptr)throw new JJ(`Draco: no attribute with id ${cJ} (${ZJ})`);const FJ=PJ.data_type();if(!SJ[FJ])throw new JJ(`Draco: Cannot decode invalid data type ${FJ}`);if(PJ.num_components()!==eJ)throw new JJ(`Draco: ${ZJ} decodes to ${PJ.num_components()} components, its accessor declares ${eJ}`);RJ.push([ZJ,PJ,SJ[FJ]])}let CJ=null;if(iJ===cJ.TRIANGULAR_MESH){const JJ=4*FJ,eJ=ZJ(cJ,JJ);try{WJ.GetTrianglesUInt32Array(xJ,JJ,eJ),CJ=new Uint32Array(FJ),CJ.set(new Uint32Array(cJ.HEAPF32.buffer,eJ,FJ))}finally{cJ._free(eJ)}}const tJ=[];for(const[JJ,eJ,sJ]of RJ){const nJ=eJ.num_components(),PJ=hJ*nJ,FJ=PJ*sJ.BYTES_PER_ELEMENT,iJ=ZJ(cJ,FJ);try{WJ.GetAttributeDataArrayForAllPoints(xJ,eJ,eJ.data_type(),FJ,iJ),tJ.push({kind:JJ,data:new sJ(cJ.HEAPF32.buffer,iJ,PJ).slice(),size:nJ,byteOffset:eJ.byte_offset(),byteStride:eJ.byte_stride(),normalized:eJ.normalized()})}finally{cJ._free(iJ)}}return{indices:CJ,attributes:tJ,totalVertices:hJ}}finally{xJ&&cJ.destroy(xJ),PJ&&cJ.destroy(PJ),WJ&&cJ.destroy(WJ)}}const eJ=self;let sJ=null;self.onmessage=JJ=>{let{data:ZJ}=JJ;if("init"===ZJ.id){try{importScripts(ZJ.url),sJ=DracoDecoderModule({wasmBinary:ZJ.wasmBinary}),eJ.postMessage({id:"initDone"})}catch(FJ){eJ.postMessage({id:"initError",message:FJ instanceof Error?FJ.message:String(FJ)})}return}const{seq:nJ,data:WJ,attributeIds:PJ,expected:xJ}=ZJ;sJ?sJ.then((JJ=>{try{const ZJ=cJ(JJ,WJ,PJ,xJ),sJ=ZJ.attributes.map((JJ=>JJ.data.buffer));ZJ.indices&&sJ.push(ZJ.indices.buffer),eJ.postMessage({id:"decoded",seq:nJ,...ZJ},sJ)}catch(FJ){eJ.postMessage({id:"decodeError",seq:nJ,message:FJ instanceof Error?FJ.message:String(FJ)})}}),(JJ=>{eJ.postMessage({id:"decodeError",seq:nJ,message:JJ instanceof Error?JJ.message:String(JJ)})})):eJ.postMessage({id:"decodeError",seq:nJ,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, cJ.p + "dracoDecode.worker.4ab08c06.worker.js")
+    function dX() {
+      return cX()('(()=>{class XX extends Error{}function RX(RX,CX){const fX=RX._malloc(CX);if(0===fX)throw new XX(`Draco: the decoder\'s heap refused ${CX} bytes`);return fX}function CX(CX,fX,aX,nX){let AX=null,oX=null,iX=null;try{AX=new CX.Decoder,oX=new CX.DecoderBuffer,oX.Init(fX,fX.byteLength);let LX=0;const cX=AX.GetEncodedGeometryType(oX);if(cX===CX.TRIANGULAR_MESH){const RX=new CX.Mesh;iX=RX;const fX=AX.DecodeBufferToMesh(oX,RX);if(!fX.ok()||0===RX.ptr)throw new XX(fX.error_msg());LX=3*RX.num_faces()}else{if(cX!==CX.POINT_CLOUD)throw new XX(`Draco: Cannot decode invalid geometry type ${cX}`);{const RX=new CX.PointCloud;iX=RX;const fX=AX.DecodeBufferToPointCloud(oX,RX);if(!fX.ok()||!RX.ptr)throw new XX(fX.error_msg())}}const dX=iX.num_points();if(dX!==nX.vertices||LX!==nX.indices)throw new XX(`Draco: decoded ${dX} vertices and ${LX} indices, the accessors declare ${nX.vertices} and ${nX.indices}`);const hX=function(XX){return{[XX.DT_FLOAT32]:Float32Array,[XX.DT_INT8]:Int8Array,[XX.DT_INT16]:Int16Array,[XX.DT_INT32]:Int32Array,[XX.DT_UINT8]:Uint8Array,[XX.DT_UINT16]:Uint16Array,[XX.DT_UINT32]:Uint32Array}}(CX),PX=[];for(const RX of Object.keys(aX)){const CX=aX[RX],fX=nX.components[RX],oX=AX.GetAttributeByUniqueId(iX,CX);if(!oX||0===oX.ptr)throw new XX(`Draco: no attribute with id ${CX} (${RX})`);const LX=oX.data_type();if(!hX[LX])throw new XX(`Draco: Cannot decode invalid data type ${LX}`);if(oX.num_components()!==fX)throw new XX(`Draco: ${RX} decodes to ${oX.num_components()} components, its accessor declares ${fX}`);PX.push([RX,oX,hX[LX]])}let GX=null;if(cX===CX.TRIANGULAR_MESH){const XX=4*LX,fX=RX(CX,XX);try{AX.GetTrianglesUInt32Array(iX,XX,fX),GX=new Uint32Array(LX),GX.set(new Uint32Array(CX.HEAPF32.buffer,fX,LX))}finally{CX._free(fX)}}const NX=[];for(const[XX,fX,aX]of PX){const nX=fX.num_components(),oX=dX*nX,LX=oX*aX.BYTES_PER_ELEMENT,cX=RX(CX,LX);try{AX.GetAttributeDataArrayForAllPoints(iX,fX,fX.data_type(),LX,cX),NX.push({kind:XX,data:new aX(CX.HEAPF32.buffer,cX,oX).slice(),size:nX,byteOffset:fX.byte_offset(),byteStride:fX.byte_stride(),normalized:fX.normalized()})}finally{CX._free(cX)}}return{indices:GX,attributes:NX,totalVertices:dX}}finally{iX&&CX.destroy(iX),oX&&CX.destroy(oX),AX&&CX.destroy(AX)}}const fX=self;let aX=null;self.onmessage=XX=>{let{data:RX}=XX;if("init"===RX.id){try{importScripts(RX.url),aX=DracoDecoderModule({wasmBinary:RX.wasmBinary}),fX.postMessage({id:"initDone"})}catch(LX){fX.postMessage({id:"initError",message:LX instanceof Error?LX.message:String(LX)})}return}const{seq:nX,data:AX,attributeIds:oX,expected:iX}=RX;aX?aX.then((XX=>{try{const RX=CX(XX,AX,oX,iX),aX=RX.attributes.map((XX=>XX.data.buffer));RX.indices&&aX.push(RX.indices.buffer),fX.postMessage({id:"decoded",seq:nX,...RX},aX)}catch(LX){fX.postMessage({id:"decodeError",seq:nX,message:LX instanceof Error?LX.message:String(LX)})}}),(XX=>{fX.postMessage({id:"decodeError",seq:nX,message:XX instanceof Error?XX.message:String(XX)})})):fX.postMessage({id:"decodeError",seq:nX,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, CX.p + "dracoDecode.worker.e9649115.worker.js")
     }
-    var SJ = cJ(80),
-      RJ = cJ(5180),
-      CJ = cJ(336);
-    const tJ = 2;
-    const gJ = 1e3;
-    let pJ = null,
-      qJ = null;
-    const jJ = [],
-      IJ = [];
-    let wJ = 0;
-    const LJ = {
+    var hX = CX(104),
+      PX = CX(5063),
+      GX = CX(355);
+    const NX = 2;
+    const eX = 1e3;
+    let bX = null,
+      QX = null;
+    const TX = [],
+      uX = [];
+    let jX = 0;
+    const SX = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let AJ = null;
+    let zX = null;
 
-    function bJ() {
-      if (!pJ) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function WX() {
+      if (!bX) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
-        scriptUrl: JJ,
-        wasmBinaryUrl: ZJ
-      } = pJ;
-      return qJ ??= (0, xJ.G)(ZJ), qJ.catch((() => {
-        qJ = null
-      })), LJ.workersStarted++, Promise.all([qJ, (0, CJ.p)()]).then((ZJ => {
-        let [cJ] = ZJ;
-        return new Promise(((ZJ, eJ) => {
-          const sJ = new hJ;
-          sJ.onerror = JJ => {
-            sJ.onmessage = null, sJ.onerror = null, sJ.terminate(), eJ(new Error("Draco: the decode worker failed to start" + (JJ.message ? `: ${JJ.message}` : " (its script did not load)")))
-          }, sJ.onmessage = JJ => {
+        scriptUrl: XX,
+        wasmBinaryUrl: RX
+      } = bX;
+      return QX ??= (0, iX.H)(RX), QX.catch((() => {
+        QX = null
+      })), SX.workersStarted++, Promise.all([QX, (0, GX.j)()]).then((RX => {
+        let [CX] = RX;
+        return new Promise(((RX, fX) => {
+          const aX = new dX;
+          aX.onerror = XX => {
+            aX.onmessage = null, aX.onerror = null, aX.terminate(), fX(new Error("Draco: the decode worker failed to start" + (XX.message ? `: ${XX.message}` : " (its script did not load)")))
+          }, aX.onmessage = XX => {
             let {
-              data: cJ
-            } = JJ;
-            sJ.onmessage = null, sJ.onerror = null, "initDone" === cJ.id ? ZJ(sJ) : (sJ.terminate(), eJ(new Error(`Draco: ${"initError"===cJ.id?cJ.message:"the worker did not start"}`)))
+              data: CX
+            } = XX;
+            aX.onmessage = null, aX.onerror = null, "initDone" === CX.id ? RX(aX) : (aX.terminate(), fX(new Error(`Draco: ${"initError"===CX.id?CX.message:"the worker did not start"}`)))
           };
-          const nJ = cJ.slice().buffer,
-            WJ = {
+          const nX = CX.slice().buffer,
+            AX = {
               id: "init",
-              url: JJ,
-              wasmBinary: nJ
+              url: XX,
+              wasmBinary: nX
             };
-          sJ.postMessage(WJ, [nJ])
+          aX.postMessage(AX, [nX])
         }))
       }))
     }
 
-    function EJ(JJ) {
-      const ZJ = jJ.indexOf(JJ); - 1 !== ZJ && jJ.splice(ZJ, 1);
-      const cJ = IJ.shift();
-      cJ && aJ(cJ)
+    function ZX(XX) {
+      const RX = TX.indexOf(XX); - 1 !== RX && TX.splice(RX, 1);
+      const CX = uX.shift();
+      CX && pX(CX)
     }
 
-    function HJ(JJ, ZJ) {
-      JJ.busy = !0, JJ.releaseTimer && (clearTimeout(JJ.releaseTimer), JJ.releaseTimer = null);
-      JJ.worker.then((cJ => {
-        const eJ = wJ++;
-        cJ.onmessage = sJ => {
+    function JX(XX, RX) {
+      XX.busy = !0, XX.releaseTimer && (clearTimeout(XX.releaseTimer), XX.releaseTimer = null);
+      XX.worker.then((CX => {
+        const fX = jX++;
+        CX.onmessage = aX => {
           let {
-            data: nJ
-          } = sJ;
-          if (("decoded" === nJ.id || "decodeError" === nJ.id) && nJ.seq === eJ) {
-            if (cJ.onmessage = null, cJ.onerror = null, "decoded" === nJ.id) return LJ.decodes++, ZJ.resolve({
-              indices: nJ.indices,
-              attributes: nJ.attributes,
-              totalVertices: nJ.totalVertices
+            data: nX
+          } = aX;
+          if (("decoded" === nX.id || "decodeError" === nX.id) && nX.seq === fX) {
+            if (CX.onmessage = null, CX.onerror = null, "decoded" === nX.id) return SX.decodes++, RX.resolve({
+              indices: nX.indices,
+              attributes: nX.attributes,
+              totalVertices: nX.totalVertices
             }), void(() => {
-              const ZJ = IJ.shift();
-              ZJ ? HJ(JJ, ZJ) : (JJ.busy = !1, JJ.releaseTimer = setTimeout((() => {
-                const ZJ = jJ.indexOf(JJ); - 1 !== ZJ && jJ.splice(ZJ, 1), JJ.worker.then((JJ => {
-                  JJ.terminate()
+              const RX = uX.shift();
+              RX ? JX(XX, RX) : (XX.busy = !1, XX.releaseTimer = setTimeout((() => {
+                const RX = TX.indexOf(XX); - 1 !== RX && TX.splice(RX, 1), XX.worker.then((XX => {
+                  XX.terminate()
                 }))
-              }), gJ))
+              }), eX))
             })();
-            cJ.terminate(), ZJ.reject(new Error(nJ.message)), EJ(JJ)
+            CX.terminate(), RX.reject(new Error(nX.message)), ZX(XX)
           }
-        }, cJ.onerror = eJ => {
-          cJ.onmessage = null, cJ.onerror = null, cJ.terminate(), ZJ.reject(new Error(`Draco: the decode worker failed: ${eJ.message}`)), EJ(JJ)
+        }, CX.onerror = fX => {
+          CX.onmessage = null, CX.onerror = null, CX.terminate(), RX.reject(new Error(`Draco: the decode worker failed: ${fX.message}`)), ZX(XX)
         };
-        const sJ = {
+        const aX = {
           id: "decode",
-          seq: eJ,
-          data: ZJ.data,
-          attributeIds: ZJ.attributeIds,
-          expected: ZJ.expected
+          seq: fX,
+          data: RX.data,
+          attributeIds: RX.attributeIds,
+          expected: RX.expected
         };
-        cJ.postMessage(sJ, [ZJ.data.buffer])
-      }), (cJ => {
-        ZJ.reject(cJ instanceof Error ? cJ : new Error(String(cJ))), EJ(JJ)
+        CX.postMessage(aX, [RX.data.buffer])
+      }), (CX => {
+        RX.reject(CX instanceof Error ? CX : new Error(String(CX))), ZX(XX)
       }))
     }
 
-    function aJ(JJ) {
-      const ZJ = jJ.find((JJ => !JJ.busy));
-      if (ZJ) HJ(ZJ, JJ);
+    function pX(XX) {
+      const RX = TX.find((XX => !XX.busy));
+      if (RX) JX(RX, XX);
       else {
-        if (AJ ??= (0, RJ.h)() ? 1 : function(JJ, ZJ) {
-            const cJ = JJ ? Math.max(1, Math.min(Math.floor(.5 * JJ), 4)) : 1;
-            return ZJ ? Math.min(cJ, tJ) : cJ
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, SJ.isMobile)()), jJ.length < AJ) {
-          const ZJ = {
-            worker: bJ(),
+        if (zX ??= (0, PX.g)() ? 1 : function(XX, RX) {
+            const CX = XX ? Math.max(1, Math.min(Math.floor(.5 * XX), 4)) : 1;
+            return RX ? Math.min(CX, NX) : CX
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, hX.isMobile)()), TX.length < zX) {
+          const RX = {
+            worker: WX(),
             busy: !0,
             releaseTimer: null
           };
-          return jJ.push(ZJ), LJ.mostWorkers = Math.max(LJ.mostWorkers, jJ.length), void HJ(ZJ, JJ)
+          return TX.push(RX), SX.mostWorkers = Math.max(SX.mostWorkers, TX.length), void JX(RX, XX)
         }
-        IJ.push(JJ)
+        uX.push(XX)
       }
     }
 
-    function vJ(JJ, ZJ, cJ) {
-      return new Promise(((eJ, sJ) => {
-        aJ({
-          data: new Int8Array(JJ.buffer, JJ.byteOffset, JJ.byteLength).slice(),
-          attributeIds: ZJ,
-          expected: cJ,
-          resolve: eJ,
-          reject: sJ
+    function BX(XX, RX, CX) {
+      return new Promise(((fX, aX) => {
+        pX({
+          data: new Int8Array(XX.buffer, XX.byteOffset, XX.byteLength).slice(),
+          attributeIds: RX,
+          expected: CX,
+          resolve: fX,
+          reject: aX
         })
       }))
     }
-    var zJ = cJ(38878),
-      QJ = cJ(38889),
-      VJ = cJ(35561),
-      GJ = cJ(35555);
-    const kJ = {
+    var VX = CX(38851),
+      MX = CX(38864),
+      UX = CX(35610),
+      FX = CX(35603);
+    const xX = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,323 +159,323 @@ export const modules = {
       wrapT: void 0
     };
 
-    function dJ(JJ) {
-      const ZJ = (0, GJ.i)(JJ.byteLength);
-      if (ZJ) throw new VJ.q(ZJ);
+    function yX(XX) {
+      const RX = (0, FX.g)(XX.byteLength);
+      if (RX) throw new UX.s(RX);
       const {
-        json: cJ,
-        bin: eJ
-      } = (0, VJ.G)(JJ), sJ = (0, GJ.f)(cJ, eJ);
-      if (sJ) throw new VJ.q(sJ);
+        json: CX,
+        bin: fX
+      } = (0, UX.I)(XX), aX = (0, FX.c)(CX, fX);
+      if (aX) throw new UX.s(aX);
       try {
-        return function(JJ, ZJ) {
-          var cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ, hJ, SJ, RJ, CJ, tJ, gJ;
-          const pJ = new Map,
-            qJ = cJ => {
-              let eJ = pJ.get(cJ);
-              if (!eJ) {
-                var sJ;
-                const nJ = JJ.bufferViews[cJ],
-                  WJ = null !== (sJ = nJ.byteOffset) && void 0 !== sJ ? sJ : 0;
-                eJ = {
-                  index: cJ,
-                  bytes: ZJ.subarray(WJ, WJ + nJ.byteLength),
-                  byteStride: nJ.byteStride
-                }, pJ.set(cJ, eJ)
+        return function(XX, RX) {
+          var CX, fX, aX, nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX, eX;
+          const bX = new Map,
+            QX = CX => {
+              let fX = bX.get(CX);
+              if (!fX) {
+                var aX;
+                const nX = XX.bufferViews[CX],
+                  AX = null !== (aX = nX.byteOffset) && void 0 !== aX ? aX : 0;
+                fX = {
+                  index: CX,
+                  bytes: RX.subarray(AX, AX + nX.byteLength),
+                  byteStride: nX.byteStride
+                }, bX.set(CX, fX)
               }
-              return eJ
+              return fX
             },
-            jJ = new Map,
-            IJ = ZJ => {
-              let cJ = jJ.get(ZJ);
-              if (!cJ) {
-                var eJ;
-                const sJ = JJ.accessors[ZJ];
-                cJ = {
-                  index: ZJ,
-                  count: sJ.count,
-                  type: sJ.type,
-                  numComponents: VJ.u[sJ.type],
-                  componentType: sJ.componentType,
-                  normalized: null !== (eJ = sJ.normalized) && void 0 !== eJ && eJ,
-                  byteOffset: sJ.byteOffset,
-                  bufferView: void 0 === sJ.bufferView ? null : qJ(sJ.bufferView),
-                  min: sJ.min,
-                  max: sJ.max
-                }, jJ.set(ZJ, cJ)
+            TX = new Map,
+            uX = RX => {
+              let CX = TX.get(RX);
+              if (!CX) {
+                var fX;
+                const aX = XX.accessors[RX];
+                CX = {
+                  index: RX,
+                  count: aX.count,
+                  type: aX.type,
+                  numComponents: UX.v[aX.type],
+                  componentType: aX.componentType,
+                  normalized: null !== (fX = aX.normalized) && void 0 !== fX && fX,
+                  byteOffset: aX.byteOffset,
+                  bufferView: void 0 === aX.bufferView ? null : QX(aX.bufferView),
+                  min: aX.min,
+                  max: aX.max
+                }, TX.set(RX, CX)
               }
-              return cJ
+              return CX
             },
-            wJ = null !== (cJ = null === (eJ = JJ.extensionsUsed) || void 0 === eJ ? void 0 : eJ.includes("KHR_draco_mesh_compression")) && void 0 !== cJ && cJ,
-            LJ = (null !== (sJ = JJ.meshes) && void 0 !== sJ ? sJ : []).map(((ZJ, cJ) => {
-              const eJ = ZJ.primitives.map(((ZJ, cJ) => {
-                var eJ, sJ, nJ;
-                const WJ = wJ ? null === (eJ = ZJ.extensions) || void 0 === eJ ? void 0 : eJ.KHR_draco_mesh_compression : void 0;
-                let PJ = null;
-                const xJ = [];
-                if (WJ) {
-                  const cJ = {
-                    vertices: JJ.accessors[ZJ.attributes.POSITION].count,
-                    indices: void 0 === ZJ.indices ? 0 : JJ.accessors[ZJ.indices].count,
+            jX = null !== (CX = null === (fX = XX.extensionsUsed) || void 0 === fX ? void 0 : fX.includes("KHR_draco_mesh_compression")) && void 0 !== CX && CX,
+            SX = (null !== (aX = XX.meshes) && void 0 !== aX ? aX : []).map(((RX, CX) => {
+              const fX = RX.primitives.map(((RX, CX) => {
+                var fX, aX, nX;
+                const AX = jX ? null === (fX = RX.extensions) || void 0 === fX ? void 0 : fX.KHR_draco_mesh_compression : void 0;
+                let oX = null;
+                const iX = [];
+                if (AX) {
+                  const CX = {
+                    vertices: XX.accessors[RX.attributes.POSITION].count,
+                    indices: void 0 === RX.indices ? 0 : XX.accessors[RX.indices].count,
                     components: {}
                   };
-                  PJ = {
-                    bufferView: qJ(WJ.bufferView),
+                  oX = {
+                    bufferView: QX(AX.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: cJ
+                    expected: CX
                   };
-                  for (const [eJ, sJ] of VJ.m) {
-                    const nJ = WJ.attributes[eJ];
-                    if (void 0 === nJ) continue;
-                    PJ.attributeIds[sJ] = nJ;
-                    const xJ = ZJ.attributes[eJ];
-                    var FJ;
-                    if (void 0 !== xJ) PJ.normalized[sJ] = null !== (FJ = JJ.accessors[xJ].normalized) && void 0 !== FJ && FJ, cJ.components[sJ] = VJ.u[JJ.accessors[xJ].type]
+                  for (const [fX, aX] of UX.l) {
+                    const nX = AX.attributes[fX];
+                    if (void 0 === nX) continue;
+                    oX.attributeIds[aX] = nX;
+                    const iX = RX.attributes[fX];
+                    var LX;
+                    if (void 0 !== iX) oX.normalized[aX] = null !== (LX = XX.accessors[iX].normalized) && void 0 !== LX && LX, CX.components[aX] = UX.v[XX.accessors[iX].type]
                   }
                 } else
-                  for (const [JJ, iJ] of VJ.m) {
-                    const cJ = ZJ.attributes[JJ];
-                    void 0 !== cJ && xJ.push({
-                      semantic: JJ,
-                      kind: iJ,
-                      accessor: IJ(cJ)
+                  for (const [XX, cX] of UX.l) {
+                    const CX = RX.attributes[XX];
+                    void 0 !== CX && iX.push({
+                      semantic: XX,
+                      kind: cX,
+                      accessor: uX(CX)
                     })
                   }
                 return {
-                  index: cJ,
-                  mode: null !== (sJ = ZJ.mode) && void 0 !== sJ ? sJ : 4,
-                  attributes: xJ,
-                  indices: WJ || void 0 === ZJ.indices ? null : IJ(ZJ.indices),
-                  position: void 0 === ZJ.attributes.POSITION ? null : IJ(ZJ.attributes.POSITION),
-                  material: null !== (nJ = ZJ.material) && void 0 !== nJ ? nJ : null,
-                  draco: PJ
+                  index: CX,
+                  mode: null !== (aX = RX.mode) && void 0 !== aX ? aX : 4,
+                  attributes: iX,
+                  indices: AX || void 0 === RX.indices ? null : uX(RX.indices),
+                  position: void 0 === RX.attributes.POSITION ? null : uX(RX.attributes.POSITION),
+                  material: null !== (nX = RX.material) && void 0 !== nX ? nX : null,
+                  draco: oX
                 }
               }));
               return {
-                index: cJ,
-                name: ZJ.name,
-                primitives: eJ,
-                extras: ZJ.extras
+                index: CX,
+                name: RX.name,
+                primitives: fX,
+                extras: RX.extras
               }
             })),
-            AJ = (null !== (nJ = JJ.nodes) && void 0 !== nJ ? nJ : []).map(((JJ, ZJ) => {
-              var cJ, eJ;
+            zX = (null !== (nX = XX.nodes) && void 0 !== nX ? nX : []).map(((XX, RX) => {
+              var CX, fX;
               return {
-                index: ZJ,
-                name: JJ.name,
-                children: null !== (cJ = JJ.children) && void 0 !== cJ ? cJ : [],
-                mesh: null !== (eJ = JJ.mesh) && void 0 !== eJ ? eJ : null,
-                translation: JJ.translation,
-                rotation: JJ.rotation,
-                scale: JJ.scale,
-                hasCamera: void 0 !== JJ.camera,
-                extras: JJ.extras
+                index: RX,
+                name: XX.name,
+                children: null !== (CX = XX.children) && void 0 !== CX ? CX : [],
+                mesh: null !== (fX = XX.mesh) && void 0 !== fX ? fX : null,
+                translation: XX.translation,
+                rotation: XX.rotation,
+                scale: XX.scale,
+                hasCamera: void 0 !== XX.camera,
+                extras: XX.extras
               }
             })),
-            bJ = null !== (WJ = null === (PJ = JJ.extensionsUsed) || void 0 === PJ ? void 0 : PJ.includes("KHR_materials_unlit")) && void 0 !== WJ && WJ,
-            EJ = null !== (xJ = null === (FJ = JJ.extensionsUsed) || void 0 === FJ ? void 0 : FJ.includes("KHR_texture_transform")) && void 0 !== xJ && xJ,
-            HJ = (null !== (iJ = JJ.materials) && void 0 !== iJ ? iJ : []).map(((JJ, ZJ) => {
-              var cJ, eJ, sJ, nJ;
-              const WJ = JJ.pbrMetallicRoughness,
-                PJ = null === WJ || void 0 === WJ ? void 0 : WJ.baseColorTexture;
+            WX = null !== (AX = null === (oX = XX.extensionsUsed) || void 0 === oX ? void 0 : oX.includes("KHR_materials_unlit")) && void 0 !== AX && AX,
+            ZX = null !== (iX = null === (LX = XX.extensionsUsed) || void 0 === LX ? void 0 : LX.includes("KHR_texture_transform")) && void 0 !== iX && iX,
+            JX = (null !== (cX = XX.materials) && void 0 !== cX ? cX : []).map(((XX, RX) => {
+              var CX, fX, aX, nX;
+              const AX = XX.pbrMetallicRoughness,
+                oX = null === AX || void 0 === AX ? void 0 : AX.baseColorTexture;
               return {
-                index: ZJ,
-                name: JJ.name,
-                extras: JJ.extras,
-                unlit: bJ && void 0 !== (null === (cJ = JJ.extensions) || void 0 === cJ ? void 0 : cJ.KHR_materials_unlit),
-                pbr: WJ ? {
-                  baseColorFactor: WJ.baseColorFactor,
-                  metallicFactor: WJ.metallicFactor,
-                  roughnessFactor: WJ.roughnessFactor
+                index: RX,
+                name: XX.name,
+                extras: XX.extras,
+                unlit: WX && void 0 !== (null === (CX = XX.extensions) || void 0 === CX ? void 0 : CX.KHR_materials_unlit),
+                pbr: AX ? {
+                  baseColorFactor: AX.baseColorFactor,
+                  metallicFactor: AX.metallicFactor,
+                  roughnessFactor: AX.roughnessFactor
                 } : null,
-                baseColorTexture: PJ ? {
-                  texture: PJ.index,
-                  transform: EJ && (null === (eJ = PJ.extensions) || void 0 === eJ ? void 0 : eJ.KHR_texture_transform) || null
+                baseColorTexture: oX ? {
+                  texture: oX.index,
+                  transform: ZX && (null === (fX = oX.extensions) || void 0 === fX ? void 0 : fX.KHR_texture_transform) || null
                 } : null,
-                emissiveFactor: JJ.emissiveFactor,
-                alphaMode: null !== (sJ = JJ.alphaMode) && void 0 !== sJ ? sJ : "OPAQUE",
-                alphaCutoff: JJ.alphaCutoff,
-                doubleSided: null !== (nJ = JJ.doubleSided) && void 0 !== nJ && nJ
+                emissiveFactor: XX.emissiveFactor,
+                alphaMode: null !== (aX = XX.alphaMode) && void 0 !== aX ? aX : "OPAQUE",
+                alphaCutoff: XX.alphaCutoff,
+                doubleSided: null !== (nX = XX.doubleSided) && void 0 !== nX && nX
               }
             })),
-            aJ = (null !== (hJ = JJ.textures) && void 0 !== hJ ? hJ : []).map(((ZJ, cJ) => {
-              var eJ, sJ;
-              const nJ = void 0 === ZJ.sampler ? kJ : {
-                index: ZJ.sampler,
-                ...null === (eJ = JJ.samplers) || void 0 === eJ ? void 0 : eJ[ZJ.sampler]
+            pX = (null !== (dX = XX.textures) && void 0 !== dX ? dX : []).map(((RX, CX) => {
+              var fX, aX;
+              const nX = void 0 === RX.sampler ? xX : {
+                index: RX.sampler,
+                ...null === (fX = XX.samplers) || void 0 === fX ? void 0 : fX[RX.sampler]
               };
               return {
-                index: cJ,
+                index: CX,
                 sampler: {
-                  index: nJ.index,
-                  magFilter: nJ.magFilter,
-                  minFilter: nJ.minFilter,
-                  wrapS: nJ.wrapS,
-                  wrapT: nJ.wrapT
+                  index: nX.index,
+                  magFilter: nX.magFilter,
+                  minFilter: nX.minFilter,
+                  wrapS: nX.wrapS,
+                  wrapT: nX.wrapT
                 },
-                image: null !== (sJ = ZJ.source) && void 0 !== sJ ? sJ : -1
+                image: null !== (aX = RX.source) && void 0 !== aX ? aX : -1
               }
             })),
-            vJ = (null !== (SJ = JJ.images) && void 0 !== SJ ? SJ : []).map(((JJ, ZJ) => ({
-              index: ZJ,
-              name: JJ.name,
-              mimeType: JJ.mimeType,
-              bufferView: qJ(JJ.bufferView)
+            BX = (null !== (hX = XX.images) && void 0 !== hX ? hX : []).map(((XX, RX) => ({
+              index: RX,
+              name: XX.name,
+              mimeType: XX.mimeType,
+              bufferView: QX(XX.bufferView)
             }))),
-            zJ = null !== (RJ = (0, VJ.D)(JJ)) && void 0 !== RJ ? RJ : 0;
+            VX = null !== (PX = (0, UX.F)(XX)) && void 0 !== PX ? PX : 0;
           return {
-            json: JJ,
-            rootNodes: null !== (CJ = null === (tJ = JJ.scenes) || void 0 === tJ || null === (gJ = tJ[zJ]) || void 0 === gJ ? void 0 : gJ.nodes) && void 0 !== CJ ? CJ : [],
-            nodes: AJ,
-            meshes: LJ,
-            materials: HJ,
-            textures: aJ,
-            images: vJ
+            json: XX,
+            rootNodes: null !== (GX = null === (NX = XX.scenes) || void 0 === NX || null === (eX = NX[VX]) || void 0 === eX ? void 0 : eX.nodes) && void 0 !== GX ? GX : [],
+            nodes: zX,
+            meshes: SX,
+            materials: JX,
+            textures: pX,
+            images: BX
           }
-        }(cJ, eJ)
-      } catch (nJ) {
-        throw nJ instanceof VJ.o ? nJ : new VJ.o(`reading the GLB failed: ${nJ instanceof Error?nJ.message:String(nJ)}`)
+        }(CX, fX)
+      } catch (nX) {
+        throw nX instanceof UX.p ? nX : new UX.p(`reading the GLB failed: ${nX instanceof Error?nX.message:String(nX)}`)
       }
     }
-    async function MJ(JJ, ZJ) {
-      var cJ, eJ;
-      const sJ = JJ.draco;
-      if (!sJ) throw new VJ.o("not a Draco primitive");
-      let nJ;
+    async function kX(XX, RX) {
+      var CX, fX;
+      const aX = XX.draco;
+      if (!aX) throw new UX.p("not a Draco primitive");
+      let nX;
       try {
-        nJ = await ZJ(sJ.bufferView.bytes, sJ.attributeIds, sJ.expected)
-      } catch (FJ) {
-        throw new VJ.o(`Draco decoding failed: ${FJ instanceof Error?FJ.message:String(FJ)}`)
+        nX = await RX(aX.bufferView.bytes, aX.attributeIds, aX.expected)
+      } catch (LX) {
+        throw new UX.p(`Draco decoding failed: ${LX instanceof Error?LX.message:String(LX)}`)
       }
       const {
-        vertices: WJ,
-        indices: PJ,
-        components: xJ
-      } = sJ.expected;
-      if (nJ.totalVertices !== WJ || (null !== (cJ = null === (eJ = nJ.indices) || void 0 === eJ ? void 0 : eJ.length) && void 0 !== cJ ? cJ : 0) !== PJ || nJ.attributes.some((JJ => JJ.size !== xJ[JJ.kind] || JJ.data.length !== WJ * JJ.size))) throw new VJ.o("Draco decoding gave other counts than the accessors declare");
-      for (const iJ of nJ.attributes) {
-        const JJ = sJ.normalized[iJ.kind];
-        void 0 !== JJ && (iJ.normalized = JJ)
+        vertices: AX,
+        indices: oX,
+        components: iX
+      } = aX.expected;
+      if (nX.totalVertices !== AX || (null !== (CX = null === (fX = nX.indices) || void 0 === fX ? void 0 : fX.length) && void 0 !== CX ? CX : 0) !== oX || nX.attributes.some((XX => XX.size !== iX[XX.kind] || XX.data.length !== AX * XX.size))) throw new UX.p("Draco decoding gave other counts than the accessors declare");
+      for (const cX of nX.attributes) {
+        const XX = aX.normalized[cX.kind];
+        void 0 !== XX && (cX.normalized = XX)
       }
-      return nJ
+      return nX
     }
-    const YJ = new WeakMap;
+    const mX = new WeakMap;
 
-    function uJ(JJ, ZJ) {
-      var cJ;
-      const eJ = null !== (cJ = YJ.get(JJ)) && void 0 !== cJ ? cJ : ZJ(JJ);
-      return YJ.set(JJ, eJ), eJ
-    }
-
-    function OJ(JJ) {
-      const ZJ = JJ.bufferView,
-        cJ = 5125 === JJ.componentType ? Uint32Array : Uint16Array,
-        eJ = ZJ.bytes.buffer,
-        sJ = ZJ.bytes.byteOffset + (JJ.byteOffset || 0);
-      return sJ % cJ.BYTES_PER_ELEMENT !== 0 ? new cJ(eJ.slice(sJ, sJ + JJ.count * cJ.BYTES_PER_ELEMENT), 0) : new cJ(eJ, sJ, JJ.count)
+    function vX(XX, RX) {
+      var CX;
+      const fX = null !== (CX = mX.get(XX)) && void 0 !== CX ? CX : RX(XX);
+      return mX.set(XX, fX), fX
     }
 
-    function KJ(JJ, ZJ) {
-      if (JJ.min && JJ.max) return [new Float64Array(JJ.min), new Float64Array(JJ.max)];
-      const cJ = ZJ.find((JJ => {
+    function KX(XX) {
+      const RX = XX.bufferView,
+        CX = 5125 === XX.componentType ? Uint32Array : Uint16Array,
+        fX = RX.bytes.buffer,
+        aX = RX.bytes.byteOffset + (XX.byteOffset || 0);
+      return aX % CX.BYTES_PER_ELEMENT !== 0 ? new CX(fX.slice(aX, aX + XX.count * CX.BYTES_PER_ELEMENT), 0) : new CX(fX, aX, XX.count)
+    }
+
+    function qX(XX, RX) {
+      if (XX.min && XX.max) return [new Float64Array(XX.min), new Float64Array(XX.max)];
+      const CX = RX.find((XX => {
           let {
-            kind: ZJ
-          } = JJ;
-          return "position" === ZJ
+            kind: RX
+          } = XX;
+          return "position" === RX
         })),
-        eJ = cJ ? (0, QJ.i)(cJ, JJ.count) : new Float32Array(0);
-      return (0, QJ.p)(eJ.length / 3, ((JJ, ZJ) => eJ[3 * JJ + ZJ]))
+        fX = CX ? (0, MX.f)(CX, XX.count) : new Float32Array(0);
+      return (0, MX.q)(fX.length / 3, ((XX, RX) => fX[3 * XX + RX]))
     }
 
-    function lJ(JJ) {
-      const ZJ = JJ.attributes.map((JJ => {
-          var ZJ, cJ;
+    function lX(XX) {
+      const RX = XX.attributes.map((XX => {
+          var RX, CX;
           let {
-            kind: eJ,
-            accessor: sJ
-          } = JJ;
+            kind: fX,
+            accessor: aX
+          } = XX;
           const {
-            bufferView: nJ,
-            numComponents: WJ
-          } = sJ;
-          if (!nJ) {
+            bufferView: nX,
+            numComponents: AX
+          } = aX;
+          if (!nX) {
             return {
-              kind: eJ,
-              data: uJ(sJ, (() => new Float32Array(WJ * sJ.count))),
+              kind: fX,
+              data: vX(aX, (() => new Float32Array(AX * aX.count))),
               offset: 0,
-              stride: 4 * WJ,
-              components: WJ,
+              stride: 4 * AX,
+              components: AX,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const PJ = null !== (ZJ = nJ.byteStride) && void 0 !== ZJ ? ZJ : WJ * VJ.e[sJ.componentType];
+          const oX = null !== (RX = nX.byteStride) && void 0 !== RX ? RX : AX * UX.d[aX.componentType];
           return {
-            kind: eJ,
-            data: nJ.bytes,
-            offset: null !== (cJ = sJ.byteOffset) && void 0 !== cJ ? cJ : 0,
-            stride: PJ,
-            components: WJ,
-            glType: sJ.componentType,
-            isNormalized: sJ.normalized
+            kind: fX,
+            data: nX.bytes,
+            offset: null !== (CX = aX.byteOffset) && void 0 !== CX ? CX : 0,
+            stride: oX,
+            components: AX,
+            glType: aX.componentType,
+            isNormalized: aX.normalized
           }
         })),
-        cJ = JJ.indices,
-        eJ = cJ && uJ(cJ, OJ),
-        sJ = JJ.position;
-      return new QJ.h(ZJ, eJ, sJ.count, ...KJ(sJ, ZJ))
+        CX = XX.indices,
+        fX = CX && vX(CX, KX),
+        aX = XX.position;
+      return new MX.e(RX, fX, aX.count, ...qX(aX, RX))
     }
-    const NJ = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const YX = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function yJ(JJ, ZJ) {
-      const cJ = ZJ.attributes.map((JJ => {
+    function DX(XX, RX) {
+      const CX = RX.attributes.map((XX => {
         let {
-          kind: ZJ,
-          data: cJ,
-          size: eJ,
-          byteOffset: sJ,
-          byteStride: nJ,
-          normalized: WJ
-        } = JJ;
+          kind: RX,
+          data: CX,
+          size: fX,
+          byteOffset: aX,
+          byteStride: nX,
+          normalized: AX
+        } = XX;
         return {
-          kind: ZJ,
-          data: cJ,
-          offset: sJ,
-          stride: nJ,
-          components: eJ,
-          glType: 5120 + NJ.indexOf(cJ.constructor),
-          isNormalized: WJ
+          kind: RX,
+          data: CX,
+          offset: aX,
+          stride: nX,
+          components: fX,
+          glType: 5120 + YX.indexOf(CX.constructor),
+          isNormalized: AX
         }
       }));
-      return new QJ.h(cJ, ZJ.indices, ZJ.totalVertices, ...KJ(JJ.position, cJ))
+      return new MX.e(CX, RX.indices, RX.totalVertices, ...qX(XX.position, CX))
     }
 
-    function DJ(JJ) {
-      const ZJ = JJ.lastIndexOf("/");
-      return ZJ < 0 ? JJ : JJ.substring(ZJ + 1)
+    function IX(XX) {
+      const RX = XX.lastIndexOf("/");
+      return RX < 0 ? XX : XX.substring(RX + 1)
     }
 
-    function BJ(JJ) {
-      const ZJ = JJ.lastIndexOf("/");
-      return ZJ < 0 ? "" : JJ.substring(0, ZJ + 1)
+    function wX(XX) {
+      const RX = XX.lastIndexOf("/");
+      return RX < 0 ? "" : XX.substring(0, RX + 1)
     }
 
-    function rJ(JJ) {
-      return JJ.name || `node${JJ.index}`
+    function HX(XX) {
+      return XX.name || `node${XX.index}`
     }
-    const mJ = {
+    const sX = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      fJ = {
+      OX = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      XJ = {
+      gX = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -484,353 +484,353 @@ export const modules = {
         9987: 6
       };
 
-    function UJ(JJ) {
-      var ZJ, cJ, eJ, sJ;
-      const nJ = null !== (ZJ = JJ.minFilter) && void 0 !== ZJ ? ZJ : 9987;
-      return 9729 === (null !== (cJ = JJ.magFilter) && void 0 !== cJ ? cJ : 9729) ? null !== (eJ = fJ[nJ]) && void 0 !== eJ ? eJ : 3 : null !== (sJ = XJ[nJ]) && void 0 !== sJ ? sJ : 4
+    function EX(XX) {
+      var RX, CX, fX, aX;
+      const nX = null !== (RX = XX.minFilter) && void 0 !== RX ? RX : 9987;
+      return 9729 === (null !== (CX = XX.magFilter) && void 0 !== CX ? CX : 9729) ? null !== (fX = OX[nX]) && void 0 !== fX ? fX : 3 : null !== (aX = gX[nX]) && void 0 !== aX ? aX : 4
     }
-    const TJ = {
+    const tX = {
       33071: 0,
       33648: 2
     };
 
-    function oJ(JJ) {
-      var ZJ;
-      return null !== (ZJ = TJ[null !== JJ && void 0 !== JJ ? JJ : 10497]) && void 0 !== ZJ ? ZJ : 1
+    function rX(XX) {
+      var RX;
+      return null !== (RX = tX[null !== XX && void 0 !== XX ? XX : 10497]) && void 0 !== RX ? RX : 1
     }
 
-    function JZ(JJ) {
-      return 9728 === JJ.minFilter || 9729 === JJ.minFilter
+    function XR(XX) {
+      return 9728 === XX.minFilter || 9729 === XX.minFilter
     }
 
-    function ZZ(JJ) {
-      var ZJ, cJ, eJ;
-      const sJ = Float64Array.from(null !== (ZJ = JJ.scale) && void 0 !== ZJ ? ZJ : [1, 1, 1]);
-      return JJ.hasCamera && (sJ[0] = -1), {
-        translation: Float64Array.from(null !== (cJ = JJ.translation) && void 0 !== cJ ? cJ : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (eJ = JJ.rotation) && void 0 !== eJ ? eJ : [0, 0, 0, 1]),
-        scale: sJ
+    function RR(XX) {
+      var RX, CX, fX;
+      const aX = Float64Array.from(null !== (RX = XX.scale) && void 0 !== RX ? RX : [1, 1, 1]);
+      return XX.hasCamera && (aX[0] = -1), {
+        translation: Float64Array.from(null !== (CX = XX.translation) && void 0 !== CX ? CX : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (fX = XX.rotation) && void 0 !== fX ? fX : [0, 0, 0, 1]),
+        scale: aX
       }
     }
 
-    function cZ(JJ, ZJ) {
+    function CR(XX, RX) {
       let {
-        translation: cJ,
-        rotation: eJ,
-        scale: sJ
-      } = JJ;
-      const nJ = new Float32Array(16);
-      return (0, zJ.d)(sJ, 0, eJ, 0, cJ, 0, nJ), ZJ && (0, zJ.n)(nJ, ZJ, 0, nJ), nJ
+        translation: CX,
+        rotation: fX,
+        scale: aX
+      } = XX;
+      const nX = new Float32Array(16);
+      return (0, VX.d)(aX, 0, fX, 0, CX, 0, nX), RX && (0, VX.o)(nX, RX, 0, nX), nX
     }
-    class eZ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        this.model = JJ, this.decode = ZJ, this.fileInfo = cJ, this.uniqueRootUrl = eJ, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const sJ = new Set,
-          nJ = (ZJ, cJ) => {
-            const eJ = JJ.nodes[ZJ];
-            if (this.parents.has(eJ)) throw new VJ.o(`/nodes/${ZJ}: Invalid recursive node hierarchy`);
-            this.parents.set(eJ, cJ);
-            const WJ = null === eJ.mesh ? [] : JJ.meshes[eJ.mesh].primitives,
-              PJ = WJ.map((JJ => {
-                const ZJ = WJ.length > 1;
+    class fR {
+      constructor(XX, RX, CX, fX) {
+        this.model = XX, this.decode = RX, this.fileInfo = CX, this.uniqueRootUrl = fX, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const aX = new Set,
+          nX = (RX, CX) => {
+            const fX = XX.nodes[RX];
+            if (this.parents.has(fX)) throw new UX.p(`/nodes/${RX}: Invalid recursive node hierarchy`);
+            this.parents.set(fX, CX);
+            const AX = null === fX.mesh ? [] : XX.meshes[fX.mesh].primitives,
+              oX = AX.map((XX => {
+                const RX = AX.length > 1;
                 return {
-                  name: ZJ ? `${rJ(eJ)}_primitive${JJ.index}` : rJ(eJ),
-                  node: eJ,
-                  primitive: JJ,
-                  part: ZJ,
+                  name: RX ? `${HX(fX)}_primitive${XX.index}` : HX(fX),
+                  node: fX,
+                  primitive: XX,
+                  part: RX,
                   geometry: null
                 }
               }));
-            this.uses.set(eJ, PJ);
-            const xJ = null !== eJ.mesh && sJ.has(eJ.mesh);
-            sJ.add(eJ.mesh), this.own.set(eJ, xJ ? [] : PJ);
-            for (const JJ of eJ.children) nJ(JJ, eJ)
+            this.uses.set(fX, oX);
+            const iX = null !== fX.mesh && aX.has(fX.mesh);
+            aX.add(fX.mesh), this.own.set(fX, iX ? [] : oX);
+            for (const XX of fX.children) nX(XX, fX)
           };
-        for (const WJ of JJ.rootNodes) nJ(WJ, null);
-        this.primitives = JJ.nodes.flatMap((JJ => {
-          var ZJ;
-          return null !== (ZJ = this.own.get(JJ)) && void 0 !== ZJ ? ZJ : []
+        for (const AX of XX.rootNodes) nX(AX, null);
+        this.primitives = XX.nodes.flatMap((XX => {
+          var RX;
+          return null !== (RX = this.own.get(XX)) && void 0 !== RX ? RX : []
         }))
       }
       decodeGeometries() {
-        const JJ = new Map;
-        return Promise.all(this.primitives.map((async ZJ => {
+        const XX = new Map;
+        return Promise.all(this.primitives.map((async RX => {
           const {
-            primitive: cJ
-          } = ZJ, eJ = cJ.draco;
-          let sJ = eJ ? JJ.get(eJ.bufferView.index) : Promise.resolve(lJ(cJ));
-          sJ || (sJ = MJ(cJ, this.decode).then((JJ => yJ(cJ, JJ))), JJ.set(eJ.bufferView.index, sJ)), ZJ.geometry = await sJ
+            primitive: CX
+          } = RX, fX = CX.draco;
+          let aX = fX ? XX.get(fX.bufferView.index) : Promise.resolve(lX(CX));
+          aX || (aX = kX(CX, this.decode).then((XX => DX(CX, XX))), XX.set(fX.bufferView.index, aX)), RX.geometry = await aX
         })))
       }
-      parentOf(JJ) {
-        var ZJ;
-        return null !== (ZJ = this.parents.get(JJ)) && void 0 !== ZJ ? ZJ : null
+      parentOf(XX) {
+        var RX;
+        return null !== (RX = this.parents.get(XX)) && void 0 !== RX ? RX : null
       }
-      meshesUnder(JJ) {
-        const ZJ = this.model.nodes.filter((JJ => this.uses.has(JJ)));
-        for (const eJ of ZJ) {
-          const ZJ = this.uses.get(eJ),
-            cJ = ZJ.find((ZJ => ZJ.name === JJ));
-          if (cJ) return 1 === ZJ.length ? this.subtree(eJ) : this.own.get(eJ).includes(cJ) ? [cJ] : []
+      meshesUnder(XX) {
+        const RX = this.model.nodes.filter((XX => this.uses.has(XX)));
+        for (const fX of RX) {
+          const RX = this.uses.get(fX),
+            CX = RX.find((RX => RX.name === XX));
+          if (CX) return 1 === RX.length ? this.subtree(fX) : this.own.get(fX).includes(CX) ? [CX] : []
         }
-        const cJ = ZJ.find((ZJ => 1 !== this.uses.get(ZJ).length && rJ(ZJ) === JJ));
-        return cJ ? this.subtree(cJ) : null
+        const CX = RX.find((RX => 1 !== this.uses.get(RX).length && HX(RX) === XX));
+        return CX ? this.subtree(CX) : null
       }
-      subtree(JJ) {
-        return [...this.own.get(JJ), ...JJ.children.flatMap((JJ => this.subtree(this.model.nodes[JJ])))]
+      subtree(XX) {
+        return [...this.own.get(XX), ...XX.children.flatMap((XX => this.subtree(this.model.nodes[XX])))]
       }
-      worldMatrix(JJ, ZJ, cJ) {
-        let eJ = cZ(ZZ(ZJ ? mJ : {}), null);
-        const sJ = [];
-        for (let WJ = JJ.part ? JJ.node : this.parentOf(JJ.node); WJ; WJ = this.parentOf(WJ)) sJ.unshift(WJ);
-        for (const WJ of sJ) eJ = cZ(ZZ(WJ), eJ);
-        const nJ = ZZ(JJ.part ? {} : JJ.node);
-        return void 0 !== cJ && nJ.scale.fill(cJ), cZ(nJ, eJ)
+      worldMatrix(XX, RX, CX) {
+        let fX = CR(RR(RX ? sX : {}), null);
+        const aX = [];
+        for (let AX = XX.part ? XX.node : this.parentOf(XX.node); AX; AX = this.parentOf(AX)) aX.unshift(AX);
+        for (const AX of aX) fX = CR(RR(AX), fX);
+        const nX = RR(XX.part ? {} : XX.node);
+        return void 0 !== CX && nX.scale.fill(CX), CR(nX, fX)
       }
-      floats(JJ) {
+      floats(XX) {
         const {
-          vertexAttributes: ZJ,
-          vertexCount: cJ
-        } = JJ.geometry;
-        return new Map(ZJ.map((JJ => [JJ.kind, (0, QJ.i)(JJ, cJ)])))
+          vertexAttributes: RX,
+          vertexCount: CX
+        } = XX.geometry;
+        return new Map(RX.map((XX => [XX.kind, (0, MX.f)(XX, CX)])))
       }
-      imageUrl(JJ) {
-        return function(JJ, ZJ, cJ) {
+      imageUrl(XX) {
+        return function(XX, RX, CX) {
           let {
-            name: eJ
-          } = ZJ;
-          return `data:${JJ}${eJ}#image${cJ}`
-        }(this.uniqueRootUrl, this.fileInfo, JJ)
+            name: fX
+          } = RX;
+          return `data:${XX}${fX}#image${CX}`
+        }(this.uniqueRootUrl, this.fileInfo, XX)
       }
-      textureDesc(JJ, ZJ) {
-        var cJ;
+      textureDesc(XX, RX) {
+        var CX;
         let {
-          texture: eJ,
-          transform: sJ
-        } = JJ;
+          texture: fX,
+          transform: aX
+        } = XX;
         const {
-          sampler: nJ,
-          image: WJ
-        } = this.model.textures[eJ], {
-          bufferView: PJ,
-          mimeType: xJ,
-          name: FJ
-        } = this.model.images[WJ], iJ = sJ && {
-          ...sJ.offset ? {
-            uOffset: sJ.offset[0],
-            vOffset: sJ.offset[1]
+          sampler: nX,
+          image: AX
+        } = this.model.textures[fX], {
+          bufferView: oX,
+          mimeType: iX,
+          name: LX
+        } = this.model.images[AX], cX = aX && {
+          ...aX.offset ? {
+            uOffset: aX.offset[0],
+            vOffset: aX.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...sJ.rotation ? {
-            wAng: -sJ.rotation
+          ...aX.rotation ? {
+            wAng: -aX.rotation
           } : {},
-          ...sJ.scale ? {
-            uScale: sJ.scale[0],
-            vScale: sJ.scale[1]
+          ...aX.scale ? {
+            uScale: aX.scale[0],
+            vScale: aX.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(WJ),
-          noMipmap: JZ(nJ),
+          url: this.imageUrl(AX),
+          noMipmap: XR(nX),
           invertY: !1,
-          samplingMode: UJ(nJ),
+          samplingMode: EX(nX),
           data: {
-            bytes: PJ.bytes,
-            mimeType: xJ,
-            label: FJ,
-            context: `/textures/${eJ}`
+            bytes: oX.bytes,
+            mimeType: iX,
+            label: LX,
+            context: `/textures/${fX}`
           },
           sets: {
-            wrapU: oJ(nJ.wrapS),
-            wrapV: oJ(nJ.wrapT),
-            ...iJ,
-            coordinatesIndex: null !== (cJ = null === sJ || void 0 === sJ ? void 0 : sJ.texCoord) && void 0 !== cJ ? cJ : 0,
-            hasAlpha: ZJ
+            wrapU: rX(nX.wrapS),
+            wrapV: rX(nX.wrapT),
+            ...cX,
+            coordinatesIndex: null !== (CX = null === aX || void 0 === aX ? void 0 : aX.texCoord) && void 0 !== CX ? CX : 0,
+            hasAlpha: RX
           }
         }
       }
     }
-    async function sZ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      let WJ = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const PJ = function(JJ, ZJ, cJ) {
-          return "string" !== typeof ZJ ? {
+    async function aR(XX, RX, CX, fX, aX, nX) {
+      let AX = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const oX = function(XX, RX, CX) {
+          return "string" !== typeof RX ? {
             url: "",
-            rootUrl: JJ,
-            name: cJ()
-          } : ZJ ? ZJ.startsWith("data:") ? {
-            url: ZJ,
-            rootUrl: JJ,
+            rootUrl: XX,
+            name: CX()
+          } : RX ? RX.startsWith("data:") ? {
+            url: RX,
+            rootUrl: XX,
             name: ""
-          } : JJ ? {
-            url: JJ + ZJ,
-            rootUrl: JJ,
-            name: ZJ
+          } : XX ? {
+            url: XX + RX,
+            rootUrl: XX,
+            name: RX
           } : {
-            url: ZJ,
-            rootUrl: BJ(ZJ),
-            name: DJ(ZJ)
+            url: RX,
+            rootUrl: wX(RX),
+            name: IX(RX)
           } : {
-            url: JJ,
-            rootUrl: BJ(JJ),
-            name: DJ(JJ)
+            url: XX,
+            rootUrl: wX(XX),
+            name: IX(XX)
           }
-        }(cJ, JJ, sJ),
-        xJ = {};
-      ZJ.addPendingData(xJ);
+        }(CX, XX, aX),
+        iX = {};
+      RX.addPendingData(iX);
       try {
-        const cJ = dJ(await async function(JJ, ZJ) {
-            return "string" !== typeof ZJ ? ZJ : JJ.url.startsWith("data:") ? (0, VJ.y)(JJ.url) : await (0, VJ.C)(JJ.url)
-          }(PJ, JJ)),
-          xJ = new eZ(cJ, eJ, PJ, function(JJ, ZJ) {
+        const CX = yX(await async function(XX, RX) {
+            return "string" !== typeof RX ? RX : XX.url.startsWith("data:") ? (0, UX.x)(XX.url) : await (0, UX.B)(XX.url)
+          }(oX, XX)),
+          iX = new fR(CX, fX, oX, function(XX, RX) {
             let {
-              rootUrl: cJ,
-              name: eJ
-            } = JJ;
-            return !cJ.startsWith("file:") && eJ ? cJ : `${cJ}${ZJ()}/`
-          }(PJ, sJ));
-        return await nJ(xJ), ZJ.importedMeshesFiles && (ZJ.loadingPluginName = "Zk", WJ && ZJ.importedMeshesFiles.push(PJ.url)), xJ
+              rootUrl: CX,
+              name: fX
+            } = XX;
+            return !CX.startsWith("file:") && fX ? CX : `${CX}${RX()}/`
+          }(oX, aX));
+        return await nX(iX), RX.importedMeshesFiles && (RX.loadingPluginName = "rU", AX && RX.importedMeshesFiles.push(oX.url)), iX
       } finally {
-        ZJ.removePendingData(xJ)
+        RX.removePendingData(iX)
       }
     }
-    var nZ = cJ(39004),
-      WZ = cJ(38857),
-      PZ = cJ(39396);
+    var nR = CX(38984),
+      AR = CX(38821),
+      oR = CX(39404);
 
-    function xZ(JJ) {
-      if (null === JJ || void 0 === JJ || !JJ.min || !JJ.max) return null;
-      const [ZJ, cJ, eJ] = JJ.min, [sJ, nJ, WJ] = JJ.max, {
-        BoundingInfo: PJ,
-        Jt: xJ
-      } = (0, nZ.d)();
-      return new PJ(new xJ(ZJ, cJ, eJ), new xJ(sJ, nJ, WJ))
+    function iR(XX) {
+      if (null === XX || void 0 === XX || !XX.min || !XX.max) return null;
+      const [RX, CX, fX] = XX.min, [aX, nX, AX] = XX.max, {
+        BoundingInfo: oX,
+        tG: iX
+      } = (0, nR.c)();
+      return new oX(new iX(RX, CX, fX), new iX(aX, nX, AX))
     }
 
-    function FZ(JJ) {
-      (0, WZ.d)(JJ) || (JJ.geometry && JJ.geometry.useBoundingInfoFromGeometry ? JJ._updateBoundingInfo() : JJ.refreshBoundingInfo(!0, !0))
+    function LR(XX) {
+      (0, AR.h)(XX) || (XX.geometry && XX.geometry.useBoundingInfoFromGeometry ? XX._updateBoundingInfo() : XX.refreshBoundingInfo(!0, !0))
     }
-    class iZ {
-      constructor(JJ, ZJ) {
-        this.hg = JJ, this.decode = ZJ, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class cR {
+      constructor(XX, RX) {
+        this.fe = XX, this.decode = RX, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
-      viewBytes(JJ) {
-        let ZJ = this.viewData.get(JJ.index);
-        return ZJ || (ZJ = this.bufferData.then((() => JJ.bytes)), this.viewData.set(JJ.index, ZJ)), ZJ
+      viewBytes(XX) {
+        let RX = this.viewData.get(XX.index);
+        return RX || (RX = this.bufferData.then((() => XX.bytes)), this.viewData.set(XX.index, RX)), RX
       }
-      viewBuffer(JJ) {
-        let ZJ = this.viewBuffers.get(JJ.index);
-        return ZJ || (ZJ = this.viewBytes(JJ).then((JJ => new((0, nZ.d)().qh)(this.hg.TC(), JJ, !1))), this.viewBuffers.set(JJ.index, ZJ)), ZJ
+      viewBuffer(XX) {
+        let RX = this.viewBuffers.get(XX.index);
+        return RX || (RX = this.viewBytes(XX).then((XX => new((0, nR.c)().bd)(this.fe.gG(), XX, !1))), this.viewBuffers.set(XX.index, RX)), RX
       }
-      vertexBuffer(JJ, ZJ) {
+      vertexBuffer(XX, RX) {
         const {
-          kind: cJ,
-          data: eJ
-        } = ZJ, sJ = `${JJ.index}:${cJ}`;
-        let nJ = this.vertexBuffers.get(sJ);
-        if (!nJ) {
-          const WJ = JJ.bufferView;
-          nJ = WJ ? this.viewBuffer(WJ).then((JJ => this.layoutVertexBuffer(JJ, ZJ))) : Promise.resolve(eJ).then((JJ => new((0, nZ.d)().VertexBuffer)(this.hg.TC(), JJ, cJ, !1))), this.vertexBuffers.set(sJ, nJ)
+          kind: CX,
+          data: fX
+        } = RX, aX = `${XX.index}:${CX}`;
+        let nX = this.vertexBuffers.get(aX);
+        if (!nX) {
+          const AX = XX.bufferView;
+          nX = AX ? this.viewBuffer(AX).then((XX => this.layoutVertexBuffer(XX, RX))) : Promise.resolve(fX).then((XX => new((0, nR.c)().VertexBuffer)(this.fe.gG(), XX, CX, !1))), this.vertexBuffers.set(aX, nX)
         }
-        return nJ
+        return nX
       }
-      layoutVertexBuffer(JJ, ZJ) {
+      layoutVertexBuffer(XX, RX) {
         let {
-          kind: cJ,
-          offset: eJ,
-          stride: sJ,
-          components: nJ,
-          glType: WJ,
-          isNormalized: PJ
-        } = ZJ;
-        const xJ = this.hg.TC();
-        return new((0, nZ.d)().VertexBuffer)(xJ, JJ, cJ, !1, void 0, sJ, void 0, eJ, nJ, WJ, PJ, !0, void 0, !0)
+          kind: CX,
+          offset: fX,
+          stride: aX,
+          components: nX,
+          glType: AX,
+          isNormalized: oX
+        } = RX;
+        const iX = this.fe.gG();
+        return new((0, nR.c)().VertexBuffer)(iX, XX, CX, !1, void 0, aX, void 0, fX, nX, AX, oX, !0, void 0, !0)
       }
-      load(JJ, ZJ, cJ) {
-        const eJ = (0, WZ.d)(cJ),
-          sJ = JJ => {
-            eJ || (cJ._delayInfo = cJ._delayInfo || [], -1 === cJ._delayInfo.indexOf(JJ) && cJ._delayInfo.push(JJ))
+      load(XX, RX, CX) {
+        const fX = (0, AR.h)(CX),
+          aX = XX => {
+            fX || (CX._delayInfo = CX._delayInfo || [], -1 === CX._delayInfo.indexOf(XX) && CX._delayInfo.push(XX))
           },
-          nJ = ZJ.draco;
-        if (nJ) {
-          for (const JJ in nJ.attributeIds) sJ(JJ);
-          let WJ = this.dracoGeometry.get(nJ.bufferView.index);
-          return WJ || (WJ = this.viewBytes(nJ.bufferView).then((async () => {
-            let sJ;
+          nX = RX.draco;
+        if (nX) {
+          for (const XX in nX.attributeIds) aX(XX);
+          let AX = this.dracoGeometry.get(nX.bufferView.index);
+          return AX || (AX = this.viewBytes(nX.bufferView).then((async () => {
+            let aX;
             try {
-              sJ = await MJ(ZJ, this.decode)
-            } catch (xJ) {
-              throw new VJ.o(`${JJ}: ${xJ instanceof Error?xJ.message:String(xJ)}`)
+              aX = await kX(RX, this.decode)
+            } catch (iX) {
+              throw new UX.p(`${XX}: ${iX instanceof Error?iX.message:String(iX)}`)
             }
-            const nJ = yJ(ZJ, sJ);
-            if (eJ) return nJ;
-            const WJ = xZ(ZJ.position),
-              PJ = new((0, nZ.d)().MirroredGeometry)(cJ.name, this.hg);
-            WJ && (PJ._boundingInfo = WJ, PJ.useBoundingInfoFromGeometry = !0), nJ.indexData && PJ.setIndices(nJ.indexData);
-            for (const JJ of nJ.vertexAttributes) PJ.setVerticesBuffer(this.layoutVertexBuffer(JJ.data, JJ), nJ.vertexCount);
-            return PJ.link(nJ), PJ
-          })), this.dracoGeometry.set(nJ.bufferView.index, WJ)), WJ
+            const nX = DX(RX, aX);
+            if (fX) return nX;
+            const AX = iR(RX.position),
+              oX = new((0, nR.c)().MirroredGeometry)(CX.name, this.fe);
+            AX && (oX._boundingInfo = AX, oX.useBoundingInfoFromGeometry = !0), nX.indexData && oX.setIndices(nX.indexData);
+            for (const XX of nX.vertexAttributes) oX.setVerticesBuffer(this.layoutVertexBuffer(XX.data, XX), nX.vertexCount);
+            return oX.link(nX), oX
+          })), this.dracoGeometry.set(nX.bufferView.index, AX)), AX
         }
-        const WJ = [],
-          PJ = lJ(ZJ);
-        if (eJ) return cJ.isUnIndexed = !PJ.indexData, cJ.hasVertexAlpha = (0, PZ.h)(ZJ), Promise.resolve(PJ);
-        const xJ = new((0, nZ.d)().MirroredGeometry)(cJ.name, this.hg),
+        const AX = [],
+          oX = lX(RX);
+        if (fX) return CX.isUnIndexed = !oX.indexData, CX.hasVertexAlpha = (0, oR.g)(RX), Promise.resolve(oX);
+        const iX = new((0, nR.c)().MirroredGeometry)(CX.name, this.fe),
           {
-            indexData: FJ
-          } = PJ;
-        FJ ? WJ.push(this.viewBytes(ZJ.indices.bufferView).then((() => {
-          xJ.setIndices(FJ)
-        }))) : cJ.isUnIndexed = !0;
-        for (const [iJ, {
-            kind: hJ,
-            accessor: SJ
-          }] of ZJ.attributes.entries()) sJ(hJ), WJ.push(this.vertexBuffer(SJ, PJ.vertexAttributes[iJ]).then((JJ => {
-          if ("position" === JJ.getKind()) {
-            const JJ = xZ(SJ);
-            JJ && (xJ._boundingInfo = JJ, xJ.useBoundingInfoFromGeometry = !0)
+            indexData: LX
+          } = oX;
+        LX ? AX.push(this.viewBytes(RX.indices.bufferView).then((() => {
+          iX.setIndices(LX)
+        }))) : CX.isUnIndexed = !0;
+        for (const [cX, {
+            kind: dX,
+            accessor: hX
+          }] of RX.attributes.entries()) aX(dX), AX.push(this.vertexBuffer(hX, oX.vertexAttributes[cX]).then((XX => {
+          if ("position" === XX.getKind()) {
+            const XX = iR(hX);
+            XX && (iX._boundingInfo = XX, iX.useBoundingInfoFromGeometry = !0)
           }
-          xJ.setVerticesBuffer(JJ, PJ.vertexCount)
+          iX.setVerticesBuffer(XX, oX.vertexCount)
         })));
-        return (0, PZ.h)(ZJ) && (cJ.hasVertexAlpha = !0), Promise.all(WJ).then((() => (xJ.link(PJ), xJ)))
+        return (0, oR.g)(RX) && (CX.hasVertexAlpha = !0), Promise.all(AX).then((() => (iX.link(oX), iX)))
       }
     }
-    var hZ, SZ = cJ(38788),
-      RZ = cJ(38576),
-      CZ = cJ(39405),
-      tZ = cJ(38697),
-      gZ = cJ(38766),
-      pZ = cJ(2396),
-      qZ = cJ(38734);
+    var dR, hR = CX(38743),
+      PR = CX(38542),
+      GR = CX(39419),
+      NR = CX(38655),
+      eR = CX(38724),
+      bR = CX(2458),
+      QR = CX(38692);
 
-    function jZ(JJ, ZJ) {
-      JJ.metadata = JJ.metadata || {};
-      const cJ = JJ._internalMetadata = JJ._internalMetadata || {},
-        eJ = cJ.Zk = cJ.Zk || {};
-      (eJ.pointers = eJ.pointers || []).push(ZJ)
+    function TR(XX, RX) {
+      XX.metadata = XX.metadata || {};
+      const CX = XX._internalMetadata = XX._internalMetadata || {},
+        fX = CX.rU = CX.rU || {};
+      (fX.pointers = fX.pointers || []).push(RX)
     }
 
-    function IZ(JJ, ZJ) {
-      if (ZJ && Object.keys(ZJ).length > 0) {
-        const cJ = JJ.metadata = JJ.metadata || {};
-        (cJ.Zk = cJ.Zk || {}).extras = ZJ
+    function uR(XX, RX) {
+      if (RX && Object.keys(RX).length > 0) {
+        const CX = XX.metadata = XX.metadata || {};
+        (CX.rU = CX.rU || {}).extras = RX
       }
     }
 
-    function wZ(JJ, ZJ) {
-      ZJ.position = JJ.translation ? RZ.Jt.FromArray(JJ.translation) : RZ.Jt.Zero(), ZJ.rotationQuaternion = JJ.rotation ? RZ.Quaternion.FromArray(JJ.rotation) : RZ.Quaternion.Identity(), ZJ.Nh = JJ.scale ? RZ.Jt.FromArray(JJ.scale) : RZ.Jt.One()
+    function jR(XX, RX) {
+      RX.position = XX.translation ? PR.tG.FromArray(XX.translation) : PR.tG.Zero(), RX.rotationQuaternion = XX.rotation ? PR.Quaternion.FromArray(XX.rotation) : PR.Quaternion.Identity(), RX.qd = XX.scale ? PR.tG.FromArray(XX.scale) : PR.tG.One()
     }
-    class LZ {
-      constructor(JJ, ZJ) {
-        if (this.hg = JJ, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, ZJ) {
-          const ZJ = JJ.TC(),
-            cJ = JJ.XM.add((() => {
+    class SR {
+      constructor(XX, RX) {
+        if (this.fe = XX, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, RX) {
+          const RX = XX.gG(),
+            CX = XX.vx.add((() => {
               this.dispose()
             })),
-            eJ = ZJ.UC.add((() => {
-              for (const JJ of [...this.geometries, ...this.meshes, ...this.textures]) JJ._rebuild()
+            fX = RX.OG.add((() => {
+              for (const XX of [...this.geometries, ...this.meshes, ...this.textures]) XX._rebuild()
             }));
           this.release = () => {
-            JJ.XM.remove(cJ), ZJ.UC.remove(eJ)
+            XX.vx.remove(CX), RX.OG.remove(fX)
           }
         }
       }
@@ -840,252 +840,252 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const JJ of this.meshes) this.hg.jsJ(JJ);
-          for (const JJ of this.materials) this.hg.addMaterial(JJ);
-          for (const JJ of this.geometries) this.hg.addGeometry(JJ);
-          for (const JJ of this.transformNodes) this.hg.addTransformNode(JJ);
-          for (const JJ of this.textures) this.hg.addTexture(JJ)
+          for (const XX of this.meshes) this.fe.AaX(XX);
+          for (const XX of this.materials) this.fe.addMaterial(XX);
+          for (const XX of this.geometries) this.fe.addGeometry(XX);
+          for (const XX of this.transformNodes) this.fe.addTransformNode(XX);
+          for (const XX of this.textures) this.fe.addTexture(XX)
         }
       }
       dispose() {
-        var JJ;
-        for (const ZJ of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const JJ of ZJ.slice()) JJ.dispose();
-          ZJ.length = 0
+        var XX;
+        for (const RX of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const XX of RX.slice()) XX.dispose();
+          RX.length = 0
         }
-        null === (JJ = this.release) || void 0 === JJ || JJ.call(this), this.release = null
+        null === (XX = this.release) || void 0 === XX || XX.call(this), this.release = null
       }
     }
-    class AZ {
-      constructor(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        this.asset = JJ, this.hg = ZJ, this.tree = cJ, this.geometryData = sJ, this.materials = nJ, this.lite = WJ, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = eJ ? cJ : null
+    class zR {
+      constructor(XX, RX, CX, fX, aX, nX, AX) {
+        this.asset = XX, this.fe = RX, this.tree = CX, this.geometryData = aX, this.materials = nX, this.lite = AX, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = fX ? CX : null
       }
-      create(JJ) {
-        if (this.lite) return JJ();
-        const ZJ = this.hg;
-        ZJ._blockEntityCollection = !!this.container;
+      create(XX) {
+        if (this.lite) return XX();
+        const RX = this.fe;
+        RX._blockEntityCollection = !!this.container;
         try {
-          const ZJ = JJ();
-          return this.container && (ZJ._parentContainer = this.container), ZJ
+          const RX = XX();
+          return this.container && (RX._parentContainer = this.container), RX
         } finally {
-          ZJ._blockEntityCollection = !1
+          RX._blockEntityCollection = !1
         }
       }
-      node(JJ, ZJ) {
-        return this.create((() => this.lite ? ZJ ? (0, CZ.f)(this.lite, JJ) : (0, CZ.q)(this.lite, JJ) : ZJ ? new((0, nZ.d)().Mesh)(JJ, this.hg) : new((0, nZ.d)().TransformNode)(JJ, this.hg)))
+      node(XX, RX) {
+        return this.create((() => this.lite ? RX ? (0, GR.f)(this.lite, XX) : (0, GR.t)(this.lite, XX) : RX ? new((0, nR.c)().Mesh)(XX, this.fe) : new((0, nR.c)().TransformNode)(XX, this.fe)))
       }
       async load() {
-        var JJ;
+        var XX;
         this.asset.model.json.nodes && this.createRoot();
-        const ZJ = this.lite ? null : this.hg,
-          cJ = null !== (JJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.blockMaterialDirtyMechanism) && void 0 !== JJ && JJ;
-        let eJ;
-        ZJ && (ZJ.blockMaterialDirtyMechanism = !0);
+        const RX = this.lite ? null : this.fe,
+          CX = null !== (XX = null === RX || void 0 === RX ? void 0 : RX.blockMaterialDirtyMechanism) && void 0 !== XX && XX;
+        let fX;
+        RX && (RX.blockMaterialDirtyMechanism = !0);
         try {
-          eJ = this.loadScene()
+          fX = this.loadScene()
         } finally {
-          null === ZJ || void 0 === ZJ || ZJ._forceBlockMaterialDirtyMechanism(cJ)
+          null === RX || void 0 === RX || RX._forceBlockMaterialDirtyMechanism(CX)
         }
-        await eJ;
+        await fX;
         const {
-          root: sJ,
-          tree: nJ
+          root: aX,
+          tree: nX
         } = this;
-        sJ && (sJ.Xw(!0), nJ.meshes.push(sJ), nJ.rootNodes.push(sJ));
-        for (const PJ of this.asset.model.nodes) {
-          const JJ = this.nodeObjects.get(PJ.index);
-          JJ && ["TransformNode", "LiteNode"].includes(JJ.getClassName()) && nJ.transformNodes.push(JJ);
-          for (const ZJ of null !== (WJ = this.nodePrimitives.get(PJ.index)) && void 0 !== WJ ? WJ : []) {
-            var WJ;
-            nJ.meshes.push(ZJ);
-            const JJ = ZJ.geometry;
-            JJ && !nJ.geometries.includes(JJ) && nJ.geometries.push(JJ)
+        aX && (aX.OW(!0), nX.meshes.push(aX), nX.rootNodes.push(aX));
+        for (const oX of this.asset.model.nodes) {
+          const XX = this.nodeObjects.get(oX.index);
+          XX && ["TransformNode", "LiteNode"].includes(XX.getClassName()) && nX.transformNodes.push(XX);
+          for (const RX of null !== (AX = this.nodePrimitives.get(oX.index)) && void 0 !== AX ? AX : []) {
+            var AX;
+            nX.meshes.push(RX);
+            const XX = RX.geometry;
+            XX && !nX.geometries.includes(XX) && nX.geometries.push(XX)
           }
         }
       }
       createRoot() {
-        const JJ = this.node("__root__", !0);
-        this.root = JJ, JJ.Xw(!1), this.hg.useRightHandedSystem || wZ(mJ, JJ)
+        const XX = this.node("__root__", !0);
+        this.root = XX, XX.OW(!1), this.fe.useRightHandedSystem || jR(sX, XX)
       }
       loadScene() {
-        const JJ = [];
-        for (const ZJ of this.asset.model.rootNodes) JJ.push(this.loadNode(this.asset.model.nodes[ZJ], (JJ => {
-          JJ.parent = this.root
+        const XX = [];
+        for (const RX of this.asset.model.rootNodes) XX.push(this.loadNode(this.asset.model.nodes[RX], (XX => {
+          XX.parent = this.root
         })));
-        return JJ.push(Promise.resolve()), Promise.all(JJ).then((() => {}))
+        return XX.push(Promise.resolve()), Promise.all(XX).then((() => {}))
       }
-      loadNode(JJ, ZJ) {
-        const cJ = `/nodes/${JJ.index}`,
-          eJ = [],
-          sJ = sJ => {
-            if (jZ(sJ, cJ), wZ(JJ, sJ), JJ.hasCamera && !this.hg.useRightHandedSystem) {
+      loadNode(XX, RX) {
+        const CX = `/nodes/${XX.index}`,
+          fX = [],
+          aX = aX => {
+            if (TR(aX, CX), jR(XX, aX), XX.hasCamera && !this.fe.useRightHandedSystem) {
               const {
-                Nh: JJ
-              } = sJ;
-              JJ.set(-1, JJ.y, JJ.z)
+                qd: XX
+              } = aX;
+              XX.set(-1, XX.y, XX.z)
             }
-            for (const ZJ of JJ.children) eJ.push(this.loadNode(this.asset.model.nodes[ZJ], (JJ => {
-              JJ.parent = sJ
+            for (const RX of XX.children) fX.push(this.loadNode(this.asset.model.nodes[RX], (XX => {
+              XX.parent = aX
             })));
-            (cJ => {
-              IZ(cJ, JJ.extras), ZJ(cJ)
-            })(sJ)
+            (CX => {
+              uR(CX, XX.extras), RX(CX)
+            })(aX)
           };
-        if (null === JJ.mesh) {
-          const ZJ = this.node(rJ(JJ), !1);
-          this.nodeObjects.set(JJ.index, ZJ), sJ(ZJ)
+        if (null === XX.mesh) {
+          const RX = this.node(HX(XX), !1);
+          this.nodeObjects.set(XX.index, RX), aX(RX)
         } else {
-          const ZJ = this.asset.model.meshes[JJ.mesh];
-          eJ.push(this.loadMesh(`/meshes/${ZJ.index}`, JJ, ZJ, sJ))
+          const RX = this.asset.model.meshes[XX.mesh];
+          fX.push(this.loadMesh(`/meshes/${RX.index}`, XX, RX, aX))
         }
-        return Promise.all(eJ).then((() => {
-          for (const cJ of null !== (ZJ = this.nodePrimitives.get(JJ.index)) && void 0 !== ZJ ? ZJ : []) {
-            var ZJ;
-            FZ(cJ)
+        return Promise.all(fX).then((() => {
+          for (const CX of null !== (RX = this.nodePrimitives.get(XX.index)) && void 0 !== RX ? RX : []) {
+            var RX;
+            LR(CX)
           }
-          return this.nodeObjects.get(JJ.index)
+          return this.nodeObjects.get(XX.index)
         }))
       }
-      loadMesh(JJ, ZJ, cJ, eJ) {
-        const sJ = [],
-          nJ = rJ(ZJ);
-        if (1 === cJ.primitives.length) {
-          const eJ = cJ.primitives[0];
-          sJ.push(this.loadPrimitive(`${JJ}/primitives/${eJ.index}`, nJ, eJ, (JJ => {
-            this.nodeObjects.set(ZJ.index, JJ), this.nodePrimitives.set(ZJ.index, [JJ])
+      loadMesh(XX, RX, CX, fX) {
+        const aX = [],
+          nX = HX(RX);
+        if (1 === CX.primitives.length) {
+          const fX = CX.primitives[0];
+          aX.push(this.loadPrimitive(`${XX}/primitives/${fX.index}`, nX, fX, (XX => {
+            this.nodeObjects.set(RX.index, XX), this.nodePrimitives.set(RX.index, [XX])
           })))
         } else {
-          const eJ = this.node(nJ, !1);
-          this.nodeObjects.set(ZJ.index, eJ);
-          const WJ = [];
-          this.nodePrimitives.set(ZJ.index, WJ);
-          for (const ZJ of cJ.primitives) sJ.push(this.loadPrimitive(`${JJ}/primitives/${ZJ.index}`, `${nJ}_primitive${ZJ.index}`, ZJ, (JJ => {
-            JJ.parent = eJ, WJ.push(JJ)
+          const fX = this.node(nX, !1);
+          this.nodeObjects.set(RX.index, fX);
+          const AX = [];
+          this.nodePrimitives.set(RX.index, AX);
+          for (const RX of CX.primitives) aX.push(this.loadPrimitive(`${XX}/primitives/${RX.index}`, `${nX}_primitive${RX.index}`, RX, (XX => {
+            XX.parent = fX, AX.push(XX)
           })))
         }
-        const WJ = this.nodeObjects.get(ZJ.index);
-        return eJ(WJ), Promise.all(sJ).then((() => WJ))
+        const AX = this.nodeObjects.get(RX.index);
+        return fX(AX), Promise.all(aX).then((() => AX))
       }
-      loadPrimitive(JJ, ZJ, cJ, eJ) {
-        const sJ = [],
-          nJ = this.node(ZJ, !0);
-        if (nJ.sideOrientation = this.hg.useRightHandedSystem ? tZ.e.CounterClockWiseSideOrientation : tZ.e.ClockWiseSideOrientation, sJ.push(this.geometryData.load(JJ, cJ, nJ).then((JJ => {
-            if ((0, WZ.d)(nJ)) {
-              var ZJ, cJ;
-              const eJ = JJ;
-              nJ.replaceModel(eJ, Int32Array.of(0, null !== (ZJ = null === (cJ = eJ.indexData) || void 0 === cJ ? void 0 : cJ.length) && void 0 !== ZJ ? ZJ : eJ.vertexCount, 0, eJ.vertexCount))
-            } else this.create((() => (JJ.applyToMesh(nJ), JJ)))
+      loadPrimitive(XX, RX, CX, fX) {
+        const aX = [],
+          nX = this.node(RX, !0);
+        if (nX.sideOrientation = this.fe.useRightHandedSystem ? NR.e.CounterClockWiseSideOrientation : NR.e.ClockWiseSideOrientation, aX.push(this.geometryData.load(XX, CX, nX).then((XX => {
+            if ((0, AR.h)(nX)) {
+              var RX, CX;
+              const fX = XX;
+              nX.replaceModel(fX, Int32Array.of(0, null !== (RX = null === (CX = fX.indexData) || void 0 === CX ? void 0 : CX.length) && void 0 !== RX ? RX : fX.vertexCount, 0, fX.vertexCount))
+            } else this.create((() => (XX.applyToMesh(nX), XX)))
           }))), this.materials) {
-          const JJ = 0 === cJ.mode ? tZ.e.PointListDrawMode : tZ.e.TriangleFillMode,
-            ZJ = null === cJ.material ? null : this.asset.model.materials[cJ.material];
-          sJ.push(this.loadMaterial(ZJ, JJ, (JJ => {
-            nJ.material = JJ
+          const XX = 0 === CX.mode ? NR.e.PointListDrawMode : NR.e.TriangleFillMode,
+            RX = null === CX.material ? null : this.asset.model.materials[CX.material];
+          aX.push(this.loadMaterial(RX, XX, (XX => {
+            nX.material = XX
           })))
         }
-        return jZ(nJ, JJ), eJ(nJ), Promise.all(sJ).then((() => nJ))
+        return TR(nX, XX), fX(nX), Promise.all(aX).then((() => nX))
       }
-      loadMaterial(JJ, ZJ, cJ) {
-        var eJ;
-        const sJ = `${null!==(eJ=null===JJ||void 0===JJ?void 0:JJ.index)&&void 0!==eJ?eJ:"default"}:${ZJ}`;
-        let nJ = this.materialData.get(sJ);
-        return nJ || (nJ = this.createMaterial(JJ, ZJ), this.materialData.set(sJ, nJ)), cJ(nJ.material), nJ.promise
+      loadMaterial(XX, RX, CX) {
+        var fX;
+        const aX = `${null!==(fX=null===XX||void 0===XX?void 0:XX.index)&&void 0!==fX?fX:"default"}:${RX}`;
+        let nX = this.materialData.get(aX);
+        return nX || (nX = this.createMaterial(XX, RX), this.materialData.set(aX, nX)), CX(nX.material), nX.promise
       }
-      createMaterial(JJ, ZJ) {
-        const cJ = JJ ? JJ.name || `material${JJ.index}` : "__GLTFLoader._default",
+      createMaterial(XX, RX) {
+        const CX = XX ? XX.name || `material${XX.index}` : "__GLTFLoader._default",
           {
-            style: eJ,
-            unlit: sJ
+            style: fX,
+            unlit: aX
           } = this.materials;
-        let nJ;
-        const WJ = this.create((() => {
-          const WJ = (0, qZ.b)({
-            name: cJ,
-            hg: this.hg,
+        let nX;
+        const AX = this.create((() => {
+          const AX = (0, QR.d)({
+            name: CX,
+            fe: this.fe,
             sets: {
-              ...(0, PZ.d)(this.asset, JJ, eJ, sJ),
-              fillMode: ZJ
+              ...(0, oR.e)(this.asset, XX, fX, aX),
+              fillMode: RX
             },
             unrendered: !0
           });
-          return nJ = WJ.model, WJ.mirror
+          return nX = AX.model, AX.mirror
         }));
-        let PJ = Promise.resolve();
-        if (JJ) {
-          const ZJ = `/materials/${JJ.index}`,
-            eJ = nJ.diffuseTexture;
-          if (eJ && !eJ.mirror) PJ = new Promise((JJ => setTimeout(JJ)));
-          else if (eJ) {
-            const sJ = eJ.mirror;
-            sJ._parentContainer = this.container, sJ.name = `${cJ} (Base Color)`, jZ(sJ, `${ZJ}${JJ.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(sJ), PJ = (0, gZ.t)(eJ)
+        let oX = Promise.resolve();
+        if (XX) {
+          const RX = `/materials/${XX.index}`,
+            fX = nX.diffuseTexture;
+          if (fX && !fX.mirror) oX = new Promise((XX => setTimeout(XX)));
+          else if (fX) {
+            const aX = fX.mirror;
+            aX._parentContainer = this.container, aX.name = `${CX} (Base Color)`, TR(aX, `${RX}${XX.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(aX), oX = (0, eR.w)(fX)
           }
-          IZ(WJ, JJ.extras), jZ(WJ, ZJ)
+          uR(AX, XX.extras), TR(AX, RX)
         }
-        return this.tree.materials.push(WJ), {
-          material: WJ,
-          promise: PJ
+        return this.tree.materials.push(AX), {
+          material: AX,
+          promise: oX
         }
       }
     }
 
-    function bZ() {
-      SZ.e.dracoDecodes = LJ.decodes, SZ.e.dracoWorkersStarted = LJ.workersStarted, SZ.e.dracoMostWorkers = LJ.mostWorkers
+    function WR() {
+      hR.f.dracoDecodes = SX.decodes, hR.f.dracoWorkersStarted = SX.workersStarted, hR.f.dracoMostWorkers = SX.mostWorkers
     }
-    async function EZ(JJ, ZJ, cJ, sJ, nJ) {
+    async function ZR(XX, RX, CX, aX, nX) {
       try {
-        return await async function(JJ, ZJ, cJ, sJ, nJ, WJ) {
-          var PJ;
-          let xJ;
-          const FJ = null === (PJ = (0, pZ.e)()) || void 0 === PJ ? void 0 : PJ.Dh,
-            iJ = null !== FJ && void 0 !== FJ && FJ.Lt && ZJ === FJ.rM() ? FJ : null,
-            hJ = nJ && !iJ;
-          return await sZ(JJ, ZJ, cJ, sJ, eJ.c, (JJ => (xJ = new LZ(ZJ, hJ), new AZ(JJ, ZJ, xJ, hJ, new iZ(ZJ, sJ), WJ, iJ).load())), !nJ), xJ
-        }(JJ, ZJ, cJ, vJ, sJ, nJ)
+        return await async function(XX, RX, CX, aX, nX, AX) {
+          var oX;
+          let iX;
+          const LX = null === (oX = (0, bR.f)()) || void 0 === oX ? void 0 : oX.Yd,
+            cX = null !== LX && void 0 !== LX && LX.eN && RX === LX.Bx() ? LX : null,
+            dX = nX && !cX;
+          return await aR(XX, RX, CX, aX, fX.e, (XX => (iX = new SR(RX, dX), new zR(XX, RX, iX, dX, new cR(RX, aX), AX, cX).load())), !nX), iX
+        }(XX, RX, CX, BX, aX, nX)
       } finally {
-        bZ()
+        WR()
       }
     }
-    async function HZ(JJ, ZJ, cJ, sJ) {
+    async function JR(XX, RX, CX, aX) {
       try {
-        return await sZ(JJ, ZJ, cJ, vJ, eJ.c, (JJ => sJ(JJ, new iZ(ZJ, vJ))))
+        return await aR(XX, RX, CX, BX, fX.e, (XX => aX(XX, new cR(RX, BX))))
       } finally {
-        bZ()
+        WR()
       }
     }
-    hZ = PJ, pJ || (pJ = {
-      scriptUrl: new URL(hZ.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(hZ.wasmBinaryUrl, location.href).href
+    dR = oX, bX || (bX = {
+      scriptUrl: new URL(dR.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(dR.wasmBinaryUrl, location.href).href
     })
   },
-  37563: JJ => {
-    JJ.exports = function(JJ, ZJ, cJ, eJ) {
-      var sJ = self || window;
+  37540: XX => {
+    XX.exports = function(XX, RX, CX, fX) {
+      var aX = self || window;
       try {
         try {
-          var nJ;
+          var nX;
           try {
-            nJ = new sJ.Blob([JJ])
-          } catch (FJ) {
-            (nJ = new(sJ.BlobBuilder || sJ.WebKitBlobBuilder || sJ.MozBlobBuilder || sJ.MSBlobBuilder)).append(JJ), nJ = nJ.getBlob()
+            nX = new aX.Blob([XX])
+          } catch (LX) {
+            (nX = new(aX.BlobBuilder || aX.WebKitBlobBuilder || aX.MozBlobBuilder || aX.MSBlobBuilder)).append(XX), nX = nX.getBlob()
           }
-          var WJ = sJ.URL || sJ.webkitURL,
-            PJ = WJ.createObjectURL(nJ),
-            xJ = new sJ[ZJ](PJ, cJ);
-          return WJ.revokeObjectURL(PJ), xJ
-        } catch (FJ) {
-          return new sJ[ZJ]("data:application/javascript,".concat(encodeURIComponent(JJ)), cJ)
+          var AX = aX.URL || aX.webkitURL,
+            oX = AX.createObjectURL(nX),
+            iX = new aX[RX](oX, CX);
+          return AX.revokeObjectURL(oX), iX
+        } catch (LX) {
+          return new aX[RX]("data:application/javascript,".concat(encodeURIComponent(XX)), CX)
         }
-      } catch (FJ) {
-        if (!eJ) throw Error("Inline worker is not supported");
-        return new sJ[ZJ](eJ, cJ)
+      } catch (LX) {
+        if (!fX) throw Error("Inline worker is not supported");
+        return new aX[RX](fX, CX)
       }
     }
   },
-  54089: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  53900: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   },
-  54098: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  53909: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

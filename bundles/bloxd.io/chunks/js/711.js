@@ -1,197 +1,197 @@
 export const id = 711;
 export const ids = [711];
 export const modules = {
-  65508: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      rebuildScenePbrPipelines: () => PJ,
-      rebuildSceneRenderables: () => xJ
+  65420: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      rebuildScenePbrPipelines: () => oX,
+      rebuildSceneRenderables: () => iX
     });
-    var eJ = cJ(54298),
-      sJ = (JJ, ZJ) => JJ.order - ZJ.order,
-      nJ = 8,
-      WJ = JJ => xJ(JJ);
-    async function PJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await FJ(JJ, "pbr", ZJ)
+    var fX = CX(54105),
+      aX = (XX, RX) => XX.order - RX.order,
+      nX = 8,
+      AX = XX => iX(XX);
+    async function oX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await LX(XX, "pbr", RX)
     }
-    async function xJ(JJ) {
-      await FJ(JJ, void 0, !1)
+    async function iX(XX) {
+      await LX(XX, void 0, !1)
     }
-    async function FJ(JJ, ZJ, PJ) {
-      const xJ = JJ;
-      if (!xJ._built && !PJ) return;
-      const FJ = xJ._lightListVersion ?? 0,
-        iJ = xJ.surface.engine,
-        hJ = JJ => {
-          xJ._z ? JJ.forEach((JJ => JJ())) : (0, eJ.c)(iJ, (() => JJ.forEach((JJ => JJ()))))
+    async function LX(XX, RX, oX) {
+      const iX = XX;
+      if (!iX._built && !oX) return;
+      const LX = iX._lightListVersion ?? 0,
+        cX = iX.surface.engine,
+        dX = XX => {
+          iX._z ? XX.forEach((XX => XX())) : (0, fX.d)(cX, (() => XX.forEach((XX => XX()))))
         };
-      let SJ = !1,
-        RJ = !1,
-        CJ = !1,
-        tJ = !1;
+      let hX = !1,
+        PX = !1,
+        GX = !1,
+        NX = !1;
       try {
-        for (let JJ = 1;; JJ++) {
-          if (void 0 !== ZJ) {
-            await gJ();
+        for (let XX = 1;; XX++) {
+          if (void 0 !== RX) {
+            await eX();
             break
           }
-          if (qJ(xJ), await gJ(), !pJ(xJ)) break;
-          if (JJ >= nJ) {
-            xJ._rebuildHook = WJ, tJ = !0, RJ = !0;
+          if (QX(iX), await eX(), !bX(iX)) break;
+          if (XX >= nX) {
+            iX._rebuildHook = AX, NX = !0, PX = !0;
             break
           }
         }
-        CJ = !0
+        GX = !0
       } finally {
-        if (SJ && (xJ._renderables.sort(sJ), xJ._renderableVersion++, xJ._materialEpoch++, xJ._built && xJ._frameGraph.build()), void 0 === ZJ && CJ && !RJ && (xJ._lightListVersion ?? 0) === FJ) {
-          const JJ = xJ._pendingTopologyRetirements?.splice(0);
-          JJ?.length && hJ(JJ), tJ || (xJ._rebuildHook = void 0)
+        if (hX && (iX._renderables.sort(aX), iX._renderableVersion++, iX._materialEpoch++, iX._built && iX._frameGraph.build()), void 0 === RX && GX && !PX && (iX._lightListVersion ?? 0) === LX) {
+          const XX = iX._pendingTopologyRetirements?.splice(0);
+          XX?.length && dX(XX), NX || (iX._rebuildHook = void 0)
         }
       }
-      async function gJ() {
-        for (const [JJ, eJ] of xJ._groups) {
-          if (void 0 !== ZJ && JJ._materialFamily !== ZJ) continue;
-          if (0 === eJ.length) {
-            (eJ.o || eJ.r) && (jJ(JJ, eJ), SJ = !0);
+      async function eX() {
+        for (const [XX, fX] of iX._groups) {
+          if (void 0 !== RX && XX._materialFamily !== RX) continue;
+          if (0 === fX.length) {
+            (fX.o || fX.r) && (TX(XX, fX), hX = !0);
             continue
           }
-          const sJ = xJ._runtimeBuilds;
-          await (sJ?.wait(eJ));
-          let nJ = !1;
-          const PJ = async () => {
-            const ZJ = xJ._runtimeBuilds,
-              cJ = [...eJ].filter((ZJ => xJ.meshes.includes(ZJ) && ZJ.material?._buildGroup === JJ));
-            if (0 === cJ.length) return void jJ(JJ, eJ);
-            const WJ = !!eJ.r,
-              PJ = xJ._disposables.length,
-              FJ = new Map,
-              iJ = new Map(cJ.map((JJ => [JJ, JJ.material])));
-            for (const JJ of cJ) {
-              const cJ = xJ._meshDisposables.get(JJ);
-              cJ && (FJ.set(JJ, cJ), xJ._meshDisposables.delete(JJ), ZJ?.holdPendingDisposers(JJ, cJ))
+          const aX = iX._runtimeBuilds;
+          await (aX?.wait(fX));
+          let nX = !1;
+          const oX = async () => {
+            const RX = iX._runtimeBuilds,
+              CX = [...fX].filter((RX => iX.meshes.includes(RX) && RX.material?._buildGroup === XX));
+            if (0 === CX.length) return void TX(XX, fX);
+            const AX = !!fX.r,
+              oX = iX._disposables.length,
+              LX = new Map,
+              cX = new Map(CX.map((XX => [XX, XX.material])));
+            for (const XX of CX) {
+              const CX = iX._meshDisposables.get(XX);
+              CX && (LX.set(XX, CX), iX._meshDisposables.delete(XX), RX?.holdPendingDisposers(XX, CX))
             }
-            let SJ, RJ;
-            xJ._p = JJ => (RJ = JJ, !0);
+            let hX, PX;
+            iX._p = XX => (PX = XX, !0);
             try {
-              SJ = await JJ(xJ, cJ)
-            } catch (LJ) {
-              RJ?.[1]();
-              for (const sJ of cJ) {
-                const cJ = FJ.get(sJ),
-                  nJ = xJ._meshDisposables.get(sJ);
-                if (nJ && nJ !== cJ)
-                  for (const JJ of nJ) JJ();
-                const WJ = xJ.meshes.includes(sJ) && sJ.material === iJ.get(sJ) && sJ.material?._buildGroup === JJ && eJ.includes(sJ);
-                cJ && WJ ? xJ._meshDisposables.set(sJ, cJ) : (xJ._meshDisposables.delete(sJ), cJ && hJ(cJ)), cJ && ZJ?.releasePendingDisposers(sJ, cJ)
+              hX = await XX(iX, CX)
+            } catch (SX) {
+              PX?.[1]();
+              for (const aX of CX) {
+                const CX = LX.get(aX),
+                  nX = iX._meshDisposables.get(aX);
+                if (nX && nX !== CX)
+                  for (const XX of nX) XX();
+                const AX = iX.meshes.includes(aX) && aX.material === cX.get(aX) && aX.material?._buildGroup === XX && fX.includes(aX);
+                CX && AX ? iX._meshDisposables.set(aX, CX) : (iX._meshDisposables.delete(aX), CX && dX(CX)), CX && RX?.releasePendingDisposers(aX, CX)
               }
-              throw LJ
+              throw SX
             } finally {
-              delete xJ._p
+              delete iX._p
             }
-            if (xJ._z || sJ?._d()) {
-              RJ?.[1]();
-              for (const ZJ of cJ) {
-                const JJ = xJ._meshDisposables.get(ZJ),
-                  cJ = FJ.get(ZJ);
-                if (JJ && JJ !== cJ)
-                  for (const ZJ of JJ) ZJ();
-                xJ._meshDisposables.delete(ZJ)
+            if (iX._z || aX?._d()) {
+              PX?.[1]();
+              for (const RX of CX) {
+                const XX = iX._meshDisposables.get(RX),
+                  CX = LX.get(RX);
+                if (XX && XX !== CX)
+                  for (const RX of XX) RX();
+                iX._meshDisposables.delete(RX)
               }
-              for (const ZJ of xJ._disposables.splice(0)) ZJ();
-              const JJ = [...FJ.values()].flat();
-              hJ(JJ);
-              for (const [cJ, eJ] of FJ) ZJ?.releasePendingDisposers(cJ, eJ);
+              for (const RX of iX._disposables.splice(0)) RX();
+              const XX = [...LX.values()].flat();
+              dX(XX);
+              for (const [CX, fX] of LX) RX?.releasePendingDisposers(CX, fX);
               return
             }
-            RJ?.[0](), JJ._rebuildSingle = SJ.rebuildSingle, eJ.r = xJ._runtimeBuilds?.base(JJ, SJ.rebuildSingle) ?? SJ.rebuildSingle, "pbr" === JJ._materialFamily && SJ._G && (eJ._w = null), WJ && IJ(xJ, PJ);
-            const CJ = new Set(cJ.filter((ZJ => xJ.meshes.includes(ZJ) && ZJ.material === iJ.get(ZJ) && ZJ.material?._buildGroup === JJ && eJ.includes(ZJ))));
-            if (CJ.size !== cJ.length && SJ.renderables.some((JJ => !JJ.mesh))) {
-              for (const JJ of cJ) {
-                const cJ = xJ._meshDisposables.get(JJ),
-                  eJ = FJ.get(JJ);
-                if (cJ && cJ !== eJ)
-                  for (const JJ of cJ) JJ();
-                eJ && xJ.meshes.includes(JJ) ? xJ._meshDisposables.set(JJ, eJ) : (xJ._meshDisposables.delete(JJ), eJ && hJ(eJ)), eJ && ZJ?.releasePendingDisposers(JJ, eJ)
+            PX?.[0](), XX._rebuildSingle = hX.rebuildSingle, fX.r = iX._runtimeBuilds?.base(XX, hX.rebuildSingle) ?? hX.rebuildSingle, "pbr" === XX._materialFamily && hX._G && (fX._w = null), AX && uX(iX, oX);
+            const GX = new Set(CX.filter((RX => iX.meshes.includes(RX) && RX.material === cX.get(RX) && RX.material?._buildGroup === XX && fX.includes(RX))));
+            if (GX.size !== CX.length && hX.renderables.some((XX => !XX.mesh))) {
+              for (const XX of CX) {
+                const CX = iX._meshDisposables.get(XX),
+                  fX = LX.get(XX);
+                if (CX && CX !== fX)
+                  for (const XX of CX) XX();
+                fX && iX.meshes.includes(XX) ? iX._meshDisposables.set(XX, fX) : (iX._meshDisposables.delete(XX), fX && dX(fX)), fX && RX?.releasePendingDisposers(XX, fX)
               }
-              return void(nJ = !0)
+              return void(nX = !0)
             }
-            const tJ = new Set;
-            for (const JJ of cJ)
-              if (CJ.has(JJ)) tJ.add(JJ.material), xJ._runtimeBuilds?.reset(JJ);
+            const NX = new Set;
+            for (const XX of CX)
+              if (GX.has(XX)) NX.add(XX.material), iX._runtimeBuilds?.reset(XX);
               else {
-                const cJ = FJ.get(JJ),
-                  eJ = xJ._meshDisposables.get(JJ);
-                if (eJ && eJ !== cJ)
-                  for (const JJ of eJ) JJ();
-                cJ && xJ.meshes.includes(JJ) ? (xJ._meshDisposables.set(JJ, cJ), FJ.delete(JJ), ZJ?.releasePendingDisposers(JJ, cJ)) : xJ._meshDisposables.delete(JJ)
-              } for (const JJ of tJ) JJ._csmGen = (JJ._csmGen ?? 0) + 1;
-            const gJ = eJ.o,
-              pJ = gJ?.length ? new Set(gJ) : null;
-            for (let JJ = xJ._renderables.length - 1; JJ >= 0; JJ--) {
-              const ZJ = xJ._renderables[JJ];
-              (CJ.has(ZJ.mesh) || pJ?.has(ZJ)) && xJ._renderables.splice(JJ, 1)
+                const CX = LX.get(XX),
+                  fX = iX._meshDisposables.get(XX);
+                if (fX && fX !== CX)
+                  for (const XX of fX) XX();
+                CX && iX.meshes.includes(XX) ? (iX._meshDisposables.set(XX, CX), LX.delete(XX), RX?.releasePendingDisposers(XX, CX)) : iX._meshDisposables.delete(XX)
+              } for (const XX of NX) XX._csmGen = (XX._csmGen ?? 0) + 1;
+            const eX = fX.o,
+              bX = eX?.length ? new Set(eX) : null;
+            for (let XX = iX._renderables.length - 1; XX >= 0; XX--) {
+              const RX = iX._renderables[XX];
+              (GX.has(RX.mesh) || bX?.has(RX)) && iX._renderables.splice(XX, 1)
             }
-            const qJ = SJ.renderables.filter((JJ => !JJ.mesh || CJ.has(JJ.mesh)));
-            xJ._renderables.push(...qJ), eJ.o = qJ;
-            const wJ = [...FJ.values()].flat();
-            hJ(wJ);
-            for (const [JJ, eJ] of FJ) ZJ?.releasePendingDisposers(JJ, eJ)
+            const QX = hX.renderables.filter((XX => !XX.mesh || GX.has(XX.mesh)));
+            iX._renderables.push(...QX), fX.o = QX;
+            const jX = [...LX.values()].flat();
+            dX(jX);
+            for (const [XX, fX] of LX) RX?.releasePendingDisposers(XX, fX)
           }, {
-            X: FJ
-          } = await Promise.resolve().then((() => cJ(64995))), iJ = 3;
-          for (let ZJ = 1;; ZJ++) {
-            if (nJ = !1, await FJ(xJ, JJ, PJ), xJ._z || sJ?._d()) return void(RJ = !0);
-            if (!nJ) break;
-            if (ZJ >= iJ) {
-              jJ(JJ, eJ), xJ._rebuildHook = WJ, tJ = !0, RJ = !0;
+            X: LX
+          } = await Promise.resolve().then((() => CX(64895))), cX = 3;
+          for (let RX = 1;; RX++) {
+            if (nX = !1, await LX(iX, XX, oX), iX._z || aX?._d()) return void(PX = !0);
+            if (!nX) break;
+            if (RX >= cX) {
+              TX(XX, fX), iX._rebuildHook = AX, NX = !0, PX = !0;
               break
             }
           }
-          nJ ? SJ = !0 : SJ = !0
+          nX ? hX = !0 : hX = !0
         }
       }
 
-      function pJ(JJ) {
-        for (const ZJ of JJ.meshes) {
-          const cJ = ZJ.material?._buildGroup;
-          if (cJ && !JJ._groups.get(cJ)?.includes(ZJ)) return !0
+      function bX(XX) {
+        for (const RX of XX.meshes) {
+          const CX = RX.material?._buildGroup;
+          if (CX && !XX._groups.get(CX)?.includes(RX)) return !0
         }
         return !1
       }
 
-      function qJ(JJ) {
-        const ZJ = new Map;
-        for (const cJ of JJ.meshes) {
-          const JJ = cJ.material?._buildGroup;
-          if (!JJ) continue;
-          const eJ = ZJ.get(JJ);
-          eJ ? eJ.push(cJ) : ZJ.set(JJ, [cJ])
+      function QX(XX) {
+        const RX = new Map;
+        for (const CX of XX.meshes) {
+          const XX = CX.material?._buildGroup;
+          if (!XX) continue;
+          const fX = RX.get(XX);
+          fX ? fX.push(CX) : RX.set(XX, [CX])
         }
-        for (const [cJ, eJ] of JJ._groups) {
-          const JJ = ZJ.get(cJ) ?? [];
-          (eJ.length !== JJ.length || JJ.some(((JJ, ZJ) => eJ[ZJ] !== JJ))) && (eJ.length = 0, eJ.push(...JJ)), ZJ.delete(cJ)
+        for (const [CX, fX] of XX._groups) {
+          const XX = RX.get(CX) ?? [];
+          (fX.length !== XX.length || XX.some(((XX, RX) => fX[RX] !== XX))) && (fX.length = 0, fX.push(...XX)), RX.delete(CX)
         }
-        for (const [cJ, eJ] of ZJ) {
-          const ZJ = eJ;
-          JJ._groups.set(cJ, ZJ)
+        for (const [CX, fX] of RX) {
+          const RX = fX;
+          XX._groups.set(CX, RX)
         }
       }
 
-      function jJ(JJ, ZJ) {
-        const cJ = ZJ.o;
-        if (cJ?.length) {
-          const JJ = new Set(cJ);
-          for (let ZJ = xJ._renderables.length - 1; ZJ >= 0; ZJ--) JJ.has(xJ._renderables[ZJ]) && xJ._renderables.splice(ZJ, 1)
+      function TX(XX, RX) {
+        const CX = RX.o;
+        if (CX?.length) {
+          const XX = new Set(CX);
+          for (let RX = iX._renderables.length - 1; RX >= 0; RX--) XX.has(iX._renderables[RX]) && iX._renderables.splice(RX, 1)
         }
-        ZJ.o = void 0, ZJ.r = void 0, xJ._runtimeBuilds?.dropBase(JJ), xJ._rebuildHook = WJ, tJ = !0
+        RX.o = void 0, RX.r = void 0, iX._runtimeBuilds?.dropBase(XX), iX._rebuildHook = AX, NX = !0
       }
 
-      function IJ(JJ, ZJ) {
-        const cJ = new Set(JJ._disposables.slice(0, ZJ));
-        for (let eJ = JJ._disposables.length - 1; eJ >= ZJ; eJ--) cJ.has(JJ._disposables[eJ]) && JJ._disposables.splice(eJ, 1)
+      function uX(XX, RX) {
+        const CX = new Set(XX._disposables.slice(0, RX));
+        for (let fX = XX._disposables.length - 1; fX >= RX; fX--) CX.has(XX._disposables[fX]) && XX._disposables.splice(fX, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,76 +1,76 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  40906: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => sJ
+  40917: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => aX
     });
-    var eJ = cJ(39516);
-    const sJ = function(JJ, ZJ, cJ) {
-      let sJ;
+    var fX = CX(39558);
+    const aX = function(XX, RX, CX) {
+      let aX;
       return {
         plugins: {
-          placeAgainstBeds: (0, eJ.d)()
+          placeAgainstBeds: (0, fX.b)()
         },
-        onCreate: JJ => {
-          sJ = JJ
+        onCreate: XX => {
+          aX = XX
         },
-        onPlayerAltAction: (JJ, ZJ, cJ, eJ, nJ, WJ) => {
-          ((JJ, ZJ) => {
-            if (!ZJ || "Mesh" !== sJ.getEntityType(ZJ)) return;
-            const cJ = sJ.getEntityName(ZJ);
-            "Upgrades" === cJ ? sJ.openShop(JJ, !1, "Upgrades") : "Items" === cJ && sJ.openShop(JJ, !1, "Recommended")
-          })(JJ, WJ)
+        onPlayerAltAction: (XX, RX, CX, fX, nX, AX) => {
+          ((XX, RX) => {
+            if (!RX || "Mesh" !== aX.getEntityType(RX)) return;
+            const CX = aX.getEntityName(RX);
+            "Upgrades" === CX ? aX.openShop(XX, !1, "Upgrades") : "Items" === CX && aX.openShop(XX, !1, "Recommended")
+          })(XX, AX)
         }
       }
     }
   },
-  39516: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => PJ
+  39558: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX
     });
-    var eJ = cJ(378),
-      sJ = cJ(38413),
-      nJ = cJ(5276);
-    const WJ = ["Leaf Bed", "_Leaf Bed Head", ...eJ.Wc.flatMap((JJ => [`${JJ} Bed`, `_${JJ} Bed Head`, `${JJ} Strongbed`, `_${JJ} Strongbed Head`]))];
+    var fX = CX(395),
+      aX = CX(38396),
+      nX = CX(5164);
+    const AX = ["Leaf Bed", "_Leaf Bed Head", ...fX.ed.flatMap((XX => [`${XX} Bed`, `_${XX} Bed Head`, `${XX} Strongbed`, `_${XX} Strongbed Head`]))];
 
-    function PJ() {
-      let JJ;
+    function oX() {
+      let XX;
       return {
-        onCreate(ZJ) {
-          JJ = ZJ
+        onCreate(RX) {
+          XX = RX
         },
-        altVetoBlocks: WJ,
-        onPlayerAttemptAltAction(ZJ, cJ, eJ, WJ, PJ, xJ) {
-          var FJ;
-          if ((0, sJ.d)(JJ.getMetaInfo(PJ).rootName) && !JJ.isEntityInteractable(xJ) && (0, nJ.d)(null === (FJ = JJ.EcJ(ZJ)) || void 0 === FJ ? void 0 : FJ.typeObj.type)) return "preventAction"
+        altVetoBlocks: AX,
+        onPlayerAttemptAltAction(RX, CX, fX, AX, oX, iX) {
+          var LX;
+          if ((0, aX.e)(XX.getMetaInfo(oX).rootName) && !XX.isEntityInteractable(iX) && (0, nX.h)(null === (LX = XX.ACX(RX)) || void 0 === LX ? void 0 : LX.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  38413: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return JJ.includes("Leaf Bed")
+  38396: (XX, RX, CX) => {
+    function fX(XX) {
+      return XX.includes("Leaf Bed")
     }
 
-    function sJ(JJ) {
-      return / Bed(?: Head)?(?:\||$)/.test(JJ) && !eJ(JJ)
+    function aX(XX) {
+      return / Bed(?: Head)?(?:\||$)/.test(XX) && !fX(XX)
     }
 
-    function nJ(JJ) {
-      return JJ.includes(" Strongbed")
+    function nX(XX) {
+      return XX.includes(" Strongbed")
     }
 
-    function WJ(JJ) {
-      return eJ(JJ) || sJ(JJ) || nJ(JJ)
+    function AX(XX) {
+      return fX(XX) || aX(XX) || nX(XX)
     }
-    cJ.d(ZJ, {
-      d: () => WJ,
-      f: () => eJ,
-      g: () => nJ,
-      j: () => sJ
+    CX.d(RX, {
+      e: () => AX,
+      g: () => fX,
+      h: () => nX,
+      j: () => aX
     })
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

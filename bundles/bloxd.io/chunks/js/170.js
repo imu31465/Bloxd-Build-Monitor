@@ -1,70 +1,70 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  7805: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      GameDistributionSdkAdaptor: () => nJ
+  7705: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      GameDistributionSdkAdaptor: () => nX
     });
-    var eJ = cJ(1382),
-      sJ = cJ(1191);
-    class nJ extends eJ.e {
-      constructor(JJ) {
-        super(), this.setOnEndCb = JJ, this.name = "gamedistribution"
+    var fX = CX(1451),
+      aX = CX(1262);
+    class nX extends fX.e {
+      constructor(XX) {
+        super(), this.setOnEndCb = XX, this.name = "gamedistribution"
       }
       static async setup() {
-        let JJ;
-        let ZJ;
+        let XX;
+        let RX;
         return window.GD_OPTIONS = {
           gameId: "b35b336d21654aa5a378480d13ed7225",
-          onEvent: cJ => {
-            const eJ = () => {
-              ZJ && (window.adCompleteSoResume(), ZJ = !1), JJ && (JJ(), JJ = null)
+          onEvent: CX => {
+            const fX = () => {
+              RX && (window.adCompleteSoResume(), RX = !1), XX && (XX(), XX = null)
             };
-            switch (cJ.name) {
+            switch (CX.name) {
               case "SDK_GAME_START":
-                console.log("Gamedis SDK_GAME_START"), ZJ = !1, JJ ? (JJ(), JJ = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                console.log("Gamedis SDK_GAME_START"), RX = !1, XX ? (XX(), XX = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
                 break;
               case "SDK_GAME_PAUSE":
                 console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
                   preventMovement: !0
-                }), ZJ = !0;
+                }), RX = !0;
                 break;
               case "SDK_ERROR":
-                console.error("Gamedis SDK_ERROR fired"), eJ();
+                console.error("Gamedis SDK_ERROR fired"), fX();
                 break;
               case "SDK_GDPR_TRACKING":
               case "SDK_GDPR_TARGETING":
               default:
                 break;
               case "AD_ERROR":
-                console.error("Gamedis AD_ERROR fired"), eJ();
+                console.error("Gamedis AD_ERROR fired"), fX();
                 break;
               case "AD_IS_ALREADY_RUNNING":
-                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), eJ();
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), fX();
                 break;
               case "DISPLAYAD_ERROR":
-                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(cJ)
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(CX)
             }
           }
-        }, await (0, sJ.c)("https://html5.api.gamedistribution.com/main.min.js", {
+        }, await (0, aX.c)("https://html5.api.gamedistribution.com/main.min.js", {
           id: "gamedistribution-jssdk"
-        }), new nJ((ZJ => {
-          JJ = ZJ
+        }), new nX((RX => {
+          XX = RX
         }))
       }
-      playVideoAd(JJ, ZJ) {
-        this.setOnEndCb(JJ), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
+      playVideoAd(XX, RX) {
+        this.setOnEndCb(XX), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
       }
       willRequestBanner() {
         return void 0 !== window.gdsdk.AdType.Display
       }
-      renderBanner(JJ) {
-        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(JJ.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, JJ.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
-          containerId: JJ.divId
-        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((JJ => console.info(JJ)))) : console.error("window.gdsdk.AdType.Display is undefined")
+      renderBanner(XX) {
+        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(XX.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, XX.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
+          containerId: XX.divId
+        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((XX => console.info(XX)))) : console.error("window.gdsdk.AdType.Display is undefined")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

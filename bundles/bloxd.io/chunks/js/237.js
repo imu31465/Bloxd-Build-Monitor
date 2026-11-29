@@ -1,585 +1,585 @@
-/*! For license information please see 75ii39.237.f2252f9d.chunk.js.LICENSE.txt */
+/*! For license information please see rsoc6a.237.76dc3c4f.chunk.js.LICENSE.txt */
 export const id = 237;
 export const ids = [237];
 export const modules = {
-  41401: (JJ, ZJ, cJ) => {
-    function eJ() {
+  41419: (XX, RX, CX) => {
+    function fX() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function sJ(JJ) {
-      return JJ instanceof Uint8Array && (!eJ() || !Buffer.isBuffer(JJ))
+    function aX(XX) {
+      return XX instanceof Uint8Array && (!fX() || !Buffer.isBuffer(XX))
     }
 
-    function nJ(JJ) {
-      return JJ instanceof ArrayBuffer
+    function nX(XX) {
+      return XX instanceof ArrayBuffer
     }
 
-    function WJ(JJ) {
-      return !!eJ() && Buffer.isBuffer(JJ)
+    function AX(XX) {
+      return !!fX() && Buffer.isBuffer(XX)
     }
-    var PJ = cJ(41407).e,
-      xJ = cJ(41409).b,
-      FJ = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    ZJ.c = function(JJ) {
-      if (!sJ(JJ) && !nJ(JJ) && !WJ(JJ)) throw new TypeError(FJ);
-      var ZJ = !1,
-        cJ = !1;
-      sJ(JJ) ? ZJ = !0 : nJ(JJ) && (cJ = !0, JJ = new Uint8Array(JJ));
-      var eJ, PJ, iJ, hJ = new xJ(JJ),
-        SJ = hJ.maxCompressedLength();
-      if (ZJ ? (eJ = new Uint8Array(SJ), iJ = hJ.compressToBuffer(eJ)) : cJ ? (eJ = new ArrayBuffer(SJ), PJ = new Uint8Array(eJ), iJ = hJ.compressToBuffer(PJ)) : (eJ = Buffer.alloc(SJ), iJ = hJ.compressToBuffer(eJ)), !eJ.slice) {
-        var RJ = new Uint8Array(Array.prototype.slice.call(eJ, 0, iJ));
-        if (ZJ) return RJ;
-        if (cJ) return RJ.buffer;
+    var oX = CX(41421).e,
+      iX = CX(41426).b,
+      LX = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    RX.c = function(XX) {
+      if (!aX(XX) && !nX(XX) && !AX(XX)) throw new TypeError(LX);
+      var RX = !1,
+        CX = !1;
+      aX(XX) ? RX = !0 : nX(XX) && (CX = !0, XX = new Uint8Array(XX));
+      var fX, oX, cX, dX = new iX(XX),
+        hX = dX.maxCompressedLength();
+      if (RX ? (fX = new Uint8Array(hX), cX = dX.compressToBuffer(fX)) : CX ? (fX = new ArrayBuffer(hX), oX = new Uint8Array(fX), cX = dX.compressToBuffer(oX)) : (fX = Buffer.alloc(hX), cX = dX.compressToBuffer(fX)), !fX.slice) {
+        var PX = new Uint8Array(Array.prototype.slice.call(fX, 0, cX));
+        if (RX) return PX;
+        if (CX) return PX.buffer;
         throw new Error("Not implemented")
       }
-      return eJ.slice(0, iJ)
+      return fX.slice(0, cX)
     }
   },
-  41409: (JJ, ZJ) => {
-    var cJ = new Array(15);
+  41426: (XX, RX) => {
+    var CX = new Array(15);
 
-    function eJ(JJ, ZJ) {
-      return 506832829 * JJ >>> ZJ
+    function fX(XX, RX) {
+      return 506832829 * XX >>> RX
     }
 
-    function sJ(JJ, ZJ) {
-      return JJ[ZJ] + (JJ[ZJ + 1] << 8) + (JJ[ZJ + 2] << 16) + (JJ[ZJ + 3] << 24)
+    function aX(XX, RX) {
+      return XX[RX] + (XX[RX + 1] << 8) + (XX[RX + 2] << 16) + (XX[RX + 3] << 24)
     }
 
-    function nJ(JJ, ZJ, cJ) {
-      return JJ[ZJ] === JJ[cJ] && JJ[ZJ + 1] === JJ[cJ + 1] && JJ[ZJ + 2] === JJ[cJ + 2] && JJ[ZJ + 3] === JJ[cJ + 3]
+    function nX(XX, RX, CX) {
+      return XX[RX] === XX[CX] && XX[RX + 1] === XX[CX + 1] && XX[RX + 2] === XX[CX + 2] && XX[RX + 3] === XX[CX + 3]
     }
 
-    function WJ(JJ, ZJ, cJ, eJ, sJ) {
-      return cJ <= 60 ? (eJ[sJ] = cJ - 1 << 2, sJ += 1) : cJ < 256 ? (eJ[sJ] = 240, eJ[sJ + 1] = cJ - 1, sJ += 2) : (eJ[sJ] = 244, eJ[sJ + 1] = cJ - 1 & 255, eJ[sJ + 2] = cJ - 1 >>> 8, sJ += 3),
-        function(JJ, ZJ, cJ, eJ, sJ) {
-          var nJ;
-          for (nJ = 0; nJ < sJ; nJ++) cJ[eJ + nJ] = JJ[ZJ + nJ]
-        }(JJ, ZJ, eJ, sJ, cJ), sJ + cJ
+    function AX(XX, RX, CX, fX, aX) {
+      return CX <= 60 ? (fX[aX] = CX - 1 << 2, aX += 1) : CX < 256 ? (fX[aX] = 240, fX[aX + 1] = CX - 1, aX += 2) : (fX[aX] = 244, fX[aX + 1] = CX - 1 & 255, fX[aX + 2] = CX - 1 >>> 8, aX += 3),
+        function(XX, RX, CX, fX, aX) {
+          var nX;
+          for (nX = 0; nX < aX; nX++) CX[fX + nX] = XX[RX + nX]
+        }(XX, RX, fX, aX, CX), aX + CX
     }
 
-    function PJ(JJ, ZJ, cJ, eJ) {
-      return eJ < 12 && cJ < 2048 ? (JJ[ZJ] = 1 + (eJ - 4 << 2) + (cJ >>> 8 << 5), JJ[ZJ + 1] = 255 & cJ, ZJ + 2) : (JJ[ZJ] = 2 + (eJ - 1 << 2), JJ[ZJ + 1] = 255 & cJ, JJ[ZJ + 2] = cJ >>> 8, ZJ + 3)
+    function oX(XX, RX, CX, fX) {
+      return fX < 12 && CX < 2048 ? (XX[RX] = 1 + (fX - 4 << 2) + (CX >>> 8 << 5), XX[RX + 1] = 255 & CX, RX + 2) : (XX[RX] = 2 + (fX - 1 << 2), XX[RX + 1] = 255 & CX, XX[RX + 2] = CX >>> 8, RX + 3)
     }
 
-    function xJ(JJ, ZJ, cJ, eJ) {
-      for (; eJ >= 68;) ZJ = PJ(JJ, ZJ, cJ, 64), eJ -= 64;
-      return eJ > 64 && (ZJ = PJ(JJ, ZJ, cJ, 60), eJ -= 60), PJ(JJ, ZJ, cJ, eJ)
+    function iX(XX, RX, CX, fX) {
+      for (; fX >= 68;) RX = oX(XX, RX, CX, 64), fX -= 64;
+      return fX > 64 && (RX = oX(XX, RX, CX, 60), fX -= 60), oX(XX, RX, CX, fX)
     }
 
-    function FJ(JJ, ZJ, PJ, FJ, iJ) {
-      for (var hJ = 1; 1 << hJ <= PJ && hJ <= 14;) hJ += 1;
-      var SJ = 32 - (hJ -= 1);
-      "undefined" === typeof cJ[hJ] && (cJ[hJ] = new Uint16Array(1 << hJ));
-      var RJ, CJ = cJ[hJ];
-      for (RJ = 0; RJ < CJ.length; RJ++) CJ[RJ] = 0;
-      var tJ, gJ, pJ, qJ, jJ, IJ, wJ, LJ, AJ, bJ, EJ = ZJ + PJ,
-        HJ = ZJ,
-        aJ = ZJ,
-        vJ = !0;
-      if (PJ >= 15)
-        for (tJ = EJ - 15, pJ = eJ(sJ(JJ, ZJ += 1), SJ); vJ;) {
-          IJ = 32, qJ = ZJ;
+    function LX(XX, RX, oX, LX, cX) {
+      for (var dX = 1; 1 << dX <= oX && dX <= 14;) dX += 1;
+      var hX = 32 - (dX -= 1);
+      "undefined" === typeof CX[dX] && (CX[dX] = new Uint16Array(1 << dX));
+      var PX, GX = CX[dX];
+      for (PX = 0; PX < GX.length; PX++) GX[PX] = 0;
+      var NX, eX, bX, QX, TX, uX, jX, SX, zX, WX, ZX = RX + oX,
+        JX = RX,
+        pX = RX,
+        BX = !0;
+      if (oX >= 15)
+        for (NX = ZX - 15, bX = fX(aX(XX, RX += 1), hX); BX;) {
+          uX = 32, QX = RX;
           do {
-            if (gJ = pJ, wJ = IJ >>> 5, IJ += 1, qJ = (ZJ = qJ) + wJ, ZJ > tJ) {
-              vJ = !1;
+            if (eX = bX, jX = uX >>> 5, uX += 1, QX = (RX = QX) + jX, RX > NX) {
+              BX = !1;
               break
             }
-            pJ = eJ(sJ(JJ, qJ), SJ), jJ = HJ + CJ[gJ], CJ[gJ] = ZJ - HJ
-          } while (!nJ(JJ, ZJ, jJ));
-          if (!vJ) break;
-          iJ = WJ(JJ, aJ, ZJ - aJ, FJ, iJ);
+            bX = fX(aX(XX, QX), hX), TX = JX + GX[eX], GX[eX] = RX - JX
+          } while (!nX(XX, RX, TX));
+          if (!BX) break;
+          cX = AX(XX, pX, RX - pX, LX, cX);
           do {
-            for (LJ = ZJ, AJ = 4; ZJ + AJ < EJ && JJ[ZJ + AJ] === JJ[jJ + AJ];) AJ += 1;
-            if (ZJ += AJ, iJ = xJ(FJ, iJ, LJ - jJ, AJ), aJ = ZJ, ZJ >= tJ) {
-              vJ = !1;
+            for (SX = RX, zX = 4; RX + zX < ZX && XX[RX + zX] === XX[TX + zX];) zX += 1;
+            if (RX += zX, cX = iX(LX, cX, SX - TX, zX), pX = RX, RX >= NX) {
+              BX = !1;
               break
             }
-            CJ[eJ(sJ(JJ, ZJ - 1), SJ)] = ZJ - 1 - HJ, jJ = HJ + CJ[bJ = eJ(sJ(JJ, ZJ), SJ)], CJ[bJ] = ZJ - HJ
-          } while (nJ(JJ, ZJ, jJ));
-          if (!vJ) break;
-          pJ = eJ(sJ(JJ, ZJ += 1), SJ)
+            GX[fX(aX(XX, RX - 1), hX)] = RX - 1 - JX, TX = JX + GX[WX = fX(aX(XX, RX), hX)], GX[WX] = RX - JX
+          } while (nX(XX, RX, TX));
+          if (!BX) break;
+          bX = fX(aX(XX, RX += 1), hX)
         }
-      return aJ < EJ && (iJ = WJ(JJ, aJ, EJ - aJ, FJ, iJ)), iJ
+      return pX < ZX && (cX = AX(XX, pX, ZX - pX, LX, cX)), cX
     }
 
-    function iJ(JJ) {
-      this.array = JJ
+    function cX(XX) {
+      this.array = XX
     }
-    iJ.prototype.maxCompressedLength = function() {
-      var JJ = this.array.length;
-      return 32 + JJ + Math.floor(JJ / 6)
-    }, iJ.prototype.compressToBuffer = function(JJ) {
-      var ZJ, cJ = this.array,
-        eJ = cJ.length,
-        sJ = 0,
-        nJ = 0;
-      for (nJ = function(JJ, ZJ, cJ) {
+    cX.prototype.maxCompressedLength = function() {
+      var XX = this.array.length;
+      return 32 + XX + Math.floor(XX / 6)
+    }, cX.prototype.compressToBuffer = function(XX) {
+      var RX, CX = this.array,
+        fX = CX.length,
+        aX = 0,
+        nX = 0;
+      for (nX = function(XX, RX, CX) {
           do {
-            ZJ[cJ] = 127 & JJ, (JJ >>>= 7) > 0 && (ZJ[cJ] += 128), cJ += 1
-          } while (JJ > 0);
-          return cJ
-        }(eJ, JJ, nJ); sJ < eJ;) nJ = FJ(cJ, sJ, ZJ = Math.min(eJ - sJ, 65536), JJ, nJ), sJ += ZJ;
-      return nJ
-    }, ZJ.b = iJ
+            RX[CX] = 127 & XX, (XX >>>= 7) > 0 && (RX[CX] += 128), CX += 1
+          } while (XX > 0);
+          return CX
+        }(fX, XX, nX); aX < fX;) nX = LX(CX, aX, RX = Math.min(fX - aX, 65536), XX, nX), aX += RX;
+      return nX
+    }, RX.b = cX
   },
-  41407: (JJ, ZJ) => {
-    var cJ = [0, 255, 65535, 16777215, 4294967295];
+  41421: (XX, RX) => {
+    var CX = [0, 255, 65535, 16777215, 4294967295];
 
-    function eJ(JJ, ZJ, cJ, eJ, sJ) {
-      var nJ;
-      for (nJ = 0; nJ < sJ; nJ++) cJ[eJ + nJ] = JJ[ZJ + nJ]
+    function fX(XX, RX, CX, fX, aX) {
+      var nX;
+      for (nX = 0; nX < aX; nX++) CX[fX + nX] = XX[RX + nX]
     }
 
-    function sJ(JJ, ZJ, cJ, eJ) {
-      var sJ;
-      for (sJ = 0; sJ < eJ; sJ++) JJ[ZJ + sJ] = JJ[ZJ - cJ + sJ]
+    function aX(XX, RX, CX, fX) {
+      var aX;
+      for (aX = 0; aX < fX; aX++) XX[RX + aX] = XX[RX - CX + aX]
     }
 
-    function nJ(JJ) {
-      this.array = JJ, this.pos = 0
+    function nX(XX) {
+      this.array = XX, this.pos = 0
     }
-    nJ.prototype.readUncompressedLength = function() {
-      for (var JJ, ZJ, cJ = 0, eJ = 0; eJ < 32 && this.pos < this.array.length;) {
-        if (JJ = this.array[this.pos], this.pos += 1, (ZJ = 127 & JJ) << eJ >>> eJ !== ZJ) return -1;
-        if (cJ |= ZJ << eJ, JJ < 128) return cJ;
-        eJ += 7
+    nX.prototype.readUncompressedLength = function() {
+      for (var XX, RX, CX = 0, fX = 0; fX < 32 && this.pos < this.array.length;) {
+        if (XX = this.array[this.pos], this.pos += 1, (RX = 127 & XX) << fX >>> fX !== RX) return -1;
+        if (CX |= RX << fX, XX < 128) return CX;
+        fX += 7
       }
       return -1
-    }, nJ.prototype.uncompressToBuffer = function(JJ) {
-      for (var ZJ, nJ, WJ, PJ, xJ = this.array, FJ = xJ.length, iJ = this.pos, hJ = 0; iJ < xJ.length;)
-        if (ZJ = xJ[iJ], iJ += 1, 0 === (3 & ZJ)) {
-          if ((nJ = 1 + (ZJ >>> 2)) > 60) {
-            if (iJ + 3 >= FJ) return !1;
-            WJ = nJ - 60, nJ = 1 + ((nJ = xJ[iJ] + (xJ[iJ + 1] << 8) + (xJ[iJ + 2] << 16) + (xJ[iJ + 3] << 24)) & cJ[WJ]), iJ += WJ
+    }, nX.prototype.uncompressToBuffer = function(XX) {
+      for (var RX, nX, AX, oX, iX = this.array, LX = iX.length, cX = this.pos, dX = 0; cX < iX.length;)
+        if (RX = iX[cX], cX += 1, 0 === (3 & RX)) {
+          if ((nX = 1 + (RX >>> 2)) > 60) {
+            if (cX + 3 >= LX) return !1;
+            AX = nX - 60, nX = 1 + ((nX = iX[cX] + (iX[cX + 1] << 8) + (iX[cX + 2] << 16) + (iX[cX + 3] << 24)) & CX[AX]), cX += AX
           }
-          if (iJ + nJ > FJ) return !1;
-          eJ(xJ, iJ, JJ, hJ, nJ), iJ += nJ, hJ += nJ
+          if (cX + nX > LX) return !1;
+          fX(iX, cX, XX, dX, nX), cX += nX, dX += nX
         } else {
-          switch (3 & ZJ) {
+          switch (3 & RX) {
             case 1:
-              nJ = 4 + (ZJ >>> 2 & 7), PJ = xJ[iJ] + (ZJ >>> 5 << 8), iJ += 1;
+              nX = 4 + (RX >>> 2 & 7), oX = iX[cX] + (RX >>> 5 << 8), cX += 1;
               break;
             case 2:
-              if (iJ + 1 >= FJ) return !1;
-              nJ = 1 + (ZJ >>> 2), PJ = xJ[iJ] + (xJ[iJ + 1] << 8), iJ += 2;
+              if (cX + 1 >= LX) return !1;
+              nX = 1 + (RX >>> 2), oX = iX[cX] + (iX[cX + 1] << 8), cX += 2;
               break;
             case 3:
-              if (iJ + 3 >= FJ) return !1;
-              nJ = 1 + (ZJ >>> 2), PJ = xJ[iJ] + (xJ[iJ + 1] << 8) + (xJ[iJ + 2] << 16) + (xJ[iJ + 3] << 24), iJ += 4
+              if (cX + 3 >= LX) return !1;
+              nX = 1 + (RX >>> 2), oX = iX[cX] + (iX[cX + 1] << 8) + (iX[cX + 2] << 16) + (iX[cX + 3] << 24), cX += 4
           }
-          if (0 === PJ || PJ > hJ) return !1;
-          sJ(JJ, hJ, PJ, nJ), hJ += nJ
+          if (0 === oX || oX > dX) return !1;
+          aX(XX, dX, oX, nX), dX += nX
         } return !0
-    }, ZJ.e = nJ
+    }, RX.e = nX
   },
-  37563: JJ => {
-    JJ.exports = function(JJ, ZJ, cJ, eJ) {
-      var sJ = self || window;
+  37540: XX => {
+    XX.exports = function(XX, RX, CX, fX) {
+      var aX = self || window;
       try {
         try {
-          var nJ;
+          var nX;
           try {
-            nJ = new sJ.Blob([JJ])
-          } catch (FJ) {
-            (nJ = new(sJ.BlobBuilder || sJ.WebKitBlobBuilder || sJ.MozBlobBuilder || sJ.MSBlobBuilder)).append(JJ), nJ = nJ.getBlob()
+            nX = new aX.Blob([XX])
+          } catch (LX) {
+            (nX = new(aX.BlobBuilder || aX.WebKitBlobBuilder || aX.MozBlobBuilder || aX.MSBlobBuilder)).append(XX), nX = nX.getBlob()
           }
-          var WJ = sJ.URL || sJ.webkitURL,
-            PJ = WJ.createObjectURL(nJ),
-            xJ = new sJ[ZJ](PJ, cJ);
-          return WJ.revokeObjectURL(PJ), xJ
-        } catch (FJ) {
-          return new sJ[ZJ]("data:application/javascript,".concat(encodeURIComponent(JJ)), cJ)
+          var AX = aX.URL || aX.webkitURL,
+            oX = AX.createObjectURL(nX),
+            iX = new aX[RX](oX, CX);
+          return AX.revokeObjectURL(oX), iX
+        } catch (LX) {
+          return new aX[RX]("data:application/javascript,".concat(encodeURIComponent(XX)), CX)
         }
-      } catch (FJ) {
-        if (!eJ) throw Error("Inline worker is not supported");
-        return new sJ[ZJ](eJ, cJ)
+      } catch (LX) {
+        if (!fX) throw Error("Inline worker is not supported");
+        return new aX[RX](fX, CX)
       }
     }
   },
-  41535: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      e: () => sJ,
-      f: () => FJ,
-      i: () => RJ,
-      l: () => WJ,
-      n: () => CJ
+  41534: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      i: () => aX,
+      j: () => LX,
+      l: () => PX,
+      o: () => AX,
+      s: () => GX
     });
-    var eJ = cJ(41542);
-    const sJ = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
-      nJ = [-1, 1, 2, 3, 4, 5, 6, 8],
-      WJ = JJ => {
-        if (!JJ || JJ.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
-        const ZJ = new eJ.e(JJ),
-          cJ = PJ(ZJ),
+    var fX = CX(41543);
+    const aX = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      nX = [-1, 1, 2, 3, 4, 5, 6, 8],
+      AX = XX => {
+        if (!XX || XX.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const RX = new fX.d(XX),
+          CX = oX(RX),
           {
-            frequencyIndex: sJ,
-            sampleRate: WJ
-          } = xJ(ZJ),
-          FJ = ZJ.readBits(4);
-        let iJ = null;
-        FJ >= 1 && FJ <= 7 && (iJ = nJ[FJ]);
-        let hJ = cJ,
-          SJ = !1,
-          RJ = WJ;
-        if (5 === cJ || 29 === cJ) SJ = 29 === cJ, RJ = xJ(ZJ).sampleRate, hJ = PJ(ZJ), 22 === hJ && ZJ.skipBits(4);
+            frequencyIndex: aX,
+            sampleRate: AX
+          } = iX(RX),
+          LX = RX.readBits(4);
+        let cX = null;
+        LX >= 1 && LX <= 7 && (cX = nX[LX]);
+        let dX = CX,
+          hX = !1,
+          PX = AX;
+        if (5 === CX || 29 === CX) hX = 29 === CX, PX = iX(RX).sampleRate, dX = oX(RX), 22 === dX && RX.skipBits(4);
         else
-          for (; ZJ.getBitsLeft() > 15;) {
-            const JJ = ZJ.pos;
-            if (695 === ZJ.readBits(11)) {
-              5 === PJ(ZJ) && ZJ.readBits(1) && (RJ = xJ(ZJ).sampleRate, ZJ.getBitsLeft() > 11 && 1352 === ZJ.readBits(11) && (SJ = !!ZJ.readBits(1)));
+          for (; RX.getBitsLeft() > 15;) {
+            const XX = RX.pos;
+            if (695 === RX.readBits(11)) {
+              5 === oX(RX) && RX.readBits(1) && (PX = iX(RX).sampleRate, RX.getBitsLeft() > 11 && 1352 === RX.readBits(11) && (hX = !!RX.readBits(1)));
               break
             }
-            ZJ.pos = JJ + 1
+            RX.pos = XX + 1
           }
-        return null !== iJ && iJ > 1 && (SJ = !1), {
-          objectType: cJ,
-          coreObjectType: hJ,
-          frequencyIndex: sJ,
-          channelConfiguration: FJ,
-          outputSampleRate: RJ,
-          outputNumberOfChannels: SJ && 1 === iJ ? 2 : iJ
+        return null !== cX && cX > 1 && (hX = !1), {
+          objectType: CX,
+          coreObjectType: dX,
+          frequencyIndex: aX,
+          channelConfiguration: LX,
+          outputSampleRate: PX,
+          outputNumberOfChannels: hX && 1 === cX ? 2 : cX
         }
       },
-      PJ = JJ => {
-        const ZJ = JJ.readBits(5);
-        return 31 === ZJ ? 32 + JJ.readBits(6) : ZJ
+      oX = XX => {
+        const RX = XX.readBits(5);
+        return 31 === RX ? 32 + XX.readBits(6) : RX
       },
-      xJ = JJ => {
-        const ZJ = JJ.readBits(4);
-        return 15 === ZJ ? {
-          frequencyIndex: ZJ,
-          sampleRate: JJ.readBits(24)
+      iX = XX => {
+        const RX = XX.readBits(4);
+        return 15 === RX ? {
+          frequencyIndex: RX,
+          sampleRate: XX.readBits(24)
         } : {
-          frequencyIndex: ZJ,
-          sampleRate: ZJ < sJ.length ? sJ[ZJ] : null
+          frequencyIndex: RX,
+          sampleRate: RX < aX.length ? aX[RX] : null
         }
       },
-      FJ = JJ => {
-        const ZJ = 5 === JJ.objectType || 29 === JJ.objectType,
-          cJ = 29 === JJ.objectType,
-          sJ = ZJ ? JJ.outputSampleRate / 2 : JJ.outputSampleRate,
-          WJ = cJ ? 1 : JJ.outputNumberOfChannels,
-          PJ = nJ.indexOf(WJ);
-        if (-1 === PJ) throw new TypeError(`Unsupported number of channels: ${JJ.outputNumberOfChannels}`);
-        let xJ = 16;
-        JJ.objectType >= 32 && (xJ += 6), 15 === SJ(sJ) && (xJ += 24), ZJ && (xJ += 9, 15 === SJ(JJ.outputSampleRate) && (xJ += 24));
-        const FJ = Math.ceil(xJ / 8),
-          RJ = new Uint8Array(FJ),
-          CJ = new eJ.e(RJ);
-        return iJ(CJ, JJ.objectType), hJ(CJ, sJ), CJ.writeBits(4, PJ), ZJ && (hJ(CJ, JJ.outputSampleRate), iJ(CJ, 2)), CJ.writeBits(3, 0), RJ
+      LX = XX => {
+        const RX = 5 === XX.objectType || 29 === XX.objectType,
+          CX = 29 === XX.objectType,
+          aX = RX ? XX.outputSampleRate / 2 : XX.outputSampleRate,
+          AX = CX ? 1 : XX.outputNumberOfChannels,
+          oX = nX.indexOf(AX);
+        if (-1 === oX) throw new TypeError(`Unsupported number of channels: ${XX.outputNumberOfChannels}`);
+        let iX = 16;
+        XX.objectType >= 32 && (iX += 6), 15 === hX(aX) && (iX += 24), RX && (iX += 9, 15 === hX(XX.outputSampleRate) && (iX += 24));
+        const LX = Math.ceil(iX / 8),
+          PX = new Uint8Array(LX),
+          GX = new fX.d(PX);
+        return cX(GX, XX.objectType), dX(GX, aX), GX.writeBits(4, oX), RX && (dX(GX, XX.outputSampleRate), cX(GX, 2)), GX.writeBits(3, 0), PX
       },
-      iJ = (JJ, ZJ) => {
-        ZJ < 32 ? JJ.writeBits(5, ZJ) : (JJ.writeBits(5, 31), JJ.writeBits(6, ZJ - 32))
+      cX = (XX, RX) => {
+        RX < 32 ? XX.writeBits(5, RX) : (XX.writeBits(5, 31), XX.writeBits(6, RX - 32))
       },
-      hJ = (JJ, ZJ) => {
-        const cJ = SJ(ZJ);
-        JJ.writeBits(4, cJ), 15 === cJ && JJ.writeBits(24, ZJ)
+      dX = (XX, RX) => {
+        const CX = hX(RX);
+        XX.writeBits(4, CX), 15 === CX && XX.writeBits(24, RX)
       },
-      SJ = JJ => {
-        const ZJ = sJ.indexOf(JJ);
-        return -1 === ZJ ? 15 : ZJ
+      hX = XX => {
+        const RX = aX.indexOf(XX);
+        return -1 === RX ? 15 : RX
       },
-      RJ = JJ => {
-        const ZJ = new Uint8Array(7),
-          cJ = new eJ.e(ZJ),
+      PX = XX => {
+        const RX = new Uint8Array(7),
+          CX = new fX.d(RX),
           {
-            coreObjectType: sJ,
-            frequencyIndex: nJ,
-            channelConfiguration: WJ
-          } = JJ,
-          PJ = sJ - 1;
-        return cJ.writeBits(12, 4095), cJ.writeBits(1, 0), cJ.writeBits(2, 0), cJ.writeBits(1, 1), cJ.writeBits(2, PJ), cJ.writeBits(4, nJ), cJ.writeBits(1, 0), cJ.writeBits(3, WJ), cJ.writeBits(1, 0), cJ.writeBits(1, 0), cJ.writeBits(1, 0), cJ.writeBits(1, 0), cJ.skipBits(13), cJ.writeBits(11, 2047), cJ.writeBits(2, 0), {
-          header: ZJ,
-          bitstream: cJ
+            coreObjectType: aX,
+            frequencyIndex: nX,
+            channelConfiguration: AX
+          } = XX,
+          oX = aX - 1;
+        return CX.writeBits(12, 4095), CX.writeBits(1, 0), CX.writeBits(2, 0), CX.writeBits(1, 1), CX.writeBits(2, oX), CX.writeBits(4, nX), CX.writeBits(1, 0), CX.writeBits(3, AX), CX.writeBits(1, 0), CX.writeBits(1, 0), CX.writeBits(1, 0), CX.writeBits(1, 0), CX.skipBits(13), CX.writeBits(11, 2047), CX.writeBits(2, 0), {
+          header: RX,
+          bitstream: CX
         }
       },
-      CJ = (JJ, ZJ) => {
-        JJ.pos = 30, JJ.writeBits(13, ZJ)
+      GX = (XX, RX) => {
+        XX.pos = 30, XX.writeBits(13, RX)
       }
   },
-  41542: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  41543: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => fX
     });
-    class eJ {
-      constructor(JJ) {
-        this.bytes = JJ, this.pos = 0
+    class fX {
+      constructor(XX) {
+        this.bytes = XX, this.pos = 0
       }
-      seekToByte(JJ) {
-        this.pos = 8 * JJ
+      seekToByte(XX) {
+        this.pos = 8 * XX
       }
       readBit() {
-        const JJ = Math.floor(this.pos / 8),
-          ZJ = this.bytes[JJ] ?? 0,
-          cJ = 7 - (7 & this.pos),
-          eJ = (ZJ & 1 << cJ) >> cJ;
-        return this.pos++, eJ
+        const XX = Math.floor(this.pos / 8),
+          RX = this.bytes[XX] ?? 0,
+          CX = 7 - (7 & this.pos),
+          fX = (RX & 1 << CX) >> CX;
+        return this.pos++, fX
       }
-      readBits(JJ) {
-        if (1 === JJ) return this.readBit();
-        let ZJ = 0;
-        for (let cJ = 0; cJ < JJ; cJ++) ZJ <<= 1, ZJ |= this.readBit();
-        return ZJ
+      readBits(XX) {
+        if (1 === XX) return this.readBit();
+        let RX = 0;
+        for (let CX = 0; CX < XX; CX++) RX <<= 1, RX |= this.readBit();
+        return RX
       }
-      writeBits(JJ, ZJ) {
-        const cJ = this.pos + JJ;
-        for (let eJ = this.pos; eJ < cJ; eJ++) {
-          const JJ = Math.floor(eJ / 8);
-          let sJ = this.bytes[JJ];
-          const nJ = 7 - (7 & eJ);
-          sJ &= ~(1 << nJ), sJ |= (ZJ & 1 << cJ - eJ - 1) >> cJ - eJ - 1 << nJ, this.bytes[JJ] = sJ
+      writeBits(XX, RX) {
+        const CX = this.pos + XX;
+        for (let fX = this.pos; fX < CX; fX++) {
+          const XX = Math.floor(fX / 8);
+          let aX = this.bytes[XX];
+          const nX = 7 - (7 & fX);
+          aX &= ~(1 << nX), aX |= (RX & 1 << CX - fX - 1) >> CX - fX - 1 << nX, this.bytes[XX] = aX
         }
-        this.pos = cJ
+        this.pos = CX
       }
-      copyBits(JJ, ZJ) {
-        let cJ = 0;
-        for (; cJ < JJ - 7; cJ += 8) this.writeBits(8, ZJ.readBits(8));
-        const eJ = JJ - cJ;
-        eJ > 0 && this.writeBits(eJ, ZJ.readBits(eJ))
+      copyBits(XX, RX) {
+        let CX = 0;
+        for (; CX < XX - 7; CX += 8) this.writeBits(8, RX.readBits(8));
+        const fX = XX - CX;
+        fX > 0 && this.writeBits(fX, RX.readBits(fX))
       }
       readAlignedByte() {
         if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
-        const JJ = this.pos / 8,
-          ZJ = this.bytes[JJ] ?? 0;
-        return this.pos += 8, ZJ
+        const XX = this.pos / 8,
+          RX = this.bytes[XX] ?? 0;
+        return this.pos += 8, RX
       }
-      skipBits(JJ) {
-        this.pos += JJ
+      skipBits(XX) {
+        this.pos += XX
       }
       getBitsLeft() {
         return 8 * this.bytes.length - this.pos
       }
       clone() {
-        const JJ = new eJ(this.bytes);
-        return JJ.pos = this.pos, JJ
+        const XX = new fX(this.bytes);
+        return XX.pos = this.pos, XX
       }
     }
   },
-  41556: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => oJ,
-      h: () => xJ,
-      k: () => JZ,
-      l: () => XJ,
-      p: () => FJ,
-      r: () => yJ,
-      t: () => CZ,
-      u: () => pJ,
-      x: () => qJ,
-      B: () => UJ,
-      E: () => wJ,
-      G: () => YJ,
-      K: () => fJ,
-      Q: () => NJ,
-      M: () => jJ,
-      U: () => aJ,
-      W: () => CJ,
-      Z: () => HJ,
-      $: () => KJ,
-      cb: () => SJ,
-      db: () => RJ,
-      eb: () => TJ,
-      ib: () => hZ,
-      mb: () => cZ,
-      ob: () => mJ,
-      rb: () => DJ,
-      vb: () => rJ,
-      yb: () => IJ,
-      zb: () => MJ
+  41557: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => rX,
+      h: () => iX,
+      l: () => XR,
+      m: () => gX,
+      p: () => LX,
+      r: () => DX,
+      t: () => GR,
+      v: () => bX,
+      w: () => QX,
+      z: () => EX,
+      B: () => jX,
+      E: () => mX,
+      F: () => OX,
+      K: () => YX,
+      J: () => TX,
+      N: () => pX,
+      P: () => GX,
+      T: () => JX,
+      W: () => qX,
+      Y: () => hX,
+      $: () => PX,
+      cb: () => tX,
+      db: () => dR,
+      fb: () => CR,
+      hb: () => sX,
+      ib: () => IX,
+      mb: () => HX,
+      nb: () => uX,
+      ob: () => kX
     });
-    var eJ = cJ(41549),
-      sJ = cJ(41520),
-      nJ = cJ(41562);
-    const WJ = [48e3, 44100, 32e3],
-      PJ = [24e3, 22050, 16e3];
-    var xJ, FJ, iJ = cJ(41542),
-      hJ = cJ(41564);
-    ! function(JJ) {
-      JJ[JJ.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", JJ[JJ.SLICE_DPA = 2] = "SLICE_DPA", JJ[JJ.SLICE_DPB = 3] = "SLICE_DPB", JJ[JJ.SLICE_DPC = 4] = "SLICE_DPC", JJ[JJ.IDR = 5] = "IDR", JJ[JJ.SEI = 6] = "SEI", JJ[JJ.SPS = 7] = "SPS", JJ[JJ.PPS = 8] = "PPS", JJ[JJ.AUD = 9] = "AUD", JJ[JJ.SPS_EXT = 13] = "SPS_EXT"
-    }(xJ || (xJ = {})),
-    function(JJ) {
-      JJ[JJ.RASL_N = 8] = "RASL_N", JJ[JJ.RASL_R = 9] = "RASL_R", JJ[JJ.BLA_W_LP = 16] = "BLA_W_LP", JJ[JJ.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", JJ[JJ.VPS_NUT = 32] = "VPS_NUT", JJ[JJ.SPS_NUT = 33] = "SPS_NUT", JJ[JJ.PPS_NUT = 34] = "PPS_NUT", JJ[JJ.AUD_NUT = 35] = "AUD_NUT", JJ[JJ.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", JJ[JJ.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
-    }(FJ || (FJ = {}));
-    const SJ = function*(JJ) {
-        let ZJ = 0,
-          cJ = -1;
-        for (; ZJ < JJ.length - 2;) {
-          const eJ = JJ.indexOf(0, ZJ);
-          if (-1 === eJ || eJ >= JJ.length - 2) break;
-          ZJ = eJ;
-          let sJ = 0;
-          ZJ + 3 < JJ.length && 0 === JJ[ZJ + 1] && 0 === JJ[ZJ + 2] && 1 === JJ[ZJ + 3] ? sJ = 4 : 0 === JJ[ZJ + 1] && 1 === JJ[ZJ + 2] && (sJ = 3), 0 !== sJ ? (-1 !== cJ && ZJ > cJ && (yield {
-            offset: cJ,
-            length: ZJ - cJ
-          }), cJ = ZJ + sJ, ZJ = cJ) : ZJ++
-        } - 1 !== cJ && cJ < JJ.length && (yield {
-          offset: cJ,
-          length: JJ.length - cJ
+    var fX = CX(41551),
+      aX = CX(41516),
+      nX = CX(41565);
+    const AX = [48e3, 44100, 32e3],
+      oX = [24e3, 22050, 16e3];
+    var iX, LX, cX = CX(41543),
+      dX = CX(41568);
+    ! function(XX) {
+      XX[XX.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", XX[XX.SLICE_DPA = 2] = "SLICE_DPA", XX[XX.SLICE_DPB = 3] = "SLICE_DPB", XX[XX.SLICE_DPC = 4] = "SLICE_DPC", XX[XX.IDR = 5] = "IDR", XX[XX.SEI = 6] = "SEI", XX[XX.SPS = 7] = "SPS", XX[XX.PPS = 8] = "PPS", XX[XX.AUD = 9] = "AUD", XX[XX.SPS_EXT = 13] = "SPS_EXT"
+    }(iX || (iX = {})),
+    function(XX) {
+      XX[XX.RASL_N = 8] = "RASL_N", XX[XX.RASL_R = 9] = "RASL_R", XX[XX.BLA_W_LP = 16] = "BLA_W_LP", XX[XX.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", XX[XX.VPS_NUT = 32] = "VPS_NUT", XX[XX.SPS_NUT = 33] = "SPS_NUT", XX[XX.PPS_NUT = 34] = "PPS_NUT", XX[XX.AUD_NUT = 35] = "AUD_NUT", XX[XX.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", XX[XX.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(LX || (LX = {}));
+    const hX = function*(XX) {
+        let RX = 0,
+          CX = -1;
+        for (; RX < XX.length - 2;) {
+          const fX = XX.indexOf(0, RX);
+          if (-1 === fX || fX >= XX.length - 2) break;
+          RX = fX;
+          let aX = 0;
+          RX + 3 < XX.length && 0 === XX[RX + 1] && 0 === XX[RX + 2] && 1 === XX[RX + 3] ? aX = 4 : 0 === XX[RX + 1] && 1 === XX[RX + 2] && (aX = 3), 0 !== aX ? (-1 !== CX && RX > CX && (yield {
+            offset: CX,
+            length: RX - CX
+          }), CX = RX + aX, RX = CX) : RX++
+        } - 1 !== CX && CX < XX.length && (yield {
+          offset: CX,
+          length: XX.length - CX
         })
       },
-      RJ = function*(JJ, ZJ) {
-        let cJ = 0;
-        const eJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength);
-        for (; cJ + ZJ <= JJ.length;) {
-          let JJ;
-          1 === ZJ ? JJ = eJ.getUint8(cJ) : 2 === ZJ ? JJ = eJ.getUint16(cJ, !1) : 3 === ZJ ? JJ = (0, sJ.rb)(eJ, cJ, !1) : ((0, sJ.L)(4 === ZJ), JJ = eJ.getUint32(cJ, !1)), cJ += ZJ, yield {
-            offset: cJ,
-            length: JJ
-          }, cJ += JJ
+      PX = function*(XX, RX) {
+        let CX = 0;
+        const fX = new DataView(XX.buffer, XX.byteOffset, XX.byteLength);
+        for (; CX + RX <= XX.length;) {
+          let XX;
+          1 === RX ? XX = fX.getUint8(CX) : 2 === RX ? XX = fX.getUint16(CX, !1) : 3 === RX ? XX = (0, aX.pb)(fX, CX, !1) : ((0, aX.M)(4 === RX), XX = fX.getUint32(CX, !1)), CX += RX, yield {
+            offset: CX,
+            length: XX
+          }, CX += XX
         }
       },
-      CJ = JJ => 31 & JJ,
-      tJ = JJ => {
-        const ZJ = [],
-          cJ = JJ.length;
-        for (let eJ = 0; eJ < cJ; eJ++) eJ + 2 < cJ && 0 === JJ[eJ] && 0 === JJ[eJ + 1] && 3 === JJ[eJ + 2] ? (ZJ.push(0, 0), eJ += 2) : ZJ.push(JJ[eJ]);
-        return new Uint8Array(ZJ)
+      GX = XX => 31 & XX,
+      NX = XX => {
+        const RX = [],
+          CX = XX.length;
+        for (let fX = 0; fX < CX; fX++) fX + 2 < CX && 0 === XX[fX] && 0 === XX[fX + 1] && 3 === XX[fX + 2] ? (RX.push(0, 0), fX += 2) : RX.push(XX[fX]);
+        return new Uint8Array(RX)
       },
-      gJ = new Uint8Array([0, 0, 0, 1]),
-      pJ = JJ => {
-        const ZJ = JJ.reduce(((JJ, ZJ) => JJ + gJ.byteLength + ZJ.byteLength), 0),
-          cJ = new Uint8Array(ZJ);
-        let eJ = 0;
-        for (const sJ of JJ) cJ.set(gJ, eJ), eJ += gJ.byteLength, cJ.set(sJ, eJ), eJ += sJ.byteLength;
-        return cJ
+      eX = new Uint8Array([0, 0, 0, 1]),
+      bX = XX => {
+        const RX = XX.reduce(((XX, RX) => XX + eX.byteLength + RX.byteLength), 0),
+          CX = new Uint8Array(RX);
+        let fX = 0;
+        for (const aX of XX) CX.set(eX, fX), fX += eX.byteLength, CX.set(aX, fX), fX += aX.byteLength;
+        return CX
       },
-      qJ = (JJ, ZJ) => {
-        const cJ = JJ.reduce(((JJ, cJ) => JJ + ZJ + cJ.byteLength), 0),
-          eJ = new Uint8Array(cJ);
-        let nJ = 0;
-        for (const WJ of JJ) {
-          const JJ = new DataView(eJ.buffer, eJ.byteOffset, eJ.byteLength);
-          switch (ZJ) {
+      QX = (XX, RX) => {
+        const CX = XX.reduce(((XX, CX) => XX + RX + CX.byteLength), 0),
+          fX = new Uint8Array(CX);
+        let nX = 0;
+        for (const AX of XX) {
+          const XX = new DataView(fX.buffer, fX.byteOffset, fX.byteLength);
+          switch (RX) {
             case 1:
-              JJ.setUint8(nJ, WJ.byteLength);
+              XX.setUint8(nX, AX.byteLength);
               break;
             case 2:
-              JJ.setUint16(nJ, WJ.byteLength, !1);
+              XX.setUint16(nX, AX.byteLength, !1);
               break;
             case 3:
-              (0, sJ.bd)(JJ, nJ, WJ.byteLength, !1);
+              (0, aX.fd)(XX, nX, AX.byteLength, !1);
               break;
             case 4:
-              JJ.setUint32(nJ, WJ.byteLength, !1)
+              XX.setUint32(nX, AX.byteLength, !1)
           }
-          nJ += ZJ, eJ.set(WJ, nJ), nJ += WJ.byteLength
+          nX += RX, fX.set(AX, nX), nX += AX.byteLength
         }
-        return eJ
+        return fX
       },
-      jJ = JJ => {
+      TX = XX => {
         try {
-          const ZJ = [],
-            cJ = [],
-            eJ = [];
-          for (const sJ of SJ(JJ)) {
-            const nJ = JJ.subarray(sJ.offset, sJ.offset + sJ.length),
-              WJ = CJ(nJ[0]);
-            WJ === xJ.SPS ? ZJ.push(nJ) : WJ === xJ.PPS ? cJ.push(nJ) : WJ === xJ.SPS_EXT && eJ.push(nJ)
+          const RX = [],
+            CX = [],
+            fX = [];
+          for (const aX of hX(XX)) {
+            const nX = XX.subarray(aX.offset, aX.offset + aX.length),
+              AX = GX(nX[0]);
+            AX === iX.SPS ? RX.push(nX) : AX === iX.PPS ? CX.push(nX) : AX === iX.SPS_EXT && fX.push(nX)
           }
-          if (0 === ZJ.length) return null;
-          if (0 === cJ.length) return null;
-          const nJ = ZJ[0],
-            WJ = AJ(nJ);
-          (0, sJ.L)(null !== WJ);
-          const PJ = 100 === WJ.profileIdc || 110 === WJ.profileIdc || 122 === WJ.profileIdc || 144 === WJ.profileIdc;
+          if (0 === RX.length) return null;
+          if (0 === CX.length) return null;
+          const nX = RX[0],
+            AX = zX(nX);
+          (0, aX.M)(null !== AX);
+          const oX = 100 === AX.profileIdc || 110 === AX.profileIdc || 122 === AX.profileIdc || 144 === AX.profileIdc;
           return {
             configurationVersion: 1,
-            avcProfileIndication: WJ.profileIdc,
-            profileCompatibility: WJ.constraintFlags,
-            avcLevelIndication: WJ.levelIdc,
+            avcProfileIndication: AX.profileIdc,
+            profileCompatibility: AX.constraintFlags,
+            avcLevelIndication: AX.levelIdc,
             lengthSizeMinusOne: 3,
-            sequenceParameterSets: ZJ,
-            pictureParameterSets: cJ,
-            chromaFormat: PJ ? WJ.chromaFormatIdc : null,
-            bitDepthLumaMinus8: PJ ? WJ.bitDepthLumaMinus8 : null,
-            bitDepthChromaMinus8: PJ ? WJ.bitDepthChromaMinus8 : null,
-            sequenceParameterSetExt: PJ ? eJ : null
+            sequenceParameterSets: RX,
+            pictureParameterSets: CX,
+            chromaFormat: oX ? AX.chromaFormatIdc : null,
+            bitDepthLumaMinus8: oX ? AX.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: oX ? AX.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: oX ? fX : null
           }
-        } catch (ZJ) {
-          return nJ.e._error("Error building AVC Decoder Configuration Record:", ZJ), null
+        } catch (RX) {
+          return nX.c._error("Error building AVC Decoder Configuration Record:", RX), null
         }
       },
-      IJ = JJ => {
-        const ZJ = [];
-        ZJ.push(JJ.configurationVersion), ZJ.push(JJ.avcProfileIndication), ZJ.push(JJ.profileCompatibility), ZJ.push(JJ.avcLevelIndication), ZJ.push(252 | 3 & JJ.lengthSizeMinusOne), ZJ.push(224 | 31 & JJ.sequenceParameterSets.length);
-        for (const cJ of JJ.sequenceParameterSets) {
-          const JJ = cJ.byteLength;
-          ZJ.push(JJ >> 8), ZJ.push(255 & JJ);
-          for (let eJ = 0; eJ < JJ; eJ++) ZJ.push(cJ[eJ])
+      uX = XX => {
+        const RX = [];
+        RX.push(XX.configurationVersion), RX.push(XX.avcProfileIndication), RX.push(XX.profileCompatibility), RX.push(XX.avcLevelIndication), RX.push(252 | 3 & XX.lengthSizeMinusOne), RX.push(224 | 31 & XX.sequenceParameterSets.length);
+        for (const CX of XX.sequenceParameterSets) {
+          const XX = CX.byteLength;
+          RX.push(XX >> 8), RX.push(255 & XX);
+          for (let fX = 0; fX < XX; fX++) RX.push(CX[fX])
         }
-        ZJ.push(JJ.pictureParameterSets.length);
-        for (const cJ of JJ.pictureParameterSets) {
-          const JJ = cJ.byteLength;
-          ZJ.push(JJ >> 8), ZJ.push(255 & JJ);
-          for (let eJ = 0; eJ < JJ; eJ++) ZJ.push(cJ[eJ])
+        RX.push(XX.pictureParameterSets.length);
+        for (const CX of XX.pictureParameterSets) {
+          const XX = CX.byteLength;
+          RX.push(XX >> 8), RX.push(255 & XX);
+          for (let fX = 0; fX < XX; fX++) RX.push(CX[fX])
         }
-        if ((100 === JJ.avcProfileIndication || 110 === JJ.avcProfileIndication || 122 === JJ.avcProfileIndication || 144 === JJ.avcProfileIndication) && null !== JJ.chromaFormat) {
-          (0, sJ.L)(null !== JJ.bitDepthLumaMinus8), (0, sJ.L)(null !== JJ.bitDepthChromaMinus8), (0, sJ.L)(null !== JJ.sequenceParameterSetExt), ZJ.push(252 | 3 & JJ.chromaFormat), ZJ.push(248 | 7 & JJ.bitDepthLumaMinus8), ZJ.push(248 | 7 & JJ.bitDepthChromaMinus8), ZJ.push(JJ.sequenceParameterSetExt.length);
-          for (const cJ of JJ.sequenceParameterSetExt) {
-            const JJ = cJ.byteLength;
-            ZJ.push(JJ >> 8), ZJ.push(255 & JJ);
-            for (let eJ = 0; eJ < JJ; eJ++) ZJ.push(cJ[eJ])
+        if ((100 === XX.avcProfileIndication || 110 === XX.avcProfileIndication || 122 === XX.avcProfileIndication || 144 === XX.avcProfileIndication) && null !== XX.chromaFormat) {
+          (0, aX.M)(null !== XX.bitDepthLumaMinus8), (0, aX.M)(null !== XX.bitDepthChromaMinus8), (0, aX.M)(null !== XX.sequenceParameterSetExt), RX.push(252 | 3 & XX.chromaFormat), RX.push(248 | 7 & XX.bitDepthLumaMinus8), RX.push(248 | 7 & XX.bitDepthChromaMinus8), RX.push(XX.sequenceParameterSetExt.length);
+          for (const CX of XX.sequenceParameterSetExt) {
+            const XX = CX.byteLength;
+            RX.push(XX >> 8), RX.push(255 & XX);
+            for (let fX = 0; fX < XX; fX++) RX.push(CX[fX])
           }
         }
-        return new Uint8Array(ZJ)
+        return new Uint8Array(RX)
       },
-      wJ = JJ => {
+      jX = XX => {
         try {
-          const ZJ = (0, sJ.md)(JJ);
-          let cJ = 0;
-          const eJ = ZJ.getUint8(cJ++),
-            nJ = ZJ.getUint8(cJ++),
-            WJ = ZJ.getUint8(cJ++),
-            PJ = ZJ.getUint8(cJ++),
-            xJ = 3 & ZJ.getUint8(cJ++),
-            FJ = 31 & ZJ.getUint8(cJ++),
-            iJ = [];
-          for (let sJ = 0; sJ < FJ; sJ++) {
-            const eJ = ZJ.getUint16(cJ, !1);
-            cJ += 2, iJ.push(JJ.subarray(cJ, cJ + eJ)), cJ += eJ
+          const RX = (0, aX.qd)(XX);
+          let CX = 0;
+          const fX = RX.getUint8(CX++),
+            nX = RX.getUint8(CX++),
+            AX = RX.getUint8(CX++),
+            oX = RX.getUint8(CX++),
+            iX = 3 & RX.getUint8(CX++),
+            LX = 31 & RX.getUint8(CX++),
+            cX = [];
+          for (let aX = 0; aX < LX; aX++) {
+            const fX = RX.getUint16(CX, !1);
+            CX += 2, cX.push(XX.subarray(CX, CX + fX)), CX += fX
           }
-          const hJ = ZJ.getUint8(cJ++),
-            SJ = [];
-          for (let sJ = 0; sJ < hJ; sJ++) {
-            const eJ = ZJ.getUint16(cJ, !1);
-            cJ += 2, SJ.push(JJ.subarray(cJ, cJ + eJ)), cJ += eJ
+          const dX = RX.getUint8(CX++),
+            hX = [];
+          for (let aX = 0; aX < dX; aX++) {
+            const fX = RX.getUint16(CX, !1);
+            CX += 2, hX.push(XX.subarray(CX, CX + fX)), CX += fX
           }
-          const RJ = {
-            configurationVersion: eJ,
-            avcProfileIndication: nJ,
-            profileCompatibility: WJ,
-            avcLevelIndication: PJ,
-            lengthSizeMinusOne: xJ,
-            sequenceParameterSets: iJ,
-            pictureParameterSets: SJ,
+          const PX = {
+            configurationVersion: fX,
+            avcProfileIndication: nX,
+            profileCompatibility: AX,
+            avcLevelIndication: oX,
+            lengthSizeMinusOne: iX,
+            sequenceParameterSets: cX,
+            pictureParameterSets: hX,
             chromaFormat: null,
             bitDepthLumaMinus8: null,
             bitDepthChromaMinus8: null,
             sequenceParameterSetExt: null
           };
-          if ((100 === nJ || 110 === nJ || 122 === nJ || 144 === nJ) && cJ + 4 <= JJ.length) {
-            const eJ = 3 & ZJ.getUint8(cJ++),
-              sJ = 7 & ZJ.getUint8(cJ++),
-              nJ = 7 & ZJ.getUint8(cJ++),
-              WJ = ZJ.getUint8(cJ++);
-            RJ.chromaFormat = eJ, RJ.bitDepthLumaMinus8 = sJ, RJ.bitDepthChromaMinus8 = nJ;
-            const PJ = [];
-            for (let xJ = 0; xJ < WJ; xJ++) {
-              const eJ = ZJ.getUint16(cJ, !1);
-              cJ += 2, PJ.push(JJ.subarray(cJ, cJ + eJ)), cJ += eJ
+          if ((100 === nX || 110 === nX || 122 === nX || 144 === nX) && CX + 4 <= XX.length) {
+            const fX = 3 & RX.getUint8(CX++),
+              aX = 7 & RX.getUint8(CX++),
+              nX = 7 & RX.getUint8(CX++),
+              AX = RX.getUint8(CX++);
+            PX.chromaFormat = fX, PX.bitDepthLumaMinus8 = aX, PX.bitDepthChromaMinus8 = nX;
+            const oX = [];
+            for (let iX = 0; iX < AX; iX++) {
+              const fX = RX.getUint16(CX, !1);
+              CX += 2, oX.push(XX.subarray(CX, CX + fX)), CX += fX
             }
-            RJ.sequenceParameterSetExt = PJ
+            PX.sequenceParameterSetExt = oX
           }
-          return RJ
-        } catch (ZJ) {
-          return nJ.e._error("Error deserializing AVC Decoder Configuration Record:", ZJ), null
+          return PX
+        } catch (RX) {
+          return nX.c._error("Error deserializing AVC Decoder Configuration Record:", RX), null
         }
       },
-      LJ = {
+      SX = {
         1: {
           num: 1,
           den: 1
@@ -645,497 +645,497 @@ export const modules = {
           den: 1
         }
       },
-      AJ = JJ => {
+      zX = XX => {
         try {
-          const ZJ = tJ(JJ),
-            cJ = new iJ.e(ZJ);
-          cJ.skipBits(1), cJ.skipBits(2);
-          if (7 !== cJ.readBits(5)) return null;
-          const nJ = cJ.readAlignedByte(),
-            WJ = cJ.readAlignedByte(),
-            PJ = cJ.readAlignedByte();
-          (0, sJ.Ic)(cJ);
-          let xJ = 1,
-            FJ = 0,
-            hJ = 0,
-            SJ = 0;
-          if (100 === nJ || 110 === nJ || 122 === nJ || 244 === nJ || 44 === nJ || 83 === nJ || 86 === nJ || 118 === nJ || 128 === nJ) {
-            xJ = (0, sJ.Ic)(cJ), 3 === xJ && (SJ = cJ.readBits(1)), FJ = (0, sJ.Ic)(cJ), hJ = (0, sJ.Ic)(cJ), cJ.skipBits(1);
-            if (cJ.readBits(1))
-              for (let JJ = 0; JJ < (3 !== xJ ? 8 : 12); JJ++) {
-                if (cJ.readBits(1)) {
-                  const ZJ = JJ < 6 ? 16 : 64;
-                  let eJ = 8,
-                    nJ = 8;
-                  for (let JJ = 0; JJ < ZJ; JJ++) {
-                    if (0 !== nJ) {
-                      nJ = (eJ + (0, sJ.Jc)(cJ) + 256) % 256
+          const RX = NX(XX),
+            CX = new cX.d(RX);
+          CX.skipBits(1), CX.skipBits(2);
+          if (7 !== CX.readBits(5)) return null;
+          const nX = CX.readAlignedByte(),
+            AX = CX.readAlignedByte(),
+            oX = CX.readAlignedByte();
+          (0, aX.Gc)(CX);
+          let iX = 1,
+            LX = 0,
+            dX = 0,
+            hX = 0;
+          if (100 === nX || 110 === nX || 122 === nX || 244 === nX || 44 === nX || 83 === nX || 86 === nX || 118 === nX || 128 === nX) {
+            iX = (0, aX.Gc)(CX), 3 === iX && (hX = CX.readBits(1)), LX = (0, aX.Gc)(CX), dX = (0, aX.Gc)(CX), CX.skipBits(1);
+            if (CX.readBits(1))
+              for (let XX = 0; XX < (3 !== iX ? 8 : 12); XX++) {
+                if (CX.readBits(1)) {
+                  const RX = XX < 6 ? 16 : 64;
+                  let fX = 8,
+                    nX = 8;
+                  for (let XX = 0; XX < RX; XX++) {
+                    if (0 !== nX) {
+                      nX = (fX + (0, aX.Jc)(CX) + 256) % 256
                     }
-                    eJ = 0 === nJ ? eJ : nJ
+                    fX = 0 === nX ? fX : nX
                   }
                 }
               }
-          }(0, sJ.Ic)(cJ);
-          const RJ = (0, sJ.Ic)(cJ);
-          if (0 === RJ)(0, sJ.Ic)(cJ);
-          else if (1 === RJ) {
-            cJ.skipBits(1), (0, sJ.Jc)(cJ), (0, sJ.Jc)(cJ);
-            const JJ = (0, sJ.Ic)(cJ);
-            for (let ZJ = 0; ZJ < JJ; ZJ++)(0, sJ.Jc)(cJ)
-          }(0, sJ.Ic)(cJ), cJ.skipBits(1);
-          const CJ = (0, sJ.Ic)(cJ),
-            gJ = (0, sJ.Ic)(cJ),
-            pJ = 16 * (CJ + 1),
-            qJ = 16 * (gJ + 1);
-          let jJ = pJ,
-            IJ = qJ;
-          const wJ = cJ.readBits(1);
-          wJ || cJ.skipBits(1), cJ.skipBits(1);
-          if (cJ.readBits(1)) {
-            const JJ = (0, sJ.Ic)(cJ),
-              ZJ = (0, sJ.Ic)(cJ),
-              eJ = (0, sJ.Ic)(cJ),
-              nJ = (0, sJ.Ic)(cJ);
-            let WJ, PJ;
-            if (0 === (0 === SJ ? xJ : 0)) WJ = 1, PJ = 2 - wJ;
+          }(0, aX.Gc)(CX);
+          const PX = (0, aX.Gc)(CX);
+          if (0 === PX)(0, aX.Gc)(CX);
+          else if (1 === PX) {
+            CX.skipBits(1), (0, aX.Jc)(CX), (0, aX.Jc)(CX);
+            const XX = (0, aX.Gc)(CX);
+            for (let RX = 0; RX < XX; RX++)(0, aX.Jc)(CX)
+          }(0, aX.Gc)(CX), CX.skipBits(1);
+          const GX = (0, aX.Gc)(CX),
+            eX = (0, aX.Gc)(CX),
+            bX = 16 * (GX + 1),
+            QX = 16 * (eX + 1);
+          let TX = bX,
+            uX = QX;
+          const jX = CX.readBits(1);
+          jX || CX.skipBits(1), CX.skipBits(1);
+          if (CX.readBits(1)) {
+            const XX = (0, aX.Gc)(CX),
+              RX = (0, aX.Gc)(CX),
+              fX = (0, aX.Gc)(CX),
+              nX = (0, aX.Gc)(CX);
+            let AX, oX;
+            if (0 === (0 === hX ? iX : 0)) AX = 1, oX = 2 - jX;
             else {
-              WJ = 3 === xJ ? 1 : 2, PJ = (1 === xJ ? 2 : 1) * (2 - wJ)
+              AX = 3 === iX ? 1 : 2, oX = (1 === iX ? 2 : 1) * (2 - jX)
             }
-            jJ -= WJ * (JJ + ZJ), IJ -= PJ * (eJ + nJ)
+            TX -= AX * (XX + RX), uX -= oX * (fX + nX)
           }
-          let AJ = 2,
-            EJ = 2,
-            HJ = 2,
-            aJ = 0,
-            vJ = {
+          let zX = 2,
+            ZX = 2,
+            JX = 2,
+            pX = 0,
+            BX = {
               num: 1,
               den: 1
             },
-            zJ = null,
-            QJ = null,
-            VJ = null,
-            GJ = null;
-          const kJ = cJ.pos;
-          if (cJ.readBits(1)) {
-            if (cJ.readBits(1)) {
-              const JJ = cJ.readBits(8);
-              if (255 === JJ) vJ = {
-                num: cJ.readBits(16),
-                den: cJ.readBits(16)
+            VX = null,
+            MX = null,
+            UX = null,
+            FX = null;
+          const xX = CX.pos;
+          if (CX.readBits(1)) {
+            if (CX.readBits(1)) {
+              const XX = CX.readBits(8);
+              if (255 === XX) BX = {
+                num: CX.readBits(16),
+                den: CX.readBits(16)
               };
               else {
-                const ZJ = LJ[JJ];
-                ZJ && (vJ = ZJ)
+                const RX = SX[XX];
+                RX && (BX = RX)
               }
             }
-            cJ.readBits(1) && cJ.skipBits(1);
-            if (cJ.readBits(1)) {
-              cJ.skipBits(3), aJ = cJ.readBits(1);
-              cJ.readBits(1) && (AJ = cJ.readBits(8), EJ = cJ.readBits(8), HJ = cJ.readBits(8))
+            CX.readBits(1) && CX.skipBits(1);
+            if (CX.readBits(1)) {
+              CX.skipBits(3), pX = CX.readBits(1);
+              CX.readBits(1) && (zX = CX.readBits(8), ZX = CX.readBits(8), JX = CX.readBits(8))
             }
-            cJ.readBits(1) && ((0, sJ.Ic)(cJ), (0, sJ.Ic)(cJ));
-            cJ.readBits(1) && (cJ.skipBits(32), cJ.skipBits(32), cJ.skipBits(1));
-            const JJ = cJ.readBits(1);
-            JJ && bJ(cJ);
-            const ZJ = cJ.readBits(1);
-            ZJ && bJ(cJ), (JJ || ZJ) && cJ.skipBits(1), cJ.skipBits(1), VJ = cJ.pos, GJ = cJ.readBits(1), GJ && (cJ.skipBits(1), (0, sJ.Ic)(cJ), (0, sJ.Ic)(cJ), (0, sJ.Ic)(cJ), (0, sJ.Ic)(cJ), zJ = (0, sJ.Ic)(cJ), QJ = (0, sJ.Ic)(cJ))
+            CX.readBits(1) && ((0, aX.Gc)(CX), (0, aX.Gc)(CX));
+            CX.readBits(1) && (CX.skipBits(32), CX.skipBits(32), CX.skipBits(1));
+            const XX = CX.readBits(1);
+            XX && WX(CX);
+            const RX = CX.readBits(1);
+            RX && WX(CX), (XX || RX) && CX.skipBits(1), CX.skipBits(1), UX = CX.pos, FX = CX.readBits(1), FX && (CX.skipBits(1), (0, aX.Gc)(CX), (0, aX.Gc)(CX), (0, aX.Gc)(CX), (0, aX.Gc)(CX), VX = (0, aX.Gc)(CX), MX = (0, aX.Gc)(CX))
           }
-          if (null === zJ) {
-            (0, sJ.L)(null === QJ);
-            if (44 !== nJ && 86 !== nJ && 100 !== nJ && 110 !== nJ && 122 !== nJ && 244 !== nJ || !(16 & WJ)) {
-              const JJ = CJ + 1,
-                ZJ = (2 - wJ) * (gJ + 1),
-                cJ = eJ.e.find((JJ => JJ.level >= PJ)) ?? (0, sJ.mc)(eJ.e),
-                nJ = Math.min(Math.floor(cJ.maxDpbMbs / (JJ * ZJ)), 16);
-              zJ = nJ, QJ = nJ
-            } else zJ = 0, QJ = 0
+          if (null === VX) {
+            (0, aX.M)(null === MX);
+            if (44 !== nX && 86 !== nX && 100 !== nX && 110 !== nX && 122 !== nX && 244 !== nX || !(16 & AX)) {
+              const XX = GX + 1,
+                RX = (2 - jX) * (eX + 1),
+                CX = fX.e.find((XX => XX.level >= oX)) ?? (0, aX.dc)(fX.e),
+                nX = Math.min(Math.floor(CX.maxDpbMbs / (XX * RX)), 16);
+              VX = nX, MX = nX
+            } else VX = 0, MX = 0
           }
-          return (0, sJ.L)(null !== QJ), {
-            emulationUnpreventedBytes: ZJ,
-            profileIdc: nJ,
-            constraintFlags: WJ,
-            levelIdc: PJ,
-            frameMbsOnlyFlag: wJ,
-            chromaFormatIdc: xJ,
-            bitDepthLumaMinus8: FJ,
-            bitDepthChromaMinus8: hJ,
-            codedWidth: pJ,
-            codedHeight: qJ,
-            displayWidth: jJ,
-            displayHeight: IJ,
-            pixelAspectRatio: vJ,
-            colourPrimaries: AJ,
-            matrixCoefficients: HJ,
-            transferCharacteristics: EJ,
-            fullRangeFlag: aJ,
-            numReorderFrames: zJ,
-            maxDecFrameBuffering: QJ,
-            vuiParametersFlagBitOffset: kJ,
-            bitstreamRestrictionFlagBitOffset: VJ,
-            bitstreamRestrictionFlag: GJ
+          return (0, aX.M)(null !== MX), {
+            emulationUnpreventedBytes: RX,
+            profileIdc: nX,
+            constraintFlags: AX,
+            levelIdc: oX,
+            frameMbsOnlyFlag: jX,
+            chromaFormatIdc: iX,
+            bitDepthLumaMinus8: LX,
+            bitDepthChromaMinus8: dX,
+            codedWidth: bX,
+            codedHeight: QX,
+            displayWidth: TX,
+            displayHeight: uX,
+            pixelAspectRatio: BX,
+            colourPrimaries: zX,
+            matrixCoefficients: JX,
+            transferCharacteristics: ZX,
+            fullRangeFlag: pX,
+            numReorderFrames: VX,
+            maxDecFrameBuffering: MX,
+            vuiParametersFlagBitOffset: xX,
+            bitstreamRestrictionFlagBitOffset: UX,
+            bitstreamRestrictionFlag: FX
           }
-        } catch (ZJ) {
-          return nJ.e._error("Error parsing AVC SPS:", ZJ), null
+        } catch (RX) {
+          return nX.c._error("Error parsing AVC SPS:", RX), null
         }
       },
-      bJ = JJ => {
-        const ZJ = (0, sJ.Ic)(JJ);
-        JJ.skipBits(4), JJ.skipBits(4);
-        for (let cJ = 0; cJ <= ZJ; cJ++)(0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), JJ.skipBits(1);
-        JJ.skipBits(5), JJ.skipBits(5), JJ.skipBits(5), JJ.skipBits(5)
+      WX = XX => {
+        const RX = (0, aX.Gc)(XX);
+        XX.skipBits(4), XX.skipBits(4);
+        for (let CX = 0; CX <= RX; CX++)(0, aX.Gc)(XX), (0, aX.Gc)(XX), XX.skipBits(1);
+        XX.skipBits(5), XX.skipBits(5), XX.skipBits(5), XX.skipBits(5)
       },
-      EJ = (JJ, ZJ) => {
-        if (ZJ.description) {
-          const cJ = 3 & (0, sJ.nd)(ZJ.description)[21];
-          return RJ(JJ, cJ + 1)
+      ZX = (XX, RX) => {
+        if (RX.description) {
+          const CX = 3 & (0, aX.sd)(RX.description)[21];
+          return PX(XX, CX + 1)
         }
-        return SJ(JJ)
+        return hX(XX)
       },
-      HJ = JJ => JJ >> 1 & 63,
-      aJ = JJ => {
+      JX = XX => XX >> 1 & 63,
+      pX = XX => {
         try {
-          const ZJ = [],
-            cJ = [],
-            eJ = [],
-            WJ = [];
-          for (const sJ of SJ(JJ)) {
-            const nJ = JJ.subarray(sJ.offset, sJ.offset + sJ.length),
-              PJ = HJ(nJ[0]);
-            PJ === FJ.VPS_NUT ? ZJ.push(nJ) : PJ === FJ.SPS_NUT ? cJ.push(nJ) : PJ === FJ.PPS_NUT ? eJ.push(nJ) : PJ !== FJ.PREFIX_SEI_NUT && PJ !== FJ.SUFFIX_SEI_NUT || WJ.push(nJ)
+          const RX = [],
+            CX = [],
+            fX = [],
+            AX = [];
+          for (const aX of hX(XX)) {
+            const nX = XX.subarray(aX.offset, aX.offset + aX.length),
+              oX = JX(nX[0]);
+            oX === LX.VPS_NUT ? RX.push(nX) : oX === LX.SPS_NUT ? CX.push(nX) : oX === LX.PPS_NUT ? fX.push(nX) : oX !== LX.PREFIX_SEI_NUT && oX !== LX.SUFFIX_SEI_NUT || AX.push(nX)
           }
-          if (0 === cJ.length || 0 === eJ.length) return null;
-          const PJ = (JJ => {
+          if (0 === CX.length || 0 === fX.length) return null;
+          const oX = (XX => {
             try {
-              const ZJ = new iJ.e(tJ(JJ));
-              ZJ.skipBits(16), ZJ.readBits(4);
-              const cJ = ZJ.readBits(3),
-                eJ = ZJ.readBits(1),
+              const RX = new cX.d(NX(XX));
+              RX.skipBits(16), RX.readBits(4);
+              const CX = RX.readBits(3),
+                fX = RX.readBits(1),
                 {
-                  general_profile_space: nJ,
-                  general_tier_flag: WJ,
-                  general_profile_idc: PJ,
-                  general_profile_compatibility_flags: xJ,
-                  general_constraint_indicator_flags: FJ,
-                  general_level_idc: hJ
-                } = vJ(ZJ, cJ);
-              (0, sJ.Ic)(ZJ);
-              const SJ = (0, sJ.Ic)(ZJ);
-              let RJ = 0;
-              3 === SJ && (RJ = ZJ.readBits(1));
-              const CJ = (0, sJ.Ic)(ZJ),
-                gJ = (0, sJ.Ic)(ZJ);
-              let pJ = CJ,
-                qJ = gJ;
-              if (ZJ.readBits(1)) {
-                const JJ = (0, sJ.Ic)(ZJ),
-                  cJ = (0, sJ.Ic)(ZJ),
-                  eJ = (0, sJ.Ic)(ZJ),
-                  nJ = (0, sJ.Ic)(ZJ);
-                let WJ = 1,
-                  PJ = 1;
-                const xJ = 0 === RJ ? SJ : 0;
-                1 === xJ ? (WJ = 2, PJ = 2) : 2 === xJ && (WJ = 2, PJ = 1), pJ -= (JJ + cJ) * WJ, qJ -= (eJ + nJ) * PJ
+                  general_profile_space: nX,
+                  general_tier_flag: AX,
+                  general_profile_idc: oX,
+                  general_profile_compatibility_flags: iX,
+                  general_constraint_indicator_flags: LX,
+                  general_level_idc: dX
+                } = BX(RX, CX);
+              (0, aX.Gc)(RX);
+              const hX = (0, aX.Gc)(RX);
+              let PX = 0;
+              3 === hX && (PX = RX.readBits(1));
+              const GX = (0, aX.Gc)(RX),
+                eX = (0, aX.Gc)(RX);
+              let bX = GX,
+                QX = eX;
+              if (RX.readBits(1)) {
+                const XX = (0, aX.Gc)(RX),
+                  CX = (0, aX.Gc)(RX),
+                  fX = (0, aX.Gc)(RX),
+                  nX = (0, aX.Gc)(RX);
+                let AX = 1,
+                  oX = 1;
+                const iX = 0 === PX ? hX : 0;
+                1 === iX ? (AX = 2, oX = 2) : 2 === iX && (AX = 2, oX = 1), bX -= (XX + CX) * AX, QX -= (fX + nX) * oX
               }
-              const jJ = (0, sJ.Ic)(ZJ),
-                IJ = (0, sJ.Ic)(ZJ);
-              (0, sJ.Ic)(ZJ);
-              const wJ = ZJ.readBits(1);
-              let LJ = 0;
-              for (let JJ = wJ ? 0 : cJ; JJ <= cJ; JJ++)(0, sJ.Ic)(ZJ), LJ = (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ);
-              (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), ZJ.readBits(1) && ZJ.readBits(1) && zJ(ZJ), ZJ.skipBits(1), ZJ.skipBits(1), ZJ.readBits(1) && (ZJ.skipBits(4), ZJ.skipBits(4), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), ZJ.skipBits(1));
-              const AJ = (0, sJ.Ic)(ZJ);
-              if (QJ(ZJ, AJ), ZJ.readBits(1)) {
-                const JJ = (0, sJ.Ic)(ZJ);
-                for (let cJ = 0; cJ < JJ; cJ++)(0, sJ.Ic)(ZJ), ZJ.skipBits(1)
+              const TX = (0, aX.Gc)(RX),
+                uX = (0, aX.Gc)(RX);
+              (0, aX.Gc)(RX);
+              const jX = RX.readBits(1);
+              let SX = 0;
+              for (let XX = jX ? 0 : CX; XX <= CX; XX++)(0, aX.Gc)(RX), SX = (0, aX.Gc)(RX), (0, aX.Gc)(RX);
+              (0, aX.Gc)(RX), (0, aX.Gc)(RX), (0, aX.Gc)(RX), (0, aX.Gc)(RX), (0, aX.Gc)(RX), (0, aX.Gc)(RX), RX.readBits(1) && RX.readBits(1) && VX(RX), RX.skipBits(1), RX.skipBits(1), RX.readBits(1) && (RX.skipBits(4), RX.skipBits(4), (0, aX.Gc)(RX), (0, aX.Gc)(RX), RX.skipBits(1));
+              const zX = (0, aX.Gc)(RX);
+              if (MX(RX, zX), RX.readBits(1)) {
+                const XX = (0, aX.Gc)(RX);
+                for (let CX = 0; CX < XX; CX++)(0, aX.Gc)(RX), RX.skipBits(1)
               }
-              ZJ.skipBits(1), ZJ.skipBits(1);
-              let bJ = 2,
-                EJ = 2,
-                HJ = 2,
-                aJ = 0,
-                VJ = 0,
-                kJ = {
+              RX.skipBits(1), RX.skipBits(1);
+              let WX = 2,
+                ZX = 2,
+                JX = 2,
+                pX = 0,
+                UX = 0,
+                xX = {
                   num: 1,
                   den: 1
                 };
-              if (ZJ.readBits(1)) {
-                const JJ = GJ(ZJ, cJ);
-                kJ = JJ.pixelAspectRatio, bJ = JJ.colourPrimaries, EJ = JJ.transferCharacteristics, HJ = JJ.matrixCoefficients, aJ = JJ.fullRangeFlag, VJ = JJ.minSpatialSegmentationIdc
+              if (RX.readBits(1)) {
+                const XX = FX(RX, CX);
+                xX = XX.pixelAspectRatio, WX = XX.colourPrimaries, ZX = XX.transferCharacteristics, JX = XX.matrixCoefficients, pX = XX.fullRangeFlag, UX = XX.minSpatialSegmentationIdc
               }
               return {
-                displayWidth: pJ,
-                displayHeight: qJ,
-                pixelAspectRatio: kJ,
-                colourPrimaries: bJ,
-                transferCharacteristics: EJ,
-                matrixCoefficients: HJ,
-                fullRangeFlag: aJ,
-                maxDecFrameBuffering: LJ + 1,
-                spsMaxSubLayersMinus1: cJ,
-                spsTemporalIdNestingFlag: eJ,
-                generalProfileSpace: nJ,
-                generalTierFlag: WJ,
-                generalProfileIdc: PJ,
-                generalProfileCompatibilityFlags: xJ,
-                generalConstraintIndicatorFlags: FJ,
-                generalLevelIdc: hJ,
-                chromaFormatIdc: SJ,
-                bitDepthLumaMinus8: jJ,
-                bitDepthChromaMinus8: IJ,
-                minSpatialSegmentationIdc: VJ
+                displayWidth: bX,
+                displayHeight: QX,
+                pixelAspectRatio: xX,
+                colourPrimaries: WX,
+                transferCharacteristics: ZX,
+                matrixCoefficients: JX,
+                fullRangeFlag: pX,
+                maxDecFrameBuffering: SX + 1,
+                spsMaxSubLayersMinus1: CX,
+                spsTemporalIdNestingFlag: fX,
+                generalProfileSpace: nX,
+                generalTierFlag: AX,
+                generalProfileIdc: oX,
+                generalProfileCompatibilityFlags: iX,
+                generalConstraintIndicatorFlags: LX,
+                generalLevelIdc: dX,
+                chromaFormatIdc: hX,
+                bitDepthLumaMinus8: TX,
+                bitDepthChromaMinus8: uX,
+                minSpatialSegmentationIdc: UX
               }
-            } catch (ZJ) {
-              return nJ.e._error("Error parsing HEVC SPS:", ZJ), null
+            } catch (RX) {
+              return nX.c._error("Error parsing HEVC SPS:", RX), null
             }
-          })(cJ[0]);
-          if (!PJ) return null;
-          let xJ = 0;
-          if (eJ.length > 0) {
-            const JJ = eJ[0],
-              ZJ = new iJ.e(tJ(JJ));
-            ZJ.skipBits(16), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), ZJ.skipBits(1), ZJ.skipBits(1), ZJ.skipBits(3), ZJ.skipBits(1), ZJ.skipBits(1), (0, sJ.Ic)(ZJ), (0, sJ.Ic)(ZJ), (0, sJ.Jc)(ZJ), ZJ.skipBits(1), ZJ.skipBits(1), ZJ.readBits(1) && (0, sJ.Ic)(ZJ), (0, sJ.Jc)(ZJ), (0, sJ.Jc)(ZJ), ZJ.skipBits(1), ZJ.skipBits(1), ZJ.skipBits(1), ZJ.skipBits(1);
-            const cJ = ZJ.readBits(1),
-              nJ = ZJ.readBits(1);
-            xJ = cJ || nJ ? cJ && !nJ ? 2 : !cJ && nJ ? 3 : 0 : 0
+          })(CX[0]);
+          if (!oX) return null;
+          let iX = 0;
+          if (fX.length > 0) {
+            const XX = fX[0],
+              RX = new cX.d(NX(XX));
+            RX.skipBits(16), (0, aX.Gc)(RX), (0, aX.Gc)(RX), RX.skipBits(1), RX.skipBits(1), RX.skipBits(3), RX.skipBits(1), RX.skipBits(1), (0, aX.Gc)(RX), (0, aX.Gc)(RX), (0, aX.Jc)(RX), RX.skipBits(1), RX.skipBits(1), RX.readBits(1) && (0, aX.Gc)(RX), (0, aX.Jc)(RX), (0, aX.Jc)(RX), RX.skipBits(1), RX.skipBits(1), RX.skipBits(1), RX.skipBits(1);
+            const CX = RX.readBits(1),
+              nX = RX.readBits(1);
+            iX = CX || nX ? CX && !nX ? 2 : !CX && nX ? 3 : 0 : 0
           }
-          const hJ = [...ZJ.length ? [{
+          const dX = [...RX.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: FJ.VPS_NUT,
-            nalUnits: ZJ
-          }] : [], ...cJ.length ? [{
+            nalUnitType: LX.VPS_NUT,
+            nalUnits: RX
+          }] : [], ...CX.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: FJ.SPS_NUT,
-            nalUnits: cJ
-          }] : [], ...eJ.length ? [{
+            nalUnitType: LX.SPS_NUT,
+            nalUnits: CX
+          }] : [], ...fX.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: FJ.PPS_NUT,
-            nalUnits: eJ
-          }] : [], ...WJ.length ? [{
+            nalUnitType: LX.PPS_NUT,
+            nalUnits: fX
+          }] : [], ...AX.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: HJ(WJ[0][0]),
-            nalUnits: WJ
+            nalUnitType: JX(AX[0][0]),
+            nalUnits: AX
           }] : []];
           return {
             configurationVersion: 1,
-            generalProfileSpace: PJ.generalProfileSpace,
-            generalTierFlag: PJ.generalTierFlag,
-            generalProfileIdc: PJ.generalProfileIdc,
-            generalProfileCompatibilityFlags: PJ.generalProfileCompatibilityFlags,
-            generalConstraintIndicatorFlags: PJ.generalConstraintIndicatorFlags,
-            generalLevelIdc: PJ.generalLevelIdc,
-            minSpatialSegmentationIdc: PJ.minSpatialSegmentationIdc,
-            parallelismType: xJ,
-            chromaFormatIdc: PJ.chromaFormatIdc,
-            bitDepthLumaMinus8: PJ.bitDepthLumaMinus8,
-            bitDepthChromaMinus8: PJ.bitDepthChromaMinus8,
+            generalProfileSpace: oX.generalProfileSpace,
+            generalTierFlag: oX.generalTierFlag,
+            generalProfileIdc: oX.generalProfileIdc,
+            generalProfileCompatibilityFlags: oX.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: oX.generalConstraintIndicatorFlags,
+            generalLevelIdc: oX.generalLevelIdc,
+            minSpatialSegmentationIdc: oX.minSpatialSegmentationIdc,
+            parallelismType: iX,
+            chromaFormatIdc: oX.chromaFormatIdc,
+            bitDepthLumaMinus8: oX.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: oX.bitDepthChromaMinus8,
             avgFrameRate: 0,
             constantFrameRate: 0,
-            numTemporalLayers: PJ.spsMaxSubLayersMinus1 + 1,
-            temporalIdNested: PJ.spsTemporalIdNestingFlag,
+            numTemporalLayers: oX.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: oX.spsTemporalIdNestingFlag,
             lengthSizeMinusOne: 3,
-            arrays: hJ
+            arrays: dX
           }
-        } catch (ZJ) {
-          return nJ.e._error("Error building HEVC Decoder Configuration Record:", ZJ), null
+        } catch (RX) {
+          return nX.c._error("Error building HEVC Decoder Configuration Record:", RX), null
         }
       },
-      vJ = (JJ, ZJ) => {
-        const cJ = JJ.readBits(2),
-          eJ = JJ.readBits(1),
-          sJ = JJ.readBits(5);
-        let nJ = 0;
-        for (let iJ = 0; iJ < 32; iJ++) nJ = nJ << 1 | JJ.readBits(1);
-        const WJ = new Uint8Array(6);
-        for (let iJ = 0; iJ < 6; iJ++) WJ[iJ] = JJ.readBits(8);
-        const PJ = JJ.readBits(8),
-          xJ = [],
-          FJ = [];
-        for (let iJ = 0; iJ < ZJ; iJ++) xJ.push(JJ.readBits(1)), FJ.push(JJ.readBits(1));
-        if (ZJ > 0)
-          for (let iJ = ZJ; iJ < 8; iJ++) JJ.skipBits(2);
-        for (let iJ = 0; iJ < ZJ; iJ++) xJ[iJ] && JJ.skipBits(88), FJ[iJ] && JJ.skipBits(8);
+      BX = (XX, RX) => {
+        const CX = XX.readBits(2),
+          fX = XX.readBits(1),
+          aX = XX.readBits(5);
+        let nX = 0;
+        for (let cX = 0; cX < 32; cX++) nX = nX << 1 | XX.readBits(1);
+        const AX = new Uint8Array(6);
+        for (let cX = 0; cX < 6; cX++) AX[cX] = XX.readBits(8);
+        const oX = XX.readBits(8),
+          iX = [],
+          LX = [];
+        for (let cX = 0; cX < RX; cX++) iX.push(XX.readBits(1)), LX.push(XX.readBits(1));
+        if (RX > 0)
+          for (let cX = RX; cX < 8; cX++) XX.skipBits(2);
+        for (let cX = 0; cX < RX; cX++) iX[cX] && XX.skipBits(88), LX[cX] && XX.skipBits(8);
         return {
-          general_profile_space: cJ,
-          general_tier_flag: eJ,
-          general_profile_idc: sJ,
-          general_profile_compatibility_flags: nJ,
-          general_constraint_indicator_flags: WJ,
-          general_level_idc: PJ
+          general_profile_space: CX,
+          general_tier_flag: fX,
+          general_profile_idc: aX,
+          general_profile_compatibility_flags: nX,
+          general_constraint_indicator_flags: AX,
+          general_level_idc: oX
         }
       },
-      zJ = JJ => {
-        for (let ZJ = 0; ZJ < 4; ZJ++)
-          for (let cJ = 0; cJ < (3 === ZJ ? 2 : 6); cJ++) {
-            if (JJ.readBits(1)) {
-              const cJ = Math.min(64, 1 << 4 + (ZJ << 1));
-              ZJ > 1 && (0, sJ.Jc)(JJ);
-              for (let ZJ = 0; ZJ < cJ; ZJ++)(0, sJ.Jc)(JJ)
-            } else(0, sJ.Ic)(JJ)
+      VX = XX => {
+        for (let RX = 0; RX < 4; RX++)
+          for (let CX = 0; CX < (3 === RX ? 2 : 6); CX++) {
+            if (XX.readBits(1)) {
+              const CX = Math.min(64, 1 << 4 + (RX << 1));
+              RX > 1 && (0, aX.Jc)(XX);
+              for (let RX = 0; RX < CX; RX++)(0, aX.Jc)(XX)
+            } else(0, aX.Gc)(XX)
           }
       },
-      QJ = (JJ, ZJ) => {
-        const cJ = [];
-        for (let eJ = 0; eJ < ZJ; eJ++) cJ[eJ] = VJ(JJ, eJ, ZJ, cJ)
+      MX = (XX, RX) => {
+        const CX = [];
+        for (let fX = 0; fX < RX; fX++) CX[fX] = UX(XX, fX, RX, CX)
       },
-      VJ = (JJ, ZJ, cJ, eJ) => {
-        let nJ = 0,
-          WJ = 0,
-          PJ = 0;
-        if (0 !== ZJ && (WJ = JJ.readBits(1)), WJ) {
-          if (ZJ === cJ) {
-            PJ = ZJ - ((0, sJ.Ic)(JJ) + 1)
-          } else PJ = ZJ - 1;
-          JJ.readBits(1), (0, sJ.Ic)(JJ);
-          const WJ = eJ[PJ] ?? 0;
-          for (let ZJ = 0; ZJ <= WJ; ZJ++) {
-            JJ.readBits(1) || JJ.readBits(1)
+      UX = (XX, RX, CX, fX) => {
+        let nX = 0,
+          AX = 0,
+          oX = 0;
+        if (0 !== RX && (AX = XX.readBits(1)), AX) {
+          if (RX === CX) {
+            oX = RX - ((0, aX.Gc)(XX) + 1)
+          } else oX = RX - 1;
+          XX.readBits(1), (0, aX.Gc)(XX);
+          const AX = fX[oX] ?? 0;
+          for (let RX = 0; RX <= AX; RX++) {
+            XX.readBits(1) || XX.readBits(1)
           }
-          nJ = eJ[PJ]
+          nX = fX[oX]
         } else {
-          const ZJ = (0, sJ.Ic)(JJ),
-            cJ = (0, sJ.Ic)(JJ);
-          for (let eJ = 0; eJ < ZJ; eJ++)(0, sJ.Ic)(JJ), JJ.readBits(1);
-          for (let eJ = 0; eJ < cJ; eJ++)(0, sJ.Ic)(JJ), JJ.readBits(1);
-          nJ = ZJ + cJ
+          const RX = (0, aX.Gc)(XX),
+            CX = (0, aX.Gc)(XX);
+          for (let fX = 0; fX < RX; fX++)(0, aX.Gc)(XX), XX.readBits(1);
+          for (let fX = 0; fX < CX; fX++)(0, aX.Gc)(XX), XX.readBits(1);
+          nX = RX + CX
         }
-        return nJ
+        return nX
       },
-      GJ = (JJ, ZJ) => {
-        let cJ = 2,
-          eJ = 2,
-          nJ = 2,
-          WJ = 0,
-          PJ = 0,
-          xJ = {
+      FX = (XX, RX) => {
+        let CX = 2,
+          fX = 2,
+          nX = 2,
+          AX = 0,
+          oX = 0,
+          iX = {
             num: 1,
             den: 1
           };
-        if (JJ.readBits(1)) {
-          const ZJ = JJ.readBits(8);
-          if (255 === ZJ) xJ = {
-            num: JJ.readBits(16),
-            den: JJ.readBits(16)
+        if (XX.readBits(1)) {
+          const RX = XX.readBits(8);
+          if (255 === RX) iX = {
+            num: XX.readBits(16),
+            den: XX.readBits(16)
           };
           else {
-            const JJ = LJ[ZJ];
-            JJ && (xJ = JJ)
+            const XX = SX[RX];
+            XX && (iX = XX)
           }
         }
-        return JJ.readBits(1) && JJ.readBits(1), JJ.readBits(1) && (JJ.readBits(3), WJ = JJ.readBits(1), JJ.readBits(1) && (cJ = JJ.readBits(8), eJ = JJ.readBits(8), nJ = JJ.readBits(8))), JJ.readBits(1) && ((0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ)), JJ.readBits(1), JJ.readBits(1), JJ.readBits(1), JJ.readBits(1) && ((0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ)), JJ.readBits(1) && (JJ.readBits(32), JJ.readBits(32), JJ.readBits(1) && (0, sJ.Ic)(JJ), JJ.readBits(1) && kJ(JJ, !0, ZJ)), JJ.readBits(1) && (JJ.readBits(1), JJ.readBits(1), JJ.readBits(1), PJ = (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ)), {
-          pixelAspectRatio: xJ,
-          colourPrimaries: cJ,
-          transferCharacteristics: eJ,
-          matrixCoefficients: nJ,
-          fullRangeFlag: WJ,
-          minSpatialSegmentationIdc: PJ
+        return XX.readBits(1) && XX.readBits(1), XX.readBits(1) && (XX.readBits(3), AX = XX.readBits(1), XX.readBits(1) && (CX = XX.readBits(8), fX = XX.readBits(8), nX = XX.readBits(8))), XX.readBits(1) && ((0, aX.Gc)(XX), (0, aX.Gc)(XX)), XX.readBits(1), XX.readBits(1), XX.readBits(1), XX.readBits(1) && ((0, aX.Gc)(XX), (0, aX.Gc)(XX), (0, aX.Gc)(XX), (0, aX.Gc)(XX)), XX.readBits(1) && (XX.readBits(32), XX.readBits(32), XX.readBits(1) && (0, aX.Gc)(XX), XX.readBits(1) && xX(XX, !0, RX)), XX.readBits(1) && (XX.readBits(1), XX.readBits(1), XX.readBits(1), oX = (0, aX.Gc)(XX), (0, aX.Gc)(XX), (0, aX.Gc)(XX), (0, aX.Gc)(XX), (0, aX.Gc)(XX)), {
+          pixelAspectRatio: iX,
+          colourPrimaries: CX,
+          transferCharacteristics: fX,
+          matrixCoefficients: nX,
+          fullRangeFlag: AX,
+          minSpatialSegmentationIdc: oX
         }
       },
-      kJ = (JJ, ZJ, cJ) => {
-        let eJ = !1,
-          nJ = !1,
-          WJ = !1;
-        ZJ && (eJ = 1 === JJ.readBits(1), nJ = 1 === JJ.readBits(1), (eJ || nJ) && (WJ = 1 === JJ.readBits(1), WJ && (JJ.readBits(8), JJ.readBits(5), JJ.readBits(1), JJ.readBits(5)), JJ.readBits(4), JJ.readBits(4), WJ && JJ.readBits(4), JJ.readBits(5), JJ.readBits(5), JJ.readBits(5)));
-        for (let PJ = 0; PJ <= cJ; PJ++) {
-          let ZJ = !0;
-          1 === JJ.readBits(1) || (ZJ = 1 === JJ.readBits(1));
-          let cJ = !1;
-          ZJ ? (0, sJ.Ic)(JJ) : cJ = 1 === JJ.readBits(1);
-          let PJ = 1;
-          if (!cJ) {
-            PJ = (0, sJ.Ic)(JJ) + 1
+      xX = (XX, RX, CX) => {
+        let fX = !1,
+          nX = !1,
+          AX = !1;
+        RX && (fX = 1 === XX.readBits(1), nX = 1 === XX.readBits(1), (fX || nX) && (AX = 1 === XX.readBits(1), AX && (XX.readBits(8), XX.readBits(5), XX.readBits(1), XX.readBits(5)), XX.readBits(4), XX.readBits(4), AX && XX.readBits(4), XX.readBits(5), XX.readBits(5), XX.readBits(5)));
+        for (let oX = 0; oX <= CX; oX++) {
+          let RX = !0;
+          1 === XX.readBits(1) || (RX = 1 === XX.readBits(1));
+          let CX = !1;
+          RX ? (0, aX.Gc)(XX) : CX = 1 === XX.readBits(1);
+          let oX = 1;
+          if (!CX) {
+            oX = (0, aX.Gc)(XX) + 1
           }
-          eJ && dJ(JJ, PJ, WJ), nJ && dJ(JJ, PJ, WJ)
+          fX && yX(XX, oX, AX), nX && yX(XX, oX, AX)
         }
       },
-      dJ = (JJ, ZJ, cJ) => {
-        for (let eJ = 0; eJ < ZJ; eJ++)(0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ), cJ && ((0, sJ.Ic)(JJ), (0, sJ.Ic)(JJ)), JJ.readBits(1)
+      yX = (XX, RX, CX) => {
+        for (let fX = 0; fX < RX; fX++)(0, aX.Gc)(XX), (0, aX.Gc)(XX), CX && ((0, aX.Gc)(XX), (0, aX.Gc)(XX)), XX.readBits(1)
       },
-      MJ = JJ => {
-        const ZJ = [];
-        ZJ.push(JJ.configurationVersion), ZJ.push((3 & JJ.generalProfileSpace) << 6 | (1 & JJ.generalTierFlag) << 5 | 31 & JJ.generalProfileIdc), ZJ.push(JJ.generalProfileCompatibilityFlags >>> 24 & 255), ZJ.push(JJ.generalProfileCompatibilityFlags >>> 16 & 255), ZJ.push(JJ.generalProfileCompatibilityFlags >>> 8 & 255), ZJ.push(255 & JJ.generalProfileCompatibilityFlags), ZJ.push(...JJ.generalConstraintIndicatorFlags), ZJ.push(255 & JJ.generalLevelIdc), ZJ.push(240 | JJ.minSpatialSegmentationIdc >> 8 & 15), ZJ.push(255 & JJ.minSpatialSegmentationIdc), ZJ.push(252 | 3 & JJ.parallelismType), ZJ.push(252 | 3 & JJ.chromaFormatIdc), ZJ.push(248 | 7 & JJ.bitDepthLumaMinus8), ZJ.push(248 | 7 & JJ.bitDepthChromaMinus8), ZJ.push(JJ.avgFrameRate >> 8 & 255), ZJ.push(255 & JJ.avgFrameRate), ZJ.push((3 & JJ.constantFrameRate) << 6 | (7 & JJ.numTemporalLayers) << 3 | (1 & JJ.temporalIdNested) << 2 | 3 & JJ.lengthSizeMinusOne), ZJ.push(255 & JJ.arrays.length);
-        for (const cJ of JJ.arrays) {
-          ZJ.push((1 & cJ.arrayCompleteness) << 7 | 63 & cJ.nalUnitType), ZJ.push(cJ.nalUnits.length >> 8 & 255), ZJ.push(255 & cJ.nalUnits.length);
-          for (const JJ of cJ.nalUnits) {
-            ZJ.push(JJ.length >> 8 & 255), ZJ.push(255 & JJ.length);
-            for (let cJ = 0; cJ < JJ.length; cJ++) ZJ.push(JJ[cJ])
+      kX = XX => {
+        const RX = [];
+        RX.push(XX.configurationVersion), RX.push((3 & XX.generalProfileSpace) << 6 | (1 & XX.generalTierFlag) << 5 | 31 & XX.generalProfileIdc), RX.push(XX.generalProfileCompatibilityFlags >>> 24 & 255), RX.push(XX.generalProfileCompatibilityFlags >>> 16 & 255), RX.push(XX.generalProfileCompatibilityFlags >>> 8 & 255), RX.push(255 & XX.generalProfileCompatibilityFlags), RX.push(...XX.generalConstraintIndicatorFlags), RX.push(255 & XX.generalLevelIdc), RX.push(240 | XX.minSpatialSegmentationIdc >> 8 & 15), RX.push(255 & XX.minSpatialSegmentationIdc), RX.push(252 | 3 & XX.parallelismType), RX.push(252 | 3 & XX.chromaFormatIdc), RX.push(248 | 7 & XX.bitDepthLumaMinus8), RX.push(248 | 7 & XX.bitDepthChromaMinus8), RX.push(XX.avgFrameRate >> 8 & 255), RX.push(255 & XX.avgFrameRate), RX.push((3 & XX.constantFrameRate) << 6 | (7 & XX.numTemporalLayers) << 3 | (1 & XX.temporalIdNested) << 2 | 3 & XX.lengthSizeMinusOne), RX.push(255 & XX.arrays.length);
+        for (const CX of XX.arrays) {
+          RX.push((1 & CX.arrayCompleteness) << 7 | 63 & CX.nalUnitType), RX.push(CX.nalUnits.length >> 8 & 255), RX.push(255 & CX.nalUnits.length);
+          for (const XX of CX.nalUnits) {
+            RX.push(XX.length >> 8 & 255), RX.push(255 & XX.length);
+            for (let CX = 0; CX < XX.length; CX++) RX.push(XX[CX])
           }
         }
-        return new Uint8Array(ZJ)
+        return new Uint8Array(RX)
       },
-      YJ = JJ => {
+      mX = XX => {
         try {
-          const ZJ = (0, sJ.md)(JJ);
-          let cJ = 0;
-          const eJ = ZJ.getUint8(cJ++),
-            nJ = ZJ.getUint8(cJ++),
-            WJ = nJ >> 6 & 3,
-            PJ = nJ >> 5 & 1,
-            xJ = 31 & nJ,
-            FJ = ZJ.getUint32(cJ, !1);
-          cJ += 4;
-          const iJ = JJ.subarray(cJ, cJ + 6);
-          cJ += 6;
-          const hJ = ZJ.getUint8(cJ++),
-            SJ = (15 & ZJ.getUint8(cJ++)) << 8 | ZJ.getUint8(cJ++),
-            RJ = 3 & ZJ.getUint8(cJ++),
-            CJ = 3 & ZJ.getUint8(cJ++),
-            tJ = 7 & ZJ.getUint8(cJ++),
-            gJ = 7 & ZJ.getUint8(cJ++),
-            pJ = ZJ.getUint16(cJ, !1);
-          cJ += 2;
-          const qJ = ZJ.getUint8(cJ++),
-            jJ = qJ >> 6 & 3,
-            IJ = qJ >> 3 & 7,
-            wJ = qJ >> 2 & 1,
-            LJ = 3 & qJ,
-            AJ = ZJ.getUint8(cJ++),
-            bJ = [];
-          for (let sJ = 0; sJ < AJ; sJ++) {
-            const eJ = ZJ.getUint8(cJ++),
-              sJ = eJ >> 7 & 1,
-              nJ = 63 & eJ,
-              WJ = ZJ.getUint16(cJ, !1);
-            cJ += 2;
-            const PJ = [];
-            for (let xJ = 0; xJ < WJ; xJ++) {
-              const eJ = ZJ.getUint16(cJ, !1);
-              cJ += 2, PJ.push(JJ.subarray(cJ, cJ + eJ)), cJ += eJ
+          const RX = (0, aX.qd)(XX);
+          let CX = 0;
+          const fX = RX.getUint8(CX++),
+            nX = RX.getUint8(CX++),
+            AX = nX >> 6 & 3,
+            oX = nX >> 5 & 1,
+            iX = 31 & nX,
+            LX = RX.getUint32(CX, !1);
+          CX += 4;
+          const cX = XX.subarray(CX, CX + 6);
+          CX += 6;
+          const dX = RX.getUint8(CX++),
+            hX = (15 & RX.getUint8(CX++)) << 8 | RX.getUint8(CX++),
+            PX = 3 & RX.getUint8(CX++),
+            GX = 3 & RX.getUint8(CX++),
+            NX = 7 & RX.getUint8(CX++),
+            eX = 7 & RX.getUint8(CX++),
+            bX = RX.getUint16(CX, !1);
+          CX += 2;
+          const QX = RX.getUint8(CX++),
+            TX = QX >> 6 & 3,
+            uX = QX >> 3 & 7,
+            jX = QX >> 2 & 1,
+            SX = 3 & QX,
+            zX = RX.getUint8(CX++),
+            WX = [];
+          for (let aX = 0; aX < zX; aX++) {
+            const fX = RX.getUint8(CX++),
+              aX = fX >> 7 & 1,
+              nX = 63 & fX,
+              AX = RX.getUint16(CX, !1);
+            CX += 2;
+            const oX = [];
+            for (let iX = 0; iX < AX; iX++) {
+              const fX = RX.getUint16(CX, !1);
+              CX += 2, oX.push(XX.subarray(CX, CX + fX)), CX += fX
             }
-            bJ.push({
-              arrayCompleteness: sJ,
-              nalUnitType: nJ,
-              nalUnits: PJ
+            WX.push({
+              arrayCompleteness: aX,
+              nalUnitType: nX,
+              nalUnits: oX
             })
           }
           return {
-            configurationVersion: eJ,
-            generalProfileSpace: WJ,
-            generalTierFlag: PJ,
-            generalProfileIdc: xJ,
-            generalProfileCompatibilityFlags: FJ,
-            generalConstraintIndicatorFlags: iJ,
-            generalLevelIdc: hJ,
-            minSpatialSegmentationIdc: SJ,
-            parallelismType: RJ,
-            chromaFormatIdc: CJ,
-            bitDepthLumaMinus8: tJ,
-            bitDepthChromaMinus8: gJ,
-            avgFrameRate: pJ,
-            constantFrameRate: jJ,
-            numTemporalLayers: IJ,
-            temporalIdNested: wJ,
-            lengthSizeMinusOne: LJ,
-            arrays: bJ
+            configurationVersion: fX,
+            generalProfileSpace: AX,
+            generalTierFlag: oX,
+            generalProfileIdc: iX,
+            generalProfileCompatibilityFlags: LX,
+            generalConstraintIndicatorFlags: cX,
+            generalLevelIdc: dX,
+            minSpatialSegmentationIdc: hX,
+            parallelismType: PX,
+            chromaFormatIdc: GX,
+            bitDepthLumaMinus8: NX,
+            bitDepthChromaMinus8: eX,
+            avgFrameRate: bX,
+            constantFrameRate: TX,
+            numTemporalLayers: uX,
+            temporalIdNested: jX,
+            lengthSizeMinusOne: SX,
+            arrays: WX
           }
-        } catch (ZJ) {
-          return nJ.e._error("Error deserializing HEVC Decoder Configuration Record:", ZJ), null
+        } catch (RX) {
+          return nX.c._error("Error deserializing HEVC Decoder Configuration Record:", RX), null
         }
       };
-    var uJ;
-    ! function(JJ) {
-      JJ[JJ.audAllowed = 0] = "audAllowed", JJ[JJ.beforeFirstVcl = 1] = "beforeFirstVcl", JJ[JJ.afterFirstVcl = 2] = "afterFirstVcl", JJ[JJ.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", JJ[JJ.noMoreDataAllowed = 4] = "noMoreDataAllowed"
-    }(uJ || (uJ = {}));
-    const OJ = {
+    var vX;
+    ! function(XX) {
+      XX[XX.audAllowed = 0] = "audAllowed", XX[XX.beforeFirstVcl = 1] = "beforeFirstVcl", XX[XX.afterFirstVcl = 2] = "afterFirstVcl", XX[XX.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", XX[XX.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(vX || (vX = {}));
+    const KX = {
         1: {
           colourPrimaries: 5,
           transferCharacteristics: 6,
@@ -1167,648 +1167,648 @@ export const modules = {
           matrixCoefficients: 0
         }
       },
-      KJ = JJ => {
-        const ZJ = new iJ.e(JJ);
-        if (2 !== ZJ.readBits(2)) return null;
-        const cJ = ZJ.readBits(1),
-          nJ = (ZJ.readBits(1) << 1) + cJ;
-        3 === nJ && ZJ.skipBits(1);
-        if (1 === ZJ.readBits(1)) return null;
-        if (0 !== ZJ.readBits(1)) return null;
-        ZJ.skipBits(2);
-        if (4817730 !== ZJ.readBits(24)) return null;
-        let WJ = 8;
-        if (nJ >= 2) {
-          WJ = ZJ.readBits(1) ? 12 : 10
+      qX = XX => {
+        const RX = new cX.d(XX);
+        if (2 !== RX.readBits(2)) return null;
+        const CX = RX.readBits(1),
+          nX = (RX.readBits(1) << 1) + CX;
+        3 === nX && RX.skipBits(1);
+        if (1 === RX.readBits(1)) return null;
+        if (0 !== RX.readBits(1)) return null;
+        RX.skipBits(2);
+        if (4817730 !== RX.readBits(24)) return null;
+        let AX = 8;
+        if (nX >= 2) {
+          AX = RX.readBits(1) ? 12 : 10
         }
-        const PJ = ZJ.readBits(3);
-        let xJ = 0,
-          FJ = 0;
-        if (7 !== PJ) {
-          if (FJ = ZJ.readBits(1), 1 === nJ || 3 === nJ) {
-            const JJ = ZJ.readBits(1),
-              cJ = ZJ.readBits(1);
-            xJ = JJ || cJ ? JJ && !cJ ? 2 : 1 : 3, ZJ.skipBits(1)
-          } else xJ = 1
-        } else xJ = 3, FJ = 1;
-        const hJ = (ZJ.readBits(16) + 1) * (ZJ.readBits(16) + 1);
-        let SJ = (0, sJ.mc)(eJ.u).level;
-        for (const sJ of eJ.u)
-          if (hJ <= sJ.maxPictureSize) {
-            SJ = sJ.level;
+        const oX = RX.readBits(3);
+        let iX = 0,
+          LX = 0;
+        if (7 !== oX) {
+          if (LX = RX.readBits(1), 1 === nX || 3 === nX) {
+            const XX = RX.readBits(1),
+              CX = RX.readBits(1);
+            iX = XX || CX ? XX && !CX ? 2 : 1 : 3, RX.skipBits(1)
+          } else iX = 1
+        } else iX = 3, LX = 1;
+        const dX = (RX.readBits(16) + 1) * (RX.readBits(16) + 1);
+        let hX = (0, aX.dc)(fX.s).level;
+        for (const aX of fX.s)
+          if (dX <= aX.maxPictureSize) {
+            hX = aX.level;
             break
-          } const RJ = OJ[PJ];
+          } const PX = KX[oX];
         return {
-          profile: nJ,
-          level: SJ,
-          bitDepth: WJ,
-          chromaSubsampling: xJ,
-          videoFullRangeFlag: FJ,
-          colourPrimaries: RJ?.colourPrimaries ?? 2,
-          transferCharacteristics: RJ?.transferCharacteristics ?? 2,
-          matrixCoefficients: RJ?.matrixCoefficients ?? 2
+          profile: nX,
+          level: hX,
+          bitDepth: AX,
+          chromaSubsampling: iX,
+          videoFullRangeFlag: LX,
+          colourPrimaries: PX?.colourPrimaries ?? 2,
+          transferCharacteristics: PX?.transferCharacteristics ?? 2,
+          matrixCoefficients: PX?.matrixCoefficients ?? 2
         }
       },
-      lJ = function*(JJ) {
-        const ZJ = new iJ.e(JJ),
-          cJ = () => {
-            let JJ = 0;
-            for (let cJ = 0; cJ < 8; cJ++) {
-              const eJ = ZJ.readAlignedByte();
-              if (JJ += (127 & eJ) * 2 ** (7 * cJ), !(128 & eJ)) break;
-              if (7 === cJ && 128 & eJ) return null
+      lX = function*(XX) {
+        const RX = new cX.d(XX),
+          CX = () => {
+            let XX = 0;
+            for (let CX = 0; CX < 8; CX++) {
+              const fX = RX.readAlignedByte();
+              if (XX += (127 & fX) * 2 ** (7 * CX), !(128 & fX)) break;
+              if (7 === CX && 128 & fX) return null
             }
-            return JJ > 2 ** 32 - 1 ? null : JJ
+            return XX > 2 ** 32 - 1 ? null : XX
           };
-        for (; ZJ.getBitsLeft() >= 8;) {
-          ZJ.skipBits(1);
-          const eJ = ZJ.readBits(4),
-            nJ = ZJ.readBits(1),
-            WJ = ZJ.readBits(1);
-          let PJ;
-          if (ZJ.skipBits(1), nJ && ZJ.skipBits(8), WJ) {
-            const JJ = cJ();
-            if (null === JJ) return;
-            PJ = JJ
-          } else PJ = Math.floor(ZJ.getBitsLeft() / 8);
-          (0, sJ.L)(ZJ.pos % 8 === 0), yield {
-            type: eJ,
-            data: JJ.subarray(ZJ.pos / 8, ZJ.pos / 8 + PJ)
-          }, ZJ.skipBits(8 * PJ)
+        for (; RX.getBitsLeft() >= 8;) {
+          RX.skipBits(1);
+          const fX = RX.readBits(4),
+            nX = RX.readBits(1),
+            AX = RX.readBits(1);
+          let oX;
+          if (RX.skipBits(1), nX && RX.skipBits(8), AX) {
+            const XX = CX();
+            if (null === XX) return;
+            oX = XX
+          } else oX = Math.floor(RX.getBitsLeft() / 8);
+          (0, aX.M)(RX.pos % 8 === 0), yield {
+            type: fX,
+            data: XX.subarray(RX.pos / 8, RX.pos / 8 + oX)
+          }, RX.skipBits(8 * oX)
         }
       },
-      NJ = JJ => {
+      YX = XX => {
         for (const {
-            type: ZJ,
-            data: cJ
+            type: RX,
+            data: CX
           }
-          of lJ(JJ)) {
-          if (1 !== ZJ) continue;
-          const JJ = new iJ.e(cJ),
-            eJ = JJ.readBits(3),
-            sJ = (JJ.readBits(1), JJ.readBits(1));
-          let nJ = 0,
-            WJ = 0,
-            PJ = 0;
-          if (sJ) nJ = JJ.readBits(5);
+          of lX(XX)) {
+          if (1 !== RX) continue;
+          const XX = new cX.d(CX),
+            fX = XX.readBits(3),
+            aX = (XX.readBits(1), XX.readBits(1));
+          let nX = 0,
+            AX = 0,
+            oX = 0;
+          if (aX) nX = XX.readBits(5);
           else {
-            let ZJ = 0;
-            if (JJ.readBits(1)) {
-              JJ.skipBits(32), JJ.skipBits(32);
-              if (JJ.readBits(1)) {
-                let ZJ = 0;
-                for (; ZJ < 32 && !JJ.readBits(1);) ZJ++;
-                ZJ < 32 && JJ.skipBits(ZJ)
+            let RX = 0;
+            if (XX.readBits(1)) {
+              XX.skipBits(32), XX.skipBits(32);
+              if (XX.readBits(1)) {
+                let RX = 0;
+                for (; RX < 32 && !XX.readBits(1);) RX++;
+                RX < 32 && XX.skipBits(RX)
               }
-              ZJ = JJ.readBits(1), ZJ && (PJ = JJ.readBits(5), JJ.skipBits(32), JJ.skipBits(5), JJ.skipBits(5))
+              RX = XX.readBits(1), RX && (oX = XX.readBits(5), XX.skipBits(32), XX.skipBits(5), XX.skipBits(5))
             }
-            const cJ = JJ.readBits(1),
-              eJ = JJ.readBits(5);
-            for (let sJ = 0; sJ <= eJ; sJ++) {
-              JJ.skipBits(12);
-              const eJ = JJ.readBits(5);
-              if (0 === sJ && (nJ = eJ), eJ > 7) {
-                const ZJ = JJ.readBits(1);
-                0 === sJ && (WJ = ZJ)
+            const CX = XX.readBits(1),
+              fX = XX.readBits(5);
+            for (let aX = 0; aX <= fX; aX++) {
+              XX.skipBits(12);
+              const fX = XX.readBits(5);
+              if (0 === aX && (nX = fX), fX > 7) {
+                const RX = XX.readBits(1);
+                0 === aX && (AX = RX)
               }
-              if (ZJ) {
-                if (JJ.readBits(1)) {
-                  const ZJ = PJ + 1;
-                  JJ.skipBits(ZJ), JJ.skipBits(ZJ), JJ.skipBits(1)
+              if (RX) {
+                if (XX.readBits(1)) {
+                  const RX = oX + 1;
+                  XX.skipBits(RX), XX.skipBits(RX), XX.skipBits(1)
                 }
               }
-              if (cJ) {
-                JJ.readBits(1) && JJ.skipBits(4)
+              if (CX) {
+                XX.readBits(1) && XX.skipBits(4)
               }
             }
           }
-          const xJ = JJ.readBits(4),
-            FJ = JJ.readBits(4),
-            hJ = xJ + 1;
-          JJ.skipBits(hJ);
-          const SJ = FJ + 1;
-          JJ.skipBits(SJ);
-          let RJ = 0;
-          if (RJ = sJ ? 0 : JJ.readBits(1), RJ && (JJ.skipBits(4), JJ.skipBits(3)), JJ.skipBits(1), JJ.skipBits(1), JJ.skipBits(1), !sJ) {
-            JJ.skipBits(1), JJ.skipBits(1), JJ.skipBits(1), JJ.skipBits(1);
-            const ZJ = JJ.readBits(1);
-            ZJ && (JJ.skipBits(1), JJ.skipBits(1));
-            let cJ = 0;
-            if (cJ = JJ.readBits(1) ? 2 : JJ.readBits(1), cJ > 0) {
-              JJ.readBits(1) || JJ.skipBits(1)
+          const iX = XX.readBits(4),
+            LX = XX.readBits(4),
+            dX = iX + 1;
+          XX.skipBits(dX);
+          const hX = LX + 1;
+          XX.skipBits(hX);
+          let PX = 0;
+          if (PX = aX ? 0 : XX.readBits(1), PX && (XX.skipBits(4), XX.skipBits(3)), XX.skipBits(1), XX.skipBits(1), XX.skipBits(1), !aX) {
+            XX.skipBits(1), XX.skipBits(1), XX.skipBits(1), XX.skipBits(1);
+            const RX = XX.readBits(1);
+            RX && (XX.skipBits(1), XX.skipBits(1));
+            let CX = 0;
+            if (CX = XX.readBits(1) ? 2 : XX.readBits(1), CX > 0) {
+              XX.readBits(1) || XX.skipBits(1)
             }
-            ZJ && JJ.skipBits(3)
+            RX && XX.skipBits(3)
           }
-          JJ.skipBits(1), JJ.skipBits(1), JJ.skipBits(1);
-          const CJ = JJ.readBits(1);
-          let tJ = 8;
-          if (2 === eJ && CJ) {
-            tJ = JJ.readBits(1) ? 12 : 10
-          } else eJ <= 2 && (tJ = CJ ? 10 : 8);
-          let gJ = 0;
-          1 !== eJ && (gJ = JJ.readBits(1));
-          let pJ = 2,
-            qJ = 2,
-            jJ = 2;
-          JJ.readBits(1) && (pJ = JJ.readBits(8), qJ = JJ.readBits(8), jJ = JJ.readBits(8));
-          let IJ = 0,
-            wJ = 1,
-            LJ = 1,
-            AJ = 0;
-          return gJ ? IJ = JJ.readBits(1) : 1 === pJ && 13 === qJ && 0 === jJ ? (IJ = 1, wJ = 0, LJ = 0) : (IJ = JJ.readBits(1), 0 === eJ ? (wJ = 1, LJ = 1) : 1 === eJ ? (wJ = 0, LJ = 0) : 12 === tJ ? (wJ = JJ.readBits(1), LJ = wJ ? JJ.readBits(1) : 0) : (wJ = 1, LJ = 0), wJ && LJ && (AJ = JJ.readBits(2))), {
-            profile: eJ,
-            level: nJ,
-            tier: WJ,
-            bitDepth: tJ,
-            monochrome: gJ,
-            chromaSubsamplingX: wJ,
-            chromaSubsamplingY: LJ,
-            chromaSamplePosition: AJ,
-            videoFullRangeFlag: IJ,
-            colourPrimaries: pJ,
-            transferCharacteristics: qJ,
-            matrixCoefficients: jJ
+          XX.skipBits(1), XX.skipBits(1), XX.skipBits(1);
+          const GX = XX.readBits(1);
+          let NX = 8;
+          if (2 === fX && GX) {
+            NX = XX.readBits(1) ? 12 : 10
+          } else fX <= 2 && (NX = GX ? 10 : 8);
+          let eX = 0;
+          1 !== fX && (eX = XX.readBits(1));
+          let bX = 2,
+            QX = 2,
+            TX = 2;
+          XX.readBits(1) && (bX = XX.readBits(8), QX = XX.readBits(8), TX = XX.readBits(8));
+          let uX = 0,
+            jX = 1,
+            SX = 1,
+            zX = 0;
+          return eX ? uX = XX.readBits(1) : 1 === bX && 13 === QX && 0 === TX ? (uX = 1, jX = 0, SX = 0) : (uX = XX.readBits(1), 0 === fX ? (jX = 1, SX = 1) : 1 === fX ? (jX = 0, SX = 0) : 12 === NX ? (jX = XX.readBits(1), SX = jX ? XX.readBits(1) : 0) : (jX = 1, SX = 0), jX && SX && (zX = XX.readBits(2))), {
+            profile: fX,
+            level: nX,
+            tier: AX,
+            bitDepth: NX,
+            monochrome: eX,
+            chromaSubsamplingX: jX,
+            chromaSubsamplingY: SX,
+            chromaSamplePosition: zX,
+            videoFullRangeFlag: uX,
+            colourPrimaries: bX,
+            transferCharacteristics: QX,
+            matrixCoefficients: TX
           }
         }
         return null
       },
-      yJ = JJ => 2 !== JJ.colourPrimaries || 2 !== JJ.transferCharacteristics || 2 !== JJ.matrixCoefficients,
-      DJ = JJ => {
-        const ZJ = (0, sJ.md)(JJ),
-          cJ = ZJ.getUint8(9),
-          eJ = ZJ.getUint16(10, !0),
-          nJ = ZJ.getUint32(12, !0),
-          WJ = ZJ.getInt16(16, !0),
-          PJ = ZJ.getUint8(18);
-        let xJ = null;
-        return PJ && (xJ = JJ.subarray(19, 21 + cJ)), {
-          outputChannelCount: cJ,
-          preSkip: eJ,
-          inputSampleRate: nJ,
-          outputGain: WJ,
-          channelMappingFamily: PJ,
-          channelMappingTable: xJ
+      DX = XX => 2 !== XX.colourPrimaries || 2 !== XX.transferCharacteristics || 2 !== XX.matrixCoefficients,
+      IX = XX => {
+        const RX = (0, aX.qd)(XX),
+          CX = RX.getUint8(9),
+          fX = RX.getUint16(10, !0),
+          nX = RX.getUint32(12, !0),
+          AX = RX.getInt16(16, !0),
+          oX = RX.getUint8(18);
+        let iX = null;
+        return oX && (iX = XX.subarray(19, 21 + CX)), {
+          outputChannelCount: CX,
+          preSkip: fX,
+          inputSampleRate: nX,
+          outputGain: AX,
+          channelMappingFamily: oX,
+          channelMappingTable: iX
         }
       },
-      BJ = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
-      rJ = JJ => {
-        const ZJ = JJ[0] >> 3,
-          cJ = 3 & JJ[0];
-        let eJ;
-        return eJ = 0 === cJ ? 1 : 1 === cJ || 2 === cJ ? 2 : 63 & JJ[1], {
-          durationInSamples: BJ[ZJ] * eJ
+      wX = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      HX = XX => {
+        const RX = XX[0] >> 3,
+          CX = 3 & XX[0];
+        let fX;
+        return fX = 0 === CX ? 1 : 1 === CX || 2 === CX ? 2 : 63 & XX[1], {
+          durationInSamples: wX[RX] * fX
         }
       },
-      mJ = JJ => {
-        if (JJ.length < 7) throw new Error("Setup header is too short.");
-        if (5 !== JJ[0]) throw new Error("Wrong packet type in Setup header.");
-        if ("vorbis" !== String.fromCharCode(...JJ.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
-        const ZJ = JJ.length,
-          cJ = new Uint8Array(ZJ);
-        for (let iJ = 0; iJ < ZJ; iJ++) cJ[iJ] = JJ[ZJ - 1 - iJ];
-        const eJ = new iJ.e(cJ);
-        let sJ = 0;
-        for (; eJ.getBitsLeft() > 97;)
-          if (1 === eJ.readBits(1)) {
-            sJ = eJ.pos;
+      sX = XX => {
+        if (XX.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== XX[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...XX.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const RX = XX.length,
+          CX = new Uint8Array(RX);
+        for (let cX = 0; cX < RX; cX++) CX[cX] = XX[RX - 1 - cX];
+        const fX = new cX.d(CX);
+        let aX = 0;
+        for (; fX.getBitsLeft() > 97;)
+          if (1 === fX.readBits(1)) {
+            aX = fX.pos;
             break
-          } if (0 === sJ) throw new Error("Invalid Setup header: framing bit not found.");
-        let nJ = 0,
-          WJ = !1,
-          PJ = 0;
-        for (; eJ.getBitsLeft() >= 97;) {
-          const JJ = eJ.pos,
-            ZJ = eJ.readBits(8),
-            cJ = eJ.readBits(16),
-            sJ = eJ.readBits(16);
-          if (ZJ > 63 || 0 !== cJ || 0 !== sJ) {
-            eJ.pos = JJ;
+          } if (0 === aX) throw new Error("Invalid Setup header: framing bit not found.");
+        let nX = 0,
+          AX = !1,
+          oX = 0;
+        for (; fX.getBitsLeft() >= 97;) {
+          const XX = fX.pos,
+            RX = fX.readBits(8),
+            CX = fX.readBits(16),
+            aX = fX.readBits(16);
+          if (RX > 63 || 0 !== CX || 0 !== aX) {
+            fX.pos = XX;
             break
           }
-          if (eJ.skipBits(1), nJ++, nJ > 64) break;
-          eJ.clone().readBits(6) + 1 === nJ && (WJ = !0, PJ = nJ)
+          if (fX.skipBits(1), nX++, nX > 64) break;
+          fX.clone().readBits(6) + 1 === nX && (AX = !0, oX = nX)
         }
-        if (!WJ) throw new Error("Invalid Setup header: mode header not found.");
-        if (PJ > 63) throw new Error(`Unsupported mode count: ${PJ}.`);
-        const xJ = PJ;
-        eJ.pos = 0, eJ.skipBits(sJ);
-        const FJ = Array(xJ).fill(0);
-        for (let iJ = xJ - 1; iJ >= 0; iJ--) eJ.skipBits(40), FJ[iJ] = eJ.readBits(1);
+        if (!AX) throw new Error("Invalid Setup header: mode header not found.");
+        if (oX > 63) throw new Error(`Unsupported mode count: ${oX}.`);
+        const iX = oX;
+        fX.pos = 0, fX.skipBits(aX);
+        const LX = Array(iX).fill(0);
+        for (let cX = iX - 1; cX >= 0; cX--) fX.skipBits(40), LX[cX] = fX.readBits(1);
         return {
-          modeBlockflags: FJ
+          modeBlockflags: LX
         }
       },
-      fJ = (JJ, ZJ, cJ) => {
-        switch (JJ) {
+      OX = (XX, RX, CX) => {
+        switch (XX) {
           case "avc":
-            for (const JJ of ((JJ, ZJ) => {
-                if (ZJ.description) {
-                  const cJ = 3 & (0, sJ.nd)(ZJ.description)[4];
-                  return RJ(JJ, cJ + 1)
+            for (const XX of ((XX, RX) => {
+                if (RX.description) {
+                  const CX = 3 & (0, aX.sd)(RX.description)[4];
+                  return PX(XX, CX + 1)
                 }
-                return SJ(JJ)
-              })(cJ, ZJ)) {
-              const ZJ = cJ[JJ.offset],
-                eJ = CJ(ZJ);
-              if (eJ >= xJ.NON_IDR_SLICE && eJ <= xJ.SLICE_DPC) return "delta";
-              if (eJ === xJ.IDR) return "key";
-              if (eJ === xJ.SEI && !(0, sJ.Db)()) {
-                const ZJ = cJ.subarray(JJ.offset, JJ.offset + JJ.length),
-                  eJ = tJ(ZJ);
-                let nJ = 1;
+                return hX(XX)
+              })(CX, RX)) {
+              const RX = CX[XX.offset],
+                fX = GX(RX);
+              if (fX >= iX.NON_IDR_SLICE && fX <= iX.SLICE_DPC) return "delta";
+              if (fX === iX.IDR) return "key";
+              if (fX === iX.SEI && !(0, aX.yb)()) {
+                const RX = CX.subarray(XX.offset, XX.offset + XX.length),
+                  fX = NX(RX);
+                let nX = 1;
                 do {
-                  let JJ = 0;
+                  let XX = 0;
                   for (;;) {
-                    const ZJ = eJ[nJ++];
-                    if (void 0 === ZJ) break;
-                    if (JJ += ZJ, ZJ < 255) break
+                    const RX = fX[nX++];
+                    if (void 0 === RX) break;
+                    if (XX += RX, RX < 255) break
                   }
-                  let ZJ = 0;
+                  let RX = 0;
                   for (;;) {
-                    const JJ = eJ[nJ++];
-                    if (void 0 === JJ) break;
-                    if (ZJ += JJ, JJ < 255) break
+                    const XX = fX[nX++];
+                    if (void 0 === XX) break;
+                    if (RX += XX, XX < 255) break
                   }
-                  if (JJ === 6) {
-                    const JJ = new iJ.e(eJ);
-                    JJ.pos = 8 * nJ;
-                    const ZJ = (0, sJ.Ic)(JJ),
-                      cJ = JJ.readBits(1);
-                    if (0 === ZJ && 1 === cJ) return "key"
+                  if (XX === 6) {
+                    const XX = new cX.d(fX);
+                    XX.pos = 8 * nX;
+                    const RX = (0, aX.Gc)(XX),
+                      CX = XX.readBits(1);
+                    if (0 === RX && 1 === CX) return "key"
                   }
-                  nJ += ZJ
-                } while (nJ < eJ.length - 1)
+                  nX += RX
+                } while (nX < fX.length - 1)
               }
             }
             return "delta";
           case "hevc":
-            for (const JJ of EJ(cJ, ZJ)) {
-              const ZJ = HJ(cJ[JJ.offset]);
-              if (ZJ < FJ.BLA_W_LP) return "delta";
-              if (ZJ <= FJ.RSV_IRAP_VCL23) return "key"
+            for (const XX of ZX(CX, RX)) {
+              const RX = JX(CX[XX.offset]);
+              if (RX < LX.BLA_W_LP) return "delta";
+              if (RX <= LX.RSV_IRAP_VCL23) return "key"
             }
             return "delta";
           case "vp8":
-            return 0 === (1 & cJ[0]) ? "key" : "delta";
+            return 0 === (1 & CX[0]) ? "key" : "delta";
           case "vp9": {
-            const JJ = new iJ.e(cJ);
-            if (2 !== JJ.readBits(2)) return null;
-            const ZJ = JJ.readBits(1);
-            3 === (JJ.readBits(1) << 1) + ZJ && JJ.skipBits(1);
-            if (JJ.readBits(1)) return null;
-            return 0 === JJ.readBits(1) ? "key" : "delta"
+            const XX = new cX.d(CX);
+            if (2 !== XX.readBits(2)) return null;
+            const RX = XX.readBits(1);
+            3 === (XX.readBits(1) << 1) + RX && XX.skipBits(1);
+            if (XX.readBits(1)) return null;
+            return 0 === XX.readBits(1) ? "key" : "delta"
           }
           case "av1": {
-            let JJ = !1;
+            let XX = !1;
             for (const {
-                type: ZJ,
-                data: eJ
+                type: RX,
+                data: fX
               }
-              of lJ(cJ))
-              if (1 === ZJ) {
-                const ZJ = new iJ.e(eJ);
-                ZJ.skipBits(4), JJ = !!ZJ.readBits(1)
-              } else if (3 === ZJ || 6 === ZJ || 7 === ZJ) {
-              if (JJ) return "key";
-              const ZJ = new iJ.e(eJ);
-              if (ZJ.readBits(1)) return null;
-              return 0 === ZJ.readBits(2) ? "key" : "delta"
+              of lX(CX))
+              if (1 === RX) {
+                const RX = new cX.d(fX);
+                RX.skipBits(4), XX = !!RX.readBits(1)
+              } else if (3 === RX || 6 === RX || 7 === RX) {
+              if (XX) return "key";
+              const RX = new cX.d(fX);
+              if (RX.readBits(1)) return null;
+              return 0 === RX.readBits(2) ? "key" : "delta"
             }
             return null
           }
           case "prores":
             return "key";
           default:
-            (0, sJ.H)(JJ), (0, sJ.L)(!1)
+            (0, aX.J)(XX), (0, aX.M)(!1)
         }
       };
-    var XJ;
-    ! function(JJ) {
-      JJ[JJ.STREAMINFO = 0] = "STREAMINFO", JJ[JJ.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", JJ[JJ.PICTURE = 6] = "PICTURE"
-    }(XJ || (XJ = {}));
-    const UJ = (JJ, ZJ, cJ) => {
-        const eJ = [JJ],
-          nJ = sJ.id.encode(hJ.d);
-        let WJ = new Uint8Array(4 + nJ.length),
-          PJ = new DataView(WJ.buffer);
-        PJ.setUint32(0, nJ.length, !0), WJ.set(nJ, 4), eJ.push(WJ);
-        const xJ = [],
-          FJ = (JJ, ZJ) => {
-            const cJ = `${JJ}=${ZJ}`,
-              nJ = sJ.id.encode(cJ);
-            WJ = new Uint8Array(4 + nJ.length), PJ = new DataView(WJ.buffer), PJ.setUint32(0, nJ.length, !0), WJ.set(nJ, 4), eJ.push(WJ), xJ.push(JJ)
+    var gX;
+    ! function(XX) {
+      XX[XX.STREAMINFO = 0] = "STREAMINFO", XX[XX.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", XX[XX.PICTURE = 6] = "PICTURE"
+    }(gX || (gX = {}));
+    const EX = (XX, RX, CX) => {
+        const fX = [XX],
+          nX = aX.nd.encode(dX.c);
+        let AX = new Uint8Array(4 + nX.length),
+          oX = new DataView(AX.buffer);
+        oX.setUint32(0, nX.length, !0), AX.set(nX, 4), fX.push(AX);
+        const iX = [],
+          LX = (XX, RX) => {
+            const CX = `${XX}=${RX}`,
+              nX = aX.nd.encode(CX);
+            AX = new Uint8Array(4 + nX.length), oX = new DataView(AX.buffer), oX.setUint32(0, nX.length, !0), AX.set(nX, 4), fX.push(AX), iX.push(XX)
           };
         for (const {
-            key: hJ,
-            value: tJ
+            key: dX,
+            value: NX
           }
-          of(0, sJ.jc)(ZJ)) switch (hJ) {
+          of(0, aX.$b)(RX)) switch (dX) {
           case "title":
-            FJ("TITLE", tJ);
+            LX("TITLE", NX);
             break;
           case "description":
-            FJ("DESCRIPTION", tJ);
+            LX("DESCRIPTION", NX);
             break;
           case "artist":
-            FJ("ARTIST", tJ);
+            LX("ARTIST", NX);
             break;
           case "album":
-            FJ("ALBUM", tJ);
+            LX("ALBUM", NX);
             break;
           case "albumArtist":
-            FJ("ALBUMARTIST", tJ);
+            LX("ALBUMARTIST", NX);
             break;
           case "genre":
-            FJ("GENRE", tJ);
+            LX("GENRE", NX);
             break;
           case "date":
-            FJ("DATE", tJ.toISOString().slice(0, 10));
+            LX("DATE", NX.toISOString().slice(0, 10));
             break;
           case "comment":
-            FJ("COMMENT", tJ);
+            LX("COMMENT", NX);
             break;
           case "lyrics":
-            FJ("LYRICS", tJ);
+            LX("LYRICS", NX);
             break;
           case "trackNumber":
-            FJ("TRACKNUMBER", tJ.toString());
+            LX("TRACKNUMBER", NX.toString());
             break;
           case "tracksTotal":
-            FJ("TRACKTOTAL", tJ.toString());
+            LX("TRACKTOTAL", NX.toString());
             break;
           case "discNumber":
-            FJ("DISCNUMBER", tJ.toString());
+            LX("DISCNUMBER", NX.toString());
             break;
           case "discsTotal":
-            FJ("DISCTOTAL", tJ.toString());
+            LX("DISCTOTAL", NX.toString());
             break;
           case "beatsPerMinute":
-            FJ("BPM", tJ.toString());
+            LX("BPM", NX.toString());
             break;
           case "images":
-            if (!cJ) break;
-            for (const JJ of tJ) {
-              const ZJ = "coverFront" === JJ.kind ? 3 : "coverBack" === JJ.kind ? 4 : 0,
-                cJ = new Uint8Array(JJ.mimeType.length);
-              for (let sJ = 0; sJ < JJ.mimeType.length; sJ++) cJ[sJ] = JJ.mimeType.charCodeAt(sJ);
-              const eJ = sJ.id.encode(JJ.description ?? ""),
-                nJ = new Uint8Array(8 + cJ.length + 4 + eJ.length + 16 + 4 + JJ.data.length),
-                WJ = (0, sJ.md)(nJ);
-              WJ.setUint32(0, ZJ, !1), WJ.setUint32(4, cJ.length, !1), nJ.set(cJ, 8), WJ.setUint32(8 + cJ.length, eJ.length, !1), nJ.set(eJ, 12 + cJ.length), WJ.setUint32(28 + cJ.length + eJ.length, JJ.data.length, !1), nJ.set(JJ.data, 32 + cJ.length + eJ.length);
-              FJ("METADATA_BLOCK_PICTURE", (0, sJ.Q)(nJ))
+            if (!CX) break;
+            for (const XX of NX) {
+              const RX = "coverFront" === XX.kind ? 3 : "coverBack" === XX.kind ? 4 : 0,
+                CX = new Uint8Array(XX.mimeType.length);
+              for (let aX = 0; aX < XX.mimeType.length; aX++) CX[aX] = XX.mimeType.charCodeAt(aX);
+              const fX = aX.nd.encode(XX.description ?? ""),
+                nX = new Uint8Array(8 + CX.length + 4 + fX.length + 16 + 4 + XX.data.length),
+                AX = (0, aX.qd)(nX);
+              AX.setUint32(0, RX, !1), AX.setUint32(4, CX.length, !1), nX.set(CX, 8), AX.setUint32(8 + CX.length, fX.length, !1), nX.set(fX, 12 + CX.length), AX.setUint32(28 + CX.length + fX.length, XX.data.length, !1), nX.set(XX.data, 32 + CX.length + fX.length);
+              LX("METADATA_BLOCK_PICTURE", (0, aX.Q)(nX))
             }
             break;
           case "raw":
             break;
           default:
-            (0, sJ.H)(hJ)
+            (0, aX.J)(dX)
         }
-        if (ZJ.raw)
-          for (const sJ in ZJ.raw) {
-            const JJ = ZJ.raw[sJ] ?? ZJ.raw[sJ.toLowerCase()];
-            if ("vendor" !== sJ && null != JJ && !xJ.includes(sJ))
-              if ("string" === typeof JJ) FJ(sJ, JJ);
-              else if (Array.isArray(JJ)) {
-              if (JJ.every((JJ => "string" === typeof JJ)))
-                for (const ZJ of JJ) FJ(sJ, ZJ)
+        if (RX.raw)
+          for (const aX in RX.raw) {
+            const XX = RX.raw[aX] ?? RX.raw[aX.toLowerCase()];
+            if ("vendor" !== aX && null != XX && !iX.includes(aX))
+              if ("string" === typeof XX) LX(aX, XX);
+              else if (Array.isArray(XX)) {
+              if (XX.every((XX => "string" === typeof XX)))
+                for (const RX of XX) LX(aX, RX)
             }
           }
-        const iJ = new Uint8Array(4);
-        (0, sJ.md)(iJ).setUint32(0, xJ.length, !0), eJ.splice(2, 0, iJ);
-        const SJ = eJ.reduce(((JJ, ZJ) => JJ + ZJ.length), 0),
-          RJ = new Uint8Array(SJ);
-        let CJ = 0;
-        for (const sJ of eJ) RJ.set(sJ, CJ), CJ += sJ.length;
-        return RJ
+        const cX = new Uint8Array(4);
+        (0, aX.qd)(cX).setUint32(0, iX.length, !0), fX.splice(2, 0, cX);
+        const hX = fX.reduce(((XX, RX) => XX + RX.length), 0),
+          PX = new Uint8Array(hX);
+        let GX = 0;
+        for (const aX of fX) PX.set(aX, GX), GX += aX.length;
+        return PX
       },
-      TJ = JJ => {
-        if (JJ.length < 7) return null;
-        if (11 !== JJ[0] || 119 !== JJ[1]) return null;
-        const ZJ = new iJ.e(JJ);
-        ZJ.skipBits(16), ZJ.skipBits(16);
-        const cJ = ZJ.readBits(2);
-        if (3 === cJ) return null;
-        const eJ = ZJ.readBits(6),
-          sJ = ZJ.readBits(5);
-        if (sJ > 8) return null;
-        const nJ = ZJ.readBits(3),
-          WJ = ZJ.readBits(3);
-        0 !== (1 & WJ) && 1 !== WJ && ZJ.skipBits(2), 0 !== (4 & WJ) && ZJ.skipBits(2), 2 === WJ && ZJ.skipBits(2);
+      tX = XX => {
+        if (XX.length < 7) return null;
+        if (11 !== XX[0] || 119 !== XX[1]) return null;
+        const RX = new cX.d(XX);
+        RX.skipBits(16), RX.skipBits(16);
+        const CX = RX.readBits(2);
+        if (3 === CX) return null;
+        const fX = RX.readBits(6),
+          aX = RX.readBits(5);
+        if (aX > 8) return null;
+        const nX = RX.readBits(3),
+          AX = RX.readBits(3);
+        0 !== (1 & AX) && 1 !== AX && RX.skipBits(2), 0 !== (4 & AX) && RX.skipBits(2), 2 === AX && RX.skipBits(2);
         return {
-          fscod: cJ,
-          bsid: sJ,
-          bsmod: nJ,
-          acmod: WJ,
-          lfeon: ZJ.readBits(1),
-          bitRateCode: Math.floor(eJ / 2)
+          fscod: CX,
+          bsid: aX,
+          bsmod: nX,
+          acmod: AX,
+          lfeon: RX.readBits(1),
+          bitRateCode: Math.floor(fX / 2)
         }
       },
-      oJ = new Uint8Array([5, 4, 65, 67, 45, 51]),
-      JZ = new Uint8Array([5, 4, 69, 65, 67, 51]),
-      ZZ = [1, 2, 3, 6],
-      cZ = JJ => {
-        if (JJ.length < 6) return null;
-        if (11 !== JJ[0] || 119 !== JJ[1]) return null;
-        const ZJ = new iJ.e(JJ);
-        ZJ.skipBits(16);
-        const cJ = ZJ.readBits(2);
-        if (ZJ.skipBits(3), 0 !== cJ && 2 !== cJ) return null;
-        const eJ = ZJ.readBits(11),
-          sJ = ZJ.readBits(2);
-        let nJ, xJ = 0;
-        3 === sJ ? (xJ = ZJ.readBits(2), nJ = 3) : nJ = ZJ.readBits(2);
-        const FJ = ZJ.readBits(3),
-          hJ = ZJ.readBits(1),
-          SJ = ZJ.readBits(5);
-        if (SJ < 11 || SJ > 16) return null;
-        const RJ = ZZ[nJ];
-        let CJ;
-        CJ = sJ < 3 ? WJ[sJ] / 1e3 : PJ[xJ] / 1e3;
+      rX = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      XR = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      RR = [1, 2, 3, 6],
+      CR = XX => {
+        if (XX.length < 6) return null;
+        if (11 !== XX[0] || 119 !== XX[1]) return null;
+        const RX = new cX.d(XX);
+        RX.skipBits(16);
+        const CX = RX.readBits(2);
+        if (RX.skipBits(3), 0 !== CX && 2 !== CX) return null;
+        const fX = RX.readBits(11),
+          aX = RX.readBits(2);
+        let nX, iX = 0;
+        3 === aX ? (iX = RX.readBits(2), nX = 3) : nX = RX.readBits(2);
+        const LX = RX.readBits(3),
+          dX = RX.readBits(1),
+          hX = RX.readBits(5);
+        if (hX < 11 || hX > 16) return null;
+        const PX = RR[nX];
+        let GX;
+        GX = aX < 3 ? AX[aX] / 1e3 : oX[iX] / 1e3;
         return {
-          dataRate: Math.round((eJ + 1) * CJ / (16 * RJ)),
+          dataRate: Math.round((fX + 1) * GX / (16 * PX)),
           substreams: [{
-            fscod: sJ,
-            fscod2: xJ,
-            bsid: SJ,
+            fscod: aX,
+            fscod2: iX,
+            bsid: hX,
             bsmod: 0,
-            acmod: FJ,
-            lfeon: hJ,
+            acmod: LX,
+            lfeon: dX,
             numDepSub: 0,
             chanLoc: 0
           }]
         }
       },
-      eZ = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
-      sZ = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
-      nZ = [16, 16, 20, 20, 0, 24, 24, 0],
-      WZ = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
-      PZ = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
-      xZ = [32e3, 44100, 48e3, 0],
-      FZ = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
-      iZ = [512, 1024, 2048, 4096],
-      hZ = JJ => {
-        const ZJ = SZ(JJ),
-          cJ = (0, sJ.md)(JJ);
-        let eJ = ZJ ? 4 * Math.ceil(ZJ.frameSize / 4) : 0,
-          nJ = null;
-        for (; eJ + 4 <= JJ.length && 1683496997 === cJ.getUint32(eJ);) {
-          const ZJ = RZ(JJ.subarray(eJ));
-          if (!ZJ) break;
-          nJ ??= ZJ, eJ += ZJ.frameSize
+      fR = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      aR = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      nR = [16, 16, 20, 20, 0, 24, 24, 0],
+      AR = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      oR = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      iR = [32e3, 44100, 48e3, 0],
+      LR = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      cR = [512, 1024, 2048, 4096],
+      dR = XX => {
+        const RX = hR(XX),
+          CX = (0, aX.qd)(XX);
+        let fX = RX ? 4 * Math.ceil(RX.frameSize / 4) : 0,
+          nX = null;
+        for (; fX + 4 <= XX.length && 1683496997 === CX.getUint32(fX);) {
+          const RX = PR(XX.subarray(fX));
+          if (!RX) break;
+          nX ??= RX, fX += RX.frameSize
         }
-        if (ZJ) return {
-          frameSize: nJ ? eJ : ZJ.frameSize,
-          sampleRate: ZJ.sampleRate,
-          numberOfChannels: ZJ.numberOfChannels,
-          sampleCount: ZJ.sampleCount,
-          channelLayout: ZJ.channelLayout,
-          pcmResolution: ZJ.pcmResolution,
-          bitRate: ZJ.bitRate,
-          core: ZJ,
-          hasExtensions: null !== nJ
+        if (RX) return {
+          frameSize: nX ? fX : RX.frameSize,
+          sampleRate: RX.sampleRate,
+          numberOfChannels: RX.numberOfChannels,
+          sampleCount: RX.sampleCount,
+          channelLayout: RX.channelLayout,
+          pcmResolution: RX.pcmResolution,
+          bitRate: RX.bitRate,
+          core: RX,
+          hasExtensions: null !== nX
         };
-        if (!nJ?.asset) return null;
+        if (!nX?.asset) return null;
         const {
-          asset: WJ
-        } = nJ;
+          asset: AX
+        } = nX;
         return {
-          frameSize: eJ,
-          sampleRate: WJ.sampleRate,
-          numberOfChannels: WJ.numberOfChannels,
-          sampleCount: WJ.sampleCount,
-          channelLayout: WJ.channelLayout,
-          pcmResolution: WJ.pcmResolution,
+          frameSize: fX,
+          sampleRate: AX.sampleRate,
+          numberOfChannels: AX.numberOfChannels,
+          sampleCount: AX.sampleCount,
+          channelLayout: AX.channelLayout,
+          pcmResolution: AX.pcmResolution,
           bitRate: 0,
           core: null,
           hasExtensions: !0
         }
       },
-      SZ = JJ => {
-        if (JJ.length < 18) return null;
-        if (127 !== JJ[0] || 254 !== JJ[1] || 128 !== JJ[2] || 1 !== JJ[3]) return null;
-        const ZJ = new iJ.e(JJ);
-        if (ZJ.skipBits(32), ZJ.skipBits(1), 31 !== ZJ.readBits(5)) return null;
-        const cJ = ZJ.readBits(1),
-          eJ = ZJ.readBits(7) + 1;
-        if (eJ % 8 !== 0) return null;
-        const sJ = ZJ.readBits(14) + 1;
-        if (sJ < 96) return null;
-        const nJ = ZJ.readBits(6);
-        if (nJ >= WZ.length) return null;
-        const WJ = eZ[ZJ.readBits(4)];
-        if (0 === WJ) return null;
-        const PJ = sZ[ZJ.readBits(5)];
-        if (0 !== ZJ.readBits(1)) return null;
-        ZJ.skipBits(4), ZJ.skipBits(5);
-        const xJ = ZJ.readBits(2);
-        if (3 === xJ) return null;
-        ZJ.skipBits(1), cJ && ZJ.skipBits(16), ZJ.skipBits(7);
-        const FJ = nZ[ZJ.readBits(3)];
-        if (0 === FJ) return null;
-        const hJ = 0 !== xJ;
+      hR = XX => {
+        if (XX.length < 18) return null;
+        if (127 !== XX[0] || 254 !== XX[1] || 128 !== XX[2] || 1 !== XX[3]) return null;
+        const RX = new cX.d(XX);
+        if (RX.skipBits(32), RX.skipBits(1), 31 !== RX.readBits(5)) return null;
+        const CX = RX.readBits(1),
+          fX = RX.readBits(7) + 1;
+        if (fX % 8 !== 0) return null;
+        const aX = RX.readBits(14) + 1;
+        if (aX < 96) return null;
+        const nX = RX.readBits(6);
+        if (nX >= AR.length) return null;
+        const AX = fR[RX.readBits(4)];
+        if (0 === AX) return null;
+        const oX = aR[RX.readBits(5)];
+        if (0 !== RX.readBits(1)) return null;
+        RX.skipBits(4), RX.skipBits(5);
+        const iX = RX.readBits(2);
+        if (3 === iX) return null;
+        RX.skipBits(1), CX && RX.skipBits(16), RX.skipBits(7);
+        const LX = nR[RX.readBits(3)];
+        if (0 === LX) return null;
+        const dX = 0 !== iX;
         return {
-          frameSize: sJ,
-          sampleRate: WJ,
-          numberOfChannels: WZ[nJ] + (hJ ? 1 : 0),
-          sampleCount: 32 * eJ,
-          channelLayout: PZ[nJ] | (hJ ? 8 : 0),
-          amode: nJ,
-          lfePresent: hJ,
-          bitRate: PJ,
-          pcmResolution: FJ
+          frameSize: aX,
+          sampleRate: AX,
+          numberOfChannels: AR[nX] + (dX ? 1 : 0),
+          sampleCount: 32 * fX,
+          channelLayout: oR[nX] | (dX ? 8 : 0),
+          amode: nX,
+          lfePresent: dX,
+          bitRate: oX,
+          pcmResolution: LX
         }
       },
-      RZ = JJ => {
-        if (JJ.length < 10) return null;
-        if (100 !== JJ[0] || 88 !== JJ[1] || 32 !== JJ[2] || 37 !== JJ[3]) return null;
-        const ZJ = new iJ.e(JJ);
-        ZJ.skipBits(32), ZJ.skipBits(8);
-        const cJ = ZJ.readBits(2),
-          eJ = ZJ.readBits(1),
-          nJ = 8 + 4 * eJ,
-          WJ = 16 + 4 * eJ;
-        ZJ.skipBits(nJ);
-        const PJ = ZJ.readBits(WJ) + 1,
-          xJ = {
-            frameSize: PJ,
+      PR = XX => {
+        if (XX.length < 10) return null;
+        if (100 !== XX[0] || 88 !== XX[1] || 32 !== XX[2] || 37 !== XX[3]) return null;
+        const RX = new cX.d(XX);
+        RX.skipBits(32), RX.skipBits(8);
+        const CX = RX.readBits(2),
+          fX = RX.readBits(1),
+          nX = 8 + 4 * fX,
+          AX = 16 + 4 * fX;
+        RX.skipBits(nX);
+        const oX = RX.readBits(AX) + 1,
+          iX = {
+            frameSize: oX,
             asset: null
           };
-        if (!ZJ.readBits(1)) return xJ;
-        const FJ = xZ[ZJ.readBits(2)],
-          hJ = 512 * (ZJ.readBits(3) + 1);
-        ZJ.readBits(1) && ZJ.skipBits(36);
-        const SJ = ZJ.readBits(3) + 1,
-          RJ = ZJ.readBits(3) + 1,
-          CJ = [];
-        for (let sJ = 0; sJ < SJ; sJ++) CJ.push(ZJ.readBits(cJ + 1));
-        for (const iJ of CJ) ZJ.skipBits(8 * (0, sJ.Ec)(iJ));
-        if (ZJ.readBits(1)) {
-          ZJ.skipBits(2);
-          const JJ = ZJ.readBits(2) + 1 << 2,
-            cJ = ZJ.readBits(2) + 1;
-          ZJ.skipBits(cJ * JJ)
+        if (!RX.readBits(1)) return iX;
+        const LX = iR[RX.readBits(2)],
+          dX = 512 * (RX.readBits(3) + 1);
+        RX.readBits(1) && RX.skipBits(36);
+        const hX = RX.readBits(3) + 1,
+          PX = RX.readBits(3) + 1,
+          GX = [];
+        for (let aX = 0; aX < hX; aX++) GX.push(RX.readBits(CX + 1));
+        for (const cX of GX) RX.skipBits(8 * (0, aX.Bc)(cX));
+        if (RX.readBits(1)) {
+          RX.skipBits(2);
+          const XX = RX.readBits(2) + 1 << 2,
+            CX = RX.readBits(2) + 1;
+          RX.skipBits(CX * XX)
         }
-        for (let sJ = 0; sJ < RJ; sJ++) ZJ.skipBits(WJ);
-        ZJ.skipBits(9), ZJ.skipBits(3), ZJ.readBits(1) && ZJ.skipBits(4), ZJ.readBits(1) && ZJ.skipBits(24), ZJ.readBits(1) && ZJ.skipBits(8 * (ZJ.readBits(10) + 1));
-        const tJ = ZJ.readBits(5) + 1,
-          gJ = FZ[ZJ.readBits(4)],
-          pJ = ZJ.readBits(8) + 1;
-        let qJ = 0;
-        if (ZJ.readBits(1) && (pJ > 2 && ZJ.skipBits(1), pJ > 6 && ZJ.skipBits(1), ZJ.readBits(1))) {
-          const JJ = ZJ.readBits(2) + 1 << 2;
-          qJ = ZJ.readBits(JJ)
+        for (let aX = 0; aX < PX; aX++) RX.skipBits(AX);
+        RX.skipBits(9), RX.skipBits(3), RX.readBits(1) && RX.skipBits(4), RX.readBits(1) && RX.skipBits(24), RX.readBits(1) && RX.skipBits(8 * (RX.readBits(10) + 1));
+        const NX = RX.readBits(5) + 1,
+          eX = LR[RX.readBits(4)],
+          bX = RX.readBits(8) + 1;
+        let QX = 0;
+        if (RX.readBits(1) && (bX > 2 && RX.skipBits(1), bX > 6 && RX.skipBits(1), RX.readBits(1))) {
+          const XX = RX.readBits(2) + 1 << 2;
+          QX = RX.readBits(XX)
         }
-        return 0 === FJ || ZJ.getBitsLeft() < 0 ? xJ : {
-          frameSize: PJ,
+        return 0 === LX || RX.getBitsLeft() < 0 ? iX : {
+          frameSize: oX,
           asset: {
-            sampleRate: gJ,
-            numberOfChannels: pJ,
-            sampleCount: Math.round(hJ * gJ / FJ),
-            channelLayout: qJ,
-            pcmResolution: tJ
+            sampleRate: eX,
+            numberOfChannels: bX,
+            sampleCount: Math.round(dX * eX / LX),
+            channelLayout: QX,
+            pcmResolution: NX
           }
         }
       },
-      CZ = JJ => {
-        const ZJ = new Uint8Array(20),
-          cJ = (0, sJ.md)(ZJ);
-        cJ.setUint32(0, JJ.sampleRate), cJ.setUint32(4, JJ.bitRate), cJ.setUint32(8, JJ.bitRate), ZJ[12] = JJ.pcmResolution;
-        const eJ = JJ.core && !JJ.hasExtensions ? 1 : 0,
-          nJ = new iJ.e(ZJ);
-        return nJ.seekToByte(13), nJ.writeBits(2, Math.max(iZ.indexOf(JJ.sampleCount), 0)), nJ.writeBits(5, eJ), nJ.writeBits(1, JJ.core?.lfePresent ? 1 : 0), nJ.writeBits(6, JJ.core?.amode ?? 0), nJ.writeBits(14, JJ.core ? JJ.core.frameSize - 1 : 0), nJ.writeBits(1, 0), nJ.writeBits(3, 0), nJ.writeBits(16, JJ.channelLayout), nJ.writeBits(1, 0), nJ.writeBits(1, 0), nJ.writeBits(1, 0), nJ.writeBits(5, 0), ZJ
+      GR = XX => {
+        const RX = new Uint8Array(20),
+          CX = (0, aX.qd)(RX);
+        CX.setUint32(0, XX.sampleRate), CX.setUint32(4, XX.bitRate), CX.setUint32(8, XX.bitRate), RX[12] = XX.pcmResolution;
+        const fX = XX.core && !XX.hasExtensions ? 1 : 0,
+          nX = new cX.d(RX);
+        return nX.seekToByte(13), nX.writeBits(2, Math.max(cR.indexOf(XX.sampleCount), 0)), nX.writeBits(5, fX), nX.writeBits(1, XX.core?.lfePresent ? 1 : 0), nX.writeBits(6, XX.core?.amode ?? 0), nX.writeBits(14, XX.core ? XX.core.frameSize - 1 : 0), nX.writeBits(1, 0), nX.writeBits(3, 0), nX.writeBits(16, XX.channelLayout), nX.writeBits(1, 0), nX.writeBits(1, 0), nX.writeBits(1, 0), nX.writeBits(5, 0), RX
       }
   },
-  41549: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      $: () => OJ,
-      C: () => jJ,
-      G: () => LJ,
-      H: () => wJ,
-      L: () => IJ,
-      O: () => zJ,
-      S: () => vJ,
-      U: () => aJ,
-      V: () => HJ,
-      Z: () => uJ,
-      c: () => xJ,
-      db: () => MJ,
-      e: () => iJ,
-      h: () => PJ,
-      l: () => bJ,
-      o: () => WJ,
-      r: () => FJ,
-      t: () => nJ,
-      u: () => SJ,
-      y: () => AJ
+  41551: (XX, RX, CX) => {
+    CX.d(RX, {
+      C: () => uX,
+      D: () => VX,
+      E: () => BX,
+      I: () => pX,
+      M: () => JX,
+      Q: () => vX,
+      U: () => KX,
+      Y: () => kX,
+      d: () => iX,
+      e: () => cX,
+      f: () => oX,
+      j: () => WX,
+      n: () => AX,
+      q: () => LX,
+      r: () => nX,
+      s: () => hX,
+      t: () => zX,
+      w: () => TX,
+      y: () => SX,
+      z: () => jX
     });
-    var eJ = cJ(41556),
-      sJ = cJ(41520);
-    const nJ = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
-      WJ = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
-      PJ = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
-      xJ = [...PJ, ...WJ],
-      FJ = ["webvtt"],
-      iJ = [{
+    var fX = CX(41557),
+      aX = CX(41516);
+    const nX = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      AX = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      oX = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      iX = [...oX, ...AX],
+      LX = ["webvtt"],
+      cX = [{
         maxMacroblocks: 99,
         maxBitrate: 64e3,
         maxDpbMbs: 396,
@@ -1904,7 +1904,7 @@ export const modules = {
         maxDpbMbs: 696320,
         level: 62
       }],
-      hJ = [{
+      dX = [{
         maxPictureSize: 36864,
         maxBitrate: 128e3,
         tier: "L",
@@ -2010,7 +2010,7 @@ export const modules = {
         tier: "H",
         level: 186
       }],
-      SJ = [{
+      hX = [{
         maxPictureSize: 36864,
         maxBitrate: 2e5,
         level: 10
@@ -2067,7 +2067,7 @@ export const modules = {
         maxBitrate: 48e7,
         level: 62
       }],
-      RJ = [{
+      PX = [{
         maxPictureSize: 147456,
         maxBitrate: 15e5,
         tier: "M",
@@ -2188,11 +2188,11 @@ export const modules = {
         tier: "H",
         level: 19
       }],
-      CJ = ".01.01.01.01.00",
-      tJ = ".0.110.01.01.01.0",
-      gJ = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
-      pJ = ["dtsc", "dtsh", "dtsl", "dtse"],
-      qJ = [{
+      GX = ".01.01.01.01.00",
+      NX = ".0.110.01.01.01.0",
+      eX = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      bX = ["dtsc", "dtsh", "dtsl", "dtse"],
+      QX = [{
         fourCc: "apco",
         bitrate: 45e6,
         alpha: !1
@@ -2217,451 +2217,451 @@ export const modules = {
         bitrate: 5e8,
         alpha: !0
       }],
-      jJ = (JJ, ZJ, cJ, eJ, nJ) => {
-        if ("avc" === JJ) {
-          const JJ = 100,
-            nJ = Math.ceil(ZJ / 16) * Math.ceil(cJ / 16),
-            WJ = iJ.find((JJ => nJ <= JJ.maxMacroblocks && eJ <= JJ.maxBitrate)) ?? (0, sJ.mc)(iJ),
-            PJ = WJ ? WJ.level : 0;
-          return `avc1.${JJ.toString(16).padStart(2,"0")}${"00"}${PJ.toString(16).padStart(2,"0")}`
+      TX = (XX, RX, CX, fX, nX) => {
+        if ("avc" === XX) {
+          const XX = 100,
+            nX = Math.ceil(RX / 16) * Math.ceil(CX / 16),
+            AX = cX.find((XX => nX <= XX.maxMacroblocks && fX <= XX.maxBitrate)) ?? (0, aX.dc)(cX),
+            oX = AX ? AX.level : 0;
+          return `avc1.${XX.toString(16).padStart(2,"0")}${"00"}${oX.toString(16).padStart(2,"0")}`
         }
-        if ("hevc" === JJ) {
-          const JJ = "",
-            nJ = 1,
-            WJ = "6",
-            PJ = ZJ * cJ,
-            xJ = hJ.find((JJ => PJ <= JJ.maxPictureSize && eJ <= JJ.maxBitrate)) ?? (0, sJ.mc)(hJ),
-            FJ = "B0";
-          return `hev1.${JJ}${nJ}.${WJ}.${xJ.tier}${xJ.level}.${FJ}`
+        if ("hevc" === XX) {
+          const XX = "",
+            nX = 1,
+            AX = "6",
+            oX = RX * CX,
+            iX = dX.find((XX => oX <= XX.maxPictureSize && fX <= XX.maxBitrate)) ?? (0, aX.dc)(dX),
+            LX = "B0";
+          return `hev1.${XX}${nX}.${AX}.${iX.tier}${iX.level}.${LX}`
         }
-        if ("vp8" === JJ) return "vp8";
-        if ("vp9" === JJ) {
-          const JJ = ZJ * cJ,
-            nJ = "08";
-          return `vp09.${"00"}.${(SJ.find((ZJ=>JJ<=ZJ.maxPictureSize&&eJ<=ZJ.maxBitrate))??(0,sJ.mc)(SJ)).level.toString().padStart(2,"0")}.${nJ}`
+        if ("vp8" === XX) return "vp8";
+        if ("vp9" === XX) {
+          const XX = RX * CX,
+            nX = "08";
+          return `vp09.${"00"}.${(hX.find((RX=>XX<=RX.maxPictureSize&&fX<=RX.maxBitrate))??(0,aX.dc)(hX)).level.toString().padStart(2,"0")}.${nX}`
         }
-        if ("av1" === JJ) {
-          const JJ = 0,
-            nJ = ZJ * cJ,
-            WJ = RJ.find((JJ => nJ <= JJ.maxPictureSize && eJ <= JJ.maxBitrate)) ?? (0, sJ.mc)(RJ),
-            PJ = "08";
-          return `av01.${JJ}.${WJ.level.toString().padStart(2,"0")}${WJ.tier}.${PJ}`
+        if ("av1" === XX) {
+          const XX = 0,
+            nX = RX * CX,
+            AX = PX.find((XX => nX <= XX.maxPictureSize && fX <= XX.maxBitrate)) ?? (0, aX.dc)(PX),
+            oX = "08";
+          return `av01.${XX}.${AX.level.toString().padStart(2,"0")}${AX.tier}.${oX}`
         }
-        if ("prores" === JJ) {
-          const JJ = 2073600,
-            sJ = Math.pow(ZJ * cJ / JJ, .95),
-            WJ = qJ.filter((JJ => JJ.alpha === nJ));
-          let PJ = WJ[0].fourCc,
-            xJ = 1 / 0;
+        if ("prores" === XX) {
+          const XX = 2073600,
+            aX = Math.pow(RX * CX / XX, .95),
+            AX = QX.filter((XX => XX.alpha === nX));
+          let oX = AX[0].fourCc,
+            iX = 1 / 0;
           for (const {
-              fourCc: ZJ,
-              bitrate: cJ
+              fourCc: RX,
+              bitrate: CX
             }
-            of WJ) {
-            const JJ = Math.abs(cJ * sJ - eJ);
-            JJ < xJ && (xJ = JJ, PJ = ZJ)
+            of AX) {
+            const XX = Math.abs(CX * aX - fX);
+            XX < iX && (iX = XX, oX = RX)
           }
-          return PJ
+          return oX
         }
-        throw (0, sJ.H)(JJ), new TypeError(`Unhandled codec '${String(JJ)}'.`)
+        throw (0, aX.J)(XX), new TypeError(`Unhandled codec '${String(XX)}'.`)
       },
-      IJ = JJ => {
-        const ZJ = JJ.split(".");
-        return [1, 1, Number(ZJ[1]), 2, 1, Number(ZJ[2]), 3, 1, Number(ZJ[3]), 4, 1, ZJ[4] ? Number(ZJ[4]) : 1]
+      uX = XX => {
+        const RX = XX.split(".");
+        return [1, 1, Number(RX[1]), 2, 1, Number(RX[2]), 3, 1, Number(RX[3]), 4, 1, RX[4] ? Number(RX[4]) : 1]
       },
-      wJ = JJ => {
-        const ZJ = JJ.split("."),
-          cJ = Number(ZJ[1]),
-          eJ = ZJ[2],
-          sJ = (cJ << 5) + Number(eJ.slice(0, -1)),
-          nJ = "H" === eJ.slice(-1) ? 1 : 0,
-          WJ = Number(ZJ[3]);
-        return [129, sJ, (nJ << 7) + ((8 === WJ ? 0 : 1) << 6) + ((12 === WJ ? 1 : 0) << 5) + ((ZJ[4] ? Number(ZJ[4]) : 0) << 4) + ((ZJ[5] ? Number(ZJ[5][0]) : 1) << 3) + ((ZJ[5] ? Number(ZJ[5][1]) : 1) << 2) + (ZJ[5] ? Number(ZJ[5][2]) : 0), 0]
+      jX = XX => {
+        const RX = XX.split("."),
+          CX = Number(RX[1]),
+          fX = RX[2],
+          aX = (CX << 5) + Number(fX.slice(0, -1)),
+          nX = "H" === fX.slice(-1) ? 1 : 0,
+          AX = Number(RX[3]);
+        return [129, aX, (nX << 7) + ((8 === AX ? 0 : 1) << 6) + ((12 === AX ? 1 : 0) << 5) + ((RX[4] ? Number(RX[4]) : 0) << 4) + ((RX[5] ? Number(RX[5][0]) : 1) << 3) + ((RX[5] ? Number(RX[5][1]) : 1) << 2) + (RX[5] ? Number(RX[5][2]) : 0), 0]
       },
-      LJ = JJ => {
+      SX = XX => {
         const {
-          codec: ZJ,
-          codecDescription: cJ,
-          colorSpace: nJ,
-          avcCodecInfo: WJ,
-          hevcCodecInfo: PJ,
-          vp9CodecInfo: xJ,
-          av1CodecInfo: FJ,
-          proresFormat: iJ
-        } = JJ;
-        if ("avc" === ZJ) {
-          if ((0, sJ.L)(null !== JJ.avcType), WJ) {
-            const ZJ = new Uint8Array([WJ.avcProfileIndication, WJ.profileCompatibility, WJ.avcLevelIndication]);
-            return `avc${JJ.avcType}.${(0,sJ.R)(ZJ)}`
+          codec: RX,
+          codecDescription: CX,
+          colorSpace: nX,
+          avcCodecInfo: AX,
+          hevcCodecInfo: oX,
+          vp9CodecInfo: iX,
+          av1CodecInfo: LX,
+          proresFormat: cX
+        } = XX;
+        if ("avc" === RX) {
+          if ((0, aX.M)(null !== XX.avcType), AX) {
+            const RX = new Uint8Array([AX.avcProfileIndication, AX.profileCompatibility, AX.avcLevelIndication]);
+            return `avc${XX.avcType}.${(0,aX.R)(RX)}`
           }
-          if (!cJ || cJ.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
-          return `avc${JJ.avcType}.${(0,sJ.R)(cJ.subarray(1,4))}`
+          if (!CX || CX.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${XX.avcType}.${(0,aX.R)(CX.subarray(1,4))}`
         }
-        if ("hevc" === ZJ) {
-          let JJ, ZJ, eJ, nJ, WJ, xJ;
-          if (PJ) JJ = PJ.generalProfileSpace, ZJ = PJ.generalProfileIdc, eJ = (0, sJ.Kc)(PJ.generalProfileCompatibilityFlags), nJ = PJ.generalTierFlag, WJ = PJ.generalLevelIdc, xJ = [...PJ.generalConstraintIndicatorFlags];
+        if ("hevc" === RX) {
+          let XX, RX, fX, nX, AX, iX;
+          if (oX) XX = oX.generalProfileSpace, RX = oX.generalProfileIdc, fX = (0, aX.Kc)(oX.generalProfileCompatibilityFlags), nX = oX.generalTierFlag, AX = oX.generalLevelIdc, iX = [...oX.generalConstraintIndicatorFlags];
           else {
-            if (!cJ || cJ.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
-            const PJ = (0, sJ.md)(cJ),
-              FJ = PJ.getUint8(1);
-            JJ = FJ >> 6 & 3, ZJ = 31 & FJ, eJ = (0, sJ.Kc)(PJ.getUint32(2)), nJ = FJ >> 5 & 1, WJ = PJ.getUint8(12), xJ = [];
-            for (let JJ = 0; JJ < 6; JJ++) xJ.push(PJ.getUint8(6 + JJ))
+            if (!CX || CX.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const oX = (0, aX.qd)(CX),
+              LX = oX.getUint8(1);
+            XX = LX >> 6 & 3, RX = 31 & LX, fX = (0, aX.Kc)(oX.getUint32(2)), nX = LX >> 5 & 1, AX = oX.getUint8(12), iX = [];
+            for (let XX = 0; XX < 6; XX++) iX.push(oX.getUint8(6 + XX))
           }
-          let FJ = "hev1.";
-          for (FJ += ["", "A", "B", "C"][JJ] + ZJ, FJ += ".", FJ += eJ.toString(16).toUpperCase(), FJ += ".", FJ += 0 === nJ ? "L" : "H", FJ += WJ; xJ.length > 0 && 0 === xJ[xJ.length - 1];) xJ.pop();
-          return xJ.length > 0 && (FJ += ".", FJ += xJ.map((JJ => JJ.toString(16).toUpperCase())).join(".")), FJ
+          let LX = "hev1.";
+          for (LX += ["", "A", "B", "C"][XX] + RX, LX += ".", LX += fX.toString(16).toUpperCase(), LX += ".", LX += 0 === nX ? "L" : "H", LX += AX; iX.length > 0 && 0 === iX[iX.length - 1];) iX.pop();
+          return iX.length > 0 && (LX += ".", LX += iX.map((XX => XX.toString(16).toUpperCase())).join(".")), LX
         }
-        if ("vp8" === ZJ) return "vp8";
-        if ("vp9" === ZJ) {
-          if (!xJ) {
-            const ZJ = JJ.width * JJ.height;
-            let cJ = (0, sJ.mc)(SJ).level;
-            for (const JJ of SJ)
-              if (ZJ <= JJ.maxPictureSize) {
-                cJ = JJ.level;
+        if ("vp8" === RX) return "vp8";
+        if ("vp9" === RX) {
+          if (!iX) {
+            const RX = XX.width * XX.height;
+            let CX = (0, aX.dc)(hX).level;
+            for (const XX of hX)
+              if (RX <= XX.maxPictureSize) {
+                CX = XX.level;
                 break
-              } return `vp09.00.${cJ.toString().padStart(2,"0")}.08`
+              } return `vp09.00.${CX.toString().padStart(2,"0")}.08`
           }
-          let ZJ = `vp09.${xJ.profile.toString().padStart(2,"0")}.${xJ.level.toString().padStart(2,"0")}.${xJ.bitDepth.toString().padStart(2,"0")}.${xJ.chromaSubsampling.toString().padStart(2,"0")}`;
-          return ZJ += `.${xJ.colourPrimaries.toString().padStart(2,"0")}.${xJ.transferCharacteristics.toString().padStart(2,"0")}.${xJ.matrixCoefficients.toString().padStart(2,"0")}.${xJ.videoFullRangeFlag.toString().padStart(2,"0")}`, ZJ.endsWith(CJ) && (ZJ = ZJ.slice(0, -15)), ZJ
+          let RX = `vp09.${iX.profile.toString().padStart(2,"0")}.${iX.level.toString().padStart(2,"0")}.${iX.bitDepth.toString().padStart(2,"0")}.${iX.chromaSubsampling.toString().padStart(2,"0")}`;
+          return RX += `.${iX.colourPrimaries.toString().padStart(2,"0")}.${iX.transferCharacteristics.toString().padStart(2,"0")}.${iX.matrixCoefficients.toString().padStart(2,"0")}.${iX.videoFullRangeFlag.toString().padStart(2,"0")}`, RX.endsWith(GX) && (RX = RX.slice(0, -15)), RX
         }
-        if ("av1" === ZJ) {
-          if (!FJ) {
-            const ZJ = JJ.width * JJ.height;
-            let cJ = (0, sJ.mc)(SJ).level;
-            for (const JJ of SJ)
-              if (ZJ <= JJ.maxPictureSize) {
-                cJ = JJ.level;
+        if ("av1" === RX) {
+          if (!LX) {
+            const RX = XX.width * XX.height;
+            let CX = (0, aX.dc)(hX).level;
+            for (const XX of hX)
+              if (RX <= XX.maxPictureSize) {
+                CX = XX.level;
                 break
-              } return `av01.0.${cJ.toString().padStart(2,"0")}M.08`
+              } return `av01.0.${CX.toString().padStart(2,"0")}M.08`
           }
-          const ZJ = FJ.profile,
-            cJ = FJ.level.toString().padStart(2, "0"),
-            WJ = FJ.tier ? "H" : "M",
-            PJ = FJ.bitDepth.toString().padStart(2, "0"),
-            xJ = FJ.monochrome ? "1" : "0",
-            iJ = 100 * FJ.chromaSubsamplingX + 10 * FJ.chromaSubsamplingY + 1 * (FJ.chromaSubsamplingX && FJ.chromaSubsamplingY ? FJ.chromaSamplePosition : 0);
-          let hJ, RJ, CJ, gJ;
-          (0, eJ.r)(FJ) ? (hJ = FJ.colourPrimaries, RJ = FJ.transferCharacteristics, CJ = FJ.matrixCoefficients, gJ = FJ.videoFullRangeFlag) : (hJ = nJ?.primaries ? sJ.f[nJ.primaries] : 1, RJ = nJ?.transfer ? sJ.x[nJ.transfer] : 1, CJ = nJ?.matrix ? sJ.p[nJ.matrix] : 1, gJ = nJ?.fullRange ? 1 : 0);
-          let pJ = `av01.${ZJ}.${cJ}${WJ}.${PJ}`;
-          return pJ += `.${xJ}.${iJ.toString().padStart(3,"0")}`, pJ += `.${hJ.toString().padStart(2,"0")}`, pJ += `.${RJ.toString().padStart(2,"0")}`, pJ += `.${CJ.toString().padStart(2,"0")}`, pJ += `.${gJ}`, pJ.endsWith(tJ) && (pJ = pJ.slice(0, -17)), pJ
+          const RX = LX.profile,
+            CX = LX.level.toString().padStart(2, "0"),
+            AX = LX.tier ? "H" : "M",
+            oX = LX.bitDepth.toString().padStart(2, "0"),
+            iX = LX.monochrome ? "1" : "0",
+            cX = 100 * LX.chromaSubsamplingX + 10 * LX.chromaSubsamplingY + 1 * (LX.chromaSubsamplingX && LX.chromaSubsamplingY ? LX.chromaSamplePosition : 0);
+          let dX, PX, GX, eX;
+          (0, fX.r)(LX) ? (dX = LX.colourPrimaries, PX = LX.transferCharacteristics, GX = LX.matrixCoefficients, eX = LX.videoFullRangeFlag) : (dX = nX?.primaries ? aX.e[nX.primaries] : 1, PX = nX?.transfer ? aX.x[nX.transfer] : 1, GX = nX?.matrix ? aX.p[nX.matrix] : 1, eX = nX?.fullRange ? 1 : 0);
+          let bX = `av01.${RX}.${CX}${AX}.${oX}`;
+          return bX += `.${iX}.${cX.toString().padStart(3,"0")}`, bX += `.${dX.toString().padStart(2,"0")}`, bX += `.${PX.toString().padStart(2,"0")}`, bX += `.${GX.toString().padStart(2,"0")}`, bX += `.${eX}`, bX.endsWith(NX) && (bX = bX.slice(0, -17)), bX
         }
-        if ("prores" === ZJ) return iJ ?? "apch";
-        throw null !== ZJ && (0, sJ.H)(ZJ), new TypeError(`Unhandled codec '${ZJ}'.`)
+        if ("prores" === RX) return cX ?? "apch";
+        throw null !== RX && (0, aX.J)(RX), new TypeError(`Unhandled codec '${RX}'.`)
       },
-      AJ = (JJ, ZJ, cJ) => {
-        if ("aac" === JJ) return ZJ >= 2 && cJ <= 24e3 ? "mp4a.40.29" : cJ <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
-        if ("mp3" === JJ) return "mp3";
-        if ("opus" === JJ) return "opus";
-        if ("vorbis" === JJ) return "vorbis";
-        if ("flac" === JJ) return "flac";
-        if ("ac3" === JJ) return "ac-3";
-        if ("eac3" === JJ) return "ec-3";
-        if ("dts" === JJ) return "dtsc";
-        if (WJ.includes(JJ)) return JJ;
-        throw new TypeError(`Unhandled codec '${JJ}'.`)
+      zX = (XX, RX, CX) => {
+        if ("aac" === XX) return RX >= 2 && CX <= 24e3 ? "mp4a.40.29" : CX <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === XX) return "mp3";
+        if ("opus" === XX) return "opus";
+        if ("vorbis" === XX) return "vorbis";
+        if ("flac" === XX) return "flac";
+        if ("ac3" === XX) return "ac-3";
+        if ("eac3" === XX) return "ec-3";
+        if ("dts" === XX) return "dtsc";
+        if (AX.includes(XX)) return XX;
+        throw new TypeError(`Unhandled codec '${XX}'.`)
       },
-      bJ = 48e3,
-      EJ = /^pcm-([usf])(\d+)(be)?$/,
-      HJ = JJ => {
-        if ((0, sJ.L)(WJ.includes(JJ)), "ulaw" === JJ) return {
+      WX = 48e3,
+      ZX = /^pcm-([usf])(\d+)(be)?$/,
+      JX = XX => {
+        if ((0, aX.M)(AX.includes(XX)), "ulaw" === XX) return {
           dataType: "ulaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 255
         };
-        if ("alaw" === JJ) return {
+        if ("alaw" === XX) return {
           dataType: "alaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 213
         };
-        const ZJ = EJ.exec(JJ);
-        let cJ;
-        (0, sJ.L)(ZJ), cJ = "u" === ZJ[1] ? "unsigned" : "s" === ZJ[1] ? "signed" : "float";
+        const RX = ZX.exec(XX);
+        let CX;
+        (0, aX.M)(RX), CX = "u" === RX[1] ? "unsigned" : "s" === RX[1] ? "signed" : "float";
         return {
-          dataType: cJ,
-          sampleSize: Number(ZJ[2]) / 8,
-          littleEndian: "be" !== ZJ[3],
-          silentValue: "pcm-u8" === JJ ? 128 : 0
+          dataType: CX,
+          sampleSize: Number(RX[2]) / 8,
+          littleEndian: "be" !== RX[3],
+          silentValue: "pcm-u8" === XX ? 128 : 0
         }
       },
-      aJ = JJ => JJ.startsWith("avc1") || JJ.startsWith("avc3") ? "avc" : JJ.startsWith("hev1") || JJ.startsWith("hvc1") ? "hevc" : "vp8" === JJ ? "vp8" : JJ.startsWith("vp09") ? "vp9" : JJ.startsWith("av01") ? "av1" : gJ.includes(JJ) ? "prores" : "mp3" === JJ || "mp4a.69" === JJ || "mp4a.6B" === JJ || "mp4a.6b" === JJ || "mp4a.40.34" === JJ ? "mp3" : JJ.startsWith("mp4a.40.") || "mp4a.67" === JJ ? "aac" : "opus" === JJ || "Opus" === JJ ? "opus" : "vorbis" === JJ ? "vorbis" : "flac" === JJ ? "flac" : "ac-3" === JJ || "ac3" === JJ ? "ac3" : "ec-3" === JJ || "eac3" === JJ ? "eac3" : pJ.includes(JJ) ? "dts" : "ulaw" === JJ ? "ulaw" : "alaw" === JJ ? "alaw" : EJ.test(JJ) ? JJ : "webvtt" === JJ ? "webvtt" : null,
-      vJ = JJ => "avc" === JJ ? {
+      pX = XX => XX.startsWith("avc1") || XX.startsWith("avc3") ? "avc" : XX.startsWith("hev1") || XX.startsWith("hvc1") ? "hevc" : "vp8" === XX ? "vp8" : XX.startsWith("vp09") ? "vp9" : XX.startsWith("av01") ? "av1" : eX.includes(XX) ? "prores" : "mp3" === XX || "mp4a.69" === XX || "mp4a.6B" === XX || "mp4a.6b" === XX || "mp4a.40.34" === XX ? "mp3" : XX.startsWith("mp4a.40.") || "mp4a.67" === XX ? "aac" : "opus" === XX || "Opus" === XX ? "opus" : "vorbis" === XX ? "vorbis" : "flac" === XX ? "flac" : "ac-3" === XX || "ac3" === XX ? "ac3" : "ec-3" === XX || "eac3" === XX ? "eac3" : bX.includes(XX) ? "dts" : "ulaw" === XX ? "ulaw" : "alaw" === XX ? "alaw" : ZX.test(XX) ? XX : "webvtt" === XX ? "webvtt" : null,
+      BX = XX => "avc" === XX ? {
         avc: {
           format: "avc"
         }
-      } : "hevc" === JJ ? {
+      } : "hevc" === XX ? {
         hevc: {
           format: "hevc"
         }
       } : {},
-      zJ = JJ => "aac" === JJ ? {
+      VX = XX => "aac" === XX ? {
         aac: {
           format: "aac"
         }
-      } : "opus" === JJ ? {
+      } : "opus" === XX ? {
         opus: {
           format: "opus"
         }
       } : {},
-      QJ = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...gJ],
-      VJ = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
-      GJ = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
-      kJ = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
-      dJ = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
-      MJ = (JJ, ZJ) => {
-        if (!JJ) throw new TypeError("Video chunk metadata must be provided.");
-        if ("object" !== typeof JJ) throw new TypeError("Video chunk metadata must be an object.");
-        if (!JJ.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof JJ.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof JJ.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
-        if (!QJ.some((ZJ => JJ.decoderConfig.codec.startsWith(ZJ)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(JJ.decoderConfig.codedWidth) || JJ.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
-        if (!Number.isInteger(JJ.decoderConfig.codedHeight) || JJ.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
-        if (void 0 !== JJ.decoderConfig.displayAspectWidth && (!Number.isInteger(JJ.decoderConfig.displayAspectWidth) || JJ.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
-        if (void 0 !== JJ.decoderConfig.displayAspectHeight && (!Number.isInteger(JJ.decoderConfig.displayAspectHeight) || JJ.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
-        if (void 0 !== JJ.decoderConfig.displayAspectWidth !== (void 0 !== JJ.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
-        if (void 0 !== JJ.decoderConfig.description && !(0, sJ.Cb)(JJ.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (void 0 !== JJ.decoderConfig.colorSpace) {
+      MX = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...eX],
+      UX = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      FX = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      xX = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      yX = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      kX = (XX, RX) => {
+        if (!XX) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof XX) throw new TypeError("Video chunk metadata must be an object.");
+        if (!XX.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof XX.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof XX.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!MX.some((RX => XX.decoderConfig.codec.startsWith(RX)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(XX.decoderConfig.codedWidth) || XX.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(XX.decoderConfig.codedHeight) || XX.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== XX.decoderConfig.displayAspectWidth && (!Number.isInteger(XX.decoderConfig.displayAspectWidth) || XX.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== XX.decoderConfig.displayAspectHeight && (!Number.isInteger(XX.decoderConfig.displayAspectHeight) || XX.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== XX.decoderConfig.displayAspectWidth !== (void 0 !== XX.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== XX.decoderConfig.description && !(0, aX.wb)(XX.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== XX.decoderConfig.colorSpace) {
           const {
-            colorSpace: ZJ
-          } = JJ.decoderConfig;
-          if ("object" !== typeof ZJ) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
-          const cJ = Object.keys(sJ.f);
-          if (null != ZJ.primaries && !cJ.includes(ZJ.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${cJ.join(", ")}.`);
-          const eJ = Object.keys(sJ.x);
-          if (null != ZJ.transfer && !eJ.includes(ZJ.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${eJ.join(", ")}.`);
-          const nJ = Object.keys(sJ.p);
-          if (null != ZJ.matrix && !nJ.includes(ZJ.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${nJ.join(", ")}.`);
-          if (null != ZJ.fullRange && "boolean" !== typeof ZJ.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+            colorSpace: RX
+          } = XX.decoderConfig;
+          if ("object" !== typeof RX) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const CX = Object.keys(aX.e);
+          if (null != RX.primaries && !CX.includes(RX.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${CX.join(", ")}.`);
+          const fX = Object.keys(aX.x);
+          if (null != RX.transfer && !fX.includes(RX.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${fX.join(", ")}.`);
+          const nX = Object.keys(aX.p);
+          if (null != RX.matrix && !nX.includes(RX.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${nX.join(", ")}.`);
+          if (null != RX.fullRange && "boolean" !== typeof RX.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
         }
-        if (JJ.decoderConfig.codec.startsWith("avc1") || JJ.decoderConfig.codec.startsWith("avc3")) {
-          if (!VJ.test(JJ.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
-        } else if (JJ.decoderConfig.codec.startsWith("hev1") || JJ.decoderConfig.codec.startsWith("hvc1")) {
-          if (!GJ.test(JJ.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
-        } else if (JJ.decoderConfig.codec.startsWith("vp8")) {
-          if ("vp8" !== JJ.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
-        } else if (JJ.decoderConfig.codec.startsWith("vp09")) {
-          if (!kJ.test(JJ.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
-        } else if (JJ.decoderConfig.codec.startsWith("av01")) {
-          if (!dJ.test(JJ.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
-        } else if (gJ.some((ZJ => JJ.decoderConfig.codec.startsWith(ZJ))) && !gJ.some((ZJ => JJ.decoderConfig.codec === ZJ))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${gJ.join(", ")}.`);
-        if (null !== ZJ && aJ(JJ.decoderConfig.codec) !== ZJ) throw new TypeError(`Video chunk metadata decoder configuration codec string '${JJ.decoderConfig.codec}' does not fit to the track codec '${ZJ}'.`)
+        if (XX.decoderConfig.codec.startsWith("avc1") || XX.decoderConfig.codec.startsWith("avc3")) {
+          if (!UX.test(XX.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (XX.decoderConfig.codec.startsWith("hev1") || XX.decoderConfig.codec.startsWith("hvc1")) {
+          if (!FX.test(XX.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (XX.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== XX.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (XX.decoderConfig.codec.startsWith("vp09")) {
+          if (!xX.test(XX.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (XX.decoderConfig.codec.startsWith("av01")) {
+          if (!yX.test(XX.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (eX.some((RX => XX.decoderConfig.codec.startsWith(RX))) && !eX.some((RX => XX.decoderConfig.codec === RX))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${eX.join(", ")}.`);
+        if (null !== RX && pX(XX.decoderConfig.codec) !== RX) throw new TypeError(`Video chunk metadata decoder configuration codec string '${XX.decoderConfig.codec}' does not fit to the track codec '${RX}'.`)
       },
-      YJ = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
-      uJ = (JJ, ZJ) => {
-        if (!JJ) throw new TypeError("Audio chunk metadata must be provided.");
-        if ("object" !== typeof JJ) throw new TypeError("Audio chunk metadata must be an object.");
-        if (!JJ.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof JJ.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof JJ.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
-        if (!YJ.some((ZJ => JJ.decoderConfig.codec.startsWith(ZJ)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(JJ.decoderConfig.sampleRate) || JJ.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
-        if (!Number.isInteger(JJ.decoderConfig.numberOfChannels) || JJ.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
-        if (void 0 !== JJ.decoderConfig.description && !(0, sJ.Cb)(JJ.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (JJ.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== JJ.decoderConfig.codec && "mp4a.6B" !== JJ.decoderConfig.codec && "mp4a.6b" !== JJ.decoderConfig.codec) {
-          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(JJ.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
-        } else if (JJ.decoderConfig.codec.startsWith("mp3") || JJ.decoderConfig.codec.startsWith("mp4a")) {
-          if ("mp3" !== JJ.decoderConfig.codec && "mp4a.69" !== JJ.decoderConfig.codec && "mp4a.6B" !== JJ.decoderConfig.codec && "mp4a.6b" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
-        } else if (JJ.decoderConfig.codec.startsWith("opus")) {
-          if ("opus" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
-          if (JJ.decoderConfig.description && JJ.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
-        } else if (JJ.decoderConfig.codec.startsWith("vorbis")) {
-          if ("vorbis" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
-          if (!JJ.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
-        } else if (JJ.decoderConfig.codec.startsWith("flac")) {
-          if ("flac" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
-          const ZJ = 42;
-          if (!JJ.decoderConfig.description || JJ.decoderConfig.description.byteLength < ZJ) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
-        } else if (JJ.decoderConfig.codec.startsWith("ac-3") || JJ.decoderConfig.codec.startsWith("ac3")) {
-          if ("ac-3" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
-        } else if (JJ.decoderConfig.codec.startsWith("ec-3") || JJ.decoderConfig.codec.startsWith("eac3")) {
-          if ("ec-3" !== JJ.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
-        } else if (JJ.decoderConfig.codec.startsWith("dts")) {
-          if (!pJ.includes(JJ.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${pJ.join(", ")}.`)
-        } else if ((JJ.decoderConfig.codec.startsWith("pcm") || JJ.decoderConfig.codec.startsWith("ulaw") || JJ.decoderConfig.codec.startsWith("alaw")) && !WJ.includes(JJ.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${WJ.join(", ")}).`);
-        if (null !== ZJ && aJ(JJ.decoderConfig.codec) !== ZJ) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${JJ.decoderConfig.codec}' does not fit to the track codec '${ZJ}'.`)
+      mX = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      vX = (XX, RX) => {
+        if (!XX) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof XX) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!XX.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof XX.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof XX.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!mX.some((RX => XX.decoderConfig.codec.startsWith(RX)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(XX.decoderConfig.sampleRate) || XX.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(XX.decoderConfig.numberOfChannels) || XX.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== XX.decoderConfig.description && !(0, aX.wb)(XX.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (XX.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== XX.decoderConfig.codec && "mp4a.6B" !== XX.decoderConfig.codec && "mp4a.6b" !== XX.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(XX.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (XX.decoderConfig.codec.startsWith("mp3") || XX.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== XX.decoderConfig.codec && "mp4a.69" !== XX.decoderConfig.codec && "mp4a.6B" !== XX.decoderConfig.codec && "mp4a.6b" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (XX.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (XX.decoderConfig.description && XX.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (XX.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!XX.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (XX.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const RX = 42;
+          if (!XX.decoderConfig.description || XX.decoderConfig.description.byteLength < RX) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (XX.decoderConfig.codec.startsWith("ac-3") || XX.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (XX.decoderConfig.codec.startsWith("ec-3") || XX.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== XX.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (XX.decoderConfig.codec.startsWith("dts")) {
+          if (!bX.includes(XX.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${bX.join(", ")}.`)
+        } else if ((XX.decoderConfig.codec.startsWith("pcm") || XX.decoderConfig.codec.startsWith("ulaw") || XX.decoderConfig.codec.startsWith("alaw")) && !AX.includes(XX.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${AX.join(", ")}).`);
+        if (null !== RX && pX(XX.decoderConfig.codec) !== RX) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${XX.decoderConfig.codec}' does not fit to the track codec '${RX}'.`)
       },
-      OJ = JJ => {
-        if (!JJ) throw new TypeError("Subtitle metadata must be provided.");
-        if ("object" !== typeof JJ) throw new TypeError("Subtitle metadata must be an object.");
-        if (!JJ.config) throw new TypeError("Subtitle metadata must include a config object.");
-        if ("object" !== typeof JJ.config) throw new TypeError("Subtitle metadata config must be an object.");
-        if ("string" !== typeof JJ.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      KX = XX => {
+        if (!XX) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof XX) throw new TypeError("Subtitle metadata must be an object.");
+        if (!XX.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof XX.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof XX.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
       }
   },
-  41604: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => SJ,
-      h: () => hJ,
-      k: () => pJ,
-      o: () => xJ,
-      q: () => qJ,
-      t: () => FJ,
-      x: () => WJ
+  41606: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => hX,
+      e: () => dX,
+      f: () => bX,
+      j: () => iX,
+      l: () => QX,
+      n: () => LX,
+      p: () => AX
     });
-    var eJ = cJ(41549),
-      sJ = cJ(41520),
-      nJ = cJ(41610);
+    var fX = CX(41551),
+      aX = CX(41516),
+      nX = CX(41610);
     new Map, new Map;
-    const WJ = JJ => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("Encoding config must be an object.");
-        if (!eJ.t.includes(JJ.codec)) throw new TypeError(`Invalid video codec '${JJ.codec}'. Must be one of: ${eJ.t.join(", ")}.`);
-        const ZJ = JJ.bitrate;
-        if (void 0 === JJ.quality && void 0 === ZJ) throw new TypeError("config.quality must be provided.");
-        if (void 0 !== JJ.quality && void 0 !== ZJ) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== JJ.quality && !(JJ.quality instanceof SJ)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== ZJ && !(ZJ instanceof SJ) && (!Number.isInteger(ZJ) || ZJ <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== JJ.keyFrameInterval && (!Number.isFinite(JJ.keyFrameInterval) || JJ.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
-        if (void 0 !== JJ.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(JJ.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
-        if (void 0 !== JJ.transform) {
-          if ("object" !== typeof JJ.transform || !JJ.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== JJ.transform.width && (!Number.isInteger(JJ.transform.width) || JJ.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
-          if (void 0 !== JJ.transform.height && (!Number.isInteger(JJ.transform.height) || JJ.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
-          if (void 0 !== JJ.transform.fit && !["fill", "contain", "cover"].includes(JJ.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
-          if (void 0 !== JJ.transform.width && void 0 !== JJ.transform.height && void 0 === JJ.transform.fit && !["fill", "contain", "cover"].includes(JJ.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
-          if (void 0 !== JJ.transform.fit && ["fill", "contain", "cover"].includes(JJ.sizeChangeBehavior) && JJ.transform.fit !== JJ.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
-          if (void 0 !== JJ.transform.rotate && ![0, 90, 180, 270].includes(JJ.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
-          if (void 0 !== JJ.transform.flip && "boolean" !== typeof JJ.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
-          if (void 0 !== JJ.transform.crop && (0, nJ.m)(JJ.transform.crop, "config.transform."), void 0 !== JJ.transform.process && "function" !== typeof JJ.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
-          if (void 0 !== JJ.transform.frameRate && (!Number.isFinite(JJ.transform.frameRate) || JJ.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
-          if (void 0 !== JJ.transform.force && "boolean" !== typeof JJ.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+    const AX = XX => {
+        if (!XX || "object" !== typeof XX) throw new TypeError("Encoding config must be an object.");
+        if (!fX.r.includes(XX.codec)) throw new TypeError(`Invalid video codec '${XX.codec}'. Must be one of: ${fX.r.join(", ")}.`);
+        const RX = XX.bitrate;
+        if (void 0 === XX.quality && void 0 === RX) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== XX.quality && void 0 !== RX) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== XX.quality && !(XX.quality instanceof hX)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== RX && !(RX instanceof hX) && (!Number.isInteger(RX) || RX <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== XX.keyFrameInterval && (!Number.isFinite(XX.keyFrameInterval) || XX.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== XX.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(XX.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== XX.transform) {
+          if ("object" !== typeof XX.transform || !XX.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== XX.transform.width && (!Number.isInteger(XX.transform.width) || XX.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== XX.transform.height && (!Number.isInteger(XX.transform.height) || XX.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== XX.transform.fit && !["fill", "contain", "cover"].includes(XX.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== XX.transform.width && void 0 !== XX.transform.height && void 0 === XX.transform.fit && !["fill", "contain", "cover"].includes(XX.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== XX.transform.fit && ["fill", "contain", "cover"].includes(XX.sizeChangeBehavior) && XX.transform.fit !== XX.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== XX.transform.rotate && ![0, 90, 180, 270].includes(XX.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== XX.transform.flip && "boolean" !== typeof XX.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== XX.transform.crop && (0, nX.l)(XX.transform.crop, "config.transform."), void 0 !== XX.transform.process && "function" !== typeof XX.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== XX.transform.frameRate && (!Number.isFinite(XX.transform.frameRate) || XX.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== XX.transform.force && "boolean" !== typeof XX.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
         }
-        if (void 0 !== JJ.onEncodedPacket && "function" !== typeof JJ.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== JJ.onEncoderConfig && "function" !== typeof JJ.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== JJ.onEncodedSample && "function" !== typeof JJ.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        PJ(JJ.codec, JJ)
+        if (void 0 !== XX.onEncodedPacket && "function" !== typeof XX.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== XX.onEncoderConfig && "function" !== typeof XX.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== XX.onEncodedSample && "function" !== typeof XX.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        oX(XX.codec, XX)
       },
-      PJ = (JJ, ZJ) => {
-        if (!ZJ || "object" !== typeof ZJ) throw new TypeError("Encoding options must be an object.");
-        if (void 0 !== ZJ.alpha && !["discard", "keep"].includes(ZJ.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
-        const cJ = ZJ.bitrateMode;
-        if (void 0 !== cJ && !["constant", "variable"].includes(cJ)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== ZJ.latencyMode && !["quality", "realtime"].includes(ZJ.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
-        if (void 0 !== ZJ.fullCodecString && "string" !== typeof ZJ.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== ZJ.fullCodecString && (0, eJ.U)(ZJ.fullCodecString) !== JJ) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${JJ}).`);
-        if (void 0 !== ZJ.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(ZJ.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
-        if (void 0 !== ZJ.scalabilityMode && "string" !== typeof ZJ.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
-        if (void 0 !== ZJ.contentHint && "string" !== typeof ZJ.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      oX = (XX, RX) => {
+        if (!RX || "object" !== typeof RX) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== RX.alpha && !["discard", "keep"].includes(RX.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const CX = RX.bitrateMode;
+        if (void 0 !== CX && !["constant", "variable"].includes(CX)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== RX.latencyMode && !["quality", "realtime"].includes(RX.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== RX.fullCodecString && "string" !== typeof RX.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== RX.fullCodecString && (0, fX.I)(RX.fullCodecString) !== XX) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${XX}).`);
+        if (void 0 !== RX.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(RX.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== RX.scalabilityMode && "string" !== typeof RX.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== RX.contentHint && "string" !== typeof RX.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
       },
-      xJ = JJ => {
-        const ZJ = JJ.bitrateMode,
-          cJ = JJ.quality._toVideoRateControl(JJ.codec, JJ.width, JJ.height, ZJ),
-          nJ = (ZJ, cJ, sJ) => ({
-            codec: JJ.fullCodecString ?? (0, eJ.C)(JJ.codec, JJ.width, JJ.height, sJ, "keep" === JJ.alpha),
-            width: JJ.width,
-            height: JJ.height,
-            displayWidth: JJ.squarePixelWidth,
-            displayHeight: JJ.squarePixelHeight,
-            bitrate: ZJ,
-            bitrateMode: cJ,
-            alpha: JJ.alpha ?? "discard",
-            framerate: JJ.framerate,
-            latencyMode: JJ.latencyMode,
-            hardwareAcceleration: JJ.hardwareAcceleration,
-            scalabilityMode: JJ.scalabilityMode,
-            contentHint: JJ.contentHint,
-            ...(0, eJ.S)(JJ.codec)
+      iX = XX => {
+        const RX = XX.bitrateMode,
+          CX = XX.quality._toVideoRateControl(XX.codec, XX.width, XX.height, RX),
+          nX = (RX, CX, aX) => ({
+            codec: XX.fullCodecString ?? (0, fX.w)(XX.codec, XX.width, XX.height, aX, "keep" === XX.alpha),
+            width: XX.width,
+            height: XX.height,
+            displayWidth: XX.squarePixelWidth,
+            displayHeight: XX.squarePixelHeight,
+            bitrate: RX,
+            bitrateMode: CX,
+            alpha: XX.alpha ?? "discard",
+            framerate: XX.framerate,
+            latencyMode: XX.latencyMode,
+            hardwareAcceleration: XX.hardwareAcceleration,
+            scalabilityMode: XX.scalabilityMode,
+            contentHint: XX.contentHint,
+            ...(0, fX.E)(XX.codec)
           }),
-          WJ = [];
-        return null !== cJ.quantizer && WJ.push({
-          config: nJ(void 0, "quantizer", cJ.bitrate),
-          quantizer: cJ.quantizer
-        }), "quantizer" !== cJ.bitrateMode && WJ.push({
-          config: nJ(cJ.bitrate, cJ.bitrateMode, cJ.bitrate),
+          AX = [];
+        return null !== CX.quantizer && AX.push({
+          config: nX(void 0, "quantizer", CX.bitrate),
+          quantizer: CX.quantizer
+        }), "quantizer" !== CX.bitrateMode && AX.push({
+          config: nX(CX.bitrate, CX.bitrateMode, CX.bitrate),
           quantizer: null
-        }), (0, sJ.L)(WJ.length > 0), WJ
+        }), (0, aX.M)(AX.length > 0), AX
       },
-      FJ = JJ => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("Encoding config must be an object.");
-        if (!eJ.c.includes(JJ.codec)) throw new TypeError(`Invalid audio codec '${JJ.codec}'. Must be one of: ${eJ.c.join(", ")}.`);
-        const ZJ = JJ.bitrate;
-        if (void 0 === JJ.quality && void 0 === ZJ && !eJ.o.includes(JJ.codec) && "flac" !== JJ.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
-        if (void 0 !== JJ.quality && void 0 !== ZJ) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== JJ.quality && !(JJ.quality instanceof SJ)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== ZJ && !(ZJ instanceof SJ) && (!Number.isInteger(ZJ) || ZJ <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== JJ.transform) {
-          if ("object" !== typeof JJ.transform || !JJ.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== JJ.transform.numberOfChannels && (!Number.isInteger(JJ.transform.numberOfChannels) || JJ.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
-          if (void 0 !== JJ.transform.sampleRate && (!Number.isInteger(JJ.transform.sampleRate) || JJ.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
-          if (void 0 !== JJ.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(JJ.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
-          if (void 0 !== JJ.transform.process && "function" !== typeof JJ.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+      LX = XX => {
+        if (!XX || "object" !== typeof XX) throw new TypeError("Encoding config must be an object.");
+        if (!fX.d.includes(XX.codec)) throw new TypeError(`Invalid audio codec '${XX.codec}'. Must be one of: ${fX.d.join(", ")}.`);
+        const RX = XX.bitrate;
+        if (void 0 === XX.quality && void 0 === RX && !fX.n.includes(XX.codec) && "flac" !== XX.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== XX.quality && void 0 !== RX) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== XX.quality && !(XX.quality instanceof hX)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== RX && !(RX instanceof hX) && (!Number.isInteger(RX) || RX <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== XX.transform) {
+          if ("object" !== typeof XX.transform || !XX.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== XX.transform.numberOfChannels && (!Number.isInteger(XX.transform.numberOfChannels) || XX.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== XX.transform.sampleRate && (!Number.isInteger(XX.transform.sampleRate) || XX.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== XX.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(XX.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== XX.transform.process && "function" !== typeof XX.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
         }
-        if (void 0 !== JJ.onEncodedPacket && "function" !== typeof JJ.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== JJ.onEncoderConfig && "function" !== typeof JJ.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== JJ.onEncodedSample && "function" !== typeof JJ.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        iJ(JJ.codec, JJ)
+        if (void 0 !== XX.onEncodedPacket && "function" !== typeof XX.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== XX.onEncoderConfig && "function" !== typeof XX.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== XX.onEncodedSample && "function" !== typeof XX.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        cX(XX.codec, XX)
       },
-      iJ = (JJ, ZJ) => {
-        if (!ZJ || "object" !== typeof ZJ) throw new TypeError("Encoding options must be an object.");
-        const cJ = ZJ.bitrateMode;
-        if (void 0 !== cJ && !["constant", "variable"].includes(cJ)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== ZJ.fullCodecString && "string" !== typeof ZJ.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== ZJ.fullCodecString && (0, eJ.U)(ZJ.fullCodecString) !== JJ) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${JJ}).`)
+      cX = (XX, RX) => {
+        if (!RX || "object" !== typeof RX) throw new TypeError("Encoding options must be an object.");
+        const CX = RX.bitrateMode;
+        if (void 0 !== CX && !["constant", "variable"].includes(CX)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== RX.fullCodecString && "string" !== typeof RX.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== RX.fullCodecString && (0, fX.I)(RX.fullCodecString) !== XX) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${XX}).`)
       },
-      hJ = JJ => {
-        const ZJ = JJ.bitrateMode;
+      dX = XX => {
+        const RX = XX.bitrateMode;
         return {
-          codec: JJ.fullCodecString ?? (0, eJ.y)(JJ.codec, JJ.numberOfChannels, JJ.sampleRate),
-          numberOfChannels: JJ.numberOfChannels,
-          sampleRate: JJ.sampleRate,
-          bitrate: JJ.quality?._toAudioBitrate(JJ.codec),
-          bitrateMode: JJ.quality?._bitrateMode ?? ZJ,
-          ...(0, eJ.O)(JJ.codec)
+          codec: XX.fullCodecString ?? (0, fX.t)(XX.codec, XX.numberOfChannels, XX.sampleRate),
+          numberOfChannels: XX.numberOfChannels,
+          sampleRate: XX.sampleRate,
+          bitrate: XX.quality?._toAudioBitrate(XX.codec),
+          bitrateMode: XX.quality?._bitrateMode ?? RX,
+          ...(0, fX.D)(XX.codec)
         }
       };
-    class SJ {
-      constructor(JJ) {
-        if ("number" !== typeof JJ && "string" !== typeof JJ || (JJ = {
-            quality: JJ
-          }), !JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (void 0 !== JJ.bitrateMode && !["constant", "variable"].includes(JJ.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if ("quality" in JJ) {
-          if ("string" === typeof JJ.quality ? !(JJ.quality in RJ) : "number" !== typeof JJ.quality || Number.isNaN(JJ.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
-          if (void 0 !== JJ.preferBitrate && "boolean" !== typeof JJ.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
-          if ("bitrate" in JJ || "quantizer" in JJ) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
-          this._quality = "string" === typeof JJ.quality ? RJ[JJ.quality] : JJ.quality, this._preferBitrate = JJ.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+    class hX {
+      constructor(XX) {
+        if ("number" !== typeof XX && "string" !== typeof XX || (XX = {
+            quality: XX
+          }), !XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (void 0 !== XX.bitrateMode && !["constant", "variable"].includes(XX.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in XX) {
+          if ("string" === typeof XX.quality ? !(XX.quality in PX) : "number" !== typeof XX.quality || Number.isNaN(XX.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== XX.preferBitrate && "boolean" !== typeof XX.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in XX || "quantizer" in XX) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof XX.quality ? PX[XX.quality] : XX.quality, this._preferBitrate = XX.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
         } else {
-          if (void 0 !== JJ.bitrate && (!Number.isInteger(JJ.bitrate) || JJ.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
-          if (void 0 !== JJ.quantizer && (!Number.isInteger(JJ.quantizer) || JJ.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
-          if (void 0 === JJ.bitrate && void 0 === JJ.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
-          if ("preferBitrate" in JJ) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
-          this._quality = void 0, this._preferBitrate = !1, this._bitrate = JJ.bitrate, this._quantizer = JJ.quantizer
+          if (void 0 !== XX.bitrate && (!Number.isInteger(XX.bitrate) || XX.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== XX.quantizer && (!Number.isInteger(XX.quantizer) || XX.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === XX.bitrate && void 0 === XX.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in XX) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = XX.bitrate, this._quantizer = XX.quantizer
         }
-        this._bitrateMode = JJ.bitrateMode
+        this._bitrateMode = XX.bitrateMode
       }
-      _toVideoRateControl(JJ, ZJ, cJ, eJ) {
-        const nJ = CJ[JJ];
-        let WJ, PJ = null,
-          xJ = this._bitrateMode ?? eJ ?? "variable";
+      _toVideoRateControl(XX, RX, CX, fX) {
+        const nX = GX[XX];
+        let AX, oX = null,
+          iX = this._bitrateMode ?? fX ?? "variable";
         if (void 0 !== this._quantizer) {
-          if (nJ)
-            if (this._quantizer < nJ.min || this._quantizer > nJ.max) {
-              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${JJ}'; must be between ${nJ.min} and ${nJ.max}.`)
-            } else PJ = this._quantizer, void 0 === this._bitrate && (xJ = "quantizer");
-          else if (void 0 === this._bitrate) throw new Error(`Codec '${JJ}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
-        } else void 0 === this._bitrate && nJ && !this._preferBitrate && ((0, sJ.L)(void 0 !== this._quality), PJ = (0, sJ.Y)(Math.round((0, sJ.pc)(nJ.worst, nJ.best, this._quality)), nJ.min, nJ.max));
-        if (void 0 !== this._bitrate) WJ = this._bitrate;
+          if (nX)
+            if (this._quantizer < nX.min || this._quantizer > nX.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${XX}'; must be between ${nX.min} and ${nX.max}.`)
+            } else oX = this._quantizer, void 0 === this._bitrate && (iX = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${XX}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && nX && !this._preferBitrate && ((0, aX.M)(void 0 !== this._quality), oX = (0, aX.Z)(Math.round((0, aX.hc)(nX.worst, nX.best, this._quality)), nX.min, nX.max));
+        if (void 0 !== this._bitrate) AX = this._bitrate;
         else {
-          let eJ = this._quality;
-          void 0 === eJ && ((0, sJ.L)(null !== PJ && nJ), eJ = (0, sJ.Y)((PJ - nJ.worst) / (nJ.best - nJ.worst), 0, 1)), WJ = gJ(JJ, ZJ, cJ, tJ(eJ))
+          let fX = this._quality;
+          void 0 === fX && ((0, aX.M)(null !== oX && nX), fX = (0, aX.Z)((oX - nX.worst) / (nX.best - nX.worst), 0, 1)), AX = eX(XX, RX, CX, NX(fX))
         }
         return {
-          quantizer: PJ,
-          bitrate: WJ,
-          bitrateMode: xJ
+          quantizer: oX,
+          bitrate: AX,
+          bitrateMode: iX
         }
       }
-      _toVideoBitrate(JJ, ZJ, cJ) {
-        return void 0 !== this._bitrate ? this._bitrate : ((0, sJ.L)(void 0 !== this._quality), gJ(JJ, ZJ, cJ, tJ(this._quality)))
+      _toVideoBitrate(XX, RX, CX) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, aX.M)(void 0 !== this._quality), eX(XX, RX, CX, NX(this._quality)))
       }
-      _toAudioBitrate(JJ) {
-        if (eJ.o.includes(JJ) || "flac" === JJ) return;
+      _toAudioBitrate(XX) {
+        if (fX.n.includes(XX) || "flac" === XX) return;
         if (void 0 !== this._bitrate) return this._bitrate;
         if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
-        const ZJ = tJ(this._quality),
-          cJ = {
+        const RX = NX(this._quality),
+          CX = {
             aac: 128e3,
             opus: 64e3,
             mp3: 16e4,
@@ -2669,26 +2669,26 @@ export const modules = {
             ac3: 384e3,
             eac3: 192e3,
             dts: 768e3
-          } [JJ];
-        if (!cJ) throw new Error(`Unhandled codec: ${JJ}`);
-        let sJ = cJ * ZJ;
-        if ("aac" === JJ) {
-          sJ = [96e3, 128e3, 16e4, 192e3].reduce(((JJ, ZJ) => Math.abs(ZJ - sJ) < Math.abs(JJ - sJ) ? ZJ : JJ))
-        } else if ("opus" === JJ || "vorbis" === JJ) sJ = Math.max(6e3, sJ);
-        else if ("mp3" === JJ) {
-          sJ = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((JJ, ZJ) => Math.abs(ZJ - sJ) < Math.abs(JJ - sJ) ? ZJ : JJ))
+          } [XX];
+        if (!CX) throw new Error(`Unhandled codec: ${XX}`);
+        let aX = CX * RX;
+        if ("aac" === XX) {
+          aX = [96e3, 128e3, 16e4, 192e3].reduce(((XX, RX) => Math.abs(RX - aX) < Math.abs(XX - aX) ? RX : XX))
+        } else if ("opus" === XX || "vorbis" === XX) aX = Math.max(6e3, aX);
+        else if ("mp3" === XX) {
+          aX = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((XX, RX) => Math.abs(RX - aX) < Math.abs(XX - aX) ? RX : XX))
         }
-        return 1e3 * Math.round(sJ / 1e3)
+        return 1e3 * Math.round(aX / 1e3)
       }
     }
-    const RJ = {
+    const PX = {
         "very-low": 0,
         low: .25,
         medium: .5,
         high: .75,
         "very-high": 1
       },
-      CJ = {
+      GX = {
         avc: {
           min: 0,
           max: 51,
@@ -2714,94 +2714,94 @@ export const modules = {
           best: 80
         }
       },
-      tJ = JJ => .3 * Math.exp(2.5538 * JJ),
-      gJ = (JJ, ZJ, cJ, eJ) => {
-        const sJ = ZJ * cJ,
-          nJ = 3e6,
-          WJ = nJ * Math.pow(sJ / 2073600, .95) * {
+      NX = XX => .3 * Math.exp(2.5538 * XX),
+      eX = (XX, RX, CX, fX) => {
+        const aX = RX * CX,
+          nX = 3e6,
+          AX = nX * Math.pow(aX / 2073600, .95) * {
             avc: 1,
             hevc: .6,
             vp9: .6,
             av1: .4,
             vp8: 1.2,
             prores: 73.33333333333333
-          } [JJ] * eJ;
-        return 1e3 * Math.ceil(WJ / 1e3)
+          } [XX] * fX;
+        return 1e3 * Math.ceil(AX / 1e3)
       },
-      pJ = (JJ, ZJ) => "avc" === JJ ? {
+      bX = (XX, RX) => "avc" === XX ? {
         avc: {
-          quantizer: ZJ
+          quantizer: RX
         }
-      } : "hevc" === JJ ? {
+      } : "hevc" === XX ? {
         hevc: {
-          quantizer: ZJ
+          quantizer: RX
         }
-      } : "vp9" === JJ ? {
+      } : "vp9" === XX ? {
         vp9: {
-          quantizer: ZJ
+          quantizer: RX
         }
-      } : "av1" === JJ ? {
+      } : "av1" === XX ? {
         av1: {
-          quantizer: ZJ
+          quantizer: RX
         }
-      } : void(0, sJ.L)(!1),
-      qJ = (JJ, ZJ) => void 0 !== JJ ? JJ : void 0 !== ZJ ? ZJ instanceof SJ ? ZJ : new SJ({
-        bitrate: ZJ
+      } : void(0, aX.M)(!1),
+      QX = (XX, RX) => void 0 !== XX ? XX : void 0 !== RX ? RX instanceof hX ? RX : new hX({
+        bitrate: RX
       }) : void 0
   },
-  41562: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  41565: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX
     });
-    var eJ, sJ = cJ(41520);
-    ! function(JJ) {
-      JJ[JJ.Silent = 0] = "Silent", JJ[JJ.Errors = 1] = "Errors", JJ[JJ.Warnings = 2] = "Warnings", JJ[JJ.Info = 3] = "Info"
-    }(eJ || (eJ = {}));
-    class nJ {
+    var fX, aX = CX(41516);
+    ! function(XX) {
+      XX[XX.Silent = 0] = "Silent", XX[XX.Errors = 1] = "Errors", XX[XX.Warnings = 2] = "Warnings", XX[XX.Info = 3] = "Info"
+    }(fX || (fX = {}));
+    class nX {
       constructor() {}
       static get level() {
-        return nJ._level
+        return nX._level
       }
-      static set level(JJ) {
-        if (JJ !== eJ.Silent && JJ !== eJ.Errors && JJ !== eJ.Warnings && JJ !== eJ.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
-        nJ._level = JJ
+      static set level(XX) {
+        if (XX !== fX.Silent && XX !== fX.Errors && XX !== fX.Warnings && XX !== fX.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        nX._level = XX
       }
       static get _emitter() {
-        return nJ._emitterInstance ??= new sJ.j
+        return nX._emitterInstance ??= new aX.h
       }
-      static on(JJ, ZJ, cJ) {
-        return nJ._emitter.on(JJ, ZJ, cJ)
+      static on(XX, RX, CX) {
+        return nX._emitter.on(XX, RX, CX)
       }
       static _error() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        nJ._emitter._emit("error", ZJ), nJ._level >= eJ.Errors && console.error(...ZJ)
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        nX._emitter._emit("error", RX), nX._level >= fX.Errors && console.error(...RX)
       }
       static _warn() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        nJ._emitter._emit("warn", ZJ), nJ._level >= eJ.Warnings && console.warn(...ZJ)
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        nX._emitter._emit("warn", RX), nX._level >= fX.Warnings && console.warn(...RX)
       }
       static _info() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        nJ._emitter._emit("info", ZJ), nJ._level >= eJ.Info && console.info(...ZJ)
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        nX._emitter._emit("info", RX), nX._level >= fX.Info && console.info(...RX)
       }
     }
-    nJ._level = eJ.Info, nJ._emitterInstance = null
+    nX._level = fX.Info, nX._emitterInstance = null
   },
-  41617: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => FJ,
-      h: () => iJ,
-      j: () => xJ,
-      l: () => hJ,
-      p: () => WJ
+  41615: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => LX,
+      f: () => cX,
+      g: () => iX,
+      j: () => dX,
+      m: () => AX
     });
-    cJ(41535);
-    var eJ = cJ(41549);
-    cJ(41520), cJ(41573);
-    var sJ = cJ(41595);
-    cJ(41610), cJ(41604);
-    cJ(41556), cJ(41562), "function" === typeof SuppressedError && SuppressedError;
-    class nJ {
+    CX(41534);
+    var fX = CX(41551);
+    CX(41516), CX(41570);
+    var aX = CX(41603);
+    CX(41610), CX(41606);
+    CX(41557), CX(41565), "function" === typeof SuppressedError && SuppressedError;
+    class nX {
       constructor() {
         this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
       }
@@ -2813,123 +2813,123 @@ export const modules = {
         if (this._closed) throw new Error("Source is closed.")
       }
       async _start() {}
-      async _flushAndClose(JJ) {}
+      async _flushAndClose(XX) {}
       close() {
         if (this._closingPromise) return;
-        const JJ = this._connectedTrack;
-        if (!JJ) throw new Error("Cannot call close without connecting the source to an output track.");
-        if ("pending" === JJ.output.state) throw new Error("Cannot call close before output has been started.");
+        const XX = this._connectedTrack;
+        if (!XX) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === XX.output.state) throw new Error("Cannot call close before output has been started.");
         this._closingPromise = (async () => {
-          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== JJ.output.state && "finalized" !== JJ.output.state && JJ.output._muxer.onTrackClose(JJ)
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== XX.output.state && "finalized" !== XX.output.state && XX.output._muxer.onTrackClose(XX)
         })()
       }
-      async _flushOrWaitForOngoingClose(JJ) {
+      async _flushOrWaitForOngoingClose(XX) {
         return this._closingPromise ??= (async () => {
-          await this._flushAndClose(JJ), this._closed = !0
+          await this._flushAndClose(XX), this._closed = !0
         })()
       }
     }
-    class WJ extends nJ {
-      constructor(JJ) {
-        if (super(), !eJ.t.includes(JJ)) throw new TypeError(`Invalid video codec '${JJ}'. Must be one of: ${eJ.t.join(", ")}.`);
-        this._codec = JJ
+    class AX extends nX {
+      constructor(XX) {
+        if (super(), !fX.r.includes(XX)) throw new TypeError(`Invalid video codec '${XX}'. Must be one of: ${fX.r.join(", ")}.`);
+        this._codec = XX
       }
     }
-    const PJ = (JJ, ZJ) => {
-      if (JJ.metadata.hasOnlyKeyPackets && "key" !== ZJ.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    const oX = (XX, RX) => {
+      if (XX.metadata.hasOnlyKeyPackets && "key" !== RX.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
     };
-    class xJ extends WJ {
-      constructor(JJ) {
-        super(JJ)
+    class iX extends AX {
+      constructor(XX) {
+        super(XX)
       }
-      add(JJ, ZJ) {
-        if (!(JJ instanceof sJ.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (JJ.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== ZJ && (!ZJ || "object" !== typeof ZJ)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), PJ(this._connectedTrack, JJ), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, JJ, ZJ)
-      }
-    }
-    class FJ extends nJ {
-      constructor(JJ) {
-        if (super(), !eJ.c.includes(JJ)) throw new TypeError(`Invalid audio codec '${JJ}'. Must be one of: ${eJ.c.join(", ")}.`);
-        this._codec = JJ
+      add(XX, RX) {
+        if (!(XX instanceof aX.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (XX.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== RX && (!RX || "object" !== typeof RX)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), oX(this._connectedTrack, XX), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, XX, RX)
       }
     }
-    class iJ extends FJ {
-      constructor(JJ) {
-        super(JJ)
-      }
-      add(JJ, ZJ) {
-        if (!(JJ instanceof sJ.c)) throw new TypeError("packet must be an EncodedPacket.");
-        if (JJ.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== ZJ && (!ZJ || "object" !== typeof ZJ)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, JJ, ZJ)
+    class LX extends nX {
+      constructor(XX) {
+        if (super(), !fX.d.includes(XX)) throw new TypeError(`Invalid audio codec '${XX}'. Must be one of: ${fX.d.join(", ")}.`);
+        this._codec = XX
       }
     }
-    class hJ extends nJ {
-      constructor(JJ) {
-        if (super(), !eJ.r.includes(JJ)) throw new TypeError(`Invalid subtitle codec '${JJ}'. Must be one of: ${eJ.r.join(", ")}.`);
-        this._codec = JJ
+    class cX extends LX {
+      constructor(XX) {
+        super(XX)
+      }
+      add(XX, RX) {
+        if (!(XX instanceof aX.e)) throw new TypeError("packet must be an EncodedPacket.");
+        if (XX.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== RX && (!RX || "object" !== typeof RX)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, XX, RX)
+      }
+    }
+    class dX extends nX {
+      constructor(XX) {
+        if (super(), !fX.q.includes(XX)) throw new TypeError(`Invalid subtitle codec '${XX}'. Must be one of: ${fX.q.join(", ")}.`);
+        this._codec = XX
       }
     }
   },
-  41526: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ,
-      g: () => xJ,
-      h: () => sJ,
-      l: () => PJ,
-      p: () => WJ,
-      s: () => FJ
+  41523: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      g: () => iX,
+      h: () => aX,
+      k: () => oX,
+      n: () => AX,
+      o: () => LX
     });
-    var eJ = cJ(41520);
-    class sJ {
-      constructor(JJ, ZJ) {
-        if (this.data = JJ, this.mimeType = ZJ, !(JJ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("string" !== typeof ZJ) throw new TypeError("mimeType must be a string.")
+    var fX = CX(41516);
+    class aX {
+      constructor(XX, RX) {
+        if (this.data = XX, this.mimeType = RX, !(XX instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof RX) throw new TypeError("mimeType must be a string.")
       }
     }
-    class nJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        if (this.data = JJ, this.mimeType = ZJ, this.name = cJ, this.description = eJ, !(JJ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if (void 0 !== ZJ && "string" !== typeof ZJ) throw new TypeError("mimeType, when provided, must be a string.");
-        if (void 0 !== cJ && "string" !== typeof cJ) throw new TypeError("name, when provided, must be a string.");
-        if (void 0 !== eJ && "string" !== typeof eJ) throw new TypeError("description, when provided, must be a string.")
+    class nX {
+      constructor(XX, RX, CX, fX) {
+        if (this.data = XX, this.mimeType = RX, this.name = CX, this.description = fX, !(XX instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== RX && "string" !== typeof RX) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== CX && "string" !== typeof CX) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== fX && "string" !== typeof fX) throw new TypeError("description, when provided, must be a string.")
       }
     }
-    const WJ = JJ => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("tags must be an object.");
-        if (void 0 !== JJ.title && "string" !== typeof JJ.title) throw new TypeError("tags.title, when provided, must be a string.");
-        if (void 0 !== JJ.description && "string" !== typeof JJ.description) throw new TypeError("tags.description, when provided, must be a string.");
-        if (void 0 !== JJ.artist && "string" !== typeof JJ.artist) throw new TypeError("tags.artist, when provided, must be a string.");
-        if (void 0 !== JJ.album && "string" !== typeof JJ.album) throw new TypeError("tags.album, when provided, must be a string.");
-        if (void 0 !== JJ.albumArtist && "string" !== typeof JJ.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
-        if (void 0 !== JJ.trackNumber && (!Number.isInteger(JJ.trackNumber) || JJ.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
-        if (void 0 !== JJ.tracksTotal && (!Number.isInteger(JJ.tracksTotal) || JJ.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
-        if (void 0 !== JJ.discNumber && (!Number.isInteger(JJ.discNumber) || JJ.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
-        if (void 0 !== JJ.discsTotal && (!Number.isInteger(JJ.discsTotal) || JJ.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
-        if (void 0 !== JJ.genre && "string" !== typeof JJ.genre) throw new TypeError("tags.genre, when provided, must be a string.");
-        if (void 0 !== JJ.date && (!(JJ.date instanceof Date) || Number.isNaN(JJ.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
-        if (void 0 !== JJ.beatsPerMinute && (!Number.isInteger(JJ.beatsPerMinute) || JJ.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
-        if (void 0 !== JJ.lyrics && "string" !== typeof JJ.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
-        if (void 0 !== JJ.images) {
-          if (!Array.isArray(JJ.images)) throw new TypeError("tags.images, when provided, must be an array.");
-          for (const ZJ of JJ.images) {
-            if (!ZJ || "object" !== typeof ZJ) throw new TypeError("Each image in tags.images must be an object.");
-            if (!(ZJ.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
-            if ("string" !== typeof ZJ.mimeType) throw new TypeError("Each image.mimeType must be a string.");
-            if (!["coverFront", "coverBack", "unknown"].includes(ZJ.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+    const AX = XX => {
+        if (!XX || "object" !== typeof XX) throw new TypeError("tags must be an object.");
+        if (void 0 !== XX.title && "string" !== typeof XX.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== XX.description && "string" !== typeof XX.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== XX.artist && "string" !== typeof XX.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== XX.album && "string" !== typeof XX.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== XX.albumArtist && "string" !== typeof XX.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== XX.trackNumber && (!Number.isInteger(XX.trackNumber) || XX.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== XX.tracksTotal && (!Number.isInteger(XX.tracksTotal) || XX.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== XX.discNumber && (!Number.isInteger(XX.discNumber) || XX.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== XX.discsTotal && (!Number.isInteger(XX.discsTotal) || XX.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== XX.genre && "string" !== typeof XX.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== XX.date && (!(XX.date instanceof Date) || Number.isNaN(XX.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== XX.beatsPerMinute && (!Number.isInteger(XX.beatsPerMinute) || XX.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== XX.lyrics && "string" !== typeof XX.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== XX.images) {
+          if (!Array.isArray(XX.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const RX of XX.images) {
+            if (!RX || "object" !== typeof RX) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(RX.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof RX.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(RX.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
           }
         }
-        if (void 0 !== JJ.comment && "string" !== typeof JJ.comment) throw new TypeError("tags.comment, when provided, must be a string.");
-        if (void 0 !== JJ.raw) {
-          if (!JJ.raw || "object" !== typeof JJ.raw) throw new TypeError("tags.raw, when provided, must be an object.");
-          for (const ZJ of Object.values(JJ.raw))
-            if (null !== ZJ && "string" !== typeof ZJ && (!Array.isArray(ZJ) || !ZJ.every((JJ => "string" === typeof JJ))) && !(ZJ instanceof Uint8Array) && !(ZJ instanceof sJ) && !(ZJ instanceof nJ) && !(0, eJ.Tb)(ZJ)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        if (void 0 !== XX.comment && "string" !== typeof XX.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== XX.raw) {
+          if (!XX.raw || "object" !== typeof XX.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const RX of Object.values(XX.raw))
+            if (null !== RX && "string" !== typeof RX && (!Array.isArray(RX) || !RX.every((XX => "string" === typeof XX))) && !(RX instanceof Uint8Array) && !(RX instanceof aX) && !(RX instanceof nX) && !(0, fX.Qb)(RX)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
         }
       },
-      PJ = JJ => void 0 === JJ.title && void 0 === JJ.description && void 0 === JJ.artist && void 0 === JJ.album && void 0 === JJ.albumArtist && void 0 === JJ.trackNumber && void 0 === JJ.tracksTotal && void 0 === JJ.discNumber && void 0 === JJ.discsTotal && void 0 === JJ.genre && void 0 === JJ.beatsPerMinute && void 0 === JJ.date && void 0 === JJ.lyrics && (!JJ.images || 0 === JJ.images.length) && void 0 === JJ.comment && (void 0 === JJ.raw || 0 === Object.keys(JJ.raw).length),
-      xJ = {
+      oX = XX => void 0 === XX.title && void 0 === XX.description && void 0 === XX.artist && void 0 === XX.album && void 0 === XX.albumArtist && void 0 === XX.trackNumber && void 0 === XX.tracksTotal && void 0 === XX.discNumber && void 0 === XX.discsTotal && void 0 === XX.genre && void 0 === XX.beatsPerMinute && void 0 === XX.date && void 0 === XX.lyrics && (!XX.images || 0 === XX.images.length) && void 0 === XX.comment && (void 0 === XX.raw || 0 === Object.keys(XX.raw).length),
+      iX = {
         default: !0,
         primary: !0,
         forced: !1,
@@ -2938,257 +2938,257 @@ export const modules = {
         hearingImpaired: !1,
         visuallyImpaired: !1
       },
-      FJ = JJ => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("disposition must be an object.");
-        if (void 0 !== JJ.default && "boolean" !== typeof JJ.default) throw new TypeError("disposition.default must be a boolean.");
-        if (void 0 !== JJ.primary && "boolean" !== typeof JJ.primary) throw new TypeError("disposition.primary must be a boolean.");
-        if (void 0 !== JJ.forced && "boolean" !== typeof JJ.forced) throw new TypeError("disposition.forced must be a boolean.");
-        if (void 0 !== JJ.original && "boolean" !== typeof JJ.original) throw new TypeError("disposition.original must be a boolean.");
-        if (void 0 !== JJ.commentary && "boolean" !== typeof JJ.commentary) throw new TypeError("disposition.commentary must be a boolean.");
-        if (void 0 !== JJ.hearingImpaired && "boolean" !== typeof JJ.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
-        if (void 0 !== JJ.visuallyImpaired && "boolean" !== typeof JJ.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      LX = XX => {
+        if (!XX || "object" !== typeof XX) throw new TypeError("disposition must be an object.");
+        if (void 0 !== XX.default && "boolean" !== typeof XX.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== XX.primary && "boolean" !== typeof XX.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== XX.forced && "boolean" !== typeof XX.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== XX.original && "boolean" !== typeof XX.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== XX.commentary && "boolean" !== typeof XX.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== XX.hearingImpaired && "boolean" !== typeof XX.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== XX.visuallyImpaired && "boolean" !== typeof XX.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
       }
   },
-  41520: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      if (!JJ) throw new Error("Assertion failed.")
+  41516: (XX, RX, CX) => {
+    function fX(XX) {
+      if (!XX) throw new Error("Assertion failed.")
     }
-    cJ.d(ZJ, {
-      C: () => HZ,
-      Cb: () => kJ,
-      Cc: () => LZ,
-      Db: () => SZ,
-      E: () => EZ,
-      Eb: () => CZ,
-      Ec: () => ZZ,
-      Fb: () => iZ,
-      Gc: () => OJ,
-      H: () => lJ,
-      Ic: () => jJ,
-      Jb: () => eZ,
-      Jc: () => IJ,
-      Kc: () => YJ,
-      L: () => eJ,
-      Nb: () => vJ,
-      Nc: () => hJ,
-      O: () => uJ,
-      Oc: () => TJ,
-      Pb: () => qJ,
-      Q: () => IZ,
-      Qc: () => UJ,
-      R: () => MJ,
-      Rb: () => AZ,
-      Sc: () => RJ,
-      Tb: () => NZ,
-      V: () => xJ,
-      Vb: () => gZ,
-      Wc: () => YZ,
-      Y: () => rJ,
-      Yc: () => DJ,
-      Z: () => uZ,
-      Zb: () => pJ,
-      Zc: () => BJ,
-      ab: () => pZ,
-      bc: () => xZ,
-      bd: () => yJ,
-      c: () => dJ,
-      cd: () => aZ,
-      db: () => GJ,
-      eb: () => tJ,
-      f: () => zJ,
-      fc: () => bZ,
-      gb: () => nZ,
-      gd: () => HJ,
-      hb: () => FJ,
-      i: () => WZ,
-      id: () => aJ,
-      j: () => lZ,
-      jc: () => qZ,
-      jd: () => KZ,
-      kb: () => KJ,
-      mc: () => gJ,
-      md: () => AJ,
-      n: () => PJ,
-      nb: () => oJ,
-      nd: () => LJ,
-      p: () => VJ,
-      pc: () => mJ,
-      pd: () => wZ,
-      qc: () => RZ,
-      rb: () => NJ,
-      rd: () => vZ,
-      sc: () => fJ,
-      t: () => nJ,
-      u: () => sZ,
-      ub: () => JZ,
-      uc: () => CJ,
-      ud: () => OZ,
-      x: () => QJ,
-      y: () => EJ,
-      yb: () => jZ,
-      yc: () => WJ,
-      yd: () => wJ,
-      z: () => XJ
+    CX.d(RX, {
+      $b: () => QR,
+      Ab: () => GR,
+      B: () => gX,
+      Bc: () => RR,
+      Db: () => cR,
+      Dd: () => KR,
+      E: () => JR,
+      Fc: () => KX,
+      Gc: () => TX,
+      H: () => ZR,
+      Hb: () => fR,
+      Hd: () => jX,
+      Ib: () => BX,
+      J: () => lX,
+      Jc: () => uX,
+      Kc: () => mX,
+      M: () => fX,
+      Mb: () => QX,
+      N: () => vX,
+      Nb: () => zR,
+      Nc: () => dX,
+      Q: () => uR,
+      Qb: () => YR,
+      R: () => kX,
+      Rc: () => tX,
+      Sb: () => eR,
+      V: () => iX,
+      Vb: () => bX,
+      Vc: () => EX,
+      Wc: () => PX,
+      Xb: () => iR,
+      Yc: () => mR,
+      Z: () => HX,
+      _b: () => WR,
+      _c: () => IX,
+      ab: () => vR,
+      c: () => yX,
+      cb: () => bR,
+      cd: () => wX,
+      db: () => FX,
+      dc: () => eX,
+      e: () => VX,
+      fd: () => DX,
+      g: () => AR,
+      gb: () => NX,
+      h: () => lR,
+      hb: () => nR,
+      hc: () => sX,
+      jb: () => LX,
+      jc: () => PR,
+      jd: () => pR,
+      kb: () => qX,
+      kd: () => JX,
+      l: () => oX,
+      nc: () => OX,
+      nd: () => pX,
+      ob: () => rX,
+      p: () => UX,
+      pb: () => YX,
+      pd: () => qR,
+      qb: () => XR,
+      qd: () => zX,
+      rc: () => GX,
+      sd: () => SX,
+      t: () => nX,
+      tb: () => TR,
+      u: () => aR,
+      vc: () => AX,
+      vd: () => jR,
+      wb: () => xX,
+      x: () => MX,
+      yb: () => hR,
+      yc: () => SR,
+      z: () => ZX,
+      zd: () => BR
     });
-    const sJ = Math.PI / 180,
-      nJ = 180 / Math.PI,
-      WJ = JJ => {
-        const ZJ = (JJ % 360 + 360) % 360;
-        if (0 === ZJ || 90 === ZJ || 180 === ZJ || 270 === ZJ) return ZJ;
-        throw new Error(`Invalid rotation ${JJ}.`)
+    const aX = Math.PI / 180,
+      nX = 180 / Math.PI,
+      AX = XX => {
+        const RX = (XX % 360 + 360) % 360;
+        if (0 === RX || 90 === RX || 180 === RX || 270 === RX) return RX;
+        throw new Error(`Invalid rotation ${XX}.`)
       },
-      PJ = [1, 0, 0, 0, 1, 0, 0, 0, 1],
-      xJ = (JJ, ZJ, cJ) => {
-        const [eJ, sJ, , nJ, WJ] = JJ, PJ = Math.abs(eJ) * ZJ + Math.abs(nJ) * cJ, xJ = Math.abs(sJ) * ZJ + Math.abs(WJ) * cJ;
-        return CJ(CJ(SJ(-ZJ / 2, -cJ / 2), JJ), SJ(PJ / 2, xJ / 2))
+      oX = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      iX = (XX, RX, CX) => {
+        const [fX, aX, , nX, AX] = XX, oX = Math.abs(fX) * RX + Math.abs(nX) * CX, iX = Math.abs(aX) * RX + Math.abs(AX) * CX;
+        return GX(GX(hX(-RX / 2, -CX / 2), XX), hX(oX / 2, iX / 2))
       },
-      FJ = JJ => {
-        const [ZJ, cJ] = JJ, eJ = Math.atan2(cJ, iJ(JJ) ? -ZJ : ZJ);
-        return WJ(UJ(eJ * nJ, 90))
+      LX = XX => {
+        const [RX, CX] = XX, fX = Math.atan2(CX, cX(XX) ? -RX : RX);
+        return AX(EX(fX * nX, 90))
       },
-      iJ = JJ => {
-        const [ZJ, cJ, , eJ, sJ] = JJ;
-        return ZJ * sJ - cJ * eJ < 0
+      cX = XX => {
+        const [RX, CX, , fX, aX] = XX;
+        return RX * aX - CX * fX < 0
       },
-      hJ = JJ => {
-        const ZJ = JJ * sJ,
-          cJ = Math.round(Math.cos(ZJ)),
-          eJ = Math.round(Math.sin(ZJ));
-        return [cJ, eJ, 0, -eJ, cJ, 0, 0, 0, 1]
+      dX = XX => {
+        const RX = XX * aX,
+          CX = Math.round(Math.cos(RX)),
+          fX = Math.round(Math.sin(RX));
+        return [CX, fX, 0, -fX, CX, 0, 0, 0, 1]
       },
-      SJ = (JJ, ZJ) => [1, 0, 0, 0, 1, 0, JJ, ZJ, 1],
-      RJ = (JJ, ZJ) => [JJ, 0, 0, 0, ZJ, 0, 0, 0, 1],
-      CJ = (JJ, ZJ) => {
-        const cJ = new Array(9);
-        for (let eJ = 0; eJ < 3; eJ++)
-          for (let sJ = 0; sJ < 3; sJ++) cJ[3 * eJ + sJ] = JJ[3 * eJ] * ZJ[sJ] + JJ[3 * eJ + 1] * ZJ[3 + sJ] + JJ[3 * eJ + 2] * ZJ[6 + sJ];
-        return cJ
+      hX = (XX, RX) => [1, 0, 0, 0, 1, 0, XX, RX, 1],
+      PX = (XX, RX) => [XX, 0, 0, 0, RX, 0, 0, 0, 1],
+      GX = (XX, RX) => {
+        const CX = new Array(9);
+        for (let fX = 0; fX < 3; fX++)
+          for (let aX = 0; aX < 3; aX++) CX[3 * fX + aX] = XX[3 * fX] * RX[aX] + XX[3 * fX + 1] * RX[3 + aX] + XX[3 * fX + 2] * RX[6 + aX];
+        return CX
       },
-      tJ = (JJ, ZJ, cJ, eJ) => ({
-        rotation: WJ(JJ + (ZJ ? -cJ : cJ)),
-        flip: ZJ !== eJ
+      NX = (XX, RX, CX, fX) => ({
+        rotation: AX(XX + (RX ? -CX : CX)),
+        flip: RX !== fX
       }),
-      gJ = JJ => JJ && JJ[JJ.length - 1],
-      pJ = JJ => JJ >= 0 && JJ < 2 ** 32,
-      qJ = JJ => JJ >= -(2 ** 31) && JJ < 2 ** 31,
-      jJ = JJ => {
-        let ZJ = 0;
-        for (; 0 === JJ.readBits(1) && ZJ < 32;) ZJ++;
-        if (ZJ >= 32) throw new Error("Invalid exponential-Golomb code.");
-        return (1 << ZJ) - 1 + JJ.readBits(ZJ)
+      eX = XX => XX && XX[XX.length - 1],
+      bX = XX => XX >= 0 && XX < 2 ** 32,
+      QX = XX => XX >= -(2 ** 31) && XX < 2 ** 31,
+      TX = XX => {
+        let RX = 0;
+        for (; 0 === XX.readBits(1) && RX < 32;) RX++;
+        if (RX >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << RX) - 1 + XX.readBits(RX)
       },
-      IJ = JJ => {
-        const ZJ = jJ(JJ);
-        return 0 === (1 & ZJ) ? -(ZJ >> 1) : ZJ + 1 >> 1
+      uX = XX => {
+        const RX = TX(XX);
+        return 0 === (1 & RX) ? -(RX >> 1) : RX + 1 >> 1
       },
-      wJ = (JJ, ZJ, cJ, eJ) => {
-        for (let sJ = ZJ; sJ < cJ; sJ++) {
-          const ZJ = Math.floor(sJ / 8);
-          let nJ = JJ[ZJ];
-          const WJ = 7 - (7 & sJ);
-          nJ &= ~(1 << WJ), nJ |= (eJ & 1 << cJ - sJ - 1) >> cJ - sJ - 1 << WJ, JJ[ZJ] = nJ
+      jX = (XX, RX, CX, fX) => {
+        for (let aX = RX; aX < CX; aX++) {
+          const RX = Math.floor(aX / 8);
+          let nX = XX[RX];
+          const AX = 7 - (7 & aX);
+          nX &= ~(1 << AX), nX |= (fX & 1 << CX - aX - 1) >> CX - aX - 1 << AX, XX[RX] = nX
         }
       },
-      LJ = JJ => JJ.constructor === Uint8Array ? JJ : ArrayBuffer.isView(JJ) ? new Uint8Array(JJ.buffer, JJ.byteOffset, JJ.byteLength) : new Uint8Array(JJ),
-      AJ = JJ => JJ.constructor === DataView ? JJ : ArrayBuffer.isView(JJ) ? new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength) : new DataView(JJ),
-      bJ = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+      SX = XX => XX.constructor === Uint8Array ? XX : ArrayBuffer.isView(XX) ? new Uint8Array(XX.buffer, XX.byteOffset, XX.byteLength) : new Uint8Array(XX),
+      zX = XX => XX.constructor === DataView ? XX : ArrayBuffer.isView(XX) ? new DataView(XX.buffer, XX.byteOffset, XX.byteLength) : new DataView(XX),
+      WX = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
         constructor() {
           this.encoding = "utf-8"
         }
         encode() {
-          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const ZJ = new Uint8Array(3 * JJ.length);
-          let cJ = 0;
-          for (let eJ = 0; eJ < JJ.length; eJ++) {
-            let sJ = JJ.charCodeAt(eJ);
-            if (sJ < 128) ZJ[cJ++] = sJ;
-            else if (sJ < 2048) ZJ[cJ++] = 192 | sJ >> 6, ZJ[cJ++] = 128 | 63 & sJ;
-            else if (sJ < 55296 || sJ > 57343) ZJ[cJ++] = 224 | sJ >> 12, ZJ[cJ++] = 128 | sJ >> 6 & 63, ZJ[cJ++] = 128 | 63 & sJ;
+          let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const RX = new Uint8Array(3 * XX.length);
+          let CX = 0;
+          for (let fX = 0; fX < XX.length; fX++) {
+            let aX = XX.charCodeAt(fX);
+            if (aX < 128) RX[CX++] = aX;
+            else if (aX < 2048) RX[CX++] = 192 | aX >> 6, RX[CX++] = 128 | 63 & aX;
+            else if (aX < 55296 || aX > 57343) RX[CX++] = 224 | aX >> 12, RX[CX++] = 128 | aX >> 6 & 63, RX[CX++] = 128 | 63 & aX;
             else {
-              const nJ = eJ + 1 < JJ.length ? JJ.charCodeAt(eJ + 1) : 0;
-              sJ < 56320 && nJ >= 56320 && nJ <= 57343 ? (sJ = 65536 + (sJ - 55296 << 10) + (nJ - 56320), eJ++, ZJ[cJ++] = 240 | sJ >> 18, ZJ[cJ++] = 128 | sJ >> 12 & 63, ZJ[cJ++] = 128 | sJ >> 6 & 63, ZJ[cJ++] = 128 | 63 & sJ) : (ZJ[cJ++] = 239, ZJ[cJ++] = 191, ZJ[cJ++] = 189)
+              const nX = fX + 1 < XX.length ? XX.charCodeAt(fX + 1) : 0;
+              aX < 56320 && nX >= 56320 && nX <= 57343 ? (aX = 65536 + (aX - 55296 << 10) + (nX - 56320), fX++, RX[CX++] = 240 | aX >> 18, RX[CX++] = 128 | aX >> 12 & 63, RX[CX++] = 128 | aX >> 6 & 63, RX[CX++] = 128 | 63 & aX) : (RX[CX++] = 239, RX[CX++] = 191, RX[CX++] = 189)
             }
           }
-          return ZJ.slice(0, cJ)
+          return RX.slice(0, CX)
         }
       },
-      EJ = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+      ZX = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
         constructor() {
-          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
-          const ZJ = JJ.trim().toLowerCase();
-          if ("utf-8" === ZJ || "utf8" === ZJ || "unicode-1-1-utf-8" === ZJ) this.encoding = "utf-8";
-          else if ("utf-16le" === ZJ || "utf-16" === ZJ) this.encoding = "utf-16le";
+          let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const RX = XX.trim().toLowerCase();
+          if ("utf-8" === RX || "utf8" === RX || "unicode-1-1-utf-8" === RX) this.encoding = "utf-8";
+          else if ("utf-16le" === RX || "utf-16" === RX) this.encoding = "utf-16le";
           else {
-            if ("utf-16be" !== ZJ) throw new RangeError(`The encoding label provided ('${JJ}') is invalid.`);
+            if ("utf-16be" !== RX) throw new RangeError(`The encoding label provided ('${XX}') is invalid.`);
             this.encoding = "utf-16be"
           }
         }
-        decode(JJ) {
-          const ZJ = JJ ? LJ(JJ) : new Uint8Array(0),
-            cJ = [];
+        decode(XX) {
+          const RX = XX ? SX(XX) : new Uint8Array(0),
+            CX = [];
           if ("utf-8" === this.encoding) {
-            let JJ = ZJ.length >= 3 && 239 === ZJ[0] && 187 === ZJ[1] && 191 === ZJ[2] ? 3 : 0;
-            for (; JJ < ZJ.length;) {
-              const eJ = ZJ[JJ];
-              if (eJ < 128) {
-                cJ.push(eJ), JJ++;
+            let XX = RX.length >= 3 && 239 === RX[0] && 187 === RX[1] && 191 === RX[2] ? 3 : 0;
+            for (; XX < RX.length;) {
+              const fX = RX[XX];
+              if (fX < 128) {
+                CX.push(fX), XX++;
                 continue
               }
-              let sJ, nJ;
-              if (eJ >= 194 && eJ < 224) sJ = 1, nJ = 31 & eJ;
-              else if (eJ >= 224 && eJ < 240) sJ = 2, nJ = 15 & eJ;
+              let aX, nX;
+              if (fX >= 194 && fX < 224) aX = 1, nX = 31 & fX;
+              else if (fX >= 224 && fX < 240) aX = 2, nX = 15 & fX;
               else {
-                if (!(eJ >= 240 && eJ < 245)) {
-                  cJ.push(65533), JJ++;
+                if (!(fX >= 240 && fX < 245)) {
+                  CX.push(65533), XX++;
                   continue
                 }
-                sJ = 3, nJ = 7 & eJ
+                aX = 3, nX = 7 & fX
               }
-              let WJ = 224 === eJ ? 160 : 240 === eJ ? 144 : 128,
-                PJ = 237 === eJ ? 159 : 244 === eJ ? 143 : 191,
-                xJ = 1;
-              for (; xJ <= sJ; xJ++) {
-                const cJ = JJ + xJ < ZJ.length ? ZJ[JJ + xJ] : 0;
-                if (cJ < WJ || cJ > PJ) break;
-                nJ = nJ << 6 | 63 & cJ, WJ = 128, PJ = 191
+              let AX = 224 === fX ? 160 : 240 === fX ? 144 : 128,
+                oX = 237 === fX ? 159 : 244 === fX ? 143 : 191,
+                iX = 1;
+              for (; iX <= aX; iX++) {
+                const CX = XX + iX < RX.length ? RX[XX + iX] : 0;
+                if (CX < AX || CX > oX) break;
+                nX = nX << 6 | 63 & CX, AX = 128, oX = 191
               }
-              JJ += xJ, xJ <= sJ ? cJ.push(65533) : nJ >= 65536 ? (nJ -= 65536, cJ.push(55296 | nJ >> 10, 56320 | 1023 & nJ)) : cJ.push(nJ)
+              XX += iX, iX <= aX ? CX.push(65533) : nX >= 65536 ? (nX -= 65536, CX.push(55296 | nX >> 10, 56320 | 1023 & nX)) : CX.push(nX)
             }
           } else {
-            const JJ = "utf-16le" === this.encoding,
-              eJ = JJ ? 255 : 254,
-              sJ = JJ ? 254 : 255;
-            let nJ = ZJ.length >= 2 && ZJ[0] === eJ && ZJ[1] === sJ ? 2 : 0;
-            for (; nJ + 1 < ZJ.length;) {
-              const eJ = JJ ? ZJ[nJ] | ZJ[nJ + 1] << 8 : ZJ[nJ] << 8 | ZJ[nJ + 1];
-              if (nJ += 2, eJ >= 55296 && eJ <= 56319) {
-                const sJ = nJ + 1 < ZJ.length ? JJ ? ZJ[nJ] | ZJ[nJ + 1] << 8 : ZJ[nJ] << 8 | ZJ[nJ + 1] : -1;
-                sJ >= 56320 && sJ <= 57343 ? (cJ.push(eJ, sJ), nJ += 2) : cJ.push(65533)
-              } else eJ >= 56320 && eJ <= 57343 ? cJ.push(65533) : cJ.push(eJ)
+            const XX = "utf-16le" === this.encoding,
+              fX = XX ? 255 : 254,
+              aX = XX ? 254 : 255;
+            let nX = RX.length >= 2 && RX[0] === fX && RX[1] === aX ? 2 : 0;
+            for (; nX + 1 < RX.length;) {
+              const fX = XX ? RX[nX] | RX[nX + 1] << 8 : RX[nX] << 8 | RX[nX + 1];
+              if (nX += 2, fX >= 55296 && fX <= 56319) {
+                const aX = nX + 1 < RX.length ? XX ? RX[nX] | RX[nX + 1] << 8 : RX[nX] << 8 | RX[nX + 1] : -1;
+                aX >= 56320 && aX <= 57343 ? (CX.push(fX, aX), nX += 2) : CX.push(65533)
+              } else fX >= 56320 && fX <= 57343 ? CX.push(65533) : CX.push(fX)
             }
-            nJ < ZJ.length && cJ.push(65533)
+            nX < RX.length && CX.push(65533)
           }
-          let eJ = "";
-          for (let sJ = 0; sJ < cJ.length; sJ += 8192) eJ += String.fromCharCode(...cJ.slice(sJ, sJ + 8192));
-          return eJ
+          let fX = "";
+          for (let aX = 0; aX < CX.length; aX += 8192) fX += String.fromCharCode(...CX.slice(aX, aX + 8192));
+          return fX
         }
       },
-      HJ = new EJ,
-      aJ = new bJ,
-      vJ = JJ => {
-        for (let ZJ = 0; ZJ < JJ.length; ZJ++) {
-          if (JJ.charCodeAt(ZJ) > 255) return !1
+      JX = new ZX,
+      pX = new WX,
+      BX = XX => {
+        for (let RX = 0; RX < XX.length; RX++) {
+          if (XX.charCodeAt(RX) > 255) return !1
         }
         return !0
       },
-      zJ = {
+      VX = {
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         bt2020: 9,
         smpte432: 12
       },
-      QJ = {
+      MX = {
         bt709: 1,
         smpte170m: 6,
         linear: 8,
@@ -3196,148 +3196,148 @@ export const modules = {
         pq: 16,
         hlg: 18
       },
-      VJ = {
+      UX = {
         rgb: 0,
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         "bt2020-ncl": 9
       },
-      GJ = JJ => !JJ || null == JJ.primaries && null == JJ.transfer && null == JJ.matrix && null == JJ.fullRange,
-      kJ = JJ => JJ instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && JJ instanceof SharedArrayBuffer || ArrayBuffer.isView(JJ);
-    class dJ {
+      FX = XX => !XX || null == XX.primaries && null == XX.transfer && null == XX.matrix && null == XX.fullRange,
+      xX = XX => XX instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && XX instanceof SharedArrayBuffer || ArrayBuffer.isView(XX);
+    class yX {
       constructor() {
         this.currentPromise = Promise.resolve(), this.pending = 0
       }
       async acquire() {
-        let JJ;
-        const ZJ = new Promise((ZJ => {
-            let cJ = !1;
-            JJ = () => {
-              cJ || (ZJ(), this.pending--, cJ = !0)
+        let XX;
+        const RX = new Promise((RX => {
+            let CX = !1;
+            XX = () => {
+              CX || (RX(), this.pending--, CX = !0)
             }
           })),
-          cJ = this.currentPromise;
-        return this.currentPromise = ZJ, this.pending++, await cJ, JJ
+          CX = this.currentPromise;
+        return this.currentPromise = RX, this.pending++, await CX, XX
       }
     }
-    const MJ = JJ => [...JJ].map((JJ => JJ.toString(16).padStart(2, "0"))).join(""),
-      YJ = JJ => (JJ = (JJ = (JJ = (JJ = (JJ = JJ >> 1 & 1431655765 | (1431655765 & JJ) << 1) >> 2 & 858993459 | (858993459 & JJ) << 2) >> 4 & 252645135 | (252645135 & JJ) << 4) >> 8 & 16711935 | (16711935 & JJ) << 8) >> 16 & 65535 | (65535 & JJ) << 16) >>> 0,
-      uJ = (JJ, ZJ, cJ) => {
-        let eJ = 0,
-          sJ = JJ.length - 1,
-          nJ = -1;
-        for (; eJ <= sJ;) {
-          const WJ = eJ + (sJ - eJ + 1) / 2 | 0;
-          cJ(JJ[WJ]) <= ZJ ? (nJ = WJ, eJ = WJ + 1) : sJ = WJ - 1
+    const kX = XX => [...XX].map((XX => XX.toString(16).padStart(2, "0"))).join(""),
+      mX = XX => (XX = (XX = (XX = (XX = (XX = XX >> 1 & 1431655765 | (1431655765 & XX) << 1) >> 2 & 858993459 | (858993459 & XX) << 2) >> 4 & 252645135 | (252645135 & XX) << 4) >> 8 & 16711935 | (16711935 & XX) << 8) >> 16 & 65535 | (65535 & XX) << 16) >>> 0,
+      vX = (XX, RX, CX) => {
+        let fX = 0,
+          aX = XX.length - 1,
+          nX = -1;
+        for (; fX <= aX;) {
+          const AX = fX + (aX - fX + 1) / 2 | 0;
+          CX(XX[AX]) <= RX ? (nX = AX, fX = AX + 1) : aX = AX - 1
         }
-        return nJ
+        return nX
       },
-      OJ = () => {
-        let JJ, ZJ;
+      KX = () => {
+        let XX, RX;
         return {
-          promise: new Promise(((cJ, eJ) => {
-            JJ = cJ, ZJ = eJ
+          promise: new Promise(((CX, fX) => {
+            XX = CX, RX = fX
           })),
-          resolve: JJ,
-          reject: ZJ
+          resolve: XX,
+          reject: RX
         }
       },
-      KJ = (JJ, ZJ) => {
-        for (let cJ = JJ.length - 1; cJ >= 0; cJ--)
-          if (ZJ(JJ[cJ])) return cJ;
+      qX = (XX, RX) => {
+        for (let CX = XX.length - 1; CX >= 0; CX--)
+          if (RX(XX[CX])) return CX;
         return -1
       },
-      lJ = JJ => {
-        throw new Error(`Unexpected value: ${JJ}`)
+      lX = XX => {
+        throw new Error(`Unexpected value: ${XX}`)
       },
-      NJ = (JJ, ZJ, cJ) => {
-        const eJ = JJ.getUint8(ZJ),
-          sJ = JJ.getUint8(ZJ + 1),
-          nJ = JJ.getUint8(ZJ + 2);
-        return cJ ? eJ | sJ << 8 | nJ << 16 : eJ << 16 | sJ << 8 | nJ
+      YX = (XX, RX, CX) => {
+        const fX = XX.getUint8(RX),
+          aX = XX.getUint8(RX + 1),
+          nX = XX.getUint8(RX + 2);
+        return CX ? fX | aX << 8 | nX << 16 : fX << 16 | aX << 8 | nX
       },
-      yJ = (JJ, ZJ, cJ, eJ) => {
-        cJ >>>= 0, cJ &= 16777215, eJ ? (JJ.setUint8(ZJ, 255 & cJ), JJ.setUint8(ZJ + 1, cJ >>> 8 & 255), JJ.setUint8(ZJ + 2, cJ >>> 16 & 255)) : (JJ.setUint8(ZJ, cJ >>> 16 & 255), JJ.setUint8(ZJ + 1, cJ >>> 8 & 255), JJ.setUint8(ZJ + 2, 255 & cJ))
+      DX = (XX, RX, CX, fX) => {
+        CX >>>= 0, CX &= 16777215, fX ? (XX.setUint8(RX, 255 & CX), XX.setUint8(RX + 1, CX >>> 8 & 255), XX.setUint8(RX + 2, CX >>> 16 & 255)) : (XX.setUint8(RX, CX >>> 16 & 255), XX.setUint8(RX + 1, CX >>> 8 & 255), XX.setUint8(RX + 2, 255 & CX))
       },
-      DJ = (JJ, ZJ, cJ, eJ) => {
-        (cJ = rJ(cJ, -8388608, 8388607)) < 0 && (cJ = cJ + 16777216 & 16777215), yJ(JJ, ZJ, cJ, eJ)
+      IX = (XX, RX, CX, fX) => {
+        (CX = HX(CX, -8388608, 8388607)) < 0 && (CX = CX + 16777216 & 16777215), DX(XX, RX, CX, fX)
       },
-      BJ = (JJ, ZJ, cJ, eJ) => {
-        eJ ? (JJ.setUint32(ZJ + 0, cJ, !0), JJ.setInt32(ZJ + 4, Math.floor(cJ / 2 ** 32), !0)) : (JJ.setInt32(ZJ + 0, Math.floor(cJ / 2 ** 32), !0), JJ.setUint32(ZJ + 4, cJ, !0))
+      wX = (XX, RX, CX, fX) => {
+        fX ? (XX.setUint32(RX + 0, CX, !0), XX.setInt32(RX + 4, Math.floor(CX / 2 ** 32), !0)) : (XX.setInt32(RX + 0, Math.floor(CX / 2 ** 32), !0), XX.setUint32(RX + 4, CX, !0))
       },
-      rJ = (JJ, ZJ, cJ) => Math.max(ZJ, Math.min(cJ, JJ)),
-      mJ = (JJ, ZJ, cJ) => JJ + (ZJ - JJ) * cJ,
-      fJ = (JJ, ZJ) => JJ - Math.floor(JJ / ZJ) * ZJ,
-      XJ = "und",
-      UJ = (JJ, ZJ) => Math.round(JJ / ZJ) * ZJ,
-      TJ = (JJ, ZJ) => Math.round(JJ * ZJ) / ZJ,
-      oJ = (JJ, ZJ) => Math.floor(JJ * ZJ) / ZJ,
-      JZ = JJ => {
-        let ZJ = 0;
-        for (; JJ;) ZJ++, JJ >>= 1;
-        return ZJ
+      HX = (XX, RX, CX) => Math.max(RX, Math.min(CX, XX)),
+      sX = (XX, RX, CX) => XX + (RX - XX) * CX,
+      OX = (XX, RX) => XX - Math.floor(XX / RX) * RX,
+      gX = "und",
+      EX = (XX, RX) => Math.round(XX / RX) * RX,
+      tX = (XX, RX) => Math.round(XX * RX) / RX,
+      rX = (XX, RX) => Math.floor(XX * RX) / RX,
+      XR = XX => {
+        let RX = 0;
+        for (; XX;) RX++, XX >>= 1;
+        return RX
       },
-      ZZ = JJ => {
-        let ZJ = 0;
-        for (; 0 !== JJ;) JJ &= JJ - 1, ZJ++;
-        return ZJ
+      RR = XX => {
+        let RX = 0;
+        for (; 0 !== XX;) XX &= XX - 1, RX++;
+        return RX
       },
-      cZ = /^[a-z]{3}$/,
-      eZ = JJ => cZ.test(JJ),
-      sZ = 1e6 * (1 + Number.EPSILON),
-      nZ = (JJ, ZJ) => {
-        const cJ = JJ < 0 ? -1 : 1;
-        let eJ = 0,
-          sJ = 1,
-          nJ = 1,
-          WJ = 0,
-          PJ = JJ = Math.abs(JJ);
+      CR = /^[a-z]{3}$/,
+      fR = XX => CR.test(XX),
+      aR = 1e6 * (1 + Number.EPSILON),
+      nR = (XX, RX) => {
+        const CX = XX < 0 ? -1 : 1;
+        let fX = 0,
+          aX = 1,
+          nX = 1,
+          AX = 0,
+          oX = XX = Math.abs(XX);
         for (;;) {
-          const JJ = Math.floor(PJ),
-            xJ = JJ * nJ + eJ,
-            FJ = JJ * WJ + sJ;
-          if (FJ > ZJ) return {
-            num: cJ * nJ,
-            den: WJ
+          const XX = Math.floor(oX),
+            iX = XX * nX + fX,
+            LX = XX * AX + aX;
+          if (LX > RX) return {
+            num: CX * nX,
+            den: AX
           };
-          if (eJ = nJ, sJ = WJ, nJ = xJ, WJ = FJ, PJ = 1 / (PJ - JJ), !isFinite(PJ)) break
+          if (fX = nX, aX = AX, nX = iX, AX = LX, oX = 1 / (oX - XX), !isFinite(oX)) break
         }
         return {
-          num: cJ * nJ,
-          den: WJ
+          num: CX * nX,
+          den: AX
         }
       };
-    class WZ {
+    class AR {
       constructor() {
         this.currentPromise = Promise.resolve()
       }
-      call(JJ) {
-        return this.currentPromise = this.currentPromise.then(JJ)
+      call(XX) {
+        return this.currentPromise = this.currentPromise.then(XX)
       }
     }
-    let PZ = null;
-    const xZ = () => null !== PZ ? PZ : PZ = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
-    let FZ = null;
-    const iZ = () => null !== FZ ? FZ : FZ = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
-    let hZ = null;
-    const SZ = () => null !== hZ ? hZ : hZ = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
-    const RZ = JJ => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${JJ} is not available in this environment.` : `${JJ} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
-      CZ = JJ => JJ instanceof DOMException && "QuotaExceededError" === JJ.name && /reclaimed/i.test(JJ.message),
-      tZ = (async () => {})().constructor,
-      gZ = JJ => JJ instanceof tZ || JJ instanceof Promise || "function" === typeof JJ?.then,
-      pZ = (JJ, ZJ) => -1 !== JJ ? JJ : ZJ,
-      qZ = function*(JJ) {
-        for (const ZJ in JJ) {
-          const cJ = JJ[ZJ];
-          void 0 !== cJ && (yield {
-            key: ZJ,
-            value: cJ
+    let oR = null;
+    const iR = () => null !== oR ? oR : oR = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let LR = null;
+    const cR = () => null !== LR ? LR : LR = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let dR = null;
+    const hR = () => null !== dR ? dR : dR = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const PR = XX => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${XX} is not available in this environment.` : `${XX} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      GR = XX => XX instanceof DOMException && "QuotaExceededError" === XX.name && /reclaimed/i.test(XX.message),
+      NR = (async () => {})().constructor,
+      eR = XX => XX instanceof NR || XX instanceof Promise || "function" === typeof XX?.then,
+      bR = (XX, RX) => -1 !== XX ? XX : RX,
+      QR = function*(XX) {
+        for (const RX in XX) {
+          const CX = XX[RX];
+          void 0 !== CX && (yield {
+            key: RX,
+            value: CX
           })
         }
       },
-      jZ = JJ => {
-        switch (JJ.toLowerCase()) {
+      TR = XX => {
+        switch (XX.toLowerCase()) {
           case "image/jpeg":
           case "image/jpg":
             return ".jpg";
@@ -3362,218 +3362,218 @@ export const modules = {
             return null
         }
       },
-      IZ = JJ => {
-        let ZJ = "";
-        for (let cJ = 0; cJ < JJ.length; cJ++) ZJ += String.fromCharCode(JJ[cJ]);
-        return btoa(ZJ)
+      uR = XX => {
+        let RX = "";
+        for (let CX = 0; CX < XX.length; CX++) RX += String.fromCharCode(XX[CX]);
+        return btoa(RX)
       },
-      wZ = (JJ, ZJ) => {
-        if (JJ.length !== ZJ.length) return !1;
-        for (let cJ = 0; cJ < JJ.length; cJ++)
-          if (JJ[cJ] !== ZJ[cJ]) return !1;
+      jR = (XX, RX) => {
+        if (XX.length !== RX.length) return !1;
+        for (let CX = 0; CX < XX.length; CX++)
+          if (XX[CX] !== RX[CX]) return !1;
         return !0
       },
-      LZ = () => {
+      SR = () => {
         Symbol.dispose ??= Symbol("Symbol.dispose")
       },
-      AZ = JJ => "number" === typeof JJ && !Number.isNaN(JJ),
-      bZ = (JJ, ZJ) => {
-        if (ZJ.includes("://")) return ZJ;
-        if (JJ.includes("://")) {
-          const ZJ = JJ.indexOf("?"); - 1 !== ZJ && (JJ = JJ.slice(0, ZJ))
+      zR = XX => "number" === typeof XX && !Number.isNaN(XX),
+      WR = (XX, RX) => {
+        if (RX.includes("://")) return RX;
+        if (XX.includes("://")) {
+          const RX = XX.indexOf("?"); - 1 !== RX && (XX = XX.slice(0, RX))
         }
-        let cJ;
-        if (ZJ.startsWith("/")) {
-          const eJ = JJ.indexOf("://");
-          if (-1 === eJ) cJ = ZJ;
+        let CX;
+        if (RX.startsWith("/")) {
+          const fX = XX.indexOf("://");
+          if (-1 === fX) CX = RX;
           else {
-            const sJ = JJ.indexOf("/", eJ + 3);
-            cJ = -1 === sJ ? JJ + ZJ : JJ.slice(0, sJ) + ZJ
+            const aX = XX.indexOf("/", fX + 3);
+            CX = -1 === aX ? XX + RX : XX.slice(0, aX) + RX
           }
         } else {
-          const eJ = JJ.lastIndexOf("/");
-          cJ = -1 === eJ ? ZJ : JJ.slice(0, eJ + 1) + ZJ
+          const fX = XX.lastIndexOf("/");
+          CX = -1 === fX ? RX : XX.slice(0, fX + 1) + RX
         }
-        let eJ = "";
-        const sJ = cJ.indexOf("://");
-        if (-1 !== sJ) {
-          const JJ = cJ.indexOf("/", sJ + 3); - 1 !== JJ && (eJ = cJ.slice(0, JJ), cJ = cJ.slice(JJ))
+        let fX = "";
+        const aX = CX.indexOf("://");
+        if (-1 !== aX) {
+          const XX = CX.indexOf("/", aX + 3); - 1 !== XX && (fX = CX.slice(0, XX), CX = CX.slice(XX))
         }
-        const nJ = cJ.split("/"),
-          WJ = [];
-        for (const PJ of nJ) ".." === PJ ? WJ.pop() : "." !== PJ && WJ.push(PJ);
-        return eJ + WJ.join("/")
+        const nX = CX.split("/"),
+          AX = [];
+        for (const oX of nX) ".." === oX ? AX.pop() : "." !== oX && AX.push(oX);
+        return fX + AX.join("/")
       },
-      EZ = (JJ, ZJ) => {
-        let cJ = -1,
-          eJ = 1 / 0;
-        for (let sJ = 0; sJ < JJ.length; sJ++) {
-          const nJ = ZJ(JJ[sJ]);
-          nJ < eJ && (eJ = nJ, cJ = sJ)
+      ZR = (XX, RX) => {
+        let CX = -1,
+          fX = 1 / 0;
+        for (let aX = 0; aX < XX.length; aX++) {
+          const nX = RX(XX[aX]);
+          nX < fX && (fX = nX, CX = aX)
         }
-        return cJ
+        return CX
       },
-      HZ = (JJ, ZJ) => {
-        let cJ = -1,
-          eJ = -1 / 0;
-        for (let sJ = 0; sJ < JJ.length; sJ++) {
-          const nJ = ZJ(JJ[sJ]);
-          nJ > eJ && (eJ = nJ, cJ = sJ)
+      JR = (XX, RX) => {
+        let CX = -1,
+          fX = -1 / 0;
+        for (let aX = 0; aX < XX.length; aX++) {
+          const nX = RX(XX[aX]);
+          nX > fX && (fX = nX, CX = aX)
         }
-        return cJ
+        return CX
       },
-      aZ = JJ => {
-        eJ(Number.isInteger(JJ.num)), eJ(Number.isInteger(JJ.den)), eJ(0 !== JJ.den);
-        let ZJ = Math.abs(JJ.num),
-          cJ = Math.abs(JJ.den);
-        for (; 0 !== cJ;) {
-          const JJ = ZJ % cJ;
-          ZJ = cJ, cJ = JJ
+      pR = XX => {
+        fX(Number.isInteger(XX.num)), fX(Number.isInteger(XX.den)), fX(0 !== XX.den);
+        let RX = Math.abs(XX.num),
+          CX = Math.abs(XX.den);
+        for (; 0 !== CX;) {
+          const XX = RX % CX;
+          RX = CX, CX = XX
         }
-        const sJ = ZJ || 1;
+        const aX = RX || 1;
         return {
-          num: JJ.num / sJ,
-          den: JJ.den / sJ
+          num: XX.num / aX,
+          den: XX.den / aX
         }
       },
-      vZ = (JJ, ZJ) => {
-        if ("object" !== typeof JJ || !JJ) throw new TypeError(`${ZJ} must be an object.`);
-        if (!Number.isInteger(JJ.left) || JJ.left < 0) throw new TypeError(`${ZJ}.left must be a non-negative integer.`);
-        if (!Number.isInteger(JJ.top) || JJ.top < 0) throw new TypeError(`${ZJ}.top must be a non-negative integer.`);
-        if (!Number.isInteger(JJ.width) || JJ.width < 0) throw new TypeError(`${ZJ}.width must be a non-negative integer.`);
-        if (!Number.isInteger(JJ.height) || JJ.height < 0) throw new TypeError(`${ZJ}.height must be a non-negative integer.`)
+      BR = (XX, RX) => {
+        if ("object" !== typeof XX || !XX) throw new TypeError(`${RX} must be an object.`);
+        if (!Number.isInteger(XX.left) || XX.left < 0) throw new TypeError(`${RX}.left must be a non-negative integer.`);
+        if (!Number.isInteger(XX.top) || XX.top < 0) throw new TypeError(`${RX}.top must be a non-negative integer.`);
+        if (!Number.isInteger(XX.width) || XX.width < 0) throw new TypeError(`${RX}.width must be a non-negative integer.`);
+        if (!Number.isInteger(XX.height) || XX.height < 0) throw new TypeError(`${RX}.height must be a non-negative integer.`)
       };
-    let zZ, QZ = 1;
-    const VZ = new Map,
-      GZ = new Map,
-      kZ = () => "undefined" === typeof window,
-      dZ = () => {
-        const JJ = new Map,
-          ZJ = new Map;
-        self.onmessage = cJ => {
-          const eJ = cJ.data;
-          switch (eJ.type) {
+    let VR, MR = 1;
+    const UR = new Map,
+      FR = new Map,
+      xR = () => "undefined" === typeof window,
+      yR = () => {
+        const XX = new Map,
+          RX = new Map;
+        self.onmessage = CX => {
+          const fX = CX.data;
+          switch (fX.type) {
             case "set-timeout": {
-              const ZJ = setTimeout((() => {
-                JJ.delete(eJ.timerId), self.postMessage({
+              const RX = setTimeout((() => {
+                XX.delete(fX.timerId), self.postMessage({
                   type: "fire",
-                  timerId: eJ.timerId
+                  timerId: fX.timerId
                 })
-              }), eJ.delay);
-              JJ.set(eJ.timerId, ZJ)
+              }), fX.delay);
+              XX.set(fX.timerId, RX)
             }
             break;
             case "set-interval": {
-              const JJ = setInterval((() => {
+              const XX = setInterval((() => {
                 self.postMessage({
                   type: "fire",
-                  timerId: eJ.timerId
+                  timerId: fX.timerId
                 })
-              }), eJ.delay);
-              ZJ.set(eJ.timerId, JJ)
+              }), fX.delay);
+              RX.set(fX.timerId, XX)
             }
             break;
             case "clear-timeout": {
-              const ZJ = JJ.get(eJ.timerId);
-              void 0 !== ZJ && (clearTimeout(ZJ), JJ.delete(eJ.timerId))
+              const RX = XX.get(fX.timerId);
+              void 0 !== RX && (clearTimeout(RX), XX.delete(fX.timerId))
             }
             break;
             case "clear-interval": {
-              const JJ = ZJ.get(eJ.timerId);
-              void 0 !== JJ && (clearInterval(JJ), ZJ.delete(eJ.timerId))
+              const XX = RX.get(fX.timerId);
+              void 0 !== XX && (clearInterval(XX), RX.delete(fX.timerId))
             }
           }
         }
       },
-      MZ = () => {
-        if (zZ) return zZ;
-        const JJ = `(${dZ.toString()})();`,
-          ZJ = URL.createObjectURL(new Blob([JJ], {
+      kR = () => {
+        if (VR) return VR;
+        const XX = `(${yR.toString()})();`,
+          RX = URL.createObjectURL(new Blob([XX], {
             type: "text/javascript"
           }));
-        return zZ = new Worker(ZJ), URL.revokeObjectURL(ZJ), zZ.onmessage = JJ => {
-          const ZJ = JJ.data,
-            cJ = VZ.get(ZJ.timerId);
-          if (cJ) return VZ.delete(ZJ.timerId), void cJ();
-          const eJ = GZ.get(ZJ.timerId);
-          eJ && eJ()
-        }, zZ
+        return VR = new Worker(RX), URL.revokeObjectURL(RX), VR.onmessage = XX => {
+          const RX = XX.data,
+            CX = UR.get(RX.timerId);
+          if (CX) return UR.delete(RX.timerId), void CX();
+          const fX = FR.get(RX.timerId);
+          fX && fX()
+        }, VR
       },
-      YZ = (JJ, ZJ) => {
-        if (kZ()) return {
-          id: setInterval(JJ, ZJ)
+      mR = (XX, RX) => {
+        if (xR()) return {
+          id: setInterval(XX, RX)
         };
-        const cJ = QZ++;
-        return GZ.set(cJ, (() => {
-          JJ()
-        })), MZ().postMessage({
+        const CX = MR++;
+        return FR.set(CX, (() => {
+          XX()
+        })), kR().postMessage({
           type: "set-interval",
-          timerId: cJ,
-          delay: ZJ
+          timerId: CX,
+          delay: RX
         }), {
-          id: cJ
+          id: CX
         }
       },
-      uZ = JJ => {
-        kZ() ? clearInterval(JJ.id) : (eJ("number" === typeof JJ.id), GZ.delete(JJ.id), MZ().postMessage({
+      vR = XX => {
+        xR() ? clearInterval(XX.id) : (fX("number" === typeof XX.id), FR.delete(XX.id), kR().postMessage({
           type: "clear-interval",
-          timerId: JJ.id
+          timerId: XX.id
         }))
       },
-      OZ = JJ => new Promise((ZJ => setTimeout(ZJ, JJ))),
-      KZ = JJ => Array.isArray(JJ) ? JJ : [JJ];
-    class lZ {
+      KR = XX => new Promise((RX => setTimeout(RX, XX))),
+      qR = XX => Array.isArray(XX) ? XX : [XX];
+    class lR {
       constructor() {
         this._listeners = new Map
       }
-      on(JJ, ZJ, cJ) {
-        this._listeners.has(JJ) || this._listeners.set(JJ, new Set);
-        const eJ = {
-          bh: ZJ,
-          once: cJ?.once ?? !1
+      on(XX, RX, CX) {
+        this._listeners.has(XX) || this._listeners.set(XX, new Set);
+        const fX = {
+          zd: RX,
+          once: CX?.once ?? !1
         };
-        return this._listeners.get(JJ).add(eJ), () => {
-          this._listeners.get(JJ)?.delete(eJ)
+        return this._listeners.get(XX).add(fX), () => {
+          this._listeners.get(XX)?.delete(fX)
         }
       }
       _emit() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        const [eJ, sJ] = ZJ, nJ = this._listeners.get(eJ);
-        if (nJ)
-          for (const PJ of nJ) {
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        const [fX, aX] = RX, nX = this._listeners.get(fX);
+        if (nX)
+          for (const oX of nX) {
             try {
-              PJ.bh(sJ)
-            } catch (WJ) {
-              console.error(WJ)
+              oX.zd(aX)
+            } catch (AX) {
+              console.error(AX)
             }
-            PJ.once && nJ.delete(PJ)
+            oX.once && nX.delete(oX)
           }
       }
     }
-    const NZ = JJ => null !== JJ && "object" === typeof JJ && Object.getPrototypeOf(JJ) === Object.prototype && Object.values(JJ).every((JJ => "string" === typeof JJ))
+    const YR = XX => null !== XX && "object" === typeof XX && Object.getPrototypeOf(XX) === Object.prototype && Object.values(XX).every((XX => "string" === typeof XX))
   },
-  41533: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => Mc,
-      e: () => Yc,
-      h: () => dc,
-      i: () => Gc,
-      k: () => Oc
+  41528: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => kC,
+      h: () => mC,
+      i: () => yC,
+      j: () => FC,
+      m: () => KC
     });
-    var eJ = cJ(41535),
-      sJ = cJ(41549);
-    var nJ;
-    ! function(JJ) {
-      JJ[JJ.FrameCount = 1] = "FrameCount", JJ[JJ.FileSize = 2] = "FileSize", JJ[JJ.Toc = 4] = "Toc"
-    }(nJ || (nJ = {}));
-    var WJ = cJ(41562),
-      PJ = cJ(41520);
-    class xJ {
-      constructor(JJ, ZJ, cJ, eJ, sJ) {
-        this.bytes = JJ, this.view = ZJ, this.offset = cJ, this.start = eJ, this.end = sJ, this.bufferPos = eJ - cJ
+    var fX = CX(41534),
+      aX = CX(41551);
+    var nX;
+    ! function(XX) {
+      XX[XX.FrameCount = 1] = "FrameCount", XX[XX.FileSize = 2] = "FileSize", XX[XX.Toc = 4] = "Toc"
+    }(nX || (nX = {}));
+    var AX = CX(41565),
+      oX = CX(41516);
+    class iX {
+      constructor(XX, RX, CX, fX, aX) {
+        this.bytes = XX, this.view = RX, this.offset = CX, this.start = fX, this.end = aX, this.bufferPos = fX - CX
       }
-      static tempFromBytes(JJ) {
-        return new xJ(JJ, (0, PJ.md)(JJ), 0, 0, JJ.length)
+      static tempFromBytes(XX) {
+        return new iX(XX, (0, oX.qd)(XX), 0, 0, XX.length)
       }
       get length() {
         return this.end - this.start
@@ -3581,501 +3581,501 @@ export const modules = {
       get filePos() {
         return this.offset + this.bufferPos
       }
-      set filePos(JJ) {
-        this.bufferPos = JJ - this.offset
+      set filePos(XX) {
+        this.bufferPos = XX - this.offset
       }
       get remainingLength() {
         return Math.max(this.end - this.filePos, 0)
       }
-      skip(JJ) {
-        this.bufferPos += JJ
+      skip(XX) {
+        this.bufferPos += XX
       }
-      slice(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - JJ;
-        if (JJ < this.start || JJ + ZJ > this.end) throw new RangeError("Slicing outside of original slice.");
-        return new xJ(this.bytes, this.view, this.offset, JJ, JJ + ZJ)
+      slice(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - XX;
+        if (XX < this.start || XX + RX > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new iX(this.bytes, this.view, this.offset, XX, XX + RX)
       }
     }
-    const FJ = (JJ, ZJ) => {
-        if (JJ.filePos < JJ.start || JJ.filePos + ZJ > JJ.end) throw new RangeError(`Tried reading [${JJ.filePos}, ${JJ.filePos+ZJ}), but slice is [${JJ.start}, ${JJ.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+    const LX = (XX, RX) => {
+        if (XX.filePos < XX.start || XX.filePos + RX > XX.end) throw new RangeError(`Tried reading [${XX.filePos}, ${XX.filePos+RX}), but slice is [${XX.start}, ${XX.end}). This is likely an internal error, please report it alongside the file that caused it.`)
       },
-      iJ = (JJ, ZJ) => {
-        FJ(JJ, ZJ);
-        const cJ = JJ.bytes.subarray(JJ.bufferPos, JJ.bufferPos + ZJ);
-        return JJ.bufferPos += ZJ, cJ
+      cX = (XX, RX) => {
+        LX(XX, RX);
+        const CX = XX.bytes.subarray(XX.bufferPos, XX.bufferPos + RX);
+        return XX.bufferPos += RX, CX
       };
-    var hJ, SJ;
-    ! function(JJ) {
-      JJ[JJ.Unsynchronisation = 128] = "Unsynchronisation", JJ[JJ.ExtendedHeader = 64] = "ExtendedHeader", JJ[JJ.ExperimentalIndicator = 32] = "ExperimentalIndicator", JJ[JJ.Footer = 16] = "Footer"
-    }(hJ || (hJ = {})),
-    function(JJ) {
-      JJ[JJ.ISO_8859_1 = 0] = "ISO_8859_1", JJ[JJ.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", JJ[JJ.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", JJ[JJ.UTF_8 = 3] = "UTF_8"
-    }(SJ || (SJ = {}));
-    var RJ = cJ(41526);
-    class CJ {
-      constructor(JJ) {
-        this.mutex = new PJ.c, this.trackTimestampInfo = new WeakMap, this.output = JJ
+    var dX, hX;
+    ! function(XX) {
+      XX[XX.Unsynchronisation = 128] = "Unsynchronisation", XX[XX.ExtendedHeader = 64] = "ExtendedHeader", XX[XX.ExperimentalIndicator = 32] = "ExperimentalIndicator", XX[XX.Footer = 16] = "Footer"
+    }(dX || (dX = {})),
+    function(XX) {
+      XX[XX.ISO_8859_1 = 0] = "ISO_8859_1", XX[XX.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", XX[XX.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", XX[XX.UTF_8 = 3] = "UTF_8"
+    }(hX || (hX = {}));
+    var PX = CX(41523);
+    class GX {
+      constructor(XX) {
+        this.mutex = new oX.c, this.trackTimestampInfo = new WeakMap, this.output = XX
       }
-      onTrackClose(JJ) {}
-      validateTimestamp(JJ, ZJ, cJ) {
-        let eJ = this.trackTimestampInfo.get(JJ);
-        if (eJ) {
-          if (cJ && (eJ.maxTimestampBeforeLastKeyPacket = eJ.maxTimestamp), null !== eJ.maxTimestampBeforeLastKeyPacket && ZJ < eJ.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${ZJ}s, but largest timestamp is ${eJ.maxTimestampBeforeLastKeyPacket}s.`);
-          eJ.maxTimestamp = Math.max(eJ.maxTimestamp, ZJ)
+      onTrackClose(XX) {}
+      validateTimestamp(XX, RX, CX) {
+        let fX = this.trackTimestampInfo.get(XX);
+        if (fX) {
+          if (CX && (fX.maxTimestampBeforeLastKeyPacket = fX.maxTimestamp), null !== fX.maxTimestampBeforeLastKeyPacket && RX < fX.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${RX}s, but largest timestamp is ${fX.maxTimestampBeforeLastKeyPacket}s.`);
+          fX.maxTimestamp = Math.max(fX.maxTimestamp, RX)
         } else {
-          if (!cJ) throw new Error("First packet must be a key packet.");
-          eJ = {
-            maxTimestamp: ZJ,
+          if (!CX) throw new Error("First packet must be a key packet.");
+          fX = {
+            maxTimestamp: RX,
             maxTimestampBeforeLastKeyPacket: null
-          }, this.trackTimestampInfo.set(JJ, eJ)
+          }, this.trackTimestampInfo.set(XX, fX)
         }
       }
     }
-    var tJ = cJ(41556),
-      gJ = cJ(41542);
-    var pJ = cJ(41573),
-      qJ = cJ(41564);
-    class jJ {
-      constructor(JJ) {
-        this.writer = JJ, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+    var NX = CX(41557),
+      eX = CX(41543);
+    var bX = CX(41570),
+      QX = CX(41568);
+    class TX {
+      constructor(XX) {
+        this.writer = XX, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
       }
-      writeU32(JJ) {
-        this.helperView.setUint32(0, JJ, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeU32(XX) {
+        this.helperView.setUint32(0, XX, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeU64(JJ) {
-        this.helperView.setUint32(0, Math.floor(JJ / 2 ** 32), !1), this.helperView.setUint32(4, JJ, !1), this.writer.write(this.helper.subarray(0, 8))
+      writeU64(XX) {
+        this.helperView.setUint32(0, Math.floor(XX / 2 ** 32), !1), this.helperView.setUint32(4, XX, !1), this.writer.write(this.helper.subarray(0, 8))
       }
-      writeAscii(JJ) {
-        for (let ZJ = 0; ZJ < JJ.length; ZJ++) this.helperView.setUint8(ZJ % 8, JJ.charCodeAt(ZJ)), ZJ % 8 === 7 && this.writer.write(this.helper);
-        JJ.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, JJ.length % 8))
+      writeAscii(XX) {
+        for (let RX = 0; RX < XX.length; RX++) this.helperView.setUint8(RX % 8, XX.charCodeAt(RX)), RX % 8 === 7 && this.writer.write(this.helper);
+        XX.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, XX.length % 8))
       }
-      writeBox(JJ) {
-        if (this.offsets.set(JJ, this.writer.getPos()), JJ.contents && !JJ.children) this.writeBoxHeader(JJ, JJ.size ?? JJ.contents.byteLength + 8), this.writer.write(JJ.contents);
+      writeBox(XX) {
+        if (this.offsets.set(XX, this.writer.getPos()), XX.contents && !XX.children) this.writeBoxHeader(XX, XX.size ?? XX.contents.byteLength + 8), this.writer.write(XX.contents);
         else {
-          const ZJ = this.writer.getPos();
-          if (this.writeBoxHeader(JJ, 0), JJ.contents && this.writer.write(JJ.contents), JJ.children)
-            for (const sJ of JJ.children) sJ && this.writeBox(sJ);
-          const cJ = this.writer.getPos(),
-            eJ = JJ.size ?? cJ - ZJ;
-          this.writer.seek(ZJ), this.writeBoxHeader(JJ, eJ), this.writer.seek(cJ)
+          const RX = this.writer.getPos();
+          if (this.writeBoxHeader(XX, 0), XX.contents && this.writer.write(XX.contents), XX.children)
+            for (const aX of XX.children) aX && this.writeBox(aX);
+          const CX = this.writer.getPos(),
+            fX = XX.size ?? CX - RX;
+          this.writer.seek(RX), this.writeBoxHeader(XX, fX), this.writer.seek(CX)
         }
       }
-      writeBoxHeader(JJ, ZJ) {
-        this.writeU32(JJ.largeSize ? 1 : ZJ), this.writeAscii(JJ.type), JJ.largeSize && this.writeU64(ZJ)
+      writeBoxHeader(XX, RX) {
+        this.writeU32(XX.largeSize ? 1 : RX), this.writeAscii(XX.type), XX.largeSize && this.writeU64(RX)
       }
-      measureBoxHeader(JJ) {
-        return 8 + (JJ.largeSize ? 8 : 0)
+      measureBoxHeader(XX) {
+        return 8 + (XX.largeSize ? 8 : 0)
       }
-      patchBox(JJ) {
-        const ZJ = this.offsets.get(JJ);
-        (0, PJ.L)(void 0 !== ZJ);
-        const cJ = this.writer.getPos();
-        this.writer.seek(ZJ), this.writeBox(JJ), this.writer.seek(cJ)
+      patchBox(XX) {
+        const RX = this.offsets.get(XX);
+        (0, oX.M)(void 0 !== RX);
+        const CX = this.writer.getPos();
+        this.writer.seek(RX), this.writeBox(XX), this.writer.seek(CX)
       }
-      measureBox(JJ) {
-        if (JJ.contents && !JJ.children) {
-          return this.measureBoxHeader(JJ) + JJ.contents.byteLength
+      measureBox(XX) {
+        if (XX.contents && !XX.children) {
+          return this.measureBoxHeader(XX) + XX.contents.byteLength
         } {
-          let ZJ = this.measureBoxHeader(JJ);
-          if (JJ.contents && (ZJ += JJ.contents.byteLength), JJ.children)
-            for (const cJ of JJ.children) cJ && (ZJ += this.measureBox(cJ));
-          return ZJ
+          let RX = this.measureBoxHeader(XX);
+          if (XX.contents && (RX += XX.contents.byteLength), XX.children)
+            for (const CX of XX.children) CX && (RX += this.measureBox(CX));
+          return RX
         }
       }
     }
-    const IJ = new Uint8Array(8),
-      wJ = new DataView(IJ.buffer),
-      LJ = JJ => [(JJ % 256 + 256) % 256],
-      AJ = JJ => (wJ.setUint16(0, JJ, !1), [IJ[0], IJ[1]]),
-      bJ = JJ => (wJ.setInt16(0, JJ, !1), [IJ[0], IJ[1]]),
-      EJ = JJ => (wJ.setUint32(0, JJ, !1), [IJ[1], IJ[2], IJ[3]]),
-      HJ = JJ => (wJ.setUint32(0, JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3]]),
-      aJ = JJ => (wJ.setInt32(0, JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3]]),
-      vJ = JJ => (wJ.setUint32(0, Math.floor(JJ / 2 ** 32), !1), wJ.setUint32(4, JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3], IJ[4], IJ[5], IJ[6], IJ[7]]),
-      zJ = JJ => (wJ.setInt32(0, Math.floor(JJ / 2 ** 32), !1), wJ.setUint32(4, JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3], IJ[4], IJ[5], IJ[6], IJ[7]]),
-      QJ = JJ => (wJ.setInt16(0, 256 * JJ, !1), [IJ[0], IJ[1]]),
-      VJ = JJ => (wJ.setInt32(0, 65536 * JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3]]),
-      GJ = JJ => (wJ.setInt32(0, 2 ** 30 * JJ, !1), [IJ[0], IJ[1], IJ[2], IJ[3]]),
-      kJ = (JJ, ZJ) => {
-        const cJ = [];
-        let eJ = JJ;
+    const uX = new Uint8Array(8),
+      jX = new DataView(uX.buffer),
+      SX = XX => [(XX % 256 + 256) % 256],
+      zX = XX => (jX.setUint16(0, XX, !1), [uX[0], uX[1]]),
+      WX = XX => (jX.setInt16(0, XX, !1), [uX[0], uX[1]]),
+      ZX = XX => (jX.setUint32(0, XX, !1), [uX[1], uX[2], uX[3]]),
+      JX = XX => (jX.setUint32(0, XX, !1), [uX[0], uX[1], uX[2], uX[3]]),
+      pX = XX => (jX.setInt32(0, XX, !1), [uX[0], uX[1], uX[2], uX[3]]),
+      BX = XX => (jX.setUint32(0, Math.floor(XX / 2 ** 32), !1), jX.setUint32(4, XX, !1), [uX[0], uX[1], uX[2], uX[3], uX[4], uX[5], uX[6], uX[7]]),
+      VX = XX => (jX.setInt32(0, Math.floor(XX / 2 ** 32), !1), jX.setUint32(4, XX, !1), [uX[0], uX[1], uX[2], uX[3], uX[4], uX[5], uX[6], uX[7]]),
+      MX = XX => (jX.setInt16(0, 256 * XX, !1), [uX[0], uX[1]]),
+      UX = XX => (jX.setInt32(0, 65536 * XX, !1), [uX[0], uX[1], uX[2], uX[3]]),
+      FX = XX => (jX.setInt32(0, 2 ** 30 * XX, !1), [uX[0], uX[1], uX[2], uX[3]]),
+      xX = (XX, RX) => {
+        const CX = [];
+        let fX = XX;
         do {
-          let JJ = 127 & eJ;
-          eJ >>= 7, cJ.length > 0 && (JJ |= 128), cJ.push(JJ), void 0 !== ZJ && ZJ--
-        } while (eJ > 0 || ZJ);
-        return cJ.reverse()
+          let XX = 127 & fX;
+          fX >>= 7, CX.length > 0 && (XX |= 128), CX.push(XX), void 0 !== RX && RX--
+        } while (fX > 0 || RX);
+        return CX.reverse()
       },
-      dJ = function(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const cJ = Array(JJ.length).fill(null).map(((ZJ, cJ) => JJ.charCodeAt(cJ)));
-        return ZJ && cJ.push(0), cJ
+      yX = function(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const CX = Array(XX.length).fill(null).map(((RX, CX) => XX.charCodeAt(CX)));
+        return RX && CX.push(0), CX
       },
-      MJ = JJ => [VJ(JJ[0]), VJ(JJ[1]), GJ(JJ[2]), VJ(JJ[3]), VJ(JJ[4]), GJ(JJ[5]), VJ(JJ[6]), VJ(JJ[7]), GJ(JJ[8])],
-      YJ = (JJ, ZJ, cJ) => ({
-        type: JJ,
-        contents: ZJ && new Uint8Array(ZJ.flat(10)),
-        children: cJ
+      kX = XX => [UX(XX[0]), UX(XX[1]), FX(XX[2]), UX(XX[3]), UX(XX[4]), FX(XX[5]), UX(XX[6]), UX(XX[7]), FX(XX[8])],
+      mX = (XX, RX, CX) => ({
+        type: XX,
+        contents: RX && new Uint8Array(RX.flat(10)),
+        children: CX
       }),
-      uJ = (JJ, ZJ, cJ, eJ, sJ) => YJ(JJ, [LJ(ZJ), EJ(cJ), eJ ?? []], sJ),
-      OJ = () => YJ("styp", [dJ("iso5"), HJ(0), dJ("iso5"), dJ("iso6"), dJ("mp41"), dJ("cmfc"), dJ("dash")]),
-      KJ = (JJ, ZJ) => {
-        const cJ = Math.max(0, JJ.minWrittenTimestamp);
-        let eJ = Math.max(0, JJ.maxWrittenEndTimestamp - cJ);
-        return Number.isFinite(eJ) || (eJ = 0), uJ("sidx", 1, 0, [HJ(1), HJ(ic), vJ(Sc(cJ, ic)), vJ(0), AJ(0), AJ(1), HJ(2147483647 & ZJ), HJ(Sc(eJ, ic)), HJ(0)])
+      vX = (XX, RX, CX, fX, aX) => mX(XX, [SX(RX), ZX(CX), fX ?? []], aX),
+      KX = () => mX("styp", [yX("iso5"), JX(0), yX("iso5"), yX("iso6"), yX("mp41"), yX("cmfc"), yX("dash")]),
+      qX = (XX, RX) => {
+        const CX = Math.max(0, XX.minWrittenTimestamp);
+        let fX = Math.max(0, XX.maxWrittenEndTimestamp - CX);
+        return Number.isFinite(fX) || (fX = 0), vX("sidx", 1, 0, [JX(1), JX(cC), BX(hC(CX, cC)), BX(0), zX(0), zX(1), JX(2147483647 & RX), JX(hC(fX, cC)), JX(0)])
       },
-      lJ = JJ => ({
+      lX = XX => ({
         type: "mdat",
-        largeSize: JJ
+        largeSize: XX
       }),
-      NJ = JJ => YJ("moov", void 0, [yJ(JJ.creationTime, JJ.trackDatas), ...JJ.trackDatas.map((ZJ => DJ(ZJ, JJ.creationTime))), JJ.isFragmented ? QZ(JJ.trackDatas) : null, BZ(JJ)]),
-      yJ = (JJ, ZJ) => {
-        const cJ = Math.max(0, ...ZJ.map((JJ => Math.max(0, Sc(Rc(JJ), ic) + Sc(JJ.startTimestampOffset ?? 0, ic))))),
-          eJ = Math.max(0, ...ZJ.map((JJ => JJ.track.id))) + 1,
-          sJ = !(0, PJ.Zb)(JJ) || !(0, PJ.Zb)(cJ),
-          nJ = sJ ? vJ : HJ;
-        return uJ("mvhd", +sJ, 0, [nJ(JJ), nJ(JJ), HJ(ic), nJ(cJ), VJ(1), QJ(1), Array(10).fill(0), MJ(PJ.n), Array(24).fill(0), HJ(eJ)])
+      YX = XX => mX("moov", void 0, [DX(XX.creationTime, XX.trackDatas), ...XX.trackDatas.map((RX => IX(RX, XX.creationTime))), XX.isFragmented ? MR(XX.trackDatas) : null, wR(XX)]),
+      DX = (XX, RX) => {
+        const CX = Math.max(0, ...RX.map((XX => Math.max(0, hC(PC(XX), cC) + hC(XX.startTimestampOffset ?? 0, cC))))),
+          fX = Math.max(0, ...RX.map((XX => XX.track.id))) + 1,
+          aX = !(0, oX.Vb)(XX) || !(0, oX.Vb)(CX),
+          nX = aX ? BX : JX;
+        return vX("mvhd", +aX, 0, [nX(XX), nX(XX), JX(cC), nX(CX), UX(1), MX(1), Array(10).fill(0), kX(oX.l), Array(24).fill(0), JX(fX)])
       },
-      DJ = (JJ, ZJ) => {
-        const cJ = hc(JJ),
-          eJ = null !== JJ.startTimestampOffset && 0 !== JJ.startTimestampOffset;
-        return YJ("trak", void 0, [BJ(JJ, ZJ), eJ ? rJ(JJ) : null, mJ(JJ, ZJ), void 0 !== cJ.name ? YJ("udta", void 0, [YJ("name", [...PJ.id.encode(cJ.name)])]) : null])
+      IX = (XX, RX) => {
+        const CX = dC(XX),
+          fX = null !== XX.startTimestampOffset && 0 !== XX.startTimestampOffset;
+        return mX("trak", void 0, [wX(XX, RX), fX ? HX(XX) : null, sX(XX, RX), void 0 !== CX.name ? mX("udta", void 0, [mX("name", [...oX.nd.encode(CX.name)])]) : null])
       },
-      BJ = (JJ, ZJ) => {
-        const cJ = Math.max(0, Sc(Rc(JJ), ic) + Sc(JJ.startTimestampOffset ?? 0, ic)),
-          eJ = !(0, PJ.Zb)(ZJ) || !(0, PJ.Zb)(cJ),
-          sJ = eJ ? vJ : HJ;
-        let nJ;
-        if ("video" === JJ.type && JJ.track.metadata.transformationMatrix) nJ = JJ.track.metadata.transformationMatrix;
-        else if ("video" === JJ.type) {
+      wX = (XX, RX) => {
+        const CX = Math.max(0, hC(PC(XX), cC) + hC(XX.startTimestampOffset ?? 0, cC)),
+          fX = !(0, oX.Vb)(RX) || !(0, oX.Vb)(CX),
+          aX = fX ? BX : JX;
+        let nX;
+        if ("video" === XX.type && XX.track.metadata.transformationMatrix) nX = XX.track.metadata.transformationMatrix;
+        else if ("video" === XX.type) {
           const {
-            rotation: ZJ,
-            flip: cJ
-          } = JJ.track.metadata, eJ = (0, PJ.uc)((0, PJ.Nc)(ZJ ?? 0), (0, PJ.Sc)(cJ ? -1 : 1, 1));
-          nJ = (0, PJ.V)(eJ, JJ.info.width, JJ.info.height)
-        } else nJ = PJ.n;
-        let WJ = 2;
-        !1 !== JJ.track.metadata.disposition?.default && (WJ |= 1);
-        const xJ = "video" === JJ.type ? 0 : "audio" === JJ.type ? 1 : "subtitle" === JJ.type ? 2 : (0, PJ.H)(JJ);
-        return uJ("tkhd", +eJ, WJ, [sJ(ZJ), sJ(ZJ), HJ(JJ.track.id), HJ(0), sJ(cJ), Array(8).fill(0), AJ(0), AJ(xJ), QJ("audio" === JJ.type ? 1 : 0), AJ(0), MJ(nJ), VJ("video" === JJ.type ? JJ.info.width : 0), VJ("video" === JJ.type ? JJ.info.height : 0)])
+            rotation: RX,
+            flip: CX
+          } = XX.track.metadata, fX = (0, oX.rc)((0, oX.Nc)(RX ?? 0), (0, oX.Wc)(CX ? -1 : 1, 1));
+          nX = (0, oX.V)(fX, XX.info.width, XX.info.height)
+        } else nX = oX.l;
+        let AX = 2;
+        !1 !== XX.track.metadata.disposition?.default && (AX |= 1);
+        const iX = "video" === XX.type ? 0 : "audio" === XX.type ? 1 : "subtitle" === XX.type ? 2 : (0, oX.J)(XX);
+        return vX("tkhd", +fX, AX, [aX(RX), aX(RX), JX(XX.track.id), JX(0), aX(CX), Array(8).fill(0), zX(0), zX(iX), MX("audio" === XX.type ? 1 : 0), zX(0), kX(nX), UX("video" === XX.type ? XX.info.width : 0), UX("video" === XX.type ? XX.info.height : 0)])
       },
-      rJ = JJ => {
-        const ZJ = JJ.startTimestampOffset;
-        if ((0, PJ.L)(null !== ZJ), ZJ > 0) {
-          const cJ = Sc(ZJ, ic),
-            eJ = Sc(Rc(JJ), ic),
-            sJ = !(0, PJ.Zb)(cJ) || !(0, PJ.Zb)(eJ),
-            nJ = sJ ? vJ : HJ,
-            WJ = sJ ? zJ : aJ;
-          return YJ("edts", void 0, [uJ("elst", sJ ? 1 : 0, 0, [HJ(2), nJ(cJ), WJ(-1), VJ(1), nJ(eJ), WJ(0), VJ(1)])])
+      HX = XX => {
+        const RX = XX.startTimestampOffset;
+        if ((0, oX.M)(null !== RX), RX > 0) {
+          const CX = hC(RX, cC),
+            fX = hC(PC(XX), cC),
+            aX = !(0, oX.Vb)(CX) || !(0, oX.Vb)(fX),
+            nX = aX ? BX : JX,
+            AX = aX ? VX : pX;
+          return mX("edts", void 0, [vX("elst", aX ? 1 : 0, 0, [JX(2), nX(CX), AX(-1), UX(1), nX(fX), AX(0), UX(1)])])
         } {
-          const cJ = Sc(-ZJ, JJ.timescale),
-            eJ = Math.max(0, Sc(Rc(JJ), ic) + Sc(ZJ, ic)),
-            sJ = !(0, PJ.Pb)(cJ) || !(0, PJ.Zb)(eJ),
-            nJ = sJ ? vJ : HJ,
-            WJ = sJ ? zJ : aJ;
-          return YJ("edts", void 0, [uJ("elst", sJ ? 1 : 0, 0, [HJ(1), nJ(eJ), WJ(cJ), VJ(1)])])
+          const CX = hC(-RX, XX.timescale),
+            fX = Math.max(0, hC(PC(XX), cC) + hC(RX, cC)),
+            aX = !(0, oX.Mb)(CX) || !(0, oX.Vb)(fX),
+            nX = aX ? BX : JX,
+            AX = aX ? VX : pX;
+          return mX("edts", void 0, [vX("elst", aX ? 1 : 0, 0, [JX(1), nX(fX), AX(CX), UX(1)])])
         }
       },
-      mJ = (JJ, ZJ) => YJ("mdia", void 0, [fJ(JJ, ZJ), TJ(!0, XJ[JJ.type], UJ[JJ.type]), oJ(JJ)]),
-      fJ = (JJ, ZJ) => {
-        const cJ = Sc(Rc(JJ), JJ.timescale),
-          eJ = !(0, PJ.Zb)(ZJ) || !(0, PJ.Zb)(cJ),
-          sJ = eJ ? vJ : HJ;
-        return uJ("mdhd", +eJ, 0, [sJ(ZJ), sJ(ZJ), HJ(JJ.timescale), sJ(cJ), AJ(Wc(JJ.track.metadata.languageCode ?? PJ.z)), AJ(0)])
+      sX = (XX, RX) => mX("mdia", void 0, [OX(XX, RX), tX(!0, gX[XX.type], EX[XX.type]), rX(XX)]),
+      OX = (XX, RX) => {
+        const CX = hC(PC(XX), XX.timescale),
+          fX = !(0, oX.Vb)(RX) || !(0, oX.Vb)(CX),
+          aX = fX ? BX : JX;
+        return vX("mdhd", +fX, 0, [aX(RX), aX(RX), JX(XX.timescale), aX(CX), zX(AC(XX.track.metadata.languageCode ?? oX.B)), zX(0)])
       },
-      XJ = {
+      gX = {
         video: "vide",
         audio: "soun",
         subtitle: "text"
       },
-      UJ = {
+      EX = {
         video: "MediabunnyVideoHandler",
         audio: "MediabunnySoundHandler",
         subtitle: "MediabunnyTextHandler"
       },
-      TJ = function(JJ, ZJ, cJ) {
-        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
-        return uJ("hdlr", 0, 0, [JJ ? dJ("mhlr") : HJ(0), dJ(ZJ), dJ(eJ), HJ(0), HJ(0), dJ(cJ, !0)])
+      tX = function(XX, RX, CX) {
+        let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return vX("hdlr", 0, 0, [XX ? yX("mhlr") : JX(0), yX(RX), yX(fX), JX(0), JX(0), yX(CX, !0)])
       },
-      oJ = JJ => YJ("minf", void 0, [JZ[JJ.type](), ZZ(), sZ(JJ)]),
-      JZ = {
-        video: () => uJ("vmhd", 0, 1, [AJ(0), AJ(0), AJ(0), AJ(0)]),
-        audio: () => uJ("smhd", 0, 0, [AJ(0), AJ(0)]),
-        subtitle: () => uJ("nmhd", 0, 0)
+      rX = XX => mX("minf", void 0, [XR[XX.type](), RR(), aR(XX)]),
+      XR = {
+        video: () => vX("vmhd", 0, 1, [zX(0), zX(0), zX(0), zX(0)]),
+        audio: () => vX("smhd", 0, 0, [zX(0), zX(0)]),
+        subtitle: () => vX("nmhd", 0, 0)
       },
-      ZZ = () => YJ("dinf", void 0, [cZ()]),
-      cZ = () => uJ("dref", 0, 0, [HJ(1)], [eZ()]),
-      eZ = () => uJ("url ", 0, 1),
-      sZ = JJ => {
-        const ZJ = JJ.compositionTimeOffsetTable.length > 1 || JJ.compositionTimeOffsetTable.some((JJ => 0 !== JJ.sampleCompositionTimeOffset));
-        return YJ("stbl", void 0, [nZ(JJ), AZ(JJ), ZJ ? vZ(JJ) : null, ZJ ? zZ(JJ) : null, EZ(JJ), HZ(JJ), aZ(JJ), bZ(JJ)])
+      RR = () => mX("dinf", void 0, [CR()]),
+      CR = () => vX("dref", 0, 0, [JX(1)], [fR()]),
+      fR = () => vX("url ", 0, 1),
+      aR = XX => {
+        const RX = XX.compositionTimeOffsetTable.length > 1 || XX.compositionTimeOffsetTable.some((XX => 0 !== XX.sampleCompositionTimeOffset));
+        return mX("stbl", void 0, [nR(XX), zR(XX), RX ? BR(XX) : null, RX ? VR(XX) : null, ZR(XX), JR(XX), pR(XX), WR(XX)])
       },
-      nZ = JJ => {
-        let ZJ;
-        if ("video" === JJ.type) ZJ = WZ(Jc(JJ.track.source._codec, JJ.info.decoderConfig.codec), JJ);
-        else if ("audio" === JJ.type) {
-          const cJ = cc(JJ.track.source._codec, JJ.info.decoderConfig.codec, JJ.muxer.isQuickTime);
-          (0, PJ.L)(cJ), ZJ = hZ(cJ, JJ)
-        } else "subtitle" === JJ.type && (ZJ = LZ(sc[JJ.track.source._codec], JJ));
-        return (0, PJ.L)(ZJ), uJ("stsd", 0, 0, [HJ(1)], [ZJ])
+      nR = XX => {
+        let RX;
+        if ("video" === XX.type) RX = AR(XC(XX.track.source._codec, XX.info.decoderConfig.codec), XX);
+        else if ("audio" === XX.type) {
+          const CX = CC(XX.track.source._codec, XX.info.decoderConfig.codec, XX.muxer.isQuickTime);
+          (0, oX.M)(CX), RX = dR(CX, XX)
+        } else "subtitle" === XX.type && (RX = SR(aC[XX.track.source._codec], XX));
+        return (0, oX.M)(RX), vX("stsd", 0, 0, [JX(1)], [RX])
       },
-      WZ = (JJ, ZJ) => YJ(JJ, [Array(6).fill(0), AJ(1), AJ(0), AJ(0), Array(12).fill(0), AJ(ZJ.info.width), AJ(ZJ.info.height), HJ(4718592), HJ(4718592), HJ(0), AJ(1), LJ(qJ.d.length), dJ(qJ.d), Array(31 - qJ.d.length).fill(0), AJ(ZJ.info.hasAlphaChannel ? 32 : 24), bJ(65535)], [Zc[ZJ.track.source._codec]?.(ZJ) ?? null, xZ(ZJ), (0, PJ.db)(ZJ.info.decoderConfig.colorSpace) ? null : FZ(ZJ), PZ(ZJ)]),
-      PZ = JJ => 0 === JJ.avgBitrate && 0 === JJ.maxBitrate ? null : YJ("btrt", [HJ(0), HJ(JJ.maxBitrate), HJ(JJ.avgBitrate)]),
-      xZ = JJ => JJ.info.pixelAspectRatio.num === JJ.info.pixelAspectRatio.den ? null : YJ("pasp", [HJ(JJ.info.pixelAspectRatio.num), HJ(JJ.info.pixelAspectRatio.den)]),
-      FZ = JJ => {
-        const ZJ = JJ.info.decoderConfig.colorSpace;
-        return YJ("colr", [dJ(JJ.muxer.isQuickTime ? "nclc" : "nclx"), AJ(null != ZJ?.primaries ? PJ.f[ZJ.primaries] : 2), AJ(null != ZJ?.transfer ? PJ.x[ZJ.transfer] : 2), AJ(null != ZJ?.matrix ? PJ.p[ZJ.matrix] : 2), JJ.muxer.isQuickTime ? [] : LJ((ZJ?.fullRange ? 1 : 0) << 7)])
+      AR = (XX, RX) => mX(XX, [Array(6).fill(0), zX(1), zX(0), zX(0), Array(12).fill(0), zX(RX.info.width), zX(RX.info.height), JX(4718592), JX(4718592), JX(0), zX(1), SX(QX.c.length), yX(QX.c), Array(31 - QX.c.length).fill(0), zX(RX.info.hasAlphaChannel ? 32 : 24), WX(65535)], [RC[RX.track.source._codec]?.(RX) ?? null, iR(RX), (0, oX.db)(RX.info.decoderConfig.colorSpace) ? null : LR(RX), oR(RX)]),
+      oR = XX => 0 === XX.avgBitrate && 0 === XX.maxBitrate ? null : mX("btrt", [JX(0), JX(XX.maxBitrate), JX(XX.avgBitrate)]),
+      iR = XX => XX.info.pixelAspectRatio.num === XX.info.pixelAspectRatio.den ? null : mX("pasp", [JX(XX.info.pixelAspectRatio.num), JX(XX.info.pixelAspectRatio.den)]),
+      LR = XX => {
+        const RX = XX.info.decoderConfig.colorSpace;
+        return mX("colr", [yX(XX.muxer.isQuickTime ? "nclc" : "nclx"), zX(null != RX?.primaries ? oX.e[RX.primaries] : 2), zX(null != RX?.transfer ? oX.x[RX.transfer] : 2), zX(null != RX?.matrix ? oX.p[RX.matrix] : 2), XX.muxer.isQuickTime ? [] : SX((RX?.fullRange ? 1 : 0) << 7)])
       },
-      iZ = JJ => {
-        if (!JJ.info.decoderConfig) return null;
-        const ZJ = JJ.info.decoderConfig,
-          cJ = ZJ.codec.split("."),
-          eJ = Number(cJ[1]),
-          sJ = Number(cJ[2]),
-          nJ = (Number(cJ[3]) << 4) + ((cJ[4] ? Number(cJ[4]) : 1) << 1) + (cJ[8] ? Number(cJ[8]) : Number(ZJ.colorSpace?.fullRange ?? 0)),
-          WJ = cJ[5] ? Number(cJ[5]) : ZJ.colorSpace?.primaries ? PJ.f[ZJ.colorSpace.primaries] : 1,
-          xJ = cJ[6] ? Number(cJ[6]) : ZJ.colorSpace?.transfer ? PJ.x[ZJ.colorSpace.transfer] : 1,
-          FJ = cJ[7] ? Number(cJ[7]) : ZJ.colorSpace?.matrix ? PJ.p[ZJ.colorSpace.matrix] : 1;
-        return uJ("vpcC", 1, 0, [LJ(eJ), LJ(sJ), LJ(nJ), LJ(WJ), LJ(xJ), LJ(FJ), AJ(0)])
+      cR = XX => {
+        if (!XX.info.decoderConfig) return null;
+        const RX = XX.info.decoderConfig,
+          CX = RX.codec.split("."),
+          fX = Number(CX[1]),
+          aX = Number(CX[2]),
+          nX = (Number(CX[3]) << 4) + ((CX[4] ? Number(CX[4]) : 1) << 1) + (CX[8] ? Number(CX[8]) : Number(RX.colorSpace?.fullRange ?? 0)),
+          AX = CX[5] ? Number(CX[5]) : RX.colorSpace?.primaries ? oX.e[RX.colorSpace.primaries] : 1,
+          iX = CX[6] ? Number(CX[6]) : RX.colorSpace?.transfer ? oX.x[RX.colorSpace.transfer] : 1,
+          LX = CX[7] ? Number(CX[7]) : RX.colorSpace?.matrix ? oX.p[RX.colorSpace.matrix] : 1;
+        return vX("vpcC", 1, 0, [SX(fX), SX(aX), SX(nX), SX(AX), SX(iX), SX(LX), zX(0)])
       },
-      hZ = (JJ, ZJ) => {
-        let cJ, eJ = 0,
-          nJ = 16;
-        const WJ = sJ.o.includes(ZJ.track.source._codec);
-        if (WJ) {
-          const JJ = ZJ.track.source._codec,
+      dR = (XX, RX) => {
+        let CX, fX = 0,
+          nX = 16;
+        const AX = aX.n.includes(RX.track.source._codec);
+        if (AX) {
+          const XX = RX.track.source._codec,
             {
-              sampleSize: cJ
-            } = (0, sJ.V)(JJ);
-          nJ = 8 * cJ, nJ > 16 && (eJ = 1)
+              sampleSize: CX
+            } = (0, aX.M)(XX);
+          nX = 8 * CX, nX > 16 && (fX = 1)
         }
-        if (ZJ.muxer.isQuickTime && (eJ = 1), 0 === eJ) cJ = [Array(6).fill(0), AJ(1), AJ(eJ), AJ(0), HJ(0), AJ(ZJ.info.numberOfChannels), AJ(nJ), AJ(0), AJ(0), AJ(ZJ.info.sampleRate < 65536 ? ZJ.info.sampleRate : 0), AJ(0)];
+        if (RX.muxer.isQuickTime && (fX = 1), 0 === fX) CX = [Array(6).fill(0), zX(1), zX(fX), zX(0), JX(0), zX(RX.info.numberOfChannels), zX(nX), zX(0), zX(0), zX(RX.info.sampleRate < 65536 ? RX.info.sampleRate : 0), zX(0)];
         else {
-          const JJ = WJ ? 0 : -2;
-          cJ = [Array(6).fill(0), AJ(1), AJ(eJ), AJ(0), HJ(0), AJ(ZJ.info.numberOfChannels), AJ(Math.min(nJ, 16)), bJ(JJ), AJ(0), AJ(ZJ.info.sampleRate < 65536 ? ZJ.info.sampleRate : 0), AJ(0), WJ ? [HJ(1), HJ(nJ / 8), HJ(ZJ.info.numberOfChannels * nJ / 8)] : [HJ(0), HJ(0), HJ(0)], HJ(2)]
+          const XX = AX ? 0 : -2;
+          CX = [Array(6).fill(0), zX(1), zX(fX), zX(0), JX(0), zX(RX.info.numberOfChannels), zX(Math.min(nX, 16)), WX(XX), zX(0), zX(RX.info.sampleRate < 65536 ? RX.info.sampleRate : 0), zX(0), AX ? [JX(1), JX(nX / 8), JX(RX.info.numberOfChannels * nX / 8)] : [JX(0), JX(0), JX(0)], JX(2)]
         }
-        return YJ(JJ, cJ, [ec(ZJ.track.source._codec, ZJ.muxer.isQuickTime)?.(ZJ) ?? null, PZ(ZJ)])
+        return mX(XX, CX, [fC(RX.track.source._codec, RX.muxer.isQuickTime)?.(RX) ?? null, oR(RX)])
       },
-      SZ = JJ => {
-        let ZJ;
-        switch (JJ.track.source._codec) {
+      hR = XX => {
+        let RX;
+        switch (XX.track.source._codec) {
           case "aac":
-            ZJ = 64;
+            RX = 64;
             break;
           case "mp3":
-            ZJ = 107;
+            RX = 107;
             break;
           case "vorbis":
-            ZJ = 221;
+            RX = 221;
             break;
           default:
-            throw new Error(`Unhandled audio codec: ${JJ.track.source._codec}`)
+            throw new Error(`Unhandled audio codec: ${XX.track.source._codec}`)
         }
-        let cJ = [...LJ(ZJ), ...LJ(21), ...EJ(0), ...HJ(JJ.maxBitrate), ...HJ(JJ.avgBitrate)];
-        if (JJ.info.decoderConfig.description) {
-          const ZJ = (0, PJ.nd)(JJ.info.decoderConfig.description);
-          cJ = [...cJ, ...LJ(5), ...kJ(ZJ.byteLength), ...ZJ]
+        let CX = [...SX(RX), ...SX(21), ...ZX(0), ...JX(XX.maxBitrate), ...JX(XX.avgBitrate)];
+        if (XX.info.decoderConfig.description) {
+          const RX = (0, oX.sd)(XX.info.decoderConfig.description);
+          CX = [...CX, ...SX(5), ...xX(RX.byteLength), ...RX]
         }
-        return cJ = [...AJ(1), ...LJ(0), ...LJ(4), ...kJ(cJ.length), ...cJ, ...LJ(6), ...LJ(1), ...LJ(2)], cJ = [...LJ(3), ...kJ(cJ.length), ...cJ], uJ("esds", 0, 0, cJ)
+        return CX = [...zX(1), ...SX(0), ...SX(4), ...xX(CX.length), ...CX, ...SX(6), ...SX(1), ...SX(2)], CX = [...SX(3), ...xX(CX.length), ...CX], vX("esds", 0, 0, CX)
       },
-      RZ = JJ => YJ("wave", void 0, [CZ(JJ), tZ(JJ), YJ("\0\0\0\0")]),
-      CZ = JJ => YJ("frma", [dJ(cc(JJ.track.source._codec, JJ.info.decoderConfig.codec, JJ.muxer.isQuickTime))]),
-      tZ = JJ => {
+      PR = XX => mX("wave", void 0, [GR(XX), NR(XX), mX("\0\0\0\0")]),
+      GR = XX => mX("frma", [yX(CC(XX.track.source._codec, XX.info.decoderConfig.codec, XX.muxer.isQuickTime))]),
+      NR = XX => {
         const {
-          littleEndian: ZJ
-        } = (0, sJ.V)(JJ.track.source._codec);
-        return YJ("enda", [AJ(+ZJ)])
+          littleEndian: RX
+        } = (0, aX.M)(XX.track.source._codec);
+        return mX("enda", [zX(+RX)])
       },
-      gZ = JJ => {
-        let ZJ = JJ.info.numberOfChannels,
-          cJ = 3840,
-          eJ = JJ.info.sampleRate,
-          sJ = 0,
-          nJ = 0,
-          WJ = new Uint8Array(0);
-        const xJ = JJ.info.decoderConfig?.description;
-        if (xJ) {
-          (0, PJ.L)(xJ.byteLength >= 18);
-          const JJ = (0, PJ.nd)(xJ),
-            FJ = (0, tJ.rb)(JJ);
-          ZJ = FJ.outputChannelCount, cJ = FJ.preSkip, eJ = FJ.inputSampleRate, sJ = FJ.outputGain, nJ = FJ.channelMappingFamily, FJ.channelMappingTable && (WJ = FJ.channelMappingTable)
+      eR = XX => {
+        let RX = XX.info.numberOfChannels,
+          CX = 3840,
+          fX = XX.info.sampleRate,
+          aX = 0,
+          nX = 0,
+          AX = new Uint8Array(0);
+        const iX = XX.info.decoderConfig?.description;
+        if (iX) {
+          (0, oX.M)(iX.byteLength >= 18);
+          const XX = (0, oX.sd)(iX),
+            LX = (0, NX.ib)(XX);
+          RX = LX.outputChannelCount, CX = LX.preSkip, fX = LX.inputSampleRate, aX = LX.outputGain, nX = LX.channelMappingFamily, LX.channelMappingTable && (AX = LX.channelMappingTable)
         }
-        return YJ("dOps", [LJ(0), LJ(ZJ), AJ(cJ), HJ(eJ), bJ(sJ), LJ(nJ), ...WJ])
+        return mX("dOps", [SX(0), SX(RX), zX(CX), JX(fX), WX(aX), SX(nX), ...AX])
       },
-      pZ = JJ => {
-        const ZJ = JJ.info.decoderConfig?.description;
-        (0, PJ.L)(ZJ);
-        const cJ = (0, PJ.nd)(ZJ);
-        return uJ("dfLa", 0, 0, [...cJ.subarray(4)])
+      bR = XX => {
+        const RX = XX.info.decoderConfig?.description;
+        (0, oX.M)(RX);
+        const CX = (0, oX.sd)(RX);
+        return vX("dfLa", 0, 0, [...CX.subarray(4)])
       },
-      qZ = JJ => {
+      QR = XX => {
         const {
-          littleEndian: ZJ,
-          sampleSize: cJ
-        } = (0, sJ.V)(JJ.track.source._codec);
-        return uJ("pcmC", 0, 0, [LJ(+ZJ), LJ(8 * cJ)])
+          littleEndian: RX,
+          sampleSize: CX
+        } = (0, aX.M)(XX.track.source._codec);
+        return vX("pcmC", 0, 0, [SX(+RX), SX(8 * CX)])
       },
-      jZ = JJ => {
-        (0, PJ.L)(JJ.info.primingPacket);
-        const ZJ = (0, tJ.eb)(JJ.info.primingPacket.data);
-        if (!ZJ) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
-        const cJ = new Uint8Array(3),
-          eJ = new gJ.e(cJ);
-        return eJ.writeBits(2, ZJ.fscod), eJ.writeBits(5, ZJ.bsid), eJ.writeBits(3, ZJ.bsmod), eJ.writeBits(3, ZJ.acmod), eJ.writeBits(1, ZJ.lfeon), eJ.writeBits(5, ZJ.bitRateCode), eJ.writeBits(5, 0), YJ("dac3", [...cJ])
+      TR = XX => {
+        (0, oX.M)(XX.info.primingPacket);
+        const RX = (0, NX.cb)(XX.info.primingPacket.data);
+        if (!RX) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const CX = new Uint8Array(3),
+          fX = new eX.d(CX);
+        return fX.writeBits(2, RX.fscod), fX.writeBits(5, RX.bsid), fX.writeBits(3, RX.bsmod), fX.writeBits(3, RX.acmod), fX.writeBits(1, RX.lfeon), fX.writeBits(5, RX.bitRateCode), fX.writeBits(5, 0), mX("dac3", [...CX])
       },
-      IZ = JJ => {
-        (0, PJ.L)(JJ.info.primingPacket);
-        const ZJ = (0, tJ.mb)(JJ.info.primingPacket.data);
-        if (!ZJ) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
-        let cJ = 16;
-        for (const WJ of ZJ.substreams) cJ += 23, WJ.numDepSub > 0 ? cJ += 9 : cJ += 1;
-        const eJ = Math.ceil(cJ / 8),
-          sJ = new Uint8Array(eJ),
-          nJ = new gJ.e(sJ);
-        nJ.writeBits(13, ZJ.dataRate), nJ.writeBits(3, ZJ.substreams.length - 1);
-        for (const WJ of ZJ.substreams) nJ.writeBits(2, WJ.fscod), nJ.writeBits(5, WJ.bsid), nJ.writeBits(1, 0), nJ.writeBits(1, 0), nJ.writeBits(3, WJ.bsmod), nJ.writeBits(3, WJ.acmod), nJ.writeBits(1, WJ.lfeon), nJ.writeBits(3, 0), nJ.writeBits(4, WJ.numDepSub), WJ.numDepSub > 0 ? nJ.writeBits(9, WJ.chanLoc) : nJ.writeBits(1, 0);
-        return YJ("dec3", [...sJ])
+      uR = XX => {
+        (0, oX.M)(XX.info.primingPacket);
+        const RX = (0, NX.fb)(XX.info.primingPacket.data);
+        if (!RX) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let CX = 16;
+        for (const AX of RX.substreams) CX += 23, AX.numDepSub > 0 ? CX += 9 : CX += 1;
+        const fX = Math.ceil(CX / 8),
+          aX = new Uint8Array(fX),
+          nX = new eX.d(aX);
+        nX.writeBits(13, RX.dataRate), nX.writeBits(3, RX.substreams.length - 1);
+        for (const AX of RX.substreams) nX.writeBits(2, AX.fscod), nX.writeBits(5, AX.bsid), nX.writeBits(1, 0), nX.writeBits(1, 0), nX.writeBits(3, AX.bsmod), nX.writeBits(3, AX.acmod), nX.writeBits(1, AX.lfeon), nX.writeBits(3, 0), nX.writeBits(4, AX.numDepSub), AX.numDepSub > 0 ? nX.writeBits(9, AX.chanLoc) : nX.writeBits(1, 0);
+        return mX("dec3", [...aX])
       },
-      wZ = JJ => {
-        (0, PJ.L)(JJ.info.primingPacket);
-        const ZJ = (0, tJ.ib)(JJ.info.primingPacket.data);
-        if (!ZJ) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
-        return YJ("ddts", [...(0, tJ.t)(ZJ)])
+      jR = XX => {
+        (0, oX.M)(XX.info.primingPacket);
+        const RX = (0, NX.db)(XX.info.primingPacket.data);
+        if (!RX) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return mX("ddts", [...(0, NX.t)(RX)])
       },
-      LZ = (JJ, ZJ) => YJ(JJ, [Array(6).fill(0), AJ(1)], [nc[ZJ.track.source._codec](ZJ), PZ(ZJ)]),
-      AZ = JJ => uJ("stts", 0, 0, [HJ(JJ.timeToSampleTable.length), JJ.timeToSampleTable.map((JJ => [HJ(JJ.sampleCount), HJ(JJ.sampleDelta)]))]),
-      bZ = JJ => {
-        if (JJ.samples.every((JJ => "key" === JJ.type))) return null;
-        const ZJ = [...JJ.samples.entries()].filter((JJ => {
-          let [, ZJ] = JJ;
-          return "key" === ZJ.type
+      SR = (XX, RX) => mX(XX, [Array(6).fill(0), zX(1)], [nC[RX.track.source._codec](RX), oR(RX)]),
+      zR = XX => vX("stts", 0, 0, [JX(XX.timeToSampleTable.length), XX.timeToSampleTable.map((XX => [JX(XX.sampleCount), JX(XX.sampleDelta)]))]),
+      WR = XX => {
+        if (XX.samples.every((XX => "key" === XX.type))) return null;
+        const RX = [...XX.samples.entries()].filter((XX => {
+          let [, RX] = XX;
+          return "key" === RX.type
         }));
-        return uJ("stss", 0, 0, [HJ(ZJ.length), ZJ.map((JJ => {
-          let [ZJ] = JJ;
-          return HJ(ZJ + 1)
+        return vX("stss", 0, 0, [JX(RX.length), RX.map((XX => {
+          let [RX] = XX;
+          return JX(RX + 1)
         }))])
       },
-      EZ = JJ => uJ("stsc", 0, 0, [HJ(JJ.compactlyCodedChunkTable.length), JJ.compactlyCodedChunkTable.map((JJ => [HJ(JJ.firstChunk), HJ(JJ.samplesPerChunk), HJ(1)]))]),
-      HZ = JJ => {
-        if ("audio" === JJ.type && JJ.info.requiresPcmTransformation) {
+      ZR = XX => vX("stsc", 0, 0, [JX(XX.compactlyCodedChunkTable.length), XX.compactlyCodedChunkTable.map((XX => [JX(XX.firstChunk), JX(XX.samplesPerChunk), JX(1)]))]),
+      JR = XX => {
+        if ("audio" === XX.type && XX.info.requiresPcmTransformation) {
           const {
-            sampleSize: ZJ
-          } = (0, sJ.V)(JJ.track.source._codec);
-          return uJ("stsz", 0, 0, [HJ(ZJ * JJ.info.numberOfChannels), HJ(JJ.samples.reduce(((ZJ, cJ) => ZJ + Sc(cJ.duration, JJ.timescale)), 0))])
+            sampleSize: RX
+          } = (0, aX.M)(XX.track.source._codec);
+          return vX("stsz", 0, 0, [JX(RX * XX.info.numberOfChannels), JX(XX.samples.reduce(((RX, CX) => RX + hC(CX.duration, XX.timescale)), 0))])
         }
-        return uJ("stsz", 0, 0, [HJ(0), HJ(JJ.samples.length), JJ.samples.map((JJ => HJ(JJ.size)))])
+        return vX("stsz", 0, 0, [JX(0), JX(XX.samples.length), XX.samples.map((XX => JX(XX.size)))])
       },
-      aZ = JJ => JJ.finalizedChunks.length > 0 && (0, PJ.mc)(JJ.finalizedChunks).offset >= 2 ** 32 ? uJ("co64", 0, 0, [HJ(JJ.finalizedChunks.length), JJ.finalizedChunks.map((JJ => vJ(JJ.offset)))]) : uJ("stco", 0, 0, [HJ(JJ.finalizedChunks.length), JJ.finalizedChunks.map((JJ => HJ(JJ.offset)))]),
-      vZ = JJ => uJ("ctts", 1, 0, [HJ(JJ.compositionTimeOffsetTable.length), JJ.compositionTimeOffsetTable.map((JJ => [HJ(JJ.sampleCount), aJ(JJ.sampleCompositionTimeOffset)]))]),
-      zZ = JJ => {
-        let ZJ = 1 / 0,
-          cJ = -1 / 0,
-          eJ = 1 / 0,
-          sJ = -1 / 0;
-        (0, PJ.L)(JJ.compositionTimeOffsetTable.length > 0), (0, PJ.L)(JJ.samples.length > 0);
-        for (let WJ = 0; WJ < JJ.compositionTimeOffsetTable.length; WJ++) {
-          const eJ = JJ.compositionTimeOffsetTable[WJ];
-          ZJ = Math.min(ZJ, eJ.sampleCompositionTimeOffset), cJ = Math.max(cJ, eJ.sampleCompositionTimeOffset)
+      pR = XX => XX.finalizedChunks.length > 0 && (0, oX.dc)(XX.finalizedChunks).offset >= 2 ** 32 ? vX("co64", 0, 0, [JX(XX.finalizedChunks.length), XX.finalizedChunks.map((XX => BX(XX.offset)))]) : vX("stco", 0, 0, [JX(XX.finalizedChunks.length), XX.finalizedChunks.map((XX => JX(XX.offset)))]),
+      BR = XX => vX("ctts", 1, 0, [JX(XX.compositionTimeOffsetTable.length), XX.compositionTimeOffsetTable.map((XX => [JX(XX.sampleCount), pX(XX.sampleCompositionTimeOffset)]))]),
+      VR = XX => {
+        let RX = 1 / 0,
+          CX = -1 / 0,
+          fX = 1 / 0,
+          aX = -1 / 0;
+        (0, oX.M)(XX.compositionTimeOffsetTable.length > 0), (0, oX.M)(XX.samples.length > 0);
+        for (let AX = 0; AX < XX.compositionTimeOffsetTable.length; AX++) {
+          const fX = XX.compositionTimeOffsetTable[AX];
+          RX = Math.min(RX, fX.sampleCompositionTimeOffset), CX = Math.max(CX, fX.sampleCompositionTimeOffset)
         }
-        for (let WJ = 0; WJ < JJ.samples.length; WJ++) {
-          const ZJ = JJ.samples[WJ];
-          eJ = Math.min(eJ, Sc(ZJ.timestamp, JJ.timescale)), sJ = Math.max(sJ, Sc(ZJ.timestamp + ZJ.duration, JJ.timescale))
+        for (let AX = 0; AX < XX.samples.length; AX++) {
+          const RX = XX.samples[AX];
+          fX = Math.min(fX, hC(RX.timestamp, XX.timescale)), aX = Math.max(aX, hC(RX.timestamp + RX.duration, XX.timescale))
         }
-        const nJ = Math.max(-ZJ, 0);
-        return sJ >= 2 ** 31 ? null : uJ("cslg", 0, 0, [aJ(nJ), aJ(ZJ), aJ(cJ), aJ(eJ), aJ(sJ)])
+        const nX = Math.max(-RX, 0);
+        return aX >= 2 ** 31 ? null : vX("cslg", 0, 0, [pX(nX), pX(RX), pX(CX), pX(fX), pX(aX)])
       },
-      QZ = JJ => YJ("mvex", void 0, JJ.map(VZ)),
-      VZ = JJ => uJ("trex", 0, 0, [HJ(JJ.track.id), HJ(1), HJ(0), HJ(0), HJ(0)]),
-      GZ = (JJ, ZJ) => YJ("moof", void 0, [kZ(JJ), ...ZJ.map(MZ)]),
-      kZ = JJ => uJ("mfhd", 0, 0, [HJ(JJ)]),
-      dZ = JJ => {
-        let ZJ = 0,
-          cJ = 0;
-        const eJ = "delta" === JJ.type;
-        return cJ |= +eJ, ZJ |= eJ ? 1 : 2, ZJ << 24 | cJ << 16
+      MR = XX => mX("mvex", void 0, XX.map(UR)),
+      UR = XX => vX("trex", 0, 0, [JX(XX.track.id), JX(1), JX(0), JX(0), JX(0)]),
+      FR = (XX, RX) => mX("moof", void 0, [xR(XX), ...RX.map(kR)]),
+      xR = XX => vX("mfhd", 0, 0, [JX(XX)]),
+      yR = XX => {
+        let RX = 0,
+          CX = 0;
+        const fX = "delta" === XX.type;
+        return CX |= +fX, RX |= fX ? 1 : 2, RX << 24 | CX << 16
       },
-      MZ = JJ => YJ("traf", void 0, [YZ(JJ), uZ(JJ), OZ(JJ)]),
-      YZ = JJ => {
-        (0, PJ.L)(JJ.currentChunk);
-        let ZJ = 0;
-        ZJ |= 8, ZJ |= 16, ZJ |= 32, ZJ |= 131072;
-        const cJ = JJ.currentChunk.samples[1] ?? JJ.currentChunk.samples[0],
-          eJ = {
-            duration: cJ.timescaleUnitsToNextSample,
-            size: cJ.size,
-            flags: dZ(cJ)
+      kR = XX => mX("traf", void 0, [mR(XX), vR(XX), KR(XX)]),
+      mR = XX => {
+        (0, oX.M)(XX.currentChunk);
+        let RX = 0;
+        RX |= 8, RX |= 16, RX |= 32, RX |= 131072;
+        const CX = XX.currentChunk.samples[1] ?? XX.currentChunk.samples[0],
+          fX = {
+            duration: CX.timescaleUnitsToNextSample,
+            size: CX.size,
+            flags: yR(CX)
           };
-        return uJ("tfhd", 0, 131128, [HJ(JJ.track.id), HJ(eJ.duration), HJ(eJ.size), HJ(eJ.flags)])
+        return vX("tfhd", 0, 131128, [JX(XX.track.id), JX(fX.duration), JX(fX.size), JX(fX.flags)])
       },
-      uZ = JJ => ((0, PJ.L)(JJ.currentChunk), uJ("tfdt", 1, 0, [vJ(Sc(JJ.currentChunk.startTimestamp, JJ.timescale))])),
-      OZ = JJ => {
-        (0, PJ.L)(JJ.currentChunk);
-        const ZJ = JJ.currentChunk.samples.map((JJ => JJ.timescaleUnitsToNextSample)),
-          cJ = JJ.currentChunk.samples.map((JJ => JJ.size)),
-          eJ = JJ.currentChunk.samples.map(dZ),
-          sJ = JJ.currentChunk.samples.map((ZJ => Sc(ZJ.timestamp - ZJ.decodeTimestamp, JJ.timescale))),
-          nJ = new Set(ZJ),
-          WJ = new Set(cJ),
-          xJ = new Set(eJ),
-          FJ = new Set(sJ),
-          iJ = 2 === xJ.size && eJ[0] !== eJ[1],
-          hJ = nJ.size > 1,
-          SJ = WJ.size > 1,
-          RJ = !iJ && xJ.size > 1,
-          CJ = FJ.size > 1 || [...FJ].some((JJ => 0 !== JJ));
-        let tJ = 0;
-        return tJ |= 1, tJ |= 4 * +iJ, tJ |= 256 * +hJ, tJ |= 512 * +SJ, tJ |= 1024 * +RJ, tJ |= 2048 * +CJ, uJ("trun", 1, tJ, [HJ(JJ.currentChunk.samples.length), HJ(JJ.currentChunk.offset - JJ.currentChunk.moofOffset || 0), iJ ? HJ(eJ[0]) : [], JJ.currentChunk.samples.map(((JJ, nJ) => [hJ ? HJ(ZJ[nJ]) : [], SJ ? HJ(cJ[nJ]) : [], RJ ? HJ(eJ[nJ]) : [], CJ ? aJ(sJ[nJ]) : []]))])
+      vR = XX => ((0, oX.M)(XX.currentChunk), vX("tfdt", 1, 0, [BX(hC(XX.currentChunk.startTimestamp, XX.timescale))])),
+      KR = XX => {
+        (0, oX.M)(XX.currentChunk);
+        const RX = XX.currentChunk.samples.map((XX => XX.timescaleUnitsToNextSample)),
+          CX = XX.currentChunk.samples.map((XX => XX.size)),
+          fX = XX.currentChunk.samples.map(yR),
+          aX = XX.currentChunk.samples.map((RX => hC(RX.timestamp - RX.decodeTimestamp, XX.timescale))),
+          nX = new Set(RX),
+          AX = new Set(CX),
+          iX = new Set(fX),
+          LX = new Set(aX),
+          cX = 2 === iX.size && fX[0] !== fX[1],
+          dX = nX.size > 1,
+          hX = AX.size > 1,
+          PX = !cX && iX.size > 1,
+          GX = LX.size > 1 || [...LX].some((XX => 0 !== XX));
+        let NX = 0;
+        return NX |= 1, NX |= 4 * +cX, NX |= 256 * +dX, NX |= 512 * +hX, NX |= 1024 * +PX, NX |= 2048 * +GX, vX("trun", 1, NX, [JX(XX.currentChunk.samples.length), JX(XX.currentChunk.offset - XX.currentChunk.moofOffset || 0), cX ? JX(fX[0]) : [], XX.currentChunk.samples.map(((XX, nX) => [dX ? JX(RX[nX]) : [], hX ? JX(CX[nX]) : [], PX ? JX(fX[nX]) : [], GX ? pX(aX[nX]) : []]))])
       },
-      KZ = JJ => uJ("tfra", 1, 0, [HJ(JJ.track.id), HJ(63), HJ(JJ.finalizedChunks.length), JJ.finalizedChunks.map((ZJ => [vJ(Sc(ZJ.samples[0].timestamp, JJ.timescale)), vJ(ZJ.moofOffset), HJ(ZJ.trafIndex + 1), HJ(1), HJ(1)]))]),
-      lZ = () => uJ("mfro", 0, 0, [HJ(0)]),
-      NZ = () => YJ("vtte"),
-      yZ = (JJ, ZJ, cJ, eJ, sJ) => YJ("vttc", void 0, [null !== sJ ? YJ("vsid", [aJ(sJ)]) : null, null !== cJ ? YJ("iden", [...PJ.id.encode(cJ)]) : null, null !== ZJ ? YJ("ctim", [...PJ.id.encode((0, pJ.c)(ZJ))]) : null, null !== eJ ? YJ("sttg", [...PJ.id.encode(eJ)]) : null, YJ("payl", [...PJ.id.encode(JJ)])]),
-      DZ = JJ => YJ("vtta", [...PJ.id.encode(JJ)]),
-      BZ = JJ => {
-        const ZJ = [],
-          cJ = JJ.format._options.metadataFormat ?? "auto",
-          eJ = JJ.output._metadataTags;
-        if ("mdir" === cJ || "auto" === cJ && !JJ.isQuickTime) {
-          const JJ = UZ(eJ);
-          JJ && ZJ.push(JJ)
-        } else if ("mdta" === cJ) {
-          const JJ = TZ(eJ);
-          JJ && ZJ.push(JJ)
-        } else("udta" === cJ || "auto" === cJ && JJ.isQuickTime) && rZ(ZJ, JJ.output._metadataTags);
-        return 0 === ZJ.length ? null : YJ("udta", void 0, ZJ)
+      qR = XX => vX("tfra", 1, 0, [JX(XX.track.id), JX(63), JX(XX.finalizedChunks.length), XX.finalizedChunks.map((RX => [BX(hC(RX.samples[0].timestamp, XX.timescale)), BX(RX.moofOffset), JX(RX.trafIndex + 1), JX(1), JX(1)]))]),
+      lR = () => vX("mfro", 0, 0, [JX(0)]),
+      YR = () => mX("vtte"),
+      DR = (XX, RX, CX, fX, aX) => mX("vttc", void 0, [null !== aX ? mX("vsid", [pX(aX)]) : null, null !== CX ? mX("iden", [...oX.nd.encode(CX)]) : null, null !== RX ? mX("ctim", [...oX.nd.encode((0, bX.e)(RX))]) : null, null !== fX ? mX("sttg", [...oX.nd.encode(fX)]) : null, mX("payl", [...oX.nd.encode(XX)])]),
+      IR = XX => mX("vtta", [...oX.nd.encode(XX)]),
+      wR = XX => {
+        const RX = [],
+          CX = XX.format._options.metadataFormat ?? "auto",
+          fX = XX.output._metadataTags;
+        if ("mdir" === CX || "auto" === CX && !XX.isQuickTime) {
+          const XX = ER(fX);
+          XX && RX.push(XX)
+        } else if ("mdta" === CX) {
+          const XX = tR(fX);
+          XX && RX.push(XX)
+        } else("udta" === CX || "auto" === CX && XX.isQuickTime) && HR(RX, XX.output._metadataTags);
+        return 0 === RX.length ? null : mX("udta", void 0, RX)
       },
-      rZ = (JJ, ZJ) => {
+      HR = (XX, RX) => {
         for (const {
-            key: cJ,
-            value: eJ
+            key: CX,
+            value: fX
           }
-          of(0, PJ.jc)(ZJ)) switch (cJ) {
+          of(0, oX.$b)(RX)) switch (CX) {
           case "title":
-            JJ.push(mZ("\xa9nam", eJ));
+            XX.push(sR("\xa9nam", fX));
             break;
           case "description":
-            JJ.push(mZ("\xa9des", eJ));
+            XX.push(sR("\xa9des", fX));
             break;
           case "artist":
-            JJ.push(mZ("\xa9ART", eJ));
+            XX.push(sR("\xa9ART", fX));
             break;
           case "album":
-            JJ.push(mZ("\xa9alb", eJ));
+            XX.push(sR("\xa9alb", fX));
             break;
           case "albumArtist":
-            JJ.push(mZ("albr", eJ));
+            XX.push(sR("albr", fX));
             break;
           case "genre":
-            JJ.push(mZ("\xa9gen", eJ));
+            XX.push(sR("\xa9gen", fX));
             break;
           case "date":
-            JJ.push(mZ("\xa9day", eJ.toISOString().slice(0, 10)));
+            XX.push(sR("\xa9day", fX.toISOString().slice(0, 10)));
             break;
           case "comment":
-            JJ.push(mZ("\xa9cmt", eJ));
+            XX.push(sR("\xa9cmt", fX));
             break;
           case "lyrics":
-            JJ.push(mZ("\xa9lyr", eJ));
+            XX.push(sR("\xa9lyr", fX));
             break;
           case "raw":
           case "discNumber":
@@ -4086,112 +4086,112 @@ export const modules = {
           case "images":
             break;
           default:
-            (0, PJ.H)(cJ)
+            (0, oX.J)(CX)
         }
-        if (ZJ.raw)
-          for (const cJ in ZJ.raw) {
-            const eJ = ZJ.raw[cJ];
-            null == eJ || 4 !== cJ.length || JJ.some((JJ => JJ.type === cJ)) || ("string" === typeof eJ ? JJ.push(mZ(cJ, eJ)) : eJ instanceof Uint8Array && JJ.push(YJ(cJ, Array.from(eJ))))
+        if (RX.raw)
+          for (const CX in RX.raw) {
+            const fX = RX.raw[CX];
+            null == fX || 4 !== CX.length || XX.some((XX => XX.type === CX)) || ("string" === typeof fX ? XX.push(sR(CX, fX)) : fX instanceof Uint8Array && XX.push(mX(CX, Array.from(fX))))
           }
       },
-      mZ = (JJ, ZJ) => {
-        const cJ = PJ.id.encode(ZJ);
-        return YJ(JJ, [AJ(cJ.length), AJ(Wc("und")), Array.from(cJ)])
+      sR = (XX, RX) => {
+        const CX = oX.nd.encode(RX);
+        return mX(XX, [zX(CX.length), zX(AC("und")), Array.from(CX)])
       },
-      fZ = {
+      OR = {
         "image/jpeg": 13,
         "image/png": 14,
         "image/bmp": 27
       },
-      XZ = (JJ, ZJ) => {
-        const cJ = [];
+      gR = (XX, RX) => {
+        const CX = [];
         for (const {
-            key: eJ,
-            value: sJ
+            key: fX,
+            value: aX
           }
-          of(0, PJ.jc)(JJ)) switch (eJ) {
+          of(0, oX.$b)(XX)) switch (fX) {
           case "title":
-            cJ.push({
-              key: ZJ ? "title" : "\xa9nam",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "title" : "\xa9nam",
+              value: rR(aX)
             });
             break;
           case "description":
-            cJ.push({
-              key: ZJ ? "description" : "\xa9des",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "description" : "\xa9des",
+              value: rR(aX)
             });
             break;
           case "artist":
-            cJ.push({
-              key: ZJ ? "artist" : "\xa9ART",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "artist" : "\xa9ART",
+              value: rR(aX)
             });
             break;
           case "album":
-            cJ.push({
-              key: ZJ ? "album" : "\xa9alb",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "album" : "\xa9alb",
+              value: rR(aX)
             });
             break;
           case "albumArtist":
-            cJ.push({
-              key: ZJ ? "album_artist" : "aART",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "album_artist" : "aART",
+              value: rR(aX)
             });
             break;
           case "comment":
-            cJ.push({
-              key: ZJ ? "comment" : "\xa9cmt",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "comment" : "\xa9cmt",
+              value: rR(aX)
             });
             break;
           case "genre":
-            cJ.push({
-              key: ZJ ? "genre" : "\xa9gen",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "genre" : "\xa9gen",
+              value: rR(aX)
             });
             break;
           case "beatsPerMinute":
-            ZJ || cJ.push({
+            RX || CX.push({
               key: "tmpo",
-              value: YJ("data", [HJ(21), HJ(0), AJ(sJ)])
+              value: mX("data", [JX(21), JX(0), zX(aX)])
             });
             break;
           case "lyrics":
-            cJ.push({
-              key: ZJ ? "lyrics" : "\xa9lyr",
-              value: oZ(sJ)
+            CX.push({
+              key: RX ? "lyrics" : "\xa9lyr",
+              value: rR(aX)
             });
             break;
           case "date":
-            cJ.push({
-              key: ZJ ? "date" : "\xa9day",
-              value: oZ(sJ.toISOString().slice(0, 10))
+            CX.push({
+              key: RX ? "date" : "\xa9day",
+              value: rR(aX.toISOString().slice(0, 10))
             });
             break;
           case "images":
-            for (const JJ of sJ) "coverFront" === JJ.kind && cJ.push({
+            for (const XX of aX) "coverFront" === XX.kind && CX.push({
               key: "covr",
-              value: YJ("data", [HJ(fZ[JJ.mimeType] ?? 0), HJ(0), Array.from(JJ.data)])
+              value: mX("data", [JX(OR[XX.mimeType] ?? 0), JX(0), Array.from(XX.data)])
             });
             break;
           case "trackNumber":
-            if (ZJ) {
-              const ZJ = void 0 !== JJ.tracksTotal ? `${sJ}/${JJ.tracksTotal}` : sJ.toString();
-              cJ.push({
+            if (RX) {
+              const RX = void 0 !== XX.tracksTotal ? `${aX}/${XX.tracksTotal}` : aX.toString();
+              CX.push({
                 key: "track",
-                value: oZ(ZJ)
+                value: rR(RX)
               })
-            } else cJ.push({
+            } else CX.push({
               key: "trkn",
-              value: YJ("data", [HJ(0), HJ(0), AJ(0), AJ(sJ), AJ(JJ.tracksTotal ?? 0), AJ(0)])
+              value: mX("data", [JX(0), JX(0), zX(0), zX(aX), zX(XX.tracksTotal ?? 0), zX(0)])
             });
             break;
           case "discNumber":
-            ZJ || cJ.push({
+            RX || CX.push({
               key: "disc",
-              value: YJ("data", [HJ(0), HJ(0), AJ(0), AJ(sJ), AJ(JJ.discsTotal ?? 0), AJ(0)])
+              value: mX("data", [JX(0), JX(0), zX(0), zX(aX), zX(XX.discsTotal ?? 0), zX(0)])
             });
             break;
           case "tracksTotal":
@@ -4199,40 +4199,40 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, PJ.H)(eJ)
+            (0, oX.J)(fX)
         }
-        if (JJ.raw)
-          for (const eJ in JJ.raw) {
-            const sJ = JJ.raw[eJ];
-            null == sJ || !ZJ && 4 !== eJ.length || cJ.some((JJ => JJ.key === eJ)) || ("string" === typeof sJ ? cJ.push({
-              key: eJ,
-              value: oZ(sJ)
-            }) : sJ instanceof Uint8Array ? cJ.push({
-              key: eJ,
-              value: YJ("data", [HJ(0), HJ(0), Array.from(sJ)])
-            }) : sJ instanceof RJ.h && cJ.push({
-              key: eJ,
-              value: YJ("data", [HJ(fZ[sJ.mimeType] ?? 0), HJ(0), Array.from(sJ.data)])
+        if (XX.raw)
+          for (const fX in XX.raw) {
+            const aX = XX.raw[fX];
+            null == aX || !RX && 4 !== fX.length || CX.some((XX => XX.key === fX)) || ("string" === typeof aX ? CX.push({
+              key: fX,
+              value: rR(aX)
+            }) : aX instanceof Uint8Array ? CX.push({
+              key: fX,
+              value: mX("data", [JX(0), JX(0), Array.from(aX)])
+            }) : aX instanceof PX.h && CX.push({
+              key: fX,
+              value: mX("data", [JX(OR[aX.mimeType] ?? 0), JX(0), Array.from(aX.data)])
             }))
           }
-        return cJ
+        return CX
       },
-      UZ = JJ => {
-        const ZJ = XZ(JJ, !1);
-        return 0 === ZJ.length ? null : uJ("meta", 0, 0, void 0, [TJ(!1, "mdir", "", "appl"), YJ("ilst", void 0, ZJ.map((JJ => YJ(JJ.key, void 0, [JJ.value]))))])
+      ER = XX => {
+        const RX = gR(XX, !1);
+        return 0 === RX.length ? null : vX("meta", 0, 0, void 0, [tX(!1, "mdir", "", "appl"), mX("ilst", void 0, RX.map((XX => mX(XX.key, void 0, [XX.value]))))])
       },
-      TZ = JJ => {
-        const ZJ = XZ(JJ, !0);
-        return 0 === ZJ.length ? null : YJ("meta", void 0, [TJ(!1, "mdta", ""), uJ("keys", 0, 0, [HJ(ZJ.length)], ZJ.map((JJ => YJ("mdta", [...PJ.id.encode(JJ.key)])))), YJ("ilst", void 0, ZJ.map(((JJ, ZJ) => {
-          const cJ = String.fromCharCode(...HJ(ZJ + 1));
-          return YJ(cJ, void 0, [JJ.value])
+      tR = XX => {
+        const RX = gR(XX, !0);
+        return 0 === RX.length ? null : mX("meta", void 0, [tX(!1, "mdta", ""), vX("keys", 0, 0, [JX(RX.length)], RX.map((XX => mX("mdta", [...oX.nd.encode(XX.key)])))), mX("ilst", void 0, RX.map(((XX, RX) => {
+          const CX = String.fromCharCode(...JX(RX + 1));
+          return mX(CX, void 0, [XX.value])
         })))])
       },
-      oZ = JJ => YJ("data", [HJ(1), HJ(0), ...PJ.id.encode(JJ)]),
-      Jc = (JJ, ZJ) => {
-        switch (JJ) {
+      rR = XX => mX("data", [JX(1), JX(0), ...oX.nd.encode(XX)]),
+      XC = (XX, RX) => {
+        switch (XX) {
           case "avc":
-            return ZJ.startsWith("avc3") ? "avc3" : "avc1";
+            return RX.startsWith("avc3") ? "avc3" : "avc1";
           case "hevc":
             return "hvc1";
           case "vp8":
@@ -4242,19 +4242,19 @@ export const modules = {
           case "av1":
             return "av01";
           case "prores":
-            return ZJ
+            return RX
         }
       },
-      Zc = {
-        avc: JJ => JJ.info.decoderConfig && YJ("avcC", [...(0, PJ.nd)(JJ.info.decoderConfig.description)]),
-        hevc: JJ => JJ.info.decoderConfig && YJ("hvcC", [...(0, PJ.nd)(JJ.info.decoderConfig.description)]),
-        vp8: iZ,
-        vp9: iZ,
-        av1: JJ => YJ("av1C", (0, sJ.H)(JJ.info.decoderConfig.codec)),
+      RC = {
+        avc: XX => XX.info.decoderConfig && mX("avcC", [...(0, oX.sd)(XX.info.decoderConfig.description)]),
+        hevc: XX => XX.info.decoderConfig && mX("hvcC", [...(0, oX.sd)(XX.info.decoderConfig.description)]),
+        vp8: cR,
+        vp9: cR,
+        av1: XX => mX("av1C", (0, aX.z)(XX.info.decoderConfig.codec)),
         prores: null
       },
-      cc = (JJ, ZJ, cJ) => {
-        switch (JJ) {
+      CC = (XX, RX, CX) => {
+        switch (XX) {
           case "aac":
           case "mp3":
           case "vorbis":
@@ -4276,9 +4276,9 @@ export const modules = {
           case "eac3":
             return "ec-3";
           case "dts":
-            return ZJ
+            return RX
         }
-        if (cJ) switch (JJ) {
+        if (CX) switch (XX) {
           case "pcm-s16":
             return "sowt";
           case "pcm-s16be":
@@ -4295,7 +4295,7 @@ export const modules = {
           case "pcm-f64":
           case "pcm-f64be":
             return "fl64"
-        } else switch (JJ) {
+        } else switch (XX) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4310,24 +4310,24 @@ export const modules = {
             return "fpcm"
         }
       },
-      ec = (JJ, ZJ) => {
-        switch (JJ) {
+      fC = (XX, RX) => {
+        switch (XX) {
           case "aac":
           case "mp3":
           case "vorbis":
-            return SZ;
+            return hR;
           case "opus":
-            return gZ;
+            return eR;
           case "flac":
-            return pZ;
+            return bR;
           case "ac3":
-            return jZ;
+            return TR;
           case "eac3":
-            return IZ;
+            return uR;
           case "dts":
-            return wZ
+            return jR
         }
-        if (ZJ) switch (JJ) {
+        if (RX) switch (XX) {
           case "pcm-s24":
           case "pcm-s24be":
           case "pcm-s32":
@@ -4336,8 +4336,8 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return RZ
-        } else switch (JJ) {
+            return PR
+        } else switch (XX) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4348,192 +4348,192 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return qZ
+            return QR
         }
         return null
       },
-      sc = {
+      aC = {
         webvtt: "wvtt"
       },
-      nc = {
-        webvtt: JJ => YJ("vttC", [...PJ.id.encode(JJ.info.config.description)])
+      nC = {
+        webvtt: XX => mX("vttC", [...oX.nd.encode(XX.info.config.description)])
       },
-      Wc = JJ => {
-        (0, PJ.L)(3 === JJ.length);
-        let ZJ = 0;
-        for (let cJ = 0; cJ < 3; cJ++) ZJ <<= 5, ZJ += JJ.charCodeAt(cJ) - 96;
-        return ZJ
+      AC = XX => {
+        (0, oX.M)(3 === XX.length);
+        let RX = 0;
+        for (let CX = 0; CX < 3; CX++) RX <<= 5, RX += XX.charCodeAt(CX) - 96;
+        return RX
       };
-    var Pc = cJ(41576),
-      xc = cJ(41580);
-    const Fc = JJ => {
-        const ZJ = JJ.filePos,
-          cJ = iJ(JJ, 9),
-          eJ = new gJ.e(cJ);
-        if (4095 !== eJ.readBits(12)) return null;
-        eJ.skipBits(1);
-        if (0 !== eJ.readBits(2)) return null;
-        const sJ = eJ.readBits(1),
-          nJ = eJ.readBits(2) + 1,
-          WJ = eJ.readBits(4);
-        if (15 === WJ) return null;
-        eJ.skipBits(1);
-        const PJ = eJ.readBits(3);
-        if (0 === PJ) throw new Error("ADTS frames with channel configuration 0 are not supported.");
-        eJ.skipBits(1), eJ.skipBits(1), eJ.skipBits(1), eJ.skipBits(1);
-        const xJ = eJ.readBits(13);
-        eJ.skipBits(11);
-        const FJ = eJ.readBits(2) + 1;
-        if (1 !== FJ) throw new Error("ADTS frames with more than one AAC frame are not supported.");
-        let hJ = null;
-        return 1 === sJ ? JJ.filePos -= 2 : hJ = eJ.readBits(16), {
-          objectType: nJ,
-          samplingFrequencyIndex: WJ,
-          channelConfiguration: PJ,
-          frameLength: xJ,
-          numberOfAacFrames: FJ,
-          crcCheck: hJ,
-          startPos: ZJ
+    var oC = CX(41579),
+      iC = CX(41588);
+    const LC = XX => {
+        const RX = XX.filePos,
+          CX = cX(XX, 9),
+          fX = new eX.d(CX);
+        if (4095 !== fX.readBits(12)) return null;
+        fX.skipBits(1);
+        if (0 !== fX.readBits(2)) return null;
+        const aX = fX.readBits(1),
+          nX = fX.readBits(2) + 1,
+          AX = fX.readBits(4);
+        if (15 === AX) return null;
+        fX.skipBits(1);
+        const oX = fX.readBits(3);
+        if (0 === oX) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        fX.skipBits(1), fX.skipBits(1), fX.skipBits(1), fX.skipBits(1);
+        const iX = fX.readBits(13);
+        fX.skipBits(11);
+        const LX = fX.readBits(2) + 1;
+        if (1 !== LX) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let dX = null;
+        return 1 === aX ? XX.filePos -= 2 : dX = fX.readBits(16), {
+          objectType: nX,
+          samplingFrequencyIndex: AX,
+          channelConfiguration: oX,
+          frameLength: iX,
+          numberOfAacFrames: LX,
+          crcCheck: dX,
+          startPos: RX
         }
       },
-      ic = 57600,
-      hc = JJ => {
-        const ZJ = {},
-          cJ = JJ.track;
-        return void 0 !== cJ.metadata.name && (ZJ.name = cJ.metadata.name), ZJ
+      cC = 57600,
+      dC = XX => {
+        const RX = {},
+          CX = XX.track;
+        return void 0 !== CX.metadata.name && (RX.name = CX.metadata.name), RX
       },
-      Sc = function(JJ, ZJ) {
-        const cJ = JJ * ZJ;
-        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(cJ) : cJ
+      hC = function(XX, RX) {
+        const CX = XX * RX;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(CX) : CX
       },
-      Rc = JJ => {
-        if (0 === JJ.samples.length) return 0;
-        let ZJ = 1 / 0,
-          cJ = -1 / 0;
-        for (let eJ = 0; eJ < JJ.samples.length; eJ++) {
-          const sJ = JJ.samples[eJ];
-          sJ.timestamp < ZJ && (ZJ = sJ.timestamp), sJ.timestamp + sJ.duration > cJ && (cJ = sJ.timestamp + sJ.duration)
+      PC = XX => {
+        if (0 === XX.samples.length) return 0;
+        let RX = 1 / 0,
+          CX = -1 / 0;
+        for (let fX = 0; fX < XX.samples.length; fX++) {
+          const aX = XX.samples[fX];
+          aX.timestamp < RX && (RX = aX.timestamp), aX.timestamp + aX.duration > CX && (CX = aX.timestamp + aX.duration)
         }
-        return ZJ === 1 / 0 ? 0 : cJ - ZJ
+        return RX === 1 / 0 ? 0 : CX - RX
       };
-    class Cc extends CJ {
-      constructor(JJ, ZJ) {
-        super(JJ), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new xc.b, this.auxWriter = new Pc.b(this.auxTarget, !1), this.auxBoxWriter = new jJ(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, PJ.Gc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = ZJ, this.formatOptions = {
-          ...ZJ._options
-        }, this.isQuickTime = ZJ instanceof Yc, this.isCmaf = ZJ instanceof Mc, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (ZJ instanceof Mc ? 1 / 0 : 1), this.auxWriter.start()
+    class GC extends GX {
+      constructor(XX, RX) {
+        super(XX), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new iC.d, this.auxWriter = new oC.b(this.auxTarget, !1), this.auxBoxWriter = new TX(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, oX.Fc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = RX, this.formatOptions = {
+          ...RX._options
+        }, this.isQuickTime = RX instanceof mC, this.isCmaf = RX instanceof kC, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (RX instanceof kC ? 1 / 0 : 1), this.auxWriter.start()
       }
       async start() {
-        const JJ = await this.mutex.acquire();
-        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((JJ => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : JJ instanceof xc.b)), this.boxWriter = new jJ(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof xc.b && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+        const XX = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((XX => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : XX instanceof iC.d)), this.boxWriter = new TX(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof iC.d && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
           if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
-          const JJ = await this.output._getInitTarget(),
-            ZJ = new Pc.b(JJ, !0);
-          ZJ.start(), this.initWriter = ZJ, this.initBoxWriter = new jJ(ZJ)
+          const XX = await this.output._getInitTarget(),
+            RX = new oC.b(XX, !0);
+          RX.start(), this.initWriter = RX, this.initBoxWriter = new TX(RX)
         }
-        const ZJ = this.output.tracks.some((JJ => JJ.isVideoTrack() && "avc" === JJ.source._codec));
+        const RX = this.output.tracks.some((XX => XX.isVideoTrack() && "avc" === XX.source._codec));
         {
-          const JJ = this.initBoxWriter ?? this.boxWriter;
-          if ((0, PJ.L)(JJ), this.formatOptions.onFtyp && JJ.writer.startTrackingWrites(), JJ.writeBox((JJ => {
-              const ZJ = 512;
-              return JJ.isQuickTime ? YJ("ftyp", [dJ("qt  "), HJ(ZJ), dJ("qt  ")]) : JJ.fragmented ? JJ.cmaf ? YJ("ftyp", [dJ("iso5"), HJ(ZJ), dJ("iso5"), dJ("iso6"), dJ("mp41"), dJ("cmfc"), dJ("dash")]) : YJ("ftyp", [dJ("iso5"), HJ(ZJ), dJ("iso5"), dJ("iso6"), dJ("mp41")]) : YJ("ftyp", [dJ("isom"), HJ(ZJ), dJ("isom"), JJ.holdsAvc ? dJ("avc1") : [], dJ("mp41")])
+          const XX = this.initBoxWriter ?? this.boxWriter;
+          if ((0, oX.M)(XX), this.formatOptions.onFtyp && XX.writer.startTrackingWrites(), XX.writeBox((XX => {
+              const RX = 512;
+              return XX.isQuickTime ? mX("ftyp", [yX("qt  "), JX(RX), yX("qt  ")]) : XX.fragmented ? XX.cmaf ? mX("ftyp", [yX("iso5"), JX(RX), yX("iso5"), yX("iso6"), yX("mp41"), yX("cmfc"), yX("dash")]) : mX("ftyp", [yX("iso5"), JX(RX), yX("iso5"), yX("iso6"), yX("mp41")]) : mX("ftyp", [yX("isom"), JX(RX), yX("isom"), XX.holdsAvc ? yX("avc1") : [], yX("mp41")])
             })({
               isQuickTime: this.isQuickTime,
-              holdsAvc: ZJ,
+              holdsAvc: RX,
               fragmented: this.isFragmented,
               cmaf: this.isCmaf
             })), this.formatOptions.onFtyp) {
             const {
-              data: ZJ,
-              start: cJ
-            } = JJ.writer.stopTrackingWrites();
-            this.formatOptions.onFtyp(ZJ, cJ)
+              data: RX,
+              start: CX
+            } = XX.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(RX, CX)
           }
-          this.ftypSize = JJ.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+          this.ftypSize = XX.writer.getPos(), this.isCmaf && await this.initWriter.flush()
         }
         if ("in-memory" === this.fastStart);
         else if ("reserve" === this.fastStart) {
-          for (const cJ of this.output.tracks)
-            if (void 0 === cJ.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
-        } else this.isFragmented || ((0, PJ.L)(this.writer), (0, PJ.L)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = lJ(!0), this.boxWriter.writeBox(this.mdat));
+          for (const CX of this.output.tracks)
+            if (void 0 === CX.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, oX.M)(this.writer), (0, oX.M)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = lX(!0), this.boxWriter.writeBox(this.mdat));
         await (this.writer?.flush());
-        for (const cJ of this.output.tracks) cJ.isVideoTrack() && cJ.metadata.decoderConfig ? this.getVideoTrackData(cJ, cJ.metadata.primingPacket ?? null, {
-          decoderConfig: cJ.metadata.decoderConfig
-        }) : cJ.isAudioTrack() && cJ.metadata.decoderConfig && this.getAudioTrackData(cJ, cJ.metadata.primingPacket ?? null, {
-          decoderConfig: cJ.metadata.decoderConfig
+        for (const CX of this.output.tracks) CX.isVideoTrack() && CX.metadata.decoderConfig ? this.getVideoTrackData(CX, CX.metadata.primingPacket ?? null, {
+          decoderConfig: CX.metadata.decoderConfig
+        }) : CX.isAudioTrack() && CX.metadata.decoderConfig && this.getAudioTrackData(CX, CX.metadata.primingPacket ?? null, {
+          decoderConfig: CX.metadata.decoderConfig
         });
-        JJ()
+        XX()
       }
       allTracksAreKnown() {
-        for (const JJ of this.output.tracks)
-          if (!JJ.source._closed && !this.trackDatas.some((ZJ => ZJ.track === JJ))) return !1;
+        for (const XX of this.output.tracks)
+          if (!XX.source._closed && !this.trackDatas.some((RX => RX.track === XX))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const JJ = this.trackDatas.map((JJ => {
-          if ("video" === JJ.type) return JJ.info.decoderConfig.codec;
-          if ("audio" === JJ.type) return JJ.info.decoderConfig.codec;
+        const XX = this.trackDatas.map((XX => {
+          if ("video" === XX.type) return XX.info.decoderConfig.codec;
+          if ("audio" === XX.type) return XX.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [JJ.track.source._codec]
+          } [XX.track.source._codec]
         }));
-        return (JJ => {
-          let ZJ = (JJ.hasVideo ? "video/" : JJ.hasAudio ? "audio/" : "application/") + (JJ.isQuickTime ? "quicktime" : "mp4");
-          JJ.codecStrings.length > 0 && (ZJ += `; codecs="${[...new Set(JJ.codecStrings)].join(", ")}"`);
-          return ZJ
+        return (XX => {
+          let RX = (XX.hasVideo ? "video/" : XX.hasAudio ? "audio/" : "application/") + (XX.isQuickTime ? "quicktime" : "mp4");
+          XX.codecStrings.length > 0 && (RX += `; codecs="${[...new Set(XX.codecStrings)].join(", ")}"`);
+          return RX
         })({
           isQuickTime: this.isQuickTime,
-          hasVideo: this.trackDatas.some((JJ => "video" === JJ.type)),
-          hasAudio: this.trackDatas.some((JJ => "audio" === JJ.type)),
-          codecStrings: JJ
+          hasVideo: this.trackDatas.some((XX => "video" === XX.type)),
+          hasAudio: this.trackDatas.some((XX => "audio" === XX.type)),
+          codecStrings: XX
         })
       }
-      getVideoTrackData(JJ, ZJ, cJ) {
-        const eJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (eJ) return eJ;
-        (0, sJ.db)(cJ, JJ.source._codec), (0, PJ.L)(cJ), (0, PJ.L)(cJ.decoderConfig);
-        const nJ = {
-          ...cJ.decoderConfig
+      getVideoTrackData(XX, RX, CX) {
+        const fX = this.trackDatas.find((RX => RX.track === XX));
+        if (fX) return fX;
+        (0, aX.Y)(CX, XX.source._codec), (0, oX.M)(CX), (0, oX.M)(CX.decoderConfig);
+        const nX = {
+          ...CX.decoderConfig
         };
-        (0, PJ.L)(void 0 !== nJ.codedWidth), (0, PJ.L)(void 0 !== nJ.codedHeight);
-        let WJ = !1;
-        if ("avc" !== JJ.source._codec || nJ.description) {
-          if ("hevc" === JJ.source._codec && !nJ.description) {
-            if (!ZJ) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
-            const JJ = (0, tJ.U)(ZJ.data);
-            if (!JJ) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
-            nJ.description = (0, tJ.zb)(JJ), WJ = !0
+        (0, oX.M)(void 0 !== nX.codedWidth), (0, oX.M)(void 0 !== nX.codedHeight);
+        let AX = !1;
+        if ("avc" !== XX.source._codec || nX.description) {
+          if ("hevc" === XX.source._codec && !nX.description) {
+            if (!RX) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const XX = (0, NX.N)(RX.data);
+            if (!XX) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            nX.description = (0, NX.ob)(XX), AX = !0
           }
         } else {
-          if (!ZJ) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
-          const JJ = (0, tJ.M)(ZJ.data);
-          if (!JJ) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
-          nJ.description = (0, tJ.yb)(JJ), WJ = !0
+          if (!RX) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const XX = (0, NX.J)(RX.data);
+          if (!XX) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          nX.description = (0, NX.nb)(XX), AX = !0
         }
-        const xJ = (0, PJ.gb)(1 / (JJ.metadata.frameRate ?? ic), 1e6).den,
-          FJ = nJ.displayAspectWidth,
-          iJ = nJ.displayAspectHeight,
-          hJ = void 0 === FJ || void 0 === iJ ? {
+        const iX = (0, oX.hb)(1 / (XX.metadata.frameRate ?? cC), 1e6).den,
+          LX = nX.displayAspectWidth,
+          cX = nX.displayAspectHeight,
+          dX = void 0 === LX || void 0 === cX ? {
             num: 1,
             den: 1
-          } : (0, PJ.cd)({
-            num: FJ * nJ.codedHeight,
-            den: iJ * nJ.codedWidth
+          } : (0, oX.jd)({
+            num: LX * nX.codedHeight,
+            den: cX * nX.codedWidth
           }),
-          SJ = "ap4h" === nJ.codec || "ap4x" === nJ.codec,
-          RJ = {
+          hX = "ap4h" === nX.codec || "ap4x" === nX.codec,
+          PX = {
             muxer: this,
-            track: JJ,
+            track: XX,
             type: "video",
             info: {
-              width: nJ.codedWidth,
-              height: nJ.codedHeight,
-              pixelAspectRatio: hJ,
-              decoderConfig: nJ,
-              requiresAnnexBTransformation: WJ,
-              hasAlphaChannel: SJ
+              width: nX.codedWidth,
+              height: nX.codedHeight,
+              pixelAspectRatio: dX,
+              decoderConfig: nX,
+              requiresAnnexBTransformation: AX,
+              hasAlphaChannel: hX
             },
-            timescale: xJ,
+            timescale: iX,
             samples: [],
             sampleQueue: [],
             timestampProcessingQueue: [],
@@ -4546,50 +4546,50 @@ export const modules = {
             currentChunk: null,
             compactlyCodedChunkTable: [],
             closed: !1,
-            avgBitrate: JJ.source._nominalBitrate ?? JJ.metadata.averageBitrate ?? 0,
-            maxBitrate: JJ.source._nominalBitrate ?? JJ.metadata.bitrate ?? 0
+            avgBitrate: XX.source._nominalBitrate ?? XX.metadata.averageBitrate ?? 0,
+            maxBitrate: XX.source._nominalBitrate ?? XX.metadata.bitrate ?? 0
           };
-        return this.trackDatas.push(RJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), RJ
+        return this.trackDatas.push(PX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), PX
       }
-      getAudioTrackData(JJ, ZJ, cJ) {
-        const nJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (nJ) return nJ;
-        (0, sJ.Z)(cJ, JJ.source._codec), (0, PJ.L)(cJ), (0, PJ.L)(cJ.decoderConfig);
-        const WJ = {
-          ...cJ.decoderConfig
+      getAudioTrackData(XX, RX, CX) {
+        const nX = this.trackDatas.find((RX => RX.track === XX));
+        if (nX) return nX;
+        (0, aX.Q)(CX, XX.source._codec), (0, oX.M)(CX), (0, oX.M)(CX.decoderConfig);
+        const AX = {
+          ...CX.decoderConfig
         };
-        let FJ = !1;
-        if ("aac" === JJ.source._codec && !WJ.description) {
-          if (!ZJ) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const JJ = Fc(xJ.tempFromBytes(ZJ.data));
-          if (!JJ) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const cJ = eJ.e[JJ.samplingFrequencyIndex],
-            sJ = eJ.d[JJ.channelConfiguration];
-          if (void 0 === cJ || void 0 === sJ) throw new Error("Invalid ADTS frame header.");
-          WJ.description = (0, eJ.f)({
-            objectType: JJ.objectType,
-            outputSampleRate: cJ,
-            outputNumberOfChannels: sJ
-          }), FJ = !0
+        let LX = !1;
+        if ("aac" === XX.source._codec && !AX.description) {
+          if (!RX) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const XX = LC(iX.tempFromBytes(RX.data));
+          if (!XX) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const CX = fX.i[XX.samplingFrequencyIndex],
+            aX = fX.e[XX.channelConfiguration];
+          if (void 0 === CX || void 0 === aX) throw new Error("Invalid ADTS frame header.");
+          AX.description = (0, fX.j)({
+            objectType: XX.objectType,
+            outputSampleRate: CX,
+            outputNumberOfChannels: aX
+          }), LX = !0
         }
-        if (!ZJ) {
-          if ("ac3" === JJ.source._codec || "eac3" === JJ.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
-          if ("dts" === JJ.source._codec) throw new Error("DTS requires a priming packet.")
+        if (!RX) {
+          if ("ac3" === XX.source._codec || "eac3" === XX.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === XX.source._codec) throw new Error("DTS requires a priming packet.")
         }
-        const iJ = {
+        const cX = {
           muxer: this,
-          track: JJ,
+          track: XX,
           type: "audio",
           info: {
-            numberOfChannels: cJ.decoderConfig.numberOfChannels,
-            sampleRate: cJ.decoderConfig.sampleRate,
-            decoderConfig: WJ,
-            requiresPcmTransformation: !this.isFragmented && sJ.o.includes(JJ.source._codec),
+            numberOfChannels: CX.decoderConfig.numberOfChannels,
+            sampleRate: CX.decoderConfig.sampleRate,
+            decoderConfig: AX,
+            requiresPcmTransformation: !this.isFragmented && aX.n.includes(XX.source._codec),
             expectedNextPcmPacketTimestamp: null,
-            requiresAdtsStripping: FJ,
-            primingPacket: ZJ
+            requiresAdtsStripping: LX,
+            primingPacket: RX
           },
-          timescale: WJ.sampleRate,
+          timescale: AX.sampleRate,
           samples: [],
           sampleQueue: [],
           timestampProcessingQueue: [],
@@ -4602,21 +4602,21 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: JJ.source._nominalBitrate ?? JJ.metadata.averageBitrate ?? 0,
-          maxBitrate: JJ.source._nominalBitrate ?? JJ.metadata.bitrate ?? 0
+          avgBitrate: XX.source._nominalBitrate ?? XX.metadata.averageBitrate ?? 0,
+          maxBitrate: XX.source._nominalBitrate ?? XX.metadata.bitrate ?? 0
         };
-        return this.trackDatas.push(iJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), iJ
+        return this.trackDatas.push(cX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), cX
       }
-      getSubtitleTrackData(JJ, ZJ) {
-        const cJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (cJ) return cJ;
-        (0, sJ.$)(ZJ), (0, PJ.L)(ZJ), (0, PJ.L)(ZJ.config);
-        const eJ = {
+      getSubtitleTrackData(XX, RX) {
+        const CX = this.trackDatas.find((RX => RX.track === XX));
+        if (CX) return CX;
+        (0, aX.U)(RX), (0, oX.M)(RX), (0, oX.M)(RX.config);
+        const fX = {
           muxer: this,
-          track: JJ,
+          track: XX,
           type: "subtitle",
           info: {
-            config: ZJ.config
+            config: RX.config
           },
           timescale: 1e3,
           samples: [],
@@ -4631,618 +4631,618 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: JJ.source._nominalBitrate ?? JJ.metadata.averageBitrate ?? 0,
-          maxBitrate: JJ.source._nominalBitrate ?? JJ.metadata.bitrate ?? 0,
+          avgBitrate: XX.source._nominalBitrate ?? XX.metadata.averageBitrate ?? 0,
+          maxBitrate: XX.source._nominalBitrate ?? XX.metadata.bitrate ?? 0,
           lastCueEndTimestamp: null,
           cueQueue: [],
           nextSourceId: 0,
           cueToSourceId: new WeakMap
         };
-        return this.trackDatas.push(eJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), eJ
+        return this.trackDatas.push(fX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), fX
       }
-      async addEncodedVideoPacket(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addEncodedVideoPacket(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getVideoTrackData(JJ, ZJ, cJ);
-          let sJ = ZJ.data;
-          if (eJ.info.requiresAnnexBTransformation) {
-            const JJ = [...(0, tJ.cb)(sJ)].map((JJ => sJ.subarray(JJ.offset, JJ.offset + JJ.length)));
-            if (0 === JJ.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
-            sJ = (0, tJ.x)(JJ, 4)
+          const fX = this.getVideoTrackData(XX, RX, CX);
+          let aX = RX.data;
+          if (fX.info.requiresAnnexBTransformation) {
+            const XX = [...(0, NX.Y)(aX)].map((XX => aX.subarray(XX.offset, XX.offset + XX.length)));
+            if (0 === XX.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            aX = (0, NX.w)(XX, 4)
           }
-          this.validateTimestamp(eJ.track, ZJ.timestamp, "key" === ZJ.type);
-          const nJ = this.createSampleForTrack(eJ, sJ, ZJ.timestamp, ZJ.duration, ZJ.type);
-          await this.registerSample(eJ, nJ)
+          this.validateTimestamp(fX.track, RX.timestamp, "key" === RX.type);
+          const nX = this.createSampleForTrack(fX, aX, RX.timestamp, RX.duration, RX.type);
+          await this.registerSample(fX, nX)
         } finally {
-          eJ()
+          fX()
         }
       }
-      async addEncodedAudioPacket(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addEncodedAudioPacket(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getAudioTrackData(JJ, ZJ, cJ);
-          let nJ = ZJ.data;
-          if (eJ.info.requiresAdtsStripping) {
-            const JJ = Fc(xJ.tempFromBytes(nJ));
-            if (!JJ) throw new Error("Expected ADTS frame, didn't get one.");
-            const ZJ = null === JJ.crcCheck ? 7 : 9;
-            nJ = nJ.subarray(ZJ)
+          const fX = this.getAudioTrackData(XX, RX, CX);
+          let nX = RX.data;
+          if (fX.info.requiresAdtsStripping) {
+            const XX = LC(iX.tempFromBytes(nX));
+            if (!XX) throw new Error("Expected ADTS frame, didn't get one.");
+            const RX = null === XX.crcCheck ? 7 : 9;
+            nX = nX.subarray(RX)
           }
-          this.validateTimestamp(eJ.track, ZJ.timestamp, "key" === ZJ.type);
-          let WJ = ZJ.timestamp,
-            PJ = ZJ.duration;
-          if (eJ.info.requiresPcmTransformation) {
-            const JJ = (0, sJ.V)(eJ.info.decoderConfig.codec).sampleSize * eJ.info.numberOfChannels;
-            if (PJ = nJ.byteLength / JJ / eJ.info.sampleRate, null !== eJ.info.expectedNextPcmPacketTimestamp) {
-              const JJ = WJ - eJ.info.expectedNextPcmPacketTimestamp;
-              if (JJ < .01) WJ = eJ.info.expectedNextPcmPacketTimestamp;
+          this.validateTimestamp(fX.track, RX.timestamp, "key" === RX.type);
+          let AX = RX.timestamp,
+            oX = RX.duration;
+          if (fX.info.requiresPcmTransformation) {
+            const XX = (0, aX.M)(fX.info.decoderConfig.codec).sampleSize * fX.info.numberOfChannels;
+            if (oX = nX.byteLength / XX / fX.info.sampleRate, null !== fX.info.expectedNextPcmPacketTimestamp) {
+              const XX = AX - fX.info.expectedNextPcmPacketTimestamp;
+              if (XX < .01) AX = fX.info.expectedNextPcmPacketTimestamp;
               else {
-                const ZJ = await this.padWithSilence(eJ, eJ.info.expectedNextPcmPacketTimestamp, JJ);
-                WJ = eJ.info.expectedNextPcmPacketTimestamp + ZJ
+                const RX = await this.padWithSilence(fX, fX.info.expectedNextPcmPacketTimestamp, XX);
+                AX = fX.info.expectedNextPcmPacketTimestamp + RX
               }
             }
-            eJ.info.expectedNextPcmPacketTimestamp = WJ + PJ
+            fX.info.expectedNextPcmPacketTimestamp = AX + oX
           }
-          const FJ = this.createSampleForTrack(eJ, nJ, WJ, PJ, ZJ.type);
-          await this.registerSample(eJ, FJ)
+          const LX = this.createSampleForTrack(fX, nX, AX, oX, RX.type);
+          await this.registerSample(fX, LX)
         } finally {
-          eJ()
+          fX()
         }
       }
-      async padWithSilence(JJ, ZJ, cJ) {
-        const eJ = Sc(cJ, JJ.timescale);
-        if (cJ = eJ / JJ.timescale, eJ > 0) {
+      async padWithSilence(XX, RX, CX) {
+        const fX = hC(CX, XX.timescale);
+        if (CX = fX / XX.timescale, fX > 0) {
           const {
-            sampleSize: nJ,
-            silentValue: WJ
-          } = (0, sJ.V)(JJ.info.decoderConfig.codec), PJ = eJ * JJ.info.numberOfChannels, xJ = new Uint8Array(nJ * PJ).fill(WJ), FJ = this.createSampleForTrack(JJ, new Uint8Array(xJ.buffer), ZJ, cJ, "key");
-          await this.registerSample(JJ, FJ)
+            sampleSize: nX,
+            silentValue: AX
+          } = (0, aX.M)(XX.info.decoderConfig.codec), oX = fX * XX.info.numberOfChannels, iX = new Uint8Array(nX * oX).fill(AX), LX = this.createSampleForTrack(XX, new Uint8Array(iX.buffer), RX, CX, "key");
+          await this.registerSample(XX, LX)
         }
-        return cJ
+        return CX
       }
-      async addSubtitleCue(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addSubtitleCue(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getSubtitleTrackData(JJ, cJ);
-          this.validateTimestamp(eJ.track, ZJ.timestamp, !0), "webvtt" === JJ.source._codec && (eJ.cueQueue.push(ZJ), await this.processWebVTTCues(eJ, ZJ.timestamp))
+          const fX = this.getSubtitleTrackData(XX, CX);
+          this.validateTimestamp(fX.track, RX.timestamp, !0), "webvtt" === XX.source._codec && (fX.cueQueue.push(RX), await this.processWebVTTCues(fX, RX.timestamp))
         } finally {
-          eJ()
+          fX()
         }
       }
-      async processWebVTTCues(JJ, ZJ) {
-        for (; JJ.cueQueue.length > 0;) {
-          JJ.lastCueEndTimestamp ??= Math.min(0, JJ.cueQueue[0].timestamp);
-          const cJ = new Set([]);
-          for (const FJ of JJ.cueQueue)(0, PJ.L)(FJ.timestamp <= ZJ), (0, PJ.L)(JJ.lastCueEndTimestamp <= FJ.timestamp + FJ.duration), cJ.add(Math.max(FJ.timestamp, JJ.lastCueEndTimestamp)), cJ.add(FJ.timestamp + FJ.duration);
-          const eJ = [...cJ].sort(((JJ, ZJ) => JJ - ZJ)),
-            sJ = eJ[0],
-            nJ = eJ[1] ?? sJ;
-          if (ZJ < nJ) break;
-          if (JJ.lastCueEndTimestamp < sJ) {
+      async processWebVTTCues(XX, RX) {
+        for (; XX.cueQueue.length > 0;) {
+          XX.lastCueEndTimestamp ??= Math.min(0, XX.cueQueue[0].timestamp);
+          const CX = new Set([]);
+          for (const LX of XX.cueQueue)(0, oX.M)(LX.timestamp <= RX), (0, oX.M)(XX.lastCueEndTimestamp <= LX.timestamp + LX.duration), CX.add(Math.max(LX.timestamp, XX.lastCueEndTimestamp)), CX.add(LX.timestamp + LX.duration);
+          const fX = [...CX].sort(((XX, RX) => XX - RX)),
+            aX = fX[0],
+            nX = fX[1] ?? aX;
+          if (RX < nX) break;
+          if (XX.lastCueEndTimestamp < aX) {
             this.auxWriter.seek(0);
-            const ZJ = NZ();
-            this.auxBoxWriter.writeBox(ZJ);
-            const cJ = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-              eJ = this.createSampleForTrack(JJ, cJ, JJ.lastCueEndTimestamp, sJ - JJ.lastCueEndTimestamp, "key");
-            await this.registerSample(JJ, eJ), JJ.lastCueEndTimestamp = sJ
+            const RX = YR();
+            this.auxBoxWriter.writeBox(RX);
+            const CX = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              fX = this.createSampleForTrack(XX, CX, XX.lastCueEndTimestamp, aX - XX.lastCueEndTimestamp, "key");
+            await this.registerSample(XX, fX), XX.lastCueEndTimestamp = aX
           }
           this.auxWriter.seek(0);
-          for (let ZJ = 0; ZJ < JJ.cueQueue.length; ZJ++) {
-            const cJ = JJ.cueQueue[ZJ];
-            if (cJ.timestamp >= nJ) break;
-            pJ.f.lastIndex = 0;
-            const eJ = pJ.f.test(cJ.text),
-              WJ = cJ.timestamp + cJ.duration;
-            let PJ = JJ.cueToSourceId.get(cJ);
-            if (void 0 === PJ && nJ < WJ && (PJ = JJ.nextSourceId++, JJ.cueToSourceId.set(cJ, PJ)), cJ.notes) {
-              const JJ = DZ(cJ.notes);
-              this.auxBoxWriter.writeBox(JJ)
+          for (let RX = 0; RX < XX.cueQueue.length; RX++) {
+            const CX = XX.cueQueue[RX];
+            if (CX.timestamp >= nX) break;
+            bX.f.lastIndex = 0;
+            const fX = bX.f.test(CX.text),
+              AX = CX.timestamp + CX.duration;
+            let oX = XX.cueToSourceId.get(CX);
+            if (void 0 === oX && nX < AX && (oX = XX.nextSourceId++, XX.cueToSourceId.set(CX, oX)), CX.notes) {
+              const XX = IR(CX.notes);
+              this.auxBoxWriter.writeBox(XX)
             }
-            const xJ = yZ(cJ.text, eJ ? sJ : null, cJ.identifier ?? null, cJ.settings ?? null, PJ ?? null);
-            this.auxBoxWriter.writeBox(xJ), WJ === nJ && JJ.cueQueue.splice(ZJ--, 1)
+            const iX = DR(CX.text, fX ? aX : null, CX.identifier ?? null, CX.settings ?? null, oX ?? null);
+            this.auxBoxWriter.writeBox(iX), AX === nX && XX.cueQueue.splice(RX--, 1)
           }
-          const WJ = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-            xJ = this.createSampleForTrack(JJ, WJ, sJ, nJ - sJ, "key");
-          await this.registerSample(JJ, xJ), JJ.lastCueEndTimestamp = nJ
+          const AX = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            iX = this.createSampleForTrack(XX, AX, aX, nX - aX, "key");
+          await this.registerSample(XX, iX), XX.lastCueEndTimestamp = nX
         }
       }
-      createSampleForTrack(JJ, ZJ, cJ, eJ, sJ) {
+      createSampleForTrack(XX, RX, CX, fX, aX) {
         return {
-          timestamp: cJ,
-          decodeTimestamp: cJ,
-          duration: eJ,
-          data: ZJ,
-          size: ZJ.byteLength,
-          type: sJ,
-          timescaleUnitsToNextSample: Sc(eJ, JJ.timescale)
+          timestamp: CX,
+          decodeTimestamp: CX,
+          duration: fX,
+          data: RX,
+          size: RX.byteLength,
+          type: aX,
+          timescaleUnitsToNextSample: hC(fX, XX.timescale)
         }
       }
-      processTimestamps(JJ, ZJ) {
-        if (0 === JJ.timestampProcessingQueue.length) return;
-        if ("audio" === JJ.type && JJ.info.requiresPcmTransformation) {
-          (0, PJ.L)(!this.isFragmented), JJ.startTimestampOffset ??= JJ.timestampProcessingQueue[0].timestamp;
-          let ZJ = 0;
-          for (let cJ = 0; cJ < JJ.timestampProcessingQueue.length; cJ++) {
-            const eJ = JJ.timestampProcessingQueue[cJ];
-            ZJ += Sc(eJ.duration, JJ.timescale)
+      processTimestamps(XX, RX) {
+        if (0 === XX.timestampProcessingQueue.length) return;
+        if ("audio" === XX.type && XX.info.requiresPcmTransformation) {
+          (0, oX.M)(!this.isFragmented), XX.startTimestampOffset ??= XX.timestampProcessingQueue[0].timestamp;
+          let RX = 0;
+          for (let CX = 0; CX < XX.timestampProcessingQueue.length; CX++) {
+            const fX = XX.timestampProcessingQueue[CX];
+            RX += hC(fX.duration, XX.timescale)
           }
-          if (0 === JJ.timeToSampleTable.length) JJ.timeToSampleTable.push({
-            sampleCount: ZJ,
+          if (0 === XX.timeToSampleTable.length) XX.timeToSampleTable.push({
+            sampleCount: RX,
             sampleDelta: 1
           });
           else {
-            (0, PJ.mc)(JJ.timeToSampleTable).sampleCount += ZJ
+            (0, oX.dc)(XX.timeToSampleTable).sampleCount += RX
           }
-          return void(JJ.timestampProcessingQueue.length = 0)
+          return void(XX.timestampProcessingQueue.length = 0)
         }
-        const cJ = JJ.timestampProcessingQueue.map((JJ => JJ.timestamp)).sort(((JJ, ZJ) => JJ - ZJ));
-        this.isFragmented ? JJ.startTimestampOffset ??= Math.min(cJ[0], 0) : JJ.startTimestampOffset ??= cJ[0];
-        for (let eJ = 0; eJ < JJ.timestampProcessingQueue.length; eJ++) {
-          const ZJ = JJ.timestampProcessingQueue[eJ];
-          ZJ.decodeTimestamp = cJ[eJ];
-          const sJ = Sc(ZJ.timestamp - ZJ.decodeTimestamp, JJ.timescale),
-            nJ = Sc(ZJ.duration, JJ.timescale);
-          if (null !== JJ.lastTimescaleUnits) {
-            (0, PJ.L)(JJ.lastSample);
-            const cJ = Sc(ZJ.decodeTimestamp, JJ.timescale, !1),
-              eJ = Math.round(cJ - JJ.lastTimescaleUnits);
-            if ((0, PJ.L)(eJ >= 0), JJ.lastTimescaleUnits += eJ, JJ.lastSample.timescaleUnitsToNextSample = eJ, !this.isFragmented) {
-              let ZJ = (0, PJ.mc)(JJ.timeToSampleTable);
-              if ((0, PJ.L)(ZJ), 1 === ZJ.sampleCount) {
-                ZJ.sampleDelta = eJ;
-                const cJ = JJ.timeToSampleTable[JJ.timeToSampleTable.length - 2];
-                cJ && cJ.sampleDelta === eJ && (cJ.sampleCount++, JJ.timeToSampleTable.pop(), ZJ = cJ)
-              } else ZJ.sampleDelta !== eJ && (ZJ.sampleCount--, JJ.timeToSampleTable.push(ZJ = {
+        const CX = XX.timestampProcessingQueue.map((XX => XX.timestamp)).sort(((XX, RX) => XX - RX));
+        this.isFragmented ? XX.startTimestampOffset ??= Math.min(CX[0], 0) : XX.startTimestampOffset ??= CX[0];
+        for (let fX = 0; fX < XX.timestampProcessingQueue.length; fX++) {
+          const RX = XX.timestampProcessingQueue[fX];
+          RX.decodeTimestamp = CX[fX];
+          const aX = hC(RX.timestamp - RX.decodeTimestamp, XX.timescale),
+            nX = hC(RX.duration, XX.timescale);
+          if (null !== XX.lastTimescaleUnits) {
+            (0, oX.M)(XX.lastSample);
+            const CX = hC(RX.decodeTimestamp, XX.timescale, !1),
+              fX = Math.round(CX - XX.lastTimescaleUnits);
+            if ((0, oX.M)(fX >= 0), XX.lastTimescaleUnits += fX, XX.lastSample.timescaleUnitsToNextSample = fX, !this.isFragmented) {
+              let RX = (0, oX.dc)(XX.timeToSampleTable);
+              if ((0, oX.M)(RX), 1 === RX.sampleCount) {
+                RX.sampleDelta = fX;
+                const CX = XX.timeToSampleTable[XX.timeToSampleTable.length - 2];
+                CX && CX.sampleDelta === fX && (CX.sampleCount++, XX.timeToSampleTable.pop(), RX = CX)
+              } else RX.sampleDelta !== fX && (RX.sampleCount--, XX.timeToSampleTable.push(RX = {
                 sampleCount: 1,
-                sampleDelta: eJ
+                sampleDelta: fX
               }));
-              ZJ.sampleDelta === nJ ? ZJ.sampleCount++ : JJ.timeToSampleTable.push({
+              RX.sampleDelta === nX ? RX.sampleCount++ : XX.timeToSampleTable.push({
                 sampleCount: 1,
-                sampleDelta: nJ
+                sampleDelta: nX
               });
-              const cJ = (0, PJ.mc)(JJ.compositionTimeOffsetTable);
-              (0, PJ.L)(cJ), cJ.sampleCompositionTimeOffset === sJ ? cJ.sampleCount++ : JJ.compositionTimeOffsetTable.push({
+              const CX = (0, oX.dc)(XX.compositionTimeOffsetTable);
+              (0, oX.M)(CX), CX.sampleCompositionTimeOffset === aX ? CX.sampleCount++ : XX.compositionTimeOffsetTable.push({
                 sampleCount: 1,
-                sampleCompositionTimeOffset: sJ
+                sampleCompositionTimeOffset: aX
               })
             }
-          } else JJ.lastTimescaleUnits = Sc(ZJ.decodeTimestamp, JJ.timescale, !1), this.isFragmented || (JJ.timeToSampleTable.push({
+          } else XX.lastTimescaleUnits = hC(RX.decodeTimestamp, XX.timescale, !1), this.isFragmented || (XX.timeToSampleTable.push({
             sampleCount: 1,
-            sampleDelta: nJ
-          }), JJ.compositionTimeOffsetTable.push({
+            sampleDelta: nX
+          }), XX.compositionTimeOffsetTable.push({
             sampleCount: 1,
-            sampleCompositionTimeOffset: sJ
+            sampleCompositionTimeOffset: aX
           }));
-          JJ.lastSample = ZJ
+          XX.lastSample = RX
         }
-        if (JJ.timestampProcessingQueue.length = 0, (0, PJ.L)(JJ.lastSample), (0, PJ.L)(null !== JJ.lastTimescaleUnits), void 0 !== ZJ && 0 === JJ.lastSample.timescaleUnitsToNextSample) {
-          (0, PJ.L)("key" === ZJ.type);
-          const cJ = Sc(ZJ.timestamp, JJ.timescale, !1),
-            eJ = Math.round(cJ - JJ.lastTimescaleUnits);
-          JJ.lastSample.timescaleUnitsToNextSample = eJ
+        if (XX.timestampProcessingQueue.length = 0, (0, oX.M)(XX.lastSample), (0, oX.M)(null !== XX.lastTimescaleUnits), void 0 !== RX && 0 === XX.lastSample.timescaleUnitsToNextSample) {
+          (0, oX.M)("key" === RX.type);
+          const CX = hC(RX.timestamp, XX.timescale, !1),
+            fX = Math.round(CX - XX.lastTimescaleUnits);
+          XX.lastSample.timescaleUnitsToNextSample = fX
         }
       }
-      async registerSample(JJ, ZJ) {
-        "key" === ZJ.type && this.processTimestamps(JJ, ZJ), JJ.timestampProcessingQueue.push(ZJ), this.isFragmented ? (JJ.sampleQueue.push(ZJ), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(JJ, ZJ) : await this.addSampleToTrack(JJ, ZJ)
+      async registerSample(XX, RX) {
+        "key" === RX.type && this.processTimestamps(XX, RX), XX.timestampProcessingQueue.push(RX), this.isFragmented ? (XX.sampleQueue.push(RX), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(XX, RX) : await this.addSampleToTrack(XX, RX)
       }
-      async addSampleToTrack(JJ, ZJ) {
-        if (!this.isFragmented && (JJ.samples.push(ZJ), "reserve" === this.fastStart)) {
-          const ZJ = JJ.track.metadata.maximumPacketCount;
-          if ((0, PJ.L)(void 0 !== ZJ), JJ.samples.length > ZJ) throw new Error(`Track #${JJ.track.id} has already reached the maximum packet count (${ZJ}). Either add less packets or increase the maximum packet count.`)
+      async addSampleToTrack(XX, RX) {
+        if (!this.isFragmented && (XX.samples.push(RX), "reserve" === this.fastStart)) {
+          const RX = XX.track.metadata.maximumPacketCount;
+          if ((0, oX.M)(void 0 !== RX), XX.samples.length > RX) throw new Error(`Track #${XX.track.id} has already reached the maximum packet count (${RX}). Either add less packets or increase the maximum packet count.`)
         }
-        let cJ = !1;
-        if (JJ.currentChunk) {
-          JJ.currentChunk.startTimestamp = Math.min(JJ.currentChunk.startTimestamp, ZJ.timestamp);
-          const eJ = ZJ.timestamp - JJ.currentChunk.startTimestamp;
+        let CX = !1;
+        if (XX.currentChunk) {
+          XX.currentChunk.startTimestamp = Math.min(XX.currentChunk.startTimestamp, RX.timestamp);
+          const fX = RX.timestamp - XX.currentChunk.startTimestamp;
           if (this.isFragmented) {
-            const sJ = this.trackDatas.every((cJ => {
-              if (JJ === cJ) return "key" === ZJ.type;
-              const eJ = cJ.sampleQueue[0];
-              return eJ ? "key" === eJ.type : cJ.closed
+            const aX = this.trackDatas.every((CX => {
+              if (XX === CX) return "key" === RX.type;
+              const fX = CX.sampleQueue[0];
+              return fX ? "key" === fX.type : CX.closed
             }));
-            eJ >= this.minimumFragmentDuration && sJ && ZJ.timestamp > this.maxWrittenTimestamp && (cJ = !0, await this.finalizeFragment())
-          } else cJ = eJ >= .5
-        } else cJ = !0;
-        cJ && (JJ.currentChunk && await this.finalizeCurrentChunk(JJ), JJ.currentChunk = {
-          startTimestamp: ZJ.timestamp,
+            fX >= this.minimumFragmentDuration && aX && RX.timestamp > this.maxWrittenTimestamp && (CX = !0, await this.finalizeFragment())
+          } else CX = fX >= .5
+        } else CX = !0;
+        CX && (XX.currentChunk && await this.finalizeCurrentChunk(XX), XX.currentChunk = {
+          startTimestamp: RX.timestamp,
           samples: [],
           offset: null,
           moofOffset: null,
           trafIndex: null
-        }), (0, PJ.L)(JJ.currentChunk), JJ.currentChunk.samples.push(ZJ), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, ZJ.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, ZJ.timestamp + ZJ.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, ZJ.timestamp))
+        }), (0, oX.M)(XX.currentChunk), XX.currentChunk.samples.push(RX), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, RX.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, RX.timestamp + RX.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, RX.timestamp))
       }
-      async finalizeCurrentChunk(JJ) {
-        if ((0, PJ.L)(!this.isFragmented), (0, PJ.L)(this.writer), !JJ.currentChunk) return;
-        JJ.finalizedChunks.push(JJ.currentChunk), this.finalizedChunks.push(JJ.currentChunk);
-        let ZJ = JJ.currentChunk.samples.length;
-        if ("audio" === JJ.type && JJ.info.requiresPcmTransformation && (ZJ = JJ.currentChunk.samples.reduce(((ZJ, cJ) => ZJ + Sc(cJ.duration, JJ.timescale)), 0)), 0 !== JJ.compactlyCodedChunkTable.length && (0, PJ.mc)(JJ.compactlyCodedChunkTable).samplesPerChunk === ZJ || JJ.compactlyCodedChunkTable.push({
-            firstChunk: JJ.finalizedChunks.length,
-            samplesPerChunk: ZJ
+      async finalizeCurrentChunk(XX) {
+        if ((0, oX.M)(!this.isFragmented), (0, oX.M)(this.writer), !XX.currentChunk) return;
+        XX.finalizedChunks.push(XX.currentChunk), this.finalizedChunks.push(XX.currentChunk);
+        let RX = XX.currentChunk.samples.length;
+        if ("audio" === XX.type && XX.info.requiresPcmTransformation && (RX = XX.currentChunk.samples.reduce(((RX, CX) => RX + hC(CX.duration, XX.timescale)), 0)), 0 !== XX.compactlyCodedChunkTable.length && (0, oX.dc)(XX.compactlyCodedChunkTable).samplesPerChunk === RX || XX.compactlyCodedChunkTable.push({
+            firstChunk: XX.finalizedChunks.length,
+            samplesPerChunk: RX
           }), "in-memory" !== this.fastStart) {
-          JJ.currentChunk.offset = this.writer.getPos();
-          for (const ZJ of JJ.currentChunk.samples)(0, PJ.L)(ZJ.data), this.writer.write(ZJ.data), ZJ.data = null;
+          XX.currentChunk.offset = this.writer.getPos();
+          for (const RX of XX.currentChunk.samples)(0, oX.M)(RX.data), this.writer.write(RX.data), RX.data = null;
           await this.writer.flush()
-        } else JJ.currentChunk.offset = 0
+        } else XX.currentChunk.offset = 0
       }
       async interleaveSamples() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ((0, PJ.L)(this.isFragmented), JJ || this.allTracksAreKnown()) JJ: for (;;) {
-          let ZJ = null,
-            cJ = 1 / 0;
-          for (const sJ of this.trackDatas) {
-            if (!JJ && 0 === sJ.sampleQueue.length && !sJ.closed) break JJ;
-            sJ.sampleQueue.length > 0 && sJ.sampleQueue[0].timestamp < cJ && (ZJ = sJ, cJ = sJ.sampleQueue[0].timestamp)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, oX.M)(this.isFragmented), XX || this.allTracksAreKnown()) XX: for (;;) {
+          let RX = null,
+            CX = 1 / 0;
+          for (const aX of this.trackDatas) {
+            if (!XX && 0 === aX.sampleQueue.length && !aX.closed) break XX;
+            aX.sampleQueue.length > 0 && aX.sampleQueue[0].timestamp < CX && (RX = aX, CX = aX.sampleQueue[0].timestamp)
           }
-          if (!ZJ) break;
-          const eJ = ZJ.sampleQueue.shift();
-          await this.addSampleToTrack(ZJ, eJ)
+          if (!RX) break;
+          const fX = RX.sampleQueue.shift();
+          await this.addSampleToTrack(RX, fX)
         }
       }
       async finalizeFragment() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
-        if ((0, PJ.L)(this.isFragmented), !this.wroteFragmentedHeader) {
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, oX.M)(this.isFragmented), !this.wroteFragmentedHeader) {
           this.wroteFragmentedHeader = !0;
-          const JJ = this.initBoxWriter ?? this.boxWriter;
-          (0, PJ.L)(JJ), this.formatOptions.onMoov && JJ.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
-          const ZJ = NJ(this);
-          if (JJ.writeBox(ZJ), this.formatOptions.onMoov) {
+          const XX = this.initBoxWriter ?? this.boxWriter;
+          (0, oX.M)(XX), this.formatOptions.onMoov && XX.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const RX = YX(this);
+          if (XX.writeBox(RX), this.formatOptions.onMoov) {
             const {
-              data: ZJ,
-              start: cJ
-            } = JJ.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(ZJ, cJ)
+              data: RX,
+              start: CX
+            } = XX.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(RX, CX)
           }
           if (this.isCmaf) {
-            (0, PJ.L)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new jJ(this.writer);
-            const JJ = this.boxWriter.measureBox(OJ()),
-              ZJ = this.boxWriter.measureBox(KJ(this, 0));
-            this.segmentHeaderSize = JJ + ZJ, this.writer.seek(this.segmentHeaderSize)
+            (0, oX.M)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new TX(this.writer);
+            const XX = this.boxWriter.measureBox(KX()),
+              RX = this.boxWriter.measureBox(qX(this, 0));
+            this.segmentHeaderSize = XX + RX, this.writer.seek(this.segmentHeaderSize)
           }
-        }(0, PJ.L)(this.writer), (0, PJ.L)(this.boxWriter);
-        const ZJ = this.trackDatas.filter((JJ => JJ.currentChunk));
-        if (0 === ZJ.length) return void(JJ && await this.writer.flush());
-        const cJ = this.nextFragmentNumber++,
-          eJ = GZ(cJ, ZJ),
-          sJ = this.writer.getPos(),
-          nJ = sJ + this.boxWriter.measureBox(eJ);
-        let WJ = nJ + 8,
-          xJ = 1 / 0;
-        for (let RJ = 0; RJ < ZJ.length; RJ++) {
-          const JJ = ZJ[RJ];
-          (0, PJ.L)(JJ.currentChunk), (0, PJ.L)(null !== JJ.startTimestampOffset), JJ.currentChunk.offset = WJ, JJ.currentChunk.moofOffset = sJ, JJ.currentChunk.trafIndex = RJ, JJ.currentChunk.startTimestamp -= JJ.startTimestampOffset;
-          for (const ZJ of JJ.currentChunk.samples) WJ += ZJ.size, ZJ.timestamp -= JJ.startTimestampOffset, ZJ.decodeTimestamp -= JJ.startTimestampOffset;
-          xJ = Math.min(xJ, JJ.currentChunk.startTimestamp)
+        }(0, oX.M)(this.writer), (0, oX.M)(this.boxWriter);
+        const RX = this.trackDatas.filter((XX => XX.currentChunk));
+        if (0 === RX.length) return void(XX && await this.writer.flush());
+        const CX = this.nextFragmentNumber++,
+          fX = FR(CX, RX),
+          aX = this.writer.getPos(),
+          nX = aX + this.boxWriter.measureBox(fX);
+        let AX = nX + 8,
+          iX = 1 / 0;
+        for (let PX = 0; PX < RX.length; PX++) {
+          const XX = RX[PX];
+          (0, oX.M)(XX.currentChunk), (0, oX.M)(null !== XX.startTimestampOffset), XX.currentChunk.offset = AX, XX.currentChunk.moofOffset = aX, XX.currentChunk.trafIndex = PX, XX.currentChunk.startTimestamp -= XX.startTimestampOffset;
+          for (const RX of XX.currentChunk.samples) AX += RX.size, RX.timestamp -= XX.startTimestampOffset, RX.decodeTimestamp -= XX.startTimestampOffset;
+          iX = Math.min(iX, XX.currentChunk.startTimestamp)
         }
-        const FJ = WJ - nJ,
-          iJ = FJ >= 2 ** 32;
-        if (iJ)
-          for (const PJ of ZJ) PJ.currentChunk.offset += 8;
+        const LX = AX - nX,
+          cX = LX >= 2 ** 32;
+        if (cX)
+          for (const oX of RX) oX.currentChunk.offset += 8;
         this.formatOptions.onMoof && this.writer.startTrackingWrites();
-        const hJ = GZ(cJ, ZJ);
-        if (this.boxWriter.writeBox(hJ), this.formatOptions.onMoof) {
+        const dX = FR(CX, RX);
+        if (this.boxWriter.writeBox(dX), this.formatOptions.onMoof) {
           const {
-            data: JJ,
-            start: ZJ
+            data: XX,
+            start: RX
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMoof(JJ, ZJ, xJ)
-        }(0, PJ.L)(this.writer.getPos() === nJ), this.formatOptions.onMdat && this.writer.startTrackingWrites();
-        const SJ = lJ(iJ);
-        SJ.size = FJ, this.boxWriter.writeBox(SJ), this.writer.seek(nJ + (iJ ? 16 : 8));
-        for (const PJ of ZJ)
-          for (const JJ of PJ.currentChunk.samples) this.writer.write(JJ.data), JJ.data = null;
+          this.formatOptions.onMoof(XX, RX, iX)
+        }(0, oX.M)(this.writer.getPos() === nX), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const hX = lX(cX);
+        hX.size = LX, this.boxWriter.writeBox(hX), this.writer.seek(nX + (cX ? 16 : 8));
+        for (const oX of RX)
+          for (const XX of oX.currentChunk.samples) this.writer.write(XX.data), XX.data = null;
         if (this.formatOptions.onMdat) {
           const {
-            data: JJ,
-            start: ZJ
+            data: XX,
+            start: RX
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMdat(JJ, ZJ)
+          this.formatOptions.onMdat(XX, RX)
         }
-        for (const PJ of ZJ) PJ.finalizedChunks.push(PJ.currentChunk), this.finalizedChunks.push(PJ.currentChunk), PJ.currentChunk = null;
-        JJ && await this.writer.flush()
+        for (const oX of RX) oX.finalizedChunks.push(oX.currentChunk), this.finalizedChunks.push(oX.currentChunk), oX.currentChunk = null;
+        XX && await this.writer.flush()
       }
-      async registerSampleFastStartReserve(JJ, ZJ) {
-        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(JJ, ZJ)) : JJ.sampleQueue.push(ZJ)
+      async registerSampleFastStartReserve(XX, RX) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(XX, RX)) : XX.sampleQueue.push(RX)
       }
       async createFastStartReserveMdat() {
-        (0, PJ.L)(this.writer), (0, PJ.L)(this.boxWriter), this.ensureOneEnabledTrack();
-        const JJ = NJ(this),
-          ZJ = this.boxWriter.measureBox(JJ) + this.computeSampleTableSizeUpperBound() + 4096;
-        (0, PJ.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize + ZJ), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = lJ(!0), this.boxWriter.writeBox(this.mdat);
-        for (const cJ of this.trackDatas) {
-          for (const JJ of cJ.sampleQueue) await this.addSampleToTrack(cJ, JJ);
-          cJ.sampleQueue.length = 0
+        (0, oX.M)(this.writer), (0, oX.M)(this.boxWriter), this.ensureOneEnabledTrack();
+        const XX = YX(this),
+          RX = this.boxWriter.measureBox(XX) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, oX.M)(null !== this.ftypSize), this.writer.seek(this.ftypSize + RX), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = lX(!0), this.boxWriter.writeBox(this.mdat);
+        for (const CX of this.trackDatas) {
+          for (const XX of CX.sampleQueue) await this.addSampleToTrack(CX, XX);
+          CX.sampleQueue.length = 0
         }
       }
       computeSampleTableSizeUpperBound() {
-        (0, PJ.L)("reserve" === this.fastStart);
-        let JJ = 0;
-        for (const ZJ of this.trackDatas) {
-          const cJ = ZJ.track.metadata.maximumPacketCount;
-          (0, PJ.L)(void 0 !== cJ), JJ += 8 * Math.ceil(2 / 3 * cJ), JJ += 4 * cJ, JJ += 8 * Math.ceil(2 / 3 * cJ), JJ += 12 * Math.ceil(2 / 3 * cJ), JJ += 4 * cJ, JJ += 8 * cJ
+        (0, oX.M)("reserve" === this.fastStart);
+        let XX = 0;
+        for (const RX of this.trackDatas) {
+          const CX = RX.track.metadata.maximumPacketCount;
+          (0, oX.M)(void 0 !== CX), XX += 8 * Math.ceil(2 / 3 * CX), XX += 4 * CX, XX += 8 * Math.ceil(2 / 3 * CX), XX += 12 * Math.ceil(2 / 3 * CX), XX += 4 * CX, XX += 8 * CX
         }
-        return JJ
+        return XX
       }
-      async onTrackClose(JJ) {
-        const ZJ = await this.mutex.acquire(),
-          cJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        cJ && (cJ.closed = !0, "subtitle" === cJ.type && "webvtt" === JJ.source._codec && await this.processWebVTTCues(cJ, 1 / 0), this.processTimestamps(cJ)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), ZJ()
+      async onTrackClose(XX) {
+        const RX = await this.mutex.acquire(),
+          CX = this.trackDatas.find((RX => RX.track === XX));
+        CX && (CX.closed = !0, "subtitle" === CX.type && "webvtt" === XX.source._codec && await this.processWebVTTCues(CX, 1 / 0), this.processTimestamps(CX)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), RX()
       }
       ensureOneEnabledTrack() {
-        for (const JJ of ["video", "audio", "subtitle"]) {
-          const ZJ = this.trackDatas.filter((ZJ => ZJ.type === JJ));
-          if (0 === ZJ.length) continue;
-          if (!ZJ.some((JJ => !1 !== JJ.track.metadata.disposition?.default))) {
-            const JJ = ZJ[0];
-            JJ.track.metadata.disposition = {
-              ...JJ.track.metadata.disposition,
+        for (const XX of ["video", "audio", "subtitle"]) {
+          const RX = this.trackDatas.filter((RX => RX.type === XX));
+          if (0 === RX.length) continue;
+          if (!RX.some((XX => !1 !== XX.track.metadata.disposition?.default))) {
+            const XX = RX[0];
+            XX.track.metadata.disposition = {
+              ...XX.track.metadata.disposition,
               default: !0
             }
           }
         }
       }
       async forceFragmentFinalization() {
-        (0, PJ.L)(this.isFragmented);
-        const JJ = await this.mutex.acquire();
+        (0, oX.M)(this.isFragmented);
+        const XX = await this.mutex.acquire();
         try {
-          for (const JJ of this.trackDatas) "subtitle" === JJ.type && "webvtt" === JJ.track.source._codec && await this.processWebVTTCues(JJ, 1 / 0), this.processTimestamps(JJ);
+          for (const XX of this.trackDatas) "subtitle" === XX.type && "webvtt" === XX.track.source._codec && await this.processWebVTTCues(XX, 1 / 0), this.processTimestamps(XX);
           await this.interleaveSamples(!0), await this.finalizeFragment()
         } finally {
-          JJ()
+          XX()
         }
       }
       async finalize() {
-        const JJ = await this.mutex.acquire();
+        const XX = await this.mutex.acquire();
         this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
-        for (const cJ of this.trackDatas) cJ.closed = !0, "subtitle" === cJ.type && "webvtt" === cJ.track.source._codec && await this.processWebVTTCues(cJ, 1 / 0), this.processTimestamps(cJ);
+        for (const CX of this.trackDatas) CX.closed = !0, "subtitle" === CX.type && "webvtt" === CX.track.source._codec && await this.processWebVTTCues(CX, 1 / 0), this.processTimestamps(CX);
         if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
         else
-          for (const cJ of this.trackDatas) {
-            await this.finalizeCurrentChunk(cJ);
-            const JJ = Rc(cJ);
-            if (JJ > 0) {
-              let ZJ = 0;
-              for (const JJ of cJ.samples) ZJ += JJ.size;
-              cJ.avgBitrate = Math.round(8 * ZJ / JJ)
-            } else cJ.avgBitrate = 0;
-            let ZJ = 0,
-              eJ = 0,
-              sJ = 0;
-            for (let nJ = 0; nJ < cJ.samples.length; nJ++) {
-              const JJ = cJ.samples[nJ];
-              for (eJ += JJ.size; JJ.decodeTimestamp - cJ.samples[ZJ].decodeTimestamp >= 1;) eJ -= cJ.samples[ZJ].size, ZJ++;
-              sJ = Math.max(sJ, eJ)
+          for (const CX of this.trackDatas) {
+            await this.finalizeCurrentChunk(CX);
+            const XX = PC(CX);
+            if (XX > 0) {
+              let RX = 0;
+              for (const XX of CX.samples) RX += XX.size;
+              CX.avgBitrate = Math.round(8 * RX / XX)
+            } else CX.avgBitrate = 0;
+            let RX = 0,
+              fX = 0,
+              aX = 0;
+            for (let nX = 0; nX < CX.samples.length; nX++) {
+              const XX = CX.samples[nX];
+              for (fX += XX.size; XX.decodeTimestamp - CX.samples[RX].decodeTimestamp >= 1;) fX -= CX.samples[RX].size, RX++;
+              aX = Math.max(aX, fX)
             }
-            if (cJ.maxBitrate = 8 * sJ, null !== cJ.startTimestampOffset)
-              for (let nJ = 0; nJ < cJ.samples.length; nJ++) {
-                const JJ = cJ.samples[nJ];
-                JJ.timestamp -= cJ.startTimestampOffset, JJ.decodeTimestamp -= cJ.startTimestampOffset
+            if (CX.maxBitrate = 8 * aX, null !== CX.startTimestampOffset)
+              for (let nX = 0; nX < CX.samples.length; nX++) {
+                const XX = CX.samples[nX];
+                XX.timestamp -= CX.startTimestampOffset, XX.decodeTimestamp -= CX.startTimestampOffset
               }
           }
-        if ((0, PJ.L)(this.writer), (0, PJ.L)(this.boxWriter), "in-memory" === this.fastStart) {
-          let JJ;
-          this.mdat = lJ(!1);
-          for (let cJ = 0; cJ < 2; cJ++) {
-            const ZJ = NJ(this),
-              cJ = this.boxWriter.measureBox(ZJ);
-            JJ = this.boxWriter.measureBox(this.mdat);
-            let eJ = this.writer.getPos() + cJ + JJ;
-            for (const sJ of this.finalizedChunks) {
-              sJ.offset = eJ;
+        if ((0, oX.M)(this.writer), (0, oX.M)(this.boxWriter), "in-memory" === this.fastStart) {
+          let XX;
+          this.mdat = lX(!1);
+          for (let CX = 0; CX < 2; CX++) {
+            const RX = YX(this),
+              CX = this.boxWriter.measureBox(RX);
+            XX = this.boxWriter.measureBox(this.mdat);
+            let fX = this.writer.getPos() + CX + XX;
+            for (const aX of this.finalizedChunks) {
+              aX.offset = fX;
               for (const {
-                  data: ZJ
+                  data: RX
                 }
-                of sJ.samples)(0, PJ.L)(ZJ), eJ += ZJ.byteLength, JJ += ZJ.byteLength
+                of aX.samples)(0, oX.M)(RX), fX += RX.byteLength, XX += RX.byteLength
             }
-            if (eJ < 2 ** 32) break;
-            JJ >= 2 ** 32 && (this.mdat.largeSize = !0)
+            if (fX < 2 ** 32) break;
+            XX >= 2 ** 32 && (this.mdat.largeSize = !0)
           }
           this.formatOptions.onMoov && this.writer.startTrackingWrites();
-          const ZJ = NJ(this);
-          if (this.boxWriter.writeBox(ZJ), this.formatOptions.onMoov) {
+          const RX = YX(this);
+          if (this.boxWriter.writeBox(RX), this.formatOptions.onMoov) {
             const {
-              data: JJ,
-              start: ZJ
+              data: XX,
+              start: RX
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(JJ, ZJ)
+            this.formatOptions.onMoov(XX, RX)
           }
-          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = JJ, this.boxWriter.writeBox(this.mdat);
-          for (const cJ of this.finalizedChunks)
-            for (const JJ of cJ.samples)(0, PJ.L)(JJ.data), this.writer.write(JJ.data), JJ.data = null;
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = XX, this.boxWriter.writeBox(this.mdat);
+          for (const CX of this.finalizedChunks)
+            for (const XX of CX.samples)(0, oX.M)(XX.data), this.writer.write(XX.data), XX.data = null;
           if (this.formatOptions.onMdat) {
             const {
-              data: JJ,
-              start: ZJ
+              data: XX,
+              start: RX
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(JJ, ZJ)
+            this.formatOptions.onMdat(XX, RX)
           }
         } else if (this.isFragmented)
           if (this.isCmaf) {
-            const JJ = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
-            this.writer.seek(0), this.boxWriter.writeBox(OJ()), this.boxWriter.writeBox(KJ(this, JJ))
+            const XX = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(KX()), this.boxWriter.writeBox(qX(this, XX))
           } else {
-            const JJ = this.writer.getPos(),
-              cJ = (ZJ = this.trackDatas, YJ("mfra", void 0, [...ZJ.map(KZ), lZ()]));
-            this.boxWriter.writeBox(cJ);
-            const eJ = this.writer.getPos() - JJ;
-            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(eJ)
+            const XX = this.writer.getPos(),
+              CX = (RX = this.trackDatas, mX("mfra", void 0, [...RX.map(qR), lR()]));
+            this.boxWriter.writeBox(CX);
+            const fX = this.writer.getPos() - XX;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(fX)
           }
         else {
-          (0, PJ.L)(this.mdat);
-          const JJ = this.boxWriter.offsets.get(this.mdat);
-          (0, PJ.L)(void 0 !== JJ);
-          const ZJ = this.writer.getPos() - JJ;
-          if (this.mdat.size = ZJ, this.mdat.largeSize = ZJ >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+          (0, oX.M)(this.mdat);
+          const XX = this.boxWriter.offsets.get(this.mdat);
+          (0, oX.M)(void 0 !== XX);
+          const RX = this.writer.getPos() - XX;
+          if (this.mdat.size = RX, this.mdat.largeSize = RX >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
             const {
-              data: JJ,
-              start: ZJ
+              data: XX,
+              start: RX
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(JJ, ZJ)
+            this.formatOptions.onMdat(XX, RX)
           }
-          const cJ = NJ(this);
+          const CX = YX(this);
           if ("reserve" === this.fastStart) {
-            (0, PJ.L)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(cJ);
-            const JJ = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            (0, oX.M)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(CX);
+            const XX = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
             this.boxWriter.writeBox({
               type: "free",
-              size: JJ
+              size: XX
             })
-          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(cJ);
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(CX);
           if (this.formatOptions.onMoov) {
             const {
-              data: JJ,
-              start: ZJ
+              data: XX,
+              start: RX
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(JJ, ZJ)
+            this.formatOptions.onMoov(XX, RX)
           }
         }
-        var ZJ;
-        JJ()
+        var RX;
+        XX()
       }
     }
-    class tc {
-      constructor(JJ) {
-        this.value = JJ
+    class NC {
+      constructor(XX) {
+        this.value = XX
       }
     }
-    class gc {
-      constructor(JJ) {
-        this.value = JJ
+    class eC {
+      constructor(XX) {
+        this.value = XX
       }
     }
-    class pc {
-      constructor(JJ) {
-        this.value = JJ
+    class bC {
+      constructor(XX) {
+        this.value = XX
       }
     }
-    class qc {
-      constructor(JJ) {
-        this.value = JJ
+    class QC {
+      constructor(XX) {
+        this.value = XX
       }
     }
-    var jc;
-    ! function(JJ) {
-      JJ[JJ.EBML = 440786851] = "EBML", JJ[JJ.EBMLVersion = 17030] = "EBMLVersion", JJ[JJ.EBMLReadVersion = 17143] = "EBMLReadVersion", JJ[JJ.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", JJ[JJ.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", JJ[JJ.DocType = 17026] = "DocType", JJ[JJ.DocTypeVersion = 17031] = "DocTypeVersion", JJ[JJ.DocTypeReadVersion = 17029] = "DocTypeReadVersion", JJ[JJ.Void = 236] = "Void", JJ[JJ.Segment = 408125543] = "Segment", JJ[JJ.SeekHead = 290298740] = "SeekHead", JJ[JJ.Seek = 19899] = "Seek", JJ[JJ.SeekID = 21419] = "SeekID", JJ[JJ.SeekPosition = 21420] = "SeekPosition", JJ[JJ.Duration = 17545] = "Duration", JJ[JJ.Info = 357149030] = "Info", JJ[JJ.TimestampScale = 2807729] = "TimestampScale", JJ[JJ.MuxingApp = 19840] = "MuxingApp", JJ[JJ.WritingApp = 22337] = "WritingApp", JJ[JJ.Tracks = 374648427] = "Tracks", JJ[JJ.TrackEntry = 174] = "TrackEntry", JJ[JJ.TrackNumber = 215] = "TrackNumber", JJ[JJ.TrackUID = 29637] = "TrackUID", JJ[JJ.TrackType = 131] = "TrackType", JJ[JJ.FlagEnabled = 185] = "FlagEnabled", JJ[JJ.FlagDefault = 136] = "FlagDefault", JJ[JJ.FlagForced = 21930] = "FlagForced", JJ[JJ.FlagOriginal = 21934] = "FlagOriginal", JJ[JJ.FlagHearingImpaired = 21931] = "FlagHearingImpaired", JJ[JJ.FlagVisualImpaired = 21932] = "FlagVisualImpaired", JJ[JJ.FlagCommentary = 21935] = "FlagCommentary", JJ[JJ.FlagLacing = 156] = "FlagLacing", JJ[JJ.Name = 21358] = "Name", JJ[JJ.Language = 2274716] = "Language", JJ[JJ.LanguageBCP47 = 2274717] = "LanguageBCP47", JJ[JJ.CodecID = 134] = "CodecID", JJ[JJ.CodecPrivate = 25506] = "CodecPrivate", JJ[JJ.CodecDelay = 22186] = "CodecDelay", JJ[JJ.SeekPreRoll = 22203] = "SeekPreRoll", JJ[JJ.DefaultDuration = 2352003] = "DefaultDuration", JJ[JJ.Video = 224] = "Video", JJ[JJ.PixelWidth = 176] = "PixelWidth", JJ[JJ.PixelHeight = 186] = "PixelHeight", JJ[JJ.DisplayWidth = 21680] = "DisplayWidth", JJ[JJ.DisplayHeight = 21690] = "DisplayHeight", JJ[JJ.DisplayUnit = 21682] = "DisplayUnit", JJ[JJ.AlphaMode = 21440] = "AlphaMode", JJ[JJ.Audio = 225] = "Audio", JJ[JJ.SamplingFrequency = 181] = "SamplingFrequency", JJ[JJ.Channels = 159] = "Channels", JJ[JJ.BitDepth = 25188] = "BitDepth", JJ[JJ.SimpleBlock = 163] = "SimpleBlock", JJ[JJ.BlockGroup = 160] = "BlockGroup", JJ[JJ.Block = 161] = "Block", JJ[JJ.BlockAdditions = 30113] = "BlockAdditions", JJ[JJ.BlockMore = 166] = "BlockMore", JJ[JJ.BlockAdditional = 165] = "BlockAdditional", JJ[JJ.BlockAddID = 238] = "BlockAddID", JJ[JJ.BlockDuration = 155] = "BlockDuration", JJ[JJ.ReferenceBlock = 251] = "ReferenceBlock", JJ[JJ.Cluster = 524531317] = "Cluster", JJ[JJ.Timestamp = 231] = "Timestamp", JJ[JJ.Cues = 475249515] = "Cues", JJ[JJ.CuePoint = 187] = "CuePoint", JJ[JJ.CueTime = 179] = "CueTime", JJ[JJ.CueTrackPositions = 183] = "CueTrackPositions", JJ[JJ.CueTrack = 247] = "CueTrack", JJ[JJ.CueClusterPosition = 241] = "CueClusterPosition", JJ[JJ.Colour = 21936] = "Colour", JJ[JJ.MatrixCoefficients = 21937] = "MatrixCoefficients", JJ[JJ.TransferCharacteristics = 21946] = "TransferCharacteristics", JJ[JJ.Primaries = 21947] = "Primaries", JJ[JJ.Range = 21945] = "Range", JJ[JJ.Projection = 30320] = "Projection", JJ[JJ.ProjectionType = 30321] = "ProjectionType", JJ[JJ.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", JJ[JJ.ProjectionPosePitch = 30324] = "ProjectionPosePitch", JJ[JJ.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", JJ[JJ.Attachments = 423732329] = "Attachments", JJ[JJ.AttachedFile = 24999] = "AttachedFile", JJ[JJ.FileDescription = 18046] = "FileDescription", JJ[JJ.FileName = 18030] = "FileName", JJ[JJ.FileMediaType = 18016] = "FileMediaType", JJ[JJ.FileData = 18012] = "FileData", JJ[JJ.FileUID = 18094] = "FileUID", JJ[JJ.Chapters = 272869232] = "Chapters", JJ[JJ.Tags = 307544935] = "Tags", JJ[JJ.Tag = 29555] = "Tag", JJ[JJ.Targets = 25536] = "Targets", JJ[JJ.TargetTypeValue = 26826] = "TargetTypeValue", JJ[JJ.TargetType = 25546] = "TargetType", JJ[JJ.TagTrackUID = 25541] = "TagTrackUID", JJ[JJ.TagEditionUID = 25545] = "TagEditionUID", JJ[JJ.TagChapterUID = 25540] = "TagChapterUID", JJ[JJ.TagAttachmentUID = 25542] = "TagAttachmentUID", JJ[JJ.SimpleTag = 26568] = "SimpleTag", JJ[JJ.TagName = 17827] = "TagName", JJ[JJ.TagLanguage = 17530] = "TagLanguage", JJ[JJ.TagString = 17543] = "TagString", JJ[JJ.TagBinary = 17541] = "TagBinary", JJ[JJ.ContentEncodings = 28032] = "ContentEncodings", JJ[JJ.ContentEncoding = 25152] = "ContentEncoding", JJ[JJ.ContentEncodingOrder = 20529] = "ContentEncodingOrder", JJ[JJ.ContentEncodingScope = 20530] = "ContentEncodingScope", JJ[JJ.ContentCompression = 20532] = "ContentCompression", JJ[JJ.ContentCompAlgo = 16980] = "ContentCompAlgo", JJ[JJ.ContentCompSettings = 16981] = "ContentCompSettings", JJ[JJ.ContentEncryption = 20533] = "ContentEncryption"
-    }(jc || (jc = {}));
-    jc.EBML, jc.Segment, jc.SeekHead, jc.Info, jc.Cluster, jc.Tracks, jc.Cues, jc.Attachments, jc.Chapters, jc.Tags;
-    const Ic = JJ => JJ < 256 ? 1 : JJ < 65536 ? 2 : JJ < 1 << 24 ? 3 : JJ < 2 ** 32 ? 4 : JJ < 2 ** 40 ? 5 : 6,
-      wc = JJ => JJ < 256n ? 1 : JJ < 65536n ? 2 : JJ < 1n << 24n ? 3 : JJ < 1n << 32n ? 4 : JJ < 1n << 40n ? 5 : JJ < 1n << 48n ? 6 : JJ < 1n << 56n ? 7 : 8,
-      Lc = JJ => JJ >= -64 && JJ < 64 ? 1 : JJ >= -8192 && JJ < 8192 ? 2 : JJ >= -1048576 && JJ < 1 << 20 ? 3 : JJ >= -(1 << 27) && JJ < 1 << 27 ? 4 : JJ >= -(2 ** 34) && JJ < 2 ** 34 ? 5 : 6;
-    class Ac {
-      constructor(JJ) {
-        this.writer = JJ, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+    var TC;
+    ! function(XX) {
+      XX[XX.EBML = 440786851] = "EBML", XX[XX.EBMLVersion = 17030] = "EBMLVersion", XX[XX.EBMLReadVersion = 17143] = "EBMLReadVersion", XX[XX.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", XX[XX.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", XX[XX.DocType = 17026] = "DocType", XX[XX.DocTypeVersion = 17031] = "DocTypeVersion", XX[XX.DocTypeReadVersion = 17029] = "DocTypeReadVersion", XX[XX.Void = 236] = "Void", XX[XX.Segment = 408125543] = "Segment", XX[XX.SeekHead = 290298740] = "SeekHead", XX[XX.Seek = 19899] = "Seek", XX[XX.SeekID = 21419] = "SeekID", XX[XX.SeekPosition = 21420] = "SeekPosition", XX[XX.Duration = 17545] = "Duration", XX[XX.Info = 357149030] = "Info", XX[XX.TimestampScale = 2807729] = "TimestampScale", XX[XX.MuxingApp = 19840] = "MuxingApp", XX[XX.WritingApp = 22337] = "WritingApp", XX[XX.Tracks = 374648427] = "Tracks", XX[XX.TrackEntry = 174] = "TrackEntry", XX[XX.TrackNumber = 215] = "TrackNumber", XX[XX.TrackUID = 29637] = "TrackUID", XX[XX.TrackType = 131] = "TrackType", XX[XX.FlagEnabled = 185] = "FlagEnabled", XX[XX.FlagDefault = 136] = "FlagDefault", XX[XX.FlagForced = 21930] = "FlagForced", XX[XX.FlagOriginal = 21934] = "FlagOriginal", XX[XX.FlagHearingImpaired = 21931] = "FlagHearingImpaired", XX[XX.FlagVisualImpaired = 21932] = "FlagVisualImpaired", XX[XX.FlagCommentary = 21935] = "FlagCommentary", XX[XX.FlagLacing = 156] = "FlagLacing", XX[XX.Name = 21358] = "Name", XX[XX.Language = 2274716] = "Language", XX[XX.LanguageBCP47 = 2274717] = "LanguageBCP47", XX[XX.CodecID = 134] = "CodecID", XX[XX.CodecPrivate = 25506] = "CodecPrivate", XX[XX.CodecDelay = 22186] = "CodecDelay", XX[XX.SeekPreRoll = 22203] = "SeekPreRoll", XX[XX.DefaultDuration = 2352003] = "DefaultDuration", XX[XX.Video = 224] = "Video", XX[XX.PixelWidth = 176] = "PixelWidth", XX[XX.PixelHeight = 186] = "PixelHeight", XX[XX.DisplayWidth = 21680] = "DisplayWidth", XX[XX.DisplayHeight = 21690] = "DisplayHeight", XX[XX.DisplayUnit = 21682] = "DisplayUnit", XX[XX.AlphaMode = 21440] = "AlphaMode", XX[XX.Audio = 225] = "Audio", XX[XX.SamplingFrequency = 181] = "SamplingFrequency", XX[XX.Channels = 159] = "Channels", XX[XX.BitDepth = 25188] = "BitDepth", XX[XX.SimpleBlock = 163] = "SimpleBlock", XX[XX.BlockGroup = 160] = "BlockGroup", XX[XX.Block = 161] = "Block", XX[XX.BlockAdditions = 30113] = "BlockAdditions", XX[XX.BlockMore = 166] = "BlockMore", XX[XX.BlockAdditional = 165] = "BlockAdditional", XX[XX.BlockAddID = 238] = "BlockAddID", XX[XX.BlockDuration = 155] = "BlockDuration", XX[XX.ReferenceBlock = 251] = "ReferenceBlock", XX[XX.Cluster = 524531317] = "Cluster", XX[XX.Timestamp = 231] = "Timestamp", XX[XX.Cues = 475249515] = "Cues", XX[XX.CuePoint = 187] = "CuePoint", XX[XX.CueTime = 179] = "CueTime", XX[XX.CueTrackPositions = 183] = "CueTrackPositions", XX[XX.CueTrack = 247] = "CueTrack", XX[XX.CueClusterPosition = 241] = "CueClusterPosition", XX[XX.Colour = 21936] = "Colour", XX[XX.MatrixCoefficients = 21937] = "MatrixCoefficients", XX[XX.TransferCharacteristics = 21946] = "TransferCharacteristics", XX[XX.Primaries = 21947] = "Primaries", XX[XX.Range = 21945] = "Range", XX[XX.Projection = 30320] = "Projection", XX[XX.ProjectionType = 30321] = "ProjectionType", XX[XX.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", XX[XX.ProjectionPosePitch = 30324] = "ProjectionPosePitch", XX[XX.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", XX[XX.Attachments = 423732329] = "Attachments", XX[XX.AttachedFile = 24999] = "AttachedFile", XX[XX.FileDescription = 18046] = "FileDescription", XX[XX.FileName = 18030] = "FileName", XX[XX.FileMediaType = 18016] = "FileMediaType", XX[XX.FileData = 18012] = "FileData", XX[XX.FileUID = 18094] = "FileUID", XX[XX.Chapters = 272869232] = "Chapters", XX[XX.Tags = 307544935] = "Tags", XX[XX.Tag = 29555] = "Tag", XX[XX.Targets = 25536] = "Targets", XX[XX.TargetTypeValue = 26826] = "TargetTypeValue", XX[XX.TargetType = 25546] = "TargetType", XX[XX.TagTrackUID = 25541] = "TagTrackUID", XX[XX.TagEditionUID = 25545] = "TagEditionUID", XX[XX.TagChapterUID = 25540] = "TagChapterUID", XX[XX.TagAttachmentUID = 25542] = "TagAttachmentUID", XX[XX.SimpleTag = 26568] = "SimpleTag", XX[XX.TagName = 17827] = "TagName", XX[XX.TagLanguage = 17530] = "TagLanguage", XX[XX.TagString = 17543] = "TagString", XX[XX.TagBinary = 17541] = "TagBinary", XX[XX.ContentEncodings = 28032] = "ContentEncodings", XX[XX.ContentEncoding = 25152] = "ContentEncoding", XX[XX.ContentEncodingOrder = 20529] = "ContentEncodingOrder", XX[XX.ContentEncodingScope = 20530] = "ContentEncodingScope", XX[XX.ContentCompression = 20532] = "ContentCompression", XX[XX.ContentCompAlgo = 16980] = "ContentCompAlgo", XX[XX.ContentCompSettings = 16981] = "ContentCompSettings", XX[XX.ContentEncryption = 20533] = "ContentEncryption"
+    }(TC || (TC = {}));
+    TC.EBML, TC.Segment, TC.SeekHead, TC.Info, TC.Cluster, TC.Tracks, TC.Cues, TC.Attachments, TC.Chapters, TC.Tags;
+    const uC = XX => XX < 256 ? 1 : XX < 65536 ? 2 : XX < 1 << 24 ? 3 : XX < 2 ** 32 ? 4 : XX < 2 ** 40 ? 5 : 6,
+      jC = XX => XX < 256n ? 1 : XX < 65536n ? 2 : XX < 1n << 24n ? 3 : XX < 1n << 32n ? 4 : XX < 1n << 40n ? 5 : XX < 1n << 48n ? 6 : XX < 1n << 56n ? 7 : 8,
+      SC = XX => XX >= -64 && XX < 64 ? 1 : XX >= -8192 && XX < 8192 ? 2 : XX >= -1048576 && XX < 1 << 20 ? 3 : XX >= -(1 << 27) && XX < 1 << 27 ? 4 : XX >= -(2 ** 34) && XX < 2 ** 34 ? 5 : 6;
+    class zC {
+      constructor(XX) {
+        this.writer = XX, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
       }
-      writeByte(JJ) {
-        this.helperView.setUint8(0, JJ), this.writer.write(this.helper.subarray(0, 1))
+      writeByte(XX) {
+        this.helperView.setUint8(0, XX), this.writer.write(this.helper.subarray(0, 1))
       }
-      writeFloat32(JJ) {
-        this.helperView.setFloat32(0, JJ, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeFloat32(XX) {
+        this.helperView.setFloat32(0, XX, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeFloat64(JJ) {
-        this.helperView.setFloat64(0, JJ, !1), this.writer.write(this.helper)
+      writeFloat64(XX) {
+        this.helperView.setFloat64(0, XX, !1), this.writer.write(this.helper)
       }
-      writeUnsignedInt(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ic(JJ),
-          cJ = 0;
-        switch (ZJ) {
+      writeUnsignedInt(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uC(XX),
+          CX = 0;
+        switch (RX) {
           case 6:
-            this.helperView.setUint8(cJ++, JJ / 2 ** 40 | 0);
+            this.helperView.setUint8(CX++, XX / 2 ** 40 | 0);
           case 5:
-            this.helperView.setUint8(cJ++, JJ / 2 ** 32 | 0);
+            this.helperView.setUint8(CX++, XX / 2 ** 32 | 0);
           case 4:
-            this.helperView.setUint8(cJ++, JJ >> 24);
+            this.helperView.setUint8(CX++, XX >> 24);
           case 3:
-            this.helperView.setUint8(cJ++, JJ >> 16);
+            this.helperView.setUint8(CX++, XX >> 16);
           case 2:
-            this.helperView.setUint8(cJ++, JJ >> 8);
+            this.helperView.setUint8(CX++, XX >> 8);
           case 1:
-            this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, XX);
             break;
           default:
-            throw new Error("Bad unsigned int size " + ZJ)
+            throw new Error("Bad unsigned int size " + RX)
         }
-        this.writer.write(this.helper.subarray(0, cJ))
+        this.writer.write(this.helper.subarray(0, CX))
       }
-      writeUnsignedBigInt(JJ) {
-        let ZJ = 0;
-        for (let cJ = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wc(JJ)) - 1; cJ >= 0; cJ--) this.helperView.setUint8(ZJ++, Number(JJ >> BigInt(8 * cJ) & 0xffn));
-        this.writer.write(this.helper.subarray(0, ZJ))
+      writeUnsignedBigInt(XX) {
+        let RX = 0;
+        for (let CX = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jC(XX)) - 1; CX >= 0; CX--) this.helperView.setUint8(RX++, Number(XX >> BigInt(8 * CX) & 0xffn));
+        this.writer.write(this.helper.subarray(0, RX))
       }
-      writeSignedInt(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Lc(JJ);
-        JJ < 0 && (JJ += 2 ** (8 * ZJ)), this.writeUnsignedInt(JJ, ZJ)
+      writeSignedInt(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SC(XX);
+        XX < 0 && (XX += 2 ** (8 * RX)), this.writeUnsignedInt(XX, RX)
       }
-      writeVarInt(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (JJ => {
-            if (JJ < 127) return 1;
-            if (JJ < 16383) return 2;
-            if (JJ < 2097151) return 3;
-            if (JJ < 268435455) return 4;
-            if (JJ < 2 ** 35 - 1) return 5;
-            if (JJ < 2 ** 42 - 1) return 6;
-            throw new Error("EBML varint size not supported " + JJ)
-          })(JJ),
-          cJ = 0;
-        switch (ZJ) {
+      writeVarInt(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (XX => {
+            if (XX < 127) return 1;
+            if (XX < 16383) return 2;
+            if (XX < 2097151) return 3;
+            if (XX < 268435455) return 4;
+            if (XX < 2 ** 35 - 1) return 5;
+            if (XX < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + XX)
+          })(XX),
+          CX = 0;
+        switch (RX) {
           case 1:
-            this.helperView.setUint8(cJ++, 128 | JJ);
+            this.helperView.setUint8(CX++, 128 | XX);
             break;
           case 2:
-            this.helperView.setUint8(cJ++, 64 | JJ >> 8), this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, 64 | XX >> 8), this.helperView.setUint8(CX++, XX);
             break;
           case 3:
-            this.helperView.setUint8(cJ++, 32 | JJ >> 16), this.helperView.setUint8(cJ++, JJ >> 8), this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, 32 | XX >> 16), this.helperView.setUint8(CX++, XX >> 8), this.helperView.setUint8(CX++, XX);
             break;
           case 4:
-            this.helperView.setUint8(cJ++, 16 | JJ >> 24), this.helperView.setUint8(cJ++, JJ >> 16), this.helperView.setUint8(cJ++, JJ >> 8), this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, 16 | XX >> 24), this.helperView.setUint8(CX++, XX >> 16), this.helperView.setUint8(CX++, XX >> 8), this.helperView.setUint8(CX++, XX);
             break;
           case 5:
-            this.helperView.setUint8(cJ++, 8 | JJ / 2 ** 32 & 7), this.helperView.setUint8(cJ++, JJ >> 24), this.helperView.setUint8(cJ++, JJ >> 16), this.helperView.setUint8(cJ++, JJ >> 8), this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, 8 | XX / 2 ** 32 & 7), this.helperView.setUint8(CX++, XX >> 24), this.helperView.setUint8(CX++, XX >> 16), this.helperView.setUint8(CX++, XX >> 8), this.helperView.setUint8(CX++, XX);
             break;
           case 6:
-            this.helperView.setUint8(cJ++, 4 | JJ / 2 ** 40 & 3), this.helperView.setUint8(cJ++, JJ / 2 ** 32 | 0), this.helperView.setUint8(cJ++, JJ >> 24), this.helperView.setUint8(cJ++, JJ >> 16), this.helperView.setUint8(cJ++, JJ >> 8), this.helperView.setUint8(cJ++, JJ);
+            this.helperView.setUint8(CX++, 4 | XX / 2 ** 40 & 3), this.helperView.setUint8(CX++, XX / 2 ** 32 | 0), this.helperView.setUint8(CX++, XX >> 24), this.helperView.setUint8(CX++, XX >> 16), this.helperView.setUint8(CX++, XX >> 8), this.helperView.setUint8(CX++, XX);
             break;
           default:
-            throw new Error("Bad EBML varint size " + ZJ)
+            throw new Error("Bad EBML varint size " + RX)
         }
-        this.writer.write(this.helper.subarray(0, cJ))
+        this.writer.write(this.helper.subarray(0, CX))
       }
-      writeAsciiString(JJ) {
-        this.writer.write(new Uint8Array(JJ.split("").map((JJ => JJ.charCodeAt(0)))))
+      writeAsciiString(XX) {
+        this.writer.write(new Uint8Array(XX.split("").map((XX => XX.charCodeAt(0)))))
       }
-      writeEBML(JJ) {
-        if (null !== JJ)
-          if (JJ instanceof Uint8Array) this.writer.write(JJ);
-          else if (Array.isArray(JJ))
-          for (const ZJ of JJ) this.writeEBML(ZJ);
-        else if (this.offsets.set(JJ, this.writer.getPos()), this.writeUnsignedInt(JJ.id), Array.isArray(JJ.data)) {
-          const ZJ = this.writer.getPos(),
-            cJ = -1 === JJ.size ? 1 : JJ.size ?? 4; - 1 === JJ.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + cJ);
-          const eJ = this.writer.getPos();
-          if (this.dataOffsets.set(JJ, eJ), this.writeEBML(JJ.data), -1 !== JJ.size) {
-            const JJ = this.writer.getPos() - eJ,
-              sJ = this.writer.getPos();
-            this.writer.seek(ZJ), this.writeVarInt(JJ, cJ), this.writer.seek(sJ)
+      writeEBML(XX) {
+        if (null !== XX)
+          if (XX instanceof Uint8Array) this.writer.write(XX);
+          else if (Array.isArray(XX))
+          for (const RX of XX) this.writeEBML(RX);
+        else if (this.offsets.set(XX, this.writer.getPos()), this.writeUnsignedInt(XX.id), Array.isArray(XX.data)) {
+          const RX = this.writer.getPos(),
+            CX = -1 === XX.size ? 1 : XX.size ?? 4; - 1 === XX.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + CX);
+          const fX = this.writer.getPos();
+          if (this.dataOffsets.set(XX, fX), this.writeEBML(XX.data), -1 !== XX.size) {
+            const XX = this.writer.getPos() - fX,
+              aX = this.writer.getPos();
+            this.writer.seek(RX), this.writeVarInt(XX, CX), this.writer.seek(aX)
           }
-        } else if ("number" === typeof JJ.data) {
-          const ZJ = JJ.size ?? Ic(JJ.data);
-          this.writeVarInt(ZJ), this.writeUnsignedInt(JJ.data, ZJ)
-        } else if ("bigint" === typeof JJ.data) {
-          const ZJ = JJ.size ?? wc(JJ.data);
-          this.writeVarInt(ZJ), this.writeUnsignedBigInt(JJ.data, ZJ)
-        } else if ("string" === typeof JJ.data) this.writeVarInt(JJ.data.length), this.writeAsciiString(JJ.data);
-        else if (JJ.data instanceof Uint8Array) this.writeVarInt(JJ.data.byteLength, JJ.size), this.writer.write(JJ.data);
-        else if (JJ.data instanceof tc) this.writeVarInt(4), this.writeFloat32(JJ.data.value);
-        else if (JJ.data instanceof gc) this.writeVarInt(8), this.writeFloat64(JJ.data.value);
-        else if (JJ.data instanceof pc) {
-          const ZJ = JJ.size ?? Lc(JJ.data.value);
-          this.writeVarInt(ZJ), this.writeSignedInt(JJ.data.value, ZJ)
-        } else if (JJ.data instanceof qc) {
-          const ZJ = PJ.id.encode(JJ.data.value);
-          this.writeVarInt(ZJ.length), this.writer.write(ZJ)
-        } else(0, PJ.H)(JJ.data)
+        } else if ("number" === typeof XX.data) {
+          const RX = XX.size ?? uC(XX.data);
+          this.writeVarInt(RX), this.writeUnsignedInt(XX.data, RX)
+        } else if ("bigint" === typeof XX.data) {
+          const RX = XX.size ?? jC(XX.data);
+          this.writeVarInt(RX), this.writeUnsignedBigInt(XX.data, RX)
+        } else if ("string" === typeof XX.data) this.writeVarInt(XX.data.length), this.writeAsciiString(XX.data);
+        else if (XX.data instanceof Uint8Array) this.writeVarInt(XX.data.byteLength, XX.size), this.writer.write(XX.data);
+        else if (XX.data instanceof NC) this.writeVarInt(4), this.writeFloat32(XX.data.value);
+        else if (XX.data instanceof eC) this.writeVarInt(8), this.writeFloat64(XX.data.value);
+        else if (XX.data instanceof bC) {
+          const RX = XX.size ?? SC(XX.data.value);
+          this.writeVarInt(RX), this.writeSignedInt(XX.data.value, RX)
+        } else if (XX.data instanceof QC) {
+          const RX = oX.nd.encode(XX.data.value);
+          this.writeVarInt(RX.length), this.writer.write(RX)
+        } else(0, oX.J)(XX.data)
       }
     }
-    const bc = {
+    const WC = {
       avc: "V_MPEG4/ISO/AVC",
       hevc: "V_MPEGH/ISO/HEVC",
       vp8: "V_VP8",
@@ -5268,365 +5268,365 @@ export const modules = {
       "pcm-f64": "A_PCM/FLOAT/IEEE",
       webvtt: "S_TEXT/WEBVTT"
     };
-    const Ec = {
+    const ZC = {
       video: 1,
       audio: 2,
       subtitle: 17
     };
-    class Hc extends CJ {
-      constructor(JJ, ZJ) {
-        super(JJ), this.trackDatas = [], this.allTracksKnown = (0, PJ.Gc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = ZJ
+    class JC extends GX {
+      constructor(XX, RX) {
+        super(XX), this.trackDatas = [], this.allTracksKnown = (0, oX.Fc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = RX
       }
       async start() {
-        const JJ = await this.mutex.acquire();
-        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new Ac(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
-        for (const ZJ of this.output.tracks) ZJ.isVideoTrack() && ZJ.metadata.decoderConfig ? this.getVideoTrackData(ZJ, ZJ.metadata.primingPacket ?? null, {
-          decoderConfig: ZJ.metadata.decoderConfig
-        }) : ZJ.isAudioTrack() && ZJ.metadata.decoderConfig && this.getAudioTrackData(ZJ, ZJ.metadata.primingPacket ?? null, {
-          decoderConfig: ZJ.metadata.decoderConfig
+        const XX = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new zC(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const RX of this.output.tracks) RX.isVideoTrack() && RX.metadata.decoderConfig ? this.getVideoTrackData(RX, RX.metadata.primingPacket ?? null, {
+          decoderConfig: RX.metadata.decoderConfig
+        }) : RX.isAudioTrack() && RX.metadata.decoderConfig && this.getAudioTrackData(RX, RX.metadata.primingPacket ?? null, {
+          decoderConfig: RX.metadata.decoderConfig
         });
-        JJ()
+        XX()
       }
       writeEBMLHeader() {
         this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
-        const JJ = {
-          id: jc.EBML,
+        const XX = {
+          id: TC.EBML,
           data: [{
-            id: jc.EBMLVersion,
+            id: TC.EBMLVersion,
             data: 1
           }, {
-            id: jc.EBMLReadVersion,
+            id: TC.EBMLReadVersion,
             data: 1
           }, {
-            id: jc.EBMLMaxIDLength,
+            id: TC.EBMLMaxIDLength,
             data: 4
           }, {
-            id: jc.EBMLMaxSizeLength,
+            id: TC.EBMLMaxSizeLength,
             data: 8
           }, {
-            id: jc.DocType,
-            data: this.format instanceof Oc ? "webm" : "matroska"
+            id: TC.DocType,
+            data: this.format instanceof KC ? "webm" : "matroska"
           }, {
-            id: jc.DocTypeVersion,
+            id: TC.DocTypeVersion,
             data: 4
           }, {
-            id: jc.DocTypeReadVersion,
+            id: TC.DocTypeReadVersion,
             data: 2
           }]
         };
-        if (this.ebmlWriter.writeEBML(JJ), this.format._options.onEbmlHeader) {
+        if (this.ebmlWriter.writeEBML(XX), this.format._options.onEbmlHeader) {
           const {
-            data: JJ,
-            start: ZJ
+            data: XX,
+            start: RX
           } = this.writer.stopTrackingWrites();
-          this.format._options.onEbmlHeader(JJ, ZJ)
+          this.format._options.onEbmlHeader(XX, RX)
         }
       }
-      maybeCreateSeekHead(JJ) {
+      maybeCreateSeekHead(XX) {
         if (this.format._options.appendOnly) return;
-        const ZJ = new Uint8Array([28, 83, 187, 107]),
-          cJ = new Uint8Array([21, 73, 169, 102]),
-          eJ = new Uint8Array([22, 84, 174, 107]),
-          sJ = new Uint8Array([25, 65, 164, 105]),
-          nJ = new Uint8Array([18, 84, 195, 103]),
-          WJ = {
-            id: jc.SeekHead,
+        const RX = new Uint8Array([28, 83, 187, 107]),
+          CX = new Uint8Array([21, 73, 169, 102]),
+          fX = new Uint8Array([22, 84, 174, 107]),
+          aX = new Uint8Array([25, 65, 164, 105]),
+          nX = new Uint8Array([18, 84, 195, 103]),
+          AX = {
+            id: TC.SeekHead,
             data: [{
-              id: jc.Seek,
+              id: TC.Seek,
               data: [{
-                id: jc.SeekID,
-                data: cJ
+                id: TC.SeekID,
+                data: CX
               }, {
-                id: jc.SeekPosition,
+                id: TC.SeekPosition,
                 size: 5,
-                data: JJ ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+                data: XX ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
               }]
             }, {
-              id: jc.Seek,
+              id: TC.Seek,
               data: [{
-                id: jc.SeekID,
-                data: eJ
+                id: TC.SeekID,
+                data: fX
               }, {
-                id: jc.SeekPosition,
+                id: TC.SeekPosition,
                 size: 5,
-                data: JJ ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+                data: XX ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
               }]
             }, this.attachmentsElement ? {
-              id: jc.Seek,
+              id: TC.Seek,
               data: [{
-                id: jc.SeekID,
-                data: sJ
+                id: TC.SeekID,
+                data: aX
               }, {
-                id: jc.SeekPosition,
+                id: TC.SeekPosition,
                 size: 5,
-                data: JJ ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+                data: XX ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
               }]
             } : null, this.tagsElement ? {
-              id: jc.Seek,
+              id: TC.Seek,
               data: [{
-                id: jc.SeekID,
-                data: nJ
+                id: TC.SeekID,
+                data: nX
               }, {
-                id: jc.SeekPosition,
+                id: TC.SeekPosition,
                 size: 5,
-                data: JJ ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+                data: XX ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
               }]
             } : null, {
-              id: jc.Seek,
+              id: TC.Seek,
               data: [{
-                id: jc.SeekID,
-                data: ZJ
+                id: TC.SeekID,
+                data: RX
               }, {
-                id: jc.SeekPosition,
+                id: TC.SeekPosition,
                 size: 5,
-                data: JJ ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+                data: XX ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
               }]
             }]
           };
-        this.seekHead = WJ
+        this.seekHead = AX
       }
       createSegmentInfo() {
-        const JJ = {
-          id: jc.Duration,
-          data: new gc(0)
+        const XX = {
+          id: TC.Duration,
+          data: new eC(0)
         };
-        this.segmentDuration = JJ;
-        const ZJ = {
-          id: jc.Info,
+        this.segmentDuration = XX;
+        const RX = {
+          id: TC.Info,
           data: [{
-            id: jc.TimestampScale,
+            id: TC.TimestampScale,
             data: 1e6
           }, {
-            id: jc.MuxingApp,
-            data: qJ.d
+            id: TC.MuxingApp,
+            data: QX.c
           }, {
-            id: jc.WritingApp,
-            data: qJ.d
-          }, this.format._options.appendOnly ? null : JJ]
+            id: TC.WritingApp,
+            data: QX.c
+          }, this.format._options.appendOnly ? null : XX]
         };
-        this.segmentInfo = ZJ
+        this.segmentInfo = RX
       }
       createTracks() {
-        const JJ = {
-          id: jc.Tracks,
+        const XX = {
+          id: TC.Tracks,
           data: []
         };
-        this.tracksElement = JJ;
-        for (const ZJ of this.trackDatas) {
-          let cJ = bc[ZJ.track.source._codec];
-          (0, PJ.L)(cJ), "audio" === ZJ.type && "dts" === ZJ.track.source._codec && ("dtse" === ZJ.info.decoderConfig.codec ? cJ = "A_DTS/EXPRESS" : "dtsl" === ZJ.info.decoderConfig.codec && (cJ = "A_DTS/LOSSLESS"));
-          let eJ = 0;
-          if ("audio" === ZJ.type && "opus" === ZJ.track.source._codec) {
-            eJ = 8e7;
-            const JJ = ZJ.info.decoderConfig.description;
-            if (JJ) {
-              const ZJ = (0, PJ.nd)(JJ),
-                cJ = (0, tJ.rb)(ZJ);
-              eJ = Math.round(cJ.preSkip / sJ.l * 1e9)
+        this.tracksElement = XX;
+        for (const RX of this.trackDatas) {
+          let CX = WC[RX.track.source._codec];
+          (0, oX.M)(CX), "audio" === RX.type && "dts" === RX.track.source._codec && ("dtse" === RX.info.decoderConfig.codec ? CX = "A_DTS/EXPRESS" : "dtsl" === RX.info.decoderConfig.codec && (CX = "A_DTS/LOSSLESS"));
+          let fX = 0;
+          if ("audio" === RX.type && "opus" === RX.track.source._codec) {
+            fX = 8e7;
+            const XX = RX.info.decoderConfig.description;
+            if (XX) {
+              const RX = (0, oX.sd)(XX),
+                CX = (0, NX.ib)(RX);
+              fX = Math.round(CX.preSkip / aX.j * 1e9)
             }
           }
-          JJ.data.push({
-            id: jc.TrackEntry,
+          XX.data.push({
+            id: TC.TrackEntry,
             data: [{
-              id: jc.TrackNumber,
-              data: ZJ.track.id
+              id: TC.TrackNumber,
+              data: RX.track.id
             }, {
-              id: jc.TrackUID,
-              data: ZJ.track.id
+              id: TC.TrackUID,
+              data: RX.track.id
             }, {
-              id: jc.TrackType,
-              data: Ec[ZJ.type]
-            }, !1 === ZJ.track.metadata.disposition?.default ? {
-              id: jc.FlagDefault,
+              id: TC.TrackType,
+              data: ZC[RX.type]
+            }, !1 === RX.track.metadata.disposition?.default ? {
+              id: TC.FlagDefault,
               data: 0
-            } : null, ZJ.track.metadata.disposition?.forced ? {
-              id: jc.FlagForced,
+            } : null, RX.track.metadata.disposition?.forced ? {
+              id: TC.FlagForced,
               data: 1
-            } : null, ZJ.track.metadata.disposition?.hearingImpaired ? {
-              id: jc.FlagHearingImpaired,
+            } : null, RX.track.metadata.disposition?.hearingImpaired ? {
+              id: TC.FlagHearingImpaired,
               data: 1
-            } : null, ZJ.track.metadata.disposition?.visuallyImpaired ? {
-              id: jc.FlagVisualImpaired,
+            } : null, RX.track.metadata.disposition?.visuallyImpaired ? {
+              id: TC.FlagVisualImpaired,
               data: 1
-            } : null, ZJ.track.metadata.disposition?.original ? {
-              id: jc.FlagOriginal,
+            } : null, RX.track.metadata.disposition?.original ? {
+              id: TC.FlagOriginal,
               data: 1
-            } : null, ZJ.track.metadata.disposition?.commentary ? {
-              id: jc.FlagCommentary,
+            } : null, RX.track.metadata.disposition?.commentary ? {
+              id: TC.FlagCommentary,
               data: 1
             } : null, {
-              id: jc.FlagLacing,
+              id: TC.FlagLacing,
               data: 0
             }, {
-              id: jc.Language,
-              data: ZJ.track.metadata.languageCode ?? PJ.z
+              id: TC.Language,
+              data: RX.track.metadata.languageCode ?? oX.B
             }, {
-              id: jc.CodecID,
-              data: cJ
-            }, ZJ.codecPrivate ? {
-              id: jc.CodecPrivate,
-              data: (0, PJ.nd)(ZJ.codecPrivate)
-            } : null, eJ > 0 ? {
-              id: jc.SeekPreRoll,
-              data: eJ
-            } : null, void 0 !== ZJ.track.metadata.name ? {
-              id: jc.Name,
-              data: new qc(ZJ.track.metadata.name)
-            } : null, "video" === ZJ.type ? this.videoSpecificTrackInfo(ZJ) : null, "audio" === ZJ.type ? this.audioSpecificTrackInfo(ZJ) : null, "subtitle" === ZJ.type ? this.subtitleSpecificTrackInfo(ZJ) : null]
+              id: TC.CodecID,
+              data: CX
+            }, RX.codecPrivate ? {
+              id: TC.CodecPrivate,
+              data: (0, oX.sd)(RX.codecPrivate)
+            } : null, fX > 0 ? {
+              id: TC.SeekPreRoll,
+              data: fX
+            } : null, void 0 !== RX.track.metadata.name ? {
+              id: TC.Name,
+              data: new QC(RX.track.metadata.name)
+            } : null, "video" === RX.type ? this.videoSpecificTrackInfo(RX) : null, "audio" === RX.type ? this.audioSpecificTrackInfo(RX) : null, "subtitle" === RX.type ? this.subtitleSpecificTrackInfo(RX) : null]
           })
         }
       }
-      videoSpecificTrackInfo(JJ) {
+      videoSpecificTrackInfo(XX) {
         const {
-          frameRate: ZJ,
-          transformationMatrix: cJ
-        } = JJ.track.metadata, eJ = [ZJ ? {
-          id: jc.DefaultDuration,
-          data: 1e9 / ZJ
+          frameRate: RX,
+          transformationMatrix: CX
+        } = XX.track.metadata, fX = [RX ? {
+          id: TC.DefaultDuration,
+          data: 1e9 / RX
         } : null];
-        let sJ, nJ, WJ;
-        if (cJ) {
-          sJ = (0, PJ.hb)(cJ);
-          const JJ = (0, PJ.uc)((0, PJ.Nc)(-sJ), cJ);
-          nJ = Math.sign(JJ[0]), WJ = Math.sign(JJ[4]), -1 === WJ && (WJ = 1, nJ = -nJ, sJ = (0, PJ.yc)(sJ + 180))
-        } else sJ = JJ.track.metadata.rotation ?? 0, nJ = JJ.track.metadata.flip ? -1 : 1, WJ = 1;
-        const xJ = sJ ? (0, PJ.yc)(-1 === nJ ? sJ : -sJ) : 0,
-          FJ = Math.round(Math.acos(nJ) * PJ.t),
-          iJ = Math.round(Math.acos(WJ) * PJ.t),
-          hJ = !!JJ.info.aspectRatio && JJ.info.aspectRatio.num * JJ.info.height !== JJ.info.aspectRatio.den * JJ.info.width,
-          SJ = JJ.info.decoderConfig.colorSpace,
-          RJ = {
-            id: jc.Video,
+        let aX, nX, AX;
+        if (CX) {
+          aX = (0, oX.jb)(CX);
+          const XX = (0, oX.rc)((0, oX.Nc)(-aX), CX);
+          nX = Math.sign(XX[0]), AX = Math.sign(XX[4]), -1 === AX && (AX = 1, nX = -nX, aX = (0, oX.vc)(aX + 180))
+        } else aX = XX.track.metadata.rotation ?? 0, nX = XX.track.metadata.flip ? -1 : 1, AX = 1;
+        const iX = aX ? (0, oX.vc)(-1 === nX ? aX : -aX) : 0,
+          LX = Math.round(Math.acos(nX) * oX.t),
+          cX = Math.round(Math.acos(AX) * oX.t),
+          dX = !!XX.info.aspectRatio && XX.info.aspectRatio.num * XX.info.height !== XX.info.aspectRatio.den * XX.info.width,
+          hX = XX.info.decoderConfig.colorSpace,
+          PX = {
+            id: TC.Video,
             data: [{
-              id: jc.PixelWidth,
-              data: JJ.info.width
+              id: TC.PixelWidth,
+              data: XX.info.width
             }, {
-              id: jc.PixelHeight,
-              data: JJ.info.height
-            }, hJ ? {
-              id: jc.DisplayWidth,
-              data: JJ.info.aspectRatio.num
-            } : null, hJ ? {
-              id: jc.DisplayHeight,
-              data: JJ.info.aspectRatio.den
-            } : null, hJ ? {
-              id: jc.DisplayUnit,
+              id: TC.PixelHeight,
+              data: XX.info.height
+            }, dX ? {
+              id: TC.DisplayWidth,
+              data: XX.info.aspectRatio.num
+            } : null, dX ? {
+              id: TC.DisplayHeight,
+              data: XX.info.aspectRatio.den
+            } : null, dX ? {
+              id: TC.DisplayUnit,
               data: 3
-            } : null, JJ.info.alphaMode ? {
-              id: jc.AlphaMode,
+            } : null, XX.info.alphaMode ? {
+              id: TC.AlphaMode,
               data: 1
-            } : null, (0, PJ.db)(SJ) ? null : {
-              id: jc.Colour,
+            } : null, (0, oX.db)(hX) ? null : {
+              id: TC.Colour,
               data: [{
-                id: jc.MatrixCoefficients,
-                data: null != SJ?.matrix ? PJ.p[SJ.matrix] : 2
+                id: TC.MatrixCoefficients,
+                data: null != hX?.matrix ? oX.p[hX.matrix] : 2
               }, {
-                id: jc.TransferCharacteristics,
-                data: null != SJ?.transfer ? PJ.x[SJ.transfer] : 2
+                id: TC.TransferCharacteristics,
+                data: null != hX?.transfer ? oX.x[hX.transfer] : 2
               }, {
-                id: jc.Primaries,
-                data: null != SJ?.primaries ? PJ.f[SJ.primaries] : 2
+                id: TC.Primaries,
+                data: null != hX?.primaries ? oX.e[hX.primaries] : 2
               }, {
-                id: jc.Range,
-                data: null != SJ?.fullRange ? SJ.fullRange ? 2 : 1 : 0
+                id: TC.Range,
+                data: null != hX?.fullRange ? hX.fullRange ? 2 : 1 : 0
               }]
-            }, xJ || FJ || iJ ? {
-              id: jc.Projection,
+            }, iX || LX || cX ? {
+              id: TC.Projection,
               data: [{
-                id: jc.ProjectionType,
+                id: TC.ProjectionType,
                 data: 0
-              }, FJ ? {
-                id: jc.ProjectionPoseYaw,
-                data: new tc(FJ)
-              } : null, iJ ? {
-                id: jc.ProjectionPosePitch,
-                data: new tc(iJ)
-              } : null, xJ ? {
-                id: jc.ProjectionPoseRoll,
-                data: new tc((xJ + 180) % 360 - 180)
+              }, LX ? {
+                id: TC.ProjectionPoseYaw,
+                data: new NC(LX)
+              } : null, cX ? {
+                id: TC.ProjectionPosePitch,
+                data: new NC(cX)
+              } : null, iX ? {
+                id: TC.ProjectionPoseRoll,
+                data: new NC((iX + 180) % 360 - 180)
               } : null]
             } : null]
           };
-        return eJ.push(RJ), eJ
+        return fX.push(PX), fX
       }
-      audioSpecificTrackInfo(JJ) {
-        const ZJ = sJ.o.includes(JJ.track.source._codec) ? (0, sJ.V)(JJ.track.source._codec) : null;
+      audioSpecificTrackInfo(XX) {
+        const RX = aX.n.includes(XX.track.source._codec) ? (0, aX.M)(XX.track.source._codec) : null;
         return [{
-          id: jc.Audio,
+          id: TC.Audio,
           data: [{
-            id: jc.SamplingFrequency,
-            data: new tc(JJ.info.sampleRate)
+            id: TC.SamplingFrequency,
+            data: new NC(XX.info.sampleRate)
           }, {
-            id: jc.Channels,
-            data: JJ.info.numberOfChannels
-          }, ZJ ? {
-            id: jc.BitDepth,
-            data: 8 * ZJ.sampleSize
+            id: TC.Channels,
+            data: XX.info.numberOfChannels
+          }, RX ? {
+            id: TC.BitDepth,
+            data: 8 * RX.sampleSize
           } : null]
         }]
       }
-      subtitleSpecificTrackInfo(JJ) {
+      subtitleSpecificTrackInfo(XX) {
         return []
       }
       maybeCreateTags() {
-        const JJ = [],
-          ZJ = (ZJ, cJ) => {
-            JJ.push({
-              id: jc.SimpleTag,
+        const XX = [],
+          RX = (RX, CX) => {
+            XX.push({
+              id: TC.SimpleTag,
               data: [{
-                id: jc.TagName,
-                data: new qc(ZJ)
-              }, "string" === typeof cJ ? {
-                id: jc.TagString,
-                data: new qc(cJ)
+                id: TC.TagName,
+                data: new QC(RX)
+              }, "string" === typeof CX ? {
+                id: TC.TagString,
+                data: new QC(CX)
               } : {
-                id: jc.TagBinary,
-                data: cJ
+                id: TC.TagBinary,
+                data: CX
               }]
             })
           },
-          cJ = this.output._metadataTags,
-          eJ = new Set;
+          CX = this.output._metadataTags,
+          fX = new Set;
         for (const {
-            key: sJ,
-            value: nJ
+            key: aX,
+            value: nX
           }
-          of(0, PJ.jc)(cJ)) switch (sJ) {
+          of(0, oX.$b)(CX)) switch (aX) {
           case "title":
-            ZJ("TITLE", nJ), eJ.add("TITLE");
+            RX("TITLE", nX), fX.add("TITLE");
             break;
           case "description":
-            ZJ("DESCRIPTION", nJ), eJ.add("DESCRIPTION");
+            RX("DESCRIPTION", nX), fX.add("DESCRIPTION");
             break;
           case "artist":
-            ZJ("ARTIST", nJ), eJ.add("ARTIST");
+            RX("ARTIST", nX), fX.add("ARTIST");
             break;
           case "album":
-            ZJ("ALBUM", nJ), eJ.add("ALBUM");
+            RX("ALBUM", nX), fX.add("ALBUM");
             break;
           case "albumArtist":
-            ZJ("ALBUM_ARTIST", nJ), eJ.add("ALBUM_ARTIST");
+            RX("ALBUM_ARTIST", nX), fX.add("ALBUM_ARTIST");
             break;
           case "genre":
-            ZJ("GENRE", nJ), eJ.add("GENRE");
+            RX("GENRE", nX), fX.add("GENRE");
             break;
           case "beatsPerMinute":
-            ZJ("BPM", nJ.toString()), eJ.add("BPM");
+            RX("BPM", nX.toString()), fX.add("BPM");
             break;
           case "comment":
-            ZJ("COMMENT", nJ), eJ.add("COMMENT");
+            RX("COMMENT", nX), fX.add("COMMENT");
             break;
           case "lyrics":
-            ZJ("LYRICS", nJ), eJ.add("LYRICS");
+            RX("LYRICS", nX), fX.add("LYRICS");
             break;
           case "date":
-            ZJ("DATE", nJ.toISOString().slice(0, 10)), eJ.add("DATE");
+            RX("DATE", nX.toISOString().slice(0, 10)), fX.add("DATE");
             break;
           case "trackNumber":
-            ZJ("PART_NUMBER", void 0 !== cJ.tracksTotal ? `${nJ}/${cJ.tracksTotal}` : nJ.toString()), eJ.add("PART_NUMBER");
+            RX("PART_NUMBER", void 0 !== CX.tracksTotal ? `${nX}/${CX.tracksTotal}` : nX.toString()), fX.add("PART_NUMBER");
             break;
           case "discNumber":
-            ZJ("DISC", void 0 !== cJ.discsTotal ? `${nJ}/${cJ.discsTotal}` : nJ.toString()), eJ.add("DISC");
+            RX("DISC", void 0 !== CX.discsTotal ? `${nX}/${CX.discsTotal}` : nX.toString()), fX.add("DISC");
             break;
           case "tracksTotal":
           case "discsTotal":
@@ -5634,543 +5634,543 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, PJ.H)(sJ)
+            (0, oX.J)(aX)
         }
-        if (cJ.raw)
-          for (const sJ in cJ.raw) {
-            const JJ = cJ.raw[sJ];
-            null == JJ || eJ.has(sJ) || ("string" === typeof JJ || JJ instanceof Uint8Array) && ZJ(sJ, JJ)
+        if (CX.raw)
+          for (const aX in CX.raw) {
+            const XX = CX.raw[aX];
+            null == XX || fX.has(aX) || ("string" === typeof XX || XX instanceof Uint8Array) && RX(aX, XX)
           }
-        0 !== JJ.length && (this.tagsElement = {
-          id: jc.Tags,
+        0 !== XX.length && (this.tagsElement = {
+          id: TC.Tags,
           data: [{
-            id: jc.Tag,
+            id: TC.Tag,
             data: [{
-              id: jc.Targets,
+              id: TC.Targets,
               data: [{
-                id: jc.TargetTypeValue,
+                id: TC.TargetTypeValue,
                 data: 50
               }, {
-                id: jc.TargetType,
+                id: TC.TargetType,
                 data: "MOVIE"
               }]
-            }, ...JJ]
+            }, ...XX]
           }]
         })
       }
       maybeCreateAttachments() {
-        const JJ = this.output._metadataTags,
-          ZJ = [],
-          cJ = new Set,
-          eJ = JJ.images ?? [];
-        for (const sJ of eJ) {
-          let JJ, eJ = sJ.name;
-          if (void 0 === eJ) {
-            eJ = ("coverFront" === sJ.kind ? "cover" : "coverBack" === sJ.kind ? "back" : "image") + ((0, PJ.yb)(sJ.mimeType) ?? "")
+        const XX = this.output._metadataTags,
+          RX = [],
+          CX = new Set,
+          fX = XX.images ?? [];
+        for (const aX of fX) {
+          let XX, fX = aX.name;
+          if (void 0 === fX) {
+            fX = ("coverFront" === aX.kind ? "cover" : "coverBack" === aX.kind ? "back" : "image") + ((0, oX.tb)(aX.mimeType) ?? "")
           }
           for (;;) {
-            JJ = 0n;
-            for (let ZJ = 0; ZJ < 8; ZJ++) JJ <<= 8n, JJ |= BigInt(Math.floor(256 * Math.random()));
-            if (0n !== JJ && !cJ.has(JJ)) break
+            XX = 0n;
+            for (let RX = 0; RX < 8; RX++) XX <<= 8n, XX |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== XX && !CX.has(XX)) break
           }
-          cJ.add(JJ), ZJ.push({
-            id: jc.AttachedFile,
-            data: [void 0 !== sJ.description ? {
-              id: jc.FileDescription,
-              data: new qc(sJ.description)
+          CX.add(XX), RX.push({
+            id: TC.AttachedFile,
+            data: [void 0 !== aX.description ? {
+              id: TC.FileDescription,
+              data: new QC(aX.description)
             } : null, {
-              id: jc.FileName,
-              data: new qc(eJ)
+              id: TC.FileName,
+              data: new QC(fX)
             }, {
-              id: jc.FileMediaType,
-              data: sJ.mimeType
+              id: TC.FileMediaType,
+              data: aX.mimeType
             }, {
-              id: jc.FileData,
-              data: sJ.data
+              id: TC.FileData,
+              data: aX.data
             }, {
-              id: jc.FileUID,
-              data: JJ
+              id: TC.FileUID,
+              data: XX
             }]
           })
         }
-        for (const [sJ, nJ] of Object.entries(JJ.raw ?? {})) {
-          if (!(nJ instanceof RJ.c)) continue;
-          /^\d+$/.test(sJ) && (eJ.find((JJ => JJ.mimeType === nJ.mimeType && (0, PJ.pd)(JJ.data, nJ.data))) || ZJ.push({
-            id: jc.AttachedFile,
-            data: [void 0 !== nJ.description ? {
-              id: jc.FileDescription,
-              data: new qc(nJ.description)
+        for (const [aX, nX] of Object.entries(XX.raw ?? {})) {
+          if (!(nX instanceof PX.e)) continue;
+          /^\d+$/.test(aX) && (fX.find((XX => XX.mimeType === nX.mimeType && (0, oX.vd)(XX.data, nX.data))) || RX.push({
+            id: TC.AttachedFile,
+            data: [void 0 !== nX.description ? {
+              id: TC.FileDescription,
+              data: new QC(nX.description)
             } : null, {
-              id: jc.FileName,
-              data: new qc(nJ.name ?? "")
+              id: TC.FileName,
+              data: new QC(nX.name ?? "")
             }, {
-              id: jc.FileMediaType,
-              data: nJ.mimeType ?? ""
+              id: TC.FileMediaType,
+              data: nX.mimeType ?? ""
             }, {
-              id: jc.FileData,
-              data: nJ.data
+              id: TC.FileData,
+              data: nX.data
             }, {
-              id: jc.FileUID,
-              data: BigInt(sJ)
+              id: TC.FileUID,
+              data: BigInt(aX)
             }]
           }))
         }
-        0 !== ZJ.length && (this.attachmentsElement = {
-          id: jc.Attachments,
-          data: ZJ
+        0 !== RX.length && (this.attachmentsElement = {
+          id: TC.Attachments,
+          data: RX
         })
       }
       createSegment() {
         this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
-        const JJ = {
-          id: jc.Segment,
+        const XX = {
+          id: TC.Segment,
           size: this.format._options.appendOnly ? -1 : 6,
           data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
         };
-        if (this.segment = JJ, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(JJ), this.format._options.onSegmentHeader) {
+        if (this.segment = XX, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(XX), this.format._options.onSegmentHeader) {
           const {
-            data: JJ,
-            start: ZJ
+            data: XX,
+            start: RX
           } = this.writer.stopTrackingWrites();
-          this.format._options.onSegmentHeader(JJ, ZJ)
+          this.format._options.onSegmentHeader(XX, RX)
         }
       }
       createCues() {
         this.cues = {
-          id: jc.Cues,
+          id: TC.Cues,
           data: []
         }
       }
       get segmentDataOffset() {
-        return (0, PJ.L)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+        return (0, oX.M)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
       }
       allTracksAreKnown() {
-        for (const JJ of this.output.tracks)
-          if (!JJ.source._closed && !this.trackDatas.some((ZJ => ZJ.track === JJ))) return !1;
+        for (const XX of this.output.tracks)
+          if (!XX.source._closed && !this.trackDatas.some((RX => RX.track === XX))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const JJ = this.trackDatas.map((JJ => {
-          if ("video" === JJ.type) return JJ.info.decoderConfig.codec;
-          if ("audio" === JJ.type) return JJ.info.decoderConfig.codec;
+        const XX = this.trackDatas.map((XX => {
+          if ("video" === XX.type) return XX.info.decoderConfig.codec;
+          if ("audio" === XX.type) return XX.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [JJ.track.source._codec]
+          } [XX.track.source._codec]
         }));
-        return (JJ => {
-          let ZJ = (JJ.hasVideo ? "video/" : JJ.hasAudio ? "audio/" : "application/") + (JJ.isWebM ? "webm" : "x-matroska");
-          JJ.codecStrings.length > 0 && (ZJ += `; codecs="${[...new Set(JJ.codecStrings.filter(Boolean))].join(", ")}"`);
-          return ZJ
+        return (XX => {
+          let RX = (XX.hasVideo ? "video/" : XX.hasAudio ? "audio/" : "application/") + (XX.isWebM ? "webm" : "x-matroska");
+          XX.codecStrings.length > 0 && (RX += `; codecs="${[...new Set(XX.codecStrings.filter(Boolean))].join(", ")}"`);
+          return RX
         })({
-          isWebM: this.format instanceof Oc,
-          hasVideo: this.trackDatas.some((JJ => "video" === JJ.type)),
-          hasAudio: this.trackDatas.some((JJ => "audio" === JJ.type)),
-          codecStrings: JJ
+          isWebM: this.format instanceof KC,
+          hasVideo: this.trackDatas.some((XX => "video" === XX.type)),
+          hasAudio: this.trackDatas.some((XX => "audio" === XX.type)),
+          codecStrings: XX
         })
       }
-      getVideoTrackData(JJ, ZJ, cJ) {
-        const eJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (eJ) return eJ;
-        (0, sJ.db)(cJ, JJ.source._codec), (0, PJ.L)(cJ), (0, PJ.L)(cJ.decoderConfig), (0, PJ.L)(void 0 !== cJ.decoderConfig.codedWidth), (0, PJ.L)(void 0 !== cJ.decoderConfig.codedHeight);
-        const nJ = cJ.decoderConfig.displayAspectWidth,
-          WJ = cJ.decoderConfig.displayAspectHeight,
-          xJ = void 0 === nJ || void 0 === WJ ? null : (0, PJ.cd)({
-            num: nJ,
-            den: WJ
+      getVideoTrackData(XX, RX, CX) {
+        const fX = this.trackDatas.find((RX => RX.track === XX));
+        if (fX) return fX;
+        (0, aX.Y)(CX, XX.source._codec), (0, oX.M)(CX), (0, oX.M)(CX.decoderConfig), (0, oX.M)(void 0 !== CX.decoderConfig.codedWidth), (0, oX.M)(void 0 !== CX.decoderConfig.codedHeight);
+        const nX = CX.decoderConfig.displayAspectWidth,
+          AX = CX.decoderConfig.displayAspectHeight,
+          iX = void 0 === nX || void 0 === AX ? null : (0, oX.jd)({
+            num: nX,
+            den: AX
           }),
-          FJ = {
-            track: JJ,
+          LX = {
+            track: XX,
             type: "video",
             info: {
-              width: cJ.decoderConfig.codedWidth,
-              height: cJ.decoderConfig.codedHeight,
-              aspectRatio: xJ,
-              decoderConfig: cJ.decoderConfig,
-              alphaMode: JJ.metadata.canBeTransparent || (ZJ ? !!ZJ.sideData.alpha : null)
+              width: CX.decoderConfig.codedWidth,
+              height: CX.decoderConfig.codedHeight,
+              aspectRatio: iX,
+              decoderConfig: CX.decoderConfig,
+              alphaMode: XX.metadata.canBeTransparent || (RX ? !!RX.sideData.alpha : null)
             },
             chunkQueue: [],
             lastWrittenMsTimestamp: null,
-            codecPrivate: cJ.decoderConfig.description ?? null,
+            codecPrivate: CX.decoderConfig.description ?? null,
             closed: !1
           };
-        return "vp9" === JJ.source._codec ? FJ.codecPrivate = new Uint8Array((0, sJ.L)(FJ.info.decoderConfig.codec)) : "av1" === JJ.source._codec ? FJ.codecPrivate = new Uint8Array((0, sJ.H)(FJ.info.decoderConfig.codec)) : "prores" === JJ.source._codec && (FJ.codecPrivate = PJ.id.encode(cJ.decoderConfig.codec)), this.trackDatas.push(FJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), FJ
+        return "vp9" === XX.source._codec ? LX.codecPrivate = new Uint8Array((0, aX.C)(LX.info.decoderConfig.codec)) : "av1" === XX.source._codec ? LX.codecPrivate = new Uint8Array((0, aX.z)(LX.info.decoderConfig.codec)) : "prores" === XX.source._codec && (LX.codecPrivate = oX.nd.encode(CX.decoderConfig.codec)), this.trackDatas.push(LX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), LX
       }
-      getAudioTrackData(JJ, ZJ, cJ) {
-        const nJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (nJ) return nJ;
-        (0, sJ.Z)(cJ, JJ.source._codec), (0, PJ.L)(cJ), (0, PJ.L)(cJ.decoderConfig);
-        const WJ = {
-          ...cJ.decoderConfig
+      getAudioTrackData(XX, RX, CX) {
+        const nX = this.trackDatas.find((RX => RX.track === XX));
+        if (nX) return nX;
+        (0, aX.Q)(CX, XX.source._codec), (0, oX.M)(CX), (0, oX.M)(CX.decoderConfig);
+        const AX = {
+          ...CX.decoderConfig
         };
-        let FJ = !1;
-        if ("aac" === JJ.source._codec && !WJ.description) {
-          if (!ZJ) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const JJ = Fc(xJ.tempFromBytes(ZJ.data));
-          if (!JJ) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const cJ = eJ.e[JJ.samplingFrequencyIndex],
-            sJ = eJ.d[JJ.channelConfiguration];
-          if (void 0 === cJ || void 0 === sJ) throw new Error("Invalid ADTS frame header.");
-          WJ.description = (0, eJ.f)({
-            objectType: JJ.objectType,
-            outputSampleRate: cJ,
-            outputNumberOfChannels: sJ
-          }), FJ = !0
+        let LX = !1;
+        if ("aac" === XX.source._codec && !AX.description) {
+          if (!RX) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const XX = LC(iX.tempFromBytes(RX.data));
+          if (!XX) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const CX = fX.i[XX.samplingFrequencyIndex],
+            aX = fX.e[XX.channelConfiguration];
+          if (void 0 === CX || void 0 === aX) throw new Error("Invalid ADTS frame header.");
+          AX.description = (0, fX.j)({
+            objectType: XX.objectType,
+            outputSampleRate: CX,
+            outputNumberOfChannels: aX
+          }), LX = !0
         }
-        const iJ = {
-          track: JJ,
+        const cX = {
+          track: XX,
           type: "audio",
           info: {
-            numberOfChannels: cJ.decoderConfig.numberOfChannels,
-            sampleRate: cJ.decoderConfig.sampleRate,
-            decoderConfig: WJ,
-            requiresAdtsStripping: FJ
+            numberOfChannels: CX.decoderConfig.numberOfChannels,
+            sampleRate: CX.decoderConfig.sampleRate,
+            decoderConfig: AX,
+            requiresAdtsStripping: LX
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: WJ.description ?? null,
+          codecPrivate: AX.description ?? null,
           closed: !1
         };
-        return this.trackDatas.push(iJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), iJ
+        return this.trackDatas.push(cX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), cX
       }
-      getSubtitleTrackData(JJ, ZJ) {
-        const cJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        if (cJ) return cJ;
-        (0, sJ.$)(ZJ), (0, PJ.L)(ZJ), (0, PJ.L)(ZJ.config);
-        const eJ = {
-          track: JJ,
+      getSubtitleTrackData(XX, RX) {
+        const CX = this.trackDatas.find((RX => RX.track === XX));
+        if (CX) return CX;
+        (0, aX.U)(RX), (0, oX.M)(RX), (0, oX.M)(RX.config);
+        const fX = {
+          track: XX,
           type: "subtitle",
           info: {
-            config: ZJ.config
+            config: RX.config
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: PJ.id.encode(ZJ.config.description),
+          codecPrivate: oX.nd.encode(RX.config.description),
           closed: !1
         };
-        return this.trackDatas.push(eJ), this.trackDatas.sort(((JJ, ZJ) => JJ.track.id - ZJ.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), eJ
+        return this.trackDatas.push(fX), this.trackDatas.sort(((XX, RX) => XX.track.id - RX.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), fX
       }
-      async addEncodedVideoPacket(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addEncodedVideoPacket(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getVideoTrackData(JJ, ZJ, cJ);
-          eJ.info.alphaMode ??= !!ZJ.sideData.alpha;
-          let sJ = ZJ.data;
-          if ("prores" === JJ.source._codec) {
-            if (sJ.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
-            sJ = sJ.subarray(8)
+          const fX = this.getVideoTrackData(XX, RX, CX);
+          fX.info.alphaMode ??= !!RX.sideData.alpha;
+          let aX = RX.data;
+          if ("prores" === XX.source._codec) {
+            if (aX.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            aX = aX.subarray(8)
           }
-          const nJ = "key" === ZJ.type;
-          this.validateTimestamp(eJ.track, ZJ.timestamp, nJ);
-          let WJ = ZJ.timestamp,
-            xJ = ZJ.duration;
-          void 0 !== JJ.metadata.frameRate && (WJ = (0, PJ.Oc)(WJ, JJ.metadata.frameRate), xJ = (0, PJ.Oc)(xJ, JJ.metadata.frameRate));
-          const FJ = eJ.info.alphaMode ? ZJ.sideData.alpha ?? null : null,
-            iJ = this.createInternalChunk(sJ, WJ, xJ, ZJ.type, FJ);
-          "vp9" === JJ.source._codec && this.fixVP9ColorSpace(eJ, iJ), eJ.chunkQueue.push(iJ), await this.interleaveChunks()
+          const nX = "key" === RX.type;
+          this.validateTimestamp(fX.track, RX.timestamp, nX);
+          let AX = RX.timestamp,
+            iX = RX.duration;
+          void 0 !== XX.metadata.frameRate && (AX = (0, oX.Rc)(AX, XX.metadata.frameRate), iX = (0, oX.Rc)(iX, XX.metadata.frameRate));
+          const LX = fX.info.alphaMode ? RX.sideData.alpha ?? null : null,
+            cX = this.createInternalChunk(aX, AX, iX, RX.type, LX);
+          "vp9" === XX.source._codec && this.fixVP9ColorSpace(fX, cX), fX.chunkQueue.push(cX), await this.interleaveChunks()
         } finally {
-          eJ()
+          fX()
         }
       }
-      async addEncodedAudioPacket(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addEncodedAudioPacket(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getAudioTrackData(JJ, ZJ, cJ);
-          let sJ = ZJ.data;
-          if (eJ.info.requiresAdtsStripping) {
-            const JJ = Fc(xJ.tempFromBytes(sJ));
-            if (!JJ) throw new Error("Expected ADTS frame, didn't get one.");
-            const ZJ = null === JJ.crcCheck ? 7 : 9;
-            sJ = sJ.subarray(ZJ)
+          const fX = this.getAudioTrackData(XX, RX, CX);
+          let aX = RX.data;
+          if (fX.info.requiresAdtsStripping) {
+            const XX = LC(iX.tempFromBytes(aX));
+            if (!XX) throw new Error("Expected ADTS frame, didn't get one.");
+            const RX = null === XX.crcCheck ? 7 : 9;
+            aX = aX.subarray(RX)
           }
-          const nJ = "key" === ZJ.type;
-          this.validateTimestamp(eJ.track, ZJ.timestamp, nJ);
-          const WJ = this.createInternalChunk(sJ, ZJ.timestamp, ZJ.duration, ZJ.type);
-          eJ.chunkQueue.push(WJ), await this.interleaveChunks()
+          const nX = "key" === RX.type;
+          this.validateTimestamp(fX.track, RX.timestamp, nX);
+          const AX = this.createInternalChunk(aX, RX.timestamp, RX.duration, RX.type);
+          fX.chunkQueue.push(AX), await this.interleaveChunks()
         } finally {
-          eJ()
+          fX()
         }
       }
-      async addSubtitleCue(JJ, ZJ, cJ) {
-        const eJ = await this.mutex.acquire();
+      async addSubtitleCue(XX, RX, CX) {
+        const fX = await this.mutex.acquire();
         try {
-          const eJ = this.getSubtitleTrackData(JJ, cJ);
-          this.validateTimestamp(eJ.track, ZJ.timestamp, !0);
-          let sJ = ZJ.text;
-          const nJ = Math.round(1e3 * ZJ.timestamp);
-          pJ.f.lastIndex = 0, sJ = sJ.replace(pJ.f, (JJ => {
-            const ZJ = (0, pJ.g)(JJ.slice(1, -1)) - nJ;
-            return `<${(0,pJ.c)(ZJ)}>`
+          const fX = this.getSubtitleTrackData(XX, CX);
+          this.validateTimestamp(fX.track, RX.timestamp, !0);
+          let aX = RX.text;
+          const nX = Math.round(1e3 * RX.timestamp);
+          bX.f.lastIndex = 0, aX = aX.replace(bX.f, (XX => {
+            const RX = (0, bX.g)(XX.slice(1, -1)) - nX;
+            return `<${(0,bX.e)(RX)}>`
           }));
-          const WJ = PJ.id.encode(sJ),
-            xJ = `${ZJ.settings??""}\n${ZJ.identifier??""}\n${ZJ.notes??""}`,
-            FJ = this.createInternalChunk(WJ, ZJ.timestamp, ZJ.duration, "key", xJ.trim() ? PJ.id.encode(xJ) : null);
-          eJ.chunkQueue.push(FJ), await this.interleaveChunks()
+          const AX = oX.nd.encode(aX),
+            iX = `${RX.settings??""}\n${RX.identifier??""}\n${RX.notes??""}`,
+            LX = this.createInternalChunk(AX, RX.timestamp, RX.duration, "key", iX.trim() ? oX.nd.encode(iX) : null);
+          fX.chunkQueue.push(LX), await this.interleaveChunks()
         } finally {
-          eJ()
+          fX()
         }
       }
       async interleaveChunks() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (JJ || this.allTracksAreKnown()) {
-          JJ: for (;;) {
-            let ZJ = null,
-              cJ = 1 / 0;
-            for (const sJ of this.trackDatas) {
-              if (!JJ && 0 === sJ.chunkQueue.length && !sJ.closed) break JJ;
-              sJ.chunkQueue.length > 0 && sJ.chunkQueue[0].timestamp < cJ && (ZJ = sJ, cJ = sJ.chunkQueue[0].timestamp)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (XX || this.allTracksAreKnown()) {
+          XX: for (;;) {
+            let RX = null,
+              CX = 1 / 0;
+            for (const aX of this.trackDatas) {
+              if (!XX && 0 === aX.chunkQueue.length && !aX.closed) break XX;
+              aX.chunkQueue.length > 0 && aX.chunkQueue[0].timestamp < CX && (RX = aX, CX = aX.chunkQueue[0].timestamp)
             }
-            if (!ZJ) break;
-            const eJ = ZJ.chunkQueue.shift();
-            this.writeBlock(ZJ, eJ)
+            if (!RX) break;
+            const fX = RX.chunkQueue.shift();
+            this.writeBlock(RX, fX)
           }
-          JJ || await this.writer.flush()
+          XX || await this.writer.flush()
         }
       }
-      fixVP9ColorSpace(JJ, ZJ) {
-        if ("key" !== ZJ.type) return;
-        if (!JJ.info.decoderConfig.colorSpace || !JJ.info.decoderConfig.colorSpace.matrix) return;
-        const cJ = new gJ.e(ZJ.data);
-        cJ.skipBits(2);
-        const eJ = cJ.readBits(1),
-          sJ = (cJ.readBits(1) << 1) + eJ;
-        3 === sJ && cJ.skipBits(1);
-        if (cJ.readBits(1)) return;
-        if (0 !== cJ.readBits(1)) return;
-        cJ.skipBits(2);
-        if (4817730 !== cJ.readBits(24)) return;
-        sJ >= 2 && cJ.skipBits(1);
-        const nJ = {
+      fixVP9ColorSpace(XX, RX) {
+        if ("key" !== RX.type) return;
+        if (!XX.info.decoderConfig.colorSpace || !XX.info.decoderConfig.colorSpace.matrix) return;
+        const CX = new eX.d(RX.data);
+        CX.skipBits(2);
+        const fX = CX.readBits(1),
+          aX = (CX.readBits(1) << 1) + fX;
+        3 === aX && CX.skipBits(1);
+        if (CX.readBits(1)) return;
+        if (0 !== CX.readBits(1)) return;
+        CX.skipBits(2);
+        if (4817730 !== CX.readBits(24)) return;
+        aX >= 2 && CX.skipBits(1);
+        const nX = {
           rgb: 7,
           bt709: 2,
           bt470bg: 1,
           smpte170m: 3
-        } [JJ.info.decoderConfig.colorSpace.matrix];
-        (0, PJ.yd)(ZJ.data, cJ.pos, cJ.pos + 3, nJ)
+        } [XX.info.decoderConfig.colorSpace.matrix];
+        (0, oX.Hd)(RX.data, CX.pos, CX.pos + 3, nX)
       }
-      createInternalChunk(JJ, ZJ, cJ, eJ) {
+      createInternalChunk(XX, RX, CX, fX) {
         return {
-          data: JJ,
-          type: eJ,
-          timestamp: ZJ,
-          duration: cJ,
+          data: XX,
+          type: fX,
+          timestamp: RX,
+          duration: CX,
           additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
         }
       }
-      writeBlock(JJ, ZJ) {
+      writeBlock(XX, RX) {
         this.segment || this.createSegment();
-        const cJ = Math.round(1e3 * ZJ.timestamp),
-          eJ = this.trackDatas.every((cJ => {
-            if (JJ === cJ) return "key" === ZJ.type;
-            const eJ = cJ.chunkQueue[0];
-            return eJ ? "key" === eJ.type : cJ.closed
+        const CX = Math.round(1e3 * RX.timestamp),
+          fX = this.trackDatas.every((CX => {
+            if (XX === CX) return "key" === RX.type;
+            const fX = CX.chunkQueue[0];
+            return fX ? "key" === fX.type : CX.closed
           }));
-        let sJ = !1;
+        let aX = !1;
         if (this.currentCluster) {
-          (0, PJ.L)(null !== this.currentClusterStartMsTimestamp), (0, PJ.L)(null !== this.currentClusterMaxMsTimestamp);
-          const JJ = cJ - this.currentClusterStartMsTimestamp;
-          sJ = eJ && cJ > this.currentClusterMaxMsTimestamp && JJ >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || JJ > 32767
-        } else sJ = !0;
-        sJ && this.createNewCluster(cJ);
-        const nJ = cJ - this.currentClusterStartMsTimestamp;
-        if (nJ < -32768) {
+          (0, oX.M)(null !== this.currentClusterStartMsTimestamp), (0, oX.M)(null !== this.currentClusterMaxMsTimestamp);
+          const XX = CX - this.currentClusterStartMsTimestamp;
+          aX = fX && CX > this.currentClusterMaxMsTimestamp && XX >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || XX > 32767
+        } else aX = !0;
+        aX && this.createNewCluster(CX);
+        const nX = CX - this.currentClusterStartMsTimestamp;
+        if (nX < -32768) {
           if (!this.warnedAboutTooNegativeTimestamp) {
-            const JJ = this.format instanceof Oc ? "WebM" : "Matroska";
-            WJ.e._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${JJ}.`), this.warnedAboutTooNegativeTimestamp = !0
+            const XX = this.format instanceof KC ? "WebM" : "Matroska";
+            AX.c._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${XX}.`), this.warnedAboutTooNegativeTimestamp = !0
           }
           return
         }
-        const xJ = new Uint8Array(4),
-          FJ = new DataView(xJ.buffer);
-        FJ.setUint8(0, 128 | JJ.track.id), FJ.setInt16(1, nJ, !1);
-        const iJ = Math.round(1e3 * ZJ.duration);
-        if (!!ZJ.additions || "subtitle" === JJ.type) {
-          const eJ = {
-            id: jc.BlockGroup,
+        const iX = new Uint8Array(4),
+          LX = new DataView(iX.buffer);
+        LX.setUint8(0, 128 | XX.track.id), LX.setInt16(1, nX, !1);
+        const cX = Math.round(1e3 * RX.duration);
+        if (!!RX.additions || "subtitle" === XX.type) {
+          const fX = {
+            id: TC.BlockGroup,
             data: [{
-              id: jc.Block,
-              data: [xJ, ZJ.data]
-            }, "delta" === ZJ.type ? {
-              id: jc.ReferenceBlock,
-              data: new pc(JJ.lastWrittenMsTimestamp - cJ)
-            } : null, ZJ.additions ? {
-              id: jc.BlockAdditions,
+              id: TC.Block,
+              data: [iX, RX.data]
+            }, "delta" === RX.type ? {
+              id: TC.ReferenceBlock,
+              data: new bC(XX.lastWrittenMsTimestamp - CX)
+            } : null, RX.additions ? {
+              id: TC.BlockAdditions,
               data: [{
-                id: jc.BlockMore,
+                id: TC.BlockMore,
                 data: [{
-                  id: jc.BlockAddID,
+                  id: TC.BlockAddID,
                   data: 1
                 }, {
-                  id: jc.BlockAdditional,
-                  data: ZJ.additions
+                  id: TC.BlockAdditional,
+                  data: RX.additions
                 }]
               }]
-            } : null, iJ > 0 ? {
-              id: jc.BlockDuration,
-              data: iJ
+            } : null, cX > 0 ? {
+              id: TC.BlockDuration,
+              data: cX
             } : null]
           };
-          this.ebmlWriter.writeEBML(eJ)
+          this.ebmlWriter.writeEBML(fX)
         } else {
-          FJ.setUint8(3, Number("key" === ZJ.type) << 7);
-          const JJ = {
-            id: jc.SimpleBlock,
-            data: [xJ, ZJ.data]
+          LX.setUint8(3, Number("key" === RX.type) << 7);
+          const XX = {
+            id: TC.SimpleBlock,
+            data: [iX, RX.data]
           };
-          this.ebmlWriter.writeEBML(JJ)
+          this.ebmlWriter.writeEBML(XX)
         }
-        this.startTimestamp = Math.min(this.startTimestamp, cJ), this.endTimestamp = Math.max(this.endTimestamp, cJ + iJ), JJ.lastWrittenMsTimestamp = cJ, this.trackDatasInCurrentCluster.has(JJ) || this.trackDatasInCurrentCluster.set(JJ, {
-          firstMsTimestamp: cJ
-        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, cJ)
+        this.startTimestamp = Math.min(this.startTimestamp, CX), this.endTimestamp = Math.max(this.endTimestamp, CX + cX), XX.lastWrittenMsTimestamp = CX, this.trackDatasInCurrentCluster.has(XX) || this.trackDatasInCurrentCluster.set(XX, {
+          firstMsTimestamp: CX
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, CX)
       }
-      createNewCluster(JJ) {
-        JJ = Math.max(0, JJ), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
-          id: jc.Cluster,
+      createNewCluster(XX) {
+        XX = Math.max(0, XX), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: TC.Cluster,
           size: this.format._options.appendOnly ? -1 : 5,
           data: [{
-            id: jc.Timestamp,
-            data: JJ
+            id: TC.Timestamp,
+            data: XX
           }]
-        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = JJ, this.currentClusterMaxMsTimestamp = JJ, this.trackDatasInCurrentCluster.clear()
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = XX, this.currentClusterMaxMsTimestamp = XX, this.trackDatasInCurrentCluster.clear()
       }
       finalizeCurrentCluster() {
-        if ((0, PJ.L)(this.currentCluster), !this.format._options.appendOnly) {
-          const JJ = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
-            ZJ = this.writer.getPos();
-          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(JJ, 5), this.writer.seek(ZJ)
+        if ((0, oX.M)(this.currentCluster), !this.format._options.appendOnly) {
+          const XX = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            RX = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(XX, 5), this.writer.seek(RX)
         }
         if (this.format._options.onCluster) {
-          (0, PJ.L)(null !== this.currentClusterStartMsTimestamp);
+          (0, oX.M)(null !== this.currentClusterStartMsTimestamp);
           const {
-            data: JJ,
-            start: ZJ
+            data: XX,
+            start: RX
           } = this.writer.stopTrackingWrites();
-          this.format._options.onCluster(JJ, ZJ, this.currentClusterStartMsTimestamp / 1e3)
+          this.format._options.onCluster(XX, RX, this.currentClusterStartMsTimestamp / 1e3)
         }
-        const JJ = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
-          ZJ = new Map;
-        for (const [eJ, {
-            firstMsTimestamp: sJ
-          }] of this.trackDatasInCurrentCluster) ZJ.has(sJ) || ZJ.set(sJ, []), ZJ.get(sJ).push(eJ);
-        const cJ = [...ZJ.entries()].sort(((JJ, ZJ) => JJ[0] - ZJ[0]));
-        for (const [eJ, sJ] of cJ)(0, PJ.L)(this.cues), this.cues.data.push({
-          id: jc.CuePoint,
+        const XX = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          RX = new Map;
+        for (const [fX, {
+            firstMsTimestamp: aX
+          }] of this.trackDatasInCurrentCluster) RX.has(aX) || RX.set(aX, []), RX.get(aX).push(fX);
+        const CX = [...RX.entries()].sort(((XX, RX) => XX[0] - RX[0]));
+        for (const [fX, aX] of CX)(0, oX.M)(this.cues), this.cues.data.push({
+          id: TC.CuePoint,
           data: [{
-            id: jc.CueTime,
-            data: Math.max(0, eJ)
-          }, ...sJ.map((ZJ => ({
-            id: jc.CueTrackPositions,
+            id: TC.CueTime,
+            data: Math.max(0, fX)
+          }, ...aX.map((RX => ({
+            id: TC.CueTrackPositions,
             data: [{
-              id: jc.CueTrack,
-              data: ZJ.track.id
+              id: TC.CueTrack,
+              data: RX.track.id
             }, {
-              id: jc.CueClusterPosition,
-              data: JJ
+              id: TC.CueClusterPosition,
+              data: XX
             }]
           })))]
         })
       }
-      async onTrackClose(JJ) {
-        const ZJ = await this.mutex.acquire(),
-          cJ = this.trackDatas.find((ZJ => ZJ.track === JJ));
-        cJ && (cJ.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), ZJ()
+      async onTrackClose(XX) {
+        const RX = await this.mutex.acquire(),
+          CX = this.trackDatas.find((RX => RX.track === XX));
+        CX && (CX.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), RX()
       }
       async finalize() {
-        const JJ = await this.mutex.acquire();
+        const XX = await this.mutex.acquire();
         this.allTracksKnown.resolve();
-        for (const ZJ of this.trackDatas) ZJ.closed = !0;
-        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, PJ.L)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
-          const JJ = this.writer.getPos() - this.segmentDataOffset;
-          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(JJ, 6);
-          const ZJ = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
-          this.segmentDuration.data = new gc(ZJ), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, PJ.L)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        for (const RX of this.trackDatas) RX.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, oX.M)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const XX = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(XX, 6);
+          const RX = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new eC(RX), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, oX.M)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
         }
-        JJ()
+        XX()
       }
     }
-    const ac = new Uint32Array(256);
-    for (let Kc = 0; Kc < 256; Kc++) {
-      let JJ = Kc << 24;
-      for (let ZJ = 0; ZJ < 8; ZJ++) JJ = 2147483648 & JJ ? JJ << 1 ^ 79764919 : JJ << 1;
-      ac[Kc] = JJ >>> 0 & 4294967295
+    const pC = new Uint32Array(256);
+    for (let qC = 0; qC < 256; qC++) {
+      let XX = qC << 24;
+      for (let RX = 0; RX < 8; RX++) XX = 2147483648 & XX ? XX << 1 ^ 79764919 : XX << 1;
+      pC[qC] = XX >>> 0 & 4294967295
     }
     new Uint8Array([9, 240]), new Uint8Array([70, 1]);
-    const vc = new Uint32Array(256);
-    for (let Kc = 0; Kc < 256; Kc++) {
-      let JJ = Kc << 24;
-      for (let ZJ = 0; ZJ < 8; ZJ++) JJ = 2147483648 & JJ ? JJ << 1 ^ 79764919 : JJ << 1;
-      vc[Kc] = JJ >>> 0 & 4294967295
+    const BC = new Uint32Array(256);
+    for (let qC = 0; qC < 256; qC++) {
+      let XX = qC << 24;
+      for (let RX = 0; RX < 8; RX++) XX = 2147483648 & XX ? XX << 1 ^ 79764919 : XX << 1;
+      BC[qC] = XX >>> 0 & 4294967295
     }
-    const zc = JJ => {
-        let ZJ = 4294967295;
-        for (let cJ = 0; cJ < JJ.length; cJ++) {
-          const eJ = JJ[cJ];
-          ZJ = (ZJ << 8 ^ vc[ZJ >>> 24 ^ eJ]) >>> 0
+    const VC = XX => {
+        let RX = 4294967295;
+        for (let CX = 0; CX < XX.length; CX++) {
+          const fX = XX[CX];
+          RX = (RX << 8 ^ BC[RX >>> 24 ^ fX]) >>> 0
         }
-        return ZJ
+        return RX
       },
-      Qc = new Uint8Array(16);
+      MC = new Uint8Array(16);
     {
-      const JJ = (0, PJ.md)(Qc);
-      Qc[0] = 0, JJ.setUint16(1, 45069, !1), JJ.setUint16(3, 1, !1), Qc[5] = 193, Qc[6] = 0, Qc[7] = 0, JJ.setUint16(8, 1, !1), JJ.setUint16(10, 61440, !1), JJ.setUint32(12, zc(Qc.subarray(0, 12)), !1)
+      const XX = (0, oX.qd)(MC);
+      MC[0] = 0, XX.setUint16(1, 45069, !1), XX.setUint16(3, 1, !1), MC[5] = 193, MC[6] = 0, MC[7] = 0, XX.setUint16(8, 1, !1), XX.setUint16(10, 61440, !1), XX.setUint32(12, VC(MC.subarray(0, 12)), !1)
     }
-    var Vc;
-    cJ(41595);
-    ! function(JJ) {
-      JJ[JJ.PCM = 1] = "PCM", JJ[JJ.IEEE_FLOAT = 3] = "IEEE_FLOAT", JJ[JJ.ALAW = 6] = "ALAW", JJ[JJ.MULAW = 7] = "MULAW", JJ[JJ.EXTENSIBLE = 65534] = "EXTENSIBLE"
-    }(Vc || (Vc = {}));
-    cJ(41604), cJ(41617), cJ(41511);
-    class Gc {
+    var UC;
+    CX(41603);
+    ! function(XX) {
+      XX[XX.PCM = 1] = "PCM", XX[XX.IEEE_FLOAT = 3] = "IEEE_FLOAT", XX[XX.ALAW = 6] = "ALAW", XX[XX.MULAW = 7] = "MULAW", XX[XX.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(UC || (UC = {}));
+    CX(41606), CX(41615), CX(41513);
+    class FC {
       get supportsVideoRotationMetadata() {
         return this.supportsVideoTransformationMetadata
       }
       getSupportedVideoCodecs() {
-        return this.getSupportedCodecs().filter((JJ => sJ.t.includes(JJ)))
+        return this.getSupportedCodecs().filter((XX => aX.r.includes(XX)))
       }
       getSupportedAudioCodecs() {
-        return this.getSupportedCodecs().filter((JJ => sJ.c.includes(JJ)))
+        return this.getSupportedCodecs().filter((XX => aX.d.includes(XX)))
       }
       getSupportedSubtitleCodecs() {
-        return this.getSupportedCodecs().filter((JJ => sJ.r.includes(JJ)))
+        return this.getSupportedCodecs().filter((XX => aX.q.includes(XX)))
       }
-      _codecUnsupportedHint(JJ) {
+      _codecUnsupportedHint(XX) {
         return ""
       }
       _isFragmentedIsobmff() {
         return !1
       }
     }
-    class kc extends Gc {
+    class xC extends FC {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (void 0 !== JJ.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(JJ.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
-        if (void 0 !== JJ.minimumFragmentDuration && (!(0, PJ.Rb)(JJ.minimumFragmentDuration) || JJ.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
-        if (void 0 !== JJ.onFtyp && "function" !== typeof JJ.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
-        if (void 0 !== JJ.onMoov && "function" !== typeof JJ.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
-        if (void 0 !== JJ.onMdat && "function" !== typeof JJ.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
-        if (void 0 !== JJ.onMoof && "function" !== typeof JJ.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
-        if (void 0 !== JJ.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(JJ.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
-        super(), this._options = JJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (void 0 !== XX.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(XX.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== XX.minimumFragmentDuration && (!(0, oX.Nb)(XX.minimumFragmentDuration) || XX.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== XX.onFtyp && "function" !== typeof XX.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== XX.onMoov && "function" !== typeof XX.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== XX.onMdat && "function" !== typeof XX.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== XX.onMoof && "function" !== typeof XX.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== XX.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(XX.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = XX
       }
       getSupportedTrackCounts() {
-        const JJ = 2 ** 32 - 1;
+        const XX = 2 ** 32 - 1;
         return {
           video: {
             min: 0,
-            max: JJ
+            max: XX
           },
           audio: {
             min: 0,
-            max: JJ
+            max: XX
           },
           subtitle: {
             min: 0,
-            max: JJ
+            max: XX
           },
           total: {
             min: 0,
-            max: JJ
+            max: XX
           }
         }
       }
@@ -6183,16 +6183,16 @@ export const modules = {
       get negativeTimestampSupport() {
         return "full"
       }
-      _createMuxer(JJ) {
-        return new Cc(JJ, this)
+      _createMuxer(XX) {
+        return new GC(XX, this)
       }
       _isFragmentedIsobmff() {
         return "fragmented" === this._options.fastStart
       }
     }
-    class dc extends kc {
-      constructor(JJ) {
-        super(JJ)
+    class yC extends xC {
+      constructor(XX) {
+        super(XX)
       }
       get _name() {
         return "MP4"
@@ -6204,15 +6204,15 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...sJ.t, ...sJ.h, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...sJ.r]
+        return [...aX.r, ...aX.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aX.q]
       }
-      _codecUnsupportedHint(JJ) {
-        return (new Yc).getSupportedCodecs().includes(JJ) ? " Switching to MOV will grant support for this codec." : ""
+      _codecUnsupportedHint(XX) {
+        return (new mC).getSupportedCodecs().includes(XX) ? " Switching to MOV will grant support for this codec." : ""
       }
     }
-    class Mc extends kc {
-      constructor(JJ) {
-        super(JJ)
+    class kC extends xC {
+      constructor(XX) {
+        super(XX)
       }
       get _name() {
         return "CMAF"
@@ -6224,12 +6224,12 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...sJ.t, ...sJ.h, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...sJ.r]
+        return [...aX.r, ...aX.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aX.q]
       }
     }
-    class Yc extends kc {
-      constructor(JJ) {
-        super(JJ)
+    class mC extends xC {
+      constructor(XX) {
+        super(XX)
       }
       get _name() {
         return "MOV"
@@ -6241,47 +6241,47 @@ export const modules = {
         return "video/quicktime"
       }
       getSupportedCodecs() {
-        return [...sJ.t, ...sJ.c]
+        return [...aX.r, ...aX.d]
       }
-      _codecUnsupportedHint(JJ) {
-        return (new dc).getSupportedCodecs().includes(JJ) ? " Switching to MP4 will grant support for this codec." : ""
+      _codecUnsupportedHint(XX) {
+        return (new yC).getSupportedCodecs().includes(XX) ? " Switching to MP4 will grant support for this codec." : ""
       }
     }
-    class uc extends Gc {
+    class vC extends FC {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (void 0 !== JJ.appendOnly && "boolean" !== typeof JJ.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
-        if (void 0 !== JJ.minimumClusterDuration && (!(0, PJ.Rb)(JJ.minimumClusterDuration) || JJ.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
-        if (void 0 !== JJ.onEbmlHeader && "function" !== typeof JJ.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
-        if (void 0 !== JJ.onSegmentHeader && "function" !== typeof JJ.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
-        if (void 0 !== JJ.onCluster && "function" !== typeof JJ.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
-        super(), this._options = JJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (void 0 !== XX.appendOnly && "boolean" !== typeof XX.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== XX.minimumClusterDuration && (!(0, oX.Nb)(XX.minimumClusterDuration) || XX.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== XX.onEbmlHeader && "function" !== typeof XX.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== XX.onSegmentHeader && "function" !== typeof XX.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== XX.onCluster && "function" !== typeof XX.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = XX
       }
-      _createMuxer(JJ) {
-        return new Hc(JJ, this)
+      _createMuxer(XX) {
+        return new JC(XX, this)
       }
       get _name() {
         return "Matroska"
       }
       getSupportedTrackCounts() {
-        const JJ = 127;
+        const XX = 127;
         return {
           video: {
             min: 0,
-            max: JJ
+            max: XX
           },
           audio: {
             min: 0,
-            max: JJ
+            max: XX
           },
           subtitle: {
             min: 0,
-            max: JJ
+            max: XX
           },
           total: {
             min: 0,
-            max: JJ
+            max: XX
           }
         }
       }
@@ -6292,7 +6292,7 @@ export const modules = {
         return "video/x-matroska"
       }
       getSupportedCodecs() {
-        return [...sJ.t, ...sJ.h, ...sJ.o.filter((JJ => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(JJ))), ...sJ.r]
+        return [...aX.r, ...aX.f, ...aX.n.filter((XX => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(XX))), ...aX.q]
       }
       get supportsVideoTransformationMetadata() {
         return !1
@@ -6304,12 +6304,12 @@ export const modules = {
         return "prefer-non-negative"
       }
     }
-    class Oc extends uc {
-      constructor(JJ) {
-        super(JJ)
+    class KC extends vC {
+      constructor(XX) {
+        super(XX)
       }
       getSupportedCodecs() {
-        return [...sJ.t.filter((JJ => ["vp8", "vp9", "av1"].includes(JJ))), ...sJ.c.filter((JJ => ["opus", "vorbis"].includes(JJ))), ...sJ.r]
+        return [...aX.r.filter((XX => ["vp8", "vp9", "av1"].includes(XX))), ...aX.d.filter((XX => ["opus", "vorbis"].includes(XX))), ...aX.q]
       }
       get _name() {
         return "WebM"
@@ -6320,28 +6320,28 @@ export const modules = {
       get mimeType() {
         return "video/webm"
       }
-      _codecUnsupportedHint(JJ) {
-        return (new uc).getSupportedCodecs().includes(JJ) ? " Switching to MKV will grant support for this codec." : ""
+      _codecUnsupportedHint(XX) {
+        return (new vC).getSupportedCodecs().includes(XX) ? " Switching to MKV will grant support for this codec." : ""
       }
     }
   },
-  41511: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => jJ
+  41513: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => TX
     });
-    var eJ = cJ(41520),
-      sJ = cJ(41526),
-      nJ = cJ(41533),
-      WJ = cJ(41617),
-      PJ = cJ(41580),
-      xJ = cJ(41576),
-      FJ = cJ(41562),
-      iJ = cJ(41595),
-      hJ = cJ(41549);
-    const SJ = ["video", "audio", "subtitle"];
-    class RJ {
-      constructor(JJ, ZJ, cJ, eJ, sJ) {
-        this.id = JJ, this.output = ZJ, this.type = cJ, this.source = eJ, this.metadata = sJ
+    var fX = CX(41516),
+      aX = CX(41523),
+      nX = CX(41528),
+      AX = CX(41615),
+      oX = CX(41588),
+      iX = CX(41579),
+      LX = CX(41565),
+      cX = CX(41603),
+      dX = CX(41551);
+    const hX = ["video", "audio", "subtitle"];
+    class PX {
+      constructor(XX, RX, CX, fX, aX) {
+        this.id = XX, this.output = RX, this.type = CX, this.source = fX, this.metadata = aX
       }
       isVideoTrack() {
         return "video" === this.type
@@ -6352,95 +6352,95 @@ export const modules = {
       isSubtitleTrack() {
         return "subtitle" === this.type
       }
-      canBePairedWith(JJ) {
-        if (!(JJ instanceof RJ)) throw new TypeError("other must be an OutputTrack.");
-        if (this === JJ) return !1;
-        const ZJ = (0, eJ.jd)(this.metadata.group),
-          cJ = (0, eJ.jd)(JJ.metadata.group);
-        for (const eJ of ZJ) {
-          if (this.type !== JJ.type && cJ.some((JJ => eJ === JJ))) return !0;
-          if (cJ.some((JJ => eJ._pairedGroups.has(JJ)))) return !0
+      canBePairedWith(XX) {
+        if (!(XX instanceof PX)) throw new TypeError("other must be an OutputTrack.");
+        if (this === XX) return !1;
+        const RX = (0, fX.pd)(this.metadata.group),
+          CX = (0, fX.pd)(XX.metadata.group);
+        for (const fX of RX) {
+          if (this.type !== XX.type && CX.some((XX => fX === XX))) return !0;
+          if (CX.some((XX => fX._pairedGroups.has(XX)))) return !0
         }
         return !1
       }
     }
-    class CJ extends RJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        super(JJ, ZJ, "video", cJ, eJ)
+    class GX extends PX {
+      constructor(XX, RX, CX, fX) {
+        super(XX, RX, "video", CX, fX)
       }
     }
-    class tJ extends RJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        super(JJ, ZJ, "audio", cJ, eJ)
+    class NX extends PX {
+      constructor(XX, RX, CX, fX) {
+        super(XX, RX, "audio", CX, fX)
       }
     }
-    class gJ extends RJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        super(JJ, ZJ, "subtitle", cJ, eJ)
+    class eX extends PX {
+      constructor(XX, RX, CX, fX) {
+        super(XX, RX, "subtitle", CX, fX)
       }
     }
-    class pJ {
+    class bX {
       constructor() {
         this._pairedGroups = new Set
       }
-      pairWith(JJ) {
-        if (!(JJ instanceof pJ)) throw new TypeError("other must be an OutputTrackGroup.");
-        if (this === JJ) throw new TypeError("Cannot pair a group with itself.");
-        this._pairedGroups.add(JJ), JJ._pairedGroups.add(this)
+      pairWith(XX) {
+        if (!(XX instanceof bX)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === XX) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(XX), XX._pairedGroups.add(this)
       }
     }
-    const qJ = JJ => {
-      if (!JJ || "object" !== typeof JJ) throw new TypeError("metadata must be an object.");
-      if (void 0 !== JJ.languageCode && !(0, eJ.Jb)(JJ.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
-      if (void 0 !== JJ.name && "string" !== typeof JJ.name) throw new TypeError("metadata.name, when provided, must be a string.");
-      if (void 0 !== JJ.disposition && (0, sJ.s)(JJ.disposition), void 0 !== JJ.maximumPacketCount && (!Number.isInteger(JJ.maximumPacketCount) || JJ.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
-      if (void 0 !== JJ.bitrate && (!Number.isFinite(JJ.bitrate) || JJ.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
-      if (void 0 !== JJ.averageBitrate && (!Number.isFinite(JJ.averageBitrate) || JJ.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
-      if (void 0 !== JJ.group && !(JJ.group instanceof pJ) && (!Array.isArray(JJ.group) || JJ.group.some((JJ => !(JJ instanceof pJ))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    const QX = XX => {
+      if (!XX || "object" !== typeof XX) throw new TypeError("metadata must be an object.");
+      if (void 0 !== XX.languageCode && !(0, fX.Hb)(XX.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== XX.name && "string" !== typeof XX.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== XX.disposition && (0, aX.o)(XX.disposition), void 0 !== XX.maximumPacketCount && (!Number.isInteger(XX.maximumPacketCount) || XX.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== XX.bitrate && (!Number.isFinite(XX.bitrate) || XX.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== XX.averageBitrate && (!Number.isFinite(XX.averageBitrate) || XX.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== XX.group && !(XX.group instanceof bX) && (!Array.isArray(XX.group) || XX.group.some((XX => !(XX instanceof bX))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
     };
-    class jJ extends eJ.j {
+    class TX extends fX.h {
       get target() {
-        const JJ = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
-        if (this._rootTargetPromise) throw new TypeError(JJ);
-        const ZJ = this._getRootTarget();
-        if ((0, eJ.Vb)(ZJ)) throw new TypeError(JJ);
-        return ZJ
+        const XX = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(XX);
+        const RX = this._getRootTarget();
+        if ((0, fX.Sb)(RX)) throw new TypeError(XX);
+        return RX
       }
-      constructor(JJ) {
-        if (super(), this.state = "pending", this.defaultTrackGroup = new pJ, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new eJ.c, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (!(JJ.format instanceof nJ.i)) throw new TypeError("options.format must be an OutputFormat.");
-        if (!(JJ.target instanceof PJ.l || JJ.target instanceof PJ.h)) throw new TypeError("options.target must be a Target or a PathedTarget.");
-        if (JJ.target instanceof PJ.l && this._rememberTarget(JJ.target), void 0 !== JJ.initTarget && !(JJ.initTarget instanceof PJ.l) && "function" !== typeof JJ.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
-        if (void 0 !== JJ.onFinalize && "function" !== typeof JJ.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        this.format = JJ.format, this.mh = JJ.target, this._onFinalize = JJ.onFinalize ?? null, this._initTarget = JJ.initTarget ?? null, this._initTarget instanceof PJ.l && this._rememberTarget(this._initTarget), this._muxer = JJ.format._createMuxer(this)
+      constructor(XX) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new bX, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new fX.c, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (!(XX.format instanceof nX.j)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(XX.target instanceof oX.m || XX.target instanceof oX.l)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (XX.target instanceof oX.m && this._rememberTarget(XX.target), void 0 !== XX.initTarget && !(XX.initTarget instanceof oX.m) && "function" !== typeof XX.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== XX.onFinalize && "function" !== typeof XX.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = XX.format, this.wd = XX.target, this._onFinalize = XX.onFinalize ?? null, this._initTarget = XX.initTarget ?? null, this._initTarget instanceof oX.m && this._rememberTarget(this._initTarget), this._muxer = XX.format._createMuxer(this)
       }
-      _getTargetValidated(JJ) {
-        (0, eJ.L)(this.mh instanceof PJ.h);
-        const ZJ = this.mh.getTarget(JJ),
-          cJ = JJ => {
-            if (!(JJ instanceof PJ.l)) throw new TypeError("getTarget must return a Target.");
-            return JJ
+      _getTargetValidated(XX) {
+        (0, fX.M)(this.wd instanceof oX.l);
+        const RX = this.wd.getTarget(XX),
+          CX = XX => {
+            if (!(XX instanceof oX.m)) throw new TypeError("getTarget must return a Target.");
+            return XX
           };
-        return (0, eJ.Vb)(ZJ) ? ZJ.then(cJ) : cJ(ZJ)
+        return (0, fX.Sb)(RX) ? RX.then(CX) : CX(RX)
       }
-      async _getTarget(JJ) {
-        (0, eJ.L)(this.mh instanceof PJ.h);
-        const ZJ = await this._getTargetValidated(JJ);
+      async _getTarget(XX) {
+        (0, fX.M)(this.wd instanceof oX.l);
+        const RX = await this._getTargetValidated(XX);
         return this._emit("target", {
-          target: ZJ,
-          request: JJ,
-          isRoot: JJ.isRoot
-        }), "canceled" === this.state ? await ZJ._close() : this._rememberTarget(ZJ), ZJ
+          target: RX,
+          request: XX,
+          isRoot: XX.isRoot
+        }), "canceled" === this.state ? await RX._close() : this._rememberTarget(RX), RX
       }
-      _rememberTarget(JJ) {
-        this._unfinalizedTargets.add(JJ), JJ.on("finalized", (() => this._unfinalizedTargets.delete(JJ)), {
+      _rememberTarget(XX) {
+        this._unfinalizedTargets.add(XX), XX.on("finalized", (() => this._unfinalizedTargets.delete(XX)), {
           once: !0
         })
       }
       async _getInitTarget() {
-        if ((0, eJ.L)(null !== this._initTarget), this._initTarget instanceof PJ.l) return this._initTarget;
-        const JJ = await this._initTarget();
-        return "canceled" === this.state ? await JJ._close() : this._rememberTarget(JJ), JJ
+        if ((0, fX.M)(null !== this._initTarget), this._initTarget instanceof oX.m) return this._initTarget;
+        const XX = await this._initTarget();
+        return "canceled" === this.state ? await XX._close() : this._rememberTarget(XX), XX
       }
       _hasInitTarget() {
         return null !== this._initTarget
@@ -6448,129 +6448,129 @@ export const modules = {
       _getRootTarget() {
         if (this._rootTarget) return this._rootTarget;
         if (this._rootTargetPromise) return this._rootTargetPromise;
-        if (this.mh instanceof PJ.l) return this._emit("target", {
-          target: this.mh,
+        if (this.wd instanceof oX.m) return this._emit("target", {
+          target: this.wd,
           request: null,
           isRoot: !0
-        }), this._rootTarget = this.mh, this.mh;
-        const JJ = {
-            path: this.mh.rootPath,
+        }), this._rootTarget = this.wd, this.wd;
+        const XX = {
+            path: this.wd.rootPath,
             isRoot: !0,
             mimeType: this.format.mimeType
           },
-          ZJ = this._getTargetValidated(JJ),
-          cJ = ZJ => ("canceled" === this.state ? ZJ._close() : this._rememberTarget(ZJ), this._emit("target", {
-            target: ZJ,
-            request: JJ,
+          RX = this._getTargetValidated(XX),
+          CX = RX => ("canceled" === this.state ? RX._close() : this._rememberTarget(RX), this._emit("target", {
+            target: RX,
+            request: XX,
             isRoot: !0
-          }), this._rootTarget = ZJ, ZJ);
-        return (0, eJ.Vb)(ZJ) ? this._rootTargetPromise = ZJ.then(cJ) : cJ(ZJ)
+          }), this._rootTarget = RX, RX);
+        return (0, fX.Sb)(RX) ? this._rootTargetPromise = RX.then(CX) : CX(RX)
       }
-      _getRootWriter(JJ) {
+      _getRootWriter(XX) {
         return this._rootWriterPromise ??= (async () => {
-          const ZJ = await this._getRootTarget(),
-            cJ = new xJ.b(ZJ, "boolean" === typeof JJ ? JJ : JJ(ZJ));
-          return cJ.start(), cJ
+          const RX = await this._getRootTarget(),
+            CX = new iX.b(RX, "boolean" === typeof XX ? XX : XX(RX));
+          return CX.start(), CX
         })()
       }
-      addVideoTrack(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(JJ instanceof WJ.p)) throw new TypeError("source must be a VideoSource.");
-        if (qJ(ZJ), void 0 !== ZJ.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError(`Invalid video rotation: ${ZJ.rotation}. Has to be 0, 90, 180 or 270.`);
-        if (void 0 !== ZJ.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
-        if (void 0 !== ZJ.transformationMatrix && (!Array.isArray(ZJ.transformationMatrix) || 9 !== ZJ.transformationMatrix.length || !ZJ.transformationMatrix.every((JJ => Number.isFinite(JJ))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
-        if (void 0 !== ZJ.frameRate && (!Number.isFinite(ZJ.frameRate) || ZJ.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${ZJ.frameRate}. Must be a positive number.`);
-        if (void 0 !== ZJ.hasOnlyKeyPackets && "boolean" !== typeof ZJ.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
-        if (void 0 !== ZJ.canBeTransparent && "boolean" !== typeof ZJ.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
-        if (void 0 !== ZJ.decoderConfig && (0, hJ.db)({
-            decoderConfig: ZJ.decoderConfig
-          }, JJ._codec), void 0 !== ZJ.primingPacket) {
-          if (!(ZJ.primingPacket instanceof iJ.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === ZJ.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addVideoTrack(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(XX instanceof AX.m)) throw new TypeError("source must be a VideoSource.");
+        if (QX(RX), void 0 !== RX.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError(`Invalid video rotation: ${RX.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== RX.flip && "boolean" !== typeof RX.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== RX.transformationMatrix && (!Array.isArray(RX.transformationMatrix) || 9 !== RX.transformationMatrix.length || !RX.transformationMatrix.every((XX => Number.isFinite(XX))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== RX.frameRate && (!Number.isFinite(RX.frameRate) || RX.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${RX.frameRate}. Must be a positive number.`);
+        if (void 0 !== RX.hasOnlyKeyPackets && "boolean" !== typeof RX.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== RX.canBeTransparent && "boolean" !== typeof RX.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== RX.decoderConfig && (0, dX.Y)({
+            decoderConfig: RX.decoderConfig
+          }, XX._codec), void 0 !== RX.primingPacket) {
+          if (!(RX.primingPacket instanceof cX.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === RX.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const cJ = {
-          ...ZJ
+        const CX = {
+          ...RX
         };
-        return cJ.group ??= this.defaultTrackGroup, this._addTrack(new CJ(this.tracks.length + 1, this, JJ, cJ))
+        return CX.group ??= this.defaultTrackGroup, this._addTrack(new GX(this.tracks.length + 1, this, XX, CX))
       }
-      addAudioTrack(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(JJ instanceof WJ.e)) throw new TypeError("source must be an AudioSource.");
-        if (qJ(ZJ), void 0 !== ZJ.decoderConfig && (0, hJ.Z)({
-            decoderConfig: ZJ.decoderConfig
-          }, JJ._codec), void 0 !== ZJ.primingPacket) {
-          if (!(ZJ.primingPacket instanceof iJ.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === ZJ.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addAudioTrack(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(XX instanceof AX.d)) throw new TypeError("source must be an AudioSource.");
+        if (QX(RX), void 0 !== RX.decoderConfig && (0, dX.Q)({
+            decoderConfig: RX.decoderConfig
+          }, XX._codec), void 0 !== RX.primingPacket) {
+          if (!(RX.primingPacket instanceof cX.e)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === RX.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const cJ = {
-          ...ZJ
+        const CX = {
+          ...RX
         };
-        return cJ.group ??= this.defaultTrackGroup, this._addTrack(new tJ(this.tracks.length + 1, this, JJ, cJ))
+        return CX.group ??= this.defaultTrackGroup, this._addTrack(new NX(this.tracks.length + 1, this, XX, CX))
       }
-      addSubtitleTrack(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(JJ instanceof WJ.l)) throw new TypeError("source must be a SubtitleSource.");
-        qJ(ZJ);
-        const cJ = {
-          ...ZJ
+      addSubtitleTrack(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(XX instanceof AX.j)) throw new TypeError("source must be a SubtitleSource.");
+        QX(RX);
+        const CX = {
+          ...RX
         };
-        return cJ.group ??= this.defaultTrackGroup, this._addTrack(new gJ(this.tracks.length + 1, this, JJ, cJ))
+        return CX.group ??= this.defaultTrackGroup, this._addTrack(new eX(this.tracks.length + 1, this, XX, CX))
       }
-      setMetadataTags(JJ) {
-        if ((0, sJ.p)(JJ), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
-        this._metadataTags = JJ
+      setMetadataTags(XX) {
+        if ((0, aX.n)(XX), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = XX
       }
-      _addTrack(JJ) {
+      _addTrack(XX) {
         if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
-        if (JJ.source._connectedTrack) throw new Error("Source is already used for a track.");
-        const ZJ = this.format.getSupportedTrackCounts(),
-          cJ = this.tracks.reduce(((ZJ, cJ) => ZJ + (cJ.type === JJ.type ? 1 : 0)), 0),
-          eJ = ZJ[JJ.type].max;
-        if (cJ === eJ) throw new Error(0 === eJ ? `${this.format._name} does not support ${JJ.type} tracks.` : `${this.format._name} does not support more than ${eJ} ${JJ.type} track` + (1 === eJ ? "" : "s") + ".");
-        const sJ = ZJ.total.max;
-        if (this.tracks.length === sJ) throw new Error(`${this.format._name} does not support more than ${sJ} tracks` + (1 === sJ ? "" : "s") + " in total.");
-        if (JJ.isVideoTrack()) {
-          const ZJ = this.format.getSupportedVideoCodecs();
-          if (0 === ZJ.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(JJ.source._codec));
-          if (!ZJ.includes(JJ.source._codec)) throw new Error(`Codec '${JJ.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${ZJ.map((JJ=>`'${JJ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(JJ.source._codec))
-        } else if (JJ.isAudioTrack()) {
-          const ZJ = this.format.getSupportedAudioCodecs();
-          if (0 === ZJ.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(JJ.source._codec));
-          if (!ZJ.includes(JJ.source._codec)) throw new Error(`Codec '${JJ.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${ZJ.map((JJ=>`'${JJ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(JJ.source._codec))
-        } else if (JJ.isSubtitleTrack()) {
-          const ZJ = this.format.getSupportedSubtitleCodecs();
-          if (0 === ZJ.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(JJ.source._codec));
-          if (!ZJ.includes(JJ.source._codec)) throw new Error(`Codec '${JJ.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${ZJ.map((JJ=>`'${JJ}'`)).join(", ")}.` + this.format._codecUnsupportedHint(JJ.source._codec))
+        if (XX.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const RX = this.format.getSupportedTrackCounts(),
+          CX = this.tracks.reduce(((RX, CX) => RX + (CX.type === XX.type ? 1 : 0)), 0),
+          fX = RX[XX.type].max;
+        if (CX === fX) throw new Error(0 === fX ? `${this.format._name} does not support ${XX.type} tracks.` : `${this.format._name} does not support more than ${fX} ${XX.type} track` + (1 === fX ? "" : "s") + ".");
+        const aX = RX.total.max;
+        if (this.tracks.length === aX) throw new Error(`${this.format._name} does not support more than ${aX} tracks` + (1 === aX ? "" : "s") + " in total.");
+        if (XX.isVideoTrack()) {
+          const RX = this.format.getSupportedVideoCodecs();
+          if (0 === RX.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(XX.source._codec));
+          if (!RX.includes(XX.source._codec)) throw new Error(`Codec '${XX.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${RX.map((XX=>`'${XX}'`)).join(", ")}.` + this.format._codecUnsupportedHint(XX.source._codec))
+        } else if (XX.isAudioTrack()) {
+          const RX = this.format.getSupportedAudioCodecs();
+          if (0 === RX.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(XX.source._codec));
+          if (!RX.includes(XX.source._codec)) throw new Error(`Codec '${XX.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${RX.map((XX=>`'${XX}'`)).join(", ")}.` + this.format._codecUnsupportedHint(XX.source._codec))
+        } else if (XX.isSubtitleTrack()) {
+          const RX = this.format.getSupportedSubtitleCodecs();
+          if (0 === RX.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(XX.source._codec));
+          if (!RX.includes(XX.source._codec)) throw new Error(`Codec '${XX.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${RX.map((XX=>`'${XX}'`)).join(", ")}.` + this.format._codecUnsupportedHint(XX.source._codec))
         }
-        return this.tracks.push(JJ), JJ.source._connectedTrack = JJ, JJ
+        return this.tracks.push(XX), XX.source._connectedTrack = XX, XX
       }
       hasEnoughTracks() {
-        const JJ = this.format.getSupportedTrackCounts();
-        for (const cJ of SJ) {
-          if (this.tracks.reduce(((JJ, ZJ) => JJ + (ZJ.type === cJ ? 1 : 0)), 0) < JJ[cJ].min) return !1
+        const XX = this.format.getSupportedTrackCounts();
+        for (const CX of hX) {
+          if (this.tracks.reduce(((XX, RX) => XX + (RX.type === CX ? 1 : 0)), 0) < XX[CX].min) return !1
         }
-        const ZJ = JJ.total.min;
-        return !(this.tracks.length < ZJ)
+        const RX = XX.total.min;
+        return !(this.tracks.length < RX)
       }
       async start() {
-        const JJ = this.format.getSupportedTrackCounts();
-        for (const cJ of SJ) {
-          const ZJ = this.tracks.reduce(((JJ, ZJ) => JJ + (ZJ.type === cJ ? 1 : 0)), 0),
-            eJ = JJ[cJ].min;
-          if (ZJ < eJ) throw new Error(eJ === JJ[cJ].max ? `${this.format._name} requires exactly ${eJ} ${cJ} track${1===eJ?"":"s"}.` : `${this.format._name} requires at least ${eJ} ${cJ} track${1===eJ?"":"s"}.`)
+        const XX = this.format.getSupportedTrackCounts();
+        for (const CX of hX) {
+          const RX = this.tracks.reduce(((XX, RX) => XX + (RX.type === CX ? 1 : 0)), 0),
+            fX = XX[CX].min;
+          if (RX < fX) throw new Error(fX === XX[CX].max ? `${this.format._name} requires exactly ${fX} ${CX} track${1===fX?"":"s"}.` : `${this.format._name} requires at least ${fX} ${CX} track${1===fX?"":"s"}.`)
         }
-        const ZJ = JJ.total.min;
-        if (this.tracks.length < ZJ) throw new Error(ZJ === JJ.total.max ? `${this.format._name} requires exactly ${ZJ} track` + (1 === ZJ ? "" : "s") + "." : `${this.format._name} requires at least ${ZJ} track` + (1 === ZJ ? "" : "s") + ".");
+        const RX = XX.total.min;
+        if (this.tracks.length < RX) throw new Error(RX === XX.total.max ? `${this.format._name} requires exactly ${RX} track` + (1 === RX ? "" : "s") + "." : `${this.format._name} requires at least ${RX} track` + (1 === RX ? "" : "s") + ".");
         if ("canceled" === this.state) throw new Error("Output has been canceled.");
-        return this._startPromise ? (FJ.e._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+        return this._startPromise ? (LX.c._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
           this.state = "started";
-          const JJ = this._mutex.acquire();
+          const XX = this._mutex.acquire();
           try {
             await this._muxer.start();
-            const JJ = this.tracks.map((JJ => JJ.source._start()));
-            await Promise.all(JJ)
+            const XX = this.tracks.map((XX => XX.source._start()));
+            await Promise.all(XX)
           } finally {
-            (await JJ)()
+            (await XX)()
           }
         })()
       }
@@ -6580,69 +6580,69 @@ export const modules = {
       async cancel() {
         return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
           this.state = "canceled";
-          const JJ = await this._mutex.acquire();
+          const XX = await this._mutex.acquire();
           try {
-            const JJ = this.tracks.map((JJ => JJ.source._flushOrWaitForOngoingClose(!0)));
-            await Promise.all(JJ), await Promise.all([...this._unfinalizedTargets].map((JJ => JJ._close()))), this._unfinalizedTargets.clear()
+            const XX = this.tracks.map((XX => XX.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(XX), await Promise.all([...this._unfinalizedTargets].map((XX => XX._close()))), this._unfinalizedTargets.clear()
           } finally {
-            JJ()
+            XX()
           }
-        })() : void("finalized" === this.state && FJ.e._warn("Output has already been finalized."))
+        })() : void("finalized" === this.state && LX.c._warn("Output has already been finalized."))
       }
       async finalize() {
         if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
         if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
-        return this._finalizePromise ? (FJ.e._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+        return this._finalizePromise ? (LX.c._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
           this.state = "finalizing";
-          const JJ = await this._mutex.acquire();
+          const XX = await this._mutex.acquire();
           try {
-            const JJ = this.tracks.map((JJ => JJ.source._flushOrWaitForOngoingClose(!1)));
-            if (await Promise.all(JJ), await this._muxer.finalize(), this._rootWriterPromise) {
-              const JJ = await this._rootWriterPromise;
-              JJ.finalized || (await JJ.flush(), await JJ.finalize())
+            const XX = this.tracks.map((XX => XX.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(XX), await this._muxer.finalize(), this._rootWriterPromise) {
+              const XX = await this._rootWriterPromise;
+              XX.finalized || (await XX.flush(), await XX.finalize())
             }
             this._onFinalize && await this._onFinalize(), this.state = "finalized"
-          } catch (ZJ) {
-            throw this.state = "canceled", ZJ
+          } catch (RX) {
+            throw this.state = "canceled", RX
           } finally {
-            await Promise.all([...this._unfinalizedTargets].map((JJ => JJ._close().catch((() => {}))))), this._unfinalizedTargets.clear(), JJ()
+            await Promise.all([...this._unfinalizedTargets].map((XX => XX._close().catch((() => {}))))), this._unfinalizedTargets.clear(), XX()
           }
         })()
       }
     }
   },
-  41595: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ,
-      f: () => sJ
+  41603: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      h: () => aX
     });
-    var eJ = cJ(41520);
-    const sJ = new Uint8Array(0);
-    class nJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        let nJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          WJ = arguments.length > 5 ? arguments[5] : void 0,
-          PJ = arguments.length > 6 ? arguments[6] : void 0;
-        if (this.data = JJ, this.type = ZJ, this.timestamp = cJ, this.duration = eJ, this.sequenceNumber = nJ, JJ === sJ && void 0 === WJ) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
-        if (void 0 === WJ && (WJ = JJ.byteLength), !(JJ instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("key" !== ZJ && "delta" !== ZJ) throw new TypeError('type must be either "key" or "delta".');
-        if (!Number.isFinite(cJ)) throw new TypeError("timestamp must be a number.");
-        if (!Number.isFinite(eJ) || eJ < 0) throw new TypeError("duration must be a non-negative number.");
-        if (!Number.isFinite(nJ)) throw new TypeError("sequenceNumber must be a number.");
-        if (!Number.isInteger(WJ) || WJ < 0) throw new TypeError("byteLength must be a non-negative integer.");
-        if (void 0 !== PJ && ("object" !== typeof PJ || !PJ)) throw new TypeError("sideData, when provided, must be an object.");
-        if (void 0 !== PJ?.alpha && !(PJ.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
-        if (void 0 !== PJ?.alphaByteLength && (!Number.isInteger(PJ.alphaByteLength) || PJ.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
-        this.byteLength = WJ, this.sideData = PJ ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+    var fX = CX(41516);
+    const aX = new Uint8Array(0);
+    class nX {
+      constructor(XX, RX, CX, fX) {
+        let nX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          AX = arguments.length > 5 ? arguments[5] : void 0,
+          oX = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = XX, this.type = RX, this.timestamp = CX, this.duration = fX, this.sequenceNumber = nX, XX === aX && void 0 === AX) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === AX && (AX = XX.byteLength), !(XX instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== RX && "delta" !== RX) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(CX)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(fX) || fX < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(nX)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(AX) || AX < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== oX && ("object" !== typeof oX || !oX)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== oX?.alpha && !(oX.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== oX?.alphaByteLength && (!Number.isInteger(oX.alphaByteLength) || oX.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = AX, this.sideData = oX ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
       }
       get isMetadataOnly() {
-        return this.data === sJ
+        return this.data === aX
       }
       get microsecondTimestamp() {
-        return Math.trunc(eJ.u * this.timestamp)
+        return Math.trunc(fX.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(eJ.u * this.duration)
+        return Math.trunc(fX.u * this.duration)
       }
       toEncodedVideoChunk() {
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
@@ -6655,13 +6655,13 @@ export const modules = {
         })
       }
       alphaToEncodedVideoChunk() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
         if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
         if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
         return new EncodedVideoChunk({
           data: this.sideData.alpha,
-          type: JJ,
+          type: XX,
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration
         })
@@ -6676,104 +6676,104 @@ export const modules = {
           duration: this.microsecondDuration
         })
       }
-      static fromEncodedChunk(JJ, ZJ) {
-        if (!(JJ instanceof EncodedVideoChunk || JJ instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
-        const cJ = new Uint8Array(JJ.byteLength);
-        return JJ.copyTo(cJ), new nJ(cJ, JJ.type, JJ.timestamp / 1e6, (JJ.duration ?? 0) / 1e6, void 0, void 0, ZJ)
+      static fromEncodedChunk(XX, RX) {
+        if (!(XX instanceof EncodedVideoChunk || XX instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const CX = new Uint8Array(XX.byteLength);
+        return XX.copyTo(CX), new nX(CX, XX.type, XX.timestamp / 1e6, (XX.duration ?? 0) / 1e6, void 0, void 0, RX)
       }
-      clone(JJ) {
-        if (void 0 !== JJ && ("object" !== typeof JJ || null === JJ)) throw new TypeError("options, when provided, must be an object.");
-        if (void 0 !== JJ?.data && !(JJ.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
-        if (void 0 !== JJ?.type && "key" !== JJ.type && "delta" !== JJ.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
-        if (void 0 !== JJ?.timestamp && !Number.isFinite(JJ.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
-        if (void 0 !== JJ?.duration && !Number.isFinite(JJ.duration)) throw new TypeError("options.duration, when provided, must be a number.");
-        if (void 0 !== JJ?.sequenceNumber && !Number.isFinite(JJ.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
-        if (void 0 !== JJ?.sideData && ("object" !== typeof JJ.sideData || null === JJ.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
-        return new nJ(JJ?.data ?? this.data, JJ?.type ?? this.type, JJ?.timestamp ?? this.timestamp, JJ?.duration ?? this.duration, JJ?.sequenceNumber ?? this.sequenceNumber, this.byteLength, JJ?.sideData ?? this.sideData)
+      clone(XX) {
+        if (void 0 !== XX && ("object" !== typeof XX || null === XX)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== XX?.data && !(XX.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== XX?.type && "key" !== XX.type && "delta" !== XX.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== XX?.timestamp && !Number.isFinite(XX.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== XX?.duration && !Number.isFinite(XX.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== XX?.sequenceNumber && !Number.isFinite(XX.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== XX?.sideData && ("object" !== typeof XX.sideData || null === XX.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new nX(XX?.data ?? this.data, XX?.type ?? this.type, XX?.timestamp ?? this.timestamp, XX?.duration ?? this.duration, XX?.sequenceNumber ?? this.sequenceNumber, this.byteLength, XX?.sideData ?? this.sideData)
       }
     }
   },
-  41610: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => VJ,
-      d: () => RJ,
-      f: () => KJ,
-      j: () => uJ,
-      m: () => wJ
+  41610: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => UX,
+      e: () => PX,
+      i: () => qX,
+      j: () => vX,
+      l: () => jX
     });
-    var eJ = cJ(41520),
-      sJ = cJ(41562),
-      nJ = function(JJ, ZJ, cJ) {
-        if (null !== ZJ && void 0 !== ZJ) {
-          if ("object" !== typeof ZJ && "function" !== typeof ZJ) throw new TypeError("Object expected.");
-          var eJ, sJ;
-          if (cJ) {
+    var fX = CX(41516),
+      aX = CX(41565),
+      nX = function(XX, RX, CX) {
+        if (null !== RX && void 0 !== RX) {
+          if ("object" !== typeof RX && "function" !== typeof RX) throw new TypeError("Object expected.");
+          var fX, aX;
+          if (CX) {
             if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-            eJ = ZJ[Symbol.asyncDispose]
+            fX = RX[Symbol.asyncDispose]
           }
-          if (void 0 === eJ) {
+          if (void 0 === fX) {
             if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-            eJ = ZJ[Symbol.dispose], cJ && (sJ = eJ)
+            fX = RX[Symbol.dispose], CX && (aX = fX)
           }
-          if ("function" !== typeof eJ) throw new TypeError("Object not disposable.");
-          sJ && (eJ = function() {
+          if ("function" !== typeof fX) throw new TypeError("Object not disposable.");
+          aX && (fX = function() {
             try {
-              sJ.call(this)
-            } catch (JJ) {
-              return Promise.reject(JJ)
+              aX.call(this)
+            } catch (XX) {
+              return Promise.reject(XX)
             }
-          }), JJ.stack.push({
-            value: ZJ,
-            dispose: eJ,
-            async: cJ
+          }), XX.stack.push({
+            value: RX,
+            dispose: fX,
+            async: CX
           })
-        } else cJ && JJ.stack.push({
+        } else CX && XX.stack.push({
           async: !0
         });
-        return ZJ
+        return RX
       },
-      WJ = function(JJ) {
-        return function(ZJ) {
-          function cJ(cJ) {
-            ZJ.error = ZJ.hasError ? new JJ(cJ, ZJ.error, "An error was suppressed during disposal.") : cJ, ZJ.hasError = !0
+      AX = function(XX) {
+        return function(RX) {
+          function CX(CX) {
+            RX.error = RX.hasError ? new XX(CX, RX.error, "An error was suppressed during disposal.") : CX, RX.hasError = !0
           }
-          var eJ, sJ = 0;
-          return function JJ() {
-            for (; eJ = ZJ.stack.pop();) try {
-              if (!eJ.async && 1 === sJ) return sJ = 0, ZJ.stack.push(eJ), Promise.resolve().then(JJ);
-              if (eJ.dispose) {
-                var nJ = eJ.dispose.call(eJ.value);
-                if (eJ.async) return sJ |= 2, Promise.resolve(nJ).then(JJ, (function(ZJ) {
-                  return cJ(ZJ), JJ()
+          var fX, aX = 0;
+          return function XX() {
+            for (; fX = RX.stack.pop();) try {
+              if (!fX.async && 1 === aX) return aX = 0, RX.stack.push(fX), Promise.resolve().then(XX);
+              if (fX.dispose) {
+                var nX = fX.dispose.call(fX.value);
+                if (fX.async) return aX |= 2, Promise.resolve(nX).then(XX, (function(RX) {
+                  return CX(RX), XX()
                 }))
-              } else sJ |= 1
-            } catch (WJ) {
-              cJ(WJ)
+              } else aX |= 1
+            } catch (AX) {
+              CX(AX)
             }
-            if (1 === sJ) return ZJ.hasError ? Promise.reject(ZJ.error) : Promise.resolve();
-            if (ZJ.hasError) throw ZJ.error
+            if (1 === aX) return RX.hasError ? Promise.reject(RX.error) : Promise.resolve();
+            if (RX.hasError) throw RX.error
           }()
         }
-      }("function" === typeof SuppressedError ? SuppressedError : function(JJ, ZJ, cJ) {
-        var eJ = new Error(cJ);
-        return eJ.name = "SuppressedError", eJ.error = JJ, eJ.suppressed = ZJ, eJ
+      }("function" === typeof SuppressedError ? SuppressedError : function(XX, RX, CX) {
+        var fX = new Error(CX);
+        return fX.name = "SuppressedError", fX.error = XX, fX.suppressed = RX, fX
       });
-    (0, eJ.Cc)();
-    let PJ = -1 / 0,
-      xJ = -1 / 0,
-      FJ = null;
-    "undefined" !== typeof FinalizationRegistry && (FJ = new FinalizationRegistry((JJ => {
-      const ZJ = performance.now();
-      "video" === JJ.type ? (ZJ - PJ >= 1e3 && (sJ.e._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), PJ = ZJ), "undefined" !== typeof VideoFrame && JJ.data instanceof VideoFrame && JJ.data.close()) : (ZJ - xJ >= 1e3 && (sJ.e._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), xJ = ZJ), "undefined" !== typeof AudioData && JJ.data instanceof AudioData && JJ.data.close())
+    (0, fX.yc)();
+    let oX = -1 / 0,
+      iX = -1 / 0,
+      LX = null;
+    "undefined" !== typeof FinalizationRegistry && (LX = new FinalizationRegistry((XX => {
+      const RX = performance.now();
+      "video" === XX.type ? (RX - oX >= 1e3 && (aX.c._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), oX = RX), "undefined" !== typeof VideoFrame && XX.data instanceof VideoFrame && XX.data.close()) : (RX - iX >= 1e3 && (aX.c._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), iX = RX), "undefined" !== typeof AudioData && XX.data instanceof AudioData && XX.data.close())
     })));
-    class iJ {
+    class cX {
       constructor() {
         this._referenceCount = 0, this._lastAllocationBuffer = null
       }
     }
-    const hJ = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
-      SJ = new Set(hJ);
-    class RJ {
+    const dX = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      hX = new Set(dX);
+    class PX {
       get codedWidth() {
         return this.visibleRect.width
       }
@@ -6787,39 +6787,39 @@ export const modules = {
         return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
       }
       get microsecondTimestamp() {
-        return Math.trunc(eJ.u * this.timestamp)
+        return Math.trunc(fX.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(eJ.u * this.duration)
+        return Math.trunc(fX.u * this.duration)
       }
       get hasAlpha() {
         return this.format && this.format.includes("A")
       }
-      constructor(JJ, ZJ) {
-        if (this._closed = !1, JJ instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && JJ instanceof SharedArrayBuffer || ArrayBuffer.isView(JJ)) {
-          if (!ZJ || "object" !== typeof ZJ) throw new TypeError("init must be an object.");
-          if (void 0 === ZJ.format || !SJ.has(ZJ.format)) throw new TypeError("init.format must be one of: " + hJ.join(", "));
-          if (!Number.isInteger(ZJ.codedWidth) || ZJ.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
-          if (!Number.isInteger(ZJ.codedHeight) || ZJ.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
-          if (void 0 !== ZJ.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== ZJ.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(ZJ.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== ZJ.duration && (!Number.isFinite(ZJ.duration) || ZJ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== ZJ.layout) {
-            if (!Array.isArray(ZJ.layout)) throw new TypeError("init.layout, when provided, must be an array.");
-            for (const JJ of ZJ.layout) {
-              if (!JJ || "object" !== typeof JJ || Array.isArray(JJ)) throw new TypeError("Each entry in init.layout must be an object.");
-              if (!Number.isInteger(JJ.offset) || JJ.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-              if (!Number.isInteger(JJ.stride) || JJ.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      constructor(XX, RX) {
+        if (this._closed = !1, XX instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && XX instanceof SharedArrayBuffer || ArrayBuffer.isView(XX)) {
+          if (!RX || "object" !== typeof RX) throw new TypeError("init must be an object.");
+          if (void 0 === RX.format || !hX.has(RX.format)) throw new TypeError("init.format must be one of: " + dX.join(", "));
+          if (!Number.isInteger(RX.codedWidth) || RX.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(RX.codedHeight) || RX.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== RX.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RX.flip && "boolean" !== typeof RX.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RX.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RX.duration && (!Number.isFinite(RX.duration) || RX.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== RX.layout) {
+            if (!Array.isArray(RX.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const XX of RX.layout) {
+              if (!XX || "object" !== typeof XX || Array.isArray(XX)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(XX.offset) || XX.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(XX.stride) || XX.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
             }
           }
-          if (void 0 !== ZJ.visibleRect && (0, eJ.rd)(ZJ.visibleRect, "init.visibleRect"), void 0 !== ZJ.displayWidth && (!Number.isInteger(ZJ.displayWidth) || ZJ.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
-          if (void 0 !== ZJ.displayHeight && (!Number.isInteger(ZJ.displayHeight) || ZJ.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
-          if (void 0 !== ZJ.displayWidth !== (void 0 !== ZJ.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
-          this.format = ZJ.format, this.rotation = ZJ.rotation ?? 0, this.flip = ZJ.flip ?? !1, this.timestamp = ZJ.timestamp, this.duration = ZJ.duration ?? 0;
-          const cJ = ZJ.layout ?? AJ(ZJ.format, ZJ.codedWidth, ZJ.codedHeight);
-          let sJ = ZJ.colorSpace ?? null;
-          null === sJ && (sJ = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+          if (void 0 !== RX.visibleRect && (0, fX.zd)(RX.visibleRect, "init.visibleRect"), void 0 !== RX.displayWidth && (!Number.isInteger(RX.displayWidth) || RX.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== RX.displayHeight && (!Number.isInteger(RX.displayHeight) || RX.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== RX.displayWidth !== (void 0 !== RX.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = RX.format, this.rotation = RX.rotation ?? 0, this.flip = RX.flip ?? !1, this.timestamp = RX.timestamp, this.duration = RX.duration ?? 0;
+          const CX = RX.layout ?? zX(RX.format, RX.codedWidth, RX.codedHeight);
+          let aX = RX.colorSpace ?? null;
+          null === aX && (aX = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
             primaries: "bt709",
             transfer: "iec61966-2-1",
             matrix: "rgb",
@@ -6830,106 +6830,106 @@ export const modules = {
             matrix: "bt709",
             fullRange: !1
           }), this.visibleRect = {
-            left: ZJ.visibleRect?.left ?? 0,
-            top: ZJ.visibleRect?.top ?? 0,
-            width: ZJ.visibleRect?.width ?? ZJ.codedWidth,
-            height: ZJ.visibleRect?.height ?? ZJ.codedHeight
-          }, void 0 !== ZJ.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? ZJ.displayWidth : ZJ.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? ZJ.displayHeight : ZJ.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = ZJ._doNotCopy ? (0, eJ.nd)(JJ) : (0, eJ.nd)(JJ).slice(), this._layout = cJ, this.colorSpace = new qJ(sJ)
-        } else if ("undefined" !== typeof VideoFrame && JJ instanceof VideoFrame) {
-          if (void 0 !== ZJ?.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== ZJ?.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (void 0 !== ZJ?.timestamp && !Number.isFinite(ZJ?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
-          if (void 0 !== ZJ?.duration && (!Number.isFinite(ZJ.duration) || ZJ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          void 0 !== ZJ?.visibleRect && (0, eJ.rd)(ZJ.visibleRect, "init.visibleRect"), this._data = JJ, this._layout = null, this.format = JJ.format, this.visibleRect = {
-            left: JJ.visibleRect?.x ?? 0,
-            top: JJ.visibleRect?.y ?? 0,
-            width: JJ.visibleRect?.width ?? JJ.codedWidth,
-            height: JJ.visibleRect?.height ?? JJ.codedHeight
-          }, this.rotation = ZJ?.rotation ?? 0, this.flip = ZJ?.flip ?? !1, this.squarePixelWidth = JJ.displayWidth, this.squarePixelHeight = JJ.displayHeight, this.timestamp = ZJ?.timestamp ?? JJ.timestamp / 1e6, this.duration = ZJ?.duration ?? (JJ.duration ?? 0) / 1e6, this.colorSpace = new qJ(JJ.colorSpace)
-        } else if ("undefined" !== typeof HTMLImageElement && JJ instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && JJ instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && JJ instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && JJ instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && JJ instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && JJ instanceof OffscreenCanvas) {
-          if (!ZJ || "object" !== typeof ZJ) throw new TypeError("init must be an object.");
-          if (void 0 !== ZJ.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== ZJ.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(ZJ.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== ZJ.duration && (!Number.isFinite(ZJ.duration) || ZJ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== ZJ.visibleRect && (0, eJ.rd)(ZJ.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new RJ(new VideoFrame(JJ, {
-            timestamp: Math.trunc(ZJ.timestamp * eJ.u),
-            duration: Math.trunc((ZJ.duration ?? 0) * eJ.u) || void 0,
-            visibleRect: ZJ.visibleRect && {
-              x: ZJ.visibleRect.left,
-              y: ZJ.visibleRect.top,
-              width: ZJ.visibleRect.width,
-              height: ZJ.visibleRect.height
+            left: RX.visibleRect?.left ?? 0,
+            top: RX.visibleRect?.top ?? 0,
+            width: RX.visibleRect?.width ?? RX.codedWidth,
+            height: RX.visibleRect?.height ?? RX.codedHeight
+          }, void 0 !== RX.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? RX.displayWidth : RX.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? RX.displayHeight : RX.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = RX._doNotCopy ? (0, fX.sd)(XX) : (0, fX.sd)(XX).slice(), this._layout = CX, this.colorSpace = new QX(aX)
+        } else if ("undefined" !== typeof VideoFrame && XX instanceof VideoFrame) {
+          if (void 0 !== RX?.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RX?.flip && "boolean" !== typeof RX.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== RX?.timestamp && !Number.isFinite(RX?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== RX?.duration && (!Number.isFinite(RX.duration) || RX.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== RX?.visibleRect && (0, fX.zd)(RX.visibleRect, "init.visibleRect"), this._data = XX, this._layout = null, this.format = XX.format, this.visibleRect = {
+            left: XX.visibleRect?.x ?? 0,
+            top: XX.visibleRect?.y ?? 0,
+            width: XX.visibleRect?.width ?? XX.codedWidth,
+            height: XX.visibleRect?.height ?? XX.codedHeight
+          }, this.rotation = RX?.rotation ?? 0, this.flip = RX?.flip ?? !1, this.squarePixelWidth = XX.displayWidth, this.squarePixelHeight = XX.displayHeight, this.timestamp = RX?.timestamp ?? XX.timestamp / 1e6, this.duration = RX?.duration ?? (XX.duration ?? 0) / 1e6, this.colorSpace = new QX(XX.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && XX instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && XX instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && XX instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && XX instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && XX instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && XX instanceof OffscreenCanvas) {
+          if (!RX || "object" !== typeof RX) throw new TypeError("init must be an object.");
+          if (void 0 !== RX.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RX.flip && "boolean" !== typeof RX.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RX.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RX.duration && (!Number.isFinite(RX.duration) || RX.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== RX.visibleRect && (0, fX.zd)(RX.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new PX(new VideoFrame(XX, {
+            timestamp: Math.trunc(RX.timestamp * fX.u),
+            duration: Math.trunc((RX.duration ?? 0) * fX.u) || void 0,
+            visibleRect: RX.visibleRect && {
+              x: RX.visibleRect.left,
+              y: RX.visibleRect.top,
+              width: RX.visibleRect.width,
+              height: RX.visibleRect.height
             }
-          }), ZJ);
-          let cJ = 0,
-            sJ = 0;
-          if ("naturalWidth" in JJ ? (cJ = JJ.naturalWidth, sJ = JJ.naturalHeight) : "videoWidth" in JJ ? (cJ = JJ.videoWidth, sJ = JJ.videoHeight) : "width" in JJ && (cJ = Number(JJ.width), sJ = Number(JJ.height)), !cJ || !sJ) throw new TypeError("Could not determine dimensions.");
-          const nJ = ZJ.visibleRect ?? {
+          }), RX);
+          let CX = 0,
+            aX = 0;
+          if ("naturalWidth" in XX ? (CX = XX.naturalWidth, aX = XX.naturalHeight) : "videoWidth" in XX ? (CX = XX.videoWidth, aX = XX.videoHeight) : "width" in XX && (CX = Number(XX.width), aX = Number(XX.height)), !CX || !aX) throw new TypeError("Could not determine dimensions.");
+          const nX = RX.visibleRect ?? {
               left: 0,
               top: 0,
-              width: cJ,
-              height: sJ
+              width: CX,
+              height: aX
             },
-            WJ = new OffscreenCanvas(nJ.width, nJ.height),
-            PJ = WJ.getContext("2d", {
-              alpha: (0, eJ.Fb)(),
+            AX = new OffscreenCanvas(nX.width, nX.height),
+            oX = AX.getContext("2d", {
+              alpha: (0, fX.Db)(),
               willReadFrequently: !0
             });
-          if (!PJ) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
-          PJ.drawImage(JJ, -nJ.left, -nJ.top), this._data = WJ, this._layout = null, this.format = "RGBX", this.visibleRect = {
+          if (!oX) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          oX.drawImage(XX, -nX.left, -nX.top), this._data = AX, this._layout = null, this.format = "RGBX", this.visibleRect = {
             left: 0,
             top: 0,
-            width: nJ.width,
-            height: nJ.height
-          }, this.squarePixelWidth = nJ.width, this.squarePixelHeight = nJ.height, this.rotation = ZJ.rotation ?? 0, this.flip = ZJ.flip ?? !1, this.timestamp = ZJ.timestamp, this.duration = ZJ.duration ?? 0, this.colorSpace = new qJ({
+            width: nX.width,
+            height: nX.height
+          }, this.squarePixelWidth = nX.width, this.squarePixelHeight = nX.height, this.rotation = RX.rotation ?? 0, this.flip = RX.flip ?? !1, this.timestamp = RX.timestamp, this.duration = RX.duration ?? 0, this.colorSpace = new QX({
             matrix: "rgb",
             primaries: "bt709",
             transfer: "iec61966-2-1",
             fullRange: !0
           })
         } else {
-          if (!(JJ instanceof iJ)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
-          if (!ZJ || "object" !== typeof ZJ) throw new TypeError("init must be an object.");
-          if (void 0 !== ZJ.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== ZJ.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(ZJ.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== ZJ.duration && (!Number.isFinite(ZJ.duration) || ZJ.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (this._data = JJ, JJ._referenceCount++, this.format = JJ.getFormat(), null !== this.format && !hJ.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (!(XX instanceof cX)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!RX || "object" !== typeof RX) throw new TypeError("init must be an object.");
+          if (void 0 !== RX.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== RX.flip && "boolean" !== typeof RX.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(RX.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== RX.duration && (!Number.isFinite(RX.duration) || RX.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = XX, XX._referenceCount++, this.format = XX.getFormat(), null !== this.format && !dX.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
           if (this.visibleRect = {
               left: 0,
               top: 0,
-              width: JJ.getCodedWidth(),
-              height: JJ.getCodedHeight()
+              width: XX.getCodedWidth(),
+              height: XX.getCodedHeight()
             }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
           if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
-          if (this.squarePixelWidth = JJ.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
-          if (this.squarePixelHeight = JJ.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
-          this.rotation = ZJ.rotation ?? 0, this.flip = ZJ.flip ?? !1, this.timestamp = ZJ.timestamp, this.duration = ZJ.duration ?? 0, this.colorSpace = JJ.getColorSpace()
+          if (this.squarePixelWidth = XX.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = XX.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = RX.rotation ?? 0, this.flip = RX.flip ?? !1, this.timestamp = RX.timestamp, this.duration = RX.duration ?? 0, this.colorSpace = XX.getColorSpace()
         }
-        this.encodeOptions = ZJ?.encodeOptions ?? {}, this.pixelAspectRatio = (0, eJ.cd)({
+        this.encodeOptions = RX?.encodeOptions ?? {}, this.pixelAspectRatio = (0, fX.jd)({
           num: this.squarePixelWidth * this.codedHeight,
           den: this.squarePixelHeight * this.codedWidth
-        }), FJ?.register(this, {
+        }), LX?.register(this, {
           type: "video",
           data: this._data
         }, this)
       }
       clone() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        return (0, eJ.L)(null !== this._data), this._data instanceof iJ ? new RJ(this._data, {
+        return (0, fX.M)(null !== this._data), this._data instanceof cX ? new PX(this._data, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : jJ(this._data) ? new RJ(this._data.clone(), {
+        }) : TX(this._data) ? new PX(this._data.clone(), {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : this._data instanceof Uint8Array ? ((0, eJ.L)(this._layout), new RJ(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, fX.M)(this._layout), new PX(this._data, {
           format: this.format,
           layout: this._layout,
           codedWidth: this.codedWidth,
@@ -6944,7 +6944,7 @@ export const modules = {
           displayHeight: this.displayHeight,
           encodeOptions: this.encodeOptions,
           _doNotCopy: !0
-        })) : new RJ(this._data, {
+        })) : new PX(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -6960,129 +6960,129 @@ export const modules = {
         })
       }
       close() {
-        this._closed || (FJ?.unregister(this), this._data instanceof iJ ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : jJ(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+        this._closed || (LX?.unregister(this), this._data instanceof cX ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : TX(this._data) ? this._data.close() : this._data = null, this._closed = !0)
       }
       allocationSize() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (LJ(JJ), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (JJ.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
-        if (jJ(this._data)) return this._data.allocationSize(JJ);
-        return EJ(this, JJ).allocationSize
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (SX(XX), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (XX.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (TX(this._data)) return this._data.allocationSize(XX);
+        return ZX(this, XX).allocationSize
       }
-      async copyTo(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(0, eJ.Cb)(JJ)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (LJ(ZJ), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (ZJ.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
-        if ((0, eJ.L)(null !== this._data), jJ(this._data)) return this._data.copyTo(JJ, ZJ);
-        if (ZJ.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(ZJ.format)) {
-          if (!(this._data instanceof iJ)) {
+      async copyTo(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, fX.wb)(XX)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (SX(RX), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (RX.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, fX.M)(null !== this._data), TX(this._data)) return this._data.copyTo(XX, RX);
+        if (RX.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(RX.format)) {
+          if (!(this._data instanceof cX)) {
             if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
-            const cJ = this.toVideoFrame(),
-              eJ = await cJ.copyTo(JJ, ZJ);
-            return cJ.close(), eJ
+            const CX = this.toVideoFrame(),
+              fX = await CX.copyTo(XX, RX);
+            return CX.close(), fX
           } {
-            const cJ = {
+            const CX = {
               stack: [],
               error: void 0,
               hasError: !1
             };
             try {
-              const eJ = nJ(cJ, await this._data.toRgbSample({
+              const fX = nX(CX, await this._data.toRgbSample({
                 timestamp: this.timestamp,
                 duration: this.duration,
                 rotation: this.rotation,
                 flip: this.flip
-              }, ZJ.colorSpace ?? "srgb"), !1);
-              if (!(eJ instanceof RJ)) throw new TypeError("toRgbSample() must return a VideoSample.");
-              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(eJ.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${eJ.format}' instead.`);
-              return await eJ.copyTo(JJ, ZJ)
-            } catch (SJ) {
-              cJ.error = SJ, cJ.hasError = !0
+              }, RX.colorSpace ?? "srgb"), !1);
+              if (!(fX instanceof PX)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(fX.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${fX.format}' instead.`);
+              return await fX.copyTo(XX, RX)
+            } catch (hX) {
+              CX.error = hX, CX.hasError = !0
             } finally {
-              WJ(cJ)
+              AX(CX)
             }
           }
         }
-        const cJ = EJ(this, ZJ);
-        (0, eJ.L)(this.format);
-        const sJ = (0, eJ.nd)(JJ);
-        if (sJ.byteLength < cJ.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${cJ.allocationSize}, Available: ${sJ.byteLength}`);
-        const PJ = bJ(this.format);
-        let xJ;
-        if (this._data instanceof iJ) {
-          let JJ = this._data.getDataPlanes();
-          if ((0, eJ.Vb)(JJ) && (JJ = await JJ), !Array.isArray(JJ) || JJ.some((JJ => !(JJ.data instanceof Uint8Array) || !Number.isInteger(JJ.stride) || JJ.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
-          xJ = JJ
-        } else if (this._data instanceof Uint8Array)(0, eJ.L)(this._layout), (0, eJ.L)(this._layout.length === PJ.length), xJ = this._layout.map(((JJ, ZJ) => {
-          const cJ = Math.ceil(this.codedHeight / PJ[ZJ].heightDivisor);
+        const CX = ZX(this, RX);
+        (0, fX.M)(this.format);
+        const aX = (0, fX.sd)(XX);
+        if (aX.byteLength < CX.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${CX.allocationSize}, Available: ${aX.byteLength}`);
+        const oX = WX(this.format);
+        let iX;
+        if (this._data instanceof cX) {
+          let XX = this._data.getDataPlanes();
+          if ((0, fX.Sb)(XX) && (XX = await XX), !Array.isArray(XX) || XX.some((XX => !(XX.data instanceof Uint8Array) || !Number.isInteger(XX.stride) || XX.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          iX = XX
+        } else if (this._data instanceof Uint8Array)(0, fX.M)(this._layout), (0, fX.M)(this._layout.length === oX.length), iX = this._layout.map(((XX, RX) => {
+          const CX = Math.ceil(this.codedHeight / oX[RX].heightDivisor);
           return {
-            data: this._data.subarray(JJ.offset, JJ.offset + JJ.stride * cJ),
-            stride: JJ.stride
+            data: this._data.subarray(XX.offset, XX.offset + XX.stride * CX),
+            stride: XX.stride
           }
         }));
         else {
-          const JJ = this._data.getContext("2d");
-          (0, eJ.L)(JJ);
-          const ZJ = JJ.getImageData(0, 0, this.codedWidth, this.codedHeight);
-          xJ = [{
-            data: (0, eJ.nd)(ZJ.data),
+          const XX = this._data.getContext("2d");
+          (0, fX.M)(XX);
+          const RX = XX.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          iX = [{
+            data: (0, fX.sd)(RX.data),
             stride: 4 * this.codedWidth
           }]
         }
-        const FJ = [],
-          hJ = PJ.length;
-        for (let eJ = 0; eJ < hJ; eJ++) {
-          const JJ = cJ.computedLayouts[eJ],
-            ZJ = xJ[eJ].stride,
-            nJ = xJ[eJ].data;
-          let WJ = JJ.sourceTop * ZJ;
-          WJ += JJ.sourceLeftBytes;
-          let PJ = JJ.destinationOffset;
-          const iJ = JJ.sourceWidthBytes,
-            hJ = {
-              offset: PJ,
-              stride: JJ.destinationStride
+        const LX = [],
+          dX = oX.length;
+        for (let fX = 0; fX < dX; fX++) {
+          const XX = CX.computedLayouts[fX],
+            RX = iX[fX].stride,
+            nX = iX[fX].data;
+          let AX = XX.sourceTop * RX;
+          AX += XX.sourceLeftBytes;
+          let oX = XX.destinationOffset;
+          const cX = XX.sourceWidthBytes,
+            dX = {
+              offset: oX,
+              stride: XX.destinationStride
             };
-          for (let cJ = 0; cJ < JJ.sourceHeight; cJ++) {
-            if (WJ + iJ > nJ.byteLength) throw new Error("Source buffer OOB read.");
-            if (PJ + iJ > sJ.byteLength) throw new Error("Destination buffer OOB write.");
-            const cJ = nJ.subarray(WJ, WJ + iJ);
-            sJ.set(cJ, PJ), WJ += ZJ, PJ += JJ.destinationStride
+          for (let CX = 0; CX < XX.sourceHeight; CX++) {
+            if (AX + cX > nX.byteLength) throw new Error("Source buffer OOB read.");
+            if (oX + cX > aX.byteLength) throw new Error("Destination buffer OOB write.");
+            const CX = nX.subarray(AX, AX + cX);
+            aX.set(CX, oX), AX += RX, oX += XX.destinationStride
           }
-          FJ.push(hJ)
+          LX.push(dX)
         }
-        if (void 0 !== ZJ.format) {
-          const JJ = this.format.startsWith("RGB") !== ZJ.format.startsWith("RGB"),
-            eJ = this.format.includes("X") && ZJ.format.includes("A");
-          if (JJ || eJ)
-            for (let ZJ = 0; ZJ < cJ.allocationSize; ZJ += 4) {
-              if (JJ) {
-                const JJ = sJ[ZJ],
-                  cJ = sJ[ZJ + 2];
-                sJ[ZJ] = cJ, sJ[ZJ + 2] = JJ
+        if (void 0 !== RX.format) {
+          const XX = this.format.startsWith("RGB") !== RX.format.startsWith("RGB"),
+            fX = this.format.includes("X") && RX.format.includes("A");
+          if (XX || fX)
+            for (let RX = 0; RX < CX.allocationSize; RX += 4) {
+              if (XX) {
+                const XX = aX[RX],
+                  CX = aX[RX + 2];
+                aX[RX] = CX, aX[RX + 2] = XX
               }
-              eJ && (sJ[ZJ + 3] = 255)
+              fX && (aX[RX + 3] = 255)
             }
         }
-        return FJ
+        return LX
       }
       toVideoFrame() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, eJ.L)(null !== this._data), this._data instanceof iJ) {
+        if ((0, fX.M)(null !== this._data), this._data instanceof cX) {
           if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
-          const JJ = this._data.getDataPlanes();
-          if ((0, eJ.Vb)(JJ)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
-          const ZJ = JJ.reduce(((JJ, ZJ) => JJ + ZJ.data.byteLength), 0),
-            cJ = new Uint8Array(ZJ);
-          let sJ = 0;
-          const nJ = [];
-          for (const eJ of JJ) cJ.set(eJ.data, sJ), nJ.push(sJ), sJ += eJ.data.byteLength;
-          return new VideoFrame(cJ, {
+          const XX = this._data.getDataPlanes();
+          if ((0, fX.Sb)(XX)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const RX = XX.reduce(((XX, RX) => XX + RX.data.byteLength), 0),
+            CX = new Uint8Array(RX);
+          let aX = 0;
+          const nX = [];
+          for (const fX of XX) CX.set(fX.data, aX), nX.push(aX), aX += fX.data.byteLength;
+          return new VideoFrame(CX, {
             format: this.format,
-            layout: JJ.map(((JJ, ZJ) => ({
-              offset: nJ[ZJ],
-              stride: JJ.stride
+            layout: XX.map(((XX, RX) => ({
+              offset: nX[RX],
+              stride: XX.stride
             }))),
             codedWidth: this.codedWidth,
             codedHeight: this.codedHeight,
@@ -7094,10 +7094,10 @@ export const modules = {
             displayHeight: this.squarePixelHeight
           })
         }
-        return jJ(this._data) ? new VideoFrame(this._data, {
+        return TX(this._data) ? new VideoFrame(this._data, {
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration || void 0
-        }) : this._data instanceof Uint8Array ? ((0, eJ.L)(this._layout), new VideoFrame(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, fX.M)(this._layout), new VideoFrame(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -7113,244 +7113,244 @@ export const modules = {
           duration: this.microsecondDuration || void 0
         })
       }
-      draw(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ) {
-        let FJ = 0,
-          iJ = 0,
-          hJ = this.displayWidth,
-          SJ = this.displayHeight,
-          RJ = 0,
-          CJ = 0,
-          tJ = this.displayWidth,
-          gJ = this.displayHeight;
-        if (void 0 !== nJ ? (FJ = ZJ, iJ = cJ, hJ = eJ, SJ = sJ, RJ = nJ, CJ = WJ, void 0 !== PJ ? (tJ = PJ, gJ = xJ) : (tJ = hJ, gJ = SJ)) : (RJ = ZJ, CJ = cJ, void 0 !== eJ && (tJ = eJ, gJ = sJ)), !("undefined" !== typeof CanvasRenderingContext2D && JJ instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && JJ instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!Number.isFinite(FJ)) throw new TypeError("sx must be a number.");
-        if (!Number.isFinite(iJ)) throw new TypeError("sy must be a number.");
-        if (!Number.isFinite(hJ) || hJ < 0) throw new TypeError("sWidth must be a non-negative number.");
-        if (!Number.isFinite(SJ) || SJ < 0) throw new TypeError("sHeight must be a non-negative number.");
-        if (!Number.isFinite(RJ)) throw new TypeError("dx must be a number.");
-        if (!Number.isFinite(CJ)) throw new TypeError("dy must be a number.");
-        if (!Number.isFinite(tJ) || tJ < 0) throw new TypeError("dWidth must be a non-negative number.");
-        if (!Number.isFinite(gJ) || gJ < 0) throw new TypeError("dHeight must be a non-negative number.");
+      draw(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
+        let LX = 0,
+          cX = 0,
+          dX = this.displayWidth,
+          hX = this.displayHeight,
+          PX = 0,
+          GX = 0,
+          NX = this.displayWidth,
+          eX = this.displayHeight;
+        if (void 0 !== nX ? (LX = RX, cX = CX, dX = fX, hX = aX, PX = nX, GX = AX, void 0 !== oX ? (NX = oX, eX = iX) : (NX = dX, eX = hX)) : (PX = RX, GX = CX, void 0 !== fX && (NX = fX, eX = aX)), !("undefined" !== typeof CanvasRenderingContext2D && XX instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && XX instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(LX)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(cX)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(dX) || dX < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(hX) || hX < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(PX)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(GX)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(NX) || NX < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(eX) || eX < 0) throw new TypeError("dHeight must be a non-negative number.");
         if (this._closed) throw new Error("VideoSample is closed.");
         ({
-          sx: FJ,
-          sy: iJ,
-          sWidth: hJ,
-          sHeight: SJ
-        } = this._unmapSourceRegion(FJ, iJ, hJ, SJ, this.rotation, this.flip));
-        const pJ = this.toCanvasImageSource();
-        JJ.save();
-        const qJ = RJ + tJ / 2,
-          jJ = CJ + gJ / 2;
-        JJ.translate(qJ, jJ), this.flip && JJ.scale(-1, 1), JJ.rotate(this.rotation * Math.PI / 180);
-        const IJ = this.rotation % 180 === 0 ? 1 : tJ / gJ;
-        JJ.scale(1 / IJ, IJ), JJ.drawImage(pJ, FJ, iJ, hJ, SJ, -tJ / 2, -gJ / 2, tJ, gJ), JJ.restore()
+          sx: LX,
+          sy: cX,
+          sWidth: dX,
+          sHeight: hX
+        } = this._unmapSourceRegion(LX, cX, dX, hX, this.rotation, this.flip));
+        const bX = this.toCanvasImageSource();
+        XX.save();
+        const QX = PX + NX / 2,
+          TX = GX + eX / 2;
+        XX.translate(QX, TX), this.flip && XX.scale(-1, 1), XX.rotate(this.rotation * Math.PI / 180);
+        const uX = this.rotation % 180 === 0 ? 1 : NX / eX;
+        XX.scale(1 / uX, uX), XX.drawImage(bX, LX, cX, dX, hX, -NX / 2, -eX / 2, NX, eX), XX.restore()
       }
-      drawWithFit(JJ, ZJ) {
-        if (!("undefined" !== typeof CanvasRenderingContext2D && JJ instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && JJ instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!ZJ || "object" !== typeof ZJ) throw new TypeError("options must be an object.");
-        if (!["fill", "contain", "cover"].includes(ZJ.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
-        if (void 0 !== ZJ.rotation && ![0, 90, 180, 270].includes(ZJ.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
-        if (void 0 !== ZJ.flip && "boolean" !== typeof ZJ.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        void 0 !== ZJ.crop && wJ(ZJ.crop, "options.");
-        const cJ = JJ.canvas.width,
-          eJ = JJ.canvas.height,
-          sJ = ZJ.rotation ?? this.rotation,
-          nJ = ZJ.flip ?? this.flip,
-          [WJ, PJ] = sJ % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let xJ, FJ, iJ, hJ, SJ = ZJ.crop;
-        SJ && (SJ = IJ(SJ, WJ, PJ));
+      drawWithFit(XX, RX) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && XX instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && XX instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!RX || "object" !== typeof RX) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(RX.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== RX.rotation && ![0, 90, 180, 270].includes(RX.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== RX.flip && "boolean" !== typeof RX.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== RX.crop && jX(RX.crop, "options.");
+        const CX = XX.canvas.width,
+          fX = XX.canvas.height,
+          aX = RX.rotation ?? this.rotation,
+          nX = RX.flip ?? this.flip,
+          [AX, oX] = aX % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let iX, LX, cX, dX, hX = RX.crop;
+        hX && (hX = uX(hX, AX, oX));
         const {
-          sx: RJ,
-          sy: CJ,
-          sWidth: tJ,
-          sHeight: gJ
-        } = this._unmapSourceRegion(ZJ.crop?.left ?? 0, ZJ.crop?.top ?? 0, ZJ.crop?.width ?? WJ, ZJ.crop?.height ?? PJ, sJ, nJ);
-        if ("fill" === ZJ.fit) xJ = 0, FJ = 0, iJ = cJ, hJ = eJ;
+          sx: PX,
+          sy: GX,
+          sWidth: NX,
+          sHeight: eX
+        } = this._unmapSourceRegion(RX.crop?.left ?? 0, RX.crop?.top ?? 0, RX.crop?.width ?? AX, RX.crop?.height ?? oX, aX, nX);
+        if ("fill" === RX.fit) iX = 0, LX = 0, cX = CX, dX = fX;
         else {
-          const [JJ, sJ] = ZJ.crop ? [ZJ.crop.width, ZJ.crop.height] : [WJ, PJ], nJ = "contain" === ZJ.fit ? Math.min(cJ / JJ, eJ / sJ) : Math.max(cJ / JJ, eJ / sJ);
-          iJ = JJ * nJ, hJ = sJ * nJ, xJ = (cJ - iJ) / 2, FJ = (eJ - hJ) / 2
+          const [XX, aX] = RX.crop ? [RX.crop.width, RX.crop.height] : [AX, oX], nX = "contain" === RX.fit ? Math.min(CX / XX, fX / aX) : Math.max(CX / XX, fX / aX);
+          cX = XX * nX, dX = aX * nX, iX = (CX - cX) / 2, LX = (fX - dX) / 2
         }
-        JJ.save();
-        const pJ = sJ % 180 === 0 ? 1 : iJ / hJ;
-        JJ.translate(cJ / 2, eJ / 2), nJ && JJ.scale(-1, 1), JJ.rotate(sJ * Math.PI / 180), JJ.scale(1 / pJ, pJ), JJ.translate(-cJ / 2, -eJ / 2), JJ.drawImage(this.toCanvasImageSource(), RJ, CJ, tJ, gJ, xJ, FJ, iJ, hJ), JJ.restore()
+        XX.save();
+        const bX = aX % 180 === 0 ? 1 : cX / dX;
+        XX.translate(CX / 2, fX / 2), nX && XX.scale(-1, 1), XX.rotate(aX * Math.PI / 180), XX.scale(1 / bX, bX), XX.translate(-CX / 2, -fX / 2), XX.drawImage(this.toCanvasImageSource(), PX, GX, NX, eX, iX, LX, cX, dX), XX.restore()
       }
-      _unmapSourceRegion(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        if (nJ) {
-          JJ = (sJ % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - JJ - cJ
+      _unmapSourceRegion(XX, RX, CX, fX, aX, nX) {
+        if (nX) {
+          XX = (aX % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - XX - CX
         }
-        return 90 === sJ ? [JJ, ZJ, cJ, eJ] = [ZJ, this.squarePixelHeight - JJ - cJ, eJ, cJ] : 180 === sJ ? [JJ, ZJ] = [this.squarePixelWidth - JJ - cJ, this.squarePixelHeight - ZJ - eJ] : 270 === sJ && ([JJ, ZJ, cJ, eJ] = [this.squarePixelWidth - ZJ - eJ, JJ, eJ, cJ]), {
-          sx: JJ,
-          sy: ZJ,
-          sWidth: cJ,
-          sHeight: eJ
+        return 90 === aX ? [XX, RX, CX, fX] = [RX, this.squarePixelHeight - XX - CX, fX, CX] : 180 === aX ? [XX, RX] = [this.squarePixelWidth - XX - CX, this.squarePixelHeight - RX - fX] : 270 === aX && ([XX, RX, CX, fX] = [this.squarePixelWidth - RX - fX, XX, fX, CX]), {
+          sx: XX,
+          sy: RX,
+          sWidth: CX,
+          sHeight: fX
         }
       }
-      _drawWithFitAndMipmapping(JJ, ZJ, cJ) {
-        const eJ = JJ.width,
-          sJ = JJ.height,
-          [nJ, WJ] = cJ.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
-          PJ = cJ.crop ? cJ.crop.width : nJ,
-          xJ = cJ.crop ? cJ.crop.height : WJ;
-        let FJ = 0;
-        2 * eJ < PJ && 2 * sJ < xJ && (FJ = Math.floor(Math.log2(Math.min(PJ / eJ, xJ / sJ))));
-        const iJ = eJ * 2 ** FJ,
-          hJ = sJ * 2 ** FJ,
+      _drawWithFitAndMipmapping(XX, RX, CX) {
+        const fX = XX.width,
+          aX = XX.height,
+          [nX, AX] = CX.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          oX = CX.crop ? CX.crop.width : nX,
+          iX = CX.crop ? CX.crop.height : AX;
+        let LX = 0;
+        2 * fX < oX && 2 * aX < iX && (LX = Math.floor(Math.log2(Math.min(oX / fX, iX / aX))));
+        const cX = fX * 2 ** LX,
+          dX = aX * 2 ** LX,
           {
-            canvas: SJ,
-            context: RJ,
-            isNew: CJ
-          } = FJ > 0 ? pJ(iJ, hJ) : {
-            canvas: JJ,
-            context: ZJ,
-            isNew: cJ.targetIsFresh
+            canvas: hX,
+            context: PX,
+            isNew: GX
+          } = LX > 0 ? bX(cX, dX) : {
+            canvas: XX,
+            context: RX,
+            isNew: CX.targetIsFresh
           };
-        RJ.imageSmoothingQuality = "high", cJ.fillBlack ? (RJ.fillStyle = "black", RJ.fillRect(0, 0, iJ, hJ)) : CJ || RJ.clearRect(0, 0, iJ, hJ), this.drawWithFit(RJ, {
-          fit: cJ.fit,
-          rotation: cJ.rotation,
-          flip: cJ.flip,
-          crop: cJ.crop
-        }), RJ.globalCompositeOperation = "copy";
-        for (let tJ = FJ; tJ > 1; tJ--) {
-          const JJ = eJ * 2 ** tJ,
-            ZJ = sJ * 2 ** tJ;
-          RJ.drawImage(SJ, 0, 0, JJ, ZJ, 0, 0, JJ / 2, ZJ / 2)
+        PX.imageSmoothingQuality = "high", CX.fillBlack ? (PX.fillStyle = "black", PX.fillRect(0, 0, cX, dX)) : GX || PX.clearRect(0, 0, cX, dX), this.drawWithFit(PX, {
+          fit: CX.fit,
+          rotation: CX.rotation,
+          flip: CX.flip,
+          crop: CX.crop
+        }), PX.globalCompositeOperation = "copy";
+        for (let NX = LX; NX > 1; NX--) {
+          const XX = fX * 2 ** NX,
+            RX = aX * 2 ** NX;
+          PX.drawImage(hX, 0, 0, XX, RX, 0, 0, XX / 2, RX / 2)
         }
-        RJ.globalCompositeOperation = "source-over", FJ > 0 && (ZJ.imageSmoothingQuality = "high", ZJ.globalCompositeOperation = "copy", ZJ.drawImage(SJ, 0, 0, 2 * eJ, 2 * sJ, 0, 0, eJ, sJ), ZJ.globalCompositeOperation = "source-over")
+        PX.globalCompositeOperation = "source-over", LX > 0 && (RX.imageSmoothingQuality = "high", RX.globalCompositeOperation = "copy", RX.drawImage(hX, 0, 0, 2 * fX, 2 * aX, 0, 0, fX, aX), RX.globalCompositeOperation = "source-over")
       }
       toCanvasImageSource() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, eJ.L)(null !== this._data), this._data instanceof iJ || this._data instanceof Uint8Array) {
-          const JJ = this.toVideoFrame();
-          return queueMicrotask((() => JJ.close())), JJ
+        if ((0, fX.M)(null !== this._data), this._data instanceof cX || this._data instanceof Uint8Array) {
+          const XX = this.toVideoFrame();
+          return queueMicrotask((() => XX.close())), XX
         }
         return this._data
       }
-      async transform(JJ) {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (void 0 !== JJ.width && (!Number.isInteger(JJ.width) || JJ.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
-        if (void 0 !== JJ.height && (!Number.isInteger(JJ.height) || JJ.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
-        if (void 0 !== JJ.roundDimensionsTo && (!Number.isInteger(JJ.roundDimensionsTo) || JJ.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
-        if (void 0 !== JJ.fit && !["fill", "contain", "cover"].includes(JJ.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
-        if (void 0 !== JJ.width && void 0 !== JJ.height && void 0 === JJ.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
-        if (void 0 !== JJ.rotate && ![0, 90, 180, 270].includes(JJ.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
-        if (void 0 !== JJ.flip && "boolean" !== typeof JJ.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        if (void 0 !== JJ.crop && wJ(JJ.crop, "options."), void 0 !== JJ.alpha && !["keep", "discard"].includes(JJ.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+      async transform(XX) {
+        if (!XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (void 0 !== XX.width && (!Number.isInteger(XX.width) || XX.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== XX.height && (!Number.isInteger(XX.height) || XX.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== XX.roundDimensionsTo && (!Number.isInteger(XX.roundDimensionsTo) || XX.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== XX.fit && !["fill", "contain", "cover"].includes(XX.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== XX.width && void 0 !== XX.height && void 0 === XX.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== XX.rotate && ![0, 90, 180, 270].includes(XX.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== XX.flip && "boolean" !== typeof XX.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== XX.crop && jX(XX.crop, "options."), void 0 !== XX.alpha && !["keep", "discard"].includes(XX.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
         const {
-          rotation: ZJ,
-          flip: cJ
-        } = (0, eJ.eb)(this.rotation, this.flip, JJ.rotate ?? 0, JJ.flip ?? !1), [sJ, nJ] = ZJ % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let WJ = JJ.crop;
-        WJ && (WJ = IJ(WJ, sJ, nJ));
-        const PJ = WJ ? WJ.width : sJ,
-          xJ = WJ ? WJ.height : nJ,
-          FJ = PJ / xJ;
-        let iJ, hJ;
-        void 0 !== JJ.width && void 0 === JJ.height ? (iJ = JJ.width, hJ = iJ / FJ) : void 0 === JJ.width && void 0 !== JJ.height ? (hJ = JJ.height, iJ = hJ * FJ) : void 0 !== JJ.width && void 0 !== JJ.height ? (iJ = JJ.width, hJ = JJ.height) : (iJ = PJ, hJ = xJ), iJ = (0, eJ.Qc)(iJ, JJ.roundDimensionsTo ?? 1), hJ = (0, eJ.Qc)(hJ, JJ.roundDimensionsTo ?? 1);
-        const SJ = {
-          width: iJ,
-          height: hJ,
-          fit: JJ.fit ?? "fill",
-          rotation: ZJ,
-          flip: cJ,
-          crop: WJ ?? {
+          rotation: RX,
+          flip: CX
+        } = (0, fX.gb)(this.rotation, this.flip, XX.rotate ?? 0, XX.flip ?? !1), [aX, nX] = RX % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let AX = XX.crop;
+        AX && (AX = uX(AX, aX, nX));
+        const oX = AX ? AX.width : aX,
+          iX = AX ? AX.height : nX,
+          LX = oX / iX;
+        let cX, dX;
+        void 0 !== XX.width && void 0 === XX.height ? (cX = XX.width, dX = cX / LX) : void 0 === XX.width && void 0 !== XX.height ? (dX = XX.height, cX = dX * LX) : void 0 !== XX.width && void 0 !== XX.height ? (cX = XX.width, dX = XX.height) : (cX = oX, dX = iX), cX = (0, fX.Vc)(cX, XX.roundDimensionsTo ?? 1), dX = (0, fX.Vc)(dX, XX.roundDimensionsTo ?? 1);
+        const hX = {
+          width: cX,
+          height: dX,
+          fit: XX.fit ?? "fill",
+          rotation: RX,
+          flip: CX,
+          crop: AX ?? {
             left: 0,
             top: 0,
-            width: sJ,
-            height: nJ
+            width: aX,
+            height: nX
           },
-          alpha: JJ.alpha ?? "keep"
+          alpha: XX.alpha ?? "keep"
         };
-        for (const RJ of CJ) {
-          let JJ = RJ(this, SJ);
-          if ((0, eJ.Vb)(JJ) && (JJ = await JJ), null !== JJ) return JJ
+        for (const PX of GX) {
+          let XX = PX(this, hX);
+          if ((0, fX.Sb)(XX) && (XX = await XX), null !== XX) return XX
         }
         const {
-          canvas: tJ,
-          context: gJ,
-          isNew: qJ
-        } = pJ(SJ.width, SJ.height);
-        return this._drawWithFitAndMipmapping(tJ, gJ, {
-          fit: SJ.fit,
-          rotation: SJ.rotation,
-          flip: SJ.flip,
-          crop: SJ.crop,
-          targetIsFresh: qJ,
-          fillBlack: "discard" === SJ.alpha
-        }), new RJ(tJ, {
+          canvas: NX,
+          context: eX,
+          isNew: QX
+        } = bX(hX.width, hX.height);
+        return this._drawWithFitAndMipmapping(NX, eX, {
+          fit: hX.fit,
+          rotation: hX.rotation,
+          flip: hX.flip,
+          crop: hX.crop,
+          targetIsFresh: QX,
+          fillBlack: "discard" === hX.alpha
+        }), new PX(NX, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: 0,
           flip: !1
         })
       }
-      setRotation(JJ) {
-        if (![0, 90, 180, 270].includes(JJ)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
-        this.rotation = JJ
+      setRotation(XX) {
+        if (![0, 90, 180, 270].includes(XX)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = XX
       }
-      setFlip(JJ) {
-        if ("boolean" !== typeof JJ) throw new TypeError("newFlip must be a boolean.");
-        this.flip = JJ
+      setFlip(XX) {
+        if ("boolean" !== typeof XX) throw new TypeError("newFlip must be a boolean.");
+        this.flip = XX
       }
-      setTimestamp(JJ) {
-        if (!Number.isFinite(JJ)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = JJ
+      setTimestamp(XX) {
+        if (!Number.isFinite(XX)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = XX
       }
-      setDuration(JJ) {
-        if (!Number.isFinite(JJ) || JJ < 0) throw new TypeError("newDuration must be a non-negative number.");
-        this.duration = JJ
+      setDuration(XX) {
+        if (!Number.isFinite(XX) || XX < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = XX
       }
-      setEncodeOptions(JJ) {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("newEncodeOptions must be an object.");
-        this.encodeOptions = JJ
+      setEncodeOptions(XX) {
+        if (!XX || "object" !== typeof XX) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = XX
       } [Symbol.dispose]() {
         this.close()
       }
     }
-    const CJ = [],
-      tJ = [];
-    let gJ = 0;
-    const pJ = (JJ, ZJ) => {
-      for (const eJ of tJ)
-        if (eJ.canvas.width === JJ && eJ.canvas.height === ZJ) return eJ.age = gJ++, {
-          canvas: eJ.canvas,
-          context: eJ.context,
+    const GX = [],
+      NX = [];
+    let eX = 0;
+    const bX = (XX, RX) => {
+      for (const fX of NX)
+        if (fX.canvas.width === XX && fX.canvas.height === RX) return fX.age = eX++, {
+          canvas: fX.canvas,
+          context: fX.context,
           isNew: !1
         };
-      let cJ;
-      if ("undefined" !== typeof OffscreenCanvas) cJ = new OffscreenCanvas(JJ, ZJ);
+      let CX;
+      if ("undefined" !== typeof OffscreenCanvas) CX = new OffscreenCanvas(XX, RX);
       else {
         if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
-        cJ = document.createElement("canvas"), cJ.width = JJ, cJ.height = ZJ
+        CX = document.createElement("canvas"), CX.width = XX, CX.height = RX
       }
-      const sJ = cJ.getContext("2d", {
+      const aX = CX.getContext("2d", {
         alpha: !0,
         willReadFrequently: !1
       });
-      if (!sJ) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
-      return tJ.length >= 3 && tJ.splice((0, eJ.E)(tJ, (JJ => JJ.age)), 1), tJ.push({
-        canvas: cJ,
-        context: sJ,
-        age: gJ++
+      if (!aX) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return NX.length >= 3 && NX.splice((0, fX.H)(NX, (XX => XX.age)), 1), NX.push({
+        canvas: CX,
+        context: aX,
+        age: eX++
       }), {
-        canvas: cJ,
-        context: sJ,
+        canvas: CX,
+        context: aX,
         isNew: !0
       }
     };
-    class qJ {
-      constructor(JJ) {
-        if (void 0 !== JJ) {
-          if (!JJ || "object" !== typeof JJ) throw new TypeError("init.colorSpace, when provided, must be an object.");
-          const ZJ = Object.keys(eJ.f);
-          if (null != JJ.primaries && !ZJ.includes(JJ.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${ZJ.join(", ")}.`);
-          const cJ = Object.keys(eJ.x);
-          if (null != JJ.transfer && !cJ.includes(JJ.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${cJ.join(", ")}.`);
-          const sJ = Object.keys(eJ.p);
-          if (null != JJ.matrix && !sJ.includes(JJ.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${sJ.join(", ")}.`);
-          if (null != JJ.fullRange && "boolean" !== typeof JJ.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+    class QX {
+      constructor(XX) {
+        if (void 0 !== XX) {
+          if (!XX || "object" !== typeof XX) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const RX = Object.keys(fX.e);
+          if (null != XX.primaries && !RX.includes(XX.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${RX.join(", ")}.`);
+          const CX = Object.keys(fX.x);
+          if (null != XX.transfer && !CX.includes(XX.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${CX.join(", ")}.`);
+          const aX = Object.keys(fX.p);
+          if (null != XX.matrix && !aX.includes(XX.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${aX.join(", ")}.`);
+          if (null != XX.fullRange && "boolean" !== typeof XX.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
         }
-        this.primaries = JJ?.primaries ?? null, this.transfer = JJ?.transfer ?? null, this.matrix = JJ?.matrix ?? null, this.fullRange = JJ?.fullRange ?? null
+        this.primaries = XX?.primaries ?? null, this.transfer = XX?.transfer ?? null, this.matrix = XX?.matrix ?? null, this.fullRange = XX?.fullRange ?? null
       }
       toJSON() {
         return {
@@ -7361,114 +7361,114 @@ export const modules = {
         }
       }
     }
-    const jJ = JJ => "undefined" !== typeof VideoFrame && JJ instanceof VideoFrame,
-      IJ = (JJ, ZJ, cJ) => {
-        const sJ = Math.min(JJ.left, ZJ),
-          nJ = Math.min(JJ.top, cJ),
-          WJ = Math.min(JJ.width, ZJ - sJ),
-          PJ = Math.min(JJ.height, cJ - nJ);
-        return (0, eJ.L)(WJ >= 0), (0, eJ.L)(PJ >= 0), {
-          left: sJ,
-          top: nJ,
-          width: WJ,
-          height: PJ
+    const TX = XX => "undefined" !== typeof VideoFrame && XX instanceof VideoFrame,
+      uX = (XX, RX, CX) => {
+        const aX = Math.min(XX.left, RX),
+          nX = Math.min(XX.top, CX),
+          AX = Math.min(XX.width, RX - aX),
+          oX = Math.min(XX.height, CX - nX);
+        return (0, fX.M)(AX >= 0), (0, fX.M)(oX >= 0), {
+          left: aX,
+          top: nX,
+          width: AX,
+          height: oX
         }
       },
-      wJ = (JJ, ZJ) => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError(ZJ + "crop, when provided, must be an object.");
-        if (!Number.isInteger(JJ.left) || JJ.left < 0) throw new TypeError(ZJ + "crop.left must be a non-negative integer.");
-        if (!Number.isInteger(JJ.top) || JJ.top < 0) throw new TypeError(ZJ + "crop.top must be a non-negative integer.");
-        if (!Number.isInteger(JJ.width) || JJ.width < 0) throw new TypeError(ZJ + "crop.width must be a non-negative integer.");
-        if (!Number.isInteger(JJ.height) || JJ.height < 0) throw new TypeError(ZJ + "crop.height must be a non-negative integer.")
+      jX = (XX, RX) => {
+        if (!XX || "object" !== typeof XX) throw new TypeError(RX + "crop, when provided, must be an object.");
+        if (!Number.isInteger(XX.left) || XX.left < 0) throw new TypeError(RX + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(XX.top) || XX.top < 0) throw new TypeError(RX + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(XX.width) || XX.width < 0) throw new TypeError(RX + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(XX.height) || XX.height < 0) throw new TypeError(RX + "crop.height must be a non-negative integer.")
       },
-      LJ = JJ => {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (void 0 !== JJ.colorSpace && !["display-p3", "srgb"].includes(JJ.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
-        if (void 0 !== JJ.format && "string" !== typeof JJ.format) throw new TypeError("options.format, when provided, must be a string.");
-        if (void 0 !== JJ.layout) {
-          if (!Array.isArray(JJ.layout)) throw new TypeError("options.layout, when provided, must be an array.");
-          for (const ZJ of JJ.layout) {
-            if (!ZJ || "object" !== typeof ZJ) throw new TypeError("Each entry in options.layout must be an object.");
-            if (!Number.isInteger(ZJ.offset) || ZJ.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-            if (!Number.isInteger(ZJ.stride) || ZJ.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      SX = XX => {
+        if (!XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (void 0 !== XX.colorSpace && !["display-p3", "srgb"].includes(XX.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== XX.format && "string" !== typeof XX.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== XX.layout) {
+          if (!Array.isArray(XX.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const RX of XX.layout) {
+            if (!RX || "object" !== typeof RX) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(RX.offset) || RX.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(RX.stride) || RX.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
           }
         }
-        if (void 0 !== JJ.rect) {
-          if (!JJ.rect || "object" !== typeof JJ.rect) throw new TypeError("options.rect, when provided, must be an object.");
-          if (void 0 !== JJ.rect.x && (!Number.isInteger(JJ.rect.x) || JJ.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
-          if (void 0 !== JJ.rect.y && (!Number.isInteger(JJ.rect.y) || JJ.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
-          if (void 0 !== JJ.rect.width && (!Number.isInteger(JJ.rect.width) || JJ.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
-          if (void 0 !== JJ.rect.height && (!Number.isInteger(JJ.rect.height) || JJ.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        if (void 0 !== XX.rect) {
+          if (!XX.rect || "object" !== typeof XX.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== XX.rect.x && (!Number.isInteger(XX.rect.x) || XX.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== XX.rect.y && (!Number.isInteger(XX.rect.y) || XX.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== XX.rect.width && (!Number.isInteger(XX.rect.width) || XX.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== XX.rect.height && (!Number.isInteger(XX.rect.height) || XX.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
         }
       },
-      AJ = (JJ, ZJ, cJ) => {
-        const eJ = bJ(JJ),
-          sJ = [];
-        let nJ = 0;
-        for (const WJ of eJ) {
-          const JJ = Math.ceil(ZJ / WJ.widthDivisor),
-            eJ = Math.ceil(cJ / WJ.heightDivisor),
-            PJ = JJ * WJ.sampleBytes,
-            xJ = PJ * eJ;
-          sJ.push({
-            offset: nJ,
-            stride: PJ
-          }), nJ += xJ
+      zX = (XX, RX, CX) => {
+        const fX = WX(XX),
+          aX = [];
+        let nX = 0;
+        for (const AX of fX) {
+          const XX = Math.ceil(RX / AX.widthDivisor),
+            fX = Math.ceil(CX / AX.heightDivisor),
+            oX = XX * AX.sampleBytes,
+            iX = oX * fX;
+          aX.push({
+            offset: nX,
+            stride: oX
+          }), nX += iX
         }
-        return sJ
+        return aX
       },
-      bJ = JJ => {
-        const ZJ = (JJ, ZJ, cJ, eJ, sJ) => {
-          const nJ = [{
-            sampleBytes: JJ,
+      WX = XX => {
+        const RX = (XX, RX, CX, fX, aX) => {
+          const nX = [{
+            sampleBytes: XX,
             widthDivisor: 1,
             heightDivisor: 1
           }, {
-            sampleBytes: ZJ,
-            widthDivisor: cJ,
-            heightDivisor: eJ
+            sampleBytes: RX,
+            widthDivisor: CX,
+            heightDivisor: fX
           }, {
-            sampleBytes: ZJ,
-            widthDivisor: cJ,
-            heightDivisor: eJ
+            sampleBytes: RX,
+            widthDivisor: CX,
+            heightDivisor: fX
           }];
-          return sJ && nJ.push({
-            sampleBytes: JJ,
+          return aX && nX.push({
+            sampleBytes: XX,
             widthDivisor: 1,
             heightDivisor: 1
-          }), nJ
+          }), nX
         };
-        switch (JJ) {
+        switch (XX) {
           case "I420":
-            return ZJ(1, 1, 2, 2, !1);
+            return RX(1, 1, 2, 2, !1);
           case "I420P10":
           case "I420P12":
-            return ZJ(2, 2, 2, 2, !1);
+            return RX(2, 2, 2, 2, !1);
           case "I420A":
-            return ZJ(1, 1, 2, 2, !0);
+            return RX(1, 1, 2, 2, !0);
           case "I420AP10":
           case "I420AP12":
-            return ZJ(2, 2, 2, 2, !0);
+            return RX(2, 2, 2, 2, !0);
           case "I422":
-            return ZJ(1, 1, 2, 1, !1);
+            return RX(1, 1, 2, 1, !1);
           case "I422P10":
           case "I422P12":
-            return ZJ(2, 2, 2, 1, !1);
+            return RX(2, 2, 2, 1, !1);
           case "I422A":
-            return ZJ(1, 1, 2, 1, !0);
+            return RX(1, 1, 2, 1, !0);
           case "I422AP10":
           case "I422AP12":
-            return ZJ(2, 2, 2, 1, !0);
+            return RX(2, 2, 2, 1, !0);
           case "I444":
-            return ZJ(1, 1, 1, 1, !1);
+            return RX(1, 1, 1, 1, !1);
           case "I444P10":
           case "I444P12":
-            return ZJ(2, 2, 1, 1, !1);
+            return RX(2, 2, 1, 1, !1);
           case "I444A":
-            return ZJ(1, 1, 1, 1, !0);
+            return RX(1, 1, 1, 1, !0);
           case "I444AP10":
           case "I444AP12":
-            return ZJ(2, 2, 1, 1, !0);
+            return RX(2, 2, 1, 1, !0);
           case "NV12":
             return [{
               sampleBytes: 1,
@@ -7489,64 +7489,64 @@ export const modules = {
               heightDivisor: 1
             }];
           default:
-            (0, eJ.H)(JJ), (0, eJ.L)(!1)
+            (0, fX.J)(XX), (0, fX.M)(!1)
         }
       },
-      EJ = (JJ, ZJ) => {
-        const cJ = {
+      ZX = (XX, RX) => {
+        const CX = {
             left: 0,
             top: 0,
-            width: JJ.codedWidth,
-            height: JJ.codedHeight
+            width: XX.codedWidth,
+            height: XX.codedHeight
           },
-          eJ = ZJ.rect,
-          sJ = HJ(cJ, eJ, JJ.codedWidth, JJ.codedHeight, JJ.format),
-          nJ = ZJ.layout;
-        let WJ;
-        if (ZJ.format && ZJ.format !== JJ.format) {
-          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(ZJ.format)) throw new Error("NotSupportedError: Invalid destination format.");
-          WJ = ZJ.format
-        } else WJ = JJ.format;
-        return vJ(sJ, WJ, nJ)
+          fX = RX.rect,
+          aX = JX(CX, fX, XX.codedWidth, XX.codedHeight, XX.format),
+          nX = RX.layout;
+        let AX;
+        if (RX.format && RX.format !== XX.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(RX.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          AX = RX.format
+        } else AX = XX.format;
+        return BX(aX, AX, nX)
       },
-      HJ = (JJ, ZJ, cJ, eJ, sJ) => {
-        const nJ = {
-          ...JJ
+      JX = (XX, RX, CX, fX, aX) => {
+        const nX = {
+          ...XX
         };
-        if (void 0 !== ZJ) {
-          if (0 === ZJ.width || 0 === ZJ.height) throw new TypeError("visibleRect dimensions cannot be zero.");
-          if ((ZJ.x || 0) + (ZJ.width || 0) > cJ) throw new TypeError("visibleRect exceeds codedWidth.");
-          if ((ZJ.y || 0) + (ZJ.height || 0) > eJ) throw new TypeError("visibleRect exceeds codedHeight.");
-          nJ.x = ZJ.x || 0, nJ.y = ZJ.y || 0, nJ.width = ZJ.width || 0, nJ.height = ZJ.height || 0
+        if (void 0 !== RX) {
+          if (0 === RX.width || 0 === RX.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((RX.x || 0) + (RX.width || 0) > CX) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((RX.y || 0) + (RX.height || 0) > fX) throw new TypeError("visibleRect exceeds codedHeight.");
+          nX.x = RX.x || 0, nX.y = RX.y || 0, nX.width = RX.width || 0, nX.height = RX.height || 0
         }
-        if (!aJ(sJ, nJ)) throw new TypeError("visibleRect alignment is invalid for the format.");
-        return nJ
+        if (!pX(aX, nX)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return nX
       },
-      aJ = (JJ, ZJ) => {
-        if (null === JJ) return !0;
-        const cJ = bJ(JJ);
-        for (let eJ = 0; eJ < cJ.length; eJ++) {
-          const JJ = cJ[eJ],
-            sJ = JJ.widthDivisor,
-            nJ = JJ.heightDivisor;
-          if ((ZJ.x || 0) % sJ !== 0) return !1;
-          if ((ZJ.y || 0) % nJ !== 0) return !1
+      pX = (XX, RX) => {
+        if (null === XX) return !0;
+        const CX = WX(XX);
+        for (let fX = 0; fX < CX.length; fX++) {
+          const XX = CX[fX],
+            aX = XX.widthDivisor,
+            nX = XX.heightDivisor;
+          if ((RX.x || 0) % aX !== 0) return !1;
+          if ((RX.y || 0) % nX !== 0) return !1
         }
         return !0
       },
-      vJ = (JJ, ZJ, cJ) => {
-        const eJ = bJ(ZJ),
-          sJ = eJ.length;
-        if (void 0 !== cJ && cJ.length !== sJ) throw new TypeError(`Layout must have ${sJ} planes.`);
-        let nJ = 0;
-        const WJ = [],
-          PJ = [];
-        for (let xJ = 0; xJ < sJ; xJ++) {
-          const ZJ = eJ[xJ],
-            sJ = ZJ.sampleBytes,
-            FJ = ZJ.widthDivisor,
-            iJ = ZJ.heightDivisor,
-            hJ = {
+      BX = (XX, RX, CX) => {
+        const fX = WX(RX),
+          aX = fX.length;
+        if (void 0 !== CX && CX.length !== aX) throw new TypeError(`Layout must have ${aX} planes.`);
+        let nX = 0;
+        const AX = [],
+          oX = [];
+        for (let iX = 0; iX < aX; iX++) {
+          const RX = fX[iX],
+            aX = RX.sampleBytes,
+            LX = RX.widthDivisor,
+            cX = RX.heightDivisor,
+            dX = {
               destinationOffset: 0,
               destinationStride: 0,
               sourceTop: 0,
@@ -7554,200 +7554,200 @@ export const modules = {
               sourceLeftBytes: 0,
               sourceWidthBytes: 0
             };
-          if (hJ.sourceTop = Math.ceil(Math.trunc(JJ.y || 0) / iJ), hJ.sourceHeight = Math.ceil(Math.trunc(JJ.height || 0) / iJ), hJ.sourceLeftBytes = Math.floor(Math.trunc(JJ.x || 0) / FJ) * sJ, hJ.sourceWidthBytes = Math.floor(Math.trunc(JJ.width || 0) / FJ) * sJ, void 0 !== cJ) {
-            const JJ = cJ[xJ];
-            if (JJ.stride < hJ.sourceWidthBytes) throw new TypeError(`Stride for plane ${xJ} is too small.`);
-            hJ.destinationOffset = JJ.offset, hJ.destinationStride = JJ.stride
-          } else hJ.destinationOffset = nJ, hJ.destinationStride = hJ.sourceWidthBytes;
-          const SJ = hJ.destinationStride * hJ.sourceHeight + hJ.destinationOffset;
-          if (SJ > 4294967295) throw new TypeError("Allocation size exceeds limit.");
-          PJ.push(SJ), nJ = Math.max(nJ, SJ);
-          for (let JJ = 0; JJ < xJ; JJ++) {
-            const ZJ = WJ[JJ];
-            if (!(PJ[xJ] <= ZJ.destinationOffset || PJ[JJ] <= hJ.destinationOffset)) throw new TypeError("Planes overlap.")
+          if (dX.sourceTop = Math.ceil(Math.trunc(XX.y || 0) / cX), dX.sourceHeight = Math.ceil(Math.trunc(XX.height || 0) / cX), dX.sourceLeftBytes = Math.floor(Math.trunc(XX.x || 0) / LX) * aX, dX.sourceWidthBytes = Math.floor(Math.trunc(XX.width || 0) / LX) * aX, void 0 !== CX) {
+            const XX = CX[iX];
+            if (XX.stride < dX.sourceWidthBytes) throw new TypeError(`Stride for plane ${iX} is too small.`);
+            dX.destinationOffset = XX.offset, dX.destinationStride = XX.stride
+          } else dX.destinationOffset = nX, dX.destinationStride = dX.sourceWidthBytes;
+          const hX = dX.destinationStride * dX.sourceHeight + dX.destinationOffset;
+          if (hX > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          oX.push(hX), nX = Math.max(nX, hX);
+          for (let XX = 0; XX < iX; XX++) {
+            const RX = AX[XX];
+            if (!(oX[iX] <= RX.destinationOffset || oX[XX] <= dX.destinationOffset)) throw new TypeError("Planes overlap.")
           }
-          WJ.push(hJ)
+          AX.push(dX)
         }
         return {
-          allocationSize: nJ,
-          computedLayouts: WJ
+          allocationSize: nX,
+          computedLayouts: AX
         }
       },
-      zJ = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
-    class QJ {
+      VX = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class MX {
       constructor() {
         this._referenceCount = 0
       }
     }
-    class VJ {
+    class UX {
       get microsecondTimestamp() {
-        return Math.trunc(eJ.u * this.timestamp)
+        return Math.trunc(fX.u * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(eJ.u * this.duration)
+        return Math.trunc(fX.u * this.duration)
       }
-      constructor(JJ) {
-        if (this._closed = !1, YJ(JJ)) {
-          if (null === JJ.format) throw new TypeError("AudioData with null format is not supported.");
-          this._data = JJ, this.format = JJ.format, this.sampleRate = JJ.sampleRate, this.numberOfFrames = JJ.numberOfFrames, this.numberOfChannels = JJ.numberOfChannels, this.timestamp = JJ.timestamp / 1e6, this.duration = JJ.numberOfFrames / JJ.sampleRate
-        } else if (JJ instanceof QJ) {
-          if (this._data = JJ, JJ._referenceCount++, this.format = JJ.getFormat(), !zJ.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
-          if (this.sampleRate = JJ.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
-          if (this.numberOfFrames = JJ.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
-          if (this.numberOfChannels = JJ.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
-          if (this.timestamp = JJ.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+      constructor(XX) {
+        if (this._closed = !1, mX(XX)) {
+          if (null === XX.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = XX, this.format = XX.format, this.sampleRate = XX.sampleRate, this.numberOfFrames = XX.numberOfFrames, this.numberOfChannels = XX.numberOfChannels, this.timestamp = XX.timestamp / 1e6, this.duration = XX.numberOfFrames / XX.sampleRate
+        } else if (XX instanceof MX) {
+          if (this._data = XX, XX._referenceCount++, this.format = XX.getFormat(), !VX.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = XX.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = XX.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = XX.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = XX.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
           this.duration = this.numberOfFrames / this.sampleRate
         } else {
-          if (!JJ || "object" !== typeof JJ) throw new TypeError("Invalid AudioDataInit: must be an object.");
-          if (!zJ.has(JJ.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
-          if (!Number.isFinite(JJ.sampleRate) || JJ.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
-          if (!Number.isInteger(JJ.numberOfChannels) || 0 === JJ.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
-          if (!Number.isFinite(JJ?.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          const ZJ = JJ.data.byteLength / (GJ(JJ.format) * JJ.numberOfChannels);
-          if (!Number.isInteger(ZJ)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
-          let cJ;
-          if (this.format = JJ.format, this.sampleRate = JJ.sampleRate, this.numberOfFrames = ZJ, this.numberOfChannels = JJ.numberOfChannels, this.timestamp = JJ.timestamp, this.duration = ZJ / JJ.sampleRate, JJ.data instanceof ArrayBuffer) cJ = new Uint8Array(JJ.data);
+          if (!XX || "object" !== typeof XX) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!VX.has(XX.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(XX.sampleRate) || XX.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(XX.numberOfChannels) || 0 === XX.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(XX?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const RX = XX.data.byteLength / (FX(XX.format) * XX.numberOfChannels);
+          if (!Number.isInteger(RX)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let CX;
+          if (this.format = XX.format, this.sampleRate = XX.sampleRate, this.numberOfFrames = RX, this.numberOfChannels = XX.numberOfChannels, this.timestamp = XX.timestamp, this.duration = RX / XX.sampleRate, XX.data instanceof ArrayBuffer) CX = new Uint8Array(XX.data);
           else {
-            if (!ArrayBuffer.isView(JJ.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
-            cJ = new Uint8Array(JJ.data.buffer, JJ.data.byteOffset, JJ.data.byteLength)
+            if (!ArrayBuffer.isView(XX.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            CX = new Uint8Array(XX.data.buffer, XX.data.byteOffset, XX.data.byteLength)
           }
-          const eJ = this.numberOfFrames * this.numberOfChannels * GJ(this.format);
-          if (cJ.byteLength < eJ) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
-          this._data = cJ
+          const fX = this.numberOfFrames * this.numberOfChannels * FX(this.format);
+          if (CX.byteLength < fX) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = CX
         }
-        FJ?.register(this, {
+        LX?.register(this, {
           type: "audio",
           data: this._data
         }, this)
       }
-      allocationSize(JJ) {
-        if (!JJ || "object" !== typeof JJ) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(JJ.planeIndex) || JJ.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== JJ.format && !zJ.has(JJ.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== JJ.frameOffset && (!Number.isInteger(JJ.frameOffset) || JJ.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== JJ.frameCount && (!Number.isInteger(JJ.frameCount) || JJ.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      allocationSize(XX) {
+        if (!XX || "object" !== typeof XX) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(XX.planeIndex) || XX.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== XX.format && !VX.has(XX.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== XX.frameOffset && (!Number.isInteger(XX.frameOffset) || XX.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== XX.frameCount && (!Number.isInteger(XX.frameCount) || XX.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const ZJ = JJ.format ?? this.format,
-          cJ = JJ.frameOffset ?? 0;
-        if (cJ >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
-        const eJ = void 0 !== JJ.frameCount ? JJ.frameCount : this.numberOfFrames - cJ;
-        if (eJ > this.numberOfFrames - cJ) throw new RangeError("frameCount out of range");
-        const sJ = GJ(ZJ),
-          nJ = kJ(ZJ);
-        if (nJ && JJ.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
-        if (!nJ && 0 !== JJ.planeIndex) throw new RangeError("planeIndex out of range");
-        return (nJ ? eJ : eJ * this.numberOfChannels) * sJ
+        const RX = XX.format ?? this.format,
+          CX = XX.frameOffset ?? 0;
+        if (CX >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const fX = void 0 !== XX.frameCount ? XX.frameCount : this.numberOfFrames - CX;
+        if (fX > this.numberOfFrames - CX) throw new RangeError("frameCount out of range");
+        const aX = FX(RX),
+          nX = xX(RX);
+        if (nX && XX.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!nX && 0 !== XX.planeIndex) throw new RangeError("planeIndex out of range");
+        return (nX ? fX : fX * this.numberOfChannels) * aX
       }
-      copyTo(JJ, ZJ) {
-        if (!(0, eJ.Cb)(JJ)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (!ZJ || "object" !== typeof ZJ) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(ZJ.planeIndex) || ZJ.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== ZJ.format && !zJ.has(ZJ.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== ZJ.frameOffset && (!Number.isInteger(ZJ.frameOffset) || ZJ.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== ZJ.frameCount && (!Number.isInteger(ZJ.frameCount) || ZJ.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      copyTo(XX, RX) {
+        if (!(0, fX.wb)(XX)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!RX || "object" !== typeof RX) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(RX.planeIndex) || RX.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== RX.format && !VX.has(RX.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== RX.frameOffset && (!Number.isInteger(RX.frameOffset) || RX.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== RX.frameCount && (!Number.isInteger(RX.frameCount) || RX.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
         const {
-          format: cJ,
-          frameCount: sJ,
-          frameOffset: nJ
-        } = ZJ;
+          format: CX,
+          frameCount: aX,
+          frameOffset: nX
+        } = RX;
         let {
-          planeIndex: WJ
-        } = ZJ, PJ = this.format;
-        const xJ = cJ ?? this.format;
-        if (!xJ) throw new Error("Destination format not determined");
-        const FJ = this.numberOfFrames,
-          iJ = this.numberOfChannels,
-          hJ = nJ ?? 0;
-        if (hJ >= FJ) throw new RangeError("frameOffset out of range");
-        const SJ = void 0 !== sJ ? sJ : FJ - hJ;
-        if (SJ > FJ - hJ) throw new RangeError("frameCount out of range");
-        const RJ = GJ(xJ),
-          CJ = kJ(xJ);
-        if (CJ && WJ >= iJ) throw new RangeError("planeIndex out of range");
-        if (!CJ && 0 !== WJ) throw new RangeError("planeIndex out of range");
-        const tJ = (CJ ? SJ : SJ * iJ) * RJ;
-        if (JJ.byteLength < tJ) throw new RangeError("Destination buffer is too small");
-        const gJ = (0, eJ.md)(JJ),
-          pJ = MJ(xJ);
-        if (YJ(this._data)) {
-          if ((0, eJ.bc)() && iJ > 2 && xJ !== PJ) return void OJ(this._data, gJ, PJ, xJ, iJ, WJ, hJ, SJ);
+          planeIndex: AX
+        } = RX, oX = this.format;
+        const iX = CX ?? this.format;
+        if (!iX) throw new Error("Destination format not determined");
+        const LX = this.numberOfFrames,
+          cX = this.numberOfChannels,
+          dX = nX ?? 0;
+        if (dX >= LX) throw new RangeError("frameOffset out of range");
+        const hX = void 0 !== aX ? aX : LX - dX;
+        if (hX > LX - dX) throw new RangeError("frameCount out of range");
+        const PX = FX(iX),
+          GX = xX(iX);
+        if (GX && AX >= cX) throw new RangeError("planeIndex out of range");
+        if (!GX && 0 !== AX) throw new RangeError("planeIndex out of range");
+        const NX = (GX ? hX : hX * cX) * PX;
+        if (XX.byteLength < NX) throw new RangeError("Destination buffer is too small");
+        const eX = (0, fX.qd)(XX),
+          bX = kX(iX);
+        if (mX(this._data)) {
+          if ((0, fX.Xb)() && cX > 2 && iX !== oX) return void KX(this._data, eX, oX, iX, cX, AX, dX, hX);
           try {
-            return void this._data.copyTo(JJ, {
-              planeIndex: WJ,
-              frameOffset: hJ,
-              frameCount: SJ,
-              format: xJ
+            return void this._data.copyTo(XX, {
+              planeIndex: AX,
+              frameOffset: dX,
+              frameCount: hX,
+              format: iX
             })
-          } catch (AJ) {
-            if ("f32-planar" === xJ) throw AJ;
-            PJ = "f32-planar"
+          } catch (zX) {
+            if ("f32-planar" === iX) throw zX;
+            oX = "f32-planar"
           }
         }
-        const qJ = dJ(PJ),
-          jJ = GJ(PJ),
-          IJ = kJ(PJ);
-        let wJ;
-        if (this._data instanceof QJ) {
-          const JJ = JJ => {
-            const ZJ = this._data.getDataPlane(JJ);
-            if (!(ZJ instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
-            const cJ = FJ * jJ * (IJ ? 1 : iJ);
-            if (ZJ.byteLength !== cJ) throw new TypeError(`Data plane ${JJ} has invalid size. Expected exactly ${cJ} bytes, got ${ZJ.byteLength} bytes.`);
-            return ZJ
+        const QX = yX(oX),
+          TX = FX(oX),
+          uX = xX(oX);
+        let jX;
+        if (this._data instanceof MX) {
+          const XX = XX => {
+            const RX = this._data.getDataPlane(XX);
+            if (!(RX instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const CX = LX * TX * (uX ? 1 : cX);
+            if (RX.byteLength !== CX) throw new TypeError(`Data plane ${XX} has invalid size. Expected exactly ${CX} bytes, got ${RX.byteLength} bytes.`);
+            return RX
           };
-          if (IJ)
-            if (CJ) wJ = JJ(WJ), WJ = 0;
+          if (uX)
+            if (GX) jX = XX(AX), AX = 0;
             else {
-              wJ = new Uint8Array(FJ * jJ * iJ);
-              for (let ZJ = 0; ZJ < iJ; ZJ++) {
-                const cJ = JJ(ZJ);
-                wJ.set(cJ, ZJ * FJ * jJ)
+              jX = new Uint8Array(LX * TX * cX);
+              for (let RX = 0; RX < cX; RX++) {
+                const CX = XX(RX);
+                jX.set(CX, RX * LX * TX)
               }
             }
-          else wJ = JJ(0)
-        } else if (this._data instanceof Uint8Array) wJ = this._data;
-        else if ((0, eJ.L)("f32-planar" === PJ), CJ) wJ = new Uint8Array(this._data.allocationSize({
+          else jX = XX(0)
+        } else if (this._data instanceof Uint8Array) jX = this._data;
+        else if ((0, fX.M)("f32-planar" === oX), GX) jX = new Uint8Array(this._data.allocationSize({
           format: "f32-planar",
-          planeIndex: WJ
-        })), this._data.copyTo(wJ, {
+          planeIndex: AX
+        })), this._data.copyTo(jX, {
           format: "f32-planar",
-          planeIndex: WJ
-        }), WJ = 0;
+          planeIndex: AX
+        }), AX = 0;
         else {
-          wJ = new Uint8Array(this._data.allocationSize({
+          jX = new Uint8Array(this._data.allocationSize({
             format: "f32-planar",
             planeIndex: 0
-          }) * iJ);
-          for (let JJ = 0; JJ < iJ; JJ++) this._data.copyTo(wJ.subarray(JJ * FJ * jJ, (JJ + 1) * FJ * jJ), {
+          }) * cX);
+          for (let XX = 0; XX < cX; XX++) this._data.copyTo(jX.subarray(XX * LX * TX, (XX + 1) * LX * TX), {
             format: "f32-planar",
-            planeIndex: JJ
+            planeIndex: XX
           })
         }
-        const LJ = (0, eJ.md)(wJ);
-        for (let eJ = 0; eJ < SJ; eJ++)
-          if (CJ) {
-            let JJ;
-            JJ = IJ ? (WJ * FJ + (eJ + hJ)) * jJ : ((eJ + hJ) * iJ + WJ) * jJ;
-            pJ(gJ, eJ * RJ, qJ(LJ, JJ))
+        const SX = (0, fX.qd)(jX);
+        for (let fX = 0; fX < hX; fX++)
+          if (GX) {
+            let XX;
+            XX = uX ? (AX * LX + (fX + dX)) * TX : ((fX + dX) * cX + AX) * TX;
+            bX(eX, fX * PX, QX(SX, XX))
           } else
-            for (let JJ = 0; JJ < iJ; JJ++) {
-              let ZJ;
-              ZJ = IJ ? (JJ * FJ + (eJ + hJ)) * jJ : ((eJ + hJ) * iJ + JJ) * jJ;
-              pJ(gJ, (eJ * iJ + JJ) * RJ, qJ(LJ, ZJ))
+            for (let XX = 0; XX < cX; XX++) {
+              let RX;
+              RX = uX ? (XX * LX + (fX + dX)) * TX : ((fX + dX) * cX + XX) * TX;
+              bX(eX, (fX * cX + XX) * PX, QX(SX, RX))
             }
       }
       clone() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        if (this._data instanceof QJ) {
-          const JJ = new VJ(this._data);
-          return JJ.setTimestamp(this.timestamp), JJ
+        if (this._data instanceof MX) {
+          const XX = new UX(this._data);
+          return XX.setTimestamp(this.timestamp), XX
         }
-        if (YJ(this._data)) {
-          const JJ = new VJ(this._data.clone());
-          return JJ.setTimestamp(this.timestamp), JJ
+        if (mX(this._data)) {
+          const XX = new UX(this._data.clone());
+          return XX.setTimestamp(this.timestamp), XX
         }
-        return new VJ({
+        return new UX({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7756,46 +7756,46 @@ export const modules = {
           data: this._data
         })
       }
-      trim(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
-        if (!Number.isInteger(JJ) || JJ < 0) throw new TypeError("startFrame must be a non-negative integer.");
-        if (!Number.isInteger(ZJ) || ZJ < 0) throw new TypeError("endFrame must be a non-negative integer.");
-        if (JJ > this.numberOfFrames) throw new RangeError("startFrame out of range.");
-        if (ZJ > this.numberOfFrames) throw new RangeError("endFrame out of range.");
-        if (ZJ < JJ) throw new RangeError("endFrame must not be less than startFrame.");
+      trim(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(XX) || XX < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(RX) || RX < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (XX > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (RX > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (RX < XX) throw new RangeError("endFrame must not be less than startFrame.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const cJ = ZJ - JJ,
-          eJ = GJ(this.format);
-        let sJ;
-        if (kJ(this.format)) {
-          const ZJ = cJ * eJ;
-          if (sJ = new Uint8Array(ZJ * this.numberOfChannels), cJ > 0)
-            for (let eJ = 0; eJ < this.numberOfChannels; eJ++) this.copyTo(sJ.subarray(eJ * ZJ, (eJ + 1) * ZJ), {
-              planeIndex: eJ,
+        const CX = RX - XX,
+          fX = FX(this.format);
+        let aX;
+        if (xX(this.format)) {
+          const RX = CX * fX;
+          if (aX = new Uint8Array(RX * this.numberOfChannels), CX > 0)
+            for (let fX = 0; fX < this.numberOfChannels; fX++) this.copyTo(aX.subarray(fX * RX, (fX + 1) * RX), {
+              planeIndex: fX,
               format: this.format,
-              frameOffset: JJ,
-              frameCount: cJ
+              frameOffset: XX,
+              frameCount: CX
             })
-        } else sJ = new Uint8Array(cJ * this.numberOfChannels * eJ), cJ > 0 && this.copyTo(sJ, {
+        } else aX = new Uint8Array(CX * this.numberOfChannels * fX), CX > 0 && this.copyTo(aX, {
           planeIndex: 0,
           format: this.format,
-          frameOffset: JJ,
-          frameCount: cJ
+          frameOffset: XX,
+          frameCount: CX
         });
-        return new VJ({
-          data: sJ,
+        return new UX({
+          data: aX,
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfChannels: this.numberOfChannels,
-          timestamp: this.timestamp + JJ / this.sampleRate
+          timestamp: this.timestamp + XX / this.sampleRate
         })
       }
       close() {
-        this._closed || (FJ?.unregister(this), this._data instanceof QJ ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : YJ(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+        this._closed || (LX?.unregister(this), this._data instanceof MX ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : mX(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
       }
       toAudioData() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        return this._data instanceof QJ ? this._createAudioDataFromData() : YJ(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+        return this._data instanceof MX ? this._createAudioDataFromData() : mX(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7805,14 +7805,14 @@ export const modules = {
         })
       }
       _createAudioDataFromData() {
-        if (kJ(this.format)) {
-          const JJ = this.allocationSize({
+        if (xX(this.format)) {
+          const XX = this.allocationSize({
               planeIndex: 0,
               format: this.format
             }),
-            ZJ = new ArrayBuffer(JJ * this.numberOfChannels);
-          for (let cJ = 0; cJ < this.numberOfChannels; cJ++) this.copyTo(new Uint8Array(ZJ, cJ * JJ, JJ), {
-            planeIndex: cJ,
+            RX = new ArrayBuffer(XX * this.numberOfChannels);
+          for (let CX = 0; CX < this.numberOfChannels; CX++) this.copyTo(new Uint8Array(RX, CX * XX, XX), {
+            planeIndex: CX,
             format: this.format
           });
           return new AudioData({
@@ -7821,14 +7821,14 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: ZJ
+            data: RX
           })
         } {
-          const JJ = new ArrayBuffer(this.allocationSize({
+          const XX = new ArrayBuffer(this.allocationSize({
             planeIndex: 0,
             format: this.format
           }));
-          return this.copyTo(JJ, {
+          return this.copyTo(XX, {
             planeIndex: 0,
             format: this.format
           }), new AudioData({
@@ -7837,83 +7837,83 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: JJ
+            data: XX
           })
         }
       }
       toAudioBuffer() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        const JJ = new AudioBuffer({
+        const XX = new AudioBuffer({
             numberOfChannels: this.numberOfChannels,
             length: this.numberOfFrames,
             sampleRate: this.sampleRate
           }),
-          ZJ = new Float32Array(this.allocationSize({
+          RX = new Float32Array(this.allocationSize({
             planeIndex: 0,
             format: "f32-planar"
           }) / 4);
-        for (let cJ = 0; cJ < this.numberOfChannels; cJ++) this.copyTo(ZJ, {
-          planeIndex: cJ,
+        for (let CX = 0; CX < this.numberOfChannels; CX++) this.copyTo(RX, {
+          planeIndex: CX,
           format: "f32-planar"
-        }), JJ.copyToChannel(ZJ, cJ);
-        return JJ
+        }), XX.copyToChannel(RX, CX);
+        return XX
       }
-      setTimestamp(JJ) {
-        if (!Number.isFinite(JJ)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = JJ
+      setTimestamp(XX) {
+        if (!Number.isFinite(XX)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = XX
       } [Symbol.dispose]() {
         this.close()
       }
-      static * _fromAudioBuffer(JJ, ZJ) {
-        if (!(JJ instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const cJ = JJ.numberOfChannels,
-          eJ = JJ.sampleRate,
-          sJ = JJ.length,
-          nJ = Math.floor(24e4 / cJ);
-        let WJ = 0,
-          PJ = sJ;
-        for (; PJ > 0;) {
-          const sJ = Math.min(nJ, PJ),
-            xJ = new Float32Array(cJ * sJ);
-          for (let ZJ = 0; ZJ < cJ; ZJ++) JJ.copyFromChannel(xJ.subarray(ZJ * sJ, (ZJ + 1) * sJ), ZJ, WJ);
-          yield new VJ({
+      static * _fromAudioBuffer(XX, RX) {
+        if (!(XX instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const CX = XX.numberOfChannels,
+          fX = XX.sampleRate,
+          aX = XX.length,
+          nX = Math.floor(24e4 / CX);
+        let AX = 0,
+          oX = aX;
+        for (; oX > 0;) {
+          const aX = Math.min(nX, oX),
+            iX = new Float32Array(CX * aX);
+          for (let RX = 0; RX < CX; RX++) XX.copyFromChannel(iX.subarray(RX * aX, (RX + 1) * aX), RX, AX);
+          yield new UX({
             format: "f32-planar",
-            sampleRate: eJ,
-            numberOfFrames: sJ,
-            numberOfChannels: cJ,
-            timestamp: ZJ + WJ / eJ,
-            data: xJ
-          }), WJ += sJ, PJ -= sJ
+            sampleRate: fX,
+            numberOfFrames: aX,
+            numberOfChannels: CX,
+            timestamp: RX + AX / fX,
+            data: iX
+          }), AX += aX, oX -= aX
         }
       }
-      static fromAudioBuffer(JJ, ZJ) {
-        if (!(JJ instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const cJ = JJ.numberOfChannels,
-          eJ = JJ.sampleRate,
-          sJ = JJ.length,
-          nJ = Math.floor(24e4 / cJ);
-        let WJ = 0,
-          PJ = sJ;
-        const xJ = [];
-        for (; PJ > 0;) {
-          const sJ = Math.min(nJ, PJ),
-            FJ = new Float32Array(cJ * sJ);
-          for (let ZJ = 0; ZJ < cJ; ZJ++) JJ.copyFromChannel(FJ.subarray(ZJ * sJ, (ZJ + 1) * sJ), ZJ, WJ);
-          const iJ = new VJ({
+      static fromAudioBuffer(XX, RX) {
+        if (!(XX instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const CX = XX.numberOfChannels,
+          fX = XX.sampleRate,
+          aX = XX.length,
+          nX = Math.floor(24e4 / CX);
+        let AX = 0,
+          oX = aX;
+        const iX = [];
+        for (; oX > 0;) {
+          const aX = Math.min(nX, oX),
+            LX = new Float32Array(CX * aX);
+          for (let RX = 0; RX < CX; RX++) XX.copyFromChannel(LX.subarray(RX * aX, (RX + 1) * aX), RX, AX);
+          const cX = new UX({
             format: "f32-planar",
-            sampleRate: eJ,
-            numberOfFrames: sJ,
-            numberOfChannels: cJ,
-            timestamp: ZJ + WJ / eJ,
-            data: FJ
+            sampleRate: fX,
+            numberOfFrames: aX,
+            numberOfChannels: CX,
+            timestamp: RX + AX / fX,
+            data: LX
           });
-          xJ.push(iJ), WJ += sJ, PJ -= sJ
+          iX.push(cX), AX += aX, oX -= aX
         }
-        return xJ
+        return iX
       }
     }
-    const GJ = JJ => {
-        switch (JJ) {
+    const FX = XX => {
+        switch (XX) {
           case "u8":
           case "u8-planar":
             return 1;
@@ -7929,8 +7929,8 @@ export const modules = {
             throw new Error("Unknown AudioSampleFormat")
         }
       },
-      kJ = JJ => {
-        switch (JJ) {
+      xX = XX => {
+        switch (XX) {
           case "u8-planar":
           case "s16-planar":
           case "s32-planar":
@@ -7940,41 +7940,41 @@ export const modules = {
             return !1
         }
       },
-      dJ = JJ => {
-        switch (JJ) {
+      yX = XX => {
+        switch (XX) {
           case "u8":
           case "u8-planar":
-            return (JJ, ZJ) => (JJ.getUint8(ZJ) - 128) / 128;
+            return (XX, RX) => (XX.getUint8(RX) - 128) / 128;
           case "s16":
           case "s16-planar":
-            return (JJ, ZJ) => JJ.getInt16(ZJ, !0) / 32768;
+            return (XX, RX) => XX.getInt16(RX, !0) / 32768;
           case "s32":
           case "s32-planar":
-            return (JJ, ZJ) => JJ.getInt32(ZJ, !0) / 2147483648;
+            return (XX, RX) => XX.getInt32(RX, !0) / 2147483648;
           case "f32":
           case "f32-planar":
-            return (JJ, ZJ) => JJ.getFloat32(ZJ, !0)
+            return (XX, RX) => XX.getFloat32(RX, !0)
         }
       },
-      MJ = JJ => {
-        switch (JJ) {
+      kX = XX => {
+        switch (XX) {
           case "u8":
           case "u8-planar":
-            return (JJ, ZJ, cJ) => JJ.setUint8(ZJ, (0, eJ.Y)(Math.round(128 * cJ) + 128, 0, 255));
+            return (XX, RX, CX) => XX.setUint8(RX, (0, fX.Z)(Math.round(128 * CX) + 128, 0, 255));
           case "s16":
           case "s16-planar":
-            return (JJ, ZJ, cJ) => JJ.setInt16(ZJ, (0, eJ.Y)(Math.round(32768 * cJ), -32768, 32767), !0);
+            return (XX, RX, CX) => XX.setInt16(RX, (0, fX.Z)(Math.round(32768 * CX), -32768, 32767), !0);
           case "s32":
           case "s32-planar":
-            return (JJ, ZJ, cJ) => JJ.setInt32(ZJ, (0, eJ.Y)(Math.round(2147483648 * cJ), -2147483648, 2147483647), !0);
+            return (XX, RX, CX) => XX.setInt32(RX, (0, fX.Z)(Math.round(2147483648 * CX), -2147483648, 2147483647), !0);
           case "f32":
           case "f32-planar":
-            return (JJ, ZJ, cJ) => JJ.setFloat32(ZJ, cJ, !0)
+            return (XX, RX, CX) => XX.setFloat32(RX, CX, !0)
         }
       },
-      YJ = JJ => "undefined" !== typeof AudioData && JJ instanceof AudioData,
-      uJ = JJ => {
-        switch (JJ) {
+      mX = XX => "undefined" !== typeof AudioData && XX instanceof AudioData,
+      vX = XX => {
+        switch (XX) {
           case "u8-planar":
             return "u8";
           case "s16-planar":
@@ -7984,228 +7984,228 @@ export const modules = {
           case "f32-planar":
             return "f32";
           default:
-            return JJ
+            return XX
         }
       },
-      OJ = (JJ, ZJ, cJ, sJ, nJ, WJ, PJ, xJ) => {
-        const FJ = dJ(cJ),
-          iJ = MJ(sJ),
-          hJ = GJ(cJ),
-          SJ = GJ(sJ),
-          RJ = kJ(cJ);
-        if (kJ(sJ))
-          if (RJ) {
-            const sJ = new ArrayBuffer(xJ * hJ),
-              nJ = (0, eJ.md)(sJ);
-            JJ.copyTo(sJ, {
-              planeIndex: WJ,
-              frameOffset: PJ,
-              frameCount: xJ,
-              format: cJ
+      KX = (XX, RX, CX, aX, nX, AX, oX, iX) => {
+        const LX = yX(CX),
+          cX = kX(aX),
+          dX = FX(CX),
+          hX = FX(aX),
+          PX = xX(CX);
+        if (xX(aX))
+          if (PX) {
+            const aX = new ArrayBuffer(iX * dX),
+              nX = (0, fX.qd)(aX);
+            XX.copyTo(aX, {
+              planeIndex: AX,
+              frameOffset: oX,
+              frameCount: iX,
+              format: CX
             });
-            for (let JJ = 0; JJ < xJ; JJ++) {
-              iJ(ZJ, JJ * SJ, FJ(nJ, JJ * hJ))
+            for (let XX = 0; XX < iX; XX++) {
+              cX(RX, XX * hX, LX(nX, XX * dX))
             }
           } else {
-            const sJ = new ArrayBuffer(xJ * nJ * hJ),
-              RJ = (0, eJ.md)(sJ);
-            JJ.copyTo(sJ, {
+            const aX = new ArrayBuffer(iX * nX * dX),
+              PX = (0, fX.qd)(aX);
+            XX.copyTo(aX, {
               planeIndex: 0,
-              frameOffset: PJ,
-              frameCount: xJ,
-              format: cJ
+              frameOffset: oX,
+              frameCount: iX,
+              format: CX
             });
-            for (let JJ = 0; JJ < xJ; JJ++) {
-              iJ(ZJ, JJ * SJ, FJ(RJ, (JJ * nJ + WJ) * hJ))
+            for (let XX = 0; XX < iX; XX++) {
+              cX(RX, XX * hX, LX(PX, (XX * nX + AX) * dX))
             }
           }
-        else if (RJ) {
-          const sJ = new ArrayBuffer(xJ * hJ),
-            WJ = (0, eJ.md)(sJ);
-          for (let eJ = 0; eJ < nJ; eJ++) {
-            JJ.copyTo(sJ, {
-              planeIndex: eJ,
-              frameOffset: PJ,
-              frameCount: xJ,
-              format: cJ
+        else if (PX) {
+          const aX = new ArrayBuffer(iX * dX),
+            AX = (0, fX.qd)(aX);
+          for (let fX = 0; fX < nX; fX++) {
+            XX.copyTo(aX, {
+              planeIndex: fX,
+              frameOffset: oX,
+              frameCount: iX,
+              format: CX
             });
-            for (let JJ = 0; JJ < xJ; JJ++) {
-              iJ(ZJ, (JJ * nJ + eJ) * SJ, FJ(WJ, JJ * hJ))
+            for (let XX = 0; XX < iX; XX++) {
+              cX(RX, (XX * nX + fX) * hX, LX(AX, XX * dX))
             }
           }
         } else {
-          const sJ = new ArrayBuffer(xJ * nJ * hJ),
-            WJ = (0, eJ.md)(sJ);
-          JJ.copyTo(sJ, {
+          const aX = new ArrayBuffer(iX * nX * dX),
+            AX = (0, fX.qd)(aX);
+          XX.copyTo(aX, {
             planeIndex: 0,
-            frameOffset: PJ,
-            frameCount: xJ,
-            format: cJ
+            frameOffset: oX,
+            frameCount: iX,
+            format: CX
           });
-          for (let JJ = 0; JJ < xJ; JJ++)
-            for (let cJ = 0; cJ < nJ; cJ++) {
-              const eJ = JJ * nJ + cJ;
-              iJ(ZJ, eJ * SJ, FJ(WJ, eJ * hJ))
+          for (let XX = 0; XX < iX; XX++)
+            for (let CX = 0; CX < nX; CX++) {
+              const fX = XX * nX + CX;
+              cX(RX, fX * hX, LX(AX, fX * dX))
             }
         }
       },
-      KJ = (JJ, ZJ) => {
-        const cJ = JJ.allocationSize({
-            format: ZJ,
+      qX = (XX, RX) => {
+        const CX = XX.allocationSize({
+            format: RX,
             planeIndex: 0
           }),
-          eJ = new ArrayBuffer(cJ);
-        return JJ.copyTo(eJ, {
-          format: ZJ,
+          fX = new ArrayBuffer(CX);
+        return XX.copyTo(fX, {
+          format: RX,
           planeIndex: 0
-        }), new VJ({
-          data: eJ,
-          format: ZJ,
-          numberOfChannels: JJ.numberOfChannels,
-          sampleRate: JJ.sampleRate,
-          timestamp: JJ.timestamp,
-          duration: JJ.duration
+        }), new UX({
+          data: fX,
+          format: RX,
+          numberOfChannels: XX.numberOfChannels,
+          sampleRate: XX.sampleRate,
+          timestamp: XX.timestamp,
+          duration: XX.duration
         })
       }
   },
-  41573: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ,
-      c: () => FJ,
-      f: () => nJ,
-      g: () => xJ
+  41570: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => AX,
+      e: () => LX,
+      f: () => nX,
+      g: () => iX
     });
-    const eJ = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
-      sJ = /^WEBVTT(.|\n)*?\n{2}/,
-      nJ = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
-    class WJ {
-      constructor(JJ) {
-        this.preambleText = null, this.preambleEmitted = !1, this.options = JJ
+    const fX = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      aX = /^WEBVTT(.|\n)*?\n{2}/,
+      nX = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class AX {
+      constructor(XX) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = XX
       }
-      parse(JJ) {
-        let ZJ;
-        if (JJ = JJ.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), eJ.lastIndex = 0, !this.preambleText) {
-          if (!sJ.test(JJ)) throw new Error("WebVTT preamble incorrect.");
-          ZJ = eJ.exec(JJ);
-          const cJ = JJ.slice(0, ZJ?.index ?? JJ.length).trimEnd();
-          if (!cJ) throw new Error("No WebVTT preamble provided.");
-          this.preambleText = cJ, ZJ && (JJ = JJ.slice(ZJ.index), eJ.lastIndex = 0)
+      parse(XX) {
+        let RX;
+        if (XX = XX.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), fX.lastIndex = 0, !this.preambleText) {
+          if (!aX.test(XX)) throw new Error("WebVTT preamble incorrect.");
+          RX = fX.exec(XX);
+          const CX = XX.slice(0, RX?.index ?? XX.length).trimEnd();
+          if (!CX) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = CX, RX && (XX = XX.slice(RX.index), fX.lastIndex = 0)
         }
-        for (; ZJ = eJ.exec(JJ);) {
-          const cJ = JJ.slice(0, ZJ.index),
-            sJ = ZJ[1],
-            nJ = ZJ.index + ZJ[0].length,
-            WJ = JJ.indexOf("\n", nJ) + 1,
-            PJ = JJ.slice(nJ, WJ).trim();
-          let FJ = JJ.indexOf("\n\n", nJ); - 1 === FJ && (FJ = JJ.length);
-          const iJ = xJ(ZJ[2]),
-            hJ = xJ(ZJ[3]) - iJ,
-            SJ = JJ.slice(WJ, FJ).trim();
-          JJ = JJ.slice(FJ).trimStart(), eJ.lastIndex = 0;
-          const RJ = {
-              timestamp: iJ / 1e3,
-              duration: hJ / 1e3,
-              text: SJ,
-              identifier: sJ,
-              settings: PJ,
-              notes: cJ
+        for (; RX = fX.exec(XX);) {
+          const CX = XX.slice(0, RX.index),
+            aX = RX[1],
+            nX = RX.index + RX[0].length,
+            AX = XX.indexOf("\n", nX) + 1,
+            oX = XX.slice(nX, AX).trim();
+          let LX = XX.indexOf("\n\n", nX); - 1 === LX && (LX = XX.length);
+          const cX = iX(RX[2]),
+            dX = iX(RX[3]) - cX,
+            hX = XX.slice(AX, LX).trim();
+          XX = XX.slice(LX).trimStart(), fX.lastIndex = 0;
+          const PX = {
+              timestamp: cX / 1e3,
+              duration: dX / 1e3,
+              text: hX,
+              identifier: aX,
+              settings: oX,
+              notes: CX
             },
-            CJ = {};
-          this.preambleEmitted || (CJ.config = {
+            GX = {};
+          this.preambleEmitted || (GX.config = {
             description: this.preambleText
-          }, this.preambleEmitted = !0), this.options.output(RJ, CJ)
+          }, this.preambleEmitted = !0), this.options.output(PX, GX)
         }
       }
     }
-    const PJ = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
-      xJ = JJ => {
-        const ZJ = PJ.exec(JJ);
-        if (!ZJ) throw new Error("Expected match.");
-        return 36e5 * Number(ZJ[1] || "0") + 6e4 * Number(ZJ[2]) + 1e3 * Number(ZJ[3]) + Number(ZJ[4])
+    const oX = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      iX = XX => {
+        const RX = oX.exec(XX);
+        if (!RX) throw new Error("Expected match.");
+        return 36e5 * Number(RX[1] || "0") + 6e4 * Number(RX[2]) + 1e3 * Number(RX[3]) + Number(RX[4])
       },
-      FJ = JJ => {
-        const ZJ = Math.floor(JJ / 36e5),
-          cJ = Math.floor(JJ % 36e5 / 6e4),
-          eJ = Math.floor(JJ % 6e4 / 1e3),
-          sJ = JJ % 1e3;
-        return ZJ.toString().padStart(2, "0") + ":" + cJ.toString().padStart(2, "0") + ":" + eJ.toString().padStart(2, "0") + "." + sJ.toString().padStart(3, "0")
+      LX = XX => {
+        const RX = Math.floor(XX / 36e5),
+          CX = Math.floor(XX % 36e5 / 6e4),
+          fX = Math.floor(XX % 6e4 / 1e3),
+          aX = XX % 1e3;
+        return RX.toString().padStart(2, "0") + ":" + CX.toString().padStart(2, "0") + ":" + fX.toString().padStart(2, "0") + "." + aX.toString().padStart(3, "0")
       }
   },
-  41580: (JJ, ZJ, cJ) => {
-    var eJ;
-    cJ.d(ZJ, {
-      b: () => FJ,
-      f: () => iJ,
-      h: () => SJ,
-      l: () => WJ
+  41588: (XX, RX, CX) => {
+    var fX;
+    CX.d(RX, {
+      d: () => LX,
+      h: () => cX,
+      l: () => hX,
+      m: () => AX
     });
-    var sJ = cJ(41587),
-      nJ = cJ(41520);
-    "undefined" !== typeof(eJ || (eJ = cJ.t(sJ, 2))) && (eJ || (eJ = cJ.t(sJ, 2)));
-    class WJ extends nJ.j {
+    var aX = CX(41594),
+      nX = CX(41516);
+    "undefined" !== typeof(fX || (fX = CX.t(aX, 2))) && (fX || (fX = CX.t(aX, 2)));
+    class AX extends nX.h {
       constructor() {
         super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
       }
-      _setMonotonicity(JJ) {
-        !1 !== this._monotonicity && (this._monotonicity = JJ)
+      _setMonotonicity(XX) {
+        !1 !== this._monotonicity && (this._monotonicity = XX)
       }
-      _dispatchWrite(JJ, ZJ) {
-        this.onwrite?.(JJ, ZJ), this._emit("write", {
-          start: JJ,
-          end: ZJ
+      _dispatchWrite(XX, RX) {
+        this.onwrite?.(XX, RX), this._emit("write", {
+          start: XX,
+          end: RX
         })
       }
-      slice(JJ) {
-        if (!Number.isInteger(JJ) || JJ < 0) throw new TypeError("offset must be a non-negative integer.");
-        return new hJ(this, JJ)
+      slice(XX) {
+        if (!Number.isInteger(XX) || XX < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new dX(this, XX)
       }
     }
-    const PJ = 65536,
-      xJ = 2 ** 32;
-    class FJ extends WJ {
+    const oX = 65536,
+      iX = 2 ** 32;
+    class LX extends AX {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (super(), this.buffer = null, this._maxPos = 0, !JJ || "object" !== typeof JJ) throw new TypeError("BufferTarget options, when provided, must be an object.");
-        if (void 0 !== JJ.onFinalize && "function" !== typeof JJ.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        if (this._options = JJ, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
-          this._buffer = new ArrayBuffer(PJ, {
-            maxByteLength: xJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !XX || "object" !== typeof XX) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== XX.onFinalize && "function" !== typeof XX.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = XX, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(oX, {
+            maxByteLength: iX
           })
         } catch {
-          this._buffer = new ArrayBuffer(PJ), this._supportsResize = !1
-        } else this._buffer = new ArrayBuffer(PJ);
+          this._buffer = new ArrayBuffer(oX), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(oX);
         this._bytes = new Uint8Array(this._buffer)
       }
-      _ensureSize(JJ) {
-        let ZJ = this._buffer.byteLength;
-        for (; ZJ < JJ;) ZJ *= 2;
-        if (ZJ !== this._buffer.byteLength) {
-          if (ZJ > xJ) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
-          if (this._supportsResize) this._buffer.resize(ZJ);
+      _ensureSize(XX) {
+        let RX = this._buffer.byteLength;
+        for (; RX < XX;) RX *= 2;
+        if (RX !== this._buffer.byteLength) {
+          if (RX > iX) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(RX);
           else {
-            const JJ = new ArrayBuffer(ZJ),
-              cJ = new Uint8Array(JJ);
-            cJ.set(this._bytes, 0), this._buffer = JJ, this._bytes = cJ
+            const XX = new ArrayBuffer(RX),
+              CX = new Uint8Array(XX);
+            CX.set(this._bytes, 0), this._buffer = XX, this._bytes = CX
           }
         }
       }
       _start() {}
-      _write(JJ, ZJ) {
-        this._ensureSize(ZJ + JJ.byteLength), this._bytes.set(JJ, ZJ), this._maxPos = Math.max(this._maxPos, ZJ + JJ.byteLength), this._dispatchWrite(ZJ, ZJ + JJ.byteLength)
+      _write(XX, RX) {
+        this._ensureSize(RX + XX.byteLength), this._bytes.set(XX, RX), this._maxPos = Math.max(this._maxPos, RX + XX.byteLength), this._dispatchWrite(RX, RX + XX.byteLength)
       }
       async _flush() {}
       async _finalize() {
         this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
       }
       async _close() {}
-      _getSlice(JJ, ZJ) {
-        return this._bytes.slice(JJ, ZJ)
+      _getSlice(XX, RX) {
+        return this._bytes.slice(XX, RX)
       }
     }
-    class iJ extends WJ {
+    class cX extends AX {
       _start() {}
-      _write(JJ, ZJ) {
-        this._dispatchWrite(ZJ, ZJ + JJ.byteLength)
+      _write(XX, RX) {
+        this._dispatchWrite(RX, RX + XX.byteLength)
       }
       async _flush() {}
       async _finalize() {
@@ -8213,13 +8213,13 @@ export const modules = {
       }
       async _close() {}
     }
-    class hJ extends WJ {
-      constructor(JJ, ZJ) {
-        super(), this._baseTarget = JJ, this._offset = ZJ
+    class dX extends AX {
+      constructor(XX, RX) {
+        super(), this._baseTarget = XX, this._offset = RX
       }
       _start() {}
-      _write(JJ, ZJ) {
-        this._baseTarget._write(JJ, this._offset + ZJ), this._dispatchWrite(ZJ, ZJ + JJ.byteLength)
+      _write(XX, RX) {
+        this._baseTarget._write(XX, this._offset + RX), this._dispatchWrite(RX, RX + XX.byteLength)
       }
       _flush() {
         return this._baseTarget._flush()
@@ -8228,81 +8228,81 @@ export const modules = {
         this._emit("finalized")
       }
       async _close() {}
-      _setMonotonicity(JJ) {
-        super._setMonotonicity(JJ), this._baseTarget._setMonotonicity(JJ)
+      _setMonotonicity(XX) {
+        super._setMonotonicity(XX), this._baseTarget._setMonotonicity(XX)
       }
     }
-    class SJ {
-      constructor(JJ, ZJ) {
-        if (this.rootPath = JJ, this.getTarget = ZJ, "string" !== typeof JJ) throw new TypeError("rootPath must be a string.");
-        if ("function" !== typeof ZJ) throw new TypeError("getTarget must be a function.")
+    class hX {
+      constructor(XX, RX) {
+        if (this.rootPath = XX, this.getTarget = RX, "string" !== typeof XX) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof RX) throw new TypeError("getTarget must be a function.")
       }
     }
   },
-  41564: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ
+  41568: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = "Mediabunny v1.61.3"
+    const fX = "Mediabunny v1.61.3"
   },
-  41576: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ
+  41579: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX
     });
-    var eJ = cJ(41520);
-    class sJ {
-      constructor(JJ, ZJ) {
-        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, JJ._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
-        this.target = JJ, JJ._setMonotonicity(ZJ), JJ._writerAcquired = !0
+    var fX = CX(41516);
+    class aX {
+      constructor(XX, RX) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, XX._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = XX, XX._setMonotonicity(RX), XX._writerAcquired = !0
       }
       start() {
-        (0, eJ.L)(!this.started), this.target._start(), this.started = !0
+        (0, fX.M)(!this.started), this.target._start(), this.started = !0
       }
-      write(JJ) {
-        (0, eJ.L)(this.started && !this.finalized), this.maybeTrackWrites(JJ), this.target._write(JJ, this.pos), this.pos += JJ.byteLength
+      write(XX) {
+        (0, fX.M)(this.started && !this.finalized), this.maybeTrackWrites(XX), this.target._write(XX, this.pos), this.pos += XX.byteLength
       }
-      seek(JJ) {
-        this.pos = JJ
+      seek(XX) {
+        this.pos = XX
       }
       getPos() {
         return this.pos
       }
       async flush() {
-        return (0, eJ.L)(this.started && !this.finalized), this.target._flush()
+        return (0, fX.M)(this.started && !this.finalized), this.target._flush()
       }
       async finalize() {
-        (0, eJ.L)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+        (0, fX.M)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
       }
-      maybeTrackWrites(JJ) {
+      maybeTrackWrites(XX) {
         if (!this.trackedWrites) return;
-        let ZJ = this.getPos();
-        if (ZJ < this.trackedStart) {
-          if (ZJ + JJ.byteLength <= this.trackedStart) return;
-          JJ = JJ.subarray(this.trackedStart - ZJ), ZJ = 0
+        let RX = this.getPos();
+        if (RX < this.trackedStart) {
+          if (RX + XX.byteLength <= this.trackedStart) return;
+          XX = XX.subarray(this.trackedStart - RX), RX = 0
         }
-        const cJ = ZJ + JJ.byteLength - this.trackedStart;
-        let eJ = this.trackedWrites.byteLength;
-        for (; eJ < cJ;) eJ *= 2;
-        if (eJ !== this.trackedWrites.byteLength) {
-          const JJ = new Uint8Array(eJ);
-          JJ.set(this.trackedWrites, 0), this.trackedWrites = JJ
+        const CX = RX + XX.byteLength - this.trackedStart;
+        let fX = this.trackedWrites.byteLength;
+        for (; fX < CX;) fX *= 2;
+        if (fX !== this.trackedWrites.byteLength) {
+          const XX = new Uint8Array(fX);
+          XX.set(this.trackedWrites, 0), this.trackedWrites = XX
         }
-        this.trackedWrites.set(JJ, ZJ - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, ZJ + JJ.byteLength)
+        this.trackedWrites.set(XX, RX - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, RX + XX.byteLength)
       }
       startTrackingWrites() {
         this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
       }
       stopTrackingWrites() {
         if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
-        const JJ = {
+        const XX = {
           data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
           start: this.trackedStart,
           end: this.trackedEnd
         };
-        return this.trackedWrites = null, JJ
+        return this.trackedWrites = null, XX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

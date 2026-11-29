@@ -1,104 +1,104 @@
 export const id = 214;
 export const ids = [214];
 export const modules = {
-  40746: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  40765: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    class eJ {
-      constructor(JJ, ZJ) {
-        this.read = JJ, this.apply = ZJ, this.release = null
+    class fX {
+      constructor(XX, RX) {
+        this.read = XX, this.apply = RX, this.release = null
       }
-      turn(JJ, ZJ) {
-        const cJ = null === this.release ? this.read() : this.release.transitionMs;
+      turn(XX, RX) {
+        const CX = null === this.release ? this.read() : this.release.transitionMs;
         this.stop(!1), this.apply({
-          forcedCameraDirectionTransitionMs: ZJ,
-          forcedCameraDirection: [JJ[0], JJ[1], JJ[2]]
+          forcedCameraDirectionTransitionMs: RX,
+          forcedCameraDirection: [XX[0], XX[1], XX[2]]
         }), this.release = {
           timer: setTimeout((() => {
             this.stop(!0)
-          }), ZJ + 100),
-          transitionMs: cJ
+          }), RX + 100),
+          transitionMs: CX
         }
       }
       dispose() {
         this.stop(!0)
       }
-      stop(JJ) {
-        null !== this.release && (clearTimeout(this.release.timer), JJ && this.apply({
+      stop(XX) {
+        null !== this.release && (clearTimeout(this.release.timer), XX && this.apply({
           forcedCameraDirection: null,
           forcedCameraDirectionTransitionMs: this.release.transitionMs
         }), this.release = null)
       }
     }
   },
-  40227: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      e: () => sJ
+  40259: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX,
+      h: () => aX
     });
-    const eJ = new Map;
+    const fX = new Map;
 
-    function sJ(JJ, ZJ) {
-      eJ.set(JJ, ZJ)
+    function aX(XX, RX) {
+      fX.set(XX, RX)
     }
 
-    function nJ(JJ) {
-      return JJ ? eJ.get(JJ) : void 0
+    function nX(XX) {
+      return XX ? fX.get(XX) : void 0
     }
   },
-  37858: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => iJ,
-      e: () => PJ,
-      i: () => FJ,
-      m: () => xJ,
-      p: () => jJ
+  37805: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => cX,
+      g: () => oX,
+      i: () => LX,
+      j: () => iX,
+      k: () => TX
     });
-    var eJ = cJ(646),
-      sJ = cJ(1892),
-      nJ = cJ(5685);
-    class WJ {
-      constructor(JJ, ZJ) {
-        this.width = JJ, this.tS = ZJ, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(JJ * ZJ)
+    var fX = CX(691),
+      aX = CX(1939),
+      nX = CX(5538);
+    class AX {
+      constructor(XX, RX) {
+        this.width = XX, this.dh = RX, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(XX * RX)
       }
-      push(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const cJ = this.data,
-          eJ = this.next * this.width;
-        for (let sJ = 0; sJ < this.width; sJ++) cJ[eJ + sJ] = JJ[ZJ + sJ];
-        this.next = (this.next + 1) % this.tS, this.size = Math.min(this.size + 1, this.tS)
+      push(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const CX = this.data,
+          fX = this.next * this.width;
+        for (let aX = 0; aX < this.width; aX++) CX[fX + aX] = XX[RX + aX];
+        this.next = (this.next + 1) % this.dh, this.size = Math.min(this.size + 1, this.dh)
       }
       rows() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const cJ = [],
-          eJ = (this.next - this.size + this.tS) % this.tS;
-        for (let sJ = 0; sJ < this.size; sJ++) {
-          const nJ = (eJ + sJ) % this.tS * this.width;
-          this.data[nJ + JJ] >= ZJ && cJ.push(Array.from(this.data.subarray(nJ, nJ + this.width)))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const CX = [],
+          fX = (this.next - this.size + this.dh) % this.dh;
+        for (let aX = 0; aX < this.size; aX++) {
+          const nX = (fX + aX) % this.dh * this.width;
+          this.data[nX + XX] >= RX && CX.push(Array.from(this.data.subarray(nX, nX + this.width)))
         }
-        return cJ
+        return CX
       }
       lines() {
-        return this.rows().map((JJ => JJ.join(",")))
+        return this.rows().map((XX => XX.join(",")))
       }
     }
-    const PJ = 10,
-      xJ = {
+    const oX = 10,
+      iX = {
         idle: 0,
-        Ih: 1,
-        gM: 2,
-        bM: 3,
-        lg: 4
+        Td: 1,
+        YF: 2,
+        Xx: 3,
+        Fe: 4
       },
-      FJ = {
+      LX = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      iJ = {
+      cX = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -112,91 +112,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      hJ = 12e3,
-      SJ = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      RJ = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      CJ = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      tJ = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      gJ = ["nowMs", "change", "count"];
+      dX = 12e3,
+      hX = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
+      PX = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      GX = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      NX = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      eX = ["nowMs", "change", "count"];
 
-    function pJ(JJ) {
-      return "js" === JJ ? iJ.jsClient : iJ.wasmClient
+    function bX(XX) {
+      return "js" === XX ? cX.jsClient : cX.wasmClient
     }
-    class qJ {
+    class QX {
       constructor() {
-        this.steps = new WJ(PJ, hJ), this.events = new WJ(RJ.length, hJ), this.frames = new WJ(CJ.length, hJ), this.cameraSets = new WJ(nJ.h, 256), this.changes = new WJ(gJ.length, 256)
+        this.steps = new AX(oX, dX), this.events = new AX(PX.length, dX), this.frames = new AX(GX.length, dX), this.cameraSets = new AX(nX.f, 256), this.changes = new AX(eX.length, 256)
       }
     }
-    const jJ = new class {
+    const TX = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(RJ.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(PX.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(JJ, ZJ) {
-        this.startedClient = JJ, this.startedAtMs = performance.now(), null !== this.rings ? this.change(pJ(JJ)) : ZJ && this.allocate()
+      start(XX, RX) {
+        this.startedClient = XX, this.startedAtMs = performance.now(), null !== this.rings ? this.change(bX(XX)) : RX && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(iJ.lockGained)
+        this.allocate(), this.change(cX.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new qJ, null !== this.startedClient && this.changeAt(this.startedAtMs, pJ(this.startedClient), 1))
+        null === this.rings && (this.rings = new QX, null !== this.startedClient && this.changeAt(this.startedAtMs, bX(this.startedClient), 1))
       }
-      step(JJ, ZJ) {
-        var cJ;
-        JJ[ZJ + 6] !== xJ.lg && (null === (cJ = this.rings) || void 0 === cJ || cJ.steps.push(JJ, ZJ))
+      step(XX, RX) {
+        var CX;
+        XX[RX + 6] !== iX.Fe && (null === (CX = this.rings) || void 0 === CX || CX.steps.push(XX, RX))
       }
-      cameraSet(JJ, ZJ) {
-        var cJ;
-        null === (cJ = this.rings) || void 0 === cJ || cJ.cameraSets.push(JJ, ZJ)
+      cameraSet(XX, RX) {
+        var CX;
+        null === (CX = this.rings) || void 0 === CX || CX.cameraSets.push(XX, RX)
       }
-      mouseMove(JJ, ZJ) {
-        const cJ = this.rings;
-        if (null === cJ) return;
-        const eJ = this.sample;
-        eJ[0] = JJ.timeStamp, eJ[1] = performance.now(), eJ[2] = JJ.movementX, eJ[3] = JJ.movementY, eJ[4] = ZJ ? 1 : 0, cJ.events.push(eJ)
+      mouseMove(XX, RX) {
+        const CX = this.rings;
+        if (null === CX) return;
+        const fX = this.sample;
+        fX[0] = XX.timeStamp, fX[1] = performance.now(), fX[2] = XX.movementX, fX[3] = XX.movementY, fX[4] = RX ? 1 : 0, CX.events.push(fX)
       }
-      frame(JJ, ZJ, cJ, eJ) {
-        const sJ = this.rings;
-        if (null === sJ || eJ === FJ.none) return;
-        const nJ = this.sample;
-        nJ[0] = performance.now(), nJ[1] = JJ, nJ[2] = ZJ, nJ[3] = cJ, nJ[4] = eJ, sJ.frames.push(nJ)
+      frame(XX, RX, CX, fX) {
+        const aX = this.rings;
+        if (null === aX || fX === LX.none) return;
+        const nX = this.sample;
+        nX[0] = performance.now(), nX[1] = XX, nX[2] = RX, nX[3] = CX, nX[4] = fX, aX.frames.push(nX)
       }
-      change(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), JJ, ZJ)
+      change(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), XX, RX)
       }
-      changeAt(JJ, ZJ, cJ) {
-        const eJ = this.rings;
-        if (null === eJ) return;
-        const sJ = this.sample;
-        sJ[0] = JJ, sJ[1] = ZJ, sJ[2] = cJ, eJ.changes.push(sJ)
+      changeAt(XX, RX, CX) {
+        const fX = this.rings;
+        if (null === fX) return;
+        const aX = this.sample;
+        aX[0] = XX, aX[1] = RX, aX[2] = CX, fX.changes.push(aX)
       }
       dumpText() {
-        var JJ, ZJ;
-        const cJ = this.rings;
-        return [`look records (${this.startedClient}): ${SJ.join(",")}`, ...null !== (JJ = null === cJ || void 0 === cJ ? void 0 : cJ.steps.lines()) && void 0 !== JJ ? JJ : [], `mousemove events: ${RJ.join(",")}`, ...null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.events.lines()) && void 0 !== ZJ ? ZJ : []].join("\n")
+        var XX, RX;
+        const CX = this.rings;
+        return [`look records (${this.startedClient}): ${hX.join(",")}`, ...null !== (XX = null === CX || void 0 === CX ? void 0 : CX.steps.lines()) && void 0 !== XX ? XX : [], `mousemove events: ${PX.join(",")}`, ...null !== (RX = null === CX || void 0 === CX ? void 0 : CX.events.lines()) && void 0 !== RX ? RX : []].join("\n")
       }
-      toJson(JJ, ZJ) {
-        var cJ;
-        const sJ = JJ - 6e4,
-          nJ = this.rings,
-          WJ = function(JJ, ZJ) {
-            var cJ;
-            let eJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const nJ = null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ.rows(eJ, sJ)) && void 0 !== cJ ? cJ : [];
+      toJson(XX, RX) {
+        var CX;
+        const aX = XX - 6e4,
+          nX = this.rings,
+          AX = function(XX, RX) {
+            var CX;
+            let fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const nX = null !== (CX = null === XX || void 0 === XX ? void 0 : XX.rows(fX, aX)) && void 0 !== CX ? CX : [];
             return {
-              columns: ZJ,
-              fromMs: 0 === nJ.length ? null : nJ[0][eJ],
-              rows: nJ
+              columns: RX,
+              fromMs: 0 === nX.length ? null : nX[0][fX],
+              rows: nX
             }
           };
         return {
-          version: eJ.d,
-          client: null !== (cJ = this.startedClient) && void 0 !== cJ ? cJ : "not started",
+          version: fX.c,
+          client: null !== (CX = this.startedClient) && void 0 !== CX ? CX : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: JJ,
+          savedAtMs: XX,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -205,52 +205,52 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          tp: null !== document.pointerLockElement,
+          Lb: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...ZJ,
-          outcomes: xJ,
-          frameKinds: FJ,
-          changes: iJ,
-          lookSteps: WJ(null === nJ || void 0 === nJ ? void 0 : nJ.steps, SJ),
-          mouseMoves: WJ(null === nJ || void 0 === nJ ? void 0 : nJ.events, RJ, 1),
-          frames: WJ(null === nJ || void 0 === nJ ? void 0 : nJ.frames, CJ),
-          cameraSets: WJ(null === nJ || void 0 === nJ ? void 0 : nJ.cameraSets, tJ),
-          pageChanges: WJ(null === nJ || void 0 === nJ ? void 0 : nJ.changes, gJ)
+          ...RX,
+          outcomes: iX,
+          frameKinds: LX,
+          changes: cX,
+          lookSteps: AX(null === nX || void 0 === nX ? void 0 : nX.steps, hX),
+          mouseMoves: AX(null === nX || void 0 === nX ? void 0 : nX.events, PX, 1),
+          frames: AX(null === nX || void 0 === nX ? void 0 : nX.frames, GX),
+          cameraSets: AX(null === nX || void 0 === nX ? void 0 : nX.cameraSets, NX),
+          pageChanges: AX(null === nX || void 0 === nX ? void 0 : nX.changes, eX)
         }
       }
-      save(JJ) {
-        const ZJ = JSON.stringify(this.toJson(performance.now(), JJ));
-        (0, sJ.b)(new Blob([ZJ], {
+      save(XX) {
+        const RX = JSON.stringify(this.toJson(performance.now(), XX));
+        (0, aX.c)(new Blob([RX], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  41342: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => sJ
+  41370: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX
     });
-    var eJ = cJ(39714);
+    var fX = CX(39748);
 
-    function sJ(JJ, ZJ, cJ) {
-      var sJ, nJ, WJ, PJ, xJ, FJ, iJ;
-      const hJ = (0, eJ.e)(JJ, ZJ, cJ[0], cJ[1], cJ[2]),
-        SJ = hJ ? null !== (sJ = hJ.textCell) && void 0 !== sJ ? sJ : hJ.rect.anchor : cJ,
-        RJ = ZJ(SJ[0], SJ[1], SJ[2]);
+    function aX(XX, RX, CX) {
+      var aX, nX, AX, oX, iX, LX, cX;
+      const dX = (0, fX.b)(XX, RX, CX[0], CX[1], CX[2]),
+        hX = dX ? null !== (aX = dX.textCell) && void 0 !== aX ? aX : dX.rect.anchor : CX,
+        PX = RX(hX[0], hX[1], hX[2]);
       return {
-        pos: [cJ[0], cJ[1], cJ[2]],
-        noticeboardSpan: hJ && {
-          width: hJ.rect.width,
-          height: hJ.rect.height
+        pos: [CX[0], CX[1], CX[2]],
+        noticeboardSpan: dX && {
+          width: dX.rect.width,
+          height: dX.rect.height
         },
-        text: null !== (nJ = null === RJ || void 0 === RJ || null === (WJ = RJ.persisted) || void 0 === WJ || null === (PJ = WJ.shared) || void 0 === PJ ? void 0 : PJ.text) && void 0 !== nJ ? nJ : "",
-        textSize: null !== (xJ = null === RJ || void 0 === RJ || null === (FJ = RJ.persisted) || void 0 === FJ || null === (iJ = FJ.shared) || void 0 === iJ ? void 0 : iJ.textSize) && void 0 !== xJ ? xJ : null
+        text: null !== (nX = null === PX || void 0 === PX || null === (AX = PX.persisted) || void 0 === AX || null === (oX = AX.shared) || void 0 === oX ? void 0 : oX.text) && void 0 !== nX ? nX : "",
+        textSize: null !== (iX = null === PX || void 0 === PX || null === (LX = PX.persisted) || void 0 === LX || null === (cX = LX.shared) || void 0 === cX ? void 0 : cX.textSize) && void 0 !== iX ? iX : null
       }
     }
   },
-  40009: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      switch (JJ.kind) {
+  40039: (XX, RX, CX) => {
+    function fX(XX) {
+      switch (XX.kind) {
         case void 0:
         case "flatEmissive":
           return !1;
@@ -259,401 +259,401 @@ export const modules = {
           return !0
       }
     }
-    cJ.d(ZJ, {
-      b: () => sJ,
-      c: () => nJ,
-      d: () => eJ
+    CX.d(RX, {
+      e: () => aX,
+      i: () => nX,
+      m: () => fX
     });
-    const sJ = 4,
-      nJ = 3
+    const aX = 4,
+      nX = 3
   },
-  40785: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => sJ,
-      d: () => nJ
+  40801: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX,
+      g: () => nX
     });
-    var eJ = cJ(378);
-    const sJ = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
-    class nJ {
-      constructor(JJ) {
-        this.importGame = JJ, this.loads = new Map, this.loaded = new Map
+    var fX = CX(395);
+    const aX = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
+    class nX {
+      constructor(XX) {
+        this.importGame = XX, this.loads = new Map, this.loaded = new Map
       }
-      load(JJ) {
-        const ZJ = (0, eJ.cc)(JJ);
-        if (!sJ.has(ZJ)) return Promise.resolve(void 0);
-        let cJ = this.loads.get(ZJ);
-        return cJ || (cJ = this.importGame(ZJ).then((JJ => {
-          const cJ = JJ.default;
-          if ("function" !== typeof cJ) throw new Error(`${ZJ}'s client code has no default-exported factory`);
-          return this.loaded.set(ZJ, cJ), cJ
-        })).catch((JJ => {
-          throw this.loads.delete(ZJ), JJ
-        })), this.loads.set(ZJ, cJ)), cJ
+      load(XX) {
+        const RX = (0, fX.jc)(XX);
+        if (!aX.has(RX)) return Promise.resolve(void 0);
+        let CX = this.loads.get(RX);
+        return CX || (CX = this.importGame(RX).then((XX => {
+          const CX = XX.default;
+          if ("function" !== typeof CX) throw new Error(`${RX}'s client code has no default-exported factory`);
+          return this.loaded.set(RX, CX), CX
+        })).catch((XX => {
+          throw this.loads.delete(RX), XX
+        })), this.loads.set(RX, CX)), CX
       }
-      loadedFactory(JJ) {
-        const ZJ = (0, eJ.cc)(JJ);
-        if (!sJ.has(ZJ)) return;
-        const cJ = this.loaded.get(ZJ);
-        if (!cJ) throw new Error(`${ZJ}'s client code started before it loaded`);
-        return cJ
+      loadedFactory(XX) {
+        const RX = (0, fX.jc)(XX);
+        if (!aX.has(RX)) return;
+        const CX = this.loaded.get(RX);
+        if (!CX) throw new Error(`${RX}'s client code started before it loaded`);
+        return CX
       }
     }
   },
-  40780: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
+  40798: (XX, RX, CX) => {
+    function fX(XX, RX) {
       return Object.values({
-        ...JJ,
-        ...ZJ
-      }).filter((JJ => null !== JJ))
+        ...XX,
+        ...RX
+      }).filter((XX => null !== XX))
     }
-    cJ.d(ZJ, {
-      e: () => eJ
+    CX.d(RX, {
+      d: () => fX
     })
   },
-  41348: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  41379: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX
     });
-    var eJ = cJ(5932),
-      sJ = cJ(35483),
-      nJ = cJ(4588);
+    var fX = CX(5786),
+      aX = CX(35503),
+      nX = CX(4511);
 
-    function WJ(JJ) {
-      if (JJ === eJ.e) return 0;
-      const ZJ = (0, nJ.d)(JJ);
-      if (void 0 !== ZJ && ZJ <= sJ.MAX_BLOCK_ID) return ZJ;
-      const cJ = (0, nJ.d)(JJ.split("|")[0]);
-      if (void 0 !== cJ && cJ <= sJ.MAX_BLOCK_ID && (0, sJ.rootMetaDescOf)(cJ) === JJ) return cJ;
-      throw new Error(`Invalid block name. You sent ${JJ}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
+    function AX(XX) {
+      if (XX === fX.d) return 0;
+      const RX = (0, nX.e)(XX);
+      if (void 0 !== RX && RX <= aX.MAX_BLOCK_ID) return RX;
+      const CX = (0, nX.e)(XX.split("|")[0]);
+      if (void 0 !== CX && CX <= aX.MAX_BLOCK_ID && (0, aX.rootMetaDescOf)(CX) === XX) return CX;
+      throw new Error(`Invalid block name. You sent ${XX}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
     }
   },
-  40837: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  40858: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX
     });
-    var eJ = cJ(16);
-    class sJ {
-      constructor(JJ) {
-        this.screen = JJ, this.hidesHud = !1
+    var fX = CX(23);
+    class aX {
+      constructor(XX) {
+        this.screen = XX, this.hidesHud = !1
       }
-      show(JJ, ZJ) {
-        this.screen.setFade(JJ.colour, JJ.alpha), this.screen.setLetterbox(!0 === ZJ.letterbox, JJ.alpha < 1), this.setHudHidden(!0 === ZJ.hideHud)
+      show(XX, RX) {
+        this.screen.setFade(XX.colour, XX.alpha), this.screen.setLetterbox(!0 === RX.letterbox, XX.alpha < 1), this.setHudHidden(!0 === RX.hideHud)
       }
       clear() {
         this.screen.clear(), this.setHudHidden(!1)
       }
-      setHudHidden(JJ) {
-        this.hidesHud !== JJ && (this.hidesHud = JJ, eJ.d.set({
-          isUiHiddenByCamera: JJ
+      setHudHidden(XX) {
+        this.hidesHud !== XX && (this.hidesHud = XX, fX.d.set({
+          isUiHiddenByCamera: XX
         }))
       }
     }
   },
-  40831: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => nJ,
-      c: () => sJ
+  40850: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX,
+      g: () => aX
     });
-    var eJ = cJ(38226);
+    var fX = CX(38185);
 
-    function sJ(JJ) {
-      var ZJ;
-      const cJ = "default" === JJ.mode ? "movement" : null !== (ZJ = JJ.playerFacing) && void 0 !== ZJ ? ZJ : "movement";
-      return "cursor" === cJ ? {
-        facing: cJ,
+    function aX(XX) {
+      var RX;
+      const CX = "default" === XX.mode ? "movement" : null !== (RX = XX.playerFacing) && void 0 !== RX ? RX : "movement";
+      return "cursor" === CX ? {
+        facing: CX,
         mouseTurns: null
       } : {
-        facing: cJ,
-        mouseTurns: "default" !== JJ.mode && void 0 !== JJ.playerLook ? "look" : "view"
+        facing: CX,
+        mouseTurns: "default" !== XX.mode && void 0 !== XX.playerLook ? "look" : "view"
       }
     }
 
-    function nJ(JJ, ZJ, cJ, sJ, nJ, WJ) {
-      return WJ.YG = 0, WJ.lG = 0, WJ.pointedAt = void 0, void 0 !== sJ ? nJ ? (WJ.pointedAt = sJ, JJ) : (0, eJ.v)(sJ.heading) : nJ ? (WJ.YG = ZJ, WJ.lG = cJ, JJ) : (0, eJ.v)(JJ + ZJ)
+    function nX(XX, RX, CX, aX, nX, AX) {
+      return AX.pU = 0, AX.kU = 0, AX.pointedAt = void 0, void 0 !== aX ? nX ? (AX.pointedAt = aX, XX) : (0, fX.t)(aX.heading) : nX ? (AX.pU = RX, AX.kU = CX, XX) : (0, fX.t)(XX + RX)
     }
   },
-  40810: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => yJ
+  40827: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => DX
     });
-    var eJ = cJ(40816),
-      sJ = cJ(38226),
-      nJ = cJ(38484);
+    var fX = CX(40835),
+      aX = CX(38185),
+      nX = CX(38456);
 
-    function WJ(JJ, ZJ, cJ, eJ) {
-      if (!(eJ > 0)) return ZJ;
-      const sJ = ZJ > JJ ? Math.min(ZJ, JJ + cJ / eJ) : Math.max(ZJ, JJ - cJ / eJ);
-      return Math.abs(ZJ - sJ) < 1e-9 ? ZJ : sJ
+    function AX(XX, RX, CX, fX) {
+      if (!(fX > 0)) return RX;
+      const aX = RX > XX ? Math.min(RX, XX + CX / fX) : Math.max(RX, XX - CX / fX);
+      return Math.abs(RX - aX) < 1e-9 ? RX : aX
     }
-    class PJ {
+    class oX {
       constructor() {
-        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.yG = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
-          colour: eJ.d,
+        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.vU = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
+          colour: fX.e,
           alpha: 0
         }
       }
       getScreen() {
         return this.screen
       }
-      fadeOut(JJ) {
-        !this.isGoingOut() && this.sinceTurnMs < eJ.k.minFadeTurnMs ? this.waiting = {
+      fadeOut(XX) {
+        !this.isGoingOut() && this.sinceTurnMs < fX.j.minFadeTurnMs ? this.waiting = {
           turn: "out",
-          transition: JJ
-        } : (this.waiting = null, this.startOut(JJ))
+          transition: XX
+        } : (this.waiting = null, this.startOut(XX))
       }
-      fadeIn(JJ) {
-        this.isGoingOut() ? this.sinceTurnMs < eJ.k.minFadeTurnMs ? this.waiting = {
+      fadeIn(XX) {
+        this.isGoingOut() ? this.sinceTurnMs < fX.j.minFadeTurnMs ? this.waiting = {
           turn: "in",
-          minMs: JJ
-        } : (this.waiting = null, this.startIn(JJ)) : this.waiting = null
+          minMs: XX
+        } : (this.waiting = null, this.startIn(XX)) : this.waiting = null
       }
-      advance(JJ) {
-        const ZJ = this.waiting;
-        if (null === ZJ) return this.step(JJ);
-        const cJ = eJ.k.minFadeTurnMs - this.sinceTurnMs;
-        if (cJ > JJ) return this.step(JJ);
-        const sJ = this.step(cJ);
-        return this.waiting = null, "out" === ZJ.turn ? this.startOut(ZJ.transition) : this.startIn(ZJ.minMs), this.step(JJ - cJ) || sJ
+      advance(XX) {
+        const RX = this.waiting;
+        if (null === RX) return this.step(XX);
+        const CX = fX.j.minFadeTurnMs - this.sinceTurnMs;
+        if (CX > XX) return this.step(XX);
+        const aX = this.step(CX);
+        return this.waiting = null, "out" === RX.turn ? this.startOut(RX.transition) : this.startIn(RX.minMs), this.step(XX - CX) || aX
       }
       isGoingOut() {
         return "out" === this.phase || "hold" === this.phase
       }
-      startOut(JJ) {
-        ("in" === this.phase || null === this.phase && this.clearMs < eJ.k.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = JJ.colour), this.outMs = JJ.outMs, this.holdMs = JJ.holdMs, this.inMs = JJ.inMs
+      startOut(XX) {
+        ("in" === this.phase || null === this.phase && this.clearMs < fX.j.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = XX.colour), this.outMs = XX.outMs, this.holdMs = XX.holdMs, this.inMs = XX.inMs
       }
-      startIn(JJ) {
-        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(JJ, this.inMs)
+      startIn(XX) {
+        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(XX, this.inMs)
       }
-      step(JJ) {
-        const ZJ = this.screen;
-        this.sinceTurnMs += JJ, null === this.phase && (this.clearMs += JJ);
-        let cJ = !1,
-          sJ = JJ;
+      step(XX) {
+        const RX = this.screen;
+        this.sinceTurnMs += XX, null === this.phase && (this.clearMs += XX);
+        let CX = !1,
+          aX = XX;
         if ("out" === this.phase) {
-          const eJ = (1 - ZJ.alpha) * this.outMs;
-          if (ZJ.alpha = WJ(ZJ.alpha, 1, JJ, this.outMs), ZJ.alpha < 1) return !1;
-          this.phase = "hold", this.yG = 0, sJ = Math.max(0, JJ - eJ), cJ = !0
+          const fX = (1 - RX.alpha) * this.outMs;
+          if (RX.alpha = AX(RX.alpha, 1, XX, this.outMs), RX.alpha < 1) return !1;
+          this.phase = "hold", this.vU = 0, aX = Math.max(0, XX - fX), CX = !0
         }
-        let nJ = JJ;
+        let nX = XX;
         if ("hold" === this.phase) {
-          this.yG += sJ;
-          const JJ = Math.min(this.yG - this.holdMs, this.sinceTurnMs - eJ.k.minFadeTurnMs);
-          if (JJ < 0 || cJ) return cJ;
-          this.phase = "in", this.sinceTurnMs = JJ, nJ = JJ
+          this.vU += aX;
+          const XX = Math.min(this.vU - this.holdMs, this.sinceTurnMs - fX.j.minFadeTurnMs);
+          if (XX < 0 || CX) return CX;
+          this.phase = "in", this.sinceTurnMs = XX, nX = XX
         }
-        return "in" === this.phase && (ZJ.alpha = WJ(ZJ.alpha, 0, nJ, this.inMs), ZJ.alpha <= 0 && (this.phase = null, this.clearMs = 0)), cJ
+        return "in" === this.phase && (RX.alpha = AX(RX.alpha, 0, nX, this.inMs), RX.alpha <= 0 && (this.phase = null, this.clearMs = 0)), CX
       }
     }
-    var xJ = cJ(40799),
-      FJ = cJ(40822),
-      iJ = cJ(2040),
-      hJ = cJ(38158);
+    var iX = CX(40813),
+      LX = CX(40841),
+      cX = CX(2110),
+      dX = CX(38111);
 
-    function SJ(JJ, ZJ) {
-      for (let cJ = 0; cJ < ZJ.length; cJ++) ZJ[cJ] = JJ[cJ]
+    function hX(XX, RX) {
+      for (let CX = 0; CX < RX.length; CX++) RX[CX] = XX[CX]
     }
 
-    function RJ(JJ, ZJ) {
-      var cJ;
-      return null !== (cJ = JJ.fov) && void 0 !== cJ ? cJ : ZJ.getDefaultFov()
+    function PX(XX, RX) {
+      var CX;
+      return null !== (CX = XX.fov) && void 0 !== CX ? CX : RX.getDefaultFov()
     }
 
-    function CJ(JJ, ZJ, cJ, eJ, sJ) {
-      const nJ = 2 / eJ,
-        WJ = Math.exp(-nJ * sJ);
-      for (let PJ = 0; PJ < JJ.length; PJ++) {
-        const eJ = JJ[PJ] - cJ[PJ],
-          xJ = (ZJ[PJ] + nJ * eJ) * sJ;
-        JJ[PJ] = cJ[PJ] + (eJ + xJ) * WJ, ZJ[PJ] = (ZJ[PJ] - nJ * xJ) * WJ
+    function GX(XX, RX, CX, fX, aX) {
+      const nX = 2 / fX,
+        AX = Math.exp(-nX * aX);
+      for (let oX = 0; oX < XX.length; oX++) {
+        const fX = XX[oX] - CX[oX],
+          iX = (RX[oX] + nX * fX) * aX;
+        XX[oX] = CX[oX] + (fX + iX) * AX, RX[oX] = (RX[oX] - nX * iX) * AX
       }
     }
-    class tJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        var nJ, WJ, PJ, xJ, FJ;
-        this.settings = JJ, this.Uh = ZJ, this.targets = cJ, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.Kg = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
+    class NX {
+      constructor(XX, RX, CX, fX) {
+        var nX, AX, oX, iX, LX;
+        this.settings = XX, this.Od = RX, this.targets = CX, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.Ue = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
           heading: 0,
           pitch: 0
         }, this.points = [], this.forward = [0, 0, 0], this.base = {
-          heading: (0, sJ.v)((0, iJ.i)(null !== (nJ = JJ.viewHeading) && void 0 !== nJ ? nJ : 0)),
-          pitch: (0, sJ.h)((0, iJ.i)(null !== (WJ = JJ.viewElevation) && void 0 !== WJ ? WJ : 45))
-        }, this.closestDistance = null !== (PJ = JJ.closestDistance) && void 0 !== PJ ? PJ : Math.min(6, null !== (xJ = JJ.furthestDistance) && void 0 !== xJ ? xJ : 1 / 0), this.furthestDistance = null !== (FJ = JJ.furthestDistance) && void 0 !== FJ ? FJ : Math.max(64, this.closestDistance);
-        const hJ = (0, sJ.g)(this.base.heading, this.base.pitch, this.forward),
-          SJ = eJ.position,
-          RJ = this.closestDistance;
-        this.goal = [SJ[0] + hJ[0] * RJ, SJ[1] + hJ[1] * RJ, SJ[2] + hJ[2] * RJ, RJ, this.base.heading, this.base.pitch]
+          heading: (0, aX.t)((0, cX.l)(null !== (nX = XX.viewHeading) && void 0 !== nX ? nX : 0)),
+          pitch: (0, aX.h)((0, cX.l)(null !== (AX = XX.viewElevation) && void 0 !== AX ? AX : 45))
+        }, this.closestDistance = null !== (oX = XX.closestDistance) && void 0 !== oX ? oX : Math.min(6, null !== (iX = XX.furthestDistance) && void 0 !== iX ? iX : 1 / 0), this.furthestDistance = null !== (LX = XX.furthestDistance) && void 0 !== LX ? LX : Math.max(64, this.closestDistance);
+        const dX = (0, aX.g)(this.base.heading, this.base.pitch, this.forward),
+          hX = fX.position,
+          PX = this.closestDistance;
+        this.goal = [hX[0] + dX[0] * PX, hX[1] + dX[1] * PX, hX[2] + dX[2] * PX, PX, this.base.heading, this.base.pitch]
       }
-      update(JJ, ZJ, cJ) {
-        var eJ, nJ;
-        this.placeGoal(null !== (eJ = this.settings.fov) && void 0 !== eJ ? eJ : this.Uh.getBaseFov()), this.goal[4] = (0, sJ.z)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
-        const WJ = null !== (nJ = this.settings.smoothMs) && void 0 !== nJ ? nJ : 400;
-        !this.started || WJ < 1 ? (SJ(this.goal, this.smoothed), this.Kg.fill(0), this.started = !0) : CJ(this.smoothed, this.Kg, this.goal, WJ, JJ), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, sJ.h)(this.smoothed[5]), ZJ.apply(this.angles, cJ);
-        const PJ = (0, sJ.g)(cJ.heading, cJ.pitch, this.forward);
-        for (let sJ = 0; sJ < 3; sJ++) cJ.position[sJ] = this.smoothed[sJ] - PJ[sJ] * this.smoothed[3];
-        cJ.fov = RJ(this.settings, this.Uh)
+      update(XX, RX, CX) {
+        var fX, nX;
+        this.placeGoal(null !== (fX = this.settings.fov) && void 0 !== fX ? fX : this.Od.getBaseFov()), this.goal[4] = (0, aX.A)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
+        const AX = null !== (nX = this.settings.smoothMs) && void 0 !== nX ? nX : 400;
+        !this.started || AX < 1 ? (hX(this.goal, this.smoothed), this.Ue.fill(0), this.started = !0) : GX(this.smoothed, this.Ue, this.goal, AX, XX), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, aX.h)(this.smoothed[5]), RX.apply(this.angles, CX);
+        const oX = (0, aX.g)(CX.heading, CX.pitch, this.forward);
+        for (let aX = 0; aX < 3; aX++) CX.position[aX] = this.smoothed[aX] - oX[aX] * this.smoothed[3];
+        CX.fov = PX(this.settings, this.Od)
       }
-      continueFrom(JJ) {
-        JJ instanceof tJ && (SJ(JJ.goal, this.goal), SJ(JJ.smoothed, this.smoothed), SJ(JJ.Kg, this.Kg), this.framedTargets = JJ.framedTargets, this.started = JJ.started)
+      continueFrom(XX) {
+        XX instanceof NX && (hX(XX.goal, this.goal), hX(XX.smoothed, this.smoothed), hX(XX.Ue, this.Ue), this.framedTargets = XX.framedTargets, this.started = XX.started)
       }
       reset() {
-        this.Kg.fill(0), this.started = !1
+        this.Ue.fill(0), this.started = !1
       }
-      placeGoal(JJ) {
-        var ZJ;
-        let cJ = 0;
-        for (const iJ of this.settings.targets) {
-          const JJ = this.targets.currentAimPoint(iJ);
-          JJ && (0, xJ.f)(JJ, this.pointAt(cJ++))
+      placeGoal(XX) {
+        var RX;
+        let CX = 0;
+        for (const cX of this.settings.targets) {
+          const XX = this.targets.currentAimPoint(cX);
+          XX && (0, iX.i)(XX, this.pointAt(CX++))
         }
-        if (cJ > 0) this.framedTargets = !0;
+        if (CX > 0) this.framedTargets = !0;
         else if (!this.framedTargets) {
-          const JJ = this.targets.aimPoint(this.Uh.localPlayerId);
-          JJ && (0, xJ.f)(JJ, this.pointAt(cJ++))
+          const XX = this.targets.aimPoint(this.Od.localPlayerId);
+          XX && (0, iX.i)(XX, this.pointAt(CX++))
         }
-        const eJ = this.goal;
-        if (0 === cJ) return void(eJ[3] = this.withinDistances(eJ[3]));
-        for (let xJ = 0; xJ < 3; xJ++) {
-          let JJ = 1 / 0,
-            ZJ = -1 / 0;
-          for (let eJ = 0; eJ < cJ; eJ++) JJ = Math.min(JJ, this.points[eJ][xJ]), ZJ = Math.max(ZJ, this.points[eJ][xJ]);
-          eJ[xJ] = (JJ + ZJ) / 2
+        const fX = this.goal;
+        if (0 === CX) return void(fX[3] = this.withinDistances(fX[3]));
+        for (let iX = 0; iX < 3; iX++) {
+          let XX = 1 / 0,
+            RX = -1 / 0;
+          for (let fX = 0; fX < CX; fX++) XX = Math.min(XX, this.points[fX][iX]), RX = Math.max(RX, this.points[fX][iX]);
+          fX[iX] = (XX + RX) / 2
         }
-        let sJ = 0;
-        for (let xJ = 0; xJ < cJ; xJ++) {
-          const JJ = this.points[xJ];
-          sJ = Math.max(sJ, Math.hypot(JJ[0] - eJ[0], JJ[1] - eJ[1], JJ[2] - eJ[2]))
+        let aX = 0;
+        for (let iX = 0; iX < CX; iX++) {
+          const XX = this.points[iX];
+          aX = Math.max(aX, Math.hypot(XX[0] - fX[0], XX[1] - fX[1], XX[2] - fX[2]))
         }
-        const nJ = Math.tan((0, iJ.i)(JJ) / 2),
-          WJ = Math.atan(nJ * (!0 === this.settings.letterbox ? hJ.g : 1)),
-          PJ = Math.atan(nJ * this.Uh.getAspectRatio()),
-          FJ = (sJ + (null !== (ZJ = this.settings.padding) && void 0 !== ZJ ? ZJ : 2)) / Math.sin(Math.min(WJ, PJ));
-        eJ[3] = this.withinDistances(FJ)
+        const nX = Math.tan((0, cX.l)(XX) / 2),
+          AX = Math.atan(nX * (!0 === this.settings.letterbox ? dX.f : 1)),
+          oX = Math.atan(nX * this.Od.getAspectRatio()),
+          LX = (aX + (null !== (RX = this.settings.padding) && void 0 !== RX ? RX : 2)) / Math.sin(Math.min(AX, oX));
+        fX[3] = this.withinDistances(LX)
       }
-      withinDistances(JJ) {
-        return Math.min(this.furthestDistance, Math.max(this.closestDistance, JJ))
+      withinDistances(XX) {
+        return Math.min(this.furthestDistance, Math.max(this.closestDistance, XX))
       }
-      pointAt(JJ) {
-        return JJ === this.points.length && this.points.push([0, 0, 0]), this.points[JJ]
+      pointAt(XX) {
+        return XX === this.points.length && this.points.push([0, 0, 0]), this.points[XX]
       }
     }
-    class gJ {
-      constructor(JJ) {
-        this.limits = JJ, this.yawOffset = 0, this.pitchOffset = 0, this.zg = 0, this.pointedAt = null
+    class eX {
+      constructor(XX) {
+        this.limits = XX, this.yawOffset = 0, this.pitchOffset = 0, this.ue = 0, this.pointedAt = null
       }
-      continueFrom(JJ) {
-        this.limits && (this.yawOffset = JJ.yawOffset, this.pitchOffset = JJ.pitchOffset, this.zg = JJ.zg)
+      continueFrom(XX) {
+        this.limits && (this.yawOffset = XX.yawOffset, this.pitchOffset = XX.pitchOffset, this.ue = XX.ue)
       }
-      update(JJ, ZJ) {
-        const cJ = this.limits;
-        if (!cJ) return;
-        const eJ = Number.isFinite(ZJ.YG) ? ZJ.YG : 0,
-          sJ = Number.isFinite(ZJ.lG) ? ZJ.lG : 0;
-        if (ZJ.pointedAt) this.zg = 0, this.pointedAt = {
-          heading: ZJ.pointedAt.heading,
-          pitch: ZJ.pointedAt.pitch
+      update(XX, RX) {
+        const CX = this.limits;
+        if (!CX) return;
+        const fX = Number.isFinite(RX.pU) ? RX.pU : 0,
+          aX = Number.isFinite(RX.kU) ? RX.kU : 0;
+        if (RX.pointedAt) this.ue = 0, this.pointedAt = {
+          heading: RX.pointedAt.heading,
+          pitch: RX.pointedAt.pitch
         };
-        else if (0 !== eJ || 0 !== sJ) this.zg = 0, this.yawOffset += eJ, this.pitchOffset += sJ;
+        else if (0 !== fX || 0 !== aX) this.ue = 0, this.yawOffset += fX, this.pitchOffset += aX;
         else {
-          const ZJ = Math.max(0, this.zg + JJ - 200) - Math.max(0, this.zg - 200);
-          if (this.zg += JJ, void 0 !== cJ.returnMs && ZJ > 0) {
-            const JJ = cJ.returnMs > 0 ? Math.exp(-3 * ZJ / cJ.returnMs) : 0;
-            this.yawOffset *= JJ, this.pitchOffset *= JJ
+          const RX = Math.max(0, this.ue + XX - 200) - Math.max(0, this.ue - 200);
+          if (this.ue += XX, void 0 !== CX.returnMs && RX > 0) {
+            const XX = CX.returnMs > 0 ? Math.exp(-3 * RX / CX.returnMs) : 0;
+            this.yawOffset *= XX, this.pitchOffset *= XX
           }
         }
-        this.clampOffsets(cJ)
+        this.clampOffsets(CX)
       }
-      clampOffsets(JJ) {
-        if (JJ.maxYaw >= 180) this.yawOffset = (0, sJ.w)(0, this.yawOffset);
+      clampOffsets(XX) {
+        if (XX.maxYaw >= 180) this.yawOffset = (0, aX.x)(0, this.yawOffset);
         else {
-          const ZJ = (0, iJ.i)(JJ.maxYaw);
-          this.yawOffset = Math.max(-ZJ, Math.min(ZJ, this.yawOffset))
+          const RX = (0, cX.l)(XX.maxYaw);
+          this.yawOffset = Math.max(-RX, Math.min(RX, this.yawOffset))
         }
-        const ZJ = (0, iJ.i)(JJ.maxPitch);
-        this.pitchOffset = Math.max(-ZJ, Math.min(ZJ, this.pitchOffset))
+        const RX = (0, cX.l)(XX.maxPitch);
+        this.pitchOffset = Math.max(-RX, Math.min(RX, this.pitchOffset))
       }
-      apply(JJ, ZJ) {
-        this.pointedAt && this.limits && (this.yawOffset = (0, sJ.w)(JJ.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - JJ.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
-        const cJ = (0, sJ.h)(JJ.pitch + this.pitchOffset);
-        this.pitchOffset = cJ - JJ.pitch, ZJ.heading = (0, sJ.v)(JJ.heading + this.yawOffset), ZJ.pitch = cJ
+      apply(XX, RX) {
+        this.pointedAt && this.limits && (this.yawOffset = (0, aX.x)(XX.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - XX.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
+        const CX = (0, aX.h)(XX.pitch + this.pitchOffset);
+        this.pitchOffset = CX - XX.pitch, RX.heading = (0, aX.t)(XX.heading + this.yawOffset), RX.pitch = CX
       }
-      unapply(JJ, ZJ) {
-        ZJ.heading = (0, sJ.v)(JJ.heading - this.yawOffset), ZJ.pitch = (0, sJ.h)(JJ.pitch - this.pitchOffset)
+      unapply(XX, RX) {
+        RX.heading = (0, aX.t)(XX.heading - this.yawOffset), RX.pitch = (0, aX.h)(XX.pitch - this.pitchOffset)
       }
     }
-    const pJ = 1e-6;
+    const bX = 1e-6;
 
-    function qJ(JJ) {
-      return Math.sqrt(JJ[0] * JJ[0] + JJ[1] * JJ[1] + JJ[2] * JJ[2])
+    function QX(XX) {
+      return Math.sqrt(XX[0] * XX[0] + XX[1] * XX[1] + XX[2] * XX[2])
     }
 
-    function jJ(JJ, ZJ, cJ, eJ, sJ) {
-      const nJ = sJ * sJ,
-        WJ = nJ * sJ;
-      return (2 * WJ - 3 * nJ + 1) * JJ + (WJ - 2 * nJ + sJ) * ZJ + (-2 * WJ + 3 * nJ) * cJ + (WJ - nJ) * eJ
+    function TX(XX, RX, CX, fX, aX) {
+      const nX = aX * aX,
+        AX = nX * aX;
+      return (2 * AX - 3 * nX + 1) * XX + (AX - 2 * nX + aX) * RX + (-2 * AX + 3 * nX) * CX + (AX - nX) * fX
     }
 
-    function IJ(JJ, ZJ, cJ, eJ, sJ) {
-      const nJ = sJ * sJ;
-      return (6 * nJ - 6 * sJ) * JJ + (3 * nJ - 4 * sJ + 1) * ZJ + (-6 * nJ + 6 * sJ) * cJ + (3 * nJ - 2 * sJ) * eJ
+    function uX(XX, RX, CX, fX, aX) {
+      const nX = aX * aX;
+      return (6 * nX - 6 * aX) * XX + (3 * nX - 4 * aX + 1) * RX + (-6 * nX + 6 * aX) * CX + (3 * nX - 2 * aX) * fX
     }
 
-    function wJ(JJ, ZJ) {
-      const cJ = ZJ[0] - JJ[0],
-        eJ = ZJ[1] - JJ[1],
-        sJ = ZJ[2] - JJ[2];
-      return Math.sqrt(cJ * cJ + eJ * eJ + sJ * sJ)
+    function jX(XX, RX) {
+      const CX = RX[0] - XX[0],
+        fX = RX[1] - XX[1],
+        aX = RX[2] - XX[2];
+      return Math.sqrt(CX * CX + fX * fX + aX * aX)
     }
 
-    function LJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      for (let WJ = 0; WJ < 3; WJ++) nJ[WJ] = sJ ? JJ[WJ] * eJ : cJ[WJ] - ZJ[WJ];
-      return sJ && function(JJ, ZJ) {
-        const cJ = qJ(JJ);
-        if (cJ > ZJ) {
-          const eJ = ZJ / cJ;
-          JJ[0] *= eJ, JJ[1] *= eJ, JJ[2] *= eJ
+    function SX(XX, RX, CX, fX, aX, nX) {
+      for (let AX = 0; AX < 3; AX++) nX[AX] = aX ? XX[AX] * fX : CX[AX] - RX[AX];
+      return aX && function(XX, RX) {
+        const CX = QX(XX);
+        if (CX > RX) {
+          const fX = RX / CX;
+          XX[0] *= fX, XX[1] *= fX, XX[2] *= fX
         }
-      }(nJ, 3 * wJ(ZJ, cJ)), nJ
+      }(nX, 3 * jX(RX, CX)), nX
     }
 
-    function AJ(JJ, ZJ, cJ, eJ) {
-      for (let sJ = 0; sJ < 3; sJ++) eJ[sJ] = 6 * (ZJ[sJ] - JJ[sJ]) - 2 * cJ[sJ];
-      if (qJ(eJ) < pJ)
-        for (let sJ = 0; sJ < 3; sJ++) eJ[sJ] = ZJ[sJ] - JJ[sJ];
-      return eJ
+    function zX(XX, RX, CX, fX) {
+      for (let aX = 0; aX < 3; aX++) fX[aX] = 6 * (RX[aX] - XX[aX]) - 2 * CX[aX];
+      if (QX(fX) < bX)
+        for (let aX = 0; aX < 3; aX++) fX[aX] = RX[aX] - XX[aX];
+      return fX
     }
 
-    function bJ(JJ, ZJ) {
-      return [2 * ZJ[0] - JJ[0], 2 * ZJ[1] - JJ[1], 2 * ZJ[2] - JJ[2]]
+    function WX(XX, RX) {
+      return [2 * RX[0] - XX[0], 2 * RX[1] - XX[1], 2 * RX[2] - XX[2]]
     }
 
-    function EJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-      if (!nJ && !WJ) return 0;
-      const PJ = nJ ? JJ : 2 * ZJ - cJ,
-        xJ = WJ ? cJ : 2 * ZJ - JJ,
-        FJ = nJ ? eJ : sJ,
-        iJ = WJ ? sJ : eJ,
-        hJ = (ZJ - PJ) / FJ,
-        SJ = (xJ - ZJ) / iJ;
-      if (hJ * SJ <= 0) return 0;
-      const RJ = (xJ - PJ) / (FJ + iJ),
-        CJ = 3 * Math.min(Math.abs(hJ), Math.abs(SJ));
-      return Math.max(-CJ, Math.min(CJ, RJ))
+    function ZX(XX, RX, CX, fX, aX, nX, AX) {
+      if (!nX && !AX) return 0;
+      const oX = nX ? XX : 2 * RX - CX,
+        iX = AX ? CX : 2 * RX - XX,
+        LX = nX ? fX : aX,
+        cX = AX ? aX : fX,
+        dX = (RX - oX) / LX,
+        hX = (iX - RX) / cX;
+      if (dX * hX <= 0) return 0;
+      const PX = (iX - oX) / (LX + cX),
+        GX = 3 * Math.min(Math.abs(dX), Math.abs(hX));
+      return Math.max(-GX, Math.min(GX, PX))
     }
 
-    function HJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
+    function JX(XX, RX, CX, fX, aX, nX, AX) {
       const {
-        u: PJ,
-        segmentMs: xJ
-      } = JJ;
-      if (!JJ.curved) return cJ + (eJ - cJ) * PJ;
-      return jJ(cJ, EJ(ZJ, cJ, eJ, JJ.beforeMs, xJ, nJ, !0) * xJ, eJ, EJ(cJ, eJ, sJ, xJ, JJ.afterMs, !0, WJ) * xJ, PJ)
+        u: oX,
+        segmentMs: iX
+      } = XX;
+      if (!XX.curved) return CX + (fX - CX) * oX;
+      return TX(CX, ZX(RX, CX, fX, XX.beforeMs, iX, nX, !0) * iX, fX, ZX(CX, fX, aX, iX, XX.afterMs, !0, AX) * iX, oX)
     }
 
-    function aJ(JJ) {
-      return Math.abs(JJ.pitch) >= sJ.e
+    function pX(XX) {
+      return Math.abs(XX.pitch) >= aX.e
     }
-    class vJ {
-      constructor(JJ, ZJ, cJ, eJ, sJ) {
-        this.nodes = JJ, this.prevNodes = cJ, this.nextNodes = eJ, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
+    class BX {
+      constructor(XX, RX, CX, fX, aX) {
+        this.nodes = XX, this.prevNodes = CX, this.nextNodes = fX, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
           heading: 0,
           pitch: 0
         }, this.fromAngles = {
@@ -668,84 +668,84 @@ export const modules = {
         }, this.borrowedAngles = {
           heading: 0,
           pitch: 0
-        }, this.tangents = JJ.map(((JJ, cJ) => this.nodeTangent(ZJ, sJ, cJ)))
+        }, this.tangents = XX.map(((XX, CX) => this.nodeTangent(RX, aX, CX)))
       }
-      sample(JJ, ZJ, cJ) {
+      sample(XX, RX, CX) {
         const {
-          index: eJ,
-          toIndex: nJ,
-          segmentMs: WJ,
-          curved: PJ
-        } = JJ, xJ = this.fromAngles, FJ = this.toAngles, iJ = this.nodeAngles(eJ, cJ.position, ZJ, xJ), hJ = this.nodeAngles(nJ, cJ.position, ZJ, FJ);
-        if (WJ > 0 && "aim" !== iJ && "aim" !== hJ && this.liveTangent(JJ, xJ)) return cJ.heading = (0, sJ.v)(xJ.heading), void(cJ.pitch = xJ.pitch);
-        if ("none" === iJ && "none" === hJ) return;
-        !PJ && WJ > 0 && ("tangent" === iJ && this.liveTangent(JJ, xJ), "tangent" === hJ && this.liveTangent(JJ, FJ)), "none" === iJ ? (0, sJ.l)(FJ, xJ) : "none" === hJ && (0, sJ.l)(xJ, FJ);
-        const SJ = PJ && JJ.beforeIndex >= 0 && "none" !== this.nodeAngles(JJ.beforeIndex, cJ.position, ZJ, this.beforeAngles),
-          RJ = PJ && JJ.afterIndex >= 0 && "none" !== this.nodeAngles(JJ.afterIndex, cJ.position, ZJ, this.afterAngles),
-          CJ = (0, sJ.z)(xJ.heading, FJ.heading),
-          tJ = HJ(JJ, SJ ? (0, sJ.z)(xJ.heading, this.beforeAngles.heading) : 0, xJ.heading, CJ, RJ ? (0, sJ.z)(CJ, this.afterAngles.heading) : 0, SJ, RJ);
-        cJ.heading = (0, sJ.v)(tJ), cJ.pitch = (0, sJ.h)(HJ(JJ, this.beforeAngles.pitch, xJ.pitch, FJ.pitch, this.afterAngles.pitch, SJ, RJ))
+          index: fX,
+          toIndex: nX,
+          segmentMs: AX,
+          curved: oX
+        } = XX, iX = this.fromAngles, LX = this.toAngles, cX = this.nodeAngles(fX, CX.position, RX, iX), dX = this.nodeAngles(nX, CX.position, RX, LX);
+        if (AX > 0 && "aim" !== cX && "aim" !== dX && this.liveTangent(XX, iX)) return CX.heading = (0, aX.t)(iX.heading), void(CX.pitch = iX.pitch);
+        if ("none" === cX && "none" === dX) return;
+        !oX && AX > 0 && ("tangent" === cX && this.liveTangent(XX, iX), "tangent" === dX && this.liveTangent(XX, LX)), "none" === cX ? (0, aX.k)(LX, iX) : "none" === dX && (0, aX.k)(iX, LX);
+        const hX = oX && XX.beforeIndex >= 0 && "none" !== this.nodeAngles(XX.beforeIndex, CX.position, RX, this.beforeAngles),
+          PX = oX && XX.afterIndex >= 0 && "none" !== this.nodeAngles(XX.afterIndex, CX.position, RX, this.afterAngles),
+          GX = (0, aX.A)(iX.heading, LX.heading),
+          NX = JX(XX, hX ? (0, aX.A)(iX.heading, this.beforeAngles.heading) : 0, iX.heading, GX, PX ? (0, aX.A)(GX, this.afterAngles.heading) : 0, hX, PX);
+        CX.heading = (0, aX.t)(NX), CX.pitch = (0, aX.h)(JX(XX, this.beforeAngles.pitch, iX.pitch, LX.pitch, this.afterAngles.pitch, hX, PX))
       }
-      nodeAngles(JJ, ZJ, cJ, eJ) {
-        const sJ = this.rawNodeAngles(JJ, ZJ, cJ, eJ);
-        return "none" !== sJ && aJ(eJ) && !this.borrowHeading(this.prevNodes[JJ], ZJ, cJ, eJ) && this.borrowHeading(this.nextNodes[JJ], ZJ, cJ, eJ), sJ
+      nodeAngles(XX, RX, CX, fX) {
+        const aX = this.rawNodeAngles(XX, RX, CX, fX);
+        return "none" !== aX && pX(fX) && !this.borrowHeading(this.prevNodes[XX], RX, CX, fX) && this.borrowHeading(this.nextNodes[XX], RX, CX, fX), aX
       }
-      borrowHeading(JJ, ZJ, cJ, eJ) {
-        const sJ = this.borrowedAngles;
-        return !(JJ < 0 || "none" === this.rawNodeAngles(JJ, ZJ, cJ, sJ) || aJ(sJ)) && (eJ.heading = sJ.heading, !0)
+      borrowHeading(XX, RX, CX, fX) {
+        const aX = this.borrowedAngles;
+        return !(XX < 0 || "none" === this.rawNodeAngles(XX, RX, CX, aX) || pX(aX)) && (fX.heading = aX.heading, !0)
       }
-      rawNodeAngles(JJ, ZJ, cJ, eJ) {
-        const nJ = this.nodes[JJ].keyframe;
-        if (nJ.lookDirection) return (0, sJ.n)(nJ.lookDirection, eJ), "aim";
-        if (void 0 !== nJ.lookAt) {
-          const JJ = cJ(nJ.lookAt);
-          if (JJ) return (0, sJ.r)(ZJ, JJ, eJ), "aim"
+      rawNodeAngles(XX, RX, CX, fX) {
+        const nX = this.nodes[XX].keyframe;
+        if (nX.lookDirection) return (0, aX.l)(nX.lookDirection, fX), "aim";
+        if (void 0 !== nX.lookAt) {
+          const XX = CX(nX.lookAt);
+          if (XX) return (0, aX.r)(RX, XX, fX), "aim"
         }
-        const WJ = this.tangents[JJ];
-        return WJ ? ((0, sJ.l)(WJ, eJ), "tangent") : "none"
+        const AX = this.tangents[XX];
+        return AX ? ((0, aX.k)(AX, fX), "tangent") : "none"
       }
-      liveTangent(JJ, ZJ) {
-        const cJ = this.nodes[JJ.index].position,
-          eJ = this.nodes[JJ.toIndex].position,
-          nJ = this.derivative;
-        for (let sJ = 0; sJ < 3; sJ++) nJ[sJ] = IJ(cJ[sJ], JJ.fromTangent[sJ], eJ[sJ], JJ.toTangent[sJ], JJ.u);
-        return qJ(nJ) > 1e-9 ? ((0, sJ.n)(nJ, ZJ), !0) : !(wJ(cJ, eJ) < pJ) && ((0, sJ.n)(AJ(cJ, eJ, JJ.u < .5 ? JJ.toTangent : JJ.fromTangent, nJ), ZJ), !0)
+      liveTangent(XX, RX) {
+        const CX = this.nodes[XX.index].position,
+          fX = this.nodes[XX.toIndex].position,
+          nX = this.derivative;
+        for (let aX = 0; aX < 3; aX++) nX[aX] = uX(CX[aX], XX.fromTangent[aX], fX[aX], XX.toTangent[aX], XX.u);
+        return QX(nX) > 1e-9 ? ((0, aX.l)(nX, RX), !0) : !(jX(CX, fX) < bX) && ((0, aX.l)(zX(CX, fX, XX.u < .5 ? XX.toTangent : XX.fromTangent, nX), RX), !0)
       }
-      nodeTangent(JJ, ZJ, cJ) {
-        var eJ;
-        const nJ = JJ[cJ];
-        if (qJ(nJ) > 1e-9) return (0, sJ.n)(nJ, {
+      nodeTangent(XX, RX, CX) {
+        var fX;
+        const nX = XX[CX];
+        if (QX(nX) > 1e-9) return (0, aX.l)(nX, {
           heading: 0,
           pitch: 0
         });
-        const WJ = null !== (eJ = this.restDirectionTo(cJ, cJ + 1, JJ, ZJ)) && void 0 !== eJ ? eJ : this.restDirectionTo(cJ, cJ - 1, JJ, ZJ);
-        return WJ ? (0, sJ.n)(WJ, {
+        const AX = null !== (fX = this.restDirectionTo(CX, CX + 1, XX, RX)) && void 0 !== fX ? fX : this.restDirectionTo(CX, CX - 1, XX, RX);
+        return AX ? (0, aX.l)(AX, {
           heading: 0,
           pitch: 0
         }) : null
       }
-      restDirectionTo(JJ, ZJ, cJ, eJ) {
-        const sJ = this.nodes[JJ],
-          nJ = this.nodes[ZJ];
-        if (!nJ || wJ(sJ.position, nJ.position) < pJ) return null;
-        const [WJ, PJ] = ZJ > JJ ? [sJ, nJ] : [nJ, sJ], xJ = LJ(cJ[ZJ], WJ.position, PJ.position, PJ.timeMs - WJ.timeMs, eJ, [0, 0, 0]);
-        return AJ(WJ.position, PJ.position, xJ, [0, 0, 0])
+      restDirectionTo(XX, RX, CX, fX) {
+        const aX = this.nodes[XX],
+          nX = this.nodes[RX];
+        if (!nX || jX(aX.position, nX.position) < bX) return null;
+        const [AX, oX] = RX > XX ? [aX, nX] : [nX, aX], iX = SX(CX[RX], AX.position, oX.position, oX.timeMs - AX.timeMs, fX, [0, 0, 0]);
+        return zX(AX.position, oX.position, iX, [0, 0, 0])
       }
     }
 
-    function zJ(JJ, ZJ) {
-      const cJ = JJ.lookDirection || ZJ.lookDirection ? function(JJ, ZJ) {
-        if (!JJ || !ZJ) return JJ === ZJ;
-        const cJ = qJ(JJ),
-          eJ = qJ(ZJ);
-        return Math.hypot(JJ[0] / cJ - ZJ[0] / eJ, JJ[1] / cJ - ZJ[1] / eJ, JJ[2] / cJ - ZJ[2] / eJ) < pJ
-      }(JJ.lookDirection, ZJ.lookDirection) : (eJ = JJ.lookAt, sJ = ZJ.lookAt, "object" !== typeof eJ || "object" !== typeof sJ ? eJ === sJ : wJ(eJ, sJ) < pJ);
-      var eJ, sJ;
-      return wJ(JJ.position, ZJ.position) < pJ && JJ.fov === ZJ.fov && cJ
+    function VX(XX, RX) {
+      const CX = XX.lookDirection || RX.lookDirection ? function(XX, RX) {
+        if (!XX || !RX) return XX === RX;
+        const CX = QX(XX),
+          fX = QX(RX);
+        return Math.hypot(XX[0] / CX - RX[0] / fX, XX[1] / CX - RX[1] / fX, XX[2] / CX - RX[2] / fX) < bX
+      }(XX.lookDirection, RX.lookDirection) : (fX = XX.lookAt, aX = RX.lookAt, "object" !== typeof fX || "object" !== typeof aX ? fX === aX : jX(fX, aX) < bX);
+      var fX, aX;
+      return jX(XX.position, RX.position) < bX && XX.fov === RX.fov && CX
     }
-    class QJ {
-      constructor(JJ, ZJ, cJ) {
-        if (this.smooth = ZJ, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
+    class MX {
+      constructor(XX, RX, CX) {
+        if (this.smooth = RX, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
             index: 0,
             toIndex: 0,
             u: 0,
@@ -757,330 +757,330 @@ export const modules = {
             afterMs: 0,
             fromTangent: [0, 0, 0],
             toTangent: [0, 0, 0]
-          }, 0 === JJ.length) throw new Error("A camera path needs at least one keyframe");
-        for (let nJ = 1; nJ < JJ.length; nJ++)
-          if (!(JJ[nJ].timeMs > JJ[nJ - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
-        this.nodes = JJ.map((JJ => {
-          var ZJ;
+          }, 0 === XX.length) throw new Error("A camera path needs at least one keyframe");
+        for (let nX = 1; nX < XX.length; nX++)
+          if (!(XX[nX].timeMs > XX[nX - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
+        this.nodes = XX.map((XX => {
+          var RX;
           return {
-            timeMs: JJ.timeMs,
-            position: [...JJ.position],
-            keyframe: JJ,
-            easing: (0, nJ.k)(null !== (ZJ = JJ.easing) && void 0 !== ZJ ? ZJ : "linear")
+            timeMs: XX.timeMs,
+            position: [...XX.position],
+            keyframe: XX,
+            easing: (0, nX.s)(null !== (RX = XX.easing) && void 0 !== RX ? RX : "linear")
           }
         }));
-        const eJ = this.nodes[0],
-          sJ = this.nodes[this.nodes.length - 1],
-          WJ = cJ && this.nodes.length > 1;
-        WJ && !zJ(eJ.keyframe, sJ.keyframe) && this.nodes.push({
-          ...eJ,
-          timeMs: sJ.timeMs + (sJ.timeMs - eJ.timeMs) / (this.nodes.length - 1)
-        }), this.loopMs = WJ ? this.nodes[this.nodes.length - 1].timeMs - eJ.timeMs : 0, this.prevNodes = this.nodes.map(((JJ, ZJ) => this.neighbour(ZJ, -1))), this.nextNodes = this.nodes.map(((JJ, ZJ) => this.neighbour(ZJ, 1))), this.prevGaps = this.prevNodes.map(((JJ, ZJ) => JJ >= 0 ? this.gapMs(ZJ, -1) : 0)), this.nextGaps = this.nextNodes.map(((JJ, ZJ) => JJ >= 0 ? this.gapMs(ZJ, 1) : 0)), this.velocities = this.nodes.map(((JJ, ZJ) => {
-          const cJ = this.prevNodes[ZJ],
-            eJ = this.nextNodes[ZJ];
-          return function(JJ, ZJ, cJ, eJ, sJ, nJ) {
-            if (nJ[0] = 0, nJ[1] = 0, nJ[2] = 0, !JJ && !cJ) return nJ;
-            const WJ = null !== JJ && void 0 !== JJ ? JJ : bJ(null !== cJ && void 0 !== cJ ? cJ : ZJ, ZJ),
-              PJ = null !== cJ && void 0 !== cJ ? cJ : bJ(null !== JJ && void 0 !== JJ ? JJ : ZJ, ZJ),
-              xJ = JJ ? eJ : sJ,
-              FJ = cJ ? sJ : eJ,
-              iJ = wJ(WJ, ZJ),
-              hJ = wJ(ZJ, PJ);
-            if (iJ < pJ || hJ < pJ) return nJ;
-            const SJ = Math.sqrt(iJ),
-              RJ = Math.sqrt(hJ),
-              CJ = (SJ + RJ) / (xJ + FJ);
-            for (let tJ = 0; tJ < 3; tJ++) {
-              const JJ = (ZJ[tJ] - WJ[tJ]) / SJ - (PJ[tJ] - WJ[tJ]) / (SJ + RJ) + (PJ[tJ] - ZJ[tJ]) / RJ;
-              nJ[tJ] = JJ * CJ
+        const fX = this.nodes[0],
+          aX = this.nodes[this.nodes.length - 1],
+          AX = CX && this.nodes.length > 1;
+        AX && !VX(fX.keyframe, aX.keyframe) && this.nodes.push({
+          ...fX,
+          timeMs: aX.timeMs + (aX.timeMs - fX.timeMs) / (this.nodes.length - 1)
+        }), this.loopMs = AX ? this.nodes[this.nodes.length - 1].timeMs - fX.timeMs : 0, this.prevNodes = this.nodes.map(((XX, RX) => this.neighbour(RX, -1))), this.nextNodes = this.nodes.map(((XX, RX) => this.neighbour(RX, 1))), this.prevGaps = this.prevNodes.map(((XX, RX) => XX >= 0 ? this.gapMs(RX, -1) : 0)), this.nextGaps = this.nextNodes.map(((XX, RX) => XX >= 0 ? this.gapMs(RX, 1) : 0)), this.velocities = this.nodes.map(((XX, RX) => {
+          const CX = this.prevNodes[RX],
+            fX = this.nextNodes[RX];
+          return function(XX, RX, CX, fX, aX, nX) {
+            if (nX[0] = 0, nX[1] = 0, nX[2] = 0, !XX && !CX) return nX;
+            const AX = null !== XX && void 0 !== XX ? XX : WX(null !== CX && void 0 !== CX ? CX : RX, RX),
+              oX = null !== CX && void 0 !== CX ? CX : WX(null !== XX && void 0 !== XX ? XX : RX, RX),
+              iX = XX ? fX : aX,
+              LX = CX ? aX : fX,
+              cX = jX(AX, RX),
+              dX = jX(RX, oX);
+            if (cX < bX || dX < bX) return nX;
+            const hX = Math.sqrt(cX),
+              PX = Math.sqrt(dX),
+              GX = (hX + PX) / (iX + LX);
+            for (let NX = 0; NX < 3; NX++) {
+              const XX = (RX[NX] - AX[NX]) / hX - (oX[NX] - AX[NX]) / (hX + PX) + (oX[NX] - RX[NX]) / PX;
+              nX[NX] = XX * GX
             }
-            return nJ
-          }(cJ >= 0 ? this.nodes[cJ].position : null, JJ.position, eJ >= 0 ? this.nodes[eJ].position : null, this.prevGaps[ZJ], this.nextGaps[ZJ], [0, 0, 0])
-        })), this.aim = new vJ(this.nodes, this.velocities, this.prevNodes, this.nextNodes, ZJ)
+            return nX
+          }(CX >= 0 ? this.nodes[CX].position : null, XX.position, fX >= 0 ? this.nodes[fX].position : null, this.prevGaps[RX], this.nextGaps[RX], [0, 0, 0])
+        })), this.aim = new BX(this.nodes, this.velocities, this.prevNodes, this.nextNodes, RX)
       }
-      sample(JJ, ZJ, cJ, eJ) {
-        const sJ = this.findSegment(this.pathTime(JJ));
-        this.samplePosition(sJ, eJ.position), this.aim.sample(sJ, ZJ, eJ);
+      sample(XX, RX, CX, fX) {
+        const aX = this.findSegment(this.pathTime(XX));
+        this.samplePosition(aX, fX.position), this.aim.sample(aX, RX, fX);
         const {
-          beforeIndex: nJ,
-          afterIndex: WJ
-        } = sJ;
-        eJ.fov = HJ(sJ, nJ >= 0 ? this.fovAt(nJ, cJ) : 0, this.fovAt(sJ.index, cJ), this.fovAt(sJ.toIndex, cJ), WJ >= 0 ? this.fovAt(WJ, cJ) : 0, nJ >= 0, WJ >= 0)
+          beforeIndex: nX,
+          afterIndex: AX
+        } = aX;
+        fX.fov = JX(aX, nX >= 0 ? this.fovAt(nX, CX) : 0, this.fovAt(aX.index, CX), this.fovAt(aX.toIndex, CX), AX >= 0 ? this.fovAt(AX, CX) : 0, nX >= 0, AX >= 0)
       }
-      pathTime(JJ) {
-        const ZJ = this.nodes[0].timeMs;
-        if (this.loopMs <= 0 || JJ <= ZJ) return JJ;
-        const cJ = JJ - ZJ;
-        return ZJ + cJ - this.loopMs * Math.floor(cJ / this.loopMs)
+      pathTime(XX) {
+        const RX = this.nodes[0].timeMs;
+        if (this.loopMs <= 0 || XX <= RX) return XX;
+        const CX = XX - RX;
+        return RX + CX - this.loopMs * Math.floor(CX / this.loopMs)
       }
-      findSegment(JJ) {
-        const ZJ = this.nodes,
-          cJ = this.segment;
-        let eJ = cJ.index;
-        for (JJ < ZJ[eJ].timeMs && (eJ = 0); eJ < ZJ.length - 2 && ZJ[eJ + 1].timeMs <= JJ;) eJ++;
-        const sJ = Math.min(eJ + 1, ZJ.length - 1),
-          WJ = ZJ[sJ].timeMs - ZJ[eJ].timeMs;
-        return cJ.index = eJ, cJ.toIndex = sJ, cJ.segmentMs = WJ, cJ.u = WJ > 0 ? (0, nJ.j)((JJ - ZJ[eJ].timeMs) / WJ, ZJ[eJ].easing) : 1, cJ.curved = this.smooth && WJ > 0, cJ.beforeIndex = this.prevNodes[eJ], cJ.afterIndex = this.nextNodes[sJ], cJ.beforeMs = this.prevGaps[eJ], cJ.afterMs = this.nextGaps[sJ], cJ
+      findSegment(XX) {
+        const RX = this.nodes,
+          CX = this.segment;
+        let fX = CX.index;
+        for (XX < RX[fX].timeMs && (fX = 0); fX < RX.length - 2 && RX[fX + 1].timeMs <= XX;) fX++;
+        const aX = Math.min(fX + 1, RX.length - 1),
+          AX = RX[aX].timeMs - RX[fX].timeMs;
+        return CX.index = fX, CX.toIndex = aX, CX.segmentMs = AX, CX.u = AX > 0 ? (0, nX.r)((XX - RX[fX].timeMs) / AX, RX[fX].easing) : 1, CX.curved = this.smooth && AX > 0, CX.beforeIndex = this.prevNodes[fX], CX.afterIndex = this.nextNodes[aX], CX.beforeMs = this.prevGaps[fX], CX.afterMs = this.nextGaps[aX], CX
       }
-      samplePosition(JJ, ZJ) {
+      samplePosition(XX, RX) {
         const {
-          fromTangent: cJ,
-          toTangent: eJ,
-          curved: sJ
-        } = JJ, nJ = this.nodes[JJ.index].position, WJ = this.nodes[JJ.toIndex].position;
-        LJ(this.velocities[JJ.index], nJ, WJ, JJ.segmentMs, sJ, cJ), LJ(this.velocities[JJ.toIndex], nJ, WJ, JJ.segmentMs, sJ, eJ);
-        const PJ = JJ.u;
-        for (let xJ = 0; xJ < 3; xJ++) ZJ[xJ] = sJ ? jJ(nJ[xJ], cJ[xJ], WJ[xJ], eJ[xJ], PJ) : nJ[xJ] + (WJ[xJ] - nJ[xJ]) * PJ
+          fromTangent: CX,
+          toTangent: fX,
+          curved: aX
+        } = XX, nX = this.nodes[XX.index].position, AX = this.nodes[XX.toIndex].position;
+        SX(this.velocities[XX.index], nX, AX, XX.segmentMs, aX, CX), SX(this.velocities[XX.toIndex], nX, AX, XX.segmentMs, aX, fX);
+        const oX = XX.u;
+        for (let iX = 0; iX < 3; iX++) RX[iX] = aX ? TX(nX[iX], CX[iX], AX[iX], fX[iX], oX) : nX[iX] + (AX[iX] - nX[iX]) * oX
       }
-      fovAt(JJ, ZJ) {
-        var cJ;
-        return null !== (cJ = this.nodes[JJ].keyframe.fov) && void 0 !== cJ ? cJ : ZJ
+      fovAt(XX, RX) {
+        var CX;
+        return null !== (CX = this.nodes[XX].keyframe.fov) && void 0 !== CX ? CX : RX
       }
-      neighbour(JJ, ZJ) {
-        const cJ = this.nodes.length - 1,
-          eJ = JJ + ZJ;
-        return eJ >= 0 && eJ <= cJ ? eJ : this.loopMs <= 0 || cJ < 2 ? -1 : eJ < 0 ? cJ - 1 : 1
+      neighbour(XX, RX) {
+        const CX = this.nodes.length - 1,
+          fX = XX + RX;
+        return fX >= 0 && fX <= CX ? fX : this.loopMs <= 0 || CX < 2 ? -1 : fX < 0 ? CX - 1 : 1
       }
-      gapMs(JJ, ZJ) {
-        const cJ = this.nodes.length - 1;
-        if (1 === ZJ) {
-          const ZJ = JJ === cJ ? 0 : JJ;
-          return this.nodes[ZJ + 1].timeMs - this.nodes[ZJ].timeMs
+      gapMs(XX, RX) {
+        const CX = this.nodes.length - 1;
+        if (1 === RX) {
+          const RX = XX === CX ? 0 : XX;
+          return this.nodes[RX + 1].timeMs - this.nodes[RX].timeMs
         }
-        const eJ = 0 === JJ ? cJ : JJ;
-        return this.nodes[eJ].timeMs - this.nodes[eJ - 1].timeMs
+        const fX = 0 === XX ? CX : XX;
+        return this.nodes[fX].timeMs - this.nodes[fX - 1].timeMs
       }
     }
 
-    function VJ(JJ, ZJ, cJ) {
-      return null !== cJ && Number.isFinite(cJ) ? (JJ.set(ZJ, cJ), cJ) : JJ.get(ZJ)
+    function UX(XX, RX, CX) {
+      return null !== CX && Number.isFinite(CX) ? (XX.set(RX, CX), CX) : XX.get(RX)
     }
-    class GJ {
-      constructor(JJ) {
-        this.Uh = JJ, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = ZJ => JJ.getEntityPosition(ZJ), this.readAimPoint = ZJ => JJ.getEntityAimPoint(ZJ)
+    class FX {
+      constructor(XX) {
+        this.Od = XX, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = RX => XX.getEntityPosition(RX), this.readAimPoint = RX => XX.getEntityAimPoint(RX)
       }
-      aimPoint(JJ) {
-        return "string" !== typeof JJ ? (0, xJ.o)(JJ, 3) ? JJ : null : this.resolve(JJ, this.readAimPoint, this.lastAimPoints)
+      aimPoint(XX) {
+        return "string" !== typeof XX ? (0, iX.n)(XX, 3) ? XX : null : this.resolve(XX, this.readAimPoint, this.lastAimPoints)
       }
-      currentAimPoint(JJ) {
-        const ZJ = "string" === typeof JJ ? this.Uh.getEntityAimPoint(JJ) : JJ;
-        return ZJ && (0, xJ.o)(ZJ, 3) ? ZJ : null
+      currentAimPoint(XX) {
+        const RX = "string" === typeof XX ? this.Od.getEntityAimPoint(XX) : XX;
+        return RX && (0, iX.n)(RX, 3) ? RX : null
       }
-      feetPosition(JJ) {
-        return this.resolve(JJ, this.readFeet, this.lastFeet)
+      feetPosition(XX) {
+        return this.resolve(XX, this.readFeet, this.lastFeet)
       }
-      heading(JJ) {
-        const ZJ = VJ(this.lastHeadings, JJ, this.Uh.getEntityHeading(JJ));
-        return void 0 !== ZJ ? ZJ : JJ === this.Uh.localPlayerId ? 0 : this.heading(this.Uh.localPlayerId)
+      heading(XX) {
+        const RX = UX(this.lastHeadings, XX, this.Od.getEntityHeading(XX));
+        return void 0 !== RX ? RX : XX === this.Od.localPlayerId ? 0 : this.heading(this.Od.localPlayerId)
       }
-      pitch(JJ) {
-        var ZJ;
-        return null !== (ZJ = VJ(this.lastPitches, JJ, this.Uh.getEntityPitch(JJ))) && void 0 !== ZJ ? ZJ : 0
+      pitch(XX) {
+        var RX;
+        return null !== (RX = UX(this.lastPitches, XX, this.Od.getEntityPitch(XX))) && void 0 !== RX ? RX : 0
       }
-      lookHeading(JJ) {
-        var ZJ;
-        return null !== (ZJ = VJ(this.lastLookHeadings, JJ, this.Uh.getEntityLookHeading(JJ))) && void 0 !== ZJ ? ZJ : this.heading(JJ)
+      lookHeading(XX) {
+        var RX;
+        return null !== (RX = UX(this.lastLookHeadings, XX, this.Od.getEntityLookHeading(XX))) && void 0 !== RX ? RX : this.heading(XX)
       }
-      resolve(JJ, ZJ, cJ) {
-        const eJ = ZJ(JJ);
-        let sJ = cJ.get(JJ);
-        return eJ && (0, xJ.o)(eJ, 3) ? (sJ || (sJ = [0, 0, 0], cJ.set(JJ, sJ)), sJ[0] = eJ[0], sJ[1] = eJ[1], sJ[2] = eJ[2], sJ) : sJ || (JJ === this.Uh.localPlayerId ? null : this.resolve(this.Uh.localPlayerId, ZJ, cJ))
+      resolve(XX, RX, CX) {
+        const fX = RX(XX);
+        let aX = CX.get(XX);
+        return fX && (0, iX.n)(fX, 3) ? (aX || (aX = [0, 0, 0], CX.set(XX, aX)), aX[0] = fX[0], aX[1] = fX[1], aX[2] = fX[2], aX) : aX || (XX === this.Od.localPlayerId ? null : this.resolve(this.Od.localPlayerId, RX, CX))
       }
     }
 
-    function kJ(JJ) {
+    function xX(XX) {
       return {
-        heading: JJ.heading,
-        pitch: JJ.pitch
+        heading: XX.heading,
+        pitch: XX.pitch
       }
     }
 
-    function dJ(JJ, ZJ) {
-      Number.isFinite(JJ.heading) && Number.isFinite(JJ.pitch) || (0, sJ.l)(ZJ, JJ)
+    function yX(XX, RX) {
+      Number.isFinite(XX.heading) && Number.isFinite(XX.pitch) || (0, aX.k)(RX, XX)
     }
 
-    function MJ(JJ, ZJ, cJ, eJ, nJ) {
-      if (ZJ) return void(0, sJ.n)(ZJ, nJ);
-      const WJ = eJ.aimPoint(cJ);
-      WJ && (0, sJ.r)(JJ, WJ, nJ)
+    function kX(XX, RX, CX, fX, nX) {
+      if (RX) return void(0, aX.l)(RX, nX);
+      const AX = fX.aimPoint(CX);
+      AX && (0, aX.r)(XX, AX, nX)
     }
-    class YJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        this.settings = JJ, this.Uh = ZJ, this.targets = cJ, this.base = void 0, this.base = kJ(eJ)
+    class mX {
+      constructor(XX, RX, CX, fX) {
+        this.settings = XX, this.Od = RX, this.targets = CX, this.base = void 0, this.base = xX(fX)
       }
-      update(JJ, ZJ, cJ) {
-        var eJ;
-        const sJ = this.settings;
-        (0, xJ.f)(sJ.position, cJ.position), MJ(sJ.position, sJ.lookDirection, null !== (eJ = sJ.lookAt) && void 0 !== eJ ? eJ : this.Uh.localPlayerId, this.targets, this.base), ZJ.apply(this.base, cJ), cJ.fov = RJ(sJ, this.Uh)
+      update(XX, RX, CX) {
+        var fX;
+        const aX = this.settings;
+        (0, iX.i)(aX.position, CX.position), kX(aX.position, aX.lookDirection, null !== (fX = aX.lookAt) && void 0 !== fX ? fX : this.Od.localPlayerId, this.targets, this.base), RX.apply(this.base, CX), CX.fov = PX(aX, this.Od)
       }
-      continueFrom(JJ) {
-        JJ instanceof YJ && (0, sJ.l)(JJ.base, this.base)
+      continueFrom(XX) {
+        XX instanceof mX && (0, aX.k)(XX.base, this.base)
       }
-      reset(JJ) {
-        dJ(this.base, JJ)
+      reset(XX) {
+        yX(this.base, XX)
       }
     }
-    class uJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        this.settings = JJ, this.Uh = ZJ, this.targets = cJ, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.Kg = [0, 0, 0], this.started = !1, this.distance = -1, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = kJ(eJ), this.goal = [...eJ.position]
+    class vX {
+      constructor(XX, RX, CX, fX) {
+        this.settings = XX, this.Od = RX, this.targets = CX, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.Ue = [0, 0, 0], this.started = !1, this.distance = -1, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = xX(fX), this.goal = [...fX.position]
       }
-      update(JJ, ZJ, cJ) {
-        var eJ, nJ;
-        const WJ = this.settings,
-          PJ = null !== (eJ = WJ.target) && void 0 !== eJ ? eJ : this.Uh.localPlayerId,
-          FJ = this.targets.feetPosition(PJ),
-          iJ = "eye" === WJ.anchor;
-        let hJ = !1;
-        var SJ;
-        FJ && (hJ = this.foundFeet && wJ(this.lastFeet, FJ) > 32 + .1 * JJ, (0, xJ.f)(FJ, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (SJ = iJ ? this.targets.aimPoint(PJ) : null) && void 0 !== SJ ? SJ : FJ, PJ));
-        const tJ = null !== (nJ = WJ.smoothMs) && void 0 !== nJ ? nJ : 0;
-        !this.started || tJ < 1 || hJ ? ((0, xJ.f)(this.goal, this.smoothed), this.Kg.fill(0), this.started = !0) : CJ(this.smoothed, this.Kg, this.goal, tJ, JJ), hJ && (this.distance = -1), (0, xJ.f)(this.smoothed, cJ.position);
-        const gJ = !0 === WJ.avoidTerrain ? this.pullIn(PJ, JJ, cJ) : 1;
-        let pJ = this.goal;
-        if ("target" === WJ.offsetSpace) pJ = cJ.position;
-        else if (gJ < 1) {
-          pJ = this.aimOrigin;
-          for (let JJ = 0; JJ < 3; JJ++) pJ[JJ] = cJ.position[JJ] + (this.goal[JJ] - this.smoothed[JJ]) * gJ
+      update(XX, RX, CX) {
+        var fX, nX;
+        const AX = this.settings,
+          oX = null !== (fX = AX.target) && void 0 !== fX ? fX : this.Od.localPlayerId,
+          LX = this.targets.feetPosition(oX),
+          cX = "eye" === AX.anchor;
+        let dX = !1;
+        var hX;
+        LX && (dX = this.foundFeet && jX(this.lastFeet, LX) > 32 + .1 * XX, (0, iX.i)(LX, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (hX = cX ? this.targets.aimPoint(oX) : null) && void 0 !== hX ? hX : LX, oX));
+        const NX = null !== (nX = AX.smoothMs) && void 0 !== nX ? nX : 0;
+        !this.started || NX < 1 || dX ? ((0, iX.i)(this.goal, this.smoothed), this.Ue.fill(0), this.started = !0) : GX(this.smoothed, this.Ue, this.goal, NX, XX), dX && (this.distance = -1), (0, iX.i)(this.smoothed, CX.position);
+        const eX = !0 === AX.avoidTerrain ? this.pullIn(oX, XX, CX) : 1;
+        let bX = this.goal;
+        if ("target" === AX.offsetSpace) bX = CX.position;
+        else if (eX < 1) {
+          bX = this.aimOrigin;
+          for (let XX = 0; XX < 3; XX++) bX[XX] = CX.position[XX] + (this.goal[XX] - this.smoothed[XX]) * eX
         }
-        if (iJ && !WJ.lookDirection && void 0 === WJ.lookAt) {
-          const ZJ = this.targets.lookHeading(PJ),
-            cJ = this.targets.pitch(PJ),
-            eJ = 1 - Math.exp(-JJ / 50),
-            nJ = (0, sJ.v)(this.eyeHeading + (0, sJ.w)(this.eyeHeading, ZJ) * eJ),
-            WJ = this.eyePitch + (cJ - this.eyePitch) * eJ,
-            xJ = PJ !== this.Uh.localPlayerId && Number.isFinite(nJ) && Number.isFinite(WJ) && !hJ;
-          this.eyeHeading = xJ ? nJ : (0, sJ.v)(ZJ), this.eyePitch = xJ ? WJ : cJ, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
+        if (cX && !AX.lookDirection && void 0 === AX.lookAt) {
+          const RX = this.targets.lookHeading(oX),
+            CX = this.targets.pitch(oX),
+            fX = 1 - Math.exp(-XX / 50),
+            nX = (0, aX.t)(this.eyeHeading + (0, aX.x)(this.eyeHeading, RX) * fX),
+            AX = this.eyePitch + (CX - this.eyePitch) * fX,
+            iX = oX !== this.Od.localPlayerId && Number.isFinite(nX) && Number.isFinite(AX) && !dX;
+          this.eyeHeading = iX ? nX : (0, aX.t)(RX), this.eyePitch = iX ? AX : CX, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
         } else {
-          var qJ;
-          this.eyeHeading = NaN, this.eyePitch = NaN, MJ(pJ, WJ.lookDirection, null !== (qJ = WJ.lookAt) && void 0 !== qJ ? qJ : PJ, this.targets, this.base)
+          var QX;
+          this.eyeHeading = NaN, this.eyePitch = NaN, kX(bX, AX.lookDirection, null !== (QX = AX.lookAt) && void 0 !== QX ? QX : oX, this.targets, this.base)
         }
-        ZJ.apply(this.base, cJ), cJ.fov = RJ(WJ, this.Uh)
+        RX.apply(this.base, CX), CX.fov = PX(AX, this.Od)
       }
-      continueFrom(JJ) {
-        JJ instanceof uJ && (0, eJ.p)(JJ.settings.target, this.settings.target) && ((0, sJ.l)(JJ.base, this.base), (0, xJ.f)(JJ.goal, this.goal), (0, xJ.f)(JJ.lastFeet, this.lastFeet), this.foundFeet = JJ.foundFeet, (0, xJ.f)(JJ.smoothed, this.smoothed), (0, xJ.f)(JJ.Kg, this.Kg), this.started = JJ.started, this.eyeHeading = JJ.eyeHeading, this.eyePitch = JJ.eyePitch, !0 === JJ.settings.avoidTerrain && (this.distance = JJ.distance))
+      continueFrom(XX) {
+        XX instanceof vX && (0, fX.n)(XX.settings.target, this.settings.target) && ((0, aX.k)(XX.base, this.base), (0, iX.i)(XX.goal, this.goal), (0, iX.i)(XX.lastFeet, this.lastFeet), this.foundFeet = XX.foundFeet, (0, iX.i)(XX.smoothed, this.smoothed), (0, iX.i)(XX.Ue, this.Ue), this.started = XX.started, this.eyeHeading = XX.eyeHeading, this.eyePitch = XX.eyePitch, !0 === XX.settings.avoidTerrain && (this.distance = XX.distance))
       }
-      reset(JJ) {
-        dJ(this.base, JJ), this.Kg.fill(0), this.started = !1, this.distance = -1, this.eyeHeading = NaN, this.eyePitch = NaN
+      reset(XX) {
+        yX(this.base, XX), this.Ue.fill(0), this.started = !1, this.distance = -1, this.eyeHeading = NaN, this.eyePitch = NaN
       }
-      pullIn(JJ, ZJ, cJ) {
-        const eJ = this.targets.aimPoint(JJ);
-        if (!eJ) return 1;
-        const sJ = cJ.position,
-          nJ = wJ(eJ, sJ);
-        if (!(nJ > 0)) return 1;
-        const WJ = this.toCamera;
-        for (let xJ = 0; xJ < 3; xJ++) WJ[xJ] = (sJ[xJ] - eJ[xJ]) / nJ;
-        const PJ = function(JJ, ZJ, cJ) {
-          return JJ < 0 || ZJ < JJ ? ZJ : ZJ + (JJ - ZJ) * Math.exp(-cJ / 150)
-        }(this.distance, function(JJ, ZJ, cJ, eJ) {
-          const sJ = JJ.raycastTerrain(ZJ, cJ, eJ);
-          return null !== sJ && Number.isFinite(sJ) ? Math.min(eJ, Math.max(0, sJ - .2)) : eJ
-        }(this.Uh, eJ, WJ, nJ), ZJ);
-        if (nJ - PJ < .001) return this.distance = -1, 1;
-        this.distance = PJ;
-        for (let xJ = 0; xJ < 3; xJ++) sJ[xJ] = eJ[xJ] + WJ[xJ] * PJ;
-        return PJ / nJ
+      pullIn(XX, RX, CX) {
+        const fX = this.targets.aimPoint(XX);
+        if (!fX) return 1;
+        const aX = CX.position,
+          nX = jX(fX, aX);
+        if (!(nX > 0)) return 1;
+        const AX = this.toCamera;
+        for (let iX = 0; iX < 3; iX++) AX[iX] = (aX[iX] - fX[iX]) / nX;
+        const oX = function(XX, RX, CX) {
+          return XX < 0 || RX < XX ? RX : RX + (XX - RX) * Math.exp(-CX / 150)
+        }(this.distance, function(XX, RX, CX, fX) {
+          const aX = XX.raycastTerrain(RX, CX, fX);
+          return null !== aX && Number.isFinite(aX) ? Math.min(fX, Math.max(0, aX - .2)) : fX
+        }(this.Od, fX, AX, nX), RX);
+        if (nX - oX < .001) return this.distance = -1, 1;
+        this.distance = oX;
+        for (let iX = 0; iX < 3; iX++) aX[iX] = fX[iX] + AX[iX] * oX;
+        return oX / nX
       }
-      placeGoal(JJ, ZJ) {
-        const cJ = this.settings.offset;
-        let eJ = cJ[0],
-          sJ = cJ[2];
+      placeGoal(XX, RX) {
+        const CX = this.settings.offset;
+        let fX = CX[0],
+          aX = CX[2];
         if ("target" === this.settings.offsetSpace) {
-          const JJ = this.targets.heading(ZJ),
-            nJ = Math.cos(JJ),
-            WJ = Math.sin(JJ);
-          eJ = cJ[0] * nJ + cJ[2] * WJ, sJ = -cJ[0] * WJ + cJ[2] * nJ
+          const XX = this.targets.heading(RX),
+            nX = Math.cos(XX),
+            AX = Math.sin(XX);
+          fX = CX[0] * nX + CX[2] * AX, aX = -CX[0] * AX + CX[2] * nX
         }
-        this.goal[0] = JJ[0] + eJ, this.goal[1] = JJ[1] + cJ[1], this.goal[2] = JJ[2] + sJ
+        this.goal[0] = XX[0] + fX, this.goal[1] = XX[1] + CX[1], this.goal[2] = XX[2] + aX
       }
     }
-    class OJ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        var sJ, nJ;
-        this.settings = JJ, this.Uh = ZJ, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = JJ.keyframes.length > 0 ? new QJ(JJ.keyframes, null === (sJ = JJ.smooth) || void 0 === sJ || sJ, null !== (nJ = JJ.loop) && void 0 !== nJ && nJ) : null, this.base = (0, xJ.c)(eJ, (0, xJ.h)()), this.resolveTarget = JJ => cJ.aimPoint(JJ)
+    class KX {
+      constructor(XX, RX, CX, fX) {
+        var aX, nX;
+        this.settings = XX, this.Od = RX, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = XX.keyframes.length > 0 ? new MX(XX.keyframes, null === (aX = XX.smooth) || void 0 === aX || aX, null !== (nX = XX.loop) && void 0 !== nX && nX) : null, this.base = (0, iX.h)(fX, (0, iX.k)()), this.resolveTarget = XX => CX.aimPoint(XX)
       }
-      update(JJ, ZJ, cJ) {
-        this.elapsedMs += JJ;
-        const eJ = RJ(this.settings, this.Uh);
-        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, eJ, this.base) : this.base.fov = eJ, (0, xJ.f)(this.base.position, cJ.position), cJ.fov = this.base.fov, ZJ.apply(this.base, cJ)
+      update(XX, RX, CX) {
+        this.elapsedMs += XX;
+        const fX = PX(this.settings, this.Od);
+        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, fX, this.base) : this.base.fov = fX, (0, iX.i)(this.base.position, CX.position), CX.fov = this.base.fov, RX.apply(this.base, CX)
       }
-      continueFrom(JJ) {
-        JJ instanceof OJ && (0, eJ.p)(JJ.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = JJ.elapsedMs, (0, xJ.c)(JJ.base, this.base))
+      continueFrom(XX) {
+        XX instanceof KX && (0, fX.n)(XX.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = XX.elapsedMs, (0, iX.h)(XX.base, this.base))
       }
-      reset(JJ) {
-        dJ(this.base, JJ), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
+      reset(XX) {
+        yX(this.base, XX), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
       }
     }
 
-    function KJ(JJ, ZJ) {
-      return (0, eJ.q)(JJ, ZJ)
+    function qX(XX, RX) {
+      return (0, fX.p)(XX, RX)
     }
-    class lJ {
-      constructor(JJ, ZJ, cJ) {
-        var eJ;
-        this.settings = JJ, this.Uh = ZJ, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
-        const sJ = null !== cJ && cJ.settings.mode === JJ.mode,
-          nJ = sJ ? cJ.pose : ZJ.getDefaultPose();
-        this.pose = (0, xJ.c)(nJ, (0, xJ.h)()), this.lastGoodPose = (0, xJ.c)(sJ ? cJ.lastGoodPose : nJ, (0, xJ.h)()), this.look = new gJ(JJ.playerLook), this.targets = null !== (eJ = null === cJ || void 0 === cJ ? void 0 : cJ.targets) && void 0 !== eJ ? eJ : new GJ(ZJ);
-        const WJ = (0, xJ.c)(nJ, (0, xJ.h)());
-        sJ && cJ.look.unapply(WJ, WJ), this.mode = function(JJ, ZJ, cJ, eJ) {
-          switch (JJ.mode) {
+    class lX {
+      constructor(XX, RX, CX) {
+        var fX;
+        this.settings = XX, this.Od = RX, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
+        const aX = null !== CX && CX.settings.mode === XX.mode,
+          nX = aX ? CX.pose : RX.getDefaultPose();
+        this.pose = (0, iX.h)(nX, (0, iX.k)()), this.lastGoodPose = (0, iX.h)(aX ? CX.lastGoodPose : nX, (0, iX.k)()), this.look = new eX(XX.playerLook), this.targets = null !== (fX = null === CX || void 0 === CX ? void 0 : CX.targets) && void 0 !== fX ? fX : new FX(RX);
+        const AX = (0, iX.h)(nX, (0, iX.k)());
+        aX && CX.look.unapply(AX, AX), this.mode = function(XX, RX, CX, fX) {
+          switch (XX.mode) {
             case "fixed":
-              return new YJ(JJ, ZJ, cJ, eJ);
+              return new mX(XX, RX, CX, fX);
             case "follow":
-              return new uJ(JJ, ZJ, cJ, eJ);
+              return new vX(XX, RX, CX, fX);
             case "path":
-              return new OJ(JJ, ZJ, cJ, eJ);
+              return new KX(XX, RX, CX, fX);
             case "frame":
-              return new tJ(JJ, ZJ, cJ, eJ)
+              return new NX(XX, RX, CX, fX)
           }
-        }(JJ, ZJ, this.targets, WJ), sJ && (this.look.continueFrom(cJ.look), this.mode.continueFrom(cJ.mode))
+        }(XX, RX, this.targets, AX), aX && (this.look.continueFrom(CX.look), this.mode.continueFrom(CX.mode))
       }
-      update(JJ, ZJ) {
-        return this.look.update(JJ, ZJ), this.mode.update(JJ, this.look, this.pose), (0, xJ.k)(this.pose) ? (0, xJ.c)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, xJ.c)(this.lastGoodPose, this.pose), this.mode.reset((0, xJ.k)(this.lastGoodPose) ? this.lastGoodPose : this.Uh.getDefaultPose())), this.pose
+      update(XX, RX) {
+        return this.look.update(XX, RX), this.mode.update(XX, this.look, this.pose), (0, iX.m)(this.pose) ? (0, iX.h)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, iX.h)(this.lastGoodPose, this.pose), this.mode.reset((0, iX.m)(this.lastGoodPose) ? this.lastGoodPose : this.Od.getDefaultPose())), this.pose
       }
     }
 
-    function NJ(JJ) {
-      return [0, 0, JJ[2], JJ[3]]
+    function YX(XX) {
+      return [0, 0, XX[2], XX[3]]
     }
-    class yJ {
-      constructor(JJ) {
-        this.Uh = JJ, this.settings = {
+    class DX {
+      constructor(XX) {
+        this.Od = XX, this.settings = {
           mode: "default"
-        }, this.pending = null, this.fade = new PJ, this.shot = null, this.blend = null, this.mixed = (0, xJ.h)(), this.output = (0, xJ.h)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
+        }, this.pending = null, this.fade = new oX, this.shot = null, this.blend = null, this.mixed = (0, iX.k)(), this.output = (0, iX.k)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
           length: 3
         }, (() => [0, 0, 0]))
       }
-      setSettings(JJ) {
-        const ZJ = (0, FJ.d)(JJ);
-        if ((0, eJ.p)(ZJ, this.pending ? this.pending.settings : this.settings)) return;
-        const cJ = KJ(this.settings, ZJ);
-        if (void 0 !== ZJ.transition && !cJ) return this.pending = {
-          settings: ZJ,
-          shot: "default" === ZJ.mode ? null : new lJ(ZJ, this.Uh, null)
-        }, void this.fade.fadeOut(ZJ.transition);
-        const sJ = null !== this.pending;
-        this.pending = null, !sJ && cJ || this.fade.fadeIn(eJ.k.minTransitionFadeMs), this.show(ZJ, !1)
+      setSettings(XX) {
+        const RX = (0, LX.b)(XX);
+        if ((0, fX.n)(RX, this.pending ? this.pending.settings : this.settings)) return;
+        const CX = qX(this.settings, RX);
+        if (void 0 !== RX.transition && !CX) return this.pending = {
+          settings: RX,
+          shot: "default" === RX.mode ? null : new lX(RX, this.Od, null)
+        }, void this.fade.fadeOut(RX.transition);
+        const aX = null !== this.pending;
+        this.pending = null, !aX && CX || this.fade.fadeIn(fX.j.minTransitionFadeMs), this.show(RX, !1)
       }
-      show(JJ, ZJ) {
-        var cJ, sJ;
-        if ((0, eJ.p)(JJ, this.settings)) return;
-        const WJ = !ZJ && KJ(this.settings, JJ);
-        this.settings = JJ;
-        const PJ = null !== this.blend && this.blend.elapsedMs > 0,
-          FJ = (0, xJ.c)(this.hasOutput ? this.output : this.Uh.getDefaultPose(), (0, xJ.h)());
-        if (this.shot = "default" === JJ.mode ? null : new lJ(JJ, this.Uh, ZJ ? null : this.shot), WJ) return;
-        const iJ = ZJ || !this.shot && !this.hasOutput ? 0 : null !== (cJ = JJ.blendInMs) && void 0 !== cJ ? cJ : 0;
-        if (iJ <= 0) return void(this.blend = null);
-        const hJ = (0, nJ.k)(null !== (sJ = JJ.blendEasing) && void 0 !== sJ ? sJ : "easeInOut");
+      show(XX, RX) {
+        var CX, aX;
+        if ((0, fX.n)(XX, this.settings)) return;
+        const AX = !RX && qX(this.settings, XX);
+        this.settings = XX;
+        const oX = null !== this.blend && this.blend.elapsedMs > 0,
+          LX = (0, iX.h)(this.hasOutput ? this.output : this.Od.getDefaultPose(), (0, iX.k)());
+        if (this.shot = "default" === XX.mode ? null : new lX(XX, this.Od, RX ? null : this.shot), AX) return;
+        const cX = RX || !this.shot && !this.hasOutput ? 0 : null !== (CX = XX.blendInMs) && void 0 !== CX ? CX : 0;
+        if (cX <= 0) return void(this.blend = null);
+        const dX = (0, nX.s)(null !== (aX = XX.blendEasing) && void 0 !== aX ? aX : "easeInOut");
         this.blend = {
-          from: FJ,
+          from: LX,
           fromScripted: this.hasOutput,
           headingDelta: NaN,
           elapsedMs: 0,
-          durationMs: iJ,
-          easing: PJ ? NJ(hJ) : hJ
+          durationMs: cX,
+          easing: oX ? YX(dX) : dX
         }
       }
       getSettings() {
@@ -1095,66 +1095,66 @@ export const modules = {
       isActive() {
         return null !== this.shot || null !== this.blend
       }
-      update(JJ, ZJ) {
-        const cJ = Number.isFinite(JJ) && JJ > 0 ? JJ : 0;
-        if (this.fade.advance(cJ) && null !== this.pending) {
+      update(XX, RX) {
+        const CX = Number.isFinite(XX) && XX > 0 ? XX : 0;
+        if (this.fade.advance(CX) && null !== this.pending) {
           const {
-            settings: JJ
+            settings: XX
           } = this.pending;
-          this.pending = null, this.show(JJ, !0)
+          this.pending = null, this.show(XX, !0)
         }
         this.loadingPositions.length = 0;
-        const eJ = this.pending;
-        if (null !== eJ && void 0 !== eJ && eJ.shot) {
-          const JJ = "path" === eJ.settings.mode ? 0 : cJ;
-          this.noteLoadingPosition(eJ.shot.update(JJ, xJ.b).position)
+        const fX = this.pending;
+        if (null !== fX && void 0 !== fX && fX.shot) {
+          const XX = "path" === fX.settings.mode ? 0 : CX;
+          this.noteLoadingPosition(fX.shot.update(XX, iX.d).position)
         }
         if (!this.isActive()) return this.hasOutput = !1, null;
-        const WJ = this.shot ? this.shot.update(cJ, ZJ) : this.Uh.getDefaultPose();
-        this.shot && this.noteLoadingPosition(WJ.position);
-        const PJ = this.blend;
-        if (!PJ) return this.writeOutput(WJ);
-        PJ.elapsedMs += cJ;
-        const FJ = Math.min(1, PJ.elapsedMs / PJ.durationMs);
-        if (PJ.headingDelta = Number.isFinite(PJ.headingDelta) ? (0, sJ.z)(PJ.headingDelta, WJ.heading - PJ.from.heading) : (0, sJ.w)(PJ.from.heading, WJ.heading), (0, xJ.p)(PJ.from, WJ, PJ.headingDelta, (0, nJ.j)(FJ, PJ.easing), this.mixed), FJ >= 1) {
+        const AX = this.shot ? this.shot.update(CX, RX) : this.Od.getDefaultPose();
+        this.shot && this.noteLoadingPosition(AX.position);
+        const oX = this.blend;
+        if (!oX) return this.writeOutput(AX);
+        oX.elapsedMs += CX;
+        const LX = Math.min(1, oX.elapsedMs / oX.durationMs);
+        if (oX.headingDelta = Number.isFinite(oX.headingDelta) ? (0, aX.A)(oX.headingDelta, AX.heading - oX.from.heading) : (0, aX.x)(oX.from.heading, AX.heading), (0, iX.r)(oX.from, AX, oX.headingDelta, (0, nX.r)(LX, oX.easing), this.mixed), LX >= 1) {
           if (this.blend = null, !this.shot) return this.hasOutput = !1, null
-        } else PJ.fromScripted && this.noteLoadingPosition(PJ.from.position);
+        } else oX.fromScripted && this.noteLoadingPosition(oX.from.position);
         return this.writeOutput(this.mixed)
       }
-      noteLoadingPosition(JJ) {
-        if (JJ.every(Number.isFinite)) {
-          const ZJ = this.loadingPositions;
-          ZJ.push((0, xJ.f)(JJ, this.loadingSlots[ZJ.length]))
+      noteLoadingPosition(XX) {
+        if (XX.every(Number.isFinite)) {
+          const RX = this.loadingPositions;
+          RX.push((0, iX.i)(XX, this.loadingSlots[RX.length]))
         }
       }
-      writeOutput(JJ) {
-        const ZJ = this.output;
-        (0, xJ.k)(JJ) ? (0, xJ.c)(JJ, ZJ) : this.hasOutput || (0, xJ.c)(this.Uh.getDefaultPose(), ZJ), ZJ.pitch = (0, sJ.h)(ZJ.pitch);
-        const cJ = this.Uh.getDefaultFov(),
-          nJ = Number.isFinite(cJ) && cJ > 0 && cJ < 180,
-          WJ = nJ ? Math.min(eJ.k.minFov, cJ) : eJ.k.minFov,
-          PJ = nJ ? Math.max(eJ.k.maxFov, cJ) : eJ.k.maxFov;
-        return ZJ.fov = Number.isFinite(ZJ.fov) ? Math.min(PJ, Math.max(WJ, ZJ.fov)) : PJ, this.hasOutput = !0, ZJ
+      writeOutput(XX) {
+        const RX = this.output;
+        (0, iX.m)(XX) ? (0, iX.h)(XX, RX) : this.hasOutput || (0, iX.h)(this.Od.getDefaultPose(), RX), RX.pitch = (0, aX.h)(RX.pitch);
+        const CX = this.Od.getDefaultFov(),
+          nX = Number.isFinite(CX) && CX > 0 && CX < 180,
+          AX = nX ? Math.min(fX.j.minFov, CX) : fX.j.minFov,
+          oX = nX ? Math.max(fX.j.maxFov, CX) : fX.j.maxFov;
+        return RX.fov = Number.isFinite(RX.fov) ? Math.min(oX, Math.max(AX, RX.fov)) : oX, this.hasOutput = !0, RX
       }
     }
   },
-  40799: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      c: () => PJ,
-      f: () => WJ,
-      h: () => nJ,
-      k: () => FJ,
-      o: () => xJ,
-      p: () => iJ
+  40813: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX,
+      h: () => oX,
+      i: () => AX,
+      k: () => nX,
+      m: () => LX,
+      n: () => iX,
+      r: () => cX
     });
-    var eJ = cJ(38226);
-    const sJ = {
-      YG: 0,
-      lG: 0
+    var fX = CX(38185);
+    const aX = {
+      pU: 0,
+      kU: 0
     };
 
-    function nJ() {
+    function nX() {
       return {
         position: [0, 0, 0],
         heading: 0,
@@ -1163,186 +1163,186 @@ export const modules = {
       }
     }
 
-    function WJ(JJ, ZJ) {
-      return ZJ[0] = JJ[0], ZJ[1] = JJ[1], ZJ[2] = JJ[2], ZJ
+    function AX(XX, RX) {
+      return RX[0] = XX[0], RX[1] = XX[1], RX[2] = XX[2], RX
     }
 
-    function PJ(JJ, ZJ) {
-      return WJ(JJ.position, ZJ.position), ZJ.heading = JJ.heading, ZJ.pitch = JJ.pitch, ZJ.fov = JJ.fov, ZJ
+    function oX(XX, RX) {
+      return AX(XX.position, RX.position), RX.heading = XX.heading, RX.pitch = XX.pitch, RX.fov = XX.fov, RX
     }
 
-    function xJ(JJ, ZJ) {
-      return Array.isArray(JJ) && JJ.length === ZJ && JJ.every(Number.isFinite)
+    function iX(XX, RX) {
+      return Array.isArray(XX) && XX.length === RX && XX.every(Number.isFinite)
     }
 
-    function FJ(JJ) {
-      return xJ(JJ.position, 3) && Number.isFinite(JJ.heading) && Number.isFinite(JJ.pitch) && Number.isFinite(JJ.fov)
+    function LX(XX) {
+      return iX(XX.position, 3) && Number.isFinite(XX.heading) && Number.isFinite(XX.pitch) && Number.isFinite(XX.fov)
     }
 
-    function iJ(JJ, ZJ, cJ, sJ, nJ) {
-      for (let eJ = 0; eJ < 3; eJ++) nJ.position[eJ] = JJ.position[eJ] + (ZJ.position[eJ] - JJ.position[eJ]) * sJ;
-      return nJ.heading = (0, eJ.v)(JJ.heading + cJ * sJ), nJ.pitch = JJ.pitch + (ZJ.pitch - JJ.pitch) * sJ, nJ.fov = JJ.fov + (ZJ.fov - JJ.fov) * sJ, nJ
+    function cX(XX, RX, CX, aX, nX) {
+      for (let fX = 0; fX < 3; fX++) nX.position[fX] = XX.position[fX] + (RX.position[fX] - XX.position[fX]) * aX;
+      return nX.heading = (0, fX.t)(XX.heading + CX * aX), nX.pitch = XX.pitch + (RX.pitch - XX.pitch) * aX, nX.fov = XX.fov + (RX.fov - XX.fov) * aX, nX
     }
   },
-  40822: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => bJ,
-      e: () => RJ
+  40841: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => WX,
+      d: () => PX
     });
-    var eJ = cJ(40816),
-      sJ = cJ(40799);
-    const nJ = eJ.f,
-      WJ = eJ.l,
-      PJ = eJ.g;
+    var fX = CX(40835),
+      aX = CX(40813);
+    const nX = fX.h,
+      AX = fX.k,
+      oX = fX.i;
 
-    function xJ(JJ, ZJ, cJ, eJ) {
-      return Number.isFinite(JJ) ? Math.min(cJ, Math.max(ZJ, JJ)) : eJ
+    function iX(XX, RX, CX, fX) {
+      return Number.isFinite(XX) ? Math.min(CX, Math.max(RX, XX)) : fX
     }
 
-    function FJ(JJ, ZJ, cJ) {
-      return void 0 !== JJ && Number.isFinite(JJ) ? Math.min(cJ, Math.max(ZJ, JJ)) : void 0
+    function LX(XX, RX, CX) {
+      return void 0 !== XX && Number.isFinite(XX) ? Math.min(CX, Math.max(RX, XX)) : void 0
     }
 
-    function iJ(JJ) {
-      const ZJ = eJ.k.maxCoordinate;
-      return [Math.min(ZJ, Math.max(-ZJ, JJ[0])), Math.min(ZJ, Math.max(-ZJ, JJ[1])), Math.min(ZJ, Math.max(-ZJ, JJ[2]))]
+    function cX(XX) {
+      const RX = fX.j.maxCoordinate;
+      return [Math.min(RX, Math.max(-RX, XX[0])), Math.min(RX, Math.max(-RX, XX[1])), Math.min(RX, Math.max(-RX, XX[2]))]
     }
 
-    function hJ(JJ) {
-      return "string" === typeof JJ ? JJ : (0, sJ.o)(JJ, 3) ? iJ(JJ) : void 0
+    function dX(XX) {
+      return "string" === typeof XX ? XX : (0, aX.n)(XX, 3) ? cX(XX) : void 0
     }
-    const SJ = new RegExp(eJ.n);
+    const hX = new RegExp(fX.l);
 
-    function RJ(JJ) {
-      return "string" === typeof JJ && SJ.test(JJ)
+    function PX(XX) {
+      return "string" === typeof XX && hX.test(XX)
     }
 
-    function CJ(JJ) {
-      const ZJ = [];
-      if (!Array.isArray(JJ)) return ZJ;
-      for (const cJ of JJ.slice(0, eJ.k.maxFrameTargets)) {
-        const JJ = hJ(cJ);
-        void 0 === JJ || "string" === typeof JJ && !RJ(JJ) || ZJ.push(JJ)
+    function GX(XX) {
+      const RX = [];
+      if (!Array.isArray(XX)) return RX;
+      for (const CX of XX.slice(0, fX.j.maxFrameTargets)) {
+        const XX = dX(CX);
+        void 0 === XX || "string" === typeof XX && !PX(XX) || RX.push(XX)
       }
-      return ZJ
+      return RX
     }
 
-    function tJ(JJ) {
-      if (!(0, sJ.o)(JJ, 3)) return;
-      const ZJ = Math.max(Math.abs(JJ[0]), Math.abs(JJ[1]), Math.abs(JJ[2])),
-        cJ = Math.hypot(JJ[0] / ZJ, JJ[1] / ZJ, JJ[2] / ZJ);
-      return 0 === ZJ || ZJ * cJ < eJ.k.minDirectionLength ? void 0 : [JJ[0] / ZJ / cJ, JJ[1] / ZJ / cJ, JJ[2] / ZJ / cJ]
+    function NX(XX) {
+      if (!(0, aX.n)(XX, 3)) return;
+      const RX = Math.max(Math.abs(XX[0]), Math.abs(XX[1]), Math.abs(XX[2])),
+        CX = Math.hypot(XX[0] / RX, XX[1] / RX, XX[2] / RX);
+      return 0 === RX || RX * CX < fX.j.minDirectionLength ? void 0 : [XX[0] / RX / CX, XX[1] / RX / CX, XX[2] / RX / CX]
     }
 
-    function gJ(JJ) {
-      if (void 0 !== JJ) return "string" === typeof JJ ? nJ.includes(JJ) ? JJ : void 0 : (0, sJ.o)(JJ, 4) ? [xJ(JJ[0], 0, 1, 0), xJ(JJ[1], eJ.k.minEasingY, eJ.k.maxEasingY, 0), xJ(JJ[2], 0, 1, 1), xJ(JJ[3], eJ.k.minEasingY, eJ.k.maxEasingY, 1)] : "linear"
+    function eX(XX) {
+      if (void 0 !== XX) return "string" === typeof XX ? nX.includes(XX) ? XX : void 0 : (0, aX.n)(XX, 4) ? [iX(XX[0], 0, 1, 0), iX(XX[1], fX.j.minEasingY, fX.j.maxEasingY, 0), iX(XX[2], 0, 1, 1), iX(XX[3], fX.j.minEasingY, fX.j.maxEasingY, 1)] : "linear"
     }
 
-    function pJ(JJ) {
-      if (JJ) return {
-        maxYaw: xJ(JJ.maxYaw, 0, eJ.k.maxPlayerLook, 0),
-        maxPitch: xJ(JJ.maxPitch, 0, eJ.k.maxPlayerLook, 0),
-        returnMs: FJ(JJ.returnMs, 0, eJ.k.maxReturnMs)
+    function bX(XX) {
+      if (XX) return {
+        maxYaw: iX(XX.maxYaw, 0, fX.j.maxPlayerLook, 0),
+        maxPitch: iX(XX.maxPitch, 0, fX.j.maxPlayerLook, 0),
+        returnMs: LX(XX.returnMs, 0, fX.j.maxReturnMs)
       }
     }
-    const qJ = new RegExp(eJ.b);
+    const QX = new RegExp(fX.c);
 
-    function jJ(JJ) {
-      var ZJ;
-      if ("object" !== typeof JJ || null === JJ) return;
-      const cJ = eJ.k.maxTransitionMs,
-        sJ = eJ.k.minTransitionFadeMs;
+    function TX(XX) {
+      var RX;
+      if ("object" !== typeof XX || null === XX) return;
+      const CX = fX.j.maxTransitionMs,
+        aX = fX.j.minTransitionFadeMs;
       return {
-        colour: "string" === typeof JJ.colour && qJ.test(JJ.colour) ? JJ.colour : eJ.d,
-        outMs: xJ(JJ.outMs, sJ, cJ, sJ),
-        holdMs: xJ(null !== (ZJ = JJ.holdMs) && void 0 !== ZJ ? ZJ : 0, 0, cJ, 0),
-        inMs: xJ(JJ.inMs, sJ, cJ, sJ)
+        colour: "string" === typeof XX.colour && QX.test(XX.colour) ? XX.colour : fX.e,
+        outMs: iX(XX.outMs, aX, CX, aX),
+        holdMs: iX(null !== (RX = XX.holdMs) && void 0 !== RX ? RX : 0, 0, CX, 0),
+        inMs: iX(XX.inMs, aX, CX, aX)
       }
     }
 
-    function IJ(JJ) {
-      return !0 === JJ || void 0
+    function uX(XX) {
+      return !0 === XX || void 0
     }
 
-    function wJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ) return !1;
-      const ZJ = JJ.lookAt;
-      return Number.isFinite(JJ.timeMs) && (0, sJ.o)(JJ.position, 3) && (void 0 === ZJ || "string" === typeof ZJ || (0, sJ.o)(ZJ, 3))
+    function jX(XX) {
+      if ("object" !== typeof XX || null === XX) return !1;
+      const RX = XX.lookAt;
+      return Number.isFinite(XX.timeMs) && (0, aX.n)(XX.position, 3) && (void 0 === RX || "string" === typeof RX || (0, aX.n)(RX, 3))
     }
 
-    function LJ(JJ) {
+    function SX(XX) {
       return {
-        ...JJ,
-        timeMs: xJ(JJ.timeMs, 0, eJ.k.maxPathMs, 0),
-        position: iJ(JJ.position),
-        lookAt: hJ(JJ.lookAt),
-        lookDirection: tJ(JJ.lookDirection),
-        fov: FJ(JJ.fov, eJ.k.minFov, eJ.k.maxFov),
-        easing: gJ(JJ.easing)
+        ...XX,
+        timeMs: iX(XX.timeMs, 0, fX.j.maxPathMs, 0),
+        position: cX(XX.position),
+        lookAt: dX(XX.lookAt),
+        lookDirection: NX(XX.lookDirection),
+        fov: LX(XX.fov, fX.j.minFov, fX.j.maxFov),
+        easing: eX(XX.easing)
       }
     }
 
-    function AJ(JJ) {
-      const ZJ = [];
-      if (!Array.isArray(JJ)) return ZJ;
-      for (const cJ of JJ.slice(0, eJ.k.maxKeyframes)) {
-        if (!wJ(cJ)) continue;
-        const JJ = LJ(cJ);
-        (0 === ZJ.length || JJ.timeMs > ZJ[ZJ.length - 1].timeMs) && ZJ.push(JJ)
+    function zX(XX) {
+      const RX = [];
+      if (!Array.isArray(XX)) return RX;
+      for (const CX of XX.slice(0, fX.j.maxKeyframes)) {
+        if (!jX(CX)) continue;
+        const XX = SX(CX);
+        (0 === RX.length || XX.timeMs > RX[RX.length - 1].timeMs) && RX.push(XX)
       }
-      return ZJ
+      return RX
     }
 
-    function bJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ) return {
+    function WX(XX) {
+      if ("object" !== typeof XX || null === XX) return {
         mode: "default"
       };
-      const ZJ = {
-          blendInMs: FJ(JJ.blendInMs, 0, eJ.k.maxBlendInMs),
-          blendEasing: gJ(JJ.blendEasing),
-          transition: jJ(JJ.transition),
-          letterbox: IJ(JJ.letterbox),
-          hideHud: IJ(JJ.hideHud)
+      const RX = {
+          blendInMs: LX(XX.blendInMs, 0, fX.j.maxBlendInMs),
+          blendEasing: eX(XX.blendEasing),
+          transition: TX(XX.transition),
+          letterbox: uX(XX.letterbox),
+          hideHud: uX(XX.hideHud)
         },
-        cJ = {
+        CX = {
           mode: "default",
-          ...ZJ
+          ...RX
         };
-      if ("default" === JJ.mode || "fixed" === JJ.mode && !(0, sJ.o)(JJ.position, 3)) return cJ;
-      const nJ = {
-        ...ZJ,
-        fov: FJ(JJ.fov, eJ.k.minFov, eJ.k.maxFov),
-        playerFacing: (SJ = JJ.playerFacing, WJ.includes(SJ) ? SJ : void 0),
-        playerLook: pJ(JJ.playerLook)
+      if ("default" === XX.mode || "fixed" === XX.mode && !(0, aX.n)(XX.position, 3)) return CX;
+      const nX = {
+        ...RX,
+        fov: LX(XX.fov, fX.j.minFov, fX.j.maxFov),
+        playerFacing: (hX = XX.playerFacing, AX.includes(hX) ? hX : void 0),
+        playerLook: bX(XX.playerLook)
       };
-      var SJ, RJ, qJ;
-      switch (JJ.mode) {
+      var hX, PX, QX;
+      switch (XX.mode) {
         case "fixed":
           return {
-            ...JJ, ...nJ, position: iJ(JJ.position), lookAt: hJ(JJ.lookAt), lookDirection: tJ(JJ.lookDirection)
+            ...XX, ...nX, position: cX(XX.position), lookAt: dX(XX.lookAt), lookDirection: NX(XX.lookDirection)
           };
         case "follow":
           return {
-            ...JJ, ...nJ, target: "string" === typeof JJ.target ? JJ.target : void 0, anchor: (qJ = JJ.anchor, PJ.includes(qJ) ? qJ : void 0), lookAt: hJ(JJ.lookAt), offset: (RJ = JJ.offset, Array.isArray(RJ) ? [xJ(RJ[0], -eJ.k.maxOffset, eJ.k.maxOffset, 0), xJ(RJ[1], -eJ.k.maxOffset, eJ.k.maxOffset, 0), xJ(RJ[2], -eJ.k.maxOffset, eJ.k.maxOffset, 0)] : [0, 0, 0]), lookDirection: tJ(JJ.lookDirection), smoothMs: FJ(JJ.smoothMs, 0, eJ.k.maxSmoothMs)
+            ...XX, ...nX, target: "string" === typeof XX.target ? XX.target : void 0, anchor: (QX = XX.anchor, oX.includes(QX) ? QX : void 0), lookAt: dX(XX.lookAt), offset: (PX = XX.offset, Array.isArray(PX) ? [iX(PX[0], -fX.j.maxOffset, fX.j.maxOffset, 0), iX(PX[1], -fX.j.maxOffset, fX.j.maxOffset, 0), iX(PX[2], -fX.j.maxOffset, fX.j.maxOffset, 0)] : [0, 0, 0]), lookDirection: NX(XX.lookDirection), smoothMs: LX(XX.smoothMs, 0, fX.j.maxSmoothMs)
           };
         case "path":
           return {
-            ...JJ, ...nJ, keyframes: AJ(JJ.keyframes)
+            ...XX, ...nX, keyframes: zX(XX.keyframes)
           };
         case "frame":
           return {
-            ...JJ, ...nJ, targets: CJ(JJ.targets), viewHeading: FJ(JJ.viewHeading, -eJ.k.maxFrameHeading, eJ.k.maxFrameHeading), viewElevation: FJ(JJ.viewElevation, 0, eJ.k.maxFrameElevation), padding: FJ(JJ.padding, 0, eJ.k.maxFrameDistance), closestDistance: FJ(JJ.closestDistance, 0, eJ.k.maxFrameDistance), furthestDistance: FJ(JJ.furthestDistance, 0, eJ.k.maxFrameDistance), smoothMs: FJ(JJ.smoothMs, 0, eJ.k.maxSmoothMs)
+            ...XX, ...nX, targets: GX(XX.targets), viewHeading: LX(XX.viewHeading, -fX.j.maxFrameHeading, fX.j.maxFrameHeading), viewElevation: LX(XX.viewElevation, 0, fX.j.maxFrameElevation), padding: LX(XX.padding, 0, fX.j.maxFrameDistance), closestDistance: LX(XX.closestDistance, 0, fX.j.maxFrameDistance), furthestDistance: LX(XX.furthestDistance, 0, fX.j.maxFrameDistance), smoothMs: LX(XX.smoothMs, 0, fX.j.maxSmoothMs)
           };
         default:
-          return cJ
+          return CX
       }
     }
   },
-  40858: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  40874: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => fX
     });
-    const eJ = {
+    const fX = {
       message: [{
         translationKey: "general:bunnyHoppingDisabled"
       }],
@@ -1350,96 +1350,96 @@ export const modules = {
       type: "Error"
     }
   },
-  40725: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      return ZJ.set(JJ), ZJ
+  40756: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      return RX.set(XX), RX
     }
-    cJ.d(ZJ, {
-      b: () => eJ
+    CX.d(RX, {
+      c: () => fX
     })
   },
-  40717: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  40751: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX
     });
-    var eJ = cJ(3531),
-      sJ = cJ.n(eJ);
-    const nJ = [1, 1, 1];
+    var fX = CX(3505),
+      aX = CX.n(fX);
+    const nX = [1, 1, 1];
 
-    function WJ(JJ) {
-      if (!JJ) return [...nJ];
+    function AX(XX) {
+      if (!XX) return [...nX];
       try {
-        const [ZJ, cJ, eJ] = sJ()(JJ).rgb().array();
-        return [ZJ / 255, cJ / 255, eJ / 255]
-      } catch (ZJ) {
-        return console.warn(`Invalid groundArrowPath colour "${JJ}":`, ZJ), [...nJ]
+        const [RX, CX, fX] = aX()(XX).rgb().array();
+        return [RX / 255, CX / 255, fX / 255]
+      } catch (RX) {
+        return console.warn(`Invalid groundArrowPath colour "${XX}":`, RX), [...nX]
       }
     }
   },
-  40853: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      f: () => FJ,
-      i: () => xJ
+  40867: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => oX,
+      e: () => LX,
+      h: () => iX
     });
-    var eJ = cJ(308),
-      sJ = cJ(4084);
-    const nJ = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
-      WJ = 512;
+    var fX = CX(331),
+      aX = CX(4025);
+    const nX = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
+      AX = 512;
 
-    function PJ(JJ) {
-      var ZJ;
-      const cJ = Math.min(screen.width, screen.height) * (null !== (ZJ = (0, eJ.d)()) && void 0 !== ZJ ? ZJ : (0, sJ.m)());
-      return Math.max(window.innerHeight * (0, sJ.m)(), cJ) / (0, sJ.q)(JJ)
+    function oX(XX) {
+      var RX;
+      const CX = Math.min(screen.width, screen.height) * (null !== (RX = (0, fX.c)()) && void 0 !== RX ? RX : (0, aX.n)());
+      return Math.max(window.innerHeight * (0, aX.n)(), CX) / (0, aX.o)(XX)
     }
 
-    function xJ(JJ, ZJ, cJ) {
-      return ZJ / (2 * Math.tan(cJ / 2)) > WJ ? JJ : FJ(JJ)
+    function iX(XX, RX, CX) {
+      return RX / (2 * Math.tan(CX / 2)) > AX ? XX : LX(XX)
     }
 
-    function FJ(JJ) {
-      return JJ.map((JJ => JJ.replace(nJ, "/textures/skyBoxes/$1/1024/$2")))
+    function LX(XX) {
+      return XX.map((XX => XX.replace(nX, "/textures/skyBoxes/$1/1024/$2")))
     }
   },
-  40708: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  40743: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX
     });
-    var eJ = cJ(186);
+    var fX = CX(210);
 
-    function sJ(JJ, ZJ, cJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ, hJ) {
-      const SJ = eJ.h.kh,
-        RJ = nJ - cJ;
-      let CJ = RJ * (WJ - sJ);
-      iJ.fill(0, 0, CJ);
-      for (let eJ = Math.floor((xJ - 1) / SJ);
-        (eJ + 1) * SJ > PJ; eJ--) {
-        const tJ = eJ * SJ;
-        for (let gJ = Math.floor(cJ / SJ); gJ * SJ < nJ; gJ++) {
-          const pJ = gJ * SJ,
-            qJ = Math.max(cJ - pJ, 0),
-            jJ = Math.min(nJ - pJ, SJ);
-          for (let nJ = Math.floor(sJ / SJ); nJ * SJ < WJ; nJ++) {
-            const IJ = JJ(gJ, eJ, nJ);
-            if (!IJ) continue;
-            const wJ = nJ * SJ,
-              LJ = Math.max(sJ - wJ, 0),
-              AJ = Math.min(WJ - wJ, SJ),
-              bJ = IJ.FC,
-              EJ = IJ.tR,
-              HJ = EJ.data;
-            for (let JJ = Math.min(xJ - 1 - tJ, SJ - 1); JJ >= Math.max(PJ - tJ, 0); JJ--) {
-              const eJ = bJ[JJ],
-                nJ = eJ === ZJ;
-              if (nJ || 0 !== FJ[eJ]) {
-                for (let ZJ = qJ; ZJ < jJ; ZJ++)
-                  for (let WJ = LJ; WJ < AJ; WJ++) {
-                    const PJ = (wJ + WJ - sJ) * RJ + pJ + ZJ - cJ;
-                    if (0 !== iJ[PJ]) continue;
-                    const xJ = nJ ? HJ[EJ.index(ZJ, JJ, WJ)] : eJ;
-                    0 !== FJ[xJ] && (iJ[PJ] = xJ, hJ[PJ] = tJ + JJ, CJ--)
+    function aX(XX, RX, CX, aX, nX, AX, oX, iX, LX, cX, dX) {
+      const hX = fX.d.Ud,
+        PX = nX - CX;
+      let GX = PX * (AX - aX);
+      cX.fill(0, 0, GX);
+      for (let fX = Math.floor((iX - 1) / hX);
+        (fX + 1) * hX > oX; fX--) {
+        const NX = fX * hX;
+        for (let eX = Math.floor(CX / hX); eX * hX < nX; eX++) {
+          const bX = eX * hX,
+            QX = Math.max(CX - bX, 0),
+            TX = Math.min(nX - bX, hX);
+          for (let nX = Math.floor(aX / hX); nX * hX < AX; nX++) {
+            const uX = XX(eX, fX, nX);
+            if (!uX) continue;
+            const jX = nX * hX,
+              SX = Math.max(aX - jX, 0),
+              zX = Math.min(AX - jX, hX),
+              WX = uX.iG,
+              ZX = uX.GP,
+              JX = ZX.data;
+            for (let XX = Math.min(iX - 1 - NX, hX - 1); XX >= Math.max(oX - NX, 0); XX--) {
+              const fX = WX[XX],
+                nX = fX === RX;
+              if (nX || 0 !== LX[fX]) {
+                for (let RX = QX; RX < TX; RX++)
+                  for (let AX = SX; AX < zX; AX++) {
+                    const oX = (jX + AX - aX) * PX + bX + RX - CX;
+                    if (0 !== cX[oX]) continue;
+                    const iX = nX ? JX[ZX.index(RX, XX, AX)] : fX;
+                    0 !== LX[iX] && (cX[oX] = iX, dX[oX] = NX + XX, GX--)
                   }
-                if (0 === CJ) return
+                if (0 === GX) return
               }
             }
           }
@@ -1447,15 +1447,15 @@ export const modules = {
       }
     }
   },
-  35281: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => nJ,
-      f: () => PJ,
-      g: () => WJ,
-      h: () => sJ,
-      j: () => eJ
+  35304: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX,
+      h: () => oX,
+      l: () => AX,
+      n: () => aX,
+      o: () => fX
     });
-    const eJ = {
+    const fX = {
         default: {
           type: "earth",
           vertexTint: [137, 207, 240]
@@ -1542,43 +1542,43 @@ export const modules = {
           pz: "/textures/skyBoxes/space_white/_pz.jpg"
         }
       },
-      sJ = "/textures/dayNight/sun.png",
-      nJ = "/textures/dayNight/moon.png",
-      WJ = "/textures/dayNight/stars",
-      PJ = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
+      aX = "/textures/dayNight/sun.png",
+      nX = "/textures/dayNight/moon.png",
+      AX = "/textures/dayNight/stars",
+      oX = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
   },
-  40816: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => hJ,
-      d: () => SJ,
-      f: () => eJ,
-      g: () => sJ,
-      k: () => FJ,
-      l: () => nJ,
-      n: () => iJ,
-      p: () => xJ,
-      q: () => PJ
+  40835: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => dX,
+      e: () => hX,
+      h: () => fX,
+      i: () => aX,
+      j: () => LX,
+      k: () => nX,
+      l: () => cX,
+      n: () => iX,
+      p: () => oX
     });
-    const eJ = ["linear", "easeIn", "easeOut", "easeInOut"],
-      sJ = ["feet", "eye"],
-      nJ = ["movement", "camera", "cursor"],
-      WJ = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
+    const fX = ["linear", "easeIn", "easeOut", "easeInOut"],
+      aX = ["feet", "eye"],
+      nX = ["movement", "camera", "cursor"],
+      AX = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
 
-    function PJ(JJ, ZJ) {
-      return xJ(JJ, ZJ, WJ)
+    function oX(XX, RX) {
+      return iX(XX, RX, AX)
     }
 
-    function xJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      if (JJ === ZJ || Number.isNaN(JJ) && Number.isNaN(ZJ)) return !0;
-      if ("object" !== typeof JJ || "object" !== typeof ZJ || null === JJ || null === ZJ || Array.isArray(JJ) !== Array.isArray(ZJ)) return !1;
-      const eJ = JJ,
-        sJ = ZJ;
-      for (const nJ of new Set([...Object.keys(eJ), ...Object.keys(sJ)]))
-        if (!cJ.includes(nJ) && !xJ(eJ[nJ], sJ[nJ])) return !1;
+    function iX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      if (XX === RX || Number.isNaN(XX) && Number.isNaN(RX)) return !0;
+      if ("object" !== typeof XX || "object" !== typeof RX || null === XX || null === RX || Array.isArray(XX) !== Array.isArray(RX)) return !1;
+      const fX = XX,
+        aX = RX;
+      for (const nX of new Set([...Object.keys(fX), ...Object.keys(aX)]))
+        if (!CX.includes(nX) && !iX(fX[nX], aX[nX])) return !1;
       return !0
     }
-    const FJ = {
+    const LX = {
         maxBlendInMs: 1e4,
         minFov: 10,
         maxFov: 120,
@@ -1600,10 +1600,10 @@ export const modules = {
         minEasingY: -1,
         maxEasingY: 2
       },
-      iJ = "^-[1-9][0-9]*$",
-      hJ = "^#[0-9a-fA-F]{6}$",
-      SJ = "#000000"
+      cX = "^-[1-9][0-9]*$",
+      dX = "^#[0-9a-fA-F]{6}$",
+      hX = "#000000"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

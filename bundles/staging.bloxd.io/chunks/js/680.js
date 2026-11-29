@@ -1,79 +1,79 @@
 export const id = 680;
 export const ids = [680];
 export const modules = {
-  64993: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      createShadowTask: () => nJ
+  64891: (XX, RX, CX) => {
+    CX.d(RX, {
+      createShadowTask: () => nX
     });
-    var eJ = null;
+    var fX = null;
 
-    function sJ(JJ) {
-      return eJ?.get(JJ)
+    function aX(XX) {
+      return fX?.get(XX)
     }
 
-    function nJ(JJ, ZJ) {
-      const cJ = new Set;
+    function nX(XX, RX) {
+      const CX = new Set;
       0;
-      const eJ = {
-        name: "fh",
-        engine: JJ,
-        hg: ZJ,
+      const fX = {
+        name: "Hd",
+        engine: XX,
+        fe: RX,
         _passes: [],
         async _preload() {
-          const JJ = [];
-          for (const cJ of ZJ.lights) {
-            const ZJ = cJ.shadowGenerator,
-              eJ = ZJ ? sJ(ZJ) : null;
-            ZJ?._preloadShadowTask && eJ && JJ.push(WJ(ZJ, eJ))
+          const XX = [];
+          for (const CX of RX.lights) {
+            const RX = CX.shadowGenerator,
+              fX = RX ? aX(RX) : null;
+            RX?._preloadShadowTask && fX && XX.push(AX(RX, fX))
           }
-          await Promise.all(JJ)
+          await Promise.all(XX)
         },
         record() {
-          eJ._passes.length = 0;
-          for (const eJ of ZJ.lights) {
-            const nJ = eJ.shadowGenerator,
-              WJ = nJ ? sJ(nJ) : null;
-            if (nJ?._ensureShadowTaskState && WJ && !nJ._preloadPending) {
-              cJ.add(nJ);
-              const eJ = nJ._ensureShadowTaskState(JJ, ZJ, WJ),
-                sJ = ZJ._renderableVersion;
-              eJ._task.record(), eJ._recordedVersion = sJ
+          fX._passes.length = 0;
+          for (const fX of RX.lights) {
+            const nX = fX.shadowGenerator,
+              AX = nX ? aX(nX) : null;
+            if (nX?._ensureShadowTaskState && AX && !nX._preloadPending) {
+              CX.add(nX);
+              const fX = nX._ensureShadowTaskState(XX, RX, AX),
+                aX = RX._renderableVersion;
+              fX._task.record(), fX._recordedVersion = aX
             }
           }
         },
         execute() {
-          let eJ = 0;
-          for (const nJ of ZJ.lights) {
-            const WJ = nJ.shadowGenerator,
-              PJ = WJ ? sJ(WJ) : null;
-            if (WJ?._ensureShadowTaskState && WJ._renderShadowMap && PJ && !WJ._preloadPending) {
-              cJ.add(WJ);
-              const sJ = WJ._shadowTaskState ?? null,
-                nJ = WJ._ensureShadowTaskState(JJ, ZJ, PJ);
-              if (nJ !== sJ || nJ._recordedVersion !== ZJ._renderableVersion) {
-                const JJ = ZJ._renderableVersion;
-                nJ._task.record(), nJ._recordedVersion = JJ
+          let fX = 0;
+          for (const nX of RX.lights) {
+            const AX = nX.shadowGenerator,
+              oX = AX ? aX(AX) : null;
+            if (AX?._ensureShadowTaskState && AX._renderShadowMap && oX && !AX._preloadPending) {
+              CX.add(AX);
+              const aX = AX._shadowTaskState ?? null,
+                nX = AX._ensureShadowTaskState(XX, RX, oX);
+              if (nX !== aX || nX._recordedVersion !== RX._renderableVersion) {
+                const XX = RX._renderableVersion;
+                nX._task.record(), nX._recordedVersion = XX
               }
-              eJ += WJ._renderShadowMap(JJ, nJ)
+              fX += AX._renderShadowMap(XX, nX)
             }
           }
-          return eJ
+          return fX
         },
         dispose() {
-          eJ._passes.length = 0;
-          for (const JJ of cJ) {
-            const ZJ = JJ._shadowTaskState;
-            ZJ && (ZJ._task.dispose(), JJ._shadowTaskState = void 0)
+          fX._passes.length = 0;
+          for (const XX of CX) {
+            const RX = XX._shadowTaskState;
+            RX && (RX._task.dispose(), XX._shadowTaskState = void 0)
           }
-          cJ.clear()
+          CX.clear()
         }
       };
-      return eJ
+      return fX
     }
-    async function WJ(JJ, ZJ) {
-      JJ._preloadPending = ZJ, await (JJ._preloadShadowTask?.(ZJ)), JJ._preloadPending === ZJ && (JJ._preloadPending = void 0)
+    async function AX(XX, RX) {
+      XX._preloadPending = RX, await (XX._preloadShadowTask?.(RX)), XX._preloadPending === RX && (XX._preloadPending = void 0)
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

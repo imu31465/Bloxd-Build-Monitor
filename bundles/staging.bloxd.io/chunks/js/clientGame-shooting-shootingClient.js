@@ -1,349 +1,349 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  38177: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => gJ,
-      g: () => pJ,
-      h: () => SJ,
-      i: () => hJ
+  38128: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => eX,
+      c: () => bX,
+      d: () => hX,
+      e: () => dX
     });
-    var eJ = cJ(35462),
-      sJ = cJ(3511),
-      nJ = cJ(3516),
-      WJ = cJ(10020),
-      PJ = cJ(1532),
-      xJ = cJ(45),
-      FJ = cJ(56),
-      iJ = cJ(1317);
+    var fX = CX(35490),
+      aX = CX(3483),
+      nX = CX(3490),
+      AX = CX(9891),
+      oX = CX(1585),
+      iX = CX(58),
+      LX = CX(82),
+      cX = CX(1373);
 
-    function hJ() {
-      var JJ;
-      return (0, PJ.h)(sJ.g, (0, sJ.z)()), (0, iJ.jsx)(iJ.Fragment, {
-        children: null === (JJ = (0, sJ.z)()) || void 0 === JJ ? void 0 : JJ.content
+    function dX() {
+      var XX;
+      return (0, oX.d)(aX.f, (0, aX.v)()), (0, cX.jsx)(cX.Fragment, {
+        children: null === (XX = (0, aX.v)()) || void 0 === XX ? void 0 : XX.content
       })
     }
 
-    function SJ(JJ) {
-      var ZJ;
+    function hX(XX) {
+      var RX;
       let {
-        show: cJ
-      } = JJ;
-      (0, PJ.h)(sJ.g, (0, sJ.z)());
-      const FJ = null === (ZJ = (0, sJ.z)()) || void 0 === ZJ ? void 0 : ZJ.menu;
-      return (0, xJ.useEffect)((() => {
-        var JJ;
-        cJ || (null === FJ || void 0 === FJ || null === (JJ = FJ.onClose) || void 0 === JJ || JJ.call(FJ), (0, nJ.p)())
-      }), [cJ, FJ]), (0, xJ.useEffect)((() => cJ ? (0, WJ.f)(nJ.x, nJ.h) : void 0), [cJ]), (0, iJ.jsx)(eJ.e, {
-        showing: cJ,
+        show: CX
+      } = XX;
+      (0, oX.d)(aX.f, (0, aX.v)());
+      const LX = null === (RX = (0, aX.v)()) || void 0 === RX ? void 0 : RX.menu;
+      return (0, iX.useEffect)((() => {
+        var XX;
+        CX || (null === LX || void 0 === LX || null === (XX = LX.onClose) || void 0 === XX || XX.call(LX), (0, nX.r)())
+      }), [CX, LX]), (0, iX.useEffect)((() => CX ? (0, AX.e)(nX.A, nX.f) : void 0), [CX]), (0, cX.jsx)(fX.d, {
+        showing: CX,
         globallyUniqueKey: "clientGameMenu",
-        children: null === FJ || void 0 === FJ ? void 0 : FJ.content
+        children: null === LX || void 0 === LX ? void 0 : LX.content
       })
     }
-    const RJ = new Map,
-      CJ = new Set;
+    const PX = new Map,
+      GX = new Set;
 
-    function tJ(JJ, ZJ) {
-      ZJ ? RJ.set(JJ, ZJ) : RJ.delete(JJ);
-      for (const cJ of CJ) cJ()
+    function NX(XX, RX) {
+      RX ? PX.set(XX, RX) : PX.delete(XX);
+      for (const CX of GX) CX()
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        placement: ZJ = "bottom"
-      } = JJ;
-      const cJ = (0, xJ.useRef)(null);
-      return (0, xJ.useLayoutEffect)((() => {
-        const JJ = cJ.current;
-        return tJ(ZJ, JJ), () => {
-          RJ.get(ZJ) === JJ && tJ(ZJ, null)
+        placement: RX = "bottom"
+      } = XX;
+      const CX = (0, iX.useRef)(null);
+      return (0, iX.useLayoutEffect)((() => {
+        const XX = CX.current;
+        return NX(RX, XX), () => {
+          PX.get(RX) === XX && NX(RX, null)
         }
-      }), [ZJ]), (0, iJ.jsx)("div", {
-        ref: cJ,
-        id: `clientGameHud-${ZJ}`,
+      }), [RX]), (0, cX.jsx)("div", {
+        ref: CX,
+        id: `clientGameHud-${RX}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function pJ(JJ) {
+    function bX(XX) {
       let {
-        children: ZJ,
-        placement: cJ = "bottom"
-      } = JJ;
-      const [eJ, sJ] = (0, xJ.useState)((() => {
-        var JJ;
-        return null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null
+        children: RX,
+        placement: CX = "bottom"
+      } = XX;
+      const [fX, aX] = (0, iX.useState)((() => {
+        var XX;
+        return null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null
       }));
-      return (0, xJ.useEffect)((() => {
-        const JJ = () => {
-          var JJ;
-          sJ(null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null)
+      return (0, iX.useEffect)((() => {
+        const XX = () => {
+          var XX;
+          aX(null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null)
         };
-        return CJ.add(JJ), JJ(), () => {
-          CJ.delete(JJ)
+        return GX.add(XX), XX(), () => {
+          GX.delete(XX)
         }
-      }), [cJ]), eJ ? (0, FJ.createPortal)(ZJ, eJ) : null
+      }), [CX]), fX ? (0, LX.createPortal)(RX, fX) : null
     }
   },
-  5787: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => SJ
+  5640: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => hX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(1409),
-      WJ = cJ(1400),
-      PJ = cJ(4847),
-      xJ = cJ(119),
-      FJ = cJ(4875),
-      iJ = cJ(4869),
-      hJ = cJ(1317);
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(1482),
+      AX = CX(1479),
+      oX = CX(4750),
+      iX = CX(148),
+      LX = CX(4782),
+      cX = CX(4775),
+      dX = CX(1373);
 
-    function SJ(JJ) {
+    function hX(XX) {
       let {
-        game: ZJ
-      } = JJ;
-      const cJ = (0, xJ.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        eJ = (0, FJ.c)(ZJ, cJ),
-        SJ = (0, PJ.d)(eJ),
-        RJ = void 0 !== SJ.blurhash;
-      return (0, hJ.jsxs)("div", {
+        game: RX
+      } = XX;
+      const CX = (0, iX.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        fX = (0, LX.f)(RX, CX),
+        hX = (0, oX.f)(fX),
+        PX = void 0 !== hX.blurhash;
+      return (0, dX.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [SJ.isLoading && !RJ && (0, hJ.jsx)(WJ.d, {
+        children: [hX.isLoading && !PX && (0, dX.jsx)(AX.c, {
           loaderType: "Secondary"
-        }), !SJ.failed && (null !== SJ.src || RJ) && (0, hJ.jsx)("div", {
-          className: sJ()("SchematicImage", iJ.d, {
-            SchematicImageFadeIn: SJ.fadeIn && !RJ
+        }), !hX.failed && (null !== hX.src || PX) && (0, dX.jsx)("div", {
+          className: aX()("SchematicImage", cX.j, {
+            SchematicImageFadeIn: hX.fadeIn && !PX
           }),
-          style: (0, iJ.c)(SJ),
-          children: (0, hJ.jsx)(iJ.b, {
-            image: SJ
+          style: (0, cX.h)(hX),
+          children: (0, dX.jsx)(cX.e, {
+            image: hX
           })
-        }), SJ.failed && (0, hJ.jsx)("div", {
+        }), hX.failed && (0, dX.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, hJ.jsx)(nJ.e, {
+          children: (0, dX.jsx)(nX.c, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  35462: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  35490: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(5345),
-      sJ = cJ(5353);
+    var fX = CX(5237),
+      aX = CX(5241);
 
-    function nJ(JJ) {
+    function nX(XX) {
       let {
-        children: ZJ,
-        showing: cJ,
-        globallyUniqueKey: nJ,
-        alwaysMountChildren: WJ = !1,
-        doGameplayStartStopOnShow: PJ = !0,
-        keepsMovement: xJ = !1
-      } = JJ;
-      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
+        children: RX,
+        showing: CX,
+        globallyUniqueKey: nX,
+        alwaysMountChildren: AX = !1,
+        doGameplayStartStopOnShow: oX = !0,
+        keepsMovement: iX = !1
+      } = XX;
+      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
     }
   },
-  5791: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ
+  5647: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(1373);
 
-    function PJ(JJ) {
+    function oX(XX) {
       let {
-        columns: ZJ,
-        rows: cJ,
-        getRowKey: sJ,
-        renderRow: PJ,
-        className: xJ
-      } = JJ;
-      return (0, WJ.jsxs)("table", {
-        className: nJ()("Table", xJ),
-        children: [(0, WJ.jsx)("thead", {
-          children: (0, WJ.jsx)("tr", {
-            children: ZJ.map((JJ => (0, WJ.jsx)("th", {
-              children: JJ.header
-            }, JJ.key)))
+        columns: RX,
+        rows: CX,
+        getRowKey: aX,
+        renderRow: oX,
+        className: iX
+      } = XX;
+      return (0, AX.jsxs)("table", {
+        className: nX()("Table", iX),
+        children: [(0, AX.jsx)("thead", {
+          children: (0, AX.jsx)("tr", {
+            children: RX.map((XX => (0, AX.jsx)("th", {
+              children: XX.header
+            }, XX.key)))
           })
-        }), (0, WJ.jsx)("tbody", {
-          children: cJ.map(((JJ, ZJ) => (0, WJ.jsx)(eJ.Fragment, {
-            children: PJ(JJ, ZJ)
-          }, sJ(JJ))))
+        }), (0, AX.jsx)("tbody", {
+          children: CX.map(((XX, RX) => (0, AX.jsx)(fX.Fragment, {
+            children: oX(XX, RX)
+          }, aX(XX))))
         })]
       })
     }
   },
-  38239: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ,
-      h: () => xJ,
-      i: () => FJ,
-      k: () => iJ,
-      o: () => CJ
+  38196: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      g: () => iX,
+      k: () => LX,
+      m: () => cX,
+      p: () => GX
     });
-    var eJ = cJ(45),
-      sJ = cJ(4417),
-      nJ = cJ(3608),
-      WJ = cJ(18);
-    const PJ = 8,
-      xJ = "InGameHeaderContainer",
-      FJ = "TopRightElements";
+    var fX = CX(58),
+      aX = CX(4334),
+      nX = CX(3570),
+      AX = CX(27);
+    const oX = 8,
+      iX = "InGameHeaderContainer",
+      LX = "TopRightElements";
 
-    function iJ(JJ) {
-      const [ZJ] = (0, sJ.b)(), [cJ, nJ] = (0, eJ.useState)(!1);
-      return (0, eJ.useLayoutEffect)((() => {
-        if (!JJ) return;
-        const ZJ = document.querySelector(`.${xJ}`),
-          cJ = document.querySelector(`.${FJ}`),
-          eJ = () => {
-            const eJ = JJ.getBoundingClientRect(),
-              sJ = ZJ ? ZJ.getBoundingClientRect().right : 0,
-              WJ = cJ ? cJ.getBoundingClientRect().left : window.innerWidth,
-              xJ = eJ.left < sJ + PJ,
-              FJ = eJ.right > WJ - PJ;
-            nJ(xJ || FJ)
+    function cX(XX) {
+      const [RX] = (0, aX.b)(), [CX, nX] = (0, fX.useState)(!1);
+      return (0, fX.useLayoutEffect)((() => {
+        if (!XX) return;
+        const RX = document.querySelector(`.${iX}`),
+          CX = document.querySelector(`.${LX}`),
+          fX = () => {
+            const fX = XX.getBoundingClientRect(),
+              aX = RX ? RX.getBoundingClientRect().right : 0,
+              AX = CX ? CX.getBoundingClientRect().left : window.innerWidth,
+              iX = fX.left < aX + oX,
+              LX = fX.right > AX - oX;
+            nX(iX || LX)
           };
-        eJ();
-        const sJ = new ResizeObserver(eJ);
-        return sJ.observe(JJ), ZJ && sJ.observe(ZJ), cJ && sJ.observe(cJ), () => {
-          sJ.disconnect()
+        fX();
+        const aX = new ResizeObserver(fX);
+        return aX.observe(XX), RX && aX.observe(RX), CX && aX.observe(CX), () => {
+          aX.disconnect()
         }
-      }), [JJ, ZJ]), cJ
+      }), [XX, RX]), CX
     }
-    const hJ = `.InGameUi .${xJ}`,
-      SJ = [hJ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      RJ = 1e3;
+    const dX = `.InGameUi .${iX}`,
+      hX = [dX, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      PX = 1e3;
 
-    function CJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JJ,
-        cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [sJ, xJ] = (0, eJ.useState)(null);
-      return (0, eJ.useLayoutEffect)((() => {
-        if (!JJ) return;
-        const eJ = new ResizeObserver((() => {
-          FJ()
+    function GX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XX,
+        CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [aX, iX] = (0, fX.useState)(null);
+      return (0, fX.useLayoutEffect)((() => {
+        if (!XX) return;
+        const fX = new ResizeObserver((() => {
+          LX()
         }));
-        eJ.observe(JJ), ZJ && ZJ !== JJ && eJ.observe(ZJ);
-        let sJ = [];
+        fX.observe(XX), RX && RX !== XX && fX.observe(RX);
+        let aX = [];
 
-        function FJ() {
-          var nJ, WJ, FJ;
-          const iJ = JJ.getBoundingClientRect(),
-            RJ = function() {
-              const JJ = SJ.map((JJ => document.querySelector(JJ))).filter((JJ => null !== JJ));
-              for (const ZJ of JJ) sJ.includes(ZJ) || eJ.observe(ZJ);
-              for (const ZJ of sJ) JJ.includes(ZJ) || eJ.unobserve(ZJ);
-              return sJ = JJ, JJ
+        function LX() {
+          var nX, AX, LX;
+          const cX = XX.getBoundingClientRect(),
+            PX = function() {
+              const XX = hX.map((XX => document.querySelector(XX))).filter((XX => null !== XX));
+              for (const RX of XX) aX.includes(RX) || fX.observe(RX);
+              for (const RX of aX) XX.includes(RX) || fX.unobserve(RX);
+              return aX = XX, XX
             }(),
-            CJ = RJ.filter((JJ => {
-              const ZJ = JJ.getBoundingClientRect();
-              return ZJ.width > 0 && ZJ.height > 0 && iJ.left < ZJ.right + PJ && iJ.right > ZJ.left - PJ
+            GX = PX.filter((XX => {
+              const RX = XX.getBoundingClientRect();
+              return RX.width > 0 && RX.height > 0 && cX.left < RX.right + oX && cX.right > RX.left - oX
             }));
-          if (0 === CJ.length && !cJ) return void xJ(null);
-          const tJ = RJ.find((JJ => JJ.matches(hJ))),
-            gJ = Math.max(null !== (nJ = null === tJ || void 0 === tJ ? void 0 : tJ.getBoundingClientRect().bottom) && void 0 !== nJ ? nJ : 0, ...CJ.map((JJ => JJ.getBoundingClientRect().bottom))),
-            pJ = null !== (WJ = null === ZJ || void 0 === ZJ || null === (FJ = ZJ.offsetParent) || void 0 === FJ ? void 0 : FJ.getBoundingClientRect().top) && void 0 !== WJ ? WJ : 0;
-          xJ(Math.ceil(gJ + PJ / 2) - Math.round(pJ))
+          if (0 === GX.length && !CX) return void iX(null);
+          const NX = PX.find((XX => XX.matches(dX))),
+            eX = Math.max(null !== (nX = null === NX || void 0 === NX ? void 0 : NX.getBoundingClientRect().bottom) && void 0 !== nX ? nX : 0, ...GX.map((XX => XX.getBoundingClientRect().bottom))),
+            bX = null !== (AX = null === RX || void 0 === RX || null === (LX = RX.offsetParent) || void 0 === LX ? void 0 : LX.getBoundingClientRect().top) && void 0 !== AX ? AX : 0;
+          iX(Math.ceil(eX + oX / 2) - Math.round(bX))
         }
-        const iJ = setInterval(FJ, RJ);
-        FJ(), window.addEventListener("resize", FJ);
-        const CJ = (0, WJ.k)(nJ.f, FJ);
+        const cX = setInterval(LX, PX);
+        LX(), window.addEventListener("resize", LX);
+        const GX = (0, AX.m)(nX.f, LX);
         return () => {
-          eJ.disconnect(), clearInterval(iJ), window.removeEventListener("resize", FJ), CJ()
+          fX.disconnect(), clearInterval(cX), window.removeEventListener("resize", LX), GX()
         }
-      }), [JJ, ZJ, cJ]), sJ
+      }), [XX, RX, CX]), aX
     }
   },
-  38197: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => sJ,
-      h: () => nJ
+  38142: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX,
+      e: () => aX,
+      i: () => nX
     });
-    var eJ = cJ(45);
+    var fX = CX(58);
 
-    function sJ(JJ) {
-      return PJ(JJ, xJ)
+    function aX(XX) {
+      return oX(XX, iX)
     }
 
-    function nJ(JJ) {
-      return PJ(JJ, FJ)
+    function nX(XX) {
+      return oX(XX, LX)
     }
 
-    function WJ(JJ) {
-      return `${Math.floor(JJ/60)}:${String(JJ%60).padStart(2,"0")}`
+    function AX(XX) {
+      return `${Math.floor(XX/60)}:${String(XX%60).padStart(2,"0")}`
     }
 
-    function PJ(JJ, ZJ) {
-      const [, cJ] = (0, eJ.useState)(null);
-      return (0, eJ.useEffect)((() => {
-        if (0 === JJ) return;
-        const eJ = window.setInterval((() => {
-          const eJ = ZJ(JJ);
-          cJ((ZJ => (null === ZJ || void 0 === ZJ ? void 0 : ZJ.endsAt) === JJ && ZJ.value === eJ ? ZJ : {
-            endsAt: JJ,
-            value: eJ
+    function oX(XX, RX) {
+      const [, CX] = (0, fX.useState)(null);
+      return (0, fX.useEffect)((() => {
+        if (0 === XX) return;
+        const fX = window.setInterval((() => {
+          const fX = RX(XX);
+          CX((RX => (null === RX || void 0 === RX ? void 0 : RX.endsAt) === XX && RX.value === fX ? RX : {
+            endsAt: XX,
+            value: fX
           }))
         }), 250);
         return () => {
-          window.clearInterval(eJ)
+          window.clearInterval(fX)
         }
-      }), [JJ, ZJ]), ZJ(JJ)
+      }), [XX, RX]), RX(XX)
     }
 
-    function xJ(JJ) {
-      return (JJ - performance.now()) / 1e3
+    function iX(XX) {
+      return (XX - performance.now()) / 1e3
     }
 
-    function FJ(JJ) {
-      return Math.max(0, Math.ceil(xJ(JJ)))
+    function LX(XX) {
+      return Math.max(0, Math.ceil(iX(XX)))
     }
   },
-  10020: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ,
-      f: () => sJ
+  9891: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      e: () => aX
     });
-    let eJ = null;
-    const sJ = function(JJ) {
-        const ZJ = {
-          cycle: JJ,
+    let fX = null;
+    const aX = function(XX) {
+        const RX = {
+          cycle: XX,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eJ = ZJ, () => {
-          eJ === ZJ && (eJ = null)
+        return fX = RX, () => {
+          fX === RX && (fX = null)
         }
       },
-      nJ = () => {
-        var JJ;
-        return null !== (JJ = eJ) && void 0 !== JJ && JJ.canCycle() ? eJ.cycle : null
+      nX = () => {
+        var XX;
+        return null !== (XX = fX) && void 0 !== XX && XX.canCycle() ? fX.cycle : null
       }
   },
-  40090: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  40117: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX
     });
-    const eJ = 4,
-      sJ = 12e3,
-      nJ = 1e3;
-    class WJ {
+    const fX = 4,
+      aX = 12e3,
+      nX = 1e3;
+    class AX {
       constructor() {
         let {
-          limit: JJ = eJ,
-          windowMs: ZJ = sJ,
-          spacingMs: cJ = nJ,
-          now: WJ = Date.now
+          limit: XX = fX,
+          windowMs: RX = aX,
+          spacingMs: CX = nX,
+          now: AX = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = JJ, this.windowMs = ZJ, this.spacingMs = cJ, this.now = WJ
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = XX, this.windowMs = RX, this.spacingMs = CX, this.now = AX
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -352,87 +352,87 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const JJ of this.priority) JJ.flush();
+        for (const XX of this.priority) XX.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const JJ = this.now();
-        this.sent.push(JJ), this.lastSentAt = JJ, this.schedule(), this.notify()
+        const XX = this.now();
+        this.sent.push(XX), this.lastSentAt = XX, this.schedule(), this.notify()
       }
-      addPriority(JJ) {
-        return this.priority.add(JJ), () => {
-          this.priority.delete(JJ)
+      addPriority(XX) {
+        return this.priority.add(XX), () => {
+          this.priority.delete(XX)
         }
       }
-      subscribe(JJ) {
-        return this.listeners.add(JJ), () => {
-          this.listeners.delete(JJ)
+      subscribe(XX) {
+        return this.listeners.add(XX), () => {
+          this.listeners.delete(XX)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const JJ of this.priority)
-          if (JJ.waiting()) return !0;
+        for (const XX of this.priority)
+          if (XX.waiting()) return !0;
         return !1
       }
       prune() {
-        const JJ = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= JJ;) this.sent.shift()
+        const XX = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= XX;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const JJ = this.now(),
-          ZJ = this.lastSentAt + this.spacingMs,
-          cJ = Math.min(ZJ > JJ ? ZJ : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        cJ !== 1 / 0 && (this.timer = setTimeout((() => {
+        const XX = this.now(),
+          RX = this.lastSentAt + this.spacingMs,
+          CX = Math.min(RX > XX ? RX : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        CX !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, cJ - JJ)))
+        }), Math.max(0, CX - XX)))
       }
       notify() {
-        for (const JJ of this.listeners) JJ()
+        for (const XX of this.listeners) XX()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  38109: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => xJ,
-      f: () => iJ,
-      i: () => WJ,
-      m: () => hJ,
-      p: () => PJ
+  38062: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => iX,
+      f: () => cX,
+      j: () => AX,
+      n: () => dX,
+      q: () => oX
     });
-    var eJ = cJ(18),
-      sJ = cJ(1385);
-    let nJ = null;
+    var fX = CX(27),
+      aX = CX(1459);
+    let nX = null;
 
-    function WJ() {
-      return (0, sJ.d)() ? null : nJ
+    function AX() {
+      return (0, aX.c)() ? null : nX
     }
 
-    function PJ(JJ) {
-      return nJ = JJ, () => {
-        nJ === JJ && (nJ = null)
+    function oX(XX) {
+      return nX = XX, () => {
+        nX === XX && (nX = null)
       }
     }
-    const xJ = "clientGameHeldItemLabelChanged";
-    let FJ = null;
+    const iX = "clientGameHeldItemLabelChanged";
+    let LX = null;
 
-    function iJ() {
-      return (0, sJ.d)() ? null : FJ
+    function cX() {
+      return (0, aX.c)() ? null : LX
     }
 
-    function hJ(JJ) {
-      return FJ = JJ, eJ.j.ph(xJ), () => {
-        FJ === JJ && (FJ = null, eJ.j.ph(xJ))
+    function dX(XX) {
+      return LX = XX, fX.j.ed(iX), () => {
+        LX === XX && (LX = null, fX.j.ed(iX))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

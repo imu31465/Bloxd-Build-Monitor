@@ -1,113 +1,113 @@
 export const id = 133;
 export const ids = [132, 133];
 export const modules = {
-  5992: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  5858: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX
     });
-    var eJ = cJ(1215);
-    async function sJ(JJ) {
-      const ZJ = await fetch(`${eJ.clientSideServerUrls.s3Url}/${JJ}`, {
+    var fX = CX(1288);
+    async function aX(XX) {
+      const RX = await fetch(`${fX.clientSideServerUrls.s3Url}/${XX}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === ZJ.status || 403 === ZJ.status) return null;
-      if (!ZJ.ok) throw new Error(`Failed to download the texture pack (${ZJ.status})`);
-      return await ZJ.json()
+      if (404 === RX.status || 403 === RX.status) return null;
+      if (!RX.ok) throw new Error(`Failed to download the texture pack (${RX.status})`);
+      return await RX.json()
     }
   },
-  43023: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      gamePackSource: () => nJ
+  43052: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      gamePackSource: () => nX
     });
-    var eJ = cJ(5992),
-      sJ = cJ(1591);
+    var fX = CX(5858),
+      aX = CX(1649);
 
-    function nJ(JJ) {
+    function nX(XX) {
       return {
-        packKey: async ZJ => (await sJ.b.getGame(JJ, ZJ, !0)).customTexturePackKey,
-        fetchPack: eJ.e
+        packKey: async RX => (await aX.b.getGame(XX, RX, !0)).customTexturePackKey,
+        fetchPack: fX.e
       }
     }
   },
-  55271: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      fetchGuestContext: () => SJ,
-      guestJoinTarget: () => jJ,
-      guestJoinWithPack: () => CJ,
-      guestPackForGame: () => RJ,
-      invalidateGuestTrafficCode: () => qJ
+  55043: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      fetchGuestContext: () => hX,
+      guestJoinTarget: () => TX,
+      guestJoinWithPack: () => GX,
+      guestPackForGame: () => PX,
+      invalidateGuestTrafficCode: () => QX
     });
-    var eJ = cJ(1215),
-      sJ = cJ(1591),
-      nJ = cJ(80),
-      WJ = cJ(38021),
-      PJ = cJ(1140),
-      xJ = cJ(42728),
-      FJ = cJ(43023),
-      iJ = cJ(42850);
+    var fX = CX(1288),
+      aX = CX(1649),
+      nX = CX(104),
+      AX = CX(37981),
+      oX = CX(1216),
+      iX = CX(42742),
+      LX = CX(43052),
+      cX = CX(42877);
 
-    function hJ() {
-      if (nJ.featureFlags.useTurnstile) throw new xJ.TurnstilePageError
+    function dX() {
+      if (nX.featureFlags.useTurnstile) throw new iX.TurnstilePageError
     }
 
-    function SJ() {
-      return (0, PJ.fetchAnonymousUserContext)(!0).catch((JJ => (console.warn("the guest context didn't load", JJ), null)))
+    function hX() {
+      return (0, oX.fetchAnonymousUserContext)(!0).catch((XX => (console.warn("the guest context didn't load", XX), null)))
     }
-    async function RJ(JJ, ZJ, cJ, eJ) {
+    async function PX(XX, RX, CX, fX) {
       try {
-        const sJ = await cJ;
-        if (null === sJ) return void console.warn(`the texture pack step for ${JJ} has no guest context: the pack in play stays`);
-        await ZJ.packForGame(JJ, (0, FJ.gamePackSource)(sJ), eJ)
-      } catch (sJ) {
-        console.warn(`the texture pack step for ${JJ} failed: the pack in play stays`, sJ)
+        const aX = await CX;
+        if (null === aX) return void console.warn(`the texture pack step for ${XX} has no guest context: the pack in play stays`);
+        await RX.packForGame(XX, (0, LX.gamePackSource)(aX), fX)
+      } catch (aX) {
+        console.warn(`the texture pack step for ${XX} failed: the pack in play stays`, aX)
       }
     }
-    async function CJ(JJ, ZJ, cJ, eJ) {
-      hJ();
-      const sJ = SJ();
-      return await cJ(((ZJ, cJ) => RJ(JJ, ZJ, sJ, cJ))), jJ(JJ, ZJ, eJ(), await sJ)
+    async function GX(XX, RX, CX, fX) {
+      dX();
+      const aX = hX();
+      return await CX(((RX, CX) => PX(XX, RX, aX, CX))), TX(XX, RX, fX(), await aX)
     }
-    let tJ = null,
-      gJ = null;
-    async function pJ() {
-      if ((null === tJ || tJ.hasExpired()) && (gJ ??= (0, PJ.fetchAnonymousUserContext)(!0).then((JJ => {
-          tJ = JJ
+    let NX = null,
+      eX = null;
+    async function bX() {
+      if ((null === NX || NX.hasExpired()) && (eX ??= (0, oX.fetchAnonymousUserContext)(!0).then((XX => {
+          NX = XX
         })).finally((() => {
-          gJ = null
-        })), await gJ), null === tJ) throw new Error("no guest context to post as");
-      return tJ.getMetricsCookies()
+          eX = null
+        })), await eX), null === NX) throw new Error("no guest context to post as");
+      return NX.getMetricsCookies()
     }
-    async function qJ() {
-      var JJ;
-      await (null === (JJ = tJ) || void 0 === JJ ? void 0 : JJ.invalidateTrafficCode())
+    async function QX() {
+      var XX;
+      await (null === (XX = NX) || void 0 === XX ? void 0 : XX.invalidateTrafficCode())
     }
-    async function jJ(JJ, ZJ, cJ) {
-      let nJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      hJ();
-      const xJ = null !== nJ && void 0 !== nJ ? nJ : await (0, PJ.fetchAnonymousUserContext)(!0);
-      if (tJ = xJ, xJ.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const FJ = await sJ.b.matchmakePlayer(xJ, ZJ, JJ, (0, WJ.b)()),
-        SJ = performance.now();
-      if (!("gameServerHost" in FJ)) throw new Error(`matchmaking refused: ${FJ.failReason}`);
-      const RJ = eJ.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(FJ.gameServerHost);
-      if (RJ.isError()) throw new Error(`no socket URL for ${FJ.gameServerHost}: ${RJ.asError().message}`);
-      const CJ = {
-        endpoint: RJ.getValue(),
-        gameNameWithVariation: FJ.gameNameWithVariation,
-        lobbyName: FJ.lobbyName
+    async function TX(XX, RX, CX) {
+      let nX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      dX();
+      const iX = null !== nX && void 0 !== nX ? nX : await (0, oX.fetchAnonymousUserContext)(!0);
+      if (NX = iX, iX.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const LX = await aX.b.matchmakePlayer(iX, RX, XX, (0, AX.b)()),
+        hX = performance.now();
+      if (!("gameServerHost" in LX)) throw new Error(`matchmaking refused: ${LX.failReason}`);
+      const PX = fX.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(LX.gameServerHost);
+      if (PX.isError()) throw new Error(`no socket URL for ${LX.gameServerHost}: ${PX.asError().message}`);
+      const GX = {
+        endpoint: PX.getValue(),
+        gameNameWithVariation: LX.gameNameWithVariation,
+        lobbyName: LX.lobbyName
       };
       return {
         target: {
-          ...await (0, iJ.g)(xJ, CJ, cJ, !1),
-          postCookies: pJ
+          ...await (0, cX.f)(iX, GX, CX, !1),
+          postCookies: bX
         },
-        matchedAt: SJ,
-        freshMs: iJ.c
+        matchedAt: hX,
+        freshMs: cX.e
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

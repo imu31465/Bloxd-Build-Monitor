@@ -1,132 +1,132 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  37842: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => bJ
+  37794: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => WX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(1623),
-      WJ = cJ(1109),
-      PJ = cJ(829),
-      xJ = cJ(1201),
-      FJ = cJ(1536),
-      iJ = cJ(1610),
-      hJ = cJ(4888),
-      SJ = cJ(1409),
-      RJ = cJ(4820),
-      CJ = cJ(3751),
-      tJ = cJ(1317);
-    const gJ = 2;
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(1676),
+      AX = CX(1180),
+      oX = CX(879),
+      iX = CX(1275),
+      LX = CX(1590),
+      cX = CX(1665),
+      dX = CX(4797),
+      hX = CX(1482),
+      PX = CX(4726),
+      GX = CX(3695),
+      NX = CX(1373);
+    const eX = 2;
 
-    function pJ(JJ) {
-      return "firstPartyGame" === JJ.type ? {
+    function bX(XX) {
+      return "firstPartyGame" === XX.type ? {
         type: "game",
-        gameNameWithVariation: JJ.gameNameWithVariation
+        gameNameWithVariation: XX.gameNameWithVariation
       } : {
         type: "preview",
-        preview: JJ.preview
+        preview: XX.preview
       }
     }
 
-    function qJ(JJ) {
+    function QX(XX) {
       let {
-        game: ZJ,
-        disabled: cJ,
-        showPlaceholder: eJ
-      } = JJ;
-      return null !== ZJ ? (0, tJ.jsx)(RJ.h, {
-        source: pJ(ZJ),
+        game: RX,
+        disabled: CX,
+        showPlaceholder: fX
+      } = XX;
+      return null !== RX ? (0, NX.jsx)(PX.f, {
+        source: bX(RX),
         gameWidth: "100%",
         useLongRatio: !0,
-        disabled: cJ,
+        disabled: CX,
         entrySource: "customGamePlace"
-      }) : eJ ? (0, tJ.jsx)(RJ.d, {
+      }) : fX ? (0, NX.jsx)(PX.e, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function jJ(JJ) {
-      var ZJ;
+    function TX(XX) {
+      var RX;
       let {
-        category: cJ,
-        title: eJ,
-        tintColour: sJ,
-        layout: nJ,
-        games: WJ,
-        landscape: PJ = !1
-      } = JJ;
+        category: CX,
+        title: fX,
+        tintColour: aX,
+        layout: nX,
+        games: AX,
+        landscape: oX = !1
+      } = XX;
       const {
-        followsLeader: xJ
-      } = (0, CJ.h)(), FJ = null !== (ZJ = null === WJ || void 0 === WJ ? void 0 : WJ.slice(0, nJ.gameCount)) && void 0 !== ZJ ? ZJ : [], hJ = {
-        "--custom-game-place-tint": sJ
+        followsLeader: iX
+      } = (0, GX.i)(), LX = null !== (RX = null === AX || void 0 === AX ? void 0 : AX.slice(0, nX.gameCount)) && void 0 !== RX ? RX : [], dX = {
+        "--custom-game-place-tint": aX
       };
-      return (0, tJ.jsxs)("div", {
+      return (0, NX.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: hJ,
-        children: [(0, tJ.jsx)("h2", {
+        style: dX,
+        children: [(0, NX.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, tJ.jsxs)(iJ.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(cJ)}`,
+          children: (0, NX.jsxs)(cX.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(CX)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, tJ.jsx)("span", {
-              children: eJ
-            }), (0, tJ.jsx)(SJ.e, {
+            children: [(0, NX.jsx)("span", {
+              children: fX
+            }), (0, NX.jsx)(hX.c, {
               name: "arrow-up"
             })]
           })
-        }), (0, tJ.jsx)("div", {
+        }), (0, NX.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${PJ?nJ.columnCount:gJ}, ${PJ?"var(--custom-game-place-tile-width)":"minmax(0, 1fr)"})`
+            gridTemplateColumns: `repeat(${oX?nX.columnCount:eX}, ${oX?"var(--custom-game-place-tile-width)":"minmax(0, 1fr)"})`
           },
           children: Array.from({
-            length: nJ.gameCount
-          }, ((JJ, ZJ) => {
-            var cJ;
-            return (0, tJ.jsx)(qJ, {
-              game: null !== (cJ = FJ[ZJ]) && void 0 !== cJ ? cJ : null,
-              disabled: xJ,
-              showPlaceholder: !WJ
-            }, ZJ)
+            length: nX.gameCount
+          }, ((XX, RX) => {
+            var CX;
+            return (0, NX.jsx)(QX, {
+              game: null !== (CX = LX[RX]) && void 0 !== CX ? CX : null,
+              disabled: iX,
+              showPlaceholder: !AX
+            }, RX)
           }))
         })]
       })
     }
 
-    function IJ(JJ) {
+    function uX(XX) {
       let {
-        categories: ZJ
-      } = JJ;
+        categories: RX
+      } = XX;
 
-      function cJ(JJ) {
-        const cJ = ZJ[JJ];
-        return (0, tJ.jsx)(jJ, {
-          ...cJ,
+      function CX(XX) {
+        const CX = RX[XX];
+        return (0, NX.jsx)(TX, {
+          ...CX,
           landscape: !0
-        }, cJ.id)
+        }, CX.id)
       }
-      return (0, tJ.jsxs)("div", {
+      return (0, NX.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, tJ.jsxs)("div", {
+        children: [(0, NX.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, tJ.jsxs)("div", {
+          children: [(0, NX.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, tJ.jsxs)("div", {
+            children: [(0, NX.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [cJ(0), cJ(2)]
-            }), cJ(1)]
-          }), cJ(4)]
-        }), (0, tJ.jsxs)("div", {
+              children: [CX(0), CX(2)]
+            }), CX(1)]
+          }), CX(4)]
+        }), (0, NX.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [cJ(3), cJ(5)]
+          children: [CX(3), CX(5)]
         })]
       })
     }
-    const wJ = ["section1", "section2", "section3", "section4", "section5", "section6"],
-      LJ = {
+    const jX = ["section1", "section2", "section3", "section4", "section5", "section6"],
+      SX = {
         section1: {
           gameCount: 4,
           columnCount: 2
@@ -152,67 +152,67 @@ export const modules = {
           columnCount: 4
         }
       };
-    var AJ = cJ(1125);
+    var zX = CX(1200);
 
-    function bJ() {
-      var JJ;
+    function WX() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, xJ.y)(), cJ = (0, nJ.y)(), eJ = (0, AJ.i)(), SJ = (0, hJ.c)({
+        t: RX
+      } = (0, iX.E)(), CX = (0, nX.x)(), fX = (0, zX.i)(), hX = (0, dX.e)({
         refresh: !0
-      }), RJ = cJ.customGamePlace;
-      if (!(0, WJ.l)(RJ)) return (0, tJ.jsx)(iJ.NavigatePreserveSearch, {
+      }), PX = CX.customGamePlace;
+      if (!(0, AX.k)(PX)) return (0, NX.jsx)(cX.NavigatePreserveSearch, {
         to: "/"
       });
-      const CJ = PJ.d[RJ],
-        gJ = WJ.d[RJ],
-        pJ = null !== (JJ = null === SJ || void 0 === SJ ? void 0 : SJ[RJ]) && void 0 !== JJ ? JJ : null,
-        qJ = [];
-      for (let sJ = 0; sJ < gJ.length; sJ++) {
-        var bJ;
-        const JJ = wJ[sJ];
-        if (!JJ) continue;
-        const cJ = gJ[sJ];
-        qJ.push({
-          id: cJ.id,
-          category: cJ.category,
-          title: ZJ(cJ.displayTranslationKey),
-          tintColour: cJ.tintColour,
-          layout: LJ[JJ],
-          games: null !== (bJ = null === pJ || void 0 === pJ ? void 0 : pJ[cJ.id]) && void 0 !== bJ ? bJ : null
+      const GX = oX.c[PX],
+        eX = AX.d[PX],
+        bX = null !== (XX = null === hX || void 0 === hX ? void 0 : hX[PX]) && void 0 !== XX ? XX : null,
+        QX = [];
+      for (let aX = 0; aX < eX.length; aX++) {
+        var WX;
+        const XX = jX[aX];
+        if (!XX) continue;
+        const CX = eX[aX];
+        QX.push({
+          id: CX.id,
+          category: CX.category,
+          title: RX(CX.displayTranslationKey),
+          tintColour: CX.tintColour,
+          layout: SX[XX],
+          games: null !== (WX = null === bX || void 0 === bX ? void 0 : bX[CX.id]) && void 0 !== WX ? WX : null
         })
       }
-      return (0, tJ.jsxs)("div", {
+      return (0, NX.jsxs)("div", {
         className: "CustomGamePlaceContainer AnimFadeIn",
-        children: [(0, tJ.jsx)("div", {
+        children: [(0, NX.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${RJ}/${CJ.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${PX}/${GX.largePicture}.png)`
           }
-        }), (0, tJ.jsx)("h1", {
+        }), (0, NX.jsx)("h1", {
           className: "VisuallyHidden",
-          children: ZJ(CJ.title)
-        }), (0, tJ.jsx)("div", {
+          children: RX(GX.title)
+        }), (0, NX.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, tJ.jsx)(FJ.c, {
-            onClick: () => (0, iJ.navigatePreserveSearch)("/"),
-            children: ZJ("homePage:backToGames")
+          children: (0, NX.jsx)(LX.b, {
+            onClick: () => (0, cX.navigatePreserveSearch)("/"),
+            children: RX("homePage:backToGames")
           })
-        }), !eJ && (0, tJ.jsx)(IJ, {
-          categories: qJ
-        }), eJ && (0, tJ.jsx)("div", {
-          className: sJ()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: qJ.map((JJ => (0, tJ.jsx)(jJ, {
-            category: JJ.category,
-            title: JJ.title,
-            tintColour: JJ.tintColour,
-            layout: JJ.layout,
-            games: JJ.games
-          }, JJ.id)))
+        }), !fX && (0, NX.jsx)(uX, {
+          categories: QX
+        }), fX && (0, NX.jsx)("div", {
+          className: aX()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: QX.map((XX => (0, NX.jsx)(TX, {
+            category: XX.category,
+            title: XX.title,
+            tintColour: XX.tintColour,
+            layout: XX.layout,
+            games: XX.games
+          }, XX.id)))
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

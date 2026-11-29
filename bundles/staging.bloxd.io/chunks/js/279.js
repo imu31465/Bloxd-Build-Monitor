@@ -1,34 +1,34 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  43058: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      i: () => iJ,
-      j: () => FJ
+  43105: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX,
+      d: () => cX,
+      f: () => LX
     });
-    var eJ, sJ = cJ(38615),
-      nJ = cJ(38579);
-    ! function(JJ) {
-      JJ[JJ.CW = 0] = "CW", JJ[JJ.CCW = 1] = "CCW"
-    }(eJ || (eJ = {}));
-    class WJ {
-      static Interpolate(JJ, ZJ, cJ, eJ, sJ) {
-        if (0 === JJ) return 0;
-        const nJ = 1 - 3 * eJ + 3 * ZJ,
-          WJ = 3 * eJ - 6 * ZJ,
-          PJ = 3 * ZJ;
-        let xJ = JJ;
-        for (let FJ = 0; FJ < 5; FJ++) {
-          const ZJ = xJ * xJ;
-          xJ -= (nJ * (ZJ * xJ) + WJ * ZJ + PJ * xJ - JJ) * (1 / (3 * nJ * ZJ + 2 * WJ * xJ + PJ)), xJ = Math.min(1, Math.max(0, xJ))
+    var fX, aX = CX(38584),
+      nX = CX(38547);
+    ! function(XX) {
+      XX[XX.CW = 0] = "CW", XX[XX.CCW = 1] = "CCW"
+    }(fX || (fX = {}));
+    class AX {
+      static Interpolate(XX, RX, CX, fX, aX) {
+        if (0 === XX) return 0;
+        const nX = 1 - 3 * fX + 3 * RX,
+          AX = 3 * fX - 6 * RX,
+          oX = 3 * RX;
+        let iX = XX;
+        for (let LX = 0; LX < 5; LX++) {
+          const RX = iX * iX;
+          iX -= (nX * (RX * iX) + AX * RX + oX * iX - XX) * (1 / (3 * nX * RX + 2 * AX * iX + oX)), iX = Math.min(1, Math.max(0, iX))
         }
-        return 3 * Math.pow(1 - xJ, 2) * xJ * cJ + 3 * (1 - xJ) * Math.pow(xJ, 2) * sJ + Math.pow(xJ, 3)
+        return 3 * Math.pow(1 - iX, 2) * iX * CX + 3 * (1 - iX) * Math.pow(iX, 2) * aX + Math.pow(iX, 3)
       }
     }
-    class PJ {
-      constructor(JJ) {
-        this._radians = JJ, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class oX {
+      constructor(XX) {
+        this._radians = XX, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(JJ, ZJ) {
-        const cJ = ZJ.subtract(JJ),
-          eJ = Math.atan2(cJ.y, cJ.x);
-        return new PJ(eJ)
+      static BetweenTwoPoints(XX, RX) {
+        const CX = RX.subtract(XX),
+          fX = Math.atan2(CX.y, CX.x);
+        return new oX(fX)
       }
-      static BetweenTwoVectors(JJ, ZJ) {
-        let cJ = JJ.lengthSquared() * ZJ.lengthSquared();
-        if (0 === cJ) return new PJ(Math.PI / 2);
-        cJ = Math.sqrt(cJ);
-        let eJ = JJ.dot(ZJ) / cJ;
-        eJ = (0, sJ.Clamp)(eJ, -1, 1);
-        const nJ = Math.acos(eJ);
-        return new PJ(nJ)
+      static BetweenTwoVectors(XX, RX) {
+        let CX = XX.lengthSquared() * RX.lengthSquared();
+        if (0 === CX) return new oX(Math.PI / 2);
+        CX = Math.sqrt(CX);
+        let fX = XX.dot(RX) / CX;
+        fX = (0, aX.Clamp)(fX, -1, 1);
+        const nX = Math.acos(fX);
+        return new oX(nX)
       }
-      static FromRadians(JJ) {
-        return new PJ(JJ)
+      static FromRadians(XX) {
+        return new oX(XX)
       }
-      static FromDegrees(JJ) {
-        return new PJ(JJ * Math.PI / 180)
-      }
-    }
-    class xJ {
-      constructor(JJ, ZJ, cJ) {
-        this.startPoint = JJ, this.midPoint = ZJ, this.endPoint = cJ;
-        const eJ = Math.pow(ZJ.x, 2) + Math.pow(ZJ.y, 2),
-          sJ = (Math.pow(JJ.x, 2) + Math.pow(JJ.y, 2) - eJ) / 2,
-          WJ = (eJ - Math.pow(cJ.x, 2) - Math.pow(cJ.y, 2)) / 2,
-          xJ = (JJ.x - ZJ.x) * (ZJ.y - cJ.y) - (ZJ.x - cJ.x) * (JJ.y - ZJ.y);
-        this.centerPoint = new nJ.n((sJ * (ZJ.y - cJ.y) - WJ * (JJ.y - ZJ.y)) / xJ, ((JJ.x - ZJ.x) * WJ - (ZJ.x - cJ.x) * sJ) / xJ), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = PJ.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const FJ = this.startAngle.degrees();
-        let iJ = PJ.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          hJ = PJ.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        iJ - FJ > 180 && (iJ -= 360), iJ - FJ < -180 && (iJ += 360), hJ - iJ > 180 && (hJ -= 360), hJ - iJ < -180 && (hJ += 360), this.orientation = iJ - FJ < 0 ? 0 : 1, this.angle = PJ.FromDegrees(0 === this.orientation ? FJ - hJ : hJ - FJ)
+      static FromDegrees(XX) {
+        return new oX(XX * Math.PI / 180)
       }
     }
-    class FJ {
-      constructor(JJ, ZJ) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new nJ.n(JJ, ZJ))
+    class iX {
+      constructor(XX, RX, CX) {
+        this.startPoint = XX, this.midPoint = RX, this.endPoint = CX;
+        const fX = Math.pow(RX.x, 2) + Math.pow(RX.y, 2),
+          aX = (Math.pow(XX.x, 2) + Math.pow(XX.y, 2) - fX) / 2,
+          AX = (fX - Math.pow(CX.x, 2) - Math.pow(CX.y, 2)) / 2,
+          iX = (XX.x - RX.x) * (RX.y - CX.y) - (RX.x - CX.x) * (XX.y - RX.y);
+        this.centerPoint = new nX.n((aX * (RX.y - CX.y) - AX * (XX.y - RX.y)) / iX, ((XX.x - RX.x) * AX - (RX.x - CX.x) * aX) / iX), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = oX.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const LX = this.startAngle.degrees();
+        let cX = oX.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          dX = oX.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        cX - LX > 180 && (cX -= 360), cX - LX < -180 && (cX += 360), dX - cX > 180 && (dX -= 360), dX - cX < -180 && (dX += 360), this.orientation = cX - LX < 0 ? 0 : 1, this.angle = oX.FromDegrees(0 === this.orientation ? LX - dX : dX - LX)
       }
-      addLineTo(JJ, ZJ) {
-        if (this.closed) return this;
-        const cJ = new nJ.n(JJ, ZJ),
-          eJ = this._points[this._points.length - 1];
-        return this._points.push(cJ), this._length += cJ.subtract(eJ).length(), this
+    }
+    class LX {
+      constructor(XX, RX) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new nX.n(XX, RX))
       }
-      addArcTo(JJ, ZJ, cJ, eJ) {
-        let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(XX, RX) {
         if (this.closed) return this;
-        const WJ = this._points[this._points.length - 1],
-          PJ = new nJ.n(JJ, ZJ),
-          FJ = new nJ.n(cJ, eJ),
-          iJ = new xJ(WJ, PJ, FJ);
-        let hJ = iJ.angle.radians() / sJ;
-        0 === iJ.orientation && (hJ *= -1);
-        let SJ = iJ.startAngle.radians() + hJ;
-        for (let nJ = 0; nJ < sJ; nJ++) {
-          const JJ = Math.cos(SJ) * iJ.radius + iJ.centerPoint.x,
-            ZJ = Math.sin(SJ) * iJ.radius + iJ.centerPoint.y;
-          this.addLineTo(JJ, ZJ), SJ += hJ
+        const CX = new nX.n(XX, RX),
+          fX = this._points[this._points.length - 1];
+        return this._points.push(CX), this._length += CX.subtract(fX).length(), this
+      }
+      addArcTo(XX, RX, CX, fX) {
+        let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const AX = this._points[this._points.length - 1],
+          oX = new nX.n(XX, RX),
+          LX = new nX.n(CX, fX),
+          cX = new iX(AX, oX, LX);
+        let dX = cX.angle.radians() / aX;
+        0 === cX.orientation && (dX *= -1);
+        let hX = cX.startAngle.radians() + dX;
+        for (let nX = 0; nX < aX; nX++) {
+          const XX = Math.cos(hX) * cX.radius + cX.centerPoint.x,
+            RX = Math.sin(hX) * cX.radius + cX.centerPoint.y;
+          this.addLineTo(XX, RX), hX += dX
         }
         return this
       }
-      addQuadraticCurveTo(JJ, ZJ, cJ, eJ) {
-        let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(XX, RX, CX, fX) {
+        let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const nJ = (JJ, ZJ, cJ, eJ) => (1 - JJ) * (1 - JJ) * ZJ + 2 * JJ * (1 - JJ) * cJ + JJ * JJ * eJ,
-          WJ = this._points[this._points.length - 1];
-        for (let PJ = 0; PJ <= sJ; PJ++) {
-          const xJ = PJ / sJ,
-            FJ = nJ(xJ, WJ.x, JJ, cJ),
-            iJ = nJ(xJ, WJ.y, ZJ, eJ);
-          this.addLineTo(FJ, iJ)
+        const nX = (XX, RX, CX, fX) => (1 - XX) * (1 - XX) * RX + 2 * XX * (1 - XX) * CX + XX * XX * fX,
+          AX = this._points[this._points.length - 1];
+        for (let oX = 0; oX <= aX; oX++) {
+          const iX = oX / aX,
+            LX = nX(iX, AX.x, XX, CX),
+            cX = nX(iX, AX.y, RX, fX);
+          this.addLineTo(LX, cX)
         }
         return this
       }
-      addBezierCurveTo(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        let WJ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(XX, RX, CX, fX, aX, nX) {
+        let AX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const PJ = (JJ, ZJ, cJ, eJ, sJ) => (1 - JJ) * (1 - JJ) * (1 - JJ) * ZJ + 3 * JJ * (1 - JJ) * (1 - JJ) * cJ + 3 * JJ * JJ * (1 - JJ) * eJ + JJ * JJ * JJ * sJ,
-          xJ = this._points[this._points.length - 1];
-        for (let FJ = 0; FJ <= WJ; FJ++) {
-          const iJ = FJ / WJ,
-            hJ = PJ(iJ, xJ.x, JJ, cJ, sJ),
-            SJ = PJ(iJ, xJ.y, ZJ, eJ, nJ);
-          this.addLineTo(hJ, SJ)
+        const oX = (XX, RX, CX, fX, aX) => (1 - XX) * (1 - XX) * (1 - XX) * RX + 3 * XX * (1 - XX) * (1 - XX) * CX + 3 * XX * XX * (1 - XX) * fX + XX * XX * XX * aX,
+          iX = this._points[this._points.length - 1];
+        for (let LX = 0; LX <= AX; LX++) {
+          const cX = LX / AX,
+            dX = oX(cX, iX.x, XX, CX, aX),
+            hX = oX(cX, iX.y, RX, fX, nX);
+          this.addLineTo(dX, hX)
         }
         return this
       }
-      isPointInside(JJ) {
-        let ZJ = !1;
-        const cJ = this._points.length;
-        for (let eJ = cJ - 1, sJ = 0; sJ < cJ; eJ = sJ++) {
-          let cJ = this._points[eJ],
-            nJ = this._points[sJ],
-            WJ = nJ.x - cJ.x,
-            PJ = nJ.y - cJ.y;
-          if (Math.abs(PJ) > Number.EPSILON) {
-            if (PJ < 0 && (cJ = this._points[sJ], WJ = -WJ, nJ = this._points[eJ], PJ = -PJ), JJ.y < cJ.y || JJ.y > nJ.y) continue;
-            if (JJ.y === cJ.y && JJ.x === cJ.x) return !0;
+      isPointInside(XX) {
+        let RX = !1;
+        const CX = this._points.length;
+        for (let fX = CX - 1, aX = 0; aX < CX; fX = aX++) {
+          let CX = this._points[fX],
+            nX = this._points[aX],
+            AX = nX.x - CX.x,
+            oX = nX.y - CX.y;
+          if (Math.abs(oX) > Number.EPSILON) {
+            if (oX < 0 && (CX = this._points[aX], AX = -AX, nX = this._points[fX], oX = -oX), XX.y < CX.y || XX.y > nX.y) continue;
+            if (XX.y === CX.y && XX.x === CX.x) return !0;
             {
-              const eJ = PJ * (JJ.x - cJ.x) - WJ * (JJ.y - cJ.y);
-              if (0 === eJ) return !0;
-              if (eJ < 0) continue;
-              ZJ = !ZJ
+              const fX = oX * (XX.x - CX.x) - AX * (XX.y - CX.y);
+              if (0 === fX) return !0;
+              if (fX < 0) continue;
+              RX = !RX
             }
           } else {
-            if (JJ.y !== cJ.y) continue;
-            if (nJ.x <= JJ.x && JJ.x <= cJ.x || cJ.x <= JJ.x && JJ.x <= nJ.x) return !0
+            if (XX.y !== CX.y) continue;
+            if (nX.x <= XX.x && XX.x <= CX.x || CX.x <= XX.x && XX.x <= nX.x) return !0
           }
         }
-        return ZJ
+        return RX
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let JJ = this._length;
+        let XX = this._length;
         if (this.closed) {
-          const ZJ = this._points[this._points.length - 1];
-          JJ += this._points[0].subtract(ZJ).length()
+          const RX = this._points[this._points.length - 1];
+          XX += this._points[0].subtract(RX).length()
         }
-        return JJ
+        return XX
       }
       area() {
-        const JJ = this._points.length;
-        let ZJ = 0;
-        for (let cJ = JJ - 1, eJ = 0; eJ < JJ; cJ = eJ++) ZJ += this._points[cJ].x * this._points[eJ].y - this._points[eJ].x * this._points[cJ].y;
-        return .5 * ZJ
+        const XX = this._points.length;
+        let RX = 0;
+        for (let CX = XX - 1, fX = 0; fX < XX; CX = fX++) RX += this._points[CX].x * this._points[fX].y - this._points[fX].x * this._points[CX].y;
+        return .5 * RX
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(JJ) {
-        if (JJ < 0 || JJ > 1) return nJ.n.Zero();
-        const ZJ = JJ * this.length();
-        let cJ = 0;
-        for (let eJ = 0; eJ < this._points.length; eJ++) {
-          const JJ = (eJ + 1) % this._points.length,
-            sJ = this._points[eJ],
-            WJ = this._points[JJ].subtract(sJ),
-            PJ = WJ.length() + cJ;
-          if (ZJ >= cJ && ZJ <= PJ) {
-            const JJ = WJ.normalize(),
-              eJ = ZJ - cJ;
-            return new nJ.n(sJ.x + JJ.x * eJ, sJ.y + JJ.y * eJ)
+      getPointAtLengthPosition(XX) {
+        if (XX < 0 || XX > 1) return nX.n.Zero();
+        const RX = XX * this.length();
+        let CX = 0;
+        for (let fX = 0; fX < this._points.length; fX++) {
+          const XX = (fX + 1) % this._points.length,
+            aX = this._points[fX],
+            AX = this._points[XX].subtract(aX),
+            oX = AX.length() + CX;
+          if (RX >= CX && RX <= oX) {
+            const XX = AX.normalize(),
+              fX = RX - CX;
+            return new nX.n(aX.x + XX.x * fX, aX.y + XX.y * fX)
           }
-          cJ = PJ
+          CX = oX
         }
-        return nJ.n.Zero()
+        return nX.n.Zero()
       }
-      static StartingAt(JJ, ZJ) {
-        return new FJ(JJ, ZJ)
+      static StartingAt(XX, RX) {
+        return new LX(XX, RX)
       }
     }
-    class iJ {
-      static CreateQuadraticBezier(JJ, ZJ, cJ, eJ) {
-        eJ = eJ > 2 ? eJ : 3;
-        const sJ = [],
-          WJ = (JJ, ZJ, cJ, eJ) => (1 - JJ) * (1 - JJ) * ZJ + 2 * JJ * (1 - JJ) * cJ + JJ * JJ * eJ;
-        for (let PJ = 0; PJ <= eJ; PJ++) sJ.push(new nJ.o(WJ(PJ / eJ, JJ.x, ZJ.x, cJ.x), WJ(PJ / eJ, JJ.y, ZJ.y, cJ.y), WJ(PJ / eJ, JJ.z, ZJ.z, cJ.z)));
-        return new iJ(sJ)
+    class cX {
+      static CreateQuadraticBezier(XX, RX, CX, fX) {
+        fX = fX > 2 ? fX : 3;
+        const aX = [],
+          AX = (XX, RX, CX, fX) => (1 - XX) * (1 - XX) * RX + 2 * XX * (1 - XX) * CX + XX * XX * fX;
+        for (let oX = 0; oX <= fX; oX++) aX.push(new nX.r(AX(oX / fX, XX.x, RX.x, CX.x), AX(oX / fX, XX.y, RX.y, CX.y), AX(oX / fX, XX.z, RX.z, CX.z)));
+        return new cX(aX)
       }
-      static CreateCubicBezier(JJ, ZJ, cJ, eJ, sJ) {
-        sJ = sJ > 3 ? sJ : 4;
-        const WJ = [],
-          PJ = (JJ, ZJ, cJ, eJ, sJ) => (1 - JJ) * (1 - JJ) * (1 - JJ) * ZJ + 3 * JJ * (1 - JJ) * (1 - JJ) * cJ + 3 * JJ * JJ * (1 - JJ) * eJ + JJ * JJ * JJ * sJ;
-        for (let xJ = 0; xJ <= sJ; xJ++) WJ.push(new nJ.o(PJ(xJ / sJ, JJ.x, ZJ.x, cJ.x, eJ.x), PJ(xJ / sJ, JJ.y, ZJ.y, cJ.y, eJ.y), PJ(xJ / sJ, JJ.z, ZJ.z, cJ.z, eJ.z)));
-        return new iJ(WJ)
+      static CreateCubicBezier(XX, RX, CX, fX, aX) {
+        aX = aX > 3 ? aX : 4;
+        const AX = [],
+          oX = (XX, RX, CX, fX, aX) => (1 - XX) * (1 - XX) * (1 - XX) * RX + 3 * XX * (1 - XX) * (1 - XX) * CX + 3 * XX * XX * (1 - XX) * fX + XX * XX * XX * aX;
+        for (let iX = 0; iX <= aX; iX++) AX.push(new nX.r(oX(iX / aX, XX.x, RX.x, CX.x, fX.x), oX(iX / aX, XX.y, RX.y, CX.y, fX.y), oX(iX / aX, XX.z, RX.z, CX.z, fX.z)));
+        return new cX(AX)
       }
-      static CreateHermiteSpline(JJ, ZJ, cJ, eJ, sJ) {
-        const WJ = [],
-          PJ = 1 / sJ;
-        for (let xJ = 0; xJ <= sJ; xJ++) WJ.push(nJ.o.Hermite(JJ, ZJ, cJ, eJ, xJ * PJ));
-        return new iJ(WJ)
+      static CreateHermiteSpline(XX, RX, CX, fX, aX) {
+        const AX = [],
+          oX = 1 / aX;
+        for (let iX = 0; iX <= aX; iX++) AX.push(nX.r.Hermite(XX, RX, CX, fX, iX * oX));
+        return new cX(AX)
       }
-      static CreateCatmullRomSpline(JJ, ZJ, cJ) {
-        const eJ = [],
-          sJ = 1 / ZJ;
-        let WJ = 0;
-        if (cJ) {
-          const cJ = JJ.length;
-          for (let PJ = 0; PJ < cJ; PJ++) {
-            WJ = 0;
-            for (let xJ = 0; xJ < ZJ; xJ++) eJ.push(nJ.o.CatmullRom(JJ[PJ % cJ], JJ[(PJ + 1) % cJ], JJ[(PJ + 2) % cJ], JJ[(PJ + 3) % cJ], WJ)), WJ += sJ
+      static CreateCatmullRomSpline(XX, RX, CX) {
+        const fX = [],
+          aX = 1 / RX;
+        let AX = 0;
+        if (CX) {
+          const CX = XX.length;
+          for (let oX = 0; oX < CX; oX++) {
+            AX = 0;
+            for (let iX = 0; iX < RX; iX++) fX.push(nX.r.CatmullRom(XX[oX % CX], XX[(oX + 1) % CX], XX[(oX + 2) % CX], XX[(oX + 3) % CX], AX)), AX += aX
           }
-          eJ.push(eJ[0])
+          fX.push(fX[0])
         } else {
-          const cJ = [];
-          cJ.push(JJ[0].clone()), cJ.push(...JJ), cJ.push(JJ[JJ.length - 1].clone());
-          let PJ = 0;
-          for (; PJ < cJ.length - 3; PJ++) {
-            WJ = 0;
-            for (let JJ = 0; JJ < ZJ; JJ++) eJ.push(nJ.o.CatmullRom(cJ[PJ], cJ[PJ + 1], cJ[PJ + 2], cJ[PJ + 3], WJ)), WJ += sJ
+          const CX = [];
+          CX.push(XX[0].clone()), CX.push(...XX), CX.push(XX[XX.length - 1].clone());
+          let oX = 0;
+          for (; oX < CX.length - 3; oX++) {
+            AX = 0;
+            for (let XX = 0; XX < RX; XX++) fX.push(nX.r.CatmullRom(CX[oX], CX[oX + 1], CX[oX + 2], CX[oX + 3], AX)), AX += aX
           }
-          PJ--, eJ.push(nJ.o.CatmullRom(cJ[PJ], cJ[PJ + 1], cJ[PJ + 2], cJ[PJ + 3], WJ))
+          oX--, fX.push(nX.r.CatmullRom(CX[oX], CX[oX + 1], CX[oX + 2], CX[oX + 3], AX))
         }
-        return new iJ(eJ)
+        return new cX(fX)
       }
-      static ArcThru3Points(JJ, ZJ, cJ) {
-        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          sJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          WJ = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const PJ = [],
-          xJ = ZJ.subtract(JJ),
-          FJ = cJ.subtract(ZJ),
-          hJ = JJ.subtract(cJ),
-          SJ = nJ.o.Cross(xJ, FJ),
-          RJ = SJ.length();
-        if (RJ < Math.pow(10, -8)) return new iJ(PJ);
-        const CJ = xJ.lengthSquared(),
-          tJ = FJ.lengthSquared(),
-          gJ = hJ.lengthSquared(),
-          pJ = SJ.lengthSquared(),
-          qJ = .5 * xJ.length() * FJ.length() * hJ.length() / RJ,
-          jJ = -.5 * tJ * nJ.o.Dot(xJ, hJ) / pJ,
-          IJ = -.5 * gJ * nJ.o.Dot(xJ, FJ) / pJ,
-          wJ = -.5 * CJ * nJ.o.Dot(FJ, hJ) / pJ,
-          LJ = JJ.scale(jJ).add(ZJ.scale(IJ)).add(cJ.scale(wJ)),
-          AJ = JJ.subtract(LJ).normalize(),
-          bJ = nJ.o.Cross(SJ, AJ).normalize();
-        if (WJ) {
-          const ZJ = 2 * Math.PI / eJ;
-          for (let JJ = 0; JJ <= 2 * Math.PI; JJ += ZJ) PJ.push(LJ.add(AJ.scale(qJ * Math.cos(JJ)).add(bJ.scale(qJ * Math.sin(JJ)))));
-          PJ.push(JJ)
+      static ArcThru3Points(XX, RX, CX) {
+        let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          aX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          AX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const oX = [],
+          iX = RX.subtract(XX),
+          LX = CX.subtract(RX),
+          dX = XX.subtract(CX),
+          hX = nX.r.Cross(iX, LX),
+          PX = hX.length();
+        if (PX < Math.pow(10, -8)) return new cX(oX);
+        const GX = iX.lengthSquared(),
+          NX = LX.lengthSquared(),
+          eX = dX.lengthSquared(),
+          bX = hX.lengthSquared(),
+          QX = .5 * iX.length() * LX.length() * dX.length() / PX,
+          TX = -.5 * NX * nX.r.Dot(iX, dX) / bX,
+          uX = -.5 * eX * nX.r.Dot(iX, LX) / bX,
+          jX = -.5 * GX * nX.r.Dot(LX, dX) / bX,
+          SX = XX.scale(TX).add(RX.scale(uX)).add(CX.scale(jX)),
+          zX = XX.subtract(SX).normalize(),
+          WX = nX.r.Cross(hX, zX).normalize();
+        if (AX) {
+          const RX = 2 * Math.PI / fX;
+          for (let XX = 0; XX <= 2 * Math.PI; XX += RX) oX.push(SX.add(zX.scale(QX * Math.cos(XX)).add(WX.scale(QX * Math.sin(XX)))));
+          oX.push(XX)
         } else {
-          const ZJ = 1 / eJ;
-          let nJ, WJ = 0;
+          const RX = 1 / fX;
+          let nX, AX = 0;
           do {
-            nJ = LJ.add(AJ.scale(qJ * Math.cos(WJ)).add(bJ.scale(qJ * Math.sin(WJ)))), PJ.push(nJ), WJ += ZJ
-          } while (!nJ.equalsWithEpsilon(cJ, qJ * ZJ * 1.1));
-          PJ.push(cJ), sJ && PJ.push(JJ)
+            nX = SX.add(zX.scale(QX * Math.cos(AX)).add(WX.scale(QX * Math.sin(AX)))), oX.push(nX), AX += RX
+          } while (!nX.equalsWithEpsilon(CX, QX * RX * 1.1));
+          oX.push(CX), aX && oX.push(XX)
         }
-        return new iJ(PJ)
+        return new cX(oX)
       }
-      constructor(JJ) {
-        this._length = 0, this._points = JJ, this._length = this._computeLength(JJ)
+      constructor(XX) {
+        this._length = 0, this._points = XX, this._length = this._computeLength(XX)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (JJ) {
-        const ZJ = this._points[this._points.length - 1],
-          cJ = this._points.slice(),
-          eJ = JJ.getPoints();
-        for (let sJ = 1; sJ < eJ.length; sJ++) cJ.push(eJ[sJ].subtract(eJ[0]).add(ZJ));
-        return new iJ(cJ)
+      continue (XX) {
+        const RX = this._points[this._points.length - 1],
+          CX = this._points.slice(),
+          fX = XX.getPoints();
+        for (let aX = 1; aX < fX.length; aX++) CX.push(fX[aX].subtract(fX[0]).add(RX));
+        return new cX(CX)
       }
-      _computeLength(JJ) {
-        let ZJ = 0;
-        for (let cJ = 1; cJ < JJ.length; cJ++) ZJ += JJ[cJ].subtract(JJ[cJ - 1]).length();
-        return ZJ
+      _computeLength(XX) {
+        let RX = 0;
+        for (let CX = 1; CX < XX.length; CX++) RX += XX[CX].subtract(XX[CX - 1]).length();
+        return RX
       }
     }
   },
-  40249: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => nJ
+  40274: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX
     });
-    var eJ = cJ(40256);
-    const sJ = (JJ, ZJ, cJ) => JJ ? JJ.getClassName && "Mesh" === JJ.getClassName() ? null : !JJ.getClassName || "SubMesh" !== JJ.getClassName() && "PhysicsBody" !== JJ.getClassName() ? JJ.clone ? JJ.clone() : Array.isArray(JJ) ? JJ.slice() : cJ && "object" === typeof JJ ? {
-      ...JJ
-    } : null : JJ.clone(ZJ) : null;
-    class nJ {
-      static DeepCopy(JJ, ZJ, cJ, nJ) {
-        let WJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const PJ = function(JJ) {
-          const ZJ = [];
+    var fX = CX(40278);
+    const aX = (XX, RX, CX) => XX ? XX.getClassName && "Mesh" === XX.getClassName() ? null : !XX.getClassName || "SubMesh" !== XX.getClassName() && "PhysicsBody" !== XX.getClassName() ? XX.clone ? XX.clone() : Array.isArray(XX) ? XX.slice() : CX && "object" === typeof XX ? {
+      ...XX
+    } : null : XX.clone(RX) : null;
+    class nX {
+      static DeepCopy(XX, RX, CX, nX) {
+        let AX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const oX = function(XX) {
+          const RX = [];
           do {
-            const cJ = Object.getOwnPropertyNames(JJ);
-            for (const JJ of cJ) - 1 === ZJ.indexOf(JJ) && ZJ.push(JJ)
-          } while (JJ = Object.getPrototypeOf(JJ));
-          return ZJ
-        }(JJ);
-        for (const FJ of PJ) {
-          if ("_" === FJ[0] && (!nJ || -1 === nJ.indexOf(FJ))) continue;
-          if (FJ.endsWith("Observable")) continue;
-          if (cJ && -1 !== cJ.indexOf(FJ)) continue;
-          const PJ = JJ[FJ],
-            iJ = typeof PJ;
-          if ("function" !== iJ) try {
-            if ("object" === iJ)
-              if (PJ instanceof Uint8Array) ZJ[FJ] = Uint8Array.from(PJ);
-              else if (PJ instanceof Array) {
-              if (ZJ[FJ] = [], PJ.length > 0)
-                if ("object" == typeof PJ[0])
-                  for (let JJ = 0; JJ < PJ.length; JJ++) {
-                    const cJ = sJ(PJ[JJ], ZJ, WJ); - 1 === ZJ[FJ].indexOf(cJ) && ZJ[FJ].push(cJ)
-                  } else ZJ[FJ] = PJ.slice(0)
-            } else ZJ[FJ] = sJ(PJ, ZJ, WJ);
-            else ZJ[FJ] = PJ
-          } catch (xJ) {
-            eJ.b.Warn(xJ.message)
+            const CX = Object.getOwnPropertyNames(XX);
+            for (const XX of CX) - 1 === RX.indexOf(XX) && RX.push(XX)
+          } while (XX = Object.getPrototypeOf(XX));
+          return RX
+        }(XX);
+        for (const LX of oX) {
+          if ("_" === LX[0] && (!nX || -1 === nX.indexOf(LX))) continue;
+          if (LX.endsWith("Observable")) continue;
+          if (CX && -1 !== CX.indexOf(LX)) continue;
+          const oX = XX[LX],
+            cX = typeof oX;
+          if ("function" !== cX) try {
+            if ("object" === cX)
+              if (oX instanceof Uint8Array) RX[LX] = Uint8Array.from(oX);
+              else if (oX instanceof Array) {
+              if (RX[LX] = [], oX.length > 0)
+                if ("object" == typeof oX[0])
+                  for (let XX = 0; XX < oX.length; XX++) {
+                    const CX = aX(oX[XX], RX, AX); - 1 === RX[LX].indexOf(CX) && RX[LX].push(CX)
+                  } else RX[LX] = oX.slice(0)
+            } else RX[LX] = aX(oX, RX, AX);
+            else RX[LX] = oX
+          } catch (iX) {
+            fX.e.Warn(iX.message)
           }
         }
       }
     }
   },
-  40256: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ
+  40278: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => fX
     });
-    class eJ {
-      static _CheckLimit(JJ, ZJ) {
-        let cJ = eJ._LogLimitOutputs[JJ];
-        return cJ ? cJ.current++ : (cJ = {
-          limit: ZJ,
+    class fX {
+      static _CheckLimit(XX, RX) {
+        let CX = fX._LogLimitOutputs[XX];
+        return CX ? CX.current++ : (CX = {
+          limit: RX,
           current: 1
-        }, eJ._LogLimitOutputs[JJ] = cJ), cJ.current <= cJ.limit
+        }, fX._LogLimitOutputs[XX] = CX), CX.current <= CX.limit
       }
-      static _GenerateLimitMessage(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const cJ = eJ._LogLimitOutputs[JJ];
-        if (!cJ || !eJ.MessageLimitReached) return;
-        const sJ = this._Levels[ZJ];
-        cJ.current === cJ.limit && eJ[sJ.name](eJ.MessageLimitReached.replace(/%LIMIT%/g, "" + cJ.limit).replace(/%TYPE%/g, sJ.name ?? ""))
+      static _GenerateLimitMessage(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const CX = fX._LogLimitOutputs[XX];
+        if (!CX || !fX.MessageLimitReached) return;
+        const aX = this._Levels[RX];
+        CX.current === CX.limit && fX[aX.name](fX.MessageLimitReached.replace(/%LIMIT%/g, "" + CX.limit).replace(/%TYPE%/g, aX.name ?? ""))
       }
-      static _AddLogEntry(JJ) {
-        eJ._LogCache = JJ + eJ._LogCache, eJ.OnNewCacheEntry && eJ.OnNewCacheEntry(JJ)
+      static _AddLogEntry(XX) {
+        fX._LogCache = XX + fX._LogCache, fX.OnNewCacheEntry && fX.OnNewCacheEntry(XX)
       }
-      static _FormatMessage(JJ) {
-        const ZJ = JJ => JJ < 10 ? "0" + JJ : "" + JJ,
-          cJ = new Date;
-        return "[" + ZJ(cJ.getHours()) + ":" + ZJ(cJ.getMinutes()) + ":" + ZJ(cJ.getSeconds()) + "]: " + JJ
+      static _FormatMessage(XX) {
+        const RX = XX => XX < 10 ? "0" + XX : "" + XX,
+          CX = new Date;
+        return "[" + RX(CX.getHours()) + ":" + RX(CX.getMinutes()) + ":" + RX(CX.getSeconds()) + "]: " + XX
       }
-      static _LogDisabled(JJ, ZJ) {}
+      static _LogDisabled(XX, RX) {}
       static _LogEnabled() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ZJ = arguments.length > 1 ? arguments[1] : void 0,
-          cJ = arguments.length > 2 ? arguments[2] : void 0;
-        const sJ = Array.isArray(ZJ) ? ZJ[0] : ZJ;
-        if (void 0 !== cJ && !eJ._CheckLimit(sJ, cJ)) return;
-        const nJ = eJ._FormatMessage(sJ),
-          WJ = this._Levels[JJ],
-          PJ = Array.isArray(ZJ) ? ZJ.slice(1) : [];
-        WJ.logFunc && WJ.logFunc("BJS - " + nJ, ...PJ);
-        const xJ = `<div style='color:${WJ.color}'>${nJ}</div><br>`;
-        eJ._AddLogEntry(xJ), eJ._GenerateLimitMessage(sJ, JJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          RX = arguments.length > 1 ? arguments[1] : void 0,
+          CX = arguments.length > 2 ? arguments[2] : void 0;
+        const aX = Array.isArray(RX) ? RX[0] : RX;
+        if (void 0 !== CX && !fX._CheckLimit(aX, CX)) return;
+        const nX = fX._FormatMessage(aX),
+          AX = this._Levels[XX],
+          oX = Array.isArray(RX) ? RX.slice(1) : [];
+        AX.logFunc && AX.logFunc("BJS - " + nX, ...oX);
+        const iX = `<div style='color:${AX.color}'>${nX}</div><br>`;
+        fX._AddLogEntry(iX), fX._GenerateLimitMessage(aX, XX)
       }
       static get LogCache() {
-        return eJ._LogCache
+        return fX._LogCache
       }
       static ClearLogCache() {
-        eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ.errorsCount = 0
+        fX._LogCache = "", fX._LogLimitOutputs = {}, fX.errorsCount = 0
       }
-      static set LogLevels(JJ) {
-        eJ.Log = eJ._LogDisabled, eJ.Warn = eJ._LogDisabled, eJ.Error = eJ._LogDisabled;
-        const ZJ = [eJ.MessageLogLevel, eJ.WarningLogLevel, eJ.ErrorLogLevel];
-        for (const cJ of ZJ)
-          if ((JJ & cJ) === cJ) {
-            const JJ = this._Levels[cJ];
-            eJ[JJ.name] = eJ._LogEnabled.bind(eJ, cJ)
+      static set LogLevels(XX) {
+        fX.Log = fX._LogDisabled, fX.Warn = fX._LogDisabled, fX.Error = fX._LogDisabled;
+        const RX = [fX.MessageLogLevel, fX.WarningLogLevel, fX.ErrorLogLevel];
+        for (const CX of RX)
+          if ((XX & CX) === CX) {
+            const XX = this._Levels[CX];
+            fX[XX.name] = fX._LogEnabled.bind(fX, CX)
           }
       }
     }
-    eJ.NoneLogLevel = 0, eJ.MessageLogLevel = 1, eJ.WarningLogLevel = 2, eJ.ErrorLogLevel = 4, eJ.AllLogLevel = 7, eJ.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ._Levels = [{}, {
+    fX.NoneLogLevel = 0, fX.MessageLogLevel = 1, fX.WarningLogLevel = 2, fX.ErrorLogLevel = 4, fX.AllLogLevel = 7, fX.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fX._LogCache = "", fX._LogLimitOutputs = {}, fX._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], eJ.errorsCount = 0, eJ.Log = eJ._LogEnabled.bind(eJ, eJ.MessageLogLevel), eJ.Warn = eJ._LogEnabled.bind(eJ, eJ.WarningLogLevel), eJ.Error = eJ._LogEnabled.bind(eJ, eJ.ErrorLogLevel)
+    }], fX.errorsCount = 0, fX.Log = fX._LogEnabled.bind(fX, fX.MessageLogLevel), fX.Warn = fX._LogEnabled.bind(fX, fX.WarningLogLevel), fX.Error = fX._LogEnabled.bind(fX, fX.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

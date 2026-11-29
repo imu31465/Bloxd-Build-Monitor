@@ -1,239 +1,239 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  41294: (JJ, ZJ, cJ) => {
-    JJ.exports = sJ;
-    var eJ = cJ(387);
+  41338: (XX, RX, CX) => {
+    XX.exports = aX;
+    var fX = CX(408);
 
-    function sJ(JJ, ZJ) {
-      if (!(this instanceof sJ)) return new sJ(JJ, ZJ);
-      var cJ = eJ.create();
-      eJ.add(cJ, JJ, ZJ), this.base = eJ.min(eJ.create(), JJ, cJ), this.vec = eJ.clone(ZJ), this.max = eJ.max(eJ.create(), JJ, cJ), this.mag = eJ.length(this.vec)
+    function aX(XX, RX) {
+      if (!(this instanceof aX)) return new aX(XX, RX);
+      var CX = fX.create();
+      fX.add(CX, XX, RX), this.base = fX.min(fX.create(), XX, CX), this.vec = fX.clone(RX), this.max = fX.max(fX.create(), XX, CX), this.mag = fX.length(this.vec)
     }
-    var nJ = sJ.prototype;
-    nJ.width = function() {
+    var nX = aX.prototype;
+    nX.width = function() {
       return this.vec[0]
-    }, nJ.height = function() {
+    }, nX.height = function() {
       return this.vec[1]
-    }, nJ.depth = function() {
+    }, nX.depth = function() {
       return this.vec[2]
-    }, nJ.x0 = function() {
+    }, nX.x0 = function() {
       return this.base[0]
-    }, nJ.y0 = function() {
+    }, nX.y0 = function() {
       return this.base[1]
-    }, nJ.z0 = function() {
+    }, nX.z0 = function() {
       return this.base[2]
-    }, nJ.x1 = function() {
+    }, nX.x1 = function() {
       return this.max[0]
-    }, nJ.y1 = function() {
+    }, nX.y1 = function() {
       return this.max[1]
-    }, nJ.z1 = function() {
+    }, nX.z1 = function() {
       return this.max[2]
-    }, nJ.translate = function(JJ) {
-      return eJ.add(this.max, this.max, JJ), eJ.add(this.base, this.base, JJ), this
-    }, nJ.setPosition = function(JJ) {
-      return eJ.add(this.max, JJ, this.vec), eJ.copy(this.base, JJ), this
-    }, nJ.expand = function(JJ) {
-      var ZJ = eJ.create(),
-        cJ = eJ.create();
-      return eJ.max(ZJ, JJ.max, this.max), eJ.min(cJ, JJ.base, this.base), eJ.subtract(ZJ, ZJ, cJ), new sJ(cJ, ZJ)
-    }, nJ.intersects = function(JJ) {
-      return !(JJ.base[0] > this.max[0]) && (!(JJ.base[1] > this.max[1]) && (!(JJ.base[2] > this.max[2]) && (!(JJ.max[0] < this.base[0]) && (!(JJ.max[1] < this.base[1]) && !(JJ.max[2] < this.base[2])))))
-    }, nJ.touches = function(JJ) {
-      var ZJ = this.union(JJ);
-      return null !== ZJ && (0 == ZJ.width() || 0 == ZJ.height() || 0 == ZJ.depth())
-    }, nJ.union = function(JJ) {
-      if (!this.intersects(JJ)) return null;
-      var ZJ = Math.max(JJ.base[0], this.base[0]),
-        cJ = Math.max(JJ.base[1], this.base[1]),
-        eJ = Math.max(JJ.base[2], this.base[2]);
-      return new sJ([ZJ, cJ, eJ], [Math.min(JJ.max[0], this.max[0]) - ZJ, Math.min(JJ.max[1], this.max[1]) - cJ, Math.min(JJ.max[2], this.max[2]) - eJ])
+    }, nX.translate = function(XX) {
+      return fX.add(this.max, this.max, XX), fX.add(this.base, this.base, XX), this
+    }, nX.setPosition = function(XX) {
+      return fX.add(this.max, XX, this.vec), fX.copy(this.base, XX), this
+    }, nX.expand = function(XX) {
+      var RX = fX.create(),
+        CX = fX.create();
+      return fX.max(RX, XX.max, this.max), fX.min(CX, XX.base, this.base), fX.subtract(RX, RX, CX), new aX(CX, RX)
+    }, nX.intersects = function(XX) {
+      return !(XX.base[0] > this.max[0]) && (!(XX.base[1] > this.max[1]) && (!(XX.base[2] > this.max[2]) && (!(XX.max[0] < this.base[0]) && (!(XX.max[1] < this.base[1]) && !(XX.max[2] < this.base[2])))))
+    }, nX.touches = function(XX) {
+      var RX = this.union(XX);
+      return null !== RX && (0 == RX.width() || 0 == RX.height() || 0 == RX.depth())
+    }, nX.union = function(XX) {
+      if (!this.intersects(XX)) return null;
+      var RX = Math.max(XX.base[0], this.base[0]),
+        CX = Math.max(XX.base[1], this.base[1]),
+        fX = Math.max(XX.base[2], this.base[2]);
+      return new aX([RX, CX, fX], [Math.min(XX.max[0], this.max[0]) - RX, Math.min(XX.max[1], this.max[1]) - CX, Math.min(XX.max[2], this.max[2]) - fX])
     }
   },
-  41285: JJ => {
-    JJ.exports = function(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      var WJ = +ZJ[0],
-        PJ = +ZJ[1],
-        xJ = +ZJ[2],
-        FJ = +cJ[0],
-        iJ = +cJ[1],
-        hJ = +cJ[2],
-        SJ = Math.sqrt(FJ * FJ + iJ * iJ + hJ * hJ);
-      if (0 === SJ) throw new Error("Can't raycast along a zero vector");
-      return function(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ) {
-        for (var iJ = 0, hJ = Math.floor, SJ = 0 | hJ(ZJ), RJ = 0 | hJ(cJ), CJ = 0 | hJ(eJ), tJ = sJ > 0 ? 1 : -1, gJ = nJ > 0 ? 1 : -1, pJ = WJ > 0 ? 1 : -1, qJ = Math.abs(1 / sJ), jJ = Math.abs(1 / nJ), IJ = Math.abs(1 / WJ), wJ = qJ < 1 / 0 ? qJ * (tJ > 0 ? SJ + 1 - ZJ : ZJ - SJ) : 1 / 0, LJ = jJ < 1 / 0 ? jJ * (gJ > 0 ? RJ + 1 - cJ : cJ - RJ) : 1 / 0, AJ = IJ < 1 / 0 ? IJ * (pJ > 0 ? CJ + 1 - eJ : eJ - CJ) : 1 / 0, bJ = -1; iJ <= PJ;) {
-          var EJ = JJ(SJ, RJ, CJ);
-          if (EJ) return xJ && (xJ[0] = ZJ + iJ * sJ, xJ[1] = cJ + iJ * nJ, xJ[2] = eJ + iJ * WJ), FJ && (FJ[0] = FJ[1] = FJ[2] = 0, 0 === bJ && (FJ[0] = -tJ), 1 === bJ && (FJ[1] = -gJ), 2 === bJ && (FJ[2] = -pJ)), EJ;
-          wJ < LJ ? wJ < AJ ? (SJ += tJ, iJ = wJ, wJ += qJ, bJ = 0) : (CJ += pJ, iJ = AJ, AJ += IJ, bJ = 2) : LJ < AJ ? (RJ += gJ, iJ = LJ, LJ += jJ, bJ = 1) : (CJ += pJ, iJ = AJ, AJ += IJ, bJ = 2)
+  41331: XX => {
+    XX.exports = function(XX, RX, CX, fX, aX, nX) {
+      var AX = +RX[0],
+        oX = +RX[1],
+        iX = +RX[2],
+        LX = +CX[0],
+        cX = +CX[1],
+        dX = +CX[2],
+        hX = Math.sqrt(LX * LX + cX * cX + dX * dX);
+      if (0 === hX) throw new Error("Can't raycast along a zero vector");
+      return function(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX) {
+        for (var cX = 0, dX = Math.floor, hX = 0 | dX(RX), PX = 0 | dX(CX), GX = 0 | dX(fX), NX = aX > 0 ? 1 : -1, eX = nX > 0 ? 1 : -1, bX = AX > 0 ? 1 : -1, QX = Math.abs(1 / aX), TX = Math.abs(1 / nX), uX = Math.abs(1 / AX), jX = QX < 1 / 0 ? QX * (NX > 0 ? hX + 1 - RX : RX - hX) : 1 / 0, SX = TX < 1 / 0 ? TX * (eX > 0 ? PX + 1 - CX : CX - PX) : 1 / 0, zX = uX < 1 / 0 ? uX * (bX > 0 ? GX + 1 - fX : fX - GX) : 1 / 0, WX = -1; cX <= oX;) {
+          var ZX = XX(hX, PX, GX);
+          if (ZX) return iX && (iX[0] = RX + cX * aX, iX[1] = CX + cX * nX, iX[2] = fX + cX * AX), LX && (LX[0] = LX[1] = LX[2] = 0, 0 === WX && (LX[0] = -NX), 1 === WX && (LX[1] = -eX), 2 === WX && (LX[2] = -bX)), ZX;
+          jX < SX ? jX < zX ? (hX += NX, cX = jX, jX += QX, WX = 0) : (GX += bX, cX = zX, zX += uX, WX = 2) : SX < zX ? (PX += eX, cX = SX, SX += TX, WX = 1) : (GX += bX, cX = zX, zX += uX, WX = 2)
         }
-        return xJ && (xJ[0] = ZJ + iJ * sJ, xJ[1] = cJ + iJ * nJ, xJ[2] = eJ + iJ * WJ), FJ && (FJ[0] = FJ[1] = FJ[2] = 0), 0
-      }(JJ, WJ, PJ, xJ, FJ /= SJ, iJ /= SJ, hJ /= SJ, eJ = "undefined" === typeof eJ ? 64 : +eJ, sJ, nJ)
+        return iX && (iX[0] = RX + cX * aX, iX[1] = CX + cX * nX, iX[2] = fX + cX * AX), LX && (LX[0] = LX[1] = LX[2] = 0), 0
+      }(XX, AX, oX, iX, LX /= hX, cX /= hX, dX /= hX, fX = "undefined" === typeof fX ? 64 : +fX, aX, nX)
     }
   },
-  40699: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      g: () => nJ
+  40728: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      f: () => nX
     });
-    var eJ = cJ(2869);
-    let sJ = null;
+    var fX = CX(2868);
+    let aX = null;
 
-    function nJ(JJ) {
-      return null !== sJ && JJ === sJ
+    function nX(XX) {
+      return null !== aX && XX === aX
     }
 
-    function WJ() {
-      this.YB = !1, this.stopPropagation = !1, this.uB = !1, this.disabled = !1
+    function AX() {
+      this.rY = !1, this.stopPropagation = !1, this.RD = !1, this.disabled = !1
     }
-    class PJ {
-      constructor(JJ, ZJ) {
+    class oX {
+      constructor(XX, RX) {
         this.version = "0.7.0";
-        var cJ = Object.assign({}, new WJ, ZJ || {});
-        this.element = JJ || document, this.YB = !!cJ.YB, this.stopPropagation = !!cJ.stopPropagation, this.uB = !!cJ.uB, this.disabled = !!cJ.disabled, this.filterEvents = (JJ, ZJ) => !0, this.ignoreEvent = JJ => !1, this.down = new eJ.EventEmitter, this.up = new eJ.EventEmitter, this.state = {}, this.lB = {
+        var CX = Object.assign({}, new AX, RX || {});
+        this.element = XX || document, this.rY = !!CX.rY, this.stopPropagation = !!CX.stopPropagation, this.RD = !!CX.RD, this.disabled = !!CX.disabled, this.filterEvents = (XX, RX) => !0, this.ignoreEvent = XX => !1, this.down = new fX.EventEmitter, this.up = new fX.EventEmitter, this.state = {}, this.nD = {
           dx: 0,
           dy: 0,
-          lZJ: 0,
-          NZJ: 0,
-          yZJ: 0
+          jRX: 0,
+          SRX: 0,
+          zRX: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? FJ(this) : document.addEventListener("DOMContentLoaded", (JJ => {
-          FJ(this)
+        }, "loading" !== document.readyState ? LX(this) : document.addEventListener("DOMContentLoaded", (XX => {
+          LX(this)
         }), {
           once: !0
         })
       }
-      bind(JJ) {
-        for (var ZJ = arguments.length, cJ = new Array(ZJ > 1 ? ZJ - 1 : 0), eJ = 1; eJ < ZJ; eJ++) cJ[eJ - 1] = arguments[eJ];
-        cJ.forEach((ZJ => {
-          var cJ = this._keyBindmap[ZJ] || [];
-          cJ.includes(JJ) || (cJ.push(JJ), this._keyBindmap[ZJ] = cJ)
-        })), this.state[JJ] = !!this.state[JJ], this.pressCount[JJ] = this.pressCount[JJ] || 0, this.releaseCount[JJ] = this.releaseCount[JJ] || 0
+      bind(XX) {
+        for (var RX = arguments.length, CX = new Array(RX > 1 ? RX - 1 : 0), fX = 1; fX < RX; fX++) CX[fX - 1] = arguments[fX];
+        CX.forEach((RX => {
+          var CX = this._keyBindmap[RX] || [];
+          CX.includes(XX) || (CX.push(XX), this._keyBindmap[RX] = CX)
+        })), this.state[XX] = !!this.state[XX], this.pressCount[XX] = this.pressCount[XX] || 0, this.releaseCount[XX] = this.releaseCount[XX] || 0
       }
-      unbind(JJ) {
-        for (var ZJ in this._keyBindmap) {
-          var cJ = this._keyBindmap[ZJ],
-            eJ = cJ.indexOf(JJ);
-          eJ > -1 && cJ.splice(eJ, 1)
+      unbind(XX) {
+        for (var RX in this._keyBindmap) {
+          var CX = this._keyBindmap[RX],
+            fX = CX.indexOf(XX);
+          fX > -1 && CX.splice(fX, 1)
         }
       }
       getBindings() {
-        var JJ = {};
-        for (var ZJ in this._keyBindmap) {
-          this._keyBindmap[ZJ].forEach((cJ => {
-            JJ[cJ] = JJ[cJ] || [], JJ[cJ].push(ZJ)
+        var XX = {};
+        for (var RX in this._keyBindmap) {
+          this._keyBindmap[RX].forEach((CX => {
+            XX[CX] = XX[CX] || [], XX[CX].push(RX)
           }))
         }
-        return JJ
+        return XX
       }
-      rh() {
-        xJ(this.lB), xJ(this.pressCount), xJ(this.releaseCount)
+      Id() {
+        iX(this.nD), iX(this.pressCount), iX(this.releaseCount)
       }
     }
 
-    function xJ(JJ) {
-      for (var ZJ in JJ) JJ[ZJ] = 0
+    function iX(XX) {
+      for (var RX in XX) XX[RX] = 0
     }
 
-    function FJ(JJ) {
-      window.addEventListener("keydown", gJ.bind(null, JJ, !0), !1), window.addEventListener("keyup", gJ.bind(null, JJ, !1), !1);
-      var ZJ = {
+    function LX(XX) {
+      window.addEventListener("keydown", eX.bind(null, XX, !0), !1), window.addEventListener("keyup", eX.bind(null, XX, !1), !1);
+      var RX = {
         passive: !0
       };
-      JJ.element.addEventListener("touchstart", RJ.bind(void 0, JJ), {
+      XX.element.addEventListener("touchstart", PX.bind(void 0, XX), {
         passive: !1
-      }), JJ.element.addEventListener("touchend", tJ.bind(void 0, JJ), ZJ), JJ.element.addEventListener("mousedown", pJ.bind(null, JJ, !0), ZJ), window.document.addEventListener("mouseup", pJ.bind(null, JJ, !1), ZJ), JJ.element.addEventListener("touchmove", qJ.bind(null, JJ), ZJ), JJ.element.addEventListener("mousemove", qJ.bind(null, JJ), ZJ), window.PointerEvent, JJ.element.addEventListener("wheel", jJ.bind(null, JJ), ZJ), JJ.element.addEventListener("contextmenu", IJ.bind(null, JJ), !1), window.addEventListener("blur", AJ.bind(null, JJ), !1)
+      }), XX.element.addEventListener("touchend", NX.bind(void 0, XX), RX), XX.element.addEventListener("mousedown", bX.bind(null, XX, !0), RX), window.document.addEventListener("mouseup", bX.bind(null, XX, !1), RX), XX.element.addEventListener("touchmove", QX.bind(null, XX), RX), XX.element.addEventListener("mousemove", QX.bind(null, XX), RX), window.PointerEvent, XX.element.addEventListener("wheel", TX.bind(null, XX), RX), XX.element.addEventListener("contextmenu", uX.bind(null, XX), !1), window.addEventListener("blur", zX.bind(null, XX), !1)
     }
-    var iJ = 0,
-      hJ = 0,
-      SJ = null;
+    var cX = 0,
+      dX = 0,
+      hX = null;
 
-    function RJ(JJ, ZJ) {
-      ZJ.preventDefault(), CJ(ZJ)
+    function PX(XX, RX) {
+      RX.preventDefault(), GX(RX)
     }
 
-    function CJ(JJ) {
-      let ZJ = !1;
-      for (let cJ = 0; cJ < JJ.touches.length; ++cJ)
-        if (JJ.touches[cJ].identifier === SJ) {
-          ZJ = !0;
+    function GX(XX) {
+      let RX = !1;
+      for (let CX = 0; CX < XX.touches.length; ++CX)
+        if (XX.touches[CX].identifier === hX) {
+          RX = !0;
           break
-        } if (!ZJ) {
-        const ZJ = JJ.changedTouches[0];
-        iJ = ZJ.clientX, hJ = ZJ.clientY, SJ = ZJ.identifier
+        } if (!RX) {
+        const RX = XX.changedTouches[0];
+        cX = RX.clientX, dX = RX.clientY, hX = RX.identifier
       }
     }
 
-    function tJ(JJ, ZJ) {
-      for (var cJ = ZJ.changedTouches, eJ = 0; eJ < cJ.length; ++eJ) cJ[eJ].identifier === SJ && (SJ = null)
+    function NX(XX, RX) {
+      for (var CX = RX.changedTouches, fX = 0; fX < CX.length; ++fX) CX[fX].identifier === hX && (hX = null)
     }
 
-    function gJ(JJ, ZJ, cJ) {
-      if (!JJ.ignoreEvent(cJ)) try {
-        bJ(JJ, cJ), ZJ && cJ.isTrusted && !cJ.repeat && JJ._keyStates[cJ.code] && EJ(JJ, cJ.code)
+    function eX(XX, RX, CX) {
+      if (!XX.ignoreEvent(CX)) try {
+        WX(XX, CX), RX && CX.isTrusted && !CX.repeat && XX._keyStates[CX.code] && ZX(XX, CX.code)
       } finally {
-        HJ(cJ.code, ZJ, JJ, cJ)
+        JX(CX.code, RX, XX, CX)
       }
     }
 
-    function pJ(JJ, ZJ, cJ) {
-      if (!JJ.ignoreEvent(cJ)) try {
-        bJ(JJ, cJ)
+    function bX(XX, RX, CX) {
+      if (!XX.ignoreEvent(CX)) try {
+        WX(XX, CX)
       } finally {
-        ! function(JJ, ZJ, cJ) {
-          if ("pointerId" in cJ)
-            if (ZJ) {
-              if (null !== JJ._touches.currID) return;
-              JJ._touches.currID = cJ.pointerId
+        ! function(XX, RX, CX) {
+          if ("pointerId" in CX)
+            if (RX) {
+              if (null !== XX._touches.currID) return;
+              XX._touches.currID = CX.pointerId
             } else {
-              if (JJ._touches.currID !== cJ.pointerId) return;
-              JJ._touches.currID = null
-            } var eJ = "button" in cJ ? cJ.button + 1 : 1;
-          HJ("Mouse" + eJ, ZJ, JJ, cJ)
-        }(JJ, ZJ, cJ)
+              if (XX._touches.currID !== CX.pointerId) return;
+              XX._touches.currID = null
+            } var fX = "button" in CX ? CX.button + 1 : 1;
+          JX("Mouse" + fX, RX, XX, CX)
+        }(XX, RX, CX)
       }
     }
 
-    function qJ(JJ, ZJ) {
-      var cJ = ZJ.movementX || ZJ.mozMovementX || 0,
-        eJ = ZJ.movementY || ZJ.mozMovementY || 0;
-      if (ZJ.touches && 0 === (cJ | eJ)) {
-        var sJ = function(JJ) {
-          CJ(JJ);
-          for (let ZJ = 0; ZJ < JJ.changedTouches.length; ++ZJ)
-            if (JJ.changedTouches[ZJ].identifier == SJ) {
-              const cJ = JJ.changedTouches[ZJ],
-                eJ = [cJ.clientX - iJ, cJ.clientY - hJ];
-              return iJ = cJ.clientX, hJ = cJ.clientY, eJ
-            } return console.error(`Did not find touch id ${SJ}`), [0, 0]
-        }(ZJ);
-        cJ = sJ[0], eJ = sJ[1]
+    function QX(XX, RX) {
+      var CX = RX.movementX || RX.mozMovementX || 0,
+        fX = RX.movementY || RX.mozMovementY || 0;
+      if (RX.touches && 0 === (CX | fX)) {
+        var aX = function(XX) {
+          GX(XX);
+          for (let RX = 0; RX < XX.changedTouches.length; ++RX)
+            if (XX.changedTouches[RX].identifier == hX) {
+              const CX = XX.changedTouches[RX],
+                fX = [CX.clientX - cX, CX.clientY - dX];
+              return cX = CX.clientX, dX = CX.clientY, fX
+            } return console.error(`Did not find touch id ${hX}`), [0, 0]
+        }(RX);
+        CX = aX[0], fX = aX[1]
       }
-      JJ.lB.dx += cJ, JJ.lB.dy += eJ
+      XX.nD.dx += CX, XX.nD.dy += fX
     }
 
-    function jJ(JJ, ZJ) {
-      bJ(JJ, ZJ);
-      var cJ = 1;
-      switch (ZJ.deltaMode) {
+    function TX(XX, RX) {
+      WX(XX, RX);
+      var CX = 1;
+      switch (RX.deltaMode) {
         case 0:
-          cJ = 1;
+          CX = 1;
           break;
         case 1:
-          cJ = 12;
+          CX = 12;
           break;
         case 2:
-          cJ = JJ.element.clientHeight || window.innerHeight
+          CX = XX.element.clientHeight || window.innerHeight
       }
-      JJ.lB.lZJ += (ZJ.deltaX || 0) * cJ, JJ.lB.NZJ += (ZJ.deltaY || 0) * cJ, JJ.lB.yZJ += (ZJ.deltaZ || 0) * cJ
+      XX.nD.jRX += (RX.deltaX || 0) * CX, XX.nD.SRX += (RX.deltaY || 0) * CX, XX.nD.zRX += (RX.deltaZ || 0) * CX
     }
 
-    function IJ(JJ, ZJ) {
-      if (!JJ.uB) return ZJ.preventDefault(), !1
+    function uX(XX, RX) {
+      if (!XX.RD) return RX.preventDefault(), !1
     }
-    var wJ = {
+    var jX = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -244,331 +244,331 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function LJ(JJ, ZJ) {
-      return !!JJ[wJ[ZJ]] || ("AltRight" === ZJ || "ControlLeft" === ZJ) && "function" === typeof JJ.getModifierState && !0 === JJ.getModifierState("AltGraph")
+    function SX(XX, RX) {
+      return !!XX[jX[RX]] || ("AltRight" === RX || "ControlLeft" === RX) && "function" === typeof XX.getModifierState && !0 === XX.getModifierState("AltGraph")
     }
 
-    function AJ(JJ, ZJ) {
-      for (var cJ in JJ._modifiersHeldThroughBlur = {}, wJ) JJ._keyStates[cJ] && (JJ._modifiersHeldThroughBlur[cJ] = !0);
-      ZJ && ZJ.isTrusted && function() {
+    function zX(XX, RX) {
+      for (var CX in XX._modifiersHeldThroughBlur = {}, jX) XX._keyStates[CX] && (XX._modifiersHeldThroughBlur[CX] = !0);
+      RX && RX.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (JJ) {
+        } catch (XX) {
           return !0
         }
-      }() && (clearTimeout(JJ._blurRelease), JJ._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(XX._blurRelease), XX._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var ZJ in JJ._modifiersHeldThroughBlur = {}, JJ._keyStates) JJ._keyStates[ZJ] && !/^Mouse\d/.test(ZJ) && EJ(JJ, ZJ)
+          for (var RX in XX._modifiersHeldThroughBlur = {}, XX._keyStates) XX._keyStates[RX] && !/^Mouse\d/.test(RX) && ZX(XX, RX)
       }), 0))
     }
 
-    function bJ(JJ, ZJ) {
-      var cJ = JJ._modifiersHeldThroughBlur;
-      if (cJ && ZJ.isTrusted && document.hasFocus())
-        for (var eJ in cJ) delete cJ[eJ], JJ._keyStates[eJ] && eJ !== ZJ.code && (LJ(ZJ, eJ) || EJ(JJ, eJ))
+    function WX(XX, RX) {
+      var CX = XX._modifiersHeldThroughBlur;
+      if (CX && RX.isTrusted && document.hasFocus())
+        for (var fX in CX) delete CX[fX], XX._keyStates[fX] && fX !== RX.code && (SX(RX, fX) || ZX(XX, fX))
     }
 
-    function EJ(JJ, ZJ) {
-      const cJ = {
-          code: ZJ,
+    function ZX(XX, RX) {
+      const CX = {
+          code: RX,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        eJ = sJ;
-      sJ = cJ;
+        fX = aX;
+      aX = CX;
       try {
-        HJ(ZJ, !1, JJ, cJ)
+        JX(RX, !1, XX, CX)
       } finally {
-        sJ = eJ
+        aX = fX
       }
     }
 
-    function HJ(JJ, ZJ, cJ, eJ) {
-      var sJ = cJ._keyBindmap[JJ];
-      sJ && (aJ(cJ._keyStates[JJ], ZJ) && (cJ._keyStates[JJ] = ZJ, sJ.forEach((JJ => {
-        (!cJ.filterEvents || cJ.filterEvents(eJ, JJ)) && function(JJ, ZJ, cJ, eJ) {
-          var sJ = ZJ ? cJ.pressCount : cJ.releaseCount;
-          sJ[JJ] = (sJ[JJ] || 0) + 1;
-          var nJ = cJ._bindPressCount[JJ] || 0;
-          (nJ += ZJ ? 1 : -1) < 0 && (nJ = 0);
-          cJ._bindPressCount[JJ] = nJ;
-          var WJ = cJ.state[JJ];
-          if (aJ(WJ, nJ)) {
-            cJ.state[JJ] = nJ > 0;
-            var PJ = ZJ ? cJ.down : cJ.up;
-            cJ.disabled || PJ.emit(JJ, eJ)
+    function JX(XX, RX, CX, fX) {
+      var aX = CX._keyBindmap[XX];
+      aX && (pX(CX._keyStates[XX], RX) && (CX._keyStates[XX] = RX, aX.forEach((XX => {
+        (!CX.filterEvents || CX.filterEvents(fX, XX)) && function(XX, RX, CX, fX) {
+          var aX = RX ? CX.pressCount : CX.releaseCount;
+          aX[XX] = (aX[XX] || 0) + 1;
+          var nX = CX._bindPressCount[XX] || 0;
+          (nX += RX ? 1 : -1) < 0 && (nX = 0);
+          CX._bindPressCount[XX] = nX;
+          var AX = CX.state[XX];
+          if (pX(AX, nX)) {
+            CX.state[XX] = nX > 0;
+            var oX = RX ? CX.down : CX.up;
+            CX.disabled || oX.emit(XX, fX)
           }
-        }(JJ, ZJ, cJ, eJ)
-      }))), "button" in eJ || (cJ.YB && !eJ.defaultPrevented && eJ.preventDefault(), cJ.stopPropagation && eJ.stopPropagation()))
+        }(XX, RX, CX, fX)
+      }))), "button" in fX || (CX.rY && !fX.defaultPrevented && fX.preventDefault(), CX.stopPropagation && fX.stopPropagation()))
     }
 
-    function aJ(JJ, ZJ) {
-      return JJ ? !ZJ : ZJ
+    function pX(XX, RX) {
+      return XX ? !RX : RX
     }
   },
-  41270: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ
+  41319: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => fX
     });
-    class eJ {
+    class fX {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-        this.lK = !1, this.NK = !1, this.Nk = 30, this.IK = 0, this.rK = 100, this.tp = !1, this.fullscreen = !1, this.xI = function(JJ) {}, this.ZN = function(JJ, ZJ, cJ) {}, this.Xh = function() {}, this.mq = function() {}, this.FN = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(JJ) {}, this._data = new sJ(ZJ),
-          function(JJ) {
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
+        this.Jm = !1, this.Km = !1, this.mF = 30, this.Qm = 0, this.qm = 100, this.Lb = !1, this.fullscreen = !1, this.fW = function(XX) {}, this.Im = function(XX, RX, CX) {}, this.sd = function() {}, this.kS = function() {}, this.Av = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(XX) {}, this._data = new aX(RX),
+          function(XX) {
             if ("loading" === document.readyState) {
-              var ZJ = () => {
-                document.removeEventListener("readystatechange", ZJ), JJ()
+              var RX = () => {
+                document.removeEventListener("readystatechange", RX), XX()
               };
-              document.addEventListener("readystatechange", ZJ)
-            } else setTimeout(JJ, 0)
+              document.addEventListener("readystatechange", RX)
+            } else setTimeout(XX, 0)
           }((() => {
-            ! function(JJ) {
-              var ZJ = JJ._data,
-                cJ = ZJ.nowObject.now();
-              ZJ.lastTickStarted = cJ, ZJ.lastFrameStarted = cJ, ZJ.lastRenderStarted = cJ, ZJ.frameCB = () => function(JJ) {
-                var ZJ = JJ._data;
-                requestAnimationFrame(ZJ.frameCB), PJ(JJ);
-                var cJ = ZJ.nowObject.now(),
-                  eJ = cJ - ZJ.lastFrameStarted;
-                if (ZJ.lastFrameStarted = cJ, JJ.IK > 0) {
-                  ZJ.renderAccum += eJ;
-                  var sJ = 1e3 / JJ.IK;
-                  if (ZJ.renderAccum < sJ) return;
-                  ZJ.renderAccum -= sJ, ZJ.renderAccum > sJ && (ZJ.renderAccum = sJ)
+            ! function(XX) {
+              var RX = XX._data,
+                CX = RX.nowObject.now();
+              RX.lastTickStarted = CX, RX.lastFrameStarted = CX, RX.lastRenderStarted = CX, RX.frameCB = () => function(XX) {
+                var RX = XX._data;
+                requestAnimationFrame(RX.frameCB), oX(XX);
+                var CX = RX.nowObject.now(),
+                  fX = CX - RX.lastFrameStarted;
+                if (RX.lastFrameStarted = CX, XX.Qm > 0) {
+                  RX.renderAccum += fX;
+                  var aX = 1e3 / XX.Qm;
+                  if (RX.renderAccum < aX) return;
+                  RX.renderAccum -= aX, RX.renderAccum > aX && (RX.renderAccum = aX)
                 }
-                var nJ = cJ - ZJ.lastRenderStarted;
-                ZJ.lastRenderStarted = cJ;
-                var WJ = 1e3 / JJ.Nk,
-                  xJ = (cJ - ZJ.lastTickStarted) / WJ;
-                xJ < 0 && (xJ = 0);
-                JJ.ZN(nJ, xJ, WJ), setTimeout(PJ, 0, JJ, !0)
-              }(JJ), ZJ.intervalCB = () => PJ(JJ), requestAnimationFrame(ZJ.frameCB), ZJ.pollTime > 0 && (ZJ.intervalID = setInterval(ZJ.intervalCB, Math.max(ZJ.pollTime, 1e3 / JJ.Nk / 2)))
+                var nX = CX - RX.lastRenderStarted;
+                RX.lastRenderStarted = CX;
+                var AX = 1e3 / XX.mF,
+                  iX = (CX - RX.lastTickStarted) / AX;
+                iX < 0 && (iX = 0);
+                XX.Im(nX, iX, AX), setTimeout(oX, 0, XX, !0)
+              }(XX), RX.intervalCB = () => oX(XX), requestAnimationFrame(RX.frameCB), RX.pollTime > 0 && (RX.intervalID = setInterval(RX.intervalCB, Math.max(RX.pollTime, 1e3 / XX.mF / 2)))
             }(this),
-            function(JJ, ZJ) {
-              if (!ZJ) return;
-              var cJ = !1,
-                eJ = !1,
-                sJ = JJ => {
-                  if (!!JJ !== (cJ = ZJ === document.pointerLockElement))
-                    if (JJ) {
-                      var eJ = ZJ.requestPointerLock();
-                      eJ && eJ.catch && eJ.catch((JJ => {}))
+            function(XX, RX) {
+              if (!RX) return;
+              var CX = !1,
+                fX = !1,
+                aX = XX => {
+                  if (!!XX !== (CX = RX === document.pointerLockElement))
+                    if (XX) {
+                      var fX = RX.requestPointerLock();
+                      fX && fX.catch && fX.catch((XX => {}))
                     } else document.exitPointerLock()
                 },
-                nJ = JJ => {
-                  !!JJ !== (eJ = ZJ === document.fullscreenElement) && (JJ ? ZJ.requestFullscreen ? ZJ.requestFullscreen() : ZJ.webkitRequestFullscreen && ZJ.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
+                nX = XX => {
+                  !!XX !== (fX = RX === document.fullscreenElement) && (XX ? RX.requestFullscreen ? RX.requestFullscreen() : RX.webkitRequestFullscreen && RX.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
                 };
-              document.addEventListener("pointerlockchange", (eJ => {
-                cJ = ZJ === document.pointerLockElement, JJ.FN(cJ)
-              })), document.addEventListener("fullscreenchange", (cJ => {
-                eJ = ZJ === document.fullscreenElement, JJ.onFullscreenChanged(eJ)
-              })), document.addEventListener("pointerlockerror", (eJ => {
-                cJ = ZJ === document.pointerLockElement, JJ.onPointerLockError(eJ)
-              })), Object.defineProperty(JJ, "tp", {
-                get: () => cJ,
-                set: sJ
-              }), Object.defineProperty(JJ, "fullscreen", {
-                get: () => eJ,
-                set: nJ
-              }), ZJ.addEventListener("click", (ZJ => {
-                JJ.lK && sJ(!0), JJ.NK && nJ(!0)
+              document.addEventListener("pointerlockchange", (fX => {
+                CX = RX === document.pointerLockElement, XX.Av(CX)
+              })), document.addEventListener("fullscreenchange", (CX => {
+                fX = RX === document.fullscreenElement, XX.onFullscreenChanged(fX)
+              })), document.addEventListener("pointerlockerror", (fX => {
+                CX = RX === document.pointerLockElement, XX.onPointerLockError(fX)
+              })), Object.defineProperty(XX, "Lb", {
+                get: () => CX,
+                set: aX
+              }), Object.defineProperty(XX, "fullscreen", {
+                get: () => fX,
+                set: nX
+              }), RX.addEventListener("click", (RX => {
+                XX.Jm && aX(!0), XX.Km && nX(!0)
               }));
-              var WJ = () => JJ.mq();
+              var AX = () => XX.kS();
               if (window.ResizeObserver) {
-                new ResizeObserver(WJ).observe(ZJ)
-              } else window.addEventListener("resize", WJ)
-            }(this, JJ), this.Xh()
+                new ResizeObserver(AX).observe(RX)
+              } else window.addEventListener("resize", AX)
+            }(this, XX), this.sd()
           }))
       }
     }
 
-    function sJ() {
-      let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      this.nowObject = performance || Date, this.pollTime = JJ, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
+    function aX() {
+      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      this.nowObject = performance || Date, this.pollTime = XX, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
     }
-    var nJ = 3,
-      WJ = 20;
+    var nX = 3,
+      AX = 20;
 
-    function PJ(JJ) {
-      for (var ZJ = JJ._data, cJ = 1e3 / JJ.Nk, eJ = ZJ.nowObject.now() + WJ, sJ = 0; ZJ.nowObject.now() >= ZJ.lastTickStarted + cJ && ZJ.nowObject.now() < eJ && ++sJ <= nJ;) JJ.xI(cJ), ZJ.lastTickStarted += cJ;
-      var PJ = 5 * (cJ + 5),
-        xJ = ZJ.nowObject.now();
-      if (xJ - ZJ.lastTickStarted > PJ)
-        for (; xJ >= ZJ.lastTickStarted + cJ;) ZJ.lastTickStarted += cJ
+    function oX(XX) {
+      for (var RX = XX._data, CX = 1e3 / XX.mF, fX = RX.nowObject.now() + AX, aX = 0; RX.nowObject.now() >= RX.lastTickStarted + CX && RX.nowObject.now() < fX && ++aX <= nX;) XX.fW(CX), RX.lastTickStarted += CX;
+      var oX = 5 * (CX + 5),
+        iX = RX.nowObject.now();
+      if (iX - RX.lastTickStarted > oX)
+        for (; iX >= RX.lastTickStarted + CX;) RX.lastTickStarted += CX
     }
   },
-  40561: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ, eJ, sJ) {
-      var nJ = {};
-      return Object.keys(eJ).forEach((function(JJ) {
-        nJ[JJ] = eJ[JJ]
-      })), nJ.enumerable = !!nJ.enumerable, nJ.configurable = !!nJ.configurable, ("value" in nJ || nJ.initializer) && (nJ.writable = !0), nJ = cJ.slice().reverse().reduce((function(cJ, eJ) {
-        return eJ(JJ, ZJ, cJ) || cJ
-      }), nJ), sJ && void 0 !== nJ.initializer && (nJ.value = nJ.initializer ? nJ.initializer.call(sJ) : void 0, nJ.initializer = void 0), void 0 === nJ.initializer && (Object.defineProperty(JJ, ZJ, nJ), nJ = null), nJ
+  40589: (XX, RX, CX) => {
+    function fX(XX, RX, CX, fX, aX) {
+      var nX = {};
+      return Object.keys(fX).forEach((function(XX) {
+        nX[XX] = fX[XX]
+      })), nX.enumerable = !!nX.enumerable, nX.configurable = !!nX.configurable, ("value" in nX || nX.initializer) && (nX.writable = !0), nX = CX.slice().reverse().reduce((function(CX, fX) {
+        return fX(XX, RX, CX) || CX
+      }), nX), aX && void 0 !== nX.initializer && (nX.value = nX.initializer ? nX.initializer.call(aX) : void 0, nX.initializer = void 0), void 0 === nX.initializer && (Object.defineProperty(XX, RX, nX), nX = null), nX
     }
-    cJ.d(ZJ, {
-      b: () => eJ
+    CX.d(RX, {
+      b: () => fX
     })
   },
-  40552: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ, eJ) {
-      cJ && Object.defineProperty(JJ, ZJ, {
-        enumerable: cJ.enumerable,
-        configurable: cJ.configurable,
-        writable: cJ.writable,
-        value: cJ.initializer ? cJ.initializer.call(eJ) : void 0
+  40586: (XX, RX, CX) => {
+    function fX(XX, RX, CX, fX) {
+      CX && Object.defineProperty(XX, RX, {
+        enumerable: CX.enumerable,
+        configurable: CX.configurable,
+        writable: CX.writable,
+        value: CX.initializer ? CX.initializer.call(fX) : void 0
       })
     }
-    cJ.d(ZJ, {
-      b: () => eJ
+    CX.d(RX, {
+      b: () => fX
     })
   },
-  40249: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => nJ
+  40274: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX
     });
-    var eJ = cJ(40256);
-    const sJ = (JJ, ZJ, cJ) => JJ ? JJ.getClassName && "Mesh" === JJ.getClassName() ? null : !JJ.getClassName || "SubMesh" !== JJ.getClassName() && "PhysicsBody" !== JJ.getClassName() ? JJ.clone ? JJ.clone() : Array.isArray(JJ) ? JJ.slice() : cJ && "object" === typeof JJ ? {
-      ...JJ
-    } : null : JJ.clone(ZJ) : null;
-    class nJ {
-      static DeepCopy(JJ, ZJ, cJ, nJ) {
-        let WJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const PJ = function(JJ) {
-          const ZJ = [];
+    var fX = CX(40278);
+    const aX = (XX, RX, CX) => XX ? XX.getClassName && "Mesh" === XX.getClassName() ? null : !XX.getClassName || "SubMesh" !== XX.getClassName() && "PhysicsBody" !== XX.getClassName() ? XX.clone ? XX.clone() : Array.isArray(XX) ? XX.slice() : CX && "object" === typeof XX ? {
+      ...XX
+    } : null : XX.clone(RX) : null;
+    class nX {
+      static DeepCopy(XX, RX, CX, nX) {
+        let AX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const oX = function(XX) {
+          const RX = [];
           do {
-            const cJ = Object.getOwnPropertyNames(JJ);
-            for (const JJ of cJ) - 1 === ZJ.indexOf(JJ) && ZJ.push(JJ)
-          } while (JJ = Object.getPrototypeOf(JJ));
-          return ZJ
-        }(JJ);
-        for (const FJ of PJ) {
-          if ("_" === FJ[0] && (!nJ || -1 === nJ.indexOf(FJ))) continue;
-          if (FJ.endsWith("Observable")) continue;
-          if (cJ && -1 !== cJ.indexOf(FJ)) continue;
-          const PJ = JJ[FJ],
-            iJ = typeof PJ;
-          if ("function" !== iJ) try {
-            if ("object" === iJ)
-              if (PJ instanceof Uint8Array) ZJ[FJ] = Uint8Array.from(PJ);
-              else if (PJ instanceof Array) {
-              if (ZJ[FJ] = [], PJ.length > 0)
-                if ("object" == typeof PJ[0])
-                  for (let JJ = 0; JJ < PJ.length; JJ++) {
-                    const cJ = sJ(PJ[JJ], ZJ, WJ); - 1 === ZJ[FJ].indexOf(cJ) && ZJ[FJ].push(cJ)
-                  } else ZJ[FJ] = PJ.slice(0)
-            } else ZJ[FJ] = sJ(PJ, ZJ, WJ);
-            else ZJ[FJ] = PJ
-          } catch (xJ) {
-            eJ.b.Warn(xJ.message)
+            const CX = Object.getOwnPropertyNames(XX);
+            for (const XX of CX) - 1 === RX.indexOf(XX) && RX.push(XX)
+          } while (XX = Object.getPrototypeOf(XX));
+          return RX
+        }(XX);
+        for (const LX of oX) {
+          if ("_" === LX[0] && (!nX || -1 === nX.indexOf(LX))) continue;
+          if (LX.endsWith("Observable")) continue;
+          if (CX && -1 !== CX.indexOf(LX)) continue;
+          const oX = XX[LX],
+            cX = typeof oX;
+          if ("function" !== cX) try {
+            if ("object" === cX)
+              if (oX instanceof Uint8Array) RX[LX] = Uint8Array.from(oX);
+              else if (oX instanceof Array) {
+              if (RX[LX] = [], oX.length > 0)
+                if ("object" == typeof oX[0])
+                  for (let XX = 0; XX < oX.length; XX++) {
+                    const CX = aX(oX[XX], RX, AX); - 1 === RX[LX].indexOf(CX) && RX[LX].push(CX)
+                  } else RX[LX] = oX.slice(0)
+            } else RX[LX] = aX(oX, RX, AX);
+            else RX[LX] = oX
+          } catch (iX) {
+            fX.e.Warn(iX.message)
           }
         }
       }
     }
   },
-  40286: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ,
-      i: () => nJ,
-      m: () => WJ,
-      p: () => PJ
+  40311: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      f: () => nX,
+      i: () => AX,
+      j: () => oX
     });
-    var eJ = cJ(38702);
-    class sJ {
-      constructor(JJ, ZJ, cJ) {
-        this.gradient = JJ, this.color1 = ZJ, this.color2 = cJ
+    var fX = CX(38664);
+    class aX {
+      constructor(XX, RX, CX) {
+        this.gradient = XX, this.color1 = RX, this.color2 = CX
       }
-      getColorToRef(JJ) {
-        this.color2 ? eJ.f.LerpToRef(this.color1, this.color2, Math.random(), JJ) : JJ.yV(this.color1)
-      }
-    }
-    class nJ {
-      constructor(JJ, ZJ) {
-        this.gradient = JJ, this.color = ZJ
+      getColorToRef(XX) {
+        this.color2 ? fX.d.LerpToRef(this.color1, this.color2, Math.random(), XX) : XX.YV(this.color1)
       }
     }
-    class WJ {
-      constructor(JJ, ZJ, cJ) {
-        this.gradient = JJ, this.factor1 = ZJ, this.factor2 = cJ
+    class nX {
+      constructor(XX, RX) {
+        this.gradient = XX, this.color = RX
+      }
+    }
+    class AX {
+      constructor(XX, RX, CX) {
+        this.gradient = XX, this.factor1 = RX, this.factor2 = CX
       }
       getFactor() {
         return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
       }
     }
-    class PJ {
-      static GetCurrentGradient(JJ, ZJ, cJ) {
-        if (ZJ[0].gradient > JJ) return void cJ(ZJ[0], ZJ[0], 1);
-        for (let sJ = 0; sJ < ZJ.length - 1; sJ++) {
-          const eJ = ZJ[sJ],
-            nJ = ZJ[sJ + 1];
-          if (JJ >= eJ.gradient && JJ <= nJ.gradient) {
-            return void cJ(eJ, nJ, (JJ - eJ.gradient) / (nJ.gradient - eJ.gradient))
+    class oX {
+      static GetCurrentGradient(XX, RX, CX) {
+        if (RX[0].gradient > XX) return void CX(RX[0], RX[0], 1);
+        for (let aX = 0; aX < RX.length - 1; aX++) {
+          const fX = RX[aX],
+            nX = RX[aX + 1];
+          if (XX >= fX.gradient && XX <= nX.gradient) {
+            return void CX(fX, nX, (XX - fX.gradient) / (nX.gradient - fX.gradient))
           }
         }
-        const eJ = ZJ.length - 1;
-        cJ(ZJ[eJ], ZJ[eJ], 1)
+        const fX = RX.length - 1;
+        CX(RX[fX], RX[fX], 1)
       }
     }
   },
-  40256: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ
+  40278: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => fX
     });
-    class eJ {
-      static _CheckLimit(JJ, ZJ) {
-        let cJ = eJ._LogLimitOutputs[JJ];
-        return cJ ? cJ.current++ : (cJ = {
-          limit: ZJ,
+    class fX {
+      static _CheckLimit(XX, RX) {
+        let CX = fX._LogLimitOutputs[XX];
+        return CX ? CX.current++ : (CX = {
+          limit: RX,
           current: 1
-        }, eJ._LogLimitOutputs[JJ] = cJ), cJ.current <= cJ.limit
+        }, fX._LogLimitOutputs[XX] = CX), CX.current <= CX.limit
       }
-      static _GenerateLimitMessage(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const cJ = eJ._LogLimitOutputs[JJ];
-        if (!cJ || !eJ.MessageLimitReached) return;
-        const sJ = this._Levels[ZJ];
-        cJ.current === cJ.limit && eJ[sJ.name](eJ.MessageLimitReached.replace(/%LIMIT%/g, "" + cJ.limit).replace(/%TYPE%/g, sJ.name ?? ""))
+      static _GenerateLimitMessage(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const CX = fX._LogLimitOutputs[XX];
+        if (!CX || !fX.MessageLimitReached) return;
+        const aX = this._Levels[RX];
+        CX.current === CX.limit && fX[aX.name](fX.MessageLimitReached.replace(/%LIMIT%/g, "" + CX.limit).replace(/%TYPE%/g, aX.name ?? ""))
       }
-      static _AddLogEntry(JJ) {
-        eJ._LogCache = JJ + eJ._LogCache, eJ.OnNewCacheEntry && eJ.OnNewCacheEntry(JJ)
+      static _AddLogEntry(XX) {
+        fX._LogCache = XX + fX._LogCache, fX.OnNewCacheEntry && fX.OnNewCacheEntry(XX)
       }
-      static _FormatMessage(JJ) {
-        const ZJ = JJ => JJ < 10 ? "0" + JJ : "" + JJ,
-          cJ = new Date;
-        return "[" + ZJ(cJ.getHours()) + ":" + ZJ(cJ.getMinutes()) + ":" + ZJ(cJ.getSeconds()) + "]: " + JJ
+      static _FormatMessage(XX) {
+        const RX = XX => XX < 10 ? "0" + XX : "" + XX,
+          CX = new Date;
+        return "[" + RX(CX.getHours()) + ":" + RX(CX.getMinutes()) + ":" + RX(CX.getSeconds()) + "]: " + XX
       }
-      static _LogDisabled(JJ, ZJ) {}
+      static _LogDisabled(XX, RX) {}
       static _LogEnabled() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ZJ = arguments.length > 1 ? arguments[1] : void 0,
-          cJ = arguments.length > 2 ? arguments[2] : void 0;
-        const sJ = Array.isArray(ZJ) ? ZJ[0] : ZJ;
-        if (void 0 !== cJ && !eJ._CheckLimit(sJ, cJ)) return;
-        const nJ = eJ._FormatMessage(sJ),
-          WJ = this._Levels[JJ],
-          PJ = Array.isArray(ZJ) ? ZJ.slice(1) : [];
-        WJ.logFunc && WJ.logFunc("BJS - " + nJ, ...PJ);
-        const xJ = `<div style='color:${WJ.color}'>${nJ}</div><br>`;
-        eJ._AddLogEntry(xJ), eJ._GenerateLimitMessage(sJ, JJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          RX = arguments.length > 1 ? arguments[1] : void 0,
+          CX = arguments.length > 2 ? arguments[2] : void 0;
+        const aX = Array.isArray(RX) ? RX[0] : RX;
+        if (void 0 !== CX && !fX._CheckLimit(aX, CX)) return;
+        const nX = fX._FormatMessage(aX),
+          AX = this._Levels[XX],
+          oX = Array.isArray(RX) ? RX.slice(1) : [];
+        AX.logFunc && AX.logFunc("BJS - " + nX, ...oX);
+        const iX = `<div style='color:${AX.color}'>${nX}</div><br>`;
+        fX._AddLogEntry(iX), fX._GenerateLimitMessage(aX, XX)
       }
       static get LogCache() {
-        return eJ._LogCache
+        return fX._LogCache
       }
       static ClearLogCache() {
-        eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ.errorsCount = 0
+        fX._LogCache = "", fX._LogLimitOutputs = {}, fX.errorsCount = 0
       }
-      static set LogLevels(JJ) {
-        eJ.Log = eJ._LogDisabled, eJ.Warn = eJ._LogDisabled, eJ.Error = eJ._LogDisabled;
-        const ZJ = [eJ.MessageLogLevel, eJ.WarningLogLevel, eJ.ErrorLogLevel];
-        for (const cJ of ZJ)
-          if ((JJ & cJ) === cJ) {
-            const JJ = this._Levels[cJ];
-            eJ[JJ.name] = eJ._LogEnabled.bind(eJ, cJ)
+      static set LogLevels(XX) {
+        fX.Log = fX._LogDisabled, fX.Warn = fX._LogDisabled, fX.Error = fX._LogDisabled;
+        const RX = [fX.MessageLogLevel, fX.WarningLogLevel, fX.ErrorLogLevel];
+        for (const CX of RX)
+          if ((XX & CX) === CX) {
+            const XX = this._Levels[CX];
+            fX[XX.name] = fX._LogEnabled.bind(fX, CX)
           }
       }
     }
-    eJ.NoneLogLevel = 0, eJ.MessageLogLevel = 1, eJ.WarningLogLevel = 2, eJ.ErrorLogLevel = 4, eJ.AllLogLevel = 7, eJ.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", eJ._LogCache = "", eJ._LogLimitOutputs = {}, eJ._Levels = [{}, {
+    fX.NoneLogLevel = 0, fX.MessageLogLevel = 1, fX.WarningLogLevel = 2, fX.ErrorLogLevel = 4, fX.AllLogLevel = 7, fX.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fX._LogCache = "", fX._LogLimitOutputs = {}, fX._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -580,42 +580,42 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], eJ.errorsCount = 0, eJ.Log = eJ._LogEnabled.bind(eJ, eJ.MessageLogLevel), eJ.Warn = eJ._LogEnabled.bind(eJ, eJ.WarningLogLevel), eJ.Error = eJ._LogEnabled.bind(eJ, eJ.ErrorLogLevel)
+    }], fX.errorsCount = 0, fX.Log = fX._LogEnabled.bind(fX, fX.MessageLogLevel), fX.Warn = fX._LogEnabled.bind(fX, fX.WarningLogLevel), fX.Error = fX._LogEnabled.bind(fX, fX.ErrorLogLevel)
   },
-  40294: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  40317: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX
     });
-    var eJ = cJ(38579),
-      sJ = cJ(38615),
-      nJ = cJ(40249);
-    class WJ {
+    var fX = CX(38547),
+      aX = CX(38584),
+      nX = CX(40274);
+    class AX {
       constructor() {
-        this.direction1 = new eJ.o(0, 1, 0), this.direction2 = new eJ.o(0, 1, 0), this.minEmitBox = new eJ.o(-.5, -.5, -.5), this.maxEmitBox = new eJ.o(.5, .5, .5)
+        this.direction1 = new fX.r(0, 1, 0), this.direction2 = new fX.r(0, 1, 0), this.minEmitBox = new fX.r(-.5, -.5, -.5), this.maxEmitBox = new fX.r(.5, .5, .5)
       }
-      startDirectionFunction(JJ, ZJ, cJ, nJ) {
-        const WJ = (0, sJ.RandomRange)(this.direction1.x, this.direction2.x),
-          PJ = (0, sJ.RandomRange)(this.direction1.y, this.direction2.y),
-          xJ = (0, sJ.RandomRange)(this.direction1.z, this.direction2.z);
-        if (nJ) return ZJ.x = WJ, ZJ.y = PJ, void(ZJ.z = xJ);
-        eJ.o.TransformNormalFromFloatsToRef(WJ, PJ, xJ, JJ, ZJ)
+      startDirectionFunction(XX, RX, CX, nX) {
+        const AX = (0, aX.RandomRange)(this.direction1.x, this.direction2.x),
+          oX = (0, aX.RandomRange)(this.direction1.y, this.direction2.y),
+          iX = (0, aX.RandomRange)(this.direction1.z, this.direction2.z);
+        if (nX) return RX.x = AX, RX.y = oX, void(RX.z = iX);
+        fX.r.TransformNormalFromFloatsToRef(AX, oX, iX, XX, RX)
       }
-      startPositionFunction(JJ, ZJ, cJ, nJ) {
-        const WJ = (0, sJ.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          PJ = (0, sJ.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          xJ = (0, sJ.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (nJ) return ZJ.x = WJ, ZJ.y = PJ, void(ZJ.z = xJ);
-        eJ.o.TransformCoordinatesFromFloatsToRef(WJ, PJ, xJ, JJ, ZJ)
+      startPositionFunction(XX, RX, CX, nX) {
+        const AX = (0, aX.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
+          oX = (0, aX.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
+          iX = (0, aX.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
+        if (nX) return RX.x = AX, RX.y = oX, void(RX.z = iX);
+        fX.r.TransformCoordinatesFromFloatsToRef(AX, oX, iX, XX, RX)
       }
       clone() {
-        const JJ = new WJ;
-        return nJ.b.DeepCopy(this, JJ), JJ
+        const XX = new AX;
+        return nX.e.DeepCopy(this, XX), XX
       }
-      applyToShader(JJ) {
-        JJ.setVector3("direction1", this.direction1), JJ.setVector3("direction2", this.direction2), JJ.setVector3("minEmitBox", this.minEmitBox), JJ.setVector3("maxEmitBox", this.maxEmitBox)
+      applyToShader(XX) {
+        XX.setVector3("direction1", this.direction1), XX.setVector3("direction2", this.direction2), XX.setVector3("minEmitBox", this.minEmitBox), XX.setVector3("maxEmitBox", this.maxEmitBox)
       }
-      buildUniformLayout(JJ) {
-        JJ.addUniform("direction1", 3), JJ.addUniform("direction2", 3), JJ.addUniform("minEmitBox", 3), JJ.addUniform("maxEmitBox", 3)
+      buildUniformLayout(XX) {
+        XX.addUniform("direction1", 3), XX.addUniform("direction2", 3), XX.addUniform("minEmitBox", 3), XX.addUniform("maxEmitBox", 3)
       }
       getEffectDefines() {
         return "#define BOXEMITTER"
@@ -624,54 +624,54 @@ export const modules = {
         return "BoxParticleEmitter"
       }
       serialize() {
-        const JJ = {};
-        return JJ.type = this.getClassName(), JJ.direction1 = this.direction1.gsJ(), JJ.direction2 = this.direction2.gsJ(), JJ.minEmitBox = this.minEmitBox.gsJ(), JJ.maxEmitBox = this.maxEmitBox.gsJ(), JJ
+        const XX = {};
+        return XX.type = this.getClassName(), XX.direction1 = this.direction1.CaX(), XX.direction2 = this.direction2.CaX(), XX.minEmitBox = this.minEmitBox.CaX(), XX.maxEmitBox = this.maxEmitBox.CaX(), XX
       }
-      parse(JJ) {
-        eJ.o.FromArrayToRef(JJ.direction1, 0, this.direction1), eJ.o.FromArrayToRef(JJ.direction2, 0, this.direction2), eJ.o.FromArrayToRef(JJ.minEmitBox, 0, this.minEmitBox), eJ.o.FromArrayToRef(JJ.maxEmitBox, 0, this.maxEmitBox)
+      parse(XX) {
+        fX.r.FromArrayToRef(XX.direction1, 0, this.direction1), fX.r.FromArrayToRef(XX.direction2, 0, this.direction2), fX.r.FromArrayToRef(XX.minEmitBox, 0, this.minEmitBox), fX.r.FromArrayToRef(XX.maxEmitBox, 0, this.maxEmitBox)
       }
     }
   },
-  40240: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ,
-      g: () => WJ
+  40269: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      h: () => AX
     });
-    var eJ = cJ(38579),
-      sJ = cJ(38615),
-      nJ = cJ(40249);
-    class WJ {
+    var fX = CX(38547),
+      aX = CX(38584),
+      nX = CX(40274);
+    class AX {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = JJ, this.height = ZJ, this.radiusRange = cJ, this.directionRandomizer = sJ, this._tempVector = eJ.o.Zero()
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.radius = XX, this.height = RX, this.radiusRange = CX, this.directionRandomizer = aX, this._tempVector = fX.r.Zero()
       }
-      startDirectionFunction(JJ, ZJ, cJ, nJ, WJ) {
-        cJ.position.subtractToRef(JJ.getTranslation(), this._tempVector), this._tempVector.normalize(), eJ.o.TransformNormalToRef(this._tempVector, WJ, this._tempVector);
-        const PJ = (0, sJ.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let xJ = Math.atan2(this._tempVector.x, this._tempVector.z);
-        xJ += (0, sJ.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = PJ, this._tempVector.x = Math.sin(xJ), this._tempVector.z = Math.cos(xJ), this._tempVector.normalize(), nJ ? ZJ.yV(this._tempVector) : eJ.o.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, JJ, ZJ)
+      startDirectionFunction(XX, RX, CX, nX, AX) {
+        CX.position.subtractToRef(XX.getTranslation(), this._tempVector), this._tempVector.normalize(), fX.r.TransformNormalToRef(this._tempVector, AX, this._tempVector);
+        const oX = (0, aX.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
+        let iX = Math.atan2(this._tempVector.x, this._tempVector.z);
+        iX += (0, aX.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = oX, this._tempVector.x = Math.sin(iX), this._tempVector.z = Math.cos(iX), this._tempVector.normalize(), nX ? RX.YV(this._tempVector) : fX.r.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, XX, RX)
       }
-      startPositionFunction(JJ, ZJ, cJ, nJ) {
-        const WJ = (0, sJ.RandomRange)(-this.height / 2, this.height / 2),
-          PJ = (0, sJ.RandomRange)(0, 2 * Math.PI),
-          xJ = (0, sJ.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          FJ = Math.sqrt(xJ) * this.radius,
-          iJ = FJ * Math.cos(PJ),
-          hJ = FJ * Math.sin(PJ);
-        nJ ? ZJ.VJJ(iJ, WJ, hJ) : eJ.o.TransformCoordinatesFromFloatsToRef(iJ, WJ, hJ, JJ, ZJ)
+      startPositionFunction(XX, RX, CX, nX) {
+        const AX = (0, aX.RandomRange)(-this.height / 2, this.height / 2),
+          oX = (0, aX.RandomRange)(0, 2 * Math.PI),
+          iX = (0, aX.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
+          LX = Math.sqrt(iX) * this.radius,
+          cX = LX * Math.cos(oX),
+          dX = LX * Math.sin(oX);
+        nX ? RX.LXX(cX, AX, dX) : fX.r.TransformCoordinatesFromFloatsToRef(cX, AX, dX, XX, RX)
       }
       clone() {
-        const JJ = new WJ(this.radius, this.directionRandomizer);
-        return nJ.b.DeepCopy(this, JJ), JJ
+        const XX = new AX(this.radius, this.directionRandomizer);
+        return nX.e.DeepCopy(this, XX), XX
       }
-      applyToShader(JJ) {
-        JJ.setFloat("radius", this.radius), JJ.setFloat("height", this.height), JJ.setFloat("radiusRange", this.radiusRange), JJ.setFloat("directionRandomizer", this.directionRandomizer)
+      applyToShader(XX) {
+        XX.setFloat("radius", this.radius), XX.setFloat("height", this.height), XX.setFloat("radiusRange", this.radiusRange), XX.setFloat("directionRandomizer", this.directionRandomizer)
       }
-      buildUniformLayout(JJ) {
-        JJ.addUniform("radius", 1), JJ.addUniform("height", 1), JJ.addUniform("radiusRange", 1), JJ.addUniform("directionRandomizer", 1)
+      buildUniformLayout(XX) {
+        XX.addUniform("radius", 1), XX.addUniform("height", 1), XX.addUniform("radiusRange", 1), XX.addUniform("directionRandomizer", 1)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER"
@@ -680,37 +680,37 @@ export const modules = {
         return "CylinderParticleEmitter"
       }
       serialize() {
-        const JJ = {};
-        return JJ.type = this.getClassName(), JJ.radius = this.radius, JJ.height = this.height, JJ.radiusRange = this.radiusRange, JJ.directionRandomizer = this.directionRandomizer, JJ
+        const XX = {};
+        return XX.type = this.getClassName(), XX.radius = this.radius, XX.height = this.height, XX.radiusRange = this.radiusRange, XX.directionRandomizer = this.directionRandomizer, XX
       }
-      parse(JJ) {
-        this.radius = JJ.radius, this.height = JJ.height, this.radiusRange = JJ.radiusRange, this.directionRandomizer = JJ.directionRandomizer
+      parse(XX) {
+        this.radius = XX.radius, this.height = XX.height, this.radiusRange = XX.radiusRange, this.directionRandomizer = XX.directionRandomizer
       }
     }
-    class PJ extends WJ {
+    class oX extends AX {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new eJ.o(0, 1, 0),
-          nJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new eJ.o(0, 1, 0);
-        super(JJ, ZJ, cJ), this.direction1 = sJ, this.direction2 = nJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+          aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new fX.r(0, 1, 0),
+          nX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new fX.r(0, 1, 0);
+        super(XX, RX, CX), this.direction1 = aX, this.direction2 = nX
       }
-      startDirectionFunction(JJ, ZJ, cJ, nJ) {
-        const WJ = (0, sJ.RandomRange)(this.direction1.x, this.direction2.x),
-          PJ = (0, sJ.RandomRange)(this.direction1.y, this.direction2.y),
-          xJ = (0, sJ.RandomRange)(this.direction1.z, this.direction2.z);
-        nJ ? ZJ.VJJ(WJ, PJ, xJ) : eJ.o.TransformNormalFromFloatsToRef(WJ, PJ, xJ, JJ, ZJ)
+      startDirectionFunction(XX, RX, CX, nX) {
+        const AX = (0, aX.RandomRange)(this.direction1.x, this.direction2.x),
+          oX = (0, aX.RandomRange)(this.direction1.y, this.direction2.y),
+          iX = (0, aX.RandomRange)(this.direction1.z, this.direction2.z);
+        nX ? RX.LXX(AX, oX, iX) : fX.r.TransformNormalFromFloatsToRef(AX, oX, iX, XX, RX)
       }
       clone() {
-        const JJ = new PJ(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return nJ.b.DeepCopy(this, JJ), JJ
+        const XX = new oX(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
+        return nX.e.DeepCopy(this, XX), XX
       }
-      applyToShader(JJ) {
-        JJ.setFloat("radius", this.radius), JJ.setFloat("height", this.height), JJ.setFloat("radiusRange", this.radiusRange), JJ.setVector3("direction1", this.direction1), JJ.setVector3("direction2", this.direction2)
+      applyToShader(XX) {
+        XX.setFloat("radius", this.radius), XX.setFloat("height", this.height), XX.setFloat("radiusRange", this.radiusRange), XX.setVector3("direction1", this.direction1), XX.setVector3("direction2", this.direction2)
       }
-      buildUniformLayout(JJ) {
-        JJ.addUniform("radius", 1), JJ.addUniform("height", 1), JJ.addUniform("radiusRange", 1), JJ.addUniform("direction1", 3), JJ.addUniform("direction2", 3)
+      buildUniformLayout(XX) {
+        XX.addUniform("radius", 1), XX.addUniform("height", 1), XX.addUniform("radiusRange", 1), XX.addUniform("direction1", 3), XX.addUniform("direction2", 3)
       }
       getEffectDefines() {
         return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
@@ -719,239 +719,239 @@ export const modules = {
         return "CylinderDirectedParticleEmitter"
       }
       serialize() {
-        const JJ = super.serialize();
-        return JJ.direction1 = this.direction1.gsJ(), JJ.direction2 = this.direction2.gsJ(), JJ
+        const XX = super.serialize();
+        return XX.direction1 = this.direction1.CaX(), XX.direction2 = this.direction2.CaX(), XX
       }
-      parse(JJ) {
-        super.parse(JJ), eJ.o.FromArrayToRef(JJ.direction1, 0, this.direction1), eJ.o.FromArrayToRef(JJ.direction2, 0, this.direction2)
+      parse(XX) {
+        super.parse(XX), fX.r.FromArrayToRef(XX.direction1, 0, this.direction1), fX.r.FromArrayToRef(XX.direction2, 0, this.direction2)
       }
     }
   },
-  40384: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => hJ
+  40400: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => dX
     });
-    const eJ = .5 * (Math.sqrt(3) - 1),
-      sJ = (3 - Math.sqrt(3)) / 6,
-      nJ = 1 / 3,
-      WJ = 1 / 6,
-      PJ = (Math.sqrt(5) - 1) / 4,
-      xJ = (5 - Math.sqrt(5)) / 20,
-      FJ = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
-      iJ = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
-    const hJ = class {
+    const fX = .5 * (Math.sqrt(3) - 1),
+      aX = (3 - Math.sqrt(3)) / 6,
+      nX = 1 / 3,
+      AX = 1 / 6,
+      oX = (Math.sqrt(5) - 1) / 4,
+      iX = (5 - Math.sqrt(5)) / 20,
+      LX = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
+      cX = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
+    const dX = class {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        const ZJ = "function" == typeof JJ ? JJ : function(JJ) {
-          let ZJ = 0,
-            cJ = 0,
-            eJ = 0,
-            sJ = 1;
-          const nJ = function() {
-            let JJ = 4022871197;
-            return function(ZJ) {
-              ZJ = ZJ.toString();
-              for (let cJ = 0; cJ < ZJ.length; cJ++) {
-                JJ += ZJ.charCodeAt(cJ);
-                let eJ = .02519603282416938 * JJ;
-                JJ = eJ >>> 0, eJ -= JJ, eJ *= JJ, JJ = eJ >>> 0, eJ -= JJ, JJ += 4294967296 * eJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        const RX = "function" == typeof XX ? XX : function(XX) {
+          let RX = 0,
+            CX = 0,
+            fX = 0,
+            aX = 1;
+          const nX = function() {
+            let XX = 4022871197;
+            return function(RX) {
+              RX = RX.toString();
+              for (let CX = 0; CX < RX.length; CX++) {
+                XX += RX.charCodeAt(CX);
+                let fX = .02519603282416938 * XX;
+                XX = fX >>> 0, fX -= XX, fX *= XX, XX = fX >>> 0, fX -= XX, XX += 4294967296 * fX
               }
-              return 2.3283064365386963e-10 * (JJ >>> 0)
+              return 2.3283064365386963e-10 * (XX >>> 0)
             }
           }();
-          ZJ = nJ(" "), cJ = nJ(" "), eJ = nJ(" "), ZJ -= nJ(JJ), ZJ < 0 && (ZJ += 1);
-          cJ -= nJ(JJ), cJ < 0 && (cJ += 1);
-          eJ -= nJ(JJ), eJ < 0 && (eJ += 1);
+          RX = nX(" "), CX = nX(" "), fX = nX(" "), RX -= nX(XX), RX < 0 && (RX += 1);
+          CX -= nX(XX), CX < 0 && (CX += 1);
+          fX -= nX(XX), fX < 0 && (fX += 1);
           return function() {
-            const JJ = 2091639 * ZJ + 2.3283064365386963e-10 * sJ;
-            return ZJ = cJ, cJ = eJ, eJ = JJ - (sJ = 0 | JJ)
+            const XX = 2091639 * RX + 2.3283064365386963e-10 * aX;
+            return RX = CX, CX = fX, fX = XX - (aX = 0 | XX)
           }
-        }(JJ);
-        this.p = function(JJ) {
-          const ZJ = new Uint8Array(256);
-          for (let cJ = 0; cJ < 256; cJ++) ZJ[cJ] = cJ;
-          for (let cJ = 0; cJ < 255; cJ++) {
-            const eJ = cJ + ~~(JJ() * (256 - cJ)),
-              sJ = ZJ[cJ];
-            ZJ[cJ] = ZJ[eJ], ZJ[eJ] = sJ
+        }(XX);
+        this.p = function(XX) {
+          const RX = new Uint8Array(256);
+          for (let CX = 0; CX < 256; CX++) RX[CX] = CX;
+          for (let CX = 0; CX < 255; CX++) {
+            const fX = CX + ~~(XX() * (256 - CX)),
+              aX = RX[CX];
+            RX[CX] = RX[fX], RX[fX] = aX
           }
-          return ZJ
-        }(ZJ), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
-        for (let cJ = 0; cJ < 512; cJ++) this.perm[cJ] = this.p[255 & cJ], this.permMod12[cJ] = this.perm[cJ] % 12
+          return RX
+        }(RX), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
+        for (let CX = 0; CX < 512; CX++) this.perm[CX] = this.p[255 & CX], this.permMod12[CX] = this.perm[CX] % 12
       }
-      noise2D(JJ, ZJ) {
-        const cJ = this.permMod12,
-          nJ = this.perm;
-        let WJ = 0,
-          PJ = 0,
-          xJ = 0;
-        const iJ = (JJ + ZJ) * eJ,
-          hJ = Math.floor(JJ + iJ),
-          SJ = Math.floor(ZJ + iJ),
-          RJ = (hJ + SJ) * sJ,
-          CJ = JJ - (hJ - RJ),
-          tJ = ZJ - (SJ - RJ);
-        let gJ, pJ;
-        CJ > tJ ? (gJ = 1, pJ = 0) : (gJ = 0, pJ = 1);
-        const qJ = CJ - gJ + sJ,
-          jJ = tJ - pJ + sJ,
-          IJ = CJ - 1 + 2 * sJ,
-          wJ = tJ - 1 + 2 * sJ,
-          LJ = 255 & hJ,
-          AJ = 255 & SJ;
-        let bJ = .5 - CJ * CJ - tJ * tJ;
-        if (bJ >= 0) {
-          const JJ = 3 * cJ[LJ + nJ[AJ]];
-          bJ *= bJ, WJ = bJ * bJ * (FJ[JJ] * CJ + FJ[JJ + 1] * tJ)
+      noise2D(XX, RX) {
+        const CX = this.permMod12,
+          nX = this.perm;
+        let AX = 0,
+          oX = 0,
+          iX = 0;
+        const cX = (XX + RX) * fX,
+          dX = Math.floor(XX + cX),
+          hX = Math.floor(RX + cX),
+          PX = (dX + hX) * aX,
+          GX = XX - (dX - PX),
+          NX = RX - (hX - PX);
+        let eX, bX;
+        GX > NX ? (eX = 1, bX = 0) : (eX = 0, bX = 1);
+        const QX = GX - eX + aX,
+          TX = NX - bX + aX,
+          uX = GX - 1 + 2 * aX,
+          jX = NX - 1 + 2 * aX,
+          SX = 255 & dX,
+          zX = 255 & hX;
+        let WX = .5 - GX * GX - NX * NX;
+        if (WX >= 0) {
+          const XX = 3 * CX[SX + nX[zX]];
+          WX *= WX, AX = WX * WX * (LX[XX] * GX + LX[XX + 1] * NX)
         }
-        let EJ = .5 - qJ * qJ - jJ * jJ;
-        if (EJ >= 0) {
-          const JJ = 3 * cJ[LJ + gJ + nJ[AJ + pJ]];
-          EJ *= EJ, PJ = EJ * EJ * (FJ[JJ] * qJ + FJ[JJ + 1] * jJ)
+        let ZX = .5 - QX * QX - TX * TX;
+        if (ZX >= 0) {
+          const XX = 3 * CX[SX + eX + nX[zX + bX]];
+          ZX *= ZX, oX = ZX * ZX * (LX[XX] * QX + LX[XX + 1] * TX)
         }
-        let HJ = .5 - IJ * IJ - wJ * wJ;
-        if (HJ >= 0) {
-          const JJ = 3 * cJ[LJ + 1 + nJ[AJ + 1]];
-          HJ *= HJ, xJ = HJ * HJ * (FJ[JJ] * IJ + FJ[JJ + 1] * wJ)
+        let JX = .5 - uX * uX - jX * jX;
+        if (JX >= 0) {
+          const XX = 3 * CX[SX + 1 + nX[zX + 1]];
+          JX *= JX, iX = JX * JX * (LX[XX] * uX + LX[XX + 1] * jX)
         }
-        return 70 * (WJ + PJ + xJ)
+        return 70 * (AX + oX + iX)
       }
-      noise3D(JJ, ZJ, cJ) {
-        const eJ = this.permMod12,
-          sJ = this.perm;
-        let PJ, xJ, iJ, hJ;
-        const SJ = (JJ + ZJ + cJ) * nJ,
-          RJ = Math.floor(JJ + SJ),
-          CJ = Math.floor(ZJ + SJ),
-          tJ = Math.floor(cJ + SJ),
-          gJ = (RJ + CJ + tJ) * WJ,
-          pJ = JJ - (RJ - gJ),
-          qJ = ZJ - (CJ - gJ),
-          jJ = cJ - (tJ - gJ);
-        let IJ, wJ, LJ, AJ, bJ, EJ;
-        pJ >= qJ ? qJ >= jJ ? (IJ = 1, wJ = 0, LJ = 0, AJ = 1, bJ = 1, EJ = 0) : pJ >= jJ ? (IJ = 1, wJ = 0, LJ = 0, AJ = 1, bJ = 0, EJ = 1) : (IJ = 0, wJ = 0, LJ = 1, AJ = 1, bJ = 0, EJ = 1) : qJ < jJ ? (IJ = 0, wJ = 0, LJ = 1, AJ = 0, bJ = 1, EJ = 1) : pJ < jJ ? (IJ = 0, wJ = 1, LJ = 0, AJ = 0, bJ = 1, EJ = 1) : (IJ = 0, wJ = 1, LJ = 0, AJ = 1, bJ = 1, EJ = 0);
-        const HJ = pJ - IJ + WJ,
-          aJ = qJ - wJ + WJ,
-          vJ = jJ - LJ + WJ,
-          zJ = pJ - AJ + 2 * WJ,
-          QJ = qJ - bJ + 2 * WJ,
-          VJ = jJ - EJ + 2 * WJ,
-          GJ = pJ - 1 + .5,
-          kJ = qJ - 1 + .5,
-          dJ = jJ - 1 + .5,
-          MJ = 255 & RJ,
-          YJ = 255 & CJ,
-          uJ = 255 & tJ;
-        let OJ = .6 - pJ * pJ - qJ * qJ - jJ * jJ;
-        if (OJ < 0) PJ = 0;
+      noise3D(XX, RX, CX) {
+        const fX = this.permMod12,
+          aX = this.perm;
+        let oX, iX, cX, dX;
+        const hX = (XX + RX + CX) * nX,
+          PX = Math.floor(XX + hX),
+          GX = Math.floor(RX + hX),
+          NX = Math.floor(CX + hX),
+          eX = (PX + GX + NX) * AX,
+          bX = XX - (PX - eX),
+          QX = RX - (GX - eX),
+          TX = CX - (NX - eX);
+        let uX, jX, SX, zX, WX, ZX;
+        bX >= QX ? QX >= TX ? (uX = 1, jX = 0, SX = 0, zX = 1, WX = 1, ZX = 0) : bX >= TX ? (uX = 1, jX = 0, SX = 0, zX = 1, WX = 0, ZX = 1) : (uX = 0, jX = 0, SX = 1, zX = 1, WX = 0, ZX = 1) : QX < TX ? (uX = 0, jX = 0, SX = 1, zX = 0, WX = 1, ZX = 1) : bX < TX ? (uX = 0, jX = 1, SX = 0, zX = 0, WX = 1, ZX = 1) : (uX = 0, jX = 1, SX = 0, zX = 1, WX = 1, ZX = 0);
+        const JX = bX - uX + AX,
+          pX = QX - jX + AX,
+          BX = TX - SX + AX,
+          VX = bX - zX + 2 * AX,
+          MX = QX - WX + 2 * AX,
+          UX = TX - ZX + 2 * AX,
+          FX = bX - 1 + .5,
+          xX = QX - 1 + .5,
+          yX = TX - 1 + .5,
+          kX = 255 & PX,
+          mX = 255 & GX,
+          vX = 255 & NX;
+        let KX = .6 - bX * bX - QX * QX - TX * TX;
+        if (KX < 0) oX = 0;
         else {
-          const JJ = 3 * eJ[MJ + sJ[YJ + sJ[uJ]]];
-          OJ *= OJ, PJ = OJ * OJ * (FJ[JJ] * pJ + FJ[JJ + 1] * qJ + FJ[JJ + 2] * jJ)
+          const XX = 3 * fX[kX + aX[mX + aX[vX]]];
+          KX *= KX, oX = KX * KX * (LX[XX] * bX + LX[XX + 1] * QX + LX[XX + 2] * TX)
         }
-        let KJ = .6 - HJ * HJ - aJ * aJ - vJ * vJ;
-        if (KJ < 0) xJ = 0;
+        let qX = .6 - JX * JX - pX * pX - BX * BX;
+        if (qX < 0) iX = 0;
         else {
-          const JJ = 3 * eJ[MJ + IJ + sJ[YJ + wJ + sJ[uJ + LJ]]];
-          KJ *= KJ, xJ = KJ * KJ * (FJ[JJ] * HJ + FJ[JJ + 1] * aJ + FJ[JJ + 2] * vJ)
+          const XX = 3 * fX[kX + uX + aX[mX + jX + aX[vX + SX]]];
+          qX *= qX, iX = qX * qX * (LX[XX] * JX + LX[XX + 1] * pX + LX[XX + 2] * BX)
         }
-        let lJ = .6 - zJ * zJ - QJ * QJ - VJ * VJ;
-        if (lJ < 0) iJ = 0;
+        let lX = .6 - VX * VX - MX * MX - UX * UX;
+        if (lX < 0) cX = 0;
         else {
-          const JJ = 3 * eJ[MJ + AJ + sJ[YJ + bJ + sJ[uJ + EJ]]];
-          lJ *= lJ, iJ = lJ * lJ * (FJ[JJ] * zJ + FJ[JJ + 1] * QJ + FJ[JJ + 2] * VJ)
+          const XX = 3 * fX[kX + zX + aX[mX + WX + aX[vX + ZX]]];
+          lX *= lX, cX = lX * lX * (LX[XX] * VX + LX[XX + 1] * MX + LX[XX + 2] * UX)
         }
-        let NJ = .6 - GJ * GJ - kJ * kJ - dJ * dJ;
-        if (NJ < 0) hJ = 0;
+        let YX = .6 - FX * FX - xX * xX - yX * yX;
+        if (YX < 0) dX = 0;
         else {
-          const JJ = 3 * eJ[MJ + 1 + sJ[YJ + 1 + sJ[uJ + 1]]];
-          NJ *= NJ, hJ = NJ * NJ * (FJ[JJ] * GJ + FJ[JJ + 1] * kJ + FJ[JJ + 2] * dJ)
+          const XX = 3 * fX[kX + 1 + aX[mX + 1 + aX[vX + 1]]];
+          YX *= YX, dX = YX * YX * (LX[XX] * FX + LX[XX + 1] * xX + LX[XX + 2] * yX)
         }
-        return 32 * (PJ + xJ + iJ + hJ)
+        return 32 * (oX + iX + cX + dX)
       }
-      noise4D(JJ, ZJ, cJ, eJ) {
-        const sJ = this.perm;
-        let nJ, WJ, FJ, hJ, SJ;
-        const RJ = (JJ + ZJ + cJ + eJ) * PJ,
-          CJ = Math.floor(JJ + RJ),
-          tJ = Math.floor(ZJ + RJ),
-          gJ = Math.floor(cJ + RJ),
-          pJ = Math.floor(eJ + RJ),
-          qJ = (CJ + tJ + gJ + pJ) * xJ,
-          jJ = JJ - (CJ - qJ),
-          IJ = ZJ - (tJ - qJ),
-          wJ = cJ - (gJ - qJ),
-          LJ = eJ - (pJ - qJ);
-        let AJ = 0,
-          bJ = 0,
-          EJ = 0,
-          HJ = 0;
-        jJ > IJ ? AJ++ : bJ++, jJ > wJ ? AJ++ : EJ++, jJ > LJ ? AJ++ : HJ++, IJ > wJ ? bJ++ : EJ++, IJ > LJ ? bJ++ : HJ++, wJ > LJ ? EJ++ : HJ++;
-        const aJ = AJ >= 3 ? 1 : 0,
-          vJ = bJ >= 3 ? 1 : 0,
-          zJ = EJ >= 3 ? 1 : 0,
-          QJ = HJ >= 3 ? 1 : 0,
-          VJ = AJ >= 2 ? 1 : 0,
-          GJ = bJ >= 2 ? 1 : 0,
-          kJ = EJ >= 2 ? 1 : 0,
-          dJ = HJ >= 2 ? 1 : 0,
-          MJ = AJ >= 1 ? 1 : 0,
-          YJ = bJ >= 1 ? 1 : 0,
-          uJ = EJ >= 1 ? 1 : 0,
-          OJ = HJ >= 1 ? 1 : 0,
-          KJ = jJ - aJ + xJ,
-          lJ = IJ - vJ + xJ,
-          NJ = wJ - zJ + xJ,
-          yJ = LJ - QJ + xJ,
-          DJ = jJ - VJ + 2 * xJ,
-          BJ = IJ - GJ + 2 * xJ,
-          rJ = wJ - kJ + 2 * xJ,
-          mJ = LJ - dJ + 2 * xJ,
-          fJ = jJ - MJ + 3 * xJ,
-          XJ = IJ - YJ + 3 * xJ,
-          UJ = wJ - uJ + 3 * xJ,
-          TJ = LJ - OJ + 3 * xJ,
-          oJ = jJ - 1 + 4 * xJ,
-          JZ = IJ - 1 + 4 * xJ,
-          ZZ = wJ - 1 + 4 * xJ,
-          cZ = LJ - 1 + 4 * xJ,
-          eZ = 255 & CJ,
-          sZ = 255 & tJ,
-          nZ = 255 & gJ,
-          WZ = 255 & pJ;
-        let PZ = .6 - jJ * jJ - IJ * IJ - wJ * wJ - LJ * LJ;
-        if (PZ < 0) nJ = 0;
+      noise4D(XX, RX, CX, fX) {
+        const aX = this.perm;
+        let nX, AX, LX, dX, hX;
+        const PX = (XX + RX + CX + fX) * oX,
+          GX = Math.floor(XX + PX),
+          NX = Math.floor(RX + PX),
+          eX = Math.floor(CX + PX),
+          bX = Math.floor(fX + PX),
+          QX = (GX + NX + eX + bX) * iX,
+          TX = XX - (GX - QX),
+          uX = RX - (NX - QX),
+          jX = CX - (eX - QX),
+          SX = fX - (bX - QX);
+        let zX = 0,
+          WX = 0,
+          ZX = 0,
+          JX = 0;
+        TX > uX ? zX++ : WX++, TX > jX ? zX++ : ZX++, TX > SX ? zX++ : JX++, uX > jX ? WX++ : ZX++, uX > SX ? WX++ : JX++, jX > SX ? ZX++ : JX++;
+        const pX = zX >= 3 ? 1 : 0,
+          BX = WX >= 3 ? 1 : 0,
+          VX = ZX >= 3 ? 1 : 0,
+          MX = JX >= 3 ? 1 : 0,
+          UX = zX >= 2 ? 1 : 0,
+          FX = WX >= 2 ? 1 : 0,
+          xX = ZX >= 2 ? 1 : 0,
+          yX = JX >= 2 ? 1 : 0,
+          kX = zX >= 1 ? 1 : 0,
+          mX = WX >= 1 ? 1 : 0,
+          vX = ZX >= 1 ? 1 : 0,
+          KX = JX >= 1 ? 1 : 0,
+          qX = TX - pX + iX,
+          lX = uX - BX + iX,
+          YX = jX - VX + iX,
+          DX = SX - MX + iX,
+          IX = TX - UX + 2 * iX,
+          wX = uX - FX + 2 * iX,
+          HX = jX - xX + 2 * iX,
+          sX = SX - yX + 2 * iX,
+          OX = TX - kX + 3 * iX,
+          gX = uX - mX + 3 * iX,
+          EX = jX - vX + 3 * iX,
+          tX = SX - KX + 3 * iX,
+          rX = TX - 1 + 4 * iX,
+          XR = uX - 1 + 4 * iX,
+          RR = jX - 1 + 4 * iX,
+          CR = SX - 1 + 4 * iX,
+          fR = 255 & GX,
+          aR = 255 & NX,
+          nR = 255 & eX,
+          AR = 255 & bX;
+        let oR = .6 - TX * TX - uX * uX - jX * jX - SX * SX;
+        if (oR < 0) nX = 0;
         else {
-          const JJ = sJ[eZ + sJ[sZ + sJ[nZ + sJ[WZ]]]] % 32 * 4;
-          PZ *= PZ, nJ = PZ * PZ * (iJ[JJ] * jJ + iJ[JJ + 1] * IJ + iJ[JJ + 2] * wJ + iJ[JJ + 3] * LJ)
+          const XX = aX[fR + aX[aR + aX[nR + aX[AR]]]] % 32 * 4;
+          oR *= oR, nX = oR * oR * (cX[XX] * TX + cX[XX + 1] * uX + cX[XX + 2] * jX + cX[XX + 3] * SX)
         }
-        let xZ = .6 - KJ * KJ - lJ * lJ - NJ * NJ - yJ * yJ;
-        if (xZ < 0) WJ = 0;
+        let iR = .6 - qX * qX - lX * lX - YX * YX - DX * DX;
+        if (iR < 0) AX = 0;
         else {
-          const JJ = sJ[eZ + aJ + sJ[sZ + vJ + sJ[nZ + zJ + sJ[WZ + QJ]]]] % 32 * 4;
-          xZ *= xZ, WJ = xZ * xZ * (iJ[JJ] * KJ + iJ[JJ + 1] * lJ + iJ[JJ + 2] * NJ + iJ[JJ + 3] * yJ)
+          const XX = aX[fR + pX + aX[aR + BX + aX[nR + VX + aX[AR + MX]]]] % 32 * 4;
+          iR *= iR, AX = iR * iR * (cX[XX] * qX + cX[XX + 1] * lX + cX[XX + 2] * YX + cX[XX + 3] * DX)
         }
-        let FZ = .6 - DJ * DJ - BJ * BJ - rJ * rJ - mJ * mJ;
-        if (FZ < 0) FJ = 0;
+        let LR = .6 - IX * IX - wX * wX - HX * HX - sX * sX;
+        if (LR < 0) LX = 0;
         else {
-          const JJ = sJ[eZ + VJ + sJ[sZ + GJ + sJ[nZ + kJ + sJ[WZ + dJ]]]] % 32 * 4;
-          FZ *= FZ, FJ = FZ * FZ * (iJ[JJ] * DJ + iJ[JJ + 1] * BJ + iJ[JJ + 2] * rJ + iJ[JJ + 3] * mJ)
+          const XX = aX[fR + UX + aX[aR + FX + aX[nR + xX + aX[AR + yX]]]] % 32 * 4;
+          LR *= LR, LX = LR * LR * (cX[XX] * IX + cX[XX + 1] * wX + cX[XX + 2] * HX + cX[XX + 3] * sX)
         }
-        let iZ = .6 - fJ * fJ - XJ * XJ - UJ * UJ - TJ * TJ;
-        if (iZ < 0) hJ = 0;
+        let cR = .6 - OX * OX - gX * gX - EX * EX - tX * tX;
+        if (cR < 0) dX = 0;
         else {
-          const JJ = sJ[eZ + MJ + sJ[sZ + YJ + sJ[nZ + uJ + sJ[WZ + OJ]]]] % 32 * 4;
-          iZ *= iZ, hJ = iZ * iZ * (iJ[JJ] * fJ + iJ[JJ + 1] * XJ + iJ[JJ + 2] * UJ + iJ[JJ + 3] * TJ)
+          const XX = aX[fR + kX + aX[aR + mX + aX[nR + vX + aX[AR + KX]]]] % 32 * 4;
+          cR *= cR, dX = cR * cR * (cX[XX] * OX + cX[XX + 1] * gX + cX[XX + 2] * EX + cX[XX + 3] * tX)
         }
-        let hZ = .6 - oJ * oJ - JZ * JZ - ZZ * ZZ - cZ * cZ;
-        if (hZ < 0) SJ = 0;
+        let dR = .6 - rX * rX - XR * XR - RR * RR - CR * CR;
+        if (dR < 0) hX = 0;
         else {
-          const JJ = sJ[eZ + 1 + sJ[sZ + 1 + sJ[nZ + 1 + sJ[WZ + 1]]]] % 32 * 4;
-          hZ *= hZ, SJ = hZ * hZ * (iJ[JJ] * oJ + iJ[JJ + 1] * JZ + iJ[JJ + 2] * ZZ + iJ[JJ + 3] * cZ)
+          const XX = aX[fR + 1 + aX[aR + 1 + aX[nR + 1 + aX[AR + 1]]]] % 32 * 4;
+          dR *= dR, hX = dR * dR * (cX[XX] * rX + cX[XX + 1] * XR + cX[XX + 2] * RR + cX[XX + 3] * CR)
         }
-        return 27 * (nJ + WJ + FJ + hJ + SJ)
+        return 27 * (nX + AX + LX + dX + hX)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

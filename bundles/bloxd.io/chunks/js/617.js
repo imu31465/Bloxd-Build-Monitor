@@ -1,26 +1,26 @@
 export const id = 617;
 export const ids = [617];
 export const modules = {
-  53977: (JJ, ZJ, cJ) => {
-    function eJ() {
-      return eJ = Object.assign ? Object.assign.bind() : function(JJ) {
-        for (var ZJ = 1; ZJ < arguments.length; ZJ++) {
-          var cJ = arguments[ZJ];
-          for (var eJ in cJ)({}).hasOwnProperty.call(cJ, eJ) && (JJ[eJ] = cJ[eJ])
+  53804: (XX, RX, CX) => {
+    function fX() {
+      return fX = Object.assign ? Object.assign.bind() : function(XX) {
+        for (var RX = 1; RX < arguments.length; RX++) {
+          var CX = arguments[RX];
+          for (var fX in CX)({}).hasOwnProperty.call(CX, fX) && (XX[fX] = CX[fX])
         }
-        return JJ
-      }, eJ.apply(null, arguments)
+        return XX
+      }, fX.apply(null, arguments)
     }
-    cJ.d(ZJ, {
-      d: () => SJ,
-      g: () => PJ
+    CX.d(RX, {
+      e: () => hX,
+      i: () => oX
     });
-    var sJ = !1;
+    var aX = !1;
     try {
-      sJ = "undefined" !== typeof localStorage
-    } catch (CJ) {}
-    var nJ = "undefined" !== typeof process,
-      WJ = sJ && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || nJ && {
+      aX = "undefined" !== typeof localStorage
+    } catch (GX) {}
+    var nX = "undefined" !== typeof process,
+      AX = aX && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || nX && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(JJ) {
+      }.DEBUG ? console.log : function(XX) {
         return ""
       };
 
-    function PJ(JJ, ZJ, cJ, sJ, nJ) {
-      void 0 === sJ && (sJ = {});
-      var WJ = eJ({}, iJ(cJ), sJ),
-        PJ = function(JJ, ZJ, cJ, sJ, nJ) {
-          var WJ = [].concat(ZJ),
-            PJ = RJ(JJ, cJ, sJ),
-            xJ = PJ.compilerHost,
-            FJ = PJ.updateFile,
-            iJ = PJ.deleteFile,
-            hJ = new Map,
-            SJ = 0,
-            CJ = eJ({}, xJ, {
+    function oX(XX, RX, CX, aX, nX) {
+      void 0 === aX && (aX = {});
+      var AX = fX({}, cX(CX), aX),
+        oX = function(XX, RX, CX, aX, nX) {
+          var AX = [].concat(RX),
+            oX = PX(XX, CX, aX),
+            iX = oX.compilerHost,
+            LX = oX.updateFile,
+            cX = oX.deleteFile,
+            dX = new Map,
+            hX = 0,
+            GX = fX({}, iX, {
               getProjectVersion: function() {
-                return SJ.toString()
+                return hX.toString()
               },
               getCompilationSettings: function() {
-                return cJ
+                return CX
               },
               getCustomTransformers: function() {
-                return nJ
+                return nX
               },
               getScriptFileNames: function() {
-                return WJ.slice()
+                return AX.slice()
               },
-              getScriptSnapshot: function(ZJ) {
-                var cJ = JJ.readFile(ZJ);
-                if (cJ && "string" === typeof cJ) return sJ.ScriptSnapshot.fromString(cJ)
+              getScriptSnapshot: function(RX) {
+                var CX = XX.readFile(RX);
+                if (CX && "string" === typeof CX) return aX.ScriptSnapshot.fromString(CX)
               },
-              getScriptVersion: function(JJ) {
-                return hJ.get(JJ) || "0"
+              getScriptVersion: function(XX) {
+                return dX.get(XX) || "0"
               },
-              writeFile: JJ.writeFile
+              writeFile: XX.writeFile
             }),
-            tJ = {
-              languageServiceHost: CJ,
-              updateFile: function(JJ) {
-                SJ++, hJ.set(JJ.fileName, SJ.toString()), WJ.includes(JJ.fileName) || WJ.push(JJ.fileName), FJ(JJ)
+            NX = {
+              languageServiceHost: GX,
+              updateFile: function(XX) {
+                hX++, dX.set(XX.fileName, hX.toString()), AX.includes(XX.fileName) || AX.push(XX.fileName), LX(XX)
               },
-              deleteFile: function(JJ) {
-                SJ++, hJ.set(JJ.fileName, SJ.toString());
-                var ZJ = WJ.indexOf(JJ.fileName); - 1 !== ZJ && WJ.splice(ZJ, 1), iJ(JJ)
+              deleteFile: function(XX) {
+                hX++, dX.set(XX.fileName, hX.toString());
+                var RX = AX.indexOf(XX.fileName); - 1 !== RX && AX.splice(RX, 1), cX(XX)
               }
             };
-          return tJ
-        }(JJ, ZJ, WJ, cJ, nJ),
-        xJ = PJ.languageServiceHost,
-        FJ = PJ.updateFile,
-        hJ = PJ.deleteFile,
-        SJ = cJ.createLanguageService(xJ),
-        CJ = SJ.getCompilerOptionsDiagnostics();
-      if (CJ.length) {
-        var tJ = RJ(JJ, sJ, cJ);
-        throw new Error(cJ.formatDiagnostics(CJ, tJ.compilerHost))
+          return NX
+        }(XX, RX, AX, CX, nX),
+        iX = oX.languageServiceHost,
+        LX = oX.updateFile,
+        dX = oX.deleteFile,
+        hX = CX.createLanguageService(iX),
+        GX = hX.getCompilerOptionsDiagnostics();
+      if (GX.length) {
+        var NX = PX(XX, aX, CX);
+        throw new Error(CX.formatDiagnostics(GX, NX.compilerHost))
       }
       return {
         name: "vfs",
-        sys: JJ,
-        languageService: SJ,
-        getSourceFile: function(JJ) {
-          var ZJ;
-          return null == (ZJ = SJ.getProgram()) ? void 0 : ZJ.getSourceFile(JJ)
+        sys: XX,
+        languageService: hX,
+        getSourceFile: function(XX) {
+          var RX;
+          return null == (RX = hX.getProgram()) ? void 0 : RX.getSourceFile(XX)
         },
-        createFile: function(JJ, ZJ) {
-          FJ(cJ.createSourceFile(JJ, ZJ, WJ.target, !1))
+        createFile: function(XX, RX) {
+          LX(CX.createSourceFile(XX, RX, AX.target, !1))
         },
-        updateFile: function(JJ, ZJ, eJ) {
-          var sJ = SJ.getProgram().getSourceFile(JJ);
-          if (!sJ) throw new Error("Did not find a source file for " + JJ);
-          var nJ = sJ.text,
-            WJ = null != eJ ? eJ : cJ.createTextSpan(0, nJ.length),
-            PJ = nJ.slice(0, WJ.start) + ZJ + nJ.slice(WJ.start + WJ.length),
-            xJ = cJ.updateSourceFile(sJ, PJ, {
-              span: WJ,
-              newLength: ZJ.length
+        updateFile: function(XX, RX, fX) {
+          var aX = hX.getProgram().getSourceFile(XX);
+          if (!aX) throw new Error("Did not find a source file for " + XX);
+          var nX = aX.text,
+            AX = null != fX ? fX : CX.createTextSpan(0, nX.length),
+            oX = nX.slice(0, AX.start) + RX + nX.slice(AX.start + AX.length),
+            iX = CX.updateSourceFile(aX, oX, {
+              span: AX,
+              newLength: RX.length
             });
-          FJ(xJ)
+          LX(iX)
         },
-        deleteFile: function(JJ) {
-          var ZJ = SJ.getProgram().getSourceFile(JJ);
-          ZJ && hJ(ZJ)
+        deleteFile: function(XX) {
+          var RX = hX.getProgram().getSourceFile(XX);
+          RX && dX(RX)
         }
       }
     }
 
-    function xJ(JJ) {
-      throw new Error("Method '" + JJ + "' is not implemented.")
+    function iX(XX) {
+      throw new Error("Method '" + XX + "' is not implemented.")
     }
 
-    function FJ(JJ, ZJ) {
+    function LX(XX, RX) {
       return function() {
-        for (var cJ = arguments.length, eJ = new Array(cJ), sJ = 0; sJ < cJ; sJ++) eJ[sJ] = arguments[sJ];
-        var nJ = ZJ.apply(void 0, eJ),
-          PJ = "string" === typeof nJ ? nJ.slice(0, 80) + "..." : nJ;
-        return WJ.apply(void 0, ["> " + JJ].concat(eJ)), WJ("< " + PJ), nJ
+        for (var CX = arguments.length, fX = new Array(CX), aX = 0; aX < CX; aX++) fX[aX] = arguments[aX];
+        var nX = RX.apply(void 0, fX),
+          oX = "string" === typeof nX ? nX.slice(0, 80) + "..." : nX;
+        return AX.apply(void 0, ["> " + XX].concat(fX)), AX("< " + oX), nX
       }
     }
-    var iJ = function(JJ) {
-        return eJ({}, JJ.getDefaultCompilerOptions(), {
-          jsx: JJ.JsxEmit.React,
+    var cX = function(XX) {
+        return fX({}, XX.getDefaultCompilerOptions(), {
+          jsx: XX.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: JJ.ModuleKind.ESNext,
+          module: XX.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, JJ.versionMajorMinor && Number(JJ.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, XX.versionMajorMinor && Number(XX.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: JJ.ModuleResolutionKind.NodeJs
+          moduleResolution: XX.ModuleResolutionKind.NodeJs
         })
       },
-      hJ = function(JJ) {
-        return JJ.replace("/", "/lib.").toLowerCase()
+      dX = function(XX) {
+        return XX.replace("/", "/lib.").toLowerCase()
       };
 
-    function SJ(JJ) {
+    function hX(XX) {
       return {
         args: [],
         createDirectory: function() {
-          return xJ("createDirectory")
+          return iX("createDirectory")
         },
-        directoryExists: FJ("directoryExists", (function(ZJ) {
-          return Array.from(JJ.keys()).some((function(JJ) {
-            return JJ.startsWith(ZJ)
+        directoryExists: LX("directoryExists", (function(RX) {
+          return Array.from(XX.keys()).some((function(XX) {
+            return XX.startsWith(RX)
           }))
         })),
         exit: function() {
-          return xJ("exit")
+          return iX("exit")
         },
-        fileExists: FJ("fileExists", (function(ZJ) {
-          return JJ.has(ZJ) || JJ.has(hJ(ZJ))
+        fileExists: LX("fileExists", (function(RX) {
+          return XX.has(RX) || XX.has(dX(RX))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return xJ("getExecutingFilePath")
+          return iX("getExecutingFilePath")
         },
-        readDirectory: FJ("readDirectory", (function(ZJ) {
-          return "/" === ZJ ? Array.from(JJ.keys()) : []
+        readDirectory: LX("readDirectory", (function(RX) {
+          return "/" === RX ? Array.from(XX.keys()) : []
         })),
-        readFile: FJ("readFile", (function(ZJ) {
-          var cJ;
-          return null != (cJ = JJ.get(ZJ)) ? cJ : JJ.get(hJ(ZJ))
+        readFile: LX("readFile", (function(RX) {
+          var CX;
+          return null != (CX = XX.get(RX)) ? CX : XX.get(dX(RX))
         })),
-        resolvePath: function(JJ) {
-          return JJ
+        resolvePath: function(XX) {
+          return XX
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return xJ("write")
+          return iX("write")
         },
-        writeFile: function(ZJ, cJ) {
-          JJ.set(ZJ, cJ)
+        writeFile: function(RX, CX) {
+          XX.set(RX, CX)
         },
-        deleteFile: function(ZJ) {
-          JJ.delete(ZJ)
+        deleteFile: function(RX) {
+          XX.delete(RX)
         }
       }
     }
 
-    function RJ(JJ, ZJ, cJ) {
-      var sJ = new Map;
+    function PX(XX, RX, CX) {
+      var aX = new Map;
       return {
-        compilerHost: eJ({}, JJ, {
-          getCanonicalFileName: function(JJ) {
-            return JJ
+        compilerHost: fX({}, XX, {
+          getCanonicalFileName: function(XX) {
+            return XX
           },
           getDefaultLibFileName: function() {
-            return "/" + cJ.getDefaultLibFileName(ZJ)
+            return "/" + CX.getDefaultLibFileName(RX)
           },
           getNewLine: function() {
-            return JJ.newLine
+            return XX.newLine
           },
-          getSourceFile: function(eJ, nJ) {
-            var WJ, PJ;
-            return sJ.get(eJ) || (PJ = cJ.createSourceFile(eJ, JJ.readFile(eJ), null != (WJ = null != nJ ? nJ : ZJ.target) ? WJ : iJ(cJ).target, !1), sJ.set(PJ.fileName, PJ), PJ)
+          getSourceFile: function(fX, nX) {
+            var AX, oX;
+            return aX.get(fX) || (oX = CX.createSourceFile(fX, XX.readFile(fX), null != (AX = null != nX ? nX : RX.target) ? AX : cX(CX).target, !1), aX.set(oX.fileName, oX), oX)
           },
           useCaseSensitiveFileNames: function() {
-            return JJ.useCaseSensitiveFileNames
+            return XX.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(ZJ) {
-          var cJ = sJ.has(ZJ.fileName);
-          return JJ.writeFile(ZJ.fileName, ZJ.text), sJ.set(ZJ.fileName, ZJ), cJ
+        updateFile: function(RX) {
+          var CX = aX.has(RX.fileName);
+          return XX.writeFile(RX.fileName, RX.text), aX.set(RX.fileName, RX), CX
         },
-        deleteFile: function(ZJ) {
-          var cJ = sJ.has(ZJ.fileName);
-          return sJ.delete(ZJ.fileName), JJ.deleteFile(ZJ.fileName), cJ
+        deleteFile: function(RX) {
+          var CX = aX.has(RX.fileName);
+          return aX.delete(RX.fileName), XX.deleteFile(RX.fileName), CX
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

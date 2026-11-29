@@ -1,343 +1,343 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  41375: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ,
-      h: () => sJ
+  41400: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX,
+      f: () => aX
     });
-    const eJ = "The world isn't loaded, so no blocks can be seen.",
-      sJ = "The world isn't loaded, so nothing in it can be seen."
+    const fX = "The world isn't loaded, so no blocks can be seen.",
+      aX = "The world isn't loaded, so nothing in it can be seen."
   },
-  40690: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return !(!JJ.lobbyLeaderboardInfo && !JJ.lobbyManage)
+  40719: (XX, RX, CX) => {
+    function fX(XX) {
+      return !(!XX.lobbyLeaderboardInfo && !XX.lobbyManage)
     }
-    cJ.d(ZJ, {
-      c: () => eJ
+    CX.d(RX, {
+      b: () => fX
     })
   },
-  38285: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => sJ,
-      g: () => eJ
+  38262: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      e: () => fX
     });
-    const eJ = 3,
-      sJ = {
+    const fX = 3,
+      aX = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  38290: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      h: () => sJ
+  38264: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      f: () => aX
     });
-    let eJ = () => null;
+    let fX = () => null;
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ(JJ, ZJ) {
-      return eJ(JJ, ZJ)
+    function nX(XX, RX) {
+      return fX(XX, RX)
     }
   },
-  42585: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => tJ,
-      e: () => jJ,
-      f: () => qJ,
-      i: () => gJ
+  42581: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => NX,
+      h: () => TX,
+      k: () => QX,
+      l: () => eX
     });
-    var eJ = cJ(18),
-      sJ = cJ(42593),
-      nJ = cJ(42576),
-      WJ = cJ(42596),
-      PJ = cJ(42579),
-      xJ = cJ(42598),
-      FJ = cJ(42617);
+    var fX = CX(27),
+      aX = CX(42590),
+      nX = CX(42566),
+      AX = CX(42596),
+      oX = CX(42575),
+      iX = CX(42601),
+      LX = CX(42611);
 
-    function iJ(JJ) {
-      var ZJ, cJ;
-      const eJ = (0, nJ.f)();
-      return eJ ? null === (ZJ = (0, sJ.b)(eJ.api, JJ[0], JJ[1], JJ[2])) || void 0 === ZJ || null === (cJ = ZJ.persisted) || void 0 === cJ ? void 0 : cJ.shared : void 0
+    function cX(XX) {
+      var RX, CX;
+      const fX = (0, nX.h)();
+      return fX ? null === (RX = (0, aX.b)(fX.api, XX[0], XX[1], XX[2])) || void 0 === RX || null === (CX = RX.persisted) || void 0 === CX ? void 0 : CX.shared : void 0
     }
 
-    function hJ(JJ) {
-      return `${JJ[0]},${JJ[1]},${JJ[2]}`
+    function dX(XX) {
+      return `${XX[0]},${XX[1]},${XX[2]}`
     }
-    const SJ = new Map;
-    let RJ = null,
-      CJ = 0;
+    const hX = new Map;
+    let PX = null,
+      GX = 0;
 
-    function tJ() {
-      return CJ
+    function NX() {
+      return GX
     }
 
-    function gJ(JJ) {
-      const ZJ = null !== RJ && RJ.key === hJ(JJ.pos) ? RJ.type : null;
-      if (null === ZJ) return JJ;
-      let cJ = null;
-      if ("Iron" === ZJ) {
+    function eX(XX) {
+      const RX = null !== PX && PX.key === dX(XX.pos) ? PX.type : null;
+      if (null === RX) return XX;
+      let CX = null;
+      if ("Iron" === RX) {
         const {
-          cachedPasskey: ZJ,
-          ...eJ
-        } = pJ(JJ.pos);
-        cJ = {
-          Cx: null !== ZJ && void 0 !== ZJ ? ZJ : [0, 0, 0, 0],
-          ...eJ
+          cachedPasskey: RX,
+          ...fX
+        } = bX(XX.pos);
+        CX = {
+          Ni: null !== RX && void 0 !== RX ? RX : [0, 0, 0, 0],
+          ...fX
         }
       }
       return {
-        ...JJ,
-        type: ZJ,
-        ironChest: cJ
+        ...XX,
+        type: RX,
+        ironChest: CX
       }
     }
 
-    function pJ(JJ) {
-      const ZJ = iJ(JJ),
-        cJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.ownerDbId,
-        eJ = function(JJ) {
-          var ZJ;
-          let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iJ(JJ);
-          const eJ = hJ(JJ),
-            sJ = SJ.get(eJ);
-          return sJ ? sJ.lastOpened < (null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.passkeyLastUpdated) && void 0 !== ZJ ? ZJ : 0) ? (SJ.delete(eJ), null) : [...sJ.Cx] : null
-        }(JJ, ZJ);
-      return void 0 === cJ ? {
-        cachedPasskey: eJ
+    function bX(XX) {
+      const RX = cX(XX),
+        CX = null === RX || void 0 === RX ? void 0 : RX.ownerDbId,
+        fX = function(XX) {
+          var RX;
+          let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cX(XX);
+          const fX = dX(XX),
+            aX = hX.get(fX);
+          return aX ? aX.lastOpened < (null !== (RX = null === CX || void 0 === CX ? void 0 : CX.passkeyLastUpdated) && void 0 !== RX ? RX : 0) ? (hX.delete(fX), null) : [...aX.Ni] : null
+        }(XX, RX);
+      return void 0 === CX ? {
+        cachedPasskey: fX
       } : {
-        ownerDbId: cJ,
-        cachedPasskey: eJ
+        ownerDbId: CX,
+        cachedPasskey: fX
       }
-    }(0, FJ.l)(WJ.e, (JJ => {
-      const ZJ = (0, xJ.g)(WJ.e, JJ);
-      if (!(0, xJ.c)(ZJ) || ZJ.Jn) return;
-      if (CJ++, !ZJ.rs || null === ZJ.Ts) return void(RJ = null);
-      const cJ = hJ(ZJ.Ts);
-      RJ = {
-        key: cJ,
-        type: ZJ.Us
-      }, null !== ZJ.os && SJ.set(cJ, {
-        Cx: [...ZJ.os],
+    }(0, LX.n)(AX.e, (XX => {
+      const RX = (0, iX.f)(AX.e, XX);
+      if (!(0, iX.b)(RX) || RX.Ia) return;
+      if (GX++, !RX.Ka || null === RX.Ya) return void(PX = null);
+      const CX = dX(RX.Ya);
+      PX = {
+        key: CX,
+        type: RX.la
+      }, null !== RX.Da && hX.set(CX, {
+        Ni: [...RX.Da],
         lastOpened: Date.now()
       })
-    })), (0, FJ.f)((() => {
-      SJ.clear(), RJ = null, CJ++
-    })), (0, FJ.j)((() => {
-      null !== RJ && (RJ = null, CJ++, eJ.j.ph("chestToggleFromServer", !1, !0))
+    })), (0, LX.h)((() => {
+      hX.clear(), PX = null, GX++
+    })), (0, LX.l)((() => {
+      null !== PX && (PX = null, GX++, fX.j.ed("chestToggleFromServer", !1, !0))
     }));
-    const qJ = {
+    const QX = {
         boardEditRequested: {
-          watch: JJ => (0, eJ.k)("EditBoard", (ZJ => {
+          watch: XX => (0, fX.m)("EditBoard", (RX => {
             let {
-              pos: cJ
-            } = ZJ;
-            if (null === cJ) return void JJ(null);
-            const eJ = (0, nJ.f)(),
-              sJ = (0, nJ.t)();
-            eJ && sJ && JJ(sJ.readBoardToEdit(eJ.api, eJ.chunks, cJ))
+              pos: CX
+            } = RX;
+            if (null === CX) return void XX(null);
+            const fX = (0, nX.h)(),
+              aX = (0, nX.t)();
+            fX && aX && XX(aX.readBoardToEdit(fX.api, fX.chunks, CX))
           }))
         },
         ironChestOpenRequested: {
-          watch: JJ => (0, eJ.k)("OpenIronChest", (ZJ => {
+          watch: XX => (0, fX.m)("OpenIronChest", (RX => {
             let {
-              pos: cJ
-            } = ZJ;
-            JJ(function(JJ) {
+              pos: CX
+            } = RX;
+            XX(function(XX) {
               return {
-                pos: JJ,
-                ...pJ(JJ)
+                pos: XX,
+                ...bX(XX)
               }
-            }(cJ))
+            }(CX))
           }))
         }
       },
-      jJ = {
-        writeOnBoard(JJ) {
-          var ZJ;
+      TX = {
+        writeOnBoard(XX) {
+          var RX;
           let {
-            pos: cJ,
-            text: eJ,
-            wx: sJ,
-            textSize: WJ
-          } = JJ;
-          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateBoard, (0, PJ.S)({
-            jx: cJ,
-            Ix: eJ,
-            wx: sJ,
-            Lx: WJ
+            pos: CX,
+            text: fX,
+            ui: aX,
+            textSize: AX
+          } = XX;
+          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateBoard, (0, oX.W)({
+            Qi: CX,
+            Ti: fX,
+            ui: aX,
+            ji: AX
           }))
         },
-        writeBook(JJ) {
-          var ZJ;
+        writeBook(XX) {
+          var RX;
           let {
-            pages: cJ,
-            title: eJ,
-            published: sJ
-          } = JJ;
-          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateBook, (0, PJ.U)({
-            di: cJ,
-            Mi: eJ,
-            Yi: sJ
+            pages: CX,
+            title: fX,
+            published: aX
+          } = XX;
+          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateBook, (0, oX._)({
+            xc: CX,
+            yc: fX,
+            kc: aX
           }))
         },
-        writeNameTag(JJ) {
-          var ZJ;
-          null === (ZJ = (0, nJ.f)()) || void 0 === ZJ || ZJ.send(PJ.b.UpdateNameTag, JJ)
+        writeNameTag(XX) {
+          var RX;
+          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateNameTag, XX)
         },
-        setCustomLobbyBlock(JJ) {
+        setCustomLobbyBlock(XX) {
           let {
-            pos: ZJ,
-            blockName: cJ
-          } = JJ;
-          const eJ = (0, nJ.t)(),
-            sJ = (0, nJ.f)();
-          eJ && sJ && sJ.send(PJ.b.SetCustomLobbyBlock, (0, PJ.J)({
-            IP: eJ.blockIdOf(cJ),
-            jP: ZJ
+            pos: RX,
+            blockName: CX
+          } = XX;
+          const fX = (0, nX.t)(),
+            aX = (0, nX.h)();
+          fX && aX && aX.send(oX.e.SetCustomLobbyBlock, (0, oX.I)({
+            eo: fX.blockIdOf(CX),
+            Go: RX
           }))
         }
       }
   },
-  42629: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => xJ,
-      h: () => WJ,
-      i: () => PJ
+  42630: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => iX,
+      e: () => AX,
+      h: () => oX
     });
-    var eJ = cJ(42561),
-      sJ = cJ(5671),
-      nJ = cJ(42576);
+    var fX = CX(42555),
+      aX = CX(5525),
+      nX = CX(42566);
 
-    function WJ() {
-      var JJ;
-      const ZJ = null === (JJ = (0, nJ.f)()) || void 0 === JJ ? void 0 : JJ.api.localId;
-      return void 0 === ZJ || ZJ === eJ.wd ? null : String(ZJ)
+    function AX() {
+      var XX;
+      const RX = null === (XX = (0, nX.h)()) || void 0 === XX ? void 0 : XX.api.localId;
+      return void 0 === RX || RX === fX._c ? null : String(RX)
     }
 
-    function PJ(JJ) {
-      const ZJ = (0, nJ.f)();
-      if (null !== ZJ) return JJ(ZJ);
-      let cJ = null;
-      const eJ = (0, sJ.u)((() => {
-        const ZJ = (0, nJ.f)();
-        null !== ZJ && null === cJ && (eJ(), cJ = JJ(ZJ))
+    function oX(XX) {
+      const RX = (0, nX.h)();
+      if (null !== RX) return XX(RX);
+      let CX = null;
+      const fX = (0, aX.s)((() => {
+        const RX = (0, nX.h)();
+        null !== RX && null === CX && (fX(), CX = XX(RX))
       }));
       return () => {
-        var JJ;
-        eJ(), null === (JJ = cJ) || void 0 === JJ || JJ()
+        var XX;
+        fX(), null === (XX = CX) || void 0 === XX || XX()
       }
     }
 
-    function xJ(JJ, ZJ, cJ) {
+    function iX(XX, RX, CX) {
       return {
         current: () => {
-          const cJ = (0, nJ.f)();
-          return null === cJ ? ZJ : JJ(cJ)()
+          const CX = (0, nX.h)();
+          return null === CX ? RX : XX(CX)()
         },
-        watch: ZJ => PJ((eJ => {
-          const sJ = JJ(eJ);
-          let nJ = sJ();
-          return ZJ(nJ), cJ((() => {
-            const JJ = sJ();
-            JJ !== nJ && (nJ = JJ, ZJ(JJ))
+        watch: RX => oX((fX => {
+          const aX = XX(fX);
+          let nX = aX();
+          return RX(nX), CX((() => {
+            const XX = aX();
+            XX !== nX && (nX = XX, RX(XX))
           }))
         }))
       }
     }
   },
-  42626: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => FJ
+  42624: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => LX
     });
-    var eJ = cJ(42576),
-      sJ = cJ(42629),
-      nJ = cJ(42634);
+    var fX = CX(42566),
+      aX = CX(42630),
+      nX = CX(42637);
 
-    function WJ() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = (0, eJ.f)()) || void 0 === ZJ ? void 0 : ZJ.itemBridgeSources) && void 0 !== JJ ? JJ : nJ.c
+    function AX() {
+      var XX, RX;
+      return null !== (XX = null === (RX = (0, fX.h)()) || void 0 === RX ? void 0 : RX.itemBridgeSources) && void 0 !== XX ? XX : nX.e
     }
 
-    function PJ(JJ) {
+    function oX(XX) {
       return {
-        current: () => WJ().states[JJ].current(),
-        watch: ZJ => (0, sJ.i)((cJ => {
-          const eJ = cJ.itemBridgeSources.states[JJ];
-          return ZJ(eJ.current()), eJ.watch(ZJ)
+        current: () => AX().states[XX].current(),
+        watch: RX => (0, aX.h)((CX => {
+          const fX = CX.itemBridgeSources.states[XX];
+          return RX(fX.current()), fX.watch(RX)
         }))
       }
     }
 
-    function xJ(JJ) {
+    function iX(XX) {
       return {
-        watch: ZJ => (0, sJ.i)((cJ => cJ.itemBridgeSources.events[JJ].watch(ZJ)))
+        watch: RX => (0, aX.h)((CX => CX.itemBridgeSources.events[XX].watch(RX)))
       }
     }
-    const FJ = {
+    const LX = {
       states: {
-        inventory: PJ("inventory"),
-        hotbar: PJ("hotbar"),
-        crafting: PJ("crafting"),
-        heldItemAim: PJ("heldItemAim")
+        inventory: oX("inventory"),
+        hotbar: oX("hotbar"),
+        crafting: oX("crafting"),
+        heldItemAim: oX("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: xJ("hotbarSlotRequested"),
-        hotbarScrolled: xJ("hotbarScrolled"),
-        numberKeyPressed: xJ("numberKeyPressed"),
-        inventoryDropRequested: xJ("inventoryDropRequested"),
-        chestToggled: xJ("chestToggled"),
-        chestRefreshed: xJ("chestRefreshed"),
-        inventorySynced: xJ("inventorySynced"),
-        enchantingTableOpened: xJ("enchantingTableOpened")
+        hotbarSlotRequested: iX("hotbarSlotRequested"),
+        hotbarScrolled: iX("hotbarScrolled"),
+        numberKeyPressed: iX("numberKeyPressed"),
+        inventoryDropRequested: iX("inventoryDropRequested"),
+        chestToggled: iX("chestToggled"),
+        chestRefreshed: iX("chestRefreshed"),
+        inventorySynced: iX("inventorySynced"),
+        enchantingTableOpened: iX("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: JJ => WJ().commands.selectHotbarSlot(JJ),
-        removeInventoryItem: JJ => WJ().commands.removeInventoryItem(JJ),
-        swapInventorySlots: JJ => WJ().commands.swapInventorySlots(JJ),
-        moveInventoryItem: JJ => WJ().commands.moveInventoryItem(JJ),
-        quickMoveInventoryItem: JJ => WJ().commands.quickMoveInventoryItem(JJ),
-        closeChest: JJ => WJ().commands.closeChest(JJ),
-        focusCrafting: JJ => WJ().commands.focusCrafting(JJ),
-        craftRecipe: JJ => WJ().commands.craftRecipe(JJ),
-        salvageItem: JJ => WJ().commands.salvageItem(JJ),
-        enchantItem: JJ => WJ().commands.enchantItem(JJ)
+        selectHotbarSlot: XX => AX().commands.selectHotbarSlot(XX),
+        removeInventoryItem: XX => AX().commands.removeInventoryItem(XX),
+        swapInventorySlots: XX => AX().commands.swapInventorySlots(XX),
+        moveInventoryItem: XX => AX().commands.moveInventoryItem(XX),
+        quickMoveInventoryItem: XX => AX().commands.quickMoveInventoryItem(XX),
+        closeChest: XX => AX().commands.closeChest(XX),
+        focusCrafting: XX => AX().commands.focusCrafting(XX),
+        craftRecipe: XX => AX().commands.craftRecipe(XX),
+        salvageItem: XX => AX().commands.salvageItem(XX),
+        enchantItem: XX => AX().commands.enchantItem(XX)
       },
       queries: {
-        enchantingOffer: JJ => WJ().queries.enchantingOffer(JJ)
+        enchantingOffer: XX => AX().queries.enchantingOffer(XX)
       }
     }
   },
-  42634: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => xJ
+  42637: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => iX
     });
-    var eJ = cJ(41375),
-      sJ = cJ(38285);
+    var fX = CX(41400),
+      aX = CX(38262);
 
-    function nJ(JJ) {
+    function nX(XX) {
       return {
-        current: () => JJ,
+        current: () => XX,
         watch: () => () => {}
       }
     }
 
-    function WJ() {}
-    const PJ = Object.freeze([0, 0, 0]),
-      xJ = {
+    function AX() {}
+    const oX = Object.freeze([0, 0, 0]),
+      iX = {
         states: {
-          health: nJ({
+          health: nX({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: nJ({
+          inventory: nX({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -345,58 +345,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: nJ({
+          hotbar: nX({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: nJ({
+          stationItems: nX({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: nJ({}),
-          creativeVisibility: nJ({
+          itemInfo: nX({}),
+          creativeVisibility: nX({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: nJ(null),
-          heldItemAim: nJ({
+          aura: nX(null),
+          heldItemAim: nX({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: nJ(!1),
-          gliderBoostFuel: nJ(0),
-          flight: nJ({
+          crouching: nX(!1),
+          gliderBoostFuel: nX(0),
+          flight: nX({
             canFly: !1,
             flying: !1
           }),
-          crafting: nJ({
+          crafting: nX({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: nJ({
+          players: nX({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: nJ({}),
-          fullInventory: nJ(!1),
-          crosshairTarget: nJ({
+          lobbyLeaderboardRows: nX({}),
+          fullInventory: nX(!1),
+          crosshairTarget: nX({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: nJ(!0),
-          freeCamera: nJ({
+          localPlayerAlive: nX(!0),
+          freeCamera: nX({
             allowed: !1,
             movesFly: !1
           }),
-          replay: nJ(null),
-          replayEdits: nJ(null),
-          replayRecorder: nJ(sJ.d),
-          replayVideoExporting: nJ(!1)
+          replay: nX(null),
+          replayEdits: nX(null),
+          replayRecorder: nX(aX.c),
+          replayVideoExporting: nX(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -461,87 +461,87 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: WJ,
+          selectHotbarSlot: AX,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: WJ,
-          setInventoryOpen: WJ,
-          changeIronChestPasskey: WJ,
-          dragReplayCamera: WJ,
-          applyTemporaryThirdPerson: WJ,
-          holdEmoteWheel: WJ,
-          recordFlyingMiddleText: WJ,
-          focusCrafting: WJ,
+          closeChest: AX,
+          setInventoryOpen: AX,
+          changeIronChestPasskey: AX,
+          dragReplayCamera: AX,
+          applyTemporaryThirdPerson: AX,
+          holdEmoteWheel: AX,
+          recordFlyingMiddleText: AX,
+          focusCrafting: AX,
           craftRecipe: () => ({
-            vP: 0,
-            gh: null,
+            Jo: 0,
+            Nd: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: WJ,
-          setShopOpen: WJ,
-          buyShopItem: WJ,
-          lobbyManage: WJ,
+          enchantItem: AX,
+          setShopOpen: AX,
+          buyShopItem: AX,
+          lobbyManage: AX,
           sendChatMessage: () => !1,
-          ignorePlayer: WJ,
-          reportPlayer: WJ,
-          reportWorldCodeChat: WJ,
-          requestDiscordReportKey: WJ,
-          reportLobbyOrGame: WJ,
-          playEmote: WJ,
-          updateMyCosmetic: WJ,
-          writeOnBoard: WJ,
-          writeBook: WJ,
-          writeNameTag: WJ,
-          setCustomLobbyBlock: WJ,
-          openIronChest: WJ,
-          sendCodeCollab: WJ,
-          clickCodeBlock: WJ,
-          bindCustomButtonKeys: WJ,
-          pressCustomButton: WJ,
-          moveReplayFreecam: WJ,
-          holdReplayFreecamVertical: WJ,
-          respawn: WJ,
-          wakeUp: WJ,
-          requestLeaderboard: WJ,
-          completeTask: WJ,
-          setServerCookie: WJ,
-          answerUiRequest: WJ,
-          chooseRewardedAd: WJ,
-          setCameraZoom: WJ,
-          setFreeCameraMovesFly: WJ,
-          setBlockHighlight: WJ,
-          setCrosshairInteractPrompt: WJ,
-          setLookSensitivity: WJ,
-          replayAction: WJ,
-          setReplayPlaying: WJ,
-          seekReplay: WJ,
-          setReplayCameraMode: WJ,
-          syncReplayCameraMode: WJ,
-          setReplayCameraKeyframe: WJ,
-          moveReplayCameraKeyframe: WJ,
-          deleteReplayCameraKeyframes: WJ,
-          setReplayPlaybackMark: WJ,
+          ignorePlayer: AX,
+          reportPlayer: AX,
+          reportWorldCodeChat: AX,
+          requestDiscordReportKey: AX,
+          reportLobbyOrGame: AX,
+          playEmote: AX,
+          updateMyCosmetic: AX,
+          writeOnBoard: AX,
+          writeBook: AX,
+          writeNameTag: AX,
+          setCustomLobbyBlock: AX,
+          openIronChest: AX,
+          sendCodeCollab: AX,
+          clickCodeBlock: AX,
+          bindCustomButtonKeys: AX,
+          pressCustomButton: AX,
+          moveReplayFreecam: AX,
+          holdReplayFreecamVertical: AX,
+          respawn: AX,
+          wakeUp: AX,
+          requestLeaderboard: AX,
+          completeTask: AX,
+          setServerCookie: AX,
+          answerUiRequest: AX,
+          chooseRewardedAd: AX,
+          setCameraZoom: AX,
+          setFreeCameraMovesFly: AX,
+          setBlockHighlight: AX,
+          setCrosshairInteractPrompt: AX,
+          setLookSensitivity: AX,
+          replayAction: AX,
+          setReplayPlaying: AX,
+          seekReplay: AX,
+          setReplayCameraMode: AX,
+          syncReplayCameraMode: AX,
+          setReplayCameraKeyframe: AX,
+          moveReplayCameraKeyframe: AX,
+          deleteReplayCameraKeyframes: AX,
+          setReplayPlaybackMark: AX,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: WJ,
-          exportReplayVideo: WJ,
-          toggleRecording: WJ,
-          saveClip: WJ,
-          setRecorderPrefs: WJ,
-          setReplayViewerOpen: WJ
+          holdReplayForShaderPackFailure: AX,
+          exportReplayVideo: AX,
+          toggleRecording: AX,
+          saveClip: AX,
+          setRecorderPrefs: AX,
+          setReplayViewerOpen: AX
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => eJ.e,
-          worldCodeAiGameState: () => eJ.h
+          worldCodeAiChunk: () => fX.c,
+          worldCodeAiGameState: () => fX.f
         },
         lookups: {
-          localPos: () => PJ,
+          localPos: () => oX,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -559,316 +559,316 @@ export const modules = {
         }
       }
   },
-  42569: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => EJ,
-      f: () => bJ,
-      h: () => HJ,
-      k: () => AJ,
-      l: () => wJ
+  42561: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => ZX,
+      g: () => WX,
+      k: () => JX,
+      l: () => zX,
+      m: () => jX
     });
-    var eJ = cJ(40875),
-      sJ = cJ(1247),
-      nJ = cJ(2113),
-      WJ = cJ(2129),
-      PJ = cJ(4588),
-      xJ = cJ(38290),
-      FJ = cJ(1385),
-      iJ = cJ(42576),
-      hJ = cJ(5695),
-      SJ = cJ(3445),
-      RJ = cJ(42579),
-      CJ = cJ(42585),
-      tJ = cJ(42626);
-    let gJ = null;
+    var fX = CX(40894),
+      aX = CX(1314),
+      nX = CX(2165),
+      AX = CX(2183),
+      oX = CX(4511),
+      iX = CX(38264),
+      LX = CX(1459),
+      cX = CX(42566),
+      dX = CX(5555),
+      hX = CX(3440),
+      PX = CX(42575),
+      GX = CX(42581),
+      NX = CX(42624);
+    let eX = null;
 
-    function pJ(JJ) {
-      const ZJ = new Map,
-        cJ = cJ => {
-          if ("string" !== typeof cJ) return;
-          let eJ = ZJ.get(cJ);
-          return void 0 === eJ && (eJ = JJ(cJ), void 0 !== eJ && ZJ.set(cJ, eJ)), eJ
+    function bX(XX) {
+      const RX = new Map,
+        CX = CX => {
+          if ("string" !== typeof CX) return;
+          let fX = RX.get(CX);
+          return void 0 === fX && (fX = XX(CX), void 0 !== fX && RX.set(CX, fX)), fX
         };
       return new Proxy({}, {
-        get: (JJ, ZJ) => cJ(ZJ),
-        has: (JJ, ZJ) => void 0 !== cJ(ZJ)
+        get: (XX, RX) => CX(RX),
+        has: (XX, RX) => void 0 !== CX(RX)
       })
     }
 
-    function qJ(JJ) {
-      const ZJ = (0, PJ.d)(JJ);
-      return void 0 !== ZJ && (0, PJ.g)(ZJ) === JJ
+    function QX(XX) {
+      const RX = (0, oX.e)(XX);
+      return void 0 !== RX && (0, oX.h)(RX) === XX
     }
 
-    function jJ(JJ) {
-      var ZJ;
-      const cJ = null === (ZJ = (0, iJ.f)()) || void 0 === ZJ ? void 0 : ZJ.tables;
-      if (void 0 === cJ || !qJ(JJ)) return;
-      const eJ = {
-          displayName: cJ.getDisplayName(JJ)
+    function TX(XX) {
+      var RX;
+      const CX = null === (RX = (0, cX.h)()) || void 0 === RX ? void 0 : RX.tables;
+      if (void 0 === CX || !QX(XX)) return;
+      const fX = {
+          displayName: CX.getDisplayName(XX)
         },
-        sJ = cJ.getItemStat(JJ, "description");
-      void 0 !== sJ && null !== sJ && (eJ.description = sJ);
+        aX = CX.getItemStat(XX, "description");
+      void 0 !== aX && null !== aX && (fX.description = aX);
       const {
-        rootName: nJ
-      } = cJ.getMetaInfo(JJ);
-      nJ !== JJ && (eJ.rootName = nJ);
-      const WJ = cJ.getItemStat(JJ, "armourReduction");
-      return void 0 !== WJ && null !== WJ && (eJ.armourReduction = WJ), eJ
-    }(0, iJ.u)((JJ => {
-      gJ = JJ
+        rootName: nX
+      } = CX.getMetaInfo(XX);
+      nX !== XX && (fX.rootName = nX);
+      const AX = CX.getItemStat(XX, "armourReduction");
+      return void 0 !== AX && null !== AX && (fX.armourReduction = AX), fX
+    }(0, cX.u)((XX => {
+      eX = XX
     }));
-    const IJ = (0, WJ.g)("DisplayName", "Description");
+    const uX = (0, AX.l)("DisplayName", "Description");
 
-    function wJ() {
-      return Boolean(nJ.b.get("useInventory") && nJ.b.get("useFullInventory"))
+    function jX() {
+      return Boolean(nX.d.get("useInventory") && nX.d.get("useFullInventory"))
     }
-    let LJ = null;
-    const AJ = {
+    let SX = null;
+    const zX = {
         inventory: function() {
-          const JJ = tJ.e.states.inventory;
-          let ZJ = null;
-          const cJ = JJ => {
-            var cJ;
-            return null === JJ.chest ? JJ : ((null === (cJ = ZJ) || void 0 === cJ ? void 0 : cJ.from) === JJ && ZJ.chestVersion === (0, CJ.d)() || (ZJ = {
-              from: JJ,
-              chestVersion: (0, CJ.d)(),
+          const XX = NX.d.states.inventory;
+          let RX = null;
+          const CX = XX => {
+            var CX;
+            return null === XX.chest ? XX : ((null === (CX = RX) || void 0 === CX ? void 0 : CX.from) === XX && RX.chestVersion === (0, GX.d)() || (RX = {
+              from: XX,
+              chestVersion: (0, GX.d)(),
               view: {
-                ...JJ,
-                chest: (0, CJ.i)(JJ.chest)
+                ...XX,
+                chest: (0, GX.l)(XX.chest)
               }
-            }), ZJ.view)
+            }), RX.view)
           };
           return {
-            current: () => cJ(JJ.current()),
-            watch: ZJ => JJ.watch((JJ => {
-              ZJ(cJ(JJ))
+            current: () => CX(XX.current()),
+            watch: RX => XX.watch((XX => {
+              RX(CX(XX))
             }))
           }
         }(),
-        crafting: tJ.e.states.crafting,
+        crafting: NX.d.states.crafting,
         stationItems: {
           current() {
-            var JJ;
-            return (null === (JJ = LJ) || void 0 === JJ ? void 0 : JJ.namesVersion) !== (0, PJ.h)() && (LJ = {
-              namesVersion: (0, PJ.h)(),
+            var XX;
+            return (null === (XX = SX) || void 0 === XX ? void 0 : XX.namesVersion) !== (0, oX.l)() && (SX = {
+              namesVersion: (0, oX.l)(),
               items: {
-                enchantable: pJ((JJ => {
-                  const ZJ = (0, PJ.d)(JJ);
-                  return void 0 !== ZJ && null !== gJ && gJ.enchantmentPerksOf(ZJ).length > 0 || void 0
+                enchantable: bX((XX => {
+                  const RX = (0, oX.e)(XX);
+                  return void 0 !== RX && null !== eX && eX.enchantmentPerksOf(RX).length > 0 || void 0
                 })),
-                salvageable: pJ((JJ => !(!qJ(JJ) || null === (0, xJ.d)(JJ)) || void 0))
+                salvageable: bX((XX => !(!QX(XX) || null === (0, iX.e)(XX)) || void 0))
               }
-            }), LJ.items
+            }), SX.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let JJ = null;
-          const ZJ = () => {
-            var ZJ;
-            return (null === (ZJ = JJ) || void 0 === ZJ ? void 0 : ZJ.namesVersion) !== (0, PJ.h)() && (JJ = {
-              namesVersion: (0, PJ.h)(),
-              infos: pJ(jJ)
-            }), JJ.infos
+          let XX = null;
+          const RX = () => {
+            var RX;
+            return (null === (RX = XX) || void 0 === RX ? void 0 : RX.namesVersion) !== (0, oX.l)() && (XX = {
+              namesVersion: (0, oX.l)(),
+              infos: bX(TX)
+            }), XX.infos
           };
           return {
-            current: ZJ,
-            watch: cJ => (0, WJ.r)((eJ => {
-              eJ.some(IJ) && (JJ = null, cJ(ZJ()))
+            current: RX,
+            watch: CX => (0, AX.u)((fX => {
+              fX.some(uX) && (XX = null, CX(RX()))
             }))
           }
         }(),
-        creativeVisibility: (0, WJ.j)((function() {
-          const JJ = {};
-          for (const sJ of null !== (ZJ = null === (cJ = gJ) || void 0 === cJ ? void 0 : cJ.creativeItemIds()) && void 0 !== ZJ ? ZJ : []) {
-            var ZJ, cJ, WJ, xJ;
-            const FJ = (0, PJ.g)(sJ);
-            if (void 0 === FJ) continue;
-            const iJ = null !== (WJ = nJ.b.get((0, eJ.h)(FJ, "showInCreativeInven"))) && void 0 !== WJ ? WJ : null === (xJ = gJ) || void 0 === xJ ? void 0 : xJ.showInCreativeInvenOf(sJ);
-            "boolean" === typeof iJ && (JJ[FJ] = iJ)
+        creativeVisibility: (0, AX.n)((function() {
+          const XX = {};
+          for (const aX of null !== (RX = null === (CX = eX) || void 0 === CX ? void 0 : CX.creativeItemIds()) && void 0 !== RX ? RX : []) {
+            var RX, CX, AX, iX;
+            const LX = (0, oX.h)(aX);
+            if (void 0 === LX) continue;
+            const cX = null !== (AX = nX.d.get((0, fX.g)(LX, "showInCreativeInven"))) && void 0 !== AX ? AX : null === (iX = eX) || void 0 === iX ? void 0 : iX.showInCreativeInvenOf(aX);
+            "boolean" === typeof cX && (XX[LX] = cX)
           }
           return {
-            publicLobby: (0, sJ.G)((0, FJ.b)().lobbyName),
-            shownInGame: JJ
+            publicLobby: (0, aX.E)((0, LX.b)().lobbyName),
+            shownInGame: XX
           }
-        }), ["connectedGameChanged"], (0, WJ.g)("ShowInCreativeInven")),
-        fullInventory: (0, WJ.j)(wJ, [], (0, WJ.i)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, AX.l)("ShowInCreativeInven")),
+        fullInventory: (0, AX.n)(jX, [], (0, AX.m)("useInventory", "useFullInventory"))
       },
-      bJ = {
-        inventoryDropRequested: tJ.e.events.inventoryDropRequested,
-        chestToggled: tJ.e.events.chestToggled,
-        chestRefreshed: tJ.e.events.chestRefreshed,
-        inventorySynced: tJ.e.events.inventorySynced,
-        enchantingTableOpened: tJ.e.events.enchantingTableOpened
+      WX = {
+        inventoryDropRequested: NX.d.events.inventoryDropRequested,
+        chestToggled: NX.d.events.chestToggled,
+        chestRefreshed: NX.d.events.chestRefreshed,
+        inventorySynced: NX.d.events.inventorySynced,
+        enchantingTableOpened: NX.d.events.enchantingTableOpened
       },
-      EJ = {
-        removeInventoryItem: tJ.e.commands.removeInventoryItem,
-        swapInventorySlots: tJ.e.commands.swapInventorySlots,
-        moveInventoryItem: tJ.e.commands.moveInventoryItem,
-        quickMoveInventoryItem: tJ.e.commands.quickMoveInventoryItem,
-        closeChest: tJ.e.commands.closeChest,
-        setInventoryOpen(JJ) {
-          (0, hJ.h)(SJ.z.InventoryOpen, JJ ? SJ.z.InventoryOpen : 0)
+      ZX = {
+        removeInventoryItem: NX.d.commands.removeInventoryItem,
+        swapInventorySlots: NX.d.commands.swapInventorySlots,
+        moveInventoryItem: NX.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: NX.d.commands.quickMoveInventoryItem,
+        closeChest: NX.d.commands.closeChest,
+        setInventoryOpen(XX) {
+          (0, dX.l)(hX.v.InventoryOpen, XX ? hX.v.InventoryOpen : 0)
         },
-        focusCrafting: tJ.e.commands.focusCrafting,
-        craftRecipe: tJ.e.commands.craftRecipe,
-        salvageItem: tJ.e.commands.salvageItem,
-        enchantItem: tJ.e.commands.enchantItem,
-        changeIronChestPasskey(JJ) {
-          var ZJ;
+        focusCrafting: NX.d.commands.focusCrafting,
+        craftRecipe: NX.d.commands.craftRecipe,
+        salvageItem: NX.d.commands.salvageItem,
+        enchantItem: NX.d.commands.enchantItem,
+        changeIronChestPasskey(XX) {
+          var RX;
           let {
-            pos: cJ,
-            Cx: eJ
-          } = JJ;
-          null === (ZJ = (0, iJ.f)()) || void 0 === ZJ || ZJ.send(RJ.b.ChangeIronChestPasskey, (0, RJ.f)({
-            Ts: cJ,
-            Cx: eJ
+            pos: CX,
+            Ni: fX
+          } = XX;
+          null === (RX = (0, cX.h)()) || void 0 === RX || RX.send(PX.e.ChangeIronChestPasskey, (0, PX.i)({
+            Ya: CX,
+            Ni: fX
           }))
         },
-        openIronChest(JJ) {
-          var ZJ;
+        openIronChest(XX) {
+          var RX;
           let {
-            pos: cJ,
-            Cx: eJ
-          } = JJ;
-          null === (ZJ = (0, iJ.f)()) || void 0 === ZJ || ZJ.send(RJ.b.OpenIronChest, (0, RJ.D)({
-            Ts: cJ,
-            Cx: eJ
+            pos: CX,
+            Ni: fX
+          } = XX;
+          null === (RX = (0, cX.h)()) || void 0 === RX || RX.send(PX.e.OpenIronChest, (0, PX.C)({
+            Ya: CX,
+            Ni: fX
           }))
         }
       },
-      HJ = {
-        enchantingOffer: tJ.e.queries.enchantingOffer
+      JX = {
+        enchantingOffer: NX.d.queries.enchantingOffer
       }
   },
-  42624: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ,
-      e: () => iJ,
-      h: () => WJ,
-      i: () => sJ,
-      j: () => PJ,
-      m: () => FJ
+  42615: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX,
+      d: () => cX,
+      f: () => AX,
+      h: () => aX,
+      i: () => oX,
+      k: () => LX
     });
-    class eJ extends Error {
+    class fX extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function sJ(JJ) {
-      return JJ instanceof RangeError && /call stack/i.test(JJ.message) || JJ instanceof Error && "InternalError" === JJ.name && /recursion/i.test(JJ.message)
+    function aX(XX) {
+      return XX instanceof RangeError && /call stack/i.test(XX.message) || XX instanceof Error && "InternalError" === XX.name && /recursion/i.test(XX.message)
     }
-    const nJ = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const nX = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function WJ(JJ) {
-      var ZJ;
-      return JJ instanceof WebAssembly.RuntimeError || JJ instanceof eJ || sJ(JJ) && nJ.test(null !== (ZJ = JJ.stack) && void 0 !== ZJ ? ZJ : "")
-    }
-
-    function PJ(JJ, ZJ) {
-      if (WJ(JJ)) throw JJ;
-      console.error(ZJ, JJ)
+    function AX(XX) {
+      var RX;
+      return XX instanceof WebAssembly.RuntimeError || XX instanceof fX || aX(XX) && nX.test(null !== (RX = XX.stack) && void 0 !== RX ? RX : "")
     }
 
-    function xJ(JJ, ZJ, cJ, sJ, nJ) {
-      if (ZJ % sJ !== 0 || ZJ + cJ > JJ.byteLength) throw new eJ(`${nJ}: ${cJ} bytes at ${ZJ}, ${sJ}-aligned, outside ${JJ.byteLength} bytes of memory`)
+    function oX(XX, RX) {
+      if (AX(XX)) throw XX;
+      console.error(RX, XX)
     }
 
-    function FJ(JJ, ZJ, cJ, eJ, sJ) {
-      return 0 === cJ ? null : (xJ(ZJ, cJ, eJ * JJ.BYTES_PER_ELEMENT, JJ.BYTES_PER_ELEMENT, sJ), new JJ(ZJ, cJ, eJ))
+    function iX(XX, RX, CX, aX, nX) {
+      if (RX % aX !== 0 || RX + CX > XX.byteLength) throw new fX(`${nX}: ${CX} bytes at ${RX}, ${aX}-aligned, outside ${XX.byteLength} bytes of memory`)
     }
 
-    function iJ(JJ, ZJ, cJ, eJ, sJ) {
-      return 0 === ZJ ? null : (xJ(JJ, ZJ, cJ, eJ, sJ), new DataView(JJ, ZJ, cJ))
+    function LX(XX, RX, CX, fX, aX) {
+      return 0 === CX ? null : (iX(RX, CX, fX * XX.BYTES_PER_ELEMENT, XX.BYTES_PER_ELEMENT, aX), new XX(RX, CX, fX))
+    }
+
+    function cX(XX, RX, CX, fX, aX) {
+      return 0 === RX ? null : (iX(XX, RX, CX, fX, aX), new DataView(XX, RX, CX))
     }
   },
-  42576: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ,
-      d: () => pJ,
-      f: () => tJ,
-      i: () => gJ,
-      m: () => SJ,
-      q: () => RJ,
-      t: () => iJ,
-      u: () => hJ,
-      w: () => CJ
+  42566: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX,
+      g: () => bX,
+      h: () => NX,
+      l: () => eX,
+      p: () => hX,
+      s: () => PX,
+      t: () => cX,
+      u: () => dX,
+      y: () => GX
     });
-    class eJ extends Error {
-      constructor(JJ) {
-        super(`the join's code did not load: ${JJ instanceof Error?JJ.message:String(JJ)}`, {
-          cause: JJ
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === JJ || void 0 === JJ ? void 0 : JJ.request
+    class fX extends Error {
+      constructor(XX) {
+        super(`the join's code did not load: ${XX instanceof Error?XX.message:String(XX)}`, {
+          cause: XX
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === XX || void 0 === XX ? void 0 : XX.request
       }
     }
-    let sJ = null,
-      nJ = null,
-      WJ = null;
-    const PJ = [];
-    let xJ = null;
+    let aX = null,
+      nX = null,
+      AX = null;
+    const oX = [];
+    let iX = null;
 
-    function FJ(JJ, ZJ) {
+    function LX(XX, RX) {
       try {
-        JJ(ZJ)
-      } catch (cJ) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", cJ)
+        XX(RX)
+      } catch (CX) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", CX)
       }
     }
 
-    function iJ() {
-      return xJ
+    function cX() {
+      return iX
     }
 
-    function hJ(JJ) {
-      PJ.push(JJ), null !== xJ && FJ(JJ, xJ)
+    function dX(XX) {
+      oX.push(XX), null !== iX && LX(XX, iX)
     }
 
-    function SJ(JJ) {
-      return sJ ??= Promise.all([cJ.e(85), cJ.e(113), cJ.e(88), cJ.e(177), cJ.e(91), cJ.e(225), cJ.e(253), cJ.e(112), cJ.e(142), cJ.e(246), cJ.e(245), cJ.e(307), cJ.e(244), cJ.e(223), cJ.e(50), cJ.e(224), cJ.e(127), cJ.e(214), cJ.e(281), cJ.e(143), cJ.e(103), cJ.e(69)]).then((() => cJ(55212))).then((ZJ => {
-        ZJ.loadAudio(JJ), xJ = ZJ;
-        for (const JJ of PJ) FJ(JJ, ZJ);
-        return ZJ
-      })).catch((JJ => {
-        throw sJ = null, JJ
-      })), sJ
+    function hX(XX) {
+      return aX ??= Promise.all([CX.e(85), CX.e(113), CX.e(88), CX.e(177), CX.e(91), CX.e(225), CX.e(253), CX.e(112), CX.e(142), CX.e(246), CX.e(245), CX.e(307), CX.e(244), CX.e(223), CX.e(50), CX.e(224), CX.e(127), CX.e(214), CX.e(281), CX.e(143), CX.e(103), CX.e(69)]).then((() => CX(54975))).then((RX => {
+        RX.loadAudio(XX), iX = RX;
+        for (const XX of oX) LX(XX, RX);
+        return RX
+      })).catch((XX => {
+        throw aX = null, XX
+      })), aX
     }
-    async function RJ(JJ, ZJ) {
+    async function PX(XX, RX) {
       try {
-        const cJ = await SJ(JJ);
-        await cJ.loadClientGame(ZJ)
-      } catch (cJ) {
-        throw new eJ(cJ)
+        const CX = await hX(XX);
+        await CX.loadClientGame(RX)
+      } catch (CX) {
+        throw new fX(CX)
       }
     }
 
-    function CJ(JJ, ZJ) {
-      nJ = {
-        running: JJ,
-        shell: ZJ
+    function GX(XX, RX) {
+      nX = {
+        running: XX,
+        shell: RX
       }
     }
 
-    function tJ() {
-      return WJ
+    function NX() {
+      return AX
     }
-    async function gJ(JJ) {
-      const ZJ = nJ;
-      if ((null === ZJ || void 0 === ZJ ? void 0 : ZJ.running) !== JJ) throw new Error("the core's session has ended");
-      const cJ = await SJ(ZJ.shell.audio).catch((JJ => {
-        throw new eJ(JJ)
+    async function eX(XX) {
+      const RX = nX;
+      if ((null === RX || void 0 === RX ? void 0 : RX.running) !== XX) throw new Error("the core's session has ended");
+      const CX = await hX(RX.shell.audio).catch((XX => {
+        throw new fX(XX)
       }));
-      if (null !== WJ) return WJ;
-      if (nJ !== ZJ || JJ.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (WJ = cJ.startGameHost(JJ, ZJ.shell), null === WJ) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return WJ
+      if (null !== AX) return AX;
+      if (nX !== RX || XX.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (AX = CX.startGameHost(XX, RX.shell), null === AX) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return AX
     }
 
-    function pJ() {
-      null !== WJ && (null !== xJ ? xJ.endGameHost(WJ) : WJ.closeGame()), WJ = null, nJ = null
+    function bX() {
+      null !== AX && (null !== iX ? iX.endGameHost(AX) : AX.closeGame()), AX = null, nX = null
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,52 +1,52 @@
 export const id = 630;
 export const ids = [630];
 export const modules = {
-  54413: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => pJ
+  54215: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => bX
     });
-    var eJ = cJ(38612),
-      sJ = cJ(38579),
-      nJ = cJ(42449),
-      WJ = cJ(42094),
-      PJ = cJ(41890),
-      xJ = cJ(40256),
-      FJ = cJ(42077),
-      iJ = cJ(42106),
-      hJ = cJ(38590),
-      SJ = cJ(41849),
-      RJ = cJ(42058),
-      CJ = cJ(42145);
-    class tJ {
+    var fX = CX(38580),
+      aX = CX(38547),
+      nX = CX(42447),
+      AX = CX(42120),
+      oX = CX(41911),
+      iX = CX(40278),
+      LX = CX(42100),
+      cX = CX(42131),
+      dX = CX(38561),
+      hX = CX(41873),
+      PX = CX(42074),
+      GX = CX(42165);
+    class NX {
       get renderList() {
         return this._renderList
       }
-      set renderList(JJ) {
-        this._renderList !== JJ && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), JJ && (this._unObserveRenderList = (0, hJ.i)(JJ, this._renderListHasChanged)), this._renderList = JJ)
+      set renderList(XX) {
+        this._renderList !== XX && (this._unObserveRenderList && (this._unObserveRenderList(), this._unObserveRenderList = null), XX && (this._unObserveRenderList = (0, dX.k)(XX, this._renderListHasChanged)), this._renderList = XX)
       }
       get disableImageProcessing() {
         return this._disableImageProcessing
       }
-      set disableImageProcessing(JJ) {
-        JJ !== this._disableImageProcessing && (this._disableImageProcessing = JJ, this._scene.markAllMaterialsAsDirty(64))
+      set disableImageProcessing(XX) {
+        XX !== this._disableImageProcessing && (this._disableImageProcessing = XX, this._scene.markAllMaterialsAsDirty(64))
       }
       get disableDepthPrePass() {
         return this._disableDepthPrePass
       }
-      set disableDepthPrePass(JJ) {
-        this._disableDepthPrePass = JJ, this._renderingManager.disableDepthPrePass = JJ
+      set disableDepthPrePass(XX) {
+        this._disableDepthPrePass = XX, this._renderingManager.disableDepthPrePass = XX
       }
       get name() {
         return this._name
       }
-      set name(JJ) {
-        if (this._name !== JJ) {
-          if (this._name = JJ, this._sceneUBOs)
-            for (let JJ = 0; JJ < this._sceneUBOs.length; ++JJ) this._sceneUBOs[JJ].name = `Scene ubo #${JJ} for ${this.name}`;
+      set name(XX) {
+        if (this._name !== XX) {
+          if (this._name = XX, this._sceneUBOs)
+            for (let XX = 0; XX < this._sceneUBOs.length; ++XX) this._sceneUBOs[XX].name = `Scene ubo #${XX} for ${this.name}`;
           if (this._scene)
-            for (let JJ = 0; JJ < this._renderPassIds.length; ++JJ) {
-              const ZJ = this._renderPassIds[JJ];
-              this._engine._renderPassNames[ZJ] = `${this._name}#${JJ}`
+            for (let XX = 0; XX < this._renderPassIds.length; ++XX) {
+              const RX = this._renderPassIds[XX];
+              this._engine._renderPassNames[RX] = `${this._name}#${XX}`
             }
         }
       }
@@ -59,66 +59,66 @@ export const modules = {
       getActiveMeshes() {
         return this._activeMeshes
       }
-      setMaterialForRendering(JJ, ZJ) {
-        let cJ;
-        cJ = Array.isArray(JJ) ? JJ : [JJ];
-        for (let eJ = 0; eJ < cJ.length; ++eJ)
-          for (let JJ = 0; JJ < this.options.numPasses; ++JJ) {
-            let sJ = cJ[eJ];
-            cJ[eJ].JY && (sJ = cJ[eJ].xnJ), sJ.setMaterialForRenderPass(this._renderPassIds[JJ], void 0 !== ZJ ? Array.isArray(ZJ) ? ZJ[JJ] : ZJ : void 0)
+      setMaterialForRendering(XX, RX) {
+        let CX;
+        CX = Array.isArray(XX) ? XX : [XX];
+        for (let fX = 0; fX < CX.length; ++fX)
+          for (let XX = 0; XX < this.options.numPasses; ++XX) {
+            let aX = CX[fX];
+            CX[fX].Ix && (aX = CX[fX].saX), aX.setMaterialForRenderPass(this._renderPassIds[XX], void 0 !== RX ? Array.isArray(RX) ? RX[XX] : RX : void 0)
           }
       }
-      _freezeActiveMeshes(JJ) {
-        this._freezeActiveMeshesCancel = (0, SJ.f)((() => this._checkReadiness()), (() => {
-          if (this._freezeActiveMeshesCancel = null, JJ)
-            for (let JJ = 0; JJ < this._activeMeshes.length; JJ++) this._activeMeshes.data[JJ]._freeze();
+      _freezeActiveMeshes(XX) {
+        this._freezeActiveMeshesCancel = (0, hX.f)((() => this._checkReadiness()), (() => {
+          if (this._freezeActiveMeshesCancel = null, XX)
+            for (let XX = 0; XX < this._activeMeshes.length; XX++) this._activeMeshes.data[XX]._freeze();
           this._prepareRenderingManager(0, !0), this._isFrozen = !0
-        }), ((JJ, ZJ) => {
-          this._freezeActiveMeshesCancel = null, ZJ ? (xJ.b.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), JJ && xJ.b.Error(JJ)) : (xJ.b.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), JJ && (xJ.b.Error(JJ), JJ.stack && xJ.b.Error(JJ.stack)))
+        }), ((XX, RX) => {
+          this._freezeActiveMeshesCancel = null, RX ? (iX.e.Error("ObjectRenderer: Timeout while waiting for the renderer to be ready."), XX && iX.e.Error(XX)) : (iX.e.Error("ObjectRenderer: An unexpected error occurred while waiting for the renderer to be ready."), XX && (iX.e.Error(XX), XX.stack && iX.e.Error(XX.stack)))
         }))
       }
       _unfreezeActiveMeshes() {
         this._freezeActiveMeshesCancel?.(), this._freezeActiveMeshesCancel = null;
-        for (let JJ = 0; JJ < this._activeMeshes.length; JJ++) this._activeMeshes.data[JJ]._unFreeze();
+        for (let XX = 0; XX < this._activeMeshes.length; XX++) this._activeMeshes.data[XX]._unFreeze();
         this._isFrozen = !1
       }
-      constructor(JJ, ZJ, cJ) {
-        this._unObserveRenderList = null, this._renderListHasChanged = (JJ, ZJ) => {
-          const cJ = this._renderList ? this._renderList.length : 0;
-          if (0 === ZJ && cJ > 0 || 0 === cJ)
-            for (const eJ of this._scene.meshes) eJ._markSubMeshesAsLightDirty()
-        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new eJ.e, this.onAfterRenderObservable = new eJ.e, this.onBeforeRenderingManagerRenderObservable = new eJ.e, this.onAfterRenderingManagerRenderObservable = new eJ.e, this.onInitRenderingObservable = new eJ.e, this.onFinishRenderingObservable = new eJ.e, this.onFastPathRenderObservable = new eJ.e, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new RJ.e(256), this._activeBoundingBoxes = new RJ.e(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = JJ, this._scene = ZJ, this._engine = this._scene.TC(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
+      constructor(XX, RX, CX) {
+        this._unObserveRenderList = null, this._renderListHasChanged = (XX, RX) => {
+          const CX = this._renderList ? this._renderList.length : 0;
+          if (0 === RX && CX > 0 || 0 === CX)
+            for (const fX of this._scene.meshes) fX._markSubMeshesAsLightDirty()
+        }, this.particleSystemList = null, this.spriteManagerList = null, this.getCustomRenderList = null, this.renderMeshes = !0, this.renderDepthOnlyMeshes = !0, this.renderOpaqueMeshes = !0, this.renderAlphaTestMeshes = !0, this.renderTransparentMeshes = !0, this.renderParticles = !0, this.renderSprites = !1, this.forceLayerMaskCheck = !1, this.enableBoundingBoxRendering = !1, this.enableOutlineRendering = !0, this._disableImageProcessing = !1, this.dontSetTransformationMatrix = !1, this._disableDepthPrePass = !1, this.onBeforeRenderObservable = new fX.d, this.onAfterRenderObservable = new fX.d, this.onBeforeRenderingManagerRenderObservable = new fX.d, this.onAfterRenderingManagerRenderObservable = new fX.d, this.onInitRenderingObservable = new fX.d, this.onFinishRenderingObservable = new fX.d, this.onFastPathRenderObservable = new fX.d, this._currentRefreshId = -1, this._refreshRate = 1, this._currentApplyByPostProcessSetting = !1, this._activeMeshes = new PX.h(256), this._activeBoundingBoxes = new PX.h(32), this._currentFrameId = -1, this._currentSceneUBOIndex = 0, this._isFrozen = !1, this._freezeActiveMeshesCancel = null, this._currentSceneCamera = null, this.name = XX, this._scene = RX, this._engine = this._scene.gG(), this._useUBO = this._engine.supportsUniformBuffers, this.renderList = [], this._renderPassIds = [], this.options = {
           numPasses: 1,
           doNotChangeAspectRatio: !0,
           enableClusteredLights: !1,
-          ...cJ
-        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new iJ.e(ZJ), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
-          for (const JJ of this._scene.lights) JJ.getTypeID() === CJ.e.LIGHTTYPEID_CLUSTERED_CONTAINER && JJ.isSupported && JJ._updateBatches(this.activeCamera).render()
+          ...CX
+        }, this._createRenderPassId(), this.renderPassId = this._renderPassIds[0], this._renderingManager = new cX.c(RX), this._renderingManager._useSceneAutoClearSetup = !0, this.options.enableClusteredLights && this.onInitRenderingObservable.add((() => {
+          for (const XX of this._scene.lights) XX.getTypeID() === GX.d.LIGHTTYPEID_CLUSTERED_CONTAINER && XX.isSupported && XX._updateBatches(this.activeCamera).render()
         })), this._scene.addObjectRenderer(this)
       }
       _releaseRenderPassId() {
-        for (let JJ = 0; JJ < this.options.numPasses; ++JJ) this._engine.releaseRenderPassId(this._renderPassIds[JJ]);
+        for (let XX = 0; XX < this.options.numPasses; ++XX) this._engine.releaseRenderPassId(this._renderPassIds[XX]);
         this._renderPassIds.length = 0
       }
       _createRenderPassId() {
         this._releaseRenderPassId();
-        for (let JJ = 0; JJ < this.options.numPasses; ++JJ) this._renderPassIds[JJ] = this._engine.createRenderPassId(`${this.name}#${JJ}`)
+        for (let XX = 0; XX < this.options.numPasses; ++XX) this._renderPassIds[XX] = this._engine.createRenderPassId(`${this.name}#${XX}`)
       }
-      _createSceneUBO(JJ, ZJ) {
-        const cJ = this._scene.TC(),
-          eJ = new FJ.c(cJ, void 0, ZJ, JJ, void 0, !1);
-        return eJ.addUniform("viewProjection", 16), ZJ && eJ.addUniform("viewProjectionR", 16), eJ.addUniform("view", 16), eJ.addUniform("projection", 16), eJ.addUniform("vEyePosition", 4), eJ.addUniform("inverseProjection", 16), eJ
+      _createSceneUBO(XX, RX) {
+        const CX = this._scene.gG(),
+          fX = new LX.e(CX, void 0, RX, XX, void 0, !1);
+        return fX.addUniform("viewProjection", 16), RX && fX.addUniform("viewProjectionR", 16), fX.addUniform("view", 16), fX.addUniform("projection", 16), fX.addUniform("vEyePosition", 4), fX.addUniform("inverseProjection", 16), fX
       }
       _getSceneUBO() {
         this._currentFrameId !== this._engine.frameId && (this._currentSceneUBOIndex = 0, this._currentFrameId = this._engine.frameId), this._sceneUBOs || (this._sceneUBOs = [], this._sceneUBOIsMultiview = []);
-        const JJ = this._engine._currentRenderTarget,
-          ZJ = !(!JJ || !JJ.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
+        const XX = this._engine._currentRenderTarget,
+          RX = !(!XX || !XX.texture?.isMultiview) || !!this._scene._multiviewSceneUboIsActive;
         if (this._currentSceneUBOIndex >= this._sceneUBOs.length) {
-          const JJ = this._sceneUBOs.length;
-          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${JJ} for ${this.name}`, ZJ)), this._sceneUBOIsMultiview.push(ZJ)
-        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== ZJ && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, ZJ), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = ZJ);
-        const cJ = this._sceneUBOs[this._currentSceneUBOIndex++];
-        return cJ.unbindEffect(), cJ
+          const XX = this._sceneUBOs.length;
+          this._sceneUBOs.push(this._createSceneUBO(`Scene ubo #${XX} for ${this.name}`, RX)), this._sceneUBOIsMultiview.push(RX)
+        } else this._sceneUBOIsMultiview[this._currentSceneUBOIndex] !== RX && (this._sceneUBOs[this._currentSceneUBOIndex].dispose(), this._sceneUBOs[this._currentSceneUBOIndex] = this._createSceneUBO(`Scene ubo #${this._currentSceneUBOIndex} for ${this.name}`, RX), this._sceneUBOIsMultiview[this._currentSceneUBOIndex] = RX);
+        const CX = this._sceneUBOs[this._currentSceneUBOIndex++];
+        return CX.unbindEffect(), CX
       }
       resetRefreshCounter() {
         this._currentRefreshId = -1
@@ -126,306 +126,306 @@ export const modules = {
       get refreshRate() {
         return this._refreshRate
       }
-      set refreshRate(JJ) {
-        this._refreshRate = JJ, this.resetRefreshCounter()
+      set refreshRate(XX) {
+        this._refreshRate = XX, this.resetRefreshCounter()
       }
       shouldRender() {
         return !!this._engine.snapshotRendering || (-1 === this._currentRefreshId || this.refreshRate === this._currentRefreshId ? (this._currentRefreshId = 1, !0) : (this._currentRefreshId++, !1))
       }
-      isReadyForRendering(JJ, ZJ) {
-        this.prepareRenderList(), this.initRender(JJ, ZJ);
-        const cJ = this._checkReadiness();
-        return this.finishRender(), cJ
+      isReadyForRendering(XX, RX) {
+        this.prepareRenderList(), this.initRender(XX, RX);
+        const CX = this._checkReadiness();
+        return this.finishRender(), CX
       }
       prepareRenderList() {
-        const JJ = this._scene;
+        const XX = this._scene;
         if (this._waitingRenderList) {
           if (!this.renderListPredicate) {
             this.renderList = [];
-            for (let ZJ = 0; ZJ < this._waitingRenderList.length; ZJ++) {
-              const cJ = this._waitingRenderList[ZJ],
-                eJ = JJ.getMeshById(cJ);
-              eJ && this.renderList.push(eJ)
+            for (let RX = 0; RX < this._waitingRenderList.length; RX++) {
+              const CX = this._waitingRenderList[RX],
+                fX = XX.getMeshById(CX);
+              fX && this.renderList.push(fX)
             }
           }
           this._waitingRenderList = void 0
         }
         if (this.renderListPredicate) {
           this.renderList ? this.renderList.length = 0 : this.renderList = [];
-          const JJ = this._scene.meshes;
-          for (let ZJ = 0; ZJ < JJ.length; ZJ++) {
-            const cJ = JJ[ZJ];
-            this.renderListPredicate(cJ) && this.renderList.push(cJ)
+          const XX = this._scene.meshes;
+          for (let RX = 0; RX < XX.length; RX++) {
+            const CX = XX[RX];
+            this.renderListPredicate(CX) && this.renderList.push(CX)
           }
         }
         this._currentApplyByPostProcessSetting = this._scene.imageProcessingConfiguration.applyByPostProcess, this._disableImageProcessing && (this._scene.imageProcessingConfiguration._applyByPostProcess = this._disableImageProcessing)
       }
-      initRender(JJ, ZJ) {
-        const cJ = this.activeCamera ?? this._scene.activeCamera;
-        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), cJ && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(cJ.getViewMatrix(), cJ.getProjectionMatrix(!0)), this._scene._activeCamera = cJ, this._engine.setViewport(cJ.rigParent ? cJ.rigParent.viewport : cJ.viewport, JJ, ZJ)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
+      initRender(XX, RX) {
+        const CX = this.activeCamera ?? this._scene.activeCamera;
+        this._currentSceneCamera = this._scene.activeCamera, this._useUBO && (this._currentSceneUBO = this._scene.getSceneUniformBuffer(), this._currentSceneUBO.unbindEffect(), this._scene.setSceneUniformBuffer(this._getSceneUBO())), this.onInitRenderingObservable.notifyObservers(this), CX && (this.dontSetTransformationMatrix || this._scene.setTransformMatrix(CX.getViewMatrix(), CX.getProjectionMatrix(!0)), this._scene._activeCamera = CX, this._engine.setViewport(CX.rigParent ? CX.rigParent.viewport : CX.viewport, XX, RX)), this._useUBO && this._scene.finalizeSceneUbo(), this._defaultRenderListPrepared = !1
       }
       finishRender() {
-        const JJ = this._scene;
-        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (JJ.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), JJ._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== JJ.activeCamera && JJ.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), JJ.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
+        const XX = this._scene;
+        this._useUBO && this._scene.setSceneUniformBuffer(this._currentSceneUBO), this._disableImageProcessing && (XX.imageProcessingConfiguration._applyByPostProcess = this._currentApplyByPostProcessSetting), XX._activeCamera = this._currentSceneCamera, this._currentSceneCamera && (this.activeCamera && this.activeCamera !== XX.activeCamera && XX.setTransformMatrix(this._currentSceneCamera.getViewMatrix(), this._currentSceneCamera.getProjectionMatrix(!0)), this._engine.setViewport(this._currentSceneCamera.viewport)), XX.resetCachedMaterial(), this.onFinishRenderingObservable.notifyObservers(this)
       }
       render() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const cJ = this._engine.currentRenderPassId;
-        this._engine.currentRenderPassId = this._renderPassIds[JJ], this.onBeforeRenderObservable.notifyObservers(JJ);
-        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(JJ);
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const CX = this._engine.currentRenderPassId;
+        this._engine.currentRenderPassId = this._renderPassIds[XX], this.onBeforeRenderObservable.notifyObservers(XX);
+        if (this._engine.snapshotRendering && 1 === this._engine.snapshotRenderingMode) this.onFastPathRenderObservable.notifyObservers(XX);
         else {
-          const ZJ = this._prepareRenderingManager(JJ),
-            cJ = this._scene.getOutlineRenderer?.(),
-            eJ = cJ?.enabled;
-          cJ && (cJ.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(JJ), this._renderingManager.render(this.customRenderFunction, ZJ, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(JJ), cJ && (cJ.enabled = eJ)
+          const RX = this._prepareRenderingManager(XX),
+            CX = this._scene.getOutlineRenderer?.(),
+            fX = CX?.enabled;
+          CX && (CX.enabled = this.enableOutlineRendering), this.onBeforeRenderingManagerRenderObservable.notifyObservers(XX), this._renderingManager.render(this.customRenderFunction, RX, this.renderParticles, this.renderSprites, this.renderDepthOnlyMeshes, this.renderOpaqueMeshes, this.renderAlphaTestMeshes, this.renderTransparentMeshes, this.customRenderTransparentSubMeshes, this.spriteManagerList), this.onAfterRenderingManagerRenderObservable.notifyObservers(XX), CX && (CX.enabled = fX)
         }
-        ZJ || this.onAfterRenderObservable.notifyObservers(JJ), this._engine.currentRenderPassId = cJ
+        RX || this.onAfterRenderObservable.notifyObservers(XX), this._engine.currentRenderPassId = CX
       }
       _checkReadiness() {
-        const JJ = this._scene,
-          ZJ = this._engine.currentRenderPassId;
-        let cJ = !0;
-        JJ.getViewMatrix() || JJ.updateTransformMatrix();
-        const eJ = this.options.numPasses;
-        for (let sJ = 0; sJ < eJ && cJ; sJ++) {
-          const ZJ = this.renderList ? this.renderList : JJ.frameGraph ? JJ.meshes : JJ.getActiveMeshes().data,
-            nJ = this.renderList || JJ.frameGraph ? ZJ.length : JJ.getActiveMeshes().length;
-          this._engine.currentRenderPassId = this._renderPassIds[sJ], this.onBeforeRenderObservable.notifyObservers(sJ);
-          let WJ = null,
-            PJ = nJ;
-          this.getCustomRenderList && (WJ = this.getCustomRenderList(sJ, ZJ, nJ), WJ && (PJ = WJ.length)), WJ || (WJ = ZJ), this.options.doNotChangeAspectRatio || JJ.updateTransformMatrix(!0);
-          for (let JJ = 0; JJ < PJ && cJ; ++JJ) {
-            const ZJ = WJ[JJ];
-            if (!ZJ.isEnabled() || ZJ.isBlocked || !ZJ.isVisible || !ZJ.TE) continue;
+        const XX = this._scene,
+          RX = this._engine.currentRenderPassId;
+        let CX = !0;
+        XX.getViewMatrix() || XX.updateTransformMatrix();
+        const fX = this.options.numPasses;
+        for (let aX = 0; aX < fX && CX; aX++) {
+          const RX = this.renderList ? this.renderList : XX.frameGraph ? XX.meshes : XX.getActiveMeshes().data,
+            nX = this.renderList || XX.frameGraph ? RX.length : XX.getActiveMeshes().length;
+          this._engine.currentRenderPassId = this._renderPassIds[aX], this.onBeforeRenderObservable.notifyObservers(aX);
+          let AX = null,
+            oX = nX;
+          this.getCustomRenderList && (AX = this.getCustomRenderList(aX, RX, nX), AX && (oX = AX.length)), AX || (AX = RX), this.options.doNotChangeAspectRatio || XX.updateTransformMatrix(!0);
+          for (let XX = 0; XX < oX && CX; ++XX) {
+            const RX = AX[XX];
+            if (!RX.isEnabled() || RX.isBlocked || !RX.isVisible || !RX.yJ) continue;
             if (this.customIsReadyFunction) {
-              if (!this.customIsReadyFunction(ZJ, this.refreshRate, !0)) {
-                cJ = !1;
+              if (!this.customIsReadyFunction(RX, this.refreshRate, !0)) {
+                CX = !1;
                 continue
               }
-            } else if (!ZJ.isReady(!0)) {
-              cJ = !1;
+            } else if (!RX.isReady(!0)) {
+              CX = !1;
               continue
             }
-            let eJ = ZJ._edgesRenderer,
-              sJ = ZJ.hasThinInstances;
-            if (ZJ.JY) {
-              const JJ = ZJ.xnJ;
-              JJ.edgesShareWithInstances && JJ._edgesRenderer?.isEnabled && (eJ = JJ._edgesRenderer, sJ = !0)
-            } else ZJ.PnJ && ZJ.edgesShareWithInstances && (sJ = !0);
-            !this.customRenderFunction && this.renderOpaqueMeshes && eJ?.isEnabled && (eJ.isReady(sJ) || (cJ = !1))
+            let fX = RX._edgesRenderer,
+              aX = RX.hasThinInstances;
+            if (RX.Ix) {
+              const XX = RX.saX;
+              XX.edgesShareWithInstances && XX._edgesRenderer?.isEnabled && (fX = XX._edgesRenderer, aX = !0)
+            } else RX.HaX && RX.edgesShareWithInstances && (aX = !0);
+            !this.customRenderFunction && this.renderOpaqueMeshes && fX?.isEnabled && (fX.isReady(aX) || (CX = !1))
           }
-          if (this.renderParticles && JJ.particlesEnabled) {
-            const ZJ = this.particleSystemList || JJ.ZH;
-            for (const JJ of ZJ) JJ.isReady() || (cJ = !1)
+          if (this.renderParticles && XX.particlesEnabled) {
+            const RX = this.particleSystemList || XX.mJ;
+            for (const XX of RX) XX.isReady() || (CX = !1)
           }
-          if (this.renderSprites && JJ.spritesEnabled) {
-            const ZJ = this.spriteManagerList || JJ.spriteManagers;
-            if (ZJ)
-              for (const eJ of ZJ) JJ.activeCamera && 0 === (eJ.layerMask & JJ.activeCamera.layerMask) || eJ.isReady && !eJ.isReady() && (cJ = !1)
+          if (this.renderSprites && XX.spritesEnabled) {
+            const RX = this.spriteManagerList || XX.spriteManagers;
+            if (RX)
+              for (const fX of RX) XX.activeCamera && 0 === (fX.layerMask & XX.activeCamera.layerMask) || fX.isReady && !fX.isReady() && (CX = !1)
           }
-          this.onAfterRenderObservable.notifyObservers(sJ), eJ > 1 && (JJ.incrementRenderId(), JJ.resetCachedMaterial())
+          this.onAfterRenderObservable.notifyObservers(aX), fX > 1 && (XX.incrementRenderId(), XX.resetCachedMaterial())
         }
-        return this._engine.currentRenderPassId = ZJ, cJ
+        return this._engine.currentRenderPassId = RX, CX
       }
       _prepareRenderingManager() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const cJ = this._scene;
-        let eJ, sJ, nJ = null;
-        const WJ = this.renderList ? this.renderList : cJ.frameGraph ? cJ.meshes : cJ.getActiveMeshes().data,
-          PJ = this.renderList || cJ.frameGraph ? WJ.length : cJ.getActiveMeshes().length;
-        if (this.getCustomRenderList && (nJ = this.getCustomRenderList(JJ, WJ, PJ)), nJ) eJ = nJ.length, sJ = this.forceLayerMaskCheck;
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const CX = this._scene;
+        let fX, aX, nX = null;
+        const AX = this.renderList ? this.renderList : CX.frameGraph ? CX.meshes : CX.getActiveMeshes().data,
+          oX = this.renderList || CX.frameGraph ? AX.length : CX.getActiveMeshes().length;
+        if (this.getCustomRenderList && (nX = this.getCustomRenderList(XX, AX, oX)), nX) fX = nX.length, aX = this.forceLayerMaskCheck;
         else {
-          if (this._defaultRenderListPrepared && !ZJ && !this._engine.isWebGPU) return WJ;
-          this._defaultRenderListPrepared = !0, nJ = WJ, eJ = PJ, sJ = !this.renderList || this.forceLayerMaskCheck
+          if (this._defaultRenderListPrepared && !RX && !this._engine.isWebGPU) return AX;
+          this._defaultRenderListPrepared = !0, nX = AX, fX = oX, aX = !this.renderList || this.forceLayerMaskCheck
         }
-        const xJ = cJ.activeCamera,
-          FJ = this.cameraForLOD ?? xJ,
-          iJ = cJ.getBoundingBoxRenderer?.();
-        if (cJ._activeMeshesFrozen && this._isFrozen) {
-          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && iJ) {
-            iJ.reset();
-            for (let JJ = 0; JJ < this._activeBoundingBoxes.length; JJ++) {
-              const ZJ = this._activeBoundingBoxes.data[JJ];
-              iJ.renderList.push(ZJ)
+        const iX = CX.activeCamera,
+          LX = this.cameraForLOD ?? iX,
+          cX = CX.getBoundingBoxRenderer?.();
+        if (CX._activeMeshesFrozen && this._isFrozen) {
+          if (this._renderingManager.resetSprites(), this.enableBoundingBoxRendering && cX) {
+            cX.reset();
+            for (let XX = 0; XX < this._activeBoundingBoxes.length; XX++) {
+              const RX = this._activeBoundingBoxes.data[XX];
+              cX.renderList.push(RX)
             }
           }
-          return nJ
+          return nX
         }
-        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), iJ && iJ.reset(), this.renderMeshes) {
-          const JJ = cJ.getRenderId(),
-            ZJ = cJ.getFrameId();
-          for (let WJ = 0; WJ < eJ; WJ++) {
-            const eJ = nJ[WJ];
-            if (eJ && !eJ.isBlocked) {
+        if (this._renderingManager.reset(), this._activeMeshes.reset(), this._activeBoundingBoxes.reset(), cX && cX.reset(), this.renderMeshes) {
+          const XX = CX.getRenderId(),
+            RX = CX.getFrameId();
+          for (let AX = 0; AX < fX; AX++) {
+            const fX = nX[AX];
+            if (fX && !fX.isBlocked) {
               if (this.customIsReadyFunction) {
-                if (!this.customIsReadyFunction(eJ, this.refreshRate, !1)) {
+                if (!this.customIsReadyFunction(fX, this.refreshRate, !1)) {
                   this.resetRefreshCounter();
                   continue
                 }
-              } else if (!eJ.isReady(0 === this.refreshRate)) {
+              } else if (!fX.isReady(0 === this.refreshRate)) {
                 this.resetRefreshCounter();
                 continue
               }
-              let nJ, WJ;
-              if (FJ) {
-                const JJ = eJ._internalAbstractMeshDataInfo._currentLOD.get(FJ);
-                JJ && JJ[1] === ZJ ? nJ = JJ[0] : (nJ = cJ.customLODSelector ? cJ.customLODSelector(eJ, FJ) : eJ.getLOD(FJ), JJ ? (JJ[0] = nJ, JJ[1] = ZJ) : eJ._internalAbstractMeshDataInfo._currentLOD.set(FJ, [nJ, ZJ]))
-              } else nJ = eJ;
-              if (!nJ) continue;
-              if (nJ !== eJ && 0 !== nJ.billboardMode && nJ.computeWorldMatrix(), nJ._preActivateForIntermediateRendering(JJ), WJ = !(!sJ || !xJ) && 0 === (eJ.layerMask & xJ.layerMask), eJ.isEnabled() && eJ.isVisible && eJ.TE && !WJ) {
-                if (this._activeMeshes.push(eJ), nJ._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, nJ !== eJ && nJ._activate(JJ, !0), this.enableBoundingBoxRendering && iJ && iJ._preActiveMesh(eJ), eJ._activate(JJ, !0) && eJ.TE.length) {
-                  eJ.JY ? eJ._internalAbstractMeshDataInfo._actAsRegularMesh && (nJ = eJ) : nJ._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, nJ._internalAbstractMeshDataInfo._isActiveIntermediate = !0, cJ._prepareSkeleton(nJ);
-                  for (let JJ = 0; JJ < nJ.TE.length; JJ++) {
-                    const ZJ = nJ.TE[JJ];
-                    this.enableBoundingBoxRendering && iJ && iJ._evaluateSubMesh(eJ, ZJ), this._renderingManager.dispatch(ZJ, nJ)
+              let nX, AX;
+              if (LX) {
+                const XX = fX._internalAbstractMeshDataInfo._currentLOD.get(LX);
+                XX && XX[1] === RX ? nX = XX[0] : (nX = CX.customLODSelector ? CX.customLODSelector(fX, LX) : fX.getLOD(LX), XX ? (XX[0] = nX, XX[1] = RX) : fX._internalAbstractMeshDataInfo._currentLOD.set(LX, [nX, RX]))
+              } else nX = fX;
+              if (!nX) continue;
+              if (nX !== fX && 0 !== nX.billboardMode && nX.computeWorldMatrix(), nX._preActivateForIntermediateRendering(XX), AX = !(!aX || !iX) && 0 === (fX.layerMask & iX.layerMask), fX.isEnabled() && fX.isVisible && fX.yJ && !AX) {
+                if (this._activeMeshes.push(fX), nX._internalAbstractMeshDataInfo._wasActiveLastFrame = !0, nX !== fX && nX._activate(XX, !0), this.enableBoundingBoxRendering && cX && cX._preActiveMesh(fX), fX._activate(XX, !0) && fX.yJ.length) {
+                  fX.Ix ? fX._internalAbstractMeshDataInfo._actAsRegularMesh && (nX = fX) : nX._internalAbstractMeshDataInfo._onlyForInstancesIntermediate = !1, nX._internalAbstractMeshDataInfo._isActiveIntermediate = !0, CX._prepareSkeleton(nX);
+                  for (let XX = 0; XX < nX.yJ.length; XX++) {
+                    const RX = nX.yJ[XX];
+                    this.enableBoundingBoxRendering && cX && cX._evaluateSubMesh(fX, RX), this._renderingManager.dispatch(RX, nX)
                   }
                 }
-                eJ._postActivate()
+                fX._postActivate()
               }
             }
           }
         }
-        if (this.enableBoundingBoxRendering && iJ && ZJ)
-          for (let hJ = 0; hJ < iJ.renderList.length; hJ++) {
-            const JJ = iJ.renderList.data[hJ];
-            this._activeBoundingBoxes.push(JJ)
+        if (this.enableBoundingBoxRendering && cX && RX)
+          for (let dX = 0; dX < cX.renderList.length; dX++) {
+            const XX = cX.renderList.data[dX];
+            this._activeBoundingBoxes.push(XX)
           }
         if (this._scene.particlesEnabled && this.renderParticles) {
           this._scene.onBeforeParticlesRenderingObservable.notifyObservers(this._scene);
-          const JJ = this.particleSystemList || cJ.ZH;
-          for (let ZJ = 0; ZJ < JJ.length; ZJ++) {
-            const cJ = JJ[ZJ],
-              eJ = cJ.emitter;
-            cJ.isStarted() && eJ && (!eJ.position || eJ.isEnabled()) && this._renderingManager.dispatchParticles(cJ)
+          const XX = this.particleSystemList || CX.mJ;
+          for (let RX = 0; RX < XX.length; RX++) {
+            const CX = XX[RX],
+              fX = CX.emitter;
+            CX.isStarted() && fX && (!fX.position || fX.isEnabled()) && this._renderingManager.dispatchParticles(CX)
           }
           this._scene.onAfterParticlesRenderingObservable.notifyObservers(this._scene)
         }
-        return nJ
+        return nX
       }
       get renderingManager() {
         return this._renderingManager
       }
-      setRenderingOrder(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._renderingManager.setRenderingOrder(JJ, ZJ, cJ, eJ)
+      setRenderingOrder(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._renderingManager.setRenderingOrder(XX, RX, CX, fX)
       }
-      setRenderingAutoClearDepthStencil(JJ, ZJ) {
-        let cJ = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-          eJ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._renderingManager.setRenderingAutoClearDepthStencil(JJ, ZJ, cJ, eJ), this._renderingManager._useSceneAutoClearSetup = !1
+      setRenderingAutoClearDepthStencil(XX, RX) {
+        let CX = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
+          fX = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._renderingManager.setRenderingAutoClearDepthStencil(XX, RX, CX, fX), this._renderingManager._useSceneAutoClearSetup = !1
       }
       clone() {
-        const JJ = new tJ(this.name, this._scene, this.options);
-        return this.renderList && (JJ.renderList = this.renderList.slice(0)), JJ
+        const XX = new NX(this.name, this._scene, this.options);
+        return this.renderList && (XX.renderList = this.renderList.slice(0)), XX
       }
       dispose() {
-        const JJ = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
-          ZJ = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
-        for (let cJ = 0; cJ < ZJ; cJ++) {
-          const ZJ = JJ[cJ];
-          ZJ && void 0 !== ZJ.getMaterialForRenderPass(this.renderPassId) && ZJ.setMaterialForRenderPass(this.renderPassId, void 0)
+        const XX = this.renderList ? this.renderList : this._scene.getActiveMeshes().data,
+          RX = this.renderList ? this.renderList.length : this._scene.getActiveMeshes().length;
+        for (let CX = 0; CX < RX; CX++) {
+          const RX = XX[CX];
+          RX && void 0 !== RX.getMaterialForRenderPass(this.renderPassId) && RX.setMaterialForRenderPass(this.renderPassId, void 0)
         }
         if (this.onInitRenderingObservable.clear(), this.onFinishRenderingObservable.clear(), this.onBeforeRenderObservable.clear(), this.onAfterRenderObservable.clear(), this.onBeforeRenderingManagerRenderObservable.clear(), this.onAfterRenderingManagerRenderObservable.clear(), this.onFastPathRenderObservable.clear(), this._releaseRenderPassId(), this.renderList = null, this._sceneUBOs)
-          for (const cJ of this._sceneUBOs) cJ.dispose();
+          for (const CX of this._sceneUBOs) CX.dispose();
         this._sceneUBOs = void 0, this._scene.removeObjectRenderer(this)
       }
       _rebuild() {
-        this.refreshRate === tJ.REFRESHRATE_RENDER_ONCE && (this.refreshRate = tJ.REFRESHRATE_RENDER_ONCE)
+        this.refreshRate === NX.REFRESHRATE_RENDER_ONCE && (this.refreshRate = NX.REFRESHRATE_RENDER_ONCE)
       }
       freeRenderingGroups() {
         this._renderingManager && this._renderingManager.freeRenderingGroups()
       }
     }
-    tJ.REFRESHRATE_RENDER_ONCE = 0, tJ.REFRESHRATE_RENDER_ONEVERYFRAME = 1, tJ.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
-    var gJ = cJ(41835);
-    class pJ extends nJ.f {
+    NX.REFRESHRATE_RENDER_ONCE = 0, NX.REFRESHRATE_RENDER_ONEVERYFRAME = 1, NX.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = 2;
+    var eX = CX(41861);
+    class bX extends nX.e {
       get renderListPredicate() {
         return this._objectRenderer.renderListPredicate
       }
-      set renderListPredicate(JJ) {
-        this._objectRenderer.renderListPredicate = JJ
+      set renderListPredicate(XX) {
+        this._objectRenderer.renderListPredicate = XX
       }
       get renderList() {
         return this._objectRenderer.renderList
       }
-      set renderList(JJ) {
-        this._objectRenderer.renderList = JJ
+      set renderList(XX) {
+        this._objectRenderer.renderList = XX
       }
       get particleSystemList() {
         return this._objectRenderer.particleSystemList
       }
-      set particleSystemList(JJ) {
-        this._objectRenderer.particleSystemList = JJ
+      set particleSystemList(XX) {
+        this._objectRenderer.particleSystemList = XX
       }
       get getCustomRenderList() {
         return this._objectRenderer.getCustomRenderList
       }
-      set getCustomRenderList(JJ) {
-        this._objectRenderer.getCustomRenderList = JJ
+      set getCustomRenderList(XX) {
+        this._objectRenderer.getCustomRenderList = XX
       }
       get renderParticles() {
         return this._objectRenderer.renderParticles
       }
-      set renderParticles(JJ) {
-        this._objectRenderer.renderParticles = JJ
+      set renderParticles(XX) {
+        this._objectRenderer.renderParticles = XX
       }
       get renderSprites() {
         return this._objectRenderer.renderSprites
       }
-      set renderSprites(JJ) {
-        this._objectRenderer.renderSprites = JJ
+      set renderSprites(XX) {
+        this._objectRenderer.renderSprites = XX
       }
       get enableBoundingBoxRendering() {
         return this._objectRenderer.enableBoundingBoxRendering
       }
-      set enableBoundingBoxRendering(JJ) {
-        this._objectRenderer.enableBoundingBoxRendering = JJ
+      set enableBoundingBoxRendering(XX) {
+        this._objectRenderer.enableBoundingBoxRendering = XX
       }
       get enableOutlineRendering() {
         return this._objectRenderer.enableOutlineRendering
       }
-      set enableOutlineRendering(JJ) {
-        this._objectRenderer.enableOutlineRendering = JJ
+      set enableOutlineRendering(XX) {
+        this._objectRenderer.enableOutlineRendering = XX
       }
       get forceLayerMaskCheck() {
         return this._objectRenderer.forceLayerMaskCheck
       }
-      set forceLayerMaskCheck(JJ) {
-        this._objectRenderer.forceLayerMaskCheck = JJ
+      set forceLayerMaskCheck(XX) {
+        this._objectRenderer.forceLayerMaskCheck = XX
       }
       get activeCamera() {
         return this._objectRenderer.activeCamera
       }
-      set activeCamera(JJ) {
-        this._objectRenderer.activeCamera = JJ
+      set activeCamera(XX) {
+        this._objectRenderer.activeCamera = XX
       }
       get cameraForLOD() {
         return this._objectRenderer.cameraForLOD
       }
-      set cameraForLOD(JJ) {
-        this._objectRenderer.cameraForLOD = JJ
+      set cameraForLOD(XX) {
+        this._objectRenderer.cameraForLOD = XX
       }
       get disableImageProcessing() {
         return this._objectRenderer.disableImageProcessing
       }
-      set disableImageProcessing(JJ) {
-        this._objectRenderer.disableImageProcessing = JJ
+      set disableImageProcessing(XX) {
+        this._objectRenderer.disableImageProcessing = XX
       }
       get customIsReadyFunction() {
         return this._objectRenderer.customIsReadyFunction
       }
-      set customIsReadyFunction(JJ) {
-        this._objectRenderer.customIsReadyFunction = JJ
+      set customIsReadyFunction(XX) {
+        this._objectRenderer.customIsReadyFunction = XX
       }
       get customRenderFunction() {
         return this._objectRenderer.customRenderFunction
       }
-      set customRenderFunction(JJ) {
-        this._objectRenderer.customRenderFunction = JJ
+      set customRenderFunction(XX) {
+        this._objectRenderer.customRenderFunction = XX
       }
       get postProcesses() {
         return this._postProcesses
@@ -433,29 +433,29 @@ export const modules = {
       get _prePassEnabled() {
         return !!this._prePassRenderTarget && this._prePassRenderTarget.enabled
       }
-      set onAfterUnbind(JJ) {
-        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(JJ)
+      set onAfterUnbind(XX) {
+        this._onAfterUnbindObserver && this.onAfterUnbindObservable.remove(this._onAfterUnbindObserver), this._onAfterUnbindObserver = this.onAfterUnbindObservable.add(XX)
       }
       get onBeforeRenderObservable() {
         return this._objectRenderer.onBeforeRenderObservable
       }
-      set onBeforeRender(JJ) {
-        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(JJ)
+      set onBeforeRender(XX) {
+        this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(XX)
       }
       get onAfterRenderObservable() {
         return this._objectRenderer.onAfterRenderObservable
       }
-      set onAfterRender(JJ) {
-        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(JJ)
+      set onAfterRender(XX) {
+        this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(XX)
       }
-      set onClear(JJ) {
-        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(JJ)
+      set onClear(XX) {
+        this._onClearObserver && this.onClearObservable.remove(this._onClearObserver), this._onClearObserver = this.onClearObservable.add(XX)
       }
       get _waitingRenderList() {
         return this._objectRenderer._waitingRenderList
       }
-      set _waitingRenderList(JJ) {
-        this._objectRenderer._waitingRenderList = JJ
+      set _waitingRenderList(XX) {
+        this._objectRenderer._waitingRenderList = XX
       }
       get renderPassId() {
         return this._objectRenderer.renderPassId
@@ -466,8 +466,8 @@ export const modules = {
       get currentRefreshId() {
         return this._objectRenderer.currentRefreshId
       }
-      setMaterialForRendering(JJ, ZJ) {
-        this._objectRenderer.setMaterialForRendering(JJ, ZJ)
+      setMaterialForRendering(XX, RX) {
+        this._objectRenderer.setMaterialForRendering(XX, RX)
       }
       get isMulti() {
         return this._renderTarget?.isMulti ?? !1
@@ -481,11 +481,11 @@ export const modules = {
       _onRatioRescale() {
         this._sizeRatio && this.resize(this._initialSizeParameter)
       }
-      set boundingBoxSize(JJ) {
-        if (this._boundingBoxSize && this._boundingBoxSize.equals(JJ)) return;
-        this._boundingBoxSize = JJ;
-        const ZJ = this.rM();
-        ZJ && ZJ.markAllMaterialsAsDirty(1)
+      set boundingBoxSize(XX) {
+        if (this._boundingBoxSize && this._boundingBoxSize.equals(XX)) return;
+        this._boundingBoxSize = XX;
+        const RX = this.Bx();
+        RX && RX.markAllMaterialsAsDirty(1)
       }
       get boundingBoxSize() {
         return this._boundingBoxSize
@@ -493,108 +493,108 @@ export const modules = {
       get depthStencilTexture() {
         return this._renderTarget?._depthStencilTexture ?? null
       }
-      constructor(JJ, ZJ, cJ) {
-        let WJ, PJ, FJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          iJ = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          hJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          SJ = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          RJ = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : nJ.f.TRILINEAR_SAMPLINGMODE,
-          CJ = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          gJ = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
-          pJ = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
-          qJ = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
-          jJ = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
-          IJ = arguments.length > 13 ? arguments[13] : void 0,
-          wJ = arguments.length > 14 ? arguments[14] : void 0,
-          LJ = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
-          AJ = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
-          bJ = !0,
-          EJ = !1;
-        if ("object" === typeof FJ) {
-          const JJ = FJ;
-          FJ = !!JJ.generateMipMaps, iJ = JJ.doNotChangeAspectRatio ?? !0, hJ = JJ.type ?? 0, SJ = !!JJ.isCube, RJ = JJ.samplingMode ?? nJ.f.TRILINEAR_SAMPLINGMODE, CJ = JJ.generateDepthBuffer ?? !0, gJ = !!JJ.generateStencilBuffer, pJ = !!JJ.isMulti, qJ = JJ.format ?? 5, jJ = !!JJ.delayAllocation, IJ = JJ.samples, wJ = JJ.creationFlags, LJ = !!JJ.noColorAttachment, AJ = !!JJ.useSRGBBuffer, WJ = JJ.colorAttachment, bJ = JJ.gammaSpace ?? bJ, PJ = JJ.existingObjectRenderer, EJ = !!JJ.enableClusteredLights
+      constructor(XX, RX, CX) {
+        let AX, oX, LX = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          cX = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          dX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          hX = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          PX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : nX.e.TRILINEAR_SAMPLINGMODE,
+          GX = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          eX = arguments.length > 9 && void 0 !== arguments[9] && arguments[9],
+          bX = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+          QX = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : 5,
+          TX = arguments.length > 12 && void 0 !== arguments[12] && arguments[12],
+          uX = arguments.length > 13 ? arguments[13] : void 0,
+          jX = arguments.length > 14 ? arguments[14] : void 0,
+          SX = arguments.length > 15 && void 0 !== arguments[15] && arguments[15],
+          zX = arguments.length > 16 && void 0 !== arguments[16] && arguments[16],
+          WX = !0,
+          ZX = !1;
+        if ("object" === typeof LX) {
+          const XX = LX;
+          LX = !!XX.generateMipMaps, cX = XX.doNotChangeAspectRatio ?? !0, dX = XX.type ?? 0, hX = !!XX.isCube, PX = XX.samplingMode ?? nX.e.TRILINEAR_SAMPLINGMODE, GX = XX.generateDepthBuffer ?? !0, eX = !!XX.generateStencilBuffer, bX = !!XX.isMulti, QX = XX.format ?? 5, TX = !!XX.delayAllocation, uX = XX.samples, jX = XX.creationFlags, SX = !!XX.noColorAttachment, zX = !!XX.useSRGBBuffer, AX = XX.colorAttachment, WX = XX.gammaSpace ?? WX, oX = XX.existingObjectRenderer, ZX = !!XX.enableClusteredLights
         }
-        if (super(null, cJ, !FJ, void 0, RJ, void 0, void 0, void 0, void 0, qJ), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new eJ.e, this.onAfterUnbindObservable = new eJ.e, this.onClearObservable = new eJ.e, this.onResizeObservable = new eJ.e, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = sJ.o.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(cJ = this.rM())) return;
-        const HJ = this.rM().TC();
-        this._gammaSpace = bJ, this._coordinatesMode = nJ.f.PROJECTION_MODE, this.name = JJ, this.isRenderTarget = !0, this._initialSizeParameter = ZJ, this._dontDisposeObjectRenderer = !!PJ, this._processSizeParameter(ZJ), this._objectRenderer = PJ ?? new tJ(JJ, cJ, {
-          numPasses: SJ ? 6 : this.getRenderLayers() || 1,
-          doNotChangeAspectRatio: iJ,
-          enableClusteredLights: EJ
+        if (super(null, CX, !LX, void 0, PX, void 0, void 0, void 0, void 0, QX), this.ignoreCameraViewport = !1, this.onBeforeBindObservable = new fX.d, this.onAfterUnbindObservable = new fX.d, this.onClearObservable = new fX.d, this.onResizeObservable = new fX.d, this._cleared = !1, this.skipInitialClear = !1, this._samples = 1, this._canRescale = !0, this._renderTarget = null, this._dontDisposeObjectRenderer = !1, this.boundingBoxPosition = aX.r.Zero(), this._disableEngineStages = !1, this._dumpToolsLoading = !1, !(CX = this.Bx())) return;
+        const JX = this.Bx().gG();
+        this._gammaSpace = WX, this._coordinatesMode = nX.e.PROJECTION_MODE, this.name = XX, this.isRenderTarget = !0, this._initialSizeParameter = RX, this._dontDisposeObjectRenderer = !!oX, this._processSizeParameter(RX), this._objectRenderer = oX ?? new NX(XX, CX, {
+          numPasses: hX ? 6 : this.getRenderLayers() || 1,
+          doNotChangeAspectRatio: cX,
+          enableClusteredLights: ZX
         }), this._onBeforeRenderingManagerRenderObserver = this._objectRenderer.onBeforeRenderingManagerRenderObservable.add((() => {
-          const JJ = this._scene;
+          const XX = this._scene;
           if (!this._disableEngineStages)
-            for (const ZJ of JJ._beforeRenderTargetClearStage) ZJ.action(this, this._currentFaceIndex, this._currentLayer);
-          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(HJ) : this.skipInitialClear || HJ.clear(this.clearColor ?? JJ.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || JJ.updateTransformMatrix(!0), !this._disableEngineStages)
-            for (const ZJ of JJ._beforeRenderTargetDrawStage) ZJ.action(this, this._currentFaceIndex, this._currentLayer);
-          HJ._debugPushGroup && HJ._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
+            for (const RX of XX._beforeRenderTargetClearStage) RX.action(this, this._currentFaceIndex, this._currentLayer);
+          if (this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(JX) : this.skipInitialClear || JX.clear(this.clearColor ?? XX.clearColor, !0, !0, !0), this._doNotChangeAspectRatio || XX.updateTransformMatrix(!0), !this._disableEngineStages)
+            for (const RX of XX._beforeRenderTargetDrawStage) RX.action(this, this._currentFaceIndex, this._currentLayer);
+          JX._debugPushGroup && JX._debugPushGroup(`Render to ${this.name} (face #${this._currentFaceIndex} layer #${this._currentLayer})`)
         })), this._onAfterRenderingManagerRenderObserver = this._objectRenderer.onAfterRenderingManagerRenderObservable.add((() => {
-          if (HJ._debugPopGroup && HJ._debugPopGroup(), !this._disableEngineStages)
-            for (const ZJ of this._scene._afterRenderTargetDrawStage) ZJ.action(this, this._currentFaceIndex, this._currentLayer);
-          const JJ = this._texture?.generateMipMaps ?? !1;
+          if (JX._debugPopGroup && JX._debugPopGroup(), !this._disableEngineStages)
+            for (const RX of this._scene._afterRenderTargetDrawStage) RX.action(this, this._currentFaceIndex, this._currentLayer);
+          const XX = this._texture?.generateMipMaps ?? !1;
           if (this._texture && (this._texture.generateMipMaps = !1), this._postProcessManager ? this._postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex, this._postProcesses, this.ignoreCameraViewport) : this._currentUseCameraPostProcess && this._scene.postProcessManager._finalizeFrame(!1, this._renderTarget ?? void 0, this._currentFaceIndex), !this._disableEngineStages)
-            for (const ZJ of this._scene._afterRenderTargetPostProcessStage) ZJ.action(this, this._currentFaceIndex, this._currentLayer);
-          this._texture && (this._texture.generateMipMaps = JJ), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), HJ) : xJ.b.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
+            for (const RX of this._scene._afterRenderTargetPostProcessStage) RX.action(this, this._currentFaceIndex, this._currentLayer);
+          this._texture && (this._texture.generateMipMaps = XX), this._doNotChangeAspectRatio || this._scene.updateTransformMatrix(!0), this._currentDumpForDebug && (this._dumpTools ? this._dumpTools.DumpFramebuffer(this.getRenderWidth(), this.getRenderHeight(), JX) : iX.e.Error("dumpTools module is still being loaded. To speed up the process import dump tools directly in your project"))
         })), this._onFastPathRenderObserver = this._objectRenderer.onFastPathRenderObservable.add((() => {
-          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(HJ) : this.skipInitialClear || HJ.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
-        })), this._resizeObserver = HJ.onResizeObservable.add((() => {})), this._generateMipMaps = !!FJ, this._doNotChangeAspectRatio = iJ, pJ || (this._renderTargetOptions = {
-          generateMipMaps: FJ,
-          type: hJ,
+          this.onClearObservable.hasObservers() ? this.onClearObservable.notifyObservers(JX) : this.skipInitialClear || JX.clear(this.clearColor || this._scene.clearColor, !0, !0, !0)
+        })), this._resizeObserver = JX.onResizeObservable.add((() => {})), this._generateMipMaps = !!LX, this._doNotChangeAspectRatio = cX, bX || (this._renderTargetOptions = {
+          generateMipMaps: LX,
+          type: dX,
           format: this._format ?? void 0,
           samplingMode: this.samplingMode,
-          generateDepthBuffer: CJ,
-          generateStencilBuffer: gJ,
-          samples: IJ,
-          creationFlags: wJ,
-          noColorAttachment: LJ,
-          useSRGBBuffer: AJ,
-          colorAttachment: WJ,
+          generateDepthBuffer: GX,
+          generateStencilBuffer: eX,
+          samples: uX,
+          creationFlags: jX,
+          noColorAttachment: SX,
+          useSRGBBuffer: zX,
+          colorAttachment: AX,
           label: this.name
-        }, this.samplingMode === nJ.f.NEAREST_SAMPLINGMODE && (this.wrapU = nJ.f.CLAMP_ADDRESSMODE, this.wrapV = nJ.f.CLAMP_ADDRESSMODE), jJ || (SJ ? (this._renderTarget = cJ.TC().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = nJ.f.INVCUBIC_MODE, this._textureMatrix = sJ.e.Identity()) : this._renderTarget = cJ.TC().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== IJ && (this.samples = IJ)))
+        }, this.samplingMode === nX.e.NEAREST_SAMPLINGMODE && (this.wrapU = nX.e.CLAMP_ADDRESSMODE, this.wrapV = nX.e.CLAMP_ADDRESSMODE), TX || (hX ? (this._renderTarget = CX.gG().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions), this.coordinatesMode = nX.e.INVCUBIC_MODE, this._textureMatrix = aX.b.Identity()) : this._renderTarget = CX.gG().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== uX && (this.samples = uX)))
       }
       createDepthStencilTexture() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
-          sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
-          nJ = arguments.length > 5 ? arguments[5] : void 0;
-        this._renderTarget?.createDepthStencilTexture(JJ, ZJ, cJ, eJ, sJ, nJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1,
+          aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 14,
+          nX = arguments.length > 5 ? arguments[5] : void 0;
+        this._renderTarget?.createDepthStencilTexture(XX, RX, CX, fX, aX, nX)
       }
-      _processSizeParameter(JJ) {
-        if (JJ.ratio) {
-          this._sizeRatio = JJ.ratio;
-          const ZJ = this._getEngine();
+      _processSizeParameter(XX) {
+        if (XX.ratio) {
+          this._sizeRatio = XX.ratio;
+          const RX = this._getEngine();
           this._size = {
-            width: this._bestReflectionRenderTargetDimension(ZJ.getRenderWidth(), this._sizeRatio),
-            height: this._bestReflectionRenderTargetDimension(ZJ.getRenderHeight(), this._sizeRatio)
+            width: this._bestReflectionRenderTargetDimension(RX.getRenderWidth(), this._sizeRatio),
+            height: this._bestReflectionRenderTargetDimension(RX.getRenderHeight(), this._sizeRatio)
           }
-        } else this._size = JJ
+        } else this._size = XX
       }
       get samples() {
         return this._renderTarget?.samples ?? this._samples
       }
-      set samples(JJ) {
-        this._renderTarget && (this._samples = this._renderTarget.setSamples(JJ))
+      set samples(XX) {
+        this._renderTarget && (this._samples = this._renderTarget.setSamples(XX))
       }
-      addPostProcess(JJ) {
+      addPostProcess(XX) {
         if (!this._postProcessManager) {
-          const JJ = this.rM();
-          if (!JJ) return;
-          this._postProcessManager = new WJ.c(JJ), this._postProcesses = new Array
+          const XX = this.Bx();
+          if (!XX) return;
+          this._postProcessManager = new AX.e(XX), this._postProcesses = new Array
         }
-        this._postProcesses.push(JJ), this._postProcesses[0].autoClear = !1
+        this._postProcesses.push(XX), this._postProcesses[0].autoClear = !1
       }
       clearPostProcesses() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (this._postProcesses) {
-          if (JJ)
-            for (const JJ of this._postProcesses) JJ.dispose();
+          if (XX)
+            for (const XX of this._postProcesses) XX.dispose();
           this._postProcesses = []
         }
       }
-      removePostProcess(JJ) {
+      removePostProcess(XX) {
         if (!this._postProcesses) return;
-        const ZJ = this._postProcesses.indexOf(JJ); - 1 !== ZJ && (this._postProcesses.splice(ZJ, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
+        const RX = this._postProcesses.indexOf(XX); - 1 !== RX && (this._postProcesses.splice(RX, 1), this._postProcesses.length > 0 && (this._postProcesses[0].autoClear = !1))
       }
       resetRefreshCounter() {
         this._objectRenderer.resetRefreshCounter()
@@ -602,8 +602,8 @@ export const modules = {
       get refreshRate() {
         return this._objectRenderer.refreshRate
       }
-      set refreshRate(JJ) {
-        this._objectRenderer.refreshRate = JJ
+      set refreshRate(XX) {
+        this._objectRenderer.refreshRate = XX
       }
       _shouldRender() {
         return this._objectRenderer.shouldRender()
@@ -618,10 +618,10 @@ export const modules = {
         return this._size.width ? this._size.height : this._size
       }
       getRenderLayers() {
-        const JJ = this._size.layers;
-        if (JJ) return JJ;
-        const ZJ = this._size.depth;
-        return ZJ || 0
+        const XX = this._size.layers;
+        if (XX) return XX;
+        const RX = this._size.depth;
+        return RX || 0
       }
       disableRescaling() {
         this._canRescale = !1
@@ -629,92 +629,92 @@ export const modules = {
       get canRescale() {
         return this._canRescale
       }
-      scale(JJ) {
-        const ZJ = Math.max(1, this.getRenderSize() * JJ);
-        this.resize(ZJ)
+      scale(XX) {
+        const RX = Math.max(1, this.getRenderSize() * XX);
+        this.resize(RX)
       }
       getReflectionTextureMatrix() {
         return this.isCube ? this._textureMatrix : super.getReflectionTextureMatrix()
       }
-      resize(JJ) {
-        const ZJ = this.isCube;
+      resize(XX) {
+        const RX = this.isCube;
         this._renderTarget?.dispose(), this._renderTarget = null;
-        const cJ = this.rM();
-        cJ && (this._processSizeParameter(JJ), this._renderTarget = ZJ ? cJ.TC().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : cJ.TC().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
+        const CX = this.Bx();
+        CX && (this._processSizeParameter(XX), this._renderTarget = RX ? CX.gG().createRenderTargetCubeTexture(this.getRenderSize(), this._renderTargetOptions) : CX.gG().createRenderTargetTexture(this._size, this._renderTargetOptions), this._texture = this._renderTarget.texture, void 0 !== this._renderTargetOptions.samples && (this.samples = this._renderTargetOptions.samples), this.onResizeObservable.hasObservers() && this.onResizeObservable.notifyObservers(this))
       }
       render() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this._render(JJ, ZJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._render(XX, RX)
       }
       isReadyForRendering() {
-        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => cJ(54424))).then((JJ => this._dumpTools = JJ))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
-        const JJ = this._objectRenderer._checkReadiness();
-        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), JJ
+        this._dumpToolsLoading || (this._dumpToolsLoading = !0, Promise.resolve().then((() => CX(54226))).then((XX => this._dumpTools = XX))), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight());
+        const XX = this._objectRenderer._checkReadiness();
+        return this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), XX
       }
       _render() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const cJ = this.rM();
-        if (!cJ) return;
-        void 0 !== this.useCameraPostProcesses && (JJ = this.useCameraPostProcesses);
-        const eJ = cJ.TC();
-        if (eJ._debugPushGroup && eJ._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0],
+          RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const CX = this.Bx();
+        if (!CX) return;
+        void 0 !== this.useCameraPostProcesses && (XX = this.useCameraPostProcesses);
+        const fX = CX.gG();
+        if (fX._debugPushGroup && fX._debugPushGroup(`Render to ${this.name}`), this._objectRenderer.prepareRenderList(), this.onBeforeBindObservable.notifyObservers(this), this._objectRenderer.initRender(this.getRenderWidth(), this.getRenderHeight()), !this.is2DArray && !this.is3D || this.isMulti)
           if (this.isCube && !this.isMulti)
-            for (let sJ = 0; sJ < 6; sJ++) this._renderToTarget(sJ, JJ, ZJ), cJ.incrementRenderId(), cJ.resetCachedMaterial();
-          else this._renderToTarget(0, JJ, ZJ);
+            for (let aX = 0; aX < 6; aX++) this._renderToTarget(aX, XX, RX), CX.incrementRenderId(), CX.resetCachedMaterial();
+          else this._renderToTarget(0, XX, RX);
         else
-          for (let sJ = 0; sJ < this.getRenderLayers(); sJ++) this._renderToTarget(0, JJ, ZJ, sJ), cJ.incrementRenderId(), cJ.resetCachedMaterial();
-        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), eJ._debugPopGroup && eJ._debugPopGroup()
+          for (let aX = 0; aX < this.getRenderLayers(); aX++) this._renderToTarget(0, XX, RX, aX), CX.incrementRenderId(), CX.resetCachedMaterial();
+        this.onAfterUnbindObservable.notifyObservers(this), this._objectRenderer.finishRender(), fX._debugPopGroup && fX._debugPopGroup()
       }
-      _bestReflectionRenderTargetDimension(JJ, ZJ) {
-        const cJ = JJ * ZJ,
-          eJ = (0, PJ.o)(cJ + 16384 / (128 + cJ));
-        return Math.min((0, PJ.d)(JJ), eJ)
+      _bestReflectionRenderTargetDimension(XX, RX) {
+        const CX = XX * RX,
+          fX = (0, oX.m)(CX + 16384 / (128 + CX));
+        return Math.min((0, oX.d)(XX), fX)
       }
       _bindFrameBuffer() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const cJ = this.rM();
-        if (!cJ) return;
-        const eJ = cJ.TC();
-        this._renderTarget && eJ.bindFramebuffer(this._renderTarget, this.isCube ? JJ : void 0, void 0, void 0, this.ignoreCameraViewport, 0, ZJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const CX = this.Bx();
+        if (!CX) return;
+        const fX = CX.gG();
+        this._renderTarget && fX.bindFramebuffer(this._renderTarget, this.isCube ? XX : void 0, void 0, void 0, this.ignoreCameraViewport, 0, RX)
       }
-      _unbindFrameBuffer(JJ, ZJ) {
-        this._renderTarget && JJ.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
-          this.onAfterRenderObservable.notifyObservers(ZJ)
+      _unbindFrameBuffer(XX, RX) {
+        this._renderTarget && XX.unBindFramebuffer(this._renderTarget, this.isCube, (() => {
+          this.onAfterRenderObservable.notifyObservers(RX)
         }))
       }
-      _prepareFrame(JJ, ZJ, cJ, eJ) {
-        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(ZJ, cJ) : eJ && JJ.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(ZJ, cJ)
+      _prepareFrame(XX, RX, CX, fX) {
+        this._postProcessManager ? this._prePassEnabled || this._postProcessManager._prepareFrame(this._texture, this._postProcesses) || this._bindFrameBuffer(RX, CX) : fX && XX.postProcessManager._prepareFrame(this._texture) || this._bindFrameBuffer(RX, CX)
       }
-      _renderToTarget(JJ, ZJ, cJ) {
-        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const sJ = this.rM();
-        if (!sJ) return;
-        const nJ = sJ.TC();
-        this._currentFaceIndex = JJ, this._currentLayer = eJ, this._currentUseCameraPostProcess = ZJ, this._currentDumpForDebug = cJ, this._prepareFrame(sJ, JJ, eJ, ZJ), this._objectRenderer.render(JJ + eJ, !0), this._unbindFrameBuffer(nJ, JJ), this._texture && this.isCube && 5 === JJ && nJ.generateMipMapsForCubemap(this._texture, !0)
+      _renderToTarget(XX, RX, CX) {
+        let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const aX = this.Bx();
+        if (!aX) return;
+        const nX = aX.gG();
+        this._currentFaceIndex = XX, this._currentLayer = fX, this._currentUseCameraPostProcess = RX, this._currentDumpForDebug = CX, this._prepareFrame(aX, XX, fX, RX), this._objectRenderer.render(XX + fX, !0), this._unbindFrameBuffer(nX, XX), this._texture && this.isCube && 5 === XX && nX.generateMipMapsForCubemap(this._texture, !0)
       }
-      setRenderingOrder(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        this._objectRenderer.setRenderingOrder(JJ, ZJ, cJ, eJ)
+      setRenderingOrder(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        this._objectRenderer.setRenderingOrder(XX, RX, CX, fX)
       }
-      setRenderingAutoClearDepthStencil(JJ, ZJ) {
-        this._objectRenderer.setRenderingAutoClearDepthStencil(JJ, ZJ)
+      setRenderingAutoClearDepthStencil(XX, RX) {
+        this._objectRenderer.setRenderingAutoClearDepthStencil(XX, RX)
       }
       clone() {
-        const JJ = this.getSize(),
-          ZJ = new pJ(this.name, JJ, this.rM(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
-        return ZJ.hasAlpha = this.hasAlpha, ZJ.level = this.level, ZJ.coordinatesMode = this.coordinatesMode, this.renderList && (ZJ.renderList = this.renderList.slice(0)), ZJ
+        const XX = this.getSize(),
+          RX = new bX(this.name, XX, this.Bx(), this._renderTargetOptions.generateMipMaps, this._doNotChangeAspectRatio, this._renderTargetOptions.type, this.isCube, this._renderTargetOptions.samplingMode, this._renderTargetOptions.generateDepthBuffer, this._renderTargetOptions.generateStencilBuffer, void 0, this._renderTargetOptions.format, void 0, this._renderTargetOptions.samples);
+        return RX.hasAlpha = this.hasAlpha, RX.level = this.level, RX.coordinatesMode = this.coordinatesMode, this.renderList && (RX.renderList = this.renderList.slice(0)), RX
       }
       serialize() {
         if (!this.name) return null;
-        const JJ = super.serialize();
-        if (JJ.renderTargetSize = this.getRenderSize(), JJ.renderList = [], this.renderList)
-          for (let ZJ = 0; ZJ < this.renderList.length; ZJ++) JJ.renderList.push(this.renderList[ZJ].id);
-        return JJ
+        const XX = super.serialize();
+        if (XX.renderTargetSize = this.getRenderSize(), XX.renderList = [], this.renderList)
+          for (let RX = 0; RX < this.renderList.length; RX++) XX.renderList.push(this.renderList[RX].id);
+        return XX
       }
       disposeFramebufferObjects() {
         this._renderTarget?.dispose(!0)
@@ -723,12 +723,12 @@ export const modules = {
         this._renderTarget?.releaseTextures(), this._texture = null
       }
       dispose() {
-        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.rM().TC().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
-        const JJ = this.rM();
-        if (!JJ) return;
-        let ZJ = JJ.customRenderTargets.indexOf(this);
-        ZJ >= 0 && JJ.customRenderTargets.splice(ZJ, 1);
-        for (const cJ of JJ.cameras) ZJ = cJ.customRenderTargets.indexOf(this), ZJ >= 0 && cJ.customRenderTargets.splice(ZJ, 1);
+        this.onResizeObservable.clear(), this.onClearObservable.clear(), this.onAfterUnbindObservable.clear(), this.onBeforeBindObservable.clear(), this._postProcessManager && (this._postProcessManager.dispose(), this._postProcessManager = null), this._prePassRenderTarget && this._prePassRenderTarget.dispose(), this._objectRenderer.onBeforeRenderingManagerRenderObservable.remove(this._onBeforeRenderingManagerRenderObserver), this._objectRenderer.onAfterRenderingManagerRenderObservable.remove(this._onAfterRenderingManagerRenderObserver), this._objectRenderer.onFastPathRenderObservable.remove(this._onFastPathRenderObserver), this._dontDisposeObjectRenderer || this._objectRenderer.dispose(), this.clearPostProcesses(!0), this._resizeObserver && (this.Bx().gG().onResizeObservable.remove(this._resizeObserver), this._resizeObserver = null);
+        const XX = this.Bx();
+        if (!XX) return;
+        let RX = XX.customRenderTargets.indexOf(this);
+        RX >= 0 && XX.customRenderTargets.splice(RX, 1);
+        for (const CX of XX.cameras) RX = CX.customRenderTargets.indexOf(this), RX >= 0 && CX.customRenderTargets.splice(RX, 1);
         this._renderTarget?.dispose(), this._renderTarget = null, this._texture = null, super.dispose()
       }
       _rebuild() {
@@ -741,49 +741,49 @@ export const modules = {
         return 1
       }
     }
-    pJ.REFRESHRATE_RENDER_ONCE = tJ.REFRESHRATE_RENDER_ONCE, pJ.REFRESHRATE_RENDER_ONEVERYFRAME = tJ.REFRESHRATE_RENDER_ONEVERYFRAME, pJ.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = tJ.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
-    Object.getOwnPropertyDescriptor(pJ.prototype, "noPrePassRenderer") || Object.defineProperty(pJ.prototype, "noPrePassRenderer", (0, gJ.f)("RenderTargetTexture", "noPrePassRenderer"))
+    bX.REFRESHRATE_RENDER_ONCE = NX.REFRESHRATE_RENDER_ONCE, bX.REFRESHRATE_RENDER_ONEVERYFRAME = NX.REFRESHRATE_RENDER_ONEVERYFRAME, bX.REFRESHRATE_RENDER_ONEVERYTWOFRAMES = NX.REFRESHRATE_RENDER_ONEVERYTWOFRAMES;
+    Object.getOwnPropertyDescriptor(bX.prototype, "noPrePassRenderer") || Object.defineProperty(bX.prototype, "noPrePassRenderer", (0, eX.d)("RenderTargetTexture", "noPrePassRenderer"))
   },
-  54393: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => FJ,
-      e: () => iJ
+  54194: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => LX,
+      e: () => cX
     });
-    var eJ = cJ(42085),
-      sJ = cJ(39584),
-      nJ = cJ(38612),
-      WJ = cJ(41807),
-      PJ = cJ(42286);
-    const xJ = {
+    var fX = CX(42111),
+      aX = CX(39618),
+      nX = CX(38580),
+      AX = CX(41821),
+      oX = CX(42292);
+    const iX = {
       positions: [1, 1, -1, 1, -1, -1, 1, -1],
       indices: [0, 1, 2, 0, 2, 3]
     };
-    class FJ {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xJ;
-        this._fullscreenViewport = new sJ.b(0, 0, 1, 1);
-        const cJ = ZJ.positions ?? xJ.positions,
-          nJ = ZJ.indices ?? xJ.indices;
-        this.engine = JJ, this._vertexBuffers = {
-          [eJ.j.PositionKind]: new eJ.j(JJ, cJ, eJ.j.PositionKind, !1, !1, 2)
-        }, this._indexBuffer = JJ.createIndexBuffer(nJ), this._indexBufferLength = nJ.length, this._onContextRestoredObserver = JJ.UC.add((() => {
-          this._indexBuffer = JJ.createIndexBuffer(nJ);
-          for (const JJ in this._vertexBuffers) {
-            this._vertexBuffers[JJ]._rebuild()
+    class LX {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : iX;
+        this._fullscreenViewport = new aX.d(0, 0, 1, 1);
+        const CX = RX.positions ?? iX.positions,
+          nX = RX.indices ?? iX.indices;
+        this.engine = XX, this._vertexBuffers = {
+          [fX.i.PositionKind]: new fX.i(XX, CX, fX.i.PositionKind, !1, !1, 2)
+        }, this._indexBuffer = XX.createIndexBuffer(nX), this._indexBufferLength = nX.length, this._onContextRestoredObserver = XX.OG.add((() => {
+          this._indexBuffer = XX.createIndexBuffer(nX);
+          for (const XX in this._vertexBuffers) {
+            this._vertexBuffers[XX]._rebuild()
           }
         }))
       }
       setViewport() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
-        this.engine.setViewport(JJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this._fullscreenViewport;
+        this.engine.setViewport(XX)
       }
-      bindBuffers(JJ) {
-        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, JJ)
+      bindBuffers(XX) {
+        this.engine.bindBuffers(this._vertexBuffers, this._indexBuffer, XX)
       }
-      applyEffectWrapper(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        this.engine.setState(!0), this.engine.depthCullingState.depthTest = ZJ, this.engine.stencilState.stencilTest = cJ, this.engine.enableEffect(JJ.drawWrapper), this.bindBuffers(JJ.effect), JJ.onApplyObservable.notifyObservers({})
+      applyEffectWrapper(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this.engine.setState(!0), this.engine.depthCullingState.depthTest = RX, this.engine.stencilState.stencilTest = CX, this.engine.enableEffect(XX.drawWrapper), this.bindBuffers(XX.effect), XX.onApplyObservable.notifyObservers({})
       }
       saveStates() {
         this._savedStateDepthTest = this.engine.depthCullingState.depthTest, this._savedStateStencilTest = this.engine.stencilState.stencilTest
@@ -794,33 +794,33 @@ export const modules = {
       draw() {
         this.engine.drawElementsType(0, 0, this._indexBufferLength)
       }
-      _isRenderTargetTexture(JJ) {
-        return void 0 !== JJ.renderTarget
+      _isRenderTargetTexture(XX) {
+        return void 0 !== XX.renderTarget
       }
-      render(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        if (!JJ.effect.isReady()) return;
+      render(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        if (!XX.effect.isReady()) return;
         this.saveStates(), this.setViewport();
-        const cJ = null === ZJ ? null : this._isRenderTargetTexture(ZJ) ? ZJ.renderTarget : ZJ;
-        cJ && this.engine.bindFramebuffer(cJ), this.applyEffectWrapper(JJ), this.draw(), cJ && this.engine.unBindFramebuffer(cJ), this.restoreStates()
+        const CX = null === RX ? null : this._isRenderTargetTexture(RX) ? RX.renderTarget : RX;
+        CX && this.engine.bindFramebuffer(CX), this.applyEffectWrapper(XX), this.draw(), CX && this.engine.unBindFramebuffer(CX), this.restoreStates()
       }
       dispose() {
-        const JJ = this._vertexBuffers[eJ.j.PositionKind];
-        JJ && (JJ.dispose(), delete this._vertexBuffers[eJ.j.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.UC.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
+        const XX = this._vertexBuffers[fX.i.PositionKind];
+        XX && (XX.dispose(), delete this._vertexBuffers[fX.i.PositionKind]), this._indexBuffer && this.engine._releaseBuffer(this._indexBuffer), this._onContextRestoredObserver && (this.engine.OG.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null)
       }
     }
-    class iJ {
-      static RegisterShaderCodeProcessing(JJ, ZJ) {
-        ZJ ? iJ._CustomShaderCodeProcessing[JJ ?? ""] = ZJ : delete iJ._CustomShaderCodeProcessing[JJ ?? ""]
+    class cX {
+      static RegisterShaderCodeProcessing(XX, RX) {
+        RX ? cX._CustomShaderCodeProcessing[XX ?? ""] = RX : delete cX._CustomShaderCodeProcessing[XX ?? ""]
       }
-      static _GetShaderCodeProcessing(JJ) {
-        return iJ._CustomShaderCodeProcessing[JJ] ?? iJ._CustomShaderCodeProcessing[""]
+      static _GetShaderCodeProcessing(XX) {
+        return cX._CustomShaderCodeProcessing[XX] ?? cX._CustomShaderCodeProcessing[""]
       }
       get name() {
         return this.options.name
       }
-      set name(JJ) {
-        this.options.name = JJ
+      set name(XX) {
+        this.options.name = XX
       }
       isReady() {
         return this._drawWrapper.effect?.isReady() ?? !1
@@ -831,34 +831,34 @@ export const modules = {
       get effect() {
         return this._drawWrapper.effect
       }
-      set effect(JJ) {
-        this._drawWrapper.effect = JJ
+      set effect(XX) {
+        this._drawWrapper.effect = XX
       }
-      constructor(JJ) {
-        this.alphaMode = 0, this.onEffectCreatedObservable = new nJ.e(void 0, !0), this.onApplyObservable = new nJ.e, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
-          ...JJ,
-          name: JJ.name || "effectWrapper",
-          engine: JJ.engine,
-          uniforms: JJ.uniforms || JJ.uniformNames || [],
+      constructor(XX) {
+        this.alphaMode = 0, this.onEffectCreatedObservable = new nX.d(void 0, !0), this.onApplyObservable = new nX.d, this._shadersLoaded = !1, this._webGPUReady = !1, this._importPromises = [], this.options = {
+          ...XX,
+          name: XX.name || "effectWrapper",
+          engine: XX.engine,
+          uniforms: XX.uniforms || XX.uniformNames || [],
           uniformNames: void 0,
-          samplers: JJ.samplers || JJ.samplerNames || [],
+          samplers: XX.samplers || XX.samplerNames || [],
           samplerNames: void 0,
-          attributeNames: JJ.attributeNames || ["position"],
-          uniformBuffers: JJ.uniformBuffers || [],
-          defines: JJ.defines || "",
-          useShaderStore: JJ.useShaderStore || !1,
-          vertexUrl: JJ.vertexUrl || JJ.vertexShader || "postprocess",
+          attributeNames: XX.attributeNames || ["position"],
+          uniformBuffers: XX.uniformBuffers || [],
+          defines: XX.defines || "",
+          useShaderStore: XX.useShaderStore || !1,
+          vertexUrl: XX.vertexUrl || XX.vertexShader || "postprocess",
           vertexShader: void 0,
-          fragmentShader: JJ.fragmentShader || "pass",
-          indexParameters: JJ.indexParameters,
-          blockCompilation: JJ.blockCompilation || !1,
-          shaderLanguage: JJ.shaderLanguage || 0,
-          onCompiled: JJ.onCompiled || void 0,
-          extraInitializations: JJ.extraInitializations || void 0,
-          extraInitializationsAsync: JJ.extraInitializationsAsync || void 0,
-          useAsPostProcess: JJ.useAsPostProcess ?? !1,
-          allowEmptySourceTexture: JJ.allowEmptySourceTexture ?? !1
-        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), JJ.vertexUrl || JJ.vertexShader ? this._shaderPath = {
+          fragmentShader: XX.fragmentShader || "pass",
+          indexParameters: XX.indexParameters,
+          blockCompilation: XX.blockCompilation || !1,
+          shaderLanguage: XX.shaderLanguage || 0,
+          onCompiled: XX.onCompiled || void 0,
+          extraInitializations: XX.extraInitializations || void 0,
+          extraInitializationsAsync: XX.extraInitializationsAsync || void 0,
+          useAsPostProcess: XX.useAsPostProcess ?? !1,
+          allowEmptySourceTexture: XX.allowEmptySourceTexture ?? !1
+        }, this.options.uniformNames = this.options.uniforms, this.options.samplerNames = this.options.samplers, this.options.vertexShader = this.options.vertexUrl, this.options.useAsPostProcess && (this.options.allowEmptySourceTexture || -1 !== this.options.samplers.indexOf("textureSampler") || this.options.samplers.push("textureSampler"), -1 === this.options.uniforms.indexOf("scale") && this.options.uniforms.push("scale")), XX.vertexUrl || XX.vertexShader ? this._shaderPath = {
           vertexSource: this.options.vertexShader
         } : (this.options.useAsPostProcess || (this.options.uniforms.push("scale"), this.onApplyObservable.add((() => {
           this.effect.setFloat2("scale", 1, 1)
@@ -866,101 +866,101 @@ export const modules = {
           vertex: this.options.vertexShader
         }), this._shaderPath.fragmentSource = this.options.fragmentShader, this._shaderPath.spectorName = this.options.name, this.options.useShaderStore && (this._shaderPath.fragment = this._shaderPath.fragmentSource, this._shaderPath.vertex || (this._shaderPath.vertex = this._shaderPath.vertexSource), delete this._shaderPath.fragmentSource, delete this._shaderPath.vertexSource), this.onApplyObservable.add((() => {
           this.bind()
-        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.UC.add((() => {
+        })), this.options.useShaderStore || (this._onContextRestoredObserver = this.options.engine.OG.add((() => {
           this.effect._pipelineContext = null, this.effect._prepareEffect()
-        }))), this._drawWrapper = new PJ.d(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
-        const ZJ = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
-        this._postConstructor(this.options.blockCompilation, ZJ, this.options.extraInitializations)
+        }))), this._drawWrapper = new oX.c(this.options.engine), this._webGPUReady = 1 === this.options.shaderLanguage;
+        const RX = Array.isArray(this.options.defines) ? this.options.defines.join("\n") : this.options.defines;
+        this._postConstructor(this.options.blockCompilation, RX, this.options.extraInitializations)
       }
       _gatherImports() {}
-      _postConstructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          eJ = arguments.length > 2 ? arguments[2] : void 0,
-          sJ = arguments.length > 3 ? arguments[3] : void 0;
-        this._importPromises.length = 0, sJ && this._importPromises.push(...sJ);
-        const nJ = this.options.engine.isWebGPU && !iJ.ForceGLSL;
-        this._gatherImports(nJ, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(nJ && this._webGPUReady ? cJ.e(682).then((() => cJ(65014))) : cJ.e(672).then((() => cJ(64896)))), void 0 !== eJ && eJ(nJ, this._importPromises), nJ && this._webGPUReady && (this.options.shaderLanguage = 1), JJ || this.updateEffect(ZJ)
+      _postConstructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          fX = arguments.length > 2 ? arguments[2] : void 0,
+          aX = arguments.length > 3 ? arguments[3] : void 0;
+        this._importPromises.length = 0, aX && this._importPromises.push(...aX);
+        const nX = this.options.engine.isWebGPU && !cX.ForceGLSL;
+        this._gatherImports(nX, this._importPromises), this.options.useShaderStore && "postprocess" === this._shaderPath.vertex && this._importPromises.push(nX && this._webGPUReady ? CX.e(682).then((() => CX(64915))) : CX.e(672).then((() => CX(64789)))), void 0 !== fX && fX(nX, this._importPromises), nX && this._webGPUReady && (this.options.shaderLanguage = 1), XX || this.updateEffect(RX)
       }
       updateEffect() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-          eJ = arguments.length > 3 ? arguments[3] : void 0,
-          sJ = arguments.length > 4 ? arguments[4] : void 0,
-          nJ = arguments.length > 5 ? arguments[5] : void 0,
-          PJ = arguments.length > 6 ? arguments[6] : void 0,
-          xJ = arguments.length > 7 ? arguments[7] : void 0;
-        const FJ = iJ._GetShaderCodeProcessing(this.name);
-        if (FJ?.defineCustomBindings) {
-          const eJ = ZJ?.slice() ?? [];
-          eJ.push(...this.options.uniforms);
-          const sJ = cJ?.slice() ?? [];
-          sJ.push(...this.options.samplers), JJ = FJ.defineCustomBindings(this.name, JJ, eJ, sJ), ZJ = eJ, cJ = sJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+          fX = arguments.length > 3 ? arguments[3] : void 0,
+          aX = arguments.length > 4 ? arguments[4] : void 0,
+          nX = arguments.length > 5 ? arguments[5] : void 0,
+          oX = arguments.length > 6 ? arguments[6] : void 0,
+          iX = arguments.length > 7 ? arguments[7] : void 0;
+        const LX = cX._GetShaderCodeProcessing(this.name);
+        if (LX?.defineCustomBindings) {
+          const fX = RX?.slice() ?? [];
+          fX.push(...this.options.uniforms);
+          const aX = CX?.slice() ?? [];
+          aX.push(...this.options.samplers), XX = LX.defineCustomBindings(this.name, XX, fX, aX), RX = fX, CX = aX
         }
-        this.options.defines = JJ || "";
-        const hJ = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
+        this.options.defines = XX || "";
+        const dX = this._shadersLoaded || 0 === this._importPromises.length ? void 0 : async () => {
           await Promise.all(this._importPromises), this._shadersLoaded = !0
         };
-        let SJ;
-        SJ = this.options.extraInitializationsAsync ? async () => {
-          await (hJ?.()), await this.options.extraInitializationsAsync()
-        }: hJ, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
-          vertex: PJ ?? this._shaderPath.vertex,
-          fragment: xJ ?? this._shaderPath.fragment
+        let hX;
+        hX = this.options.extraInitializationsAsync ? async () => {
+          await (dX?.()), await this.options.extraInitializationsAsync()
+        }: dX, this.options.useShaderStore ? this._drawWrapper.effect = this.options.engine.createEffect({
+          vertex: oX ?? this._shaderPath.vertex,
+          fragment: iX ?? this._shaderPath.fragment
         }, {
           attributes: this.options.attributeNames,
-          uniformsNames: ZJ || this.options.uniforms,
+          uniformsNames: RX || this.options.uniforms,
           uniformBuffersNames: this.options.uniformBuffers,
-          samplers: cJ || this.options.samplers,
-          defines: null !== JJ ? JJ : "",
+          samplers: CX || this.options.samplers,
+          defines: null !== XX ? XX : "",
           fallbacks: null,
-          onCompiled: sJ ?? this.options.onCompiled,
-          onError: nJ ?? null,
-          indexParameters: eJ || this.options.indexParameters,
-          processCodeAfterIncludes: FJ?.processCodeAfterIncludes ? (JJ, ZJ) => FJ.processCodeAfterIncludes(this.name, JJ, ZJ) : null,
-          processFinalCode: FJ?.processFinalCode ? (JJ, ZJ) => FJ.processFinalCode(this.name, JJ, ZJ) : null,
+          onCompiled: aX ?? this.options.onCompiled,
+          onError: nX ?? null,
+          indexParameters: fX || this.options.indexParameters,
+          processCodeAfterIncludes: LX?.processCodeAfterIncludes ? (XX, RX) => LX.processCodeAfterIncludes(this.name, XX, RX) : null,
+          processFinalCode: LX?.processFinalCode ? (XX, RX) => LX.processFinalCode(this.name, XX, RX) : null,
           shaderLanguage: this.options.shaderLanguage,
-          extraInitializationsAsync: SJ
-        }, this.options.engine) : this._drawWrapper.effect = new WJ.b(this._shaderPath, this.options.attributeNames, ZJ || this.options.uniforms, cJ || this.options.samplerNames, this.options.engine, JJ, void 0, sJ || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, SJ), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
+          extraInitializationsAsync: hX
+        }, this.options.engine) : this._drawWrapper.effect = new AX.c(this._shaderPath, this.options.attributeNames, RX || this.options.uniforms, CX || this.options.samplerNames, this.options.engine, XX, void 0, aX || this.options.onCompiled, void 0, void 0, void 0, this.options.shaderLanguage, hX), this.onEffectCreatedObservable.notifyObservers(this._drawWrapper.effect)
       }
       bind() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.options.useAsPostProcess && !JJ && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), iJ._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.options.useAsPostProcess && !XX && (this.options.engine.setAlphaMode(this.alphaMode), this.drawWrapper.effect.setFloat2("scale", 1, 1)), cX._GetShaderCodeProcessing(this.name)?.bindCustomBindings?.(this.name, this._drawWrapper.effect)
       }
       dispose() {
-        this._onContextRestoredObserver && (this.effect.TC().UC.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
+        this._onContextRestoredObserver && (this.effect.gG().OG.remove(this._onContextRestoredObserver), this._onContextRestoredObserver = null), this.onEffectCreatedObservable.clear(), this._drawWrapper.dispose(!0)
       }
     }
-    iJ.ForceGLSL = !1, iJ._CustomShaderCodeProcessing = {}
+    cX.ForceGLSL = !1, cX._CustomShaderCodeProcessing = {}
   },
-  54424: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      Dispose: () => qJ,
-      DumpData: () => pJ,
-      DumpDataAsync: () => gJ,
-      DumpFramebuffer: () => tJ,
-      DumpTools: () => jJ,
-      EncodeImageAsync: () => CJ,
-      RegisterDumpTools: () => wJ
+  54226: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      Dispose: () => QX,
+      DumpData: () => bX,
+      DumpDataAsync: () => eX,
+      DumpFramebuffer: () => NX,
+      DumpTools: () => TX,
+      EncodeImageAsync: () => GX,
+      RegisterDumpTools: () => jX
     });
-    var eJ = cJ(41949),
-      sJ = cJ(54393),
-      nJ = cJ(42042),
-      WJ = cJ(38615),
-      PJ = cJ(38604),
-      xJ = cJ(40256),
-      FJ = cJ(42008),
-      iJ = cJ(41952);
-    let hJ = null;
-    async function SJ() {
-      return hJ || (hJ = async function() {
-        const JJ = PJ.d.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
-        JJ instanceof OffscreenCanvas && xJ.b.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
+    var fX = CX(41969),
+      aX = CX(54194),
+      nX = CX(42064),
+      AX = CX(38584),
+      oX = CX(38574),
+      iX = CX(40278),
+      LX = CX(42040),
+      cX = CX(41975);
+    let dX = null;
+    async function hX() {
+      return dX || (dX = async function() {
+        const XX = oX.b.LastCreatedEngine?.createCanvas(100, 100) ?? new OffscreenCanvas(100, 100);
+        XX instanceof OffscreenCanvas && iX.e.Warn("DumpData: OffscreenCanvas will be used for dumping data. This may result in lossy alpha values.");
         const {
-          ThinEngine: ZJ
-        } = await Promise.resolve().then((() => cJ(41804)));
-        if (!ZJ.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
-        const eJ = new ZJ(JJ, !1, {
+          ThinEngine: RX
+        } = await Promise.resolve().then((() => CX(41818)));
+        if (!RX.IsSupported) throw new Error("DumpData: No WebGL context available. Cannot dump data.");
+        const fX = new RX(XX, !1, {
           preserveDrawingBuffer: !0,
           depth: !1,
           stencil: !1,
@@ -969,262 +969,262 @@ export const modules = {
           antialias: !1,
           failIfMajorPerformanceCaveat: !1
         });
-        PJ.d.Instances.pop(), PJ.d.OnEnginesDisposedObservable.add((JJ => {
-          eJ && JJ !== eJ && !eJ.uH && 0 === PJ.d.Instances.length && qJ()
-        })), eJ.getCaps().parallelShaderCompile = void 0;
-        const nJ = new sJ.c(eJ),
+        oX.b.Instances.pop(), oX.b.OnEnginesDisposedObservable.add((XX => {
+          fX && XX !== fX && !fX.mp && 0 === oX.b.Instances.length && QX()
+        })), fX.getCaps().parallelShaderCompile = void 0;
+        const nX = new aX.b(fX),
           {
-            passPixelShader: WJ
-          } = await cJ.e(690).then((() => cJ(65068))),
-          FJ = new sJ.e({
-            engine: eJ,
-            name: WJ.name,
-            fragmentShader: WJ.shader,
+            passPixelShader: AX
+          } = await CX.e(690).then((() => CX(64969))),
+          LX = new aX.e({
+            engine: fX,
+            name: AX.name,
+            fragmentShader: AX.shader,
             samplerNames: ["textureSampler"]
           });
         return {
-          canvas: JJ,
+          canvas: XX,
           dumpEngine: {
-            engine: eJ,
-            renderer: nJ,
-            wrapper: FJ
+            engine: fX,
+            renderer: nX,
+            wrapper: LX
           }
         }
-      }()), await hJ
+      }()), await dX
     }
-    let RJ = (() => {
-      var JJ;
-      let ZJ, cJ = [];
-      return JJ = class {
-        static async EncodeImageAsync(JJ, ZJ, cJ, eJ, sJ, WJ) {
-          const PJ = await SJ(),
-            xJ = PJ.dumpEngine;
-          xJ.engine.setSize(ZJ, cJ, !0);
-          const FJ = xJ.engine.createRawTexture(JJ, ZJ, cJ, 5, !1, !sJ, 1);
-          return xJ.renderer.setViewport(), xJ.renderer.applyEffectWrapper(xJ.wrapper), xJ.wrapper.effect._bindTexture("textureSampler", FJ), xJ.renderer.draw(), FJ.dispose(), await new Promise(((JJ, ZJ) => {
-            nJ.h.ToBlob(PJ.canvas, (cJ => {
-              cJ ? JJ(cJ) : ZJ(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
-            }), eJ, WJ)
+    let PX = (() => {
+      var XX;
+      let RX, CX = [];
+      return XX = class {
+        static async EncodeImageAsync(XX, RX, CX, fX, aX, AX) {
+          const oX = await hX(),
+            iX = oX.dumpEngine;
+          iX.engine.setSize(RX, CX, !0);
+          const LX = iX.engine.createRawTexture(XX, RX, CX, 5, !1, !aX, 1);
+          return iX.renderer.setViewport(), iX.renderer.applyEffectWrapper(iX.wrapper), iX.wrapper.effect._bindTexture("textureSampler", LX), iX.renderer.draw(), LX.dispose(), await new Promise(((XX, RX) => {
+            nX.h.ToBlob(oX.canvas, (CX => {
+              CX ? XX(CX) : RX(new Error("EncodeImageAsync: Failed to convert canvas to blob."))
+            }), fX, AX)
           }))
         }
       }, (() => {
-        const sJ = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        ZJ = [iJ.g], (0, eJ.h)(JJ, null, ZJ, {
+        const aX = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+        RX = [cX.g], (0, fX.j)(XX, null, RX, {
           kind: "method",
           name: "EncodeImageAsync",
           static: !0,
           private: !1,
           access: {
-            has: JJ => "EncodeImageAsync" in JJ,
-            get: JJ => JJ.EncodeImageAsync
+            has: XX => "EncodeImageAsync" in XX,
+            get: XX => XX.EncodeImageAsync
           },
-          metadata: sJ
-        }, null, cJ), sJ && Object.defineProperty(JJ, Symbol.metadata, {
+          metadata: aX
+        }, null, CX), aX && Object.defineProperty(XX, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sJ
-        }), (0, eJ.i)(JJ, cJ)
-      })(), JJ
+          value: aX
+        }), (0, fX.k)(XX, CX)
+      })(), XX
     })();
-    const CJ = RJ.EncodeImageAsync;
-    async function tJ(JJ, ZJ, cJ, eJ) {
-      let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
-        nJ = arguments.length > 5 ? arguments[5] : void 0,
-        WJ = arguments.length > 6 ? arguments[6] : void 0;
-      const PJ = await cJ.readPixels(0, 0, JJ, ZJ);
-      pJ(JJ, ZJ, new Uint8Array(PJ.buffer), eJ, sJ, nJ, !0, void 0, WJ)
+    const GX = PX.EncodeImageAsync;
+    async function NX(XX, RX, CX, fX) {
+      let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png",
+        nX = arguments.length > 5 ? arguments[5] : void 0,
+        AX = arguments.length > 6 ? arguments[6] : void 0;
+      const oX = await CX.readPixels(0, 0, XX, RX);
+      bX(XX, RX, new Uint8Array(oX.buffer), fX, aX, nX, !0, void 0, AX)
     }
-    async function gJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
-        sJ = arguments.length > 4 ? arguments[4] : void 0,
-        PJ = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        iJ = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-        hJ = arguments.length > 7 ? arguments[7] : void 0;
-      if (cJ instanceof Float32Array) {
-        const JJ = new Uint8Array(cJ.length);
-        let ZJ = cJ.length;
-        for (; ZJ--;) {
-          const eJ = cJ[ZJ];
-          JJ[ZJ] = Math.round(255 * (0, WJ.Clamp)(eJ))
+    async function eX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "image/png",
+        aX = arguments.length > 4 ? arguments[4] : void 0,
+        oX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        cX = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+        dX = arguments.length > 7 ? arguments[7] : void 0;
+      if (CX instanceof Float32Array) {
+        const XX = new Uint8Array(CX.length);
+        let RX = CX.length;
+        for (; RX--;) {
+          const fX = CX[RX];
+          XX[RX] = Math.round(255 * (0, AX.Clamp)(fX))
         }
-        cJ = JJ
+        CX = XX
       }
-      const SJ = await RJ.EncodeImageAsync(cJ, JJ, ZJ, eJ, PJ, hJ);
-      void 0 !== sJ && nJ.h.DownloadBlob(SJ, sJ), SJ.type !== eJ && xJ.b.Warn(`DumpData: The requested mimeType '${eJ}' is not supported. The result has mimeType '${SJ.type}' instead.`);
-      const CJ = await SJ.arrayBuffer();
-      return iJ ? CJ : `data:${eJ};base64,${(0,FJ.k)(CJ)}`
+      const hX = await PX.EncodeImageAsync(CX, XX, RX, fX, oX, dX);
+      void 0 !== aX && nX.h.DownloadBlob(hX, aX), hX.type !== fX && iX.e.Warn(`DumpData: The requested mimeType '${fX}' is not supported. The result has mimeType '${hX.type}' instead.`);
+      const GX = await hX.arrayBuffer();
+      return cX ? GX : `data:${fX};base64,${(0,LX.l)(GX)}`
     }
 
-    function pJ(JJ, ZJ, cJ, eJ) {
-      let sJ = arguments.length > 5 ? arguments[5] : void 0;
-      void 0 !== sJ || eJ || (sJ = ""), gJ(JJ, ZJ, cJ, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", sJ, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((JJ => {
-        eJ && eJ(JJ)
+    function bX(XX, RX, CX, fX) {
+      let aX = arguments.length > 5 ? arguments[5] : void 0;
+      void 0 !== aX || fX || (aX = ""), eX(XX, RX, CX, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "image/png", aX, arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] && arguments[7], arguments.length > 8 ? arguments[8] : void 0).then((XX => {
+        fX && fX(XX)
       }))
     }
 
-    function qJ() {
-      hJ && (hJ?.then((JJ => {
-        JJ.canvas instanceof HTMLCanvasElement && JJ.canvas.remove(), JJ.dumpEngine && (JJ.dumpEngine.engine.dispose(), JJ.dumpEngine.renderer.dispose(), JJ.dumpEngine.wrapper.dispose())
-      })), hJ = null)
+    function QX() {
+      dX && (dX?.then((XX => {
+        XX.canvas instanceof HTMLCanvasElement && XX.canvas.remove(), XX.dumpEngine && (XX.dumpEngine.engine.dispose(), XX.dumpEngine.renderer.dispose(), XX.dumpEngine.wrapper.dispose())
+      })), dX = null)
     }
-    const jJ = {
-      DumpData: pJ,
-      DumpDataAsync: gJ,
-      DumpFramebuffer: tJ,
-      Dispose: qJ
+    const TX = {
+      DumpData: bX,
+      DumpDataAsync: eX,
+      DumpFramebuffer: NX,
+      Dispose: QX
     };
-    let IJ = !1;
+    let uX = !1;
 
-    function wJ() {
-      if (IJ) return;
-      IJ = !0;
-      nJ.h.DumpData = pJ, nJ.h.DumpDataAsync = gJ, nJ.h.DumpFramebuffer = tJ
+    function jX() {
+      if (uX) return;
+      uX = !0;
+      nX.h.DumpData = bX, nX.h.DumpDataAsync = eX, nX.h.DumpFramebuffer = NX
     }
   },
-  54407: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => RJ,
-      f: () => CJ,
-      i: () => tJ
+  54209: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => PX,
+      g: () => GX,
+      h: () => NX
     });
-    var eJ = cJ(42449),
-      sJ = cJ(54413),
-      nJ = cJ(41949),
-      WJ = cJ(54390),
-      PJ = cJ(41968),
-      xJ = cJ(54416),
-      FJ = cJ(41952);
-    class iJ extends WJ.d {
+    var fX = CX(42447),
+      aX = CX(54215),
+      nX = CX(41969),
+      AX = CX(54192),
+      oX = CX(41994),
+      iX = CX(54223),
+      LX = CX(41975);
+    class cX extends AX.b {
       getClassName() {
         return "PassPostProcess"
       }
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 4 ? arguments[4] : void 0;
-        const eJ = {
-          size: "number" === typeof ZJ ? ZJ : void 0,
+      constructor(XX, RX) {
+        let CX = arguments.length > 4 ? arguments[4] : void 0;
+        const fX = {
+          size: "number" === typeof RX ? RX : void 0,
           camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
           samplingMode: arguments.length > 3 ? arguments[3] : void 0,
-          engine: cJ,
+          engine: CX,
           reusable: arguments.length > 5 ? arguments[5] : void 0,
           textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
           blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-          ...ZJ
+          ...RX
         };
-        super(JJ, xJ.f.FragmentUrl, {
-          effectWrapper: "number" !== typeof ZJ && ZJ.effectWrapper ? void 0 : new xJ.f(JJ, cJ, eJ),
-          ...eJ
+        super(XX, iX.i.FragmentUrl, {
+          effectWrapper: "number" !== typeof RX && RX.effectWrapper ? void 0 : new iX.i(XX, CX, fX),
+          ...fX
         })
       }
-      static _Parse(JJ, ZJ, cJ, eJ) {
-        return PJ.e.Parse((() => new iJ(JJ.name, JJ.options, ZJ, JJ.renderTargetSamplingMode, JJ._engine, JJ.reusable)), JJ, cJ, eJ)
+      static _Parse(XX, RX, CX, fX) {
+        return oX.d.Parse((() => new cX(XX.name, XX.options, RX, XX.renderTargetSamplingMode, XX._engine, XX.reusable)), XX, CX, fX)
       }
     }(() => {
-      var JJ;
-      let ZJ, cJ = WJ.d,
-        eJ = [];
-      JJ = class extends cJ {
+      var XX;
+      let RX, CX = AX.b,
+        fX = [];
+      XX = class extends CX {
         get face() {
           return this._effectWrapper.face
         }
-        set face(JJ) {
-          this._effectWrapper.face = JJ
+        set face(XX) {
+          this._effectWrapper.face = XX
         }
         getClassName() {
           return "PassCubePostProcess"
         }
-        constructor(JJ, ZJ) {
-          let cJ = arguments.length > 4 ? arguments[4] : void 0;
-          const sJ = {
-            size: "number" === typeof ZJ ? ZJ : void 0,
+        constructor(XX, RX) {
+          let CX = arguments.length > 4 ? arguments[4] : void 0;
+          const aX = {
+            size: "number" === typeof RX ? RX : void 0,
             camera: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
             samplingMode: arguments.length > 3 ? arguments[3] : void 0,
-            engine: cJ,
+            engine: CX,
             reusable: arguments.length > 5 ? arguments[5] : void 0,
             textureType: arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
             blockCompilation: arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
-            ...ZJ
+            ...RX
           };
-          super(JJ, xJ.f.FragmentUrl, {
-            effectWrapper: "number" !== typeof ZJ && ZJ.effectWrapper ? void 0 : new xJ.b(JJ, cJ, sJ),
-            ...sJ
-          }), (0, nJ.i)(this, eJ)
+          super(XX, iX.i.FragmentUrl, {
+            effectWrapper: "number" !== typeof RX && RX.effectWrapper ? void 0 : new iX.e(XX, CX, aX),
+            ...aX
+          }), (0, nX.k)(this, fX)
         }
-        static _Parse(ZJ, cJ, eJ, sJ) {
-          return PJ.e.Parse((() => new JJ(ZJ.name, ZJ.options, cJ, ZJ.renderTargetSamplingMode, ZJ._engine, ZJ.reusable)), ZJ, eJ, sJ)
+        static _Parse(RX, CX, fX, aX) {
+          return oX.d.Parse((() => new XX(RX.name, RX.options, CX, RX.renderTargetSamplingMode, RX._engine, RX.reusable)), RX, fX, aX)
         }
       }, (() => {
-        const sJ = "function" === typeof Symbol && Symbol.metadata ? Object.create(cJ[Symbol.metadata] ?? null) : void 0;
-        ZJ = [(0, FJ.I)()], (0, nJ.h)(JJ, null, ZJ, {
+        const aX = "function" === typeof Symbol && Symbol.metadata ? Object.create(CX[Symbol.metadata] ?? null) : void 0;
+        RX = [(0, LX.H)()], (0, nX.j)(XX, null, RX, {
           kind: "getter",
           name: "face",
           static: !1,
           private: !1,
           access: {
-            has: JJ => "face" in JJ,
-            get: JJ => JJ.face
+            has: XX => "face" in XX,
+            get: XX => XX.face
           },
-          metadata: sJ
-        }, null, eJ), sJ && Object.defineProperty(JJ, Symbol.metadata, {
+          metadata: aX
+        }, null, fX), aX && Object.defineProperty(XX, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: sJ
+          value: aX
         })
       })()
     })();
-    var hJ = cJ(38615),
-      SJ = cJ(42016);
+    var dX = CX(38584),
+      hX = CX(42047);
 
-    function RJ(JJ, ZJ, cJ, eJ, sJ, nJ, PJ, xJ) {
-      const FJ = ZJ.TC();
-      return ZJ.isReady = !1, sJ = sJ ?? ZJ.samplingMode, eJ = eJ ?? ZJ.type, nJ = nJ ?? ZJ.format, PJ = PJ ?? ZJ.width, xJ = xJ ?? ZJ.height, -1 === eJ && (eJ = 0), new Promise((iJ => {
-        const hJ = new WJ.d("postprocess", JJ, null, null, 1, null, sJ, FJ, !1, void 0, eJ, void 0, null, !1, nJ);
-        hJ.externalTextureSamplerBinding = !0;
-        const SJ = FJ.createRenderTargetTexture({
-          width: PJ,
-          height: xJ
+    function PX(XX, RX, CX, fX, aX, nX, oX, iX) {
+      const LX = RX.gG();
+      return RX.isReady = !1, aX = aX ?? RX.samplingMode, fX = fX ?? RX.type, nX = nX ?? RX.format, oX = oX ?? RX.width, iX = iX ?? RX.height, -1 === fX && (fX = 0), new Promise((cX => {
+        const dX = new AX.b("postprocess", XX, null, null, 1, null, aX, LX, !1, void 0, fX, void 0, null, !1, nX);
+        dX.externalTextureSamplerBinding = !0;
+        const hX = LX.createRenderTargetTexture({
+          width: oX,
+          height: iX
         }, {
           generateDepthBuffer: !1,
           generateMipMaps: !1,
           generateStencilBuffer: !1,
-          samplingMode: sJ,
-          type: eJ,
-          format: nJ
+          samplingMode: aX,
+          type: fX,
+          format: nX
         });
-        hJ.onEffectCreatedObservable.addOnce((JJ => {
-          JJ.executeWhenCompiled((() => {
-            hJ.onApply = JJ => {
-              JJ._bindTexture("textureSampler", ZJ), JJ.setFloat2("scale", 1, 1)
-            }, cJ.postProcessManager.directRender([hJ], SJ, !0), FJ.restoreDefaultFramebuffer(), FJ._releaseTexture(ZJ), hJ && hJ.dispose(), SJ._swapAndDie(ZJ), ZJ.type = eJ, ZJ.format = 5, ZJ.isReady = !0, iJ(ZJ)
+        dX.onEffectCreatedObservable.addOnce((XX => {
+          XX.executeWhenCompiled((() => {
+            dX.onApply = XX => {
+              XX._bindTexture("textureSampler", RX), XX.setFloat2("scale", 1, 1)
+            }, CX.postProcessManager.directRender([dX], hX, !0), LX.restoreDefaultFramebuffer(), LX._releaseTexture(RX), dX && dX.dispose(), hX._swapAndDie(RX), RX.type = fX, RX.format = 5, RX.isReady = !0, cX(RX)
           }))
         }))
       }))
     }
-    async function CJ(JJ, ZJ, nJ) {
-      let PJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        xJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
-        FJ = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-        iJ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
-      await async function(JJ) {
-        if (JJ.isReady()) return;
-        if (JJ.loadingError) throw new Error(JJ.errorObject?.message || `Texture ${JJ.name} errored while loading.`);
-        const ZJ = JJ.onLoadObservable;
-        if (ZJ) return await new Promise((JJ => ZJ.addOnce((() => JJ()))));
-        const cJ = JJ._texture?.onLoadedObservable;
-        if (cJ) return await new Promise((JJ => cJ.addOnce((() => JJ()))));
-        throw new Error(`Cannot determine readiness of texture ${JJ.name}.`)
-      }(JJ);
-      const SJ = JJ.getInternalTexture(),
-        RJ = JJ.is3D || !!SJ?.is3D,
+    async function GX(XX, RX, nX) {
+      let oX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        iX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0,
+        LX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+        cX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0;
+      await async function(XX) {
+        if (XX.isReady()) return;
+        if (XX.loadingError) throw new Error(XX.errorObject?.message || `Texture ${XX.name} errored while loading.`);
+        const RX = XX.onLoadObservable;
+        if (RX) return await new Promise((XX => RX.addOnce((() => XX()))));
+        const CX = XX._texture?.onLoadedObservable;
+        if (CX) return await new Promise((XX => CX.addOnce((() => XX()))));
+        throw new Error(`Cannot determine readiness of texture ${XX.name}.`)
+      }(XX);
+      const hX = XX.getInternalTexture(),
+        PX = XX.is3D || !!hX?.is3D,
         {
-          width: CJ,
-          height: tJ
-        } = JJ.getSize(),
-        gJ = ZJ ?? CJ,
-        pJ = nJ ?? tJ;
-      if (FJ || RJ || function(JJ) {
-          switch (JJ) {
+          width: GX,
+          height: NX
+        } = XX.getSize(),
+        eX = RX ?? GX,
+        bX = nX ?? NX;
+      if (LX || PX || function(XX) {
+          switch (XX) {
             case 36492:
             case 36493:
             case 36495:
@@ -1276,196 +1276,196 @@ export const modules = {
             default:
               return !1
           }
-        }(JJ.textureFormat) || gJ !== CJ || pJ !== tJ) {
-        if (JJ.is2DArray) throw new Error(`Reading pixels from 2D array textures with ${FJ?"RTT":"compression"} is not supported.`);
-        return await async function(JJ, ZJ, nJ, PJ, xJ) {
-          let FJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-          const iJ = JJ.rM(),
-            hJ = iJ.TC(),
-            SJ = JJ.getInternalTexture(),
-            RJ = JJ.is3D || !!SJ?.is3D;
-          let CJ;
-          if (hJ.isWebGPU ? RJ ? await cJ.e(686).then((() => cJ(65040))) : JJ.isCube ? await cJ.e(687).then((() => cJ(65047))) : await cJ.e(688).then((() => cJ(65052))) : RJ ? await cJ.e(683).then((() => cJ(65026))) : JJ.isCube ? await cJ.e(684).then((() => cJ(65028))) : await cJ.e(685).then((() => cJ(65031))), RJ) CJ = new WJ.d("lod3D", "lod3D", {
+        }(XX.textureFormat) || eX !== GX || bX !== NX) {
+        if (XX.is2DArray) throw new Error(`Reading pixels from 2D array textures with ${LX?"RTT":"compression"} is not supported.`);
+        return await async function(XX, RX, nX, oX, iX) {
+          let LX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+          const cX = XX.Bx(),
+            dX = cX.gG(),
+            hX = XX.getInternalTexture(),
+            PX = XX.is3D || !!hX?.is3D;
+          let GX;
+          if (dX.isWebGPU ? PX ? await CX.e(686).then((() => CX(64948))) : XX.isCube ? await CX.e(687).then((() => CX(64956))) : await CX.e(688).then((() => CX(64958))) : PX ? await CX.e(683).then((() => CX(64929))) : XX.isCube ? await CX.e(684).then((() => CX(64938))) : await CX.e(685).then((() => CX(64946))), PX) GX = new AX.b("lod3D", "lod3D", {
             uniforms: ["lod", "gamma", "slice"],
-            samplingMode: eJ.f.NEAREST_NEAREST_MIPNEAREST,
-            engine: hJ,
-            shaderLanguage: hJ.isWebGPU ? 1 : 0
+            samplingMode: fX.e.NEAREST_NEAREST_MIPNEAREST,
+            engine: dX,
+            shaderLanguage: dX.isWebGPU ? 1 : 0
           });
-          else if (JJ.isCube) {
-            const JJ = ["#define POSITIVEX", "#define NEGATIVEX", "#define POSITIVEY", "#define NEGATIVEY", "#define POSITIVEZ", "#define NEGATIVEZ"];
-            CJ = new WJ.d("lodCube", "lodCube", {
+          else if (XX.isCube) {
+            const XX = ["#define POSITIVEX", "#define NEGATIVEX", "#define POSITIVEY", "#define NEGATIVEY", "#define POSITIVEZ", "#define NEGATIVEZ"];
+            GX = new AX.b("lodCube", "lodCube", {
               uniforms: ["lod", "gamma"],
-              samplingMode: eJ.f.NEAREST_NEAREST_MIPNEAREST,
-              engine: hJ,
-              defines: JJ[PJ],
-              shaderLanguage: hJ.isWebGPU ? 1 : 0
+              samplingMode: fX.e.NEAREST_NEAREST_MIPNEAREST,
+              engine: dX,
+              defines: XX[oX],
+              shaderLanguage: dX.isWebGPU ? 1 : 0
             })
-          } else CJ = new WJ.d("lod", "lod", {
+          } else GX = new AX.b("lod", "lod", {
             uniforms: ["lod", "gamma"],
-            samplingMode: eJ.f.NEAREST_NEAREST_MIPNEAREST,
-            engine: hJ,
-            shaderLanguage: hJ.isWebGPU ? 1 : 0
+            samplingMode: fX.e.NEAREST_NEAREST_MIPNEAREST,
+            engine: dX,
+            shaderLanguage: dX.isWebGPU ? 1 : 0
           });
-          await new Promise((JJ => {
-            CJ.onEffectCreatedObservable.addOnce((ZJ => {
-              ZJ.executeWhenCompiled((() => {
-                JJ(0)
+          await new Promise((XX => {
+            GX.onEffectCreatedObservable.addOnce((RX => {
+              RX.executeWhenCompiled((() => {
+                XX(0)
               }))
             }))
           }));
-          const tJ = new sJ.d("temp", {
-            width: ZJ,
-            height: nJ
-          }, iJ, !1);
-          CJ.onApply = function(ZJ) {
-            ZJ.setTexture("textureSampler", JJ), ZJ.setFloat("lod", xJ), ZJ.setInt("gamma", JJ.gammaSpace ? 1 : 0), RJ && ZJ.setFloat("slice", FJ)
+          const NX = new aX.c("temp", {
+            width: RX,
+            height: nX
+          }, cX, !1);
+          GX.onApply = function(RX) {
+            RX.setTexture("textureSampler", XX), RX.setFloat("lod", iX), RX.setInt("gamma", XX.gammaSpace ? 1 : 0), PX && RX.setFloat("slice", LX)
           };
           try {
-            if (tJ.renderTarget && SJ) {
-              const cJ = SJ.samplingMode;
-              0 !== xJ ? JJ.updateSamplingMode(eJ.f.NEAREST_NEAREST_MIPNEAREST) : JJ.updateSamplingMode(eJ.f.NEAREST_NEAREST), iJ.postProcessManager.directRender([CJ], tJ.renderTarget, !0), JJ.updateSamplingMode(cJ);
-              const sJ = await hJ.readPixels(0, 0, ZJ, nJ),
-                WJ = new Uint8Array(sJ.buffer, sJ.byteOffset, sJ.byteLength);
-              return hJ.unBindFramebuffer(tJ.renderTarget), WJ
+            if (NX.renderTarget && hX) {
+              const CX = hX.samplingMode;
+              0 !== iX ? XX.updateSamplingMode(fX.e.NEAREST_NEAREST_MIPNEAREST) : XX.updateSamplingMode(fX.e.NEAREST_NEAREST), cX.postProcessManager.directRender([GX], NX.renderTarget, !0), XX.updateSamplingMode(CX);
+              const aX = await dX.readPixels(0, 0, RX, nX),
+                AX = new Uint8Array(aX.buffer, aX.byteOffset, aX.byteLength);
+              return dX.unBindFramebuffer(NX.renderTarget), AX
             }
             throw Error("Render to texture failed.")
           } finally {
-            tJ.dispose(), CJ.dispose()
+            NX.dispose(), GX.dispose()
           }
-        }(JJ, gJ, pJ, PJ, xJ, iJ)
+        }(XX, eX, bX, oX, iX, cX)
       }
-      let qJ = await JJ.readPixels(PJ, xJ);
-      if (!qJ) throw new Error(`Failed to read pixels from texture ${JJ.name}.`);
-      if (qJ instanceof Float32Array) {
-        const JJ = new Uint8Array(qJ.length);
-        let ZJ = qJ.length;
-        for (; ZJ--;) {
-          const cJ = qJ[ZJ];
-          JJ[ZJ] = Math.round(255 * (0, hJ.Clamp)(cJ))
+      let QX = await XX.readPixels(oX, iX);
+      if (!QX) throw new Error(`Failed to read pixels from texture ${XX.name}.`);
+      if (QX instanceof Float32Array) {
+        const XX = new Uint8Array(QX.length);
+        let RX = QX.length;
+        for (; RX--;) {
+          const CX = QX[RX];
+          XX[RX] = Math.round(255 * (0, dX.Clamp)(CX))
         }
-        qJ = JJ
+        QX = XX
       }
-      const jJ = gJ * pJ,
-        IJ = 4 * jJ;
-      if (qJ.length !== IJ) {
-        const JJ = 0 === jJ ? 0 : qJ.length / jJ;
-        if (1 === JJ || 2 === JJ || 3 === JJ) {
-          const ZJ = new Uint8Array(IJ);
-          for (let cJ = 0, eJ = 0, sJ = 0; cJ < jJ; cJ++, sJ += 4) {
-            const cJ = qJ[eJ++];
-            if (1 === JJ) {
-              ZJ[sJ] = cJ, ZJ[sJ + 1] = cJ, ZJ[sJ + 2] = cJ, ZJ[sJ + 3] = 255;
+      const TX = eX * bX,
+        uX = 4 * TX;
+      if (QX.length !== uX) {
+        const XX = 0 === TX ? 0 : QX.length / TX;
+        if (1 === XX || 2 === XX || 3 === XX) {
+          const RX = new Uint8Array(uX);
+          for (let CX = 0, fX = 0, aX = 0; CX < TX; CX++, aX += 4) {
+            const CX = QX[fX++];
+            if (1 === XX) {
+              RX[aX] = CX, RX[aX + 1] = CX, RX[aX + 2] = CX, RX[aX + 3] = 255;
               continue
             }
-            const nJ = qJ[eJ++];
-            2 !== JJ ? (ZJ[sJ] = cJ, ZJ[sJ + 1] = nJ, ZJ[sJ + 2] = qJ[eJ++], ZJ[sJ + 3] = 255) : (ZJ[sJ] = cJ, ZJ[sJ + 1] = nJ, ZJ[sJ + 2] = 0, ZJ[sJ + 3] = 255)
+            const nX = QX[fX++];
+            2 !== XX ? (RX[aX] = CX, RX[aX + 1] = nX, RX[aX + 2] = QX[fX++], RX[aX + 3] = 255) : (RX[aX] = CX, RX[aX + 1] = nX, RX[aX + 2] = 0, RX[aX + 3] = 255)
           }
-          return ZJ
+          return RX
         }
       }
-      return qJ
+      return QX
     }
-    const tJ = {
-      CreateResizedCopy: function(JJ, ZJ, cJ) {
-        let nJ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const WJ = JJ.rM(),
-          PJ = WJ.TC(),
-          xJ = new sJ.d("resized" + JJ.name, {
-            width: ZJ,
-            height: cJ
-          }, WJ, !JJ.noMipmap, !0, JJ._texture.type, !1, JJ.samplingMode, !1);
-        xJ.wrapU = JJ.wrapU, xJ.wrapV = JJ.wrapV, xJ.uOffset = JJ.uOffset, xJ.vOffset = JJ.vOffset, xJ.uScale = JJ.uScale, xJ.vScale = JJ.vScale, xJ.uAng = JJ.uAng, xJ.vAng = JJ.vAng, xJ.wAng = JJ.wAng, xJ.coordinatesIndex = JJ.coordinatesIndex, xJ.level = JJ.level, xJ.anisotropicFilteringLevel = JJ.anisotropicFilteringLevel, xJ._texture.isReady = !1, JJ.wrapU = eJ.f.CLAMP_ADDRESSMODE, JJ.wrapV = eJ.f.CLAMP_ADDRESSMODE;
-        const FJ = new iJ("pass", 1, null, nJ ? eJ.f.BILINEAR_SAMPLINGMODE : eJ.f.NEAREST_SAMPLINGMODE, PJ, !1, 0);
-        return FJ.externalTextureSamplerBinding = !0, FJ.onEffectCreatedObservable.addOnce((ZJ => {
-          ZJ.executeWhenCompiled((() => {
-            FJ.onApply = function(ZJ) {
-              ZJ.setTexture("textureSampler", JJ)
+    const NX = {
+      CreateResizedCopy: function(XX, RX, CX) {
+        let nX = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const AX = XX.Bx(),
+          oX = AX.gG(),
+          iX = new aX.c("resized" + XX.name, {
+            width: RX,
+            height: CX
+          }, AX, !XX.noMipmap, !0, XX._texture.type, !1, XX.samplingMode, !1);
+        iX.wrapU = XX.wrapU, iX.wrapV = XX.wrapV, iX.uOffset = XX.uOffset, iX.vOffset = XX.vOffset, iX.uScale = XX.uScale, iX.vScale = XX.vScale, iX.uAng = XX.uAng, iX.vAng = XX.vAng, iX.wAng = XX.wAng, iX.coordinatesIndex = XX.coordinatesIndex, iX.level = XX.level, iX.anisotropicFilteringLevel = XX.anisotropicFilteringLevel, iX._texture.isReady = !1, XX.wrapU = fX.e.CLAMP_ADDRESSMODE, XX.wrapV = fX.e.CLAMP_ADDRESSMODE;
+        const LX = new cX("pass", 1, null, nX ? fX.e.BILINEAR_SAMPLINGMODE : fX.e.NEAREST_SAMPLINGMODE, oX, !1, 0);
+        return LX.externalTextureSamplerBinding = !0, LX.onEffectCreatedObservable.addOnce((RX => {
+          RX.executeWhenCompiled((() => {
+            LX.onApply = function(RX) {
+              RX.setTexture("textureSampler", XX)
             };
-            const ZJ = xJ.renderTarget;
-            ZJ && (WJ.postProcessManager.directRender([FJ], ZJ), PJ.unBindFramebuffer(ZJ), xJ.disposeFramebufferObjects(), FJ.dispose(), xJ.getInternalTexture().isReady = !0)
+            const RX = iX.renderTarget;
+            RX && (AX.postProcessManager.directRender([LX], RX), oX.unBindFramebuffer(RX), iX.disposeFramebufferObjects(), LX.dispose(), iX.getInternalTexture().isReady = !0)
           }))
-        })), xJ
+        })), iX
       },
-      ApplyPostProcess: RJ,
-      ToHalfFloat: SJ.i,
-      FromHalfFloat: SJ.e,
-      GetTextureDataAsync: CJ
+      ApplyPostProcess: PX,
+      ToHalfFloat: hX.h,
+      FromHalfFloat: hX.c,
+      GetTextureDataAsync: GX
     }
   },
-  54390: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => CJ
+  54192: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => GX
     });
-    var eJ = cJ(41949),
-      sJ = cJ(42058),
-      nJ = cJ(38612),
-      WJ = cJ(38579),
-      PJ = cJ(41807),
-      xJ = cJ(41952),
-      FJ = cJ(41968),
-      iJ = cJ(38627),
-      hJ = cJ(41858),
-      SJ = cJ(41890),
-      RJ = cJ(54393);
-    let CJ = (() => {
-        var JJ;
-        let ZJ, PJ, hJ, CJ, tJ, pJ, qJ, jJ, IJ, wJ, LJ, AJ, bJ, EJ, HJ, aJ, vJ = [],
-          zJ = [],
-          QJ = [],
-          VJ = [],
-          GJ = [],
-          kJ = [],
-          dJ = [],
-          MJ = [],
-          YJ = [],
-          uJ = [],
-          OJ = [],
-          KJ = [],
-          lJ = [],
-          NJ = [],
-          yJ = [],
-          DJ = [],
-          BJ = [],
-          rJ = [],
-          mJ = [],
-          fJ = [],
-          XJ = [],
-          UJ = [],
-          TJ = [],
-          oJ = [],
-          JZ = [],
-          ZZ = [],
-          cZ = [],
-          eZ = [],
-          sZ = [];
-        return JJ = class {
+    var fX = CX(41969),
+      aX = CX(42074),
+      nX = CX(38580),
+      AX = CX(38547),
+      oX = CX(41821),
+      iX = CX(41975),
+      LX = CX(41994),
+      cX = CX(38593),
+      dX = CX(41880),
+      hX = CX(41911),
+      PX = CX(54194);
+    let GX = (() => {
+        var XX;
+        let RX, oX, dX, GX, NX, bX, QX, TX, uX, jX, SX, zX, WX, ZX, JX, pX, BX = [],
+          VX = [],
+          MX = [],
+          UX = [],
+          FX = [],
+          xX = [],
+          yX = [],
+          kX = [],
+          mX = [],
+          vX = [],
+          KX = [],
+          qX = [],
+          lX = [],
+          YX = [],
+          DX = [],
+          IX = [],
+          wX = [],
+          HX = [],
+          sX = [],
+          OX = [],
+          gX = [],
+          EX = [],
+          tX = [],
+          rX = [],
+          XR = [],
+          RR = [],
+          CR = [],
+          fR = [],
+          aR = [];
+        return XX = class {
           static get ForceGLSL() {
-            return RJ.e.ForceGLSL
+            return PX.e.ForceGLSL
           }
-          static set ForceGLSL(JJ) {
-            RJ.e.ForceGLSL = JJ
+          static set ForceGLSL(XX) {
+            PX.e.ForceGLSL = XX
           }
-          static RegisterShaderCodeProcessing(JJ, ZJ) {
-            RJ.e.RegisterShaderCodeProcessing(JJ, ZJ)
+          static RegisterShaderCodeProcessing(XX, RX) {
+            PX.e.RegisterShaderCodeProcessing(XX, RX)
           }
           get name() {
             return this._effectWrapper.name
           }
-          set name(JJ) {
-            this._effectWrapper.name = JJ
+          set name(XX) {
+            this._effectWrapper.name = XX
           }
           get alphaMode() {
             return this._effectWrapper.alphaMode
           }
-          set alphaMode(JJ) {
-            this._effectWrapper.alphaMode = JJ
+          set alphaMode(XX) {
+            this._effectWrapper.alphaMode = XX
           }
           get samples() {
             return this._samples
           }
-          set samples(JJ) {
-            this._samples = Math.min(JJ, this._engine.getCaps().maxMSAASamples), this._textures.forEach((JJ => {
-              JJ.setSamples(this._samples)
+          set samples(XX) {
+            this._samples = Math.min(XX, this._engine.getCaps().maxMSAASamples), this._textures.forEach((XX => {
+              XX.setSamples(this._samples)
             }))
           }
           get shaderLanguage() {
@@ -1474,108 +1474,108 @@ export const modules = {
           getEffectName() {
             return this._fragmentUrl
           }
-          set onActivate(JJ) {
-            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), JJ && (this._onActivateObserver = this.onActivateObservable.add(JJ))
+          set onActivate(XX) {
+            this._onActivateObserver && this.onActivateObservable.remove(this._onActivateObserver), XX && (this._onActivateObserver = this.onActivateObservable.add(XX))
           }
-          set onSizeChanged(JJ) {
-            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(JJ)
+          set onSizeChanged(XX) {
+            this._onSizeChangedObserver && this.onSizeChangedObservable.remove(this._onSizeChangedObserver), this._onSizeChangedObserver = this.onSizeChangedObservable.add(XX)
           }
-          set onApply(JJ) {
-            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(JJ)
+          set onApply(XX) {
+            this._onApplyObserver && this.onApplyObservable.remove(this._onApplyObserver), this._onApplyObserver = this.onApplyObservable.add(XX)
           }
-          set onBeforeRender(JJ) {
-            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(JJ)
+          set onBeforeRender(XX) {
+            this._onBeforeRenderObserver && this.onBeforeRenderObservable.remove(this._onBeforeRenderObserver), this._onBeforeRenderObserver = this.onBeforeRenderObservable.add(XX)
           }
-          set onAfterRender(JJ) {
-            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(JJ)
+          set onAfterRender(XX) {
+            this._onAfterRenderObserver && this.onAfterRenderObservable.remove(this._onAfterRenderObserver), this._onAfterRenderObserver = this.onAfterRenderObservable.add(XX)
           }
           get inputTexture() {
             return this._textures.data[this._currentRenderTextureInd]
           }
-          set inputTexture(JJ) {
-            this._forcedOutputTexture = JJ
+          set inputTexture(XX) {
+            this._forcedOutputTexture = XX
           }
           restoreDefaultInputTexture() {
             this._forcedOutputTexture && (this._forcedOutputTexture = null, this.markTextureDirty())
           }
           getCamera() {
-            return this.B3
+            return this.yE
           }
           get texelSize() {
-            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.VJJ(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
+            return this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.texelSize : (this._forcedOutputTexture && this._texelSize.LXX(1 / this._forcedOutputTexture.width, 1 / this._forcedOutputTexture.height), this._texelSize)
           }
-          constructor(ZJ, cJ, PJ, xJ, FJ, iJ) {
-            let hJ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
-              SJ = arguments.length > 7 ? arguments[7] : void 0,
-              CJ = arguments.length > 8 ? arguments[8] : void 0,
-              tJ = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
-              pJ = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
-              qJ = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
-              jJ = arguments.length > 12 ? arguments[12] : void 0,
-              IJ = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
-              wJ = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
-              LJ = arguments.length > 15 ? arguments[15] : void 0,
-              AJ = arguments.length > 16 ? arguments[16] : void 0;
-            this._parentContainer = ((0, eJ.i)(this, vJ), null), this.uniqueId = (0, eJ.i)(this, zJ, void 0), this.width = ((0, eJ.i)(this, QJ), (0, eJ.i)(this, VJ, -1)), this.height = ((0, eJ.i)(this, GJ), (0, eJ.i)(this, kJ, -1)), this.nodeMaterialSource = ((0, eJ.i)(this, dJ), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, eJ.i)(this, MJ, void 0), this.clearColor = ((0, eJ.i)(this, YJ), (0, eJ.i)(this, uJ, void 0)), this.autoClear = ((0, eJ.i)(this, OJ), (0, eJ.i)(this, KJ, !0)), this.forceAutoClearInAlphaMode = ((0, eJ.i)(this, lJ), (0, eJ.i)(this, NJ, !1)), this.alphaConstants = ((0, eJ.i)(this, yJ), (0, eJ.i)(this, DJ, void 0)), this.animations = ((0, eJ.i)(this, BJ), []), this.enablePixelPerfectMode = (0, eJ.i)(this, rJ, !1), this.forceFullscreenViewport = ((0, eJ.i)(this, mJ), (0, eJ.i)(this, fJ, !0)), this.inspectableCustomProperties = (0, eJ.i)(this, XJ), this.scaleMode = (0, eJ.i)(this, UJ, 1), this.alwaysForcePOT = ((0, eJ.i)(this, TJ), (0, eJ.i)(this, oJ, !1)), this._samples = ((0, eJ.i)(this, JZ), (0, eJ.i)(this, ZZ, 1)), this.adaptScaleToCurrentViewport = ((0, eJ.i)(this, cZ), (0, eJ.i)(this, eZ, !1)), this.doNotSerialize = ((0, eJ.i)(this, sZ), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new sJ.e(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new WJ.n(1, 1), this._texelSize = WJ.n.Zero(), this.onActivateObservable = new nJ.e, this.onSizeChangedObservable = new nJ.e, this.onApplyObservable = new nJ.e, this.onBeforeRenderObservable = new nJ.e, this.onAfterRenderObservable = new nJ.e, this.XM = new nJ.e, gJ();
-            let bJ, EJ = 1,
-              HJ = null;
-            if (PJ && !Array.isArray(PJ)) {
-              const JJ = PJ;
-              PJ = JJ.uniforms ?? null, xJ = JJ.samplers ?? null, EJ = JJ.size ?? 1, iJ = JJ.camera ?? null, hJ = JJ.samplingMode ?? 1, SJ = JJ.engine, CJ = JJ.reusable, tJ = Array.isArray(JJ.defines) ? JJ.defines.join("\n") : JJ.defines ?? null, pJ = JJ.textureType ?? 0, qJ = JJ.vertexUrl ?? "postprocess", jJ = JJ.indexParameters, IJ = JJ.blockCompilation ?? !1, wJ = JJ.textureFormat ?? 5, LJ = JJ.shaderLanguage ?? 0, HJ = JJ.uniformBuffers ?? null, AJ = JJ.extraInitializations, bJ = JJ.effectWrapper
-            } else FJ && (EJ = "number" === typeof FJ ? FJ : {
-              width: FJ.width,
-              height: FJ.height
+          constructor(RX, CX, oX, iX, LX, cX) {
+            let dX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 1,
+              hX = arguments.length > 7 ? arguments[7] : void 0,
+              GX = arguments.length > 8 ? arguments[8] : void 0,
+              NX = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              bX = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+              QX = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : "postprocess",
+              TX = arguments.length > 12 ? arguments[12] : void 0,
+              uX = arguments.length > 13 && void 0 !== arguments[13] && arguments[13],
+              jX = arguments.length > 14 && void 0 !== arguments[14] ? arguments[14] : 5,
+              SX = arguments.length > 15 ? arguments[15] : void 0,
+              zX = arguments.length > 16 ? arguments[16] : void 0;
+            this._parentContainer = ((0, fX.k)(this, BX), null), this.uniqueId = (0, fX.k)(this, VX, void 0), this.width = ((0, fX.k)(this, MX), (0, fX.k)(this, UX, -1)), this.height = ((0, fX.k)(this, FX), (0, fX.k)(this, xX, -1)), this.nodeMaterialSource = ((0, fX.k)(this, yX), null), this._outputTexture = null, this.renderTargetSamplingMode = (0, fX.k)(this, kX, void 0), this.clearColor = ((0, fX.k)(this, mX), (0, fX.k)(this, vX, void 0)), this.autoClear = ((0, fX.k)(this, KX), (0, fX.k)(this, qX, !0)), this.forceAutoClearInAlphaMode = ((0, fX.k)(this, lX), (0, fX.k)(this, YX, !1)), this.alphaConstants = ((0, fX.k)(this, DX), (0, fX.k)(this, IX, void 0)), this.animations = ((0, fX.k)(this, wX), []), this.enablePixelPerfectMode = (0, fX.k)(this, HX, !1), this.forceFullscreenViewport = ((0, fX.k)(this, sX), (0, fX.k)(this, OX, !0)), this.inspectableCustomProperties = (0, fX.k)(this, gX), this.scaleMode = (0, fX.k)(this, EX, 1), this.alwaysForcePOT = ((0, fX.k)(this, tX), (0, fX.k)(this, rX, !1)), this._samples = ((0, fX.k)(this, XR), (0, fX.k)(this, RR, 1)), this.adaptScaleToCurrentViewport = ((0, fX.k)(this, CR), (0, fX.k)(this, fR, !1)), this.doNotSerialize = ((0, fX.k)(this, aR), !1), this._webGPUReady = !1, this._reusable = !1, this._renderId = 0, this.externalTextureSamplerBinding = !1, this._textures = new aX.h(2), this._textureCache = [], this._currentRenderTextureInd = 0, this._scaleRatio = new AX.n(1, 1), this._texelSize = AX.n.Zero(), this.onActivateObservable = new nX.d, this.onSizeChangedObservable = new nX.d, this.onApplyObservable = new nX.d, this.onBeforeRenderObservable = new nX.d, this.onAfterRenderObservable = new nX.d, this.vx = new nX.d, eX();
+            let WX, ZX = 1,
+              JX = null;
+            if (oX && !Array.isArray(oX)) {
+              const XX = oX;
+              oX = XX.uniforms ?? null, iX = XX.samplers ?? null, ZX = XX.size ?? 1, cX = XX.camera ?? null, dX = XX.samplingMode ?? 1, hX = XX.engine, GX = XX.reusable, NX = Array.isArray(XX.defines) ? XX.defines.join("\n") : XX.defines ?? null, bX = XX.textureType ?? 0, QX = XX.vertexUrl ?? "postprocess", TX = XX.indexParameters, uX = XX.blockCompilation ?? !1, jX = XX.textureFormat ?? 5, SX = XX.shaderLanguage ?? 0, JX = XX.uniformBuffers ?? null, zX = XX.extraInitializations, WX = XX.effectWrapper
+            } else LX && (ZX = "number" === typeof LX ? LX : {
+              width: LX.width,
+              height: LX.height
             });
-            if (this._useExistingThinPostProcess = !!bJ, this._effectWrapper = bJ ?? new RJ.e({
-                name: ZJ,
+            if (this._useExistingThinPostProcess = !!WX, this._effectWrapper = WX ?? new PX.e({
+                name: RX,
                 useShaderStore: !0,
                 useAsPostProcess: !0,
-                fragmentShader: cJ,
-                engine: SJ || iJ?.rM().TC(),
-                uniforms: PJ,
-                samplers: xJ,
-                uniformBuffers: HJ,
-                defines: tJ,
-                vertexUrl: qJ,
-                indexParameters: jJ,
+                fragmentShader: CX,
+                engine: hX || cX?.Bx().gG(),
+                uniforms: oX,
+                samplers: iX,
+                uniformBuffers: JX,
+                defines: NX,
+                vertexUrl: QX,
+                indexParameters: TX,
                 blockCompilation: !0,
-                shaderLanguage: LJ,
+                shaderLanguage: SX,
                 extraInitializations: void 0
-              }), this.name = ZJ, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != iJ ? (this.B3 = iJ, this._scene = iJ.rM(), iJ.attachPostProcess(this), this._engine = this._scene.TC(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : SJ && (this._engine = SJ, this._engine.postProcesses.push(this)), this._options = EJ, this.renderTargetSamplingMode = hJ || 1, this._reusable = CJ || !1, this._textureType = pJ, this._textureFormat = wJ, this._shaderLanguage = LJ || 0, this._samplers = xJ || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = cJ, this._vertexUrl = qJ, this._parameters = PJ || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = HJ || [], this._indexParameters = jJ, !this._useExistingThinPostProcess) {
+              }), this.name = RX, this.onEffectCreatedObservable = this._effectWrapper.onEffectCreatedObservable, null != cX ? (this.yE = cX, this._scene = cX.Bx(), cX.attachPostProcess(this), this._engine = this._scene.gG(), this._scene.addPostProcess(this), this.uniqueId = this._scene.getUniqueId()) : hX && (this._engine = hX, this._engine.postProcesses.push(this)), this._options = ZX, this.renderTargetSamplingMode = dX || 1, this._reusable = GX || !1, this._textureType = bX, this._textureFormat = jX, this._shaderLanguage = SX || 0, this._samplers = iX || [], -1 === this._samplers.indexOf("textureSampler") && this._samplers.push("textureSampler"), this._fragmentUrl = CX, this._vertexUrl = QX, this._parameters = oX || [], -1 === this._parameters.indexOf("scale") && this._parameters.push("scale"), this._uniformBuffers = JX || [], this._indexParameters = TX, !this._useExistingThinPostProcess) {
               this._webGPUReady = 1 === this._shaderLanguage;
-              const ZJ = [];
-              this._gatherImports(this._engine.isWebGPU && !JJ.ForceGLSL, ZJ), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(IJ, tJ, AJ, ZJ)
+              const RX = [];
+              this._gatherImports(this._engine.isWebGPU && !XX.ForceGLSL, RX), this._effectWrapper._webGPUReady = this._webGPUReady, this._effectWrapper._postConstructor(uX, NX, zX, RX)
             }
           }
           _gatherImports() {
-            let JJ = arguments.length > 1 ? arguments[1] : void 0;
-            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? JJ.push(Promise.all([cJ.e(682).then((() => cJ(65014)))])) : JJ.push(Promise.all([cJ.e(672).then((() => cJ(64896)))]))
+            let XX = arguments.length > 1 ? arguments[1] : void 0;
+            arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && this._webGPUReady ? XX.push(Promise.all([CX.e(682).then((() => CX(64915)))])) : XX.push(Promise.all([CX.e(672).then((() => CX(64789)))]))
           }
           getClassName() {
             return "PostProcess"
           }
-          TC() {
+          gG() {
             return this._engine
           }
           getEffect() {
             return this._effectWrapper.drawWrapper.effect
           }
-          shareOutputWith(JJ) {
-            return this._disposeTextures(), this._shareOutputWithPostProcess = JJ, this
+          shareOutputWith(XX) {
+            return this._disposeTextures(), this._shareOutputWithPostProcess = XX, this
           }
           useOwnOutput() {
-            0 == this._textures.length && (this._textures = new sJ.e(2)), this._shareOutputWithPostProcess = null
+            0 == this._textures.length && (this._textures = new aX.h(2)), this._shareOutputWithPostProcess = null
           }
           updateEffect() {
-            let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-              ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              eJ = arguments.length > 3 ? arguments[3] : void 0,
-              sJ = arguments.length > 4 ? arguments[4] : void 0,
-              nJ = arguments.length > 5 ? arguments[5] : void 0,
-              WJ = arguments.length > 6 ? arguments[6] : void 0,
-              PJ = arguments.length > 7 ? arguments[7] : void 0;
-            this._effectWrapper.updateEffect(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
+            let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              fX = arguments.length > 3 ? arguments[3] : void 0,
+              aX = arguments.length > 4 ? arguments[4] : void 0,
+              nX = arguments.length > 5 ? arguments[5] : void 0,
+              AX = arguments.length > 6 ? arguments[6] : void 0,
+              oX = arguments.length > 7 ? arguments[7] : void 0;
+            this._effectWrapper.updateEffect(XX, RX, CX, fX, aX, nX, AX, oX), this._postProcessDefines = Array.isArray(this._effectWrapper.options.defines) ? this._effectWrapper.options.defines.join("\n") : this._effectWrapper.options.defines
           }
           isReusable() {
             return this._reusable
@@ -1583,93 +1583,93 @@ export const modules = {
           markTextureDirty() {
             this.width = -1
           }
-          _createRenderTargetTexture(JJ, ZJ) {
-            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            for (let sJ = 0; sJ < this._textureCache.length; sJ++)
-              if (this._textureCache[sJ].texture.width === JJ.width && this._textureCache[sJ].texture.height === JJ.height && this._textureCache[sJ].postProcessChannel === cJ && this._textureCache[sJ].texture._generateDepthBuffer === ZJ.generateDepthBuffer && this._textureCache[sJ].texture.samples === ZJ.samples) return this._textureCache[sJ].texture;
-            const eJ = this._engine.createRenderTargetTexture(JJ, ZJ);
+          _createRenderTargetTexture(XX, RX) {
+            let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            for (let aX = 0; aX < this._textureCache.length; aX++)
+              if (this._textureCache[aX].texture.width === XX.width && this._textureCache[aX].texture.height === XX.height && this._textureCache[aX].postProcessChannel === CX && this._textureCache[aX].texture._generateDepthBuffer === RX.generateDepthBuffer && this._textureCache[aX].texture.samples === RX.samples) return this._textureCache[aX].texture;
+            const fX = this._engine.createRenderTargetTexture(XX, RX);
             return this._textureCache.push({
-              texture: eJ,
-              postProcessChannel: cJ,
+              texture: fX,
+              postProcessChannel: CX,
               lastUsedRenderId: -1
-            }), eJ
+            }), fX
           }
           _flushTextureCache() {
-            const JJ = this._renderId;
-            for (let ZJ = this._textureCache.length - 1; ZJ >= 0; ZJ--)
-              if (JJ - this._textureCache[ZJ].lastUsedRenderId > 100) {
-                let JJ = !1;
-                for (let cJ = 0; cJ < this._textures.length; cJ++)
-                  if (this._textures.data[cJ] === this._textureCache[ZJ].texture) {
-                    JJ = !0;
+            const XX = this._renderId;
+            for (let RX = this._textureCache.length - 1; RX >= 0; RX--)
+              if (XX - this._textureCache[RX].lastUsedRenderId > 100) {
+                let XX = !1;
+                for (let CX = 0; CX < this._textures.length; CX++)
+                  if (this._textures.data[CX] === this._textureCache[RX].texture) {
+                    XX = !0;
                     break
-                  } JJ || (this._textureCache[ZJ].texture.dispose(), this._textureCache.splice(ZJ, 1))
+                  } XX || (this._textureCache[RX].texture.dispose(), this._textureCache.splice(RX, 1))
               }
           }
-          resize(JJ, ZJ) {
-            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
-              eJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-              sJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-            this._textures.length > 0 && this._textures.reset(), this.width = JJ, this.height = ZJ;
-            let nJ = null;
-            if (cJ)
-              for (let xJ = 0; xJ < cJ._postProcesses.length; xJ++)
-                if (null !== cJ._postProcesses[xJ]) {
-                  nJ = cJ._postProcesses[xJ];
+          resize(XX, RX) {
+            let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              fX = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              aX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            this._textures.length > 0 && this._textures.reset(), this.width = XX, this.height = RX;
+            let nX = null;
+            if (CX)
+              for (let iX = 0; iX < CX._postProcesses.length; iX++)
+                if (null !== CX._postProcesses[iX]) {
+                  nX = CX._postProcesses[iX];
                   break
-                } const WJ = {
+                } const AX = {
                 width: this.width,
                 height: this.height
               },
-              PJ = {
-                generateMipMaps: eJ,
-                generateDepthBuffer: sJ || nJ === this,
-                generateStencilBuffer: (sJ || nJ === this) && this._engine.isStencilEnable,
+              oX = {
+                generateMipMaps: fX,
+                generateDepthBuffer: aX || nX === this,
+                generateStencilBuffer: (aX || nX === this) && this._engine.isStencilEnable,
                 samplingMode: this.renderTargetSamplingMode,
                 type: this._textureType,
                 format: this._textureFormat,
                 samples: this._samples,
                 label: "PostProcessRTT-" + this.name
               };
-            this._textures.push(this._createRenderTargetTexture(WJ, PJ, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(WJ, PJ, 1)), this._texelSize.VJJ(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
+            this._textures.push(this._createRenderTargetTexture(AX, oX, 0)), this._reusable && this._textures.push(this._createRenderTargetTexture(AX, oX, 1)), this._texelSize.LXX(1 / this.width, 1 / this.height), this.onSizeChangedObservable.notifyObservers(this)
           }
           _getTarget() {
-            let JJ;
-            if (this._shareOutputWithPostProcess) JJ = this._shareOutputWithPostProcess.inputTexture;
-            else if (this._forcedOutputTexture) JJ = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
+            let XX;
+            if (this._shareOutputWithPostProcess) XX = this._shareOutputWithPostProcess.inputTexture;
+            else if (this._forcedOutputTexture) XX = this._forcedOutputTexture, this.width = this._forcedOutputTexture.width, this.height = this._forcedOutputTexture.height;
             else {
-              let ZJ;
-              JJ = this.inputTexture;
-              for (let cJ = 0; cJ < this._textureCache.length; cJ++)
-                if (this._textureCache[cJ].texture === JJ) {
-                  ZJ = this._textureCache[cJ];
+              let RX;
+              XX = this.inputTexture;
+              for (let CX = 0; CX < this._textureCache.length; CX++)
+                if (this._textureCache[CX].texture === XX) {
+                  RX = this._textureCache[CX];
                   break
-                } ZJ && (ZJ.lastUsedRenderId = this._renderId)
+                } RX && (RX.lastUsedRenderId = this._renderId)
             }
-            return JJ
+            return XX
           }
-          activate(JJ) {
-            let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-              cJ = arguments.length > 2 ? arguments[2] : void 0;
-            const eJ = null === JJ || void 0 !== JJ.cameraRigMode ? JJ || this.B3 : null,
-              sJ = eJ?.rM() ?? JJ,
-              nJ = sJ.TC(),
-              WJ = nJ.getCaps().maxTextureSize,
-              PJ = (ZJ ? ZJ.width : this._engine.getRenderWidth(!0)) * this._options | 0,
-              xJ = (ZJ ? ZJ.height : this._engine.getRenderHeight(!0)) * this._options | 0;
-            let FJ = this._options.width || PJ,
-              iJ = this._options.height || xJ;
-            const hJ = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
-            let RJ = null;
+          activate(XX) {
+            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              CX = arguments.length > 2 ? arguments[2] : void 0;
+            const fX = null === XX || void 0 !== XX.cameraRigMode ? XX || this.yE : null,
+              aX = fX?.Bx() ?? XX,
+              nX = aX.gG(),
+              AX = nX.getCaps().maxTextureSize,
+              oX = (RX ? RX.width : this._engine.getRenderWidth(!0)) * this._options | 0,
+              iX = (RX ? RX.height : this._engine.getRenderHeight(!0)) * this._options | 0;
+            let LX = this._options.width || oX,
+              cX = this._options.height || iX;
+            const dX = 7 !== this.renderTargetSamplingMode && 1 !== this.renderTargetSamplingMode && 2 !== this.renderTargetSamplingMode;
+            let PX = null;
             if (!this._shareOutputWithPostProcess && !this._forcedOutputTexture) {
               if (this.adaptScaleToCurrentViewport) {
-                const JJ = nJ.currentViewport;
-                JJ && (FJ *= JJ.width, iJ *= JJ.height)
-              }(hJ || this.alwaysForcePOT) && (this._options.width || (FJ = nJ.needPOTTextures ? (0, SJ.h)(FJ, WJ, this.scaleMode) : FJ), this._options.height || (iJ = nJ.needPOTTextures ? (0, SJ.h)(iJ, WJ, this.scaleMode) : iJ)), this.width === FJ && this.height === iJ && (RJ = this._getTarget()) || this.resize(FJ, iJ, eJ, hJ, cJ), this._textures.forEach((JJ => {
-                JJ.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(JJ, this.samples)
+                const XX = nX.currentViewport;
+                XX && (LX *= XX.width, cX *= XX.height)
+              }(dX || this.alwaysForcePOT) && (this._options.width || (LX = nX.needPOTTextures ? (0, hX.h)(LX, AX, this.scaleMode) : LX), this._options.height || (cX = nX.needPOTTextures ? (0, hX.h)(cX, AX, this.scaleMode) : cX)), this.width === LX && this.height === cX && (PX = this._getTarget()) || this.resize(LX, cX, fX, dX, CX), this._textures.forEach((XX => {
+                XX.samples !== this.samples && this._engine.updateRenderTargetTextureSampleCount(XX, this.samples)
               })), this._flushTextureCache(), this._renderId++
             }
-            return RJ || (RJ = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.VJJ(PJ / FJ, xJ / iJ), this._engine.bindFramebuffer(RJ, 0, PJ, xJ, this.forceFullscreenViewport)) : (this._scaleRatio.VJJ(1, 1), this._engine.bindFramebuffer(RJ, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(eJ), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : sJ.clearColor, sJ._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), RJ
+            return PX || (PX = this._getTarget()), this.enablePixelPerfectMode ? (this._scaleRatio.LXX(oX / LX, iX / cX), this._engine.bindFramebuffer(PX, 0, oX, iX, this.forceFullscreenViewport)) : (this._scaleRatio.LXX(1, 1), this._engine.bindFramebuffer(PX, 0, void 0, void 0, this.forceFullscreenViewport)), this._engine._debugInsertMarker?.(`post process ${this.name} input`), this.onActivateObservable.notifyObservers(fX), this.autoClear && (0 === this.alphaMode || this.forceAutoClearInAlphaMode) && this._engine.clear(this.clearColor ? this.clearColor : aX.clearColor, aX._allowPostProcessClearColor, !0, !0), this._reusable && (this._currentRenderTextureInd = (this._currentRenderTextureInd + 1) % 2), PX
           }
           get isSupported() {
             return this._effectWrapper.drawWrapper.effect.isSupported
@@ -1682,321 +1682,321 @@ export const modules = {
           }
           apply() {
             if (!this._effectWrapper.isReady()) return null;
-            let JJ;
-            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.TC().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), JJ = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", JJ?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
+            let XX;
+            return this._engine.enableEffect(this._effectWrapper.drawWrapper), this._engine.setState(!1), this._engine.setDepthBuffer(!1), this._engine.setDepthWrite(!1), this.alphaConstants && this.gG().setAlphaConstants(this.alphaConstants.r, this.alphaConstants.g, this.alphaConstants.b, this.alphaConstants.a), this._engine.setAlphaMode(this.alphaMode), XX = this._shareOutputWithPostProcess ? this._shareOutputWithPostProcess.inputTexture : this._forcedOutputTexture ? this._forcedOutputTexture : this.inputTexture, this.externalTextureSamplerBinding || this._effectWrapper.drawWrapper.effect._bindTexture("textureSampler", XX?.texture), this._effectWrapper.drawWrapper.effect.setVector2("scale", this._scaleRatio), this.onApplyObservable.notifyObservers(this._effectWrapper.drawWrapper.effect), this._effectWrapper.bind(!0), this._effectWrapper.drawWrapper.effect
           }
           _disposeTextures() {
             this._shareOutputWithPostProcess || this._forcedOutputTexture ? this._disposeTextureCache() : (this._disposeTextureCache(), this._textures.dispose())
           }
           _disposeTextureCache() {
-            for (let JJ = this._textureCache.length - 1; JJ >= 0; JJ--) this._textureCache[JJ].texture.dispose();
+            for (let XX = this._textureCache.length - 1; XX >= 0; XX--) this._textureCache[XX].texture.dispose();
             this._textureCache.length = 0
           }
-          setPrePassRenderer(JJ) {
-            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = JJ.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
+          setPrePassRenderer(XX) {
+            return !!this._prePassEffectConfiguration && (this._prePassEffectConfiguration = XX.addEffectConfiguration(this._prePassEffectConfiguration), this._prePassEffectConfiguration.enabled = !0, !0)
           }
-          dispose(JJ) {
-            let ZJ;
-            if (JJ = JJ || this.B3, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (ZJ = this._parentContainer.postProcesses.indexOf(this), ZJ > -1 && this._parentContainer.postProcesses.splice(ZJ, 1), this._parentContainer = null), ZJ = this._engine.postProcesses.indexOf(this), -1 !== ZJ && this._engine.postProcesses.splice(ZJ, 1), this.XM.notifyObservers(), JJ) {
-              if (JJ.detachPostProcess(this), ZJ = JJ._postProcesses.indexOf(this), 0 === ZJ && JJ._postProcesses.length > 0) {
-                const JJ = this.B3._getFirstPostProcess();
-                JJ && JJ.markTextureDirty()
+          dispose(XX) {
+            let RX;
+            if (XX = XX || this.yE, this._useExistingThinPostProcess || this._effectWrapper.dispose(), this._disposeTextures(), this._scene && this._scene.removePostProcess(this), this._parentContainer && (RX = this._parentContainer.postProcesses.indexOf(this), RX > -1 && this._parentContainer.postProcesses.splice(RX, 1), this._parentContainer = null), RX = this._engine.postProcesses.indexOf(this), -1 !== RX && this._engine.postProcesses.splice(RX, 1), this.vx.notifyObservers(), XX) {
+              if (XX.detachPostProcess(this), RX = XX._postProcesses.indexOf(this), 0 === RX && XX._postProcesses.length > 0) {
+                const XX = this.yE._getFirstPostProcess();
+                XX && XX.markTextureDirty()
               }
               this.onActivateObservable.clear(), this.onAfterRenderObservable.clear(), this.onApplyObservable.clear(), this.onBeforeRenderObservable.clear(), this.onSizeChangedObservable.clear(), this.onEffectCreatedObservable.clear()
             }
           }
           serialize() {
-            const JJ = FJ.e.Serialize(this),
-              ZJ = this.getCamera() || this._scene && this._scene.activeCamera;
-            return JJ.customType = "BABYLON." + this.getClassName(), JJ.cameraId = ZJ ? ZJ.id : null, JJ.reusable = this._reusable, JJ.textureType = this._textureType, JJ.fragmentUrl = this._fragmentUrl, JJ.parameters = this._parameters, JJ.samplers = this._samplers, JJ.uniformBuffers = this._uniformBuffers, JJ.options = this._options, JJ.defines = this._postProcessDefines, JJ.textureFormat = this._textureFormat, JJ.vertexUrl = this._vertexUrl, JJ.indexParameters = this._indexParameters, JJ
+            const XX = LX.d.Serialize(this),
+              RX = this.getCamera() || this._scene && this._scene.activeCamera;
+            return XX.customType = "BABYLON." + this.getClassName(), XX.cameraId = RX ? RX.id : null, XX.reusable = this._reusable, XX.textureType = this._textureType, XX.fragmentUrl = this._fragmentUrl, XX.parameters = this._parameters, XX.samplers = this._samplers, XX.uniformBuffers = this._uniformBuffers, XX.options = this._options, XX.defines = this._postProcessDefines, XX.textureFormat = this._textureFormat, XX.vertexUrl = this._vertexUrl, XX.indexParameters = this._indexParameters, XX
           }
           clone() {
-            const ZJ = this.serialize();
-            ZJ._engine = this._engine, ZJ.cameraId = null;
-            const cJ = JJ.Parse(ZJ, this._scene, "");
-            return cJ ? (cJ.onActivateObservable = this.onActivateObservable.clone(), cJ.onSizeChangedObservable = this.onSizeChangedObservable.clone(), cJ.onApplyObservable = this.onApplyObservable.clone(), cJ.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), cJ.onAfterRenderObservable = this.onAfterRenderObservable.clone(), cJ._prePassEffectConfiguration = this._prePassEffectConfiguration, cJ) : null
+            const RX = this.serialize();
+            RX._engine = this._engine, RX.cameraId = null;
+            const CX = XX.Parse(RX, this._scene, "");
+            return CX ? (CX.onActivateObservable = this.onActivateObservable.clone(), CX.onSizeChangedObservable = this.onSizeChangedObservable.clone(), CX.onApplyObservable = this.onApplyObservable.clone(), CX.onBeforeRenderObservable = this.onBeforeRenderObservable.clone(), CX.onAfterRenderObservable = this.onAfterRenderObservable.clone(), CX._prePassEffectConfiguration = this._prePassEffectConfiguration, CX) : null
           }
-          static Parse(JJ, ZJ, cJ) {
-            const eJ = (0, iJ.b)(JJ.customType);
-            if (!eJ || !eJ._Parse) return null;
-            const sJ = ZJ ? ZJ.getCameraById(JJ.cameraId) : null;
-            return eJ._Parse(JJ, sJ, ZJ, cJ)
+          static Parse(XX, RX, CX) {
+            const fX = (0, cX.e)(XX.customType);
+            if (!fX || !fX._Parse) return null;
+            const aX = RX ? RX.getCameraById(XX.cameraId) : null;
+            return fX._Parse(XX, aX, RX, CX)
           }
-          static _Parse(ZJ, cJ, eJ, sJ) {
-            return FJ.e.Parse((() => new JJ(ZJ.name, ZJ.fragmentUrl, ZJ.parameters, ZJ.samplers, ZJ.options, cJ, ZJ.renderTargetSamplingMode, ZJ._engine, ZJ.reusable, ZJ.defines, ZJ.textureType, ZJ.vertexUrl, ZJ.indexParameters, !1, ZJ.textureFormat)), ZJ, eJ, sJ)
+          static _Parse(RX, CX, fX, aX) {
+            return LX.d.Parse((() => new XX(RX.name, RX.fragmentUrl, RX.parameters, RX.samplers, RX.options, CX, RX.renderTargetSamplingMode, RX._engine, RX.reusable, RX.defines, RX.textureType, RX.vertexUrl, RX.indexParameters, !1, RX.textureFormat)), RX, fX, aX)
           }
         }, (() => {
-          const cJ = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          ZJ = [(0, xJ.I)()], PJ = [(0, xJ.I)()], hJ = [(0, xJ.I)()], CJ = [(0, xJ.I)()], tJ = [(0, xJ.I)()], pJ = [(0, xJ.n)()], qJ = [(0, xJ.I)()], jJ = [(0, xJ.I)()], IJ = [(0, xJ.I)()], wJ = [(0, xJ.I)()], LJ = [(0, xJ.I)()], AJ = [(0, xJ.I)()], bJ = [(0, xJ.I)()], EJ = [(0, xJ.I)()], HJ = [(0, xJ.I)("samples")], aJ = [(0, xJ.I)()], (0, eJ.h)(JJ, null, PJ, {
+          const CX = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
+          RX = [(0, iX.H)()], oX = [(0, iX.H)()], dX = [(0, iX.H)()], GX = [(0, iX.H)()], NX = [(0, iX.H)()], bX = [(0, iX.k)()], QX = [(0, iX.H)()], TX = [(0, iX.H)()], uX = [(0, iX.H)()], jX = [(0, iX.H)()], SX = [(0, iX.H)()], zX = [(0, iX.H)()], WX = [(0, iX.H)()], ZX = [(0, iX.H)()], JX = [(0, iX.H)("samples")], pX = [(0, iX.H)()], (0, fX.j)(XX, null, oX, {
             kind: "getter",
             name: "name",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "name" in JJ,
-              get: JJ => JJ.name
+              has: XX => "name" in XX,
+              get: XX => XX.name
             },
-            metadata: cJ
-          }, null, vJ), (0, eJ.h)(JJ, null, IJ, {
+            metadata: CX
+          }, null, BX), (0, fX.j)(XX, null, uX, {
             kind: "getter",
             name: "alphaMode",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "alphaMode" in JJ,
-              get: JJ => JJ.alphaMode
+              has: XX => "alphaMode" in XX,
+              get: XX => XX.alphaMode
             },
-            metadata: cJ
-          }, null, vJ), (0, eJ.h)(null, null, ZJ, {
+            metadata: CX
+          }, null, BX), (0, fX.j)(null, null, RX, {
             kind: "field",
             name: "uniqueId",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "uniqueId" in JJ,
-              get: JJ => JJ.uniqueId,
-              set: (JJ, ZJ) => {
-                JJ.uniqueId = ZJ
+              has: XX => "uniqueId" in XX,
+              get: XX => XX.uniqueId,
+              set: (XX, RX) => {
+                XX.uniqueId = RX
               }
             },
-            metadata: cJ
-          }, zJ, QJ), (0, eJ.h)(null, null, hJ, {
+            metadata: CX
+          }, VX, MX), (0, fX.j)(null, null, dX, {
             kind: "field",
             name: "width",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "width" in JJ,
-              get: JJ => JJ.width,
-              set: (JJ, ZJ) => {
-                JJ.width = ZJ
+              has: XX => "width" in XX,
+              get: XX => XX.width,
+              set: (XX, RX) => {
+                XX.width = RX
               }
             },
-            metadata: cJ
-          }, VJ, GJ), (0, eJ.h)(null, null, CJ, {
+            metadata: CX
+          }, UX, FX), (0, fX.j)(null, null, GX, {
             kind: "field",
             name: "height",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "height" in JJ,
-              get: JJ => JJ.height,
-              set: (JJ, ZJ) => {
-                JJ.height = ZJ
+              has: XX => "height" in XX,
+              get: XX => XX.height,
+              set: (XX, RX) => {
+                XX.height = RX
               }
             },
-            metadata: cJ
-          }, kJ, dJ), (0, eJ.h)(null, null, tJ, {
+            metadata: CX
+          }, xX, yX), (0, fX.j)(null, null, NX, {
             kind: "field",
             name: "renderTargetSamplingMode",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "renderTargetSamplingMode" in JJ,
-              get: JJ => JJ.renderTargetSamplingMode,
-              set: (JJ, ZJ) => {
-                JJ.renderTargetSamplingMode = ZJ
+              has: XX => "renderTargetSamplingMode" in XX,
+              get: XX => XX.renderTargetSamplingMode,
+              set: (XX, RX) => {
+                XX.renderTargetSamplingMode = RX
               }
             },
-            metadata: cJ
-          }, MJ, YJ), (0, eJ.h)(null, null, pJ, {
+            metadata: CX
+          }, kX, mX), (0, fX.j)(null, null, bX, {
             kind: "field",
             name: "clearColor",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "clearColor" in JJ,
-              get: JJ => JJ.clearColor,
-              set: (JJ, ZJ) => {
-                JJ.clearColor = ZJ
+              has: XX => "clearColor" in XX,
+              get: XX => XX.clearColor,
+              set: (XX, RX) => {
+                XX.clearColor = RX
               }
             },
-            metadata: cJ
-          }, uJ, OJ), (0, eJ.h)(null, null, qJ, {
+            metadata: CX
+          }, vX, KX), (0, fX.j)(null, null, QX, {
             kind: "field",
             name: "autoClear",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "autoClear" in JJ,
-              get: JJ => JJ.autoClear,
-              set: (JJ, ZJ) => {
-                JJ.autoClear = ZJ
+              has: XX => "autoClear" in XX,
+              get: XX => XX.autoClear,
+              set: (XX, RX) => {
+                XX.autoClear = RX
               }
             },
-            metadata: cJ
-          }, KJ, lJ), (0, eJ.h)(null, null, jJ, {
+            metadata: CX
+          }, qX, lX), (0, fX.j)(null, null, TX, {
             kind: "field",
             name: "forceAutoClearInAlphaMode",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "forceAutoClearInAlphaMode" in JJ,
-              get: JJ => JJ.forceAutoClearInAlphaMode,
-              set: (JJ, ZJ) => {
-                JJ.forceAutoClearInAlphaMode = ZJ
+              has: XX => "forceAutoClearInAlphaMode" in XX,
+              get: XX => XX.forceAutoClearInAlphaMode,
+              set: (XX, RX) => {
+                XX.forceAutoClearInAlphaMode = RX
               }
             },
-            metadata: cJ
-          }, NJ, yJ), (0, eJ.h)(null, null, wJ, {
+            metadata: CX
+          }, YX, DX), (0, fX.j)(null, null, jX, {
             kind: "field",
             name: "alphaConstants",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "alphaConstants" in JJ,
-              get: JJ => JJ.alphaConstants,
-              set: (JJ, ZJ) => {
-                JJ.alphaConstants = ZJ
+              has: XX => "alphaConstants" in XX,
+              get: XX => XX.alphaConstants,
+              set: (XX, RX) => {
+                XX.alphaConstants = RX
               }
             },
-            metadata: cJ
-          }, DJ, BJ), (0, eJ.h)(null, null, LJ, {
+            metadata: CX
+          }, IX, wX), (0, fX.j)(null, null, SX, {
             kind: "field",
             name: "enablePixelPerfectMode",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "enablePixelPerfectMode" in JJ,
-              get: JJ => JJ.enablePixelPerfectMode,
-              set: (JJ, ZJ) => {
-                JJ.enablePixelPerfectMode = ZJ
+              has: XX => "enablePixelPerfectMode" in XX,
+              get: XX => XX.enablePixelPerfectMode,
+              set: (XX, RX) => {
+                XX.enablePixelPerfectMode = RX
               }
             },
-            metadata: cJ
-          }, rJ, mJ), (0, eJ.h)(null, null, AJ, {
+            metadata: CX
+          }, HX, sX), (0, fX.j)(null, null, zX, {
             kind: "field",
             name: "forceFullscreenViewport",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "forceFullscreenViewport" in JJ,
-              get: JJ => JJ.forceFullscreenViewport,
-              set: (JJ, ZJ) => {
-                JJ.forceFullscreenViewport = ZJ
+              has: XX => "forceFullscreenViewport" in XX,
+              get: XX => XX.forceFullscreenViewport,
+              set: (XX, RX) => {
+                XX.forceFullscreenViewport = RX
               }
             },
-            metadata: cJ
-          }, fJ, XJ), (0, eJ.h)(null, null, bJ, {
+            metadata: CX
+          }, OX, gX), (0, fX.j)(null, null, WX, {
             kind: "field",
             name: "scaleMode",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "scaleMode" in JJ,
-              get: JJ => JJ.scaleMode,
-              set: (JJ, ZJ) => {
-                JJ.scaleMode = ZJ
+              has: XX => "scaleMode" in XX,
+              get: XX => XX.scaleMode,
+              set: (XX, RX) => {
+                XX.scaleMode = RX
               }
             },
-            metadata: cJ
-          }, UJ, TJ), (0, eJ.h)(null, null, EJ, {
+            metadata: CX
+          }, EX, tX), (0, fX.j)(null, null, ZX, {
             kind: "field",
             name: "alwaysForcePOT",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "alwaysForcePOT" in JJ,
-              get: JJ => JJ.alwaysForcePOT,
-              set: (JJ, ZJ) => {
-                JJ.alwaysForcePOT = ZJ
+              has: XX => "alwaysForcePOT" in XX,
+              get: XX => XX.alwaysForcePOT,
+              set: (XX, RX) => {
+                XX.alwaysForcePOT = RX
               }
             },
-            metadata: cJ
-          }, oJ, JZ), (0, eJ.h)(null, null, HJ, {
+            metadata: CX
+          }, rX, XR), (0, fX.j)(null, null, JX, {
             kind: "field",
             name: "_samples",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "_samples" in JJ,
-              get: JJ => JJ._samples,
-              set: (JJ, ZJ) => {
-                JJ._samples = ZJ
+              has: XX => "_samples" in XX,
+              get: XX => XX._samples,
+              set: (XX, RX) => {
+                XX._samples = RX
               }
             },
-            metadata: cJ
-          }, ZZ, cZ), (0, eJ.h)(null, null, aJ, {
+            metadata: CX
+          }, RR, CR), (0, fX.j)(null, null, pX, {
             kind: "field",
             name: "adaptScaleToCurrentViewport",
             static: !1,
             private: !1,
             access: {
-              has: JJ => "adaptScaleToCurrentViewport" in JJ,
-              get: JJ => JJ.adaptScaleToCurrentViewport,
-              set: (JJ, ZJ) => {
-                JJ.adaptScaleToCurrentViewport = ZJ
+              has: XX => "adaptScaleToCurrentViewport" in XX,
+              get: XX => XX.adaptScaleToCurrentViewport,
+              set: (XX, RX) => {
+                XX.adaptScaleToCurrentViewport = RX
               }
             },
-            metadata: cJ
-          }, eZ, sZ), cJ && Object.defineProperty(JJ, Symbol.metadata, {
+            metadata: CX
+          }, fR, aR), CX && Object.defineProperty(XX, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: cJ
+            value: CX
           })
-        })(), JJ
+        })(), XX
       })(),
-      tJ = !1;
+      NX = !1;
 
-    function gJ() {
-      tJ || (tJ = !0, hJ.c.prototype.setTextureFromPostProcess = function(JJ, ZJ, cJ) {
-        let eJ = null;
-        ZJ && (ZJ._forcedOutputTexture ? eJ = ZJ._forcedOutputTexture : ZJ._textures.data[ZJ._currentRenderTextureInd] && (eJ = ZJ._textures.data[ZJ._currentRenderTextureInd])), this._bindTexture(JJ, eJ?.texture ?? null, cJ)
-      }, hJ.c.prototype.setTextureFromPostProcessOutput = function(JJ, ZJ, cJ) {
-        this._bindTexture(JJ, ZJ?._outputTexture?.texture ?? null, cJ)
-      }, PJ.b.prototype.setTextureFromPostProcess = function(JJ, ZJ) {
-        this._engine.setTextureFromPostProcess(this._samplers[JJ], ZJ, JJ)
-      }, PJ.b.prototype.setTextureFromPostProcessOutput = function(JJ, ZJ) {
-        this._engine.setTextureFromPostProcessOutput(this._samplers[JJ], ZJ, JJ)
-      }, (0, iJ.f)("BABYLON.PostProcess", CJ))
+    function eX() {
+      NX || (NX = !0, dX.e.prototype.setTextureFromPostProcess = function(XX, RX, CX) {
+        let fX = null;
+        RX && (RX._forcedOutputTexture ? fX = RX._forcedOutputTexture : RX._textures.data[RX._currentRenderTextureInd] && (fX = RX._textures.data[RX._currentRenderTextureInd])), this._bindTexture(XX, fX?.texture ?? null, CX)
+      }, dX.e.prototype.setTextureFromPostProcessOutput = function(XX, RX, CX) {
+        this._bindTexture(XX, RX?._outputTexture?.texture ?? null, CX)
+      }, oX.c.prototype.setTextureFromPostProcess = function(XX, RX) {
+        this._engine.setTextureFromPostProcess(this._samplers[XX], RX, XX)
+      }, oX.c.prototype.setTextureFromPostProcessOutput = function(XX, RX) {
+        this._engine.setTextureFromPostProcessOutput(this._samplers[XX], RX, XX)
+      }, (0, cX.f)("BABYLON.PostProcess", GX))
     }
   },
-  54416: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ,
-      f: () => nJ
+  54223: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX,
+      i: () => nX
     });
-    var eJ = cJ(54393),
-      sJ = cJ(38604);
-    class nJ extends eJ.e {
-      _gatherImports(JJ, ZJ) {
-        JJ ? (this._webGPUReady = !0, ZJ.push(Promise.all([cJ.e(689).then((() => cJ(65060)))]))) : ZJ.push(Promise.all([cJ.e(690).then((() => cJ(65068)))])), super._gatherImports(JJ, ZJ)
+    var fX = CX(54194),
+      aX = CX(38574);
+    class nX extends fX.e {
+      _gatherImports(XX, RX) {
+        XX ? (this._webGPUReady = !0, RX.push(Promise.all([CX.e(689).then((() => CX(64961)))]))) : RX.push(Promise.all([CX.e(690).then((() => CX(64969)))])), super._gatherImports(XX, RX)
       }
-      constructor(JJ) {
-        let ZJ = arguments.length > 2 ? arguments[2] : void 0;
-        const cJ = {
-          name: JJ,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || sJ.d.LastCreatedEngine,
+      constructor(XX) {
+        let RX = arguments.length > 2 ? arguments[2] : void 0;
+        const CX = {
+          name: XX,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || aX.b.LastCreatedEngine,
           useShaderStore: !0,
           useAsPostProcess: !0,
-          fragmentShader: nJ.FragmentUrl,
-          ...ZJ
+          fragmentShader: nX.FragmentUrl,
+          ...RX
         };
-        cJ.engine || (cJ.engine = sJ.d.LastCreatedEngine), super(cJ)
+        CX.engine || (CX.engine = aX.b.LastCreatedEngine), super(CX)
       }
     }
-    nJ.FragmentUrl = "pass";
-    class WJ extends eJ.e {
-      _gatherImports(JJ, ZJ) {
-        JJ ? (this._webGPUReady = !0, ZJ.push(Promise.all([cJ.e(691).then((() => cJ(65075)))]))) : ZJ.push(Promise.all([cJ.e(692).then((() => cJ(65080)))])), super._gatherImports(JJ, ZJ)
+    nX.FragmentUrl = "pass";
+    class AX extends fX.e {
+      _gatherImports(XX, RX) {
+        XX ? (this._webGPUReady = !0, RX.push(Promise.all([CX.e(691).then((() => CX(64976)))]))) : RX.push(Promise.all([CX.e(692).then((() => CX(64981)))])), super._gatherImports(XX, RX)
       }
-      constructor(JJ) {
+      constructor(XX) {
         super({
           ...arguments.length > 2 ? arguments[2] : void 0,
-          name: JJ,
-          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || sJ.d.LastCreatedEngine,
+          name: XX,
+          engine: (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null) || aX.b.LastCreatedEngine,
           useShaderStore: !0,
           useAsPostProcess: !0,
-          fragmentShader: WJ.FragmentUrl,
+          fragmentShader: AX.FragmentUrl,
           defines: "#define POSITIVEX"
         }), this._face = 0
       }
       get face() {
         return this._face
       }
-      set face(JJ) {
-        if (!(JJ < 0 || JJ > 5)) switch (this._face = JJ, this._face) {
+      set face(XX) {
+        if (!(XX < 0 || XX > 5)) switch (this._face = XX, this._face) {
           case 0:
             this.updateEffect("#define POSITIVEX");
             break;
@@ -2017,8 +2017,8 @@ export const modules = {
         }
       }
     }
-    WJ.FragmentUrl = "passCube"
+    AX.FragmentUrl = "passCube"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,289 +1,289 @@
 export const id = 629;
 export const ids = [629];
 export const modules = {
-  54380: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      _BasisTextureLoader: () => qJ
+  54180: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      _BasisTextureLoader: () => QX
     });
-    var eJ, sJ = cJ(42042),
-      nJ = cJ(40256),
-      WJ = cJ(42449),
-      PJ = cJ(41796);
+    var fX, aX = CX(42064),
+      nX = CX(40278),
+      AX = CX(42447),
+      oX = CX(41806);
 
-    function xJ() {
-      const JJ = 0,
-        ZJ = 1,
-        cJ = 2,
-        eJ = 3,
-        sJ = 6,
-        nJ = 8,
-        WJ = 9,
-        PJ = 10,
-        xJ = 14;
-      let FJ = null;
+    function iX() {
+      const XX = 0,
+        RX = 1,
+        CX = 2,
+        fX = 3,
+        aX = 6,
+        nX = 8,
+        AX = 9,
+        oX = 10,
+        iX = 14;
+      let LX = null;
 
-      function iJ(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = JJ.getImageTranscodedSizeInBytes(ZJ, cJ, eJ);
-        let WJ = new Uint8Array(nJ);
-        if (!JJ.transcodeImage(WJ, ZJ, cJ, eJ, 1, 0)) return null;
-        if (sJ) {
-          WJ = function(JJ, ZJ, cJ, eJ) {
-            const sJ = new Uint16Array(4),
-              nJ = new Uint16Array(cJ * eJ),
-              WJ = cJ / 4,
-              PJ = eJ / 4;
-            for (let xJ = 0; xJ < PJ; xJ++)
-              for (let eJ = 0; eJ < WJ; eJ++) {
-                const PJ = ZJ + 8 * (xJ * WJ + eJ);
-                sJ[0] = JJ[PJ] | JJ[PJ + 1] << 8, sJ[1] = JJ[PJ + 2] | JJ[PJ + 3] << 8, sJ[2] = (2 * (31 & sJ[0]) + 1 * (31 & sJ[1])) / 3 | (2 * (2016 & sJ[0]) + 1 * (2016 & sJ[1])) / 3 & 2016 | (2 * (63488 & sJ[0]) + 1 * (63488 & sJ[1])) / 3 & 63488, sJ[3] = (2 * (31 & sJ[1]) + 1 * (31 & sJ[0])) / 3 | (2 * (2016 & sJ[1]) + 1 * (2016 & sJ[0])) / 3 & 2016 | (2 * (63488 & sJ[1]) + 1 * (63488 & sJ[0])) / 3 & 63488;
-                for (let ZJ = 0; ZJ < 4; ZJ++) {
-                  const WJ = JJ[PJ + 4 + ZJ];
-                  let FJ = (4 * xJ + ZJ) * cJ + 4 * eJ;
-                  nJ[FJ++] = sJ[3 & WJ], nJ[FJ++] = sJ[WJ >> 2 & 3], nJ[FJ++] = sJ[WJ >> 4 & 3], nJ[FJ] = sJ[WJ >> 6 & 3]
+      function cX(XX, RX, CX, fX, aX) {
+        const nX = XX.getImageTranscodedSizeInBytes(RX, CX, fX);
+        let AX = new Uint8Array(nX);
+        if (!XX.transcodeImage(AX, RX, CX, fX, 1, 0)) return null;
+        if (aX) {
+          AX = function(XX, RX, CX, fX) {
+            const aX = new Uint16Array(4),
+              nX = new Uint16Array(CX * fX),
+              AX = CX / 4,
+              oX = fX / 4;
+            for (let iX = 0; iX < oX; iX++)
+              for (let fX = 0; fX < AX; fX++) {
+                const oX = RX + 8 * (iX * AX + fX);
+                aX[0] = XX[oX] | XX[oX + 1] << 8, aX[1] = XX[oX + 2] | XX[oX + 3] << 8, aX[2] = (2 * (31 & aX[0]) + 1 * (31 & aX[1])) / 3 | (2 * (2016 & aX[0]) + 1 * (2016 & aX[1])) / 3 & 2016 | (2 * (63488 & aX[0]) + 1 * (63488 & aX[1])) / 3 & 63488, aX[3] = (2 * (31 & aX[1]) + 1 * (31 & aX[0])) / 3 | (2 * (2016 & aX[1]) + 1 * (2016 & aX[0])) / 3 & 2016 | (2 * (63488 & aX[1]) + 1 * (63488 & aX[0])) / 3 & 63488;
+                for (let RX = 0; RX < 4; RX++) {
+                  const AX = XX[oX + 4 + RX];
+                  let LX = (4 * iX + RX) * CX + 4 * fX;
+                  nX[LX++] = aX[3 & AX], nX[LX++] = aX[AX >> 2 & 3], nX[LX++] = aX[AX >> 4 & 3], nX[LX] = aX[AX >> 6 & 3]
                 }
               }
-            return nJ
-          }(WJ, 0, JJ.getImageWidth(ZJ, cJ) + 3 & -4, JJ.getImageHeight(ZJ, cJ) + 3 & -4)
+            return nX
+          }(AX, 0, XX.getImageWidth(RX, CX) + 3 & -4, XX.getImageHeight(RX, CX) + 3 & -4)
         }
-        return WJ
+        return AX
       }
-      onmessage = hJ => {
-        if ("init" === hJ.data.action) {
-          if (hJ.data.url) try {
-            importScripts(hJ.data.url)
-          } catch (SJ) {
+      onmessage = dX => {
+        if ("init" === dX.data.action) {
+          if (dX.data.url) try {
+            importScripts(dX.data.url)
+          } catch (hX) {
             postMessage({
               action: "error",
-              error: SJ
+              error: hX
             })
           }
-          FJ || (FJ = BASIS({
-            wasmBinary: hJ.data.wasmBinary
-          })), null !== FJ && FJ.then((JJ => {
-            BASIS = JJ, JJ.initializeBasis(), postMessage({
+          LX || (LX = BASIS({
+            wasmBinary: dX.data.wasmBinary
+          })), null !== LX && LX.then((XX => {
+            BASIS = XX, XX.initializeBasis(), postMessage({
               action: "init"
             })
           }))
-        } else if ("transcode" === hJ.data.action) {
-          const FJ = hJ.data.config,
-            SJ = hJ.data.imageData,
-            RJ = new BASIS.BasisFile(SJ),
-            CJ = function(JJ) {
-              const ZJ = JJ.getHasAlpha(),
-                cJ = JJ.getNumImages(),
-                eJ = [];
-              for (let sJ = 0; sJ < cJ; sJ++) {
-                const ZJ = {
+        } else if ("transcode" === dX.data.action) {
+          const LX = dX.data.config,
+            hX = dX.data.imageData,
+            PX = new BASIS.BasisFile(hX),
+            GX = function(XX) {
+              const RX = XX.getHasAlpha(),
+                CX = XX.getNumImages(),
+                fX = [];
+              for (let aX = 0; aX < CX; aX++) {
+                const RX = {
                     levels: []
                   },
-                  cJ = JJ.getNumLevels(sJ);
-                for (let eJ = 0; eJ < cJ; eJ++) {
-                  const cJ = {
-                    width: JJ.getImageWidth(sJ, eJ),
-                    height: JJ.getImageHeight(sJ, eJ)
+                  CX = XX.getNumLevels(aX);
+                for (let fX = 0; fX < CX; fX++) {
+                  const CX = {
+                    width: XX.getImageWidth(aX, fX),
+                    height: XX.getImageHeight(aX, fX)
                   };
-                  ZJ.levels.push(cJ)
+                  RX.levels.push(CX)
                 }
-                eJ.push(ZJ)
+                fX.push(RX)
               }
               return {
-                hasAlpha: ZJ,
-                images: eJ
+                hasAlpha: RX,
+                images: fX
               }
-            }(RJ);
-          let tJ = hJ.data.ignoreSupportedFormats ? null : function(FJ, iJ) {
-              let hJ = null;
-              FJ.supportedCompressionFormats && (hJ = FJ.supportedCompressionFormats.astc ? PJ : FJ.supportedCompressionFormats.bc7 ? sJ : FJ.supportedCompressionFormats.s3tc ? iJ.hasAlpha ? eJ : cJ : FJ.supportedCompressionFormats.pvrtc ? iJ.hasAlpha ? WJ : nJ : FJ.supportedCompressionFormats.etc2 ? ZJ : FJ.supportedCompressionFormats.etc1 ? JJ : xJ);
-              return hJ
-            }(hJ.data.config, CJ),
-            gJ = !1;
-          null === tJ && (gJ = !0, tJ = CJ.hasAlpha ? eJ : cJ);
-          let pJ = !0;
-          RJ.startTranscoding() || (pJ = !1);
-          const qJ = [];
-          for (let JJ = 0; JJ < CJ.images.length && pJ; JJ++) {
-            const ZJ = CJ.images[JJ];
-            if (void 0 === FJ.loadSingleImage || FJ.loadSingleImage === JJ) {
-              let cJ = ZJ.levels.length;
-              !1 === FJ.loadMipmapLevels && (cJ = 1);
-              for (let eJ = 0; eJ < cJ; eJ++) {
-                const cJ = ZJ.levels[eJ],
-                  sJ = iJ(RJ, JJ, eJ, tJ, gJ);
-                if (!sJ) {
-                  pJ = !1;
+            }(PX);
+          let NX = dX.data.ignoreSupportedFormats ? null : function(LX, cX) {
+              let dX = null;
+              LX.supportedCompressionFormats && (dX = LX.supportedCompressionFormats.astc ? oX : LX.supportedCompressionFormats.bc7 ? aX : LX.supportedCompressionFormats.s3tc ? cX.hasAlpha ? fX : CX : LX.supportedCompressionFormats.pvrtc ? cX.hasAlpha ? AX : nX : LX.supportedCompressionFormats.etc2 ? RX : LX.supportedCompressionFormats.etc1 ? XX : iX);
+              return dX
+            }(dX.data.config, GX),
+            eX = !1;
+          null === NX && (eX = !0, NX = GX.hasAlpha ? fX : CX);
+          let bX = !0;
+          PX.startTranscoding() || (bX = !1);
+          const QX = [];
+          for (let XX = 0; XX < GX.images.length && bX; XX++) {
+            const RX = GX.images[XX];
+            if (void 0 === LX.loadSingleImage || LX.loadSingleImage === XX) {
+              let CX = RX.levels.length;
+              !1 === LX.loadMipmapLevels && (CX = 1);
+              for (let fX = 0; fX < CX; fX++) {
+                const CX = RX.levels[fX],
+                  aX = cX(PX, XX, fX, NX, eX);
+                if (!aX) {
+                  bX = !1;
                   break
                 }
-                cJ.transcodedPixels = sJ, qJ.push(cJ.transcodedPixels.buffer)
+                CX.transcodedPixels = aX, QX.push(CX.transcodedPixels.buffer)
               }
             }
           }
-          RJ.close(), RJ.delete(), gJ && (tJ = -1), pJ ? postMessage({
+          PX.close(), PX.delete(), eX && (NX = -1), bX ? postMessage({
             action: "transcode",
-            success: pJ,
-            id: hJ.data.id,
-            fileInfo: CJ,
-            format: tJ
-          }, qJ) : postMessage({
+            success: bX,
+            id: dX.data.id,
+            fileInfo: GX,
+            format: NX
+          }, QX) : postMessage({
             action: "transcode",
-            success: pJ,
-            id: hJ.data.id
+            success: bX,
+            id: dX.data.id
           })
         }
       }
-    }! function(JJ) {
-      JJ[JJ.cTFETC1 = 0] = "cTFETC1", JJ[JJ.cTFETC2 = 1] = "cTFETC2", JJ[JJ.cTFBC1 = 2] = "cTFBC1", JJ[JJ.cTFBC3 = 3] = "cTFBC3", JJ[JJ.cTFBC4 = 4] = "cTFBC4", JJ[JJ.cTFBC5 = 5] = "cTFBC5", JJ[JJ.cTFBC7 = 6] = "cTFBC7", JJ[JJ.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", JJ[JJ.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", JJ[JJ.cTFASTC_4x4 = 10] = "cTFASTC_4x4", JJ[JJ.cTFATC_RGB = 11] = "cTFATC_RGB", JJ[JJ.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", JJ[JJ.cTFRGBA32 = 13] = "cTFRGBA32", JJ[JJ.cTFRGB565 = 14] = "cTFRGB565", JJ[JJ.cTFBGR565 = 15] = "cTFBGR565", JJ[JJ.cTFRGBA4444 = 16] = "cTFRGBA4444", JJ[JJ.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", JJ[JJ.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", JJ[JJ.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", JJ[JJ.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", JJ[JJ.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
-    }(eJ || (eJ = {}));
-    const FJ = {
-      JSModuleURL: `${sJ.h._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
-      WasmModuleURL: `${sJ.h._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
+    }! function(XX) {
+      XX[XX.cTFETC1 = 0] = "cTFETC1", XX[XX.cTFETC2 = 1] = "cTFETC2", XX[XX.cTFBC1 = 2] = "cTFBC1", XX[XX.cTFBC3 = 3] = "cTFBC3", XX[XX.cTFBC4 = 4] = "cTFBC4", XX[XX.cTFBC5 = 5] = "cTFBC5", XX[XX.cTFBC7 = 6] = "cTFBC7", XX[XX.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", XX[XX.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", XX[XX.cTFASTC_4x4 = 10] = "cTFASTC_4x4", XX[XX.cTFATC_RGB = 11] = "cTFATC_RGB", XX[XX.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", XX[XX.cTFRGBA32 = 13] = "cTFRGBA32", XX[XX.cTFRGB565 = 14] = "cTFRGB565", XX[XX.cTFBGR565 = 15] = "cTFBGR565", XX[XX.cTFRGBA4444 = 16] = "cTFRGBA4444", XX[XX.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", XX[XX.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", XX[XX.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", XX[XX.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", XX[XX.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
+    }(fX || (fX = {}));
+    const LX = {
+      JSModuleURL: `${aX.h._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
+      WasmModuleURL: `${aX.h._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
     };
-    let iJ = null,
-      hJ = null,
-      SJ = 0;
-    const RJ = async () => (iJ || (iJ = new Promise(((JJ, ZJ) => {
-      hJ ? JJ(hJ) : sJ.h.LoadFileAsync(sJ.h.GetBabylonScriptURL(FJ.WasmModuleURL)).then((cJ => {
-        if ("function" !== typeof URL) return ZJ("Basis transcoder requires an environment with a URL constructor");
-        const eJ = URL.createObjectURL(new Blob([`(${xJ})()`], {
+    let cX = null,
+      dX = null,
+      hX = 0;
+    const PX = async () => (cX || (cX = new Promise(((XX, RX) => {
+      dX ? XX(dX) : aX.h.LoadFileAsync(aX.h.GetBabylonScriptURL(LX.WasmModuleURL)).then((CX => {
+        if ("function" !== typeof URL) return RX("Basis transcoder requires an environment with a URL constructor");
+        const fX = URL.createObjectURL(new Blob([`(${iX})()`], {
           type: "application/javascript"
         }));
-        hJ = new Worker(eJ), async function(JJ, ZJ, cJ) {
-          return await new Promise(((eJ, nJ) => {
-            const WJ = ZJ => {
-              "init" === ZJ.data.action ? (JJ.removeEventListener("message", WJ), eJ(JJ)) : "error" === ZJ.data.action && nJ(ZJ.data.error || "error initializing worker")
+        dX = new Worker(fX), async function(XX, RX, CX) {
+          return await new Promise(((fX, nX) => {
+            const AX = RX => {
+              "init" === RX.data.action ? (XX.removeEventListener("message", AX), fX(XX)) : "error" === RX.data.action && nX(RX.data.error || "error initializing worker")
             };
-            JJ.addEventListener("message", WJ), JJ.postMessage({
+            XX.addEventListener("message", AX), XX.postMessage({
               action: "init",
-              url: cJ ? sJ.h.GetBabylonScriptURL(cJ) : void 0,
-              wasmBinary: ZJ
-            }, [ZJ])
+              url: CX ? aX.h.GetBabylonScriptURL(CX) : void 0,
+              wasmBinary: RX
+            }, [RX])
           }))
-        }(hJ, cJ, FJ.JSModuleURL).then(JJ, ZJ)
-      })).catch(ZJ)
-    }))), await iJ), CJ = async (JJ, ZJ) => {
-      const cJ = JJ instanceof ArrayBuffer ? new Uint8Array(JJ) : JJ;
-      return await new Promise(((JJ, eJ) => {
-        RJ().then((() => {
-          const sJ = SJ++,
-            nJ = ZJ => {
-              "transcode" === ZJ.data.action && ZJ.data.id === sJ && (hJ.removeEventListener("message", nJ), ZJ.data.success ? JJ(ZJ.data) : eJ("Transcode is not supported on this device"))
+        }(dX, CX, LX.JSModuleURL).then(XX, RX)
+      })).catch(RX)
+    }))), await cX), GX = async (XX, RX) => {
+      const CX = XX instanceof ArrayBuffer ? new Uint8Array(XX) : XX;
+      return await new Promise(((XX, fX) => {
+        PX().then((() => {
+          const aX = hX++,
+            nX = RX => {
+              "transcode" === RX.data.action && RX.data.id === aX && (dX.removeEventListener("message", nX), RX.data.success ? XX(RX.data) : fX("Transcode is not supported on this device"))
             };
-          hJ.addEventListener("message", nJ);
-          const WJ = new Uint8Array(cJ.byteLength);
-          WJ.set(new Uint8Array(cJ.buffer, cJ.byteOffset, cJ.byteLength)), hJ.postMessage({
+          dX.addEventListener("message", nX);
+          const AX = new Uint8Array(CX.byteLength);
+          AX.set(new Uint8Array(CX.buffer, CX.byteOffset, CX.byteLength)), dX.postMessage({
             action: "transcode",
-            id: sJ,
-            imageData: WJ,
-            config: ZJ,
+            id: aX,
+            imageData: AX,
+            config: RX,
             ignoreSupportedFormats: false
-          }, [WJ.buffer])
-        }), (JJ => {
-          eJ(JJ)
+          }, [AX.buffer])
+        }), (XX => {
+          fX(XX)
         }))
       }))
-    }, tJ = (JJ, ZJ) => {
-      let cJ = ZJ._gl?.TEXTURE_2D;
-      JJ.isCube && (cJ = ZJ._gl?.TEXTURE_CUBE_MAP), ZJ._bindTextureDirectly(cJ, JJ, !0)
-    }, gJ = (JJ, ZJ) => {
-      const cJ = JJ.TC();
-      for (let sJ = 0; sJ < ZJ.fileInfo.images.length; sJ++) {
-        const xJ = ZJ.fileInfo.images[sJ].levels[0];
-        if (JJ._invertVScale = JJ.invertY, -1 === ZJ.format || ZJ.format === eJ.cTFRGB565)
-          if (JJ.type = 10, JJ.format = 4, !cJ._features.basisNeedsPOT || Math.log2(xJ.width) % 1 === 0 && Math.log2(xJ.height) % 1 === 0) JJ._invertVScale = !JJ.invertY, JJ.width = xJ.width + 3 & -4, JJ.height = xJ.height + 3 & -4, JJ.samplingMode = 2, tJ(JJ, cJ), cJ._uploadDataToTextureDirectly(JJ, new Uint16Array(xJ.transcodedPixels.buffer), sJ, 0, 4, !0);
+    }, NX = (XX, RX) => {
+      let CX = RX._gl?.TEXTURE_2D;
+      XX.isCube && (CX = RX._gl?.TEXTURE_CUBE_MAP), RX._bindTextureDirectly(CX, XX, !0)
+    }, eX = (XX, RX) => {
+      const CX = XX.gG();
+      for (let aX = 0; aX < RX.fileInfo.images.length; aX++) {
+        const iX = RX.fileInfo.images[aX].levels[0];
+        if (XX._invertVScale = XX.invertY, -1 === RX.format || RX.format === fX.cTFRGB565)
+          if (XX.type = 10, XX.format = 4, !CX._features.basisNeedsPOT || Math.log2(iX.width) % 1 === 0 && Math.log2(iX.height) % 1 === 0) XX._invertVScale = !XX.invertY, XX.width = iX.width + 3 & -4, XX.height = iX.height + 3 & -4, XX.samplingMode = 2, NX(XX, CX), CX._uploadDataToTextureDirectly(XX, new Uint16Array(iX.transcodedPixels.buffer), aX, 0, 4, !0);
           else {
-            const ZJ = new PJ.d(cJ, 2);
-            JJ._invertVScale = JJ.invertY, ZJ.type = 10, ZJ.format = 4, ZJ.width = xJ.width + 3 & -4, ZJ.height = xJ.height + 3 & -4, tJ(ZJ, cJ), cJ._uploadDataToTextureDirectly(ZJ, new Uint16Array(xJ.transcodedPixels.buffer), sJ, 0, 4, !0), cJ._rescaleTexture(ZJ, JJ, cJ.scenes[0], cJ._getInternalFormat(4), (() => {
-              cJ._releaseTexture(ZJ), tJ(JJ, cJ)
+            const RX = new oX.b(CX, 2);
+            XX._invertVScale = XX.invertY, RX.type = 10, RX.format = 4, RX.width = iX.width + 3 & -4, RX.height = iX.height + 3 & -4, NX(RX, CX), CX._uploadDataToTextureDirectly(RX, new Uint16Array(iX.transcodedPixels.buffer), aX, 0, 4, !0), CX._rescaleTexture(RX, XX, CX.scenes[0], CX._getInternalFormat(4), (() => {
+              CX._releaseTexture(RX), NX(XX, CX)
             }))
           }
         else {
-          JJ.width = xJ.width, JJ.height = xJ.height, JJ.generateMipMaps = ZJ.fileInfo.images[sJ].levels.length > 1;
-          const eJ = pJ.GetInternalFormatFromBasisFormat(ZJ.format, cJ);
-          JJ.format = eJ, tJ(JJ, cJ);
-          const PJ = ZJ.fileInfo.images[sJ].levels;
-          for (let ZJ = 0; ZJ < PJ.length; ZJ++) {
-            const nJ = PJ[ZJ];
-            cJ._uploadCompressedDataToTextureDirectly(JJ, eJ, nJ.width, nJ.height, nJ.transcodedPixels, sJ, ZJ)
-          }!cJ._features.basisNeedsPOT || Math.log2(JJ.width) % 1 === 0 && Math.log2(JJ.height) % 1 === 0 || (nJ.b.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), JJ._cachedWrapU = WJ.f.CLAMP_ADDRESSMODE, JJ._cachedWrapV = WJ.f.CLAMP_ADDRESSMODE)
+          XX.width = iX.width, XX.height = iX.height, XX.generateMipMaps = RX.fileInfo.images[aX].levels.length > 1;
+          const fX = bX.GetInternalFormatFromBasisFormat(RX.format, CX);
+          XX.format = fX, NX(XX, CX);
+          const oX = RX.fileInfo.images[aX].levels;
+          for (let RX = 0; RX < oX.length; RX++) {
+            const nX = oX[RX];
+            CX._uploadCompressedDataToTextureDirectly(XX, fX, nX.width, nX.height, nX.transcodedPixels, aX, RX)
+          }!CX._features.basisNeedsPOT || Math.log2(XX.width) % 1 === 0 && Math.log2(XX.height) % 1 === 0 || (nX.e.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), XX._cachedWrapU = AX.e.CLAMP_ADDRESSMODE, XX._cachedWrapV = AX.e.CLAMP_ADDRESSMODE)
         }
       }
-    }, pJ = {
-      JSModuleURL: FJ.JSModuleURL,
-      WasmModuleURL: FJ.WasmModuleURL,
-      GetInternalFormatFromBasisFormat: (JJ, ZJ) => {
-        let cJ;
-        switch (JJ) {
-          case eJ.cTFETC1:
-            cJ = 36196;
+    }, bX = {
+      JSModuleURL: LX.JSModuleURL,
+      WasmModuleURL: LX.WasmModuleURL,
+      GetInternalFormatFromBasisFormat: (XX, RX) => {
+        let CX;
+        switch (XX) {
+          case fX.cTFETC1:
+            CX = 36196;
             break;
-          case eJ.cTFBC1:
-            cJ = 33776;
+          case fX.cTFBC1:
+            CX = 33776;
             break;
-          case eJ.cTFBC4:
-            cJ = 33779;
+          case fX.cTFBC4:
+            CX = 33779;
             break;
-          case eJ.cTFASTC_4x4:
-            cJ = 37808;
+          case fX.cTFASTC_4x4:
+            CX = 37808;
             break;
-          case eJ.cTFETC2:
-            cJ = 37496;
+          case fX.cTFETC2:
+            CX = 37496;
             break;
-          case eJ.cTFBC7:
-            cJ = 36492
+          case fX.cTFBC7:
+            CX = 36492
         }
-        if (void 0 === cJ) throw "The chosen Basis transcoder format is not currently supported";
-        return cJ
+        if (void 0 === CX) throw "The chosen Basis transcoder format is not currently supported";
+        return CX
       },
-      TranscodeAsync: CJ,
-      LoadTextureFromTranscodeResult: gJ
+      TranscodeAsync: GX,
+      LoadTextureFromTranscodeResult: eX
     };
-    class qJ {
+    class QX {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(JJ, ZJ, cJ, eJ, nJ) {
-        if (Array.isArray(JJ)) return;
-        const WJ = ZJ.TC().getCaps(),
-          PJ = {
+      loadCubeData(XX, RX, CX, fX, nX) {
+        if (Array.isArray(XX)) return;
+        const AX = RX.gG().getCaps(),
+          oX = {
             supportedCompressionFormats: {
-              etc1: !!WJ.etc1,
-              s3tc: !!WJ.s3tc,
-              pvrtc: !!WJ.pvrtc,
-              etc2: !!WJ.etc2,
-              astc: !!WJ.astc,
-              bc7: !!WJ.bptc
+              etc1: !!AX.etc1,
+              s3tc: !!AX.s3tc,
+              pvrtc: !!AX.pvrtc,
+              etc2: !!AX.etc2,
+              astc: !!AX.astc,
+              bc7: !!AX.bptc
             }
           };
-        CJ(JJ, PJ).then((JJ => {
-          const cJ = JJ.fileInfo.images[0].levels.length > 1 && ZJ.generateMipMaps;
-          gJ(ZJ, JJ), ZJ.TC()._setCubeMapTextureParams(ZJ, cJ), ZJ.isReady = !0, ZJ.onLoadedObservable.notifyObservers(ZJ), ZJ.onLoadedObservable.clear(), eJ && eJ()
-        })).catch((JJ => {
-          sJ.h.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), ZJ.isReady = !0, nJ && nJ(JJ)
+        GX(XX, oX).then((XX => {
+          const CX = XX.fileInfo.images[0].levels.length > 1 && RX.generateMipMaps;
+          eX(RX, XX), RX.gG()._setCubeMapTextureParams(RX, CX), RX.isReady = !0, RX.onLoadedObservable.notifyObservers(RX), RX.onLoadedObservable.clear(), fX && fX()
+        })).catch((XX => {
+          aX.h.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), RX.isReady = !0, nX && nX(XX)
         }))
       }
-      loadData(JJ, ZJ, cJ) {
-        const eJ = ZJ.TC().getCaps(),
-          nJ = {
+      loadData(XX, RX, CX) {
+        const fX = RX.gG().getCaps(),
+          nX = {
             supportedCompressionFormats: {
-              etc1: !!eJ.etc1,
-              s3tc: !!eJ.s3tc,
-              pvrtc: !!eJ.pvrtc,
-              etc2: !!eJ.etc2,
-              astc: !!eJ.astc,
-              bc7: !!eJ.bptc
+              etc1: !!fX.etc1,
+              s3tc: !!fX.s3tc,
+              pvrtc: !!fX.pvrtc,
+              etc2: !!fX.etc2,
+              astc: !!fX.astc,
+              bc7: !!fX.bptc
             }
           };
-        CJ(JJ, nJ).then((JJ => {
-          const eJ = JJ.fileInfo.images[0].levels[0],
-            sJ = JJ.fileInfo.images[0].levels.length > 1 && ZJ.generateMipMaps;
-          cJ(eJ.width, eJ.height, sJ, -1 !== JJ.format, (() => {
-            gJ(ZJ, JJ)
+        GX(XX, nX).then((XX => {
+          const fX = XX.fileInfo.images[0].levels[0],
+            aX = XX.fileInfo.images[0].levels.length > 1 && RX.generateMipMaps;
+          CX(fX.width, fX.height, aX, -1 !== XX.format, (() => {
+            eX(RX, XX)
           }))
-        })).catch((JJ => {
-          sJ.h.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), sJ.h.Warn(`Failed to transcode Basis file: ${JJ}`), cJ(0, 0, !1, !1, (() => {}), !0)
+        })).catch((XX => {
+          aX.h.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), aX.h.Warn(`Failed to transcode Basis file: ${XX}`), CX(0, 0, !1, !1, (() => {}), !0)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

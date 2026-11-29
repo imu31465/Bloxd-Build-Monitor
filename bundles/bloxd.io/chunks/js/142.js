@@ -1,92 +1,92 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  38205: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ, eJ) {
-      return !(cJ && !JJ.aimable) && (!ZJ || JJ.gun && "head" !== eJ)
+  38155: (XX, RX, CX) => {
+    function fX(XX, RX, CX, fX) {
+      return !(CX && !XX.aimable) && (!RX || XX.gun && "head" !== fX)
     }
 
-    function sJ(JJ) {
-      return Math.max(.1 * JJ, 1)
+    function aX(XX) {
+      return Math.max(.1 * XX, 1)
     }
 
-    function nJ(JJ, ZJ) {
-      return !JJ && ZJ
+    function nX(XX, RX) {
+      return !XX && RX
     }
-    cJ.d(ZJ, {
-      d: () => nJ,
-      h: () => sJ,
-      l: () => eJ
+    CX.d(RX, {
+      b: () => nX,
+      d: () => aX,
+      e: () => fX
     })
   },
-  38207: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => PJ,
-      g: () => WJ
+  38163: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => oX,
+      e: () => AX
     });
-    let eJ = null;
-    const sJ = {
+    let fX = null;
+    const aX = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      nJ = {
-        crosshairAccuracy: JJ => {
-          const ZJ = sJ.crosshairAccuracy.at(-1);
-          ZJ ? ZJ.hook(JJ) : eJ = JJ
+      nX = {
+        crosshairAccuracy: XX => {
+          const RX = aX.crosshairAccuracy.at(-1);
+          RX ? RX.hook(XX) : fX = XX
         },
-        turnDamageIndicators: JJ => {
-          var ZJ;
-          null === (ZJ = sJ.turnDamageIndicators.at(-1)) || void 0 === ZJ || ZJ.hook(JJ)
+        turnDamageIndicators: XX => {
+          var RX;
+          null === (RX = aX.turnDamageIndicators.at(-1)) || void 0 === RX || RX.hook(XX)
         },
-        turnSoundCues: JJ => {
-          var ZJ;
-          null === (ZJ = sJ.turnSoundCues.at(-1)) || void 0 === ZJ || ZJ.hook(JJ)
+        turnSoundCues: XX => {
+          var RX;
+          null === (RX = aX.turnSoundCues.at(-1)) || void 0 === RX || RX.hook(XX)
         }
       };
 
-    function WJ(JJ, ZJ) {
-      const cJ = {
-          hook: ZJ
+    function AX(XX, RX) {
+      const CX = {
+          hook: RX
         },
-        WJ = sJ[JJ];
-      if (WJ.push(cJ), "crosshairAccuracy" === JJ && null !== eJ) {
-        const JJ = eJ;
-        eJ = null, nJ.crosshairAccuracy(JJ)
+        AX = aX[XX];
+      if (AX.push(CX), "crosshairAccuracy" === XX && null !== fX) {
+        const XX = fX;
+        fX = null, nX.crosshairAccuracy(XX)
       }
       return () => {
-        const JJ = WJ.indexOf(cJ); - 1 !== JJ && WJ.splice(JJ, 1)
+        const XX = AX.indexOf(CX); - 1 !== XX && AX.splice(XX, 1)
       }
     }
 
-    function PJ() {
-      return nJ
+    function oX() {
+      return nX
     }
   },
-  35427: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      h: () => sJ
+  35451: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      g: () => aX
     });
-    var eJ = cJ(16);
+    var fX = CX(23);
 
-    function sJ(JJ, ZJ) {
-      return JJ && !ZJ
+    function aX(XX, RX) {
+      return XX && !RX
     }
 
-    function nJ() {
-      return sJ(eJ.d.get("isTouchScreen"), eJ.d.get("clientEscMenuOptions").touchActionButtons)
+    function nX() {
+      return aX(fX.d.get("isTouchScreen"), fX.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  39314: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => hJ,
-      f: () => WJ
+  39317: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => dX,
+      f: () => AX
     });
-    var eJ = cJ(5851),
-      sJ = cJ(5835),
-      nJ = cJ(378);
-    const WJ = {
+    var fX = CX(5714),
+      aX = CX(5691),
+      nX = CX(395);
+    const AX = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...PJ("White"),
-      ...PJ("Orange"),
-      ...PJ("Magenta"),
-      ...PJ("Light Blue"),
-      ...PJ("Yellow"),
-      ...PJ("Lime"),
-      ...PJ("Pink"),
-      ...PJ("Gray"),
-      ...PJ("Light Gray"),
-      ...PJ("Cyan"),
-      ...PJ("Purple"),
-      ...PJ("Blue"),
-      ...PJ("Brown"),
-      ...PJ("Green"),
-      ...PJ("Red"),
-      ...PJ("Black"),
-      ...PJ("Draugr"),
-      ...PJ("Skull"),
-      ...PJ("Rainbow"),
-      ...xJ("Sheep"),
-      ...xJ("Cow"),
-      ...xJ("Pig"),
-      ...xJ("Horse"),
-      ...xJ("Camel"),
-      ...xJ("Wolf"),
-      ...xJ("Deer"),
-      ...xJ("Wildcat"),
-      ...FJ("Radar"),
-      ...FJ("Inactive Radar"),
-      ...FJ("Active Radar"),
-      ...iJ("Magenta"),
-      ...iJ("Light Gray"),
-      ...iJ("Red"),
-      ...iJ("White"),
-      ...iJ("Orange"),
-      ...iJ("Light Blue"),
-      ...iJ("Yellow"),
-      ...iJ("Lime"),
-      ...iJ("Pink"),
-      ...iJ("Gray"),
-      ...iJ("Cyan"),
-      ...iJ("Purple"),
-      ...iJ("Blue"),
-      ...iJ("Brown"),
-      ...iJ("Green"),
-      ...iJ("Black"),
+      ...oX("White"),
+      ...oX("Orange"),
+      ...oX("Magenta"),
+      ...oX("Light Blue"),
+      ...oX("Yellow"),
+      ...oX("Lime"),
+      ...oX("Pink"),
+      ...oX("Gray"),
+      ...oX("Light Gray"),
+      ...oX("Cyan"),
+      ...oX("Purple"),
+      ...oX("Blue"),
+      ...oX("Brown"),
+      ...oX("Green"),
+      ...oX("Red"),
+      ...oX("Black"),
+      ...oX("Draugr"),
+      ...oX("Skull"),
+      ...oX("Rainbow"),
+      ...iX("Sheep"),
+      ...iX("Cow"),
+      ...iX("Pig"),
+      ...iX("Horse"),
+      ...iX("Camel"),
+      ...iX("Wolf"),
+      ...iX("Deer"),
+      ...iX("Wildcat"),
+      ...LX("Radar"),
+      ...LX("Inactive Radar"),
+      ...LX("Active Radar"),
+      ...cX("Magenta"),
+      ...cX("Light Gray"),
+      ...cX("Red"),
+      ...cX("White"),
+      ...cX("Orange"),
+      ...cX("Light Blue"),
+      ...cX("Yellow"),
+      ...cX("Lime"),
+      ...cX("Pink"),
+      ...cX("Gray"),
+      ...cX("Cyan"),
+      ...cX("Purple"),
+      ...cX("Blue"),
+      ...cX("Brown"),
+      ...cX("Green"),
+      ...cX("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const JJ = "Lunite Auto Miner";
+        const XX = "Lunite Auto Miner";
         return {
-          [JJ]: {
+          [XX]: {
             positions: [{
-              block: JJ,
+              block: XX,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${JJ}|meta|rot2`]: {
+          [`${XX}|meta|rot2`]: {
             positions: [{
-              block: `${JJ}|meta|rot2`,
+              block: `${XX}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${JJ}|meta|rot3`]: {
+          [`${XX}|meta|rot3`]: {
             positions: [{
-              block: `${JJ}|meta|rot3`,
+              block: `${XX}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${JJ}|meta|rot4`]: {
+          [`${XX}|meta|rot4`]: {
             positions: [{
-              block: `${JJ}|meta|rot4`,
+              block: `${XX}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const JJ = {
-            1: JJ => ({
+        const XX = {
+            1: XX => ({
               x: 0,
-              z: JJ
+              z: XX
             }),
-            2: JJ => ({
-              x: JJ,
+            2: XX => ({
+              x: XX,
               z: 0
             }),
-            3: JJ => ({
+            3: XX => ({
               x: 0,
-              z: -JJ
+              z: -XX
             }),
-            4: JJ => ({
-              x: -JJ,
+            4: XX => ({
+              x: -XX,
               z: 0
             })
           },
-          ZJ = {};
-        for (let cJ = 1; cJ <= 4; cJ++) {
-          const sJ = 1 === cJ ? "" : `|meta|rot${cJ}`;
-          ZJ[`${eJ.c[0].block}${sJ}`] = {
-            positions: eJ.c.map((ZJ => {
+          RX = {};
+        for (let CX = 1; CX <= 4; CX++) {
+          const aX = 1 === CX ? "" : `|meta|rot${CX}`;
+          RX[`${fX.b[0].block}${aX}`] = {
+            positions: fX.b.map((RX => {
               let {
-                block: eJ,
-                y: nJ,
-                z: WJ
-              } = ZJ;
+                block: fX,
+                y: nX,
+                z: AX
+              } = RX;
               return {
-                block: `${eJ}${sJ}`,
-                y: nJ,
-                ...JJ[cJ](WJ)
+                block: `${fX}${aX}`,
+                y: nX,
+                ...XX[CX](AX)
               }
             }))
           }
         }
-        return ZJ
+        return RX
       }(),
       ... function() {
-        const JJ = {};
-        for (let ZJ = 1; ZJ <= eJ.g; ZJ++) {
-          const cJ = (0, eJ.bc)(ZJ),
-            sJ = eJ.j[ZJ - 1],
-            nJ = [{
-              block: cJ,
+        const XX = {};
+        for (let RX = 1; RX <= fX.k; RX++) {
+          const CX = (0, fX.Wb)(RX),
+            aX = fX.l[RX - 1],
+            nX = [{
+              block: CX,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const JJ of eJ.e)
-            for (let ZJ = 1; ZJ <= sJ; ZJ++) {
-              if ("southwest" === JJ && 1 === ZJ) continue;
+          for (const XX of fX.i)
+            for (let RX = 1; RX <= aX; RX++) {
+              if ("southwest" === XX && 1 === RX) continue;
               const {
-                x: cJ,
-                z: sJ
-              } = eJ.f[JJ];
-              nJ.push({
-                block: (0, eJ.$b)(JJ, ZJ),
-                x: cJ,
-                y: ZJ - 1,
-                z: sJ
+                x: CX,
+                z: aX
+              } = fX.j[XX];
+              nX.push({
+                block: (0, fX.Sb)(XX, RX),
+                x: CX,
+                y: RX - 1,
+                z: aX
               })
             }
-          JJ[cJ] = {
-            positions: nJ
+          XX[CX] = {
+            positions: nX
           }
         }
-        return JJ
+        return XX
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function PJ(JJ) {
+    function oX(XX) {
       return {
-        [`${JJ} Banner`]: {
+        [`${XX} Banner`]: {
           positions: [{
-            block: `${JJ} Banner`,
+            block: `${XX} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot1|bot`,
+            block: `_${XX} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot2|bot`]: {
+        [`${XX} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot2|bot`,
+            block: `${XX} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot2|bot`,
+            block: `_${XX} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot3|bot`]: {
+        [`${XX} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot3|bot`,
+            block: `${XX} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot3|bot`,
+            block: `_${XX} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot4|bot`]: {
+        [`${XX} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot4|bot`,
+            block: `${XX} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot4|bot`,
+            block: `_${XX} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot1|side`]: {
+        [`${XX} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot1|side`,
+            block: `${XX} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot1|side`,
+            block: `_${XX} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot2|side`]: {
+        [`${XX} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot2|side`,
+            block: `${XX} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot2|side`,
+            block: `_${XX} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot3|side`]: {
+        [`${XX} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot3|side`,
+            block: `${XX} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot3|side`,
+            block: `_${XX} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot4|side`]: {
+        [`${XX} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot4|side`,
+            block: `${XX} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot4|side`,
+            block: `_${XX} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot1|top`]: {
+        [`${XX} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot1|top`,
+            block: `${XX} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag`,
+            block: `_${XX} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot2|top`]: {
+        [`${XX} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot2|top`,
+            block: `${XX} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot2|top`,
+            block: `_${XX} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot3|top`]: {
+        [`${XX} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot3|top`,
+            block: `${XX} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot3|top`,
+            block: `_${XX} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${JJ} Banner|meta|rot4|top`]: {
+        [`${XX} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${JJ} Banner|meta|rot4|top`,
+            block: `${XX} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JJ} Banner Flag|meta|rot4|top`,
+            block: `_${XX} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function xJ(JJ) {
-      const ZJ = (0, nJ.hc)(JJ);
+    function iX(XX) {
+      const RX = (0, nX.lc)(XX);
       return {
-        [ZJ]: {
+        [RX]: {
           positions: [{
-            block: ZJ,
+            block: RX,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ZJ} Top Left`,
+            block: `_${RX} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Top Right`,
+            block: `_${RX} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Bottom Right`,
+            block: `_${RX} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${ZJ}|meta|rot2`]: {
+        [`${RX}|meta|rot2`]: {
           positions: [{
-            block: `${ZJ}|meta|rot2`,
+            block: `${RX}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ZJ} Top Left|meta|rot2`,
+            block: `_${RX} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Top Right|meta|rot2`,
+            block: `_${RX} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${ZJ} Bottom Right|meta|rot2`,
+            block: `_${RX} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${ZJ}|meta|rot3`]: {
+        [`${RX}|meta|rot3`]: {
           positions: [{
-            block: `${ZJ}|meta|rot3`,
+            block: `${RX}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ZJ} Top Left|meta|rot3`,
+            block: `_${RX} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Top Right|meta|rot3`,
+            block: `_${RX} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Bottom Right|meta|rot3`,
+            block: `_${RX} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${ZJ}|meta|rot4`]: {
+        [`${RX}|meta|rot4`]: {
           positions: [{
-            block: `${ZJ}|meta|rot4`,
+            block: `${RX}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${ZJ} Top Left|meta|rot4`,
+            block: `_${RX} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${ZJ} Top Right|meta|rot4`,
+            block: `_${RX} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${ZJ} Bottom Right|meta|rot4`,
+            block: `_${RX} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function FJ(JJ) {
-      const ZJ = `_${JJ} Back`,
-        cJ = `_${JJ} Dish`;
+    function LX(XX) {
+      const RX = `_${XX} Back`,
+        CX = `_${XX} Dish`;
       return {
-        [JJ]: {
+        [XX]: {
           positions: [{
-            block: JJ,
+            block: XX,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: ZJ,
+            block: RX,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: cJ,
+            block: CX,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${JJ}|meta|rot2`]: {
+        [`${XX}|meta|rot2`]: {
           positions: [{
-            block: `${JJ}|meta|rot2`,
+            block: `${XX}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${ZJ}|meta|rot2`,
+            block: `${RX}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${cJ}|meta|rot2`,
+            block: `${CX}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${JJ}|meta|rot3`]: {
+        [`${XX}|meta|rot3`]: {
           positions: [{
-            block: `${JJ}|meta|rot3`,
+            block: `${XX}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${ZJ}|meta|rot3`,
+            block: `${RX}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${cJ}|meta|rot3`,
+            block: `${CX}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${JJ}|meta|rot4`]: {
+        [`${XX}|meta|rot4`]: {
           positions: [{
-            block: `${JJ}|meta|rot4`,
+            block: `${XX}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${ZJ}|meta|rot4`,
+            block: `${RX}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${cJ}|meta|rot4`,
+            block: `${CX}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function iJ(JJ) {
-      const ZJ = `Small ${JJ} Pod`;
+    function cX(XX) {
+      const RX = `Small ${XX} Pod`;
       return {
-        [ZJ]: {
+        [RX]: {
           positions: [{
-            block: ZJ,
+            block: RX,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${JJ} Pod Mid`,
+            block: `_Small ${XX} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${JJ} Pod Top`,
+            block: `_Small ${XX} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,286 +3843,286 @@ export const modules = {
         }
       }
     }
-    for (const SJ in WJ) {
-      for (const JJ of WJ[SJ].positions)
-        if (JJ.id = sJ.k[JJ.block].id, SJ === JJ.block && (0 !== JJ.x || 0 !== JJ.y || 0 !== JJ.z)) throw new Error(`Multiblock "${SJ}" has main block "${JJ.block}" at non-origin position (${JJ.x}, ${JJ.y}, ${JJ.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      WJ[sJ.k[SJ].id] = WJ[SJ]
+    for (const hX in AX) {
+      for (const XX of AX[hX].positions)
+        if (XX.id = aX.k[XX.block].id, hX === XX.block && (0 !== XX.x || 0 !== XX.y || 0 !== XX.z)) throw new Error(`Multiblock "${hX}" has main block "${XX.block}" at non-origin position (${XX.x}, ${XX.y}, ${XX.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      AX[aX.k[hX].id] = AX[hX]
     }
-    const hJ = {};
-    for (const SJ in WJ)
+    const dX = {};
+    for (const hX in AX)
       for (const {
-          block: JJ,
-          x: ZJ,
-          y: cJ,
-          z: eJ
+          block: XX,
+          x: RX,
+          y: CX,
+          z: fX
         }
-        of WJ[SJ].positions) {
-        const nJ = {
-          mainMultiblock: SJ,
-          compX: ZJ,
-          compY: cJ,
-          compZ: eJ
+        of AX[hX].positions) {
+        const nX = {
+          mainMultiblock: hX,
+          compX: RX,
+          compY: CX,
+          compZ: fX
         };
-        hJ[JJ] = nJ, hJ[sJ.k[JJ].id] = nJ
+        dX[XX] = nX, dX[aX.k[XX].id] = nX
       }
   },
-  39722: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => xJ,
-      e: () => PJ
+  39754: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => iX,
+      f: () => oX
     });
-    var eJ = cJ(5835),
-      sJ = cJ(5878),
-      nJ = cJ(5887);
-    const WJ = sJ.p.map((JJ => {
+    var fX = CX(5691),
+      aX = CX(5748),
+      nX = CX(5750);
+    const AX = aX.t.map((XX => {
       let {
-        dx: ZJ,
-        dz: cJ
-      } = JJ;
-      return [ZJ, 0, cJ]
+        dx: RX,
+        dz: CX
+      } = XX;
+      return [RX, 0, CX]
     }));
 
-    function PJ(JJ) {
-      const ZJ = eJ.k[JJ];
-      return !!ZJ && JJ !== eJ.d && !ZJ.model && !ZJ.BR && !1 !== ZJ.solid && !ZJ.Yg
+    function oX(XX) {
+      const RX = fX.k[XX];
+      return !!RX && XX !== fX.e && !RX.model && !RX.DP && !1 !== RX.solid && !RX.pe
     }
-    class xJ {
-      constructor(JJ) {
-        this.model = JJ, this.reshapeOffsets = [...WJ, [0, -1, 0]]
+    class iX {
+      constructor(XX) {
+        this.model = XX, this.reshapeOffsets = [...AX, [0, -1, 0]]
       }
-      handles(JJ) {
-        const ZJ = eJ.k[JJ];
-        return (null === ZJ || void 0 === ZJ ? void 0 : ZJ.model) === this.model && void 0 !== ZJ.attachedTop
+      handles(XX) {
+        const RX = fX.k[XX];
+        return (null === RX || void 0 === RX ? void 0 : RX.model) === this.model && void 0 !== RX.attachedTop
       }
-      affects(JJ) {
-        return this.handles(JJ) || PJ(JJ) || (0, nJ.w)(eJ.k[JJ])
+      affects(XX) {
+        return this.handles(XX) || oX(XX) || (0, nX.A)(fX.k[XX])
       }
-      shape(JJ, ZJ, cJ, WJ, xJ) {
-        let FJ = this.handles(JJ(ZJ, cJ + 1, WJ)) ? sJ.h : 0;
-        return sJ.p.forEach(((xJ, iJ) => {
+      shape(XX, RX, CX, AX, iX) {
+        let LX = this.handles(XX(RX, CX + 1, AX)) ? aX.k : 0;
+        return aX.t.forEach(((iX, cX) => {
           let {
-            dx: hJ,
-            dz: SJ
-          } = xJ;
-          const RJ = JJ(ZJ + hJ, cJ, WJ + SJ);
-          (this.handles(RJ) || PJ(RJ) || function(JJ, ZJ) {
-            const cJ = eJ.k[JJ];
-            return (0, nJ.w)(cJ) && (0, nJ.t)(cJ.meta.rot) === (0 !== sJ.p[ZJ].dx)
-          }(RJ, iJ)) && (FJ |= 1 << iJ)
-        })), (0, eJ.m)((0, sJ.k)(eJ.k[xJ].meta.rootName, FJ))
+            dx: dX,
+            dz: hX
+          } = iX;
+          const PX = XX(RX + dX, CX, AX + hX);
+          (this.handles(PX) || oX(PX) || function(XX, RX) {
+            const CX = fX.k[XX];
+            return (0, nX.A)(CX) && (0, nX.v)(CX.meta.rot) === (0 !== aX.t[RX].dx)
+          }(PX, cX)) && (LX |= 1 << cX)
+        })), (0, fX.n)((0, aX.m)(fX.k[iX].meta.rootName, LX))
       }
     }
   },
-  39483: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      var cJ;
-      ZJ || (ZJ = {});
-      const eJ = null !== (cJ = ZJ.customAttributes) && void 0 !== cJ ? cJ : {};
-      var sJ, nJ, WJ;
-      "Gun" === (null === JJ || void 0 === JJ ? void 0 : JJ.type) && (eJ.shotsLeft = null !== (sJ = null !== (nJ = eJ.shotsLeft) && void 0 !== nJ ? nJ : null === (WJ = eJ.gunStats) || void 0 === WJ ? void 0 : WJ.clipSize) && void 0 !== sJ ? sJ : JJ.clipSize);
-      if (eJ.enchantmentTier && (eJ.enchantmentTier = eJ.enchantmentTier.toString()), eJ.enchantments)
-        for (const hJ in eJ.enchantments) {
-          const JJ = eJ.enchantments[hJ];
-          if ("number" !== typeof JJ) {
-            const ZJ = parseInt(JJ);
-            isNaN(ZJ) || ZJ < 0 ? eJ.enchantments[hJ] = void 0 : eJ.enchantments[hJ] = ZJ > 1e9 ? 1e9 : ZJ
+  39528: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      var CX;
+      RX || (RX = {});
+      const fX = null !== (CX = RX.customAttributes) && void 0 !== CX ? CX : {};
+      var aX, nX, AX;
+      "Gun" === (null === XX || void 0 === XX ? void 0 : XX.type) && (fX.shotsLeft = null !== (aX = null !== (nX = fX.shotsLeft) && void 0 !== nX ? nX : null === (AX = fX.gunStats) || void 0 === AX ? void 0 : AX.clipSize) && void 0 !== aX ? aX : XX.clipSize);
+      if (fX.enchantmentTier && (fX.enchantmentTier = fX.enchantmentTier.toString()), fX.enchantments)
+        for (const dX in fX.enchantments) {
+          const XX = fX.enchantments[dX];
+          if ("number" !== typeof XX) {
+            const RX = parseInt(XX);
+            isNaN(RX) || RX < 0 ? fX.enchantments[dX] = void 0 : fX.enchantments[dX] = RX > 1e9 ? 1e9 : RX
           }
         }
-      if (eJ.enchantmentData)
-        for (const hJ in eJ.enchantmentData) {
-          const JJ = eJ.enchantmentData[hJ];
-          if (!JJ) continue;
-          if ("object" !== typeof JJ) {
-            eJ.enchantmentData[hJ] = void 0;
+      if (fX.enchantmentData)
+        for (const dX in fX.enchantmentData) {
+          const XX = fX.enchantmentData[dX];
+          if (!XX) continue;
+          if ("object" !== typeof XX) {
+            fX.enchantmentData[dX] = void 0;
             continue
           }
-          const ZJ = JJ.icon,
-            cJ = JJ.description;
-          var PJ, xJ, FJ, iJ;
-          if ("string" !== typeof ZJ) eJ.enchantmentData[hJ].icon = null !== (PJ = null === ZJ || void 0 === ZJ || null === (xJ = ZJ.toString) || void 0 === xJ ? void 0 : xJ.call(ZJ)) && void 0 !== PJ ? PJ : void 0;
-          if ("string" !== typeof cJ) eJ.enchantmentData[hJ].description = null !== (FJ = null === cJ || void 0 === cJ || null === (iJ = cJ.toString) || void 0 === iJ ? void 0 : iJ.call(cJ)) && void 0 !== FJ ? FJ : void 0
+          const RX = XX.icon,
+            CX = XX.description;
+          var oX, iX, LX, cX;
+          if ("string" !== typeof RX) fX.enchantmentData[dX].icon = null !== (oX = null === RX || void 0 === RX || null === (iX = RX.toString) || void 0 === iX ? void 0 : iX.call(RX)) && void 0 !== oX ? oX : void 0;
+          if ("string" !== typeof CX) fX.enchantmentData[dX].description = null !== (LX = null === CX || void 0 === CX || null === (cX = CX.toString) || void 0 === cX ? void 0 : cX.call(CX)) && void 0 !== LX ? LX : void 0
         }
-      return ZJ.customAttributes = eJ, ZJ
+      return RX.customAttributes = fX, RX
     }
-    cJ.d(ZJ, {
-      b: () => eJ
+    CX.d(RX, {
+      e: () => fX
     })
   },
-  39714: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => AJ,
-      f: () => pJ,
-      h: () => xJ,
-      j: () => hJ,
-      n: () => bJ
+  39748: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => zX,
+      f: () => bX,
+      i: () => iX,
+      m: () => dX,
+      p: () => WX
     });
-    var eJ = cJ(5835),
-      sJ = cJ(5866),
-      nJ = cJ(39722);
-    const WJ = (0, eJ.m)("Noticeboard"),
-      PJ = (0, eJ.m)("Standing Noticeboard|meta|rot4|lrud");
+    var fX = CX(5691),
+      aX = CX(5727),
+      nX = CX(39754);
+    const AX = (0, fX.n)("Noticeboard"),
+      oX = (0, fX.n)("Standing Noticeboard|meta|rot4|lrud");
 
-    function xJ(JJ) {
-      return WJ <= JJ && JJ <= PJ
+    function iX(XX) {
+      return AX <= XX && XX <= oX
     }
-    const FJ = new Uint8Array(PJ - WJ + 1);
-    for (let EJ = WJ; EJ <= PJ; EJ++) FJ[EJ - WJ] = (0, sJ.p)(eJ.k[EJ].meta.metaStr);
-    const iJ = 64,
-      hJ = iJ * iJ,
-      [SJ, RJ, CJ, tJ] = [0, 1, 2, 3];
+    const LX = new Uint8Array(oX - AX + 1);
+    for (let ZX = AX; ZX <= oX; ZX++) LX[ZX - AX] = (0, aX.p)(fX.k[ZX].meta.metaStr);
+    const cX = 64,
+      dX = cX * cX,
+      [hX, PX, GX, NX] = [0, 1, 2, 3];
 
-    function gJ(JJ) {
-      var ZJ, cJ;
-      return "string" === typeof(null === JJ || void 0 === JJ || null === (ZJ = JJ.persisted) || void 0 === ZJ || null === (cJ = ZJ.shared) || void 0 === cJ ? void 0 : cJ.text)
-    }
-
-    function pJ(JJ) {
-      return gJ(JJ) && "" !== JJ.persisted.shared.text.trim()
+    function eX(XX) {
+      var RX, CX;
+      return "string" === typeof(null === XX || void 0 === XX || null === (RX = XX.persisted) || void 0 === RX || null === (CX = RX.shared) || void 0 === CX ? void 0 : CX.text)
     }
 
-    function qJ(JJ, ZJ) {
-      let [cJ, , eJ] = ZJ;
-      const [nJ, , WJ] = sJ.r[JJ][RJ];
-      return cJ * nJ + eJ * WJ
+    function bX(XX) {
+      return eX(XX) && "" !== XX.persisted.shared.text.trim()
     }
 
-    function jJ(JJ, ZJ, cJ) {
-      return cJ[1] - ZJ[1] || qJ(JJ, ZJ) - qJ(JJ, cJ)
+    function QX(XX, RX) {
+      let [CX, , fX] = RX;
+      const [nX, , AX] = aX.s[XX][PX];
+      return CX * nX + fX * AX
     }
 
-    function IJ(JJ, ZJ, cJ, nJ, PJ) {
-      var xJ;
-      let iJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : JJ(ZJ[0], ZJ[1], ZJ[2]);
-      if (!(FJ[iJ - WJ] & 1 << cJ)) return null;
-      const [hJ, SJ, RJ] = sJ.r[PJ][cJ], CJ = [ZJ[0] + hJ, ZJ[1] + SJ, ZJ[2] + RJ], tJ = JJ(CJ[0], CJ[1], CJ[2]), gJ = null === (xJ = eJ.k[tJ]) || void 0 === xJ ? void 0 : xJ.meta;
-      return (null === gJ || void 0 === gJ ? void 0 : gJ.rootId) === nJ && gJ.rot === PJ && FJ[tJ - WJ] & 1 << (1 ^ cJ) ? CJ : null
+    function TX(XX, RX, CX) {
+      return CX[1] - RX[1] || QX(XX, RX) - QX(XX, CX)
     }
 
-    function wJ(JJ, ZJ, cJ, nJ) {
-      const WJ = JJ(ZJ, cJ, nJ);
-      if (!xJ(WJ)) return null;
+    function uX(XX, RX, CX, nX, oX) {
+      var iX;
+      let cX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : XX(RX[0], RX[1], RX[2]);
+      if (!(LX[cX - AX] & 1 << CX)) return null;
+      const [dX, hX, PX] = aX.s[oX][CX], GX = [RX[0] + dX, RX[1] + hX, RX[2] + PX], NX = XX(GX[0], GX[1], GX[2]), eX = null === (iX = fX.k[NX]) || void 0 === iX ? void 0 : iX.meta;
+      return (null === eX || void 0 === eX ? void 0 : eX.rootId) === nX && eX.rot === oX && LX[NX - AX] & 1 << (1 ^ CX) ? GX : null
+    }
+
+    function jX(XX, RX, CX, nX) {
+      const AX = XX(RX, CX, nX);
+      if (!iX(AX)) return null;
       const {
-        rootId: PJ,
-        rot: FJ
-      } = eJ.k[WJ].meta, hJ = (ZJ, cJ) => {
-        let eJ = ZJ,
-          sJ = 1;
-        for (let nJ = IJ(JJ, eJ, cJ, PJ, FJ); nJ && sJ < iJ; nJ = IJ(JJ, eJ, cJ, PJ, FJ)) eJ = nJ, sJ++;
+        rootId: oX,
+        rot: LX
+      } = fX.k[AX].meta, dX = (RX, CX) => {
+        let fX = RX,
+          aX = 1;
+        for (let nX = uX(XX, fX, CX, oX, LX); nX && aX < cX; nX = uX(XX, fX, CX, oX, LX)) fX = nX, aX++;
         return {
-          end: eJ,
-          cells: sJ
+          end: fX,
+          cells: aX
         }
-      }, gJ = hJ(hJ([ZJ, cJ, nJ], SJ).end, CJ).end, pJ = hJ(gJ, RJ).cells, [qJ, , jJ] = sJ.r[FJ][RJ];
-      let wJ = 1;
-      JJ: for (; wJ < iJ; wJ++)
-        for (let ZJ = 0; ZJ < pJ; ZJ++)
-          if (!IJ(JJ, [gJ[0] + qJ * ZJ, gJ[1] - wJ + 1, gJ[2] + jJ * ZJ], tJ, PJ, FJ)) break JJ;
+      }, eX = dX(dX([RX, CX, nX], hX).end, GX).end, bX = dX(eX, PX).cells, [QX, , TX] = aX.s[LX][PX];
+      let jX = 1;
+      XX: for (; jX < cX; jX++)
+        for (let RX = 0; RX < bX; RX++)
+          if (!uX(XX, [eX[0] + QX * RX, eX[1] - jX + 1, eX[2] + TX * RX], NX, oX, LX)) break XX;
       return {
-        anchor: gJ,
-        rootId: PJ,
-        rot: FJ,
-        width: pJ,
-        height: wJ
+        anchor: eX,
+        rootId: oX,
+        rot: LX,
+        width: bX,
+        height: jX
       }
     }
 
-    function LJ(JJ, ZJ) {
-      for (const cJ of function(JJ) {
+    function SX(XX, RX) {
+      for (const CX of function(XX) {
           let {
-            anchor: ZJ,
-            rot: cJ,
-            width: eJ,
-            height: nJ
-          } = JJ;
-          const [WJ, , PJ] = sJ.r[cJ][RJ], xJ = [];
-          for (let sJ = 0; sJ < nJ; sJ++)
-            for (let JJ = 0; JJ < eJ; JJ++) xJ.push([ZJ[0] + WJ * JJ, ZJ[1] - sJ, ZJ[2] + PJ * JJ]);
-          return xJ
-        }(JJ))
-        if (gJ(ZJ(cJ[0], cJ[1], cJ[2]))) return cJ;
+            anchor: RX,
+            rot: CX,
+            width: fX,
+            height: nX
+          } = XX;
+          const [AX, , oX] = aX.s[CX][PX], iX = [];
+          for (let aX = 0; aX < nX; aX++)
+            for (let XX = 0; XX < fX; XX++) iX.push([RX[0] + AX * XX, RX[1] - aX, RX[2] + oX * XX]);
+          return iX
+        }(XX))
+        if (eX(RX(CX[0], CX[1], CX[2]))) return CX;
       return null
     }
 
-    function AJ(JJ, ZJ, cJ, sJ, nJ) {
-      const WJ = JJ(cJ, sJ, nJ);
-      if (!xJ(WJ)) return null;
+    function zX(XX, RX, CX, aX, nX) {
+      const AX = XX(CX, aX, nX);
+      if (!iX(AX)) return null;
       const {
-        rootId: PJ,
-        rot: FJ
-      } = eJ.k[WJ].meta, iJ = [
-        [cJ, sJ, nJ]
-      ], SJ = new Set([iJ[0].join()]);
-      let RJ = iJ[0],
-        CJ = null;
-      for (let eJ = 0; eJ < iJ.length; eJ++) {
-        const cJ = iJ[eJ];
-        if (jJ(FJ, cJ, RJ) < 0 && (RJ = cJ), gJ(ZJ(cJ[0], cJ[1], cJ[2]))) {
-          const ZJ = wJ(JJ, cJ[0], cJ[1], cJ[2]);
-          (!CJ || jJ(FJ, ZJ.anchor, CJ.anchor) < 0) && (CJ = ZJ)
+        rootId: oX,
+        rot: LX
+      } = fX.k[AX].meta, cX = [
+        [CX, aX, nX]
+      ], hX = new Set([cX[0].join()]);
+      let PX = cX[0],
+        GX = null;
+      for (let fX = 0; fX < cX.length; fX++) {
+        const CX = cX[fX];
+        if (TX(LX, CX, PX) < 0 && (PX = CX), eX(RX(CX[0], CX[1], CX[2]))) {
+          const RX = jX(XX, CX[0], CX[1], CX[2]);
+          (!GX || TX(LX, RX.anchor, GX.anchor) < 0) && (GX = RX)
         }
-        for (let ZJ = 0; ZJ < 4 && iJ.length < hJ; ZJ++) {
-          const eJ = IJ(JJ, cJ, ZJ, PJ, FJ);
-          eJ && !SJ.has(eJ.join()) && (SJ.add(eJ.join()), iJ.push(eJ))
+        for (let RX = 0; RX < 4 && cX.length < dX; RX++) {
+          const fX = uX(XX, CX, RX, oX, LX);
+          fX && !hX.has(fX.join()) && (hX.add(fX.join()), cX.push(fX))
         }
       }
-      return CJ ??= wJ(JJ, RJ[0], RJ[1], RJ[2]), {
-        cells: iJ,
-        topLeft: RJ,
-        rect: CJ,
-        textCell: LJ(CJ, ZJ)
+      return GX ??= jX(XX, PX[0], PX[1], PX[2]), {
+        cells: cX,
+        topLeft: PX,
+        rect: GX,
+        textCell: SX(GX, RX)
       }
     }
 
-    function bJ(JJ, ZJ, cJ, WJ, PJ) {
-      if (null !== cJ && xJ(cJ)) {
+    function WX(XX, RX, CX, AX, oX) {
+      if (null !== CX && iX(CX)) {
         const {
-          rootName: JJ,
-          rot: ZJ
-        } = eJ.k[cJ].meta;
-        if (sJ.r[ZJ].some((JJ => {
-            let [ZJ, cJ, eJ] = JJ;
-            return ZJ === WJ[0] && cJ === WJ[1] && eJ === WJ[2]
+          rootName: XX,
+          rot: RX
+        } = fX.k[CX].meta;
+        if (aX.s[RX].some((XX => {
+            let [RX, CX, fX] = XX;
+            return RX === AX[0] && CX === AX[1] && fX === AX[2]
           }))) return {
-          root: JJ,
-          rot: ZJ
+          root: XX,
+          rot: RX
         }
       }
-      const [FJ, iJ] = sJ.j[PJ], hJ = JJ(ZJ[0] - FJ, ZJ[1], ZJ[2] - iJ);
+      const [LX, cX] = aX.k[oX], dX = XX(RX[0] - LX, RX[1], RX[2] - cX);
       return {
-        root: (0, nJ.e)(hJ) ? sJ.y : sJ.u,
-        rot: PJ
+        root: (0, nX.f)(dX) ? aX.w : aX.u,
+        rot: oX
       }
     }
   },
-  39712: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      A: () => SJ,
-      d: () => pJ,
-      e: () => IJ,
-      f: () => AJ,
-      i: () => bJ,
-      j: () => CJ,
-      n: () => hJ,
-      r: () => RJ,
-      t: () => EJ,
-      w: () => HJ
+  39741: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => bX,
+      e: () => uX,
+      h: () => zX,
+      k: () => WX,
+      m: () => GX,
+      n: () => dX,
+      o: () => PX,
+      q: () => ZX,
+      s: () => JX,
+      u: () => hX
     });
-    var eJ = cJ(7537),
-      sJ = cJ(38543),
-      nJ = cJ(5835);
-    const WJ = (0, nJ.m)("Water"),
-      PJ = (0, nJ.m)("Lava"),
-      xJ = (0, nJ.m)("Air"),
-      FJ = {
+    var fX = CX(7402),
+      aX = CX(38505),
+      nX = CX(5691);
+    const AX = (0, nX.n)("Water"),
+      oX = (0, nX.n)("Lava"),
+      iX = (0, nX.n)("Air"),
+      LX = {
         physicsState: {
-          type: eJ.o.CAR,
-          tier: eJ.f.KART
+          type: fX.p.CAR,
+          tier: fX.j.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      iJ = {
+      cX = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4131,41 +4131,41 @@ export const modules = {
           localOffset: [0, .75, -.35]
         }]
       },
-      hJ = {
+      dX = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: eJ.o.BOAT,
-            tier: eJ.e.WOOD
+            type: fX.p.BOAT,
+            tier: fX.f.WOOD
           },
-          validBlockIds: [WJ, PJ],
+          validBlockIds: [AX, oX],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: eJ.o.BOAT,
-            tier: eJ.e.OBSIDIAN
+            type: fX.p.BOAT,
+            tier: fX.f.OBSIDIAN
           },
-          validBlockIds: [WJ, PJ],
+          validBlockIds: [AX, oX],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: eJ.o.BOAT,
-            tier: eJ.e.SPEED
+            type: fX.p.BOAT,
+            tier: fX.f.SPEED
           },
-          validBlockIds: [WJ],
+          validBlockIds: [AX],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: eJ.o.HOVERCRAFT,
+            type: fX.p.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4173,74 +4173,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...FJ,
+          ...LX,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.OFF_ROADER
+            type: fX.p.CAR,
+            tier: fX.j.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4254,42 +4254,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...iJ,
+          ...cX,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.GOLD_MINING_DRILL
+            type: fX.p.CAR,
+            tier: fX.j.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...iJ,
+          ...cX,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.IRON_MINING_DRILL
+            type: fX.p.CAR,
+            tier: fX.j.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...iJ,
+          ...cX,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.DIAMOND_MINING_DRILL
+            type: fX.p.CAR,
+            tier: fX.j.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...iJ,
+          ...cX,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.MOONSTONE_MINING_DRILL
+            type: fX.p.CAR,
+            tier: fX.j.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.ARMORED_CAR
+            type: fX.p.CAR,
+            tier: fX.j.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4305,275 +4305,275 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: eJ.o.CAR,
-            tier: eJ.f.CAR
+            type: fX.p.CAR,
+            tier: fX.j.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         }
       },
-      SJ = Object.values(hJ).map((JJ => JJ.meshItemName));
+      hX = Object.values(dX).map((XX => XX.meshItemName));
 
-    function RJ(JJ) {
-      for (const ZJ of sJ.c)
-        if (hJ[ZJ].meshItemName === JJ) return ZJ;
+    function PX(XX) {
+      for (const RX of aX.e)
+        if (dX[RX].meshItemName === XX) return RX;
       return null
     }
 
-    function CJ(JJ, ZJ) {
-      const cJ = JJ.validBlockIds;
-      if (Array.isArray(cJ)) return cJ.includes(ZJ);
-      if (ZJ === xJ) return !1;
-      if ("solidBlocks" === cJ) return !0 !== nJ.k[ZJ].BR;
-      if ("solidBlocksOrFluid" === cJ) return !0;
-      throw new Error(`Unsupported validBlockIds for ${ZJ}: ${JSON.stringify(cJ)}`)
+    function GX(XX, RX) {
+      const CX = XX.validBlockIds;
+      if (Array.isArray(CX)) return CX.includes(RX);
+      if (RX === iX) return !1;
+      if ("solidBlocks" === CX) return !0 !== nX.k[RX].DP;
+      if ("solidBlocksOrFluid" === CX) return !0;
+      throw new Error(`Unsupported validBlockIds for ${RX}: ${JSON.stringify(CX)}`)
     }
-    const tJ = {
+    const NX = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      gJ = {
+      eX = {
         "Yellow Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.YELLOW
+            type: fX.p.BALLOON,
+            tier: fX.d.YELLOW
           }
         },
         "White Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.WHITE
+            type: fX.p.BALLOON,
+            tier: fX.d.WHITE
           }
         },
         "Red Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.RED
+            type: fX.p.BALLOON,
+            tier: fX.d.RED
           }
         },
         "Purple Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.PURPLE
+            type: fX.p.BALLOON,
+            tier: fX.d.PURPLE
           }
         },
         "Pink Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.PINK
+            type: fX.p.BALLOON,
+            tier: fX.d.PINK
           }
         },
         "Orange Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.ORANGE
+            type: fX.p.BALLOON,
+            tier: fX.d.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.MAGENTA
+            type: fX.p.BALLOON,
+            tier: fX.d.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.LIME
+            type: fX.p.BALLOON,
+            tier: fX.d.LIME
           }
         },
         "Light Gray Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.LIGHT_GRAY
+            type: fX.p.BALLOON,
+            tier: fX.d.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.LIGHT_BLUE
+            type: fX.p.BALLOON,
+            tier: fX.d.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.GREEN
+            type: fX.p.BALLOON,
+            tier: fX.d.GREEN
           }
         },
         "Gray Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.GRAY
+            type: fX.p.BALLOON,
+            tier: fX.d.GRAY
           }
         },
         "Cyan Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.CYAN
+            type: fX.p.BALLOON,
+            tier: fX.d.CYAN
           }
         },
         "Brown Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.BROWN
+            type: fX.p.BALLOON,
+            tier: fX.d.BROWN
           }
         },
         "Blue Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.BLUE
+            type: fX.p.BALLOON,
+            tier: fX.d.BLUE
           }
         },
         "Black Balloon": {
-          ...tJ,
+          ...NX,
           physicsState: {
-            type: eJ.o.BALLOON,
-            tier: eJ.c.BLACK
+            type: fX.p.BALLOON,
+            tier: fX.d.BLACK
           }
         }
       };
 
-    function pJ(JJ) {
-      var ZJ;
-      return null === JJ || void 0 === JJ ? null : null !== (ZJ = gJ[JJ]) && void 0 !== ZJ ? ZJ : null
+    function bX(XX) {
+      var RX;
+      return null === XX || void 0 === XX ? null : null !== (RX = eX[XX]) && void 0 !== RX ? RX : null
     }
-    const qJ = {
+    const QX = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      jJ = {
+      TX = {
         "Wood Hang Glider": {
-          ...qJ,
+          ...QX,
           physicsState: {
-            type: eJ.o.GLIDER,
-            tier: eJ.i.WOOD
+            type: fX.p.GLIDER,
+            tier: fX.l.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...qJ,
+          ...QX,
           physicsState: {
-            type: eJ.o.GLIDER,
-            tier: eJ.i.IRON
+            type: fX.p.GLIDER,
+            tier: fX.l.IRON
           }
         },
         "Gold Hang Glider": {
-          ...qJ,
+          ...QX,
           physicsState: {
-            type: eJ.o.GLIDER,
-            tier: eJ.i.GOLD
+            type: fX.p.GLIDER,
+            tier: fX.l.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...qJ,
+          ...QX,
           physicsState: {
-            type: eJ.o.GLIDER,
-            tier: eJ.i.DIAMOND
+            type: fX.p.GLIDER,
+            tier: fX.l.DIAMOND
           }
         }
       };
 
-    function IJ(JJ) {
-      var ZJ;
-      return null === JJ || void 0 === JJ ? null : null !== (ZJ = jJ[JJ]) && void 0 !== ZJ ? ZJ : null
+    function uX(XX) {
+      var RX;
+      return null === XX || void 0 === XX ? null : null !== (RX = TX[XX]) && void 0 !== RX ? RX : null
     }
-    const wJ = new Set(Object.values(gJ).map((JJ => JJ.physicsState.type))),
-      LJ = new Set(Object.values(jJ).map((JJ => JJ.physicsState.type)));
+    const jX = new Set(Object.values(eX).map((XX => XX.physicsState.type))),
+      SX = new Set(Object.values(TX).map((XX => XX.physicsState.type)));
 
-    function AJ(JJ) {
-      return wJ.has(JJ)
-    }
-
-    function bJ(JJ) {
-      return LJ.has(JJ)
+    function zX(XX) {
+      return jX.has(XX)
     }
 
-    function EJ(JJ) {
-      return JJ === eJ.o.DEFAULT || function(JJ) {
-        return wJ.has(JJ) || LJ.has(JJ)
-      }(JJ)
+    function WX(XX) {
+      return SX.has(XX)
     }
 
-    function HJ(JJ) {
-      return !EJ(JJ) && JJ !== eJ.o.SLEEPING
+    function ZX(XX) {
+      return XX === fX.p.DEFAULT || function(XX) {
+        return jX.has(XX) || SX.has(XX)
+      }(XX)
+    }
+
+    function JX(XX) {
+      return !ZX(XX) && XX !== fX.p.SLEEPING
     }
   },
-  7537: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => sJ,
-      f: () => xJ,
-      i: () => nJ,
-      k: () => FJ,
-      o: () => eJ,
-      r: () => PJ
+  7402: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => AX,
+      f: () => aX,
+      j: () => iX,
+      l: () => nX,
+      o: () => LX,
+      p: () => fX,
+      t: () => oX
     });
-    let eJ = function(JJ) {
-        return JJ[JJ.DEFAULT = 0] = "DEFAULT", JJ[JJ.BOAT = 1] = "BOAT", JJ[JJ.GLIDER = 2] = "GLIDER", JJ[JJ.BALLOON = 3] = "BALLOON", JJ[JJ.SLEEPING = 4] = "SLEEPING", JJ[JJ.RIDING_MOB = 5] = "RIDING_MOB", JJ[JJ.CAR = 6] = "CAR", JJ[JJ.HOVERCRAFT = 7] = "HOVERCRAFT", JJ
+    let fX = function(XX) {
+        return XX[XX.DEFAULT = 0] = "DEFAULT", XX[XX.BOAT = 1] = "BOAT", XX[XX.GLIDER = 2] = "GLIDER", XX[XX.BALLOON = 3] = "BALLOON", XX[XX.SLEEPING = 4] = "SLEEPING", XX[XX.RIDING_MOB = 5] = "RIDING_MOB", XX[XX.CAR = 6] = "CAR", XX[XX.HOVERCRAFT = 7] = "HOVERCRAFT", XX
       }({}),
-      sJ = function(JJ) {
-        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.OBSIDIAN = 1] = "OBSIDIAN", JJ[JJ.SPEED = 2] = "SPEED", JJ
+      aX = function(XX) {
+        return XX[XX.WOOD = 0] = "WOOD", XX[XX.OBSIDIAN = 1] = "OBSIDIAN", XX[XX.SPEED = 2] = "SPEED", XX
       }({}),
-      nJ = function(JJ) {
-        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.IRON = 1] = "IRON", JJ[JJ.GOLD = 2] = "GOLD", JJ[JJ.DIAMOND = 3] = "DIAMOND", JJ
+      nX = function(XX) {
+        return XX[XX.WOOD = 0] = "WOOD", XX[XX.IRON = 1] = "IRON", XX[XX.GOLD = 2] = "GOLD", XX[XX.DIAMOND = 3] = "DIAMOND", XX
       }({}),
-      WJ = function(JJ) {
-        return JJ[JJ.YELLOW = 0] = "YELLOW", JJ[JJ.WHITE = 1] = "WHITE", JJ[JJ.RED = 2] = "RED", JJ[JJ.PURPLE = 3] = "PURPLE", JJ[JJ.PINK = 4] = "PINK", JJ[JJ.ORANGE = 5] = "ORANGE", JJ[JJ.MAGENTA = 6] = "MAGENTA", JJ[JJ.LIME = 7] = "LIME", JJ[JJ.LIGHT_GRAY = 8] = "LIGHT_GRAY", JJ[JJ.LIGHT_BLUE = 9] = "LIGHT_BLUE", JJ[JJ.GREEN = 10] = "GREEN", JJ[JJ.GRAY = 11] = "GRAY", JJ[JJ.CYAN = 12] = "CYAN", JJ[JJ.BROWN = 13] = "BROWN", JJ[JJ.BLUE = 14] = "BLUE", JJ[JJ.BLACK = 15] = "BLACK", JJ
+      AX = function(XX) {
+        return XX[XX.YELLOW = 0] = "YELLOW", XX[XX.WHITE = 1] = "WHITE", XX[XX.RED = 2] = "RED", XX[XX.PURPLE = 3] = "PURPLE", XX[XX.PINK = 4] = "PINK", XX[XX.ORANGE = 5] = "ORANGE", XX[XX.MAGENTA = 6] = "MAGENTA", XX[XX.LIME = 7] = "LIME", XX[XX.LIGHT_GRAY = 8] = "LIGHT_GRAY", XX[XX.LIGHT_BLUE = 9] = "LIGHT_BLUE", XX[XX.GREEN = 10] = "GREEN", XX[XX.GRAY = 11] = "GRAY", XX[XX.CYAN = 12] = "CYAN", XX[XX.BROWN = 13] = "BROWN", XX[XX.BLUE = 14] = "BLUE", XX[XX.BLACK = 15] = "BLACK", XX
       }({}),
-      PJ = function(JJ) {
-        return JJ[JJ.ROTATION_1 = 0] = "ROTATION_1", JJ[JJ.ROTATION_2 = 1] = "ROTATION_2", JJ[JJ.ROTATION_3 = 2] = "ROTATION_3", JJ[JJ.ROTATION_4 = 3] = "ROTATION_4", JJ
+      oX = function(XX) {
+        return XX[XX.ROTATION_1 = 0] = "ROTATION_1", XX[XX.ROTATION_2 = 1] = "ROTATION_2", XX[XX.ROTATION_3 = 2] = "ROTATION_3", XX[XX.ROTATION_4 = 3] = "ROTATION_4", XX
       }({}),
-      xJ = function(JJ) {
-        return JJ[JJ.KART = 0] = "KART", JJ[JJ.OFF_ROADER = 1] = "OFF_ROADER", JJ[JJ.CAR = 2] = "CAR", JJ[JJ.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", JJ[JJ.ARMORED_CAR = 4] = "ARMORED_CAR", JJ[JJ.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", JJ[JJ.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", JJ[JJ.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", JJ
+      iX = function(XX) {
+        return XX[XX.KART = 0] = "KART", XX[XX.OFF_ROADER = 1] = "OFF_ROADER", XX[XX.CAR = 2] = "CAR", XX[XX.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", XX[XX.ARMORED_CAR = 4] = "ARMORED_CAR", XX[XX.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", XX[XX.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", XX[XX.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", XX
       }({});
-    eJ.DEFAULT, eJ.BOAT, sJ.SPEED, eJ.GLIDER, nJ.DIAMOND, eJ.BALLOON, WJ.BLACK, eJ.SLEEPING, PJ.ROTATION_4, eJ.RIDING_MOB, eJ.CAR, xJ.MOONSTONE_MINING_DRILL, eJ.HOVERCRAFT;
-    let FJ = function(JJ) {
-      return JJ[JJ.NORMAL = 0] = "NORMAL", JJ[JJ.GLIDING = 1] = "GLIDING", JJ[JJ.FLOATING = 2] = "FLOATING", JJ
+    fX.DEFAULT, fX.BOAT, aX.SPEED, fX.GLIDER, nX.DIAMOND, fX.BALLOON, AX.BLACK, fX.SLEEPING, oX.ROTATION_4, fX.RIDING_MOB, fX.CAR, iX.MOONSTONE_MINING_DRILL, fX.HOVERCRAFT;
+    let LX = function(XX) {
+      return XX[XX.NORMAL = 0] = "NORMAL", XX[XX.GLIDING = 1] = "GLIDING", XX[XX.FLOATING = 2] = "FLOATING", XX
     }({})
   },
-  39725: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ,
-      g: () => WJ,
-      i: () => sJ,
-      l: () => PJ
+  39758: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      h: () => AX,
+      l: () => aX,
+      o: () => oX
     });
-    var eJ = cJ(384);
-    const sJ = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...cJ(638).x.map((JJ => `${JJ} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...eJ.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      nJ = ["Obby RPG"];
+    var fX = CX(399);
+    const aX = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...CX(677).s.map((XX => `${XX} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...fX.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      nX = ["Obby RPG"];
 
-    function WJ(JJ) {
-      const ZJ = JJ.indexOf("|");
-      return -1 === ZJ ? {
-        item: JJ,
+    function AX(XX) {
+      const RX = XX.indexOf("|");
+      return -1 === RX ? {
+        item: XX,
         clientPredictedThrower: null
       } : {
-        item: JJ.slice(0, ZJ),
-        clientPredictedThrower: JJ.slice(ZJ + 1)
+        item: XX.slice(0, RX),
+        clientPredictedThrower: XX.slice(RX + 1)
       }
     }
-    const PJ = [...sJ, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const oX = [...aX, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

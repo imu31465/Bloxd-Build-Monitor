@@ -1,12 +1,12 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  38604: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => sJ
+  38574: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX
     });
-    var eJ = cJ(38612);
-    class sJ {
+    var fX = CX(38580);
+    class aX {
       static get LastCreatedEngine() {
         return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
       }
@@ -14,178 +14,178 @@ export const modules = {
         return this._LastCreatedScene
       }
     }
-    sJ.Instances = [], sJ.OnEnginesDisposedObservable = new eJ.e, sJ._LastCreatedScene = null, sJ.UseFallbackTexture = !0, sJ.FallbackTexture = ""
+    aX.Instances = [], aX.OnEnginesDisposedObservable = new fX.d, aX._LastCreatedScene = null, aX.UseFallbackTexture = !0, aX.FallbackTexture = ""
   },
-  38599: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ
+  38570: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX
     });
-    class eJ {
-      static SetMatrixPrecision(JJ) {
-        if (eJ.MatrixTrackPrecisionChange = !1, JJ && !eJ.MatrixUse64Bits && eJ.MatrixTrackedMatrices)
-          for (let ZJ = 0; ZJ < eJ.MatrixTrackedMatrices.length; ++ZJ) {
-            const JJ = eJ.MatrixTrackedMatrices[ZJ],
-              cJ = JJ._m;
-            JJ._m = new Array(16);
-            for (let ZJ = 0; ZJ < 16; ++ZJ) JJ._m[ZJ] = cJ[ZJ]
+    class fX {
+      static SetMatrixPrecision(XX) {
+        if (fX.MatrixTrackPrecisionChange = !1, XX && !fX.MatrixUse64Bits && fX.MatrixTrackedMatrices)
+          for (let RX = 0; RX < fX.MatrixTrackedMatrices.length; ++RX) {
+            const XX = fX.MatrixTrackedMatrices[RX],
+              CX = XX._m;
+            XX._m = new Array(16);
+            for (let RX = 0; RX < 16; ++RX) XX._m[RX] = CX[RX]
           }
-        eJ.MatrixUse64Bits = JJ, eJ.MatrixCurrentType = eJ.MatrixUse64Bits ? Array : Float32Array, eJ.MatrixTrackedMatrices = null
+        fX.MatrixUse64Bits = XX, fX.MatrixCurrentType = fX.MatrixUse64Bits ? Array : Float32Array, fX.MatrixTrackedMatrices = null
       }
     }
-    eJ.MatrixUse64Bits = !1, eJ.MatrixTrackPrecisionChange = !0, eJ.MatrixCurrentType = Float32Array, eJ.MatrixTrackedMatrices = []
+    fX.MatrixUse64Bits = !1, fX.MatrixTrackPrecisionChange = !0, fX.MatrixCurrentType = Float32Array, fX.MatrixTrackedMatrices = []
   },
-  38618: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ,
-      f: () => FJ,
-      g: () => xJ,
-      h: () => eJ,
-      j: () => nJ,
-      l: () => WJ
+  38586: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      f: () => LX,
+      g: () => iX,
+      i: () => fX,
+      l: () => nX,
+      m: () => AX
     });
-    class eJ {}
+    class fX {}
 
-    function sJ(JJ) {
-      JJ.updateFlag = eJ._UpdateFlagSeed++
+    function aX(XX) {
+      XX.updateFlag = fX._UpdateFlagSeed++
     }
 
-    function nJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const sJ = JJ.gsJ(),
-        nJ = ZJ.gsJ(),
-        WJ = sJ[0],
-        PJ = sJ[1],
-        xJ = sJ[2],
-        FJ = sJ[3],
-        iJ = sJ[4],
-        hJ = sJ[5],
-        SJ = sJ[6],
-        RJ = sJ[7],
-        CJ = sJ[8],
-        tJ = sJ[9],
-        gJ = sJ[10],
-        pJ = sJ[11],
-        qJ = sJ[12],
-        jJ = sJ[13],
-        IJ = sJ[14],
-        wJ = sJ[15],
-        LJ = nJ[0],
-        AJ = nJ[1],
-        bJ = nJ[2],
-        EJ = nJ[3],
-        HJ = nJ[4],
-        aJ = nJ[5],
-        vJ = nJ[6],
-        zJ = nJ[7],
-        QJ = nJ[8],
-        VJ = nJ[9],
-        GJ = nJ[10],
-        kJ = nJ[11],
-        dJ = nJ[12],
-        MJ = nJ[13],
-        YJ = nJ[14],
-        uJ = nJ[15];
-      cJ[eJ] = WJ * LJ + PJ * HJ + xJ * QJ + FJ * dJ, cJ[eJ + 1] = WJ * AJ + PJ * aJ + xJ * VJ + FJ * MJ, cJ[eJ + 2] = WJ * bJ + PJ * vJ + xJ * GJ + FJ * YJ, cJ[eJ + 3] = WJ * EJ + PJ * zJ + xJ * kJ + FJ * uJ, cJ[eJ + 4] = iJ * LJ + hJ * HJ + SJ * QJ + RJ * dJ, cJ[eJ + 5] = iJ * AJ + hJ * aJ + SJ * VJ + RJ * MJ, cJ[eJ + 6] = iJ * bJ + hJ * vJ + SJ * GJ + RJ * YJ, cJ[eJ + 7] = iJ * EJ + hJ * zJ + SJ * kJ + RJ * uJ, cJ[eJ + 8] = CJ * LJ + tJ * HJ + gJ * QJ + pJ * dJ, cJ[eJ + 9] = CJ * AJ + tJ * aJ + gJ * VJ + pJ * MJ, cJ[eJ + 10] = CJ * bJ + tJ * vJ + gJ * GJ + pJ * YJ, cJ[eJ + 11] = CJ * EJ + tJ * zJ + gJ * kJ + pJ * uJ, cJ[eJ + 12] = qJ * LJ + jJ * HJ + IJ * QJ + wJ * dJ, cJ[eJ + 13] = qJ * AJ + jJ * aJ + IJ * VJ + wJ * MJ, cJ[eJ + 14] = qJ * bJ + jJ * vJ + IJ * GJ + wJ * YJ, cJ[eJ + 15] = qJ * EJ + jJ * zJ + IJ * kJ + wJ * uJ
+    function nX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      const aX = XX.CaX(),
+        nX = RX.CaX(),
+        AX = aX[0],
+        oX = aX[1],
+        iX = aX[2],
+        LX = aX[3],
+        cX = aX[4],
+        dX = aX[5],
+        hX = aX[6],
+        PX = aX[7],
+        GX = aX[8],
+        NX = aX[9],
+        eX = aX[10],
+        bX = aX[11],
+        QX = aX[12],
+        TX = aX[13],
+        uX = aX[14],
+        jX = aX[15],
+        SX = nX[0],
+        zX = nX[1],
+        WX = nX[2],
+        ZX = nX[3],
+        JX = nX[4],
+        pX = nX[5],
+        BX = nX[6],
+        VX = nX[7],
+        MX = nX[8],
+        UX = nX[9],
+        FX = nX[10],
+        xX = nX[11],
+        yX = nX[12],
+        kX = nX[13],
+        mX = nX[14],
+        vX = nX[15];
+      CX[fX] = AX * SX + oX * JX + iX * MX + LX * yX, CX[fX + 1] = AX * zX + oX * pX + iX * UX + LX * kX, CX[fX + 2] = AX * WX + oX * BX + iX * FX + LX * mX, CX[fX + 3] = AX * ZX + oX * VX + iX * xX + LX * vX, CX[fX + 4] = cX * SX + dX * JX + hX * MX + PX * yX, CX[fX + 5] = cX * zX + dX * pX + hX * UX + PX * kX, CX[fX + 6] = cX * WX + dX * BX + hX * FX + PX * mX, CX[fX + 7] = cX * ZX + dX * VX + hX * xX + PX * vX, CX[fX + 8] = GX * SX + NX * JX + eX * MX + bX * yX, CX[fX + 9] = GX * zX + NX * pX + eX * UX + bX * kX, CX[fX + 10] = GX * WX + NX * BX + eX * FX + bX * mX, CX[fX + 11] = GX * ZX + NX * VX + eX * xX + bX * vX, CX[fX + 12] = QX * SX + TX * JX + uX * MX + jX * yX, CX[fX + 13] = QX * zX + TX * pX + uX * UX + jX * kX, CX[fX + 14] = QX * WX + TX * BX + uX * FX + jX * mX, CX[fX + 15] = QX * ZX + TX * VX + uX * xX + jX * vX
     }
 
-    function WJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      nJ(JJ, ZJ, cJ.gsJ(), eJ), sJ(cJ)
+    function AX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      nX(XX, RX, CX.CaX(), fX), aX(CX)
     }
 
-    function PJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const eJ = JJ.gsJ();
-      ZJ[cJ] = eJ[0], ZJ[cJ + 1] = eJ[1], ZJ[cJ + 2] = eJ[2], ZJ[cJ + 3] = eJ[3], ZJ[cJ + 4] = eJ[4], ZJ[cJ + 5] = eJ[5], ZJ[cJ + 6] = eJ[6], ZJ[cJ + 7] = eJ[7], ZJ[cJ + 8] = eJ[8], ZJ[cJ + 9] = eJ[9], ZJ[cJ + 10] = eJ[10], ZJ[cJ + 11] = eJ[11], ZJ[cJ + 12] = eJ[12], ZJ[cJ + 13] = eJ[13], ZJ[cJ + 14] = eJ[14], ZJ[cJ + 15] = eJ[15]
+    function oX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const fX = XX.CaX();
+      RX[CX] = fX[0], RX[CX + 1] = fX[1], RX[CX + 2] = fX[2], RX[CX + 3] = fX[3], RX[CX + 4] = fX[4], RX[CX + 5] = fX[5], RX[CX + 6] = fX[6], RX[CX + 7] = fX[7], RX[CX + 8] = fX[8], RX[CX + 9] = fX[9], RX[CX + 10] = fX[10], RX[CX + 11] = fX[11], RX[CX + 12] = fX[12], RX[CX + 13] = fX[13], RX[CX + 14] = fX[14], RX[CX + 15] = fX[15]
     }
 
-    function xJ(JJ, ZJ) {
-      const cJ = FJ(JJ, ZJ.gsJ());
-      return cJ && sJ(ZJ), cJ
+    function iX(XX, RX) {
+      const CX = LX(XX, RX.CaX());
+      return CX && aX(RX), CX
     }
 
-    function FJ(JJ, ZJ) {
-      const cJ = JJ.gsJ(),
-        eJ = cJ[0],
-        sJ = cJ[1],
-        nJ = cJ[2],
-        WJ = cJ[3],
-        PJ = cJ[4],
-        xJ = cJ[5],
-        FJ = cJ[6],
-        iJ = cJ[7],
-        hJ = cJ[8],
-        SJ = cJ[9],
-        RJ = cJ[10],
-        CJ = cJ[11],
-        tJ = cJ[12],
-        gJ = cJ[13],
-        pJ = cJ[14],
-        qJ = cJ[15],
-        jJ = RJ * qJ - pJ * CJ,
-        IJ = SJ * qJ - gJ * CJ,
-        wJ = SJ * pJ - gJ * RJ,
-        LJ = hJ * qJ - tJ * CJ,
-        AJ = hJ * pJ - RJ * tJ,
-        bJ = hJ * gJ - tJ * SJ,
-        EJ = +(xJ * jJ - FJ * IJ + iJ * wJ),
-        HJ = -(PJ * jJ - FJ * LJ + iJ * AJ),
-        aJ = +(PJ * IJ - xJ * LJ + iJ * bJ),
-        vJ = -(PJ * wJ - xJ * AJ + FJ * bJ),
-        zJ = eJ * EJ + sJ * HJ + nJ * aJ + WJ * vJ;
-      if (0 === zJ) return !1;
-      const QJ = 1 / zJ,
-        VJ = FJ * qJ - pJ * iJ,
-        GJ = xJ * qJ - gJ * iJ,
-        kJ = xJ * pJ - gJ * FJ,
-        dJ = PJ * qJ - tJ * iJ,
-        MJ = PJ * pJ - tJ * FJ,
-        YJ = PJ * gJ - tJ * xJ,
-        uJ = FJ * CJ - RJ * iJ,
-        OJ = xJ * CJ - SJ * iJ,
-        KJ = xJ * RJ - SJ * FJ,
-        lJ = PJ * CJ - hJ * iJ,
-        NJ = PJ * RJ - hJ * FJ,
-        yJ = PJ * SJ - hJ * xJ,
-        DJ = -(sJ * jJ - nJ * IJ + WJ * wJ),
-        BJ = +(eJ * jJ - nJ * LJ + WJ * AJ),
-        rJ = -(eJ * IJ - sJ * LJ + WJ * bJ),
-        mJ = +(eJ * wJ - sJ * AJ + nJ * bJ),
-        fJ = +(sJ * VJ - nJ * GJ + WJ * kJ),
-        XJ = -(eJ * VJ - nJ * dJ + WJ * MJ),
-        UJ = +(eJ * GJ - sJ * dJ + WJ * YJ),
-        TJ = -(eJ * kJ - sJ * MJ + nJ * YJ),
-        oJ = -(sJ * uJ - nJ * OJ + WJ * KJ),
-        JZ = +(eJ * uJ - nJ * lJ + WJ * NJ),
-        ZZ = -(eJ * OJ - sJ * lJ + WJ * yJ),
-        cZ = +(eJ * KJ - sJ * NJ + nJ * yJ);
-      return ZJ[0] = EJ * QJ, ZJ[1] = DJ * QJ, ZJ[2] = fJ * QJ, ZJ[3] = oJ * QJ, ZJ[4] = HJ * QJ, ZJ[5] = BJ * QJ, ZJ[6] = XJ * QJ, ZJ[7] = JZ * QJ, ZJ[8] = aJ * QJ, ZJ[9] = rJ * QJ, ZJ[10] = UJ * QJ, ZJ[11] = ZZ * QJ, ZJ[12] = vJ * QJ, ZJ[13] = mJ * QJ, ZJ[14] = TJ * QJ, ZJ[15] = cZ * QJ, !0
+    function LX(XX, RX) {
+      const CX = XX.CaX(),
+        fX = CX[0],
+        aX = CX[1],
+        nX = CX[2],
+        AX = CX[3],
+        oX = CX[4],
+        iX = CX[5],
+        LX = CX[6],
+        cX = CX[7],
+        dX = CX[8],
+        hX = CX[9],
+        PX = CX[10],
+        GX = CX[11],
+        NX = CX[12],
+        eX = CX[13],
+        bX = CX[14],
+        QX = CX[15],
+        TX = PX * QX - bX * GX,
+        uX = hX * QX - eX * GX,
+        jX = hX * bX - eX * PX,
+        SX = dX * QX - NX * GX,
+        zX = dX * bX - PX * NX,
+        WX = dX * eX - NX * hX,
+        ZX = +(iX * TX - LX * uX + cX * jX),
+        JX = -(oX * TX - LX * SX + cX * zX),
+        pX = +(oX * uX - iX * SX + cX * WX),
+        BX = -(oX * jX - iX * zX + LX * WX),
+        VX = fX * ZX + aX * JX + nX * pX + AX * BX;
+      if (0 === VX) return !1;
+      const MX = 1 / VX,
+        UX = LX * QX - bX * cX,
+        FX = iX * QX - eX * cX,
+        xX = iX * bX - eX * LX,
+        yX = oX * QX - NX * cX,
+        kX = oX * bX - NX * LX,
+        mX = oX * eX - NX * iX,
+        vX = LX * GX - PX * cX,
+        KX = iX * GX - hX * cX,
+        qX = iX * PX - hX * LX,
+        lX = oX * GX - dX * cX,
+        YX = oX * PX - dX * LX,
+        DX = oX * hX - dX * iX,
+        IX = -(aX * TX - nX * uX + AX * jX),
+        wX = +(fX * TX - nX * SX + AX * zX),
+        HX = -(fX * uX - aX * SX + AX * WX),
+        sX = +(fX * jX - aX * zX + nX * WX),
+        OX = +(aX * UX - nX * FX + AX * xX),
+        gX = -(fX * UX - nX * yX + AX * kX),
+        EX = +(fX * FX - aX * yX + AX * mX),
+        tX = -(fX * xX - aX * kX + nX * mX),
+        rX = -(aX * vX - nX * KX + AX * qX),
+        XR = +(fX * vX - nX * lX + AX * YX),
+        RR = -(fX * KX - aX * lX + AX * DX),
+        CR = +(fX * qX - aX * YX + nX * DX);
+      return RX[0] = ZX * MX, RX[1] = IX * MX, RX[2] = OX * MX, RX[3] = rX * MX, RX[4] = JX * MX, RX[5] = wX * MX, RX[6] = gX * MX, RX[7] = XR * MX, RX[8] = pX * MX, RX[9] = HX * MX, RX[10] = EX * MX, RX[11] = RR * MX, RX[12] = BX * MX, RX[13] = sX * MX, RX[14] = tX * MX, RX[15] = CR * MX, !0
     }
-    eJ._UpdateFlagSeed = 0
+    fX._UpdateFlagSeed = 0
   },
-  38579: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => tJ,
-      f: () => CJ,
-      j: () => IJ,
-      k: () => pJ,
-      n: () => hJ,
-      o: () => SJ,
-      r: () => RJ
+  38547: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => NX,
+      f: () => GX,
+      j: () => uX,
+      m: () => bX,
+      n: () => dX,
+      r: () => hX,
+      t: () => PX
     });
-    var eJ = cJ(38584),
-      sJ = cJ(38590),
-      nJ = cJ(38599),
-      WJ = cJ(38604),
-      PJ = cJ(38615),
-      xJ = cJ(38618),
-      FJ = cJ(38627);
-    const iJ = JJ => parseInt(JJ.toString().replace(/\W/g, ""));
-    class hJ {
+    var fX = CX(38552),
+      aX = CX(38561),
+      nX = CX(38570),
+      AX = CX(38574),
+      oX = CX(38584),
+      iX = CX(38586),
+      LX = CX(38593);
+    const cX = XX => parseInt(XX.toString().replace(/\W/g, ""));
+    class dX {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = JJ, this.y = ZJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.x = XX, this.y = RX
       }
       toString() {
         return `{X: ${this.x} Y: ${this.y}}`
@@ -194,145 +194,145 @@ export const modules = {
         return "Vector2"
       }
       getHashCode() {
-        let JJ = iJ(this.x);
-        return JJ = 397 * JJ ^ iJ(this.y), JJ
+        let XX = cX(this.x);
+        return XX = 397 * XX ^ cX(this.y), XX
       }
-      toArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return JJ[ZJ] = this.x, JJ[ZJ + 1] = this.y, this
+      toArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return XX[RX] = this.x, XX[RX + 1] = this.y, this
       }
-      jh(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return hJ.FromArrayToRef(JJ, ZJ, this), this
+      Qd(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return dX.FromArrayToRef(XX, RX, this), this
       }
-      gsJ() {
+      CaX() {
         return [this.x, this.y]
       }
-      yV(JJ) {
-        return this.x = JJ.x, this.y = JJ.y, this
+      YV(XX) {
+        return this.x = XX.x, this.y = XX.y, this
       }
-      VJJ(JJ, ZJ) {
-        return this.x = JJ, this.y = ZJ, this
+      LXX(XX, RX) {
+        return this.x = XX, this.y = RX, this
       }
-      set(JJ, ZJ) {
-        return this.VJJ(JJ, ZJ)
+      set(XX, RX) {
+        return this.LXX(XX, RX)
       }
-      eJJ(JJ) {
-        return this.VJJ(JJ, JJ)
+      v_(XX) {
+        return this.LXX(XX, XX)
       }
-      add(JJ) {
-        return new hJ(this.x + JJ.x, this.y + JJ.y)
+      add(XX) {
+        return new dX(this.x + XX.x, this.y + XX.y)
       }
-      addToRef(JJ, ZJ) {
-        return ZJ.x = this.x + JJ.x, ZJ.y = this.y + JJ.y, ZJ
+      addToRef(XX, RX) {
+        return RX.x = this.x + XX.x, RX.y = this.y + XX.y, RX
       }
-      addInPlace(JJ) {
-        return this.x += JJ.x, this.y += JJ.y, this
+      addInPlace(XX) {
+        return this.x += XX.x, this.y += XX.y, this
       }
-      addInPlaceFromFloats(JJ, ZJ) {
-        return this.x += JJ, this.y += ZJ, this
+      addInPlaceFromFloats(XX, RX) {
+        return this.x += XX, this.y += RX, this
       }
-      addVector3(JJ) {
-        return new hJ(this.x + JJ.x, this.y + JJ.y)
+      addVector3(XX) {
+        return new dX(this.x + XX.x, this.y + XX.y)
       }
-      subtract(JJ) {
-        return new hJ(this.x - JJ.x, this.y - JJ.y)
+      subtract(XX) {
+        return new dX(this.x - XX.x, this.y - XX.y)
       }
-      subtractToRef(JJ, ZJ) {
-        return ZJ.x = this.x - JJ.x, ZJ.y = this.y - JJ.y, ZJ
+      subtractToRef(XX, RX) {
+        return RX.x = this.x - XX.x, RX.y = this.y - XX.y, RX
       }
-      VsJ(JJ) {
-        return this.x -= JJ.x, this.y -= JJ.y, this
+      QaX(XX) {
+        return this.x -= XX.x, this.y -= XX.y, this
       }
-      multiplyInPlace(JJ) {
-        return this.x *= JJ.x, this.y *= JJ.y, this
+      multiplyInPlace(XX) {
+        return this.x *= XX.x, this.y *= XX.y, this
       }
-      multiply(JJ) {
-        return new hJ(this.x * JJ.x, this.y * JJ.y)
+      multiply(XX) {
+        return new dX(this.x * XX.x, this.y * XX.y)
       }
-      multiplyToRef(JJ, ZJ) {
-        return ZJ.x = this.x * JJ.x, ZJ.y = this.y * JJ.y, ZJ
+      multiplyToRef(XX, RX) {
+        return RX.x = this.x * XX.x, RX.y = this.y * XX.y, RX
       }
-      multiplyByFloats(JJ, ZJ) {
-        return new hJ(this.x * JJ, this.y * ZJ)
+      multiplyByFloats(XX, RX) {
+        return new dX(this.x * XX, this.y * RX)
       }
-      divide(JJ) {
-        return new hJ(this.x / JJ.x, this.y / JJ.y)
+      divide(XX) {
+        return new dX(this.x / XX.x, this.y / XX.y)
       }
-      divideToRef(JJ, ZJ) {
-        return ZJ.x = this.x / JJ.x, ZJ.y = this.y / JJ.y, ZJ
+      divideToRef(XX, RX) {
+        return RX.x = this.x / XX.x, RX.y = this.y / XX.y, RX
       }
-      divideInPlace(JJ) {
-        return this.x = this.x / JJ.x, this.y = this.y / JJ.y, this
+      divideInPlace(XX) {
+        return this.x = this.x / XX.x, this.y = this.y / XX.y, this
       }
-      minimizeInPlace(JJ) {
-        return this.minimizeInPlaceFromFloats(JJ.x, JJ.y)
+      minimizeInPlace(XX) {
+        return this.minimizeInPlaceFromFloats(XX.x, XX.y)
       }
-      maximizeInPlace(JJ) {
-        return this.maximizeInPlaceFromFloats(JJ.x, JJ.y)
+      maximizeInPlace(XX) {
+        return this.maximizeInPlaceFromFloats(XX.x, XX.y)
       }
-      minimizeInPlaceFromFloats(JJ, ZJ) {
-        return this.x = Math.min(JJ, this.x), this.y = Math.min(ZJ, this.y), this
+      minimizeInPlaceFromFloats(XX, RX) {
+        return this.x = Math.min(XX, this.x), this.y = Math.min(RX, this.y), this
       }
-      maximizeInPlaceFromFloats(JJ, ZJ) {
-        return this.x = Math.max(JJ, this.x), this.y = Math.max(ZJ, this.y), this
+      maximizeInPlaceFromFloats(XX, RX) {
+        return this.x = Math.max(XX, this.x), this.y = Math.max(RX, this.y), this
       }
-      subtractFromFloats(JJ, ZJ) {
-        return new hJ(this.x - JJ, this.y - ZJ)
+      subtractFromFloats(XX, RX) {
+        return new dX(this.x - XX, this.y - RX)
       }
-      subtractFromFloatsToRef(JJ, ZJ, cJ) {
-        return cJ.x = this.x - JJ, cJ.y = this.y - ZJ, cJ
+      subtractFromFloatsToRef(XX, RX, CX) {
+        return CX.x = this.x - XX, CX.y = this.y - RX, CX
       }
-      bg() {
-        return new hJ(-this.x, -this.y)
+      Ge() {
+        return new dX(-this.x, -this.y)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this
       }
-      negateToRef(JJ) {
-        return JJ.x = -this.x, JJ.y = -this.y, JJ
+      negateToRef(XX) {
+        return XX.x = -this.x, XX.y = -this.y, XX
       }
-      scaleInPlace(JJ) {
-        return this.x *= JJ, this.y *= JJ, this
+      scaleInPlace(XX) {
+        return this.x *= XX, this.y *= XX, this
       }
-      scale(JJ) {
-        return new hJ(this.x * JJ, this.y * JJ)
+      scale(XX) {
+        return new dX(this.x * XX, this.y * XX)
       }
-      scaleToRef(JJ, ZJ) {
-        return ZJ.x = this.x * JJ, ZJ.y = this.y * JJ, ZJ
+      scaleToRef(XX, RX) {
+        return RX.x = this.x * XX, RX.y = this.y * XX, RX
       }
-      scaleAndAddToRef(JJ, ZJ) {
-        return ZJ.x += this.x * JJ, ZJ.y += this.y * JJ, ZJ
+      scaleAndAddToRef(XX, RX) {
+        return RX.x += this.x * XX, RX.y += this.y * XX, RX
       }
-      equals(JJ) {
-        return JJ && this.x === JJ.x && this.y === JJ.y
+      equals(XX) {
+        return XX && this.x === XX.x && this.y === XX.y
       }
-      equalsWithEpsilon(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.b;
-        return JJ && (0, PJ.WithinEpsilon)(this.x, JJ.x, ZJ) && (0, PJ.WithinEpsilon)(this.y, JJ.y, ZJ)
+      equalsWithEpsilon(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fX.b;
+        return XX && (0, oX.WithinEpsilon)(this.x, XX.x, RX) && (0, oX.WithinEpsilon)(this.y, XX.y, RX)
       }
-      APJ(JJ, ZJ) {
-        return this.x === JJ && this.y === ZJ
+      coX(XX, RX) {
+        return this.x === XX && this.y === RX
       }
       floor() {
-        return new hJ(Math.floor(this.x), Math.floor(this.y))
+        return new dX(Math.floor(this.x), Math.floor(this.y))
       }
-      floorToRef(JJ) {
-        return JJ.x = Math.floor(this.x), JJ.y = Math.floor(this.y), JJ
+      floorToRef(XX) {
+        return XX.x = Math.floor(this.x), XX.y = Math.floor(this.y), XX
       }
       fract() {
-        return new hJ(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
+        return new dX(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
       }
-      fractToRef(JJ) {
-        return JJ.x = this.x - Math.floor(this.x), JJ.y = this.y - Math.floor(this.y), JJ
+      fractToRef(XX) {
+        return XX.x = this.x - Math.floor(this.x), XX.y = this.y - Math.floor(this.y), XX
       }
-      rotate(JJ) {
-        return this.rotateToRef(JJ, new hJ)
+      rotate(XX) {
+        return this.rotateToRef(XX, new dX)
       }
-      rotateToRef(JJ, ZJ) {
-        const cJ = Math.cos(JJ),
-          eJ = Math.sin(JJ);
-        return ZJ.x = cJ * this.x - eJ * this.y, ZJ.y = eJ * this.x + cJ * this.y, ZJ
+      rotateToRef(XX, RX) {
+        const CX = Math.cos(XX),
+          fX = Math.sin(XX);
+        return RX.x = CX * this.x - fX * this.y, RX.y = fX * this.x + CX * this.y, RX
       }
       length() {
         return Math.sqrt(this.x * this.x + this.y * this.y)
@@ -343,359 +343,359 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(JJ) {
-        return 0 === JJ || 1 === JJ ? this : this.scaleInPlace(1 / JJ)
+      normalizeFromLength(XX) {
+        return 0 === XX || 1 === XX ? this : this.scaleInPlace(1 / XX)
       }
       normalizeToNew() {
-        const JJ = new hJ;
-        return this.normalizeToRef(JJ), JJ
+        const XX = new dX;
+        return this.normalizeToRef(XX), XX
       }
-      normalizeToRef(JJ) {
-        const ZJ = this.length();
-        return 0 === ZJ || 1 === ZJ ? (JJ.x = this.x, JJ.y = this.y, JJ) : this.scaleToRef(1 / ZJ, JJ)
+      normalizeToRef(XX) {
+        const RX = this.length();
+        return 0 === RX || 1 === RX ? (XX.x = this.x, XX.y = this.y, XX) : this.scaleToRef(1 / RX, XX)
       }
       clone() {
-        return new hJ(this.x, this.y)
+        return new dX(this.x, this.y)
       }
-      dot(JJ) {
-        return this.x * JJ.x + this.y * JJ.y
+      dot(XX) {
+        return this.x * XX.x + this.y * XX.y
       }
       static Zero() {
-        return new hJ(0, 0)
+        return new dX(0, 0)
       }
       static One() {
-        return new hJ(1, 1)
+        return new dX(1, 1)
       }
       static Random() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new hJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new dX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static RandomToRef() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).VJJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).LXX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static get ZeroReadOnly() {
-        return hJ._ZeroReadOnly
+        return dX._ZeroReadOnly
       }
-      static FromArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new hJ(JJ[ZJ], JJ[ZJ + 1])
+      static FromArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new dX(XX[RX], XX[RX + 1])
       }
-      static FromArrayToRef(JJ, ZJ, cJ) {
-        return cJ.x = JJ[ZJ], cJ.y = JJ[ZJ + 1], cJ
+      static FromArrayToRef(XX, RX, CX) {
+        return CX.x = XX[RX], CX.y = XX[RX + 1], CX
       }
-      static FromFloatsToRef(JJ, ZJ, cJ) {
-        return cJ.VJJ(JJ, ZJ), cJ
+      static FromFloatsToRef(XX, RX, CX) {
+        return CX.LXX(XX, RX), CX
       }
-      static CatmullRom(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = sJ * sJ,
-          WJ = sJ * nJ,
-          PJ = .5 * (2 * ZJ.x + (-JJ.x + cJ.x) * sJ + (2 * JJ.x - 5 * ZJ.x + 4 * cJ.x - eJ.x) * nJ + (-JJ.x + 3 * ZJ.x - 3 * cJ.x + eJ.x) * WJ),
-          xJ = .5 * (2 * ZJ.y + (-JJ.y + cJ.y) * sJ + (2 * JJ.y - 5 * ZJ.y + 4 * cJ.y - eJ.y) * nJ + (-JJ.y + 3 * ZJ.y - 3 * cJ.y + eJ.y) * WJ);
-        return new hJ(PJ, xJ)
+      static CatmullRom(XX, RX, CX, fX, aX) {
+        const nX = aX * aX,
+          AX = aX * nX,
+          oX = .5 * (2 * RX.x + (-XX.x + CX.x) * aX + (2 * XX.x - 5 * RX.x + 4 * CX.x - fX.x) * nX + (-XX.x + 3 * RX.x - 3 * CX.x + fX.x) * AX),
+          iX = .5 * (2 * RX.y + (-XX.y + CX.y) * aX + (2 * XX.y - 5 * RX.y + 4 * CX.y - fX.y) * nX + (-XX.y + 3 * RX.y - 3 * CX.y + fX.y) * AX);
+        return new dX(oX, iX)
       }
-      static ClampToRef(JJ, ZJ, cJ, eJ) {
-        return eJ.x = (0, PJ.Clamp)(JJ.x, ZJ.x, cJ.x), eJ.y = (0, PJ.Clamp)(JJ.y, ZJ.y, cJ.y), eJ
+      static ClampToRef(XX, RX, CX, fX) {
+        return fX.x = (0, oX.Clamp)(XX.x, RX.x, CX.x), fX.y = (0, oX.Clamp)(XX.y, RX.y, CX.y), fX
       }
-      static Clamp(JJ, ZJ, cJ) {
-        const eJ = (0, PJ.Clamp)(JJ.x, ZJ.x, cJ.x),
-          sJ = (0, PJ.Clamp)(JJ.y, ZJ.y, cJ.y);
-        return new hJ(eJ, sJ)
+      static Clamp(XX, RX, CX) {
+        const fX = (0, oX.Clamp)(XX.x, RX.x, CX.x),
+          aX = (0, oX.Clamp)(XX.y, RX.y, CX.y);
+        return new dX(fX, aX)
       }
-      static Hermite(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = sJ * sJ,
-          WJ = sJ * nJ,
-          PJ = 2 * WJ - 3 * nJ + 1,
-          xJ = -2 * WJ + 3 * nJ,
-          FJ = WJ - 2 * nJ + sJ,
-          iJ = WJ - nJ,
-          SJ = JJ.x * PJ + cJ.x * xJ + ZJ.x * FJ + eJ.x * iJ,
-          RJ = JJ.y * PJ + cJ.y * xJ + ZJ.y * FJ + eJ.y * iJ;
-        return new hJ(SJ, RJ)
+      static Hermite(XX, RX, CX, fX, aX) {
+        const nX = aX * aX,
+          AX = aX * nX,
+          oX = 2 * AX - 3 * nX + 1,
+          iX = -2 * AX + 3 * nX,
+          LX = AX - 2 * nX + aX,
+          cX = AX - nX,
+          hX = XX.x * oX + CX.x * iX + RX.x * LX + fX.x * cX,
+          PX = XX.y * oX + CX.y * iX + RX.y * LX + fX.y * cX;
+        return new dX(hX, PX)
       }
-      static Hermite1stDerivative(JJ, ZJ, cJ, eJ, sJ) {
-        return this.Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, new hJ)
+      static Hermite1stDerivative(XX, RX, CX, fX, aX) {
+        return this.Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, new dX)
       }
-      static Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = sJ * sJ;
-        return nJ.x = 6 * (WJ - sJ) * JJ.x + (3 * WJ - 4 * sJ + 1) * ZJ.x + 6 * (-WJ + sJ) * cJ.x + (3 * WJ - 2 * sJ) * eJ.x, nJ.y = 6 * (WJ - sJ) * JJ.y + (3 * WJ - 4 * sJ + 1) * ZJ.y + 6 * (-WJ + sJ) * cJ.y + (3 * WJ - 2 * sJ) * eJ.y, nJ
+      static Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, nX) {
+        const AX = aX * aX;
+        return nX.x = 6 * (AX - aX) * XX.x + (3 * AX - 4 * aX + 1) * RX.x + 6 * (-AX + aX) * CX.x + (3 * AX - 2 * aX) * fX.x, nX.y = 6 * (AX - aX) * XX.y + (3 * AX - 4 * aX + 1) * RX.y + 6 * (-AX + aX) * CX.y + (3 * AX - 2 * aX) * fX.y, nX
       }
-      static Lerp(JJ, ZJ, cJ) {
-        return hJ.LerpToRef(JJ, ZJ, cJ, new hJ)
+      static Lerp(XX, RX, CX) {
+        return dX.LerpToRef(XX, RX, CX, new dX)
       }
-      static LerpToRef(JJ, ZJ, cJ, eJ) {
-        return eJ.x = JJ.x + (ZJ.x - JJ.x) * cJ, eJ.y = JJ.y + (ZJ.y - JJ.y) * cJ, eJ
+      static LerpToRef(XX, RX, CX, fX) {
+        return fX.x = XX.x + (RX.x - XX.x) * CX, fX.y = XX.y + (RX.y - XX.y) * CX, fX
       }
-      static Dot(JJ, ZJ) {
-        return JJ.x * ZJ.x + JJ.y * ZJ.y
+      static Dot(XX, RX) {
+        return XX.x * RX.x + XX.y * RX.y
       }
-      static Normalize(JJ) {
-        return hJ.NormalizeToRef(JJ, new hJ)
+      static Normalize(XX) {
+        return dX.NormalizeToRef(XX, new dX)
       }
-      static NormalizeToRef(JJ, ZJ) {
-        return JJ.normalizeToRef(ZJ), ZJ
+      static NormalizeToRef(XX, RX) {
+        return XX.normalizeToRef(RX), RX
       }
-      static Minimize(JJ, ZJ) {
-        const cJ = JJ.x < ZJ.x ? JJ.x : ZJ.x,
-          eJ = JJ.y < ZJ.y ? JJ.y : ZJ.y;
-        return new hJ(cJ, eJ)
+      static Minimize(XX, RX) {
+        const CX = XX.x < RX.x ? XX.x : RX.x,
+          fX = XX.y < RX.y ? XX.y : RX.y;
+        return new dX(CX, fX)
       }
-      static Maximize(JJ, ZJ) {
-        const cJ = JJ.x > ZJ.x ? JJ.x : ZJ.x,
-          eJ = JJ.y > ZJ.y ? JJ.y : ZJ.y;
-        return new hJ(cJ, eJ)
+      static Maximize(XX, RX) {
+        const CX = XX.x > RX.x ? XX.x : RX.x,
+          fX = XX.y > RX.y ? XX.y : RX.y;
+        return new dX(CX, fX)
       }
-      static Transform(JJ, ZJ) {
-        return hJ.TransformToRef(JJ, ZJ, new hJ)
+      static Transform(XX, RX) {
+        return dX.TransformToRef(XX, RX, new dX)
       }
-      static TransformToRef(JJ, ZJ, cJ) {
-        const eJ = ZJ.m,
-          sJ = JJ.x * eJ[0] + JJ.y * eJ[4] + eJ[12],
-          nJ = JJ.x * eJ[1] + JJ.y * eJ[5] + eJ[13];
-        return cJ.x = sJ, cJ.y = nJ, cJ
+      static TransformToRef(XX, RX, CX) {
+        const fX = RX.m,
+          aX = XX.x * fX[0] + XX.y * fX[4] + fX[12],
+          nX = XX.x * fX[1] + XX.y * fX[5] + fX[13];
+        return CX.x = aX, CX.y = nX, CX
       }
-      static PointInTriangle(JJ, ZJ, cJ, eJ) {
-        const sJ = .5 * (-cJ.y * eJ.x + ZJ.y * (-cJ.x + eJ.x) + ZJ.x * (cJ.y - eJ.y) + cJ.x * eJ.y),
-          nJ = sJ < 0 ? -1 : 1,
-          WJ = (ZJ.y * eJ.x - ZJ.x * eJ.y + (eJ.y - ZJ.y) * JJ.x + (ZJ.x - eJ.x) * JJ.y) * nJ,
-          PJ = (ZJ.x * cJ.y - ZJ.y * cJ.x + (ZJ.y - cJ.y) * JJ.x + (cJ.x - ZJ.x) * JJ.y) * nJ;
-        return WJ > 0 && PJ > 0 && WJ + PJ < 2 * sJ * nJ
+      static PointInTriangle(XX, RX, CX, fX) {
+        const aX = .5 * (-CX.y * fX.x + RX.y * (-CX.x + fX.x) + RX.x * (CX.y - fX.y) + CX.x * fX.y),
+          nX = aX < 0 ? -1 : 1,
+          AX = (RX.y * fX.x - RX.x * fX.y + (fX.y - RX.y) * XX.x + (RX.x - fX.x) * XX.y) * nX,
+          oX = (RX.x * CX.y - RX.y * CX.x + (RX.y - CX.y) * XX.x + (CX.x - RX.x) * XX.y) * nX;
+        return AX > 0 && oX > 0 && AX + oX < 2 * aX * nX
       }
-      static Distance(JJ, ZJ) {
-        return Math.sqrt(hJ.DistanceSquared(JJ, ZJ))
+      static Distance(XX, RX) {
+        return Math.sqrt(dX.DistanceSquared(XX, RX))
       }
-      static DistanceSquared(JJ, ZJ) {
-        const cJ = JJ.x - ZJ.x,
-          eJ = JJ.y - ZJ.y;
-        return cJ * cJ + eJ * eJ
+      static DistanceSquared(XX, RX) {
+        const CX = XX.x - RX.x,
+          fX = XX.y - RX.y;
+        return CX * CX + fX * fX
       }
-      static Center(JJ, ZJ) {
-        return hJ.CenterToRef(JJ, ZJ, new hJ)
+      static Center(XX, RX) {
+        return dX.CenterToRef(XX, RX, new dX)
       }
-      static CenterToRef(JJ, ZJ, cJ) {
-        return cJ.VJJ((JJ.x + ZJ.x) / 2, (JJ.y + ZJ.y) / 2)
+      static CenterToRef(XX, RX, CX) {
+        return CX.LXX((XX.x + RX.x) / 2, (XX.y + RX.y) / 2)
       }
-      static DistanceOfPointFromSegment(JJ, ZJ, cJ) {
-        const eJ = hJ.DistanceSquared(ZJ, cJ);
-        if (0 === eJ) return hJ.Distance(JJ, ZJ);
-        const sJ = cJ.subtract(ZJ),
-          nJ = Math.max(0, Math.min(1, hJ.Dot(JJ.subtract(ZJ), sJ) / eJ)),
-          WJ = ZJ.add(sJ.multiplyByFloats(nJ, nJ));
-        return hJ.Distance(JJ, WJ)
+      static DistanceOfPointFromSegment(XX, RX, CX) {
+        const fX = dX.DistanceSquared(RX, CX);
+        if (0 === fX) return dX.Distance(XX, RX);
+        const aX = CX.subtract(RX),
+          nX = Math.max(0, Math.min(1, dX.Dot(XX.subtract(RX), aX) / fX)),
+          AX = RX.add(aX.multiplyByFloats(nX, nX));
+        return dX.Distance(XX, AX)
       }
     }
-    hJ._V8PerformanceHack = new hJ(.5, .5), hJ._ZeroReadOnly = hJ.Zero();
-    class SJ {
+    dX._V8PerformanceHack = new dX(.5, .5), dX._ZeroReadOnly = dX.Zero();
+    class hX {
       get x() {
         return this._x
       }
-      set x(JJ) {
-        this._x = JJ, this._isDirty = !0
+      set x(XX) {
+        this._x = XX, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(JJ) {
-        this._y = JJ, this._isDirty = !0
+      set y(XX) {
+        this._y = XX, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(JJ) {
-        this._z = JJ, this._isDirty = !0
+      set z(XX) {
+        this._z = XX, this._isDirty = !0
       }
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = JJ, this._y = ZJ, this._z = cJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this._isDirty = !0, this._x = XX, this._y = RX, this._z = CX
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
       }
       getClassName() {
-        return "Jt"
+        return "tG"
       }
       getHashCode() {
-        let JJ = iJ(this._x);
-        return JJ = 397 * JJ ^ iJ(this._y), JJ = 397 * JJ ^ iJ(this._z), JJ
+        let XX = cX(this._x);
+        return XX = 397 * XX ^ cX(this._y), XX = 397 * XX ^ cX(this._z), XX
       }
-      gsJ() {
+      CaX() {
         return [this._x, this._y, this._z]
       }
-      toArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return JJ[ZJ] = this._x, JJ[ZJ + 1] = this._y, JJ[ZJ + 2] = this._z, this
+      toArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return XX[RX] = this._x, XX[RX + 1] = this._y, XX[RX + 2] = this._z, this
       }
-      jh(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return SJ.FromArrayToRef(JJ, ZJ, this), this
+      Qd(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return hX.FromArrayToRef(XX, RX, this), this
       }
       toQuaternion() {
-        return CJ.RotationYawPitchRoll(this._y, this._x, this._z)
+        return GX.RotationYawPitchRoll(this._y, this._x, this._z)
       }
-      addInPlace(JJ) {
-        return this._x += JJ._x, this._y += JJ._y, this._z += JJ._z, this._isDirty = !0, this
+      addInPlace(XX) {
+        return this._x += XX._x, this._y += XX._y, this._z += XX._z, this._isDirty = !0, this
       }
-      addInPlaceFromFloats(JJ, ZJ, cJ) {
-        return this._x += JJ, this._y += ZJ, this._z += cJ, this._isDirty = !0, this
+      addInPlaceFromFloats(XX, RX, CX) {
+        return this._x += XX, this._y += RX, this._z += CX, this._isDirty = !0, this
       }
-      add(JJ) {
-        return new SJ(this._x + JJ._x, this._y + JJ._y, this._z + JJ._z)
+      add(XX) {
+        return new hX(this._x + XX._x, this._y + XX._y, this._z + XX._z)
       }
-      addToRef(JJ, ZJ) {
-        return ZJ._x = this._x + JJ._x, ZJ._y = this._y + JJ._y, ZJ._z = this._z + JJ._z, ZJ._isDirty = !0, ZJ
+      addToRef(XX, RX) {
+        return RX._x = this._x + XX._x, RX._y = this._y + XX._y, RX._z = this._z + XX._z, RX._isDirty = !0, RX
       }
-      VsJ(JJ) {
-        return this._x -= JJ._x, this._y -= JJ._y, this._z -= JJ._z, this._isDirty = !0, this
+      QaX(XX) {
+        return this._x -= XX._x, this._y -= XX._y, this._z -= XX._z, this._isDirty = !0, this
       }
-      subtract(JJ) {
-        return new SJ(this._x - JJ._x, this._y - JJ._y, this._z - JJ._z)
+      subtract(XX) {
+        return new hX(this._x - XX._x, this._y - XX._y, this._z - XX._z)
       }
-      subtractToRef(JJ, ZJ) {
-        return this.subtractFromFloatsToRef(JJ._x, JJ._y, JJ._z, ZJ)
+      subtractToRef(XX, RX) {
+        return this.subtractFromFloatsToRef(XX._x, XX._y, XX._z, RX)
       }
-      subtractFromFloats(JJ, ZJ, cJ) {
-        return new SJ(this._x - JJ, this._y - ZJ, this._z - cJ)
+      subtractFromFloats(XX, RX, CX) {
+        return new hX(this._x - XX, this._y - RX, this._z - CX)
       }
-      subtractFromFloatsToRef(JJ, ZJ, cJ, eJ) {
-        return eJ._x = this._x - JJ, eJ._y = this._y - ZJ, eJ._z = this._z - cJ, eJ._isDirty = !0, eJ
+      subtractFromFloatsToRef(XX, RX, CX, fX) {
+        return fX._x = this._x - XX, fX._y = this._y - RX, fX._z = this._z - CX, fX._isDirty = !0, fX
       }
-      bg() {
-        return new SJ(-this._x, -this._y, -this._z)
+      Ge() {
+        return new hX(-this._x, -this._y, -this._z)
       }
       negateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
-      negateToRef(JJ) {
-        return JJ._x = -1 * this._x, JJ._y = -1 * this._y, JJ._z = -1 * this._z, JJ._isDirty = !0, JJ
+      negateToRef(XX) {
+        return XX._x = -1 * this._x, XX._y = -1 * this._y, XX._z = -1 * this._z, XX._isDirty = !0, XX
       }
-      scaleInPlace(JJ) {
-        return this._x *= JJ, this._y *= JJ, this._z *= JJ, this._isDirty = !0, this
+      scaleInPlace(XX) {
+        return this._x *= XX, this._y *= XX, this._z *= XX, this._isDirty = !0, this
       }
-      scale(JJ) {
-        return new SJ(this._x * JJ, this._y * JJ, this._z * JJ)
+      scale(XX) {
+        return new hX(this._x * XX, this._y * XX, this._z * XX)
       }
-      scaleToRef(JJ, ZJ) {
-        return ZJ._x = this._x * JJ, ZJ._y = this._y * JJ, ZJ._z = this._z * JJ, ZJ._isDirty = !0, ZJ
+      scaleToRef(XX, RX) {
+        return RX._x = this._x * XX, RX._y = this._y * XX, RX._z = this._z * XX, RX._isDirty = !0, RX
       }
-      getNormalToRef(JJ) {
-        const ZJ = this.length();
-        let cJ = Math.acos(this._y / ZJ);
-        const eJ = Math.atan2(this._z, this._x);
-        cJ > Math.PI / 2 ? cJ -= Math.PI / 2 : cJ += Math.PI / 2;
-        const sJ = ZJ * Math.sin(cJ) * Math.cos(eJ),
-          nJ = ZJ * Math.cos(cJ),
-          WJ = ZJ * Math.sin(cJ) * Math.sin(eJ);
-        return JJ.set(sJ, nJ, WJ), JJ
+      getNormalToRef(XX) {
+        const RX = this.length();
+        let CX = Math.acos(this._y / RX);
+        const fX = Math.atan2(this._z, this._x);
+        CX > Math.PI / 2 ? CX -= Math.PI / 2 : CX += Math.PI / 2;
+        const aX = RX * Math.sin(CX) * Math.cos(fX),
+          nX = RX * Math.cos(CX),
+          AX = RX * Math.sin(CX) * Math.sin(fX);
+        return XX.set(aX, nX, AX), XX
       }
-      applyRotationQuaternionToRef(JJ, ZJ) {
-        const cJ = this._x,
-          eJ = this._y,
-          sJ = this._z,
-          nJ = JJ._x,
-          WJ = JJ._y,
-          PJ = JJ._z,
-          xJ = JJ._w,
-          FJ = 2 * (WJ * sJ - PJ * eJ),
-          iJ = 2 * (PJ * cJ - nJ * sJ),
-          hJ = 2 * (nJ * eJ - WJ * cJ);
-        return ZJ._x = cJ + xJ * FJ + WJ * hJ - PJ * iJ, ZJ._y = eJ + xJ * iJ + PJ * FJ - nJ * hJ, ZJ._z = sJ + xJ * hJ + nJ * iJ - WJ * FJ, ZJ._isDirty = !0, ZJ
+      applyRotationQuaternionToRef(XX, RX) {
+        const CX = this._x,
+          fX = this._y,
+          aX = this._z,
+          nX = XX._x,
+          AX = XX._y,
+          oX = XX._z,
+          iX = XX._w,
+          LX = 2 * (AX * aX - oX * fX),
+          cX = 2 * (oX * CX - nX * aX),
+          dX = 2 * (nX * fX - AX * CX);
+        return RX._x = CX + iX * LX + AX * dX - oX * cX, RX._y = fX + iX * cX + oX * LX - nX * dX, RX._z = aX + iX * dX + nX * cX - AX * LX, RX._isDirty = !0, RX
       }
-      applyRotationQuaternionInPlace(JJ) {
-        return this.applyRotationQuaternionToRef(JJ, this)
+      applyRotationQuaternionInPlace(XX) {
+        return this.applyRotationQuaternionToRef(XX, this)
       }
-      applyRotationQuaternion(JJ) {
-        return this.applyRotationQuaternionToRef(JJ, new SJ)
+      applyRotationQuaternion(XX) {
+        return this.applyRotationQuaternionToRef(XX, new hX)
       }
-      scaleAndAddToRef(JJ, ZJ) {
-        return ZJ._x += this._x * JJ, ZJ._y += this._y * JJ, ZJ._z += this._z * JJ, ZJ._isDirty = !0, ZJ
+      scaleAndAddToRef(XX, RX) {
+        return RX._x += this._x * XX, RX._y += this._y * XX, RX._z += this._z * XX, RX._isDirty = !0, RX
       }
-      projectOnPlane(JJ, ZJ) {
-        return this.projectOnPlaneToRef(JJ, ZJ, new SJ)
+      projectOnPlane(XX, RX) {
+        return this.projectOnPlaneToRef(XX, RX, new hX)
       }
-      projectOnPlaneToRef(JJ, ZJ, cJ) {
-        const eJ = JJ.normal,
-          sJ = JJ.d,
-          nJ = gJ.Jt[0];
-        this.subtractToRef(ZJ, nJ), nJ.normalize();
-        const WJ = SJ.Dot(nJ, eJ);
-        if (Math.abs(WJ) < 1e-10) cJ.eJJ(1 / 0);
+      projectOnPlaneToRef(XX, RX, CX) {
+        const fX = XX.normal,
+          aX = XX.d,
+          nX = eX.tG[0];
+        this.subtractToRef(RX, nX), nX.normalize();
+        const AX = hX.Dot(nX, fX);
+        if (Math.abs(AX) < 1e-10) CX.v_(1 / 0);
         else {
-          const JJ = -(SJ.Dot(ZJ, eJ) + sJ) / WJ,
-            PJ = nJ.scaleInPlace(JJ);
-          ZJ.addToRef(PJ, cJ)
+          const XX = -(hX.Dot(RX, fX) + aX) / AX,
+            oX = nX.scaleInPlace(XX);
+          RX.addToRef(oX, CX)
         }
-        return cJ
+        return CX
       }
-      equals(JJ) {
-        return JJ && this._x === JJ._x && this._y === JJ._y && this._z === JJ._z
+      equals(XX) {
+        return XX && this._x === XX._x && this._y === XX._y && this._z === XX._z
       }
-      equalsWithEpsilon(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.b;
-        return JJ && (0, PJ.WithinEpsilon)(this._x, JJ._x, ZJ) && (0, PJ.WithinEpsilon)(this._y, JJ._y, ZJ) && (0, PJ.WithinEpsilon)(this._z, JJ._z, ZJ)
+      equalsWithEpsilon(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fX.b;
+        return XX && (0, oX.WithinEpsilon)(this._x, XX._x, RX) && (0, oX.WithinEpsilon)(this._y, XX._y, RX) && (0, oX.WithinEpsilon)(this._z, XX._z, RX)
       }
-      APJ(JJ, ZJ, cJ) {
-        return this._x === JJ && this._y === ZJ && this._z === cJ
+      coX(XX, RX, CX) {
+        return this._x === XX && this._y === RX && this._z === CX
       }
-      multiplyInPlace(JJ) {
-        return this._x *= JJ._x, this._y *= JJ._y, this._z *= JJ._z, this._isDirty = !0, this
+      multiplyInPlace(XX) {
+        return this._x *= XX._x, this._y *= XX._y, this._z *= XX._z, this._isDirty = !0, this
       }
-      multiply(JJ) {
-        return this.multiplyByFloats(JJ._x, JJ._y, JJ._z)
+      multiply(XX) {
+        return this.multiplyByFloats(XX._x, XX._y, XX._z)
       }
-      multiplyToRef(JJ, ZJ) {
-        return ZJ._x = this._x * JJ._x, ZJ._y = this._y * JJ._y, ZJ._z = this._z * JJ._z, ZJ._isDirty = !0, ZJ
+      multiplyToRef(XX, RX) {
+        return RX._x = this._x * XX._x, RX._y = this._y * XX._y, RX._z = this._z * XX._z, RX._isDirty = !0, RX
       }
-      multiplyByFloats(JJ, ZJ, cJ) {
-        return new SJ(this._x * JJ, this._y * ZJ, this._z * cJ)
+      multiplyByFloats(XX, RX, CX) {
+        return new hX(this._x * XX, this._y * RX, this._z * CX)
       }
-      divide(JJ) {
-        return new SJ(this._x / JJ._x, this._y / JJ._y, this._z / JJ._z)
+      divide(XX) {
+        return new hX(this._x / XX._x, this._y / XX._y, this._z / XX._z)
       }
-      divideToRef(JJ, ZJ) {
-        return ZJ._x = this._x / JJ._x, ZJ._y = this._y / JJ._y, ZJ._z = this._z / JJ._z, ZJ._isDirty = !0, ZJ
+      divideToRef(XX, RX) {
+        return RX._x = this._x / XX._x, RX._y = this._y / XX._y, RX._z = this._z / XX._z, RX._isDirty = !0, RX
       }
-      divideInPlace(JJ) {
-        return this._x = this._x / JJ._x, this._y = this._y / JJ._y, this._z = this._z / JJ._z, this._isDirty = !0, this
+      divideInPlace(XX) {
+        return this._x = this._x / XX._x, this._y = this._y / XX._y, this._z = this._z / XX._z, this._isDirty = !0, this
       }
-      minimizeInPlace(JJ) {
-        return this.minimizeInPlaceFromFloats(JJ._x, JJ._y, JJ._z)
+      minimizeInPlace(XX) {
+        return this.minimizeInPlaceFromFloats(XX._x, XX._y, XX._z)
       }
-      maximizeInPlace(JJ) {
-        return this.maximizeInPlaceFromFloats(JJ._x, JJ._y, JJ._z)
+      maximizeInPlace(XX) {
+        return this.maximizeInPlaceFromFloats(XX._x, XX._y, XX._z)
       }
-      minimizeInPlaceFromFloats(JJ, ZJ, cJ) {
-        return JJ < this._x && (this.x = JJ), ZJ < this._y && (this.y = ZJ), cJ < this._z && (this.z = cJ), this
+      minimizeInPlaceFromFloats(XX, RX, CX) {
+        return XX < this._x && (this.x = XX), RX < this._y && (this.y = RX), CX < this._z && (this.z = CX), this
       }
-      maximizeInPlaceFromFloats(JJ, ZJ, cJ) {
-        return JJ > this._x && (this.x = JJ), ZJ > this._y && (this.y = ZJ), cJ > this._z && (this.z = cJ), this
+      maximizeInPlaceFromFloats(XX, RX, CX) {
+        return XX > this._x && (this.x = XX), RX > this._y && (this.y = RX), CX > this._z && (this.z = CX), this
       }
-      isNonUniformWithinEpsilon(JJ) {
-        const ZJ = Math.abs(this._x),
-          cJ = Math.abs(this._y);
-        if (!(0, PJ.WithinEpsilon)(ZJ, cJ, JJ)) return !0;
-        const eJ = Math.abs(this._z);
-        return !(0, PJ.WithinEpsilon)(ZJ, eJ, JJ) || !(0, PJ.WithinEpsilon)(cJ, eJ, JJ)
+      isNonUniformWithinEpsilon(XX) {
+        const RX = Math.abs(this._x),
+          CX = Math.abs(this._y);
+        if (!(0, oX.WithinEpsilon)(RX, CX, XX)) return !0;
+        const fX = Math.abs(this._z);
+        return !(0, oX.WithinEpsilon)(RX, fX, XX) || !(0, oX.WithinEpsilon)(CX, fX, XX)
       }
       get isNonUniform() {
-        const JJ = Math.abs(this._x);
-        if (JJ !== Math.abs(this._y)) return !0;
-        return JJ !== Math.abs(this._z)
+        const XX = Math.abs(this._x);
+        if (XX !== Math.abs(this._y)) return !0;
+        return XX !== Math.abs(this._z)
       }
-      floorToRef(JJ) {
-        return JJ._x = Math.floor(this._x), JJ._y = Math.floor(this._y), JJ._z = Math.floor(this._z), JJ._isDirty = !0, JJ
+      floorToRef(XX) {
+        return XX._x = Math.floor(this._x), XX._y = Math.floor(this._y), XX._z = Math.floor(this._z), XX._isDirty = !0, XX
       }
       floor() {
-        return new SJ(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
+        return new hX(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
       }
-      fractToRef(JJ) {
-        return JJ._x = this._x - Math.floor(this._x), JJ._y = this._y - Math.floor(this._y), JJ._z = this._z - Math.floor(this._z), JJ._isDirty = !0, JJ
+      fractToRef(XX) {
+        return XX._x = this._x - Math.floor(this._x), XX._y = this._y - Math.floor(this._y), XX._z = this._z - Math.floor(this._z), XX._isDirty = !0, XX
       }
       fract() {
-        return new SJ(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
+        return new hX(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
       }
       length() {
         return Math.sqrt(this.lengthSquared())
@@ -709,438 +709,438 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      reorderInPlace(JJ) {
-        if ("xyz" === (JJ = JJ.toLowerCase())) return this;
-        const ZJ = gJ.Jt[0].yV(this);
-        return this.x = ZJ[JJ[0]], this.y = ZJ[JJ[1]], this.z = ZJ[JJ[2]], this
+      reorderInPlace(XX) {
+        if ("xyz" === (XX = XX.toLowerCase())) return this;
+        const RX = eX.tG[0].YV(this);
+        return this.x = RX[XX[0]], this.y = RX[XX[1]], this.z = RX[XX[2]], this
       }
-      rotateByQuaternionToRef(JJ, ZJ) {
-        return JJ.toRotationMatrix(gJ.Matrix[0]), SJ.TransformCoordinatesToRef(this, gJ.Matrix[0], ZJ), ZJ
+      rotateByQuaternionToRef(XX, RX) {
+        return XX.toRotationMatrix(eX.Matrix[0]), hX.TransformCoordinatesToRef(this, eX.Matrix[0], RX), RX
       }
-      rotateByQuaternionAroundPointToRef(JJ, ZJ, cJ) {
-        return this.subtractToRef(ZJ, gJ.Jt[0]), gJ.Jt[0].rotateByQuaternionToRef(JJ, gJ.Jt[0]), ZJ.addToRef(gJ.Jt[0], cJ), cJ
+      rotateByQuaternionAroundPointToRef(XX, RX, CX) {
+        return this.subtractToRef(RX, eX.tG[0]), eX.tG[0].rotateByQuaternionToRef(XX, eX.tG[0]), RX.addToRef(eX.tG[0], CX), CX
       }
-      cross(JJ) {
-        return SJ.CrossToRef(this, JJ, new SJ)
+      cross(XX) {
+        return hX.CrossToRef(this, XX, new hX)
       }
-      normalizeFromLength(JJ) {
-        return 0 === JJ || 1 === JJ ? this : this.scaleInPlace(1 / JJ)
+      normalizeFromLength(XX) {
+        return 0 === XX || 1 === XX ? this : this.scaleInPlace(1 / XX)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new SJ)
+        return this.normalizeToRef(new hX)
       }
-      normalizeToRef(JJ) {
-        const ZJ = this.length();
-        return 0 === ZJ || 1 === ZJ ? (JJ._x = this._x, JJ._y = this._y, JJ._z = this._z, JJ._isDirty = !0, JJ) : this.scaleToRef(1 / ZJ, JJ)
+      normalizeToRef(XX) {
+        const RX = this.length();
+        return 0 === RX || 1 === RX ? (XX._x = this._x, XX._y = this._y, XX._z = this._z, XX._isDirty = !0, XX) : this.scaleToRef(1 / RX, XX)
       }
       clone() {
-        return new SJ(this._x, this._y, this._z)
+        return new hX(this._x, this._y, this._z)
       }
-      yV(JJ) {
-        return this.VJJ(JJ._x, JJ._y, JJ._z)
+      YV(XX) {
+        return this.LXX(XX._x, XX._y, XX._z)
       }
-      VJJ(JJ, ZJ, cJ) {
-        return this._x = JJ, this._y = ZJ, this._z = cJ, this._isDirty = !0, this
+      LXX(XX, RX, CX) {
+        return this._x = XX, this._y = RX, this._z = CX, this._isDirty = !0, this
       }
-      set(JJ, ZJ, cJ) {
-        return this.VJJ(JJ, ZJ, cJ)
+      set(XX, RX, CX) {
+        return this.LXX(XX, RX, CX)
       }
-      eJJ(JJ) {
-        return this._x = this._y = this._z = JJ, this._isDirty = !0, this
+      v_(XX) {
+        return this._x = this._y = this._z = XX, this._isDirty = !0, this
       }
-      static GetClipFactor(JJ, ZJ, cJ, eJ) {
-        const sJ = SJ.Dot(JJ, cJ);
-        return (sJ - eJ) / (sJ - SJ.Dot(ZJ, cJ))
+      static GetClipFactor(XX, RX, CX, fX) {
+        const aX = hX.Dot(XX, CX);
+        return (aX - fX) / (aX - hX.Dot(RX, CX))
       }
-      static GetAngleBetweenVectors(JJ, ZJ, cJ) {
-        const eJ = JJ.normalizeToRef(gJ.Jt[1]),
-          sJ = ZJ.normalizeToRef(gJ.Jt[2]);
-        let nJ = SJ.Dot(eJ, sJ);
-        nJ = (0, PJ.Clamp)(nJ, -1, 1);
-        const WJ = Math.acos(nJ),
-          xJ = gJ.Jt[3];
-        return SJ.CrossToRef(eJ, sJ, xJ), SJ.Dot(xJ, cJ) > 0 ? isNaN(WJ) ? 0 : WJ : isNaN(WJ) ? -Math.PI : -Math.acos(nJ)
+      static GetAngleBetweenVectors(XX, RX, CX) {
+        const fX = XX.normalizeToRef(eX.tG[1]),
+          aX = RX.normalizeToRef(eX.tG[2]);
+        let nX = hX.Dot(fX, aX);
+        nX = (0, oX.Clamp)(nX, -1, 1);
+        const AX = Math.acos(nX),
+          iX = eX.tG[3];
+        return hX.CrossToRef(fX, aX, iX), hX.Dot(iX, CX) > 0 ? isNaN(AX) ? 0 : AX : isNaN(AX) ? -Math.PI : -Math.acos(nX)
       }
-      static GetAngleBetweenVectorsOnPlane(JJ, ZJ, cJ) {
-        gJ.Jt[0].yV(JJ);
-        const eJ = gJ.Jt[0];
-        gJ.Jt[1].yV(ZJ);
-        const sJ = gJ.Jt[1];
-        gJ.Jt[2].yV(cJ);
-        const nJ = gJ.Jt[2],
-          WJ = gJ.Jt[3],
-          xJ = gJ.Jt[4];
-        eJ.normalize(), sJ.normalize(), nJ.normalize(), SJ.CrossToRef(nJ, eJ, WJ), SJ.CrossToRef(WJ, nJ, xJ);
-        const FJ = Math.atan2(SJ.Dot(sJ, WJ), SJ.Dot(sJ, xJ));
-        return (0, PJ.NormalizeRadians)(FJ)
+      static GetAngleBetweenVectorsOnPlane(XX, RX, CX) {
+        eX.tG[0].YV(XX);
+        const fX = eX.tG[0];
+        eX.tG[1].YV(RX);
+        const aX = eX.tG[1];
+        eX.tG[2].YV(CX);
+        const nX = eX.tG[2],
+          AX = eX.tG[3],
+          iX = eX.tG[4];
+        fX.normalize(), aX.normalize(), nX.normalize(), hX.CrossToRef(nX, fX, AX), hX.CrossToRef(AX, nX, iX);
+        const LX = Math.atan2(hX.Dot(aX, AX), hX.Dot(aX, iX));
+        return (0, oX.NormalizeRadians)(LX)
       }
-      static PitchYawRollToMoveBetweenPointsToRef(JJ, ZJ, cJ) {
-        const eJ = pJ.Jt[0];
-        return ZJ.subtractToRef(JJ, eJ), cJ._y = Math.atan2(eJ.x, eJ.z) || 0, cJ._x = Math.atan2(Math.sqrt(eJ.x ** 2 + eJ.z ** 2), eJ.y) || 0, cJ._z = 0, cJ._isDirty = !0, cJ
+      static PitchYawRollToMoveBetweenPointsToRef(XX, RX, CX) {
+        const fX = bX.tG[0];
+        return RX.subtractToRef(XX, fX), CX._y = Math.atan2(fX.x, fX.z) || 0, CX._x = Math.atan2(Math.sqrt(fX.x ** 2 + fX.z ** 2), fX.y) || 0, CX._z = 0, CX._isDirty = !0, CX
       }
-      static PitchYawRollToMoveBetweenPoints(JJ, ZJ) {
-        const cJ = SJ.Zero();
-        return SJ.PitchYawRollToMoveBetweenPointsToRef(JJ, ZJ, cJ)
+      static PitchYawRollToMoveBetweenPoints(XX, RX) {
+        const CX = hX.Zero();
+        return hX.PitchYawRollToMoveBetweenPointsToRef(XX, RX, CX)
       }
-      static SlerpToRef(JJ, ZJ, cJ, sJ) {
-        cJ = (0, PJ.Clamp)(cJ, 0, 1);
-        const nJ = gJ.Jt[0],
-          WJ = gJ.Jt[1];
-        nJ.yV(JJ);
-        const xJ = nJ.length();
-        nJ.normalizeFromLength(xJ), WJ.yV(ZJ);
-        const FJ = WJ.length();
-        WJ.normalizeFromLength(FJ);
-        const iJ = SJ.Dot(nJ, WJ);
-        let hJ, RJ;
-        if (iJ < 1 - eJ.b) {
-          const JJ = Math.acos(iJ),
-            ZJ = 1 / Math.sin(JJ);
-          hJ = Math.sin((1 - cJ) * JJ) * ZJ, RJ = Math.sin(cJ * JJ) * ZJ
-        } else hJ = 1 - cJ, RJ = cJ;
-        return nJ.scaleInPlace(hJ), WJ.scaleInPlace(RJ), sJ.yV(nJ).addInPlace(WJ), sJ.scaleInPlace((0, PJ.Lerp)(xJ, FJ, cJ)), sJ
+      static SlerpToRef(XX, RX, CX, aX) {
+        CX = (0, oX.Clamp)(CX, 0, 1);
+        const nX = eX.tG[0],
+          AX = eX.tG[1];
+        nX.YV(XX);
+        const iX = nX.length();
+        nX.normalizeFromLength(iX), AX.YV(RX);
+        const LX = AX.length();
+        AX.normalizeFromLength(LX);
+        const cX = hX.Dot(nX, AX);
+        let dX, PX;
+        if (cX < 1 - fX.b) {
+          const XX = Math.acos(cX),
+            RX = 1 / Math.sin(XX);
+          dX = Math.sin((1 - CX) * XX) * RX, PX = Math.sin(CX * XX) * RX
+        } else dX = 1 - CX, PX = CX;
+        return nX.scaleInPlace(dX), AX.scaleInPlace(PX), aX.YV(nX).addInPlace(AX), aX.scaleInPlace((0, oX.Lerp)(iX, LX, CX)), aX
       }
-      static SmoothToRef(JJ, ZJ, cJ, eJ, sJ) {
-        return SJ.SlerpToRef(JJ, ZJ, 0 === eJ ? 1 : cJ / eJ, sJ), sJ
+      static SmoothToRef(XX, RX, CX, fX, aX) {
+        return hX.SlerpToRef(XX, RX, 0 === fX ? 1 : CX / fX, aX), aX
       }
-      static FromArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new SJ(JJ[ZJ], JJ[ZJ + 1], JJ[ZJ + 2])
+      static FromArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new hX(XX[RX], XX[RX + 1], XX[RX + 2])
       }
-      static FromFloatArray(JJ, ZJ) {
-        return SJ.FromArray(JJ, ZJ)
+      static FromFloatArray(XX, RX) {
+        return hX.FromArray(XX, RX)
       }
-      static FromArrayToRef(JJ, ZJ, cJ) {
-        return cJ._x = JJ[ZJ], cJ._y = JJ[ZJ + 1], cJ._z = JJ[ZJ + 2], cJ._isDirty = !0, cJ
+      static FromArrayToRef(XX, RX, CX) {
+        return CX._x = XX[RX], CX._y = XX[RX + 1], CX._z = XX[RX + 2], CX._isDirty = !0, CX
       }
-      static FromFloatArrayToRef(JJ, ZJ, cJ) {
-        return SJ.FromArrayToRef(JJ, ZJ, cJ)
+      static FromFloatArrayToRef(XX, RX, CX) {
+        return hX.FromArrayToRef(XX, RX, CX)
       }
-      static FromFloatsToRef(JJ, ZJ, cJ, eJ) {
-        return eJ.VJJ(JJ, ZJ, cJ), eJ
+      static FromFloatsToRef(XX, RX, CX, fX) {
+        return fX.LXX(XX, RX, CX), fX
       }
       static Zero() {
-        return new SJ(0, 0, 0)
+        return new hX(0, 0, 0)
       }
       static One() {
-        return new SJ(1, 1, 1)
+        return new hX(1, 1, 1)
       }
       static Up() {
-        return new SJ(0, 1, 0)
+        return new hX(0, 1, 0)
       }
       static get UpReadOnly() {
-        return SJ._UpReadOnly
+        return hX._UpReadOnly
       }
       static get DownReadOnly() {
-        return SJ._DownReadOnly
+        return hX._DownReadOnly
       }
       static get RightReadOnly() {
-        return SJ._RightReadOnly
+        return hX._RightReadOnly
       }
       static get LeftReadOnly() {
-        return SJ._LeftReadOnly
+        return hX._LeftReadOnly
       }
       static get LeftHandedForwardReadOnly() {
-        return SJ._LeftHandedForwardReadOnly
+        return hX._LeftHandedForwardReadOnly
       }
       static get RightHandedForwardReadOnly() {
-        return SJ._RightHandedForwardReadOnly
+        return hX._RightHandedForwardReadOnly
       }
       static get LeftHandedBackwardReadOnly() {
-        return SJ._LeftHandedBackwardReadOnly
+        return hX._LeftHandedBackwardReadOnly
       }
       static get RightHandedBackwardReadOnly() {
-        return SJ._RightHandedBackwardReadOnly
+        return hX._RightHandedBackwardReadOnly
       }
       static get ZeroReadOnly() {
-        return SJ._ZeroReadOnly
+        return hX._ZeroReadOnly
       }
       static get OneReadOnly() {
-        return SJ._OneReadOnly
+        return hX._OneReadOnly
       }
       static Down() {
-        return new SJ(0, -1, 0)
+        return new hX(0, -1, 0)
       }
       static Forward() {
-        return new SJ(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
+        return new hX(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
       }
       static Backward() {
-        return new SJ(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
+        return new hX(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
       }
       static Right() {
-        return new SJ(1, 0, 0)
+        return new hX(1, 0, 0)
       }
       static Left() {
-        return new SJ(-1, 0, 0)
+        return new hX(-1, 0, 0)
       }
       static Random() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new SJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new hX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static RandomToRef() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).VJJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).LXX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
-      static TransformCoordinates(JJ, ZJ) {
-        const cJ = SJ.Zero();
-        return SJ.TransformCoordinatesToRef(JJ, ZJ, cJ), cJ
+      static TransformCoordinates(XX, RX) {
+        const CX = hX.Zero();
+        return hX.TransformCoordinatesToRef(XX, RX, CX), CX
       }
-      static TransformCoordinatesToRef(JJ, ZJ, cJ) {
-        return SJ.TransformCoordinatesFromFloatsToRef(JJ._x, JJ._y, JJ._z, ZJ, cJ), cJ
+      static TransformCoordinatesToRef(XX, RX, CX) {
+        return hX.TransformCoordinatesFromFloatsToRef(XX._x, XX._y, XX._z, RX, CX), CX
       }
-      static TransformCoordinatesFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = eJ.m,
-          WJ = JJ * nJ[0] + ZJ * nJ[4] + cJ * nJ[8] + nJ[12],
-          PJ = JJ * nJ[1] + ZJ * nJ[5] + cJ * nJ[9] + nJ[13],
-          xJ = JJ * nJ[2] + ZJ * nJ[6] + cJ * nJ[10] + nJ[14],
-          FJ = 1 / (JJ * nJ[3] + ZJ * nJ[7] + cJ * nJ[11] + nJ[15]);
-        return sJ._x = WJ * FJ, sJ._y = PJ * FJ, sJ._z = xJ * FJ, sJ._isDirty = !0, sJ
+      static TransformCoordinatesFromFloatsToRef(XX, RX, CX, fX, aX) {
+        const nX = fX.m,
+          AX = XX * nX[0] + RX * nX[4] + CX * nX[8] + nX[12],
+          oX = XX * nX[1] + RX * nX[5] + CX * nX[9] + nX[13],
+          iX = XX * nX[2] + RX * nX[6] + CX * nX[10] + nX[14],
+          LX = 1 / (XX * nX[3] + RX * nX[7] + CX * nX[11] + nX[15]);
+        return aX._x = AX * LX, aX._y = oX * LX, aX._z = iX * LX, aX._isDirty = !0, aX
       }
-      static TransformNormal(JJ, ZJ) {
-        const cJ = SJ.Zero();
-        return SJ.TransformNormalToRef(JJ, ZJ, cJ), cJ
+      static TransformNormal(XX, RX) {
+        const CX = hX.Zero();
+        return hX.TransformNormalToRef(XX, RX, CX), CX
       }
-      static TransformNormalToRef(JJ, ZJ, cJ) {
-        return this.TransformNormalFromFloatsToRef(JJ._x, JJ._y, JJ._z, ZJ, cJ), cJ
+      static TransformNormalToRef(XX, RX, CX) {
+        return this.TransformNormalFromFloatsToRef(XX._x, XX._y, XX._z, RX, CX), CX
       }
-      static TransformNormalFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = eJ.m;
-        return sJ._x = JJ * nJ[0] + ZJ * nJ[4] + cJ * nJ[8], sJ._y = JJ * nJ[1] + ZJ * nJ[5] + cJ * nJ[9], sJ._z = JJ * nJ[2] + ZJ * nJ[6] + cJ * nJ[10], sJ._isDirty = !0, sJ
+      static TransformNormalFromFloatsToRef(XX, RX, CX, fX, aX) {
+        const nX = fX.m;
+        return aX._x = XX * nX[0] + RX * nX[4] + CX * nX[8], aX._y = XX * nX[1] + RX * nX[5] + CX * nX[9], aX._z = XX * nX[2] + RX * nX[6] + CX * nX[10], aX._isDirty = !0, aX
       }
-      static CatmullRom(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = sJ * sJ,
-          WJ = sJ * nJ,
-          PJ = .5 * (2 * ZJ._x + (-JJ._x + cJ._x) * sJ + (2 * JJ._x - 5 * ZJ._x + 4 * cJ._x - eJ._x) * nJ + (-JJ._x + 3 * ZJ._x - 3 * cJ._x + eJ._x) * WJ),
-          xJ = .5 * (2 * ZJ._y + (-JJ._y + cJ._y) * sJ + (2 * JJ._y - 5 * ZJ._y + 4 * cJ._y - eJ._y) * nJ + (-JJ._y + 3 * ZJ._y - 3 * cJ._y + eJ._y) * WJ),
-          FJ = .5 * (2 * ZJ._z + (-JJ._z + cJ._z) * sJ + (2 * JJ._z - 5 * ZJ._z + 4 * cJ._z - eJ._z) * nJ + (-JJ._z + 3 * ZJ._z - 3 * cJ._z + eJ._z) * WJ);
-        return new SJ(PJ, xJ, FJ)
+      static CatmullRom(XX, RX, CX, fX, aX) {
+        const nX = aX * aX,
+          AX = aX * nX,
+          oX = .5 * (2 * RX._x + (-XX._x + CX._x) * aX + (2 * XX._x - 5 * RX._x + 4 * CX._x - fX._x) * nX + (-XX._x + 3 * RX._x - 3 * CX._x + fX._x) * AX),
+          iX = .5 * (2 * RX._y + (-XX._y + CX._y) * aX + (2 * XX._y - 5 * RX._y + 4 * CX._y - fX._y) * nX + (-XX._y + 3 * RX._y - 3 * CX._y + fX._y) * AX),
+          LX = .5 * (2 * RX._z + (-XX._z + CX._z) * aX + (2 * XX._z - 5 * RX._z + 4 * CX._z - fX._z) * nX + (-XX._z + 3 * RX._z - 3 * CX._z + fX._z) * AX);
+        return new hX(oX, iX, LX)
       }
-      static Clamp(JJ, ZJ, cJ) {
-        const eJ = new SJ;
-        return SJ.ClampToRef(JJ, ZJ, cJ, eJ), eJ
+      static Clamp(XX, RX, CX) {
+        const fX = new hX;
+        return hX.ClampToRef(XX, RX, CX, fX), fX
       }
-      static ClampToRef(JJ, ZJ, cJ, eJ) {
-        let sJ = JJ._x;
-        sJ = sJ > cJ._x ? cJ._x : sJ, sJ = sJ < ZJ._x ? ZJ._x : sJ;
-        let nJ = JJ._y;
-        nJ = nJ > cJ._y ? cJ._y : nJ, nJ = nJ < ZJ._y ? ZJ._y : nJ;
-        let WJ = JJ._z;
-        return WJ = WJ > cJ._z ? cJ._z : WJ, WJ = WJ < ZJ._z ? ZJ._z : WJ, eJ.VJJ(sJ, nJ, WJ), eJ
+      static ClampToRef(XX, RX, CX, fX) {
+        let aX = XX._x;
+        aX = aX > CX._x ? CX._x : aX, aX = aX < RX._x ? RX._x : aX;
+        let nX = XX._y;
+        nX = nX > CX._y ? CX._y : nX, nX = nX < RX._y ? RX._y : nX;
+        let AX = XX._z;
+        return AX = AX > CX._z ? CX._z : AX, AX = AX < RX._z ? RX._z : AX, fX.LXX(aX, nX, AX), fX
       }
-      static CheckExtends(JJ, ZJ, cJ) {
-        ZJ.minimizeInPlace(JJ), cJ.maximizeInPlace(JJ)
+      static CheckExtends(XX, RX, CX) {
+        RX.minimizeInPlace(XX), CX.maximizeInPlace(XX)
       }
-      static Hermite(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = sJ * sJ,
-          WJ = sJ * nJ,
-          PJ = 2 * WJ - 3 * nJ + 1,
-          xJ = -2 * WJ + 3 * nJ,
-          FJ = WJ - 2 * nJ + sJ,
-          iJ = WJ - nJ,
-          hJ = JJ._x * PJ + cJ._x * xJ + ZJ._x * FJ + eJ._x * iJ,
-          RJ = JJ._y * PJ + cJ._y * xJ + ZJ._y * FJ + eJ._y * iJ,
-          CJ = JJ._z * PJ + cJ._z * xJ + ZJ._z * FJ + eJ._z * iJ;
-        return new SJ(hJ, RJ, CJ)
+      static Hermite(XX, RX, CX, fX, aX) {
+        const nX = aX * aX,
+          AX = aX * nX,
+          oX = 2 * AX - 3 * nX + 1,
+          iX = -2 * AX + 3 * nX,
+          LX = AX - 2 * nX + aX,
+          cX = AX - nX,
+          dX = XX._x * oX + CX._x * iX + RX._x * LX + fX._x * cX,
+          PX = XX._y * oX + CX._y * iX + RX._y * LX + fX._y * cX,
+          GX = XX._z * oX + CX._z * iX + RX._z * LX + fX._z * cX;
+        return new hX(dX, PX, GX)
       }
-      static Hermite1stDerivative(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = new SJ;
-        return this.Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ), nJ
+      static Hermite1stDerivative(XX, RX, CX, fX, aX) {
+        const nX = new hX;
+        return this.Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, nX), nX
       }
-      static Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = sJ * sJ;
-        return nJ._x = 6 * (WJ - sJ) * JJ._x + (3 * WJ - 4 * sJ + 1) * ZJ._x + 6 * (-WJ + sJ) * cJ._x + (3 * WJ - 2 * sJ) * eJ._x, nJ._y = 6 * (WJ - sJ) * JJ._y + (3 * WJ - 4 * sJ + 1) * ZJ._y + 6 * (-WJ + sJ) * cJ._y + (3 * WJ - 2 * sJ) * eJ._y, nJ._z = 6 * (WJ - sJ) * JJ._z + (3 * WJ - 4 * sJ + 1) * ZJ._z + 6 * (-WJ + sJ) * cJ._z + (3 * WJ - 2 * sJ) * eJ._z, nJ._isDirty = !0, nJ
+      static Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, nX) {
+        const AX = aX * aX;
+        return nX._x = 6 * (AX - aX) * XX._x + (3 * AX - 4 * aX + 1) * RX._x + 6 * (-AX + aX) * CX._x + (3 * AX - 2 * aX) * fX._x, nX._y = 6 * (AX - aX) * XX._y + (3 * AX - 4 * aX + 1) * RX._y + 6 * (-AX + aX) * CX._y + (3 * AX - 2 * aX) * fX._y, nX._z = 6 * (AX - aX) * XX._z + (3 * AX - 4 * aX + 1) * RX._z + 6 * (-AX + aX) * CX._z + (3 * AX - 2 * aX) * fX._z, nX._isDirty = !0, nX
       }
-      static Lerp(JJ, ZJ, cJ) {
-        const eJ = new SJ(0, 0, 0);
-        return SJ.LerpToRef(JJ, ZJ, cJ, eJ), eJ
+      static Lerp(XX, RX, CX) {
+        const fX = new hX(0, 0, 0);
+        return hX.LerpToRef(XX, RX, CX, fX), fX
       }
-      static LerpToRef(JJ, ZJ, cJ, eJ) {
-        return eJ._x = JJ._x + (ZJ._x - JJ._x) * cJ, eJ._y = JJ._y + (ZJ._y - JJ._y) * cJ, eJ._z = JJ._z + (ZJ._z - JJ._z) * cJ, eJ._isDirty = !0, eJ
+      static LerpToRef(XX, RX, CX, fX) {
+        return fX._x = XX._x + (RX._x - XX._x) * CX, fX._y = XX._y + (RX._y - XX._y) * CX, fX._z = XX._z + (RX._z - XX._z) * CX, fX._isDirty = !0, fX
       }
-      static Dot(JJ, ZJ) {
-        return JJ._x * ZJ._x + JJ._y * ZJ._y + JJ._z * ZJ._z
+      static Dot(XX, RX) {
+        return XX._x * RX._x + XX._y * RX._y + XX._z * RX._z
       }
-      dot(JJ) {
-        return this._x * JJ._x + this._y * JJ._y + this._z * JJ._z
+      dot(XX) {
+        return this._x * XX._x + this._y * XX._y + this._z * XX._z
       }
-      static Cross(JJ, ZJ) {
-        const cJ = new SJ;
-        return SJ.CrossToRef(JJ, ZJ, cJ), cJ
+      static Cross(XX, RX) {
+        const CX = new hX;
+        return hX.CrossToRef(XX, RX, CX), CX
       }
-      static CrossToRef(JJ, ZJ, cJ) {
-        const eJ = JJ._y * ZJ._z - JJ._z * ZJ._y,
-          sJ = JJ._z * ZJ._x - JJ._x * ZJ._z,
-          nJ = JJ._x * ZJ._y - JJ._y * ZJ._x;
-        return cJ.VJJ(eJ, sJ, nJ), cJ
+      static CrossToRef(XX, RX, CX) {
+        const fX = XX._y * RX._z - XX._z * RX._y,
+          aX = XX._z * RX._x - XX._x * RX._z,
+          nX = XX._x * RX._y - XX._y * RX._x;
+        return CX.LXX(fX, aX, nX), CX
       }
-      static Normalize(JJ) {
-        const ZJ = SJ.Zero();
-        return SJ.NormalizeToRef(JJ, ZJ), ZJ
+      static Normalize(XX) {
+        const RX = hX.Zero();
+        return hX.NormalizeToRef(XX, RX), RX
       }
-      static NormalizeToRef(JJ, ZJ) {
-        return JJ.normalizeToRef(ZJ), ZJ
+      static NormalizeToRef(XX, RX) {
+        return XX.normalizeToRef(RX), RX
       }
-      static Project(JJ, ZJ, cJ, eJ) {
-        const sJ = new SJ;
-        return SJ.ProjectToRef(JJ, ZJ, cJ, eJ, sJ), sJ
+      static Project(XX, RX, CX, fX) {
+        const aX = new hX;
+        return hX.ProjectToRef(XX, RX, CX, fX, aX), aX
       }
-      static ProjectToRef(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = eJ.width,
-          PJ = eJ.height,
-          xJ = eJ.x,
-          FJ = eJ.y,
-          iJ = gJ.Matrix[1],
-          hJ = WJ.d.LastCreatedEngine?.isNDCHalfZRange,
-          RJ = hJ ? 1 : .5,
-          CJ = hJ ? 0 : .5;
-        tJ.FromValuesToRef(nJ / 2, 0, 0, 0, 0, -PJ / 2, 0, 0, 0, 0, RJ, 0, xJ + nJ / 2, PJ / 2 + FJ, CJ, 1, iJ);
-        const pJ = gJ.Matrix[0];
-        return ZJ.multiplyToRef(cJ, pJ), pJ.multiplyToRef(iJ, pJ), SJ.TransformCoordinatesToRef(JJ, pJ, sJ), sJ
+      static ProjectToRef(XX, RX, CX, fX, aX) {
+        const nX = fX.width,
+          oX = fX.height,
+          iX = fX.x,
+          LX = fX.y,
+          cX = eX.Matrix[1],
+          dX = AX.b.LastCreatedEngine?.isNDCHalfZRange,
+          PX = dX ? 1 : .5,
+          GX = dX ? 0 : .5;
+        NX.FromValuesToRef(nX / 2, 0, 0, 0, 0, -oX / 2, 0, 0, 0, 0, PX, 0, iX + nX / 2, oX / 2 + LX, GX, 1, cX);
+        const bX = eX.Matrix[0];
+        return RX.multiplyToRef(CX, bX), bX.multiplyToRef(cX, bX), hX.TransformCoordinatesToRef(XX, bX, aX), aX
       }
-      static Reflect(JJ, ZJ) {
-        return this.ReflectToRef(JJ, ZJ, new SJ)
+      static Reflect(XX, RX) {
+        return this.ReflectToRef(XX, RX, new hX)
       }
-      static ReflectToRef(JJ, ZJ, cJ) {
-        const eJ = pJ.Jt[0];
-        return eJ.yV(ZJ).scaleInPlace(2 * SJ.Dot(JJ, ZJ)), cJ.yV(JJ).VsJ(eJ)
+      static ReflectToRef(XX, RX, CX) {
+        const fX = bX.tG[0];
+        return fX.YV(RX).scaleInPlace(2 * hX.Dot(XX, RX)), CX.YV(XX).QaX(fX)
       }
-      static UnprojectFromTransform(JJ, ZJ, cJ, eJ, sJ) {
-        return this.Unproject(JJ, ZJ, cJ, eJ, sJ, tJ.IdentityReadOnly)
+      static UnprojectFromTransform(XX, RX, CX, fX, aX) {
+        return this.Unproject(XX, RX, CX, fX, aX, NX.IdentityReadOnly)
       }
-      static Unproject(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = new SJ;
-        return SJ.UnprojectToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ), WJ
+      static Unproject(XX, RX, CX, fX, aX, nX) {
+        const AX = new hX;
+        return hX.UnprojectToRef(XX, RX, CX, fX, aX, nX, AX), AX
       }
-      static UnprojectToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        return SJ.UnprojectFloatsToRef(JJ._x, JJ._y, JJ._z, ZJ, cJ, eJ, sJ, nJ, WJ), WJ
+      static UnprojectToRef(XX, RX, CX, fX, aX, nX, AX) {
+        return hX.UnprojectFloatsToRef(XX._x, XX._y, XX._z, RX, CX, fX, aX, nX, AX), AX
       }
-      static UnprojectFloatsToRef(JJ, ZJ, cJ, eJ, sJ, nJ, PJ, xJ, FJ) {
-        const iJ = gJ.Matrix[0];
-        nJ.multiplyToRef(PJ, iJ), iJ.multiplyToRef(xJ, iJ), iJ.invert();
-        const hJ = gJ.Jt[0];
-        return hJ.x = JJ / eJ * 2 - 1, hJ.y = -(ZJ / sJ * 2 - 1), WJ.d.LastCreatedEngine?.isNDCHalfZRange ? hJ.z = cJ : hJ.z = 2 * cJ - 1, SJ.TransformCoordinatesToRef(hJ, iJ, FJ), FJ
+      static UnprojectFloatsToRef(XX, RX, CX, fX, aX, nX, oX, iX, LX) {
+        const cX = eX.Matrix[0];
+        nX.multiplyToRef(oX, cX), cX.multiplyToRef(iX, cX), cX.invert();
+        const dX = eX.tG[0];
+        return dX.x = XX / fX * 2 - 1, dX.y = -(RX / aX * 2 - 1), AX.b.LastCreatedEngine?.isNDCHalfZRange ? dX.z = CX : dX.z = 2 * CX - 1, hX.TransformCoordinatesToRef(dX, cX, LX), LX
       }
-      static Minimize(JJ, ZJ) {
-        const cJ = new SJ;
-        return cJ.yV(JJ), cJ.minimizeInPlace(ZJ), cJ
+      static Minimize(XX, RX) {
+        const CX = new hX;
+        return CX.YV(XX), CX.minimizeInPlace(RX), CX
       }
-      static Maximize(JJ, ZJ) {
-        const cJ = new SJ;
-        return cJ.yV(JJ), cJ.maximizeInPlace(ZJ), cJ
+      static Maximize(XX, RX) {
+        const CX = new hX;
+        return CX.YV(XX), CX.maximizeInPlace(RX), CX
       }
-      static Distance(JJ, ZJ) {
-        return Math.sqrt(SJ.DistanceSquared(JJ, ZJ))
+      static Distance(XX, RX) {
+        return Math.sqrt(hX.DistanceSquared(XX, RX))
       }
-      static DistanceSquared(JJ, ZJ) {
-        const cJ = JJ._x - ZJ._x,
-          eJ = JJ._y - ZJ._y,
-          sJ = JJ._z - ZJ._z;
-        return cJ * cJ + eJ * eJ + sJ * sJ
+      static DistanceSquared(XX, RX) {
+        const CX = XX._x - RX._x,
+          fX = XX._y - RX._y,
+          aX = XX._z - RX._z;
+        return CX * CX + fX * fX + aX * aX
       }
-      static ProjectOnTriangleToRef(JJ, ZJ, cJ, sJ, nJ) {
-        const WJ = gJ.Jt[0],
-          xJ = gJ.Jt[1],
-          FJ = gJ.Jt[2],
-          iJ = gJ.Jt[3],
-          hJ = gJ.Jt[4];
-        cJ.subtractToRef(ZJ, WJ), sJ.subtractToRef(ZJ, xJ), sJ.subtractToRef(cJ, FJ);
-        const RJ = WJ.length(),
-          CJ = xJ.length(),
-          tJ = FJ.length();
-        if (RJ < eJ.b || CJ < eJ.b || tJ < eJ.b) return nJ.yV(ZJ), SJ.Distance(JJ, ZJ);
-        JJ.subtractToRef(ZJ, hJ), SJ.CrossToRef(WJ, xJ, iJ);
-        const pJ = iJ.length();
-        if (pJ < eJ.b) return nJ.yV(ZJ), SJ.Distance(JJ, ZJ);
-        iJ.normalizeFromLength(pJ);
-        let qJ = hJ.length();
-        if (qJ < eJ.b) return nJ.yV(ZJ), 0;
-        hJ.normalizeFromLength(qJ);
-        const jJ = SJ.Dot(iJ, hJ),
-          IJ = gJ.Jt[5],
-          wJ = gJ.Jt[6];
-        IJ.yV(iJ).scaleInPlace(-qJ * jJ), wJ.yV(JJ).addInPlace(IJ);
-        const LJ = gJ.Jt[4],
-          AJ = gJ.Jt[5],
-          bJ = gJ.Jt[7],
-          EJ = gJ.Jt[8];
-        LJ.yV(WJ).scaleInPlace(1 / RJ), EJ.yV(xJ).scaleInPlace(1 / CJ), LJ.addInPlace(EJ).scaleInPlace(-1), AJ.yV(WJ).scaleInPlace(-1 / RJ), EJ.yV(FJ).scaleInPlace(1 / tJ), AJ.addInPlace(EJ).scaleInPlace(-1), bJ.yV(FJ).scaleInPlace(-1 / tJ), EJ.yV(xJ).scaleInPlace(-1 / CJ), bJ.addInPlace(EJ).scaleInPlace(-1);
-        const HJ = gJ.Jt[9];
-        let aJ;
-        HJ.yV(wJ).VsJ(ZJ), SJ.CrossToRef(LJ, HJ, EJ), aJ = SJ.Dot(EJ, iJ);
-        const vJ = aJ;
-        HJ.yV(wJ).VsJ(cJ), SJ.CrossToRef(AJ, HJ, EJ), aJ = SJ.Dot(EJ, iJ);
-        const zJ = aJ;
-        HJ.yV(wJ).VsJ(sJ), SJ.CrossToRef(bJ, HJ, EJ), aJ = SJ.Dot(EJ, iJ);
-        const QJ = aJ,
-          VJ = gJ.Jt[10];
-        let GJ, kJ;
-        vJ > 0 && zJ < 0 ? (VJ.yV(WJ), GJ = ZJ, kJ = cJ) : zJ > 0 && QJ < 0 ? (VJ.yV(FJ), GJ = cJ, kJ = sJ) : (VJ.yV(xJ).scaleInPlace(-1), GJ = sJ, kJ = ZJ);
-        const dJ = gJ.Jt[9],
-          MJ = gJ.Jt[4];
-        GJ.subtractToRef(wJ, EJ), kJ.subtractToRef(wJ, dJ), SJ.CrossToRef(EJ, dJ, MJ);
-        if (!(SJ.Dot(MJ, iJ) < 0)) return nJ.yV(wJ), Math.abs(qJ * jJ);
-        const YJ = gJ.Jt[5];
-        SJ.CrossToRef(VJ, MJ, YJ), YJ.normalize();
-        const uJ = gJ.Jt[9];
-        uJ.yV(GJ).VsJ(wJ);
-        const OJ = uJ.length();
-        if (OJ < eJ.b) return nJ.yV(GJ), SJ.Distance(JJ, GJ);
-        uJ.normalizeFromLength(OJ);
-        const KJ = SJ.Dot(YJ, uJ),
-          lJ = gJ.Jt[7];
-        lJ.yV(wJ).addInPlace(YJ.scaleInPlace(OJ * KJ)), EJ.yV(lJ).VsJ(GJ), qJ = VJ.length(), VJ.normalizeFromLength(qJ);
-        let NJ = SJ.Dot(EJ, VJ) / Math.max(qJ, eJ.b);
-        return NJ = (0, PJ.Clamp)(NJ, 0, 1), lJ.yV(GJ).addInPlace(VJ.scaleInPlace(NJ * qJ)), nJ.yV(lJ), SJ.Distance(JJ, lJ)
+      static ProjectOnTriangleToRef(XX, RX, CX, aX, nX) {
+        const AX = eX.tG[0],
+          iX = eX.tG[1],
+          LX = eX.tG[2],
+          cX = eX.tG[3],
+          dX = eX.tG[4];
+        CX.subtractToRef(RX, AX), aX.subtractToRef(RX, iX), aX.subtractToRef(CX, LX);
+        const PX = AX.length(),
+          GX = iX.length(),
+          NX = LX.length();
+        if (PX < fX.b || GX < fX.b || NX < fX.b) return nX.YV(RX), hX.Distance(XX, RX);
+        XX.subtractToRef(RX, dX), hX.CrossToRef(AX, iX, cX);
+        const bX = cX.length();
+        if (bX < fX.b) return nX.YV(RX), hX.Distance(XX, RX);
+        cX.normalizeFromLength(bX);
+        let QX = dX.length();
+        if (QX < fX.b) return nX.YV(RX), 0;
+        dX.normalizeFromLength(QX);
+        const TX = hX.Dot(cX, dX),
+          uX = eX.tG[5],
+          jX = eX.tG[6];
+        uX.YV(cX).scaleInPlace(-QX * TX), jX.YV(XX).addInPlace(uX);
+        const SX = eX.tG[4],
+          zX = eX.tG[5],
+          WX = eX.tG[7],
+          ZX = eX.tG[8];
+        SX.YV(AX).scaleInPlace(1 / PX), ZX.YV(iX).scaleInPlace(1 / GX), SX.addInPlace(ZX).scaleInPlace(-1), zX.YV(AX).scaleInPlace(-1 / PX), ZX.YV(LX).scaleInPlace(1 / NX), zX.addInPlace(ZX).scaleInPlace(-1), WX.YV(LX).scaleInPlace(-1 / NX), ZX.YV(iX).scaleInPlace(-1 / GX), WX.addInPlace(ZX).scaleInPlace(-1);
+        const JX = eX.tG[9];
+        let pX;
+        JX.YV(jX).QaX(RX), hX.CrossToRef(SX, JX, ZX), pX = hX.Dot(ZX, cX);
+        const BX = pX;
+        JX.YV(jX).QaX(CX), hX.CrossToRef(zX, JX, ZX), pX = hX.Dot(ZX, cX);
+        const VX = pX;
+        JX.YV(jX).QaX(aX), hX.CrossToRef(WX, JX, ZX), pX = hX.Dot(ZX, cX);
+        const MX = pX,
+          UX = eX.tG[10];
+        let FX, xX;
+        BX > 0 && VX < 0 ? (UX.YV(AX), FX = RX, xX = CX) : VX > 0 && MX < 0 ? (UX.YV(LX), FX = CX, xX = aX) : (UX.YV(iX).scaleInPlace(-1), FX = aX, xX = RX);
+        const yX = eX.tG[9],
+          kX = eX.tG[4];
+        FX.subtractToRef(jX, ZX), xX.subtractToRef(jX, yX), hX.CrossToRef(ZX, yX, kX);
+        if (!(hX.Dot(kX, cX) < 0)) return nX.YV(jX), Math.abs(QX * TX);
+        const mX = eX.tG[5];
+        hX.CrossToRef(UX, kX, mX), mX.normalize();
+        const vX = eX.tG[9];
+        vX.YV(FX).QaX(jX);
+        const KX = vX.length();
+        if (KX < fX.b) return nX.YV(FX), hX.Distance(XX, FX);
+        vX.normalizeFromLength(KX);
+        const qX = hX.Dot(mX, vX),
+          lX = eX.tG[7];
+        lX.YV(jX).addInPlace(mX.scaleInPlace(KX * qX)), ZX.YV(lX).QaX(FX), QX = UX.length(), UX.normalizeFromLength(QX);
+        let YX = hX.Dot(ZX, UX) / Math.max(QX, fX.b);
+        return YX = (0, oX.Clamp)(YX, 0, 1), lX.YV(FX).addInPlace(UX.scaleInPlace(YX * QX)), nX.YV(lX), hX.Distance(XX, lX)
       }
-      static Center(JJ, ZJ) {
-        return SJ.CenterToRef(JJ, ZJ, SJ.Zero())
+      static Center(XX, RX) {
+        return hX.CenterToRef(XX, RX, hX.Zero())
       }
-      static CenterToRef(JJ, ZJ, cJ) {
-        return cJ.VJJ((JJ._x + ZJ._x) / 2, (JJ._y + ZJ._y) / 2, (JJ._z + ZJ._z) / 2)
+      static CenterToRef(XX, RX, CX) {
+        return CX.LXX((XX._x + RX._x) / 2, (XX._y + RX._y) / 2, (XX._z + RX._z) / 2)
       }
-      static RotationFromAxis(JJ, ZJ, cJ) {
-        const eJ = new SJ;
-        return SJ.RotationFromAxisToRef(JJ, ZJ, cJ, eJ), eJ
+      static RotationFromAxis(XX, RX, CX) {
+        const fX = new hX;
+        return hX.RotationFromAxisToRef(XX, RX, CX, fX), fX
       }
-      static RotationFromAxisToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = gJ.Quaternion[0];
-        return CJ.RotationQuaternionFromAxisToRef(JJ, ZJ, cJ, sJ), sJ.toEulerAnglesToRef(eJ), eJ
+      static RotationFromAxisToRef(XX, RX, CX, fX) {
+        const aX = eX.Quaternion[0];
+        return GX.RotationQuaternionFromAxisToRef(XX, RX, CX, aX), aX.toEulerAnglesToRef(fX), fX
       }
     }
-    SJ._V8PerformanceHack = new SJ(.5, .5, .5), SJ._UpReadOnly = SJ.Up(), SJ._DownReadOnly = SJ.Down(), SJ._LeftHandedForwardReadOnly = SJ.Forward(!1), SJ._RightHandedForwardReadOnly = SJ.Forward(!0), SJ._LeftHandedBackwardReadOnly = SJ.Backward(!1), SJ._RightHandedBackwardReadOnly = SJ.Backward(!0), SJ._RightReadOnly = SJ.Right(), SJ._LeftReadOnly = SJ.Left(), SJ._ZeroReadOnly = SJ.Zero(), SJ._OneReadOnly = SJ.One();
-    class RJ {
+    hX._V8PerformanceHack = new hX(.5, .5, .5), hX._UpReadOnly = hX.Up(), hX._DownReadOnly = hX.Down(), hX._LeftHandedForwardReadOnly = hX.Forward(!1), hX._RightHandedForwardReadOnly = hX.Forward(!0), hX._LeftHandedBackwardReadOnly = hX.Backward(!1), hX._RightHandedBackwardReadOnly = hX.Backward(!0), hX._RightReadOnly = hX.Right(), hX._LeftReadOnly = hX.Left(), hX._ZeroReadOnly = hX.Zero(), hX._OneReadOnly = hX.One();
+    class PX {
       get x() {
         return this._x
       }
-      set x(JJ) {
-        this._x = JJ, this._isDirty = !0
+      set x(XX) {
+        this._x = XX, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(JJ) {
-        this._y = JJ, this._isDirty = !0
+      set y(XX) {
+        this._y = XX, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(JJ) {
-        this._z = JJ, this._isDirty = !0
+      set z(XX) {
+        this._z = XX, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(JJ) {
-        this._w = JJ, this._isDirty = !0
+      set w(XX) {
+        this._w = XX, this._isDirty = !0
       }
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = JJ, this._y = ZJ, this._z = cJ, this._w = eJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this._isDirty = !0, this._x = XX, this._y = RX, this._z = CX, this._w = fX
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1149,121 +1149,121 @@ export const modules = {
         return "Vector4"
       }
       getHashCode() {
-        let JJ = iJ(this._x);
-        return JJ = 397 * JJ ^ iJ(this._y), JJ = 397 * JJ ^ iJ(this._z), JJ = 397 * JJ ^ iJ(this._w), JJ
+        let XX = cX(this._x);
+        return XX = 397 * XX ^ cX(this._y), XX = 397 * XX ^ cX(this._z), XX = 397 * XX ^ cX(this._w), XX
       }
-      gsJ() {
+      CaX() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(JJ, ZJ) {
-        return void 0 === ZJ && (ZJ = 0), JJ[ZJ] = this._x, JJ[ZJ + 1] = this._y, JJ[ZJ + 2] = this._z, JJ[ZJ + 3] = this._w, this
+      toArray(XX, RX) {
+        return void 0 === RX && (RX = 0), XX[RX] = this._x, XX[RX + 1] = this._y, XX[RX + 2] = this._z, XX[RX + 3] = this._w, this
       }
-      jh(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return RJ.FromArrayToRef(JJ, ZJ, this), this
+      Qd(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return PX.FromArrayToRef(XX, RX, this), this
       }
-      addInPlace(JJ) {
-        return this.x += JJ._x, this.y += JJ._y, this.z += JJ._z, this.w += JJ._w, this
+      addInPlace(XX) {
+        return this.x += XX._x, this.y += XX._y, this.z += XX._z, this.w += XX._w, this
       }
-      addInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
-        return this.x += JJ, this.y += ZJ, this.z += cJ, this.w += eJ, this
+      addInPlaceFromFloats(XX, RX, CX, fX) {
+        return this.x += XX, this.y += RX, this.z += CX, this.w += fX, this
       }
-      add(JJ) {
-        return new RJ(this._x + JJ.x, this._y + JJ.y, this._z + JJ.z, this._w + JJ.w)
+      add(XX) {
+        return new PX(this._x + XX.x, this._y + XX.y, this._z + XX.z, this._w + XX.w)
       }
-      addToRef(JJ, ZJ) {
-        return ZJ.x = this._x + JJ.x, ZJ.y = this._y + JJ.y, ZJ.z = this._z + JJ.z, ZJ.w = this._w + JJ.w, ZJ
+      addToRef(XX, RX) {
+        return RX.x = this._x + XX.x, RX.y = this._y + XX.y, RX.z = this._z + XX.z, RX.w = this._w + XX.w, RX
       }
-      VsJ(JJ) {
-        return this.x -= JJ.x, this.y -= JJ.y, this.z -= JJ.z, this.w -= JJ.w, this
+      QaX(XX) {
+        return this.x -= XX.x, this.y -= XX.y, this.z -= XX.z, this.w -= XX.w, this
       }
-      subtract(JJ) {
-        return new RJ(this._x - JJ.x, this._y - JJ.y, this._z - JJ.z, this._w - JJ.w)
+      subtract(XX) {
+        return new PX(this._x - XX.x, this._y - XX.y, this._z - XX.z, this._w - XX.w)
       }
-      subtractToRef(JJ, ZJ) {
-        return ZJ.x = this._x - JJ.x, ZJ.y = this._y - JJ.y, ZJ.z = this._z - JJ.z, ZJ.w = this._w - JJ.w, ZJ
+      subtractToRef(XX, RX) {
+        return RX.x = this._x - XX.x, RX.y = this._y - XX.y, RX.z = this._z - XX.z, RX.w = this._w - XX.w, RX
       }
-      subtractFromFloats(JJ, ZJ, cJ, eJ) {
-        return new RJ(this._x - JJ, this._y - ZJ, this._z - cJ, this._w - eJ)
+      subtractFromFloats(XX, RX, CX, fX) {
+        return new PX(this._x - XX, this._y - RX, this._z - CX, this._w - fX)
       }
-      subtractFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        return sJ.x = this._x - JJ, sJ.y = this._y - ZJ, sJ.z = this._z - cJ, sJ.w = this._w - eJ, sJ
+      subtractFromFloatsToRef(XX, RX, CX, fX, aX) {
+        return aX.x = this._x - XX, aX.y = this._y - RX, aX.z = this._z - CX, aX.w = this._w - fX, aX
       }
-      bg() {
-        return new RJ(-this._x, -this._y, -this._z, -this._w)
+      Ge() {
+        return new PX(-this._x, -this._y, -this._z, -this._w)
       }
       negateInPlace() {
         return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
       }
-      negateToRef(JJ) {
-        return JJ.x = -this._x, JJ.y = -this._y, JJ.z = -this._z, JJ.w = -this._w, JJ
+      negateToRef(XX) {
+        return XX.x = -this._x, XX.y = -this._y, XX.z = -this._z, XX.w = -this._w, XX
       }
-      scaleInPlace(JJ) {
-        return this.x *= JJ, this.y *= JJ, this.z *= JJ, this.w *= JJ, this
+      scaleInPlace(XX) {
+        return this.x *= XX, this.y *= XX, this.z *= XX, this.w *= XX, this
       }
-      scale(JJ) {
-        return new RJ(this._x * JJ, this._y * JJ, this._z * JJ, this._w * JJ)
+      scale(XX) {
+        return new PX(this._x * XX, this._y * XX, this._z * XX, this._w * XX)
       }
-      scaleToRef(JJ, ZJ) {
-        return ZJ.x = this._x * JJ, ZJ.y = this._y * JJ, ZJ.z = this._z * JJ, ZJ.w = this._w * JJ, ZJ
+      scaleToRef(XX, RX) {
+        return RX.x = this._x * XX, RX.y = this._y * XX, RX.z = this._z * XX, RX.w = this._w * XX, RX
       }
-      scaleAndAddToRef(JJ, ZJ) {
-        return ZJ.x += this._x * JJ, ZJ.y += this._y * JJ, ZJ.z += this._z * JJ, ZJ.w += this._w * JJ, ZJ
+      scaleAndAddToRef(XX, RX) {
+        return RX.x += this._x * XX, RX.y += this._y * XX, RX.z += this._z * XX, RX.w += this._w * XX, RX
       }
-      equals(JJ) {
-        return JJ && this._x === JJ.x && this._y === JJ.y && this._z === JJ.z && this._w === JJ.w
+      equals(XX) {
+        return XX && this._x === XX.x && this._y === XX.y && this._z === XX.z && this._w === XX.w
       }
-      equalsWithEpsilon(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.b;
-        return JJ && (0, PJ.WithinEpsilon)(this._x, JJ.x, ZJ) && (0, PJ.WithinEpsilon)(this._y, JJ.y, ZJ) && (0, PJ.WithinEpsilon)(this._z, JJ.z, ZJ) && (0, PJ.WithinEpsilon)(this._w, JJ.w, ZJ)
+      equalsWithEpsilon(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fX.b;
+        return XX && (0, oX.WithinEpsilon)(this._x, XX.x, RX) && (0, oX.WithinEpsilon)(this._y, XX.y, RX) && (0, oX.WithinEpsilon)(this._z, XX.z, RX) && (0, oX.WithinEpsilon)(this._w, XX.w, RX)
       }
-      APJ(JJ, ZJ, cJ, eJ) {
-        return this._x === JJ && this._y === ZJ && this._z === cJ && this._w === eJ
+      coX(XX, RX, CX, fX) {
+        return this._x === XX && this._y === RX && this._z === CX && this._w === fX
       }
-      multiplyInPlace(JJ) {
-        return this.x *= JJ.x, this.y *= JJ.y, this.z *= JJ.z, this.w *= JJ.w, this
+      multiplyInPlace(XX) {
+        return this.x *= XX.x, this.y *= XX.y, this.z *= XX.z, this.w *= XX.w, this
       }
-      multiply(JJ) {
-        return new RJ(this._x * JJ.x, this._y * JJ.y, this._z * JJ.z, this._w * JJ.w)
+      multiply(XX) {
+        return new PX(this._x * XX.x, this._y * XX.y, this._z * XX.z, this._w * XX.w)
       }
-      multiplyToRef(JJ, ZJ) {
-        return ZJ.x = this._x * JJ.x, ZJ.y = this._y * JJ.y, ZJ.z = this._z * JJ.z, ZJ.w = this._w * JJ.w, ZJ
+      multiplyToRef(XX, RX) {
+        return RX.x = this._x * XX.x, RX.y = this._y * XX.y, RX.z = this._z * XX.z, RX.w = this._w * XX.w, RX
       }
-      multiplyByFloats(JJ, ZJ, cJ, eJ) {
-        return new RJ(this._x * JJ, this._y * ZJ, this._z * cJ, this._w * eJ)
+      multiplyByFloats(XX, RX, CX, fX) {
+        return new PX(this._x * XX, this._y * RX, this._z * CX, this._w * fX)
       }
-      divide(JJ) {
-        return new RJ(this._x / JJ.x, this._y / JJ.y, this._z / JJ.z, this._w / JJ.w)
+      divide(XX) {
+        return new PX(this._x / XX.x, this._y / XX.y, this._z / XX.z, this._w / XX.w)
       }
-      divideToRef(JJ, ZJ) {
-        return ZJ.x = this._x / JJ.x, ZJ.y = this._y / JJ.y, ZJ.z = this._z / JJ.z, ZJ.w = this._w / JJ.w, ZJ
+      divideToRef(XX, RX) {
+        return RX.x = this._x / XX.x, RX.y = this._y / XX.y, RX.z = this._z / XX.z, RX.w = this._w / XX.w, RX
       }
-      divideInPlace(JJ) {
-        return this.divideToRef(JJ, this)
+      divideInPlace(XX) {
+        return this.divideToRef(XX, this)
       }
-      minimizeInPlace(JJ) {
-        return JJ.x < this._x && (this.x = JJ.x), JJ.y < this._y && (this.y = JJ.y), JJ.z < this._z && (this.z = JJ.z), JJ.w < this._w && (this.w = JJ.w), this
+      minimizeInPlace(XX) {
+        return XX.x < this._x && (this.x = XX.x), XX.y < this._y && (this.y = XX.y), XX.z < this._z && (this.z = XX.z), XX.w < this._w && (this.w = XX.w), this
       }
-      maximizeInPlace(JJ) {
-        return JJ.x > this._x && (this.x = JJ.x), JJ.y > this._y && (this.y = JJ.y), JJ.z > this._z && (this.z = JJ.z), JJ.w > this._w && (this.w = JJ.w), this
+      maximizeInPlace(XX) {
+        return XX.x > this._x && (this.x = XX.x), XX.y > this._y && (this.y = XX.y), XX.z > this._z && (this.z = XX.z), XX.w > this._w && (this.w = XX.w), this
       }
-      minimizeInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
-        return this.x = Math.min(JJ, this._x), this.y = Math.min(ZJ, this._y), this.z = Math.min(cJ, this._z), this.w = Math.min(eJ, this._w), this
+      minimizeInPlaceFromFloats(XX, RX, CX, fX) {
+        return this.x = Math.min(XX, this._x), this.y = Math.min(RX, this._y), this.z = Math.min(CX, this._z), this.w = Math.min(fX, this._w), this
       }
-      maximizeInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
-        return this.x = Math.max(JJ, this._x), this.y = Math.max(ZJ, this._y), this.z = Math.max(cJ, this._z), this.w = Math.max(eJ, this._w), this
+      maximizeInPlaceFromFloats(XX, RX, CX, fX) {
+        return this.x = Math.max(XX, this._x), this.y = Math.max(RX, this._y), this.z = Math.max(CX, this._z), this.w = Math.max(fX, this._w), this
       }
-      floorToRef(JJ) {
-        return JJ.x = Math.floor(this._x), JJ.y = Math.floor(this._y), JJ.z = Math.floor(this._z), JJ.w = Math.floor(this._w), JJ
+      floorToRef(XX) {
+        return XX.x = Math.floor(this._x), XX.y = Math.floor(this._y), XX.z = Math.floor(this._z), XX.w = Math.floor(this._w), XX
       }
       floor() {
-        return new RJ(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
+        return new PX(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
       }
-      fractToRef(JJ) {
-        return JJ.x = this._x - Math.floor(this._x), JJ.y = this._y - Math.floor(this._y), JJ.z = this._z - Math.floor(this._z), JJ.w = this._w - Math.floor(this._w), JJ
+      fractToRef(XX) {
+        return XX.x = this._x - Math.floor(this._x), XX.y = this._y - Math.floor(this._y), XX.z = this._z - Math.floor(this._z), XX.w = this._w - Math.floor(this._w), XX
       }
       fract() {
-        return new RJ(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
+        return new PX(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
       }
       length() {
         return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
@@ -1274,176 +1274,176 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(JJ) {
-        return 0 === JJ || 1 === JJ ? this : this.scaleInPlace(1 / JJ)
+      normalizeFromLength(XX) {
+        return 0 === XX || 1 === XX ? this : this.scaleInPlace(1 / XX)
       }
       normalizeToNew() {
-        return this.normalizeToRef(new RJ)
+        return this.normalizeToRef(new PX)
       }
-      normalizeToRef(JJ) {
-        const ZJ = this.length();
-        return 0 === ZJ || 1 === ZJ ? (JJ.x = this._x, JJ.y = this._y, JJ.z = this._z, JJ.w = this._w, JJ) : this.scaleToRef(1 / ZJ, JJ)
+      normalizeToRef(XX) {
+        const RX = this.length();
+        return 0 === RX || 1 === RX ? (XX.x = this._x, XX.y = this._y, XX.z = this._z, XX.w = this._w, XX) : this.scaleToRef(1 / RX, XX)
       }
       toVector3() {
-        return new SJ(this._x, this._y, this._z)
+        return new hX(this._x, this._y, this._z)
       }
       clone() {
-        return new RJ(this._x, this._y, this._z, this._w)
+        return new PX(this._x, this._y, this._z, this._w)
       }
-      yV(JJ) {
-        return this.x = JJ.x, this.y = JJ.y, this.z = JJ.z, this.w = JJ.w, this
+      YV(XX) {
+        return this.x = XX.x, this.y = XX.y, this.z = XX.z, this.w = XX.w, this
       }
-      VJJ(JJ, ZJ, cJ, eJ) {
-        return this.x = JJ, this.y = ZJ, this.z = cJ, this.w = eJ, this
+      LXX(XX, RX, CX, fX) {
+        return this.x = XX, this.y = RX, this.z = CX, this.w = fX, this
       }
-      set(JJ, ZJ, cJ, eJ) {
-        return this.VJJ(JJ, ZJ, cJ, eJ)
+      set(XX, RX, CX, fX) {
+        return this.LXX(XX, RX, CX, fX)
       }
-      eJJ(JJ) {
-        return this.x = this.y = this.z = this.w = JJ, this
+      v_(XX) {
+        return this.x = this.y = this.z = this.w = XX, this
       }
-      dot(JJ) {
-        return this._x * JJ.x + this._y * JJ.y + this._z * JJ.z + this._w * JJ.w
+      dot(XX) {
+        return this._x * XX.x + this._y * XX.y + this._z * XX.z + this._w * XX.w
       }
-      static FromArray(JJ, ZJ) {
-        return ZJ || (ZJ = 0), new RJ(JJ[ZJ], JJ[ZJ + 1], JJ[ZJ + 2], JJ[ZJ + 3])
+      static FromArray(XX, RX) {
+        return RX || (RX = 0), new PX(XX[RX], XX[RX + 1], XX[RX + 2], XX[RX + 3])
       }
-      static FromArrayToRef(JJ, ZJ, cJ) {
-        return cJ.x = JJ[ZJ], cJ.y = JJ[ZJ + 1], cJ.z = JJ[ZJ + 2], cJ.w = JJ[ZJ + 3], cJ
+      static FromArrayToRef(XX, RX, CX) {
+        return CX.x = XX[RX], CX.y = XX[RX + 1], CX.z = XX[RX + 2], CX.w = XX[RX + 3], CX
       }
-      static FromFloatArrayToRef(JJ, ZJ, cJ) {
-        return RJ.FromArrayToRef(JJ, ZJ, cJ), cJ
+      static FromFloatArrayToRef(XX, RX, CX) {
+        return PX.FromArrayToRef(XX, RX, CX), CX
       }
-      static FromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        return sJ.x = JJ, sJ.y = ZJ, sJ.z = cJ, sJ.w = eJ, sJ
+      static FromFloatsToRef(XX, RX, CX, fX, aX) {
+        return aX.x = XX, aX.y = RX, aX.z = CX, aX.w = fX, aX
       }
       static Zero() {
-        return new RJ(0, 0, 0, 0)
+        return new PX(0, 0, 0, 0)
       }
       static One() {
-        return new RJ(1, 1, 1, 1)
+        return new PX(1, 1, 1, 1)
       }
       static Random() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new RJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new PX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static RandomToRef() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          cJ = arguments.length > 2 ? arguments[2] : void 0;
-        return cJ.x = (0, PJ.RandomRange)(JJ, ZJ), cJ.y = (0, PJ.RandomRange)(JJ, ZJ), cJ.z = (0, PJ.RandomRange)(JJ, ZJ), cJ.w = (0, PJ.RandomRange)(JJ, ZJ), cJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          CX = arguments.length > 2 ? arguments[2] : void 0;
+        return CX.x = (0, oX.RandomRange)(XX, RX), CX.y = (0, oX.RandomRange)(XX, RX), CX.z = (0, oX.RandomRange)(XX, RX), CX.w = (0, oX.RandomRange)(XX, RX), CX
       }
-      static Clamp(JJ, ZJ, cJ) {
-        return RJ.ClampToRef(JJ, ZJ, cJ, new RJ)
+      static Clamp(XX, RX, CX) {
+        return PX.ClampToRef(XX, RX, CX, new PX)
       }
-      static ClampToRef(JJ, ZJ, cJ, eJ) {
-        return eJ.x = (0, PJ.Clamp)(JJ.x, ZJ.x, cJ.x), eJ.y = (0, PJ.Clamp)(JJ.y, ZJ.y, cJ.y), eJ.z = (0, PJ.Clamp)(JJ.z, ZJ.z, cJ.z), eJ.w = (0, PJ.Clamp)(JJ.w, ZJ.w, cJ.w), eJ
+      static ClampToRef(XX, RX, CX, fX) {
+        return fX.x = (0, oX.Clamp)(XX.x, RX.x, CX.x), fX.y = (0, oX.Clamp)(XX.y, RX.y, CX.y), fX.z = (0, oX.Clamp)(XX.z, RX.z, CX.z), fX.w = (0, oX.Clamp)(XX.w, RX.w, CX.w), fX
       }
-      static CheckExtends(JJ, ZJ, cJ) {
-        ZJ.minimizeInPlace(JJ), cJ.maximizeInPlace(JJ)
+      static CheckExtends(XX, RX, CX) {
+        RX.minimizeInPlace(XX), CX.maximizeInPlace(XX)
       }
       static get ZeroReadOnly() {
-        return RJ._ZeroReadOnly
+        return PX._ZeroReadOnly
       }
-      static Normalize(JJ) {
-        return RJ.NormalizeToRef(JJ, new RJ)
+      static Normalize(XX) {
+        return PX.NormalizeToRef(XX, new PX)
       }
-      static NormalizeToRef(JJ, ZJ) {
-        return JJ.normalizeToRef(ZJ), ZJ
+      static NormalizeToRef(XX, RX) {
+        return XX.normalizeToRef(RX), RX
       }
-      static Minimize(JJ, ZJ) {
-        const cJ = new RJ;
-        return cJ.yV(JJ), cJ.minimizeInPlace(ZJ), cJ
+      static Minimize(XX, RX) {
+        const CX = new PX;
+        return CX.YV(XX), CX.minimizeInPlace(RX), CX
       }
-      static Maximize(JJ, ZJ) {
-        const cJ = new RJ;
-        return cJ.yV(JJ), cJ.maximizeInPlace(ZJ), cJ
+      static Maximize(XX, RX) {
+        const CX = new PX;
+        return CX.YV(XX), CX.maximizeInPlace(RX), CX
       }
-      static Distance(JJ, ZJ) {
-        return Math.sqrt(RJ.DistanceSquared(JJ, ZJ))
+      static Distance(XX, RX) {
+        return Math.sqrt(PX.DistanceSquared(XX, RX))
       }
-      static DistanceSquared(JJ, ZJ) {
-        const cJ = JJ.x - ZJ.x,
-          eJ = JJ.y - ZJ.y,
-          sJ = JJ.z - ZJ.z,
-          nJ = JJ.w - ZJ.w;
-        return cJ * cJ + eJ * eJ + sJ * sJ + nJ * nJ
+      static DistanceSquared(XX, RX) {
+        const CX = XX.x - RX.x,
+          fX = XX.y - RX.y,
+          aX = XX.z - RX.z,
+          nX = XX.w - RX.w;
+        return CX * CX + fX * fX + aX * aX + nX * nX
       }
-      static Center(JJ, ZJ) {
-        return RJ.CenterToRef(JJ, ZJ, new RJ)
+      static Center(XX, RX) {
+        return PX.CenterToRef(XX, RX, new PX)
       }
-      static CenterToRef(JJ, ZJ, cJ) {
-        return cJ.x = (JJ.x + ZJ.x) / 2, cJ.y = (JJ.y + ZJ.y) / 2, cJ.z = (JJ.z + ZJ.z) / 2, cJ.w = (JJ.w + ZJ.w) / 2, cJ
+      static CenterToRef(XX, RX, CX) {
+        return CX.x = (XX.x + RX.x) / 2, CX.y = (XX.y + RX.y) / 2, CX.z = (XX.z + RX.z) / 2, CX.w = (XX.w + RX.w) / 2, CX
       }
-      static TransformCoordinates(JJ, ZJ) {
-        return RJ.TransformCoordinatesToRef(JJ, ZJ, new RJ)
+      static TransformCoordinates(XX, RX) {
+        return PX.TransformCoordinatesToRef(XX, RX, new PX)
       }
-      static TransformCoordinatesToRef(JJ, ZJ, cJ) {
-        return RJ.TransformCoordinatesFromFloatsToRef(JJ._x, JJ._y, JJ._z, ZJ, cJ), cJ
+      static TransformCoordinatesToRef(XX, RX, CX) {
+        return PX.TransformCoordinatesFromFloatsToRef(XX._x, XX._y, XX._z, RX, CX), CX
       }
-      static TransformCoordinatesFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = eJ.m,
-          WJ = JJ * nJ[0] + ZJ * nJ[4] + cJ * nJ[8] + nJ[12],
-          PJ = JJ * nJ[1] + ZJ * nJ[5] + cJ * nJ[9] + nJ[13],
-          xJ = JJ * nJ[2] + ZJ * nJ[6] + cJ * nJ[10] + nJ[14],
-          FJ = JJ * nJ[3] + ZJ * nJ[7] + cJ * nJ[11] + nJ[15];
-        return sJ.x = WJ, sJ.y = PJ, sJ.z = xJ, sJ.w = FJ, sJ
+      static TransformCoordinatesFromFloatsToRef(XX, RX, CX, fX, aX) {
+        const nX = fX.m,
+          AX = XX * nX[0] + RX * nX[4] + CX * nX[8] + nX[12],
+          oX = XX * nX[1] + RX * nX[5] + CX * nX[9] + nX[13],
+          iX = XX * nX[2] + RX * nX[6] + CX * nX[10] + nX[14],
+          LX = XX * nX[3] + RX * nX[7] + CX * nX[11] + nX[15];
+        return aX.x = AX, aX.y = oX, aX.z = iX, aX.w = LX, aX
       }
-      static TransformNormal(JJ, ZJ) {
-        return RJ.TransformNormalToRef(JJ, ZJ, new RJ)
+      static TransformNormal(XX, RX) {
+        return PX.TransformNormalToRef(XX, RX, new PX)
       }
-      static TransformNormalToRef(JJ, ZJ, cJ) {
-        const eJ = ZJ.m,
-          sJ = JJ.x * eJ[0] + JJ.y * eJ[4] + JJ.z * eJ[8],
-          nJ = JJ.x * eJ[1] + JJ.y * eJ[5] + JJ.z * eJ[9],
-          WJ = JJ.x * eJ[2] + JJ.y * eJ[6] + JJ.z * eJ[10];
-        return cJ.x = sJ, cJ.y = nJ, cJ.z = WJ, cJ.w = JJ.w, cJ
+      static TransformNormalToRef(XX, RX, CX) {
+        const fX = RX.m,
+          aX = XX.x * fX[0] + XX.y * fX[4] + XX.z * fX[8],
+          nX = XX.x * fX[1] + XX.y * fX[5] + XX.z * fX[9],
+          AX = XX.x * fX[2] + XX.y * fX[6] + XX.z * fX[10];
+        return CX.x = aX, CX.y = nX, CX.z = AX, CX.w = XX.w, CX
       }
-      static TransformNormalFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = sJ.m;
-        return nJ.x = JJ * WJ[0] + ZJ * WJ[4] + cJ * WJ[8], nJ.y = JJ * WJ[1] + ZJ * WJ[5] + cJ * WJ[9], nJ.z = JJ * WJ[2] + ZJ * WJ[6] + cJ * WJ[10], nJ.w = eJ, nJ
+      static TransformNormalFromFloatsToRef(XX, RX, CX, fX, aX, nX) {
+        const AX = aX.m;
+        return nX.x = XX * AX[0] + RX * AX[4] + CX * AX[8], nX.y = XX * AX[1] + RX * AX[5] + CX * AX[9], nX.z = XX * AX[2] + RX * AX[6] + CX * AX[10], nX.w = fX, nX
       }
-      static FromVector3(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new RJ(JJ._x, JJ._y, JJ._z, ZJ)
+      static FromVector3(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new PX(XX._x, XX._y, XX._z, RX)
       }
-      static Dot(JJ, ZJ) {
-        return JJ.x * ZJ.x + JJ.y * ZJ.y + JJ.z * ZJ.z + JJ.w * ZJ.w
+      static Dot(XX, RX) {
+        return XX.x * RX.x + XX.y * RX.y + XX.z * RX.z + XX.w * RX.w
       }
     }
-    RJ._V8PerformanceHack = new RJ(.5, .5, .5, .5), RJ._ZeroReadOnly = RJ.Zero();
-    class CJ {
+    PX._V8PerformanceHack = new PX(.5, .5, .5, .5), PX._ZeroReadOnly = PX.Zero();
+    class GX {
       get x() {
         return this._x
       }
-      set x(JJ) {
-        this._x = JJ, this._isDirty = !0
+      set x(XX) {
+        this._x = XX, this._isDirty = !0
       }
       get y() {
         return this._y
       }
-      set y(JJ) {
-        this._y = JJ, this._isDirty = !0
+      set y(XX) {
+        this._y = XX, this._isDirty = !0
       }
       get z() {
         return this._z
       }
-      set z(JJ) {
-        this._z = JJ, this._isDirty = !0
+      set z(XX) {
+        this._z = XX, this._isDirty = !0
       }
       get w() {
         return this._w
       }
-      set w(JJ) {
-        this._w = JJ, this._isDirty = !0
+      set w(XX) {
+        this._w = XX, this._isDirty = !0
       }
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = JJ, this._y = ZJ, this._z = cJ, this._w = eJ
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this._isDirty = !0, this._x = XX, this._y = RX, this._z = CX, this._w = fX
       }
       toString() {
         return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
@@ -1452,109 +1452,109 @@ export const modules = {
         return "Quaternion"
       }
       getHashCode() {
-        let JJ = iJ(this._x);
-        return JJ = 397 * JJ ^ iJ(this._y), JJ = 397 * JJ ^ iJ(this._z), JJ = 397 * JJ ^ iJ(this._w), JJ
+        let XX = cX(this._x);
+        return XX = 397 * XX ^ cX(this._y), XX = 397 * XX ^ cX(this._z), XX = 397 * XX ^ cX(this._w), XX
       }
-      gsJ() {
+      CaX() {
         return [this._x, this._y, this._z, this._w]
       }
-      toArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return JJ[ZJ] = this._x, JJ[ZJ + 1] = this._y, JJ[ZJ + 2] = this._z, JJ[ZJ + 3] = this._w, this
+      toArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return XX[RX] = this._x, XX[RX + 1] = this._y, XX[RX + 2] = this._z, XX[RX + 3] = this._w, this
       }
-      jh(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return CJ.FromArrayToRef(JJ, ZJ, this)
+      Qd(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return GX.FromArrayToRef(XX, RX, this)
       }
-      equals(JJ) {
-        return JJ && this._x === JJ._x && this._y === JJ._y && this._z === JJ._z && this._w === JJ._w
+      equals(XX) {
+        return XX && this._x === XX._x && this._y === XX._y && this._z === XX._z && this._w === XX._w
       }
-      equalsWithEpsilon(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.b;
-        return JJ && (0, PJ.WithinEpsilon)(this._x, JJ._x, ZJ) && (0, PJ.WithinEpsilon)(this._y, JJ._y, ZJ) && (0, PJ.WithinEpsilon)(this._z, JJ._z, ZJ) && (0, PJ.WithinEpsilon)(this._w, JJ._w, ZJ)
+      equalsWithEpsilon(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fX.b;
+        return XX && (0, oX.WithinEpsilon)(this._x, XX._x, RX) && (0, oX.WithinEpsilon)(this._y, XX._y, RX) && (0, oX.WithinEpsilon)(this._z, XX._z, RX) && (0, oX.WithinEpsilon)(this._w, XX._w, RX)
       }
-      isApprox(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eJ.b;
-        return JJ && ((0, PJ.WithinEpsilon)(this._x, JJ._x, ZJ) && (0, PJ.WithinEpsilon)(this._y, JJ._y, ZJ) && (0, PJ.WithinEpsilon)(this._z, JJ._z, ZJ) && (0, PJ.WithinEpsilon)(this._w, JJ._w, ZJ) || (0, PJ.WithinEpsilon)(this._x, -JJ._x, ZJ) && (0, PJ.WithinEpsilon)(this._y, -JJ._y, ZJ) && (0, PJ.WithinEpsilon)(this._z, -JJ._z, ZJ) && (0, PJ.WithinEpsilon)(this._w, -JJ._w, ZJ))
+      isApprox(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fX.b;
+        return XX && ((0, oX.WithinEpsilon)(this._x, XX._x, RX) && (0, oX.WithinEpsilon)(this._y, XX._y, RX) && (0, oX.WithinEpsilon)(this._z, XX._z, RX) && (0, oX.WithinEpsilon)(this._w, XX._w, RX) || (0, oX.WithinEpsilon)(this._x, -XX._x, RX) && (0, oX.WithinEpsilon)(this._y, -XX._y, RX) && (0, oX.WithinEpsilon)(this._z, -XX._z, RX) && (0, oX.WithinEpsilon)(this._w, -XX._w, RX))
       }
       clone() {
-        return new CJ(this._x, this._y, this._z, this._w)
+        return new GX(this._x, this._y, this._z, this._w)
       }
-      yV(JJ) {
-        return this._x = JJ._x, this._y = JJ._y, this._z = JJ._z, this._w = JJ._w, this._isDirty = !0, this
+      YV(XX) {
+        return this._x = XX._x, this._y = XX._y, this._z = XX._z, this._w = XX._w, this._isDirty = !0, this
       }
-      VJJ(JJ, ZJ, cJ, eJ) {
-        return this._x = JJ, this._y = ZJ, this._z = cJ, this._w = eJ, this._isDirty = !0, this
+      LXX(XX, RX, CX, fX) {
+        return this._x = XX, this._y = RX, this._z = CX, this._w = fX, this._isDirty = !0, this
       }
-      set(JJ, ZJ, cJ, eJ) {
-        return this.VJJ(JJ, ZJ, cJ, eJ)
+      set(XX, RX, CX, fX) {
+        return this.LXX(XX, RX, CX, fX)
       }
-      eJJ(JJ) {
-        return this.VJJ(JJ, JJ, JJ, JJ)
+      v_(XX) {
+        return this.LXX(XX, XX, XX, XX)
       }
-      add(JJ) {
-        return new CJ(this._x + JJ._x, this._y + JJ._y, this._z + JJ._z, this._w + JJ._w)
+      add(XX) {
+        return new GX(this._x + XX._x, this._y + XX._y, this._z + XX._z, this._w + XX._w)
       }
-      addInPlace(JJ) {
-        return this._x += JJ._x, this._y += JJ._y, this._z += JJ._z, this._w += JJ._w, this._isDirty = !0, this
+      addInPlace(XX) {
+        return this._x += XX._x, this._y += XX._y, this._z += XX._z, this._w += XX._w, this._isDirty = !0, this
       }
-      addToRef(JJ, ZJ) {
-        return ZJ._x = this._x + JJ._x, ZJ._y = this._y + JJ._y, ZJ._z = this._z + JJ._z, ZJ._w = this._w + JJ._w, ZJ._isDirty = !0, ZJ
+      addToRef(XX, RX) {
+        return RX._x = this._x + XX._x, RX._y = this._y + XX._y, RX._z = this._z + XX._z, RX._w = this._w + XX._w, RX._isDirty = !0, RX
       }
-      addInPlaceFromFloats(JJ, ZJ, cJ, eJ) {
-        return this._x += JJ, this._y += ZJ, this._z += cJ, this._w += eJ, this._isDirty = !0, this
+      addInPlaceFromFloats(XX, RX, CX, fX) {
+        return this._x += XX, this._y += RX, this._z += CX, this._w += fX, this._isDirty = !0, this
       }
-      subtractToRef(JJ, ZJ) {
-        return ZJ._x = this._x - JJ._x, ZJ._y = this._y - JJ._y, ZJ._z = this._z - JJ._z, ZJ._w = this._w - JJ._w, ZJ._isDirty = !0, ZJ
+      subtractToRef(XX, RX) {
+        return RX._x = this._x - XX._x, RX._y = this._y - XX._y, RX._z = this._z - XX._z, RX._w = this._w - XX._w, RX._isDirty = !0, RX
       }
-      subtractFromFloats(JJ, ZJ, cJ, eJ) {
-        return this.subtractFromFloatsToRef(JJ, ZJ, cJ, eJ, new CJ)
+      subtractFromFloats(XX, RX, CX, fX) {
+        return this.subtractFromFloatsToRef(XX, RX, CX, fX, new GX)
       }
-      subtractFromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        return sJ._x = this._x - JJ, sJ._y = this._y - ZJ, sJ._z = this._z - cJ, sJ._w = this._w - eJ, sJ._isDirty = !0, sJ
+      subtractFromFloatsToRef(XX, RX, CX, fX, aX) {
+        return aX._x = this._x - XX, aX._y = this._y - RX, aX._z = this._z - CX, aX._w = this._w - fX, aX._isDirty = !0, aX
       }
-      subtract(JJ) {
-        return new CJ(this._x - JJ._x, this._y - JJ._y, this._z - JJ._z, this._w - JJ._w)
+      subtract(XX) {
+        return new GX(this._x - XX._x, this._y - XX._y, this._z - XX._z, this._w - XX._w)
       }
-      VsJ(JJ) {
-        return this._x -= JJ._x, this._y -= JJ._y, this._z -= JJ._z, this._w -= JJ._w, this._isDirty = !0, this
+      QaX(XX) {
+        return this._x -= XX._x, this._y -= XX._y, this._z -= XX._z, this._w -= XX._w, this._isDirty = !0, this
       }
-      scale(JJ) {
-        return new CJ(this._x * JJ, this._y * JJ, this._z * JJ, this._w * JJ)
+      scale(XX) {
+        return new GX(this._x * XX, this._y * XX, this._z * XX, this._w * XX)
       }
-      scaleToRef(JJ, ZJ) {
-        return ZJ._x = this._x * JJ, ZJ._y = this._y * JJ, ZJ._z = this._z * JJ, ZJ._w = this._w * JJ, ZJ._isDirty = !0, ZJ
+      scaleToRef(XX, RX) {
+        return RX._x = this._x * XX, RX._y = this._y * XX, RX._z = this._z * XX, RX._w = this._w * XX, RX._isDirty = !0, RX
       }
-      scaleInPlace(JJ) {
-        return this._x *= JJ, this._y *= JJ, this._z *= JJ, this._w *= JJ, this._isDirty = !0, this
+      scaleInPlace(XX) {
+        return this._x *= XX, this._y *= XX, this._z *= XX, this._w *= XX, this._isDirty = !0, this
       }
-      scaleAndAddToRef(JJ, ZJ) {
-        return ZJ._x += this._x * JJ, ZJ._y += this._y * JJ, ZJ._z += this._z * JJ, ZJ._w += this._w * JJ, ZJ._isDirty = !0, ZJ
+      scaleAndAddToRef(XX, RX) {
+        return RX._x += this._x * XX, RX._y += this._y * XX, RX._z += this._z * XX, RX._w += this._w * XX, RX._isDirty = !0, RX
       }
-      multiply(JJ) {
-        const ZJ = new CJ(0, 0, 0, 1);
-        return this.multiplyToRef(JJ, ZJ), ZJ
+      multiply(XX) {
+        const RX = new GX(0, 0, 0, 1);
+        return this.multiplyToRef(XX, RX), RX
       }
-      multiplyToRef(JJ, ZJ) {
-        const cJ = this._x * JJ._w + this._y * JJ._z - this._z * JJ._y + this._w * JJ._x,
-          eJ = -this._x * JJ._z + this._y * JJ._w + this._z * JJ._x + this._w * JJ._y,
-          sJ = this._x * JJ._y - this._y * JJ._x + this._z * JJ._w + this._w * JJ._z,
-          nJ = -this._x * JJ._x - this._y * JJ._y - this._z * JJ._z + this._w * JJ._w;
-        return ZJ.VJJ(cJ, eJ, sJ, nJ), ZJ
+      multiplyToRef(XX, RX) {
+        const CX = this._x * XX._w + this._y * XX._z - this._z * XX._y + this._w * XX._x,
+          fX = -this._x * XX._z + this._y * XX._w + this._z * XX._x + this._w * XX._y,
+          aX = this._x * XX._y - this._y * XX._x + this._z * XX._w + this._w * XX._z,
+          nX = -this._x * XX._x - this._y * XX._y - this._z * XX._z + this._w * XX._w;
+        return RX.LXX(CX, fX, aX, nX), RX
       }
-      multiplyInPlace(JJ) {
-        return this.multiplyToRef(JJ, this)
+      multiplyInPlace(XX) {
+        return this.multiplyToRef(XX, this)
       }
-      multiplyByFloats(JJ, ZJ, cJ, eJ) {
-        return this._x *= JJ, this._y *= ZJ, this._z *= cJ, this._w *= eJ, this._isDirty = !0, this
+      multiplyByFloats(XX, RX, CX, fX) {
+        return this._x *= XX, this._y *= RX, this._z *= CX, this._w *= fX, this._isDirty = !0, this
       }
-      divide(JJ) {
+      divide(XX) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideToRef(JJ, ZJ) {
+      divideToRef(XX, RX) {
         throw new ReferenceError("Can not divide a quaternion")
       }
-      divideInPlace(JJ) {
+      divideInPlace(XX) {
         throw new ReferenceError("Can not divide a quaternion")
       }
       minimizeInPlace() {
@@ -1569,48 +1569,48 @@ export const modules = {
       maximizeInPlaceFromFloats() {
         throw new ReferenceError("Can not maximize a quaternion")
       }
-      bg() {
-        return this.negateToRef(new CJ)
+      Ge() {
+        return this.negateToRef(new GX)
       }
       negateInPlace() {
         return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
       }
-      negateToRef(JJ) {
-        return JJ._x = -this._x, JJ._y = -this._y, JJ._z = -this._z, JJ._w = -this._w, JJ._isDirty = !0, JJ
+      negateToRef(XX) {
+        return XX._x = -this._x, XX._y = -this._y, XX._z = -this._z, XX._w = -this._w, XX._isDirty = !0, XX
       }
-      APJ(JJ, ZJ, cJ, eJ) {
-        return this._x === JJ && this._y === ZJ && this._z === cJ && this._w === eJ
+      coX(XX, RX, CX, fX) {
+        return this._x === XX && this._y === RX && this._z === CX && this._w === fX
       }
-      floorToRef(JJ) {
+      floorToRef(XX) {
         throw new ReferenceError("Can not floor a quaternion")
       }
       floor() {
         throw new ReferenceError("Can not floor a quaternion")
       }
-      fractToRef(JJ) {
+      fractToRef(XX) {
         throw new ReferenceError("Can not fract a quaternion")
       }
       fract() {
         throw new ReferenceError("Can not fract a quaternion")
       }
-      conjugateToRef(JJ) {
-        return JJ.VJJ(-this._x, -this._y, -this._z, this._w), JJ
+      conjugateToRef(XX) {
+        return XX.LXX(-this._x, -this._y, -this._z, this._w), XX
       }
       conjugateInPlace() {
         return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
       }
       conjugate() {
-        return new CJ(-this._x, -this._y, -this._z, this._w)
+        return new GX(-this._x, -this._y, -this._z, this._w)
       }
       invert() {
-        const JJ = this.conjugate(),
-          ZJ = this.lengthSquared();
-        return 0 == ZJ || 1 == ZJ || JJ.scaleInPlace(1 / ZJ), JJ
+        const XX = this.conjugate(),
+          RX = this.lengthSquared();
+        return 0 == RX || 1 == RX || XX.scaleInPlace(1 / RX), XX
       }
       invertInPlace() {
         this.conjugateInPlace();
-        const JJ = this.lengthSquared();
-        return 0 == JJ || 1 == JJ || this.scaleInPlace(1 / JJ), this
+        const XX = this.lengthSquared();
+        return 0 == XX || 1 == XX || this.scaleInPlace(1 / XX), this
       }
       lengthSquared() {
         return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
@@ -1621,266 +1621,266 @@ export const modules = {
       normalize() {
         return this.normalizeFromLength(this.length())
       }
-      normalizeFromLength(JJ) {
-        return 0 === JJ || 1 === JJ ? this : this.scaleInPlace(1 / JJ)
+      normalizeFromLength(XX) {
+        return 0 === XX || 1 === XX ? this : this.scaleInPlace(1 / XX)
       }
       normalizeToNew() {
-        const JJ = new CJ(0, 0, 0, 1);
-        return this.normalizeToRef(JJ), JJ
+        const XX = new GX(0, 0, 0, 1);
+        return this.normalizeToRef(XX), XX
       }
-      normalizeToRef(JJ) {
-        const ZJ = this.length();
-        return 0 === ZJ || 1 === ZJ ? JJ.VJJ(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / ZJ, JJ)
+      normalizeToRef(XX) {
+        const RX = this.length();
+        return 0 === RX || 1 === RX ? XX.LXX(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / RX, XX)
       }
       toEulerAngles() {
-        const JJ = SJ.Zero();
-        return this.toEulerAnglesToRef(JJ), JJ
+        const XX = hX.Zero();
+        return this.toEulerAnglesToRef(XX), XX
       }
-      toEulerAnglesToRef(JJ) {
-        const ZJ = this._z,
-          cJ = this._x,
-          eJ = this._y,
-          sJ = this._w,
-          nJ = eJ * ZJ - cJ * sJ,
-          WJ = .4999999;
-        if (nJ < -WJ) JJ._y = 2 * Math.atan2(eJ, sJ), JJ._x = Math.PI / 2, JJ._z = 0, JJ._isDirty = !0;
-        else if (nJ > WJ) JJ._y = 2 * Math.atan2(eJ, sJ), JJ._x = -Math.PI / 2, JJ._z = 0, JJ._isDirty = !0;
+      toEulerAnglesToRef(XX) {
+        const RX = this._z,
+          CX = this._x,
+          fX = this._y,
+          aX = this._w,
+          nX = fX * RX - CX * aX,
+          AX = .4999999;
+        if (nX < -AX) XX._y = 2 * Math.atan2(fX, aX), XX._x = Math.PI / 2, XX._z = 0, XX._isDirty = !0;
+        else if (nX > AX) XX._y = 2 * Math.atan2(fX, aX), XX._x = -Math.PI / 2, XX._z = 0, XX._isDirty = !0;
         else {
-          const WJ = sJ * sJ,
-            PJ = ZJ * ZJ,
-            xJ = cJ * cJ,
-            FJ = eJ * eJ;
-          JJ._z = Math.atan2(2 * (cJ * eJ + ZJ * sJ), -PJ - xJ + FJ + WJ), JJ._x = Math.asin(-2 * nJ), JJ._y = Math.atan2(2 * (ZJ * cJ + eJ * sJ), PJ - xJ - FJ + WJ), JJ._isDirty = !0
+          const AX = aX * aX,
+            oX = RX * RX,
+            iX = CX * CX,
+            LX = fX * fX;
+          XX._z = Math.atan2(2 * (CX * fX + RX * aX), -oX - iX + LX + AX), XX._x = Math.asin(-2 * nX), XX._y = Math.atan2(2 * (RX * CX + fX * aX), oX - iX - LX + AX), XX._isDirty = !0
         }
-        return JJ
+        return XX
       }
-      toAlphaBetaGammaToRef(JJ) {
-        const ZJ = this._z,
-          cJ = this._x,
-          eJ = this._y,
-          sJ = this._w,
-          nJ = Math.sqrt(cJ * cJ + eJ * eJ),
-          WJ = Math.sqrt(ZJ * ZJ + sJ * sJ),
-          PJ = 2 * Math.atan2(nJ, WJ),
-          xJ = 2 * Math.atan2(ZJ, sJ),
-          FJ = 2 * Math.atan2(eJ, cJ),
-          iJ = (xJ + FJ) / 2,
-          hJ = (xJ - FJ) / 2;
-        return JJ.set(hJ, PJ, iJ), JJ
+      toAlphaBetaGammaToRef(XX) {
+        const RX = this._z,
+          CX = this._x,
+          fX = this._y,
+          aX = this._w,
+          nX = Math.sqrt(CX * CX + fX * fX),
+          AX = Math.sqrt(RX * RX + aX * aX),
+          oX = 2 * Math.atan2(nX, AX),
+          iX = 2 * Math.atan2(RX, aX),
+          LX = 2 * Math.atan2(fX, CX),
+          cX = (iX + LX) / 2,
+          dX = (iX - LX) / 2;
+        return XX.set(dX, oX, cX), XX
       }
-      toRotationMatrix(JJ) {
-        return tJ.FromQuaternionToRef(this, JJ), JJ
+      toRotationMatrix(XX) {
+        return NX.FromQuaternionToRef(this, XX), XX
       }
-      fromRotationMatrix(JJ) {
-        return CJ.FromRotationMatrixToRef(JJ, this), this
+      fromRotationMatrix(XX) {
+        return GX.FromRotationMatrixToRef(XX, this), this
       }
-      dot(JJ) {
-        return this._x * JJ._x + this._y * JJ._y + this._z * JJ._z + this._w * JJ._w
+      dot(XX) {
+        return this._x * XX._x + this._y * XX._y + this._z * XX._z + this._w * XX._w
       }
       toAxisAngle() {
-        const JJ = SJ.Zero();
+        const XX = hX.Zero();
         return {
-          axis: JJ,
-          angle: this.toAxisAngleToRef(JJ)
+          axis: XX,
+          angle: this.toAxisAngleToRef(XX)
         }
       }
-      toAxisAngleToRef(JJ) {
-        let ZJ;
-        const cJ = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          eJ = this._w;
-        return cJ > 0 ? (ZJ = 2 * Math.atan2(cJ, eJ), JJ.set(this._x / cJ, this._y / cJ, this._z / cJ)) : (ZJ = 0, JJ.set(1, 0, 0)), ZJ
+      toAxisAngleToRef(XX) {
+        let RX;
+        const CX = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
+          fX = this._w;
+        return CX > 0 ? (RX = 2 * Math.atan2(CX, fX), XX.set(this._x / CX, this._y / CX, this._z / CX)) : (RX = 0, XX.set(1, 0, 0)), RX
       }
-      static FromRotationMatrix(JJ) {
-        const ZJ = new CJ;
-        return CJ.FromRotationMatrixToRef(JJ, ZJ), ZJ
+      static FromRotationMatrix(XX) {
+        const RX = new GX;
+        return GX.FromRotationMatrixToRef(XX, RX), RX
       }
-      static FromRotationMatrixToRef(JJ, ZJ) {
-        const cJ = JJ.m,
-          eJ = cJ[0],
-          sJ = cJ[4],
-          nJ = cJ[8],
-          WJ = cJ[1],
-          PJ = cJ[5],
-          xJ = cJ[9],
-          FJ = cJ[2],
-          iJ = cJ[6],
-          hJ = cJ[10],
-          SJ = eJ + PJ + hJ;
-        let RJ;
-        return SJ > 0 ? (RJ = .5 / Math.sqrt(SJ + 1), ZJ._w = .25 / RJ, ZJ._x = (iJ - xJ) * RJ, ZJ._y = (nJ - FJ) * RJ, ZJ._z = (WJ - sJ) * RJ, ZJ._isDirty = !0) : eJ > PJ && eJ > hJ ? (RJ = 2 * Math.sqrt(1 + eJ - PJ - hJ), ZJ._w = (iJ - xJ) / RJ, ZJ._x = .25 * RJ, ZJ._y = (sJ + WJ) / RJ, ZJ._z = (nJ + FJ) / RJ, ZJ._isDirty = !0) : PJ > hJ ? (RJ = 2 * Math.sqrt(1 + PJ - eJ - hJ), ZJ._w = (nJ - FJ) / RJ, ZJ._x = (sJ + WJ) / RJ, ZJ._y = .25 * RJ, ZJ._z = (xJ + iJ) / RJ, ZJ._isDirty = !0) : (RJ = 2 * Math.sqrt(1 + hJ - eJ - PJ), ZJ._w = (WJ - sJ) / RJ, ZJ._x = (nJ + FJ) / RJ, ZJ._y = (xJ + iJ) / RJ, ZJ._z = .25 * RJ, ZJ._isDirty = !0), ZJ
+      static FromRotationMatrixToRef(XX, RX) {
+        const CX = XX.m,
+          fX = CX[0],
+          aX = CX[4],
+          nX = CX[8],
+          AX = CX[1],
+          oX = CX[5],
+          iX = CX[9],
+          LX = CX[2],
+          cX = CX[6],
+          dX = CX[10],
+          hX = fX + oX + dX;
+        let PX;
+        return hX > 0 ? (PX = .5 / Math.sqrt(hX + 1), RX._w = .25 / PX, RX._x = (cX - iX) * PX, RX._y = (nX - LX) * PX, RX._z = (AX - aX) * PX, RX._isDirty = !0) : fX > oX && fX > dX ? (PX = 2 * Math.sqrt(1 + fX - oX - dX), RX._w = (cX - iX) / PX, RX._x = .25 * PX, RX._y = (aX + AX) / PX, RX._z = (nX + LX) / PX, RX._isDirty = !0) : oX > dX ? (PX = 2 * Math.sqrt(1 + oX - fX - dX), RX._w = (nX - LX) / PX, RX._x = (aX + AX) / PX, RX._y = .25 * PX, RX._z = (iX + cX) / PX, RX._isDirty = !0) : (PX = 2 * Math.sqrt(1 + dX - fX - oX), RX._w = (AX - aX) / PX, RX._x = (nX + LX) / PX, RX._y = (iX + cX) / PX, RX._z = .25 * PX, RX._isDirty = !0), RX
       }
-      static Dot(JJ, ZJ) {
-        return JJ._x * ZJ._x + JJ._y * ZJ._y + JJ._z * ZJ._z + JJ._w * ZJ._w
+      static Dot(XX, RX) {
+        return XX._x * RX._x + XX._y * RX._y + XX._z * RX._z + XX._w * RX._w
       }
-      static AreClose(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const eJ = CJ.Dot(JJ, ZJ);
-        return 1 - eJ * eJ <= cJ
+      static AreClose(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
+        const fX = GX.Dot(XX, RX);
+        return 1 - fX * fX <= CX
       }
-      static SmoothToRef(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = 0 === eJ ? 1 : cJ / eJ;
-        return nJ = (0, PJ.Clamp)(nJ, 0, 1), CJ.SlerpToRef(JJ, ZJ, nJ, sJ), sJ
+      static SmoothToRef(XX, RX, CX, fX, aX) {
+        let nX = 0 === fX ? 1 : CX / fX;
+        return nX = (0, oX.Clamp)(nX, 0, 1), GX.SlerpToRef(XX, RX, nX, aX), aX
       }
       static Zero() {
-        return new CJ(0, 0, 0, 0)
+        return new GX(0, 0, 0, 0)
       }
-      static Inverse(JJ) {
-        return new CJ(-JJ._x, -JJ._y, -JJ._z, JJ._w)
+      static Inverse(XX) {
+        return new GX(-XX._x, -XX._y, -XX._z, XX._w)
       }
-      static InverseToRef(JJ, ZJ) {
-        return ZJ.set(-JJ._x, -JJ._y, -JJ._z, JJ._w), ZJ
+      static InverseToRef(XX, RX) {
+        return RX.set(-XX._x, -XX._y, -XX._z, XX._w), RX
       }
       static Identity() {
-        return new CJ(0, 0, 0, 1)
+        return new GX(0, 0, 0, 1)
       }
-      static IsIdentity(JJ) {
-        return JJ && 0 === JJ._x && 0 === JJ._y && 0 === JJ._z && 1 === JJ._w
+      static IsIdentity(XX) {
+        return XX && 0 === XX._x && 0 === XX._y && 0 === XX._z && 1 === XX._w
       }
-      static RotationAxis(JJ, ZJ) {
-        return CJ.RotationAxisToRef(JJ, ZJ, new CJ)
+      static RotationAxis(XX, RX) {
+        return GX.RotationAxisToRef(XX, RX, new GX)
       }
-      static RotationAxisToRef(JJ, ZJ, cJ) {
-        cJ._w = Math.cos(ZJ / 2);
-        const eJ = Math.sin(ZJ / 2) / JJ.length();
-        return cJ._x = JJ._x * eJ, cJ._y = JJ._y * eJ, cJ._z = JJ._z * eJ, cJ._isDirty = !0, cJ
+      static RotationAxisToRef(XX, RX, CX) {
+        CX._w = Math.cos(RX / 2);
+        const fX = Math.sin(RX / 2) / XX.length();
+        return CX._x = XX._x * fX, CX._y = XX._y * fX, CX._z = XX._z * fX, CX._isDirty = !0, CX
       }
-      static FromArray(JJ, ZJ) {
-        return ZJ || (ZJ = 0), new CJ(JJ[ZJ], JJ[ZJ + 1], JJ[ZJ + 2], JJ[ZJ + 3])
+      static FromArray(XX, RX) {
+        return RX || (RX = 0), new GX(XX[RX], XX[RX + 1], XX[RX + 2], XX[RX + 3])
       }
-      static FromArrayToRef(JJ, ZJ, cJ) {
-        return cJ._x = JJ[ZJ], cJ._y = JJ[ZJ + 1], cJ._z = JJ[ZJ + 2], cJ._w = JJ[ZJ + 3], cJ._isDirty = !0, cJ
+      static FromArrayToRef(XX, RX, CX) {
+        return CX._x = XX[RX], CX._y = XX[RX + 1], CX._z = XX[RX + 2], CX._w = XX[RX + 3], CX._isDirty = !0, CX
       }
-      static FromFloatsToRef(JJ, ZJ, cJ, eJ, sJ) {
-        return sJ.VJJ(JJ, ZJ, cJ, eJ), sJ
+      static FromFloatsToRef(XX, RX, CX, fX, aX) {
+        return aX.LXX(XX, RX, CX, fX), aX
       }
-      static FromEulerAngles(JJ, ZJ, cJ) {
-        const eJ = new CJ;
-        return CJ.RotationYawPitchRollToRef(ZJ, JJ, cJ, eJ), eJ
+      static FromEulerAngles(XX, RX, CX) {
+        const fX = new GX;
+        return GX.RotationYawPitchRollToRef(RX, XX, CX, fX), fX
       }
-      static FromEulerAnglesToRef(JJ, ZJ, cJ, eJ) {
-        return CJ.RotationYawPitchRollToRef(ZJ, JJ, cJ, eJ), eJ
+      static FromEulerAnglesToRef(XX, RX, CX, fX) {
+        return GX.RotationYawPitchRollToRef(RX, XX, CX, fX), fX
       }
-      static FromEulerVector(JJ) {
-        const ZJ = new CJ;
-        return CJ.RotationYawPitchRollToRef(JJ._y, JJ._x, JJ._z, ZJ), ZJ
+      static FromEulerVector(XX) {
+        const RX = new GX;
+        return GX.RotationYawPitchRollToRef(XX._y, XX._x, XX._z, RX), RX
       }
-      static FromEulerVectorToRef(JJ, ZJ) {
-        return CJ.RotationYawPitchRollToRef(JJ._y, JJ._x, JJ._z, ZJ), ZJ
+      static FromEulerVectorToRef(XX, RX) {
+        return GX.RotationYawPitchRollToRef(XX._y, XX._x, XX._z, RX), RX
       }
-      static FromUnitVectorsToRef(JJ, ZJ, cJ) {
-        let sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : eJ.b;
-        const nJ = SJ.Dot(JJ, ZJ) + 1;
-        return nJ < sJ ? Math.abs(JJ.x) > Math.abs(JJ.z) ? cJ.set(-JJ.y, JJ.x, 0, 0) : cJ.set(0, -JJ.z, JJ.y, 0) : (SJ.CrossToRef(JJ, ZJ, pJ.Jt[0]), cJ.set(pJ.Jt[0].x, pJ.Jt[0].y, pJ.Jt[0].z, nJ)), cJ.normalize()
+      static FromUnitVectorsToRef(XX, RX, CX) {
+        let aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : fX.b;
+        const nX = hX.Dot(XX, RX) + 1;
+        return nX < aX ? Math.abs(XX.x) > Math.abs(XX.z) ? CX.set(-XX.y, XX.x, 0, 0) : CX.set(0, -XX.z, XX.y, 0) : (hX.CrossToRef(XX, RX, bX.tG[0]), CX.set(bX.tG[0].x, bX.tG[0].y, bX.tG[0].z, nX)), CX.normalize()
       }
-      static RotationYawPitchRoll(JJ, ZJ, cJ) {
-        const eJ = new CJ;
-        return CJ.RotationYawPitchRollToRef(JJ, ZJ, cJ, eJ), eJ
+      static RotationYawPitchRoll(XX, RX, CX) {
+        const fX = new GX;
+        return GX.RotationYawPitchRollToRef(XX, RX, CX, fX), fX
       }
-      static RotationYawPitchRollToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = .5 * cJ,
-          nJ = .5 * ZJ,
-          WJ = .5 * JJ,
-          PJ = Math.sin(sJ),
-          xJ = Math.cos(sJ),
-          FJ = Math.sin(nJ),
-          iJ = Math.cos(nJ),
-          hJ = Math.sin(WJ),
-          SJ = Math.cos(WJ);
-        return eJ._x = SJ * FJ * xJ + hJ * iJ * PJ, eJ._y = hJ * iJ * xJ - SJ * FJ * PJ, eJ._z = SJ * iJ * PJ - hJ * FJ * xJ, eJ._w = SJ * iJ * xJ + hJ * FJ * PJ, eJ._isDirty = !0, eJ
+      static RotationYawPitchRollToRef(XX, RX, CX, fX) {
+        const aX = .5 * CX,
+          nX = .5 * RX,
+          AX = .5 * XX,
+          oX = Math.sin(aX),
+          iX = Math.cos(aX),
+          LX = Math.sin(nX),
+          cX = Math.cos(nX),
+          dX = Math.sin(AX),
+          hX = Math.cos(AX);
+        return fX._x = hX * LX * iX + dX * cX * oX, fX._y = dX * cX * iX - hX * LX * oX, fX._z = hX * cX * oX - dX * LX * iX, fX._w = hX * cX * iX + dX * LX * oX, fX._isDirty = !0, fX
       }
-      static RotationAlphaBetaGamma(JJ, ZJ, cJ) {
-        const eJ = new CJ;
-        return CJ.RotationAlphaBetaGammaToRef(JJ, ZJ, cJ, eJ), eJ
+      static RotationAlphaBetaGamma(XX, RX, CX) {
+        const fX = new GX;
+        return GX.RotationAlphaBetaGammaToRef(XX, RX, CX, fX), fX
       }
-      static RotationAlphaBetaGammaToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = .5 * (cJ + JJ),
-          nJ = .5 * (cJ - JJ),
-          WJ = .5 * ZJ;
-        return eJ._x = Math.cos(nJ) * Math.sin(WJ), eJ._y = Math.sin(nJ) * Math.sin(WJ), eJ._z = Math.sin(sJ) * Math.cos(WJ), eJ._w = Math.cos(sJ) * Math.cos(WJ), eJ._isDirty = !0, eJ
+      static RotationAlphaBetaGammaToRef(XX, RX, CX, fX) {
+        const aX = .5 * (CX + XX),
+          nX = .5 * (CX - XX),
+          AX = .5 * RX;
+        return fX._x = Math.cos(nX) * Math.sin(AX), fX._y = Math.sin(nX) * Math.sin(AX), fX._z = Math.sin(aX) * Math.cos(AX), fX._w = Math.cos(aX) * Math.cos(AX), fX._isDirty = !0, fX
       }
-      static RotationQuaternionFromAxis(JJ, ZJ, cJ) {
-        const eJ = new CJ(0, 0, 0, 0);
-        return CJ.RotationQuaternionFromAxisToRef(JJ, ZJ, cJ, eJ), eJ
+      static RotationQuaternionFromAxis(XX, RX, CX) {
+        const fX = new GX(0, 0, 0, 0);
+        return GX.RotationQuaternionFromAxisToRef(XX, RX, CX, fX), fX
       }
-      static RotationQuaternionFromAxisToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = gJ.Matrix[0];
-        return JJ = JJ.normalizeToRef(gJ.Jt[0]), ZJ = ZJ.normalizeToRef(gJ.Jt[1]), cJ = cJ.normalizeToRef(gJ.Jt[2]), tJ.FromXYZAxesToRef(JJ, ZJ, cJ, sJ), CJ.FromRotationMatrixToRef(sJ, eJ), eJ
+      static RotationQuaternionFromAxisToRef(XX, RX, CX, fX) {
+        const aX = eX.Matrix[0];
+        return XX = XX.normalizeToRef(eX.tG[0]), RX = RX.normalizeToRef(eX.tG[1]), CX = CX.normalizeToRef(eX.tG[2]), NX.FromXYZAxesToRef(XX, RX, CX, aX), GX.FromRotationMatrixToRef(aX, fX), fX
       }
-      static FromLookDirectionLH(JJ, ZJ) {
-        const cJ = new CJ;
-        return CJ.FromLookDirectionLHToRef(JJ, ZJ, cJ), cJ
+      static FromLookDirectionLH(XX, RX) {
+        const CX = new GX;
+        return GX.FromLookDirectionLHToRef(XX, RX, CX), CX
       }
-      static FromLookDirectionLHToRef(JJ, ZJ, cJ) {
-        const eJ = gJ.Matrix[0];
-        return tJ.LookDirectionLHToRef(JJ, ZJ, eJ), CJ.FromRotationMatrixToRef(eJ, cJ), cJ
+      static FromLookDirectionLHToRef(XX, RX, CX) {
+        const fX = eX.Matrix[0];
+        return NX.LookDirectionLHToRef(XX, RX, fX), GX.FromRotationMatrixToRef(fX, CX), CX
       }
-      static FromLookDirectionRH(JJ, ZJ) {
-        const cJ = new CJ;
-        return CJ.FromLookDirectionRHToRef(JJ, ZJ, cJ), cJ
+      static FromLookDirectionRH(XX, RX) {
+        const CX = new GX;
+        return GX.FromLookDirectionRHToRef(XX, RX, CX), CX
       }
-      static FromLookDirectionRHToRef(JJ, ZJ, cJ) {
-        const eJ = gJ.Matrix[0];
-        return tJ.LookDirectionRHToRef(JJ, ZJ, eJ), CJ.FromRotationMatrixToRef(eJ, cJ)
+      static FromLookDirectionRHToRef(XX, RX, CX) {
+        const fX = eX.Matrix[0];
+        return NX.LookDirectionRHToRef(XX, RX, fX), GX.FromRotationMatrixToRef(fX, CX)
       }
-      static Slerp(JJ, ZJ, cJ) {
-        const eJ = CJ.Identity();
-        return CJ.SlerpToRef(JJ, ZJ, cJ, eJ), eJ
+      static Slerp(XX, RX, CX) {
+        const fX = GX.Identity();
+        return GX.SlerpToRef(XX, RX, CX, fX), fX
       }
-      static SlerpToRef(JJ, ZJ, cJ, eJ) {
-        let sJ, nJ, WJ = JJ._x * ZJ._x + JJ._y * ZJ._y + JJ._z * ZJ._z + JJ._w * ZJ._w,
-          PJ = !1;
-        if (WJ < 0 && (PJ = !0, WJ = -WJ), WJ > .999999) nJ = 1 - cJ, sJ = PJ ? -cJ : cJ;
+      static SlerpToRef(XX, RX, CX, fX) {
+        let aX, nX, AX = XX._x * RX._x + XX._y * RX._y + XX._z * RX._z + XX._w * RX._w,
+          oX = !1;
+        if (AX < 0 && (oX = !0, AX = -AX), AX > .999999) nX = 1 - CX, aX = oX ? -CX : CX;
         else {
-          const JJ = Math.acos(WJ),
-            ZJ = 1 / Math.sin(JJ);
-          nJ = Math.sin((1 - cJ) * JJ) * ZJ, sJ = PJ ? -Math.sin(cJ * JJ) * ZJ : Math.sin(cJ * JJ) * ZJ
+          const XX = Math.acos(AX),
+            RX = 1 / Math.sin(XX);
+          nX = Math.sin((1 - CX) * XX) * RX, aX = oX ? -Math.sin(CX * XX) * RX : Math.sin(CX * XX) * RX
         }
-        return eJ._x = nJ * JJ._x + sJ * ZJ._x, eJ._y = nJ * JJ._y + sJ * ZJ._y, eJ._z = nJ * JJ._z + sJ * ZJ._z, eJ._w = nJ * JJ._w + sJ * ZJ._w, eJ._isDirty = !0, eJ
+        return fX._x = nX * XX._x + aX * RX._x, fX._y = nX * XX._y + aX * RX._y, fX._z = nX * XX._z + aX * RX._z, fX._w = nX * XX._w + aX * RX._w, fX._isDirty = !0, fX
       }
-      static Hermite(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = sJ * sJ,
-          WJ = sJ * nJ,
-          PJ = 2 * WJ - 3 * nJ + 1,
-          xJ = -2 * WJ + 3 * nJ,
-          FJ = WJ - 2 * nJ + sJ,
-          iJ = WJ - nJ,
-          hJ = JJ._x * PJ + cJ._x * xJ + ZJ._x * FJ + eJ._x * iJ,
-          SJ = JJ._y * PJ + cJ._y * xJ + ZJ._y * FJ + eJ._y * iJ,
-          RJ = JJ._z * PJ + cJ._z * xJ + ZJ._z * FJ + eJ._z * iJ,
-          tJ = JJ._w * PJ + cJ._w * xJ + ZJ._w * FJ + eJ._w * iJ;
-        return new CJ(hJ, SJ, RJ, tJ)
+      static Hermite(XX, RX, CX, fX, aX) {
+        const nX = aX * aX,
+          AX = aX * nX,
+          oX = 2 * AX - 3 * nX + 1,
+          iX = -2 * AX + 3 * nX,
+          LX = AX - 2 * nX + aX,
+          cX = AX - nX,
+          dX = XX._x * oX + CX._x * iX + RX._x * LX + fX._x * cX,
+          hX = XX._y * oX + CX._y * iX + RX._y * LX + fX._y * cX,
+          PX = XX._z * oX + CX._z * iX + RX._z * LX + fX._z * cX,
+          NX = XX._w * oX + CX._w * iX + RX._w * LX + fX._w * cX;
+        return new GX(dX, hX, PX, NX)
       }
-      static Hermite1stDerivative(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = new CJ;
-        return this.Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ), nJ
+      static Hermite1stDerivative(XX, RX, CX, fX, aX) {
+        const nX = new GX;
+        return this.Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, nX), nX
       }
-      static Hermite1stDerivativeToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = sJ * sJ;
-        return nJ._x = 6 * (WJ - sJ) * JJ._x + (3 * WJ - 4 * sJ + 1) * ZJ._x + 6 * (-WJ + sJ) * cJ._x + (3 * WJ - 2 * sJ) * eJ._x, nJ._y = 6 * (WJ - sJ) * JJ._y + (3 * WJ - 4 * sJ + 1) * ZJ._y + 6 * (-WJ + sJ) * cJ._y + (3 * WJ - 2 * sJ) * eJ._y, nJ._z = 6 * (WJ - sJ) * JJ._z + (3 * WJ - 4 * sJ + 1) * ZJ._z + 6 * (-WJ + sJ) * cJ._z + (3 * WJ - 2 * sJ) * eJ._z, nJ._w = 6 * (WJ - sJ) * JJ._w + (3 * WJ - 4 * sJ + 1) * ZJ._w + 6 * (-WJ + sJ) * cJ._w + (3 * WJ - 2 * sJ) * eJ._w, nJ._isDirty = !0, nJ
+      static Hermite1stDerivativeToRef(XX, RX, CX, fX, aX, nX) {
+        const AX = aX * aX;
+        return nX._x = 6 * (AX - aX) * XX._x + (3 * AX - 4 * aX + 1) * RX._x + 6 * (-AX + aX) * CX._x + (3 * AX - 2 * aX) * fX._x, nX._y = 6 * (AX - aX) * XX._y + (3 * AX - 4 * aX + 1) * RX._y + 6 * (-AX + aX) * CX._y + (3 * AX - 2 * aX) * fX._y, nX._z = 6 * (AX - aX) * XX._z + (3 * AX - 4 * aX + 1) * RX._z + 6 * (-AX + aX) * CX._z + (3 * AX - 2 * aX) * fX._z, nX._w = 6 * (AX - aX) * XX._w + (3 * AX - 4 * aX + 1) * RX._w + 6 * (-AX + aX) * CX._w + (3 * AX - 2 * aX) * fX._w, nX._isDirty = !0, nX
       }
-      static Normalize(JJ) {
-        const ZJ = CJ.Zero();
-        return CJ.NormalizeToRef(JJ, ZJ), ZJ
+      static Normalize(XX) {
+        const RX = GX.Zero();
+        return GX.NormalizeToRef(XX, RX), RX
       }
-      static NormalizeToRef(JJ, ZJ) {
-        return JJ.normalizeToRef(ZJ), ZJ
+      static NormalizeToRef(XX, RX) {
+        return XX.normalizeToRef(RX), RX
       }
-      static Clamp(JJ, ZJ, cJ) {
-        const eJ = new CJ;
-        return CJ.ClampToRef(JJ, ZJ, cJ, eJ), eJ
+      static Clamp(XX, RX, CX) {
+        const fX = new GX;
+        return GX.ClampToRef(XX, RX, CX, fX), fX
       }
-      static ClampToRef(JJ, ZJ, cJ, eJ) {
-        return eJ.VJJ((0, PJ.Clamp)(JJ.x, ZJ.x, cJ.x), (0, PJ.Clamp)(JJ.y, ZJ.y, cJ.y), (0, PJ.Clamp)(JJ.z, ZJ.z, cJ.z), (0, PJ.Clamp)(JJ.w, ZJ.w, cJ.w))
+      static ClampToRef(XX, RX, CX, fX) {
+        return fX.LXX((0, oX.Clamp)(XX.x, RX.x, CX.x), (0, oX.Clamp)(XX.y, RX.y, CX.y), (0, oX.Clamp)(XX.z, RX.z, CX.z), (0, oX.Clamp)(XX.w, RX.w, CX.w))
       }
       static Random() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new CJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new GX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static RandomToRef() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).VJJ((0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ), (0, PJ.RandomRange)(JJ, ZJ))
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return (arguments.length > 2 ? arguments[2] : void 0).LXX((0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX), (0, oX.RandomRange)(XX, RX))
       }
       static Minimize() {
         throw new ReferenceError("Quaternion.Minimize does not make sense")
@@ -1888,48 +1888,48 @@ export const modules = {
       static Maximize() {
         throw new ReferenceError("Quaternion.Maximize does not make sense")
       }
-      static Distance(JJ, ZJ) {
-        return Math.sqrt(CJ.DistanceSquared(JJ, ZJ))
+      static Distance(XX, RX) {
+        return Math.sqrt(GX.DistanceSquared(XX, RX))
       }
-      static DistanceSquared(JJ, ZJ) {
-        const cJ = JJ.x - ZJ.x,
-          eJ = JJ.y - ZJ.y,
-          sJ = JJ.z - ZJ.z,
-          nJ = JJ.w - ZJ.w;
-        return cJ * cJ + eJ * eJ + sJ * sJ + nJ * nJ
+      static DistanceSquared(XX, RX) {
+        const CX = XX.x - RX.x,
+          fX = XX.y - RX.y,
+          aX = XX.z - RX.z,
+          nX = XX.w - RX.w;
+        return CX * CX + fX * fX + aX * aX + nX * nX
       }
-      static Center(JJ, ZJ) {
-        return CJ.CenterToRef(JJ, ZJ, CJ.Zero())
+      static Center(XX, RX) {
+        return GX.CenterToRef(XX, RX, GX.Zero())
       }
-      static CenterToRef(JJ, ZJ, cJ) {
-        return cJ.VJJ((JJ.x + ZJ.x) / 2, (JJ.y + ZJ.y) / 2, (JJ.z + ZJ.z) / 2, (JJ.w + ZJ.w) / 2)
+      static CenterToRef(XX, RX, CX) {
+        return CX.LXX((XX.x + RX.x) / 2, (XX.y + RX.y) / 2, (XX.z + RX.z) / 2, (XX.w + RX.w) / 2)
       }
     }
-    CJ._V8PerformanceHack = new CJ(.5, .5, .5, .5);
-    class tJ {
+    GX._V8PerformanceHack = new GX(.5, .5, .5, .5);
+    class NX {
       static get Use64Bits() {
-        return nJ.d.MatrixUse64Bits
+        return nX.b.MatrixUse64Bits
       }
       get m() {
         return this._m
       }
       markAsUpdated() {
-        this.updateFlag = xJ.h._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
+        this.updateFlag = iX.i._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
       }
-      _updateIdentityStatus(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          eJ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = JJ, this._isIdentity3x2 = JJ || cJ, this._isIdentityDirty = !this._isIdentity && ZJ, this._isIdentity3x2Dirty = !this._isIdentity3x2 && eJ
+      _updateIdentityStatus(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          fX = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this._isIdentity = XX, this._isIdentity3x2 = XX || CX, this._isIdentityDirty = !this._isIdentity && RX, this._isIdentity3x2Dirty = !this._isIdentity3x2 && fX
       }
       constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, nJ.d.MatrixTrackPrecisionChange && nJ.d.MatrixTrackedMatrices.push(this), this._m = new nJ.d.MatrixCurrentType(16), this.markAsUpdated()
+        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, nX.b.MatrixTrackPrecisionChange && nX.b.MatrixTrackedMatrices.push(this), this._m = new nX.b.MatrixCurrentType(16), this.markAsUpdated()
       }
       isIdentity() {
         if (this._isIdentityDirty) {
           this._isIdentityDirty = !1;
-          const JJ = this._m;
-          this._isIdentity = 1 === JJ[0] && 0 === JJ[1] && 0 === JJ[2] && 0 === JJ[3] && 0 === JJ[4] && 1 === JJ[5] && 0 === JJ[6] && 0 === JJ[7] && 0 === JJ[8] && 0 === JJ[9] && 1 === JJ[10] && 0 === JJ[11] && 0 === JJ[12] && 0 === JJ[13] && 0 === JJ[14] && 1 === JJ[15]
+          const XX = this._m;
+          this._isIdentity = 1 === XX[0] && 0 === XX[1] && 0 === XX[2] && 0 === XX[3] && 0 === XX[4] && 1 === XX[5] && 0 === XX[6] && 0 === XX[7] && 0 === XX[8] && 0 === XX[9] && 1 === XX[10] && 0 === XX[11] && 0 === XX[12] && 0 === XX[13] && 0 === XX[14] && 1 === XX[15]
         }
         return this._isIdentity
       }
@@ -1938,966 +1938,966 @@ export const modules = {
       }
       determinant() {
         if (!0 === this._isIdentity) return 1;
-        const JJ = this._m,
-          ZJ = JJ[0],
-          cJ = JJ[1],
-          eJ = JJ[2],
-          sJ = JJ[3],
-          nJ = JJ[4],
-          WJ = JJ[5],
-          PJ = JJ[6],
-          xJ = JJ[7],
-          FJ = JJ[8],
-          iJ = JJ[9],
-          hJ = JJ[10],
-          SJ = JJ[11],
-          RJ = JJ[12],
-          CJ = JJ[13],
-          tJ = JJ[14],
-          gJ = JJ[15],
-          pJ = hJ * gJ - tJ * SJ,
-          qJ = iJ * gJ - CJ * SJ,
-          jJ = iJ * tJ - CJ * hJ,
-          IJ = FJ * gJ - RJ * SJ,
-          wJ = FJ * tJ - hJ * RJ,
-          LJ = FJ * CJ - RJ * iJ;
-        return ZJ * +(WJ * pJ - PJ * qJ + xJ * jJ) + cJ * -(nJ * pJ - PJ * IJ + xJ * wJ) + eJ * +(nJ * qJ - WJ * IJ + xJ * LJ) + sJ * -(nJ * jJ - WJ * wJ + PJ * LJ)
+        const XX = this._m,
+          RX = XX[0],
+          CX = XX[1],
+          fX = XX[2],
+          aX = XX[3],
+          nX = XX[4],
+          AX = XX[5],
+          oX = XX[6],
+          iX = XX[7],
+          LX = XX[8],
+          cX = XX[9],
+          dX = XX[10],
+          hX = XX[11],
+          PX = XX[12],
+          GX = XX[13],
+          NX = XX[14],
+          eX = XX[15],
+          bX = dX * eX - NX * hX,
+          QX = cX * eX - GX * hX,
+          TX = cX * NX - GX * dX,
+          uX = LX * eX - PX * hX,
+          jX = LX * NX - dX * PX,
+          SX = LX * GX - PX * cX;
+        return RX * +(AX * bX - oX * QX + iX * TX) + CX * -(nX * bX - oX * uX + iX * jX) + fX * +(nX * QX - AX * uX + iX * SX) + aX * -(nX * TX - AX * jX + oX * SX)
       }
       toString() {
         return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
       }
       toArray() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!JJ) return this._m;
-        const cJ = this._m;
-        for (let eJ = 0; eJ < 16; eJ++) JJ[ZJ + eJ] = cJ[eJ];
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (!XX) return this._m;
+        const CX = this._m;
+        for (let fX = 0; fX < 16; fX++) XX[RX + fX] = CX[fX];
         return this
       }
-      gsJ() {
+      CaX() {
         return this._m
       }
-      jh(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return tJ.FromArrayToRef(JJ, ZJ, this)
+      Qd(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return NX.FromArrayToRef(XX, RX, this)
       }
-      VJJ() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        return tJ.FromArrayToRef(ZJ, 0, this)
+      LXX() {
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        return NX.FromArrayToRef(RX, 0, this)
       }
       set() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] = ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ];
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] = RX < 0 || arguments.length <= RX ? void 0 : arguments[RX];
         return this.markAsUpdated(), this
       }
-      eJJ(JJ) {
-        const ZJ = this._m;
-        for (let cJ = 0; cJ < 16; cJ++) ZJ[cJ] = JJ;
+      v_(XX) {
+        const RX = this._m;
+        for (let CX = 0; CX < 16; CX++) RX[CX] = XX;
         return this.markAsUpdated(), this
       }
       invert() {
         return this.invertToRef(this), this
       }
       reset() {
-        return tJ.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
+        return NX.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
       }
-      add(JJ) {
-        const ZJ = new tJ;
-        return this.addToRef(JJ, ZJ), ZJ
+      add(XX) {
+        const RX = new NX;
+        return this.addToRef(XX, RX), RX
       }
-      addToRef(JJ, ZJ) {
-        const cJ = this._m,
-          eJ = ZJ._m,
-          sJ = JJ.m;
-        for (let nJ = 0; nJ < 16; nJ++) eJ[nJ] = cJ[nJ] + sJ[nJ];
-        return ZJ.markAsUpdated(), ZJ
+      addToRef(XX, RX) {
+        const CX = this._m,
+          fX = RX._m,
+          aX = XX.m;
+        for (let nX = 0; nX < 16; nX++) fX[nX] = CX[nX] + aX[nX];
+        return RX.markAsUpdated(), RX
       }
-      addToSelf(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        return ZJ[0] += cJ[0], ZJ[1] += cJ[1], ZJ[2] += cJ[2], ZJ[3] += cJ[3], ZJ[4] += cJ[4], ZJ[5] += cJ[5], ZJ[6] += cJ[6], ZJ[7] += cJ[7], ZJ[8] += cJ[8], ZJ[9] += cJ[9], ZJ[10] += cJ[10], ZJ[11] += cJ[11], ZJ[12] += cJ[12], ZJ[13] += cJ[13], ZJ[14] += cJ[14], ZJ[15] += cJ[15], this.markAsUpdated(), this
+      addToSelf(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        return RX[0] += CX[0], RX[1] += CX[1], RX[2] += CX[2], RX[3] += CX[3], RX[4] += CX[4], RX[5] += CX[5], RX[6] += CX[6], RX[7] += CX[7], RX[8] += CX[8], RX[9] += CX[9], RX[10] += CX[10], RX[11] += CX[11], RX[12] += CX[12], RX[13] += CX[13], RX[14] += CX[14], RX[15] += CX[15], this.markAsUpdated(), this
       }
-      addInPlace(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] += cJ[eJ];
+      addInPlace(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] += CX[fX];
         return this.markAsUpdated(), this
       }
       addInPlaceFromFloats() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] += ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ];
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] += RX < 0 || arguments.length <= RX ? void 0 : arguments[RX];
         return this.markAsUpdated(), this
       }
-      subtract(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] -= cJ[eJ];
+      subtract(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] -= CX[fX];
         return this.markAsUpdated(), this
       }
-      subtractToRef(JJ, ZJ) {
-        const cJ = this._m,
-          eJ = JJ.m,
-          sJ = ZJ._m;
-        for (let nJ = 0; nJ < 16; nJ++) sJ[nJ] = cJ[nJ] - eJ[nJ];
-        return ZJ.markAsUpdated(), ZJ
+      subtractToRef(XX, RX) {
+        const CX = this._m,
+          fX = XX.m,
+          aX = RX._m;
+        for (let nX = 0; nX < 16; nX++) aX[nX] = CX[nX] - fX[nX];
+        return RX.markAsUpdated(), RX
       }
-      VsJ(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] -= cJ[eJ];
+      QaX(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] -= CX[fX];
         return this.markAsUpdated(), this
       }
       subtractFromFloats() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        return this.subtractFromFloatsToRef(...ZJ, new tJ)
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        return this.subtractFromFloatsToRef(...RX, new NX)
       }
       subtractFromFloatsToRef() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        const eJ = ZJ.pop(),
-          sJ = this._m,
-          nJ = eJ._m,
-          WJ = ZJ;
-        for (let PJ = 0; PJ < 16; PJ++) nJ[PJ] = sJ[PJ] - WJ[PJ];
-        return eJ.markAsUpdated(), eJ
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        const fX = RX.pop(),
+          aX = this._m,
+          nX = fX._m,
+          AX = RX;
+        for (let oX = 0; oX < 16; oX++) nX[oX] = aX[oX] - AX[oX];
+        return fX.markAsUpdated(), fX
       }
-      invertToRef(JJ) {
-        return !0 === this._isIdentity ? (tJ.IdentityToRef(JJ), JJ) : ((0, xJ.f)(this, JJ.gsJ()) ? JJ.markAsUpdated() : JJ.yV(this), JJ)
+      invertToRef(XX) {
+        return !0 === this._isIdentity ? (NX.IdentityToRef(XX), XX) : ((0, iX.f)(this, XX.CaX()) ? XX.markAsUpdated() : XX.YV(this), XX)
       }
-      addAtIndex(JJ, ZJ) {
-        return this._m[JJ] += ZJ, this.markAsUpdated(), this
+      addAtIndex(XX, RX) {
+        return this._m[XX] += RX, this.markAsUpdated(), this
       }
-      multiplyAtIndex(JJ, ZJ) {
-        return this._m[JJ] *= ZJ, this.markAsUpdated(), this
+      multiplyAtIndex(XX, RX) {
+        return this._m[XX] *= RX, this.markAsUpdated(), this
       }
-      setTranslationFromFloats(JJ, ZJ, cJ) {
-        return this._m[12] = JJ, this._m[13] = ZJ, this._m[14] = cJ, this.markAsUpdated(), this
+      setTranslationFromFloats(XX, RX, CX) {
+        return this._m[12] = XX, this._m[13] = RX, this._m[14] = CX, this.markAsUpdated(), this
       }
-      addTranslationFromFloats(JJ, ZJ, cJ) {
-        return this._m[12] += JJ, this._m[13] += ZJ, this._m[14] += cJ, this.markAsUpdated(), this
+      addTranslationFromFloats(XX, RX, CX) {
+        return this._m[12] += XX, this._m[13] += RX, this._m[14] += CX, this.markAsUpdated(), this
       }
-      setTranslation(JJ) {
-        return this.setTranslationFromFloats(JJ._x, JJ._y, JJ._z)
+      setTranslation(XX) {
+        return this.setTranslationFromFloats(XX._x, XX._y, XX._z)
       }
       getTranslation() {
-        return new SJ(this._m[12], this._m[13], this._m[14])
+        return new hX(this._m[12], this._m[13], this._m[14])
       }
-      getTranslationToRef(JJ) {
-        return JJ.x = this._m[12], JJ.y = this._m[13], JJ.z = this._m[14], JJ
+      getTranslationToRef(XX) {
+        return XX.x = this._m[12], XX.y = this._m[13], XX.z = this._m[14], XX
       }
       removeRotationAndScaling() {
-        const JJ = this.m;
-        return tJ.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, JJ[12], JJ[13], JJ[14], JJ[15], this), this._updateIdentityStatus(0 === JJ[12] && 0 === JJ[13] && 0 === JJ[14] && 1 === JJ[15]), this
+        const XX = this.m;
+        return NX.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, XX[12], XX[13], XX[14], XX[15], this), this._updateIdentityStatus(0 === XX[12] && 0 === XX[13] && 0 === XX[14] && 1 === XX[15]), this
       }
-      yV(JJ) {
-        JJ.copyToArray(this._m);
-        const ZJ = JJ;
-        return this.updateFlag = ZJ.updateFlag, this._updateIdentityStatus(ZJ._isIdentity, ZJ._isIdentityDirty, ZJ._isIdentity3x2, ZJ._isIdentity3x2Dirty), this
+      YV(XX) {
+        XX.copyToArray(this._m);
+        const RX = XX;
+        return this.updateFlag = RX.updateFlag, this._updateIdentityStatus(RX._isIdentity, RX._isIdentityDirty, RX._isIdentity3x2, RX._isIdentity3x2Dirty), this
       }
-      copyToArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, xJ.b)(this, JJ, ZJ), this
+      copyToArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return (0, iX.d)(this, XX, RX), this
       }
-      multiply(JJ) {
-        const ZJ = new tJ;
-        return this.multiplyToRef(JJ, ZJ), ZJ
+      multiply(XX) {
+        const RX = new NX;
+        return this.multiplyToRef(XX, RX), RX
       }
-      multiplyInPlace(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] *= cJ[eJ];
+      multiplyInPlace(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] *= CX[fX];
         return this.markAsUpdated(), this
       }
       multiplyByFloats() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] *= ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ];
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] *= RX < 0 || arguments.length <= RX ? void 0 : arguments[RX];
         return this.markAsUpdated(), this
       }
       multiplyByFloatsToRef() {
-        for (var JJ = arguments.length, ZJ = new Array(JJ), cJ = 0; cJ < JJ; cJ++) ZJ[cJ] = arguments[cJ];
-        const eJ = ZJ.pop(),
-          sJ = this._m,
-          nJ = eJ._m,
-          WJ = ZJ;
-        for (let PJ = 0; PJ < 16; PJ++) nJ[PJ] = sJ[PJ] * WJ[PJ];
-        return eJ.markAsUpdated(), eJ
+        for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
+        const fX = RX.pop(),
+          aX = this._m,
+          nX = fX._m,
+          AX = RX;
+        for (let oX = 0; oX < 16; oX++) nX[oX] = aX[oX] * AX[oX];
+        return fX.markAsUpdated(), fX
       }
-      multiplyToRef(JJ, ZJ) {
-        return this._isIdentity ? (ZJ.yV(JJ), ZJ) : JJ._isIdentity ? (ZJ.yV(this), ZJ) : (this.multiplyToArray(JJ, ZJ._m, 0), ZJ.markAsUpdated(), ZJ)
+      multiplyToRef(XX, RX) {
+        return this._isIdentity ? (RX.YV(XX), RX) : XX._isIdentity ? (RX.YV(this), RX) : (this.multiplyToArray(XX, RX._m, 0), RX.markAsUpdated(), RX)
       }
-      multiplyToArray(JJ, ZJ, cJ) {
-        return (0, xJ.j)(this, JJ, ZJ, cJ), this
+      multiplyToArray(XX, RX, CX) {
+        return (0, iX.l)(this, XX, RX, CX), this
       }
-      divide(JJ) {
-        return this.divideToRef(JJ, new tJ)
+      divide(XX) {
+        return this.divideToRef(XX, new NX)
       }
-      divideToRef(JJ, ZJ) {
-        const cJ = this._m,
-          eJ = JJ.m,
-          sJ = ZJ._m;
-        for (let nJ = 0; nJ < 16; nJ++) sJ[nJ] = cJ[nJ] / eJ[nJ];
-        return ZJ.markAsUpdated(), ZJ
+      divideToRef(XX, RX) {
+        const CX = this._m,
+          fX = XX.m,
+          aX = RX._m;
+        for (let nX = 0; nX < 16; nX++) aX[nX] = CX[nX] / fX[nX];
+        return RX.markAsUpdated(), RX
       }
-      divideInPlace(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] /= cJ[eJ];
+      divideInPlace(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] /= CX[fX];
         return this.markAsUpdated(), this
       }
-      minimizeInPlace(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] = Math.min(ZJ[eJ], cJ[eJ]);
+      minimizeInPlace(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] = Math.min(RX[fX], CX[fX]);
         return this.markAsUpdated(), this
       }
       minimizeInPlaceFromFloats() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] = Math.min(JJ[ZJ], ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ]);
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] = Math.min(XX[RX], RX < 0 || arguments.length <= RX ? void 0 : arguments[RX]);
         return this.markAsUpdated(), this
       }
-      maximizeInPlace(JJ) {
-        const ZJ = this._m,
-          cJ = JJ.m;
-        for (let eJ = 0; eJ < 16; eJ++) ZJ[eJ] = Math.max(ZJ[eJ], cJ[eJ]);
+      maximizeInPlace(XX) {
+        const RX = this._m,
+          CX = XX.m;
+        for (let fX = 0; fX < 16; fX++) RX[fX] = Math.max(RX[fX], CX[fX]);
         return this.markAsUpdated(), this
       }
       maximizeInPlaceFromFloats() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] = Math.max(JJ[ZJ], ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ]);
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] = Math.max(XX[RX], RX < 0 || arguments.length <= RX ? void 0 : arguments[RX]);
         return this.markAsUpdated(), this
       }
-      bg() {
-        return this.negateToRef(new tJ)
+      Ge() {
+        return this.negateToRef(new NX)
       }
       negateInPlace() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++) JJ[ZJ] = -JJ[ZJ];
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++) XX[RX] = -XX[RX];
         return this.markAsUpdated(), this
       }
-      negateToRef(JJ) {
-        const ZJ = this._m,
-          cJ = JJ._m;
-        for (let eJ = 0; eJ < 16; eJ++) cJ[eJ] = -ZJ[eJ];
-        return JJ.markAsUpdated(), JJ
+      negateToRef(XX) {
+        const RX = this._m,
+          CX = XX._m;
+        for (let fX = 0; fX < 16; fX++) CX[fX] = -RX[fX];
+        return XX.markAsUpdated(), XX
       }
-      equals(JJ) {
-        const ZJ = JJ;
-        if (!ZJ) return !1;
-        if ((this._isIdentity || ZJ._isIdentity) && !this._isIdentityDirty && !ZJ._isIdentityDirty) return this._isIdentity && ZJ._isIdentity;
-        const cJ = this.m,
-          eJ = ZJ.m;
-        return cJ[0] === eJ[0] && cJ[1] === eJ[1] && cJ[2] === eJ[2] && cJ[3] === eJ[3] && cJ[4] === eJ[4] && cJ[5] === eJ[5] && cJ[6] === eJ[6] && cJ[7] === eJ[7] && cJ[8] === eJ[8] && cJ[9] === eJ[9] && cJ[10] === eJ[10] && cJ[11] === eJ[11] && cJ[12] === eJ[12] && cJ[13] === eJ[13] && cJ[14] === eJ[14] && cJ[15] === eJ[15]
+      equals(XX) {
+        const RX = XX;
+        if (!RX) return !1;
+        if ((this._isIdentity || RX._isIdentity) && !this._isIdentityDirty && !RX._isIdentityDirty) return this._isIdentity && RX._isIdentity;
+        const CX = this.m,
+          fX = RX.m;
+        return CX[0] === fX[0] && CX[1] === fX[1] && CX[2] === fX[2] && CX[3] === fX[3] && CX[4] === fX[4] && CX[5] === fX[5] && CX[6] === fX[6] && CX[7] === fX[7] && CX[8] === fX[8] && CX[9] === fX[9] && CX[10] === fX[10] && CX[11] === fX[11] && CX[12] === fX[12] && CX[13] === fX[13] && CX[14] === fX[14] && CX[15] === fX[15]
       }
-      equalsWithEpsilon(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const cJ = this._m,
-          eJ = JJ.m;
-        for (let sJ = 0; sJ < 16; sJ++)
-          if (!(0, PJ.WithinEpsilon)(cJ[sJ], eJ[sJ], ZJ)) return !1;
+      equalsWithEpsilon(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const CX = this._m,
+          fX = XX.m;
+        for (let aX = 0; aX < 16; aX++)
+          if (!(0, oX.WithinEpsilon)(CX[aX], fX[aX], RX)) return !1;
         return !0
       }
-      APJ() {
-        const JJ = this._m;
-        for (let ZJ = 0; ZJ < 16; ZJ++)
-          if (JJ[ZJ] != (ZJ < 0 || arguments.length <= ZJ ? void 0 : arguments[ZJ])) return !1;
+      coX() {
+        const XX = this._m;
+        for (let RX = 0; RX < 16; RX++)
+          if (XX[RX] != (RX < 0 || arguments.length <= RX ? void 0 : arguments[RX])) return !1;
         return !0
       }
       floor() {
-        return this.floorToRef(new tJ)
+        return this.floorToRef(new NX)
       }
-      floorToRef(JJ) {
-        const ZJ = this._m,
-          cJ = JJ._m;
-        for (let eJ = 0; eJ < 16; eJ++) cJ[eJ] = Math.floor(ZJ[eJ]);
-        return JJ.markAsUpdated(), JJ
+      floorToRef(XX) {
+        const RX = this._m,
+          CX = XX._m;
+        for (let fX = 0; fX < 16; fX++) CX[fX] = Math.floor(RX[fX]);
+        return XX.markAsUpdated(), XX
       }
       fract() {
-        return this.fractToRef(new tJ)
+        return this.fractToRef(new NX)
       }
-      fractToRef(JJ) {
-        const ZJ = this._m,
-          cJ = JJ._m;
-        for (let eJ = 0; eJ < 16; eJ++) cJ[eJ] = ZJ[eJ] - Math.floor(ZJ[eJ]);
-        return JJ.markAsUpdated(), JJ
+      fractToRef(XX) {
+        const RX = this._m,
+          CX = XX._m;
+        for (let fX = 0; fX < 16; fX++) CX[fX] = RX[fX] - Math.floor(RX[fX]);
+        return XX.markAsUpdated(), XX
       }
       clone() {
-        const JJ = new tJ;
-        return JJ.yV(this), JJ
+        const XX = new NX;
+        return XX.YV(this), XX
       }
       getClassName() {
         return "Matrix"
       }
       getHashCode() {
-        let JJ = iJ(this._m[0]);
-        for (let ZJ = 1; ZJ < 16; ZJ++) JJ = 397 * JJ ^ iJ(this._m[ZJ]);
-        return JJ
+        let XX = cX(this._m[0]);
+        for (let RX = 1; RX < 16; RX++) XX = 397 * XX ^ cX(this._m[RX]);
+        return XX
       }
-      decomposeToTransformNode(JJ) {
-        return JJ.rotationQuaternion = JJ.rotationQuaternion || new CJ, this.decompose(JJ.Nh, JJ.rotationQuaternion, JJ.position)
+      decomposeToTransformNode(XX) {
+        return XX.rotationQuaternion = XX.rotationQuaternion || new GX, this.decompose(XX.qd, XX.rotationQuaternion, XX.position)
       }
-      decompose(JJ, ZJ, cJ, eJ) {
-        let sJ = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return cJ && cJ.eJJ(0), JJ && JJ.eJJ(1), ZJ && ZJ.VJJ(0, 0, 0, 1), !0;
-        const nJ = this._m;
-        if (cJ && cJ.VJJ(nJ[12], nJ[13], nJ[14]), (JJ = JJ || gJ.Jt[0]).x = Math.sqrt(nJ[0] * nJ[0] + nJ[1] * nJ[1] + nJ[2] * nJ[2]), JJ.y = Math.sqrt(nJ[4] * nJ[4] + nJ[5] * nJ[5] + nJ[6] * nJ[6]), JJ.z = Math.sqrt(nJ[8] * nJ[8] + nJ[9] * nJ[9] + nJ[10] * nJ[10]), eJ) {
-          const ZJ = (sJ ? eJ.absoluteScaling.x : eJ.Nh.x) < 0 ? -1 : 1,
-            cJ = (sJ ? eJ.absoluteScaling.y : eJ.Nh.y) < 0 ? -1 : 1,
-            nJ = (sJ ? eJ.absoluteScaling.z : eJ.Nh.z) < 0 ? -1 : 1;
-          JJ.x *= ZJ, JJ.y *= cJ, JJ.z *= nJ
-        } else this.determinant() <= 0 && (JJ.y *= -1);
-        if (0 === JJ._x || 0 === JJ._y || 0 === JJ._z) return ZJ && ZJ.VJJ(0, 0, 0, 1), !1;
-        if (ZJ) {
-          const cJ = 1 / JJ._x,
-            eJ = 1 / JJ._y,
-            sJ = 1 / JJ._z;
-          tJ.FromValuesToRef(nJ[0] * cJ, nJ[1] * cJ, nJ[2] * cJ, 0, nJ[4] * eJ, nJ[5] * eJ, nJ[6] * eJ, 0, nJ[8] * sJ, nJ[9] * sJ, nJ[10] * sJ, 0, 0, 0, 0, 1, gJ.Matrix[0]), CJ.FromRotationMatrixToRef(gJ.Matrix[0], ZJ)
+      decompose(XX, RX, CX, fX) {
+        let aX = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        if (this._isIdentity) return CX && CX.v_(0), XX && XX.v_(1), RX && RX.LXX(0, 0, 0, 1), !0;
+        const nX = this._m;
+        if (CX && CX.LXX(nX[12], nX[13], nX[14]), (XX = XX || eX.tG[0]).x = Math.sqrt(nX[0] * nX[0] + nX[1] * nX[1] + nX[2] * nX[2]), XX.y = Math.sqrt(nX[4] * nX[4] + nX[5] * nX[5] + nX[6] * nX[6]), XX.z = Math.sqrt(nX[8] * nX[8] + nX[9] * nX[9] + nX[10] * nX[10]), fX) {
+          const RX = (aX ? fX.absoluteScaling.x : fX.qd.x) < 0 ? -1 : 1,
+            CX = (aX ? fX.absoluteScaling.y : fX.qd.y) < 0 ? -1 : 1,
+            nX = (aX ? fX.absoluteScaling.z : fX.qd.z) < 0 ? -1 : 1;
+          XX.x *= RX, XX.y *= CX, XX.z *= nX
+        } else this.determinant() <= 0 && (XX.y *= -1);
+        if (0 === XX._x || 0 === XX._y || 0 === XX._z) return RX && RX.LXX(0, 0, 0, 1), !1;
+        if (RX) {
+          const CX = 1 / XX._x,
+            fX = 1 / XX._y,
+            aX = 1 / XX._z;
+          NX.FromValuesToRef(nX[0] * CX, nX[1] * CX, nX[2] * CX, 0, nX[4] * fX, nX[5] * fX, nX[6] * fX, 0, nX[8] * aX, nX[9] * aX, nX[10] * aX, 0, 0, 0, 0, 1, eX.Matrix[0]), GX.FromRotationMatrixToRef(eX.Matrix[0], RX)
         }
         return !0
       }
-      getRow(JJ) {
-        if (JJ < 0 || JJ > 3) return null;
-        const ZJ = 4 * JJ;
-        return new RJ(this._m[ZJ + 0], this._m[ZJ + 1], this._m[ZJ + 2], this._m[ZJ + 3])
+      getRow(XX) {
+        if (XX < 0 || XX > 3) return null;
+        const RX = 4 * XX;
+        return new PX(this._m[RX + 0], this._m[RX + 1], this._m[RX + 2], this._m[RX + 3])
       }
-      getRowToRef(JJ, ZJ) {
-        if (JJ >= 0 && JJ <= 3) {
-          const cJ = 4 * JJ;
-          ZJ.x = this._m[cJ + 0], ZJ.y = this._m[cJ + 1], ZJ.z = this._m[cJ + 2], ZJ.w = this._m[cJ + 3]
+      getRowToRef(XX, RX) {
+        if (XX >= 0 && XX <= 3) {
+          const CX = 4 * XX;
+          RX.x = this._m[CX + 0], RX.y = this._m[CX + 1], RX.z = this._m[CX + 2], RX.w = this._m[CX + 3]
         }
-        return ZJ
+        return RX
       }
-      setRow(JJ, ZJ) {
-        return this.setRowFromFloats(JJ, ZJ.x, ZJ.y, ZJ.z, ZJ.w)
+      setRow(XX, RX) {
+        return this.setRowFromFloats(XX, RX.x, RX.y, RX.z, RX.w)
       }
       transpose() {
-        const JJ = new tJ;
-        return tJ.TransposeToRef(this, JJ), JJ
+        const XX = new NX;
+        return NX.TransposeToRef(this, XX), XX
       }
-      transposeToRef(JJ) {
-        return tJ.TransposeToRef(this, JJ), JJ
+      transposeToRef(XX) {
+        return NX.TransposeToRef(this, XX), XX
       }
-      setRowFromFloats(JJ, ZJ, cJ, eJ, sJ) {
-        if (JJ < 0 || JJ > 3) return this;
-        const nJ = 4 * JJ;
-        return this._m[nJ + 0] = ZJ, this._m[nJ + 1] = cJ, this._m[nJ + 2] = eJ, this._m[nJ + 3] = sJ, this.markAsUpdated(), this
+      setRowFromFloats(XX, RX, CX, fX, aX) {
+        if (XX < 0 || XX > 3) return this;
+        const nX = 4 * XX;
+        return this._m[nX + 0] = RX, this._m[nX + 1] = CX, this._m[nX + 2] = fX, this._m[nX + 3] = aX, this.markAsUpdated(), this
       }
-      scale(JJ) {
-        const ZJ = new tJ;
-        return this.scaleToRef(JJ, ZJ), ZJ
+      scale(XX) {
+        const RX = new NX;
+        return this.scaleToRef(XX, RX), RX
       }
-      scaleToRef(JJ, ZJ) {
-        for (let cJ = 0; cJ < 16; cJ++) ZJ._m[cJ] = this._m[cJ] * JJ;
-        return ZJ.markAsUpdated(), ZJ
+      scaleToRef(XX, RX) {
+        for (let CX = 0; CX < 16; CX++) RX._m[CX] = this._m[CX] * XX;
+        return RX.markAsUpdated(), RX
       }
-      scaleAndAddToRef(JJ, ZJ) {
-        for (let cJ = 0; cJ < 16; cJ++) ZJ._m[cJ] += this._m[cJ] * JJ;
-        return ZJ.markAsUpdated(), ZJ
+      scaleAndAddToRef(XX, RX) {
+        for (let CX = 0; CX < 16; CX++) RX._m[CX] += this._m[CX] * XX;
+        return RX.markAsUpdated(), RX
       }
-      scaleInPlace(JJ) {
-        const ZJ = this._m;
-        for (let cJ = 0; cJ < 16; cJ++) ZJ[cJ] *= JJ;
+      scaleInPlace(XX) {
+        const RX = this._m;
+        for (let CX = 0; CX < 16; CX++) RX[CX] *= XX;
         return this.markAsUpdated(), this
       }
-      toNormalMatrix(JJ) {
-        const ZJ = gJ.Matrix[0];
-        this.invertToRef(ZJ), ZJ.transposeToRef(JJ);
-        const cJ = JJ._m;
-        return tJ.FromValuesToRef(cJ[0], cJ[1], cJ[2], 0, cJ[4], cJ[5], cJ[6], 0, cJ[8], cJ[9], cJ[10], 0, 0, 0, 0, 1, JJ), JJ
+      toNormalMatrix(XX) {
+        const RX = eX.Matrix[0];
+        this.invertToRef(RX), RX.transposeToRef(XX);
+        const CX = XX._m;
+        return NX.FromValuesToRef(CX[0], CX[1], CX[2], 0, CX[4], CX[5], CX[6], 0, CX[8], CX[9], CX[10], 0, 0, 0, 0, 1, XX), XX
       }
       getRotationMatrix() {
-        const JJ = new tJ;
-        return this.getRotationMatrixToRef(JJ), JJ
+        const XX = new NX;
+        return this.getRotationMatrixToRef(XX), XX
       }
-      getRotationMatrixToRef(JJ) {
-        const ZJ = gJ.Jt[0];
-        if (!this.decompose(ZJ)) return tJ.IdentityToRef(JJ), JJ;
-        const cJ = this._m,
-          eJ = 1 / ZJ._x,
-          sJ = 1 / ZJ._y,
-          nJ = 1 / ZJ._z;
-        return tJ.FromValuesToRef(cJ[0] * eJ, cJ[1] * eJ, cJ[2] * eJ, 0, cJ[4] * sJ, cJ[5] * sJ, cJ[6] * sJ, 0, cJ[8] * nJ, cJ[9] * nJ, cJ[10] * nJ, 0, 0, 0, 0, 1, JJ), JJ
+      getRotationMatrixToRef(XX) {
+        const RX = eX.tG[0];
+        if (!this.decompose(RX)) return NX.IdentityToRef(XX), XX;
+        const CX = this._m,
+          fX = 1 / RX._x,
+          aX = 1 / RX._y,
+          nX = 1 / RX._z;
+        return NX.FromValuesToRef(CX[0] * fX, CX[1] * fX, CX[2] * fX, 0, CX[4] * aX, CX[5] * aX, CX[6] * aX, 0, CX[8] * nX, CX[9] * nX, CX[10] * nX, 0, 0, 0, 0, 1, XX), XX
       }
       toggleModelMatrixHandInPlace() {
-        const JJ = this._m;
-        return JJ[2] *= -1, JJ[6] *= -1, JJ[8] *= -1, JJ[9] *= -1, JJ[14] *= -1, this.markAsUpdated(), this
+        const XX = this._m;
+        return XX[2] *= -1, XX[6] *= -1, XX[8] *= -1, XX[9] *= -1, XX[14] *= -1, this.markAsUpdated(), this
       }
       toggleProjectionMatrixHandInPlace() {
-        const JJ = this._m;
-        return JJ[8] *= -1, JJ[9] *= -1, JJ[10] *= -1, JJ[11] *= -1, this.markAsUpdated(), this
+        const XX = this._m;
+        return XX[8] *= -1, XX[9] *= -1, XX[10] *= -1, XX[11] *= -1, this.markAsUpdated(), this
       }
       _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(qJ, this), this
+        return this.multiplyToRef(QX, this), this
       }
-      static FromArray(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const cJ = new tJ;
-        return tJ.FromArrayToRef(JJ, ZJ, cJ), cJ
+      static FromArray(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const CX = new NX;
+        return NX.FromArrayToRef(XX, RX, CX), CX
       }
-      static FromArrayToRef(JJ, ZJ, cJ) {
-        for (let eJ = 0; eJ < 16; eJ++) cJ._m[eJ] = JJ[eJ + ZJ];
-        return cJ.markAsUpdated(), cJ
+      static FromArrayToRef(XX, RX, CX) {
+        for (let fX = 0; fX < 16; fX++) CX._m[fX] = XX[fX + RX];
+        return CX.markAsUpdated(), CX
       }
-      static FromFloat32ArrayToRefScaled(JJ, ZJ, cJ, eJ) {
-        return eJ._m[0] = JJ[0 + ZJ] * cJ, eJ._m[1] = JJ[1 + ZJ] * cJ, eJ._m[2] = JJ[2 + ZJ] * cJ, eJ._m[3] = JJ[3 + ZJ] * cJ, eJ._m[4] = JJ[4 + ZJ] * cJ, eJ._m[5] = JJ[5 + ZJ] * cJ, eJ._m[6] = JJ[6 + ZJ] * cJ, eJ._m[7] = JJ[7 + ZJ] * cJ, eJ._m[8] = JJ[8 + ZJ] * cJ, eJ._m[9] = JJ[9 + ZJ] * cJ, eJ._m[10] = JJ[10 + ZJ] * cJ, eJ._m[11] = JJ[11 + ZJ] * cJ, eJ._m[12] = JJ[12 + ZJ] * cJ, eJ._m[13] = JJ[13 + ZJ] * cJ, eJ._m[14] = JJ[14 + ZJ] * cJ, eJ._m[15] = JJ[15 + ZJ] * cJ, eJ.markAsUpdated(), eJ
+      static FromFloat32ArrayToRefScaled(XX, RX, CX, fX) {
+        return fX._m[0] = XX[0 + RX] * CX, fX._m[1] = XX[1 + RX] * CX, fX._m[2] = XX[2 + RX] * CX, fX._m[3] = XX[3 + RX] * CX, fX._m[4] = XX[4 + RX] * CX, fX._m[5] = XX[5 + RX] * CX, fX._m[6] = XX[6 + RX] * CX, fX._m[7] = XX[7 + RX] * CX, fX._m[8] = XX[8 + RX] * CX, fX._m[9] = XX[9 + RX] * CX, fX._m[10] = XX[10 + RX] * CX, fX._m[11] = XX[11 + RX] * CX, fX._m[12] = XX[12 + RX] * CX, fX._m[13] = XX[13 + RX] * CX, fX._m[14] = XX[14 + RX] * CX, fX._m[15] = XX[15 + RX] * CX, fX.markAsUpdated(), fX
       }
       static get IdentityReadOnly() {
-        return tJ._IdentityReadOnly
+        return NX._IdentityReadOnly
       }
-      static FromValuesToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ, hJ, SJ, RJ, CJ, tJ, gJ) {
-        const pJ = gJ._m;
-        pJ[0] = JJ, pJ[1] = ZJ, pJ[2] = cJ, pJ[3] = eJ, pJ[4] = sJ, pJ[5] = nJ, pJ[6] = WJ, pJ[7] = PJ, pJ[8] = xJ, pJ[9] = FJ, pJ[10] = iJ, pJ[11] = hJ, pJ[12] = SJ, pJ[13] = RJ, pJ[14] = CJ, pJ[15] = tJ, gJ.markAsUpdated()
+      static FromValuesToRef(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX, eX) {
+        const bX = eX._m;
+        bX[0] = XX, bX[1] = RX, bX[2] = CX, bX[3] = fX, bX[4] = aX, bX[5] = nX, bX[6] = AX, bX[7] = oX, bX[8] = iX, bX[9] = LX, bX[10] = cX, bX[11] = dX, bX[12] = hX, bX[13] = PX, bX[14] = GX, bX[15] = NX, eX.markAsUpdated()
       }
-      static FromValues(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ, hJ, SJ, RJ, CJ, gJ) {
-        const pJ = new tJ,
-          qJ = pJ._m;
-        return qJ[0] = JJ, qJ[1] = ZJ, qJ[2] = cJ, qJ[3] = eJ, qJ[4] = sJ, qJ[5] = nJ, qJ[6] = WJ, qJ[7] = PJ, qJ[8] = xJ, qJ[9] = FJ, qJ[10] = iJ, qJ[11] = hJ, qJ[12] = SJ, qJ[13] = RJ, qJ[14] = CJ, qJ[15] = gJ, pJ.markAsUpdated(), pJ
+      static FromValues(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, eX) {
+        const bX = new NX,
+          QX = bX._m;
+        return QX[0] = XX, QX[1] = RX, QX[2] = CX, QX[3] = fX, QX[4] = aX, QX[5] = nX, QX[6] = AX, QX[7] = oX, QX[8] = iX, QX[9] = LX, QX[10] = cX, QX[11] = dX, QX[12] = hX, QX[13] = PX, QX[14] = GX, QX[15] = eX, bX.markAsUpdated(), bX
       }
-      static Compose(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.ComposeToRef(JJ, ZJ, cJ, eJ), eJ
+      static Compose(XX, RX, CX) {
+        const fX = new NX;
+        return NX.ComposeToRef(XX, RX, CX, fX), fX
       }
-      static ComposeToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = eJ._m,
-          nJ = ZJ._x,
-          WJ = ZJ._y,
-          PJ = ZJ._z,
-          xJ = ZJ._w,
-          FJ = nJ + nJ,
-          iJ = WJ + WJ,
-          hJ = PJ + PJ,
-          SJ = nJ * FJ,
-          RJ = nJ * iJ,
-          CJ = nJ * hJ,
-          tJ = WJ * iJ,
-          gJ = WJ * hJ,
-          pJ = PJ * hJ,
-          qJ = xJ * FJ,
-          jJ = xJ * iJ,
-          IJ = xJ * hJ,
-          wJ = JJ._x,
-          LJ = JJ._y,
-          AJ = JJ._z;
-        return sJ[0] = (1 - (tJ + pJ)) * wJ, sJ[1] = (RJ + IJ) * wJ, sJ[2] = (CJ - jJ) * wJ, sJ[3] = 0, sJ[4] = (RJ - IJ) * LJ, sJ[5] = (1 - (SJ + pJ)) * LJ, sJ[6] = (gJ + qJ) * LJ, sJ[7] = 0, sJ[8] = (CJ + jJ) * AJ, sJ[9] = (gJ - qJ) * AJ, sJ[10] = (1 - (SJ + tJ)) * AJ, sJ[11] = 0, sJ[12] = cJ._x, sJ[13] = cJ._y, sJ[14] = cJ._z, sJ[15] = 1, eJ.markAsUpdated(), eJ
+      static ComposeToRef(XX, RX, CX, fX) {
+        const aX = fX._m,
+          nX = RX._x,
+          AX = RX._y,
+          oX = RX._z,
+          iX = RX._w,
+          LX = nX + nX,
+          cX = AX + AX,
+          dX = oX + oX,
+          hX = nX * LX,
+          PX = nX * cX,
+          GX = nX * dX,
+          NX = AX * cX,
+          eX = AX * dX,
+          bX = oX * dX,
+          QX = iX * LX,
+          TX = iX * cX,
+          uX = iX * dX,
+          jX = XX._x,
+          SX = XX._y,
+          zX = XX._z;
+        return aX[0] = (1 - (NX + bX)) * jX, aX[1] = (PX + uX) * jX, aX[2] = (GX - TX) * jX, aX[3] = 0, aX[4] = (PX - uX) * SX, aX[5] = (1 - (hX + bX)) * SX, aX[6] = (eX + QX) * SX, aX[7] = 0, aX[8] = (GX + TX) * zX, aX[9] = (eX - QX) * zX, aX[10] = (1 - (hX + NX)) * zX, aX[11] = 0, aX[12] = CX._x, aX[13] = CX._y, aX[14] = CX._z, aX[15] = 1, fX.markAsUpdated(), fX
       }
       static Identity() {
-        const JJ = tJ.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return JJ._updateIdentityStatus(!0), JJ
+        const XX = NX.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+        return XX._updateIdentityStatus(!0), XX
       }
-      static IdentityToRef(JJ) {
-        return tJ.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, JJ), JJ._updateIdentityStatus(!0), JJ
+      static IdentityToRef(XX) {
+        return NX.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, XX), XX._updateIdentityStatus(!0), XX
       }
       static Zero() {
-        const JJ = tJ.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return JJ._updateIdentityStatus(!1), JJ
+        const XX = NX.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+        return XX._updateIdentityStatus(!1), XX
       }
-      static RotationX(JJ) {
-        const ZJ = new tJ;
-        return tJ.RotationXToRef(JJ, ZJ), ZJ
+      static RotationX(XX) {
+        const RX = new NX;
+        return NX.RotationXToRef(XX, RX), RX
       }
-      static Invert(JJ) {
-        const ZJ = new tJ;
-        return JJ.invertToRef(ZJ), ZJ
+      static Invert(XX) {
+        const RX = new NX;
+        return XX.invertToRef(RX), RX
       }
-      static RotationXToRef(JJ, ZJ) {
-        const cJ = Math.sin(JJ),
-          eJ = Math.cos(JJ);
-        return tJ.FromValuesToRef(1, 0, 0, 0, 0, eJ, cJ, 0, 0, -cJ, eJ, 0, 0, 0, 0, 1, ZJ), ZJ._updateIdentityStatus(1 === eJ && 0 === cJ), ZJ
+      static RotationXToRef(XX, RX) {
+        const CX = Math.sin(XX),
+          fX = Math.cos(XX);
+        return NX.FromValuesToRef(1, 0, 0, 0, 0, fX, CX, 0, 0, -CX, fX, 0, 0, 0, 0, 1, RX), RX._updateIdentityStatus(1 === fX && 0 === CX), RX
       }
-      static RotationY(JJ) {
-        const ZJ = new tJ;
-        return tJ.RotationYToRef(JJ, ZJ), ZJ
+      static RotationY(XX) {
+        const RX = new NX;
+        return NX.RotationYToRef(XX, RX), RX
       }
-      static RotationYToRef(JJ, ZJ) {
-        const cJ = Math.sin(JJ),
-          eJ = Math.cos(JJ);
-        return tJ.FromValuesToRef(eJ, 0, -cJ, 0, 0, 1, 0, 0, cJ, 0, eJ, 0, 0, 0, 0, 1, ZJ), ZJ._updateIdentityStatus(1 === eJ && 0 === cJ), ZJ
+      static RotationYToRef(XX, RX) {
+        const CX = Math.sin(XX),
+          fX = Math.cos(XX);
+        return NX.FromValuesToRef(fX, 0, -CX, 0, 0, 1, 0, 0, CX, 0, fX, 0, 0, 0, 0, 1, RX), RX._updateIdentityStatus(1 === fX && 0 === CX), RX
       }
-      static RotationZ(JJ) {
-        const ZJ = new tJ;
-        return tJ.RotationZToRef(JJ, ZJ), ZJ
+      static RotationZ(XX) {
+        const RX = new NX;
+        return NX.RotationZToRef(XX, RX), RX
       }
-      static RotationZToRef(JJ, ZJ) {
-        const cJ = Math.sin(JJ),
-          eJ = Math.cos(JJ);
-        return tJ.FromValuesToRef(eJ, cJ, 0, 0, -cJ, eJ, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, ZJ), ZJ._updateIdentityStatus(1 === eJ && 0 === cJ), ZJ
+      static RotationZToRef(XX, RX) {
+        const CX = Math.sin(XX),
+          fX = Math.cos(XX);
+        return NX.FromValuesToRef(fX, CX, 0, 0, -CX, fX, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, RX), RX._updateIdentityStatus(1 === fX && 0 === CX), RX
       }
-      static RotationAxis(JJ, ZJ) {
-        const cJ = new tJ;
-        return tJ.RotationAxisToRef(JJ, ZJ, cJ), cJ
+      static RotationAxis(XX, RX) {
+        const CX = new NX;
+        return NX.RotationAxisToRef(XX, RX, CX), CX
       }
-      static RotationAxisToRef(JJ, ZJ, cJ) {
-        const eJ = Math.sin(-ZJ),
-          sJ = Math.cos(-ZJ),
-          nJ = 1 - sJ;
-        JJ = JJ.normalizeToRef(gJ.Jt[0]);
-        const WJ = cJ._m;
-        return WJ[0] = JJ._x * JJ._x * nJ + sJ, WJ[1] = JJ._x * JJ._y * nJ - JJ._z * eJ, WJ[2] = JJ._x * JJ._z * nJ + JJ._y * eJ, WJ[3] = 0, WJ[4] = JJ._y * JJ._x * nJ + JJ._z * eJ, WJ[5] = JJ._y * JJ._y * nJ + sJ, WJ[6] = JJ._y * JJ._z * nJ - JJ._x * eJ, WJ[7] = 0, WJ[8] = JJ._z * JJ._x * nJ - JJ._y * eJ, WJ[9] = JJ._z * JJ._y * nJ + JJ._x * eJ, WJ[10] = JJ._z * JJ._z * nJ + sJ, WJ[11] = 0, WJ[12] = 0, WJ[13] = 0, WJ[14] = 0, WJ[15] = 1, cJ.markAsUpdated(), cJ
+      static RotationAxisToRef(XX, RX, CX) {
+        const fX = Math.sin(-RX),
+          aX = Math.cos(-RX),
+          nX = 1 - aX;
+        XX = XX.normalizeToRef(eX.tG[0]);
+        const AX = CX._m;
+        return AX[0] = XX._x * XX._x * nX + aX, AX[1] = XX._x * XX._y * nX - XX._z * fX, AX[2] = XX._x * XX._z * nX + XX._y * fX, AX[3] = 0, AX[4] = XX._y * XX._x * nX + XX._z * fX, AX[5] = XX._y * XX._y * nX + aX, AX[6] = XX._y * XX._z * nX - XX._x * fX, AX[7] = 0, AX[8] = XX._z * XX._x * nX - XX._y * fX, AX[9] = XX._z * XX._y * nX + XX._x * fX, AX[10] = XX._z * XX._z * nX + aX, AX[11] = 0, AX[12] = 0, AX[13] = 0, AX[14] = 0, AX[15] = 1, CX.markAsUpdated(), CX
       }
-      static RotationAlignToRef(JJ, ZJ, cJ) {
-        let sJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const nJ = SJ.Dot(ZJ, JJ),
-          WJ = cJ._m;
-        if (nJ < -1 + eJ.b) WJ[0] = -1, WJ[1] = 0, WJ[2] = 0, WJ[3] = 0, WJ[4] = 0, WJ[5] = sJ ? 1 : -1, WJ[6] = 0, WJ[7] = 0, WJ[8] = 0, WJ[9] = 0, WJ[10] = sJ ? -1 : 1, WJ[11] = 0;
+      static RotationAlignToRef(XX, RX, CX) {
+        let aX = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const nX = hX.Dot(RX, XX),
+          AX = CX._m;
+        if (nX < -1 + fX.b) AX[0] = -1, AX[1] = 0, AX[2] = 0, AX[3] = 0, AX[4] = 0, AX[5] = aX ? 1 : -1, AX[6] = 0, AX[7] = 0, AX[8] = 0, AX[9] = 0, AX[10] = aX ? -1 : 1, AX[11] = 0;
         else {
-          const cJ = SJ.Cross(ZJ, JJ),
-            eJ = 1 / (1 + nJ);
-          WJ[0] = cJ._x * cJ._x * eJ + nJ, WJ[1] = cJ._y * cJ._x * eJ - cJ._z, WJ[2] = cJ._z * cJ._x * eJ + cJ._y, WJ[3] = 0, WJ[4] = cJ._x * cJ._y * eJ + cJ._z, WJ[5] = cJ._y * cJ._y * eJ + nJ, WJ[6] = cJ._z * cJ._y * eJ - cJ._x, WJ[7] = 0, WJ[8] = cJ._x * cJ._z * eJ - cJ._y, WJ[9] = cJ._y * cJ._z * eJ + cJ._x, WJ[10] = cJ._z * cJ._z * eJ + nJ, WJ[11] = 0
+          const CX = hX.Cross(RX, XX),
+            fX = 1 / (1 + nX);
+          AX[0] = CX._x * CX._x * fX + nX, AX[1] = CX._y * CX._x * fX - CX._z, AX[2] = CX._z * CX._x * fX + CX._y, AX[3] = 0, AX[4] = CX._x * CX._y * fX + CX._z, AX[5] = CX._y * CX._y * fX + nX, AX[6] = CX._z * CX._y * fX - CX._x, AX[7] = 0, AX[8] = CX._x * CX._z * fX - CX._y, AX[9] = CX._y * CX._z * fX + CX._x, AX[10] = CX._z * CX._z * fX + nX, AX[11] = 0
         }
-        return WJ[12] = 0, WJ[13] = 0, WJ[14] = 0, WJ[15] = 1, cJ.markAsUpdated(), cJ
+        return AX[12] = 0, AX[13] = 0, AX[14] = 0, AX[15] = 1, CX.markAsUpdated(), CX
       }
-      static RotationYawPitchRoll(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.RotationYawPitchRollToRef(JJ, ZJ, cJ, eJ), eJ
+      static RotationYawPitchRoll(XX, RX, CX) {
+        const fX = new NX;
+        return NX.RotationYawPitchRollToRef(XX, RX, CX, fX), fX
       }
-      static RotationYawPitchRollToRef(JJ, ZJ, cJ, eJ) {
-        return CJ.RotationYawPitchRollToRef(JJ, ZJ, cJ, gJ.Quaternion[0]), gJ.Quaternion[0].toRotationMatrix(eJ), eJ
+      static RotationYawPitchRollToRef(XX, RX, CX, fX) {
+        return GX.RotationYawPitchRollToRef(XX, RX, CX, eX.Quaternion[0]), eX.Quaternion[0].toRotationMatrix(fX), fX
       }
-      static Scaling(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.ScalingToRef(JJ, ZJ, cJ, eJ), eJ
+      static Scaling(XX, RX, CX) {
+        const fX = new NX;
+        return NX.ScalingToRef(XX, RX, CX, fX), fX
       }
-      static ScalingToRef(JJ, ZJ, cJ, eJ) {
-        return tJ.FromValuesToRef(JJ, 0, 0, 0, 0, ZJ, 0, 0, 0, 0, cJ, 0, 0, 0, 0, 1, eJ), eJ._updateIdentityStatus(1 === JJ && 1 === ZJ && 1 === cJ), eJ
+      static ScalingToRef(XX, RX, CX, fX) {
+        return NX.FromValuesToRef(XX, 0, 0, 0, 0, RX, 0, 0, 0, 0, CX, 0, 0, 0, 0, 1, fX), fX._updateIdentityStatus(1 === XX && 1 === RX && 1 === CX), fX
       }
-      static Translation(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.TranslationToRef(JJ, ZJ, cJ, eJ), eJ
+      static Translation(XX, RX, CX) {
+        const fX = new NX;
+        return NX.TranslationToRef(XX, RX, CX, fX), fX
       }
-      static TranslationToRef(JJ, ZJ, cJ, eJ) {
-        return tJ.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, JJ, ZJ, cJ, 1, eJ), eJ._updateIdentityStatus(0 === JJ && 0 === ZJ && 0 === cJ), eJ
+      static TranslationToRef(XX, RX, CX, fX) {
+        return NX.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, XX, RX, CX, 1, fX), fX._updateIdentityStatus(0 === XX && 0 === RX && 0 === CX), fX
       }
-      static Lerp(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.LerpToRef(JJ, ZJ, cJ, eJ), eJ
+      static Lerp(XX, RX, CX) {
+        const fX = new NX;
+        return NX.LerpToRef(XX, RX, CX, fX), fX
       }
-      static LerpToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = eJ._m,
-          nJ = JJ.m,
-          WJ = ZJ.m;
-        for (let PJ = 0; PJ < 16; PJ++) sJ[PJ] = nJ[PJ] * (1 - cJ) + WJ[PJ] * cJ;
-        return eJ.markAsUpdated(), eJ
+      static LerpToRef(XX, RX, CX, fX) {
+        const aX = fX._m,
+          nX = XX.m,
+          AX = RX.m;
+        for (let oX = 0; oX < 16; oX++) aX[oX] = nX[oX] * (1 - CX) + AX[oX] * CX;
+        return fX.markAsUpdated(), fX
       }
-      static DecomposeLerp(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.DecomposeLerpToRef(JJ, ZJ, cJ, eJ), eJ
+      static DecomposeLerp(XX, RX, CX) {
+        const fX = new NX;
+        return NX.DecomposeLerpToRef(XX, RX, CX, fX), fX
       }
-      static DecomposeLerpToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = gJ.Jt[0],
-          nJ = gJ.Quaternion[0],
-          WJ = gJ.Jt[1];
-        JJ.decompose(sJ, nJ, WJ);
-        const PJ = gJ.Jt[2],
-          xJ = gJ.Quaternion[1],
-          FJ = gJ.Jt[3];
-        ZJ.decompose(PJ, xJ, FJ);
-        const iJ = gJ.Jt[4];
-        SJ.LerpToRef(sJ, PJ, cJ, iJ);
-        const hJ = gJ.Quaternion[2];
-        CJ.SlerpToRef(nJ, xJ, cJ, hJ);
-        const RJ = gJ.Jt[5];
-        return SJ.LerpToRef(WJ, FJ, cJ, RJ), tJ.ComposeToRef(iJ, hJ, RJ, eJ), eJ
+      static DecomposeLerpToRef(XX, RX, CX, fX) {
+        const aX = eX.tG[0],
+          nX = eX.Quaternion[0],
+          AX = eX.tG[1];
+        XX.decompose(aX, nX, AX);
+        const oX = eX.tG[2],
+          iX = eX.Quaternion[1],
+          LX = eX.tG[3];
+        RX.decompose(oX, iX, LX);
+        const cX = eX.tG[4];
+        hX.LerpToRef(aX, oX, CX, cX);
+        const dX = eX.Quaternion[2];
+        GX.SlerpToRef(nX, iX, CX, dX);
+        const PX = eX.tG[5];
+        return hX.LerpToRef(AX, LX, CX, PX), NX.ComposeToRef(cX, dX, PX, fX), fX
       }
-      static LookAtLH(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.LookAtLHToRef(JJ, ZJ, cJ, eJ), eJ
+      static LookAtLH(XX, RX, CX) {
+        const fX = new NX;
+        return NX.LookAtLHToRef(XX, RX, CX, fX), fX
       }
-      static LookAtLHToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = gJ.Jt[0],
-          nJ = gJ.Jt[1],
-          WJ = gJ.Jt[2];
-        ZJ.subtractToRef(JJ, WJ), WJ.normalize(), SJ.CrossToRef(cJ, WJ, sJ);
-        const PJ = sJ.lengthSquared();
-        0 === PJ ? sJ.x = 1 : sJ.normalizeFromLength(Math.sqrt(PJ)), SJ.CrossToRef(WJ, sJ, nJ), nJ.normalize();
-        const xJ = -SJ.Dot(sJ, JJ),
-          FJ = -SJ.Dot(nJ, JJ),
-          iJ = -SJ.Dot(WJ, JJ);
-        return tJ.FromValuesToRef(sJ._x, nJ._x, WJ._x, 0, sJ._y, nJ._y, WJ._y, 0, sJ._z, nJ._z, WJ._z, 0, xJ, FJ, iJ, 1, eJ), eJ
+      static LookAtLHToRef(XX, RX, CX, fX) {
+        const aX = eX.tG[0],
+          nX = eX.tG[1],
+          AX = eX.tG[2];
+        RX.subtractToRef(XX, AX), AX.normalize(), hX.CrossToRef(CX, AX, aX);
+        const oX = aX.lengthSquared();
+        0 === oX ? aX.x = 1 : aX.normalizeFromLength(Math.sqrt(oX)), hX.CrossToRef(AX, aX, nX), nX.normalize();
+        const iX = -hX.Dot(aX, XX),
+          LX = -hX.Dot(nX, XX),
+          cX = -hX.Dot(AX, XX);
+        return NX.FromValuesToRef(aX._x, nX._x, AX._x, 0, aX._y, nX._y, AX._y, 0, aX._z, nX._z, AX._z, 0, iX, LX, cX, 1, fX), fX
       }
-      static LookAtRH(JJ, ZJ, cJ) {
-        const eJ = new tJ;
-        return tJ.LookAtRHToRef(JJ, ZJ, cJ, eJ), eJ
+      static LookAtRH(XX, RX, CX) {
+        const fX = new NX;
+        return NX.LookAtRHToRef(XX, RX, CX, fX), fX
       }
-      static LookAtRHToRef(JJ, ZJ, cJ, eJ) {
-        const sJ = gJ.Jt[0],
-          nJ = gJ.Jt[1],
-          WJ = gJ.Jt[2];
-        JJ.subtractToRef(ZJ, WJ), WJ.normalize(), SJ.CrossToRef(cJ, WJ, sJ);
-        const PJ = sJ.lengthSquared();
-        0 === PJ ? sJ.x = 1 : sJ.normalizeFromLength(Math.sqrt(PJ)), SJ.CrossToRef(WJ, sJ, nJ), nJ.normalize();
-        const xJ = -SJ.Dot(sJ, JJ),
-          FJ = -SJ.Dot(nJ, JJ),
-          iJ = -SJ.Dot(WJ, JJ);
-        return tJ.FromValuesToRef(sJ._x, nJ._x, WJ._x, 0, sJ._y, nJ._y, WJ._y, 0, sJ._z, nJ._z, WJ._z, 0, xJ, FJ, iJ, 1, eJ), eJ
+      static LookAtRHToRef(XX, RX, CX, fX) {
+        const aX = eX.tG[0],
+          nX = eX.tG[1],
+          AX = eX.tG[2];
+        XX.subtractToRef(RX, AX), AX.normalize(), hX.CrossToRef(CX, AX, aX);
+        const oX = aX.lengthSquared();
+        0 === oX ? aX.x = 1 : aX.normalizeFromLength(Math.sqrt(oX)), hX.CrossToRef(AX, aX, nX), nX.normalize();
+        const iX = -hX.Dot(aX, XX),
+          LX = -hX.Dot(nX, XX),
+          cX = -hX.Dot(AX, XX);
+        return NX.FromValuesToRef(aX._x, nX._x, AX._x, 0, aX._y, nX._y, AX._y, 0, aX._z, nX._z, AX._z, 0, iX, LX, cX, 1, fX), fX
       }
-      static LookDirectionLH(JJ, ZJ) {
-        const cJ = new tJ;
-        return tJ.LookDirectionLHToRef(JJ, ZJ, cJ), cJ
+      static LookDirectionLH(XX, RX) {
+        const CX = new NX;
+        return NX.LookDirectionLHToRef(XX, RX, CX), CX
       }
-      static LookDirectionLHToRef(JJ, ZJ, cJ) {
-        const eJ = gJ.Jt[0];
-        eJ.yV(JJ), eJ.scaleInPlace(-1);
-        const sJ = gJ.Jt[1];
-        return SJ.CrossToRef(ZJ, eJ, sJ), tJ.FromValuesToRef(sJ._x, sJ._y, sJ._z, 0, ZJ._x, ZJ._y, ZJ._z, 0, eJ._x, eJ._y, eJ._z, 0, 0, 0, 0, 1, cJ), cJ
+      static LookDirectionLHToRef(XX, RX, CX) {
+        const fX = eX.tG[0];
+        fX.YV(XX), fX.scaleInPlace(-1);
+        const aX = eX.tG[1];
+        return hX.CrossToRef(RX, fX, aX), NX.FromValuesToRef(aX._x, aX._y, aX._z, 0, RX._x, RX._y, RX._z, 0, fX._x, fX._y, fX._z, 0, 0, 0, 0, 1, CX), CX
       }
-      static LookDirectionRH(JJ, ZJ) {
-        const cJ = new tJ;
-        return tJ.LookDirectionRHToRef(JJ, ZJ, cJ), cJ
+      static LookDirectionRH(XX, RX) {
+        const CX = new NX;
+        return NX.LookDirectionRHToRef(XX, RX, CX), CX
       }
-      static LookDirectionRHToRef(JJ, ZJ, cJ) {
-        const eJ = gJ.Jt[2];
-        return SJ.CrossToRef(ZJ, JJ, eJ), tJ.FromValuesToRef(eJ._x, eJ._y, eJ._z, 0, ZJ._x, ZJ._y, ZJ._z, 0, JJ._x, JJ._y, JJ._z, 0, 0, 0, 0, 1, cJ), cJ
+      static LookDirectionRHToRef(XX, RX, CX) {
+        const fX = eX.tG[2];
+        return hX.CrossToRef(RX, XX, fX), NX.FromValuesToRef(fX._x, fX._y, fX._z, 0, RX._x, RX._y, RX._z, 0, XX._x, XX._y, XX._z, 0, 0, 0, 0, 1, CX), CX
       }
-      static OrthoLH(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = new tJ;
-        return tJ.OrthoLHToRef(JJ, ZJ, cJ, eJ, nJ, sJ), nJ
+      static OrthoLH(XX, RX, CX, fX, aX) {
+        const nX = new NX;
+        return NX.OrthoLHToRef(XX, RX, CX, fX, nX, aX), nX
       }
-      static OrthoLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = 2 / JJ,
-          PJ = 2 / ZJ,
-          xJ = 2 / (eJ - cJ),
-          FJ = -(eJ + cJ) / (eJ - cJ);
-        return tJ.FromValuesToRef(WJ, 0, 0, 0, 0, PJ, 0, 0, 0, 0, xJ, 0, 0, 0, FJ, 1, sJ), nJ && sJ.multiplyToRef(qJ, sJ), sJ._updateIdentityStatus(1 === WJ && 1 === PJ && 1 === xJ && 0 === FJ), sJ
+      static OrthoLHToRef(XX, RX, CX, fX, aX, nX) {
+        const AX = 2 / XX,
+          oX = 2 / RX,
+          iX = 2 / (fX - CX),
+          LX = -(fX + CX) / (fX - CX);
+        return NX.FromValuesToRef(AX, 0, 0, 0, 0, oX, 0, 0, 0, 0, iX, 0, 0, 0, LX, 1, aX), nX && aX.multiplyToRef(QX, aX), aX._updateIdentityStatus(1 === AX && 1 === oX && 1 === iX && 0 === LX), aX
       }
-      static OrthoOffCenterLH(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        const PJ = new tJ;
-        return tJ.OrthoOffCenterLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, PJ, WJ), PJ
+      static OrthoOffCenterLH(XX, RX, CX, fX, aX, nX, AX) {
+        const oX = new NX;
+        return NX.OrthoOffCenterLHToRef(XX, RX, CX, fX, aX, nX, oX, AX), oX
       }
-      static OrthoOffCenterLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
-        const xJ = 2 / (ZJ - JJ),
-          FJ = 2 / (eJ - cJ),
-          iJ = 2 / (nJ - sJ),
-          hJ = -(nJ + sJ) / (nJ - sJ),
-          SJ = (JJ + ZJ) / (JJ - ZJ),
-          RJ = (eJ + cJ) / (cJ - eJ);
-        return tJ.FromValuesToRef(xJ, 0, 0, 0, 0, FJ, 0, 0, 0, 0, iJ, 0, SJ, RJ, hJ, 1, WJ), PJ && WJ.multiplyToRef(qJ, WJ), WJ.markAsUpdated(), WJ
+      static OrthoOffCenterLHToRef(XX, RX, CX, fX, aX, nX, AX, oX) {
+        const iX = 2 / (RX - XX),
+          LX = 2 / (fX - CX),
+          cX = 2 / (nX - aX),
+          dX = -(nX + aX) / (nX - aX),
+          hX = (XX + RX) / (XX - RX),
+          PX = (fX + CX) / (CX - fX);
+        return NX.FromValuesToRef(iX, 0, 0, 0, 0, LX, 0, 0, 0, 0, cX, 0, hX, PX, dX, 1, AX), oX && AX.multiplyToRef(QX, AX), AX.markAsUpdated(), AX
       }
-      static ObliqueOffCenterLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ) {
-        const hJ = -WJ * Math.cos(PJ),
-          SJ = -WJ * Math.sin(PJ);
-        return tJ.TranslationToRef(0, 0, -xJ, gJ.Matrix[1]), tJ.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, hJ, SJ, 1, 0, 0, 0, 0, 1, gJ.Matrix[0]), gJ.Matrix[1].multiplyToRef(gJ.Matrix[0], gJ.Matrix[0]), tJ.TranslationToRef(0, 0, xJ, gJ.Matrix[1]), gJ.Matrix[0].multiplyToRef(gJ.Matrix[1], gJ.Matrix[0]), tJ.OrthoOffCenterLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, FJ, iJ), gJ.Matrix[0].multiplyToRef(FJ, FJ), FJ
+      static ObliqueOffCenterLHToRef(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX, cX) {
+        const dX = -AX * Math.cos(oX),
+          hX = -AX * Math.sin(oX);
+        return NX.TranslationToRef(0, 0, -iX, eX.Matrix[1]), NX.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, dX, hX, 1, 0, 0, 0, 0, 1, eX.Matrix[0]), eX.Matrix[1].multiplyToRef(eX.Matrix[0], eX.Matrix[0]), NX.TranslationToRef(0, 0, iX, eX.Matrix[1]), eX.Matrix[0].multiplyToRef(eX.Matrix[1], eX.Matrix[0]), NX.OrthoOffCenterLHToRef(XX, RX, CX, fX, aX, nX, LX, cX), eX.Matrix[0].multiplyToRef(LX, LX), LX
       }
-      static OrthoOffCenterRH(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        const PJ = new tJ;
-        return tJ.OrthoOffCenterRHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, PJ, WJ), PJ
+      static OrthoOffCenterRH(XX, RX, CX, fX, aX, nX, AX) {
+        const oX = new NX;
+        return NX.OrthoOffCenterRHToRef(XX, RX, CX, fX, aX, nX, oX, AX), oX
       }
-      static OrthoOffCenterRHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
-        return tJ.OrthoOffCenterLHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ), WJ._m[10] *= -1, WJ
+      static OrthoOffCenterRHToRef(XX, RX, CX, fX, aX, nX, AX, oX) {
+        return NX.OrthoOffCenterLHToRef(XX, RX, CX, fX, aX, nX, AX, oX), AX._m[10] *= -1, AX
       }
-      static ObliqueOffCenterRHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ) {
-        const hJ = WJ * Math.cos(PJ),
-          SJ = WJ * Math.sin(PJ);
-        return tJ.TranslationToRef(0, 0, xJ, gJ.Matrix[1]), tJ.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, hJ, SJ, 1, 0, 0, 0, 0, 1, gJ.Matrix[0]), gJ.Matrix[1].multiplyToRef(gJ.Matrix[0], gJ.Matrix[0]), tJ.TranslationToRef(0, 0, -xJ, gJ.Matrix[1]), gJ.Matrix[0].multiplyToRef(gJ.Matrix[1], gJ.Matrix[0]), tJ.OrthoOffCenterRHToRef(JJ, ZJ, cJ, eJ, sJ, nJ, FJ, iJ), gJ.Matrix[0].multiplyToRef(FJ, FJ), FJ
+      static ObliqueOffCenterRHToRef(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX, cX) {
+        const dX = AX * Math.cos(oX),
+          hX = AX * Math.sin(oX);
+        return NX.TranslationToRef(0, 0, iX, eX.Matrix[1]), NX.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, dX, hX, 1, 0, 0, 0, 0, 1, eX.Matrix[0]), eX.Matrix[1].multiplyToRef(eX.Matrix[0], eX.Matrix[0]), NX.TranslationToRef(0, 0, -iX, eX.Matrix[1]), eX.Matrix[0].multiplyToRef(eX.Matrix[1], eX.Matrix[0]), NX.OrthoOffCenterRHToRef(XX, RX, CX, fX, aX, nX, LX, cX), eX.Matrix[0].multiplyToRef(LX, LX), LX
       }
-      static PerspectiveLH(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const WJ = new tJ,
-          PJ = 2 * cJ / JJ,
-          xJ = 2 * cJ / ZJ,
-          FJ = (eJ + cJ) / (eJ - cJ),
-          iJ = -2 * eJ * cJ / (eJ - cJ),
-          hJ = Math.tan(nJ);
-        return tJ.FromValuesToRef(PJ, 0, 0, 0, 0, xJ, 0, hJ, 0, 0, FJ, 1, 0, 0, iJ, 0, WJ), sJ && WJ.multiplyToRef(qJ, WJ), WJ._updateIdentityStatus(!1), WJ
+      static PerspectiveLH(XX, RX, CX, fX, aX) {
+        let nX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const AX = new NX,
+          oX = 2 * CX / XX,
+          iX = 2 * CX / RX,
+          LX = (fX + CX) / (fX - CX),
+          cX = -2 * fX * CX / (fX - CX),
+          dX = Math.tan(nX);
+        return NX.FromValuesToRef(oX, 0, 0, 0, 0, iX, 0, dX, 0, 0, LX, 1, 0, 0, cX, 0, AX), aX && AX.multiplyToRef(QX, AX), AX._updateIdentityStatus(!1), AX
       }
-      static PerspectiveFovLH(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          WJ = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const PJ = new tJ;
-        return tJ.PerspectiveFovLHToRef(JJ, ZJ, cJ, eJ, PJ, !0, sJ, nJ, WJ), PJ
+      static PerspectiveFovLH(XX, RX, CX, fX, aX) {
+        let nX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          AX = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const oX = new NX;
+        return NX.PerspectiveFovLHToRef(XX, RX, CX, fX, oX, !0, aX, nX, AX), oX
       }
-      static PerspectiveFovLHToRef(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          WJ = arguments.length > 6 ? arguments[6] : void 0,
-          PJ = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          xJ = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const FJ = cJ,
-          iJ = eJ,
-          hJ = 1 / Math.tan(.5 * JJ),
-          SJ = nJ ? hJ / ZJ : hJ,
-          RJ = nJ ? hJ : hJ * ZJ,
-          CJ = xJ && 0 === FJ ? -1 : 0 !== iJ ? (iJ + FJ) / (iJ - FJ) : 1,
-          gJ = xJ && 0 === FJ ? 2 * iJ : 0 !== iJ ? -2 * iJ * FJ / (iJ - FJ) : -2 * FJ,
-          pJ = Math.tan(PJ);
-        return tJ.FromValuesToRef(SJ, 0, 0, 0, 0, RJ, 0, pJ, 0, 0, CJ, 1, 0, 0, gJ, 0, sJ), WJ && sJ.multiplyToRef(qJ, sJ), sJ._updateIdentityStatus(!1), sJ
+      static PerspectiveFovLHToRef(XX, RX, CX, fX, aX) {
+        let nX = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          AX = arguments.length > 6 ? arguments[6] : void 0,
+          oX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          iX = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const LX = CX,
+          cX = fX,
+          dX = 1 / Math.tan(.5 * XX),
+          hX = nX ? dX / RX : dX,
+          PX = nX ? dX : dX * RX,
+          GX = iX && 0 === LX ? -1 : 0 !== cX ? (cX + LX) / (cX - LX) : 1,
+          eX = iX && 0 === LX ? 2 * cX : 0 !== cX ? -2 * cX * LX / (cX - LX) : -2 * LX,
+          bX = Math.tan(oX);
+        return NX.FromValuesToRef(hX, 0, 0, 0, 0, PX, 0, bX, 0, 0, GX, 1, 0, 0, eX, 0, aX), AX && aX.multiplyToRef(QX, aX), aX._updateIdentityStatus(!1), aX
       }
-      static PerspectiveFovReverseLHToRef(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          WJ = arguments.length > 6 ? arguments[6] : void 0,
-          PJ = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const xJ = 1 / Math.tan(.5 * JJ),
-          FJ = nJ ? xJ / ZJ : xJ,
-          iJ = nJ ? xJ : xJ * ZJ,
-          hJ = Math.tan(PJ);
-        return tJ.FromValuesToRef(FJ, 0, 0, 0, 0, iJ, 0, hJ, 0, 0, -cJ, 1, 0, 0, 1, 0, sJ), WJ && sJ.multiplyToRef(qJ, sJ), sJ._updateIdentityStatus(!1), sJ
+      static PerspectiveFovReverseLHToRef(XX, RX, CX, fX, aX) {
+        let nX = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          AX = arguments.length > 6 ? arguments[6] : void 0,
+          oX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const iX = 1 / Math.tan(.5 * XX),
+          LX = nX ? iX / RX : iX,
+          cX = nX ? iX : iX * RX,
+          dX = Math.tan(oX);
+        return NX.FromValuesToRef(LX, 0, 0, 0, 0, cX, 0, dX, 0, 0, -CX, 1, 0, 0, 1, 0, aX), AX && aX.multiplyToRef(QX, aX), aX._updateIdentityStatus(!1), aX
       }
-      static PerspectiveFovRH(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          WJ = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const PJ = new tJ;
-        return tJ.PerspectiveFovRHToRef(JJ, ZJ, cJ, eJ, PJ, !0, sJ, nJ, WJ), PJ
+      static PerspectiveFovRH(XX, RX, CX, fX, aX) {
+        let nX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+          AX = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        const oX = new NX;
+        return NX.PerspectiveFovRHToRef(XX, RX, CX, fX, oX, !0, aX, nX, AX), oX
       }
-      static PerspectiveFovRHToRef(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          WJ = arguments.length > 6 ? arguments[6] : void 0,
-          PJ = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          xJ = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const FJ = cJ,
-          iJ = eJ,
-          hJ = 1 / Math.tan(.5 * JJ),
-          SJ = nJ ? hJ / ZJ : hJ,
-          RJ = nJ ? hJ : hJ * ZJ,
-          CJ = xJ && 0 === FJ ? 1 : 0 !== iJ ? -(iJ + FJ) / (iJ - FJ) : -1,
-          gJ = xJ && 0 === FJ ? 2 * iJ : 0 !== iJ ? -2 * iJ * FJ / (iJ - FJ) : -2 * FJ,
-          pJ = Math.tan(PJ);
-        return tJ.FromValuesToRef(SJ, 0, 0, 0, 0, RJ, 0, pJ, 0, 0, CJ, -1, 0, 0, gJ, 0, sJ), WJ && sJ.multiplyToRef(qJ, sJ), sJ._updateIdentityStatus(!1), sJ
+      static PerspectiveFovRHToRef(XX, RX, CX, fX, aX) {
+        let nX = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          AX = arguments.length > 6 ? arguments[6] : void 0,
+          oX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
+          iX = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
+        const LX = CX,
+          cX = fX,
+          dX = 1 / Math.tan(.5 * XX),
+          hX = nX ? dX / RX : dX,
+          PX = nX ? dX : dX * RX,
+          GX = iX && 0 === LX ? 1 : 0 !== cX ? -(cX + LX) / (cX - LX) : -1,
+          eX = iX && 0 === LX ? 2 * cX : 0 !== cX ? -2 * cX * LX / (cX - LX) : -2 * LX,
+          bX = Math.tan(oX);
+        return NX.FromValuesToRef(hX, 0, 0, 0, 0, PX, 0, bX, 0, 0, GX, -1, 0, 0, eX, 0, aX), AX && aX.multiplyToRef(QX, aX), aX._updateIdentityStatus(!1), aX
       }
-      static PerspectiveFovReverseRHToRef(JJ, ZJ, cJ, eJ, sJ) {
-        let nJ = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          WJ = arguments.length > 6 ? arguments[6] : void 0,
-          PJ = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const xJ = 1 / Math.tan(.5 * JJ),
-          FJ = nJ ? xJ / ZJ : xJ,
-          iJ = nJ ? xJ : xJ * ZJ,
-          hJ = Math.tan(PJ);
-        return tJ.FromValuesToRef(FJ, 0, 0, 0, 0, iJ, 0, hJ, 0, 0, -cJ, -1, 0, 0, -1, 0, sJ), WJ && sJ.multiplyToRef(qJ, sJ), sJ._updateIdentityStatus(!1), sJ
+      static PerspectiveFovReverseRHToRef(XX, RX, CX, fX, aX) {
+        let nX = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          AX = arguments.length > 6 ? arguments[6] : void 0,
+          oX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
+        const iX = 1 / Math.tan(.5 * XX),
+          LX = nX ? iX / RX : iX,
+          cX = nX ? iX : iX * RX,
+          dX = Math.tan(oX);
+        return NX.FromValuesToRef(LX, 0, 0, 0, 0, cX, 0, dX, 0, 0, -CX, -1, 0, 0, -1, 0, aX), AX && aX.multiplyToRef(QX, aX), aX._updateIdentityStatus(!1), aX
       }
-      static GetFinalMatrix(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const WJ = JJ.width,
-          PJ = JJ.height,
-          xJ = JJ.x,
-          FJ = JJ.y,
-          iJ = tJ.FromValues(WJ / 2, 0, 0, 0, 0, -PJ / 2, 0, 0, 0, 0, nJ - sJ, 0, xJ + WJ / 2, PJ / 2 + FJ, sJ, 1),
-          hJ = new tJ;
-        return ZJ.multiplyToRef(cJ, hJ), hJ.multiplyToRef(eJ, hJ), hJ.multiplyToRef(iJ, hJ)
+      static GetFinalMatrix(XX, RX, CX, fX, aX, nX) {
+        const AX = XX.width,
+          oX = XX.height,
+          iX = XX.x,
+          LX = XX.y,
+          cX = NX.FromValues(AX / 2, 0, 0, 0, 0, -oX / 2, 0, 0, 0, 0, nX - aX, 0, iX + AX / 2, oX / 2 + LX, aX, 1),
+          dX = new NX;
+        return RX.multiplyToRef(CX, dX), dX.multiplyToRef(fX, dX), dX.multiplyToRef(cX, dX)
       }
-      static GetAsMatrix2x2(JJ) {
-        const ZJ = JJ.m,
-          cJ = [ZJ[0], ZJ[1], ZJ[4], ZJ[5]];
-        return nJ.d.MatrixUse64Bits ? cJ : new Float32Array(cJ)
+      static GetAsMatrix2x2(XX) {
+        const RX = XX.m,
+          CX = [RX[0], RX[1], RX[4], RX[5]];
+        return nX.b.MatrixUse64Bits ? CX : new Float32Array(CX)
       }
-      static GetAsMatrix3x3(JJ) {
-        const ZJ = JJ.m,
-          cJ = [ZJ[0], ZJ[1], ZJ[2], ZJ[4], ZJ[5], ZJ[6], ZJ[8], ZJ[9], ZJ[10]];
-        return nJ.d.MatrixUse64Bits ? cJ : new Float32Array(cJ)
+      static GetAsMatrix3x3(XX) {
+        const RX = XX.m,
+          CX = [RX[0], RX[1], RX[2], RX[4], RX[5], RX[6], RX[8], RX[9], RX[10]];
+        return nX.b.MatrixUse64Bits ? CX : new Float32Array(CX)
       }
-      static Transpose(JJ) {
-        const ZJ = new tJ;
-        return tJ.TransposeToRef(JJ, ZJ), ZJ
+      static Transpose(XX) {
+        const RX = new NX;
+        return NX.TransposeToRef(XX, RX), RX
       }
-      static TransposeToRef(JJ, ZJ) {
-        const cJ = JJ.m,
-          eJ = cJ[0],
-          sJ = cJ[4],
-          nJ = cJ[8],
-          WJ = cJ[12],
-          PJ = cJ[1],
-          xJ = cJ[5],
-          FJ = cJ[9],
-          iJ = cJ[13],
-          hJ = cJ[2],
-          SJ = cJ[6],
-          RJ = cJ[10],
-          CJ = cJ[14],
-          tJ = cJ[3],
-          gJ = cJ[7],
-          pJ = cJ[11],
-          qJ = cJ[15],
-          jJ = ZJ._m;
-        return jJ[0] = eJ, jJ[1] = sJ, jJ[2] = nJ, jJ[3] = WJ, jJ[4] = PJ, jJ[5] = xJ, jJ[6] = FJ, jJ[7] = iJ, jJ[8] = hJ, jJ[9] = SJ, jJ[10] = RJ, jJ[11] = CJ, jJ[12] = tJ, jJ[13] = gJ, jJ[14] = pJ, jJ[15] = qJ, ZJ.markAsUpdated(), ZJ._updateIdentityStatus(JJ._isIdentity, JJ._isIdentityDirty), ZJ
+      static TransposeToRef(XX, RX) {
+        const CX = XX.m,
+          fX = CX[0],
+          aX = CX[4],
+          nX = CX[8],
+          AX = CX[12],
+          oX = CX[1],
+          iX = CX[5],
+          LX = CX[9],
+          cX = CX[13],
+          dX = CX[2],
+          hX = CX[6],
+          PX = CX[10],
+          GX = CX[14],
+          NX = CX[3],
+          eX = CX[7],
+          bX = CX[11],
+          QX = CX[15],
+          TX = RX._m;
+        return TX[0] = fX, TX[1] = aX, TX[2] = nX, TX[3] = AX, TX[4] = oX, TX[5] = iX, TX[6] = LX, TX[7] = cX, TX[8] = dX, TX[9] = hX, TX[10] = PX, TX[11] = GX, TX[12] = NX, TX[13] = eX, TX[14] = bX, TX[15] = QX, RX.markAsUpdated(), RX._updateIdentityStatus(XX._isIdentity, XX._isIdentityDirty), RX
       }
-      static Reflection(JJ) {
-        const ZJ = new tJ;
-        return tJ.ReflectionToRef(JJ, ZJ), ZJ
+      static Reflection(XX) {
+        const RX = new NX;
+        return NX.ReflectionToRef(XX, RX), RX
       }
-      static ReflectionToRef(JJ, ZJ) {
-        JJ.normalize();
-        const cJ = JJ.normal.x,
-          eJ = JJ.normal.y,
-          sJ = JJ.normal.z,
-          nJ = -2 * cJ,
-          WJ = -2 * eJ,
-          PJ = -2 * sJ;
-        return tJ.FromValuesToRef(nJ * cJ + 1, WJ * cJ, PJ * cJ, 0, nJ * eJ, WJ * eJ + 1, PJ * eJ, 0, nJ * sJ, WJ * sJ, PJ * sJ + 1, 0, nJ * JJ.d, WJ * JJ.d, PJ * JJ.d, 1, ZJ), ZJ
+      static ReflectionToRef(XX, RX) {
+        XX.normalize();
+        const CX = XX.normal.x,
+          fX = XX.normal.y,
+          aX = XX.normal.z,
+          nX = -2 * CX,
+          AX = -2 * fX,
+          oX = -2 * aX;
+        return NX.FromValuesToRef(nX * CX + 1, AX * CX, oX * CX, 0, nX * fX, AX * fX + 1, oX * fX, 0, nX * aX, AX * aX, oX * aX + 1, 0, nX * XX.d, AX * XX.d, oX * XX.d, 1, RX), RX
       }
-      static FromXYZAxesToRef(JJ, ZJ, cJ, eJ) {
-        return tJ.FromValuesToRef(JJ._x, JJ._y, JJ._z, 0, ZJ._x, ZJ._y, ZJ._z, 0, cJ._x, cJ._y, cJ._z, 0, 0, 0, 0, 1, eJ), eJ
+      static FromXYZAxesToRef(XX, RX, CX, fX) {
+        return NX.FromValuesToRef(XX._x, XX._y, XX._z, 0, RX._x, RX._y, RX._z, 0, CX._x, CX._y, CX._z, 0, 0, 0, 0, 1, fX), fX
       }
-      static FromQuaternionToRef(JJ, ZJ) {
-        const cJ = JJ._x * JJ._x,
-          eJ = JJ._y * JJ._y,
-          sJ = JJ._z * JJ._z,
-          nJ = JJ._x * JJ._y,
-          WJ = JJ._z * JJ._w,
-          PJ = JJ._z * JJ._x,
-          xJ = JJ._y * JJ._w,
-          FJ = JJ._y * JJ._z,
-          iJ = JJ._x * JJ._w;
-        return ZJ._m[0] = 1 - 2 * (eJ + sJ), ZJ._m[1] = 2 * (nJ + WJ), ZJ._m[2] = 2 * (PJ - xJ), ZJ._m[3] = 0, ZJ._m[4] = 2 * (nJ - WJ), ZJ._m[5] = 1 - 2 * (sJ + cJ), ZJ._m[6] = 2 * (FJ + iJ), ZJ._m[7] = 0, ZJ._m[8] = 2 * (PJ + xJ), ZJ._m[9] = 2 * (FJ - iJ), ZJ._m[10] = 1 - 2 * (eJ + cJ), ZJ._m[11] = 0, ZJ._m[12] = 0, ZJ._m[13] = 0, ZJ._m[14] = 0, ZJ._m[15] = 1, ZJ.markAsUpdated(), ZJ
+      static FromQuaternionToRef(XX, RX) {
+        const CX = XX._x * XX._x,
+          fX = XX._y * XX._y,
+          aX = XX._z * XX._z,
+          nX = XX._x * XX._y,
+          AX = XX._z * XX._w,
+          oX = XX._z * XX._x,
+          iX = XX._y * XX._w,
+          LX = XX._y * XX._z,
+          cX = XX._x * XX._w;
+        return RX._m[0] = 1 - 2 * (fX + aX), RX._m[1] = 2 * (nX + AX), RX._m[2] = 2 * (oX - iX), RX._m[3] = 0, RX._m[4] = 2 * (nX - AX), RX._m[5] = 1 - 2 * (aX + CX), RX._m[6] = 2 * (LX + cX), RX._m[7] = 0, RX._m[8] = 2 * (oX + iX), RX._m[9] = 2 * (LX - cX), RX._m[10] = 1 - 2 * (fX + CX), RX._m[11] = 0, RX._m[12] = 0, RX._m[13] = 0, RX._m[14] = 0, RX._m[15] = 1, RX.markAsUpdated(), RX
       }
     }
-    tJ._IdentityReadOnly = tJ.Identity();
-    class gJ {}
-    gJ.Jt = (0, sJ.g)(11, SJ.Zero), gJ.Matrix = (0, sJ.g)(2, tJ.Identity), gJ.Quaternion = (0, sJ.g)(3, CJ.Zero);
-    class pJ {}
-    pJ.Vector2 = (0, sJ.g)(3, hJ.Zero), pJ.Jt = (0, sJ.g)(13, SJ.Zero), pJ.Vector4 = (0, sJ.g)(3, RJ.Zero), pJ.Quaternion = (0, sJ.g)(3, CJ.Zero), pJ.Matrix = (0, sJ.g)(8, tJ.Identity);
-    const qJ = tJ.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let jJ = !1;
+    NX._IdentityReadOnly = NX.Identity();
+    class eX {}
+    eX.tG = (0, aX.g)(11, hX.Zero), eX.Matrix = (0, aX.g)(2, NX.Identity), eX.Quaternion = (0, aX.g)(3, GX.Zero);
+    class bX {}
+    bX.Vector2 = (0, aX.g)(3, dX.Zero), bX.tG = (0, aX.g)(13, hX.Zero), bX.Vector4 = (0, aX.g)(3, PX.Zero), bX.Quaternion = (0, aX.g)(3, GX.Zero), bX.Matrix = (0, aX.g)(8, NX.Identity);
+    const QX = NX.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
+    let TX = !1;
 
-    function IJ() {
-      jJ || (jJ = !0, Object.defineProperties(hJ.prototype, {
+    function uX() {
+      TX || (TX = !0, Object.defineProperties(dX.prototype, {
         dimension: {
           value: [2]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(SJ.prototype, {
+      }), Object.defineProperties(hX.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(RJ.prototype, {
+      }), Object.defineProperties(PX.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(CJ.prototype, {
+      }), Object.defineProperties(GX.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(tJ.prototype, {
+      }), Object.defineProperties(NX.prototype, {
         dimension: {
           value: [4, 4]
         },
         rank: {
           value: 2
         }
-      }), (0, FJ.f)("BABYLON.Vector2", hJ), (0, FJ.f)("BABYLON.Vector3", SJ), (0, FJ.f)("BABYLON.Vector4", RJ), (0, FJ.f)("BABYLON.Matrix", tJ))
+      }), (0, LX.f)("BABYLON.Vector2", dX), (0, LX.f)("BABYLON.Vector3", hX), (0, LX.f)("BABYLON.Vector4", PX), (0, LX.f)("BABYLON.Matrix", NX))
     }
   },
-  38612: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ
+  38580: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => AX
     });
-    const eJ = "undefined" !== typeof WeakRef;
-    class sJ {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          cJ = arguments.length > 2 ? arguments[2] : void 0,
-          eJ = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(JJ, ZJ, cJ, eJ)
+    const fX = "undefined" !== typeof WeakRef;
+    class aX {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          CX = arguments.length > 2 ? arguments[2] : void 0,
+          fX = arguments.length > 3 ? arguments[3] : void 0;
+        this.initialize(XX, RX, CX, fX)
       }
-      initialize(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          cJ = arguments.length > 2 ? arguments[2] : void 0,
-          eJ = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = JJ, this.skipNextObservers = ZJ, this.target = cJ, this.currentTarget = eJ, this
+      initialize(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          CX = arguments.length > 2 ? arguments[2] : void 0,
+          fX = arguments.length > 3 ? arguments[3] : void 0;
+        return this.mask = XX, this.skipNextObservers = RX, this.target = CX, this.currentTarget = fX, this
       }
     }
-    class nJ {
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = JJ, this.mask = ZJ, this.scope = cJ, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
+    class nX {
+      constructor(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        this.callback = XX, this.mask = RX, this.scope = CX, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
       }
       remove() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(JJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this._remove && this._remove(XX)
       }
     }
-    class WJ {
-      static FromPromise(JJ, ZJ) {
-        const cJ = new WJ;
-        return JJ.then((JJ => {
-          cJ.notifyObservers(JJ)
-        })).catch((JJ => {
-          if (!ZJ) throw JJ;
-          ZJ.notifyObservers(JJ)
-        })), cJ
+    class AX {
+      static FromPromise(XX, RX) {
+        const CX = new AX;
+        return XX.then((XX => {
+          CX.notifyObservers(XX)
+        })).catch((XX => {
+          if (!RX) throw XX;
+          RX.notifyObservers(XX)
+        })), CX
       }
       get observers() {
         return this._observers
       }
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = ZJ, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new sJ(0), JJ && (this._onObserverAdded = JJ)
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this.notifyIfTriggered = RX, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new aX(0), XX && (this._onObserverAdded = XX)
       }
-      add(JJ) {
-        let ZJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          cJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!JJ) return null;
-        const sJ = new nJ(JJ, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        sJ.unregisterOnNextCall = cJ, ZJ ? this._observers.unshift(sJ) : this._observers.push(sJ), this._onObserverAdded && this._onObserverAdded(sJ), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(sJ, this._lastNotifiedValue);
-        const WJ = eJ ? new WeakRef(this) : {
+      add(XX) {
+        let RX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+          CX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        if (!XX) return null;
+        const aX = new nX(XX, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
+        aX.unregisterOnNextCall = CX, RX ? this._observers.unshift(aX) : this._observers.push(aX), this._onObserverAdded && this._onObserverAdded(aX), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(aX, this._lastNotifiedValue);
+        const AX = fX ? new WeakRef(this) : {
           deref: () => this
         };
-        return sJ._remove = function() {
-          let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const ZJ = WJ.deref();
-          ZJ && (JJ ? ZJ.remove(sJ) : ZJ._remove(sJ))
-        }, sJ
+        return aX._remove = function() {
+          let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          const RX = AX.deref();
+          RX && (XX ? RX.remove(aX) : RX._remove(aX))
+        }, aX
       }
-      addOnce(JJ) {
-        return this.add(JJ, void 0, void 0, void 0, !0)
+      addOnce(XX) {
+        return this.add(XX, void 0, void 0, void 0, !0)
       }
-      remove(JJ) {
-        if (!JJ) return !1;
-        JJ._remove = null;
-        return -1 !== this._observers.indexOf(JJ) && (this._deferUnregister(JJ), !0)
+      remove(XX) {
+        if (!XX) return !1;
+        XX._remove = null;
+        return -1 !== this._observers.indexOf(XX) && (this._deferUnregister(XX), !0)
       }
-      removeCallback(JJ, ZJ) {
-        for (let cJ = 0; cJ < this._observers.length; cJ++) {
-          const eJ = this._observers[cJ];
-          if (!eJ._willBeUnregistered && (eJ.callback === JJ && (!ZJ || ZJ === eJ.scope))) return this._deferUnregister(eJ), !0
+      removeCallback(XX, RX) {
+        for (let CX = 0; CX < this._observers.length; CX++) {
+          const fX = this._observers[CX];
+          if (!fX._willBeUnregistered && (fX.callback === XX && (!RX || RX === fX.scope))) return this._deferUnregister(fX), !0
         }
         return !1
       }
-      _deferUnregister(JJ) {
-        JJ._willBeUnregistered || (this._numObserversMarkedAsDeleted++, JJ.unregisterOnNextCall = !1, JJ._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(JJ)
+      _deferUnregister(XX) {
+        XX._willBeUnregistered || (this._numObserversMarkedAsDeleted++, XX.unregisterOnNextCall = !1, XX._willBeUnregistered = !0, setTimeout((() => {
+          this._remove(XX)
         }), 0))
       }
-      _remove(JJ) {
-        let ZJ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!JJ) return !1;
-        const cJ = this._observers.indexOf(JJ);
-        return -1 !== cJ && (ZJ && this._numObserversMarkedAsDeleted--, this._observers.splice(cJ, 1), !0)
+      _remove(XX) {
+        let RX = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        if (!XX) return !1;
+        const CX = this._observers.indexOf(XX);
+        return -1 !== CX && (RX && this._numObserversMarkedAsDeleted--, this._observers.splice(CX, 1), !0)
       }
-      makeObserverTopPriority(JJ) {
-        this._remove(JJ, !1), this._observers.unshift(JJ)
+      makeObserverTopPriority(XX) {
+        this._remove(XX, !1), this._observers.unshift(XX)
       }
-      makeObserverBottomPriority(JJ) {
-        this._remove(JJ, !1), this._observers.push(JJ)
+      makeObserverBottomPriority(XX) {
+        this._remove(XX, !1), this._observers.push(XX)
       }
-      notifyObservers(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          cJ = arguments.length > 2 ? arguments[2] : void 0,
-          eJ = arguments.length > 3 ? arguments[3] : void 0,
-          sJ = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = JJ), !this._observers.length) return !0;
-        const nJ = this._eventState;
-        nJ.mask = ZJ, nJ.target = cJ, nJ.currentTarget = eJ, nJ.skipNextObservers = !1, nJ.lastReturnValue = JJ, nJ.userInfo = sJ;
-        for (const WJ of this._observers)
-          if (!WJ._willBeUnregistered && (WJ.mask & ZJ && (WJ.unregisterOnNextCall && this._deferUnregister(WJ), WJ.scope ? nJ.lastReturnValue = WJ.callback.apply(WJ.scope, [JJ, nJ]) : nJ.lastReturnValue = WJ.callback(JJ, nJ)), nJ.skipNextObservers)) return !1;
+      notifyObservers(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          CX = arguments.length > 2 ? arguments[2] : void 0,
+          fX = arguments.length > 3 ? arguments[3] : void 0,
+          aX = arguments.length > 4 ? arguments[4] : void 0;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = XX), !this._observers.length) return !0;
+        const nX = this._eventState;
+        nX.mask = RX, nX.target = CX, nX.currentTarget = fX, nX.skipNextObservers = !1, nX.lastReturnValue = XX, nX.userInfo = aX;
+        for (const AX of this._observers)
+          if (!AX._willBeUnregistered && (AX.mask & RX && (AX.unregisterOnNextCall && this._deferUnregister(AX), AX.scope ? nX.lastReturnValue = AX.callback.apply(AX.scope, [XX, nX]) : nX.lastReturnValue = AX.callback(XX, nX)), nX.skipNextObservers)) return !1;
         return !0
       }
-      notifyObserver(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = ZJ), JJ._willBeUnregistered) return;
-        const eJ = this._eventState;
-        eJ.mask = cJ, eJ.skipNextObservers = !1, JJ.unregisterOnNextCall && this._deferUnregister(JJ), JJ.callback(ZJ, eJ)
+      notifyObserver(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = RX), XX._willBeUnregistered) return;
+        const fX = this._eventState;
+        fX.mask = CX, fX.skipNextObservers = !1, XX.unregisterOnNextCall && this._deferUnregister(XX), XX.callback(RX, fX)
       }
       hasObservers() {
         return this._observers.length - this._numObserversMarkedAsDeleted > 0
       }
       clear() {
         for (; this._observers.length;) {
-          const JJ = this._observers.pop();
-          JJ && (JJ._remove = null)
+          const XX = this._observers.pop();
+          XX && (XX._remove = null)
         }
         this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
@@ -2905,17 +2905,17 @@ export const modules = {
         this._hasNotified = !1, this._lastNotifiedValue = void 0
       }
       clone() {
-        const JJ = new WJ;
-        return JJ._observers = this._observers.slice(0), JJ
+        const XX = new AX;
+        return XX._observers = this._observers.slice(0), XX
       }
       hasSpecificMask() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const ZJ of this._observers)
-          if (ZJ.mask & JJ || ZJ.mask === JJ) return !0;
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
+        for (const RX of this._observers)
+          if (RX.mask & XX || RX.mask === XX) return !0;
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

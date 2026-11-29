@@ -1,104 +1,104 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  7816: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      AdinPlaySdkAdaptor: () => iJ
+  7729: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      AdinPlaySdkAdaptor: () => cX
     });
-    var eJ = cJ(1382),
-      sJ = cJ(1191),
-      nJ = cJ(236),
-      WJ = cJ(4097),
-      PJ = cJ(4105);
+    var fX = CX(1451),
+      aX = CX(1262),
+      nX = CX(246),
+      AX = CX(4035),
+      oX = CX(4040);
 
-    function xJ(JJ) {
-      let ZJ = 0;
-      JJ("addEventListener", 2, ((JJ, cJ) => {
-        if (!cJ) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
-        !1 === JJ.gdprApplies && (0, WJ.noteNoGdprChoiceComing)();
-        const eJ = function(JJ) {
-          const ZJ = "useractioncomplete" === JJ.eventStatus || "tcloaded" === JJ.eventStatus && !!JJ.tcString;
-          return JJ.gdprApplies && ZJ ? PJ.c.every((ZJ => !0 === JJ.purpose.consents[ZJ])) : null
-        }(JJ);
-        if (null === eJ) return;
-        const sJ = ++ZJ;
-        if (!eJ) return void(0, WJ.updateAnalyticsConsent)(!1);
-        const nJ = window.__tcfapi;
-        nJ ? nJ("getNonIABVendorConsents", 2, ((JJ, cJ) => {
-          var eJ;
-          sJ === ZJ && (0, WJ.updateAnalyticsConsent)(cJ && !0 === (null === (eJ = JJ.nonIabVendorConsents) || void 0 === eJ ? void 0 : eJ[5]))
+    function iX(XX) {
+      let RX = 0;
+      XX("addEventListener", 2, ((XX, CX) => {
+        if (!CX) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === XX.gdprApplies && (0, AX.noteNoGdprChoiceComing)();
+        const fX = function(XX) {
+          const RX = "useractioncomplete" === XX.eventStatus || "tcloaded" === XX.eventStatus && !!XX.tcString;
+          return XX.gdprApplies && RX ? oX.c.every((RX => !0 === XX.purpose.consents[RX])) : null
+        }(XX);
+        if (null === fX) return;
+        const aX = ++RX;
+        if (!fX) return void(0, AX.updateAnalyticsConsent)(!1);
+        const nX = window.__tcfapi;
+        nX ? nX("getNonIABVendorConsents", 2, ((XX, CX) => {
+          var fX;
+          aX === RX && (0, AX.updateAnalyticsConsent)(CX && !0 === (null === (fX = XX.nonIabVendorConsents) || void 0 === fX ? void 0 : fX[5]))
         })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
       }))
     }
-    const FJ = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
-    class iJ extends eJ.e {
+    const LX = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class cX extends fX.e {
       constructor() {
-        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = FJ
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = LX
       }
       static async setup() {
-        return (0, nJ.canonicaliseZonesWhenIdle)(FJ), (0, WJ.setUpGtag)({
+        return (0, nX.canonicaliseZonesWhenIdle)(LX), (0, AX.setUpGtag)({
             tcfCmp: !0
-          }), await (0, sJ.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          }), await (0, aX.c)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
           function() {
-            if (window.__tcfapi) return void xJ(window.__tcfapi);
-            let JJ = 0;
-            const ZJ = window.setInterval((() => {
-              JJ++;
-              const cJ = window.__tcfapi;
-              cJ ? (window.clearInterval(ZJ), xJ(cJ)) : JJ >= 150 && window.clearInterval(ZJ)
+            if (window.__tcfapi) return void iX(window.__tcfapi);
+            let XX = 0;
+            const RX = window.setInterval((() => {
+              XX++;
+              const CX = window.__tcfapi;
+              CX ? (window.clearInterval(RX), iX(CX)) : XX >= 150 && window.clearInterval(RX)
             }), 200)
-          }(), new iJ
+          }(), new cX
       }
-      playRewarded(JJ, ZJ) {
+      playRewarded(XX, RX) {
         if ("undefined" !== typeof window.aiptag.adplayer) {
           console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
-          const cJ = "video_reward";
+          const CX = "video_reward";
           window.aiptag.cmd.player.push((function() {
             window.aiptag.adplayer.startPreRoll({
-              alias: cJ
+              alias: CX
             })
-          })), window.adStartSoPause(JJ, {
-            onFailCb: ZJ
+          })), window.adStartSoPause(XX, {
+            onFailCb: RX
           })
-        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), ZJ()
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), RX()
       }
-      playVideoAd(JJ, ZJ) {
-        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (ZJ ? ` (alias: ${ZJ})` : "")), window.aiptag.cmd.player.push((function() {
+      playVideoAd(XX, RX) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (RX ? ` (alias: ${RX})` : "")), window.aiptag.cmd.player.push((function() {
           window.aiptag.adplayer.startPreRoll({
-            alias: ZJ
+            alias: RX
           })
-        })), window.adStartSoPause(JJ)) : (JJ(), console.error("AIP ad lib not loaded, no ad playing"))
+        })), window.adStartSoPause(XX)) : (XX(), console.error("AIP ad lib not loaded, no ad playing"))
       }
       willRequestBanner() {
         return "undefined" !== typeof window.aiptag.adplayer
       }
-      renderBanner(JJ) {
+      renderBanner(XX) {
         if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
         const {
-          divId: ZJ,
-          alias: cJ
-        } = JJ;
+          divId: RX,
+          alias: CX
+        } = XX;
         window.aiptag.cmd.display.push((function() {
           window.aipDisplayTag.display({
-            adUnitName: ZJ,
-            alias: cJ
+            adUnitName: RX,
+            alias: CX
           })
-        })), console.log("AD: Requested aip banner", document.getElementById(JJ.divId), cJ ? `(alias: ${cJ})` : "")
+        })), console.log("AD: Requested aip banner", document.getElementById(XX.divId), CX ? `(alias: ${CX})` : "")
       }
-      clearBanner(JJ) {
+      clearBanner(XX) {
         "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.destroy(JJ.divId)
-        })), console.log(`AD: Clearing aip banner ad ${JJ.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
+          window.aipDisplayTag.destroy(XX.divId)
+        })), console.log(`AD: Clearing aip banner ad ${XX.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      setBannerAutoRefreshEnabled(JJ, ZJ) {
+      setBannerAutoRefreshEnabled(XX, RX) {
         window.aiptag.cmd.display.push((function() {
-          window.aipDisplayTag.setAutoRefresh(JJ.divId, ZJ)
+          window.aipDisplayTag.setAutoRefresh(XX.divId, RX)
         }))
       }
       newPageSession() {
         console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
-          window.__VM.push((function(JJ, ZJ) {
-            ZJ.Instances.pageManager.newPageSession(!1)
+          window.__VM.push((function(XX, RX) {
+            RX.Instances.pageManager.newPageSession(!1)
           }))
         }))
       }
@@ -106,4 +106,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

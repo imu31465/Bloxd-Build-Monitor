@@ -1,72 +1,72 @@
 export const id = 68;
 export const ids = [68];
 export const modules = {
-  35542: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      announceStoredTexturePack: () => sJ.b,
-      takeOneShotTexturePack: () => eJ.j
+  35577: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      announceStoredTexturePack: () => aX.e,
+      takeOneShotTexturePack: () => fX.j
     });
-    var eJ = cJ(35545),
-      sJ = cJ(35550)
+    var fX = CX(35581),
+      aX = CX(35589)
   },
-  35550: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => nJ
+  35589: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX,
+      i: () => nX
     });
-    var eJ = cJ(4549);
+    var fX = CX(4476);
 
-    function sJ() {
+    function aX() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const JJ = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const XX = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const ZJ = new BroadcastChannel(eJ.h);
-        ZJ.postMessage({
-          stored: JJ
-        }), ZJ.close()
+        const RX = new BroadcastChannel(fX.h);
+        RX.postMessage({
+          stored: XX
+        }), RX.close()
       } catch {
         return null
       }
-      return JJ
+      return XX
     }
 
-    function nJ(JJ) {
-      const ZJ = "object" === typeof JJ && null !== JJ ? JJ.stored : null;
-      return "string" === typeof ZJ ? ZJ : null
+    function nX(XX) {
+      const RX = "object" === typeof XX && null !== XX ? XX.stored : null;
+      return "string" === typeof RX ? RX : null
     }
   },
-  35545: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      f: () => sJ,
-      j: () => nJ
+  35581: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX,
+      f: () => aX,
+      j: () => nX
     });
-    var eJ = cJ(4549);
-    async function sJ(JJ, ZJ, cJ) {
-      let sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const nJ = WJ(await JJ.getItem(eJ.f, ZJ));
-      if (null === nJ || sJ()) return null;
-      const PJ = await JJ.getItem(eJ.g, ZJ);
-      return sJ() ? null : (await async function(JJ) {
-        await Promise.all([JJ.removeItem(eJ.f), JJ.removeItem(eJ.g)])
-      }(JJ).catch(cJ), {
-        pack: nJ,
-        source: "string" === typeof PJ ? PJ : null
+    var fX = CX(4476);
+    async function aX(XX, RX, CX) {
+      let aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const nX = AX(await XX.getItem(fX.e, RX));
+      if (null === nX || aX()) return null;
+      const oX = await XX.getItem(fX.f, RX);
+      return aX() ? null : (await async function(XX) {
+        await Promise.all([XX.removeItem(fX.e), XX.removeItem(fX.f)])
+      }(XX).catch(CX), {
+        pack: nX,
+        source: "string" === typeof oX ? oX : null
       })
     }
 
-    function nJ(JJ) {
-      return (0, eJ.q)() ? Promise.resolve(null) : sJ(JJ, !1, (JJ => {
-        console.error("Error removing temporary texture pack: ", JJ)
-      }), eJ.q)
+    function nX(XX) {
+      return (0, fX.p)() ? Promise.resolve(null) : aX(XX, !1, (XX => {
+        console.error("Error removing temporary texture pack: ", XX)
+      }), fX.p)
     }
 
-    function WJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ) return null;
-      const ZJ = JJ.metaData;
-      return "object" !== typeof ZJ || null === ZJ || "string" !== typeof ZJ.id ? null : JJ
+    function AX(XX) {
+      if ("object" !== typeof XX || null === XX) return null;
+      const RX = XX.metaData;
+      return "object" !== typeof RX || null === RX || "string" !== typeof RX.id ? null : XX
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

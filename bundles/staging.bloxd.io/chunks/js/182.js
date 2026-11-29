@@ -1,247 +1,247 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  38177: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => gJ,
-      g: () => pJ,
-      h: () => SJ,
-      i: () => hJ
+  38128: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => eX,
+      c: () => bX,
+      d: () => hX,
+      e: () => dX
     });
-    var eJ = cJ(35462),
-      sJ = cJ(3511),
-      nJ = cJ(3516),
-      WJ = cJ(10020),
-      PJ = cJ(1532),
-      xJ = cJ(45),
-      FJ = cJ(56),
-      iJ = cJ(1317);
+    var fX = CX(35490),
+      aX = CX(3483),
+      nX = CX(3490),
+      AX = CX(9891),
+      oX = CX(1585),
+      iX = CX(58),
+      LX = CX(82),
+      cX = CX(1373);
 
-    function hJ() {
-      var JJ;
-      return (0, PJ.h)(sJ.g, (0, sJ.z)()), (0, iJ.jsx)(iJ.Fragment, {
-        children: null === (JJ = (0, sJ.z)()) || void 0 === JJ ? void 0 : JJ.content
+    function dX() {
+      var XX;
+      return (0, oX.d)(aX.f, (0, aX.v)()), (0, cX.jsx)(cX.Fragment, {
+        children: null === (XX = (0, aX.v)()) || void 0 === XX ? void 0 : XX.content
       })
     }
 
-    function SJ(JJ) {
-      var ZJ;
+    function hX(XX) {
+      var RX;
       let {
-        show: cJ
-      } = JJ;
-      (0, PJ.h)(sJ.g, (0, sJ.z)());
-      const FJ = null === (ZJ = (0, sJ.z)()) || void 0 === ZJ ? void 0 : ZJ.menu;
-      return (0, xJ.useEffect)((() => {
-        var JJ;
-        cJ || (null === FJ || void 0 === FJ || null === (JJ = FJ.onClose) || void 0 === JJ || JJ.call(FJ), (0, nJ.p)())
-      }), [cJ, FJ]), (0, xJ.useEffect)((() => cJ ? (0, WJ.f)(nJ.x, nJ.h) : void 0), [cJ]), (0, iJ.jsx)(eJ.e, {
-        showing: cJ,
+        show: CX
+      } = XX;
+      (0, oX.d)(aX.f, (0, aX.v)());
+      const LX = null === (RX = (0, aX.v)()) || void 0 === RX ? void 0 : RX.menu;
+      return (0, iX.useEffect)((() => {
+        var XX;
+        CX || (null === LX || void 0 === LX || null === (XX = LX.onClose) || void 0 === XX || XX.call(LX), (0, nX.r)())
+      }), [CX, LX]), (0, iX.useEffect)((() => CX ? (0, AX.e)(nX.A, nX.f) : void 0), [CX]), (0, cX.jsx)(fX.d, {
+        showing: CX,
         globallyUniqueKey: "clientGameMenu",
-        children: null === FJ || void 0 === FJ ? void 0 : FJ.content
+        children: null === LX || void 0 === LX ? void 0 : LX.content
       })
     }
-    const RJ = new Map,
-      CJ = new Set;
+    const PX = new Map,
+      GX = new Set;
 
-    function tJ(JJ, ZJ) {
-      ZJ ? RJ.set(JJ, ZJ) : RJ.delete(JJ);
-      for (const cJ of CJ) cJ()
+    function NX(XX, RX) {
+      RX ? PX.set(XX, RX) : PX.delete(XX);
+      for (const CX of GX) CX()
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        placement: ZJ = "bottom"
-      } = JJ;
-      const cJ = (0, xJ.useRef)(null);
-      return (0, xJ.useLayoutEffect)((() => {
-        const JJ = cJ.current;
-        return tJ(ZJ, JJ), () => {
-          RJ.get(ZJ) === JJ && tJ(ZJ, null)
+        placement: RX = "bottom"
+      } = XX;
+      const CX = (0, iX.useRef)(null);
+      return (0, iX.useLayoutEffect)((() => {
+        const XX = CX.current;
+        return NX(RX, XX), () => {
+          PX.get(RX) === XX && NX(RX, null)
         }
-      }), [ZJ]), (0, iJ.jsx)("div", {
-        ref: cJ,
-        id: `clientGameHud-${ZJ}`,
+      }), [RX]), (0, cX.jsx)("div", {
+        ref: CX,
+        id: `clientGameHud-${RX}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function pJ(JJ) {
+    function bX(XX) {
       let {
-        children: ZJ,
-        placement: cJ = "bottom"
-      } = JJ;
-      const [eJ, sJ] = (0, xJ.useState)((() => {
-        var JJ;
-        return null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null
+        children: RX,
+        placement: CX = "bottom"
+      } = XX;
+      const [fX, aX] = (0, iX.useState)((() => {
+        var XX;
+        return null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null
       }));
-      return (0, xJ.useEffect)((() => {
-        const JJ = () => {
-          var JJ;
-          sJ(null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null)
+      return (0, iX.useEffect)((() => {
+        const XX = () => {
+          var XX;
+          aX(null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null)
         };
-        return CJ.add(JJ), JJ(), () => {
-          CJ.delete(JJ)
+        return GX.add(XX), XX(), () => {
+          GX.delete(XX)
         }
-      }), [cJ]), eJ ? (0, FJ.createPortal)(ZJ, eJ) : null
+      }), [CX]), fX ? (0, LX.createPortal)(RX, fX) : null
     }
   },
-  35462: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  35490: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(5345),
-      sJ = cJ(5353);
+    var fX = CX(5237),
+      aX = CX(5241);
 
-    function nJ(JJ) {
+    function nX(XX) {
       let {
-        children: ZJ,
-        showing: cJ,
-        globallyUniqueKey: nJ,
-        alwaysMountChildren: WJ = !1,
-        doGameplayStartStopOnShow: PJ = !0,
-        keepsMovement: xJ = !1
-      } = JJ;
-      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
+        children: RX,
+        showing: CX,
+        globallyUniqueKey: nX,
+        alwaysMountChildren: AX = !1,
+        doGameplayStartStopOnShow: oX = !0,
+        keepsMovement: iX = !1
+      } = XX;
+      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
     }
   },
-  10020: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ,
-      f: () => sJ
+  9891: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      e: () => aX
     });
-    let eJ = null;
-    const sJ = function(JJ) {
-        const ZJ = {
-          cycle: JJ,
+    let fX = null;
+    const aX = function(XX) {
+        const RX = {
+          cycle: XX,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eJ = ZJ, () => {
-          eJ === ZJ && (eJ = null)
+        return fX = RX, () => {
+          fX === RX && (fX = null)
         }
       },
-      nJ = () => {
-        var JJ;
-        return null !== (JJ = eJ) && void 0 !== JJ && JJ.canCycle() ? eJ.cycle : null
+      nX = () => {
+        var XX;
+        return null !== (XX = fX) && void 0 !== XX && XX.canCycle() ? fX.cycle : null
       }
   },
-  54349: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      Smp2OnboardingUi: () => tJ
+  54148: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      Smp2OnboardingUi: () => NX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(40930),
-      PJ = cJ(18),
-      xJ = cJ(38177),
-      FJ = cJ(3091),
-      iJ = cJ(2072),
-      hJ = cJ(3742),
-      SJ = cJ(16),
-      RJ = cJ(40924),
-      CJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(40942),
+      oX = CX(27),
+      iX = CX(38128),
+      LX = CX(3087),
+      cX = CX(2124),
+      dX = CX(3692),
+      hX = CX(23),
+      PX = CX(40935),
+      GX = CX(1373);
 
-    function tJ(JJ) {
+    function NX(XX) {
       let {
-        store: ZJ
-      } = JJ;
-      const cJ = function(JJ) {
-          const [ZJ, cJ] = (0, eJ.useState)((() => JJ.get()));
-          return (0, eJ.useEffect)((() => {
-            const ZJ = PJ.j.subscribe(RJ.b, (JJ => {
-              cJ(JJ)
+        store: RX
+      } = XX;
+      const CX = function(XX) {
+          const [RX, CX] = (0, fX.useState)((() => XX.get()));
+          return (0, fX.useEffect)((() => {
+            const RX = oX.j.subscribe(PX.e, (XX => {
+              CX(XX)
             }));
-            return cJ(JJ.get()), () => {
-              PJ.j.unsubscribe(ZJ)
+            return CX(XX.get()), () => {
+              oX.j.unsubscribe(RX)
             }
-          }), [JJ]), ZJ
-        }(ZJ),
-        sJ = (0, hJ.e)(),
+          }), [XX]), RX
+        }(RX),
+        aX = (0, dX.e)(),
         {
-          openInGameMenuName: nJ,
-          openEverythingMenuName: WJ
-        } = (0, SJ.n)(["openInGameMenuName", "openEverythingMenuName"]),
-        tJ = !sJ && null === nJ && null === WJ;
-      (0, eJ.useEffect)((() => {
-        ZJ.setShowing(tJ)
-      }), [ZJ, tJ]);
-      const pJ = Boolean(cJ.path);
-      return (0, eJ.useEffect)((() => {
-        if (pJ) return (0, FJ.f)()
-      }), [pJ]), tJ ? (0, CJ.jsxs)(CJ.Fragment, {
-        children: [cJ.path && (0, CJ.jsx)(xJ.g, {
+          openInGameMenuName: nX,
+          openEverythingMenuName: AX
+        } = (0, hX.n)(["openInGameMenuName", "openEverythingMenuName"]),
+        NX = !aX && null === nX && null === AX;
+      (0, fX.useEffect)((() => {
+        RX.setShowing(NX)
+      }), [RX, NX]);
+      const bX = Boolean(CX.path);
+      return (0, fX.useEffect)((() => {
+        if (bX) return (0, LX.d)()
+      }), [bX]), NX ? (0, GX.jsxs)(GX.Fragment, {
+        children: [CX.path && (0, GX.jsx)(iX.c, {
           placement: "topRight",
-          children: (0, CJ.jsx)(gJ, {
-            path: cJ.path
+          children: (0, GX.jsx)(eX, {
+            path: CX.path
           })
-        }), cJ.reward && (0, CJ.jsxs)("div", {
+        }), CX.reward && (0, GX.jsxs)("div", {
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${RJ.c}ms`
+            "--smp2-reward-show-ms": `${PX.g}ms`
           },
-          children: [(0, CJ.jsx)("span", {
+          children: [(0, GX.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, CJ.jsx)("div", {
+          }), (0, GX.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, CJ.jsx)(iJ.b, {
-              itemName: cJ.reward.icon,
+            children: (0, GX.jsx)(cX.b, {
+              itemName: CX.reward.icon,
               amount: 1
             })
-          }), (0, CJ.jsxs)("div", {
+          }), (0, GX.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, CJ.jsx)("strong", {
-              children: cJ.reward.title
-            }), (0, CJ.jsx)("span", {
-              children: cJ.reward.text
+            children: [(0, GX.jsx)("strong", {
+              children: CX.reward.title
+            }), (0, GX.jsx)("span", {
+              children: CX.reward.text
             })]
           })]
-        }, cJ.reward.id)]
+        }, CX.reward.id)]
       }) : null
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        path: ZJ
-      } = JJ;
-      const cJ = ZJ.steps[ZJ.step],
-        eJ = (0, WJ.k)(cJ);
-      return (0, CJ.jsxs)("div", {
+        path: RX
+      } = XX;
+      const CX = RX.steps[RX.step],
+        fX = (0, AX.n)(CX);
+      return (0, GX.jsxs)("div", {
         className: "Smp2PathCard",
-        children: [(0, CJ.jsx)("span", {
+        children: [(0, GX.jsx)("span", {
           className: "Smp2PathTitle",
-          children: ZJ.title
-        }), (0, CJ.jsx)("div", {
+          children: RX.title
+        }), (0, GX.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: ZJ.steps.map(((JJ, cJ) => (0, CJ.jsx)("span", {
-            className: nJ()("Smp2PathSegment", {
-              Filled: cJ < ZJ.step,
-              Current: cJ === ZJ.step
+          children: RX.steps.map(((XX, CX) => (0, GX.jsx)("span", {
+            className: nX()("Smp2PathSegment", {
+              Filled: CX < RX.step,
+              Current: CX === RX.step
             })
-          }, JJ.key)))
-        }), (0, CJ.jsxs)("div", {
+          }, XX.key)))
+        }), (0, GX.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, CJ.jsx)("div", {
+          children: [(0, GX.jsx)("div", {
             className: "Smp2PathStepIcon",
-            children: (0, CJ.jsx)(iJ.b, {
-              itemName: cJ.icon,
+            children: (0, GX.jsx)(cX.b, {
+              itemName: CX.icon,
               amount: 1
             })
-          }), (0, CJ.jsx)("span", {
+          }), (0, GX.jsx)("span", {
             className: "Smp2PathStepText",
-            children: cJ.text
-          }), eJ > 1 && (0, CJ.jsxs)("span", {
+            children: CX.text
+          }), fX > 1 && (0, GX.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [ZJ.progress, "/", eJ]
+            children: [RX.progress, "/", fX]
           })]
-        }, `${ZJ.step}`)]
+        }, `${RX.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

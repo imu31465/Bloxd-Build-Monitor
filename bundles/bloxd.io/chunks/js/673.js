@@ -1,35 +1,35 @@
 export const id = 673;
 export const ids = [673];
 export const modules = {
-  64913: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      WorldCodeAiOutOfUsage: () => PJ
+  64810: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      WorldCodeAiOutOfUsage: () => oX
     });
-    var eJ = cJ(1201),
-      sJ = cJ(3334),
-      nJ = cJ(1536),
-      WJ = cJ(1317);
+    var fX = CX(1275),
+      aX = CX(3326),
+      nX = CX(1590),
+      AX = CX(1373);
 
-    function PJ(JJ) {
+    function oX(XX) {
       let {
-        onGetSuperRank: ZJ
-      } = JJ;
+        onGetSuperRank: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, eJ.y)(), PJ = (0, sJ.w)(Date.now()), xJ = cJ(PJ.nameKey);
-      return (0, WJ.jsxs)("div", {
+        t: CX
+      } = (0, fX.E)(), oX = (0, aX.p)(Date.now()), iX = CX(oX.nameKey);
+      return (0, AX.jsxs)("div", {
         className: "WorldCodeAiOutOfUsage",
-        children: [(0, WJ.jsx)("p", {
+        children: [(0, AX.jsx)("p", {
           className: "WorldCodeAiOutOfUsageText",
-          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${xJ} for more usage!`
-        }), (0, WJ.jsx)(nJ.o, {
+          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${iX} for more usage!`
+        }), (0, AX.jsx)(nX.n, {
           className: "WorldCodeAiOutOfUsageButton",
-          onClick: ZJ,
-          children: cJ(PJ.getKey)
+          onClick: RX,
+          children: CX(oX.getKey)
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

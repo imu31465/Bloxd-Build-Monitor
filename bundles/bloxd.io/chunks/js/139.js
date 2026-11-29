@@ -1,213 +1,213 @@
 export const id = 139;
 export const ids = [139, 159];
 export const modules = {
-  7701: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      loadShaderPackTextures: () => WJ,
-      shaderPackTextures: () => PJ
+  7604: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      loadShaderPackTextures: () => AX,
+      shaderPackTextures: () => oX
     });
-    var eJ = cJ(6045);
-    let sJ = null,
-      nJ = null;
+    var fX = CX(5929);
+    let aX = null,
+      nX = null;
 
-    function WJ() {
-      return nJ ??= Promise.all([cJ.e(85), cJ.e(126)]).then((() => cJ(42471))).then((JJ => {
+    function AX() {
+      return nX ??= Promise.all([CX.e(85), CX.e(126)]).then((() => CX(42469))).then((XX => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ZJ,
-          textureNameToIndex: cJ,
-          textureAnimationData: nJ
-        } = JJ;
-        return sJ ??= (0, eJ.k)(cJ, nJ, ZJ), sJ
-      })), nJ
+          FORMER_BLOCK_IMAGE_NAMES: RX,
+          textureNameToIndex: CX,
+          textureAnimationData: nX
+        } = XX;
+        return aX ??= (0, fX.i)(CX, nX, RX), aX
+      })), nX
     }
 
-    function PJ() {
-      if (null === sJ) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return sJ
+    function oX() {
+      if (null === aX) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return aX
     }
   },
-  6045: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      g: () => WJ,
-      j: () => eJ,
-      k: () => tJ,
-      l: () => hJ,
-      n: () => sJ,
-      o: () => nJ,
-      q: () => FJ,
-      r: () => iJ,
-      t: () => SJ
+  5929: (XX, RX, CX) => {
+    CX.d(RX, {
+      B: () => hX,
+      d: () => oX,
+      e: () => AX,
+      g: () => fX,
+      i: () => NX,
+      j: () => dX,
+      n: () => aX,
+      q: () => nX,
+      u: () => LX,
+      y: () => cX
     });
-    const eJ = 5;
+    const fX = 5;
 
-    function sJ(JJ) {
-      return JJ === eJ
+    function aX(XX) {
+      return XX === fX
     }
 
-    function nJ(JJ) {
-      return [...JJ.features]
+    function nX(XX) {
+      return [...XX.features]
     }
-    const WJ = 262144,
-      PJ = 256,
-      xJ = 256;
+    const AX = 262144,
+      oX = 256,
+      iX = 256;
 
-    function FJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ || Array.isArray(JJ)) return "The pack has no files.";
-      const ZJ = [];
-      for (const [cJ, eJ] of Object.entries(JJ)) {
-        if ("string" !== typeof eJ) return `${cJ} isn't text.`;
-        ZJ.push({
-          path: cJ,
-          source: eJ
+    function LX(XX) {
+      if ("object" !== typeof XX || null === XX || Array.isArray(XX)) return "The pack has no files.";
+      const RX = [];
+      for (const [CX, fX] of Object.entries(XX)) {
+        if ("string" !== typeof fX) return `${CX} isn't text.`;
+        RX.push({
+          path: CX,
+          source: fX
         })
       }
-      return ZJ.sort(((JJ, ZJ) => hJ(JJ.path, ZJ.path))),
-        function(JJ) {
-          if (0 === JJ.length) return "The pack has no .wgsl files.";
-          if (JJ.length > PJ) return `The pack has more than ${PJ} .wgsl files.`;
-          const ZJ = new Set;
+      return RX.sort(((XX, RX) => dX(XX.path, RX.path))),
+        function(XX) {
+          if (0 === XX.length) return "The pack has no .wgsl files.";
+          if (XX.length > oX) return `The pack has more than ${oX} .wgsl files.`;
+          const RX = new Set;
           for (const {
-              path: cJ
+              path: CX
             }
-            of JJ) {
-            const JJ = RJ(cJ);
-            if (null !== JJ) return JJ;
-            if (ZJ.has(cJ)) return `The pack has two files at ${cJ}.`;
-            ZJ.add(cJ)
+            of XX) {
+            const XX = PX(CX);
+            if (null !== XX) return XX;
+            if (RX.has(CX)) return `The pack has two files at ${CX}.`;
+            RX.add(CX)
           }
-          return SJ(JJ) > WJ ? `The pack's .wgsl files are over ${WJ/1024} KB in total.` : null
-        }(ZJ) ?? ZJ
+          return hX(XX) > AX ? `The pack's .wgsl files are over ${AX/1024} KB in total.` : null
+        }(RX) ?? RX
     }
 
-    function iJ(JJ) {
-      const ZJ = {};
-      for (const cJ of JJ) ZJ[cJ.path] = cJ.source;
-      return ZJ
+    function cX(XX) {
+      const RX = {};
+      for (const CX of XX) RX[CX.path] = CX.source;
+      return RX
     }
 
-    function hJ(JJ, ZJ) {
-      return JJ < ZJ ? -1 : JJ > ZJ ? 1 : 0
+    function dX(XX, RX) {
+      return XX < RX ? -1 : XX > RX ? 1 : 0
     }
 
-    function SJ(JJ) {
-      const ZJ = new TextEncoder;
-      let cJ = 0;
+    function hX(XX) {
+      const RX = new TextEncoder;
+      let CX = 0;
       for (const {
-          source: eJ
+          source: fX
         }
-        of JJ) cJ += ZJ.encode(eJ).byteLength;
-      return cJ
+        of XX) CX += RX.encode(fX).byteLength;
+      return CX
     }
 
-    function RJ(JJ) {
-      if (!JJ.toLowerCase().endsWith(".wgsl")) return `${JJ} isn't a .wgsl file.`;
-      if (JJ.length > xJ) return `A file path is over ${xJ} characters.`;
-      if (JJ.includes("\\") || /[\u0000-\u001f]/.test(JJ)) return `${JJ} isn't a valid file path.`;
-      return JJ.split("/").some((JJ => "" === JJ || "." === JJ || ".." === JJ)) ? `${JJ} isn't a valid file path.` : null
+    function PX(XX) {
+      if (!XX.toLowerCase().endsWith(".wgsl")) return `${XX} isn't a .wgsl file.`;
+      if (XX.length > iX) return `A file path is over ${iX} characters.`;
+      if (XX.includes("\\") || /[\u0000-\u001f]/.test(XX)) return `${XX} isn't a valid file path.`;
+      return XX.split("/").some((XX => "" === XX || "." === XX || ".." === XX)) ? `${XX} isn't a valid file path.` : null
     }
-    const CJ = /^(.*)\[rot\[([1-4])$/;
+    const GX = /^(.*)\[rot\[([1-4])$/;
 
-    function tJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const eJ = new Map;
-      ZJ.forEach(((JJ, ZJ) => {
+    function NX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const fX = new Map;
+      RX.forEach(((XX, RX) => {
         let {
-          numAnimStates: cJ,
-          animStartIdx: sJ
-        } = JJ;
-        for (let nJ = 1; nJ < cJ; nJ++) eJ.set(sJ + nJ - 1, ZJ)
+          numAnimStates: CX,
+          animStartIdx: aX
+        } = XX;
+        for (let nX = 1; nX < CX; nX++) fX.set(aX + nX - 1, RX)
       }));
-      const sJ = Object.entries(JJ),
-        nJ = new Map;
-      for (const [tJ, gJ] of sJ) {
-        const JJ = CJ.exec(tJ);
-        "1" === JJ?.[2] && nJ.set(JJ[1], gJ + 1)
+      const aX = Object.entries(XX),
+        nX = new Map;
+      for (const [NX, eX] of aX) {
+        const XX = GX.exec(NX);
+        "1" === XX?.[2] && nX.set(XX[1], eX + 1)
       }
-      const WJ = JJ => {
-          const ZJ = CJ.exec(JJ);
-          return ZJ && nJ.has(ZJ[1]) ? {
-            root: ZJ[1],
-            rotation: Number(ZJ[2]) - 1
+      const AX = XX => {
+          const RX = GX.exec(XX);
+          return RX && nX.has(RX[1]) ? {
+            root: RX[1],
+            rotation: Number(RX[2]) - 1
           } : null
         },
-        PJ = new Set(sJ.map((JJ => {
-          let [ZJ] = JJ;
-          return WJ(ZJ)?.root ?? ZJ
+        oX = new Set(aX.map((XX => {
+          let [RX] = XX;
+          return AX(RX)?.root ?? RX
         }))),
-        xJ = (JJ, cJ) => {
-          const eJ = JJ.replace(/_?0$/, "");
-          return (ZJ[cJ]?.numAnimStates ?? 0) > 1 && !PJ.has(eJ) ? eJ : JJ
+        iX = (XX, CX) => {
+          const fX = XX.replace(/_?0$/, "");
+          return (RX[CX]?.numAnimStates ?? 0) > 1 && !oX.has(fX) ? fX : XX
         },
-        FJ = new Map;
-      for (const [CJ, tJ] of sJ) FJ.set(tJ, xJ(WJ(CJ)?.root ?? CJ, tJ));
-      const iJ = sJ.reduce(((JJ, ZJ) => {
-          let [, cJ] = ZJ;
-          return Math.max(JJ, cJ + 1)
+        LX = new Map;
+      for (const [GX, NX] of aX) LX.set(NX, iX(AX(GX)?.root ?? GX, NX));
+      const cX = aX.reduce(((XX, RX) => {
+          let [, CX] = RX;
+          return Math.max(XX, CX + 1)
         }), 0),
-        hJ = Array.from({
-          length: iJ
-        }, ((JJ, ZJ) => ({
-          id: ZJ + 1,
+        dX = Array.from({
+          length: cX
+        }, ((XX, RX) => ({
+          id: RX + 1,
           rotation: 0
         }))),
-        SJ = new Map,
-        RJ = new Map;
-      for (const [CJ, tJ] of sJ) {
-        const JJ = WJ(CJ),
-          ZJ = eJ.get(tJ);
-        if (void 0 !== ZJ) {
-          const cJ = FJ.get(ZJ);
-          RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+        hX = new Map,
+        PX = new Map;
+      for (const [GX, NX] of aX) {
+        const XX = AX(GX),
+          RX = fX.get(NX);
+        if (void 0 !== RX) {
+          const CX = LX.get(RX);
+          PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "frame"
-          }), JJ && !RJ.has(JJ.root) && RJ.set(JJ.root, {
-            name: JJ.root,
-            texture: cJ,
+          }), XX && !PX.has(XX.root) && PX.set(XX.root, {
+            name: XX.root,
+            texture: CX,
             kind: "frame"
           });
           continue
         }
-        const cJ = FJ.get(tJ),
-          sJ = JJ?.root ?? CJ;
-        if (cJ !== sJ && RJ.set(sJ, {
-            name: sJ,
-            texture: cJ,
+        const CX = LX.get(NX),
+          aX = XX?.root ?? GX;
+        if (CX !== aX && PX.set(aX, {
+            name: aX,
+            texture: CX,
             kind: "frame"
-          }), JJ) {
-          const ZJ = nJ.get(JJ.root);
-          hJ[tJ] = {
-            id: ZJ,
-            rotation: JJ.rotation
-          }, SJ.set(cJ, ZJ), RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+          }), XX) {
+          const RX = nX.get(XX.root);
+          dX[NX] = {
+            id: RX,
+            rotation: XX.rotation
+          }, hX.set(CX, RX), PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "rotation"
           })
-        } else SJ.set(cJ, tJ + 1)
+        } else hX.set(CX, NX + 1)
       }
-      for (const CJ of SJ.keys()) RJ.delete(CJ);
-      for (const [CJ, tJ] of cJ) {
-        const JJ = SJ.get(tJ);
-        void 0 === JJ || SJ.has(CJ) || (SJ.set(CJ, JJ), RJ.delete(CJ))
+      for (const GX of hX.keys()) PX.delete(GX);
+      for (const [GX, NX] of CX) {
+        const XX = hX.get(NX);
+        void 0 === XX || hX.has(GX) || (hX.set(GX, XX), PX.delete(GX))
       }
       return {
-        named: [...SJ].sort(((JJ, ZJ) => {
-          let [cJ] = JJ, [eJ] = ZJ;
-          return cJ < eJ ? -1 : cJ > eJ ? 1 : 0
-        })).map((JJ => {
-          let [ZJ, cJ] = JJ;
+        named: [...hX].sort(((XX, RX) => {
+          let [CX] = XX, [fX] = RX;
+          return CX < fX ? -1 : CX > fX ? 1 : 0
+        })).map((XX => {
+          let [RX, CX] = XX;
           return {
-            name: ZJ,
-            id: cJ
+            name: RX,
+            id: CX
           }
         })),
-        aliases: [...RJ.values()],
-        layers: hJ
+        aliases: [...PX.values()],
+        layers: dX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

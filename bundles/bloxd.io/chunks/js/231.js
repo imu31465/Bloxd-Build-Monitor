@@ -1,618 +1,618 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  37871: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => cZ
+  37824: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => CR
     });
-    var eJ = cJ(45);
-    const sJ = "newPlayerDeal",
-      nJ = 36e5,
-      WJ = [4, 12, 20, 20, 30];
-    const PJ = 12 * nJ;
+    var fX = CX(58);
+    const aX = "newPlayerDeal",
+      nX = 36e5,
+      AX = [4, 12, 20, 20, 30];
+    const oX = 12 * nX;
 
-    function xJ(JJ) {
-      return JJ - PJ
+    function iX(XX) {
+      return XX - oX
     }
 
-    function FJ(JJ, ZJ, cJ) {
-      const eJ = xJ(cJ);
-      return ZJ >= eJ && ZJ < cJ && (null === JJ.lastShownAt || JJ.lastShownAt < eJ)
+    function LX(XX, RX, CX) {
+      const fX = iX(CX);
+      return RX >= fX && RX < CX && (null === XX.lastShownAt || XX.lastShownAt < fX)
     }
 
-    function iJ(JJ, ZJ) {
+    function cX(XX, RX) {
       const {
-        arrival: cJ,
-        now: eJ,
-        endsAt: sJ,
-        playedOnDevice: PJ
-      } = ZJ;
-      return !(eJ >= sJ || !PJ) && (!(!FJ(JJ, eJ, sJ) && 0 !== JJ.shownCount && null !== JJ.lastShownAt) || "open" === cJ && eJ - JJ.lastShownAt >= (xJ = JJ.shownCount, WJ[Math.min(Math.max(xJ, 1), WJ.length) - 1] * nJ));
-      var xJ
+        arrival: CX,
+        now: fX,
+        endsAt: aX,
+        playedOnDevice: oX
+      } = RX;
+      return !(fX >= aX || !oX) && (!(!LX(XX, fX, aX) && 0 !== XX.shownCount && null !== XX.lastShownAt) || "open" === CX && fX - XX.lastShownAt >= (iX = XX.shownCount, AX[Math.min(Math.max(iX, 1), AX.length) - 1] * nX));
+      var iX
     }
-    var hJ = cJ(365),
-      SJ = cJ(1572),
-      RJ = cJ(16),
-      CJ = cJ(3237),
-      tJ = cJ(4232),
-      gJ = cJ(4241),
-      pJ = cJ(2108),
-      qJ = cJ(1215),
-      jJ = cJ(1140);
-    var IJ = cJ(1427),
-      wJ = cJ(31),
-      LJ = cJ(689),
-      AJ = cJ(3667),
-      bJ = cJ(1433),
-      EJ = cJ(3669),
-      HJ = cJ(3232),
-      aJ = cJ(1138),
-      vJ = cJ(3711),
-      zJ = cJ(3717),
-      QJ = cJ(4283),
-      VJ = cJ(1201),
-      GJ = cJ(1536),
-      kJ = cJ(4302),
-      dJ = cJ(35525),
-      MJ = cJ(3719),
-      YJ = cJ(35534),
-      uJ = cJ(1317);
+    var dX = CX(381),
+      hX = CX(1619),
+      PX = CX(23),
+      GX = CX(3228),
+      NX = CX(4151),
+      eX = CX(4153),
+      bX = CX(2157),
+      QX = CX(1288),
+      TX = CX(1216);
+    var uX = CX(1503),
+      jX = CX(34),
+      SX = CX(723),
+      zX = CX(3617),
+      WX = CX(1512),
+      ZX = CX(3623),
+      JX = CX(3224),
+      pX = CX(1213),
+      BX = CX(3663),
+      VX = CX(3669),
+      MX = CX(4185),
+      UX = CX(1275),
+      FX = CX(1590),
+      xX = CX(4205),
+      yX = CX(35556),
+      kX = CX(3671),
+      mX = CX(35567),
+      vX = CX(1373);
 
-    function OJ(JJ) {
+    function KX(XX) {
       let {
-        shownView: ZJ,
-        close: cJ
-      } = JJ;
+        shownView: RX,
+        close: CX
+      } = XX;
       const {
-        t: sJ
-      } = (0, VJ.y)(), nJ = (0, vJ.L)(), {
-        purchaseUnderWay: WJ,
-        notice: PJ,
-        needsLogin: xJ,
-        buyPack: FJ
-      } = (0, YJ.e)("popup", ((JJ, ZJ) => {
-        cJ(!1), (0, QJ.d)(JJ, ZJ)
-      })), iJ = null === nJ;
-      (0, eJ.useEffect)((() => {
-        iJ && cJ(!1)
-      }), [iJ, cJ]);
-      const hJ = null !== nJ && void 0 !== nJ ? nJ : ZJ;
-      return (0, uJ.jsxs)("div", {
+        t: aX
+      } = (0, UX.E)(), nX = (0, BX.P)(), {
+        purchaseUnderWay: AX,
+        notice: oX,
+        needsLogin: iX,
+        buyPack: LX
+      } = (0, mX.c)("popup", ((XX, RX) => {
+        CX(!1), (0, MX.c)(XX, RX)
+      })), cX = null === nX;
+      (0, fX.useEffect)((() => {
+        cX && CX(!1)
+      }), [cX, CX]);
+      const dX = null !== nX && void 0 !== nX ? nX : RX;
+      return (0, vX.jsxs)("div", {
         className: "NewPlayerDealPopup",
-        children: [(0, uJ.jsx)("div", {
+        children: [(0, vX.jsx)("div", {
           className: "NewPlayerDealPopupTitle",
-          children: sJ("newPlayerDeal:title")
-        }), (0, uJ.jsx)("div", {
+          children: aX("newPlayerDeal:title")
+        }), (0, vX.jsx)("div", {
           className: "NewPlayerDealPopupSub",
-          children: sJ("newPlayerDeal:samePrice")
-        }), (0, uJ.jsx)(dJ.b, {
+          children: aX("newPlayerDeal:samePrice")
+        }), (0, vX.jsx)(yX.b, {
           className: "NewPlayerDealClockBig",
-          endsAt: hJ.endsAt
-        }), (0, uJ.jsx)(dJ.f, {
-          view: hJ,
-          needsLogin: xJ,
-          busy: WJ,
+          endsAt: dX.endsAt
+        }), (0, vX.jsx)(yX.d, {
+          view: dX,
+          needsLogin: iX,
+          busy: AX,
           highlight: null,
-          onBuy: JJ => {
-            FJ(hJ, JJ)
+          onBuy: XX => {
+            LX(dX, XX)
           }
-        }), (0, uJ.jsx)(kJ.i, {
-          notice: PJ,
+        }), (0, vX.jsx)(xX.j, {
+          notice: oX,
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, uJ.jsx)(kJ.c, {
+        }), (0, vX.jsx)(xX.c, {
           className: "SmallTextBold NewPlayerDealNotice"
-        }), (0, uJ.jsx)(GJ.Q, {
+        }), (0, vX.jsx)(FX.I, {
           className: "NewPlayerDealNoThanks",
           onClick: () => {
-            cJ(!0)
+            CX(!0)
           },
-          children: sJ("newPlayerDeal:noThanks")
+          children: aX("newPlayerDeal:noThanks")
         })]
       })
     }
 
-    function KJ(JJ) {
+    function qX(XX) {
       let {
-        arm: ZJ,
-        children: cJ
-      } = JJ;
-      return (0, eJ.useEffect)((() => {
-        (0, vJ.G)(!0)
-      }), []), (0, vJ.P)(ZJ, "popup"), cJ
+        arm: RX,
+        children: CX
+      } = XX;
+      return (0, fX.useEffect)((() => {
+        (0, BX.L)(!0)
+      }), []), (0, BX.T)(RX, "popup"), CX
     }
 
-    function lJ(JJ) {
-      let ZJ = null;
-      IJ.NotificationProvider.showCustomPopup({
-        body: cJ => (0, uJ.jsx)(KJ, {
-          arm: JJ.arm,
-          children: (0, uJ.jsx)(OJ, {
-            shownView: JJ,
-            close: JJ => {
-              ZJ ??= JJ, cJ()
+    function lX(XX) {
+      let RX = null;
+      uX.NotificationProvider.showCustomPopup({
+        body: CX => (0, vX.jsx)(qX, {
+          arm: XX.arm,
+          children: (0, vX.jsx)(KX, {
+            shownView: XX,
+            close: XX => {
+              RX ??= XX, CX()
             }
           })
         }),
         middleScreenPopupContainerClassName: "NewPlayerDealPopupContainer",
         middleScreenPopupClassName: "NewPlayerDealPopupPanel",
         unlockPointerKey: "NewPlayerDealPopup"
-      }).getResult().then((cJ => {
-        (0, vJ.G)(!1), !1 !== ZJ && "notificationTornDown" !== cJ && (0, vJ.C)("new_player_deal.close", (0, MJ.b)(JJ.arm, "popup"))
+      }).getResult().then((CX => {
+        (0, BX.L)(!1), !1 !== RX && "notificationTornDown" !== CX && (0, BX.H)("new_player_deal.close", (0, kX.c)(XX.arm, "popup"))
       }))
     }
-    const NJ = 2500,
-      yJ = 6e4;
-    const DJ = 500,
-      BJ = 6e4;
+    const YX = 2500,
+      DX = 6e4;
+    const IX = 500,
+      wX = 6e4;
 
-    function rJ(JJ) {
-      const ZJ = Date.now() + BJ;
-      return new Promise((cJ => {
-        const eJ = () => {
-          JJ() ? (0, EJ.d)() || IJ.NotificationProvider.hasPopup() || (0, bJ.k)() || (0, vJ.s)() || null !== RJ.d.get("openEverythingMenuName") ? Date.now() > ZJ ? cJ(!1) : setTimeout(eJ, DJ) : cJ(!0) : cJ(!1)
+    function HX(XX) {
+      const RX = Date.now() + wX;
+      return new Promise((CX => {
+        const fX = () => {
+          XX() ? (0, ZX.g)() || uX.NotificationProvider.hasPopup() || (0, WX.i)() || (0, BX.x)() || null !== PX.d.get("openEverythingMenuName") ? Date.now() > RX ? CX(!1) : setTimeout(fX, IX) : CX(!0) : CX(!1)
         };
-        eJ()
+        fX()
       }))
     }
-    const mJ = "newPlayerDealPointerDeferred_";
-    let fJ = !1,
-      XJ = null;
+    const sX = "newPlayerDealPointerDeferred_";
+    let OX = !1,
+      gX = null;
 
-    function UJ(JJ, ZJ) {
-      var cJ;
-      return (null === (cJ = XJ) || void 0 === cJ ? void 0 : cJ.accountId) === ZJ && XJ.shownCount === JJ.shownCount
+    function EX(XX, RX) {
+      var CX;
+      return (null === (CX = gX) || void 0 === CX ? void 0 : CX.accountId) === RX && gX.shownCount === XX.shownCount
     }
 
-    function TJ(JJ, ZJ, cJ) {
-      return !!UJ(ZJ, cJ) && (XJ = null, (0, vJ.x)(cJ), lJ(JJ), !0)
+    function tX(XX, RX, CX) {
+      return !!EX(RX, CX) && (gX = null, (0, BX.B)(CX), lX(XX), !0)
     }
-    async function oJ(JJ, ZJ, cJ, eJ) {
-      if (fJ) return !1;
-      let sJ;
-      fJ = !0;
+    async function rX(XX, RX, CX, fX) {
+      if (OX) return !1;
+      let aX;
+      OX = !0;
       try {
-        sJ = await async function(JJ) {
+        aX = await async function(XX) {
           const {
-            newPlayerDeal: ZJ,
-            counted: cJ
-          } = await (0, jJ.postJsonWithMetricsCookiesAndJsonResponse)(`${qJ.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
-            shownCount: JJ
+            newPlayerDeal: RX,
+            counted: CX
+          } = await (0, TX.postJsonWithMetricsCookiesAndJsonResponse)(`${QX.clientSideServerUrls.indexUrl}/index/new-player-deal/shown`, {
+            shownCount: XX
           }, {
             retries: 1
           });
           return {
-            newPlayerDeal: ZJ,
-            counted: !0 === cJ
+            newPlayerDeal: RX,
+            counted: !0 === CX
           }
-        }(ZJ.shownCount)
-      } catch (nJ) {
-        return console.error("New player deal: counting a showing of its popup failed", nJ), !1
+        }(RX.shownCount)
+      } catch (nX) {
+        return console.error("New player deal: counting a showing of its popup failed", nX), !1
       } finally {
-        fJ = !1
+        OX = !1
       }
-      return (0, vJ.J)(cJ, sJ.newPlayerDeal), sJ.counted && null !== sJ.newPlayerDeal && (XJ = {
-        accountId: eJ,
-        shownCount: sJ.newPlayerDeal.shownCount
-      }, "landingPage" === RJ.d.get("gameState") && TJ(JJ, sJ.newPlayerDeal, eJ)), !0
+      return (0, BX.M)(CX, aX.newPlayerDeal), aX.counted && null !== aX.newPlayerDeal && (gX = {
+        accountId: fX,
+        shownCount: aX.newPlayerDeal.shownCount
+      }, "landingPage" === PX.d.get("gameState") && tX(XX, aX.newPlayerDeal, fX)), !0
     }
-    let JZ = null;
+    let XR = null;
 
-    function ZZ(JJ, ZJ, cJ, sJ, nJ) {
-      var WJ;
+    function RR(XX, RX, CX, aX, nX) {
+      var AX;
       const {
-        gameState: PJ
-      } = (0, RJ.n)(["gameState"]), SJ = "landingPage" === PJ, {
-        pointing: CJ
-      } = (0, AJ.h)(), tJ = (0, eJ.useRef)(CJ);
-      tJ.current = CJ;
-      const gJ = (0, eJ.useRef)(JJ);
-      gJ.current = JJ;
-      const qJ = (0, eJ.useRef)(ZJ);
-      qJ.current = ZJ;
-      const jJ = (0, eJ.useRef)(cJ);
-      jJ.current = cJ;
-      const [IJ, bJ] = (0, eJ.useState)(null), EJ = (0, eJ.useRef)(0), HJ = (0, eJ.useRef)(0), aJ = (0, eJ.useRef)(!1), vJ = (0, eJ.useCallback)((JJ => {
-        "open" === function(JJ) {
-          const ZJ = JJ ? (0, LJ.getVisitSessionId)() : (0, LJ.peekVisitSessionId)(),
-            cJ = null !== ZJ && ZJ === JZ ? "return" : "open";
-          return JZ = ZJ, cJ
-        }(JJ) && (aJ.current = !0), EJ.current++, bJ({
-          seq: EJ.current,
-          kind: aJ.current ? "open" : "return"
+        gameState: oX
+      } = (0, PX.n)(["gameState"]), hX = "landingPage" === oX, {
+        pointing: GX
+      } = (0, zX.j)(), NX = (0, fX.useRef)(GX);
+      NX.current = GX;
+      const eX = (0, fX.useRef)(XX);
+      eX.current = XX;
+      const QX = (0, fX.useRef)(RX);
+      QX.current = RX;
+      const TX = (0, fX.useRef)(CX);
+      TX.current = CX;
+      const [uX, WX] = (0, fX.useState)(null), ZX = (0, fX.useRef)(0), JX = (0, fX.useRef)(0), pX = (0, fX.useRef)(!1), BX = (0, fX.useCallback)((XX => {
+        "open" === function(XX) {
+          const RX = XX ? (0, SX.getVisitSessionId)() : (0, SX.peekVisitSessionId)(),
+            CX = null !== RX && RX === XR ? "return" : "open";
+          return XR = RX, CX
+        }(XX) && (pX.current = !0), ZX.current++, WX({
+          seq: ZX.current,
+          kind: pX.current ? "open" : "return"
         })
       }), []);
-      (0, eJ.useEffect)((() => {
-        if (!SJ) return void bJ(null);
-        vJ(!0);
-        const JJ = () => {
-          "visible" === document.visibilityState && vJ(!0)
+      (0, fX.useEffect)((() => {
+        if (!hX) return void WX(null);
+        BX(!0);
+        const XX = () => {
+          "visible" === document.visibilityState && BX(!0)
         };
-        return document.addEventListener("visibilitychange", JJ), () => {
-          document.removeEventListener("visibilitychange", JJ)
+        return document.addEventListener("visibilitychange", XX), () => {
+          document.removeEventListener("visibilitychange", XX)
         }
-      }), [SJ, vJ]);
-      const zJ = null !== (WJ = null === JJ || void 0 === JJ ? void 0 : JJ.endsAt) && void 0 !== WJ ? WJ : null;
-      (0, eJ.useEffect)((() => {
-        if (!SJ || null === zJ) return;
-        const JJ = xJ(zJ) - Date.now();
-        if (JJ <= 0 || JJ > pJ.d) return;
-        const ZJ = setTimeout((() => {
-          vJ(!1)
-        }), JJ);
+      }), [hX, BX]);
+      const VX = null !== (AX = null === XX || void 0 === XX ? void 0 : XX.endsAt) && void 0 !== AX ? AX : null;
+      (0, fX.useEffect)((() => {
+        if (!hX || null === VX) return;
+        const XX = iX(VX) - Date.now();
+        if (XX <= 0 || XX > bX.e) return;
+        const RX = setTimeout((() => {
+          BX(!1)
+        }), XX);
         return () => {
-          clearTimeout(ZJ)
+          clearTimeout(RX)
         }
-      }), [SJ, zJ, vJ]);
-      const QJ = null !== JJ && null !== sJ && null === nJ;
-      (0, eJ.useEffect)((() => {
-        if (null === IJ || !QJ || HJ.current >= IJ.seq) return;
-        const JJ = () => EJ.current === IJ.seq && "landingPage" === RJ.d.get("gameState"),
-          ZJ = setTimeout((() => {
-            const ZJ = gJ.current,
-              cJ = qJ.current;
-            if (null === ZJ || null === cJ || !JJ()) return;
-            HJ.current = IJ.seq;
-            const eJ = Date.now(),
-              nJ = UJ(cJ, sJ);
-            if (!(nJ || iJ(cJ, {
-                arrival: IJ.kind,
-                now: eJ,
-                endsAt: ZJ.endsAt,
-                playedOnDevice: wJ.k.getItem(hJ.Ib) > 0
-              }))) return void(aJ.current = !1);
-            const WJ = FJ(cJ, eJ, ZJ.endsAt);
-            rJ(JJ).then((async JJ => {
-              const ZJ = gJ.current;
-              JJ && null !== ZJ && qJ.current === cJ && (!tJ.current || WJ || function(JJ, ZJ) {
-                return wJ.k.getItem(mJ + JJ) === ZJ
-              }(sJ, cJ.shownCount) ? nJ ? TJ(ZJ, cJ, sJ) && (aJ.current = !1) : await oJ(ZJ, cJ, jJ.current, sJ) && (aJ.current = !1) : function(JJ, ZJ) {
-                wJ.k.setItem(mJ + JJ, ZJ)
-              }(sJ, cJ.shownCount))
+      }), [hX, VX, BX]);
+      const MX = null !== XX && null !== aX && null === nX;
+      (0, fX.useEffect)((() => {
+        if (null === uX || !MX || JX.current >= uX.seq) return;
+        const XX = () => ZX.current === uX.seq && "landingPage" === PX.d.get("gameState"),
+          RX = setTimeout((() => {
+            const RX = eX.current,
+              CX = QX.current;
+            if (null === RX || null === CX || !XX()) return;
+            JX.current = uX.seq;
+            const fX = Date.now(),
+              nX = EX(CX, aX);
+            if (!(nX || cX(CX, {
+                arrival: uX.kind,
+                now: fX,
+                endsAt: RX.endsAt,
+                playedOnDevice: jX.k.getItem(dX.Pb) > 0
+              }))) return void(pX.current = !1);
+            const AX = LX(CX, fX, RX.endsAt);
+            HX(XX).then((async XX => {
+              const RX = eX.current;
+              XX && null !== RX && QX.current === CX && (!NX.current || AX || function(XX, RX) {
+                return jX.k.getItem(sX + XX) === RX
+              }(aX, CX.shownCount) ? nX ? tX(RX, CX, aX) && (pX.current = !1) : await rX(RX, CX, TX.current, aX) && (pX.current = !1) : function(XX, RX) {
+                jX.k.setItem(sX + XX, RX)
+              }(aX, CX.shownCount))
             }))
-          }), NJ);
+          }), YX);
         return () => {
-          clearTimeout(ZJ)
+          clearTimeout(RX)
         }
-      }), [IJ, QJ, sJ])
+      }), [uX, MX, aX])
     }
 
-    function cZ() {
+    function CR() {
       const {
-        userContext: JJ
-      } = (0, aJ.b)(), ZJ = (0, CJ.usePurchasesAllowed)(), [cJ, nJ] = (0, eJ.useState)(zJ.l);
-      (0, eJ.useEffect)((() => (nJ((0, zJ.l)()), (0, zJ.o)(nJ))), []);
-      const WJ = (0, vJ.e)(JJ);
-      ! function(JJ, ZJ, cJ) {
-        const [nJ, WJ] = (0, eJ.useState)(0);
-        (0, eJ.useEffect)((() => {
-          if (!ZJ || null === JJ) return;
-          if (null !== cJ) return void(0, vJ.E)(JJ, (0, zJ.f)());
-          if (null !== (0, vJ.j)(JJ)) return;
-          let eJ, nJ = !1;
-          return (0, gJ.getBillingClient)().getOfferings(sJ).then((ZJ => {
+        userContext: XX
+      } = (0, pX.e)(), RX = (0, GX.usePurchasesAllowed)(), [CX, nX] = (0, fX.useState)(VX.h);
+      (0, fX.useEffect)((() => (nX((0, VX.h)()), (0, VX.l)(nX))), []);
+      const AX = (0, BX.e)(XX);
+      ! function(XX, RX, CX) {
+        const [nX, AX] = (0, fX.useState)(0);
+        (0, fX.useEffect)((() => {
+          if (!RX || null === XX) return;
+          if (null !== CX) return void(0, BX.J)(XX, (0, VX.e)());
+          if (null !== (0, BX.k)(XX)) return;
+          let fX, nX = !1;
+          return (0, eX.getBillingClient)().getOfferings(aX).then((RX => {
             let {
-              offering: cJ
-            } = ZJ;
-            (0, vJ.E)(JJ, null === cJ ? [] : cJ.packages.filter(tJ.isPricedPackage))
-          }), (JJ => {
-            console.error("New player deal: loading its prices failed", JJ), nJ || (eJ = setTimeout((() => {
-              WJ((JJ => JJ + 1))
-            }), yJ))
+              offering: CX
+            } = RX;
+            (0, BX.J)(XX, null === CX ? [] : CX.packages.filter(NX.isPricedPackage))
+          }), (XX => {
+            console.error("New player deal: loading its prices failed", XX), nX || (fX = setTimeout((() => {
+              AX((XX => XX + 1))
+            }), DX))
           })), () => {
-            nJ = !0, clearTimeout(eJ)
+            nX = !0, clearTimeout(fX)
           }
-        }), [JJ, ZJ, cJ, nJ])
-      }(WJ, null !== (0, vJ.l)(JJ) && (ZJ || null !== cJ), cJ);
-      const PJ = (0, vJ.L)();
-      return ZZ(PJ, (0, vJ.l)(JJ), JJ, WJ, cJ),
+        }), [XX, RX, CX, nX])
+      }(AX, null !== (0, BX.o)(XX) && (RX || null !== CX), CX);
+      const oX = (0, BX.P)();
+      return RR(oX, (0, BX.o)(XX), XX, AX, CX),
         function() {
           const {
-            userContext: JJ
-          } = (0, aJ.b)(), {
-            gameState: ZJ
-          } = (0, RJ.n)(["gameState"]);
-          (0, eJ.useEffect)((() => {
-            if ("landingPage" !== ZJ || !JJ.isLoggedIn() && !(0, CJ.guestsMayBuy)()) return;
-            const cJ = (0, vJ.i)(JJ),
-              eJ = (0, HJ.t)((JJ => cJ.includes(JJ.item)));
-            null !== eJ && ((0, SJ.reportAnalyticsClick)({
+            userContext: XX
+          } = (0, pX.e)(), {
+            gameState: RX
+          } = (0, PX.n)(["gameState"]);
+          (0, fX.useEffect)((() => {
+            if ("landingPage" !== RX || !XX.isLoggedIn() && !(0, GX.guestsMayBuy)()) return;
+            const CX = (0, BX.g)(XX),
+              fX = (0, JX.A)((XX => CX.includes(XX.item)));
+            null !== fX && ((0, hX.reportAnalyticsClick)({
               id: "store.login_resume",
-              value: eJ.item
-            }), (0, HJ.h)({
+              value: fX.item
+            }), (0, JX.p)({
               mode: "self",
               source: "loginResume",
-              highlight: eJ.item
+              highlight: fX.item
             }))
-          }), [JJ, ZJ])
+          }), [XX, RX])
         }(),
-        function(JJ, ZJ, cJ) {
-          const sJ = (0, eJ.useRef)(null);
-          (0, eJ.useEffect)((() => {
-            if (null === cJ || null === JJ || null === ZJ || sJ.current === cJ) return;
-            sJ.current = cJ;
-            const eJ = JJ.packs[0].pack;
-            switch (cJ.show) {
+        function(XX, RX, CX) {
+          const aX = (0, fX.useRef)(null);
+          (0, fX.useEffect)((() => {
+            if (null === CX || null === XX || null === RX || aX.current === CX) return;
+            aX.current = CX;
+            const fX = XX.packs[0].pack;
+            switch (CX.show) {
               case "popup":
-                (0, vJ.x)(ZJ), lJ(JJ);
+                (0, BX.B)(RX), lX(XX);
                 break;
               case "store":
-                (0, HJ.h)({
+                (0, JX.p)({
                   mode: "self",
                   source: "newPlayerDeal"
                 });
                 break;
               case "resume":
-                (0, HJ.h)({
+                (0, JX.p)({
                   mode: "self",
                   source: "loginResume",
-                  highlight: eJ.packageId
+                  highlight: fX.packageId
                 });
                 break;
               case "bought":
-                (0, HJ.h)({
+                (0, JX.p)({
                   mode: "self",
                   source: "newPlayerDeal"
-                }), (0, vJ.w)(ZJ), (0, YJ.c)(eJ.gems);
+                }), (0, BX.A)(RX), (0, mX.b)(fX.gems);
                 break;
               case "gift":
-                (0, HJ.h)({
+                (0, JX.p)({
                   mode: "gift",
                   source: "newPlayerDeal",
                   giftRecipientName: "Friend"
                 })
             }
-          }), [cJ, JJ, ZJ])
-        }(PJ, WJ, cJ), null
+          }), [CX, XX, RX])
+        }(oX, AX, CX), null
     }
   },
-  35525: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => CJ,
-      f: () => gJ
+  35556: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => GX,
+      d: () => eX
     });
-    cJ(35530);
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(1201),
-      PJ = cJ(1536),
-      xJ = cJ(3732),
-      FJ = cJ(1409),
-      iJ = cJ(3425),
-      hJ = cJ(4294),
-      SJ = cJ(3255),
-      RJ = cJ(1317);
+    CX(35559);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(1275),
+      oX = CX(1590),
+      iX = CX(3681),
+      LX = CX(1482),
+      cX = CX(3424),
+      dX = CX(4200),
+      hX = CX(3248),
+      PX = CX(1373);
 
-    function CJ(JJ) {
+    function GX(XX) {
       let {
-        endsAt: ZJ,
-        className: cJ
-      } = JJ;
-      return (0, RJ.jsxs)("span", {
-        className: nJ()("NewPlayerDealClock", cJ),
-        children: [(0, RJ.jsx)(FJ.e, {
+        endsAt: RX,
+        className: CX
+      } = XX;
+      return (0, PX.jsxs)("span", {
+        className: nX()("NewPlayerDealClock", CX),
+        children: [(0, PX.jsx)(LX.c, {
           name: "hourglass"
-        }), (0, RJ.jsx)(xJ.c, {
-          toTime: ZJ
+        }), (0, PX.jsx)(iX.g, {
+          toTime: RX
         })]
       })
     }
 
-    function tJ(JJ) {
+    function NX(XX) {
       let {
-        offered: ZJ,
-        needsLogin: cJ,
-        busy: eJ,
-        highlight: sJ,
-        onBuy: xJ
-      } = JJ;
+        offered: RX,
+        needsLogin: CX,
+        busy: fX,
+        highlight: aX,
+        onBuy: iX
+      } = XX;
       const {
-        t: FJ
-      } = (0, WJ.y)(), {
-        pack: CJ
-      } = ZJ, tJ = (0, hJ.f)(ZJ.package);
-      return (0, RJ.jsxs)("div", {
-        className: nJ()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: sJ
+        t: LX
+      } = (0, AX.E)(), {
+        pack: GX
+      } = RX, NX = (0, dX.f)(RX.package);
+      return (0, PX.jsxs)("div", {
+        className: nX()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: aX
         }),
-        children: [(0, RJ.jsxs)("div", {
+        children: [(0, PX.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, RJ.jsx)("img", {
-            src: SJ.e[ZJ.tier],
+          children: [(0, PX.jsx)("img", {
+            src: hX.d[RX.tier],
             alt: "",
             draggable: !1
-          }), (0, RJ.jsx)("span", {
+          }), (0, PX.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: FJ("newPlayerDeal:tag")
+            children: LX("newPlayerDeal:tag")
           })]
-        }), (0, RJ.jsxs)("div", {
+        }), (0, PX.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, RJ.jsx)(iJ.e, {
+          children: [(0, PX.jsx)(cX.c, {
             className: "NewPlayerDealPackAmount",
-            amount: CJ.gems
-          }), (0, RJ.jsx)("span", {
+            amount: GX.gems
+          }), (0, PX.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: FJ("newPlayerDeal:split", {
-              usual: CJ.usualGems.toLocaleString(),
-              bonus: (CJ.gems - CJ.usualGems).toLocaleString()
+            children: LX("newPlayerDeal:split", {
+              usual: GX.usualGems.toLocaleString(),
+              bonus: (GX.gems - GX.usualGems).toLocaleString()
             })
           })]
-        }), (0, RJ.jsx)(PJ.o, {
+        }), (0, PX.jsx)(oX.n, {
           className: "NewPlayerDealBuy",
-          loading: eJ,
-          onClick: xJ,
-          ariaLabel: FJ("newPlayerDeal:buyLabel", {
-            amount: CJ.gems.toLocaleString(),
-            price: tJ
+          loading: fX,
+          onClick: iX,
+          ariaLabel: LX("newPlayerDeal:buyLabel", {
+            amount: GX.gems.toLocaleString(),
+            price: NX
           }),
-          children: FJ(cJ ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: tJ
+          children: LX(CX ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: NX
           })
         })]
       })
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        view: ZJ,
-        needsLogin: cJ,
-        busy: sJ,
-        highlight: PJ,
-        onBuy: xJ
-      } = JJ;
+        view: RX,
+        needsLogin: CX,
+        busy: aX,
+        highlight: oX,
+        onBuy: iX
+      } = XX;
       const {
-        t: FJ
-      } = (0, WJ.y)();
-      return (0, RJ.jsxs)("div", {
-        className: nJ()("NewPlayerDealPacks", ZJ.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [ZJ.packs.map(((JJ, ZJ) => (0, RJ.jsxs)(eJ.Fragment, {
-          children: [ZJ > 0 && (0, RJ.jsx)("div", {
+        t: LX
+      } = (0, AX.E)();
+      return (0, PX.jsxs)("div", {
+        className: nX()("NewPlayerDealPacks", RX.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [RX.packs.map(((XX, RX) => (0, PX.jsxs)(fX.Fragment, {
+          children: [RX > 0 && (0, PX.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, RJ.jsx)("i", {})
-          }), (0, RJ.jsx)(tJ, {
-            offered: JJ,
-            needsLogin: cJ,
-            busy: sJ,
-            highlight: PJ === JJ.pack.packageId,
+            children: (0, PX.jsx)("i", {})
+          }), (0, PX.jsx)(NX, {
+            offered: XX,
+            needsLogin: CX,
+            busy: aX,
+            highlight: oX === XX.pack.packageId,
             onBuy: () => {
-              xJ(JJ)
+              iX(XX)
             }
           })]
-        }, JJ.pack.packageId))), (0, RJ.jsx)("div", {
+        }, XX.pack.packageId))), (0, PX.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, RJ.jsx)("span", {
+          children: (0, PX.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: FJ("newPlayerDeal:limit")
+            children: LX("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  35534: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => EJ,
-      e: () => aJ
+  35567: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => ZX,
+      c: () => pX
     });
-    cJ(35530);
-    var eJ = cJ(4291),
-      sJ = cJ(1572),
-      nJ = cJ(3237),
-      WJ = cJ(4283),
-      PJ = cJ(4261),
-      xJ = cJ(4285),
-      FJ = cJ(4241),
-      iJ = cJ(1201),
-      hJ = cJ(1427),
-      SJ = cJ(1138),
-      RJ = cJ(1536),
-      CJ = cJ(1409),
-      tJ = cJ(3425),
-      gJ = cJ(3856),
-      pJ = cJ(3711),
-      qJ = cJ(3717),
-      jJ = cJ(3719),
-      IJ = cJ(1317);
-    const wJ = new xJ.d(FJ.getBillingClient, FJ.addPurchaseRecordListener);
-    let LJ = !1;
+    CX(35559);
+    var fX = CX(4191),
+      aX = CX(1619),
+      nX = CX(3228),
+      AX = CX(4185),
+      oX = CX(4168),
+      iX = CX(4188),
+      LX = CX(4153),
+      cX = CX(1275),
+      dX = CX(1503),
+      hX = CX(1213),
+      PX = CX(1590),
+      GX = CX(1482),
+      NX = CX(3424),
+      eX = CX(3780),
+      bX = CX(3663),
+      QX = CX(3669),
+      TX = CX(3671),
+      uX = CX(1373);
+    const jX = new iX.e(LX.getBillingClient, LX.addPurchaseRecordListener);
+    let SX = !1;
 
-    function AJ(JJ, ZJ) {
-      null !== JJ && (0, pJ.q)(JJ) || ((0, sJ.reportAnalyticsClick)({
+    function zX(XX, RX) {
+      null !== XX && (0, bX.u)(XX) || ((0, aX.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${ZJ.pack.packageId}`
-      }), null !== JJ && (0, pJ.w)(JJ), EJ(ZJ.pack.gems))
+        value: `self:${RX.pack.packageId}`
+      }), null !== XX && (0, bX.A)(XX), ZX(RX.pack.gems))
     }
 
-    function bJ(JJ, ZJ, cJ) {
-      const sJ = (0, pJ.e)(ZJ);
-      switch (JJ.kind) {
+    function WX(XX, RX, CX) {
+      const aX = (0, bX.e)(RX);
+      switch (XX.kind) {
         case "completed":
-          AJ(sJ, cJ);
+          zX(aX, CX);
           break;
         case "pending":
-          nJ = JJ.intentId, WJ = () => {
-            gJ.g.refresh(), AJ(sJ, cJ)
-          }, LJ || (LJ = !0, wJ.listen()), wJ.follow(nJ, WJ);
+          nX = XX.intentId, AX = () => {
+            eX.g.refresh(), zX(aX, CX)
+          }, SX || (SX = !0, jX.listen()), jX.follow(nX, AX);
           break;
         case "unknownPackage":
-          (0, pJ.J)(ZJ, null);
+          (0, bX.M)(RX, null);
           break;
         case "failed":
-          JJ.errorKey === eJ.d.newPlayerDealUnavailable && (0, pJ.J)(ZJ, null)
+          XX.errorKey === fX.b.newPlayerDealUnavailable && (0, bX.M)(RX, null)
       }
-      var nJ, WJ
+      var nX, AX
     }
 
-    function EJ(JJ) {
-      hJ.NotificationProvider.showCustomPopup({
-        body: ZJ => (0, IJ.jsx)(HJ, {
-          gems: JJ,
-          close: ZJ
+    function ZX(XX) {
+      dX.NotificationProvider.showCustomPopup({
+        body: RX => (0, uX.jsx)(JX, {
+          gems: XX,
+          close: RX
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function HJ(JJ) {
+    function JX(XX) {
       let {
-        gems: ZJ,
-        close: cJ
-      } = JJ;
+        gems: RX,
+        close: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, iJ.y)();
-      return (0, IJ.jsxs)("div", {
+        t: fX
+      } = (0, cX.E)();
+      return (0, uX.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, IJ.jsxs)("div", {
+        children: [(0, uX.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, IJ.jsx)(CJ.e, {
+          children: [(0, uX.jsx)(GX.c, {
             name: "circle-check"
-          }), (0, IJ.jsx)(tJ.e, {
-            amount: ZJ
-          }), (0, IJ.jsx)("span", {
-            children: eJ("newPlayerDeal:added")
+          }), (0, uX.jsx)(NX.c, {
+            amount: RX
+          }), (0, uX.jsx)("span", {
+            children: fX("newPlayerDeal:added")
           })]
-        }), (0, IJ.jsx)(RJ.o, {
+        }), (0, uX.jsx)(PX.n, {
           className: "NewPlayerDealAddedOk",
-          onClick: cJ,
-          children: eJ("general:ok")
+          onClick: CX,
+          children: fX("general:ok")
         })]
       })
     }
 
-    function aJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WJ.d;
+    function pX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AX.c;
       const {
-        userContext: cJ
-      } = (0, SJ.b)(), {
-        purchaseUnderWay: eJ,
-        notice: sJ,
-        buy: xJ
-      } = (0, PJ.b)(ZJ), FJ = (0, qJ.l)(), iJ = cJ.mayBuy() || (0, nJ.guestsMayBuy)(), hJ = null === FJ ? !iJ : FJ.guest && !cJ.isLoggedIn();
+        userContext: CX
+      } = (0, hX.e)(), {
+        purchaseUnderWay: fX,
+        notice: aX,
+        buy: iX
+      } = (0, oX.c)(RX), LX = (0, QX.h)(), cX = CX.mayBuy() || (0, nX.guestsMayBuy)(), dX = null === LX ? !cX : LX.guest && !CX.isLoggedIn();
       return {
-        purchaseUnderWay: eJ,
-        notice: sJ,
-        needsLogin: hJ,
-        buyPack: function(eJ, sJ) {
-          (0, pJ.C)("new_player_deal.buy", (0, jJ.b)(eJ.arm, JJ, sJ.pack.packageId)), null === FJ ? xJ(function(JJ) {
+        purchaseUnderWay: fX,
+        notice: aX,
+        needsLogin: dX,
+        buyPack: function(fX, aX) {
+          (0, bX.H)("new_player_deal.buy", (0, TX.c)(fX.arm, XX, aX.pack.packageId)), null === LX ? iX(function(XX) {
             return {
-              sku: JJ.pack.packageId,
-              tier: JJ.tier,
-              amount: JJ.pack.gems,
+              sku: XX.pack.packageId,
+              tier: XX.tier,
+              amount: XX.pack.gems,
               bonusPercent: 0,
-              package: JJ.package
+              package: XX.package
             }
-          }(sJ), null, {
+          }(aX), null, {
             followPending: !1
-          }).then((JJ => {
-            bJ(JJ, cJ, sJ)
-          })) : hJ ? ZJ(sJ.pack.packageId, null) : AJ((0, pJ.e)(cJ), sJ)
+          }).then((XX => {
+            WX(XX, CX, aX)
+          })) : dX ? RX(aX.pack.packageId, null) : zX((0, bX.e)(CX), aX)
         }
       }
     }
   },
-  35530: () => {}
+  35559: () => {}
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

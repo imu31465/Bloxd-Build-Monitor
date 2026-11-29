@@ -1,82 +1,82 @@
 export const id = 259;
 export const ids = [259];
 export const modules = {
-  41770: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      getBlockFaces: () => SJ,
-      getIngameIconUrl: () => tJ,
-      getItemIconUrl: () => CJ,
-      getItemTextureUrl: () => RJ,
-      getParticleTextureUrl: () => gJ
+  41769: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      getBlockFaces: () => hX,
+      getIngameIconUrl: () => NX,
+      getItemIconUrl: () => GX,
+      getItemTextureUrl: () => PX,
+      getParticleTextureUrl: () => eX
     });
-    var eJ = cJ(5261),
-      sJ = cJ(38521),
-      nJ = cJ(10541),
-      WJ = cJ(4473);
-    const PJ = new Set,
-      xJ = new Set;
-    let FJ = null;
+    var fX = CX(5144),
+      aX = CX(38496),
+      nX = CX(10431),
+      AX = CX(4394);
+    const oX = new Set,
+      iX = new Set;
+    let LX = null;
 
-    function iJ(JJ) {
-      PJ.has(JJ) || (PJ.add(JJ), xJ.add(JJ), FJ ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${xJ.size} names`, [...xJ]), xJ.clear(), FJ = null
+    function cX(XX) {
+      oX.has(XX) || (oX.add(XX), iX.add(XX), LX ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${iX.size} names`, [...iX]), iX.clear(), LX = null
       }), 1e3))
     }
 
-    function hJ(JJ, ZJ) {
+    function dX(XX, RX) {
       try {
-        return (0, nJ.getDefaultTexture)(JJ, ZJ).url
+        return (0, nX.getDefaultTexture)(XX, RX).url
       } catch {
-        return iJ(JJ), null
+        return cX(XX), null
       }
     }
 
-    function SJ(JJ) {
-      var ZJ, cJ;
-      const nJ = sJ.j[JJ];
-      if (!nJ || nJ.itemTexture || !nJ.textureInfo) return null;
+    function hX(XX) {
+      var RX, CX;
+      const nX = aX.s[XX];
+      if (!nX || nX.itemTexture || !nX.textureInfo) return null;
       const {
-        textureInfo: PJ,
-        texturePerSide: xJ
-      } = nJ, FJ = JJ => {
-        return "string" === typeof(ZJ = xJ && Array.isArray(PJ) ? PJ[xJ[JJ]] : PJ) ? hJ(ZJ, WJ.l.BLOCK) : ZJ && "object" === typeof ZJ && "animTextures" in ZJ ? hJ((0, eJ.m)(ZJ), WJ.l.BLOCK) : null;
-        var ZJ
-      }, iJ = FJ(2);
-      return iJ ? {
-        top: iJ,
-        left: null !== (ZJ = FJ(4)) && void 0 !== ZJ ? ZJ : iJ,
-        right: null !== (cJ = FJ(0)) && void 0 !== cJ ? cJ : iJ
+        textureInfo: oX,
+        texturePerSide: iX
+      } = nX, LX = XX => {
+        return "string" === typeof(RX = iX && Array.isArray(oX) ? oX[iX[XX]] : oX) ? dX(RX, AX.h.BLOCK) : RX && "object" === typeof RX && "animTextures" in RX ? dX((0, fX.m)(RX), AX.h.BLOCK) : null;
+        var RX
+      }, cX = LX(2);
+      return cX ? {
+        top: cX,
+        left: null !== (RX = LX(4)) && void 0 !== RX ? RX : cX,
+        right: null !== (CX = LX(0)) && void 0 !== CX ? CX : cX
       } : null
     }
 
-    function RJ(JJ) {
-      var ZJ;
-      const cJ = sJ.j[JJ];
-      return hJ(null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.itemTexture) && void 0 !== ZJ ? ZJ : "string" === typeof(null === cJ || void 0 === cJ ? void 0 : cJ.textureInfo) ? cJ.textureInfo : JJ, WJ.l.ITEM)
+    function PX(XX) {
+      var RX;
+      const CX = aX.s[XX];
+      return dX(null !== (RX = null === CX || void 0 === CX ? void 0 : CX.itemTexture) && void 0 !== RX ? RX : "string" === typeof(null === CX || void 0 === CX ? void 0 : CX.textureInfo) ? CX.textureInfo : XX, AX.h.ITEM)
     }
 
-    function CJ(JJ) {
-      var ZJ, cJ;
-      return sJ.j[JJ] ? null !== (ZJ = null === (cJ = SJ(JJ)) || void 0 === cJ ? void 0 : cJ.top) && void 0 !== ZJ ? ZJ : RJ(JJ) : null
+    function GX(XX) {
+      var RX, CX;
+      return aX.s[XX] ? null !== (RX = null === (CX = hX(XX)) || void 0 === CX ? void 0 : CX.top) && void 0 !== RX ? RX : PX(XX) : null
     }
 
-    function tJ(JJ) {
-      return hJ(JJ, WJ.l.ICON)
+    function NX(XX) {
+      return dX(XX, AX.h.ICON)
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       try {
-        return cJ(4613)(`./${JJ}.png`)
+        return CX(4531)(`./${XX}.png`)
       } catch {
-        return iJ(JJ), null
+        return cX(XX), null
       }
     }
   },
-  38556: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ
+  38513: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = {
+    const fX = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

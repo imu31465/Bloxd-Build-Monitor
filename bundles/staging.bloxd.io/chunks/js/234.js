@@ -1,14 +1,14 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  35555: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => VJ,
-      f: () => QJ,
-      i: () => zJ
+  35603: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => UX,
+      c: () => MX,
+      g: () => VX
     });
-    var eJ = cJ(35561);
-    const sJ = {
+    var fX = CX(35610);
+    const aX = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      nJ = {
+      nX = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,471 +28,471 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      WJ = 1048576,
-      PJ = "is not a binary glTF 2.0 file",
-      xJ = "loads data from outside the file",
-      FJ = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      iJ = {
+      AX = 1048576,
+      oX = "is not a binary glTF 2.0 file",
+      iX = "loads data from outside the file",
+      LX = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      cX = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      hJ = {
+      dX = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      SJ = {
+      hX = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: hJ,
-        TEXCOORD_2: hJ,
-        TEXCOORD_3: hJ,
-        TEXCOORD_4: hJ,
-        TEXCOORD_5: hJ
+        TEXCOORD_1: dX,
+        TEXCOORD_2: dX,
+        TEXCOORD_3: dX,
+        TEXCOORD_4: dX,
+        TEXCOORD_5: dX
       },
-      RJ = new Set(eJ.m.map((JJ => {
-        let [ZJ] = JJ;
-        return ZJ
+      PX = new Set(fX.l.map((XX => {
+        let [RX] = XX;
+        return RX
       }))),
-      CJ = {
+      GX = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      tJ = 5126;
+      NX = 5126;
 
-    function gJ(JJ) {
-      return JJ.toLocaleString("en-US")
+    function eX(XX) {
+      return XX.toLocaleString("en-US")
     }
 
-    function pJ(JJ, ZJ, cJ) {
-      return JJ > ZJ ? `has ${gJ(JJ)} ${cJ} (the limit is ${gJ(ZJ)})` : null
+    function bX(XX, RX, CX) {
+      return XX > RX ? `has ${eX(XX)} ${CX} (the limit is ${eX(RX)})` : null
     }
 
-    function qJ(JJ, ZJ) {
-      return Number.isInteger(JJ) && JJ >= 0 && JJ < (null !== ZJ && void 0 !== ZJ ? ZJ : 0)
+    function QX(XX, RX) {
+      return Number.isInteger(XX) && XX >= 0 && XX < (null !== RX && void 0 !== RX ? RX : 0)
     }
 
-    function jJ(JJ) {
-      return Number.isInteger(JJ) && JJ >= 0
+    function TX(XX) {
+      return Number.isInteger(XX) && XX >= 0
     }
 
-    function IJ(JJ, ZJ) {
-      return void 0 !== JJ && (!Array.isArray(JJ) || JJ.length > ZJ)
+    function uX(XX, RX) {
+      return void 0 !== XX && (!Array.isArray(XX) || XX.length > RX)
     }
 
-    function wJ(JJ, ZJ) {
-      return "object" === typeof JJ && null !== JJ && Object.keys(JJ).length > ZJ
+    function jX(XX, RX) {
+      return "object" === typeof XX && null !== XX && Object.keys(XX).length > RX
     }
 
-    function LJ(JJ) {
-      var ZJ;
-      return `${JJ.normalized?"normalized ":""}${null!==(ZJ=eJ.i[JJ.componentType])&&void 0!==ZJ?ZJ:JJ.componentType} ${JJ.type}`
+    function SX(XX) {
+      var RX;
+      return `${XX.normalized?"normalized ":""}${null!==(RX=fX.h[XX.componentType])&&void 0!==RX?RX:XX.componentType} ${XX.type}`
     }
 
-    function AJ(JJ) {
-      const ZJ = ZJ => {
-        var cJ;
-        return null !== (cJ = JJ[ZJ]) && void 0 !== cJ ? cJ : -1
+    function zX(XX) {
+      const RX = RX => {
+        var CX;
+        return null !== (CX = XX[RX]) && void 0 !== CX ? CX : -1
       };
-      return 255 === ZJ(0) && 216 === ZJ(1) ? "JPEG" : 82 === ZJ(0) && 73 === ZJ(1) && 87 === ZJ(8) && 69 === ZJ(9) ? "WebP" : 171 === ZJ(0) && 75 === ZJ(1) && 84 === ZJ(2) && 88 === ZJ(3) ? "KTX2" : "non-PNG"
+      return 255 === RX(0) && 216 === RX(1) ? "JPEG" : 82 === RX(0) && 73 === RX(1) && 87 === RX(8) && 69 === RX(9) ? "WebP" : 171 === RX(0) && 75 === RX(1) && 84 === RX(2) && 88 === RX(3) ? "KTX2" : "non-PNG"
     }
 
-    function bJ(JJ) {
-      return JJ.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((ZJ, cJ) => JJ[cJ] === ZJ)) && 73 === JJ[12] && 72 === JJ[13] && 68 === JJ[14] && 82 === JJ[15]
+    function WX(XX) {
+      return XX.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((RX, CX) => XX[CX] === RX)) && 73 === XX[12] && 72 === XX[13] && 68 === XX[14] && 82 === XX[15]
     }
 
-    function EJ(JJ) {
-      return /^[aeiou]/i.test(JJ) ? `an ${JJ}` : `a ${JJ}`
+    function ZX(XX) {
+      return /^[aeiou]/i.test(XX) ? `an ${XX}` : `a ${XX}`
     }
 
-    function HJ(JJ) {
-      const ZJ = JJ.byteStride;
-      return void 0 === ZJ || Number.isInteger(ZJ) && ZJ >= 4 && ZJ <= 252 && ZJ % 4 === 0
+    function JX(XX) {
+      const RX = XX.byteStride;
+      return void 0 === RX || Number.isInteger(RX) && RX >= 4 && RX <= 252 && RX % 4 === 0
     }
 
-    function aJ(JJ, ZJ, cJ) {
-      var eJ, sJ;
-      const nJ = null === (eJ = JJ.bufferViews) || void 0 === eJ ? void 0 : eJ[cJ];
-      if (!nJ || !ZJ || 0 !== nJ.buffer) return null;
-      const WJ = null !== (sJ = nJ.byteOffset) && void 0 !== sJ ? sJ : 0;
-      return !jJ(WJ) || !jJ(nJ.byteLength) || WJ + nJ.byteLength > ZJ.byteLength ? null : ZJ.subarray(WJ, WJ + nJ.byteLength)
+    function pX(XX, RX, CX) {
+      var fX, aX;
+      const nX = null === (fX = XX.bufferViews) || void 0 === fX ? void 0 : fX[CX];
+      if (!nX || !RX || 0 !== nX.buffer) return null;
+      const AX = null !== (aX = nX.byteOffset) && void 0 !== aX ? aX : 0;
+      return !TX(AX) || !TX(nX.byteLength) || AX + nX.byteLength > RX.byteLength ? null : RX.subarray(AX, AX + nX.byteLength)
     }
 
-    function vJ(JJ, ZJ) {
-      var cJ, sJ, nJ;
-      const WJ = eJ.u[ZJ.type],
-        PJ = eJ.e[ZJ.componentType];
-      if (!WJ || !PJ || !Number.isInteger(ZJ.count) || ZJ.count < 0) return !1;
-      if (void 0 === ZJ.bufferView) return !0;
-      const xJ = null === (cJ = JJ.bufferViews) || void 0 === cJ ? void 0 : cJ[ZJ.bufferView],
-        FJ = null !== (sJ = ZJ.byteOffset) && void 0 !== sJ ? sJ : 0;
-      if (!xJ || !jJ(FJ) || FJ % PJ !== 0) return !1;
-      const iJ = WJ * PJ,
-        hJ = null !== (nJ = xJ.byteStride) && void 0 !== nJ ? nJ : iJ;
-      if (hJ < iJ) return !1;
-      return (0 === ZJ.count ? 0 : FJ + hJ * (ZJ.count - 1) + iJ) <= xJ.byteLength
+    function BX(XX, RX) {
+      var CX, aX, nX;
+      const AX = fX.v[RX.type],
+        oX = fX.d[RX.componentType];
+      if (!AX || !oX || !Number.isInteger(RX.count) || RX.count < 0) return !1;
+      if (void 0 === RX.bufferView) return !0;
+      const iX = null === (CX = XX.bufferViews) || void 0 === CX ? void 0 : CX[RX.bufferView],
+        LX = null !== (aX = RX.byteOffset) && void 0 !== aX ? aX : 0;
+      if (!iX || !TX(LX) || LX % oX !== 0) return !1;
+      const cX = AX * oX,
+        dX = null !== (nX = iX.byteStride) && void 0 !== nX ? nX : cX;
+      if (dX < cX) return !1;
+      return (0 === RX.count ? 0 : LX + dX * (RX.count - 1) + cX) <= iX.byteLength
     }
 
-    function zJ(JJ) {
-      return JJ > sJ.fileBytes ? `is ${(JJ/WJ).toFixed(1)} MiB (the limit is ${sJ.fileBytes/WJ} MiB)` : null
+    function VX(XX) {
+      return XX > aX.fileBytes ? `is ${(XX/AX).toFixed(1)} MiB (the limit is ${aX.fileBytes/AX} MiB)` : null
     }
 
-    function QJ(JJ, ZJ) {
+    function MX(XX, RX) {
       try {
-        return function(JJ, ZJ) {
-          var cJ, WJ, hJ, gJ, jJ, zJ, QJ, VJ, GJ, kJ, dJ, MJ, YJ, uJ, OJ, KJ, lJ;
-          const NJ = Array.isArray(JJ.extensionsUsed) && JJ.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(JJ, ZJ) {
-              var cJ, eJ;
+        return function(XX, RX) {
+          var CX, AX, dX, eX, TX, VX, MX, UX, FX, xX, yX, kX, mX, vX, KX, qX, lX;
+          const YX = Array.isArray(XX.extensionsUsed) && XX.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(XX, RX) {
+              var CX, fX;
               const {
-                items: sJ,
-                perFile: WJ,
-                surfaces: PJ,
-                few: xJ,
-                bounds: FJ,
-                attributeMembers: iJ
-              } = nJ;
-              if (IJ(JJ.extensionsRequired, xJ) || IJ(JJ.animations, 1 / 0) || IJ(JJ.skins, 1 / 0)) return !0;
-              if (null !== (cJ = JJ.animations) && void 0 !== cJ && cJ.length || null !== (eJ = JJ.skins) && void 0 !== eJ && eJ.length) return !1;
+                items: aX,
+                perFile: AX,
+                surfaces: oX,
+                few: iX,
+                bounds: LX,
+                attributeMembers: cX
+              } = nX;
+              if (uX(XX.extensionsRequired, iX) || uX(XX.animations, 1 / 0) || uX(XX.skins, 1 / 0)) return !0;
+              if (null !== (CX = XX.animations) && void 0 !== CX && CX.length || null !== (fX = XX.skins) && void 0 !== fX && fX.length) return !1;
               if ([
-                  [JJ.buffers, xJ],
-                  [JJ.scenes, xJ],
-                  [JJ.bufferViews, sJ],
-                  [JJ.accessors, sJ],
-                  [JJ.nodes, sJ],
-                  [JJ.meshes, sJ],
-                  [JJ.materials, PJ],
-                  [JJ.textures, PJ],
-                  [JJ.samplers, PJ],
-                  [JJ.images, PJ]
-                ].some((JJ => {
-                  let [ZJ, cJ] = JJ;
-                  return IJ(ZJ, cJ)
+                  [XX.buffers, iX],
+                  [XX.scenes, iX],
+                  [XX.bufferViews, aX],
+                  [XX.accessors, aX],
+                  [XX.nodes, aX],
+                  [XX.meshes, aX],
+                  [XX.materials, oX],
+                  [XX.textures, oX],
+                  [XX.samplers, oX],
+                  [XX.images, oX]
+                ].some((XX => {
+                  let [RX, CX] = XX;
+                  return uX(RX, CX)
                 }))) return !0;
-              for (const nJ of null !== (hJ = JJ.accessors) && void 0 !== hJ ? hJ : []) {
-                var hJ, SJ, RJ;
-                if (Number.isInteger(nJ.count) && (!Number.isSafeInteger(nJ.count) || Object.is(nJ.count, -0)) || IJ(null !== (SJ = nJ.min) && void 0 !== SJ ? SJ : void 0, FJ) || IJ(null !== (RJ = nJ.max) && void 0 !== RJ ? RJ : void 0, FJ)) return !0
+              for (const nX of null !== (dX = XX.accessors) && void 0 !== dX ? dX : []) {
+                var dX, hX, PX;
+                if (Number.isInteger(nX.count) && (!Number.isSafeInteger(nX.count) || Object.is(nX.count, -0)) || uX(null !== (hX = nX.min) && void 0 !== hX ? hX : void 0, LX) || uX(null !== (PX = nX.max) && void 0 !== PX ? PX : void 0, LX)) return !0
               }
-              for (const nJ of null !== (CJ = JJ.scenes) && void 0 !== CJ ? CJ : []) {
-                var CJ;
-                if (IJ(nJ.nodes, sJ)) return !0
+              for (const nX of null !== (GX = XX.scenes) && void 0 !== GX ? GX : []) {
+                var GX;
+                if (uX(nX.nodes, aX)) return !0
               }
-              let tJ = 0;
-              for (const nJ of null !== (gJ = JJ.nodes) && void 0 !== gJ ? gJ : []) {
-                var gJ, pJ, qJ;
-                if (IJ(nJ.children, WJ)) return !0;
-                tJ += null !== (pJ = null === (qJ = nJ.children) || void 0 === qJ ? void 0 : qJ.length) && void 0 !== pJ ? pJ : 0
+              let NX = 0;
+              for (const nX of null !== (eX = XX.nodes) && void 0 !== eX ? eX : []) {
+                var eX, bX, QX;
+                if (uX(nX.children, AX)) return !0;
+                NX += null !== (bX = null === (QX = nX.children) || void 0 === QX ? void 0 : QX.length) && void 0 !== bX ? bX : 0
               }
-              if (tJ > WJ) return !0;
-              let jJ = 0;
-              for (const nJ of null !== (LJ = JJ.meshes) && void 0 !== LJ ? LJ : []) {
-                var LJ;
-                if (!Array.isArray(nJ.primitives)) return !0;
-                if (jJ += nJ.primitives.length, jJ > WJ) return !0;
-                for (const JJ of nJ.primitives) {
-                  var AJ;
-                  const cJ = ZJ ? null === (AJ = JJ.extensions) || void 0 === AJ ? void 0 : AJ.KHR_draco_mesh_compression : void 0;
-                  if (wJ(JJ.attributes, iJ) || wJ(null === cJ || void 0 === cJ ? void 0 : cJ.attributes, iJ)) return !0
+              if (NX > AX) return !0;
+              let TX = 0;
+              for (const nX of null !== (SX = XX.meshes) && void 0 !== SX ? SX : []) {
+                var SX;
+                if (!Array.isArray(nX.primitives)) return !0;
+                if (TX += nX.primitives.length, TX > AX) return !0;
+                for (const XX of nX.primitives) {
+                  var zX;
+                  const CX = RX ? null === (zX = XX.extensions) || void 0 === zX ? void 0 : zX.KHR_draco_mesh_compression : void 0;
+                  if (jX(XX.attributes, cX) || jX(null === CX || void 0 === CX ? void 0 : CX.attributes, cX)) return !0
                 }
               }
               return !1
-            }(JJ, NJ)) return PJ;
-          const yJ = null === (cJ = JJ.asset) || void 0 === cJ ? void 0 : cJ.version;
-          if ("string" !== typeof yJ || !/^2\.\d+/.test(yJ)) return `uses glTF version ${null!==yJ&&void 0!==yJ?yJ:"(none)"}`;
-          const DJ = null === (WJ = JJ.asset) || void 0 === WJ ? void 0 : WJ.minVersion;
-          if (void 0 !== DJ && "2.0" !== DJ) return `uses glTF version ${DJ}`;
-          for (const eJ of null !== (BJ = JJ.extensionsRequired) && void 0 !== BJ ? BJ : []) {
-            var BJ;
-            if (!FJ.has(eJ)) return `requires the glTF extension ${eJ}`
+            }(XX, YX)) return oX;
+          const DX = null === (CX = XX.asset) || void 0 === CX ? void 0 : CX.version;
+          if ("string" !== typeof DX || !/^2\.\d+/.test(DX)) return `uses glTF version ${null!==DX&&void 0!==DX?DX:"(none)"}`;
+          const IX = null === (AX = XX.asset) || void 0 === AX ? void 0 : AX.minVersion;
+          if (void 0 !== IX && "2.0" !== IX) return `uses glTF version ${IX}`;
+          for (const fX of null !== (wX = XX.extensionsRequired) && void 0 !== wX ? wX : []) {
+            var wX;
+            if (!LX.has(fX)) return `requires the glTF extension ${fX}`
           }
-          if (null !== (hJ = JJ.animations) && void 0 !== hJ && hJ.length) return "has animations";
-          if (null !== (gJ = JJ.skins) && void 0 !== gJ && gJ.length) return "uses skins";
-          const rJ = null !== (jJ = JJ.buffers) && void 0 !== jJ ? jJ : [];
-          for (const [eJ, sJ] of rJ.entries()) {
-            if (void 0 !== sJ.uri) return xJ;
-            if (eJ > 0 || !ZJ) return PJ
+          if (null !== (dX = XX.animations) && void 0 !== dX && dX.length) return "has animations";
+          if (null !== (eX = XX.skins) && void 0 !== eX && eX.length) return "uses skins";
+          const HX = null !== (TX = XX.buffers) && void 0 !== TX ? TX : [];
+          for (const [fX, aX] of HX.entries()) {
+            if (void 0 !== aX.uri) return iX;
+            if (fX > 0 || !RX) return oX
           }
-          for (const [eJ, sJ] of(null !== (mJ = JJ.bufferViews) && void 0 !== mJ ? mJ : []).entries()) {
-            var mJ;
-            if (!aJ(JJ, ZJ, eJ) || !HJ(sJ)) return PJ
+          for (const [fX, aX] of(null !== (sX = XX.bufferViews) && void 0 !== sX ? sX : []).entries()) {
+            var sX;
+            if (!pX(XX, RX, fX) || !JX(aX)) return oX
           }
-          const fJ = null !== (zJ = JJ.accessors) && void 0 !== zJ ? zJ : [];
-          for (const eJ of fJ) {
-            if (void 0 !== eJ.sparse) return "uses sparse accessors";
-            const ZJ = Number.isInteger(eJ.count) ? pJ(eJ.count, sJ.accessorElements, "elements in an accessor") : null;
-            if (ZJ) return ZJ;
-            if (!vJ(JJ, eJ)) return PJ
+          const OX = null !== (VX = XX.accessors) && void 0 !== VX ? VX : [];
+          for (const fX of OX) {
+            if (void 0 !== fX.sparse) return "uses sparse accessors";
+            const RX = Number.isInteger(fX.count) ? bX(fX.count, aX.accessorElements, "elements in an accessor") : null;
+            if (RX) return RX;
+            if (!BX(XX, fX)) return oX
           }
-          const XJ = null !== (QJ = JJ.scenes) && void 0 !== QJ ? QJ : [];
-          if (1 !== XJ.length) return `has ${XJ.length} scenes`;
-          const UJ = (0, eJ.D)(JJ);
-          if (void 0 !== UJ && 0 !== UJ) return PJ;
-          const TJ = null !== (VJ = JJ.nodes) && void 0 !== VJ ? VJ : [],
-            oJ = null !== (GJ = JJ.meshes) && void 0 !== GJ ? GJ : [],
-            JZ = null !== (kJ = JJ.materials) && void 0 !== kJ ? kJ : [],
-            ZZ = null !== (dJ = JJ.textures) && void 0 !== dJ ? dJ : [],
-            cZ = null !== (MJ = JJ.images) && void 0 !== MJ ? MJ : [],
-            eZ = null !== (YJ = null !== (uJ = null !== (OJ = pJ(TJ.length, sJ.nodes, "nodes")) && void 0 !== OJ ? OJ : pJ(oJ.length, sJ.meshes, "meshes")) && void 0 !== uJ ? uJ : pJ(JZ.length, sJ.materials, "materials")) && void 0 !== YJ ? YJ : pJ(cZ.length, sJ.images, "images");
-          if (eZ) return eZ;
-          const sZ = new Set;
-          for (const eJ of TJ)
-            for (const JJ of null !== (nZ = eJ.children) && void 0 !== nZ ? nZ : []) {
-              var nZ;
-              if (!qJ(JJ, TJ.length) || sZ.has(JJ)) return PJ;
-              sZ.add(JJ)
+          const gX = null !== (MX = XX.scenes) && void 0 !== MX ? MX : [];
+          if (1 !== gX.length) return `has ${gX.length} scenes`;
+          const EX = (0, fX.F)(XX);
+          if (void 0 !== EX && 0 !== EX) return oX;
+          const tX = null !== (UX = XX.nodes) && void 0 !== UX ? UX : [],
+            rX = null !== (FX = XX.meshes) && void 0 !== FX ? FX : [],
+            XR = null !== (xX = XX.materials) && void 0 !== xX ? xX : [],
+            RR = null !== (yX = XX.textures) && void 0 !== yX ? yX : [],
+            CR = null !== (kX = XX.images) && void 0 !== kX ? kX : [],
+            fR = null !== (mX = null !== (vX = null !== (KX = bX(tX.length, aX.nodes, "nodes")) && void 0 !== KX ? KX : bX(rX.length, aX.meshes, "meshes")) && void 0 !== vX ? vX : bX(XR.length, aX.materials, "materials")) && void 0 !== mX ? mX : bX(CR.length, aX.images, "images");
+          if (fR) return fR;
+          const aR = new Set;
+          for (const fX of tX)
+            for (const XX of null !== (nR = fX.children) && void 0 !== nR ? nR : []) {
+              var nR;
+              if (!QX(XX, tX.length) || aR.has(XX)) return oX;
+              aR.add(XX)
             }
-          const WZ = new Set,
-            PZ = JJ => {
-              var ZJ;
-              return !WZ.has(JJ) && (WZ.add(JJ), (null !== (ZJ = TJ[JJ].children) && void 0 !== ZJ ? ZJ : []).every(PZ))
+          const AR = new Set,
+            oR = XX => {
+              var RX;
+              return !AR.has(XX) && (AR.add(XX), (null !== (RX = tX[XX].children) && void 0 !== RX ? RX : []).every(oR))
             };
-          for (const eJ of null !== (xZ = XJ[0].nodes) && void 0 !== xZ ? xZ : []) {
-            var xZ;
-            if (!qJ(eJ, TJ.length) || sZ.has(eJ) || !PZ(eJ)) return PJ
+          for (const fX of null !== (iR = gX[0].nodes) && void 0 !== iR ? iR : []) {
+            var iR;
+            if (!QX(fX, tX.length) || aR.has(fX) || !oR(fX)) return oX
           }
-          for (const eJ of TJ) {
-            if (void 0 !== eJ.matrix) return "uses node matrices";
-            if (void 0 !== eJ.skin) return "uses skins";
-            if (void 0 !== eJ.weights) return "uses morph targets";
-            if (void 0 !== eJ.mesh && !qJ(eJ.mesh, oJ.length)) return PJ;
-            const JJ = [
-              [eJ.translation, 3],
-              [eJ.rotation, 4],
-              [eJ.scale, 3]
+          for (const fX of tX) {
+            if (void 0 !== fX.matrix) return "uses node matrices";
+            if (void 0 !== fX.skin) return "uses skins";
+            if (void 0 !== fX.weights) return "uses morph targets";
+            if (void 0 !== fX.mesh && !QX(fX.mesh, rX.length)) return oX;
+            const XX = [
+              [fX.translation, 3],
+              [fX.rotation, 4],
+              [fX.scale, 3]
             ];
-            for (const [ZJ, cJ] of JJ)
-              if (void 0 !== ZJ && (!Array.isArray(ZJ) || ZJ.length !== cJ || !ZJ.every((JJ => Number.isFinite(JJ))))) return PJ
+            for (const [RX, CX] of XX)
+              if (void 0 !== RX && (!Array.isArray(RX) || RX.length !== CX || !RX.every((XX => Number.isFinite(XX))))) return oX
           }
-          let FZ = -1,
-            iZ = 0,
-            hZ = 0,
-            SZ = null;
-          for (const sJ of oJ) {
-            if (void 0 !== sJ.weights) return "uses morph targets";
-            if (0 === sJ.primitives.length) return PJ;
-            for (const cJ of sJ.primitives) {
-              var RZ, CZ;
-              const sJ = null !== (RZ = cJ.mode) && void 0 !== RZ ? RZ : 4;
-              var tZ;
-              if (4 !== sJ && 0 !== sJ) return `uses ${null!==(tZ=CJ[sJ])&&void 0!==tZ?tZ:`mode ${sJ}`} primitives`;
-              if (void 0 !== cJ.targets) return "uses morph targets";
-              if (void 0 !== cJ.material && !qJ(cJ.material, JZ.length)) return PJ;
-              const nJ = NJ ? null === (CZ = cJ.extensions) || void 0 === CZ ? void 0 : CZ.KHR_draco_mesh_compression : void 0;
-              if (nJ) {
-                if (4 !== sJ) return "uses Draco-compressed points";
-                if (!aJ(JJ, ZJ, nJ.bufferView) || "object" !== typeof nJ.attributes) return PJ
+          let LR = -1,
+            cR = 0,
+            dR = 0,
+            hR = null;
+          for (const aX of rX) {
+            if (void 0 !== aX.weights) return "uses morph targets";
+            if (0 === aX.primitives.length) return oX;
+            for (const CX of aX.primitives) {
+              var PR, GR;
+              const aX = null !== (PR = CX.mode) && void 0 !== PR ? PR : 4;
+              var NR;
+              if (4 !== aX && 0 !== aX) return `uses ${null!==(NR=GX[aX])&&void 0!==NR?NR:`mode ${aX}`} primitives`;
+              if (void 0 !== CX.targets) return "uses morph targets";
+              if (void 0 !== CX.material && !QX(CX.material, XR.length)) return oX;
+              const nX = YX ? null === (GR = CX.extensions) || void 0 === GR ? void 0 : GR.KHR_draco_mesh_compression : void 0;
+              if (nX) {
+                if (4 !== aX) return "uses Draco-compressed points";
+                if (!pX(XX, RX, nX.bufferView) || "object" !== typeof nX.attributes) return oX
               }
-              const WJ = cJ.attributes;
-              if ("object" !== typeof WJ || null === WJ) return PJ;
-              if (void 0 === WJ.POSITION) return "has a primitive with no positions";
-              if (!qJ(WJ.POSITION, fJ.length)) return PJ;
-              const xJ = fJ[WJ.POSITION].count;
-              for (const [JJ, ZJ] of Object.entries(WJ)) {
-                if (!qJ(ZJ, fJ.length)) return PJ;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(JJ)) return "uses skins";
-                const cJ = fJ[ZJ],
-                  eJ = iJ[JJ];
-                if (eJ && (cJ.componentType !== tJ || cJ.normalized || cJ.type !== eJ)) return `stores ${JJ} as ${LJ(cJ)}`;
-                const sJ = SJ[JJ];
-                if (sJ && (cJ.type !== sJ.type || !sJ.componentTypes.includes(cJ.componentType) || cJ.componentType === tJ === !!cJ.normalized)) return `stores ${JJ} as ${LJ(cJ)}`;
-                if (RJ.has(JJ) && cJ.count !== xJ) return "has vertex attributes of different lengths"
+              const AX = CX.attributes;
+              if ("object" !== typeof AX || null === AX) return oX;
+              if (void 0 === AX.POSITION) return "has a primitive with no positions";
+              if (!QX(AX.POSITION, OX.length)) return oX;
+              const iX = OX[AX.POSITION].count;
+              for (const [XX, RX] of Object.entries(AX)) {
+                if (!QX(RX, OX.length)) return oX;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(XX)) return "uses skins";
+                const CX = OX[RX],
+                  fX = cX[XX];
+                if (fX && (CX.componentType !== NX || CX.normalized || CX.type !== fX)) return `stores ${XX} as ${SX(CX)}`;
+                const aX = hX[XX];
+                if (aX && (CX.type !== aX.type || !aX.componentTypes.includes(CX.componentType) || CX.componentType === NX === !!CX.normalized)) return `stores ${XX} as ${SX(CX)}`;
+                if (PX.has(XX) && CX.count !== iX) return "has vertex attributes of different lengths"
               }
-              if (nJ) {
-                if (void 0 === cJ.indices) return PJ;
-                for (const ZJ in nJ.attributes)
-                  if (RJ.has(ZJ) && void 0 === WJ[ZJ]) return PJ;
-                if (void 0 === nJ.attributes.POSITION) return PJ;
-                const JJ = qJ(cJ.indices, fJ.length) ? fJ[cJ.indices].count : -1;
-                if (0 === JJ) return PJ;
-                if (-1 === FZ) FZ = nJ.bufferView, iZ = xJ, hZ = JJ;
+              if (nX) {
+                if (void 0 === CX.indices) return oX;
+                for (const RX in nX.attributes)
+                  if (PX.has(RX) && void 0 === AX[RX]) return oX;
+                if (void 0 === nX.attributes.POSITION) return oX;
+                const XX = QX(CX.indices, OX.length) ? OX[CX.indices].count : -1;
+                if (0 === XX) return oX;
+                if (-1 === LR) LR = nX.bufferView, cR = iX, dR = XX;
                 else {
-                  SZ ??= new Map([
-                    [FZ, [iZ, hZ]]
+                  hR ??= new Map([
+                    [LR, [cR, dR]]
                   ]);
-                  const ZJ = SZ.get(nJ.bufferView);
-                  if (ZJ && (ZJ[0] !== xJ || ZJ[1] !== JJ)) return PJ;
-                  SZ.set(nJ.bufferView, null !== ZJ && void 0 !== ZJ ? ZJ : [xJ, JJ])
+                  const RX = hR.get(nX.bufferView);
+                  if (RX && (RX[0] !== iX || RX[1] !== XX)) return oX;
+                  hR.set(nX.bufferView, null !== RX && void 0 !== RX ? RX : [iX, XX])
                 }
               }
-              let FJ = xJ;
-              if (void 0 !== cJ.indices) {
-                if (!qJ(cJ.indices, fJ.length)) return PJ;
-                const JJ = fJ[cJ.indices];
-                if ("SCALAR" !== JJ.type) return PJ;
-                if (5121 === JJ.componentType) return "uses 8-bit indices";
-                var gZ;
-                if (5123 !== JJ.componentType && 5125 !== JJ.componentType) return `stores indices as ${null!==(gZ=eJ.i[JJ.componentType])&&void 0!==gZ?gZ:JJ.componentType}`;
-                if (!nJ && void 0 === JJ.bufferView) return PJ;
-                FJ = JJ.count
+              let LX = iX;
+              if (void 0 !== CX.indices) {
+                if (!QX(CX.indices, OX.length)) return oX;
+                const XX = OX[CX.indices];
+                if ("SCALAR" !== XX.type) return oX;
+                if (5121 === XX.componentType) return "uses 8-bit indices";
+                var eR;
+                if (5123 !== XX.componentType && 5125 !== XX.componentType) return `stores indices as ${null!==(eR=fX.h[XX.componentType])&&void 0!==eR?eR:XX.componentType}`;
+                if (!nX && void 0 === XX.bufferView) return oX;
+                LX = XX.count
               }
-              if (4 === sJ && FJ % 3 !== 0) return PJ
+              if (4 === aX && LX % 3 !== 0) return oX
             }
           }
-          let pZ = 0,
-            qZ = 0,
-            jZ = 0;
-          for (let eJ = 0; eJ < TJ.length; eJ++) {
-            const JJ = TJ[eJ].mesh;
-            if (void 0 !== JJ && WZ.has(eJ))
-              for (const ZJ of oJ[JJ].primitives) jZ++, pZ += fJ[ZJ.attributes.POSITION].count, void 0 !== ZJ.indices && (qZ += fJ[ZJ.indices].count)
+          let bR = 0,
+            QR = 0,
+            TR = 0;
+          for (let fX = 0; fX < tX.length; fX++) {
+            const XX = tX[fX].mesh;
+            if (void 0 !== XX && AR.has(fX))
+              for (const RX of rX[XX].primitives) TR++, bR += OX[RX.attributes.POSITION].count, void 0 !== RX.indices && (QR += OX[RX.indices].count)
           }
-          const IZ = null !== (KJ = null !== (lJ = pJ(pZ, sJ.vertices, "vertices")) && void 0 !== lJ ? lJ : pJ(qZ, sJ.indices, "indices")) && void 0 !== KJ ? KJ : pJ(jZ, sJ.primitives, "primitives");
-          if (IZ) return IZ;
-          for (const eJ of JZ) {
-            var wZ, LZ;
-            if (void 0 !== eJ.emissiveTexture) return "uses an emissive texture";
-            const ZJ = null !== (wZ = eJ.alphaMode) && void 0 !== wZ ? wZ : "OPAQUE";
-            if ("OPAQUE" !== ZJ && "MASK" !== ZJ && "BLEND" !== ZJ) return PJ;
-            const cJ = null === (LZ = eJ.pbrMetallicRoughness) || void 0 === LZ ? void 0 : LZ.baseColorTexture;
-            if (cJ) {
-              var AZ, bZ, EZ, HZ, aZ;
-              const ZJ = null !== (AZ = JJ.extensionsUsed) && void 0 !== AZ && AZ.includes("KHR_texture_transform") ? null === (bZ = cJ.extensions) || void 0 === bZ ? void 0 : bZ.KHR_texture_transform : void 0;
-              if (0 !== (null !== (EZ = cJ.texCoord) && void 0 !== EZ ? EZ : 0) || 0 !== (null !== (HZ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.texCoord) && void 0 !== HZ ? HZ : 0)) return "uses a second UV set";
-              const eJ = ZZ[cJ.index];
-              if (!eJ || !qJ(eJ.source, cZ.length) || void 0 !== eJ.sampler && !qJ(eJ.sampler, null === (aZ = JJ.samplers) || void 0 === aZ ? void 0 : aZ.length)) return PJ
+          const uR = null !== (qX = null !== (lX = bX(bR, aX.vertices, "vertices")) && void 0 !== lX ? lX : bX(QR, aX.indices, "indices")) && void 0 !== qX ? qX : bX(TR, aX.primitives, "primitives");
+          if (uR) return uR;
+          for (const fX of XR) {
+            var jR, SR;
+            if (void 0 !== fX.emissiveTexture) return "uses an emissive texture";
+            const RX = null !== (jR = fX.alphaMode) && void 0 !== jR ? jR : "OPAQUE";
+            if ("OPAQUE" !== RX && "MASK" !== RX && "BLEND" !== RX) return oX;
+            const CX = null === (SR = fX.pbrMetallicRoughness) || void 0 === SR ? void 0 : SR.baseColorTexture;
+            if (CX) {
+              var zR, WR, ZR, JR, pR;
+              const RX = null !== (zR = XX.extensionsUsed) && void 0 !== zR && zR.includes("KHR_texture_transform") ? null === (WR = CX.extensions) || void 0 === WR ? void 0 : WR.KHR_texture_transform : void 0;
+              if (0 !== (null !== (ZR = CX.texCoord) && void 0 !== ZR ? ZR : 0) || 0 !== (null !== (JR = null === RX || void 0 === RX ? void 0 : RX.texCoord) && void 0 !== JR ? JR : 0)) return "uses a second UV set";
+              const fX = RR[CX.index];
+              if (!fX || !QX(fX.source, CR.length) || void 0 !== fX.sampler && !QX(fX.sampler, null === (pR = XX.samplers) || void 0 === pR ? void 0 : pR.length)) return oX
             }
           }
-          for (const eJ of cZ) {
-            if (void 0 !== eJ.uri) return xJ;
-            if (void 0 === eJ.bufferView) return PJ;
-            const cJ = aJ(JJ, ZJ, eJ.bufferView);
-            if (!cJ) return PJ;
-            if ("image/png" !== eJ.mimeType) {
-              var vZ, zZ, QZ;
-              return `has ${EJ(null!==(vZ=null!==(zZ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(QZ=eJ.mimeType)&&void 0!==QZ?QZ:""])&&void 0!==zZ?zZ:eJ.mimeType)&&void 0!==vZ?vZ:"untyped")} image`
+          for (const fX of CR) {
+            if (void 0 !== fX.uri) return iX;
+            if (void 0 === fX.bufferView) return oX;
+            const CX = pX(XX, RX, fX.bufferView);
+            if (!CX) return oX;
+            if ("image/png" !== fX.mimeType) {
+              var BR, VR, MR;
+              return `has ${ZX(null!==(BR=null!==(VR={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(MR=fX.mimeType)&&void 0!==MR?MR:""])&&void 0!==VR?VR:fX.mimeType)&&void 0!==BR?BR:"untyped")} image`
             }
-            if (!bJ(cJ)) return `has ${EJ(AJ(cJ))} image`;
-            const nJ = new DataView(cJ.buffer, cJ.byteOffset, cJ.byteLength),
-              WJ = nJ.getUint32(16),
-              FJ = nJ.getUint32(20);
-            if (WJ > sJ.imageSide || FJ > sJ.imageSide) return `has a ${WJ} \xd7 ${FJ} image (the limit is ${sJ.imageSide})`
+            if (!WX(CX)) return `has ${ZX(zX(CX))} image`;
+            const nX = new DataView(CX.buffer, CX.byteOffset, CX.byteLength),
+              AX = nX.getUint32(16),
+              LX = nX.getUint32(20);
+            if (AX > aX.imageSide || LX > aX.imageSide) return `has a ${AX} \xd7 ${LX} image (the limit is ${aX.imageSide})`
           }
           return null
-        }(JJ, ZJ)
+        }(XX, RX)
       } catch {
-        return PJ
+        return oX
       }
     }
 
-    function VJ(JJ) {
-      const ZJ = zJ(JJ.byteLength);
-      if (ZJ) return ZJ;
+    function UX(XX) {
+      const RX = VX(XX.byteLength);
+      if (RX) return RX;
       try {
         const {
-          json: ZJ,
-          bin: cJ
-        } = (0, eJ.G)(JJ);
-        return QJ(ZJ, cJ)
-      } catch (cJ) {
-        if (cJ instanceof eJ.q) return cJ.reason;
-        throw cJ
+          json: RX,
+          bin: CX
+        } = (0, fX.I)(XX);
+        return MX(RX, CX)
+      } catch (CX) {
+        if (CX instanceof fX.s) return CX.reason;
+        throw CX
       }
     }
   },
-  35561: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => CJ,
-      i: () => RJ,
-      m: () => gJ,
-      o: () => WJ,
-      q: () => nJ,
-      u: () => tJ,
-      y: () => hJ,
-      C: () => SJ,
-      D: () => PJ,
-      G: () => iJ
+  35610: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => GX,
+      h: () => PX,
+      l: () => eX,
+      p: () => AX,
+      s: () => nX,
+      v: () => NX,
+      x: () => dX,
+      B: () => hX,
+      F: () => oX,
+      I: () => cX
     });
-    const eJ = 1179937895,
-      sJ = 1313821514;
-    class nJ extends Error {
-      constructor(JJ) {
-        super(`GLB refused: it ${JJ}`), this.reason = JJ, this.name = "GlbRefused"
+    const fX = 1179937895,
+      aX = 1313821514;
+    class nX extends Error {
+      constructor(XX) {
+        super(`GLB refused: it ${XX}`), this.reason = XX, this.name = "GlbRefused"
       }
     }
-    class WJ extends Error {
-      constructor(JJ) {
-        super(JJ), this.name = "GlbError"
+    class AX extends Error {
+      constructor(XX) {
+        super(XX), this.name = "GlbError"
       }
     }
 
-    function PJ(JJ) {
-      return Reflect.get(JJ, "scene")
+    function oX(XX) {
+      return Reflect.get(XX, "scene")
     }
-    const xJ = 5130562,
-      FJ = "is not a binary glTF 2.0 file";
+    const iX = 5130562,
+      LX = "is not a binary glTF 2.0 file";
 
-    function iJ(JJ) {
-      var ZJ;
-      const cJ = JJ instanceof Uint8Array ? JJ : new Uint8Array(JJ),
-        WJ = function(JJ) {
-          const ZJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength);
-          if (JJ.byteLength < 20 || ZJ.getUint32(0, !0) !== eJ || 2 !== ZJ.getUint32(4, !0)) return null;
-          const cJ = Math.min(ZJ.getUint32(8, !0), JJ.byteLength),
-            nJ = ZJ.getUint32(12, !0);
-          if (ZJ.getUint32(16, !0) !== sJ || 20 + nJ > cJ) return null;
-          let WJ;
+    function cX(XX) {
+      var RX;
+      const CX = XX instanceof Uint8Array ? XX : new Uint8Array(XX),
+        AX = function(XX) {
+          const RX = new DataView(XX.buffer, XX.byteOffset, XX.byteLength);
+          if (XX.byteLength < 20 || RX.getUint32(0, !0) !== fX || 2 !== RX.getUint32(4, !0)) return null;
+          const CX = Math.min(RX.getUint32(8, !0), XX.byteLength),
+            nX = RX.getUint32(12, !0);
+          if (RX.getUint32(16, !0) !== aX || 20 + nX > CX) return null;
+          let AX;
           try {
-            WJ = JSON.parse((new TextDecoder).decode(JJ.subarray(20, 20 + nJ)))
+            AX = JSON.parse((new TextDecoder).decode(XX.subarray(20, 20 + nX)))
           } catch {
             return null
           }
-          return "object" === typeof WJ && null !== WJ ? {
-            json: WJ,
-            jsonEnd: 20 + nJ,
-            length: cJ
+          return "object" === typeof AX && null !== AX ? {
+            json: AX,
+            jsonEnd: 20 + nX,
+            length: CX
           } : null
-        }(cJ);
-      if (null === WJ) throw new nJ(FJ);
-      const PJ = WJ.json,
+        }(CX);
+      if (null === AX) throw new nX(LX);
+      const oX = AX.json,
         {
-          jsonEnd: iJ,
-          length: hJ
-        } = WJ,
-        SJ = new DataView(cJ.buffer, cJ.byteOffset, cJ.byteLength);
-      let RJ = -1,
-        CJ = 0;
-      for (let eJ = iJ; eJ < hJ;) {
-        if (eJ + 8 > hJ) throw new nJ(FJ);
-        const JJ = SJ.getUint32(eJ, !0),
-          ZJ = SJ.getUint32(eJ + 4, !0);
-        if (eJ + 8 + JJ > hJ || ZJ === sJ || ZJ === xJ && -1 !== RJ) throw new nJ(FJ);
-        ZJ === xJ && (RJ = eJ + 8, CJ = JJ), eJ += 8 + JJ
+          jsonEnd: cX,
+          length: dX
+        } = AX,
+        hX = new DataView(CX.buffer, CX.byteOffset, CX.byteLength);
+      let PX = -1,
+        GX = 0;
+      for (let fX = cX; fX < dX;) {
+        if (fX + 8 > dX) throw new nX(LX);
+        const XX = hX.getUint32(fX, !0),
+          RX = hX.getUint32(fX + 4, !0);
+        if (fX + 8 + XX > dX || RX === aX || RX === iX && -1 !== PX) throw new nX(LX);
+        RX === iX && (PX = fX + 8, GX = XX), fX += 8 + XX
       }
-      let tJ = null;
-      const gJ = null === (ZJ = PJ.buffers) || void 0 === ZJ ? void 0 : ZJ[0];
-      if (-1 !== RJ && gJ && void 0 === gJ.uri) {
-        if (!(gJ.byteLength >= 0) || gJ.byteLength > CJ) throw new nJ(FJ);
-        tJ = new Uint8Array(cJ.buffer, cJ.byteOffset + RJ, gJ.byteLength)
+      let NX = null;
+      const eX = null === (RX = oX.buffers) || void 0 === RX ? void 0 : RX[0];
+      if (-1 !== PX && eX && void 0 === eX.uri) {
+        if (!(eX.byteLength >= 0) || eX.byteLength > GX) throw new nX(LX);
+        NX = new Uint8Array(CX.buffer, CX.byteOffset + PX, eX.byteLength)
       }
       return {
-        json: PJ,
-        bin: tJ,
-        fileBytes: cJ.byteLength
+        json: oX,
+        bin: NX,
+        fileBytes: CX.byteLength
       }
     }
 
-    function hJ(JJ) {
-      const ZJ = JJ.slice(JJ.indexOf(",") + 1),
-        cJ = Uint8Array.fromBase64;
-      if (cJ) return cJ(ZJ).buffer;
-      const eJ = atob(ZJ),
-        sJ = new Uint8Array(eJ.length);
-      for (let nJ = 0; nJ < eJ.length; nJ++) sJ[nJ] = eJ.charCodeAt(nJ);
-      return sJ.buffer
+    function dX(XX) {
+      const RX = XX.slice(XX.indexOf(",") + 1),
+        CX = Uint8Array.fromBase64;
+      if (CX) return CX(RX).buffer;
+      const fX = atob(RX),
+        aX = new Uint8Array(fX.length);
+      for (let nX = 0; nX < fX.length; nX++) aX[nX] = fX.charCodeAt(nX);
+      return aX.buffer
     }
-    async function SJ(JJ) {
-      if (JJ.startsWith("data:")) return hJ(JJ);
-      const ZJ = await fetch(JJ);
-      if (!ZJ.ok) throw new WJ(`fetching ${JJ} failed: ${ZJ.status} ${ZJ.statusText}`);
-      return await ZJ.arrayBuffer()
+    async function hX(XX) {
+      if (XX.startsWith("data:")) return dX(XX);
+      const RX = await fetch(XX);
+      if (!RX.ok) throw new AX(`fetching ${XX} failed: ${RX.status} ${RX.statusText}`);
+      return await RX.arrayBuffer()
     }
-    const RJ = {
+    const PX = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -500,7 +500,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      CJ = {
+      GX = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -508,7 +508,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      tJ = {
+      NX = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -517,7 +517,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      gJ = [
+      eX = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -532,4 +532,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

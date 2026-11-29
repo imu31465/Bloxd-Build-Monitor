@@ -1,36 +1,36 @@
 export const id = 289;
 export const ids = [289, 672];
 export const modules = {
-  41811: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => eJ
+  41826: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => fX
     });
-    class eJ {
+    class fX {
       static GetShadersRepository() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? eJ.ShadersRepository : eJ.ShadersRepositoryWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fX.ShadersRepository : fX.ShadersRepositoryWGSL
       }
       static GetShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? eJ.ShadersStore : eJ.ShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fX.ShadersStore : fX.ShadersStoreWGSL
       }
       static GetIncludesShadersStore() {
-        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? eJ.IncludesShadersStore : eJ.IncludesShadersStoreWGSL
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? fX.IncludesShadersStore : fX.IncludesShadersStoreWGSL
       }
     }
-    eJ.ShadersRepository = "src/Shaders/", eJ.ShadersStore = {}, eJ.IncludesShadersStore = {}, eJ.ShadersRepositoryWGSL = "src/ShadersWGSL/", eJ.ShadersStoreWGSL = {}, eJ.IncludesShadersStoreWGSL = {}
+    fX.ShadersRepository = "src/Shaders/", fX.ShadersStore = {}, fX.IncludesShadersStore = {}, fX.ShadersRepositoryWGSL = "src/ShadersWGSL/", fX.ShadersStoreWGSL = {}, fX.IncludesShadersStoreWGSL = {}
   },
-  64896: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      postprocessVertexShader: () => WJ
+  64789: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      postprocessVertexShader: () => AX
     });
-    var eJ = cJ(41811);
-    const sJ = "postprocessVertexShader",
-      nJ = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
-    eJ.c.ShadersStore[sJ] || (eJ.c.ShadersStore[sJ] = nJ);
-    const WJ = {
-      name: sJ,
-      shader: nJ
+    var fX = CX(41826);
+    const aX = "postprocessVertexShader",
+      nX = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    fX.d.ShadersStore[aX] || (fX.d.ShadersStore[aX] = nX);
+    const AX = {
+      name: aX,
+      shader: nX
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

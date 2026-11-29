@@ -1,69 +1,69 @@
 export const id = 40;
 export const ids = [40];
 export const modules = {
-  35317: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      return 0 === JJ.length ? 0 : JJ[Math.min(JJ.length - 1, Math.floor(ZJ * JJ.length))]
+  35349: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      return 0 === XX.length ? 0 : XX[Math.min(XX.length - 1, Math.floor(RX * XX.length))]
     }
 
-    function sJ(JJ) {
-      return JJ.toFixed(1)
+    function aX(XX) {
+      return XX.toFixed(1)
     }
-    cJ.d(ZJ, {
-      d: () => sJ,
-      g: () => eJ
+    CX.d(RX, {
+      d: () => aX,
+      g: () => fX
     })
   },
-  35314: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      FIRST_SUMMARIES_FOR_MS: () => gJ,
-      FIRST_SUMMARY_MS: () => tJ,
-      FrameDebugLog: () => bJ,
-      OUTLIER_BURST: () => qJ,
-      OUTLIER_MS: () => pJ,
-      OUTLIER_REFILL_MS: () => jJ,
-      SUMMARY_MS: () => CJ,
-      startFrameDebug: () => HJ
+  35347: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      FIRST_SUMMARIES_FOR_MS: () => eX,
+      FIRST_SUMMARY_MS: () => NX,
+      FrameDebugLog: () => WX,
+      OUTLIER_BURST: () => QX,
+      OUTLIER_MS: () => bX,
+      OUTLIER_REFILL_MS: () => TX,
+      SUMMARY_MS: () => GX,
+      startFrameDebug: () => JX
     });
-    var eJ = cJ(5685),
-      sJ = cJ(5674),
-      nJ = cJ(35317),
-      WJ = cJ(4010),
-      PJ = cJ(1353),
-      xJ = cJ(4179);
-    class FJ {
+    var fX = CX(5538),
+      aX = CX(5532),
+      nX = CX(35349),
+      AX = CX(3947),
+      oX = CX(1417),
+      iX = CX(4105);
+    class LX {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.onLongFrame = JJ => {
-          const ZJ = JJ;
-          this.add(ZJ.startTime, ZJ.duration, ZJ.blockingDuration, (0, PJ.p)(ZJ))
-        }, this.onLongTask = JJ => {
-          this.add(JJ.startTime, JJ.duration, 0, 0)
-        }, null !== (0, xJ.e)("long-animation-frame", this.onLongFrame) ? this.kind = "loaf" : this.kind = null !== (0, xJ.e)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.onLongFrame = XX => {
+          const RX = XX;
+          this.add(RX.startTime, RX.duration, RX.blockingDuration, (0, oX.p)(RX))
+        }, this.onLongTask = XX => {
+          this.add(XX.startTime, XX.duration, 0, 0)
+        }, null !== (0, iX.b)("long-animation-frame", this.onLongFrame) ? this.kind = "loaf" : this.kind = null !== (0, iX.b)("longtask", this.onLongTask) ? "longtask" : null
       }
-      add(JJ, ZJ, cJ, eJ) {
-        this.entries.set([JJ, ZJ, cJ, eJ], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(XX, RX, CX, fX) {
+        this.entries.set([XX, RX, CX, fX], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(JJ, ZJ) {
+      describe(XX, RX) {
         if (null === this.kind) return "long tasks n/a";
-        let cJ = 0,
-          eJ = 0,
-          sJ = 0,
-          nJ = 0;
-        for (let PJ = 0; PJ < this.size; PJ++) {
-          const WJ = 4 * PJ,
-            xJ = this.entries[WJ] + this.entries[WJ + 1];
-          xJ > JJ && xJ <= ZJ + 2 && (cJ++, eJ += this.entries[WJ + 1], sJ += this.entries[WJ + 2], nJ += this.entries[WJ + 3])
+        let CX = 0,
+          fX = 0,
+          aX = 0,
+          nX = 0;
+        for (let oX = 0; oX < this.size; oX++) {
+          const AX = 4 * oX,
+            iX = this.entries[AX] + this.entries[AX + 1];
+          iX > XX && iX <= RX + 2 && (CX++, fX += this.entries[AX + 1], aX += this.entries[AX + 2], nX += this.entries[AX + 3])
         }
-        const WJ = "loaf" === this.kind && cJ > 0 ? ` (blocking ${sJ.toFixed(0)}, script ${nJ.toFixed(0)})` : "";
-        return `${cJ} ${this.kind} ${eJ.toFixed(0)} ms${WJ}`
+        const AX = "loaf" === this.kind && CX > 0 ? ` (blocking ${aX.toFixed(0)}, script ${nX.toFixed(0)})` : "";
+        return `${CX} ${this.kind} ${fX.toFixed(0)} ms${AX}`
       }
     }
-    var iJ = cJ(35322);
+    var cX = CX(35351);
 
-    function hJ(JJ, ZJ) {
-      return ZJ < 0 || JJ < ZJ ? JJ : JJ - ZJ
+    function dX(XX, RX) {
+      return RX < 0 || XX < RX ? XX : XX - RX
     }
-    class SJ {
+    class hX {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -83,15 +83,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new iJ.b, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new cX.e, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(JJ) {
-        this.source = JJ
+      setSource(XX) {
+        this.source = XX
       }
-      start(JJ) {
+      start(XX) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -101,123 +101,123 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = JJ
+        }, this.lastMs = XX
       }
-      take(JJ) {
-        var ZJ;
-        const cJ = [];
-        if (!0 === (null === (ZJ = this.source) || void 0 === ZJ ? void 0 : ZJ.call(this, this.now)) && (eJ = this.now, sJ = this.before, eJ.chunksReceived !== sJ.chunksReceived || eJ.chunksCancelled !== sJ.chunksCancelled || eJ.chunksStored !== sJ.chunksStored || eJ.jobsSent !== sJ.jobsSent || eJ.jobsDone !== sJ.jobsDone || eJ.jobsInFlight !== sJ.jobsInFlight || eJ.workersLive !== sJ.workersLive || eJ.workersRetired !== sJ.workersRetired)) {
-          cJ.push(function(JJ, ZJ) {
-            const cJ = [`chunks +${hJ(JJ.chunksReceived,ZJ.chunksReceived)} got`, `+${hJ(JJ.chunksCancelled,ZJ.chunksCancelled)} cancelled`];
-            JJ.chunksStored >= 0 && cJ.push(`${JJ.chunksStored} stored`);
-            const eJ = `jobs +${hJ(JJ.jobsSent,ZJ.jobsSent)} sent, +${hJ(JJ.jobsDone,ZJ.jobsDone)} done, ${JJ.jobsInFlight} in flight`;
-            return `${cJ.join(", ")}; ${eJ}; workers ${JJ.workersLive} live, ${JJ.workersRetired} retired`
+      take(XX) {
+        var RX;
+        const CX = [];
+        if (!0 === (null === (RX = this.source) || void 0 === RX ? void 0 : RX.call(this, this.now)) && (fX = this.now, aX = this.before, fX.chunksReceived !== aX.chunksReceived || fX.chunksCancelled !== aX.chunksCancelled || fX.chunksStored !== aX.chunksStored || fX.jobsSent !== aX.jobsSent || fX.jobsDone !== aX.jobsDone || fX.jobsInFlight !== aX.jobsInFlight || fX.workersLive !== aX.workersLive || fX.workersRetired !== aX.workersRetired)) {
+          CX.push(function(XX, RX) {
+            const CX = [`chunks +${dX(XX.chunksReceived,RX.chunksReceived)} got`, `+${dX(XX.chunksCancelled,RX.chunksCancelled)} cancelled`];
+            XX.chunksStored >= 0 && CX.push(`${XX.chunksStored} stored`);
+            const fX = `jobs +${dX(XX.jobsSent,RX.jobsSent)} sent, +${dX(XX.jobsDone,RX.jobsDone)} done, ${XX.jobsInFlight} in flight`;
+            return `${CX.join(", ")}; ${fX}; workers ${XX.workersLive} live, ${XX.workersRetired} retired`
           }(this.now, this.before));
-          const JJ = this.before;
-          this.before = this.now, this.now = JJ
+          const XX = this.before;
+          this.before = this.now, this.now = XX
         }
-        var eJ, sJ;
-        const nJ = this.hidden.totals(JJ),
-          WJ = nJ.changes - this.hiddenBefore.changes,
-          PJ = nJ.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((WJ > 0 || PJ > 0) && (cJ.push((0, iJ.f)({
-            changes: WJ,
-            hiddenMs: PJ
-          })), this.hiddenBefore = nJ), 0 === cJ.length) return null;
-        const xJ = `load ${Math.round((JJ-this.lastMs)/1e3)}s: ${cJ.join("; ")}`;
-        return this.lastMs = JJ, xJ
+        var fX, aX;
+        const nX = this.hidden.totals(XX),
+          AX = nX.changes - this.hiddenBefore.changes,
+          oX = nX.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((AX > 0 || oX > 0) && (CX.push((0, cX.i)({
+            changes: AX,
+            hiddenMs: oX
+          })), this.hiddenBefore = nX), 0 === CX.length) return null;
+        const iX = `load ${Math.round((XX-this.lastMs)/1e3)}s: ${CX.join("; ")}`;
+        return this.lastMs = XX, iX
       }
     }
-    class RJ {
+    class PX {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(JJ, ZJ, cJ) {
-        this.count++, "paced" === JJ ? this.paced++ : "skipped" === JJ && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = ZJ, this.longestAhead = cJ)
+      add(XX, RX, CX) {
+        this.count++, "paced" === XX ? this.paced++ : "skipped" === XX && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = RX, this.longestAhead = CX)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const JJ = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${JJ} other, longest ${this.longest} in ${(0,nJ.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const XX = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${XX} other, longest ${this.longest} in ${(0,nX.d)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const CJ = 2e4,
-      tJ = 5e3,
-      gJ = 6e4,
-      pJ = 250,
-      qJ = 10,
-      jJ = 6e4,
-      IJ = 8192;
+    const GX = 2e4,
+      NX = 5e3,
+      eX = 6e4,
+      bX = 250,
+      QX = 10,
+      TX = 6e4,
+      uX = 8192;
 
-    function wJ(JJ) {
-      return JJ.mainMs = 0, JJ.renderMs = 0, JJ.ticks = 0, JJ.tickMs = 0, JJ.rafs = 0, JJ.pendingBefore = -1, JJ.pendingMax = -1, JJ.pendingAfter = -1, JJ
+    function jX(XX) {
+      return XX.mainMs = 0, XX.renderMs = 0, XX.ticks = 0, XX.tickMs = 0, XX.rafs = 0, XX.pendingBefore = -1, XX.pendingMax = -1, XX.pendingAfter = -1, XX
     }
 
-    function LJ() {
-      return wJ({})
+    function SX() {
+      return jX({})
     }
-    class AJ {
+    class zX {
       constructor() {
-        this.intervals = new Float64Array(IJ), this.totals = LJ(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new RJ, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(uX), this.totals = SX(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new PX, this.shown = 0, this.dropped = 0
       }
       reset() {
-        wJ(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        jX(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
-    class bJ {
+    class WX {
       constructor() {
-        this.longTasks = new FJ, this.summary = new AJ, this.current = LJ(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = qJ, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new SJ, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+        this.longTasks = new LX, this.summary = new zX, this.current = SX(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = QX, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new hX, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (JJ, ZJ, cJ, sJ, nJ, WJ) => {
-          this.ahead = JJ.headerWord(eJ.H.Pacing) & eJ.$.AheadMask, this.frame(ZJ, cJ, sJ, nJ, JJ.headerWord(eJ.H.RenderUs) / 1e3, JJ.headerWord(eJ.H.TicksRun), WJ, JJ.headerWord(eJ.H.RenderPending))
-        }, this.wasmPeekPaced = JJ => {
-          const ZJ = performance.now();
-          this.frame(ZJ, ZJ, "paced", JJ, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (JJ, ZJ, cJ) => {
-          this.frame(JJ, ZJ, "drawn", cJ, ZJ - JJ, 0, 0, -1)
-        }, this.jsTick = JJ => {
-          this.current.mainMs += JJ, this.current.ticks++, this.current.tickMs += JJ
+        }, this.wasmFrame = (XX, RX, CX, aX, nX, AX) => {
+          this.ahead = XX.headerWord(fX.M.Pacing) & fX.gb.AheadMask, this.frame(RX, CX, aX, nX, XX.headerWord(fX.M.RenderUs) / 1e3, XX.headerWord(fX.M.TicksRun), AX, XX.headerWord(fX.M.RenderPending))
+        }, this.wasmPeekPaced = XX => {
+          const RX = performance.now();
+          this.frame(RX, RX, "paced", XX, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (XX, RX, CX) => {
+          this.frame(XX, RX, "drawn", CX, RX - XX, 0, 0, -1)
+        }, this.jsTick = XX => {
+          this.current.mainMs += XX, this.current.ticks++, this.current.tickMs += XX
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const JJ = performance.now();
-          let ZJ = 0;
-          for (const cJ of this.waiting) {
-            if (cJ.dueMs > JJ) {
-              this.waiting[ZJ++] = cJ;
+          const XX = performance.now();
+          let RX = 0;
+          for (const CX of this.waiting) {
+            if (CX.dueMs > XX) {
+              this.waiting[RX++] = CX;
               continue
             }
-            const eJ = [`long frame ${(0,nJ.d)(cJ.intervalMs)} ms ending at ${(0,nJ.d)(cJ.endMs)} ms: main ${(0,nJ.d)(cJ.mainMs)} (render ${(0,nJ.d)(cJ.renderMs)}, ${cJ.ticks} ticks ${(0,nJ.d)(cJ.tickMs)}), outside ${(0,nJ.d)(cJ.intervalMs-cJ.mainMs)}`, `${cJ.rafs} rafs`];
-            cJ.pendingBefore >= 0 && eJ.push(`pending ${cJ.pendingBefore} -> ${cJ.pendingAfter} (max ${cJ.pendingMax})`), eJ.push(this.longTasks.describe(cJ.endMs - cJ.intervalMs, cJ.endMs)), (0, WJ.l)("frame", eJ.join("; "))
+            const fX = [`long frame ${(0,nX.d)(CX.intervalMs)} ms ending at ${(0,nX.d)(CX.endMs)} ms: main ${(0,nX.d)(CX.mainMs)} (render ${(0,nX.d)(CX.renderMs)}, ${CX.ticks} ticks ${(0,nX.d)(CX.tickMs)}), outside ${(0,nX.d)(CX.intervalMs-CX.mainMs)}`, `${CX.rafs} rafs`];
+            CX.pendingBefore >= 0 && fX.push(`pending ${CX.pendingBefore} -> ${CX.pendingAfter} (max ${CX.pendingMax})`), fX.push(this.longTasks.describe(CX.endMs - CX.intervalMs, CX.endMs)), (0, AX.n)("frame", fX.join("; "))
           }
-          this.waiting.length = ZJ, ZJ > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - JJ))
+          this.waiting.length = RX, RX > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - XX))
         }, this.flush = () => {
           this.flushTimer = null;
-          const JJ = performance.now(),
-            ZJ = Math.round((JJ - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = JJ, this.scheduleFlush();
-          if (this.logSummary(ZJ) || this.inGameSinceFlush) {
-            const ZJ = this.loadLine.take(JJ);
-            null !== ZJ && (0, WJ.l)("frame", ZJ)
+          const XX = performance.now(),
+            RX = Math.round((XX - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = XX, this.scheduleFlush();
+          if (this.logSummary(RX) || this.inGameSinceFlush) {
+            const RX = this.loadLine.take(XX);
+            null !== RX && (0, AX.n)("frame", RX)
           }
           this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(JJ, ZJ) {
-        var cJ;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, WJ.l)("frame", `start: ${JJ} client, ${ZJ}, dpr ${window.devicePixelRatio}, long tasks ${null!==(cJ=this.longTasks.kind)&&void 0!==cJ?cJ:"n/a"}; a summary each ${CJ/1e3} s in game (${tJ/1e3} s for the first ${gJ/1e3} s), outliers over ${pJ} ms`)
+      start(XX, RX) {
+        var CX;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, AX.n)("frame", `start: ${XX} client, ${RX}, dpr ${window.devicePixelRatio}, long tasks ${null!==(CX=this.longTasks.kind)&&void 0!==CX?CX:"n/a"}; a summary each ${GX/1e3} s in game (${NX/1e3} s for the first ${eX/1e3} s), outliers over ${bX} ms`)
       }
-      setLoadCounts(JJ) {
-        this.loadLine.setSource(JJ)
+      setLoadCounts(XX) {
+        this.loadLine.setSource(XX)
       }
       joined() {
         this.startedMs = performance.now(), this.scheduleFlush()
@@ -227,68 +227,68 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const JJ = performance.now() - this.startedMs < gJ;
-        this.flushTimer = setTimeout(this.flush, JJ ? tJ : CJ)
+        const XX = performance.now() - this.startedMs < eX;
+        this.flushTimer = setTimeout(this.flush, XX ? NX : GX)
       }
-      frame(JJ, ZJ, cJ, eJ, nJ, WJ, PJ, xJ) {
-        if (!eJ) return this.restart(), void(this.lastPending = xJ);
-        const FJ = this.current;
-        (0, sJ.d)(cJ) ? (this.lastDrawnStartMs >= 0 && (FJ.pendingAfter = this.lastPending, this.closeInterval(JJ - this.lastDrawnStartMs, JJ)), this.lastDrawnStartMs = JJ, wJ(FJ).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(cJ, ZJ - this.lastDrawnStartMs, this.ahead), FJ.mainMs += ZJ - JJ, FJ.renderMs += nJ, FJ.ticks += WJ, FJ.tickMs += PJ, FJ.pendingMax = Math.max(FJ.pendingMax, xJ), this.lastPending = xJ, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, xJ)
+      frame(XX, RX, CX, fX, nX, AX, oX, iX) {
+        if (!fX) return this.restart(), void(this.lastPending = iX);
+        const LX = this.current;
+        (0, aX.e)(CX) ? (this.lastDrawnStartMs >= 0 && (LX.pendingAfter = this.lastPending, this.closeInterval(XX - this.lastDrawnStartMs, XX)), this.lastDrawnStartMs = XX, jX(LX).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(CX, RX - this.lastDrawnStartMs, this.ahead), LX.mainMs += RX - XX, LX.renderMs += nX, LX.ticks += AX, LX.tickMs += oX, LX.pendingMax = Math.max(LX.pendingMax, iX), this.lastPending = iX, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, iX)
       }
-      closeInterval(JJ, ZJ) {
-        const cJ = this.summary,
-          eJ = this.current;
-        cJ.frames < IJ && (cJ.intervals[cJ.frames] = JJ), cJ.frames++, cJ.maxMs = Math.max(cJ.maxMs, JJ);
-        const sJ = cJ.totals;
-        sJ.mainMs += eJ.mainMs, sJ.renderMs += eJ.renderMs, sJ.ticks += eJ.ticks, sJ.tickMs += eJ.tickMs, sJ.rafs += eJ.rafs, JJ > 50 && cJ.slow++, JJ > pJ && this.outlier(JJ, ZJ)
+      closeInterval(XX, RX) {
+        const CX = this.summary,
+          fX = this.current;
+        CX.frames < uX && (CX.intervals[CX.frames] = XX), CX.frames++, CX.maxMs = Math.max(CX.maxMs, XX);
+        const aX = CX.totals;
+        aX.mainMs += fX.mainMs, aX.renderMs += fX.renderMs, aX.ticks += fX.ticks, aX.tickMs += fX.tickMs, aX.rafs += fX.rafs, XX > 50 && CX.slow++, XX > bX && this.outlier(XX, RX)
       }
-      outlier(JJ, ZJ) {
-        const cJ = Math.floor((ZJ - this.lastRefillMs) / jJ);
-        cJ > 0 && (this.tokens = Math.min(qJ, this.tokens + cJ), this.lastRefillMs += cJ * jJ), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
+      outlier(XX, RX) {
+        const CX = Math.floor((RX - this.lastRefillMs) / TX);
+        CX > 0 && (this.tokens = Math.min(QX, this.tokens + CX), this.lastRefillMs += CX * TX), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: ZJ,
-          intervalMs: JJ,
+          endMs: RX,
+          intervalMs: XX,
           dueMs: performance.now() + 1e3
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)) : this.summary.dropped++
       }
-      logSummary(JJ) {
-        const ZJ = this.summary,
-          cJ = ZJ.totals;
-        if (0 === ZJ.frames) return ZJ.undrawn.count > 0 && (0, WJ.l)("frame", `${JJ}s: no frames drawn, ${ZJ.undrawn.describe()}; pending max ${cJ.pendingMax}`), ZJ.undrawn.count > 0;
-        const eJ = ZJ.intervals.subarray(0, Math.min(ZJ.frames, IJ)).sort(),
-          sJ = [`${ZJ.frames} frames, median ${(0,nJ.d)((0,nJ.g)(eJ,.5))} p95 ${(0,nJ.d)((0,nJ.g)(eJ,.95))} max ${(0,nJ.d)(ZJ.maxMs)} ms, ${ZJ.slow} over 50, ${ZJ.shown+ZJ.dropped} over ${pJ}`, `${cJ.rafs} rafs, ${ZJ.undrawn.describe()}`, `main ${(0,nJ.d)(cJ.mainMs)} ms (render ${(0,nJ.d)(cJ.renderMs)}, ${cJ.ticks} ticks ${(0,nJ.d)(cJ.tickMs)})`];
-        return cJ.pendingMax >= 0 && sJ.push(`pending max ${cJ.pendingMax}`), this.ahead >= 0 && sJ.push(`${this.ahead} frames ahead`), sJ.push(`outliers ${ZJ.shown} logged, ${ZJ.dropped} dropped`), (0, WJ.l)("frame", `${JJ}s: ${sJ.join("; ")}`), !0
+      logSummary(XX) {
+        const RX = this.summary,
+          CX = RX.totals;
+        if (0 === RX.frames) return RX.undrawn.count > 0 && (0, AX.n)("frame", `${XX}s: no frames drawn, ${RX.undrawn.describe()}; pending max ${CX.pendingMax}`), RX.undrawn.count > 0;
+        const fX = RX.intervals.subarray(0, Math.min(RX.frames, uX)).sort(),
+          aX = [`${RX.frames} frames, median ${(0,nX.d)((0,nX.g)(fX,.5))} p95 ${(0,nX.d)((0,nX.g)(fX,.95))} max ${(0,nX.d)(RX.maxMs)} ms, ${RX.slow} over 50, ${RX.shown+RX.dropped} over ${bX}`, `${CX.rafs} rafs, ${RX.undrawn.describe()}`, `main ${(0,nX.d)(CX.mainMs)} ms (render ${(0,nX.d)(CX.renderMs)}, ${CX.ticks} ticks ${(0,nX.d)(CX.tickMs)})`];
+        return CX.pendingMax >= 0 && aX.push(`pending max ${CX.pendingMax}`), this.ahead >= 0 && aX.push(`${this.ahead} frames ahead`), aX.push(`outliers ${RX.shown} logged, ${RX.dropped} dropped`), (0, AX.n)("frame", `${XX}s: ${aX.join("; ")}`), !0
       }
     }
-    let EJ = null;
+    let ZX = null;
 
-    function HJ(JJ, ZJ) {
-      return EJ ??= new bJ, EJ.start(JJ, ZJ), EJ
+    function JX(XX, RX) {
+      return ZX ??= new WX, ZX.start(XX, RX), ZX
     }
   },
-  35322: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return `hidden ${JJ.changes} changes, ${Math.round(JJ.hiddenMs)} ms`
+  35351: (XX, RX, CX) => {
+    function fX(XX) {
+      return `hidden ${XX.changes} changes, ${Math.round(XX.hiddenMs)} ms`
     }
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => eJ
+    CX.d(RX, {
+      e: () => aX,
+      i: () => fX
     });
-    class sJ {
+    class aX {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(JJ) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = JJ : this.hiddenSinceMs >= 0 && (this.hiddenMs += JJ - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(XX) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = XX : this.hiddenSinceMs >= 0 && (this.hiddenMs += XX - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(JJ) {
+      totals(XX) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? JJ - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? XX - this.hiddenSinceMs : 0)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

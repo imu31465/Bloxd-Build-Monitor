@@ -1,17 +1,17 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  7777: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      BloxdFirebaseSdk: () => SJ
+  7682: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      BloxdFirebaseSdk: () => hX
     });
-    var eJ = cJ(1986),
-      sJ = cJ(4097),
-      nJ = cJ(90),
-      WJ = cJ(80),
-      PJ = cJ(1813),
-      xJ = cJ(2213);
-    const FJ = {
+    var fX = CX(2051),
+      aX = CX(4035),
+      nX = CX(115),
+      AX = CX(104),
+      oX = CX(1864),
+      iX = CX(2272);
+    const LX = {
       apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
       authDomain: "bloxd-ee1aa.firebaseapp.com",
       projectId: "bloxd-ee1aa",
@@ -19,148 +19,148 @@ export const modules = {
       messagingSenderId: "758847442742",
       appId: "1:758847442742:web:7bb74eb261641e30f02d97"
     };
-    var iJ = cJ(1911),
-      hJ = cJ(1849);
-    class SJ {
+    var cX = CX(1961),
+      dX = CX(1897);
+    class hX {
       constructor() {}
       static async setup() {
         try {
-          return await SJ.setupInternal()
-        } catch (JJ) {
-          return console.error("Failed to setup Firebase SDK:", JJ), null
+          return await hX.setupInternal()
+        } catch (XX) {
+          return console.error("Failed to setup Firebase SDK:", XX), null
         }
       }
       static async setupInternal() {
-        const JJ = await Promise.all([cJ.e(304), cJ.e(303)]).then((() => cJ(42478))),
-          ZJ = await Promise.all([cJ.e(304), cJ.e(305)]).then((() => cJ(42505))),
-          RJ = await Promise.all([cJ.e(304), cJ.e(306)]).then((() => cJ(42511))),
-          CJ = JJ.initializeApp({
-            ...FJ,
-            measurementId: sJ.bloxdGa4MeasurementId
+        const XX = await Promise.all([CX.e(304), CX.e(303)]).then((() => CX(42478))),
+          RX = await Promise.all([CX.e(304), CX.e(305)]).then((() => CX(42504))),
+          PX = await Promise.all([CX.e(304), CX.e(306)]).then((() => CX(42509))),
+          GX = XX.initializeApp({
+            ...LX,
+            measurementId: aX.bloxdGa4MeasurementId
           });
-        (0, sJ.setUpGtag)(), window.gtag("config", sJ.bloxdGa4MeasurementId), (0, sJ.markBloxdGa4Configured)(), window.gtag("config", "AW-16469618203");
-        const tJ = ZJ.getAnalytics(CJ),
-          gJ = {
-            portal: nJ.currentUrl.getSearchParam("portal") || "root",
+        (0, aX.setUpGtag)(), window.gtag("config", aX.bloxdGa4MeasurementId), (0, aX.markBloxdGa4Configured)(), window.gtag("config", "AW-16469618203");
+        const NX = RX.getAnalytics(GX),
+          eX = {
+            portal: nX.currentUrl.getSearchParam("portal") || "root",
             loggedIn: !1
           };
-        ZJ.setUserProperties(tJ, gJ);
-        const pJ = RJ.initializeAuth(CJ, {
-          persistence: [RJ.indexedDBLocalPersistence, RJ.browserLocalPersistence, RJ.browserSessionPersistence],
-          popupRedirectResolver: (0, WJ.isMobileApp)() ? void 0 : RJ.browserPopupRedirectResolver
+        RX.setUserProperties(NX, eX);
+        const bX = PX.initializeAuth(GX, {
+          persistence: [PX.indexedDBLocalPersistence, PX.browserLocalPersistence, PX.browserSessionPersistence],
+          popupRedirectResolver: (0, AX.isMobileApp)() ? void 0 : PX.browserPopupRedirectResolver
         });
-        RJ.useDeviceLanguage(pJ);
-        const qJ = new RJ.GoogleAuthProvider;
-        qJ.setCustomParameters({
+        PX.useDeviceLanguage(bX);
+        const QX = new PX.GoogleAuthProvider;
+        QX.setCustomParameters({
           prompt: "select_account"
         });
-        const jJ = new RJ.OAuthProvider(eJ.h[eJ.c.APPLE]),
-          IJ = new RJ.OAuthProvider(eJ.h[eJ.c.MICROSOFT]);
-        IJ.setCustomParameters({
+        const TX = new PX.OAuthProvider(fX.m[fX.e.APPLE]),
+          uX = new PX.OAuthProvider(fX.m[fX.e.MICROSOFT]);
+        uX.setCustomParameters({
           prompt: "select_account",
           tenant: "consumers"
         });
-        const wJ = {
-          [eJ.c.GOOGLE]: qJ,
-          [eJ.c.APPLE]: jJ,
-          [eJ.c.MICROSOFT]: IJ
+        const jX = {
+          [fX.e.GOOGLE]: QX,
+          [fX.e.APPLE]: TX,
+          [fX.e.MICROSOFT]: uX
         };
         window.gtag("set", {
           cookie_flags: "SameSite=None;Secure"
-        }), await new Promise((JJ => {
-          const ZJ = RJ.onIdTokenChanged(pJ, (cJ => {
-            ZJ(), JJ()
+        }), await new Promise((XX => {
+          const RX = PX.onIdTokenChanged(bX, (CX => {
+            RX(), XX()
           }))
         }));
-        class LJ extends SJ {
-          setUserProperties(JJ) {
-            ZJ.setUserProperties(tJ, JJ)
+        class SX extends hX {
+          setUserProperties(XX) {
+            RX.setUserProperties(NX, XX)
           }
-          onIdTokenChanged(JJ) {
-            RJ.onIdTokenChanged(pJ, JJ)
+          onIdTokenChanged(XX) {
+            PX.onIdTokenChanged(bX, XX)
           }
           canSignIn() {
             return !0
           }
-          async signInWithPopup(JJ) {
-            var ZJ;
-            const cJ = await RJ.signInWithPopup(pJ, wJ[JJ]);
-            return null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.user) && void 0 !== ZJ ? ZJ : null
+          async signInWithPopup(XX) {
+            var RX;
+            const CX = await PX.signInWithPopup(bX, jX[XX]);
+            return null !== (RX = null === CX || void 0 === CX ? void 0 : CX.user) && void 0 !== RX ? RX : null
           }
-          async getCurrentUser(JJ) {
-            const ZJ = pJ.currentUser;
-            if (!ZJ) return null;
+          async getCurrentUser(XX) {
+            const RX = bX.currentUser;
+            if (!RX) return null;
             const {
-              signInProvider: cJ
-            } = await ZJ.getIdTokenResult(!1);
-            return cJ === eJ.h[JJ] ? ZJ : null
+              signInProvider: CX
+            } = await RX.getIdTokenResult(!1);
+            return CX === fX.m[XX] ? RX : null
           }
-          async signOut(JJ) {
-            null !== await this.getCurrentUser(JJ) && await RJ.signOut(pJ)
+          async signOut(XX) {
+            null !== await this.getCurrentUser(XX) && await PX.signOut(bX)
           }
         }
-        async function AJ(JJ, ZJ) {
-          const cJ = await PJ.e.request(`${JJ}.${ZJ}`, {});
-          if (null === cJ) return null;
-          const eJ = "google" === JJ ? RJ.GoogleAuthProvider.credential(cJ.idToken) : jJ.credential({
-            idToken: cJ.idToken
+        async function zX(XX, RX) {
+          const CX = await oX.e.request(`${XX}.${RX}`, {});
+          if (null === CX) return null;
+          const fX = "google" === XX ? PX.GoogleAuthProvider.credential(CX.idToken) : TX.credential({
+            idToken: CX.idToken
           });
-          return (await RJ.signInWithCredential(pJ, eJ)).user
+          return (await PX.signInWithCredential(bX, fX)).user
         }
-        class bJ extends SJ {
-          setUserProperties(JJ) {
-            ZJ.setUserProperties(tJ, JJ)
+        class WX extends hX {
+          setUserProperties(XX) {
+            RX.setUserProperties(NX, XX)
           }
-          onIdTokenChanged(JJ) {
-            RJ.onIdTokenChanged(pJ, JJ)
+          onIdTokenChanged(XX) {
+            PX.onIdTokenChanged(bX, XX)
           }
-          canSignIn(JJ) {
-            return null !== (0, xJ.b)(JJ)
+          canSignIn(XX) {
+            return null !== (0, iX.b)(XX)
           }
-          async signInWithPopup(JJ) {
-            const ZJ = (0, xJ.b)(JJ);
-            if (null === ZJ) return console.warn(`The app can't sign in with ${JJ}; check canSignIn first`), null;
+          async signInWithPopup(XX) {
+            const RX = (0, iX.b)(XX);
+            if (null === RX) return console.warn(`The app can't sign in with ${XX}; check canSignIn first`), null;
             try {
-              return await AJ(ZJ, "signIn")
-            } catch (cJ) {
-              if (cJ instanceof hJ.d && "timeout" === cJ.code) return null;
-              throw (0, iJ.reportClientError)("login_failed", cJ, `app_${ZJ}`), cJ
+              return await zX(RX, "signIn")
+            } catch (CX) {
+              if (CX instanceof dX.c && "timeout" === CX.code) return null;
+              throw (0, cX.reportClientError)("login_failed", CX, `app_${RX}`), CX
             }
           }
-          async getCurrentUser(JJ) {
-            const ZJ = pJ.currentUser;
-            if (ZJ) {
+          async getCurrentUser(XX) {
+            const RX = bX.currentUser;
+            if (RX) {
               const {
-                signInProvider: cJ
-              } = await ZJ.getIdTokenResult(!1);
-              if (cJ === eJ.h[JJ]) return ZJ
+                signInProvider: CX
+              } = await RX.getIdTokenResult(!1);
+              if (CX === fX.m[XX]) return RX
             }
-            const cJ = (0, xJ.b)(JJ);
-            if (null === cJ) return null;
+            const CX = (0, iX.b)(XX);
+            if (null === CX) return null;
             try {
-              return await AJ(cJ, "getCurrentUser")
-            } catch (sJ) {
-              return console.error(`Failed to get the current ${JJ} user from the app:`, sJ), null
+              return await zX(CX, "getCurrentUser")
+            } catch (aX) {
+              return console.error(`Failed to get the current ${XX} user from the app:`, aX), null
             }
           }
-          async signOut(JJ) {
-            const ZJ = (0, xJ.b)(JJ);
-            null !== ZJ && PJ.e.request(`${ZJ}.signOut`, {}).catch((ZJ => {
-              console.error(`Failed to sign out of ${JJ} in the app:`, ZJ)
+          async signOut(XX) {
+            const RX = (0, iX.b)(XX);
+            null !== RX && oX.e.request(`${RX}.signOut`, {}).catch((RX => {
+              console.error(`Failed to sign out of ${XX} in the app:`, RX)
             }));
-            const cJ = pJ.currentUser;
-            if (cJ) {
+            const CX = bX.currentUser;
+            if (CX) {
               const {
-                signInProvider: ZJ
-              } = await cJ.getIdTokenResult(!1);
-              ZJ === eJ.h[JJ] && await RJ.signOut(pJ)
+                signInProvider: RX
+              } = await CX.getIdTokenResult(!1);
+              RX === fX.m[XX] && await PX.signOut(bX)
             }
           }
         }
-        return (0, WJ.isMobileApp)() ? (await PJ.e.ready, new bJ) : new LJ
+        return (0, AX.isMobileApp)() ? (await oX.e.ready, new WX) : new SX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

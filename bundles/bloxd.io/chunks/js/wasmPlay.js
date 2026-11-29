@@ -1,38 +1,38 @@
 export const id = 76;
 export const ids = [76, 138, 139, 159];
 export const modules = {
-  41375: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ,
-      h: () => sJ
+  41400: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX,
+      f: () => aX
     });
-    const eJ = "The world isn't loaded, so no blocks can be seen.",
-      sJ = "The world isn't loaded, so nothing in it can be seen."
+    const fX = "The world isn't loaded, so no blocks can be seen.",
+      aX = "The world isn't loaded, so nothing in it can be seen."
   },
-  5551: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => iJ
+  5429: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => cX
     });
-    var eJ = cJ(16),
-      sJ = cJ(18),
-      nJ = cJ(1325),
-      WJ = cJ(4010);
-    const PJ = 3e4,
-      xJ = 1e3;
+    var fX = CX(23),
+      aX = CX(27),
+      nX = CX(1385),
+      AX = CX(3947);
+    const oX = 3e4,
+      iX = 1e3;
 
-    function FJ() {
-      return "visible" === document.visibilityState && "inGame" === eJ.d.get("gameState") && (0, nJ.w)()
+    function LX() {
+      return "visible" === document.visibilityState && "inGame" === fX.d.get("gameState") && (0, nX.r)()
     }
 
-    function iJ(JJ, ZJ) {
-      (0, WJ.t)() || function(JJ, ZJ, cJ) {
-        let eJ = 0;
-        const sJ = setInterval((() => {
-          ZJ() && (eJ += xJ, eJ >= JJ && (clearInterval(sJ), cJ()))
-        }), xJ)
-      }(PJ, FJ, (() => {
-        ZJ().then((() => {
-          JJ(`saved for the player after ${PJ/1e3} s of play`), (0, WJ.E)(), sJ.j.ph("chat", {
+    function cX(XX, RX) {
+      (0, AX.t)() || function(XX, RX, CX) {
+        let fX = 0;
+        const aX = setInterval((() => {
+          RX() && (fX += iX, fX >= XX && (clearInterval(aX), CX()))
+        }), iX)
+      }(oX, LX, (() => {
+        RX().then((() => {
+          XX(`saved for the player after ${oX/1e3} s of play`), (0, AX.G)(), aX.j.ed("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -44,342 +44,342 @@ export const modules = {
       }))
     }
   },
-  35317: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      return 0 === JJ.length ? 0 : JJ[Math.min(JJ.length - 1, Math.floor(ZJ * JJ.length))]
+  35349: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      return 0 === XX.length ? 0 : XX[Math.min(XX.length - 1, Math.floor(RX * XX.length))]
     }
 
-    function sJ(JJ) {
-      return JJ.toFixed(1)
+    function aX(XX) {
+      return XX.toFixed(1)
     }
-    cJ.d(ZJ, {
-      d: () => sJ,
-      g: () => eJ
+    CX.d(RX, {
+      d: () => aX,
+      g: () => fX
     })
   },
-  39441: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => FJ,
-      i: () => iJ,
-      j: () => IJ,
-      l: () => jJ,
-      o: () => qJ
+  39469: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => LX,
+      e: () => cX,
+      f: () => uX,
+      h: () => TX,
+      l: () => QX
     });
-    var eJ = cJ(5551),
-      sJ = cJ(35317),
-      nJ = cJ(4010);
-    const WJ = 20,
-      PJ = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "tS", "jobMs"];
+    var fX = CX(5429),
+      aX = CX(35349),
+      nX = CX(3947);
+    const AX = 20,
+      oX = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "dh", "jobMs"];
 
-    function xJ(JJ) {
-      return [...JJ].sort(((JJ, ZJ) => JJ - ZJ))
+    function iX(XX) {
+      return [...XX].sort(((XX, RX) => XX - RX))
     }
-    const FJ = [];
+    const LX = [];
 
-    function iJ(JJ, ZJ, cJ) {
-      return `${JJ},${ZJ},${cJ}`
+    function cX(XX, RX, CX) {
+      return `${XX},${RX},${CX}`
     }
-    class hJ {
+    class dX {
       constructor() {
         this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
-      edit(JJ, ZJ) {
-        var cJ;
-        const eJ = null !== (cJ = this.pending.get(JJ)) && void 0 !== cJ ? cJ : [];
-        eJ.push({
-          editAt: ZJ,
+      edit(XX, RX) {
+        var CX;
+        const fX = null !== (CX = this.pending.get(XX)) && void 0 !== CX ? CX : [];
+        fX.push({
+          editAt: RX,
           meshJobId: 0
-        }), this.pending.set(JJ, eJ)
+        }), this.pending.set(XX, fX)
       }
-      frame(JJ) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, JJ - this.lastFrameAt)), this.lastFrameAt = JJ, this.frames++, JJ - this.windowStart >= 1e3 && this.summarise(JJ)
+      frame(XX) {
+        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, XX - this.lastFrameAt)), this.lastFrameAt = XX, this.frames++, XX - this.windowStart >= 1e3 && this.summarise(XX)
       }
-      sent(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        this.jobs.set(ZJ, {
-          sentAt: WJ,
+      sent(XX, RX, CX, fX, aX, nX, AX) {
+        this.jobs.set(RX, {
+          sentAt: AX,
           receivedAt: 0,
-          ahead: cJ,
-          inFlight: eJ,
-          tS: sJ,
+          ahead: CX,
+          inFlight: fX,
+          dh: aX,
           jobMs: 0
-        }), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, cJ), this.maxCapacity = Math.max(this.maxCapacity, sJ);
-        for (const xJ of null !== (PJ = this.pending.get(JJ)) && void 0 !== PJ ? PJ : []) {
-          var PJ;
-          nJ.includes(xJ.meshJobId) || (xJ.meshJobId = ZJ)
+        }), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, CX), this.maxCapacity = Math.max(this.maxCapacity, aX);
+        for (const iX of null !== (oX = this.pending.get(XX)) && void 0 !== oX ? oX : []) {
+          var oX;
+          nX.includes(iX.meshJobId) || (iX.meshJobId = RX)
         }
       }
-      received(JJ, ZJ, cJ) {
-        const eJ = this.jobs.get(JJ);
-        void 0 !== eJ && (this.roundTrips.push(cJ - eJ.sentAt), eJ.receivedAt = cJ, eJ.jobMs = ZJ)
+      received(XX, RX, CX) {
+        const fX = this.jobs.get(XX);
+        void 0 !== fX && (this.roundTrips.push(CX - fX.sentAt), fX.receivedAt = CX, fX.jobMs = RX)
       }
-      failed(JJ) {
-        this.jobs.delete(JJ)
+      failed(XX) {
+        this.jobs.delete(XX)
       }
-      reassign(JJ, ZJ, cJ) {
-        this.jobs.delete(ZJ);
-        for (const sJ of null !== (eJ = this.pending.get(JJ)) && void 0 !== eJ ? eJ : []) {
-          var eJ;
-          sJ.meshJobId === ZJ && (sJ.meshJobId = cJ)
+      reassign(XX, RX, CX) {
+        this.jobs.delete(RX);
+        for (const aX of null !== (fX = this.pending.get(XX)) && void 0 !== fX ? fX : []) {
+          var fX;
+          aX.meshJobId === RX && (aX.meshJobId = CX)
         }
       }
-      applied(JJ, ZJ, cJ) {
-        const eJ = this.jobs.get(ZJ);
-        this.jobs.delete(ZJ), void 0 !== eJ && this.show(JJ, eJ, cJ, (JJ => JJ.meshJobId === ZJ))
+      applied(XX, RX, CX) {
+        const fX = this.jobs.get(RX);
+        this.jobs.delete(RX), void 0 !== fX && this.show(XX, fX, CX, (XX => XX.meshJobId === RX))
       }
-      emptied(JJ, ZJ) {
-        const cJ = {
-          sentAt: ZJ,
-          receivedAt: ZJ,
+      emptied(XX, RX) {
+        const CX = {
+          sentAt: RX,
+          receivedAt: RX,
           ahead: 0,
           inFlight: 0,
-          tS: 0,
+          dh: 0,
           jobMs: 0
         };
-        this.show(JJ, cJ, ZJ, (() => !0))
+        this.show(XX, CX, RX, (() => !0))
       }
-      show(JJ, ZJ, cJ, eJ) {
-        const sJ = this.pending.get(JJ);
-        if (!sJ) return;
-        const nJ = sJ.filter((sJ => !eJ(sJ) || (this.record(JJ, sJ.editAt, ZJ, cJ), !1)));
-        nJ.length > 0 ? this.pending.set(JJ, nJ) : this.pending.delete(JJ)
+      show(XX, RX, CX, fX) {
+        const aX = this.pending.get(XX);
+        if (!aX) return;
+        const nX = aX.filter((aX => !fX(aX) || (this.record(XX, aX.editAt, RX, CX), !1)));
+        nX.length > 0 ? this.pending.set(XX, nX) : this.pending.delete(XX)
       }
-      Eh(JJ) {
-        this.reported += JJ, this === RJ && this.reported >= WJ && null !== CJ && (CJ(), CJ = null)
+      Wd(XX) {
+        this.reported += XX, this === PX && this.reported >= AX && null !== GX && (GX(), GX = null)
       }
-      record(JJ, ZJ, cJ, eJ) {
-        const sJ = {
-          totalMs: eJ - ZJ,
-          slotMs: cJ.sentAt - ZJ,
-          workerMs: cJ.receivedAt - cJ.sentAt,
-          applyMs: eJ - cJ.receivedAt,
-          ahead: cJ.ahead,
-          inFlight: cJ.inFlight,
-          tS: cJ.tS,
-          jobMs: cJ.jobMs
+      record(XX, RX, CX, fX) {
+        const aX = {
+          totalMs: fX - RX,
+          slotMs: CX.sentAt - RX,
+          workerMs: CX.receivedAt - CX.sentAt,
+          applyMs: fX - CX.receivedAt,
+          ahead: CX.ahead,
+          inFlight: CX.inFlight,
+          dh: CX.dh,
+          jobMs: CX.jobMs
         };
-        if (this.edits[this.nextEdit] = sJ, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(sJ.totalMs), this.Eh(1), sJ.totalMs < 100 || ++this.outliers > 5) return;
-        const WJ = JJ => Math.round(JJ);
-        (0, nJ.l)("remesh", `slow edit (${JJ}) shown in ${WJ(sJ.totalMs)} ms: slot ${WJ(sJ.slotMs)}, worker ${WJ(sJ.workerMs)} (${sJ.ahead} ahead, ${sJ.inFlight}/${sJ.tS} in flight; job ${WJ(sJ.jobMs)}), apply ${WJ(sJ.applyMs)}`)
+        if (this.edits[this.nextEdit] = aX, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(aX.totalMs), this.Wd(1), aX.totalMs < 100 || ++this.outliers > 5) return;
+        const AX = XX => Math.round(XX);
+        (0, nX.n)("remesh", `slow edit (${XX}) shown in ${AX(aX.totalMs)} ms: slot ${AX(aX.slotMs)}, worker ${AX(aX.workerMs)} (${aX.ahead} ahead, ${aX.inFlight}/${aX.dh} in flight; job ${AX(aX.jobMs)}), apply ${AX(aX.applyMs)}`)
       }
-      summarise(JJ) {
-        const ZJ = (JJ - this.windowStart) / 1e3;
-        for (const [cJ, eJ] of this.pending) {
-          const ZJ = eJ.filter((ZJ => JJ - ZJ.editAt <= 1e4));
-          this.gaveUp += eJ.length - ZJ.length, this.Eh(eJ.length - ZJ.length), ZJ.length > 0 ? this.pending.set(cJ, ZJ) : this.pending.delete(cJ)
+      summarise(XX) {
+        const RX = (XX - this.windowStart) / 1e3;
+        for (const [CX, fX] of this.pending) {
+          const RX = fX.filter((RX => XX - RX.editAt <= 1e4));
+          this.gaveUp += fX.length - RX.length, this.Wd(fX.length - RX.length), RX.length > 0 ? this.pending.set(CX, RX) : this.pending.delete(CX)
         }
-        for (const [cJ, eJ] of this.jobs) JJ - eJ.sentAt > (eJ.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(cJ);
+        for (const [CX, fX] of this.jobs) XX - fX.sentAt > (fX.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(CX);
         if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0) {
-          const JJ = xJ(this.roundTrips),
-            cJ = xJ(this.windowEdits),
-            eJ = Math.max(0, this.outliers - 5);
-          (0, nJ.l)("remesh", `${Math.round(this.frames/ZJ)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,sJ.g)(JJ,.5))} max ${Math.round((0,sJ.g)(JJ,1))} ms | ${cJ.length} edits shown, p50 ${Math.round((0,sJ.g)(cJ,.5))} max ${Math.round((0,sJ.g)(cJ,1))} ms${eJ>0?`, ${eJ} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}`)
+          const XX = iX(this.roundTrips),
+            CX = iX(this.windowEdits),
+            fX = Math.max(0, this.outliers - 5);
+          (0, nX.n)("remesh", `${Math.round(this.frames/RX)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,aX.g)(XX,.5))} max ${Math.round((0,aX.g)(XX,1))} ms | ${CX.length} edits shown, p50 ${Math.round((0,aX.g)(CX,.5))} max ${Math.round((0,aX.g)(CX,1))} ms${fX>0?`, ${fX} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}`)
         }
-        this.windowStart = JJ, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
+        this.windowStart = XX, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
       stats() {
-        const JJ = PJ.map((JJ => {
-          const ZJ = xJ(this.edits.map((ZJ => ZJ[JJ])));
-          return `${JJ}: p50 ${Math.round((0,sJ.g)(ZJ,.5))} p90 ${Math.round((0,sJ.g)(ZJ,.9))} max ${Math.round((0,sJ.g)(ZJ,1))}`
+        const XX = oX.map((XX => {
+          const RX = iX(this.edits.map((RX => RX[XX])));
+          return `${XX}: p50 ${Math.round((0,aX.g)(RX,.5))} p90 ${Math.round((0,aX.g)(RX,.9))} max ${Math.round((0,aX.g)(RX,1))}`
         }));
-        return [`${this.edits.length} edits`, ...JJ].join("\n")
+        return [`${this.edits.length} edits`, ...XX].join("\n")
       }
       dump() {
-        const JJ = this.edits.map((JJ => PJ.map((ZJ => Math.round(10 * JJ[ZJ]) / 10)).join(",")));
-        return [this.stats(), PJ.join(","), ...JJ].join("\n")
+        const XX = this.edits.map((XX => oX.map((RX => Math.round(10 * XX[RX]) / 10)).join(",")));
+        return [this.stats(), oX.join(","), ...XX].join("\n")
       }
     }
-    class SJ {
-      constructor(JJ, ZJ) {
-        this.log = JJ, this.mS = ZJ
+    class hX {
+      constructor(XX, RX) {
+        this.log = XX, this.Hh = RX
       }
-      edit(JJ, ZJ, cJ) {
-        const [eJ, sJ, nJ] = this.mS.Uh.veJ(JJ, ZJ, cJ), WJ = this.mS.Uh.Nt.yt(eJ, sJ, nJ);
-        WJ && WJ.Kt && this.log.edit(iJ(eJ, sJ, nJ), performance.now())
+      edit(XX, RX, CX) {
+        const [fX, aX, nX] = this.Hh.Od.LfX(XX, RX, CX), AX = this.Hh.Od.xN.yN(fX, aX, nX);
+        AX && AX.UN && this.log.edit(cX(fX, aX, nX), performance.now())
       }
-      sent(JJ, ZJ, cJ, eJ, sJ) {
-        this.log.sent(iJ(JJ.i, JJ.j, JJ.k), ZJ, cJ, eJ, sJ, FJ, performance.now())
+      sent(XX, RX, CX, fX, aX) {
+        this.log.sent(cX(XX.i, XX.j, XX.k), RX, CX, fX, aX, LX, performance.now())
       }
-      received(JJ) {
-        this.log.received(JJ.meshJobId, JJ.jobMs, performance.now())
+      received(XX) {
+        this.log.received(XX.meshJobId, XX.jobMs, performance.now())
       }
-      failed(JJ) {
-        this.log.failed(JJ)
+      failed(XX) {
+        this.log.failed(XX)
       }
-      applied(JJ, ZJ) {
-        this.log.applied(iJ(JJ.i, JJ.j, JJ.k), ZJ, performance.now())
+      applied(XX, RX) {
+        this.log.applied(cX(XX.i, XX.j, XX.k), RX, performance.now())
       }
     }
-    let RJ = null,
-      CJ = null,
-      tJ = !1,
-      gJ = null;
+    let PX = null,
+      GX = null,
+      NX = !1,
+      eX = null;
 
-    function pJ() {
-      return new Promise((JJ => {
-        null !== RJ && RJ.reported >= WJ ? JJ() : CJ = JJ
+    function bX() {
+      return new Promise((XX => {
+        null !== PX && PX.reported >= AX ? XX() : GX = XX
       }))
     }
 
-    function qJ() {
-      const JJ = new hJ;
-      return RJ = JJ, (0, nJ.h)("remesh", (() => JJ.dump())), (0, nJ.b)("remeshStats", (() => {
-        console.log(JJ.stats())
-      })), tJ || (tJ = !0, (0, eJ.b)((JJ => {
-        (0, nJ.l)("remesh", JJ)
-      }), pJ)), JJ
+    function QX() {
+      const XX = new dX;
+      return PX = XX, (0, nX.j)("remesh", (() => XX.dump())), (0, nX.b)("remeshStats", (() => {
+        console.log(XX.stats())
+      })), NX || (NX = !0, (0, fX.e)((XX => {
+        (0, nX.n)("remesh", XX)
+      }), bX)), XX
     }
 
-    function jJ(JJ) {
-      const ZJ = qJ();
-      gJ = new SJ(ZJ, JJ), JJ.OE.meshProbe = gJ, JJ.on("beforeRender", (() => {
-        ZJ.frame(performance.now())
+    function TX(XX) {
+      const RX = QX();
+      eX = new hX(RX, XX), XX.QJ.meshProbe = eX, XX.on("beforeRender", (() => {
+        RX.frame(performance.now())
       }))
     }
 
-    function IJ(JJ, ZJ, cJ) {
-      var eJ;
-      null === (eJ = gJ) || void 0 === eJ || eJ.edit(JJ, ZJ, cJ)
+    function uX(XX, RX, CX) {
+      var fX;
+      null === (fX = eX) || void 0 === fX || fX.edit(XX, RX, CX)
     }
   },
-  35354: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  35372: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = new Set(["chunkBorders"])
+    const fX = new Set(["chunkBorders"])
   },
-  38285: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => sJ,
-      g: () => eJ
+  38262: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      e: () => fX
     });
-    const eJ = 3,
-      sJ = {
+    const fX = 3,
+      aX = {
         recording: !1,
         clipping: !1,
         hasClipBuffer: !1,
         seconds: 0
       }
   },
-  35516: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ,
-      d: () => sJ,
-      h: () => hJ
+  35543: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX,
+      c: () => aX,
+      f: () => dX
     });
-    var eJ = cJ(1660);
+    var fX = CX(1717);
 
-    function sJ(JJ) {
-      var ZJ;
+    function aX(XX) {
+      var RX;
       return {
-        ...PJ.store,
-        yaw: PJ.store.yaw + (null !== (ZJ = eJ.d[JJ].previewYaw) && void 0 !== ZJ ? ZJ : 0)
+        ...oX.store,
+        yaw: oX.store.yaw + (null !== (RX = fX.b[XX].previewYaw) && void 0 !== RX ? RX : 0)
       }
     }
-    const nJ = {
+    const nX = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      WJ = {
-        ...nJ,
+      AX = {
+        ...nX,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      PJ = {
-        player: nJ,
-        store: WJ,
+      oX = {
+        player: nX,
+        store: AX,
         showcase: {
-          ...WJ,
+          ...AX,
           target: [0, 1.9, 0]
         }
       };
 
-    function xJ(JJ, ZJ) {
-      JJ instanceof Promise ? JJ.then(ZJ).catch((JJ => {
-        console.error("Couldn't open the preview", JJ)
-      })) : ZJ(JJ)
+    function iX(XX, RX) {
+      XX instanceof Promise ? XX.then(RX).catch((XX => {
+        console.error("Couldn't open the preview", XX)
+      })) : RX(XX)
     }
-    class FJ {
-      constructor(JJ) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xJ(JJ, (JJ => {
-          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height), null !== this.view && JJ.show(this.view))
+    class LX {
+      constructor(XX) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, iX(XX, (XX => {
+          this.closed ? XX.close() : (this.opened = XX, null !== this.size && XX.resize(this.size.width, this.size.height), null !== this.view && XX.show(this.view))
         }))
       }
-      show(JJ) {
-        var ZJ;
-        this.view = JJ, null === (ZJ = this.opened) || void 0 === ZJ || ZJ.show(JJ)
+      show(XX) {
+        var RX;
+        this.view = XX, null === (RX = this.opened) || void 0 === RX || RX.show(XX)
       }
-      resize(JJ, ZJ) {
-        var cJ;
+      resize(XX, RX) {
+        var CX;
         this.size = {
-          width: JJ,
-          height: ZJ
-        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
+          width: XX,
+          height: RX
+        }, null === (CX = this.opened) || void 0 === CX || CX.resize(XX, RX)
       }
       close() {
-        var JJ;
-        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
+        var XX;
+        this.closed = !0, null === (XX = this.opened) || void 0 === XX || XX.close(), this.opened = null
       }
     }
-    class iJ {
-      constructor(JJ) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(JJ).then((JJ => JJ.ready)), xJ(JJ, (JJ => {
-          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height))
+    class cX {
+      constructor(XX) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(XX).then((XX => XX.ready)), iX(XX, (XX => {
+          this.closed ? XX.close() : (this.opened = XX, null !== this.size && XX.resize(this.size.width, this.size.height))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var JJ, ZJ;
-        return null !== (JJ = null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.isReady()) && void 0 !== JJ && JJ
+        var XX, RX;
+        return null !== (XX = null === (RX = this.opened) || void 0 === RX ? void 0 : RX.isReady()) && void 0 !== XX && XX
       }
-      setCosmetic(JJ, ZJ) {
-        var cJ;
-        null === (cJ = this.opened) || void 0 === cJ || cJ.setCosmetic(JJ, ZJ)
+      setCosmetic(XX, RX) {
+        var CX;
+        null === (CX = this.opened) || void 0 === CX || CX.setCosmetic(XX, RX)
       }
-      setNametag(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setNametag(JJ)
+      setNametag(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.setNametag(XX)
       }
-      playEmote(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.playEmote(JJ)
+      playEmote(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.playEmote(XX)
       }
-      setOrbit(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setOrbit(JJ)
+      setOrbit(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.setOrbit(XX)
       }
       resetCamera() {
-        var JJ;
-        null === (JJ = this.opened) || void 0 === JJ || JJ.resetCamera()
+        var XX;
+        null === (XX = this.opened) || void 0 === XX || XX.resetCamera()
       }
-      async untilDrawn(JJ) {
-        var ZJ;
-        await this.ready, await (null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.untilDrawn(JJ))
+      async untilDrawn(XX) {
+        var RX;
+        await this.ready, await (null === (RX = this.opened) || void 0 === RX ? void 0 : RX.untilDrawn(XX))
       }
-      resize(JJ, ZJ) {
-        var cJ;
+      resize(XX, RX) {
+        var CX;
         this.size = {
-          width: JJ,
-          height: ZJ
-        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
+          width: XX,
+          height: RX
+        }, null === (CX = this.opened) || void 0 === CX || CX.resize(XX, RX)
       }
       close() {
-        var JJ;
-        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
+        var XX;
+        this.closed = !0, null === (XX = this.opened) || void 0 === XX || XX.close(), this.opened = null
       }
     }
-    const hJ = new class {
+    const dX = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(JJ) {
-        this.host = JJ
+      setHost(XX) {
+        this.host = XX
       }
-      setDefaultHost(JJ) {
-        this.makeDefault = JJ
+      setDefaultHost(XX) {
+        this.makeDefault = XX
       }
       current() {
         if (null === this.host) {
@@ -388,212 +388,212 @@ export const modules = {
         }
         return this.host
       }
-      openMob(JJ) {
-        return new FJ(this.current().openMob(JJ))
+      openMob(XX) {
+        return new LX(this.current().openMob(XX))
       }
-      openPet(JJ) {
-        return new FJ(this.current().openPet(JJ))
+      openPet(XX) {
+        return new LX(this.current().openPet(XX))
       }
-      openMobLineup(JJ) {
-        return new FJ(this.current().openMobLineup(JJ))
+      openMobLineup(XX) {
+        return new LX(this.current().openMobLineup(XX))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(JJ, ZJ) {
-        return new iJ(this.current().openCharacter(JJ, ZJ))
+      openCharacter(XX, RX) {
+        return new cX(this.current().openCharacter(XX, RX))
       }
     }
   },
-  6039: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ.j,
-      e: () => sJ,
-      g: () => eJ.n
+  5922: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX.g,
+      d: () => aX,
+      e: () => fX.n
     });
-    var eJ = cJ(6045);
-    const sJ = [!1, !0].flatMap((JJ => ["terrain", "liquid", "model"].map((ZJ => ({
-      strict: JJ,
-      program: ZJ
+    var fX = CX(5929);
+    const aX = [!1, !0].flatMap((XX => ["terrain", "liquid", "model"].map((RX => ({
+      strict: XX,
+      program: RX
     })))))
   },
-  40844: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      ShaderPackPage: () => xJ,
-      harnessShaderPackMode: () => SJ,
-      setHarnessUrlShaderPack: () => hJ,
-      shaderPackPage: () => iJ
+  40862: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      ShaderPackPage: () => iX,
+      harnessShaderPackMode: () => hX,
+      setHarnessUrlShaderPack: () => dX,
+      shaderPackPage: () => cX
     });
-    var eJ = cJ(80),
-      sJ = cJ(31),
-      nJ = (cJ(4783), cJ(6039), cJ(4775)),
-      WJ = cJ(7729);
-    cJ(7701);
-    const PJ = {
+    var fX = CX(104),
+      aX = CX(34),
+      nX = (CX(4699), CX(5922), CX(4694)),
+      AX = CX(7642);
+    CX(7604);
+    const oX = {
       status: "none"
     };
-    class xJ {
+    class iX {
       constructor() {
         this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null
       }
       preload() {
         if (null === this.stored) {
-          if ((0, nJ.k)(eJ.featureFlags.settings.canUseShaderPacks)) return this.stored = Promise.resolve(null), FJ().then((JJ => {
-            JJ && sJ.k.removeItem(nJ.e)
+          if ((0, nX.j)(fX.featureFlags.settings.canUseShaderPacks)) return this.stored = Promise.resolve(null), LX().then((XX => {
+            XX && aX.k.removeItem(nX.e)
           })), this.stored;
           this.prefetchHint() && this.compiler().catch((() => {})), this.stored = this.readStored()
         }
         return this.stored
       }
       prefetchHint() {
-        return (0, nJ.g)(eJ.featureFlags.settings.canUseShaderPacks)
+        return (0, nX.h)(fX.featureFlags.settings.canUseShaderPacks)
       }
       async loadActive() {
-        const JJ = await this.load();
-        return "active" === JJ.status ? JJ.pack : null
+        const XX = await this.load();
+        return "active" === XX.status ? XX.pack : null
       }
       load() {
-        return this.pagePack ??= this.read().catch((JJ => (console.error("Failed to load the shader pack", JJ), PJ))).then((JJ => (this.resolved ??= JJ, JJ))), this.pagePack
+        return this.pagePack ??= this.read().catch((XX => (console.error("Failed to load the shader pack", XX), oX))).then((XX => (this.resolved ??= XX, XX))), this.pagePack
       }
       hasNone() {
-        var JJ;
-        return "none" === (null === (JJ = this.resolved) || void 0 === JJ ? void 0 : JJ.status)
+        var XX;
+        return "none" === (null === (XX = this.resolved) || void 0 === XX ? void 0 : XX.status)
       }
-      block(JJ) {
+      block(XX) {
         this.resolved = {
           status: "blocked",
-          messageKey: JJ,
+          messageKey: XX,
           variants: null
         }, this.pagePack = Promise.resolve(this.resolved)
       }
       compiler() {
-        return this.compiling ??= Promise.all([cJ.e(91), cJ.e(157), cJ.e(163)]).then((() => cJ(54331))).then((JJ => (JJ.prefetchCompiler(), JJ))), this.compiling
+        return this.compiling ??= Promise.all([CX.e(91), CX.e(157), CX.e(163)]).then((() => CX(54132))).then((XX => (XX.prefetchCompiler(), XX))), this.compiling
       }
       async readStored() {
-        const JJ = await FJ();
-        return JJ && this.compiler().then((JJ => JJ.reconcileHint())).catch((JJ => {
-          console.error("Failed to correct the shader pack hint", JJ)
-        })), JJ
+        const XX = await LX();
+        return XX && this.compiler().then((XX => XX.reconcileHint())).catch((XX => {
+          console.error("Failed to correct the shader pack hint", XX)
+        })), XX
       }
       async read() {
-        const JJ = await this.preload();
-        return JJ ? (await this.compiler()).compilePagePack(JJ) : PJ
+        const XX = await this.preload();
+        return XX ? (await this.compiler()).compilePagePack(XX) : oX
       }
     }
-    async function FJ() {
-      if (!(0, nJ.n)(eJ.featureFlags.settings.canUseShaderPacks)) return null;
+    async function LX() {
+      if (!(0, nX.n)(fX.featureFlags.settings.canUseShaderPacks)) return null;
       try {
-        const JJ = await (0, WJ.f)(!0);
-        return JJ || sJ.k.setItem(nJ.e, !1), JJ
-      } catch (JJ) {
-        return console.error("Failed to read the stored shader pack", JJ), sJ.k.removeItem(nJ.e), null
+        const XX = await (0, AX.f)(!0);
+        return XX || aX.k.setItem(nX.e, !1), XX
+      } catch (XX) {
+        return console.error("Failed to read the stored shader pack", XX), aX.k.removeItem(nX.e), null
       }
     }
-    const iJ = new xJ;
+    const cX = new iX;
 
-    function hJ(JJ, ZJ) {}
+    function dX(XX, RX) {}
 
-    function SJ() {
+    function hX() {
       return null
     }
   },
-  40888: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => hJ,
-      c: () => SJ
+  40908: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => dX,
+      g: () => hX
     });
-    var eJ = cJ(150),
-      sJ = cJ(171),
-      nJ = cJ(1585),
-      WJ = cJ(1911),
-      PJ = cJ(1591),
-      xJ = cJ(38026),
-      FJ = cJ(689),
-      iJ = cJ(40844);
+    var fX = CX(177),
+      aX = CX(202),
+      nX = CX(1637),
+      AX = CX(1961),
+      oX = CX(1649),
+      iX = CX(37989),
+      LX = CX(723),
+      cX = CX(40862);
 
-    function hJ(JJ) {
-      (0, WJ.reportClientError)("matchmake_failed", JJ, eJ.j[eJ.j.SHADER_PACK])
+    function dX(XX) {
+      (0, AX.reportClientError)("matchmake_failed", XX, fX.l[fX.l.SHADER_PACK])
     }
-    async function SJ(JJ, ZJ) {
-      var cJ;
-      const eJ = null === (cJ = await iJ.shaderPackPage.preload()) || void 0 === cJ ? void 0 : cJ.listing,
-        WJ = (0, xJ.e)();
-      eJ && null !== WJ && await PJ.b.reportShaderPackSession(JJ, {
-        packId: eJ.packId,
-        sourceHash: eJ.sourceHash,
-        game: (0, nJ.g)(ZJ, sJ.y, "other"),
-        playSessionId: WJ,
-        visitSessionId: (0, FJ.getVisitSessionId)()
+    async function hX(XX, RX) {
+      var CX;
+      const fX = null === (CX = await cX.shaderPackPage.preload()) || void 0 === CX ? void 0 : CX.listing,
+        AX = (0, iX.c)();
+      fX && null !== AX && await oX.b.reportShaderPackSession(XX, {
+        packId: fX.packId,
+        sourceHash: fX.sourceHash,
+        game: (0, nX.e)(RX, aX.D, "other"),
+        playSessionId: AX,
+        visitSessionId: (0, LX.getVisitSessionId)()
       })
     }
   },
-  7729: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => nJ
+  7642: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX,
+      f: () => nX
     });
-    var eJ = cJ(31);
-    const sJ = "shaderPack";
-    async function nJ() {
-      var JJ;
-      let ZJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (JJ = await eJ.h.getItem(sJ, ZJ)) && void 0 !== JJ ? JJ : null
+    var fX = CX(34);
+    const aX = "shaderPack";
+    async function nX() {
+      var XX;
+      let RX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (XX = await fX.g.getItem(aX, RX)) && void 0 !== XX ? XX : null
     }
   },
-  7701: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      loadShaderPackTextures: () => WJ,
-      shaderPackTextures: () => PJ
+  7604: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      loadShaderPackTextures: () => AX,
+      shaderPackTextures: () => oX
     });
-    var eJ = cJ(6045);
-    let sJ = null,
-      nJ = null;
+    var fX = CX(5929);
+    let aX = null,
+      nX = null;
 
-    function WJ() {
-      return nJ ??= Promise.all([cJ.e(85), cJ.e(126)]).then((() => cJ(42471))).then((JJ => {
+    function AX() {
+      return nX ??= Promise.all([CX.e(85), CX.e(126)]).then((() => CX(42469))).then((XX => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: ZJ,
-          textureNameToIndex: cJ,
-          textureAnimationData: nJ
-        } = JJ;
-        return sJ ??= (0, eJ.k)(cJ, nJ, ZJ), sJ
-      })), nJ
+          FORMER_BLOCK_IMAGE_NAMES: RX,
+          textureNameToIndex: CX,
+          textureAnimationData: nX
+        } = XX;
+        return aX ??= (0, fX.i)(CX, nX, RX), aX
+      })), nX
     }
 
-    function PJ() {
-      if (null === sJ) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return sJ
+    function oX() {
+      if (null === aX) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return aX
     }
   },
-  40612: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ
+  40639: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX
     });
-    var eJ = cJ(18),
-      sJ = cJ(1325),
-      nJ = cJ(2479);
-    const WJ = "Reconnecting";
-    class PJ {
-      constructor(JJ) {
-        this.hooks = JJ, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
+    var fX = CX(27),
+      aX = CX(1385),
+      nX = CX(2536);
+    const AX = "Reconnecting";
+    class oX {
+      constructor(XX) {
+        this.hooks = XX, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
           "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = JJ => {
-          JJ.persisted || this.leave()
-        }, this.controller = new nJ.j((ZJ => JJ.reconnect(ZJ)), {
-          isSessionLive: () => !this.ended && JJ.isLive(),
-          onPhaseChanged: JJ => {
-            this.onPhaseChanged(JJ)
+        }, this.onPageHide = XX => {
+          XX.persisted || this.leave()
+        }, this.controller = new nX.h((RX => XX.reconnect(RX)), {
+          isSessionLive: () => !this.ended && XX.isLive(),
+          onPhaseChanged: XX => {
+            this.onPhaseChanged(XX)
           },
-          onReconnected: ZJ => {
-            JJ.onReconnected(ZJ)
+          onReconnected: RX => {
+            XX.onReconnected(RX)
           },
-          onGaveUp: ZJ => {
-            !this.ended && JJ.isLive() && JJ.onGaveUp(this.sessionBased, ZJ)
+          onGaveUp: RX => {
+            !this.ended && XX.isLive() && XX.onGaveUp(this.sessionBased, RX)
           }
         })
       }
-      onInitialInfo(JJ, ZJ) {
-        this.graceMs = JJ, this.sessionBased = ZJ
+      onInitialInfo(XX, RX) {
+        this.graceMs = XX, this.sessionBased = RX
       }
       canHoldSeat() {
         return this.graceMs > 0 && !this.ended
@@ -601,8 +601,8 @@ export const modules = {
       isResuming() {
         return "connected" !== this.controller.phase
       }
-      onConnectionLost(JJ) {
-        this.ended || this.controller.onConnectionLost(JJ, this.graceMs)
+      onConnectionLost(XX) {
+        this.ended || this.controller.onConnectionLost(XX, this.graceMs)
       }
       onResuming() {
         this.ended || this.controller.onResuming()
@@ -611,40 +611,40 @@ export const modules = {
         this.controller.stop()
       }
       leave() {
-        const JJ = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          ZJ = this.controller.heldToken;
-        this.end(), JJ && "" !== ZJ && this.hooks.releaseSeat(ZJ)
+        const XX = this.isResuming() && !this.controller.awaitingResumeOnRoom,
+          RX = this.controller.heldToken;
+        this.end(), XX && "" !== RX && this.hooks.releaseSeat(RX)
       }
       end() {
         this.ended = !0, this.controller.stop()
       }
-      onPhaseChanged(JJ) {
-        const ZJ = (0, nJ.x)(JJ);
-        ZJ !== this.stopped && (this.stopped = ZJ, this.hooks.freeze(ZJ));
-        const cJ = "frozen" === JJ || "resuming" === JJ && this.frozen;
-        cJ && !this.frozen ? (0, sJ.v)(WJ, {
+      onPhaseChanged(XX) {
+        const RX = (0, nX.y)(XX);
+        RX !== this.stopped && (this.stopped = RX, this.hooks.freeze(RX));
+        const CX = "frozen" === XX || "resuming" === XX && this.frozen;
+        CX && !this.frozen ? (0, aX.q)(AX, {
           overridesPause: !0
-        }) : !cJ && this.frozen && (0, sJ.t)(WJ), this.frozen = cJ, this.setListening("connected" !== JJ), eJ.j.ph(nJ.u, cJ ? "frozen" : JJ)
+        }) : !CX && this.frozen && (0, aX.o)(AX), this.frozen = CX, this.setListening("connected" !== XX), fX.j.ed(nX.v, CX ? "frozen" : XX)
       }
-      setListening(JJ) {
-        JJ !== this.listening && (this.listening = JJ, JJ ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+      setListening(XX) {
+        XX !== this.listening && (this.listening = XX, XX ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
       }
     }
   },
-  40620: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  40647: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX
     });
-    class eJ {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = JJ, this.now = ZJ, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          const JJ = this.now(),
-            ZJ = JJ - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = JJ;
-          const cJ = "visible" === document.visibilityState;
-          !cJ || ZJ && this.wasVisible || (this.resumedAt = JJ), this.wasVisible = cJ, cJ && JJ - this.lastHeardAt > 12e3 && JJ - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = ZJ(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    class fX {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.onSilent = XX, this.now = RX, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
+          const XX = this.now(),
+            RX = XX - this.lastCheckAt <= 2e3;
+          this.lastCheckAt = XX;
+          const CX = "visible" === document.visibilityState;
+          !CX || RX && this.wasVisible || (this.resumedAt = XX), this.wasVisible = CX, CX && XX - this.lastHeardAt > 12e3 && XX - this.resumedAt > 2e3 && this.onSilent()
+        }, this.lastHeardAt = RX(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
       }
       heard() {
         this.lastHeardAt = this.now()
@@ -654,28 +654,28 @@ export const modules = {
       }
     }
   },
-  35413: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  35438: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(1334);
+    var fX = CX(1406);
 
-    function sJ() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = screen.orientation) || void 0 === ZJ ? void 0 : ZJ.type) && void 0 !== JJ ? JJ : innerWidth > innerHeight ? "landscape" : "portrait"
+    function aX() {
+      var XX, RX;
+      return null !== (XX = null === (RX = screen.orientation) || void 0 === RX ? void 0 : RX.type) && void 0 !== XX ? XX : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const nJ = new class {
+    const nX = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && sJ() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && aX() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = sJ(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, eJ.ft)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = aX(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, fX.KN)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -683,670 +683,670 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const JJ of this.resizers) JJ()
+            for (const XX of this.resizers) XX()
           }
         }), 1e3)
       }
-      heldSizer(JJ) {
-        let ZJ = !1;
+      heldSizer(XX) {
+        let RX = !1;
         return () => {
-          if (ZJ && this.isHeld()) return null;
-          const cJ = JJ();
-          return ZJ ||= null !== cJ, cJ
+          if (RX && this.isHeld()) return null;
+          const CX = XX();
+          return RX ||= null !== CX, CX
         }
       }
-      onRelease(JJ) {
-        return this.resizers.add(JJ), () => {
-          this.resizers.delete(JJ)
+      onRelease(XX) {
+        return this.resizers.add(XX), () => {
+          this.resizers.delete(XX)
         }
       }
     }
   },
-  10291: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ,
-      f: () => sJ
+  10182: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      g: () => aX
     });
-    let eJ = Promise.resolve();
+    let fX = Promise.resolve();
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ() {
-      return eJ
+    function nX() {
+      return fX
     }
   },
-  40881: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  40896: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX
     });
-    let eJ = !1;
-    async function sJ(JJ, ZJ) {
-      if (!eJ) {
-        eJ = !0;
+    let fX = !1;
+    async function aX(XX, RX) {
+      if (!fX) {
+        fX = !0;
         try {
           const [{
-            reloadBloxd: eJ
+            reloadBloxd: fX
           }, {
-            NotificationProvider: sJ
-          }] = await Promise.all([Promise.resolve().then((() => cJ(1880))), Promise.resolve().then((() => cJ(1427)))]);
-          if (!JJ || !0 === await sJ.showPromptPopup({
+            NotificationProvider: aX
+          }] = await Promise.all([Promise.resolve().then((() => CX(1926))), Promise.resolve().then((() => CX(1503)))]);
+          if (!XX || !0 === await aX.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void eJ(ZJ)
-        } catch (sJ) {
-          console.error("Leaving the replay failed", sJ)
+            }).getResult()) return void fX(RX)
+        } catch (aX) {
+          console.error("Leaving the replay failed", aX)
         }
-        eJ = !1
+        fX = !1
       }
     }
   },
-  40635: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => FJ,
-      e: () => iJ
+  40659: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => LX,
+      d: () => cX
     });
-    var eJ = cJ(1849),
-      sJ = cJ(186),
-      nJ = cJ(1813),
-      WJ = cJ(1940),
-      PJ = cJ(1215),
-      xJ = cJ(1140);
-    async function FJ(JJ, ZJ) {
-      return function(JJ) {
-        return "object" === typeof JJ && null !== JJ && JJ.code === sJ.e.VpnIp.code
-      }(ZJ) && function(JJ) {
-        return nJ.e.supports("appCheck") && JJ.isLoggedIn() && !JJ.hasTriedAppAttestation()
-      }(JJ) && await async function(JJ) {
+    var fX = CX(1897),
+      aX = CX(210),
+      nX = CX(1864),
+      AX = CX(1989),
+      oX = CX(1288),
+      iX = CX(1216);
+    async function LX(XX, RX) {
+      return function(XX) {
+        return "object" === typeof XX && null !== XX && XX.code === aX.c.VpnIp.code
+      }(RX) && function(XX) {
+        return nX.e.supports("appCheck") && XX.isLoggedIn() && !XX.hasTriedAppAttestation()
+      }(XX) && await async function(XX) {
         try {
           const {
-            token: ZJ
-          } = await (0, WJ.e)(), {
-            "3PSIDMCPP": cJ
-          } = await (0, xJ.postJsonWithMetricsCookiesAndJsonResponse)(`${PJ.clientSideServerUrls.indexUrl}/index/app-attestation`, {
-            appCheckToken: ZJ
+            token: RX
+          } = await (0, AX.e)(), {
+            "3PSIDMCPP": CX
+          } = await (0, iX.postJsonWithMetricsCookiesAndJsonResponse)(`${oX.clientSideServerUrls.indexUrl}/index/app-attestation`, {
+            appCheckToken: RX
           }, {
             retries: 0
-          }, JJ.getMetricsCookies());
-          return JJ.setAppAttestedAuthJwt(cJ), !0
-        } catch (ZJ) {
-          return ZJ instanceof eJ.d && "failed" === ZJ.code ? (console.warn("The app couldn't get an App Check token:", ZJ), JJ.markAppAttestationTried()) : console.error("Failed to attest the app:", ZJ), !1
+          }, XX.getMetricsCookies());
+          return XX.setAppAttestedAuthJwt(CX), !0
+        } catch (RX) {
+          return RX instanceof fX.c && "failed" === RX.code ? (console.warn("The app couldn't get an App Check token:", RX), XX.markAppAttestationTried()) : console.error("Failed to attest the app:", RX), !1
         }
-      }(JJ)
+      }(XX)
     }
-    async function iJ(JJ, ZJ) {
+    async function cX(XX, RX) {
       try {
-        return await ZJ()
-      } catch (cJ) {
-        if (!await FJ(JJ, cJ)) throw cJ
+        return await RX()
+      } catch (CX) {
+        if (!await LX(XX, CX)) throw CX
       }
-      return ZJ()
+      return RX()
     }
   },
-  42956: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      d: () => FJ,
-      e: () => xJ
+  42995: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => oX,
+      h: () => LX,
+      k: () => iX
     });
-    var eJ = cJ(1892);
-    const sJ = 33177600,
-      nJ = 3e4;
-    let WJ = !1;
+    var fX = CX(1939);
+    const aX = 33177600,
+      nX = 3e4;
+    let AX = !1;
 
-    function PJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function oX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: PJ = 1,
-        type: xJ = "image/png",
-        quality: FJ
-      } = eJ;
-      return JJ.Oh() ? WJ ? Promise.reject(new Error("A screenshot is already being taken")) : (WJ = !0, new Promise(((eJ, iJ) => {
-        let hJ, SJ = 2,
-          RJ = null;
-        const CJ = () => {
-          var ZJ;
-          WJ = !1, null === (ZJ = RJ) || void 0 === ZJ || ZJ(), clearTimeout(hJ);
+        scale: oX = 1,
+        type: iX = "image/png",
+        quality: LX
+      } = fX;
+      return XX.vd() ? AX ? Promise.reject(new Error("A screenshot is already being taken")) : (AX = !0, new Promise(((fX, cX) => {
+        let dX, hX = 2,
+          PX = null;
+        const GX = () => {
+          var RX;
+          AX = !1, null === (RX = PX) || void 0 === RX || RX(), clearTimeout(dX);
           try {
-            JJ.restoreSize()
-          } catch (cJ) {
-            console.error("A screenshot couldn't size the canvas back", cJ)
+            XX.restoreSize()
+          } catch (CX) {
+            console.error("A screenshot couldn't size the canvas back", CX)
           }
         };
-        hJ = setTimeout((() => {
-          CJ(), iJ(new Error("No frame was drawn to capture"))
-        }), nJ);
+        dX = setTimeout((() => {
+          GX(), cX(new Error("No frame was drawn to capture"))
+        }), nX);
         try {
-          const eJ = function(JJ, ZJ, cJ) {
-            const eJ = Math.max(1, JJ),
-              nJ = Math.max(1, ZJ),
-              WJ = Math.min(1, cJ / Math.max(eJ, nJ), Math.sqrt(sJ / (eJ * nJ)));
+          const fX = function(XX, RX, CX) {
+            const fX = Math.max(1, XX),
+              nX = Math.max(1, RX),
+              AX = Math.min(1, CX / Math.max(fX, nX), Math.sqrt(aX / (fX * nX)));
             return {
-              width: Math.max(1, Math.floor(eJ * WJ)),
-              height: Math.max(1, Math.floor(nJ * WJ))
+              width: Math.max(1, Math.floor(fX * AX)),
+              height: Math.max(1, Math.floor(nX * AX))
             }
-          }(ZJ, cJ, JJ.maxTextureSize);
-          JJ.resize(eJ.width, eJ.height, PJ * eJ.width / Math.max(1, ZJ))
-        } catch (tJ) {
-          return CJ(), void iJ(tJ)
+          }(RX, CX, XX.maxTextureSize);
+          XX.resize(fX.width, fX.height, oX * fX.width / Math.max(1, RX))
+        } catch (NX) {
+          return GX(), void cX(NX)
         }
-        RJ = JJ.onFrameDrawn((() => {
-          if (SJ--, SJ > 0) return;
+        PX = XX.onFrameDrawn((() => {
+          if (hX--, hX > 0) return;
           const {
-            canvas: ZJ
-          } = JJ, cJ = {
-            width: ZJ.width,
-            height: ZJ.height
+            canvas: RX
+          } = XX, CX = {
+            width: RX.width,
+            height: RX.height
           };
           try {
-            ZJ.toBlob((JJ => {
-              JJ ? eJ({
-                blob: JJ,
-                ...cJ
-              }) : iJ(new Error("The canvas gave no image"))
-            }), xJ, FJ)
-          } catch (tJ) {
-            iJ(tJ)
+            RX.toBlob((XX => {
+              XX ? fX({
+                blob: XX,
+                ...CX
+              }) : cX(new Error("The canvas gave no image"))
+            }), iX, LX)
+          } catch (NX) {
+            cX(NX)
           } finally {
-            CJ()
+            GX()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function xJ(JJ) {
-      return JJ.Oh() ? new Promise(((ZJ, cJ) => {
-        let eJ;
-        const sJ = JJ.onFrameDrawn((() => {
-          sJ(), clearTimeout(eJ), createImageBitmap(JJ.canvas).then(ZJ, cJ)
+    function iX(XX) {
+      return XX.vd() ? new Promise(((RX, CX) => {
+        let fX;
+        const aX = XX.onFrameDrawn((() => {
+          aX(), clearTimeout(fX), createImageBitmap(XX.canvas).then(RX, CX)
         }));
-        eJ = setTimeout((() => {
-          sJ(), cJ(new Error("No frame was drawn to take"))
-        }), nJ)
+        fX = setTimeout((() => {
+          aX(), CX(new Error("No frame was drawn to take"))
+        }), nX)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function FJ(JJ, ZJ, cJ) {
+    async function LX(XX, RX, CX) {
       try {
-        const sJ = await PJ(JJ, ZJ, cJ);
-        (0, eJ.b)(sJ.blob, `bloxd-screenshot-${sJ.width}x${sJ.height}-${Date.now()}.png`)
-      } catch (sJ) {
-        console.error("Error taking screenshot:", sJ)
+        const aX = await oX(XX, RX, CX);
+        (0, fX.c)(aX.blob, `bloxd-screenshot-${aX.width}x${aX.height}-${Date.now()}.png`)
+      } catch (aX) {
+        console.error("Error taking screenshot:", aX)
       }
     }
   },
-  39194: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ
+  39199: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => fX
     });
-    const eJ = {
+    const fX = {
       noaReady: null,
       chunkRequested: null,
       beforeServerListeners: null,
       wasmNetReady: null
     }
   },
-  40627: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => SJ,
-      c: () => iJ
+  40654: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => hX,
+      f: () => cX
     });
-    var eJ = cJ(186),
-      sJ = cJ(1962),
-      nJ = cJ(1229),
-      WJ = cJ(10250);
-    const PJ = [250, 500, 1e3, 2e3, 1250],
-      xJ = 406;
+    var fX = CX(210),
+      aX = CX(2024),
+      nX = CX(1298),
+      AX = CX(10144);
+    const oX = [250, 500, 1e3, 2e3, 1250],
+      iX = 406;
 
-    function FJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ) return !1;
+    function LX(XX) {
+      if ("object" !== typeof XX || null === XX) return !1;
       const {
-        code: ZJ,
-        message: cJ
-      } = JJ, sJ = eJ.e.duplicateLobbyNameError;
-      return (ZJ === sJ.code || ZJ === xJ) && (cJ === sJ.text || cJ === sJ.text + eJ.m)
+        code: RX,
+        message: CX
+      } = XX, aX = fX.c.duplicateLobbyNameError;
+      return (RX === aX.code || RX === iX) && (CX === aX.text || CX === aX.text + fX.j)
     }
-    async function iJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sJ.c;
-      for (let sJ = 0;; sJ++) {
-        let WJ;
-        (0, nJ.k)(ZJ);
+    async function cX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aX.e;
+      for (let aX = 0;; aX++) {
+        let AX;
+        (0, nX.s)(RX);
         try {
-          return await JJ()
-        } catch (eJ) {
-          if (WJ = PJ[sJ], void 0 === WJ || !FJ(eJ)) throw eJ
+          return await XX()
+        } catch (fX) {
+          if (AX = oX[aX], void 0 === AX || !LX(fX)) throw fX
         }
-        await cJ(WJ, ZJ)
+        await CX(AX, RX)
       }
     }
-    const hJ = new Set([eJ.e.duplicateLobbyNameError.code, eJ.e.lobbyCantBeCreated.code, eJ.e.roomDisposedEarlyError.code, eJ.e.roomDisposedLateError.code, eJ.e.serverRoomLimitReached.code]);
+    const dX = new Set([fX.c.duplicateLobbyNameError.code, fX.c.lobbyCantBeCreated.code, fX.c.roomDisposedEarlyError.code, fX.c.roomDisposedLateError.code, fX.c.serverRoomLimitReached.code]);
 
-    function SJ(JJ) {
-      if (FJ(JJ)) return !0;
-      const ZJ = (0, WJ.c)(JJ);
-      return "number" === typeof ZJ && hJ.has(ZJ)
+    function hX(XX) {
+      if (LX(XX)) return !0;
+      const RX = (0, AX.f)(XX);
+      return "number" === typeof RX && dX.has(RX)
     }
   },
-  10239: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => FJ,
-      f: () => xJ
+  10136: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => LX,
+      h: () => iX
     });
-    var eJ = cJ(378);
+    var fX = CX(395);
 
-    function sJ(JJ) {
-      if (!JJ.startsWith("{")) return JJ;
-      let ZJ;
+    function aX(XX) {
+      if (!XX.startsWith("{")) return XX;
+      let RX;
       try {
-        ZJ = JSON.parse(JJ)
+        RX = JSON.parse(XX)
       } catch {
-        return JJ
+        return XX
       }
-      return function(JJ) {
-        if (null === (0, eJ.Ze)(JJ)) return !1;
+      return function(XX) {
+        if (null === (0, fX.nf)(XX)) return !1;
         const {
-          params: ZJ
-        } = JJ;
-        return void 0 === ZJ || "object" === typeof ZJ && null !== ZJ && Object.values(ZJ).every((JJ => "string" === typeof JJ))
-      }(ZJ) ? ZJ : JJ
+          params: RX
+        } = XX;
+        return void 0 === RX || "object" === typeof RX && null !== RX && Object.values(RX).every((XX => "string" === typeof XX))
+      }(RX) ? RX : XX
     }
-    var nJ = cJ(1201),
-      WJ = cJ(1278);
+    var nX = CX(1275),
+      AX = CX(1335);
 
-    function PJ(JJ) {
-      return (0, nJ.t)(WJ.d.get().getCurrentLanguageCode(), JJ.translationKey, JJ.params)
-    }
-
-    function xJ(JJ) {
-      const ZJ = sJ(JJ);
-      return "string" === typeof ZJ ? ZJ : PJ(ZJ)
+    function oX(XX) {
+      return (0, nX.z)(AX.d.get().getCurrentLanguageCode(), XX.translationKey, XX.params)
     }
 
-    function FJ(JJ) {
-      const ZJ = sJ(JJ);
-      return "string" === typeof ZJ ? ZJ : PJ({
+    function iX(XX) {
+      const RX = aX(XX);
+      return "string" === typeof RX ? RX : oX(RX)
+    }
+
+    function LX(XX) {
+      const RX = aX(XX);
+      return "string" === typeof RX ? RX : oX({
         translationKey: "moderation:kicked",
         params: {
-          reason: PJ(ZJ)
+          reason: oX(RX)
         }
       })
     }
   },
-  40790: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ
+  40805: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX
     });
-    var eJ = cJ(365),
-      sJ = cJ(119),
-      nJ = cJ(31);
+    var fX = CX(381),
+      aX = CX(148),
+      nX = CX(34);
 
-    function WJ() {
-      nJ.k.setItem(eJ.Ib, nJ.k.getItem(eJ.Ib) + 1), (0, sJ.is99NightsCrazyGamesBundle)() && nJ.k.setItem(eJ.Hb, nJ.k.getItem(eJ.Hb) + 1)
+    function AX() {
+      nX.k.setItem(fX.Pb, nX.k.getItem(fX.Pb) + 1), (0, aX.is99NightsCrazyGamesBundle)() && nX.k.setItem(fX.Ob, nX.k.getItem(fX.Ob) + 1)
     }
   },
-  38021: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => wJ,
-      e: () => LJ
+  37981: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => jX,
+      f: () => SX
     });
-    var eJ = cJ(1084),
-      sJ = cJ(202),
-      nJ = cJ(375),
-      WJ = cJ(646),
-      PJ = cJ(378),
-      xJ = cJ(1088),
-      FJ = cJ(676),
-      iJ = cJ(704),
-      hJ = cJ(5324),
-      SJ = cJ(80),
-      RJ = cJ(119),
-      CJ = cJ(1880),
-      tJ = cJ(98),
-      gJ = cJ(38026),
-      pJ = cJ(31),
-      qJ = cJ(689),
-      jJ = cJ(653),
-      IJ = cJ(38035);
+    var fX = CX(1157),
+      aX = CX(219),
+      nX = CX(393),
+      AX = CX(691),
+      oX = CX(395),
+      iX = CX(1166),
+      LX = CX(710),
+      cX = CX(748),
+      dX = CX(5224),
+      hX = CX(104),
+      PX = CX(148),
+      GX = CX(1926),
+      NX = CX(123),
+      eX = CX(37989),
+      bX = CX(34),
+      QX = CX(723),
+      TX = CX(700),
+      uX = CX(37991);
 
-    function wJ() {
-      var JJ, ZJ;
-      return [...null !== (JJ = navigator.languages) && void 0 !== JJ ? JJ : [null !== (ZJ = navigator.language) && void 0 !== ZJ ? ZJ : "none"], "EN-gb"]
+    function jX() {
+      var XX, RX;
+      return [...null !== (XX = navigator.languages) && void 0 !== XX ? XX : [null !== (RX = navigator.language) && void 0 !== RX ? RX : "none"], "EN-gb"]
     }
 
-    function LJ(JJ, ZJ, cJ, LJ, AJ) {
-      const bJ = (0, eJ.k)(ZJ) ? (0, eJ.q)(ZJ) : null,
-        EJ = JJ.isLoggedIn() && void 0 !== (0, sJ.b)(nJ.p, RJ.siteUsed) ? (0, jJ.f)() : null,
-        HJ = {
-          cookies: (0, CJ.getAllCookiesForGameNameWithVariation)(ZJ),
-          isMobile: (0, SJ.isMobile)(),
-          isUsingCustomGameTexturePack: null !== bJ && AJ(bJ),
+    function SX(XX, RX, CX, SX, zX) {
+      const WX = (0, fX.j)(RX) ? (0, fX.o)(RX) : null,
+        ZX = XX.isLoggedIn() && void 0 !== (0, aX.d)(nX.l, PX.siteUsed) ? (0, TX.g)() : null,
+        JX = {
+          cookies: (0, GX.getAllCookiesForGameNameWithVariation)(RX),
+          isMobile: (0, hX.isMobile)(),
+          isUsingCustomGameTexturePack: null !== WX && zX(WX),
           generalCookies: {
-            joinDiscord: !!pJ.k.getItem("DiscordPressed"),
-            newGo: hJ.d,
-            ...JJ.getMetricsCookies(),
-            trafficCode: LJ,
-            compliance: SJ.compliance
+            joinDiscord: !!bX.k.getItem("DiscordPressed"),
+            newGo: dX.d,
+            ...XX.getMetricsCookies(),
+            trafficCode: SX,
+            compliance: hX.compliance
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, SJ.getBrowserName)(),
-            version: (0, SJ.getBrowserVersion)(),
+            name: (0, hX.getBrowserName)(),
+            version: (0, hX.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, SJ.getPlatformType)(),
-            deviceType: (0, tJ.d)()
+            platformType: (0, hX.getPlatformType)(),
+            deviceType: (0, NX.c)()
           },
-          isLoggedIn: JJ.isLoggedIn(),
-          lobbyName: cJ,
-          languages: wJ(),
-          version: WJ.d,
-          siteUsed: RJ.siteUsed,
-          subsiteUsed: RJ.subsiteUsed,
-          playSessionId: (0, gJ.l)(ZJ),
-          visitSessionId: (0, qJ.getVisitSessionId)(),
-          clientReason: FJ.u.reason,
-          budgetBasis: (0, IJ.i)(),
-          ...null !== iJ.p && {
-            diagClaim: iJ.p.claimId
+          isLoggedIn: XX.isLoggedIn(),
+          lobbyName: CX,
+          languages: jX(),
+          version: AX.c,
+          siteUsed: PX.siteUsed,
+          subsiteUsed: PX.subsiteUsed,
+          playSessionId: (0, eX.h)(RX),
+          visitSessionId: (0, QX.getVisitSessionId)(),
+          clientReason: LX.x.reason,
+          budgetBasis: (0, uX.f)(),
+          ...null !== cX.k && {
+            diagClaim: cX.k.claimId
           },
-          ...null !== EJ && {
-            webGpuLoss: EJ
+          ...null !== ZX && {
+            webGpuLoss: ZX
           }
         };
-      return null !== bJ && (0, PJ.Sc)(bJ) ? (HJ.lobbyName = (0, eJ.i)(bJ, (0, eJ.n)(ZJ), cJ), {
-        roomName: `classic_${xJ.g}`,
-        joinOptions: HJ
+      return null !== WX && (0, oX.ad)(WX) ? (JX.lobbyName = (0, fX.h)(WX, (0, fX.k)(RX), CX), {
+        roomName: `classic_${iX.d}`,
+        joinOptions: JX
       }) : {
-        roomName: ZJ,
-        joinOptions: HJ
+        roomName: RX,
+        joinOptions: JX
       }
     }
   },
-  35376: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      g: () => sJ
+  35394: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      d: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ() {
-      eJ = performance.now()
+    function aX() {
+      fX = performance.now()
     }
 
-    function nJ() {
-      return eJ
+    function nX() {
+      return fX
     }
   },
-  40659: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => RJ,
-      g: () => SJ
+  40689: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => PX,
+      h: () => hX
     });
-    const eJ = "ue:",
-      sJ = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      nJ = "[A-Za-z0-9]{1,24}",
-      WJ = 15,
-      PJ = new RegExp(`^${nJ}$`);
-    new RegExp(`^${eJ}(${[...sJ,"other"].join("|")}):(?:n|k(${nJ})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    const fX = "ue:",
+      aX = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
+      nX = "[A-Za-z0-9]{1,24}",
+      AX = 15,
+      oX = new RegExp(`^${nX}$`);
+    new RegExp(`^${fX}(${[...aX,"other"].join("|")}):(?:n|k(${nX})|b(0|[1-9][0-9]?)):([01])([01])$`);
 
-    function xJ(JJ, ZJ, cJ, nJ, xJ) {
-      const FJ = "string" === typeof JJ && sJ.includes(JJ) ? JJ : "other";
-      let iJ = "n";
-      return "string" === typeof ZJ ? iJ = PJ.test(ZJ) ? `k${ZJ}` : "n" : "number" === typeof cJ && Number.isInteger(cJ) && cJ >= 0 && cJ <= WJ && (iJ = `b${cJ}`), `${eJ}${FJ}:${iJ}:${nJ?1:0}${xJ?1:0}`
+    function iX(XX, RX, CX, nX, iX) {
+      const LX = "string" === typeof XX && aX.includes(XX) ? XX : "other";
+      let cX = "n";
+      return "string" === typeof RX ? cX = oX.test(RX) ? `k${RX}` : "n" : "number" === typeof CX && Number.isInteger(CX) && CX >= 0 && CX <= AX && (cX = `b${CX}`), `${fX}${LX}:${cX}:${nX?1:0}${iX?1:0}`
     }
-    var FJ = cJ(1792),
-      iJ = cJ(1884);
-    let hJ = null;
+    var LX = CX(1851),
+      cX = CX(1931);
+    let dX = null;
 
-    function SJ(JJ) {
-      const ZJ = JJ instanceof Element && JJ !== document.body && JJ !== document.documentElement && !(0, FJ.s)(JJ) && !JJ.closest("#root");
+    function hX(XX) {
+      const RX = XX instanceof Element && XX !== document.body && XX !== document.documentElement && !(0, LX.m)(XX) && !XX.closest("#root");
       return {
-        editable: (0, iJ.d)(JJ),
-        outsideView: ZJ
+        editable: (0, cX.b)(XX),
+        outsideView: RX
       }
     }
 
-    function RJ(JJ) {
-      return hJ ??= function(JJ) {
+    function PX(XX) {
+      return dX ??= function(XX) {
         try {
           const {
-            editable: ZJ,
-            outsideView: cJ
-          } = SJ(JJ.target), eJ = JJ;
-          return xJ(JJ.type, eJ.code, eJ.button, ZJ, cJ)
+            editable: RX,
+            outsideView: CX
+          } = hX(XX.target), fX = XX;
+          return iX(XX.type, fX.code, fX.button, RX, CX)
         } catch {
-          return xJ(null, null, null, !1, !1)
+          return iX(null, null, null, !1, !1)
         }
-      }(JJ), hJ
+      }(XX), dX
     }
   },
-  42865: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      C: () => XJ,
-      F: () => MJ,
-      I: () => zJ,
-      L: () => dJ,
-      M: () => vJ,
-      O: () => DJ,
-      R: () => yJ,
-      V: () => VJ,
-      d: () => BJ,
-      f: () => uJ,
-      i: () => HJ,
-      k: () => rJ,
-      l: () => aJ,
-      p: () => EJ,
-      r: () => YJ,
-      u: () => QJ,
-      x: () => kJ,
-      y: () => GJ
+  42897: (XX, RX, CX) => {
+    CX.d(RX, {
+      C: () => xX,
+      D: () => FX,
+      F: () => gX,
+      H: () => kX,
+      L: () => VX,
+      M: () => yX,
+      O: () => BX,
+      P: () => IX,
+      R: () => DX,
+      V: () => UX,
+      b: () => wX,
+      d: () => vX,
+      h: () => JX,
+      j: () => HX,
+      n: () => pX,
+      r: () => ZX,
+      v: () => mX,
+      y: () => MX
     });
-    var eJ = cJ(1471),
-      sJ = cJ(18),
-      nJ = cJ(1325),
-      WJ = cJ(3445),
-      PJ = cJ(5695),
-      xJ = cJ(5671);
-    let FJ, iJ = !1,
-      hJ = !1,
-      SJ = !1,
-      RJ = !1;
-    const CJ = 1300,
-      tJ = 3e3;
-    let gJ = 0,
-      pJ = !1,
-      qJ = !1,
-      jJ = 0;
-    const IJ = 2;
-    let wJ = !1,
-      LJ = !1;
-    const AJ = new Set,
-      bJ = new Set;
+    var fX = CX(1539),
+      aX = CX(27),
+      nX = CX(1385),
+      AX = CX(3440),
+      oX = CX(5555),
+      iX = CX(5525);
+    let LX, cX = !1,
+      dX = !1,
+      hX = !1,
+      PX = !1;
+    const GX = 1300,
+      NX = 3e3;
+    let eX = 0,
+      bX = !1,
+      QX = !1,
+      TX = 0;
+    const uX = 2;
+    let jX = !1,
+      SX = !1;
+    const zX = new Set,
+      WX = new Set;
 
-    function EJ() {
-      return iJ
+    function ZX() {
+      return cX
     }
 
-    function HJ() {
-      return qJ
+    function JX() {
+      return QX
     }
 
-    function aJ() {
-      return LJ
+    function pX() {
+      return SX
     }
 
-    function vJ() {
-      return (0, nJ.w)() && !LJ
+    function BX() {
+      return (0, nX.r)() && !SX
     }
 
-    function zJ(JJ) {
-      let ZJ = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      if (JJ !== LJ) {
-        LJ = JJ;
-        for (const JJ of [...bJ]) JJ(LJ);
-        ZJ && yJ()
+    function VX(XX) {
+      let RX = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (XX !== SX) {
+        SX = XX;
+        for (const XX of [...WX]) XX(SX);
+        RX && DX()
       }
     }
 
-    function QJ(JJ) {
-      return bJ.add(JJ), () => {
-        bJ.delete(JJ)
+    function MX(XX) {
+      return WX.add(XX), () => {
+        WX.delete(XX)
       }
     }
 
-    function VJ() {
-      (0, PJ.h)(WJ.z.Menu, (0, nJ.w)() ? 0 : WJ.z.Menu)
+    function UX() {
+      (0, oX.l)(AX.v.Menu, (0, nX.r)() ? 0 : AX.v.Menu)
     }
 
-    function GJ() {
-      qJ = !1, jJ = 0, VJ(), yJ()
+    function FX() {
+      QX = !1, TX = 0, UX(), DX()
     }
 
-    function kJ(JJ) {
-      return AJ.add(JJ), () => {
-        AJ.delete(JJ)
+    function xX(XX) {
+      return zX.add(XX), () => {
+        zX.delete(XX)
       }
     }
 
-    function dJ(JJ) {
-      hJ = !1, JJ !== iJ && (iJ = JJ, RJ = !1, clearTimeout(FJ), SJ = !iJ && wJ, iJ ? (pJ = !1, qJ = !1, jJ = 0) : vJ() && !wJ && (qJ = !0), wJ = !1, iJ && !vJ() && fJ(), UJ(), SJ && yJ())
+    function yX(XX) {
+      dX = !1, XX !== cX && (cX = XX, PX = !1, clearTimeout(LX), hX = !cX && jX, cX ? (bX = !1, QX = !1, TX = 0) : BX() && !jX && (QX = !0), jX = !1, cX && !BX() && OX(), EX(), hX && DX())
     }
 
-    function MJ(JJ) {
-      JJ !== pJ && (pJ = JJ, JJ || yJ())
+    function kX(XX) {
+      XX !== bX && (bX = XX, XX || DX())
     }
 
-    function YJ() {
-      hJ = !1, RJ || !0 !== lJ() || (RJ = !0, clearTimeout(FJ), FJ = setTimeout(OJ, CJ))
+    function mX() {
+      dX = !1, PX || !0 !== lX() || (PX = !0, clearTimeout(LX), LX = setTimeout(KX, GX))
     }
 
-    function uJ() {
-      return (!hJ || performance.now() - gJ > tJ) && (hJ = (0, xJ.I)().lockPointer(), gJ = performance.now()), hJ
+    function vX() {
+      return (!dX || performance.now() - eX > NX) && (dX = (0, iX.D)().lockPointer(), eX = performance.now()), dX
     }
 
-    function OJ() {
-      KJ() && NJ() && uJ()
+    function KX() {
+      qX() && YX() && vX()
     }
 
-    function KJ() {
-      return vJ() && !iJ && !pJ && !(0, eJ.h)()
+    function qX() {
+      return BX() && !cX && !bX && !(0, fX.m)()
     }
 
-    function lJ() {
-      var JJ;
-      return "undefined" === typeof navigator || null === (JJ = navigator.userActivation) || void 0 === JJ ? void 0 : JJ.isActive
+    function lX() {
+      var XX;
+      return "undefined" === typeof navigator || null === (XX = navigator.userActivation) || void 0 === XX ? void 0 : XX.isActive
     }
 
-    function NJ() {
-      return SJ && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || !1 !== lJ()
+    function YX() {
+      return hX && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || !1 !== lX()
     }
 
-    function yJ() {
-      vJ() ? KJ() && !qJ && NJ() && uJ() : iJ && !wJ && fJ()
+    function DX() {
+      BX() ? qX() && !QX && YX() && vX() : cX && !jX && OX()
     }
 
-    function DJ() {
-      qJ ? navigator.vendor.startsWith("Apple") ? mJ() : jJ = IJ : yJ()
+    function IX() {
+      QX ? navigator.vendor.startsWith("Apple") ? sX() : TX = uX : DX()
     }
 
-    function BJ() {
-      jJ > 0 && 0 === --jJ && mJ()
+    function wX() {
+      TX > 0 && 0 === --TX && sX()
     }
 
-    function rJ() {
-      jJ = 0
+    function HX() {
+      TX = 0
     }
 
-    function mJ() {
-      KJ() && !0 === lJ() && uJ()
+    function sX() {
+      qX() && !0 === lX() && vX()
     }
 
-    function fJ() {
-      wJ = !0, (0, xJ.I)().unlockPointer()
+    function OX() {
+      jX = !0, (0, iX.D)().unlockPointer()
     }
 
-    function XJ() {
-      hJ = !1, SJ = !1, RJ = !1, clearTimeout(FJ), pJ = !1, qJ = !1, jJ = 0, wJ = !1;
-      const JJ = iJ;
-      iJ = !1, JJ && UJ()
+    function gX() {
+      dX = !1, hX = !1, PX = !1, clearTimeout(LX), bX = !1, QX = !1, TX = 0, jX = !1;
+      const XX = cX;
+      cX = !1, XX && EX()
     }
 
-    function UJ() {
-      for (const JJ of [...AJ]) JJ(iJ);
-      sJ.j.ph("pointerLockUpdate", iJ)
-    }
-  },
-  42847: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => SJ,
-      f: () => PJ,
-      j: () => hJ,
-      k: () => FJ,
-      o: () => WJ,
-      s: () => iJ,
-      v: () => xJ
-    });
-    let eJ = null,
-      sJ = null,
-      nJ = null;
-
-    function WJ(JJ) {
-      eJ = JJ
-    }
-
-    function PJ() {
-      return eJ
-    }
-
-    function xJ(JJ) {
-      sJ = JJ
-    }
-
-    function FJ() {
-      return sJ
-    }
-
-    function iJ(JJ) {
-      nJ = JJ
-    }
-
-    function hJ() {
-      return nJ
-    }
-
-    function SJ() {
-      var JJ, ZJ;
-      return !0 === (null === (JJ = sJ) || void 0 === JJ || null === (ZJ = JJ.currentViewer) || void 0 === ZJ ? void 0 : ZJ.inPlayback)
+    function EX() {
+      for (const XX of [...zX]) XX(cX);
+      aX.j.ed("pointerLockUpdate", cX)
     }
   },
-  42634: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => xJ
+  42870: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => hX,
+      h: () => oX,
+      j: () => dX,
+      l: () => LX,
+      m: () => AX,
+      p: () => cX,
+      r: () => iX
     });
-    var eJ = cJ(41375),
-      sJ = cJ(38285);
+    let fX = null,
+      aX = null,
+      nX = null;
 
-    function nJ(JJ) {
+    function AX(XX) {
+      fX = XX
+    }
+
+    function oX() {
+      return fX
+    }
+
+    function iX(XX) {
+      aX = XX
+    }
+
+    function LX() {
+      return aX
+    }
+
+    function cX(XX) {
+      nX = XX
+    }
+
+    function dX() {
+      return nX
+    }
+
+    function hX() {
+      var XX, RX;
+      return !0 === (null === (XX = aX) || void 0 === XX || null === (RX = XX.currentViewer) || void 0 === RX ? void 0 : RX.inPlayback)
+    }
+  },
+  42637: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => iX
+    });
+    var fX = CX(41400),
+      aX = CX(38262);
+
+    function nX(XX) {
       return {
-        current: () => JJ,
+        current: () => XX,
         watch: () => () => {}
       }
     }
 
-    function WJ() {}
-    const PJ = Object.freeze([0, 0, 0]),
-      xJ = {
+    function AX() {}
+    const oX = Object.freeze([0, 0, 0]),
+      iX = {
         states: {
-          health: nJ({
+          health: nX({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: nJ({
+          inventory: nX({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -1354,58 +1354,58 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: nJ({
+          hotbar: nX({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: nJ({
+          stationItems: nX({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: nJ({}),
-          creativeVisibility: nJ({
+          itemInfo: nX({}),
+          creativeVisibility: nX({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: nJ(null),
-          heldItemAim: nJ({
+          aura: nX(null),
+          heldItemAim: nX({
             gun: !1,
             aimable: !1,
             chargeName: null
           }),
-          crouching: nJ(!1),
-          gliderBoostFuel: nJ(0),
-          flight: nJ({
+          crouching: nX(!1),
+          gliderBoostFuel: nX(0),
+          flight: nX({
             canFly: !1,
             flying: !1
           }),
-          crafting: nJ({
+          crafting: nX({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: nJ({
+          players: nX({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: nJ({}),
-          fullInventory: nJ(!1),
-          crosshairTarget: nJ({
+          lobbyLeaderboardRows: nX({}),
+          fullInventory: nX(!1),
+          crosshairTarget: nX({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: nJ(!0),
-          freeCamera: nJ({
+          localPlayerAlive: nX(!0),
+          freeCamera: nX({
             allowed: !1,
             movesFly: !1
           }),
-          replay: nJ(null),
-          replayEdits: nJ(null),
-          replayRecorder: nJ(sJ.d),
-          replayVideoExporting: nJ(!1)
+          replay: nX(null),
+          replayEdits: nX(null),
+          replayRecorder: nX(aX.c),
+          replayVideoExporting: nX(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1470,87 +1470,87 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: WJ,
+          selectHotbarSlot: AX,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: WJ,
-          setInventoryOpen: WJ,
-          changeIronChestPasskey: WJ,
-          dragReplayCamera: WJ,
-          applyTemporaryThirdPerson: WJ,
-          holdEmoteWheel: WJ,
-          recordFlyingMiddleText: WJ,
-          focusCrafting: WJ,
+          closeChest: AX,
+          setInventoryOpen: AX,
+          changeIronChestPasskey: AX,
+          dragReplayCamera: AX,
+          applyTemporaryThirdPerson: AX,
+          holdEmoteWheel: AX,
+          recordFlyingMiddleText: AX,
+          focusCrafting: AX,
           craftRecipe: () => ({
-            vP: 0,
-            gh: null,
+            Jo: 0,
+            Nd: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: WJ,
-          setShopOpen: WJ,
-          buyShopItem: WJ,
-          lobbyManage: WJ,
+          enchantItem: AX,
+          setShopOpen: AX,
+          buyShopItem: AX,
+          lobbyManage: AX,
           sendChatMessage: () => !1,
-          ignorePlayer: WJ,
-          reportPlayer: WJ,
-          reportWorldCodeChat: WJ,
-          requestDiscordReportKey: WJ,
-          reportLobbyOrGame: WJ,
-          playEmote: WJ,
-          updateMyCosmetic: WJ,
-          writeOnBoard: WJ,
-          writeBook: WJ,
-          writeNameTag: WJ,
-          setCustomLobbyBlock: WJ,
-          openIronChest: WJ,
-          sendCodeCollab: WJ,
-          clickCodeBlock: WJ,
-          bindCustomButtonKeys: WJ,
-          pressCustomButton: WJ,
-          moveReplayFreecam: WJ,
-          holdReplayFreecamVertical: WJ,
-          respawn: WJ,
-          wakeUp: WJ,
-          requestLeaderboard: WJ,
-          completeTask: WJ,
-          setServerCookie: WJ,
-          answerUiRequest: WJ,
-          chooseRewardedAd: WJ,
-          setCameraZoom: WJ,
-          setFreeCameraMovesFly: WJ,
-          setBlockHighlight: WJ,
-          setCrosshairInteractPrompt: WJ,
-          setLookSensitivity: WJ,
-          replayAction: WJ,
-          setReplayPlaying: WJ,
-          seekReplay: WJ,
-          setReplayCameraMode: WJ,
-          syncReplayCameraMode: WJ,
-          setReplayCameraKeyframe: WJ,
-          moveReplayCameraKeyframe: WJ,
-          deleteReplayCameraKeyframes: WJ,
-          setReplayPlaybackMark: WJ,
+          ignorePlayer: AX,
+          reportPlayer: AX,
+          reportWorldCodeChat: AX,
+          requestDiscordReportKey: AX,
+          reportLobbyOrGame: AX,
+          playEmote: AX,
+          updateMyCosmetic: AX,
+          writeOnBoard: AX,
+          writeBook: AX,
+          writeNameTag: AX,
+          setCustomLobbyBlock: AX,
+          openIronChest: AX,
+          sendCodeCollab: AX,
+          clickCodeBlock: AX,
+          bindCustomButtonKeys: AX,
+          pressCustomButton: AX,
+          moveReplayFreecam: AX,
+          holdReplayFreecamVertical: AX,
+          respawn: AX,
+          wakeUp: AX,
+          requestLeaderboard: AX,
+          completeTask: AX,
+          setServerCookie: AX,
+          answerUiRequest: AX,
+          chooseRewardedAd: AX,
+          setCameraZoom: AX,
+          setFreeCameraMovesFly: AX,
+          setBlockHighlight: AX,
+          setCrosshairInteractPrompt: AX,
+          setLookSensitivity: AX,
+          replayAction: AX,
+          setReplayPlaying: AX,
+          seekReplay: AX,
+          setReplayCameraMode: AX,
+          syncReplayCameraMode: AX,
+          setReplayCameraKeyframe: AX,
+          moveReplayCameraKeyframe: AX,
+          deleteReplayCameraKeyframes: AX,
+          setReplayPlaybackMark: AX,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: WJ,
-          exportReplayVideo: WJ,
-          toggleRecording: WJ,
-          saveClip: WJ,
-          setRecorderPrefs: WJ,
-          setReplayViewerOpen: WJ
+          holdReplayForShaderPackFailure: AX,
+          exportReplayVideo: AX,
+          toggleRecording: AX,
+          saveClip: AX,
+          setRecorderPrefs: AX,
+          setReplayViewerOpen: AX
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => eJ.e,
-          worldCodeAiGameState: () => eJ.h
+          worldCodeAiChunk: () => fX.c,
+          worldCodeAiGameState: () => fX.f
         },
         lookups: {
-          localPos: () => PJ,
+          localPos: () => oX,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1568,45 +1568,45 @@ export const modules = {
         }
       }
   },
-  42636: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => nJ,
-      f: () => sJ
+  42646: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX,
+      d: () => nX,
+      h: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ(JJ) {
-      eJ === JJ && (eJ = null)
+    function nX(XX) {
+      fX === XX && (fX = null)
     }
 
-    function WJ() {
-      var JJ;
-      null === (JJ = eJ) || void 0 === JJ || JJ()
+    function AX() {
+      var XX;
+      null === (XX = fX) || void 0 === XX || XX()
     }
   },
-  38170: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => iJ,
-      e: () => SJ,
-      g: () => pJ,
-      j: () => FJ
+  38125: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => cX,
+      d: () => hX,
+      h: () => bX,
+      k: () => LX
     });
-    var eJ = cJ(16),
-      sJ = cJ(3445),
-      nJ = cJ(3452),
-      WJ = cJ(3460),
-      PJ = cJ(3608),
-      xJ = cJ(18);
+    var fX = CX(23),
+      aX = CX(3440),
+      nX = CX(3442),
+      AX = CX(3445),
+      oX = CX(3570),
+      iX = CX(27);
 
-    function FJ(JJ, ZJ) {
-      return (!(0, WJ.d)() || 0 === JJ && 0 === ZJ) && (0, nJ.y)(sJ.i.Joystick, 0, JJ, ZJ, 0)
+    function LX(XX, RX) {
+      return (!(0, AX.b)() || 0 === XX && 0 === RX) && (0, nX.z)(aX.k.Joystick, 0, XX, RX, 0)
     }
-    const iJ = {
+    const cX = {
       Action1: 1,
       Action2: 2,
       Action3: 3,
@@ -1616,394 +1616,394 @@ export const modules = {
       Boost: 7
     };
 
-    function hJ(JJ) {
-      return JJ.classList.contains("TouchKeyHit") && RJ() ? null : JJ.firstElementChild
+    function dX(XX) {
+      return XX.classList.contains("TouchKeyHit") && PX() ? null : XX.firstElementChild
     }
 
-    function SJ(JJ) {
-      return JJ.classList.contains("TouchKeyHit") && !JJ.classList.contains("CanvasZone") ? {
-        whole: !RJ(),
+    function hX(XX) {
+      return XX.classList.contains("TouchKeyHit") && !XX.classList.contains("CanvasZone") ? {
+        whole: !PX(),
         keyBox: null
       } : {
         whole: !1,
-        keyBox: CJ(hJ(JJ))
+        keyBox: GX(dX(XX))
       }
     }
 
-    function RJ() {
-      return document.documentElement.classList.contains(PJ.l)
+    function PX() {
+      return document.documentElement.classList.contains(oX.k)
     }
 
-    function CJ(JJ) {
-      return !(JJ instanceof HTMLElement) || JJ.offsetWidth <= 0 || JJ.offsetHeight <= 0 ? null : {
-        width: JJ.offsetWidth,
-        height: JJ.offsetHeight
+    function GX(XX) {
+      return !(XX instanceof HTMLElement) || XX.offsetWidth <= 0 || XX.offsetHeight <= 0 ? null : {
+        width: XX.offsetWidth,
+        height: XX.offsetHeight
       }
     }
 
-    function tJ(JJ, ZJ) {
-      const cJ = JJ => Math.min(65535, Math.round(4 * JJ));
-      return (cJ(JJ) | cJ(ZJ) << 16) >>> 0
+    function NX(XX, RX) {
+      const CX = XX => Math.min(65535, Math.round(4 * XX));
+      return (CX(XX) | CX(RX) << 16) >>> 0
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       return {
-        x: JJ.left + JJ.width / 2,
-        y: JJ.top + JJ.height / 2,
-        radius: Math.min(JJ.width, JJ.height) / 2
+        x: XX.left + XX.width / 2,
+        y: XX.top + XX.height / 2,
+        radius: Math.min(XX.width, XX.height) / 2
       }
     }
-    const pJ = new class {
-      constructor(JJ) {
-        this.write = JJ, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
+    const bX = new class {
+      constructor(XX) {
+        this.write = XX, this.elements = new Map, this.canvasLeft = 0, this.canvasTop = 0
       }
-      set(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        ZJ ? this.elements.set(JJ, {
-          element: ZJ,
-          hidden: cJ
-        }) : this.elements.delete(JJ), this.measureOne(JJ)
+      set(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        RX ? this.elements.set(XX, {
+          element: RX,
+          hidden: CX
+        }) : this.elements.delete(XX), this.measureOne(XX)
       }
       measure() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
           left: this.canvasLeft,
           top: this.canvasTop
         };
-        this.canvasLeft = JJ.left, this.canvasTop = JJ.top;
-        for (const ZJ of this.elements.keys()) this.measureOne(ZJ)
+        this.canvasLeft = XX.left, this.canvasTop = XX.top;
+        for (const RX of this.elements.keys()) this.measureOne(RX)
       }
-      hitZone(JJ, ZJ) {
-        let cJ = null,
-          eJ = 1;
-        for (const sJ of this.elements.keys()) {
-          const nJ = this.shown(sJ);
-          if (!nJ) continue;
+      hitZone(XX, RX) {
+        let CX = null,
+          fX = 1;
+        for (const aX of this.elements.keys()) {
+          const nX = this.shown(aX);
+          if (!nX) continue;
           const {
-            rect: WJ,
-            element: PJ
-          } = nJ, xJ = gJ(WJ), FJ = Math.max(0, WJ.width / 2 - xJ.radius), iJ = Math.max(0, WJ.height / 2 - xJ.radius), SJ = Math.max(0, Math.abs(JJ - xJ.x) - FJ), RJ = Math.max(0, Math.abs(ZJ - xJ.y) - iJ), tJ = PJ.firstElementChild;
-          let pJ = Math.hypot(SJ, RJ) / xJ.radius;
-          const qJ = CJ(hJ(PJ));
-          qJ && (pJ = Math.min(pJ, Math.max(2 * Math.abs(JJ - xJ.x) / qJ.width, 2 * Math.abs(ZJ - xJ.y) / qJ.height))), pJ < eJ && (cJ = {
-            code: sJ,
-            element: PJ,
-            key: tJ,
-            ...xJ
-          }, eJ = pJ)
+            rect: AX,
+            element: oX
+          } = nX, iX = eX(AX), LX = Math.max(0, AX.width / 2 - iX.radius), cX = Math.max(0, AX.height / 2 - iX.radius), hX = Math.max(0, Math.abs(XX - iX.x) - LX), PX = Math.max(0, Math.abs(RX - iX.y) - cX), NX = oX.firstElementChild;
+          let bX = Math.hypot(hX, PX) / iX.radius;
+          const QX = GX(dX(oX));
+          QX && (bX = Math.min(bX, Math.max(2 * Math.abs(XX - iX.x) / QX.width, 2 * Math.abs(RX - iX.y) / QX.height))), bX < fX && (CX = {
+            code: aX,
+            element: oX,
+            key: NX,
+            ...iX
+          }, fX = bX)
         }
-        return cJ
+        return CX
       }
-      measureOne(JJ) {
-        const ZJ = this.shown(JJ);
-        if (!ZJ) return void this.write(sJ.i.TouchZone, JJ, 0, 0, 0);
+      measureOne(XX) {
+        const RX = this.shown(XX);
+        if (!RX) return void this.write(aX.k.TouchZone, XX, 0, 0, 0);
         const {
-          rect: cJ,
-          element: eJ
-        } = ZJ, nJ = gJ(cJ);
-        this.write(sJ.i.TouchZone, JJ, nJ.x - this.canvasLeft, nJ.y - this.canvasTop, tJ(cJ.width, cJ.height));
-        const WJ = CJ(hJ(eJ));
-        this.write(sJ.i.TouchZone, 256 | JJ, 0, 0, WJ ? tJ(WJ.width, WJ.height) : 0)
+          rect: CX,
+          element: fX
+        } = RX, nX = eX(CX);
+        this.write(aX.k.TouchZone, XX, nX.x - this.canvasLeft, nX.y - this.canvasTop, NX(CX.width, CX.height));
+        const AX = GX(dX(fX));
+        this.write(aX.k.TouchZone, 256 | XX, 0, 0, AX ? NX(AX.width, AX.height) : 0)
       }
-      shown(JJ) {
-        const ZJ = this.elements.get(JJ),
-          cJ = eJ.d.get("worldPanelHud");
-        if (!ZJ || ZJ.hidden || "none" === cJ) return null;
-        const sJ = ZJ.element.getBoundingClientRect();
-        return sJ.width <= 0 || sJ.height <= 0 ? null : {
-          rect: sJ,
-          element: ZJ.element
+      shown(XX) {
+        const RX = this.elements.get(XX),
+          CX = fX.d.get("worldPanelHud");
+        if (!RX || RX.hidden || "none" === CX) return null;
+        const aX = RX.element.getBoundingClientRect();
+        return aX.width <= 0 || aX.height <= 0 ? null : {
+          rect: aX,
+          element: RX.element
         }
       }
-    }(nJ.y);
-    (0, xJ.k)(PJ.f, (() => {
-      pJ.measure()
+    }(nX.z);
+    (0, iX.m)(oX.f, (() => {
+      bX.measure()
     }))
   },
-  42850: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => xJ,
-      g: () => FJ
+  42877: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => iX,
+      f: () => LX
     });
-    var eJ = cJ(42856),
-      sJ = cJ(40635),
-      nJ = cJ(38021),
-      WJ = cJ(42715),
-      PJ = cJ(42765);
-    const xJ = eJ.d.timeForPlayerToConnect - 1e4;
-    async function FJ(JJ, ZJ, cJ, eJ) {
-      let xJ;
+    var fX = CX(42886),
+      aX = CX(40659),
+      nX = CX(37981),
+      AX = CX(42725),
+      oX = CX(42793);
+    const iX = fX.c.timeForPlayerToConnect - 1e4;
+    async function LX(XX, RX, CX, fX) {
+      let iX;
       try {
-        xJ = await JJ.getTrafficCode()
-      } catch (CJ) {
-        throw console.error("[bloxd-wasm-client] could not get a traffic code", CJ), new PJ.z(CJ)
+        iX = await XX.getTrafficCode()
+      } catch (GX) {
+        throw console.error("[bloxd-wasm-client] could not get a traffic code", GX), new oX.u(GX)
       }
       const {
-        gameNameWithVariation: FJ,
-        lobbyName: iJ
-      } = ZJ, hJ = () => {
-        const ZJ = (0, nJ.e)(JJ, FJ, iJ, xJ, (JJ => {
-          var ZJ;
-          return null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.isUsingCustomGameTexturePack(JJ)) && void 0 !== ZJ && ZJ
+        gameNameWithVariation: LX,
+        lobbyName: cX
+      } = RX, dX = () => {
+        const RX = (0, nX.f)(XX, LX, cX, iX, (XX => {
+          var RX;
+          return null !== (RX = null === CX || void 0 === CX ? void 0 : CX.isUsingCustomGameTexturePack(XX)) && void 0 !== RX && RX
         }));
-        ZJ.joinOptions.wasmClient = !0;
-        const sJ = (0, WJ.y)();
-        return null !== sJ && (ZJ.joinOptions.renderBackend = sJ), ZJ.joinOptions.joinAdHold = eJ, ZJ
+        RX.joinOptions.wasmClient = !0;
+        const aX = (0, AX.H)();
+        return null !== aX && (RX.joinOptions.renderBackend = aX), RX.joinOptions.joinAdHold = fX, RX
       }, {
-        roomName: SJ,
-        joinOptions: RJ
-      } = hJ();
+        roomName: hX,
+        joinOptions: PX
+      } = dX();
       return {
-        endpoint: ZJ.endpoint,
-        roomName: SJ,
-        joinOptions: RJ,
+        endpoint: RX.endpoint,
+        roomName: hX,
+        joinOptions: PX,
         session: {
-          gameNameWithVariation: FJ,
-          lobbyName: iJ,
-          playerDbId: JJ.whamm
+          gameNameWithVariation: LX,
+          lobbyName: cX,
+          playerDbId: XX.whamm
         },
-        optionsAfterRefusal: async ZJ => await (0, sJ.c)(JJ, ZJ) ? hJ().joinOptions : null
+        optionsAfterRefusal: async RX => await (0, aX.b)(XX, RX) ? dX().joinOptions : null
       }
     }
   },
-  6056: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      return sJ(JJ, ZJ)
+  5947: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      return aX(XX, RX)
     }
 
-    function sJ(JJ, ZJ) {
-      if (JJ === ZJ) return !0;
-      if ("object" !== typeof JJ || "object" !== typeof ZJ || null === JJ || null === ZJ || Array.isArray(JJ) !== Array.isArray(ZJ)) return !1;
-      const cJ = JJ,
-        eJ = ZJ,
-        nJ = Object.keys(cJ);
-      return nJ.length === Object.keys(eJ).length && nJ.every((JJ => Object.prototype.hasOwnProperty.call(eJ, JJ) && sJ(cJ[JJ], eJ[JJ])))
+    function aX(XX, RX) {
+      if (XX === RX) return !0;
+      if ("object" !== typeof XX || "object" !== typeof RX || null === XX || null === RX || Array.isArray(XX) !== Array.isArray(RX)) return !1;
+      const CX = XX,
+        fX = RX,
+        nX = Object.keys(CX);
+      return nX.length === Object.keys(fX).length && nX.every((XX => Object.prototype.hasOwnProperty.call(fX, XX) && aX(CX[XX], fX[XX])))
     }
-    cJ.d(ZJ, {
-      d: () => eJ
+    CX.d(RX, {
+      e: () => fX
     })
   },
-  42890: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => LJ,
-      c: () => IJ,
-      e: () => tJ,
-      i: () => CJ
+  42938: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => SX,
+      d: () => uX,
+      h: () => NX,
+      l: () => GX
     });
-    var eJ = cJ(1962),
-      sJ = cJ(1229),
-      nJ = cJ(40627),
-      WJ = cJ(38044),
-      PJ = cJ(40648),
-      xJ = cJ(42765);
-    const FJ = {
+    var fX = CX(2024),
+      aX = CX(1298),
+      nX = CX(40654),
+      AX = CX(38010),
+      oX = CX(40673),
+      iX = CX(42793);
+    const LX = {
         "X-Requested-With": "XMLHtttpRequest"
       },
-      iJ = 3,
-      hJ = [500, 1500];
+      cX = 3,
+      dX = [500, 1500];
 
-    function SJ(JJ) {
-      const ZJ = new URL(JJ);
+    function hX(XX) {
+      const RX = new URL(XX);
       return {
-        secure: "https:" === ZJ.protocol || "wss:" === ZJ.protocol,
-        host: ZJ.host,
-        pathname: ZJ.pathname.replace(/\/+$/, ""),
-        search: ZJ.searchParams.toString()
+        secure: "https:" === RX.protocol || "wss:" === RX.protocol,
+        host: RX.host,
+        pathname: RX.pathname.replace(/\/+$/, ""),
+        search: RX.searchParams.toString()
       }
     }
 
-    function RJ(JJ, ZJ, cJ) {
+    function PX(XX, RX, CX) {
       const {
-        secure: eJ,
-        host: sJ,
-        pathname: nJ,
-        search: WJ
-      } = SJ(JJ);
-      return `${eJ?"https":"http"}://${sJ}${nJ}/matchmake/${ZJ}/${encodeURIComponent(cJ)}${WJ?`?${WJ}`:""}`
+        secure: fX,
+        host: aX,
+        pathname: nX,
+        search: AX
+      } = hX(XX);
+      return `${fX?"https":"http"}://${aX}${nX}/matchmake/${RX}/${encodeURIComponent(CX)}${AX?`?${AX}`:""}`
     }
 
-    function CJ(JJ, ZJ) {
-      var cJ;
-      const eJ = null !== (cJ = ZJ.protocol) && void 0 !== cJ ? cJ : "ws";
-      if ("ws" !== eJ) throw new Error(`seat reservation asks for the ${eJ} transport`);
+    function GX(XX, RX) {
+      var CX;
+      const fX = null !== (CX = RX.protocol) && void 0 !== CX ? CX : "ws";
+      if ("ws" !== fX) throw new Error(`seat reservation asks for the ${fX} transport`);
       const {
-        secure: sJ,
-        host: nJ,
-        pathname: WJ,
-        search: PJ
-      } = SJ(JJ), xJ = new URLSearchParams(PJ);
-      xJ.append("sessionId", ZJ.sessionId), ZJ.reconnectionToken && xJ.append("reconnectionToken", ZJ.reconnectionToken);
-      return `${sJ?"wss":"ws"}://${ZJ.room.publicAddress||`${nJ}${WJ}`}/${ZJ.room.processId}/${ZJ.room.roomId}?${xJ.toString()}`
+        secure: aX,
+        host: nX,
+        pathname: AX,
+        search: oX
+      } = hX(XX), iX = new URLSearchParams(oX);
+      iX.append("sessionId", RX.sessionId), RX.reconnectionToken && iX.append("reconnectionToken", RX.reconnectionToken);
+      return `${aX?"wss":"ws"}://${RX.room.publicAddress||`${nX}${AX}`}/${RX.room.processId}/${RX.room.roomId}?${iX.toString()}`
     }
-    async function tJ(JJ, ZJ, cJ) {
-      var PJ;
-      let FJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const SJ = null !== (PJ = FJ.sleep) && void 0 !== PJ ? PJ : eJ.c,
-        CJ = new sJ.c(FJ.signal),
-        tJ = new WJ.b((() => {
-          (0, sJ.f)(CJ.controller, new WJ.d("seat"))
+    async function NX(XX, RX, CX) {
+      var oX;
+      let LX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const hX = null !== (oX = LX.sleep) && void 0 !== oX ? oX : fX.e,
+        GX = new aX.d(LX.signal),
+        NX = new AX.e((() => {
+          (0, aX.k)(GX.controller, new AX.g("seat"))
         })),
         {
-          signal: jJ
-        } = CJ;
+          signal: TX
+        } = GX;
       try {
-        const eJ = await (0, nJ.c)((() => async function(JJ, ZJ, cJ, eJ) {
-          var nJ;
+        const fX = await (0, nX.f)((() => async function(XX, RX, CX, fX) {
+          var nX;
           const {
-            signal: WJ,
-            sleep: PJ
-          } = eJ, FJ = RJ(JJ, "joinOrCreate", ZJ), SJ = JSON.stringify(cJ);
-          let CJ = null;
-          for (let RJ = 0; RJ < iJ; RJ++) {
-            var tJ;
-            if (RJ > 0) await PJ(null !== (tJ = hJ[RJ - 1]) && void 0 !== tJ ? tJ : 1500, WJ);
-            let JJ;
-            (0, sJ.k)(WJ);
+            signal: AX,
+            sleep: oX
+          } = fX, LX = PX(XX, "joinOrCreate", RX), hX = JSON.stringify(CX);
+          let GX = null;
+          for (let PX = 0; PX < cX; PX++) {
+            var NX;
+            if (PX > 0) await oX(null !== (NX = dX[PX - 1]) && void 0 !== NX ? NX : 1500, AX);
+            let XX;
+            (0, aX.s)(AX);
             try {
-              JJ = await pJ(FJ, SJ, eJ)
-            } catch (jJ) {
-              (0, sJ.k)(WJ), CJ = gJ(jJ);
+              XX = await bX(LX, hX, fX)
+            } catch (TX) {
+              (0, aX.s)(AX), GX = eX(TX);
               continue
             }
             const {
-              response: ZJ,
-              answer: cJ,
-              refusal: nJ,
-              lost: iJ
-            } = JJ;
-            if (null === iJ) {
-              if (null !== nJ) throw qJ(nJ, cJ);
-              if (ZJ.ok && null !== cJ && AJ(cJ)) return cJ;
-              CJ = new xJ.x(`seat request answered HTTP ${ZJ.status}${null===cJ?" without JSON":" without a seat"}`, !1, void 0, ZJ.status)
-            } else CJ = gJ(iJ.error)
+              response: RX,
+              answer: CX,
+              refusal: nX,
+              lost: cX
+            } = XX;
+            if (null === cX) {
+              if (null !== nX) throw QX(nX, CX);
+              if (RX.ok && null !== CX && zX(CX)) return CX;
+              GX = new iX.t(`seat request answered HTTP ${RX.status}${null===CX?" without JSON":" without a seat"}`, !1, void 0, RX.status)
+            } else GX = eX(cX.error)
           }
-          throw null !== (nJ = CJ) && void 0 !== nJ ? nJ : new xJ.x("seat request made no attempt", !1)
-        }(JJ, ZJ, cJ, {
-          ...FJ,
-          signal: jJ,
-          sleep: SJ
-        })), jJ, SJ);
-        return tJ.answered(), eJ
+          throw null !== (nX = GX) && void 0 !== nX ? nX : new iX.t("seat request made no attempt", !1)
+        }(XX, RX, CX, {
+          ...LX,
+          signal: TX,
+          sleep: hX
+        })), TX, hX);
+        return NX.answered(), fX
       } finally {
-        tJ.stop(), CJ.unfollow()
+        NX.stop(), GX.unfollow()
       }
     }
 
-    function gJ(JJ) {
-      return new xJ.x(JJ instanceof Error ? JJ.message : String(JJ), !0, JJ)
+    function eX(XX) {
+      return new iX.t(XX instanceof Error ? XX.message : String(XX), !0, XX)
     }
-    async function pJ(JJ, ZJ, cJ) {
-      var eJ;
+    async function bX(XX, RX, CX) {
+      var fX;
       const {
-        signal: nJ
-      } = cJ, WJ = null !== (eJ = cJ.fetch) && void 0 !== eJ ? eJ : fetch, PJ = await WJ(JJ, {
+        signal: nX
+      } = CX, AX = null !== (fX = CX.fetch) && void 0 !== fX ? fX : fetch, oX = await AX(XX, {
         method: "POST",
         headers: {
-          ...FJ,
+          ...LX,
           Accept: "application/json",
           "Content-Type": "application/json"
         },
-        body: ZJ,
+        body: RX,
         credentials: "include",
-        signal: nJ
+        signal: nX
       }), {
-        answer: xJ,
-        lost: iJ
-      } = await async function(JJ) {
+        answer: iX,
+        lost: cX
+      } = await async function(XX) {
         try {
-          const ZJ = await JJ.json();
+          const RX = await XX.json();
           return {
-            answer: "object" === typeof ZJ && null !== ZJ ? ZJ : null,
+            answer: "object" === typeof RX && null !== RX ? RX : null,
             lost: null
           }
-        } catch (ZJ) {
+        } catch (RX) {
           return {
             answer: null,
-            lost: ZJ instanceof SyntaxError ? null : {
-              error: ZJ
+            lost: RX instanceof SyntaxError ? null : {
+              error: RX
             }
           }
         }
-      }(PJ), hJ = null !== xJ && "string" === typeof xJ.error ? xJ.error : null;
-      var SJ;
-      null !== hJ && (null === (SJ = cJ.onRefusal) || void 0 === SJ || SJ.call(cJ));
-      return (0, sJ.k)(nJ), {
-        response: PJ,
-        answer: xJ,
-        refusal: hJ,
-        lost: iJ
+      }(oX), dX = null !== iX && "string" === typeof iX.error ? iX.error : null;
+      var hX;
+      null !== dX && (null === (hX = CX.onRefusal) || void 0 === hX || hX.call(CX));
+      return (0, aX.s)(nX), {
+        response: oX,
+        answer: iX,
+        refusal: dX,
+        lost: cX
       }
     }
 
-    function qJ(JJ, ZJ) {
-      return new xJ.o(JJ, "number" === typeof(null === ZJ || void 0 === ZJ ? void 0 : ZJ.code) ? ZJ.code : 0, (0, PJ.k)(JJ).text)
+    function QX(XX, RX) {
+      return new iX.n(XX, "number" === typeof(null === RX || void 0 === RX ? void 0 : RX.code) ? RX.code : 0, (0, oX.l)(XX).text)
     }
-    class jJ extends Error {
-      constructor(JJ, ZJ) {
-        super(JJ), this.code = ZJ, this.name = "SeatHttpError"
+    class TX extends Error {
+      constructor(XX, RX) {
+        super(XX), this.code = RX, this.name = "SeatHttpError"
       }
     }
-    async function IJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function uX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        response: sJ,
-        answer: nJ,
-        refusal: WJ,
-        lost: PJ
-      } = await pJ(RJ(JJ, "reconnect", ZJ), JSON.stringify({
-        reconnectionToken: cJ
-      }), eJ);
-      if (null !== PJ) throw PJ.error;
-      if (!sJ.ok) {
-        const JJ = null !== nJ && "number" === typeof nJ.code && 0 !== nJ.code ? nJ.code : sJ.status;
-        throw new jJ(`the seat's reconnect was refused: ${null!==WJ&&void 0!==WJ?WJ:`HTTP ${sJ.status}`}`, JJ)
+        response: aX,
+        answer: nX,
+        refusal: AX,
+        lost: oX
+      } = await bX(PX(XX, "reconnect", RX), JSON.stringify({
+        reconnectionToken: CX
+      }), fX);
+      if (null !== oX) throw oX.error;
+      if (!aX.ok) {
+        const XX = null !== nX && "number" === typeof nX.code && 0 !== nX.code ? nX.code : aX.status;
+        throw new TX(`the seat's reconnect was refused: ${null!==AX&&void 0!==AX?AX:`HTTP ${aX.status}`}`, XX)
       }
-      if (null !== WJ) throw qJ(WJ, nJ);
-      if (null === nJ || !AJ(nJ)) throw new Error("the seat's reconnect answered " + (null === nJ ? "without JSON" : "without a seat"));
+      if (null !== AX) throw QX(AX, nX);
+      if (null === nX || !zX(nX)) throw new Error("the seat's reconnect answered " + (null === nX ? "without JSON" : "without a seat"));
       return {
-        ...nJ,
-        reconnectionToken: cJ
+        ...nX,
+        reconnectionToken: CX
       }
     }
-    const wJ = 10;
+    const jX = 10;
 
-    function LJ(JJ) {
-      if (JJ.byteLength < 2 || JJ[0] !== wJ) return null;
-      const ZJ = 2 + JJ[1];
-      return ZJ > JJ.byteLength ? null : (new TextDecoder).decode(JJ.subarray(2, ZJ))
+    function SX(XX) {
+      if (XX.byteLength < 2 || XX[0] !== jX) return null;
+      const RX = 2 + XX[1];
+      return RX > XX.byteLength ? null : (new TextDecoder).decode(XX.subarray(2, RX))
     }
 
-    function AJ(JJ) {
-      const ZJ = JJ.room;
-      return "string" === typeof JJ.sessionId && "object" === typeof ZJ && null !== ZJ && "string" === typeof ZJ.roomId && "string" === typeof ZJ.processId && "string" === typeof ZJ.name
+    function zX(XX) {
+      const RX = XX.room;
+      return "string" === typeof XX.sessionId && "object" === typeof RX && null !== RX && "string" === typeof RX.roomId && "string" === typeof RX.processId && "string" === typeof RX.name
     }
   },
-  42579: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      D: () => zJ,
-      G: () => IJ,
-      H: () => wJ,
-      J: () => gJ,
-      L: () => HJ,
-      N: () => VJ,
-      O: () => CJ,
-      Q: () => kJ,
-      S: () => qJ,
-      U: () => pJ,
-      V: () => jJ,
-      X: () => LJ,
-      b: () => sJ,
-      e: () => GJ,
-      f: () => QJ,
-      i: () => RJ,
-      k: () => tJ,
-      m: () => vJ,
-      n: () => bJ,
-      r: () => aJ,
-      v: () => EJ,
-      z: () => AJ
+  42575: (XX, RX, CX) => {
+    CX.d(RX, {
+      B: () => zX,
+      C: () => VX,
+      E: () => uX,
+      G: () => jX,
+      I: () => eX,
+      K: () => JX,
+      M: () => UX,
+      Q: () => GX,
+      U: () => xX,
+      W: () => QX,
+      _: () => bX,
+      cb: () => TX,
+      e: () => aX,
+      f: () => FX,
+      fb: () => SX,
+      i: () => MX,
+      l: () => PX,
+      n: () => NX,
+      p: () => BX,
+      t: () => WX,
+      u: () => pX,
+      y: () => ZX
     });
-    var eJ = cJ(3002);
-    const sJ = {
+    var fX = CX(3012);
+    const aX = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -2032,234 +2032,234 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function nJ(JJ, ZJ) {
-      return !ArrayBuffer.isView(JJ) || JJ instanceof DataView ? Array.isArray(JJ) ? JJ.map((JJ => ZJ(JJ))) : JJ : Array.from(JJ, (JJ => ZJ(JJ)))
+    function nX(XX, RX) {
+      return !ArrayBuffer.isView(XX) || XX instanceof DataView ? Array.isArray(XX) ? XX.map((XX => RX(XX))) : XX : Array.from(XX, (XX => RX(XX)))
     }
 
-    function WJ(JJ) {
-      if ("string" !== typeof JJ) return JJ;
-      for (let ZJ = 0; ZJ < JJ.length; ZJ++) {
-        const cJ = JJ.charCodeAt(ZJ);
-        if (cJ >= 55296 && cJ <= 57343) return xJ.decode(PJ.encode(JJ))
+    function AX(XX) {
+      if ("string" !== typeof XX) return XX;
+      for (let RX = 0; RX < XX.length; RX++) {
+        const CX = XX.charCodeAt(RX);
+        if (CX >= 55296 && CX <= 57343) return iX.decode(oX.encode(XX))
       }
-      return JJ
+      return XX
     }
-    const PJ = new TextEncoder,
-      xJ = new TextDecoder;
+    const oX = new TextEncoder,
+      iX = new TextDecoder;
 
-    function FJ(JJ) {
-      return JJ
+    function LX(XX) {
+      return XX
     }
-    let iJ;
+    let cX;
 
-    function hJ(JJ) {
-      return null === JJ || "object" !== typeof JJ ? JJ : [WJ(JJ.policy), WJ(JJ.wP)]
-    }
-
-    function SJ(JJ) {
-      return null === JJ || "object" !== typeof JJ ? JJ : [nJ(JJ.Ts, FJ), nJ(JJ.Cx, FJ)]
+    function dX(XX) {
+      return null === XX || "object" !== typeof XX ? XX : [AX(XX.policy), AX(XX.bo)]
     }
 
-    function RJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.HW), WJ(ZJ.aW)];
-      var ZJ
+    function hX(XX) {
+      return null === XX || "object" !== typeof XX ? XX : [nX(XX.Ya, LX), nX(XX.Ni, LX)]
     }
 
-    function CJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [ZJ.id, ZJ.Ei];
-      var ZJ
+    function PX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.bA), AX(RX.QA)];
+      var RX
     }
 
-    function tJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [ZJ.vc, WJ(ZJ.zc), ZJ.Qc, WJ(ZJ.kc), ZJ.uc, ZJ.Oc, ZJ.AW, WJ(ZJ.bW), WJ(ZJ.EW)];
-      var ZJ
+    function GX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [RX.id, RX.Wc];
+      var RX
     }
 
-    function gJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [nJ(ZJ.jP, FJ), ZJ.IP];
-      var ZJ
+    function NX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [RX.VC, AX(RX.MC), RX.UC, AX(RX.yC), RX.KC, RX.qC, RX.GA, AX(RX.NA), AX(RX.eA)];
+      var RX
     }
 
-    function pJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [nJ(ZJ.di, (JJ => WJ(JJ))), WJ(ZJ.Mi), ZJ.Yi];
-      var ZJ
+    function eX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [nX(RX.Go, LX), RX.eo];
+      var RX
     }
 
-    function qJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [nJ(ZJ.jx, FJ), WJ(ZJ.Ix), WJ(ZJ.wx), ZJ.Lx];
-      var ZJ
+    function bX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [nX(RX.xc, (XX => AX(XX))), AX(RX.yc), RX.kc];
+      var RX
     }
 
-    function jJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.xs), WJ(ZJ.Fs)];
-      var ZJ
+    function QX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [nX(RX.Qi, LX), AX(RX.Ti), AX(RX.ui), RX.ji];
+      var RX
     }
 
-    function IJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.LP)];
-      var ZJ
+    function TX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.Aa), AX(RX.oa)];
+      var RX
     }
 
-    function wJ(JJ) {
-      return WJ(JJ)
+    function uX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.Qo)];
+      var RX
     }
 
-    function LJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.oi), WJ(ZJ.Jh), WJ(ZJ.policy), WJ(ZJ.wP), nJ(ZJ.Zh, (JJ => WJ(JJ)))];
-      var ZJ
+    function jX(XX) {
+      return AX(XX)
     }
 
-    function AJ(JJ) {
-      return hJ(JJ)
+    function SX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.Ec), AX(RX.tc), AX(RX.policy), AX(RX.bo), nX(RX.rc, (XX => AX(XX)))];
+      var RX
     }
 
-    function bJ(JJ) {
-      return hJ(JJ)
+    function zX(XX) {
+      return dX(XX)
     }
 
-    function EJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.Li)];
-      var ZJ
+    function WX(XX) {
+      return dX(XX)
     }
 
-    function HJ(JJ) {
-      return JJ
+    function ZX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.jc)];
+      var RX
     }
 
-    function aJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.Gi), WJ(ZJ.ki)];
-      var ZJ
+    function JX(XX) {
+      return XX
     }
 
-    function vJ(JJ) {
-      return WJ(JJ)
+    function pX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.Uc), AX(RX.Fc)];
+      var RX
     }
 
-    function zJ(JJ) {
-      return SJ(JJ)
+    function BX(XX) {
+      return AX(XX)
     }
 
-    function QJ(JJ) {
-      return SJ(JJ)
+    function VX(XX) {
+      return hX(XX)
     }
 
-    function VJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [WJ(ZJ.Ci)];
-      var ZJ
+    function MX(XX) {
+      return hX(XX)
     }
 
-    function GJ(JJ) {
-      return (iJ ??= (0, eJ.d)().map((JJ => JJ.name)), iJ).map((ZJ => {
-        return "string" === typeof(cJ = JJ[ZJ]) ? WJ(cJ) : nJ(cJ, FJ);
-        var cJ
+    function UX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [AX(RX.Pc)];
+      var RX
+    }
+
+    function FX(XX) {
+      return (cX ??= (0, fX.f)().map((XX => XX.name)), cX).map((RX => {
+        return "string" === typeof(CX = XX[RX]) ? AX(CX) : nX(CX, LX);
+        var CX
       }))
     }
 
-    function kJ(JJ) {
-      return null === (ZJ = JJ) || "object" !== typeof ZJ ? ZJ : [ZJ.GW, ZJ.kW, ZJ.dW];
-      var ZJ
+    function xX(XX) {
+      return null === (RX = XX) || "object" !== typeof RX ? RX : [RX.zA, RX.WA, RX.ZA];
+      var RX
     }
   },
-  6054: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      h: () => PJ
+  5941: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX,
+      f: () => oX
     });
-    var eJ = cJ(2333),
-      sJ = cJ(6056);
-    let nJ = null;
+    var fX = CX(2385),
+      aX = CX(5947);
+    let nX = null;
 
-    function WJ(JJ) {
-      nJ = {
-        pack: JJ.metaData.id === eJ.c ? null : JJ
+    function AX(XX) {
+      nX = {
+        pack: XX.metaData.id === fX.e ? null : XX
       }
     }
 
-    function PJ(JJ) {
-      return !(null === nJ || !(0, sJ.d)(nJ.pack, JJ)) && (nJ = null, !0)
+    function oX(XX) {
+      return !(null === nX || !(0, aX.e)(nX.pack, XX)) && (nX = null, !0)
     }
   },
-  42841: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      followPageUiPack: () => Nh,
-      packForGame: () => lh,
-      playWasmGame: () => ZS,
-      prefetchWasmPreviews: () => HF,
-      setGamePackConfirm: () => ri,
-      startWasmPlay: () => mh,
-      startWasmPreviews: () => EF
+  42867: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      followPageUiPack: () => Hd,
+      packForGame: () => wd,
+      playWasmGame: () => nh,
+      prefetchWasmPreviews: () => ML,
+      setGamePackConfirm: () => Oc,
+      startWasmPlay: () => td,
+      startWasmPreviews: () => VL
     });
-    var eJ = cJ(186),
-      sJ = cJ(1273),
-      nJ = cJ(150),
-      WJ = cJ(40661),
-      PJ = cJ(2085),
-      xJ = cJ(18),
-      FJ = cJ(5542),
-      iJ = cJ(1377),
-      hJ = cJ(1858),
-      SJ = cJ(1385),
-      RJ = cJ(40881),
-      CJ = cJ(1332),
-      tJ = cJ(10291),
-      gJ = cJ(171),
-      pJ = cJ(4081),
-      qJ = cJ(1951),
-      jJ = cJ(4119);
-    let IJ = null,
-      wJ = null,
-      LJ = null,
-      AJ = !1,
-      bJ = "previews",
-      EJ = null,
-      HJ = !1,
-      aJ = 0;
+    var fX = CX(210),
+      aX = CX(1332),
+      nX = CX(177),
+      AX = CX(40694),
+      oX = CX(2140),
+      iX = CX(27),
+      LX = CX(5412),
+      cX = CX(1445),
+      dX = CX(1900),
+      hX = CX(1459),
+      PX = CX(40896),
+      GX = CX(1400),
+      NX = CX(10182),
+      eX = CX(202),
+      bX = CX(4018),
+      QX = CX(2009),
+      TX = CX(4052);
+    let uX = null,
+      jX = null,
+      SX = null,
+      zX = !1,
+      WX = "previews",
+      ZX = null,
+      JX = !1,
+      pX = 0;
 
-    function vJ(JJ) {
-      bJ = JJ
+    function BX(XX) {
+      WX = XX
     }
 
-    function zJ(JJ) {
-      var ZJ;
-      const cJ = JJ instanceof Error ? JJ.name : null;
-      return null !== (ZJ = gJ.d.find((JJ => JJ === cJ))) && void 0 !== ZJ ? ZJ : "other"
+    function VX(XX) {
+      var RX;
+      const CX = XX instanceof Error ? XX.name : null;
+      return null !== (RX = eX.d.find((XX => XX === CX))) && void 0 !== RX ? RX : "other"
     }
 
-    function QJ() {
-      IJ ??= performance.now()
+    function MX() {
+      uX ??= performance.now()
     }
 
-    function VJ(JJ) {
-      wJ ??= performance.now(), EJ = JJ, aJ > 0 && GJ()
+    function UX(XX) {
+      jX ??= performance.now(), ZX = XX, pX > 0 && FX()
     }
 
-    function GJ() {
-      null !== wJ && null !== EJ && (0, CJ.w)("wasm_loaded", wJ, `${EJ}:${(0,pJ.n)()}`)
+    function FX() {
+      null !== jX && null !== ZX && (0, GX.u)("wasm_loaded", jX, `${ZX}:${(0,bX.j)()}`)
     }
-    const kJ = {
+    const xX = {
       ready: () => {
-        qJ.c.markAdmissionAwaited()
+        QX.c.markAdmissionAwaited()
       },
       adEnded: () => {
-        qJ.c.markJoinAdEnded()
+        QX.c.markJoinAdEnded()
       },
       admitted: () => {
-        qJ.c.markAdmitted()
+        QX.c.markAdmitted()
       }
     };
-    var dJ = cJ(40888),
-      MJ = cJ(40790),
-      YJ = cJ(38026),
-      uJ = cJ(1591),
-      OJ = cJ(40627),
-      KJ = cJ(10250),
-      lJ = cJ(38044),
-      NJ = cJ(42847),
-      yJ = cJ(5671),
-      DJ = cJ(42576),
-      BJ = cJ(42634),
-      rJ = cJ(42579);
-    const mJ = {
+    var yX = CX(40908),
+      kX = CX(40805),
+      mX = CX(37989),
+      vX = CX(1649),
+      KX = CX(40654),
+      qX = CX(10144),
+      lX = CX(38010),
+      YX = CX(42870),
+      DX = CX(5525),
+      IX = CX(42566),
+      wX = CX(42637),
+      HX = CX(42575);
+    const sX = {
       states: {
         health: !0,
         aura: !0,
@@ -2383,178 +2383,178 @@ export const modules = {
       }
     };
 
-    function fJ(JJ) {
-      const ZJ = {
-        ...BJ.c[JJ]
+    function OX(XX) {
+      const RX = {
+        ...wX.e[XX]
       };
-      for (const cJ of Object.keys(mJ[JJ])) delete ZJ[cJ];
-      return ZJ
+      for (const CX of Object.keys(sX[XX])) delete RX[CX];
+      return RX
     }
 
-    function XJ() {
-      var JJ, ZJ;
-      return null === (JJ = null === (ZJ = (0, DJ.f)()) || void 0 === ZJ ? void 0 : ZJ.localPlayerAlive()) || void 0 === JJ || JJ
+    function gX() {
+      var XX, RX;
+      return null === (XX = null === (RX = (0, IX.h)()) || void 0 === RX ? void 0 : RX.localPlayerAlive()) || void 0 === XX || XX
     }
 
-    function UJ() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = (0, DJ.f)()) || void 0 === ZJ ? void 0 : ZJ.localDeaths()) && void 0 !== JJ ? JJ : null
+    function EX() {
+      var XX, RX;
+      return null !== (XX = null === (RX = (0, IX.h)()) || void 0 === RX ? void 0 : RX.localDeaths()) && void 0 !== XX ? XX : null
     }
-    const TJ = {
-        current: XJ,
-        watch: JJ => {
-          let ZJ = XJ(),
-            cJ = UJ();
-          return (0, yJ.y)((() => {
-            const eJ = XJ(),
-              sJ = UJ(),
-              nJ = null !== sJ && null !== cJ && sJ !== cJ;
-            cJ = sJ, nJ ? (ZJ || JJ(!0), JJ(!1), eJ && JJ(!0), ZJ = eJ) : eJ !== ZJ && (ZJ = eJ, JJ(eJ))
+    const tX = {
+        current: gX,
+        watch: XX => {
+          let RX = gX(),
+            CX = EX();
+          return (0, DX.w)((() => {
+            const fX = gX(),
+              aX = EX(),
+              nX = null !== aX && null !== CX && aX !== CX;
+            CX = aX, nX ? (RX || XX(!0), XX(!1), fX && XX(!0), RX = fX) : fX !== RX && (RX = fX, XX(fX))
           }))
         }
       },
-      oJ = {
+      rX = {
         states: {
-          ...fJ("states"),
-          localPlayerAlive: TJ
+          ...OX("states"),
+          localPlayerAlive: tX
         },
         events: {
-          ...fJ("events"),
+          ...OX("events"),
           localPlayerAliveSet: {
-            watch: TJ.watch
+            watch: tX.watch
           }
         },
         commands: {
-          ...fJ("commands"),
+          ...OX("commands"),
           respawn: () => {
-            var JJ;
-            null === (JJ = (0, DJ.f)()) || void 0 === JJ || JJ.respawn()
+            var XX;
+            null === (XX = (0, IX.h)()) || void 0 === XX || XX.respawn()
           },
-          playEmote: JJ => {
-            var ZJ;
-            null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.send(rJ.b.PlayEmote, (0, rJ.G)({
-              LP: JJ
+          playEmote: XX => {
+            var RX;
+            null === (RX = (0, IX.h)()) || void 0 === RX || RX.send(HX.e.PlayEmote, (0, HX.E)({
+              Qo: XX
             }))
           },
-          applyTemporaryThirdPerson: JJ => {
-            var ZJ;
+          applyTemporaryThirdPerson: XX => {
+            var RX;
             let {
-              durationMs: cJ
-            } = JJ;
-            null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.thirdPersonFor(cJ)
+              durationMs: CX
+            } = XX;
+            null === (RX = (0, IX.h)()) || void 0 === RX || RX.thirdPersonFor(CX)
           },
-          bindCustomButtonKeys: JJ => {
-            var ZJ;
-            null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.bindCustomButtonKeys(JJ)
+          bindCustomButtonKeys: XX => {
+            var RX;
+            null === (RX = (0, IX.h)()) || void 0 === RX || RX.bindCustomButtonKeys(XX)
           },
-          pressCustomButton: JJ => {
-            var ZJ;
+          pressCustomButton: XX => {
+            var RX;
             let {
-              id: cJ,
-              down: eJ
-            } = JJ;
-            null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.pressCustomButton(cJ, eJ)
+              id: CX,
+              down: fX
+            } = XX;
+            null === (RX = (0, IX.h)()) || void 0 === RX || RX.pressCustomButton(CX, fX)
           },
           setLookSensitivity: () => {},
-          wakeUp: JJ => {
-            const ZJ = (0, rJ.N)({
-                Ci: JJ
+          wakeUp: XX => {
+            const RX = (0, HX.M)({
+                Pc: XX
               }),
-              cJ = () => {
-                const JJ = (0, DJ.f)();
-                return !(null !== JJ && void 0 !== JJ && JJ.isSessionLive) || JJ.send(rJ.b.StopSleeping, ZJ)
+              CX = () => {
+                const XX = (0, IX.h)();
+                return !(null !== XX && void 0 !== XX && XX.isSessionLive) || XX.send(HX.e.StopSleeping, RX)
               };
-            if (!cJ()) {
-              const JJ = (0, yJ.y)((() => {
-                cJ() && JJ()
+            if (!CX()) {
+              const XX = (0, DX.w)((() => {
+                CX() && XX()
               }))
             }
           },
-          setCameraZoom: JJ => {
-            var ZJ;
-            null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.setCameraZoom(JJ)
+          setCameraZoom: XX => {
+            var RX;
+            null === (RX = (0, IX.h)()) || void 0 === RX || RX.setCameraZoom(XX)
           }
         },
-        queries: fJ("queries"),
+        queries: OX("queries"),
         lookups: {
-          ...fJ("lookups"),
+          ...OX("lookups"),
           cameraZoom: () => {
-            var JJ, ZJ;
-            return null !== (JJ = null === (ZJ = (0, DJ.f)()) || void 0 === ZJ ? void 0 : ZJ.cameraZoom()) && void 0 !== JJ ? JJ : 0
+            var XX, RX;
+            return null !== (XX = null === (RX = (0, IX.h)()) || void 0 === RX ? void 0 : RX.cameraZoom()) && void 0 !== XX ? XX : 0
           }
         }
       };
-    var JZ = cJ(40648),
-      ZZ = cJ(42765),
-      cZ = cJ(42774),
-      eZ = cJ(42850),
-      sZ = cJ(1287),
-      nZ = cJ(90),
-      WZ = cJ(5324),
-      PZ = cJ(2450),
-      xZ = cJ(1181);
-    const FZ = {
-      XP: () => (0, sZ.f)(),
-      inbuiltOverwritten: () => WZ.g,
-      reflectApplyHit: () => xZ.b,
-      definerHit: () => nZ.currentUrl.c,
-      emitReplaced: () => (0, xJ.d)(),
-      confirmMesh: () => (0, PZ.c)(),
-      confirmMeshHitStack: () => (0, PZ.g)()
+    var XR = CX(40673),
+      RR = CX(42793),
+      CR = CX(42800),
+      fR = CX(42877),
+      aR = CX(1340),
+      nR = CX(115),
+      AR = CX(5224),
+      oR = CX(2507),
+      iR = CX(1254);
+    const LR = {
+      Eo: () => (0, aR.f)(),
+      inbuiltOverwritten: () => AR.h,
+      reflectApplyHit: () => iR.b,
+      definerHit: () => nR.currentUrl.c,
+      emitReplaced: () => (0, iX.d)(),
+      confirmMesh: () => (0, oR.d)(),
+      confirmMeshHitStack: () => (0, oR.e)()
     };
-    var iZ = cJ(42781),
-      hZ = cJ(42858);
-    var SZ = cJ(16),
-      RZ = cJ(2092),
-      CZ = cJ(2149),
-      tZ = cJ(1757),
-      gZ = cJ(2193),
-      pZ = cJ(1201),
-      qZ = cJ(1278),
-      jZ = cJ(37780);
+    var cR = CX(42808),
+      dR = CX(42893);
+    var hR = CX(23),
+      PR = CX(2148),
+      GR = CX(2206),
+      NR = CX(1812),
+      eR = CX(2257),
+      bR = CX(1275),
+      QR = CX(1335),
+      TR = CX(37743);
 
-    function IZ() {
-      return qZ.d.get().getCurrentLanguageCode()
+    function uR() {
+      return QR.d.get().getCurrentLanguageCode()
     }
 
-    function wZ(JJ) {
-      const ZJ = () => {
-        JJ({
-          translate: (JJ, ZJ) => (0, pZ.r)(IZ(), JJ, ZJ),
-          keyBindingText: JJ => {
-            const ZJ = (0, CZ.t)(JJ, SZ.d.get("isTouchScreen"));
-            return null !== ZJ ? (0, pZ.t)(IZ(), ZJ.translationKey, ZJ.params) : (0, CZ.p)((0, CZ.q)(JJ))
+    function jR(XX) {
+      const RX = () => {
+        XX({
+          translate: (XX, RX) => (0, bR.v)(uR(), XX, RX),
+          keyBindingText: XX => {
+            const RX = (0, GR.z)(XX, hR.d.get("isTouchScreen"));
+            return null !== RX ? (0, bR.z)(uR(), RX.translationKey, RX.params) : (0, GR.s)((0, GR.v)(XX))
           },
-          isFriend: gZ.f,
-          hiddenNames: RZ.d.shown,
-          loadsFontRest: (0, jZ.b)(IZ())
+          isFriend: eR.e,
+          hiddenNames: PR.d.shown,
+          loadsFontRest: (0, TR.c)(uR())
         })
       };
-      let cJ = !1;
-      const eJ = () => {
-          const JJ = IZ();
-          (0, pZ.j)(JJ).then((() => {
-            cJ || JJ !== IZ() || ZJ()
+      let CX = !1;
+      const fX = () => {
+          const XX = uR();
+          (0, bR.m)(XX).then((() => {
+            CX || XX !== uR() || RX()
           }))
         },
-        sJ = () => tZ.e.getSocialState().friends.map((JJ => JJ.name.toLowerCase())).sort().join(" ");
-      let nJ = sJ();
-      ZJ(), eJ();
-      const WJ = [(0, qZ.g)((() => {
-        ZJ(), eJ()
-      })), (0, xJ.k)("customBindingsChanged", ZJ), (0, xJ.k)("appManagerUpdated|isTouchScreen", ZJ), (0, gZ.d)((() => {
-        const JJ = sJ();
-        JJ !== nJ && (nJ = JJ, ZJ())
-      })), RZ.d.subscribe(ZJ)];
+        aX = () => NR.e.getSocialState().friends.map((XX => XX.name.toLowerCase())).sort().join(" ");
+      let nX = aX();
+      RX(), fX();
+      const AX = [(0, QR.g)((() => {
+        RX(), fX()
+      })), (0, iX.m)("customBindingsChanged", RX), (0, iX.m)("appManagerUpdated|isTouchScreen", RX), (0, eR.b)((() => {
+        const XX = aX();
+        XX !== nX && (nX = XX, RX())
+      })), PR.d.subscribe(RX)];
       return () => {
-        cJ = !0;
-        for (const JJ of WJ) JJ()
+        CX = !0;
+        for (const XX of AX) XX()
       }
     }
-    var LZ = cJ(1208),
-      AZ = cJ(5239),
-      bZ = cJ(38316);
-    const EZ = {
+    var SR = CX(1281),
+      zR = CX(5132),
+      WR = CX(38303);
+    const ZR = {
       general: {
         ok: "OK",
         tryAgain: "Try Again",
@@ -2581,269 +2581,269 @@ export const modules = {
         graphicsLostStillHelp: "Still blocked. Press your browser\u2019s reload button, or restart your browser.",
         stillBlockedHelpApp: "Still blocked. Close the app fully, then open it again."
       },
-      wasmScreens: LZ.wasmScreens
+      wasmScreens: SR.wasmScreens
     };
-    let HZ = null;
+    let JR = null;
 
-    function aZ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      return null === HZ ? function(JJ) {
-        var ZJ, cJ;
-        let eJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const [sJ, nJ] = JJ.split(":"), WJ = null !== (ZJ = null === (cJ = EZ[sJ]) || void 0 === cJ ? void 0 : cJ[nJ]) && void 0 !== ZJ ? ZJ : JJ;
-        return WJ.replace(/\{\{(\w+)\}\}/g, ((JJ, ZJ) => {
-          var cJ;
-          return null !== (cJ = eJ[ZJ]) && void 0 !== cJ ? cJ : JJ
+    function pR(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      return null === JR ? function(XX) {
+        var RX, CX;
+        let fX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const [aX, nX] = XX.split(":"), AX = null !== (RX = null === (CX = ZR[aX]) || void 0 === CX ? void 0 : CX[nX]) && void 0 !== RX ? RX : XX;
+        return AX.replace(/\{\{(\w+)\}\}/g, ((XX, RX) => {
+          var CX;
+          return null !== (CX = fX[RX]) && void 0 !== CX ? CX : XX
         }))
-      }(JJ, ZJ) : HZ(JJ, ZJ)
+      }(XX, RX) : JR(XX, RX)
     }
 
-    function vZ(JJ, ZJ) {
-      (0, AZ.e)();
-      const cJ = document.createElement("div");
-      cJ.setAttribute("role", "alertdialog"), cJ.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
-      const eJ = document.createElement("div");
-      eJ.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
-      const sJ = document.createElement("h2");
-      sJ.textContent = aZ(JJ.title);
-      const nJ = document.createElement("p");
-      if (nJ.textContent = aZ(JJ.help, JJ.helpValues), nJ.style.whiteSpace = "pre-line", eJ.append(sJ, nJ), JJ.discordLink) {
-        const JJ = document.createElement("a");
-        JJ.href = bZ.c, JJ.target = "_blank", JJ.rel = "noreferrer", JJ.style.color = "#8ab4ff", JJ.textContent = aZ("wasmScreens:reportOnDiscord"), eJ.append(JJ)
+    function BR(XX, RX) {
+      (0, zR.d)();
+      const CX = document.createElement("div");
+      CX.setAttribute("role", "alertdialog"), CX.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.7);font:16px sans-serif;color:#fff";
+      const fX = document.createElement("div");
+      fX.style.cssText = "max-width:28rem;padding:1.5rem;background:#1c2333;text-align:center";
+      const aX = document.createElement("h2");
+      aX.textContent = pR(XX.title);
+      const nX = document.createElement("p");
+      if (nX.textContent = pR(XX.help, XX.helpValues), nX.style.whiteSpace = "pre-line", fX.append(aX, nX), XX.discordLink) {
+        const XX = document.createElement("a");
+        XX.href = WR.e, XX.target = "_blank", XX.rel = "noreferrer", XX.style.color = "#8ab4ff", XX.textContent = pR("wasmScreens:reportOnDiscord"), fX.append(XX)
       }
-      const WJ = document.createElement("div");
-      return WJ.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", eJ.append(WJ), cJ.append(eJ), document.body.append(cJ), new Promise((eJ => {
-        const sJ = JJ => {
-            null === ZJ || void 0 === ZJ || ZJ.removeEventListener("abort", nJ), cJ.remove(), eJ(JJ)
+      const AX = document.createElement("div");
+      return AX.style.cssText = "display:flex;gap:1rem;justify-content:center;margin-top:1.5rem", fX.append(AX), CX.append(fX), document.body.append(CX), new Promise((fX => {
+        const aX = XX => {
+            null === RX || void 0 === RX || RX.removeEventListener("abort", nX), CX.remove(), fX(XX)
           },
-          nJ = () => {
-            sJ(!1)
+          nX = () => {
+            aX(!1)
           };
-        null === ZJ || void 0 === ZJ || ZJ.addEventListener("abort", nJ, {
+        null === RX || void 0 === RX || RX.addEventListener("abort", nX, {
           once: !0
         });
-        const PJ = (JJ, ZJ) => {
-          const cJ = document.createElement("button");
-          cJ.textContent = aZ(JJ), cJ.style.cssText = "padding:0.5rem 1.25rem;font:inherit", cJ.addEventListener("click", (() => {
-            sJ(ZJ)
-          })), WJ.append(cJ)
+        const oX = (XX, RX) => {
+          const CX = document.createElement("button");
+          CX.textContent = pR(XX), CX.style.cssText = "padding:0.5rem 1.25rem;font:inherit", CX.addEventListener("click", (() => {
+            aX(RX)
+          })), AX.append(CX)
         };
-        null !== JJ.cancel && PJ(JJ.cancel, !1), PJ(JJ.confirm, !0)
+        null !== XX.cancel && oX(XX.cancel, !1), oX(XX.confirm, !0)
       }))
     }
-    var zZ = cJ(10239),
-      QZ = cJ(646),
-      VZ = cJ(1084),
-      GZ = cJ(2121),
-      kZ = cJ(365),
-      dZ = cJ(2407),
-      MZ = cJ(37619),
-      YZ = cJ(2414),
-      uZ = cJ(40315),
-      OZ = cJ(5560),
-      KZ = cJ(42654),
-      lZ = cJ(704),
-      NZ = cJ(676),
-      yZ = cJ(701),
-      DZ = cJ(4136),
-      BZ = cJ(2113),
-      rZ = cJ(2455),
-      mZ = cJ(4582);
-    let fZ = null;
-    var XZ = cJ(1215),
-      UZ = cJ(1229),
-      TZ = cJ(1962),
-      oZ = cJ(5166),
-      Jc = cJ(5219),
-      Zc = cJ(4770),
-      cc = cJ(43),
-      ec = cJ(360),
-      sc = cJ(351),
-      nc = cJ(35376),
-      Wc = cJ(336),
-      Pc = cJ(42865),
-      xc = cJ(5674),
-      Fc = cJ(5188);
-    var ic = cJ(5197),
-      hc = cJ(31);
+    var VR = CX(10136),
+      MR = CX(691),
+      UR = CX(1157),
+      FR = CX(2174),
+      xR = CX(381),
+      yR = CX(2471),
+      kR = CX(37600),
+      mR = CX(2480),
+      vR = CX(40333),
+      KR = CX(5438),
+      qR = CX(42666),
+      lR = CX(748),
+      YR = CX(710),
+      DR = CX(740),
+      IR = CX(4068),
+      wR = CX(2165),
+      HR = CX(2510),
+      sR = CX(4504);
+    let OR = null;
+    var gR = CX(1288),
+      ER = CX(1298),
+      tR = CX(2024),
+      rR = CX(5052),
+      XC = CX(5110),
+      RC = CX(4685),
+      CC = CX(54),
+      fC = CX(378),
+      aC = CX(369),
+      nC = CX(35394),
+      AC = CX(355),
+      oC = CX(42897),
+      iC = CX(5532),
+      LC = CX(5071);
+    var cC = CX(5086),
+      dC = CX(34);
 
-    function Sc(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
+    function hC(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => document.createElement("canvas");
       try {
-        var cJ;
-        const eJ = ZJ(),
-          sJ = JJ ? eJ.getContext("webgl") : eJ.getContext("webgl2");
-        return null !== sJ && (null === (cJ = sJ.getExtension("WEBGL_lose_context")) || void 0 === cJ || cJ.loseContext(), !0)
+        var CX;
+        const fX = RX(),
+          aX = XX ? fX.getContext("webgl") : fX.getContext("webgl2");
+        return null !== aX && (null === (CX = aX.getExtension("WEBGL_lose_context")) || void 0 === CX || CX.loseContext(), !0)
       } catch {
         return !1
       }
     }
-    var Rc = cJ(1777);
-    var Cc = cJ(39194),
-      tc = cJ(42870);
-    class gc {
-      constructor(JJ, ZJ, cJ) {
-        this.showView = JJ, this.holdForAd = ZJ, this.render = cJ
+    var PC = CX(1837);
+    var GC = CX(39199),
+      NC = CX(42906);
+    class eC {
+      constructor(XX, RX, CX) {
+        this.showView = XX, this.holdForAd = RX, this.render = CX
       }
       pointerUnlockRequestsChanged() {
-        (0, Pc.y)()
+        (0, oC.D)()
       }
       pointerLockDebugEntries() {
         return [{
           label: "Locked to the canvas",
-          value: String((0, Pc.p)())
+          value: String((0, oC.r)())
         }]
       }
-      setGameViewShown(JJ) {
-        this.showView(JJ)
+      setGameViewShown(XX) {
+        this.showView(XX)
       }
-      setGameView(JJ) {
-        (0, tc.m)(JJ)
+      setGameView(XX) {
+        (0, NC.j)(XX)
       }
-      videoAdHold(JJ, ZJ) {
-        this.holdForAd(JJ, ZJ)
+      videoAdHold(XX, RX) {
+        this.holdForAd(XX, RX)
       }
       gameRender() {
         return this.render()
       }
     }
-    class pc {
-      leave(JJ) {
-        ! function(JJ) {
-          if (null !== (0, SJ.b)().websocketUrl) try {
-            (0, yJ.I)().leaveGame(JJ)
+    class bC {
+      leave(XX) {
+        ! function(XX) {
+          if (null !== (0, hX.b)().websocketUrl) try {
+            (0, DX.D)().leaveGame(XX)
           } finally {
-            (0, SJ.p)({
+            (0, hX.n)({
               websocketUrl: null
             })
           }
-        }(JJ)
+        }(XX)
       }
       isReplay() {
         return !1
       }
     }
-    class qc {
-      constructor(JJ) {
-        this.workMs = JJ
+    class QC {
+      constructor(XX) {
+        this.workMs = XX
       }
-      watchFrameStarts(JJ) {
-        return (0, yJ.s)(JJ)
+      watchFrameStarts(XX) {
+        return (0, DX.r)(XX)
       }
-      watchFrames(JJ) {
-        return (0, yJ.q)(JJ)
+      watchFrames(XX) {
+        return (0, DX.n)(XX)
       }
-      watchTicks(JJ) {
-        return (0, yJ.y)(JJ)
+      watchTicks(XX) {
+        return (0, DX.w)(XX)
       }
       frameWorkMs() {
         return this.workMs()
       }
     }
-    var jc = cJ(42835),
-      Ic = cJ(42874);
+    var TC = CX(42857),
+      uC = CX(42915);
 
-    function wc(JJ) {
-      return JJ >= 0 ? Math.min(1, JJ) : 0
+    function jC(XX) {
+      return XX >= 0 ? Math.min(1, XX) : 0
     }
 
-    function Lc(JJ, ZJ) {
+    function SC(XX, RX) {
       const {
-        fade: cJ
-      } = JJ;
-      return null === cJ || ZJ - cJ.at >= cJ.ms ? JJ.volume : cJ.from + (JJ.volume - cJ.from) * Math.max(0, (ZJ - cJ.at) / cJ.ms)
+        fade: CX
+      } = XX;
+      return null === CX || RX - CX.at >= CX.ms ? XX.volume : CX.from + (XX.volume - CX.from) * Math.max(0, (RX - CX.at) / CX.ms)
     }
 
-    function Ac(JJ) {
-      const ZJ = Object.entries(JJ),
-        cJ = new Uint32Array(ZJ.length);
-      let eJ = 0;
-      for (const [WJ, [, PJ]] of ZJ.entries()) cJ[WJ] = PJ.length, eJ += PJ.length;
-      const sJ = new Float64Array(3 * eJ);
-      let nJ = 0;
-      for (const [, WJ] of ZJ)
-        for (const JJ of WJ) sJ.set(JJ, nJ), nJ += 3;
+    function zC(XX) {
+      const RX = Object.entries(XX),
+        CX = new Uint32Array(RX.length);
+      let fX = 0;
+      for (const [AX, [, oX]] of RX.entries()) CX[AX] = oX.length, fX += oX.length;
+      const aX = new Float64Array(3 * fX);
+      let nX = 0;
+      for (const [, AX] of RX)
+        for (const XX of AX) aX.set(XX, nX), nX += 3;
       return {
-        blocks: ZJ.map((JJ => {
-          let [ZJ] = JJ;
-          return ZJ
+        blocks: RX.map((XX => {
+          let [RX] = XX;
+          return RX
         })).join("\0"),
-        counts: cJ,
-        values: sJ
+        counts: CX,
+        values: aX
       }
     }
-    class bc {
-      constructor(JJ, ZJ) {
-        this.core = JJ, this.warn = ZJ, this.latest = 0
+    class WC {
+      constructor(XX, RX) {
+        this.core = XX, this.warn = RX, this.latest = 0
       }
       async feed() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ec;
-        const ZJ = ++this.latest;
-        let cJ;
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ZC;
+        const RX = ++this.latest;
+        let CX;
         try {
-          cJ = await JJ()
-        } catch (eJ) {
-          return void(this.core.isStopped || ZJ !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", eJ))
+          CX = await XX()
+        } catch (fX) {
+          return void(this.core.isStopped || RX !== this.latest || this.warn("the block colours didn't load, so block particles draw grey", fX))
         }
-        ZJ === this.latest && (this.core.setBlockColours(cJ) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
+        RX === this.latest && (this.core.setBlockColours(CX) || this.core.isStopped || this.warn("the core refused the block colours: block particles draw grey"))
       }
     }
-    async function Ec() {
-      return Ac((await cJ.e(235).then((() => cJ(35566)))).averageColors)
+    async function ZC() {
+      return zC((await CX.e(235).then((() => CX(35613)))).averageColors)
     }
-    var Hc = cJ(5680),
-      ac = cJ(5685),
-      vc = cJ(42624),
-      zc = cJ(4533),
-      Qc = cJ(37577),
-      Vc = cJ(42721),
-      Gc = cJ(638),
-      kc = cJ(38543),
-      dc = cJ(636),
-      Mc = cJ(378),
-      Yc = cJ(42682);
-    const uc = [3e4, 12e4, 3e5];
-    class Oc extends Error {}
-    const Kc = {
-      mobTypes: Gc.o,
-      vehicleTypes: kc.c,
-      mobAiStates: Gc.m,
-      playerPoses: dc.m
+    var JC = CX(5536),
+      pC = CX(5538),
+      BC = CX(42615),
+      VC = CX(4457),
+      MC = CX(37550),
+      UC = CX(42734),
+      FC = CX(677),
+      xC = CX(38505),
+      yC = CX(671),
+      kC = CX(395),
+      mC = CX(42700);
+    const vC = [3e4, 12e4, 3e5];
+    class KC extends Error {}
+    const qC = {
+      mobTypes: FC.n,
+      vehicleTypes: xC.e,
+      mobAiStates: FC.j,
+      playerPoses: yC.r
     };
-    var lc = cJ(42664),
-      Nc = cJ(42698),
-      yc = cJ(42750),
-      Dc = cJ(1334),
-      Bc = cJ(4074),
-      rc = cJ(42878),
-      mc = cJ(42881),
-      fc = cJ(2479),
-      Xc = cJ(40612),
-      Uc = cJ(5695),
-      Tc = cJ(3445);
-    const oc = Tc.z.KeysDisabled | Tc.z.LookFrozen | Tc.z.ClicksSuppressed,
-      Je = fc.k;
-    var Ze = (0, mc.b)("resumingConn");
-    class ce {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.shell = JJ, this.now = ZJ, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, Ze, {
+    var lC = CX(42683),
+      YC = CX(42712),
+      DC = CX(42766),
+      IC = CX(1406),
+      wC = CX(4016),
+      HC = CX(42922),
+      sC = CX(42931),
+      OC = CX(2536),
+      gC = CX(40639),
+      EC = CX(5555),
+      tC = CX(3440);
+    const rC = tC.v.KeysDisabled | tC.v.LookFrozen | tC.v.ClicksSuppressed,
+      Xf = OC.j;
+    var Rf = (0, sC.b)("resumingConn");
+    class Cf {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.shell = XX, this.now = RX, this.session = void 0, this.attempt = null, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, Object.defineProperty(this, Rf, {
           writable: !0,
           value: 0
-        }), this.drops = 0, this.session = new Xc.e({
-          reconnect: JJ => this.reconnect(JJ),
-          isLive: () => JJ.isLive(),
-          onReconnected: ZJ => {
-            this.landed = ZJ, JJ.onReconnected(ZJ), this.landIfResumed()
+        }), this.drops = 0, this.session = new gC.b({
+          reconnect: XX => this.reconnect(XX),
+          isLive: () => XX.isLive(),
+          onReconnected: RX => {
+            this.landed = RX, XX.onReconnected(RX), this.landIfResumed()
           },
-          onGaveUp: (ZJ, cJ) => {
-            this.abortAttempt(), JJ.onGaveUp(ZJ, cJ)
+          onGaveUp: (RX, CX) => {
+            this.abortAttempt(), XX.onGaveUp(RX, CX)
           },
-          freeze: ZJ => {
-            JJ.oV(ZJ), (0, Uc.h)(oc, ZJ ? oc : 0, "reconnectFreeze")
+          freeze: RX => {
+            XX.tV(RX), (0, EC.l)(rC, RX ? rC : 0, "reconnectFreeze")
           },
-          releaseSeat: JJ => {
-            this.releaseSeat(JJ)
+          releaseSeat: XX => {
+            this.releaseSeat(XX)
           }
         })
       }
@@ -2851,155 +2851,155 @@ export const modules = {
         return this.session.isResuming()
       }
       get resumingConn() {
-        return (0, rc.e)(this, Ze)[Ze]
+        return (0, HC.d)(this, Rf)[Rf]
       }
       canHoldSeat() {
         return this.session.canHoldSeat()
       }
-      onInitialInfo(JJ) {
+      onInitialInfo(XX) {
         let {
-          conn: ZJ,
-          graceMs: cJ,
-          sessionBased: eJ,
-          replayOffer: sJ
-        } = JJ;
-        this.session.onInitialInfo(cJ, eJ), this.isResuming() && (this.initialInfoConn = ZJ, this.initialInfoOffer = sJ, this.landIfResumed())
+          conn: RX,
+          graceMs: CX,
+          sessionBased: fX,
+          replayOffer: aX
+        } = XX;
+        this.session.onInitialInfo(CX, fX), this.isResuming() && (this.initialInfoConn = RX, this.initialInfoOffer = aX, this.landIfResumed())
       }
-      onResumeComplete(JJ) {
-        0 !== JJ && (JJ === (0, rc.e)(this, Ze)[Ze] ? ((0, rc.e)(this, Ze)[Ze] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = JJ))
+      onResumeComplete(XX) {
+        0 !== XX && (XX === (0, HC.d)(this, Rf)[Rf] ? ((0, HC.d)(this, Rf)[Rf] = 0, this.session.onResumed()) : this.isResuming() && (this.completedEarlyConn = XX))
       }
-      onDropped(JJ) {
-        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, rc.e)(this, Ze)[Ze] = 0, this.session.onConnectionLost(JJ)
+      onDropped(XX) {
+        this.drops++, this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, (0, HC.d)(this, Rf)[Rf] = 0, this.session.onConnectionLost(XX)
       }
       leave() {
         this.session.leave(), this.dispose()
       }
       dispose() {
-        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, rc.e)(this, Ze)[Ze] = 0, this.session.end()
+        this.abortAttempt(), this.landed = null, this.completedEarlyConn = 0, (0, HC.d)(this, Rf)[Rf] = 0, this.session.end()
       }
-      reconnect(JJ) {
-        const ZJ = this.attempt;
-        if (null !== ZJ && this.awaitingJoinRoom(ZJ)) return ZJ.result;
+      reconnect(XX) {
+        const RX = this.attempt;
+        if (null !== RX && this.awaitingJoinRoom(RX)) return RX.result;
         this.abortAttempt();
-        const cJ = new AbortController,
-          eJ = this.drops,
-          sJ = {
+        const CX = new AbortController,
+          fX = this.drops,
+          aX = {
             attachedAt: null
           },
-          nJ = this.shell.reconnect(JJ, cJ.signal, (() => {
-            sJ.attachedAt = this.now()
-          })).then((JJ => {
-            if (this.clearAttempt(WJ), this.drops !== eJ) throw new Error("the resumed room dropped before its attempt settled");
-            return JJ
-          }), (JJ => {
-            throw this.clearAttempt(WJ), JJ
+          nX = this.shell.reconnect(XX, CX.signal, (() => {
+            aX.attachedAt = this.now()
+          })).then((XX => {
+            if (this.clearAttempt(AX), this.drops !== fX) throw new Error("the resumed room dropped before its attempt settled");
+            return XX
+          }), (XX => {
+            throw this.clearAttempt(AX), XX
           })),
-          WJ = {
-            abort: cJ,
-            socket: sJ,
-            result: nJ
+          AX = {
+            abort: CX,
+            socket: aX,
+            result: nX
           };
-        return this.attempt = WJ, nJ
+        return this.attempt = AX, nX
       }
-      clearAttempt(JJ) {
-        this.attempt === JJ && (this.attempt = null)
+      clearAttempt(XX) {
+        this.attempt === XX && (this.attempt = null)
       }
       abortAttempt() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
-        const ZJ = this.attempt;
-        this.attempt = null, null === ZJ || void 0 === ZJ || ZJ.abort.abort(JJ)
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new DOMException("the reconnect attempt was given up", "AbortError");
+        const RX = this.attempt;
+        this.attempt = null, null === RX || void 0 === RX || RX.abort.abort(XX)
       }
-      awaitingJoinRoom(JJ) {
-        const ZJ = JJ.socket.attachedAt;
-        return null !== ZJ && this.now() - ZJ < Je
+      awaitingJoinRoom(XX) {
+        const RX = XX.socket.attachedAt;
+        return null !== RX && this.now() - RX < Xf
       }
-      releaseSeat(JJ) {
-        const ZJ = this.attempt,
-          cJ = null !== ZJ && this.awaitingJoinRoom(ZJ);
-        this.abortAttempt(new ZZ.u), cJ || this.shell.releaseSeat(JJ)
+      releaseSeat(XX) {
+        const RX = this.attempt,
+          CX = null !== RX && this.awaitingJoinRoom(RX);
+        this.abortAttempt(new RR.s), CX || this.shell.releaseSeat(XX)
       }
       landIfResumed() {
-        const JJ = this.landed;
-        if (null !== JJ && JJ.conn === this.initialInfoConn) {
-          const ZJ = this.initialInfoOffer && this.completedEarlyConn !== JJ.conn;
-          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !ZJ) return void this.session.onResumed();
-          (0, rc.e)(this, Ze)[Ze] = JJ.conn, this.session.onResuming()
+        const XX = this.landed;
+        if (null !== XX && XX.conn === this.initialInfoConn) {
+          const RX = this.initialInfoOffer && this.completedEarlyConn !== XX.conn;
+          if (this.landed = null, this.initialInfoConn = 0, this.initialInfoOffer = !1, this.completedEarlyConn = 0, this.abortAttempt(), !RX) return void this.session.onResumed();
+          (0, HC.d)(this, Rf)[Rf] = XX.conn, this.session.onResuming()
         }
       }
     }
-    var ee = cJ(40620),
-      se = cJ(42890),
-      ne = cJ(38039),
-      We = cJ(38035),
-      Pe = cJ(2333),
-      xe = cJ(2040),
-      Fe = cJ(5064),
-      ie = cJ(42728),
-      he = cJ(6054);
+    var ff = CX(40647),
+      af = CX(42938),
+      nf = CX(37994),
+      Af = CX(37991),
+      of = CX(2385),
+      Lf = CX(2110),
+      df = CX(4961),
+      hf = CX(42742),
+      Pf = CX(5941);
 
-    function Se(JJ) {
+    function Gf(XX) {
       let {
-        pack: ZJ,
-        gameSource: cJ
-      } = JJ;
-      if (null !== cJ && "" !== cJ) return `game:${cJ}`;
-      if (null === ZJ) return "default";
+        pack: RX,
+        gameSource: CX
+      } = XX;
+      if (null !== CX && "" !== CX) return `game:${CX}`;
+      if (null === RX) return "default";
       const {
-        id: eJ,
-        version: sJ
-      } = ZJ.metaData;
-      if (eJ !== Pe.r.CUSTOM) return `${eJ}@${sJ}`;
-      const nJ = [];
-      for (const WJ of [ZJ.textureOverrides, ZJ.modelOverrides, ZJ.animations])
-        for (const [JJ, ZJ] of Object.entries(null !== WJ && void 0 !== WJ ? WJ : {})) nJ.push(`${JJ}:${ZJ.length}`);
-      return `${eJ}:${(0,xe.s)(nJ.join())}`
+        id: fX,
+        version: aX
+      } = RX.metaData;
+      if (fX !== of.m.CUSTOM) return `${fX}@${aX}`;
+      const nX = [];
+      for (const AX of [RX.textureOverrides, RX.modelOverrides, RX.animations])
+        for (const [XX, RX] of Object.entries(null !== AX && void 0 !== AX ? AX : {})) nX.push(`${XX}:${RX.length}`);
+      return `${fX}:${(0,Lf.w)(nX.join())}`
     }
-    var Re = cJ(5209),
-      Ce = cJ(4549),
-      te = cJ(42894),
-      ge = cJ(680),
-      pe = cJ(4553),
-      qe = cJ(80),
-      je = cJ(4163),
-      Ie = cJ(4154),
-      we = cJ(5304),
-      Le = cJ(5072),
-      Ae = cJ(42759),
-      be = cJ(42755),
-      Ee = cJ(3452),
-      He = cJ(1748),
-      ae = cJ(1792),
-      ve = cJ(1325),
-      ze = cJ(98),
-      Qe = cJ(317),
-      Ve = cJ(40659),
-      Ge = cJ(3460),
-      ke = cJ(5692);
-    const de = new Set([Hc.ub.KeyDown, Hc.ub.MouseMove, Hc.ub.MouseDown, Hc.ub.Wheel, Hc.ub.TouchStart, Hc.ub.TouchMove]);
+    var Nf = CX(5100),
+      ef = CX(4476),
+      bf = CX(42947),
+      Qf = CX(713),
+      Tf = CX(4485),
+      uf = CX(104),
+      jf = CX(4091),
+      Sf = CX(4080),
+      zf = CX(5196),
+      Wf = CX(4972),
+      Zf = CX(42784),
+      Jf = CX(42777),
+      pf = CX(3442),
+      Bf = CX(1803),
+      Vf = CX(1851),
+      Mf = CX(1385),
+      Uf = CX(123),
+      Ff = CX(333),
+      xf = CX(40689),
+      yf = CX(3445),
+      kf = CX(5548);
+    const mf = new Set([JC.vb.KeyDown, JC.vb.MouseMove, JC.vb.MouseDown, JC.vb.Wheel, JC.vb.TouchStart, JC.vb.TouchMove]);
 
-    function Me(JJ) {
-      return (JJ.shiftKey ? Hc.Nb.Shift : 0) | (JJ.ctrlKey ? Hc.Nb.Ctrl : 0) | (JJ.altKey ? Hc.Nb.Alt : 0) | (JJ.metaKey ? Hc.Nb.Meta : 0) | ("repeat" in JJ && JJ.repeat ? Hc.Nb.Repeat : 0) | (JJ.isTrusted ? 0 : Hc.Nb.Untrusted | function(JJ) {
+    function vf(XX) {
+      return (XX.shiftKey ? JC.Kb.Shift : 0) | (XX.ctrlKey ? JC.Kb.Ctrl : 0) | (XX.altKey ? JC.Kb.Alt : 0) | (XX.metaKey ? JC.Kb.Meta : 0) | ("repeat" in XX && XX.repeat ? JC.Kb.Repeat : 0) | (XX.isTrusted ? 0 : JC.Kb.Untrusted | function(XX) {
         try {
           const {
-            editable: ZJ,
-            outsideView: cJ
-          } = (0, Ve.g)(JJ.target);
-          return (ZJ ? Hc.Nb.UntrustedEditable : 0) | (cJ ? Hc.Nb.UntrustedOutsideView : 0)
+            editable: RX,
+            outsideView: CX
+          } = (0, xf.h)(XX.target);
+          return (RX ? JC.Kb.UntrustedEditable : 0) | (CX ? JC.Kb.UntrustedOutsideView : 0)
         } catch {
           return 0
         }
-      }(JJ))
+      }(XX))
     }
 
-    function Ye(JJ) {
-      return "touchOnly" !== (0, ze.d)() && "function" === typeof JJ.requestPointerLock
+    function Kf(XX) {
+      return "touchOnly" !== (0, Uf.c)() && "function" === typeof XX.requestPointerLock
     }
 
-    function ue(JJ) {
-      return 0 === JJ.button ? JJ.altKey ? ke.k["Alt+Left Click"] : ke.k.Mouse1 : 1 === JJ.button ? ke.k.Mouse2 : ke.k.Mouse3
+    function qf(XX) {
+      return 0 === XX.button ? XX.altKey ? kf.l["Alt+Left Click"] : kf.l.Mouse1 : 1 === XX.button ? kf.l.Mouse2 : kf.l.Mouse3
     }
-    const Oe = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
-      Ke = new Map([
+    const lf = new Set(["AltLeft", "AltRight", "ArrowUp", "ArrowDown"]),
+      Yf = new Map([
         ["AltLeft", "altKey"],
         ["AltRight", "altKey"],
         ["ControlLeft", "ctrlKey"],
@@ -3009,692 +3009,808 @@ export const modules = {
         ["MetaLeft", "metaKey"],
         ["MetaRight", "metaKey"]
       ]),
-      le = 32768,
-      Ne = 1;
+      Df = 32768,
+      If = 1;
 
-    function ye(JJ) {
-      return Math.min(Math.max(Math.round(JJ), 0), 65535)
+    function wf(XX) {
+      return Math.min(Math.max(Math.round(XX), 0), 65535)
     }
 
-    function De(JJ, ZJ, cJ) {
-      const eJ = [],
-        sJ = (JJ, ZJ, cJ, sJ) => {
-          const nJ = JJ => {
-            (0, ae.x)(JJ) || cJ(JJ)
+    function Hf(XX, RX, CX) {
+      const fX = [],
+        aX = (XX, RX, CX, aX) => {
+          const nX = XX => {
+            (0, Vf.r)(XX) || CX(XX)
           };
-          JJ.addEventListener(ZJ, nJ, sJ), eJ.push((() => {
-            JJ.removeEventListener(ZJ, nJ, sJ)
+          XX.addEventListener(RX, nX, aX), fX.push((() => {
+            XX.removeEventListener(RX, nX, aX)
           }))
         },
-        nJ = {
+        nX = {
           capture: !0,
           passive: !0
         },
-        WJ = (JJ, cJ, eJ, sJ, nJ) => (!(0, Ge.d)() || !de.has(JJ)) && (ZJ(JJ, cJ, eJ, sJ, nJ), !0),
-        PJ = () => document.pointerLockElement === JJ,
-        xJ = (0, Qe.f)(),
-        FJ = JJ => {
-          JJ.ctrlKey && cJ.ctrlCombosAreGames() && !(0, Uc.f)(JJ.target) && JJ.preventDefault()
+        AX = (XX, CX, fX, aX, nX) => (!(0, yf.b)() || !mf.has(XX)) && (RX(XX, CX, fX, aX, nX), !0),
+        oX = () => document.pointerLockElement === XX,
+        iX = (0, Ff.d)(),
+        LX = XX => {
+          XX.ctrlKey && CX.ctrlCombosAreGames() && !(0, EC.h)(XX.target) && XX.preventDefault()
         },
-        iJ = (JJ, eJ, sJ) => {
-          cJ.inspect(JJ, eJ, !1), ZJ(Hc.ub.KeyUp, eJ, 0, 0, (0, Ee.s)(sJ, JJ.timeStamp)), cJ.keyReleased(eJ)
+        cX = (XX, fX, aX) => {
+          CX.inspect(XX, fX, !1), RX(JC.vb.KeyUp, fX, 0, 0, (0, pf.r)(aX, XX.timeStamp)), CX.keyReleased(fX)
         },
-        hJ = new Map,
-        SJ = (JJ, ZJ, cJ) => JJ[cJ] || ("AltRight" === ZJ || "ControlLeft" === ZJ) && JJ.getModifierState("AltGraph"),
-        RJ = new Map,
-        CJ = () => {
-          hJ.clear(), RJ.clear()
+        dX = new Map,
+        hX = (XX, RX, CX) => XX[CX] || ("AltRight" === RX || "ControlLeft" === RX) && XX.getModifierState("AltGraph"),
+        PX = new Map,
+        GX = () => {
+          dX.clear(), PX.clear()
         },
-        tJ = JJ => {
-          if (JJ.isTrusted && document.hasFocus())
-            for (const [ZJ, cJ] of RJ) RJ.delete(ZJ), SJ(JJ, ZJ, cJ) || (hJ.delete(ZJ), iJ(JJ, ke.k[ZJ], Me(JJ)))
+        NX = XX => {
+          if (XX.isTrusted && document.hasFocus())
+            for (const [RX, CX] of PX) PX.delete(RX), hX(XX, RX, CX) || (dX.delete(RX), cX(XX, kf.l[RX], vf(XX)))
         };
-      JJ.tabIndex = -1;
-      let gJ = 0,
-        pJ = 0;
-      const qJ = () => {
-        const ZJ = JJ.getBoundingClientRect();
-        gJ = ZJ.left, pJ = ZJ.top
+      XX.tabIndex = -1;
+      let eX = 0,
+        bX = 0;
+      const QX = () => {
+        const RX = XX.getBoundingClientRect();
+        eX = RX.left, bX = RX.top
       };
-      let jJ = "mouse";
-      const IJ = () => !PJ() && ("mouse" === jJ || !cJ.touchUiShown()),
-        wJ = (JJ, ZJ, cJ) => {
-          const eJ = (ye(JJ.clientX - gJ) | ye(JJ.clientY - pJ) << 16) >>> 0;
-          WJ(Hc.ub.MouseMove, Hc.Pb.Point, ZJ, cJ, eJ)
+      let TX = "mouse";
+      const uX = () => !oX() && ("mouse" === TX || !CX.touchUiShown()),
+        jX = (XX, RX, CX) => {
+          const fX = (wf(XX.clientX - eX) | wf(XX.clientY - bX) << 16) >>> 0;
+          AX(JC.vb.MouseMove, JC.Nb.Point, RX, CX, fX)
         };
-      let LJ = !1,
-        AJ = 0;
-      const bJ = () => {
-        LJ && (LJ = !1, cJ.viewShown() && (0, Pc.O)())
+      let SX = !1,
+        zX = 0;
+      const WX = () => {
+        SX && (SX = !1, CX.viewShown() && (0, oC.P)())
       };
-      eJ.push((() => {
-        clearTimeout(AJ)
-      })), sJ(window, "keydown", (JJ => {
-        "Escape" === JJ.key ? (0, Pc.F)(!0) : JJ.repeat || (0, Uc.f)(JJ.target) || (LJ = !0, clearTimeout(AJ), AJ = window.setTimeout(bJ, 0))
-      }), nJ), sJ(window, "keydown", (JJ => {
-        bJ(), FJ(JJ), tJ(JJ);
-        const ZJ = ke.k[JJ.code];
-        if ("number" !== typeof ZJ || !cJ.viewShown()) return;
-        const eJ = (0, Uc.f)(JJ.target);
-        eJ || !cJ.prevents(ZJ) && !Oe.has(JJ.code) || JJ.preventDefault(), JJ.repeat || cJ.inspect(JJ, ZJ, !0), WJ(Hc.ub.KeyDown, ZJ, 0, 0, (0, Ee.s)(Me(JJ), JJ.timeStamp)) && hJ.set(JJ.code, ZJ), eJ || cJ.keyPressed(ZJ)
+      fX.push((() => {
+        clearTimeout(zX)
+      })), aX(window, "keydown", (XX => {
+        "Escape" === XX.key ? (0, oC.H)(!0) : XX.repeat || (0, EC.h)(XX.target) || (SX = !0, clearTimeout(zX), zX = window.setTimeout(WX, 0))
+      }), nX), aX(window, "keydown", (XX => {
+        WX(), LX(XX), NX(XX);
+        const RX = kf.l[XX.code];
+        if ("number" !== typeof RX || !CX.viewShown()) return;
+        const fX = (0, EC.h)(XX.target);
+        fX || !CX.prevents(RX) && !lf.has(XX.code) || XX.preventDefault(), XX.repeat || CX.inspect(XX, RX, !0), AX(JC.vb.KeyDown, RX, 0, 0, (0, pf.r)(vf(XX), XX.timeStamp)) && dX.set(XX.code, RX), fX || CX.keyPressed(RX)
       }), {
         capture: !1,
         passive: !1
-      }), sJ(window, "keyup", (JJ => {
-        "Escape" === JJ.key && (0, Pc.F)(!1), FJ(JJ), hJ.delete(JJ.code), RJ.delete(JJ.code), tJ(JJ);
-        const ZJ = ke.k[JJ.code];
-        "number" === typeof ZJ && iJ(JJ, ZJ, Me(JJ))
+      }), aX(window, "keyup", (XX => {
+        "Escape" === XX.key && (0, oC.H)(!1), LX(XX), dX.delete(XX.code), PX.delete(XX.code), NX(XX);
+        const RX = kf.l[XX.code];
+        "number" === typeof RX && cX(XX, RX, vf(XX))
       }), {
         capture: !0,
         passive: !1
-      }), sJ(window, "mousemove", (JJ => {
-        "mouse" === jJ && IJ() ? wJ(JJ, JJ.movementX, JJ.movementY) : PJ() ? WJ(Hc.ub.MouseMove, Hc.Pb.Stamped, JJ.movementX, JJ.movementY, (0, Ee.s)(0, JJ.timeStamp)) : WJ(Hc.ub.MouseMove, 0, JJ.movementX, JJ.movementY, 0)
-      }), nJ);
-      let EJ = 0,
-        HJ = 0;
-      const aJ = [];
-      let vJ = !1,
-        zJ = !1;
-      sJ(JJ, "mousedown", (JJ => {
-        if ((0, Ge.d)()) return;
-        tJ(JJ);
-        const eJ = 1 << JJ.button;
-        if (!PJ() && (0, Pc.M)() && (0, Pc.f)() && (zJ = !0, !vJ)) return void(EJ |= eJ);
-        EJ &= ~eJ;
-        const sJ = JJ.button <= 2 ? ue(JJ) : void 0;
-        void 0 !== sJ && (aJ[JJ.button] = sJ, cJ.inspect(JJ, sJ, !0)), IJ() && wJ(JJ, 0, 0), ZJ(Hc.ub.MouseDown, JJ.button, JJ.clientX, JJ.clientY, (0, Ee.s)(Me(JJ), JJ.timeStamp)), HJ |= eJ, void 0 !== sJ && cJ.keyPressed(sJ)
-      }), nJ), sJ(window, "mouseup", (JJ => {
-        var eJ;
-        tJ(JJ);
-        const sJ = 1 << JJ.button,
-          nJ = 0 !== (EJ & ~HJ & sJ);
-        if (EJ &= ~sJ, HJ &= ~sJ, nJ) return;
-        const WJ = JJ.button <= 2 ? null !== (eJ = aJ[JJ.button]) && void 0 !== eJ ? eJ : ue(JJ) : void 0;
-        void 0 !== WJ && cJ.inspect(JJ, WJ, !1), ZJ(Hc.ub.MouseUp, JJ.button, JJ.clientX, JJ.clientY, (0, Ee.s)(Me(JJ), JJ.timeStamp)), void 0 !== WJ && cJ.keyReleased(WJ)
-      }), nJ), sJ(JJ, "contextmenu", (JJ => {
-        JJ.preventDefault()
+      }), aX(window, "mousemove", (XX => {
+        "mouse" === TX && uX() ? jX(XX, XX.movementX, XX.movementY) : oX() ? AX(JC.vb.MouseMove, JC.Nb.Stamped, XX.movementX, XX.movementY, (0, pf.r)(0, XX.timeStamp)) : AX(JC.vb.MouseMove, 0, XX.movementX, XX.movementY, 0)
+      }), nX);
+      let ZX = 0,
+        JX = 0;
+      const pX = [];
+      let BX = !1,
+        VX = !1;
+      aX(XX, "mousedown", (XX => {
+        if ((0, yf.b)()) return;
+        NX(XX);
+        const fX = 1 << XX.button;
+        if (!oX() && (0, oC.O)() && (0, oC.d)() && (VX = !0, !BX)) return void(ZX |= fX);
+        ZX &= ~fX;
+        const aX = XX.button <= 2 ? qf(XX) : void 0;
+        void 0 !== aX && (pX[XX.button] = aX, CX.inspect(XX, aX, !0)), uX() && jX(XX, 0, 0), RX(JC.vb.MouseDown, XX.button, XX.clientX, XX.clientY, (0, pf.r)(vf(XX), XX.timeStamp)), JX |= fX, void 0 !== aX && CX.keyPressed(aX)
+      }), nX), aX(window, "mouseup", (XX => {
+        var fX;
+        NX(XX);
+        const aX = 1 << XX.button,
+          nX = 0 !== (ZX & ~JX & aX);
+        if (ZX &= ~aX, JX &= ~aX, nX) return;
+        const AX = XX.button <= 2 ? null !== (fX = pX[XX.button]) && void 0 !== fX ? fX : qf(XX) : void 0;
+        void 0 !== AX && CX.inspect(XX, AX, !1), RX(JC.vb.MouseUp, XX.button, XX.clientX, XX.clientY, (0, pf.r)(vf(XX), XX.timeStamp)), void 0 !== AX && CX.keyReleased(AX)
+      }), nX), aX(XX, "contextmenu", (XX => {
+        XX.preventDefault()
       }), {
         passive: !1
       });
-      const QJ = JJ => {
-        (PJ() || (0, Pc.l)() && (0, ve.w)()) && (JJ.ctrlKey || xJ && !document.fullscreenElement) && JJ.preventDefault()
+      const MX = XX => {
+        (oX() || (0, oC.n)() && (0, Mf.r)()) && (XX.ctrlKey || iX && !document.fullscreenElement) && XX.preventDefault()
       };
-      sJ(JJ, "wheel", (JJ => {
-        QJ(JJ), tJ(JJ), WJ(Hc.ub.Wheel, JJ.deltaMode, JJ.deltaX, JJ.deltaY, 0)
+      aX(XX, "wheel", (XX => {
+        MX(XX), NX(XX), AX(JC.vb.Wheel, XX.deltaMode, XX.deltaX, XX.deltaY, 0)
       }), {
         capture: !0,
         passive: !1
       });
-      const VJ = {
+      const UX = {
           capture: !0,
           passive: !1
         },
-        GJ = JJ => {
-          JJ ? window.addEventListener("wheel", QJ, VJ) : window.removeEventListener("wheel", QJ, VJ)
+        FX = XX => {
+          XX ? window.addEventListener("wheel", MX, UX) : window.removeEventListener("wheel", MX, UX)
         };
-      GJ((0, Pc.l)()), eJ.push((0, Pc.u)(GJ)), eJ.push((() => {
-        GJ(!1)
+      FX((0, oC.n)()), fX.push((0, oC.y)(FX)), fX.push((() => {
+        FX(!1)
       }));
-      const kJ = new Map,
-        dJ = new Set,
-        MJ = JJ => {
-          const ZJ = "stylus" === JJ.touchType;
-          for (const cJ of kJ.values())
-            if (!cJ.touched && (ZJ || Math.abs(JJ.clientX - cJ.x) <= Ne && Math.abs(JJ.clientY - cJ.y) <= Ne)) return cJ.touched = !0, !0;
+      const xX = new Map,
+        yX = new Set,
+        kX = XX => {
+          const RX = "stylus" === XX.touchType;
+          for (const CX of xX.values())
+            if (!CX.touched && (RX || Math.abs(XX.clientX - CX.x) <= If && Math.abs(XX.clientY - CX.y) <= If)) return CX.touched = !0, !0;
           return !1
         },
-        YJ = JJ => 32767 & JJ,
-        uJ = new Set,
-        OJ = JJ => cJ => {
-          const eJ = (0, Ee.s)(Me(cJ), cJ.timeStamp);
-          JJ !== Hc.ub.TouchStart && JJ !== Hc.ub.TouchMove || ((JJ, cJ) => {
-            const eJ = JJ.touches;
-            if (eJ)
-              for (const sJ of uJ) {
-                let JJ = !1;
-                for (let ZJ = 0; ZJ < eJ.length && !JJ; ZJ++) JJ = YJ(eJ[ZJ].identifier) === sJ;
-                JJ || (uJ.delete(sJ), ZJ(Hc.ub.TouchCancel, sJ, 0, 0, cJ))
+        mX = XX => 32767 & XX,
+        vX = new Set,
+        KX = XX => CX => {
+          const fX = (0, pf.r)(vf(CX), CX.timeStamp);
+          XX !== JC.vb.TouchStart && XX !== JC.vb.TouchMove || ((XX, CX) => {
+            const fX = XX.touches;
+            if (fX)
+              for (const aX of vX) {
+                let XX = !1;
+                for (let RX = 0; RX < fX.length && !XX; RX++) XX = mX(fX[RX].identifier) === aX;
+                XX || (vX.delete(aX), RX(JC.vb.TouchCancel, aX, 0, 0, CX))
               }
-          })(cJ, eJ);
-          const sJ = cJ.changedTouches;
-          for (let ZJ = 0; ZJ < sJ.length; ZJ++) {
-            const cJ = sJ[ZJ];
-            if (JJ === Hc.ub.TouchStart && MJ(cJ) && dJ.add(cJ.identifier), dJ.has(cJ.identifier)) {
-              JJ !== Hc.ub.TouchEnd && JJ !== Hc.ub.TouchCancel || dJ.delete(cJ.identifier);
+          })(CX, fX);
+          const aX = CX.changedTouches;
+          for (let RX = 0; RX < aX.length; RX++) {
+            const CX = aX[RX];
+            if (XX === JC.vb.TouchStart && kX(CX) && yX.add(CX.identifier), yX.has(CX.identifier)) {
+              XX !== JC.vb.TouchEnd && XX !== JC.vb.TouchCancel || yX.delete(CX.identifier);
               continue
             }
-            const nJ = YJ(cJ.identifier),
-              PJ = WJ(JJ, nJ, cJ.clientX - gJ, cJ.clientY - pJ, eJ);
-            JJ === Hc.ub.TouchStart ? PJ && uJ.add(nJ) : JJ !== Hc.ub.TouchMove && uJ.delete(nJ)
+            const nX = mX(CX.identifier),
+              oX = AX(XX, nX, CX.clientX - eX, CX.clientY - bX, fX);
+            XX === JC.vb.TouchStart ? oX && vX.add(nX) : XX !== JC.vb.TouchMove && vX.delete(nX)
           }
         },
-        KJ = OJ(Hc.ub.TouchStart);
-      sJ(JJ, "touchstart", (JJ => {
-        JJ.preventDefault(), (0, Ge.d)() || (cJ.touchStarting(), KJ(JJ))
+        qX = KX(JC.vb.TouchStart);
+      aX(XX, "touchstart", (XX => {
+        XX.preventDefault(), (0, yf.b)() || (CX.touchStarting(), qX(XX))
       }), {
         passive: !1
-      }), sJ(JJ, "touchmove", OJ(Hc.ub.TouchMove), nJ), sJ(JJ, "touchend", OJ(Hc.ub.TouchEnd), nJ), sJ(JJ, "touchcancel", OJ(Hc.ub.TouchCancel), nJ);
-      const lJ = JJ => le | 32767 & JJ,
-        NJ = (JJ, ZJ) => {
-          WJ(JJ, lJ(ZJ.pointerId), ZJ.clientX - gJ, ZJ.clientY - pJ, (0, Ee.s)(Me(ZJ), ZJ.timeStamp))
+      }), aX(XX, "touchmove", KX(JC.vb.TouchMove), nX), aX(XX, "touchend", KX(JC.vb.TouchEnd), nX), aX(XX, "touchcancel", KX(JC.vb.TouchCancel), nX);
+      const lX = XX => Df | 32767 & XX,
+        YX = (XX, RX) => {
+          AX(XX, lX(RX.pointerId), RX.clientX - eX, RX.clientY - bX, (0, pf.r)(vf(RX), RX.timeStamp))
         };
-      sJ(window, "pointerdown", (ZJ => {
-        jJ = ZJ.pointerType, "mouse" === ZJ.pointerType && ZJ.target !== JJ && cJ.viewShown() && (0, Pc.R)()
-      }), nJ), sJ(JJ, "pointerdown", (JJ => {
-        "pen" === JJ.pointerType && 0 === JJ.button && (0, Pc.l)() && (0, ve.w)() && (JJ.preventDefault(), (0, Ge.d)() || (kJ.set(JJ.pointerId, {
-          x: JJ.clientX,
-          y: JJ.clientY,
+      aX(window, "pointerdown", (RX => {
+        TX = RX.pointerType, "mouse" === RX.pointerType && RX.target !== XX && CX.viewShown() && (0, oC.R)()
+      }), nX), aX(XX, "pointerdown", (XX => {
+        "pen" === XX.pointerType && 0 === XX.button && (0, oC.n)() && (0, Mf.r)() && (XX.preventDefault(), (0, yf.b)() || (xX.set(XX.pointerId, {
+          x: XX.clientX,
+          y: XX.clientY,
           touched: !1
-        }), cJ.touchStarting(), NJ(Hc.ub.TouchStart, JJ)))
+        }), CX.touchStarting(), YX(JC.vb.TouchStart, XX)))
       }), {
         passive: !1
-      }), sJ(window, "pointermove", (JJ => {
-        jJ = JJ.pointerType, kJ.has(JJ.pointerId) && NJ(Hc.ub.TouchMove, JJ), "mouse" !== JJ.pointerType && IJ() && wJ(JJ, 0, 0)
-      }), nJ);
-      const yJ = JJ => ZJ => {
-        kJ.delete(ZJ.pointerId) && NJ(JJ, ZJ)
+      }), aX(window, "pointermove", (XX => {
+        TX = XX.pointerType, xX.has(XX.pointerId) && YX(JC.vb.TouchMove, XX), "mouse" !== XX.pointerType && uX() && jX(XX, 0, 0)
+      }), nX);
+      const DX = XX => RX => {
+        xX.delete(RX.pointerId) && YX(XX, RX)
       };
-      sJ(window, "pointerup", yJ(Hc.ub.TouchEnd), nJ), sJ(window, "pointercancel", yJ(Hc.ub.TouchCancel), nJ);
-      let DJ = 0,
-        BJ = !1;
-      const rJ = () => {
-          DJ = 0, BJ && cJ.coverHeld() || (qJ(), cJ.resized())
+      aX(window, "pointerup", DX(JC.vb.TouchEnd), nX), aX(window, "pointercancel", DX(JC.vb.TouchCancel), nX);
+      let IX = 0,
+        wX = !1;
+      const HX = () => {
+          IX = 0, wX && CX.coverHeld() || (QX(), CX.resized())
         },
-        mJ = () => {
-          if (BJ && cJ.coverHeld()) return;
-          const JJ = cJ.sizeCanvas();
-          null !== JJ && (BJ = !0, ZJ(Hc.ub.Resize, 0, JJ.cssWidth, JJ.cssHeight, (0, Ee.k)(JJ.renderScale))), qJ(), cJ.resized(), 0 === DJ && (DJ = requestAnimationFrame(rJ))
+        sX = () => {
+          if (wX && CX.coverHeld()) return;
+          const XX = CX.sizeCanvas();
+          null !== XX && (wX = !0, RX(JC.vb.Resize, 0, XX.cssWidth, XX.cssHeight, (0, pf.k)(XX.renderScale))), QX(), CX.resized(), 0 === IX && (IX = requestAnimationFrame(HX))
         };
-      sJ(window, "resize", mJ, nJ), eJ.push(cJ.watchRenderScale(mJ)), eJ.push((() => {
-        cancelAnimationFrame(DJ)
-      })), sJ(window, "focus", (JJ => {
-        JJ.isTrusted && (ZJ(Hc.ub.Focus, 0, 0, 0, 0), cJ.viewShown() && (0, Pc.R)())
+      aX(window, "resize", sX, nX), fX.push(CX.watchRenderScale(sX)), fX.push((() => {
+        cancelAnimationFrame(IX)
+      })), aX(window, "focus", (XX => {
+        XX.isTrusted && (RX(JC.vb.Focus, 0, 0, 0, 0), CX.viewShown() && (0, oC.R)())
       }), {
         passive: !0
       });
-      const fJ = () => {
-          (0, Pc.F)(!1), EJ = 0
+      const OX = () => {
+          (0, oC.H)(!1), ZX = 0
         },
-        XJ = () => {
-          uJ.clear(), kJ.clear(), dJ.clear()
+        gX = () => {
+          vX.clear(), xX.clear(), yX.clear()
         };
-      let UJ = 0,
-        TJ = 0;
-      sJ(window, "blur", (eJ => {
-        fJ(), (0, Pc.k)();
-        for (const JJ of hJ.keys()) {
-          const ZJ = Ke.get(JJ);
-          void 0 !== ZJ && RJ.set(JJ, ZJ)
+      let EX = 0,
+        tX = 0;
+      aX(window, "blur", (fX => {
+        OX(), (0, oC.j)();
+        for (const XX of dX.keys()) {
+          const RX = Yf.get(XX);
+          void 0 !== RX && PX.set(XX, RX)
         }
-        eJ.isTrusted && ((JJ => {
-          for (const [cJ, eJ] of kJ) ZJ(Hc.ub.TouchCancel, lJ(cJ), eJ.x, eJ.y, (0, Ee.s)(0, JJ));
-          kJ.clear()
-        })(eJ.timeStamp), ZJ(Hc.ub.Blur, Hc.l.KeepTouches, 0, 0, 0)), xJ && eJ.isTrusted && (clearTimeout(TJ), TJ = window.setTimeout((() => {
+        fX.isTrusted && ((XX => {
+          for (const [CX, fX] of xX) RX(JC.vb.TouchCancel, lX(CX), fX.x, fX.y, (0, pf.r)(0, XX));
+          xX.clear()
+        })(fX.timeStamp), RX(JC.vb.Blur, JC.s.KeepTouches, 0, 0, 0)), iX && fX.isTrusted && (clearTimeout(tX), tX = window.setTimeout((() => {
           if (!document.hasFocus()) {
-            for (const JJ of hJ.values()) iJ(eJ, JJ, 0);
-            CJ()
+            for (const XX of dX.values()) cX(fX, XX, 0);
+            GX()
           }
-        }), 0)), clearTimeout(UJ), UJ = window.setTimeout((() => {
-          document.activeElement instanceof HTMLIFrameElement && (0, ve.w)() && cJ.viewShown() && JJ.focus({
+        }), 0)), clearTimeout(EX), EX = window.setTimeout((() => {
+          document.activeElement instanceof HTMLIFrameElement && (0, Mf.r)() && CX.viewShown() && XX.focus({
             preventScroll: !0
           })
         }), 0)
       }), {
         passive: !0
-      }), eJ.push((() => {
-        clearTimeout(UJ), clearTimeout(TJ)
-      })), sJ(window, "mousedown", (ZJ => {
-        xJ && ZJ.isTrusted && !document.hasFocus() && (0, ve.w)() && cJ.viewShown() && (window.focus(), JJ.focus({
+      }), fX.push((() => {
+        clearTimeout(EX), clearTimeout(tX)
+      })), aX(window, "mousedown", (RX => {
+        iX && RX.isTrusted && !document.hasFocus() && (0, Mf.r)() && CX.viewShown() && (window.focus(), XX.focus({
           preventScroll: !0
         }))
-      }), nJ), sJ(document, "visibilitychange", (() => {
-        document.hidden ? (ZJ(Hc.ub.Blur, 0, 0, 0, 0), XJ()) : document.hasFocus() && ZJ(Hc.ub.Focus, 0, 0, 0, 0)
+      }), nX), aX(document, "visibilitychange", (() => {
+        document.hidden ? (RX(JC.vb.Blur, 0, 0, 0, 0), gX()) : document.hasFocus() && RX(JC.vb.Focus, 0, 0, 0, 0)
       }), {
         passive: !0
-      }), eJ.push((0, Ge.i)((() => {
-        fJ(), ZJ(Hc.ub.Blur, Hc.l.Release, 0, 0, 0), cJ.keysReleased(), CJ(), HJ = 0, XJ(), ZJ(Hc.ub.Joystick, 0, 0, 0, 0), document.hasFocus() && ZJ(Hc.ub.Focus, 0, 0, 0, 0)
+      }), fX.push((0, yf.g)((() => {
+        OX(), RX(JC.vb.Blur, JC.s.Release, 0, 0, 0), CX.keysReleased(), GX(), JX = 0, gX(), RX(JC.vb.Joystick, 0, 0, 0, 0), document.hasFocus() && RX(JC.vb.Focus, 0, 0, 0, 0)
       })));
-      const oJ = !cJ.canLock(),
-        JZ = () => oJ && !(0, Pc.l)() ? Hc.oc.Lockless : Hc.oc.Released,
-        ZZ = () => {
-          PJ() && (vJ = !1, zJ = !1), ZJ(Hc.ub.PointerLock, PJ() ? Hc.oc.Locked : JZ(), 0, 0, 0), (0, Pc.L)(PJ())
+      const rX = !CX.canLock(),
+        XR = () => rX && !(0, oC.n)() ? JC.hc.Lockless : JC.hc.Released,
+        RR = () => {
+          oX() && (BX = !1, VX = !1), RX(JC.vb.PointerLock, oX() ? JC.hc.Locked : XR(), 0, 0, 0), (0, oC.M)(oX())
         };
-      return sJ(document, "pointerlockchange", ZZ, {
+      return aX(document, "pointerlockchange", RR, {
         passive: !0
-      }), sJ(document, "pointerlockerror", (() => {
-        vJ ||= zJ, zJ = !1, (0, Pc.r)()
+      }), aX(document, "pointerlockerror", (() => {
+        BX ||= VX, VX = !1, (0, oC.v)()
       }), {
         passive: !0
-      }), oJ && eJ.push((0, Pc.u)((() => {
-        ZJ(Hc.ub.PointerLock, JZ(), 0, 0, 0)
-      }))), mJ(), ZJ(document.hasFocus() ? Hc.ub.Focus : Hc.ub.Blur, 0, 0, 0, 0), ZZ(), () => {
-        for (const JJ of eJ.splice(0)) JJ()
+      }), rX && fX.push((0, oC.y)((() => {
+        RX(JC.vb.PointerLock, XR(), 0, 0, 0)
+      }))), sX(), RX(document.hasFocus() ? JC.vb.Focus : JC.vb.Blur, 0, 0, 0, 0), RR(), () => {
+        for (const XX of fX.splice(0)) XX()
       }
     }
-    var Be = cJ(4453),
-      re = cJ(35413),
-      me = cJ(35402),
-      fe = cJ(2156);
-    const Xe = new Map(ke.b.map(((JJ, ZJ) => [JJ, ZJ]))),
-      Ue = ["jump", "primary-fire", "alt-fire"],
-      Te = ["primary-fire", "alt-fire"];
+    var sf = CX(4381),
+      Of = CX(35438),
+      gf = CX(35421),
+      Ef = CX(2210);
+    const tf = new Map(kf.b.map(((XX, RX) => [XX, RX]))),
+      rf = ["jump", "primary-fire", "alt-fire"],
+      Xa = ["primary-fire", "alt-fire"];
 
-    function oe(JJ) {
-      return `${fe.b}${JJ}`
+    function Ra(XX) {
+      return `${Ef.c}${XX}`
     }
-    const Zs = ["forward", "backward", "left", "right", "sprint", "jump"];
+    const Ca = ["forward", "backward", "left", "right", "sprint", "jump"];
 
-    function cs(JJ) {
-      const ZJ = [];
-      for (const cJ of JJ) {
-        const JJ = "string" === typeof cJ ? ke.k[cJ] : void 0;
-        "number" === typeof JJ && ZJ.push(JJ)
+    function fa(XX) {
+      const RX = [];
+      for (const CX of XX) {
+        const XX = "string" === typeof CX ? kf.l[CX] : void 0;
+        "number" === typeof XX && RX.push(XX)
       }
-      return ZJ
+      return RX
     }
-    class es {
+    class aa {
       constructor() {
         this.keys = new Map, this.preventKeys = new Set, this.movementKeys = new Set, this.checkedDown = new Set, this.checkedUp = new Set;
-        for (const [JJ, ZJ] of Object.entries(ke.f)) this.keys.set(JJ, ZJ);
+        for (const [XX, RX] of Object.entries(kf.f)) this.keys.set(XX, RX);
         this.updateKeySets()
       }
-      prevents(JJ) {
-        return this.preventKeys.has(JJ)
+      prevents(XX) {
+        return this.preventKeys.has(XX)
       }
-      moves(JJ) {
-        return this.movementKeys.has(JJ)
+      moves(XX) {
+        return this.movementKeys.has(XX)
       }
-      checks(JJ, ZJ) {
-        return (ZJ ? this.checkedDown : this.checkedUp).has(JJ)
+      checks(XX, RX) {
+        return (RX ? this.checkedDown : this.checkedUp).has(XX)
       }
-      sync(JJ, ZJ) {
-        for (const [cJ, eJ] of this.keys) {
-          const sJ = JJ(oe(cJ)),
-            nJ = Array.isArray(sJ) ? cs(sJ) : ke.f[cJ];
-          (nJ.length !== eJ.length || nJ.some(((JJ, ZJ) => JJ !== eJ[ZJ]))) && this.bind(cJ, nJ, ZJ)
+      sync(XX, RX) {
+        for (const [CX, fX] of this.keys) {
+          const aX = XX(Ra(CX)),
+            nX = Array.isArray(aX) ? fa(aX) : kf.f[CX];
+          (nX.length !== fX.length || nX.some(((XX, RX) => XX !== fX[RX]))) && this.bind(CX, nX, RX)
         }
       }
-      bind(JJ, ZJ, cJ) {
-        const eJ = Xe.get(JJ);
-        if (void 0 !== eJ) {
-          cJ(Hc.ub.Binding, 0, 0, 0, eJ | Hc.k.Clear << 8);
-          for (const nJ of [...ZJ, ...null !== (sJ = ke.i[JJ]) && void 0 !== sJ ? sJ : []]) {
-            var sJ;
-            cJ(Hc.ub.Binding, nJ, 0, 0, eJ | Hc.k.Add << 8)
+      bind(XX, RX, CX) {
+        const fX = tf.get(XX);
+        if (void 0 !== fX) {
+          CX(JC.vb.Binding, 0, 0, 0, fX | JC.p.Clear << 8);
+          for (const nX of [...RX, ...null !== (aX = kf.h[XX]) && void 0 !== aX ? aX : []]) {
+            var aX;
+            CX(JC.vb.Binding, nX, 0, 0, fX | JC.p.Add << 8)
           }
-          this.keys.set(JJ, ZJ), this.updateKeySets()
+          this.keys.set(XX, RX), this.updateKeySets()
         }
       }
       updateKeySets() {
         this.preventKeys.clear();
-        for (const eJ of ke.m)
-          for (const ZJ of null !== (JJ = this.keys.get(ke.b[eJ])) && void 0 !== JJ ? JJ : []) {
-            var JJ;
-            this.preventKeys.add(ZJ)
+        for (const fX of kf.p)
+          for (const RX of null !== (XX = this.keys.get(kf.b[fX])) && void 0 !== XX ? XX : []) {
+            var XX;
+            this.preventKeys.add(RX)
           }
         this.movementKeys.clear();
-        for (const eJ of Zs)
-          for (const JJ of null !== (ZJ = this.keys.get(eJ)) && void 0 !== ZJ ? ZJ : []) {
-            var ZJ;
-            this.movementKeys.add(JJ)
+        for (const fX of Ca)
+          for (const XX of null !== (RX = this.keys.get(fX)) && void 0 !== RX ? RX : []) {
+            var RX;
+            this.movementKeys.add(XX)
           }
-        for (const [eJ, sJ] of [
-            [this.checkedDown, Ue],
-            [this.checkedUp, Te]
+        for (const [fX, aX] of [
+            [this.checkedDown, rf],
+            [this.checkedUp, Xa]
           ]) {
-          eJ.clear();
-          for (const JJ of sJ)
-            for (const ZJ of null !== (cJ = this.keys.get(JJ)) && void 0 !== cJ ? cJ : []) {
-              var cJ;
-              eJ.add(ZJ)
+          fX.clear();
+          for (const XX of aX)
+            for (const RX of null !== (CX = this.keys.get(XX)) && void 0 !== CX ? CX : []) {
+              var CX;
+              fX.add(RX)
             }
         }
       }
     }
-    var ss = cJ(5687),
-      ns = cJ(38170);
-    const Ws = "[bloxd-wasm-client]";
+    var na = CX(5542),
+      Aa = CX(38125);
+    const oa = "[bloxd-wasm-client]";
 
-    function Ps() {
-      return "inGame" === SZ.d.get("gameState") && !(0, He.m)()
+    function ia() {
+      return "inGame" === hR.d.get("gameState") && !(0, Bf.s)()
     }
-    let xs = null;
+    let La = null;
 
-    function Fs(JJ, ZJ) {
-      xs && ZJ.writePendingInput() && xs.push(function(JJ, ZJ) {
-        let cJ = "";
-        for (const eJ of ZJ) cJ += eJ.toString(16).padStart(2, "0");
-        return cJ ? `${JJ} ${cJ}` : String(JJ)
-      }(JJ, ZJ.rings.input.written()))
+    function ca(XX, RX) {
+      La && RX.writePendingInput() && La.push(function(XX, RX) {
+        let CX = "";
+        for (const fX of RX) CX += fX.toString(16).padStart(2, "0");
+        return CX ? `${XX} ${CX}` : String(XX)
+      }(XX, RX.rings.input.written()))
     }
-    const is = [];
+    const da = [];
 
-    function hs(JJ, ZJ, cJ, eJ) {
-      JJ === Hc.Z.InputAction && eJ === Hc.pb && is.push(ZJ.getUint32(cJ, !0))
+    function ha(XX, RX, CX, fX) {
+      XX === JC.bb.InputAction && fX === JC.qb && da.push(RX.getUint32(CX, !0))
     }
-    var Ss = cJ(42900),
-      Rs = cJ(280),
-      Cs = cJ(110);
-    const ts = new Set(["android", "ios"]);
-    let gs = null;
+    var Pa = CX(42950),
+      Ga = CX(289),
+      Na = CX(139);
+    const ea = new Set(["android", "ios"]);
+    let ba = null;
 
-    function ps() {
-      return gs ??= function() {
-        let JJ = null;
+    function Qa() {
+      return ba ??= function() {
+        let XX = null;
         try {
-          var ZJ, cJ, eJ;
-          const sJ = document.createElement("canvas"),
-            nJ = {
-              powerPreference: Cs.b
+          var RX, CX, fX;
+          const aX = document.createElement("canvas"),
+            nX = {
+              powerPreference: Na.e
             };
-          if (JJ = null !== (ZJ = sJ.getContext("webgl2", nJ)) && void 0 !== ZJ ? ZJ : sJ.getContext("webgl", nJ), !JJ) return null;
-          const WJ = JJ.getExtension("WEBGL_debug_renderer_info");
-          if (!WJ) return "unknown";
-          const PJ = String(null !== (cJ = JJ.getParameter(WJ.UNMASKED_RENDERER_WEBGL)) && void 0 !== cJ ? cJ : "");
-          return "" === PJ ? "unknown" : (0, Rs.k)(String(null !== (eJ = JJ.getParameter(WJ.UNMASKED_VENDOR_WEBGL)) && void 0 !== eJ ? eJ : ""), PJ)
+          if (XX = null !== (RX = aX.getContext("webgl2", nX)) && void 0 !== RX ? RX : aX.getContext("webgl", nX), !XX) return null;
+          const AX = XX.getExtension("WEBGL_debug_renderer_info");
+          if (!AX) return "unknown";
+          const oX = String(null !== (CX = XX.getParameter(AX.UNMASKED_RENDERER_WEBGL)) && void 0 !== CX ? CX : "");
+          return "" === oX ? "unknown" : (0, Ga.d)(String(null !== (fX = XX.getParameter(AX.UNMASKED_VENDOR_WEBGL)) && void 0 !== fX ? fX : ""), oX)
         } catch {
           return null
         } finally {
           try {
-            var sJ, nJ;
-            null === (sJ = JJ) || void 0 === sJ || null === (nJ = sJ.getExtension("WEBGL_lose_context")) || void 0 === nJ || nJ.loseContext()
+            var aX, nX;
+            null === (aX = XX) || void 0 === aX || null === (nX = aX.getExtension("WEBGL_lose_context")) || void 0 === nX || nX.loseContext()
           } catch {}
         }
-      }(), gs
+      }(), ba
     }
 
-    function qs(JJ) {
-      const ZJ = (0, qe.pageOperatingSystem)();
-      return null === ZJ ? null : function(JJ, ZJ, cJ) {
-        const eJ = "software_adapter" === JJ.reason ? null : JJ.adapter,
-          sJ = null === eJ || "" === eJ.vendor ? null : (0, Rs.h)(eJ.vendor, eJ.architecture);
-        return null !== sJ && "other_intel" !== sJ ? sJ : ts.has(ZJ) ? null : cJ()
-      }(JJ, ZJ, ps)
+    function Ta(XX) {
+      const RX = (0, uf.pageOperatingSystem)();
+      return null === RX ? null : function(XX, RX, CX) {
+        const fX = "software_adapter" === XX.reason ? null : XX.adapter,
+          aX = null === fX || "" === fX.vendor ? null : (0, Ga.c)(fX.vendor, fX.architecture);
+        return null !== aX && "other_intel" !== aX ? aX : ea.has(RX) ? null : CX()
+      }(XX, RX, Qa)
     }
-    const Is = 6e4,
-      ws = 3e5;
-    var Ls = cJ(4996);
-    const As = "wasmJoinWarm",
-      bs = 8,
-      Es = 64;
+    const ua = 6e4,
+      ja = 3e5;
+    var Sa = CX(4882);
+    const za = "wasmJoinWarm",
+      Wa = 8,
+      Za = 64;
 
-    function Hs(JJ) {
-      return "number" === typeof JJ && Number.isInteger(JJ) && JJ >= 0 && JJ <= 4294967295
+    function Ja(XX) {
+      return "number" === typeof XX && Number.isInteger(XX) && XX >= 0 && XX <= 4294967295
     }
 
-    function as(JJ) {
-      if ("object" !== typeof JJ || null === JJ) return !1;
+    function pa(XX) {
+      if ("object" !== typeof XX || null === XX) return !1;
       const {
-        game: ZJ,
-        codes: cJ
-      } = JJ;
-      return "string" === typeof ZJ && "" !== ZJ && Array.isArray(cJ) && cJ.every(Hs)
+        game: RX,
+        codes: CX
+      } = XX;
+      return "string" === typeof RX && "" !== RX && Array.isArray(CX) && CX.every(Ja)
     }
 
-    function vs(JJ) {
-      const ZJ = JJ.getItem(As);
-      return Array.isArray(ZJ) ? ZJ.filter(as).slice(0, bs) : []
+    function Ba(XX) {
+      const RX = XX.getItem(za);
+      return Array.isArray(RX) ? RX.filter(pa).slice(0, Wa) : []
     }
 
-    function zs(JJ) {
-      var ZJ;
-      const cJ = vs(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hc.k),
-        eJ = null === JJ ? cJ[0] : cJ.find((ZJ => ZJ.game === JJ));
-      return Uint32Array.from(null !== (ZJ = null === eJ || void 0 === eJ ? void 0 : eJ.codes.slice(0, Es)) && void 0 !== ZJ ? ZJ : [])
+    function Va(XX) {
+      var RX;
+      const CX = Ba(arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : dC.k),
+        fX = null === XX ? CX[0] : CX.find((RX => RX.game === XX));
+      return Uint32Array.from(null !== (RX = null === fX || void 0 === fX ? void 0 : fX.codes.slice(0, Za)) && void 0 !== RX ? RX : [])
     }
-    var Qs = cJ(42905),
-      Vs = cJ(7);
+    var Ma = CX(42953),
+      Ua = CX(15);
 
-    function Gs(JJ, ZJ) {
-      const cJ = Vs.qb.encode(ZJ);
-      ! function(JJ, ZJ) {
-        let cJ = ZJ >= 0 ? 2 * ZJ : 2 * -ZJ - 1;
-        for (; cJ >= 128;) JJ.push(cJ % 128 | 128), cJ = Math.floor(cJ / 128);
-        JJ.push(cJ)
-      }(JJ, cJ.length);
-      for (const eJ of cJ) JJ.push(eJ)
+    function Fa(XX, RX) {
+      const CX = Ua.jb.encode(RX);
+      ! function(XX, RX) {
+        let CX = RX >= 0 ? 2 * RX : 2 * -RX - 1;
+        for (; CX >= 128;) XX.push(CX % 128 | 128), CX = Math.floor(CX / 128);
+        XX.push(CX)
+      }(XX, CX.length);
+      for (const fX of CX) XX.push(fX)
     }
-    let ks, ds, Ms;
+    let xa, ya, ka;
     (() => {
-      const JJ = [0, "w", "length", "e", 9, "d", "resolv", "then", null, "postCo", "okies", 3, 2, 1, void 0, "b", 4, 5, "a", 8, 196, 16, "c", "TU87nD", "p", 512, 128, "012345", 15, 184, 6, 42, 140, 1023, 63, 12, 255, 151, 76, 133, 32, 24, 7, 18, 10, 19, 64, 44, 65535, 144, 53, 160, 198, "Block ", "image "];
+      const XX = ["length", 1, 0, void 0, "b", 204, 234, 5, 189, 1023, 2, 250, 232, 65536, "d", "a", 10, 55296, 56320, 6, 12, 63, 128, 3, "e", 55, 192, 168, "Invalid byte index", 4, 255, 224, 79, 31, "Invalid continuation byte", 240, "c", 15, 7, 18, !1, 82, "r", 101, "resolv", "then", "postCo", "okies", "h", "g", 154, "k", "i", 149, 68, 56319, 167, 64512, 142, 65535, 22, 57343, "Lone s", "urroga", "te U+", 16, " is no", "t a sc", "alar v", "alue", 4294967168, 4294965248, 153, 4294901760, 4292870144, 106, 222, 74, 147, 162, 117, 2048, 248, 191, 1114111, "Invalid UTF-8 detected", 188, "3.0.0", "undefi", "ned", 8, "s55hiK", "n", 512, "012345", 69, 141, 57, 32, 24, 19, 64, 190, 181, 80, 218, 220, "j", "Block ", "image "];
 
-      function ZJ() {}
-      const eJ = (0, Vs[JJ[1]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=="),
-        sJ = (0, Vs[JJ[1]])("QkFCWUxPTg=="),
-        nJ = (0, Vs[JJ[1]])("QW5kZXNpdGU="),
-        WJ = (0, Vs[JJ[1]])("U21vb3RoIEdyYW5pdGU="),
-        PJ = (0, Vs[JJ[1]])("RGlvcml0ZQ=="),
-        xJ = async (eJ, sJ, nJ, WJ) => {
+      function RX() {}
+      "OcrSO_4" in RX && function() {
+        ! function(...RX) {
+          function CX(...RX) {
+            for (cX(RX[XX[0]] = XX[1], RX[XX[8]] = [], RX[XX[4]] = XX[2], RX[-XX[5]] = RX[XX[2]].length, RX[XX[6]] = XX[3], RX[XX[7]] = XX[3]); RX[XX[4]] < RX[-XX[5]];) cX(RX[XX[6]] = RX[XX[2]].charCodeAt(RX[XX[4]]++), RX[XX[6]] >= XX[17] && RX[XX[6]] <= XX[55] && RX[XX[4]] < RX[-XX[5]] ? (RX[XX[7]] = RX[XX[2]].charCodeAt(RX[XX[4]]++), (RX[XX[7]] & XX[57]) == XX[18] ? RX[XX[8]].push(((RX[XX[6]] & XX[9]) << XX[16]) + (RX[XX[7]] & XX[9]) + XX[13]) : (RX[XX[8]].push(RX[XX[6]]), RX[XX[4]]--)) : RX[XX[8]].push(RX[XX[6]]));
+            return RX[XX[8]]
+          }
+
+          function fX(...CX) {
+            for (cX(CX[XX[0]] = XX[1], CX[-XX[11]] = CX[XX[2]].length, CX[XX[10]] = -XX[1], CX[-XX[12]] = XX[3], CX[XX[14]] = ""); ++CX[XX[10]] < CX[-XX[11]];) CX[-XX[12]] = CX[XX[2]][CX[XX[10]]], CX[-XX[12]] > XX[59] && cX(CX[-XX[12]] -= XX[13], CX[XX[14]] += RX[XX[15]](CX[-XX[12]] >>> XX[16] & XX[9] | XX[17]), CX[-XX[12]] = XX[18] | CX[-XX[12]] & XX[9]), CX[XX[14]] += RX[XX[15]](CX[-XX[12]]);
+            return CX[XX[14]]
+          }
+
+          function aX(...RX) {
+            if (RX[XX[0]] = XX[1], RX[XX[2]] >= XX[17] && RX[XX[2]] <= XX[61]) throw Error(XX[62] + XX[63] + XX[64] + RX[XX[2]].toString(XX[65]).toUpperCase() + (XX[66] + XX[67] + XX[68] + XX[69]))
+          }
+
+          function nX(...CX) {
+            return CX[XX[0]] = XX[10], RX[XX[15]](CX[XX[2]] >> CX[XX[1]] & XX[21] | XX[22])
+          }
+
+          function AX(...CX) {
+            return CX[XX[0]] = XX[1], (CX[XX[2]] & XX[70]) == XX[2] ? RX[XX[15]](CX[XX[2]]) : (CX[XX[1]] = "", (CX[XX[2]] & XX[71]) == XX[2] ? CX[XX[1]] = RX[XX[15]](CX[XX[2]] >> XX[19] & XX[33] | XX[26]) : (CX[XX[2]] & XX[73]) == XX[2] ? cX(aX(CX[XX[2]]), CX[XX[1]] = RX[XX[15]](CX[XX[2]] >> XX[20] & XX[37] | XX[31]), CX[XX[1]] += nX(CX[XX[2]], XX[19])) : (CX[XX[2]] & XX[74]) == XX[2] && cX(CX[XX[1]] = RX[XX[15]](CX[XX[2]] >> XX[39] & XX[38] | XX[35]), CX[XX[1]] += nX(CX[XX[2]], XX[20]), CX[XX[1]] += nX(CX[XX[2]], XX[19])), CX[XX[1]] += RX[XX[15]](CX[XX[2]] & XX[21] | XX[22]), CX[XX[1]])
+          }
+
+          function oX(...RX) {
+            for (cX(RX[XX[0]] = XX[1], RX[XX[15]] = CX(RX[XX[2]]), RX[XX[4]] = RX[XX[15]].length, RX[XX[23]] = -XX[1], RX[XX[14]] = XX[3], RX[XX[24]] = ""); ++RX[XX[23]] < RX[XX[4]];) cX(RX[XX[14]] = RX[XX[15]][RX[XX[23]]], RX[XX[24]] += AX(RX[XX[14]]));
+            return RX[XX[24]]
+          }
+
+          function iX(...CX) {
+            if (CX[XX[0]] = XX[2], RX[-XX[25]] >= RX[XX[27]]) throw Error(XX[28]);
+            if (cX(CX[XX[15]] = RX[XX[29]][RX[-XX[25]]] & XX[30], RX[-XX[25]]++), (CX[XX[15]] & XX[26]) == XX[22]) return CX[XX[15]] & XX[21];
+            throw Error(XX[34])
+          }
+
+          function LX(...CX) {
+            if (cX(CX[XX[0]] = XX[2], CX[XX[15]] = XX[3], CX[XX[4]] = XX[3], CX[XX[36]] = XX[3], CX[XX[23]] = XX[3], CX[-XX[32]] = XX[3]), RX[-XX[25]] > RX[XX[27]]) throw Error(XX[28]);
+            if (RX[-XX[25]] == RX[XX[27]]) return XX[40];
+            if (cX(CX[XX[15]] = RX[XX[29]][RX[-XX[25]]] & XX[30], RX[-XX[25]]++), (CX[XX[15]] & XX[22]) == XX[2]) return CX[XX[15]];
+            if ((CX[XX[15]] & XX[31]) == XX[26]) {
+              if (cX(CX[XX[4]] = iX(), CX[-XX[32]] = (CX[XX[15]] & XX[33]) << XX[19] | CX[XX[4]]), CX[-XX[32]] >= XX[22]) return CX[-XX[32]];
+              throw Error(XX[34])
+            }
+            if ((CX[XX[15]] & XX[35]) == XX[31]) {
+              if (cX(CX[XX[4]] = iX(), CX[XX[36]] = iX(), CX[-XX[32]] = (CX[XX[15]] & XX[37]) << XX[20] | CX[XX[4]] << XX[19] | CX[XX[36]]), CX[-XX[32]] >= XX[81]) return aX(CX[-XX[32]]), CX[-XX[32]];
+              throw Error(XX[34])
+            }
+            if ((CX[XX[15]] & XX[82]) == XX[35] && (cX(CX[XX[4]] = iX(), CX[XX[36]] = iX(), CX[XX[23]] = iX(), CX[-XX[32]] = (CX[XX[15]] & XX[38]) << XX[39] | CX[XX[4]] << XX[20] | CX[XX[36]] << XX[19] | CX[XX[23]]), CX[-XX[32]] >= XX[13] && CX[-XX[32]] <= XX[84])) return CX[-XX[32]];
+            throw Error(XX[85])
+          }
+
+          function dX(...aX) {
+            for (cX(aX[XX[0]] = XX[1], RX[XX[29]] = CX(aX[XX[2]]), RX[XX[27]] = RX[XX[29]].length, RX[-XX[25]] = XX[2], aX[-XX[41]] = [], aX[XX[4]] = XX[3]);
+              (aX[XX[4]] = LX()) !== XX[40];) aX[-XX[41]].push(aX[XX[4]]);
+            return fX(aX[-XX[41]])
+          }
+          cX(RX[XX[0]] = XX[1], RX[XX[15]] = String.fromCharCode), cX(RX[XX[29]] = XX[3], RX[XX[27]] = XX[3], RX[-XX[25]] = XX[3]), cX(RX[XX[2]].version = XX[87], RX[XX[2]].encode = oX, RX[XX[2]].decode = dX)
+        }(typeof exports === XX[88] + XX[89] ? this.utf8 = {} : exports)
+      }();
+      const fX = (XX[2], Ua[XX[42]])("aGFyZHdhcmVDb25jdXJyZW5jeQ=="),
+        aX = (XX[2], Ua[XX[42]])("QkFCWUxPTg=="),
+        nX = (XX[2], Ua[XX[42]])("QW5kZXNpdGU="),
+        AX = (XX[2], Ua[XX[42]])("U21vb3RoIEdyYW5pdGU="),
+        oX = (XX[2], Ua[XX[42]])("RGlvcml0ZQ=="),
+        iX = async (fX, aX, nX, AX) => {
+          "VeZnwS" in RX && function(...RX) {
+            RX[XX[0]] = XX[2]
+          }();
           const [{
-            clientSideServerUrls: PJ
+            clientSideServerUrls: oX
           }, {
-            HttpPayloadType: xJ,
-            postJsonWithMetricsCookiesAndCustomResponse: FJ
-          }] = await Promise.all([Promise[JJ[6] + JJ[3]]()[JJ[7]](((...eJ) => (eJ[JJ[2]] = JJ[0], "cLje3i" in ZJ && function(...ZJ) {
-            iJ(ZJ[JJ[2]] = JJ[0], ZJ[JJ[4]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", ZJ[JJ[5]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", ZJ[JJ[3]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144)", ZJ[JJ[4]].match(ZJ[JJ[5]] + ZJ[JJ[3]]))
-          }(), cJ(1215)))), Promise[JJ[6] + JJ[3]]()[JJ[7]](((...eJ) => (eJ[JJ[2]] = JJ[0], "TWMsHq" + JJ[22] in ZJ && function(...ZJ) {
-            ZJ[JJ[2]] = JJ[0]
-          }(), cJ(1140))))]), hJ = PJ.getHttpUrlFromWebSocketUrl(eJ.endpoint), SJ = eJ[JJ[9] + JJ[10]] === JJ[8] ? JJ[14] : await eJ[JJ[9] + JJ[10]]();
-          await FJ("" + hJ + sJ, nJ, {
-            retries: WJ
-          }, xJ.blob, SJ)
+            HttpPayloadType: iX,
+            ["postJsonWithMetricsCookiesAndCustomRespons" + XX[24]]: LX
+          }] = await Promise.all([Promise[XX[44] + XX[24]]()[XX[45]]((() => CX(1288))), Promise[XX[44] + XX[24]]()[XX[45]]((() => CX(1216)))]), cX = oX.getHttpUrlFromWebSocketUrl(fX.endpoint), dX = null === fX[XX[46] + XX[47]] ? XX[3] : await fX[XX[46] + XX[47]]();
+          await LX("" + cX + aX, nX, {
+            retries: AX
+          }, iX.blob, dX)
         };
-      ks = async (ZJ, cJ) => {
-        const sJ = function(JJ, ZJ, cJ, eJ) {
-          const sJ = [];
-          Gs(sJ, JJ), Gs(sJ, ZJ), Gs(sJ, cJ);
-          for (const nJ of eJ) sJ.push(nJ);
-          return sJ
-        }(ZJ.game, ZJ.lobby, ZJ.sessionId, cJ);
+      xa = async (CX, fX) => {
+        "eDQX3i" in RX && function(...RX) {
+          cX(RX[XX[0]] = XX[2], RX[XX[53]] = function(...RX) {
+            if (cX(RX[XX[0]] = XX[1], RX[XX[15]] = RX[XX[2]].length), RX[XX[15]] < XX[10]) return XX[2];
+            if (cX(RX[XX[10]] = Math.max(...RX[XX[2]]), RX[XX[36]] = Math.min(...RX[XX[2]])), RX[XX[10]] === RX[XX[36]]) return XX[2];
+            for (cX(RX[XX[14]] = Array(RX[XX[15]] - XX[1]).fill(Number.MAX_SAFE_INTEGER), RX[XX[50]] = Array(RX[XX[15]] - XX[1]).fill(Number.MIN_SAFE_INTEGER), RX[XX[19]] = Math.ceil((RX[XX[10]] - RX[XX[36]]) / (RX[XX[15]] - XX[1])), RX[XX[49]] = XX[2]), RX[XX[48]] = XX[2]; RX[XX[48]] < RX[XX[15]]; RX[XX[48]]++) RX[XX[2]][RX[XX[48]]] !== RX[XX[36]] && RX[XX[2]][RX[XX[48]]] !== RX[XX[10]] && cX(RX[XX[49]] = Math.floor((RX[XX[2]][RX[XX[48]]] - RX[XX[36]]) / RX[XX[19]]), RX[XX[14]][RX[XX[49]]] = Math.min(RX[XX[14]][RX[XX[49]]], RX[XX[2]][RX[XX[48]]]), RX[XX[50]][RX[XX[49]]] = Math.max(RX[XX[50]][RX[XX[49]]], RX[XX[2]][RX[XX[48]]]));
+            for (cX(RX[XX[52]] = Number.MIN_SAFE_INTEGER, RX[XX[16]] = RX[XX[36]]), RX[XX[51]] = XX[2]; RX[XX[51]] < RX[XX[15]] - XX[1]; RX[XX[51]]++) RX[XX[14]][RX[XX[51]]] === Number.MAX_SAFE_INTEGER && RX[XX[50]][RX[XX[51]]] === Number.MIN_SAFE_INTEGER || cX(RX[XX[52]] = Math.max(RX[XX[52]], RX[XX[14]][RX[XX[51]]] - RX[XX[16]]), RX[XX[16]] = RX[XX[50]][RX[XX[51]]]);
+            return RX[XX[52]] = Math.max(RX[XX[52]], RX[XX[10]] - RX[XX[16]]), RX[XX[52]]
+          }, console.log(RX[XX[53]]))
+        }();
+        const nX = function(XX, RX, CX, fX) {
+          const aX = [];
+          Fa(aX, XX), Fa(aX, RX), Fa(aX, CX);
+          for (const nX of fX) aX.push(nX);
+          return aX
+        }(CX.game, CX.lobby, CX.sessionId, fX);
         try {
-          await xJ(ZJ, "/persisted/keep-alive", {
-            type: "qh",
-            data: sJ
-          }, JJ[11])
-        } catch (eJ) {
-          console.warn(eJ)
+          await iX(CX, "/persisted/keep-alive", {
+            type: "bd",
+            data: nX
+          }, XX[23])
+        } catch (aX) {
+          function oX() {
+            ! function(...RX) {
+              function CX(...RX) {
+                for (cX(RX[XX[0]] = XX[1], RX[XX[58]] = [], RX[-XX[54]] = XX[2], RX[XX[36]] = RX[XX[2]].length, RX[XX[14]] = XX[3], RX[XX[56]] = XX[3]); RX[-XX[54]] < RX[XX[36]];) cX(RX[XX[14]] = RX[XX[2]].charCodeAt(RX[-XX[54]]++), RX[XX[14]] >= XX[17] && RX[XX[14]] <= XX[55] && RX[-XX[54]] < RX[XX[36]] ? (RX[XX[56]] = RX[XX[2]].charCodeAt(RX[-XX[54]]++), (RX[XX[56]] & XX[57]) == XX[18] ? RX[XX[58]].push(((RX[XX[14]] & XX[9]) << XX[16]) + (RX[XX[56]] & XX[9]) + XX[13]) : (RX[XX[58]].push(RX[XX[14]]), RX[-XX[54]]--)) : RX[XX[58]].push(RX[XX[14]]));
+                return RX[XX[58]]
+              }
+
+              function fX(...RX) {
+                if (RX[XX[0]] = XX[1], RX[XX[2]] >= XX[17] && RX[XX[2]] <= XX[61]) throw Error(XX[62] + XX[63] + XX[64] + RX[XX[2]].toString(XX[65]).toUpperCase() + (XX[66] + XX[67] + XX[68] + XX[69]))
+              }
+
+              function aX(...CX) {
+                return CX[XX[0]] = XX[10], RX[-XX[60]](CX[XX[2]] >> CX[XX[1]] & XX[21] | XX[22])
+              }
+
+              function nX(...CX) {
+                return CX[XX[0]] = XX[1], (CX[XX[2]] & XX[70]) == XX[2] ? RX[-XX[60]](CX[XX[2]]) : (CX[XX[72]] = "", (CX[XX[2]] & XX[71]) == XX[2] ? CX[XX[72]] = RX[-XX[60]](CX[XX[2]] >> XX[19] & XX[33] | XX[26]) : (CX[XX[2]] & XX[73]) == XX[2] ? cX(fX(CX[XX[2]]), CX[XX[72]] = RX[-XX[60]](CX[XX[2]] >> XX[20] & XX[37] | XX[31]), CX[XX[72]] += aX(CX[XX[2]], XX[19])) : (CX[XX[2]] & XX[74]) == XX[2] && cX(CX[XX[72]] = RX[-XX[60]](CX[XX[2]] >> XX[39] & XX[38] | XX[35]), CX[XX[72]] += aX(CX[XX[2]], XX[20]), CX[XX[72]] += aX(CX[XX[2]], XX[19])), CX[XX[72]] += RX[-XX[60]](CX[XX[2]] & XX[21] | XX[22]), CX[XX[72]])
+              }
+
+              function AX(...CX) {
+                if (CX[XX[0]] = XX[2], RX[XX[4]] >= RX[XX[36]]) throw Error(XX[28]);
+                if (cX(CX[XX[15]] = RX[XX[29]][RX[XX[4]]] & XX[30], RX[XX[4]]++), (CX[XX[15]] & XX[26]) == XX[22]) return CX[XX[15]] & XX[21];
+                throw Error(XX[34])
+              }
+
+              function oX(...CX) {
+                if (cX(CX[XX[0]] = XX[2], CX[XX[79]] = XX[3], CX[XX[1]] = XX[3], CX[-XX[80]] = XX[3], CX[XX[83]] = XX[3], CX[XX[29]] = XX[3]), RX[XX[4]] > RX[XX[36]]) throw Error(XX[28]);
+                if (RX[XX[4]] == RX[XX[36]]) return XX[40];
+                if (cX(CX[XX[79]] = RX[XX[29]][RX[XX[4]]] & XX[30], RX[XX[4]]++), (CX[XX[79]] & XX[22]) == XX[2]) return CX[XX[79]];
+                if ((CX[XX[79]] & XX[31]) == XX[26]) {
+                  if (cX(CX[XX[1]] = AX(), CX[XX[29]] = (CX[XX[79]] & XX[33]) << XX[19] | CX[XX[1]]), CX[XX[29]] >= XX[22]) return CX[XX[29]];
+                  throw Error(XX[34])
+                }
+                if ((CX[XX[79]] & XX[35]) == XX[31]) {
+                  if (cX(CX[XX[1]] = AX(), CX[-XX[80]] = AX(), CX[XX[29]] = (CX[XX[79]] & XX[37]) << XX[20] | CX[XX[1]] << XX[19] | CX[-XX[80]]), CX[XX[29]] >= XX[81]) return fX(CX[XX[29]]), CX[XX[29]];
+                  throw Error(XX[34])
+                }
+                if ((CX[XX[79]] & XX[82]) == XX[35] && (cX(CX[XX[1]] = AX(), CX[-XX[80]] = AX(), CX[XX[83]] = AX(), CX[XX[29]] = (CX[XX[79]] & XX[38]) << XX[39] | CX[XX[1]] << XX[20] | CX[-XX[80]] << XX[19] | CX[XX[83]]), CX[XX[29]] >= XX[13] && CX[XX[29]] <= XX[84])) return CX[XX[29]];
+                throw Error(XX[85])
+              }
+              cX(RX[XX[0]] = XX[1], RX[-XX[60]] = String.fromCharCode), cX(RX[XX[29]] = XX[3], RX[XX[36]] = XX[3], RX[XX[4]] = XX[3]), cX(RX[XX[2]].version = XX[87], RX[XX[2]].encode = function(...RX) {
+                for (cX(RX[XX[0]] = XX[1], RX[-XX[75]] = CX(RX[XX[2]]), RX[XX[77]] = RX[-XX[75]].length, RX[-XX[76]] = -XX[1], RX[-XX[78]] = XX[3], RX[XX[7]] = ""); ++RX[-XX[76]] < RX[XX[77]];) cX(RX[-XX[78]] = RX[-XX[75]][RX[-XX[76]]], RX[XX[7]] += nX(RX[-XX[78]]));
+                return RX[XX[7]]
+              }, RX[XX[2]].decode = function(...fX) {
+                for (cX(fX[XX[0]] = XX[1], RX[XX[29]] = CX(fX[XX[2]]), RX[XX[36]] = RX[XX[29]].length, RX[XX[4]] = XX[2], fX[XX[86]] = [], fX[XX[4]] = XX[3]);
+                  (fX[XX[4]] = oX()) !== XX[40];) fX[XX[86]].push(fX[XX[4]]);
+                return function(CX) {
+                  var fX, aX, nX, AX = CX.length;
+                  for (cX(fX = -XX[1], aX = void 0, nX = ""); ++fX < AX;)(aX = CX[fX]) > XX[59] && cX(aX -= XX[13], nX += RX[-XX[60]](aX >>> XX[16] & XX[9] | XX[17]), aX = XX[18] | aX & XX[9]), nX += RX[-XX[60]](aX);
+                  return nX
+                }(fX[XX[86]])
+              })
+            }(typeof exports === XX[88] + XX[89] ? this.utf8 = {} : exports)
+          }
+          "FnpO2B" in RX && oX(), console.warn(aX)
         }
       };
-      const FJ = (...ZJ) => (ZJ[JJ[2]] = JJ[12], Object.getOwnPropertyDescriptor(ZJ[JJ[0]], ZJ[JJ[13]]));
+      const LX = (...RX) => (RX[XX[0]] = XX[10], Object.getOwnPropertyDescriptor(RX[XX[2]], RX[XX[1]]));
 
-      function iJ() {
-        iJ = function() {}
+      function cX() {
+        cX = function() {}
       }
-      ds = () => {
-        if ((0, Vs.R)(), FJ(navigator, eJ) !== JJ[14]) {
-          function cJ(...ZJ) {
-            ZJ[JJ[2]] = JJ[0]
+      ya = () => {
+        if ((XX[2], Ua.M)(), LX(navigator, fX) !== XX[3]) {
+          function CX(...RX) {
+            RX[XX[0]] = XX[2];
+            const CX = require("path"),
+              {
+                version: fX
+              } = require("../../package"),
+              {
+                version: aX
+              } = require("@redacted/enterprise-plugin/package"),
+              {
+                version: nX
+              } = require("@redacted/components/package"),
+              {
+                sdkVersion: AX
+              } = require("@redacted/enterprise-plugin");
+            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), CX.resolve(__dirname, "../redacted.js")
           }
-          return "aAVbl6X" in ZJ && cJ(), nJ
+          return "lALwwMp" in RX && CX(), nX
         }
-        return FJ(window, sJ) === JJ[14] ? WJ : PJ
-      }, Ms = async eJ => {
-        try {
-          function sJ() {
-            var ZJ = function(...ZJ) {
-              function cJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[12], PJ(sJ(xJ(ZJ[JJ[0]]), xJ(ZJ[JJ[13]])))
+        if (LX(window, aX) === XX[3]) {
+          function iX(...CX) {
+            cX(CX[XX[0]] = XX[2], CX[XX[15]] = function(...CX) {
+              function fX(...RX) {
+                return RX[XX[0]] = XX[10], oX(nX(iX(RX[XX[2]]), iX(RX[XX[1]])))
               }
 
-              function eJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[11],
-                  function(...ZJ) {
-                    var cJ, eJ, sJ, nJ;
-                    for (iJ(ZJ[JJ[2]] = JJ[12], ZJ[-JJ[32]] = ZJ[JJ[13]].length, ZJ[JJ[11]] = Array()), ZJ[JJ[16]] = Array(Math.ceil(ZJ[JJ[0]].length / JJ[12])), cJ = JJ[0]; cJ < ZJ[JJ[16]].length; cJ++) ZJ[JJ[16]][cJ] = ZJ[JJ[0]].charCodeAt(cJ * JJ[12]) << JJ[19] | ZJ[JJ[0]].charCodeAt(cJ * JJ[12] + JJ[13]);
-                    for (; ZJ[JJ[16]].length > JJ[0];) {
-                      for (iJ(nJ = Array(), sJ = JJ[0]), cJ = JJ[0]; cJ < ZJ[JJ[16]].length; cJ++) iJ(sJ = (sJ << JJ[21]) + ZJ[JJ[16]][cJ], eJ = Math.floor(sJ / ZJ[-JJ[32]]), sJ -= eJ * ZJ[-JJ[32]]), (nJ.length > JJ[0] || eJ > JJ[0]) && (nJ[nJ.length] = eJ);
-                      iJ(ZJ[JJ[11]][ZJ[JJ[11]].length] = sJ, ZJ[JJ[16]] = nJ)
+              function aX(...RX) {
+                return RX[XX[0]] = XX[23],
+                  function(...RX) {
+                    var CX, fX, aX, nX;
+                    for (cX(RX[XX[0]] = XX[10], RX[XX[15]] = RX[XX[1]].length, RX[XX[23]] = Array()), RX[XX[29]] = Array(Math.ceil(RX[XX[2]].length / XX[10])), CX = XX[2]; CX < RX[XX[29]].length; CX++) RX[XX[29]][CX] = RX[XX[2]].charCodeAt(CX * XX[10]) << XX[90] | RX[XX[2]].charCodeAt(CX * XX[10] + XX[1]);
+                    for (; RX[XX[29]].length > XX[2];) {
+                      for (cX(nX = Array(), aX = XX[2]), CX = XX[2]; CX < RX[XX[29]].length; CX++) cX(aX = (aX << XX[65]) + RX[XX[29]][CX], fX = Math.floor(aX / RX[XX[15]]), aX -= fX * RX[XX[15]]), (nX.length > XX[2] || fX > XX[2]) && (nX[nX.length] = fX);
+                      cX(RX[XX[23]][RX[XX[23]].length] = aX, RX[XX[29]] = nX)
                     }
-                    for (ZJ[JJ[5]] = "", cJ = ZJ[JJ[11]].length - JJ[13]; cJ >= JJ[0]; cJ--) ZJ[JJ[5]] += ZJ[JJ[13]].charAt(ZJ[JJ[11]][cJ]);
-                    for (ZJ[JJ[3]] = Math.ceil(ZJ[JJ[0]].length * JJ[19] / (Math.log(ZJ[JJ[13]].length) / Math.log(JJ[12]))), cJ = ZJ[JJ[5]].length; cJ < ZJ[JJ[3]]; cJ++) ZJ[JJ[5]] = ZJ[JJ[13]][JJ[0]] + ZJ[JJ[5]];
-                    return ZJ[JJ[5]]
-                  }(sJ(xJ(ZJ[JJ[0]]), xJ(ZJ[JJ[13]])), ZJ[JJ[12]])
+                    for (RX[-XX[72]] = "", CX = RX[XX[23]].length - XX[1]; CX >= XX[2]; CX--) RX[-XX[72]] += RX[XX[1]].charAt(RX[XX[23]][CX]);
+                    for (RX[XX[24]] = Math.ceil(RX[XX[2]].length * XX[90] / (Math.log(RX[XX[1]].length) / Math.log(XX[10]))), CX = RX[-XX[72]].length; CX < RX[XX[24]]; CX++) RX[-XX[72]] = RX[XX[1]][XX[2]] + RX[-XX[72]];
+                    return RX[-XX[72]]
+                  }(nX(iX(RX[XX[2]]), iX(RX[XX[1]])), RX[XX[10]])
               }
 
-              function sJ(...ZJ) {
-                iJ(ZJ[JJ[2]] = JJ[12], ZJ[JJ[20]] = FJ(ZJ[JJ[0]])), ZJ[JJ[20]].length > JJ[21] && (ZJ[JJ[20]] = IJ(ZJ[JJ[20]], ZJ[JJ[0]].length * JJ[19]));
-                var cJ = Array(JJ[21]),
-                  eJ = Array(JJ[21]);
-                for (ZJ[JJ[15]] = JJ[0]; ZJ[JJ[15]] < JJ[21]; ZJ[JJ[15]]++) iJ(cJ[ZJ[JJ[15]]] = 909522486 ^ ZJ[JJ[20]][ZJ[JJ[15]]], eJ[ZJ[JJ[15]]] = 1549556828 ^ ZJ[JJ[20]][ZJ[JJ[15]]]);
-                return ZJ[JJ[22]] = IJ(cJ.concat(FJ(ZJ[JJ[13]])), JJ[25] + ZJ[JJ[13]].length * JJ[19]), hJ(IJ(eJ.concat(ZJ[JJ[22]]), function(...ZJ) {
-                  if (ZJ[JJ[2]] = JJ[11], ZJ[JJ[0]] === JJ[23] + JJ[24]) return ZJ[JJ[13]] + ZJ[JJ[12]]
-                }(JJ[23] + JJ[24], JJ[25], 256)))
+              function nX(...RX) {
+                cX(RX[XX[0]] = XX[10], RX[-XX[20]] = LX(RX[XX[2]])), RX[-XX[20]].length > XX[65] && (RX[-XX[20]] = uX(RX[-XX[20]], RX[XX[2]].length * XX[90]));
+                var CX = Array(XX[65]),
+                  fX = Array(XX[65]);
+                for (RX[XX[23]] = XX[2]; RX[XX[23]] < XX[65]; RX[XX[23]]++) cX(CX[RX[XX[23]]] = 909522486 ^ RX[-XX[20]][RX[XX[23]]], fX[RX[XX[23]]] = 1549556828 ^ RX[-XX[20]][RX[XX[23]]]);
+                return RX[XX[36]] = uX(CX.concat(LX(RX[XX[1]])), XX[93] + RX[XX[1]].length * XX[90]), dX(uX(fX.concat(RX[XX[36]]), function(...RX) {
+                  if (RX[XX[0]] = XX[23], RX[XX[2]] === XX[91] + XX[92]) return RX[XX[1]] + RX[XX[10]]
+                }(XX[91] + XX[92], XX[93], 256)))
               }
 
-              function WJ(...cJ) {
-                cJ[JJ[2]] = JJ[13];
+              function AX(...fX) {
+                fX[XX[0]] = XX[1];
                 try {
-                  ZJ[-JJ[26]]
-                } catch (nJ) {
-                  ZJ[-JJ[26]] = JJ[0]
+                  CX[XX[15]]
+                } catch (RX) {
+                  CX[XX[15]] = XX[2]
                 }
-                for (iJ(cJ[JJ[13]] = ZJ[-JJ[26]] ? JJ[27] + "6789ABCDEF" : JJ[27] + "6789abcdef", cJ[JJ[12]] = "", cJ[JJ[22]] = JJ[14]), cJ[JJ[5]] = JJ[0]; cJ[JJ[5]] < cJ[JJ[0]].length; cJ[JJ[5]]++) iJ(cJ[JJ[22]] = cJ[JJ[0]].charCodeAt(cJ[JJ[5]]), cJ[JJ[12]] += cJ[JJ[13]].charAt(cJ[JJ[22]] >>> JJ[16] & JJ[28]) + cJ[JJ[13]].charAt(cJ[JJ[22]] & JJ[28]));
-                return cJ[JJ[12]]
+                for (cX(fX[XX[1]] = CX[XX[15]] ? XX[94] + "6789ABCDEF" : XX[94] + "6789abcdef", fX[XX[4]] = "", fX[XX[95]] = XX[3]), fX[XX[14]] = XX[2]; fX[XX[14]] < fX[XX[2]].length; fX[XX[14]]++) cX(fX[XX[95]] = fX[XX[2]].charCodeAt(fX[XX[14]]), fX[XX[4]] += fX[XX[1]].charAt(fX[XX[95]] >>> XX[29] & XX[37]) + fX[XX[1]].charAt(fX[XX[95]] & XX[37]));
+                return fX[XX[4]]
               }
 
-              function PJ(...cJ) {
-                cJ[JJ[2]] = JJ[13];
+              function oX(...fX) {
+                fX[XX[0]] = XX[1];
                 try {
-                  ZJ[JJ[13]]
-                } catch (nJ) {
-                  ZJ[JJ[13]] = ""
+                  CX[XX[4]]
+                } catch (RX) {
+                  CX[XX[4]] = ""
                 }
-                for (iJ(cJ[JJ[31]] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", cJ[JJ[15]] = "", cJ[JJ[29]] = cJ[JJ[0]].length), cJ[JJ[5]] = JJ[0]; cJ[JJ[5]] < cJ[JJ[29]]; cJ[JJ[5]] += JJ[11])
-                  for (cJ[JJ[3]] = cJ[JJ[0]].charCodeAt(cJ[JJ[5]]) << JJ[21] | (cJ[JJ[5]] + JJ[13] < cJ[JJ[29]] ? cJ[JJ[0]].charCodeAt(cJ[JJ[5]] + JJ[13]) << JJ[19] : JJ[0]) | (cJ[JJ[5]] + JJ[12] < cJ[JJ[29]] ? cJ[JJ[0]].charCodeAt(cJ[JJ[5]] + JJ[12]) : JJ[0]), cJ[JJ[30]] = JJ[0]; cJ[JJ[30]] < JJ[16]; cJ[JJ[30]]++) cJ[JJ[5]] * JJ[19] + cJ[JJ[30]] * JJ[30] > cJ[JJ[0]].length * JJ[19] ? cJ[JJ[15]] += ZJ[JJ[13]] : cJ[JJ[15]] += cJ[JJ[31]].charAt(cJ[JJ[3]] >>> JJ[30] * (JJ[11] - cJ[JJ[30]]) & JJ[34]);
-                return cJ[JJ[15]]
+                for (cX(fX[XX[97]] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", fX[XX[10]] = "", fX[XX[36]] = fX[XX[2]].length), fX[XX[29]] = XX[2]; fX[XX[29]] < fX[XX[36]]; fX[XX[29]] += XX[23])
+                  for (fX[XX[58]] = fX[XX[2]].charCodeAt(fX[XX[29]]) << XX[65] | (fX[XX[29]] + XX[1] < fX[XX[36]] ? fX[XX[2]].charCodeAt(fX[XX[29]] + XX[1]) << XX[90] : XX[2]) | (fX[XX[29]] + XX[10] < fX[XX[36]] ? fX[XX[2]].charCodeAt(fX[XX[29]] + XX[10]) : XX[2]), fX[-XX[96]] = XX[2]; fX[-XX[96]] < XX[29]; fX[-XX[96]]++) fX[XX[29]] * XX[90] + fX[-XX[96]] * XX[19] > fX[XX[2]].length * XX[90] ? fX[XX[10]] += CX[XX[4]] : fX[XX[10]] += fX[XX[97]].charAt(fX[XX[58]] >>> XX[19] * (XX[23] - fX[-XX[96]]) & XX[21]);
+                return fX[XX[10]]
               }
 
-              function xJ(...ZJ) {
-                var cJ, eJ;
-                for (iJ(ZJ[JJ[2]] = JJ[13], ZJ[JJ[13]] = "", ZJ[JJ[15]] = -JJ[13]); ++ZJ[JJ[15]] < ZJ[JJ[0]].length;) iJ(cJ = ZJ[JJ[0]].charCodeAt(ZJ[JJ[15]]), eJ = ZJ[JJ[15]] + JJ[13] < ZJ[JJ[0]].length ? ZJ[JJ[0]].charCodeAt(ZJ[JJ[15]] + JJ[13]) : JJ[0]), 55296 <= cJ && cJ <= 56319 && 56320 <= eJ && eJ <= 57343 && iJ(cJ = 65536 + ((cJ & JJ[33]) << JJ[44]) + (eJ & JJ[33]), ZJ[JJ[15]]++), cJ <= 127 ? ZJ[JJ[13]] += String.fromCharCode(cJ) : cJ <= 2047 ? ZJ[JJ[13]] += String.fromCharCode(192 | cJ >>> JJ[30] & 31, JJ[26] | cJ & JJ[34]) : cJ <= JJ[48] ? ZJ[JJ[13]] += String.fromCharCode(224 | cJ >>> JJ[35] & JJ[28], JJ[26] | cJ >>> JJ[30] & JJ[34], JJ[26] | cJ & JJ[34]) : cJ <= 2097151 && (ZJ[JJ[13]] += String.fromCharCode(240 | cJ >>> JJ[43] & JJ[42], JJ[26] | cJ >>> JJ[35] & JJ[34], JJ[26] | cJ >>> JJ[30] & JJ[34], JJ[26] | cJ & JJ[34]));
-                return ZJ[JJ[13]]
+              function iX(...RX) {
+                var CX, fX;
+                for (cX(RX[XX[0]] = XX[1], RX[XX[1]] = "", RX[XX[10]] = -XX[1]); ++RX[XX[10]] < RX[XX[2]].length;) cX(CX = RX[XX[2]].charCodeAt(RX[XX[10]]), fX = RX[XX[10]] + XX[1] < RX[XX[2]].length ? RX[XX[2]].charCodeAt(RX[XX[10]] + XX[1]) : XX[2]), XX[17] <= CX && CX <= XX[55] && XX[18] <= fX && fX <= XX[61] && cX(CX = XX[13] + ((CX & XX[9]) << XX[16]) + (fX & XX[9]), RX[XX[10]]++), CX <= 127 ? RX[XX[1]] += String.fromCharCode(CX) : CX <= 2047 ? RX[XX[1]] += String.fromCharCode(XX[26] | CX >>> XX[19] & XX[33], XX[22] | CX & XX[21]) : CX <= XX[59] ? RX[XX[1]] += String.fromCharCode(XX[31] | CX >>> XX[20] & XX[37], XX[22] | CX >>> XX[19] & XX[21], XX[22] | CX & XX[21]) : CX <= 2097151 && (RX[XX[1]] += String.fromCharCode(XX[35] | CX >>> XX[39] & XX[38], XX[22] | CX >>> XX[20] & XX[21], XX[22] | CX >>> XX[19] & XX[21], XX[22] | CX & XX[21]));
+                return RX[XX[1]]
               }
 
-              function FJ(...ZJ) {
-                for (iJ(ZJ[JJ[2]] = JJ[13], ZJ[JJ[13]] = Array(ZJ[JJ[0]].length >> JJ[12])), ZJ[JJ[15]] = JJ[0]; ZJ[JJ[15]] < ZJ[JJ[13]].length; ZJ[JJ[15]]++) ZJ[JJ[13]][ZJ[JJ[15]]] = JJ[0];
-                for (ZJ[JJ[15]] = JJ[0]; ZJ[JJ[15]] < ZJ[JJ[0]].length * JJ[19]; ZJ[JJ[15]] += JJ[19]) ZJ[JJ[13]][ZJ[JJ[15]] >> JJ[17]] |= (ZJ[JJ[0]].charCodeAt(ZJ[JJ[15]] / JJ[19]) & JJ[36]) << JJ[41] - ZJ[JJ[15]] % JJ[40];
-                return ZJ[JJ[13]]
+              function LX(...RX) {
+                for (cX(RX[XX[0]] = XX[1], RX[XX[1]] = Array(RX[XX[2]].length >> XX[10])), RX[XX[4]] = XX[2]; RX[XX[4]] < RX[XX[1]].length; RX[XX[4]]++) RX[XX[1]][RX[XX[4]]] = XX[2];
+                for (RX[XX[4]] = XX[2]; RX[XX[4]] < RX[XX[2]].length * XX[90]; RX[XX[4]] += XX[90]) RX[XX[1]][RX[XX[4]] >> XX[7]] |= (RX[XX[2]].charCodeAt(RX[XX[4]] / XX[90]) & XX[30]) << XX[99] - RX[XX[4]] % XX[98];
+                return RX[XX[1]]
               }
 
-              function hJ(...ZJ) {
-                for (iJ(ZJ[JJ[2]] = JJ[13], ZJ[JJ[13]] = ""), ZJ[JJ[39]] = JJ[0]; ZJ[JJ[39]] < ZJ[JJ[0]].length * JJ[40]; ZJ[JJ[39]] += JJ[19]) ZJ[JJ[13]] += String.fromCharCode(ZJ[JJ[0]][ZJ[JJ[39]] >> JJ[17]] >>> JJ[41] - ZJ[JJ[39]] % JJ[40] & JJ[36]);
-                return ZJ[JJ[13]]
+              function dX(...RX) {
+                for (cX(RX[XX[0]] = XX[1], RX[XX[15]] = ""), RX[XX[10]] = XX[2]; RX[XX[10]] < RX[XX[2]].length * XX[98]; RX[XX[10]] += XX[90]) RX[XX[15]] += String.fromCharCode(RX[XX[2]][RX[XX[10]] >> XX[7]] >>> XX[99] - RX[XX[10]] % XX[98] & XX[30]);
+                return RX[XX[15]]
               }
 
-              function SJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[12], ZJ[JJ[0]] >>> ZJ[JJ[13]] | ZJ[JJ[0]] << JJ[40] - ZJ[JJ[13]]
+              function hX(...RX) {
+                return RX[XX[0]] = XX[10], RX[XX[2]] >>> RX[XX[1]] | RX[XX[2]] << XX[98] - RX[XX[1]]
               }
 
-              function RJ(JJ, ZJ) {
-                return JJ >>> ZJ
+              function PX(...RX) {
+                return RX[XX[0]] = XX[10], RX[XX[2]] >>> RX[XX[1]]
               }
 
-              function CJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[11], ZJ[JJ[0]] & ZJ[JJ[13]] ^ ~ZJ[JJ[0]] & ZJ[JJ[12]]
+              function GX(...RX) {
+                return RX[XX[0]] = XX[23], RX[XX[2]] & RX[XX[1]] ^ ~RX[XX[2]] & RX[XX[10]]
               }
 
-              function tJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[11], ZJ[JJ[0]] & ZJ[JJ[13]] ^ ZJ[JJ[0]] & ZJ[JJ[12]] ^ ZJ[JJ[13]] & ZJ[JJ[12]]
+              function NX(...RX) {
+                return RX[XX[0]] = XX[23], RX[XX[2]] & RX[XX[1]] ^ RX[XX[2]] & RX[XX[10]] ^ RX[XX[1]] & RX[XX[10]]
               }
 
-              function gJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[13], SJ(ZJ[JJ[0]], JJ[12]) ^ SJ(ZJ[JJ[0]], 13) ^ SJ(ZJ[JJ[0]], 22)
+              function eX(...RX) {
+                return RX[XX[0]] = XX[1], hX(RX[XX[2]], XX[10]) ^ hX(RX[XX[2]], 13) ^ hX(RX[XX[2]], XX[60])
               }
 
-              function pJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[13], SJ(ZJ[JJ[0]], JJ[30]) ^ SJ(ZJ[JJ[0]], 11) ^ SJ(ZJ[JJ[0]], 25)
+              function bX(...RX) {
+                return RX[XX[0]] = XX[1], hX(RX[XX[2]], XX[19]) ^ hX(RX[XX[2]], 11) ^ hX(RX[XX[2]], 25)
               }
 
-              function qJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[13], SJ(ZJ[JJ[0]], JJ[42]) ^ SJ(ZJ[JJ[0]], JJ[43]) ^ RJ(ZJ[JJ[0]], JJ[11])
+              function QX(...RX) {
+                return RX[XX[0]] = XX[1], hX(RX[XX[2]], XX[38]) ^ hX(RX[XX[2]], XX[39]) ^ PX(RX[XX[2]], XX[23])
               }
 
-              function jJ(...ZJ) {
-                return ZJ[JJ[2]] = JJ[13], SJ(ZJ[JJ[0]], 17) ^ SJ(ZJ[JJ[0]], JJ[45]) ^ RJ(ZJ[JJ[0]], JJ[44])
+              function TX(...RX) {
+                return RX[XX[0]] = XX[1], hX(RX[XX[2]], 17) ^ hX(RX[XX[2]], XX[100]) ^ PX(RX[XX[2]], XX[16])
               }
 
-              function IJ(cJ, eJ) {
-                var sJ, nJ, WJ, PJ, xJ, FJ, hJ, SJ, RJ, IJ, LJ, AJ, bJ, EJ = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225);
-                for (sJ = new Array(JJ[46]), iJ(cJ[eJ >> JJ[17]] |= JJ[26] << JJ[41] - eJ % JJ[40], cJ[(eJ + JJ[46] >> JJ[4] << JJ[16]) + JJ[28]] = eJ), IJ = JJ[0]; IJ < cJ.length; IJ += JJ[21]) {
-                  for (iJ(nJ = EJ[JJ[0]], WJ = EJ[JJ[13]], PJ = EJ[JJ[12]], xJ = EJ[JJ[11]], FJ = EJ[JJ[16]], hJ = EJ[JJ[17]], SJ = EJ[JJ[30]], RJ = EJ[JJ[42]]), LJ = JJ[0]; LJ < JJ[46]; LJ++) iJ(sJ[LJ] = LJ < JJ[21] ? cJ[LJ + IJ] : wJ(wJ(wJ(jJ(sJ[LJ - JJ[12]]), sJ[LJ - JJ[42]]), qJ(sJ[LJ - JJ[28]])), sJ[LJ - JJ[21]]), AJ = wJ(wJ(wJ(wJ(RJ, pJ(FJ)), CJ(FJ, hJ, SJ)), ZJ[-JJ[47]][LJ]), sJ[LJ]), bJ = wJ(gJ(nJ), tJ(nJ, WJ, PJ)), RJ = SJ, SJ = hJ, hJ = FJ, FJ = wJ(xJ, AJ), xJ = PJ, PJ = WJ, WJ = nJ, nJ = wJ(AJ, bJ));
-                  iJ(EJ[JJ[0]] = wJ(nJ, EJ[JJ[0]]), EJ[JJ[13]] = wJ(WJ, EJ[JJ[13]]), EJ[JJ[12]] = wJ(PJ, EJ[JJ[12]]), EJ[JJ[11]] = wJ(xJ, EJ[JJ[11]]), EJ[JJ[16]] = wJ(FJ, EJ[JJ[16]]), EJ[JJ[17]] = wJ(hJ, EJ[JJ[17]]), EJ[JJ[30]] = wJ(SJ, EJ[JJ[30]]), EJ[JJ[42]] = wJ(RJ, EJ[JJ[42]]))
+              function uX(...RX) {
+                var fX, aX, nX, AX, oX, iX, LX, dX, hX, PX, uX, SX;
+                for (cX(RX[XX[0]] = XX[10], RX[-XX[102]] = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225), RX[XX[103]] = new Array(XX[101])), cX(RX[XX[2]][RX[XX[1]] >> XX[7]] |= XX[22] << XX[99] - RX[XX[1]] % XX[98], RX[XX[2]][(RX[XX[1]] + XX[101] >> 9 << XX[29]) + XX[37]] = RX[XX[1]]), hX = XX[2]; hX < RX[XX[2]].length; hX += XX[65]) {
+                  for (cX(fX = RX[-XX[102]][XX[2]], aX = RX[-XX[102]][XX[1]], nX = RX[-XX[102]][XX[10]], AX = RX[-XX[102]][XX[23]], oX = RX[-XX[102]][XX[29]], iX = RX[-XX[102]][XX[7]], LX = RX[-XX[102]][XX[19]], dX = RX[-XX[102]][XX[38]]), PX = XX[2]; PX < XX[101]; PX++) cX(PX < XX[65] ? RX[XX[103]][PX] = RX[XX[2]][PX + hX] : RX[XX[103]][PX] = jX(jX(jX(TX(RX[XX[103]][PX - XX[10]]), RX[XX[103]][PX - XX[38]]), QX(RX[XX[103]][PX - XX[37]])), RX[XX[103]][PX - XX[65]]), uX = jX(jX(jX(jX(dX, bX(oX)), GX(oX, iX, LX)), CX[XX[10]][PX]), RX[XX[103]][PX]), SX = jX(eX(fX), NX(fX, aX, nX)), dX = LX, LX = iX, iX = oX, oX = jX(AX, uX), AX = nX, nX = aX, aX = fX, fX = jX(uX, SX));
+                  cX(RX[-XX[102]][XX[2]] = jX(fX, RX[-XX[102]][XX[2]]), RX[-XX[102]][XX[1]] = jX(aX, RX[-XX[102]][XX[1]]), RX[-XX[102]][XX[10]] = jX(nX, RX[-XX[102]][XX[10]]), RX[-XX[102]][XX[23]] = jX(AX, RX[-XX[102]][XX[23]]), RX[-XX[102]][XX[29]] = jX(oX, RX[-XX[102]][XX[29]]), RX[-XX[102]][XX[7]] = jX(iX, RX[-XX[102]][XX[7]]), RX[-XX[102]][XX[19]] = jX(LX, RX[-XX[102]][XX[19]]), RX[-XX[102]][XX[38]] = jX(dX, RX[-XX[102]][XX[38]]))
                 }
-                return EJ
+                return RX[-XX[102]]
               }
 
-              function wJ(...ZJ) {
-                return iJ(ZJ[JJ[2]] = JJ[12], ZJ[JJ[18]] = (ZJ[JJ[0]] & JJ[48]) + (ZJ[JJ[13]] & JJ[48]), ZJ[JJ[15]] = (ZJ[JJ[0]] >> JJ[21]) + (ZJ[JJ[13]] >> JJ[21]) + (ZJ[JJ[18]] >> JJ[21])), ZJ[JJ[15]] << JJ[21] | ZJ[JJ[18]] & JJ[48]
+              function jX(...RX) {
+                return cX(RX[XX[0]] = XX[10], RX[XX[10]] = (RX[XX[2]] & XX[59]) + (RX[XX[1]] & XX[59]), RX[-XX[104]] = (RX[XX[2]] >> XX[65]) + (RX[XX[1]] >> XX[65]) + (RX[XX[10]] >> XX[65])), RX[-XX[104]] << XX[65] | RX[XX[10]] & XX[59]
               }
-              return iJ(ZJ[JJ[2]] = JJ[0], ZJ[-JJ[26]] = JJ[0], ZJ[JJ[13]] = ""), ZJ[-JJ[47]] = new Array(1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216, 310598401, 607225278, 1426881987, 1925078388, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, -2117940946, -1838011259, -1564481375, -1474664885, -1035236496, -949202525, -778901479, -694614492, -200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, -2067236844, -1933114872, -1866530822, -1538233109, -1090935817, -965641998), {
-                hex: function(...ZJ) {
-                  return ZJ[JJ[2]] = JJ[13], WJ(function(...ZJ) {
-                    return ZJ[JJ[2]] = JJ[13], hJ(IJ(FJ(ZJ[JJ[0]]), ZJ[JJ[0]].length * JJ[19]))
-                  }(xJ(ZJ[JJ[0]])))
+              return cX(CX[XX[0]] = XX[2], CX[XX[15]] = XX[2], CX[XX[4]] = ""), CX[XX[10]] = new Array(1116352408, 1899447441, -1245643825, -373957723, 961987163, 1508970993, -1841331548, -1424204075, -670586216, 310598401, 607225278, 1426881987, 1925078388, -2132889090, -1680079193, -1046744716, -459576895, -272742522, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, -1740746414, -1473132947, -1341970488, -1084653625, -958395405, -710438585, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, -2117940946, -1838011259, -1564481375, -1474664885, -1035236496, -949202525, -778901479, -694614492, -200395387, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, -2067236844, -1933114872, -1866530822, -1538233109, -1090935817, -965641998), {
+                hex: function(...RX) {
+                  return RX[XX[0]] = XX[1], AX(function(...RX) {
+                    return RX[XX[0]] = XX[1], dX(uX(LX(RX[XX[2]]), RX[XX[2]].length * XX[90]))
+                  }(iX(RX[XX[2]])))
                 },
-                b64: cJ,
-                any: eJ,
-                hex_hmac: function(...ZJ) {
-                  return ZJ[JJ[2]] = JJ[12], WJ(sJ(xJ(ZJ[JJ[0]]), xJ(ZJ[JJ[13]])))
+                b64: fX,
+                any: aX,
+                hex_hmac: function(...RX) {
+                  return RX[XX[0]] = XX[10], AX(nX(iX(RX[XX[2]]), iX(RX[XX[1]])))
                 },
-                b64_hmac: cJ,
-                any_hmac: eJ
+                b64_hmac: fX,
+                any_hmac: aX
               }
-            }();
-            console.log(ZJ)
+            }(), console.log(CX[XX[15]]))
           }
-          "svI29Uk" in ZJ && sJ();
-          const nJ = ds(),
+          return "IZQWpQB" in RX && iX(), AX
+        }
+        return oX
+      }, ka = async aX => {
+        try {
+          const fX = ya(),
             {
-              retryTransientHttpFailures: PJ
-            } = await Promise[JJ[6] + JJ[3]]()[JJ[7]]((() => ("KNT3cQ" + JJ[1] in ZJ && function(...ZJ) {
-              iJ(ZJ[JJ[2]] = JJ[0], ZJ[JJ[18]] = function(...ZJ) {
-                for (iJ(ZJ[JJ[2]] = JJ[13], ZJ[JJ[18]] = ZJ[JJ[0]].length, ZJ[JJ[49]] = [], ZJ[JJ[11]] = JJ[0], ZJ[JJ[16]] = JJ[0], ZJ[JJ[0]].sort(((JJ, ZJ) => JJ - ZJ))), ZJ[JJ[3]] = JJ[0]; ZJ[JJ[3]] < ZJ[JJ[18]]; ZJ[JJ[3]]++)
-                  if (!(ZJ[JJ[3]] > JJ[0] && ZJ[JJ[0]][ZJ[JJ[3]]] === ZJ[JJ[0]][ZJ[JJ[3]] - JJ[13]]))
-                    for (iJ(ZJ[JJ[11]] = ZJ[JJ[3]] + JJ[13], ZJ[JJ[16]] = ZJ[JJ[18]] - JJ[13]); ZJ[JJ[11]] < ZJ[JJ[16]];)
-                      if (ZJ[JJ[0]][ZJ[JJ[3]]] + ZJ[JJ[0]][ZJ[JJ[11]]] + ZJ[JJ[0]][ZJ[JJ[16]]] < JJ[0]) ZJ[JJ[11]]++;
-                      else if (ZJ[JJ[0]][ZJ[JJ[3]]] + ZJ[JJ[0]][ZJ[JJ[11]]] + ZJ[JJ[0]][ZJ[JJ[16]]] > JJ[0]) ZJ[JJ[16]]--;
-                else {
-                  for (ZJ[JJ[49]].push([ZJ[JJ[0]][ZJ[JJ[3]]], ZJ[JJ[0]][ZJ[JJ[11]]], ZJ[JJ[0]][ZJ[JJ[16]]]]); ZJ[JJ[11]] < ZJ[JJ[16]] && ZJ[JJ[0]][ZJ[JJ[11]]] === ZJ[JJ[0]][ZJ[JJ[11]] + JJ[13]];) ZJ[JJ[11]]++;
-                  for (; ZJ[JJ[11]] < ZJ[JJ[16]] && ZJ[JJ[0]][ZJ[JJ[16]]] === ZJ[JJ[0]][ZJ[JJ[16]] - JJ[13]];) ZJ[JJ[16]]--;
-                  iJ(ZJ[JJ[11]]++, ZJ[JJ[16]]--)
-                }
-                return ZJ[JJ[49]]
-              }, console.log(ZJ[JJ[18]]))
-            }(), cJ(1944))));
-          await PJ(JJ[53] + JJ[54] + "post", ((...cJ) => (cJ[JJ[2]] = JJ[0], "CGnF6j" in ZJ && function(...ZJ) {
-            iJ(ZJ[JJ[2]] = JJ[0], ZJ[-JJ[52]] = function(...ZJ) {
-              for (iJ(ZJ[JJ[2]] = JJ[13], ZJ[JJ[18]] = ZJ[JJ[0]].length, ZJ[JJ[12]] = [], ZJ[JJ[22]] = JJ[0], ZJ[-JJ[51]] = JJ[0], ZJ[JJ[0]].sort(((JJ, ZJ) => JJ - ZJ))), ZJ[-JJ[50]] = JJ[0]; ZJ[-JJ[50]] < ZJ[JJ[18]]; ZJ[-JJ[50]]++)
-                if (!(ZJ[-JJ[50]] > JJ[0] && ZJ[JJ[0]][ZJ[-JJ[50]]] === ZJ[JJ[0]][ZJ[-JJ[50]] - JJ[13]]))
-                  for (iJ(ZJ[JJ[22]] = ZJ[-JJ[50]] + JJ[13], ZJ[-JJ[51]] = ZJ[JJ[18]] - JJ[13]); ZJ[JJ[22]] < ZJ[-JJ[51]];)
-                    if (ZJ[JJ[0]][ZJ[-JJ[50]]] + ZJ[JJ[0]][ZJ[JJ[22]]] + ZJ[JJ[0]][ZJ[-JJ[51]]] < JJ[0]) ZJ[JJ[22]]++;
-                    else if (ZJ[JJ[0]][ZJ[-JJ[50]]] + ZJ[JJ[0]][ZJ[JJ[22]]] + ZJ[JJ[0]][ZJ[-JJ[51]]] > JJ[0]) ZJ[-JJ[51]]--;
-              else {
-                for (ZJ[JJ[12]].push([ZJ[JJ[0]][ZJ[-JJ[50]]], ZJ[JJ[0]][ZJ[JJ[22]]], ZJ[JJ[0]][ZJ[-JJ[51]]]]); ZJ[JJ[22]] < ZJ[-JJ[51]] && ZJ[JJ[0]][ZJ[JJ[22]]] === ZJ[JJ[0]][ZJ[JJ[22]] + JJ[13]];) ZJ[JJ[22]]++;
-                for (; ZJ[JJ[22]] < ZJ[-JJ[51]] && ZJ[JJ[0]][ZJ[-JJ[51]]] === ZJ[JJ[0]][ZJ[-JJ[51]] - JJ[13]];) ZJ[-JJ[51]]--;
-                iJ(ZJ[JJ[22]]++, ZJ[-JJ[51]]--)
-              }
-              return ZJ[JJ[12]]
-            }, console.log(ZJ[-JJ[52]]))
-          }(), xJ(eJ, "/images/" + nJ + ".png", {
-            block: nJ
-          }, JJ[0]))), 8e3)
-        } catch (WJ) {
-          console.error(JJ[53] + JJ[54] + "post failed:", WJ)
+              retryTransientHttpFailures: nX
+            } = await Promise[XX[44] + XX[24]]()[XX[45]](((...fX) => (fX[XX[0]] = XX[2], "dnrn5n1" in RX && function(...RX) {
+              cX(RX[XX[0]] = XX[2], RX[XX[15]] = function(...RX) {
+                if (cX(RX[XX[0]] = XX[1], RX[XX[1]] = RX[XX[2]].length), RX[XX[1]] < XX[10]) return XX[2];
+                if (cX(RX[XX[10]] = Math.max(...RX[XX[2]]), RX[XX[23]] = Math.min(...RX[XX[2]])), RX[XX[10]] === RX[XX[23]]) return XX[2];
+                for (cX(RX[XX[29]] = Array(RX[XX[1]] - XX[1]).fill(Number.MAX_SAFE_INTEGER), RX[XX[7]] = Array(RX[XX[1]] - XX[1]).fill(Number.MIN_SAFE_INTEGER), RX[XX[19]] = Math.ceil((RX[XX[10]] - RX[XX[23]]) / (RX[XX[1]] - XX[1])), RX[XX[49]] = XX[2]), RX[XX[90]] = XX[2]; RX[XX[90]] < RX[XX[1]]; RX[XX[90]]++) RX[XX[2]][RX[XX[90]]] !== RX[XX[23]] && RX[XX[2]][RX[XX[90]]] !== RX[XX[10]] && cX(RX[XX[49]] = Math.floor((RX[XX[2]][RX[XX[90]]] - RX[XX[23]]) / RX[XX[19]]), RX[XX[29]][RX[XX[49]]] = Math.min(RX[XX[29]][RX[XX[49]]], RX[XX[2]][RX[XX[90]]]), RX[XX[7]][RX[XX[49]]] = Math.max(RX[XX[7]][RX[XX[49]]], RX[XX[2]][RX[XX[90]]]));
+                for (cX(RX[-XX[106]] = Number.MIN_SAFE_INTEGER, RX[XX[107]] = RX[XX[23]]), RX[-XX[105]] = XX[2]; RX[-XX[105]] < RX[XX[1]] - XX[1]; RX[-XX[105]]++) RX[XX[29]][RX[-XX[105]]] === Number.MAX_SAFE_INTEGER && RX[XX[7]][RX[-XX[105]]] === Number.MIN_SAFE_INTEGER || cX(RX[-XX[106]] = Math.max(RX[-XX[106]], RX[XX[29]][RX[-XX[105]]] - RX[XX[107]]), RX[XX[107]] = RX[XX[7]][RX[-XX[105]]]);
+                return RX[-XX[106]] = Math.max(RX[-XX[106]], RX[XX[10]] - RX[XX[107]]), RX[-XX[106]]
+              }, console.log(RX[XX[15]]))
+            }(), CX(1995))));
+          await nX(XX[108] + XX[109] + "post", (() => iX(aX, "/images/" + fX + ".png", {
+            block: fX
+          }, XX[2])), 8e3)
+        } catch (fX) {
+          console.error(XX[108] + XX[109] + "post failed:", fX)
         }
       }
     })();
-    var Ys = cJ(42856);
-    const us = 1e3 * Ys.d.seatReservationSeconds - 3e3;
-    class Os {
-      constructor(JJ) {
-        var ZJ, cJ, eJ, sJ;
-        let nJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.use = "unused", this.wallNow = null !== (ZJ = nJ.wallNow) && void 0 !== ZJ ? ZJ : Date.now, this.monoNow = null !== (cJ = nJ.monoNow) && void 0 !== cJ ? cJ : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (eJ = nJ.sleep) && void 0 !== eJ ? eJ : TZ.c, this.follow = new UZ.c(nJ.signal);
-        const WJ = null !== (sJ = nJ.fetch) && void 0 !== sJ ? sJ : fetch;
-        this.seat = (0, se.e)(JJ.endpoint, JJ.roomName, JJ.joinOptions, {
+    var ma = CX(42886);
+    const va = 1e3 * ma.c.seatReservationSeconds - 3e3;
+    class Ka {
+      constructor(XX) {
+        var RX, CX, fX, aX;
+        let nX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.seat = void 0, this.follow = void 0, this.wallNow = void 0, this.monoNow = void 0, this.wallAt = void 0, this.monoAt = void 0, this.sleep = void 0, this.answeredAt = null, this.posts = 0, this.refusals = 0, this.request = "pending", this.use = "unused", this.wallNow = null !== (RX = nX.wallNow) && void 0 !== RX ? RX : Date.now, this.monoNow = null !== (CX = nX.monoNow) && void 0 !== CX ? CX : () => performance.now(), this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), this.sleep = null !== (fX = nX.sleep) && void 0 !== fX ? fX : tR.e, this.follow = new ER.d(nX.signal);
+        const AX = null !== (aX = nX.fetch) && void 0 !== aX ? aX : fetch;
+        this.seat = (0, af.h)(XX.endpoint, XX.roomName, XX.joinOptions, {
           sleep: this.sleep,
           signal: this.follow.signal,
-          fetch: (JJ, ZJ) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), WJ(JJ, ZJ)),
+          fetch: (XX, RX) => (this.posts++, this.wallAt = this.wallNow(), this.monoAt = this.monoNow(), AX(XX, RX)),
           onRefusal: () => {
             this.refusals++
           }
@@ -3710,80 +3826,80 @@ export const modules = {
       rematched() {
         "unused" === this.use && (this.use = "rematched"), this.abort()
       }
-      async take(JJ) {
+      async take(XX) {
         if ("rematched" === this.use) return;
-        (0, UZ.k)(JJ);
-        const ZJ = "pending" !== this.request,
-          cJ = () => {
-            this.abort((0, UZ.e)(JJ))
+        (0, ER.s)(XX);
+        const RX = "pending" !== this.request,
+          CX = () => {
+            this.abort((0, ER.h)(XX))
           };
-        let eJ;
-        null === JJ || void 0 === JJ || JJ.addEventListener("abort", cJ, {
+        let fX;
+        null === XX || void 0 === XX || XX.addEventListener("abort", CX, {
           once: !0
         });
         try {
-          eJ = await this.seat
-        } catch (sJ) {
-          if ((0, UZ.k)(JJ), !ZJ) throw sJ;
+          fX = await this.seat
+        } catch (aX) {
+          if ((0, ER.s)(XX), !RX) throw aX;
           return void(this.use = "lost")
         } finally {
-          null === JJ || void 0 === JJ || JJ.removeEventListener("abort", cJ)
+          null === XX || void 0 === XX || XX.removeEventListener("abort", CX)
         }
-        if ((0, UZ.k)(JJ), !(this.ageMs() > us)) return this.use = "taken", eJ;
+        if ((0, ER.s)(XX), !(this.ageMs() > va)) return this.use = "taken", fX;
         this.use = "renewed"
       }
-      async reserveInstead(JJ, ZJ) {
+      async reserveInstead(XX, RX) {
         try {
-          return await JJ()
-        } catch (cJ) {
-          const sJ = this.holdLeftMs();
-          if (!(cJ instanceof ZZ.o) || cJ.code !== eJ.e.duplicateLobbyNameError.code || 0 === sJ) throw cJ;
-          return await this.sleep(sJ + 500, ZJ), JJ()
+          return await XX()
+        } catch (CX) {
+          const aX = this.holdLeftMs();
+          if (!(CX instanceof RR.n) || CX.code !== fX.c.duplicateLobbyNameError.code || 0 === aX) throw CX;
+          return await this.sleep(aX + 500, RX), XX()
         }
       }
       release() {
         const {
-          request: JJ,
-          use: ZJ
-        } = this, cJ = this.holdsNoSeat();
-        return this.abort(), "taken" === ZJ || cJ ? null : {
-          unused: "unused" === ZJ ? "abandoned" : ZJ,
-          answered: "answered" === JJ,
-          yG: Math.round(this.ageMs())
+          request: XX,
+          use: RX
+        } = this, CX = this.holdsNoSeat();
+        return this.abort(), "taken" === RX || CX ? null : {
+          unused: "unused" === RX ? "abandoned" : RX,
+          answered: "answered" === XX,
+          vU: Math.round(this.ageMs())
         }
       }
       holdsNoSeat() {
         return this.posts === this.refusals
       }
       holdLeftMs() {
-        var JJ;
+        var XX;
         if ("taken" === this.use || this.holdsNoSeat()) return 0;
-        const ZJ = null !== (JJ = this.answeredAt) && void 0 !== JJ ? JJ : {
+        const RX = null !== (XX = this.answeredAt) && void 0 !== XX ? XX : {
             wall: this.wallAt,
             mono: this.monoAt
           },
-          cJ = Math.max(this.wallNow() - ZJ.wall, this.monoNow() - ZJ.mono);
-        return Math.max(0, 1e3 * Ys.d.seatReservationSeconds - cJ)
+          CX = Math.max(this.wallNow() - RX.wall, this.monoNow() - RX.mono);
+        return Math.max(0, 1e3 * ma.c.seatReservationSeconds - CX)
       }
       ageMs() {
         return Math.max(this.wallNow() - this.wallAt, this.monoNow() - this.monoAt)
       }
-      abort(JJ) {
-        (0, UZ.f)(this.follow.controller, JJ)
+      abort(XX) {
+        (0, ER.k)(this.follow.controller, XX)
       }
     }
-    var Ks = cJ(42911);
-    const ls = new Uint8Array(0);
-    class Ns {
-      constructor(JJ) {
-        if (this.options = JJ, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === JJ.module) return this.stopped = !0, void JJ.fail("no wasm module for the meshing workers");
-        JJ.loadWorkers().then((JJ => {
+    var qa = CX(42955);
+    const la = new Uint8Array(0);
+    class Ya {
+      constructor(XX) {
+        if (this.options = XX, this.slots = [], this.workers = null, this.stopped = !1, this.resting = !1, this.pool = [], this.failedJobs = 0, this.memoryFailureCounted = !1, this.faultsReported = new Set, this.refusals = new Map, this.heapRefusals = 0, null === XX.module) return this.stopped = !0, void XX.fail("no wasm module for the meshing workers");
+        XX.loadWorkers().then((XX => {
           if (this.stopped) return;
           const {
-            count: ZJ
-          } = JJ;
-          this.workers = JJ;
-          for (let cJ = 0; cJ < ZJ; cJ++) this.slots.push({
+            count: RX
+          } = XX;
+          this.workers = XX;
+          for (let CX = 0; CX < RX; CX++) this.slots.push({
             worker: null,
             started: !1,
             watch: null,
@@ -3793,428 +3909,428 @@ export const modules = {
             gone: !1,
             goneFor: null
           });
-          for (let cJ = 0; cJ < ZJ; cJ++) this.start(cJ)
-        }), (JJ => {
-          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", JJ))
+          for (let CX = 0; CX < RX; CX++) this.start(CX)
+        }), (XX => {
+          this.stopped || (this.stop(), this.options.fail("the meshing workers' code could not load", XX))
         }))
       }
-      take(JJ, ZJ, cJ) {
-        const eJ = this.slots[ZJ];
-        if (JJ === Hc.ee.Retire) return void(eJ && !eJ.gone && (this.endWorker(ZJ), eJ.started = !1, this.giveUp(ZJ, "had its tables trap twice", "every meshing worker's tables trapped twice")));
-        const sJ = null === eJ || void 0 === eJ ? void 0 : eJ.worker;
-        if (!sJ || !eJ.started) return;
-        const nJ = cJ.byteLength;
-        let WJ = null;
-        JJ === Hc.ee.Mesh && eJ.heapRetries > 0 && (eJ.heapRetries--, WJ = this.pooled(nJ, !0)), WJ ??= this.buffer(nJ), new Uint8Array(WJ, 0, nJ).set(cJ), sJ.postMessage({
+      take(XX, RX, CX) {
+        const fX = this.slots[RX];
+        if (XX === JC.Td.Retire) return void(fX && !fX.gone && (this.endWorker(RX), fX.started = !1, this.giveUp(RX, "had its tables trap twice", "every meshing worker's tables trapped twice")));
+        const aX = null === fX || void 0 === fX ? void 0 : fX.worker;
+        if (!aX || !fX.started) return;
+        const nX = CX.byteLength;
+        let AX = null;
+        XX === JC.Td.Mesh && fX.heapRetries > 0 && (fX.heapRetries--, AX = this.pooled(nX, !0)), AX ??= this.buffer(nX), new Uint8Array(AX, 0, nX).set(CX), aX.postMessage({
           type: "job",
-          kind: JJ,
-          bytes: WJ,
-          len: nJ
-        }, [WJ])
+          kind: XX,
+          bytes: AX,
+          len: nX
+        }, [AX])
       }
       takeFailedMeshJobs() {
-        const JJ = this.failedJobs;
-        return this.failedJobs = 0, JJ
+        const XX = this.failedJobs;
+        return this.failedJobs = 0, XX
       }
       newGame() {
         this.memoryFailureCounted = !1
       }
       stopWorkers() {
         this.resting = !0;
-        for (let JJ = 0; JJ < this.slots.length; JJ++) {
-          const ZJ = this.slots[JJ];
-          null !== ZJ.worker && (this.endWorker(JJ), ZJ.startsWithoutResult = 0, ZJ.trapsWithoutResult = 0, this.tellLost(JJ))
+        for (let XX = 0; XX < this.slots.length; XX++) {
+          const RX = this.slots[XX];
+          null !== RX.worker && (this.endWorker(XX), RX.startsWithoutResult = 0, RX.trapsWithoutResult = 0, this.tellLost(XX))
         }
         this.pool.length = 0
       }
       restartWorkers() {
         if (this.resting) {
           this.resting = !1;
-          for (let JJ = 0; JJ < this.slots.length; JJ++) this.start(JJ)
+          for (let XX = 0; XX < this.slots.length; XX++) this.start(XX)
         }
       }
       stop() {
         this.stopped = !0;
-        for (const ZJ of this.slots) {
-          var JJ;
-          ys(ZJ), null === (JJ = ZJ.worker) || void 0 === JJ || JJ.terminate(), ZJ.worker = null, ZJ.started = !1
+        for (const RX of this.slots) {
+          var XX;
+          Da(RX), null === (XX = RX.worker) || void 0 === XX || XX.terminate(), RX.worker = null, RX.started = !1
         }
       }
-      start(JJ) {
-        const ZJ = this.slots[JJ],
+      start(XX) {
+        const RX = this.slots[XX],
           {
-            module: cJ
+            module: CX
           } = this.options,
           {
-            workers: eJ
+            workers: fX
           } = this;
-        if (this.stopped || this.resting || ZJ.gone || null === cJ || null === eJ) return;
-        if (ZJ.startsWithoutResult >= 3) return void this.giveUp(JJ, "failed to start 3 times in a row", "no meshing worker would start");
-        let sJ;
-        ZJ.startsWithoutResult++;
+        if (this.stopped || this.resting || RX.gone || null === CX || null === fX) return;
+        if (RX.startsWithoutResult >= 3) return void this.giveUp(XX, "failed to start 3 times in a row", "no meshing worker would start");
+        let aX;
+        RX.startsWithoutResult++;
         try {
-          sJ = eJ.create()
-        } catch (nJ) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${JJ} did not start`, nJ), void this.start(JJ)
+          aX = fX.create()
+        } catch (nX) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${XX} did not start`, nX), void this.start(XX)
         }
-        ZJ.worker = sJ, sJ.onmessage = cJ => {
+        RX.worker = aX, aX.onmessage = CX => {
           let {
-            data: eJ
-          } = cJ;
-          ZJ.worker === sJ && this.onReply(JJ, eJ)
-        }, sJ.onmessageerror = () => {
-          ZJ.worker === sJ && this.lose(JJ, "a reply could not be read")
-        }, sJ.onerror = cJ => {
-          cJ.preventDefault(), ZJ.worker === sJ && this.lose(JJ, cJ.message || "its script failed")
+            data: fX
+          } = CX;
+          RX.worker === aX && this.onReply(XX, fX)
+        }, aX.onmessageerror = () => {
+          RX.worker === aX && this.lose(XX, "a reply could not be read")
+        }, aX.onerror = CX => {
+          CX.preventDefault(), RX.worker === aX && this.lose(XX, CX.message || "its script failed")
         };
         try {
-          sJ.postMessage({
+          aX.postMessage({
             type: "start",
-            module: cJ,
-            maxKeptLightStates: eJ.maxKeptLightStates
+            module: CX,
+            maxKeptLightStates: fX.maxKeptLightStates
           })
-        } catch (nJ) {
-          return console.warn(`[bloxd-wasm-client] meshing worker ${JJ} could not be sent the module`, nJ), sJ.terminate(), ZJ.worker = null, void this.start(JJ)
+        } catch (nX) {
+          return console.warn(`[bloxd-wasm-client] meshing worker ${XX} could not be sent the module`, nX), aX.terminate(), RX.worker = null, void this.start(XX)
         }
-        ZJ.watch = new Ks.i(Ks.d, (ZJ => {
-          this.lose(JJ, (0, Ks.k)(ZJ), (() => {
-            this.options.onStartTimeout(ZJ)
+        RX.watch = new qa.i(qa.e, (RX => {
+          this.lose(XX, (0, qa.m)(RX), (() => {
+            this.options.onStartTimeout(RX)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(JJ, ZJ) {
-        const cJ = this.slots[JJ];
-        switch (ZJ.type) {
+      onReply(XX, RX) {
+        const CX = this.slots[XX];
+        switch (RX.type) {
           case "started":
-            ys(cJ), cJ.started = !0, this.options.write(0, Hc.de.WorkerStarted, 0, JJ, 0, ls);
+            Da(CX), CX.started = !0, this.options.write(0, JC.Rd.WorkerStarted, 0, XX, 0, la);
             break;
           case "lost":
-            this.lose(JJ, ZJ.reason);
+            this.lose(XX, RX.reason);
             break;
           case "memory":
-            var eJ, sJ;
-            null === (eJ = (sJ = this.options).onMemoryStats) || void 0 === eJ || eJ.call(sJ, JJ, ZJ.stats);
+            var fX, aX;
+            null === (fX = (aX = this.options).onMemoryStats) || void 0 === fX || fX.call(aX, XX, RX.stats);
             break;
           case "result": {
-            const eJ = ZJ.status === Hc.vb.Trapped;
-            if (0 !== ZJ.jobId) {
-              if (eJ) this.countFailedJob(ZJ.outOfMemory, "light_trap", ZJ.trap);
-              else if (cJ.startsWithoutResult = 0, cJ.trapsWithoutResult = 0, ZJ.status === Hc.vb.Refused) {
-                const cJ = function(JJ) {
-                  if (JJ.byteLength < 32) return "(no reason)";
-                  const ZJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength),
-                    cJ = Math.min(ZJ.getUint32(28, !0), JJ.byteLength - 28 - 4);
-                  return (new TextDecoder).decode(JJ.subarray(32, 32 + cJ)).slice(0, 200)
-                }(new Uint8Array(ZJ.bytes, 0, ZJ.len));
-                this.countFailedJob(Qc.d.test(cJ), "light_refused_input", cJ), this.logRefusal(JJ, cJ)
+            const fX = RX.status === JC.wb.Trapped;
+            if (0 !== RX.jobId) {
+              if (fX) this.countFailedJob(RX.outOfMemory, "light_trap", RX.trap);
+              else if (CX.startsWithoutResult = 0, CX.trapsWithoutResult = 0, RX.status === JC.wb.Refused) {
+                const CX = function(XX) {
+                  if (XX.byteLength < 32) return "(no reason)";
+                  const RX = new DataView(XX.buffer, XX.byteOffset, XX.byteLength),
+                    CX = Math.min(RX.getUint32(28, !0), XX.byteLength - 28 - 4);
+                  return (new TextDecoder).decode(XX.subarray(32, 32 + CX)).slice(0, 200)
+                }(new Uint8Array(RX.bytes, 0, RX.len));
+                this.countFailedJob(MC.b.test(CX), "light_refused_input", CX), this.logRefusal(XX, CX)
               }
-              ZJ.status === Hc.vb.HeapRefused && (cJ.heapRetries = Math.min(cJ.heapRetries + 1, 4), this.logHeapRefusal(JJ))
+              RX.status === JC.wb.HeapRefused && (CX.heapRetries = Math.min(CX.heapRetries + 1, 4), this.logHeapRefusal(XX))
             }
-            if (this.options.write(ZJ.jobId, Hc.de.JobResult, ZJ.status, JJ, ZJ.workerUs, new Uint8Array(ZJ.bytes, 0, ZJ.len)), this.recycle(ZJ.bytes), ZJ.spare && this.recycle(ZJ.spare), !eJ) break;
-            if (cJ.startsWithoutResult = 0, 0 === ZJ.jobId) {
-              this.lose(JJ, `the tables trapped its wasm: ${ZJ.trap}`);
+            if (this.options.write(RX.jobId, JC.Rd.JobResult, RX.status, XX, RX.workerUs, new Uint8Array(RX.bytes, 0, RX.len)), this.recycle(RX.bytes), RX.spare && this.recycle(RX.spare), !fX) break;
+            if (CX.startsWithoutResult = 0, 0 === RX.jobId) {
+              this.lose(XX, `the tables trapped its wasm: ${RX.trap}`);
               break
             }
-            cJ.trapsWithoutResult++;
-            const sJ = cJ.trapsWithoutResult > 6;
-            cJ.gone ||= sJ, this.lose(JJ, `a job trapped its wasm: ${ZJ.trap}`), sJ && this.giveUp(JJ, `trapped ${cJ.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
+            CX.trapsWithoutResult++;
+            const aX = CX.trapsWithoutResult > 6;
+            CX.gone ||= aX, this.lose(XX, `a job trapped its wasm: ${RX.trap}`), aX && this.giveUp(XX, `trapped ${CX.trapsWithoutResult} jobs in a row`, "every meshing worker kept trapping");
             break
           }
         }
       }
-      countFailedJob(JJ, ZJ, cJ) {
-        if (JJ) {
+      countFailedJob(XX, RX, CX) {
+        if (XX) {
           if (this.memoryFailureCounted) return;
           this.memoryFailureCounted = !0
-        } else this.faultsReported.has(ZJ) || (this.faultsReported.add(ZJ), this.options.onLightFault(ZJ, cJ));
+        } else this.faultsReported.has(RX) || (this.faultsReported.add(RX), this.options.onLightFault(RX, CX));
         this.failedJobs++
       }
-      logRefusal(JJ, ZJ) {
-        var cJ;
-        !this.refusals.has(ZJ) && this.refusals.size >= 16 && (ZJ = "(other reasons)");
-        const eJ = (null !== (cJ = this.refusals.get(ZJ)) && void 0 !== cJ ? cJ : 0) + 1;
-        this.refusals.set(ZJ, eJ), (0, xe.A)(eJ) && console.warn(`[bloxd-wasm-client] meshing worker ${JJ} refused a chunk (${eJ} so far for this reason): ${ZJ}`)
+      logRefusal(XX, RX) {
+        var CX;
+        !this.refusals.has(RX) && this.refusals.size >= 16 && (RX = "(other reasons)");
+        const fX = (null !== (CX = this.refusals.get(RX)) && void 0 !== CX ? CX : 0) + 1;
+        this.refusals.set(RX, fX), (0, Lf.A)(fX) && console.warn(`[bloxd-wasm-client] meshing worker ${XX} refused a chunk (${fX} so far for this reason): ${RX}`)
       }
-      logHeapRefusal(JJ) {
-        this.heapRefusals++, (0, xe.A)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${JJ} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
+      logHeapRefusal(XX) {
+        this.heapRefusals++, (0, Lf.A)(this.heapRefusals) && console.warn(`[bloxd-wasm-client] meshing worker ${XX} was refused memory for a chunk's mesh (${this.heapRefusals} so far)`)
       }
-      giveUp(JJ, ZJ, cJ) {
-        const eJ = this.slots[JJ];
-        if (eJ.gone = !0, eJ.goneFor = {
-            why: ZJ,
-            failure: cJ
-          }, console.warn(`[bloxd-wasm-client] meshing worker ${JJ} ${ZJ}: giving up on it`), this.slots.every((JJ => JJ.gone))) {
+      giveUp(XX, RX, CX) {
+        const fX = this.slots[XX];
+        if (fX.gone = !0, fX.goneFor = {
+            why: RX,
+            failure: CX
+          }, console.warn(`[bloxd-wasm-client] meshing worker ${XX} ${RX}: giving up on it`), this.slots.every((XX => XX.gone))) {
           this.stop();
-          const JJ = new Set(this.slots.map((JJ => {
-              var ZJ;
-              return null === (ZJ = JJ.goneFor) || void 0 === ZJ ? void 0 : ZJ.failure
+          const XX = new Set(this.slots.map((XX => {
+              var RX;
+              return null === (RX = XX.goneFor) || void 0 === RX ? void 0 : RX.failure
             }))),
-            ZJ = this.slots.map(((JJ, ZJ) => {
-              var cJ, eJ;
-              return `worker ${ZJ} ${null!==(cJ=null===(eJ=JJ.goneFor)||void 0===eJ?void 0:eJ.why)&&void 0!==cJ?cJ:"went"}`
+            RX = this.slots.map(((XX, RX) => {
+              var CX, fX;
+              return `worker ${RX} ${null!==(CX=null===(fX=XX.goneFor)||void 0===fX?void 0:fX.why)&&void 0!==CX?CX:"went"}`
             }));
-          this.options.fail(1 === JJ.size ? cJ : `no meshing worker is left (${ZJ.join(", ")})`)
+          this.options.fail(1 === XX.size ? CX : `no meshing worker is left (${RX.join(", ")})`)
         }
       }
-      lose(JJ, ZJ, cJ) {
-        console.warn(`[bloxd-wasm-client] meshing worker ${JJ} was lost: ${ZJ}`), this.endWorker(JJ), this.stopped || (cJ ? cJ() : this.options.onWorkerLost(ZJ), this.tellLost(JJ), this.start(JJ))
+      lose(XX, RX, CX) {
+        console.warn(`[bloxd-wasm-client] meshing worker ${XX} was lost: ${RX}`), this.endWorker(XX), this.stopped || (CX ? CX() : this.options.onWorkerLost(RX), this.tellLost(XX), this.start(XX))
       }
-      endWorker(JJ) {
-        var ZJ, cJ, eJ;
-        const sJ = this.slots[JJ];
-        ys(sJ), null === (ZJ = sJ.worker) || void 0 === ZJ || ZJ.terminate(), sJ.worker = null, sJ.heapRetries = 0, null === (cJ = (eJ = this.options).onMemoryGone) || void 0 === cJ || cJ.call(eJ, JJ)
+      endWorker(XX) {
+        var RX, CX, fX;
+        const aX = this.slots[XX];
+        Da(aX), null === (RX = aX.worker) || void 0 === RX || RX.terminate(), aX.worker = null, aX.heapRetries = 0, null === (CX = (fX = this.options).onMemoryGone) || void 0 === CX || CX.call(fX, XX)
       }
-      tellLost(JJ) {
-        const ZJ = this.slots[JJ];
-        ZJ.started && (ZJ.started = !1, this.options.write(0, Hc.de.WorkerLost, 0, JJ, 0, ls))
+      tellLost(XX) {
+        const RX = this.slots[XX];
+        RX.started && (RX.started = !1, this.options.write(0, JC.Rd.WorkerLost, 0, XX, 0, la))
       }
-      buffer(JJ) {
-        var ZJ;
-        return null !== (ZJ = this.pooled(JJ)) && void 0 !== ZJ ? ZJ : new ArrayBuffer(Math.max(16384, JJ))
+      buffer(XX) {
+        var RX;
+        return null !== (RX = this.pooled(XX)) && void 0 !== RX ? RX : new ArrayBuffer(Math.max(16384, XX))
       }
-      pooled(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          cJ = -1;
-        for (let sJ = 0; sJ < this.pool.length; sJ++) {
-          const eJ = this.pool[sJ].byteLength;
-          eJ >= JJ && (cJ < 0 || (ZJ ? eJ > this.pool[cJ].byteLength : eJ < this.pool[cJ].byteLength)) && (cJ = sJ)
+      pooled(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          CX = -1;
+        for (let aX = 0; aX < this.pool.length; aX++) {
+          const fX = this.pool[aX].byteLength;
+          fX >= XX && (CX < 0 || (RX ? fX > this.pool[CX].byteLength : fX < this.pool[CX].byteLength)) && (CX = aX)
         }
-        if (cJ < 0) return null;
-        const eJ = this.pool[cJ];
-        return this.pool[cJ] = this.pool[this.pool.length - 1], this.pool.pop(), eJ
+        if (CX < 0) return null;
+        const fX = this.pool[CX];
+        return this.pool[CX] = this.pool[this.pool.length - 1], this.pool.pop(), fX
       }
-      recycle(JJ) {
-        this.pool.length < 4 * this.slots.length && JJ.byteLength > 0 && JJ.byteLength <= 1048576 && this.pool.push(JJ)
+      recycle(XX) {
+        this.pool.length < 4 * this.slots.length && XX.byteLength > 0 && XX.byteLength <= 1048576 && this.pool.push(XX)
       }
     }
 
-    function ys(JJ) {
-      var ZJ;
-      null === (ZJ = JJ.watch) || void 0 === ZJ || ZJ.cancel(), JJ.watch = null
+    function Da(XX) {
+      var RX;
+      null === (RX = XX.watch) || void 0 === RX || RX.cancel(), XX.watch = null
     }
-    var Ds = cJ(38041),
-      Bs = cJ(42734),
-      rs = cJ(42917),
-      ms = cJ(42925),
-      fs = (cJ(42707), cJ(37642)),
-      Xs = cJ(42932),
-      Us = cJ(42817);
+    var Ia = CX(38001),
+      wa = CX(42750),
+      Ha = CX(42959),
+      sa = CX(42967),
+      Oa = (CX(42717), CX(37624)),
+      ga = CX(42974),
+      Ea = CX(42842);
 
-    function Ts(JJ) {
-      const ZJ = new Uint8Array(JJ.length >> 2);
-      for (let cJ = 0; cJ < ZJ.length; cJ++) ZJ[cJ] = JJ[4 * cJ + 3];
-      return ZJ
+    function ta(XX) {
+      const RX = new Uint8Array(XX.length >> 2);
+      for (let CX = 0; CX < RX.length; CX++) RX[CX] = XX[4 * CX + 3];
+      return RX
     }
-    async function os(JJ) {
-      const ZJ = await (0, Xs.m)(JJ);
+    async function ra(XX) {
+      const RX = await (0, ga.h)(XX);
       try {
         const {
-          width: JJ,
-          height: cJ,
-          pixels: eJ
-        } = (0, Us.p)(ZJ);
+          width: XX,
+          height: CX,
+          pixels: fX
+        } = (0, Ea.u)(RX);
         return {
-          width: JJ,
-          height: cJ,
-          alpha: Ts(eJ)
+          width: XX,
+          height: CX,
+          alpha: ta(fX)
         }
       } finally {
-        ZJ.close()
+        RX.close()
       }
     }
-    class Jn {
-      constructor(JJ, ZJ, cJ) {
-        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : os;
-        this.session = JJ, this.sources = ZJ, this.warn = cJ, this.load = eJ, this.nextPoll = 0, this.KC = !1, this.warned = new Set
+    class Xn {
+      constructor(XX, RX, CX) {
+        let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ra;
+        this.session = XX, this.sources = RX, this.warn = CX, this.load = fX, this.nextPoll = 0, this.vG = !1, this.warned = new Set
       }
-      drain(JJ) {
-        if (JJ < this.nextPoll) return;
-        this.nextPoll = JJ + 250;
-        const ZJ = this.session.sunShadowWantedTextures();
-        if (ZJ)
-          for (let cJ = 0; cJ + 1 < ZJ.length; cJ += 2) this.hand(ZJ[cJ], ZJ[cJ + 1]);
-        for (const cJ of this.session.takeSunShadowWarnings()) this.warn(cJ)
+      drain(XX) {
+        if (XX < this.nextPoll) return;
+        this.nextPoll = XX + 250;
+        const RX = this.session.sunShadowWantedTextures();
+        if (RX)
+          for (let CX = 0; CX + 1 < RX.length; CX += 2) this.hand(RX[CX], RX[CX + 1]);
+        for (const CX of this.session.takeSunShadowWarnings()) this.warn(CX)
       }
       dispose() {
-        this.KC = !0
+        this.vG = !0
       }
-      async hand(JJ, ZJ) {
-        var cJ, eJ, sJ, nJ, WJ;
-        let PJ, xJ = null;
+      async hand(XX, RX) {
+        var CX, fX, aX, nX, AX;
+        let oX, iX = null;
         try {
-          if (xJ = await this.sources.blockImageUrl(JJ), null === xJ) throw new Error(`block image ${JJ} has no URL`);
-          PJ = await this.load(xJ)
-        } catch (iJ) {
-          var FJ;
-          const ZJ = null !== (FJ = xJ) && void 0 !== FJ ? FJ : `block image ${JJ}`;
-          this.warned.has(ZJ) || (this.warned.add(ZJ), this.warn(`sun shadow plane texture ${ZJ} didn't load: its blocks cast no shadow`, iJ))
+          if (iX = await this.sources.blockImageUrl(XX), null === iX) throw new Error(`block image ${XX} has no URL`);
+          oX = await this.load(iX)
+        } catch (cX) {
+          var LX;
+          const RX = null !== (LX = iX) && void 0 !== LX ? LX : `block image ${XX}`;
+          this.warned.has(RX) || (this.warned.add(RX), this.warn(`sun shadow plane texture ${RX} didn't load: its blocks cast no shadow`, cX))
         }
-        this.KC || this.session.setSunShadowTexture(JJ, ZJ, null !== (cJ = null === (eJ = PJ) || void 0 === eJ ? void 0 : eJ.width) && void 0 !== cJ ? cJ : 0, null !== (sJ = null === (nJ = PJ) || void 0 === nJ ? void 0 : nJ.height) && void 0 !== sJ ? sJ : 0, null === (WJ = PJ) || void 0 === WJ ? void 0 : WJ.alpha)
+        this.vG || this.session.setSunShadowTexture(XX, RX, null !== (CX = null === (fX = oX) || void 0 === fX ? void 0 : fX.width) && void 0 !== CX ? CX : 0, null !== (aX = null === (nX = oX) || void 0 === nX ? void 0 : nX.height) && void 0 !== aX ? aX : 0, null === (AX = oX) || void 0 === AX ? void 0 : AX.alpha)
       }
     }
-    var Zn = cJ(37761),
-      cn = cJ(42792),
-      en = cJ(42939),
-      sn = cJ(42944),
-      nn = cJ(42801),
-      Wn = cJ(42810),
-      Pn = cJ(35516),
-      xn = cJ(35354),
-      Fn = cJ(42956);
+    var Rn = CX(37730),
+      Cn = CX(42824),
+      fn = CX(42979),
+      an = CX(42984),
+      nn = CX(42829),
+      An = CX(42836),
+      Ln = CX(35543),
+      cn = CX(35372),
+      dn = CX(42995);
     const hn = 8192,
-      Sn = new Set;
-    const Rn = new Set([...xn.e, "sceneDownload"]);
-    var Cn = cJ(42715),
-      tn = cJ(42838);
-    const gn = [1e3, 4e3],
-      pn = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
-    async function qn(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pn,
-        cJ = 0,
-        eJ = !1,
-        sJ = null,
-        nJ = () => {};
-      const WJ = () => {
-        const ZJ = new AbortController;
-        sJ = ZJ, JJ.showScreen(ZJ.signal).then((JJ => {
-          ZJ.signal.aborted || (sJ === ZJ && (sJ = null), eJ ||= !JJ, nJ())
+      Pn = new Set;
+    const Gn = new Set([...cn.c, "sceneDownload"]);
+    var Nn = CX(42725),
+      en = CX(42865);
+    const bn = [1e3, 4e3],
+      Qn = [2e3, 4e3, 8e3, 15e3, 3e4, 3e4, 3e4, 3e4];
+    async function Tn(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qn,
+        CX = 0,
+        fX = !1,
+        aX = null,
+        nX = () => {};
+      const AX = () => {
+        const RX = new AbortController;
+        aX = RX, XX.showScreen(RX.signal).then((XX => {
+          RX.signal.aborted || (aX === RX && (aX = null), fX ||= !XX, nX())
         }))
       };
-      let PJ = 0;
+      let oX = 0;
       try {
-        for (; PJ < ZJ.length;) {
-          null === sJ && WJ();
-          const xJ = new AbortController;
-          if (nJ = () => {
-              xJ.abort()
-            }, await JJ.sleep(ZJ[PJ], xJ.signal), eJ) return {
+        for (; oX < RX.length;) {
+          null === aX && AX();
+          const iX = new AbortController;
+          if (nX = () => {
+              iX.abort()
+            }, await XX.sleep(RX[oX], iX.signal), fX) return {
             picked: null,
-            tries: cJ,
+            tries: CX,
             gaveUp: !1
           };
-          xJ.signal.aborted || PJ++, cJ++;
-          const FJ = await JJ.repick();
-          if (eJ) return {
+          iX.signal.aborted || oX++, CX++;
+          const LX = await XX.repick();
+          if (fX) return {
             picked: null,
-            tries: cJ,
+            tries: CX,
             gaveUp: !1
           };
-          if (null !== FJ) return {
-            picked: FJ,
-            tries: cJ,
+          if (null !== LX) return {
+            picked: LX,
+            tries: CX,
             gaveUp: !1
           }
         }
         return {
           picked: null,
-          tries: cJ,
+          tries: CX,
           gaveUp: !0
         }
       } finally {
         (() => {
-          var JJ;
-          null === (JJ = sJ) || void 0 === JJ || JJ.abort(), sJ = null
+          var XX;
+          null === (XX = aX) || void 0 === XX || XX.abort(), aX = null
         })()
       }
     }
-    var jn = cJ(42960);
-    const In = new Uint8Array(0);
-    let wn = null;
+    var un = CX(42998);
+    const jn = new Uint8Array(0);
+    let Sn = null;
 
-    function Ln(JJ) {
+    function zn(XX) {
       return {
-        aux: Hc.dc.AdStart | (JJ ? Hc.dc.PreventMovement : 0),
-        payload: In
+        aux: JC.ac.AdStart | (XX ? JC.ac.PreventMovement : 0),
+        payload: jn
       }
     }
-    var An = cJ(4084),
-      bn = cJ(308);
-    const En = "__bloxdSceneCapture";
-    var Hn = cJ(42969);
-    class an {
-      constructor(JJ) {
-        var ZJ, cJ;
-        this.host = JJ, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((JJ => {
-          this.landRequest = JJ
-        })), this.follow = JJ => {
-          let ZJ = JJ;
+    var Wn = CX(4025),
+      Zn = CX(331);
+    const Jn = "__bloxdSceneCapture";
+    var pn = CX(43001);
+    class Bn {
+      constructor(XX) {
+        var RX, CX;
+        this.host = XX, this.requested = null, this.landed = null, this.confirm = null, this.channel = void 0, this.oneShotStored = !0, this.startRead = void 0, this.landRequest = () => {}, this.landing = new Promise((XX => {
+          this.landRequest = XX
+        })), this.follow = XX => {
+          let RX = XX;
           return Promise.race([this.startRead, this.landing]).then((async () => {
-            const JJ = null === this.requested && null !== ZJ;
-            var cJ;
-            JJ && (null === (cJ = ZJ) || void 0 === cJ || cJ(null));
-            const eJ = await this.landing;
-            var sJ;
-            null === eJ && JJ || (null === (sJ = ZJ) || void 0 === sJ || sJ(eJ))
+            const XX = null === this.requested && null !== RX;
+            var CX;
+            XX && (null === (CX = RX) || void 0 === CX || CX(null));
+            const fX = await this.landing;
+            var aX;
+            null === fX && XX || (null === (aX = RX) || void 0 === aX || aX(fX))
           })), () => {
-            ZJ = null
+            RX = null
           }
-        }, this.startRead = (cJ = JJ.store, cJ.keys().then((JJ => ({
-          own: JJ.includes(Ce.c),
-          oneShot: JJ.includes(Ce.f)
+        }, this.startRead = (CX = XX.store, CX.keys().then((XX => ({
+          own: XX.includes(ef.c),
+          oneShot: XX.includes(ef.e)
         })), (() => ({
           own: !0,
           oneShot: !0
-        })))).then((JJ => {
+        })))).then((XX => {
           let {
-            own: ZJ,
-            oneShot: cJ
-          } = JJ;
-          this.oneShotStored = cJ, (ZJ || cJ) && this.request()
-        })), this.channel = (null !== (ZJ = JJ.openChannel) && void 0 !== ZJ ? ZJ : Ce.u)(), null !== this.channel && (this.channel.onmessage = () => {
+            own: RX,
+            oneShot: CX
+          } = XX;
+          this.oneShotStored = CX, (RX || CX) && this.request()
+        })), this.channel = (null !== (RX = XX.openChannel) && void 0 !== RX ? RX : ef.r)(), null !== this.channel && (this.channel.onmessage = () => {
           this.request()
         })
       }
       request() {
-        var JJ;
+        var XX;
         if (null !== this.requested) return this.requested;
-        null === (JJ = this.channel) || void 0 === JJ || JJ.close(), this.channel = null;
-        const ZJ = this.oneShotStored;
-        return this.requested = function(JJ, ZJ, cJ) {
-          return new Promise((ZJ => {
-            ZJ(JJ())
-          })).catch((JJ => (null !== ZJ && (0, Ce.n)(ZJ), cJ(JJ), null)))
-        }((() => this.host.load(ZJ).then((JJ => (JJ.setGamePackConfirm(this.confirm), this.landed = JJ, JJ)))), ZJ ? this.host.store : null, this.host.Eh), this.landRequest(this.requested), this.requested
+        null === (XX = this.channel) || void 0 === XX || XX.close(), this.channel = null;
+        const RX = this.oneShotStored;
+        return this.requested = function(XX, RX, CX) {
+          return new Promise((RX => {
+            RX(XX())
+          })).catch((XX => (null !== RX && (0, ef.m)(RX), CX(XX), null)))
+        }((() => this.host.load(RX).then((XX => (XX.setGamePackConfirm(this.confirm), this.landed = XX, XX)))), RX ? this.host.store : null, this.host.Wd), this.landRequest(this.requested), this.requested
       }
       loaded() {
         return this.landed
       }
       forJoin() {
         return null !== this.requested ? this.requested : Promise.race([this.startRead, this.landing]).then((() => {
-          var JJ;
-          return null !== (JJ = this.requested) && void 0 !== JJ ? JJ : null
+          var XX;
+          return null !== (XX = this.requested) && void 0 !== XX ? XX : null
         }))
       }
-      setGamePackConfirm(JJ) {
-        var ZJ;
-        this.confirm = JJ, null === (ZJ = this.landed) || void 0 === ZJ || ZJ.setGamePackConfirm(JJ)
+      setGamePackConfirm(XX) {
+        var RX;
+        this.confirm = XX, null === (RX = this.landed) || void 0 === RX || RX.setGamePackConfirm(XX)
       }
     }
-    var vn = cJ(37585);
-    const zn = 216 * vn.g,
-      Qn = 92 * vn.d,
-      Vn = 64 * vn.g,
-      Gn = 16 * vn.g;
+    var Vn = CX(37558);
+    const Mn = 216 * Vn.h,
+      Un = 92 * Vn.d,
+      Fn = 64 * Vn.h,
+      xn = 16 * Vn.h;
 
-    function kn() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = performance.memory) || void 0 === ZJ ? void 0 : ZJ.Qq) && void 0 !== JJ ? JJ : null
+    function yn() {
+      var XX, RX;
+      return null !== (XX = null === (RX = performance.memory) || void 0 === RX ? void 0 : RX.nS) && void 0 !== XX ? XX : null
     }
-    class dn {
-      constructor(JJ, ZJ) {
-        this.budgetBytes = JJ, this.reads = ZJ, this.estimate = null, this.shedAt = null
+    class kn {
+      constructor(XX, RX) {
+        this.budgetBytes = XX, this.reads = RX, this.estimate = null, this.shedAt = null
       }
-      read(JJ) {
-        var ZJ;
-        const cJ = this.reads.storedChunks(),
-          eJ = this.reads.gpuBytes(),
-          sJ = Math.max(null !== (ZJ = this.reads.jsHeapBytes()) && void 0 !== ZJ ? ZJ : 0, Vn),
-          nJ = zn + JJ + sJ + eJ + cJ * Qn;
+      read(XX) {
+        var RX;
+        const CX = this.reads.storedChunks(),
+          fX = this.reads.gpuBytes(),
+          aX = Math.max(null !== (RX = this.reads.jsHeapBytes()) && void 0 !== RX ? RX : 0, Fn),
+          nX = Mn + XX + aX + fX + CX * Un;
         this.estimate = {
-          wasmBytes: JJ,
-          jsHeapBytes: sJ,
-          gpuBytes: eJ,
-          storedChunks: cJ,
-          totalBytes: nJ
+          wasmBytes: XX,
+          jsHeapBytes: aX,
+          gpuBytes: fX,
+          storedChunks: CX,
+          totalBytes: nX
         }
       }
       last() {
@@ -4222,291 +4338,291 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: JJ,
-          budgetBytes: ZJ,
-          shedAt: cJ
+          estimate: XX,
+          budgetBytes: RX,
+          shedAt: CX
         } = this;
-        return !(null === JJ || null === ZJ || JJ.totalBytes < ZJ || null !== cJ && JJ.totalBytes < cJ + Gn) && (this.shedAt = JJ.totalBytes, !0)
+        return !(null === XX || null === RX || XX.totalBytes < RX || null !== CX && XX.totalBytes < CX + xn) && (this.shedAt = XX.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: JJ,
-          budgetBytes: ZJ
+          estimate: XX,
+          budgetBytes: RX
         } = this;
-        return null === JJ ? null : `estimate ${(0,vn.l)(JJ.totalBytes)} MiB of budget ${null===ZJ?"none":(0,vn.l)(ZJ)}: wasm ${(0,vn.l)(JJ.wasmBytes)} js ${(0,vn.l)(JJ.jsHeapBytes)} gpu ${(0,vn.l)(JJ.gpuBytes)} chunks ${JJ.storedChunks}`
+        return null === XX ? null : `estimate ${(0,Vn.m)(XX.totalBytes)} MiB of budget ${null===RX?"none":(0,Vn.m)(RX)}: wasm ${(0,Vn.m)(XX.wasmBytes)} js ${(0,Vn.m)(XX.jsHeapBytes)} gpu ${(0,Vn.m)(XX.gpuBytes)} chunks ${XX.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: JJ,
-          budgetBytes: ZJ
+          estimate: XX,
+          budgetBytes: RX
         } = this;
         return {
-          ...null === JJ ? {} : {
-            footprintMiB: Number((0, vn.l)(JJ.totalBytes)),
-            gpuMiB: Number((0, vn.l)(JJ.gpuBytes)),
-            storedChunks: JJ.storedChunks
+          ...null === XX ? {} : {
+            footprintMiB: Number((0, Vn.m)(XX.totalBytes)),
+            gpuMiB: Number((0, Vn.m)(XX.gpuBytes)),
+            storedChunks: XX.storedChunks
           },
-          footprintBudgetMiB: null === ZJ ? -1 : Number((0, vn.l)(ZJ))
+          footprintBudgetMiB: null === RX ? -1 : Number((0, Vn.m)(RX))
         }
       }
     }
-    var Mn = cJ(4010),
-      Yn = cJ(5316),
-      un = cJ(37849),
-      On = cJ(39441);
-    const Kn = ac.eb + 1,
-      Nn = 4096 * Kn;
-    class yn {
-      constructor(JJ, ZJ) {
-        this.log = JJ, this.take = ZJ, this.xx = [], this.unshown = new Map, this.latest = new Map
+    var mn = CX(3947),
+      vn = CX(5216),
+      Kn = CX(37799),
+      qn = CX(39469);
+    const Yn = pC.mb + 1,
+      Dn = 4096 * Yn;
+    class In {
+      constructor(XX, RX) {
+        this.log = XX, this.take = RX, this.ii = [], this.unshown = new Map, this.latest = new Map
       }
-      afterFrame(JJ, ZJ) {
-        const cJ = this.take();
-        cJ.length >= ac.db && cJ[0] > 0 && (0, Mn.l)("remesh", `${cJ[0]} core records lost to a full log`);
-        const eJ = this.xx;
-        for (let sJ = ac.db; sJ + ac.eb <= cJ.length; sJ += ac.eb) {
-          for (let JJ = sJ; JJ < sJ + ac.eb; JJ++) eJ.push(cJ[JJ]);
-          eJ.push(JJ)
+      afterFrame(XX, RX) {
+        const CX = this.take();
+        CX.length >= pC.jb && CX[0] > 0 && (0, mn.n)("remesh", `${CX[0]} core records lost to a full log`);
+        const fX = this.ii;
+        for (let aX = pC.jb; aX + pC.mb <= CX.length; aX += pC.mb) {
+          for (let XX = aX; XX < aX + pC.mb; XX++) fX.push(CX[XX]);
+          fX.push(XX)
         }
-        if (ZJ || !(eJ.length < Nn)) {
-          for (let ZJ = 0; ZJ < eJ.length; ZJ += Kn) this.feed(ZJ, JJ);
-          eJ.length = 0, ZJ && this.log.frame(JJ)
+        if (RX || !(fX.length < Dn)) {
+          for (let RX = 0; RX < fX.length; RX += Yn) this.feed(RX, XX);
+          fX.length = 0, RX && this.log.frame(XX)
         }
       }
-      feed(JJ, ZJ) {
-        var cJ;
-        const eJ = this.xx,
-          sJ = (0, On.i)(eJ[JJ + 1], eJ[JJ + 2], eJ[JJ + 3]),
-          nJ = eJ[JJ + 4],
-          WJ = eJ[JJ + ac.eb];
-        switch (eJ[JJ]) {
-          case ac.Rb.Edit:
-            this.log.edit(sJ, WJ);
+      feed(XX, RX) {
+        var CX;
+        const fX = this.ii,
+          aX = (0, qn.e)(fX[XX + 1], fX[XX + 2], fX[XX + 3]),
+          nX = fX[XX + 4],
+          AX = fX[XX + pC.mb];
+        switch (fX[XX]) {
+          case pC.Mb.Edit:
+            this.log.edit(aX, AX);
             break;
-          case ac.Rb.Sent:
-            this.latest.set(sJ, nJ), this.log.sent(sJ, nJ, eJ[JJ + 5], eJ[JJ + 6], eJ[JJ + 7], null !== (cJ = this.unshown.get(sJ)) && void 0 !== cJ ? cJ : On.e, WJ);
+          case pC.Mb.Sent:
+            this.latest.set(aX, nX), this.log.sent(aX, nX, fX[XX + 5], fX[XX + 6], fX[XX + 7], null !== (CX = this.unshown.get(aX)) && void 0 !== CX ? CX : qn.c, AX);
             break;
-          case ac.Rb.Done: {
-            this.log.received(nJ, eJ[JJ + 5] / 1e3, WJ);
-            const ZJ = this.unshown.get(sJ);
-            void 0 === ZJ ? this.unshown.set(sJ, [nJ]) : ZJ.push(nJ);
+          case pC.Mb.Done: {
+            this.log.received(nX, fX[XX + 5] / 1e3, AX);
+            const RX = this.unshown.get(aX);
+            void 0 === RX ? this.unshown.set(aX, [nX]) : RX.push(nX);
             break
           }
-          case ac.Rb.Failed: {
-            const JJ = this.latest.get(sJ);
-            void 0 !== JJ && JJ !== nJ ? this.log.reassign(sJ, nJ, JJ) : this.log.failed(nJ), this.ended(sJ, nJ);
+          case pC.Mb.Failed: {
+            const XX = this.latest.get(aX);
+            void 0 !== XX && XX !== nX ? this.log.reassign(aX, nX, XX) : this.log.failed(nX), this.ended(aX, nX);
             break
           }
-          case ac.Rb.Shown:
-            this.log.applied(sJ, nJ, ZJ), this.ended(sJ, nJ);
+          case pC.Mb.Shown:
+            this.log.applied(aX, nX, RX), this.ended(aX, nX);
             break;
-          case ac.Rb.Replaced:
-            this.log.reassign(sJ, nJ, eJ[JJ + 5]), this.ended(sJ, nJ);
+          case pC.Mb.Replaced:
+            this.log.reassign(aX, nX, fX[XX + 5]), this.ended(aX, nX);
             break;
-          case ac.Rb.Emptied:
-            this.log.emptied(sJ, ZJ);
+          case pC.Mb.Emptied:
+            this.log.emptied(aX, RX);
             break;
           default:
-            console.warn(`[debug:remesh] unknown core record kind ${eJ[JJ]}`)
+            console.warn(`[debug:remesh] unknown core record kind ${fX[XX]}`)
         }
       }
-      ended(JJ, ZJ) {
-        this.latest.get(JJ) === ZJ && this.latest.delete(JJ);
-        const cJ = this.unshown.get(JJ);
-        if (void 0 === cJ) return;
-        const eJ = cJ.indexOf(ZJ);
-        eJ >= 0 && cJ.splice(eJ, 1), 0 === cJ.length && this.unshown.delete(JJ)
+      ended(XX, RX) {
+        this.latest.get(XX) === RX && this.latest.delete(XX);
+        const CX = this.unshown.get(XX);
+        if (void 0 === CX) return;
+        const fX = CX.indexOf(RX);
+        fX >= 0 && CX.splice(fX, 1), 0 === CX.length && this.unshown.delete(XX)
       }
     }
-    let Dn = null;
-    var Bn = cJ(4531),
-      rn = cJ(41381);
-    const mn = "its script failed",
-      fn = "the block and item tables did not load",
-      Xn = new Uint8Array(0);
-    class Un {
-      constructor(JJ) {
-        this.options = JJ, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.xx = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null !== JJ.module ? JJ.write(0, Hc.de.WorldgenStarted, 0, 0, Xn) : this.giveUp()
+    let wn = null;
+    var Hn = CX(4450),
+      sn = CX(41403);
+    const On = "its script failed",
+      gn = "the block and item tables did not load",
+      En = new Uint8Array(0);
+    class tn {
+      constructor(XX) {
+        this.options = XX, this.worker = null, this.watch = null, this.createWorker = null, this.loading = !1, this.wanted = !1, this.ii = [], this.startsWithoutResult = 0, this.generated = !1, this.coreWaits = !1, this.lastLoss = "", this.seed = null, this.gone = !1, this.pool = [], null !== XX.module ? XX.write(0, JC.Rd.WorldgenStarted, 0, 0, En) : this.giveUp()
       }
-      take(JJ, ZJ) {
-        if (!(this.gone || null === this.worker && null === this.xx))
-          if (JJ === Hc.ee.WorldgenSeed) {
-            const JJ = 0 === ZJ.byteLength ? null : this.options.decodeSettings(ZJ);
-            null === JJ ? this.release() : function(JJ, ZJ) {
-              if ((null === JJ || void 0 === JJ ? void 0 : JJ.byteLength) !== ZJ.byteLength) return !1;
-              for (let cJ = 0; cJ < JJ.byteLength; cJ++)
-                if (JJ[cJ] !== ZJ[cJ]) return !1;
+      take(XX, RX) {
+        if (!(this.gone || null === this.worker && null === this.ii))
+          if (XX === JC.Td.WorldgenSeed) {
+            const XX = 0 === RX.byteLength ? null : this.options.decodeSettings(RX);
+            null === XX ? this.release() : function(XX, RX) {
+              if ((null === XX || void 0 === XX ? void 0 : XX.byteLength) !== RX.byteLength) return !1;
+              for (let CX = 0; CX < XX.byteLength; CX++)
+                if (XX[CX] !== RX[CX]) return !1;
               return !0
-            }(this.seed, ZJ) || (this.seed = ZJ.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
+            }(this.seed, RX) || (this.seed = RX.slice(), this.startsWithoutResult = null === this.worker ? 0 : 1), this.dropHeld(), this.post({
               type: "seed",
-              settings: JJ
-            }, []), null !== JJ ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
-          } else if (JJ === Hc.ee.Generate) {
-          var cJ;
-          const JJ = new DataView(ZJ.buffer, ZJ.byteOffset, Hc.ae),
-            eJ = null !== (cJ = this.pool.pop()) && void 0 !== cJ ? cJ : new ArrayBuffer(8192);
+              settings: XX
+            }, []), null !== XX ? this.want() : this.loading || this.options.onMapWithoutWorldgen()
+          } else if (XX === JC.Td.Generate) {
+          var CX;
+          const XX = new DataView(RX.buffer, RX.byteOffset, JC.Nd),
+            fX = null !== (CX = this.pool.pop()) && void 0 !== CX ? CX : new ArrayBuffer(8192);
           this.post({
             type: "generate",
-            ticket: JJ.getUint32(0, !0),
-            x: JJ.getInt32(4, !0),
-            y: JJ.getInt32(8, !0),
-            z: JJ.getInt32(12, !0),
-            bytes: eJ
-          }, [eJ])
+            ticket: XX.getUint32(0, !0),
+            x: XX.getInt32(4, !0),
+            y: XX.getInt32(8, !0),
+            z: XX.getInt32(12, !0),
+            bytes: fX
+          }, [fX])
         }
       }
       prestart() {
         this.gone || this.want()
       }
       stopWorker() {
-        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, Hc.de.WorldgenStarted, 0, 0, Xn)))
+        this.gone || (this.release(), this.generated = !1, this.dropHeld(), this.pool.length = 0, this.coreWaits && (this.coreWaits = !1, this.options.write(0, JC.Rd.WorldgenStarted, 0, 0, En)))
       }
       stop() {
-        var JJ;
-        this.gone = !0, this.dropHeld(), this.endWatch(), null === (JJ = this.worker) || void 0 === JJ || JJ.terminate(), this.worker = null
+        var XX;
+        this.gone = !0, this.dropHeld(), this.endWatch(), null === (XX = this.worker) || void 0 === XX || XX.terminate(), this.worker = null
       }
-      post(JJ, ZJ) {
-        var cJ;
-        null !== this.xx ? this.xx.push({
-          message: JJ,
-          transfer: ZJ
-        }) : null === (cJ = this.worker) || void 0 === cJ || cJ.postMessage(JJ, ZJ)
+      post(XX, RX) {
+        var CX;
+        null !== this.ii ? this.ii.push({
+          message: XX,
+          transfer: RX
+        }) : null === (CX = this.worker) || void 0 === CX || CX.postMessage(XX, RX)
       }
       want() {
         this.wanted = !0, null === this.worker && (null === this.createWorker ? this.load() : this.start())
       }
       release() {
-        this.wanted = !1, null !== this.worker && (this.endWorker(), this.startsWithoutResult = 0, this.xx ??= [])
+        this.wanted = !1, null !== this.worker && (this.endWorker(), this.startsWithoutResult = 0, this.ii ??= [])
       }
       endWorker() {
-        var JJ, ZJ, cJ;
-        this.endWatch(), null === (JJ = this.worker) || void 0 === JJ || JJ.terminate(), this.worker = null, null === (ZJ = (cJ = this.options).onMemoryGone) || void 0 === ZJ || ZJ.call(cJ)
+        var XX, RX, CX;
+        this.endWatch(), null === (XX = this.worker) || void 0 === XX || XX.terminate(), this.worker = null, null === (RX = (CX = this.options).onMemoryGone) || void 0 === RX || RX.call(CX)
       }
       load() {
-        this.loading || (this.loading = !0, this.options.loadWorker().then((JJ => {
-          this.createWorker = JJ, this.wanted && this.start()
-        }), (JJ => {
-          this.gone || (this.giveUp(), this.options.onLoadFailed(JJ))
+        this.loading || (this.loading = !0, this.options.loadWorker().then((XX => {
+          this.createWorker = XX, this.wanted && this.start()
+        }), (XX => {
+          this.gone || (this.giveUp(), this.options.onLoadFailed(XX))
         })))
       }
       start() {
         const {
-          module: JJ
-        } = this.options, ZJ = this.createWorker;
-        if (this.gone || null === JJ || null === ZJ) return;
+          module: XX
+        } = this.options, RX = this.createWorker;
+        if (this.gone || null === XX || null === RX) return;
         if (this.startsWithoutResult >= 3) return this.giveUp(), void this.options.onGaveUp(this.lastLoss);
-        let cJ;
+        let CX;
         this.startsWithoutResult++;
         try {
-          cJ = ZJ()
-        } catch (sJ) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", sJ), this.lastLoss = `it did not start (${String(sJ)})`, void this.start()
+          CX = RX()
+        } catch (aX) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker did not start", aX), this.lastLoss = `it did not start (${String(aX)})`, void this.start()
         }
-        this.worker = cJ, cJ.onmessage = JJ => {
+        this.worker = CX, CX.onmessage = XX => {
           let {
-            data: ZJ
-          } = JJ;
-          this.worker === cJ && this.onReply(cJ, ZJ)
-        }, cJ.onerror = JJ => {
-          JJ.preventDefault(), this.worker === cJ && this.lose(JJ.message || mn)
+            data: RX
+          } = XX;
+          this.worker === CX && this.onReply(CX, RX)
+        }, CX.onerror = XX => {
+          XX.preventDefault(), this.worker === CX && this.lose(XX.message || On)
         };
         try {
-          cJ.postMessage({
+          CX.postMessage({
             type: "start",
-            module: JJ,
-            kh: eJ.h.kh
+            module: XX,
+            Ud: fX.d.Ud
           })
-        } catch (sJ) {
-          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", sJ), this.lastLoss = `it could not be sent the module (${String(sJ)})`, cJ.terminate(), this.worker = null, void this.start()
+        } catch (aX) {
+          return console.warn("[bloxd-wasm-client] the world-gen worker could not be sent the module", aX), this.lastLoss = `it could not be sent the module (${String(aX)})`, CX.terminate(), this.worker = null, void this.start()
         }
-        this.watch = new Ks.i(Ks.f, (JJ => {
-          this.lose((0, Ks.k)(JJ), (() => {
-            this.options.onStartTimeout(JJ)
+        this.watch = new qa.i(qa.f, (XX => {
+          this.lose((0, qa.m)(XX), (() => {
+            this.options.onStartTimeout(XX)
           }))
         }), void 0, this.options.visibility)
       }
-      onReply(JJ, ZJ) {
-        switch (ZJ.type) {
+      onReply(XX, RX) {
+        switch (RX.type) {
           case "started": {
             this.endWatch();
-            const ZJ = this.xx;
-            if (null === ZJ) {
-              this.coreWaits = !1, this.options.write(0, Hc.de.WorldgenStarted, 0, 0, Xn);
+            const RX = this.ii;
+            if (null === RX) {
+              this.coreWaits = !1, this.options.write(0, JC.Rd.WorldgenStarted, 0, 0, En);
               break
             }
-            this.xx = null;
+            this.ii = null;
             for (const {
-                message: cJ,
-                transfer: eJ
+                message: CX,
+                transfer: fX
               }
-              of ZJ) JJ.postMessage(cJ, eJ);
+              of RX) XX.postMessage(CX, fX);
             break
           }
           case "lost":
-            this.lose(ZJ.reason);
+            this.lose(RX.reason);
             break;
           case "memory":
-            var cJ, eJ;
-            null === (cJ = (eJ = this.options).onMemoryStats) || void 0 === cJ || cJ.call(eJ, ZJ.stats);
+            var CX, fX;
+            null === (CX = (fX = this.options).onMemoryStats) || void 0 === CX || CX.call(fX, RX.stats);
             break;
           case "result":
-            this.generated = !0, ZJ.status !== Hc.vb.Trapped && (this.startsWithoutResult = 0), this.options.write(ZJ.ticket, Hc.de.WorldgenResult, ZJ.status, ZJ.workerUs, new Uint8Array(ZJ.bytes, 0, ZJ.len)), this.recycle(ZJ.bytes), ZJ.spare && this.recycle(ZJ.spare)
+            this.generated = !0, RX.status !== JC.wb.Trapped && (this.startsWithoutResult = 0), this.options.write(RX.ticket, JC.Rd.WorldgenResult, RX.status, RX.workerUs, new Uint8Array(RX.bytes, 0, RX.len)), this.recycle(RX.bytes), RX.spare && this.recycle(RX.spare)
         }
       }
-      lose(JJ, ZJ) {
-        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${JJ}`), this.lastLoss = JJ, this.endWorker(), this.gone || (ZJ ? ZJ() : this.options.onWorkerLost(JJ, this.generated), this.dropHeld(), this.xx = null, this.options.write(0, Hc.de.WorldgenLost, Hc.he.Lost, 0, Xn), this.coreWaits = !0, this.start())
+      lose(XX, RX) {
+        console.warn(`[bloxd-wasm-client] the world-gen worker was lost: ${XX}`), this.lastLoss = XX, this.endWorker(), this.gone || (RX ? RX() : this.options.onWorkerLost(XX, this.generated), this.dropHeld(), this.ii = null, this.options.write(0, JC.Rd.WorldgenLost, JC.Xd.Lost, 0, En), this.coreWaits = !0, this.start())
       }
       giveUp() {
-        this.gone = !0, this.dropHeld(), this.options.write(0, Hc.de.WorldgenLost, Hc.he.Gone, 0, Xn)
+        this.gone = !0, this.dropHeld(), this.options.write(0, JC.Rd.WorldgenLost, JC.Xd.Gone, 0, En)
       }
       endWatch() {
-        var JJ;
-        null === (JJ = this.watch) || void 0 === JJ || JJ.cancel(), this.watch = null
+        var XX;
+        null === (XX = this.watch) || void 0 === XX || XX.cancel(), this.watch = null
       }
       dropHeld() {
-        if (null !== this.xx) {
+        if (null !== this.ii) {
           for (const {
-              message: JJ
+              message: XX
             }
-            of this.xx) "generate" === JJ.type && this.recycle(JJ.bytes);
-          this.xx.length = 0
+            of this.ii) "generate" === XX.type && this.recycle(XX.bytes);
+          this.ii.length = 0
         }
       }
-      recycle(JJ) {
-        this.pool.length < 16 && JJ.byteLength > 0 && JJ.byteLength <= 16384 && this.pool.push(JJ)
+      recycle(XX) {
+        this.pool.length < 16 && XX.byteLength > 0 && XX.byteLength <= 16384 && this.pool.push(XX)
       }
     }
-    var Tn = cJ(39235),
-      JW = cJ(2441),
-      ZW = cJ(42636),
-      cW = cJ(42973),
-      eW = cJ(42753);
-    const sW = /[(@\s]([^\s(@]+)$/,
-      nW = /:\d/;
+    var rn = CX(39240),
+      XA = CX(2504),
+      RA = CX(42646),
+      CA = CX(43010),
+      fA = CX(42774);
+    const aA = /[(@\s]([^\s(@]+)$/,
+      nA = /:\d/;
 
-    function WW(JJ, ZJ) {
-      for (let cJ = 0; cJ + ZJ.length <= JJ.length; cJ++) {
-        let eJ = 0;
-        for (; eJ < ZJ.length && JJ[cJ + eJ] === ZJ[eJ];) eJ++;
-        if (eJ === ZJ.length) return cJ
+    function AA(XX, RX) {
+      for (let CX = 0; CX + RX.length <= XX.length; CX++) {
+        let fX = 0;
+        for (; fX < RX.length && XX[CX + fX] === RX[fX];) fX++;
+        if (fX === RX.length) return CX
       }
       return -1
     }
 
-    function PW(JJ) {
-      return "(" === JJ || ")" === JJ || "@" === JJ || "," === JJ || " " === JJ || "\t" === JJ
+    function oA(XX) {
+      return "(" === XX || ")" === XX || "@" === XX || "," === XX || " " === XX || "\t" === XX
     }
 
-    function xW(JJ, ZJ) {
-      let cJ = ZJ;
-      for (; cJ > 0 && !PW(JJ[cJ - 1]);) cJ--;
-      let eJ = ZJ;
-      for (; eJ < JJ.length && !PW(JJ[eJ]);) eJ++;
-      let sJ = "";
-      for (let nJ = cJ; nJ < eJ; nJ++) sJ += JJ[nJ];
-      return sJ
+    function iA(XX, RX) {
+      let CX = RX;
+      for (; CX > 0 && !oA(XX[CX - 1]);) CX--;
+      let fX = RX;
+      for (; fX < XX.length && !oA(XX[fX]);) fX++;
+      let aX = "";
+      for (let nX = CX; nX < fX; nX++) aX += XX[nX];
+      return aX
     }
-    const FW = [{
+    const LA = [{
         origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
         tag: "TM"
       }, {
@@ -4516,194 +4632,194 @@ export const modules = {
         origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
         tag: "TM-Beta"
       }],
-      iW = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      hW = ".user.js";
+      cA = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
+      dA = ".user.js";
 
-    function SW(JJ, ZJ) {
-      let cJ = 0;
-      for (; cJ < FW.length && FW[cJ].origin !== ZJ[0];) cJ++;
-      if (cJ === FW.length) return ZJ[0];
-      let eJ = "";
-      for (let WJ = ZJ.index + ZJ[0].length; WJ < JJ.length; WJ++) eJ += JJ[WJ];
-      const sJ = (0, Vs.s)(Vs.bb, iW, [eJ]),
-        nJ = null === sJ ? "" : function(JJ) {
-          let ZJ = JJ.length,
-            cJ = 0;
-          for (; cJ < 8 && ZJ > 8 && JJ[ZJ - 8 + cJ] === hW[cJ];) cJ++;
-          8 === cJ && (ZJ -= 8);
-          let eJ = "",
-            sJ = !1;
-          for (let nJ = 0; nJ < ZJ; nJ++) {
-            let ZJ = JJ[nJ];
-            "+" === ZJ ? ZJ = " " : "%" === ZJ && (ZJ = "2" === JJ[nJ + 1] && "0" === JJ[nJ + 2] ? " " : "_", nJ += 2), -1 !== WW("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-", ZJ) ? (eJ += ZJ, sJ = !1) : sJ || (eJ += "_", sJ = !0)
+    function hA(XX, RX) {
+      let CX = 0;
+      for (; CX < LA.length && LA[CX].origin !== RX[0];) CX++;
+      if (CX === LA.length) return RX[0];
+      let fX = "";
+      for (let AX = RX.index + RX[0].length; AX < XX.length; AX++) fX += XX[AX];
+      const aX = (0, Ua.m)(Ua.W, cA, [fX]),
+        nX = null === aX ? "" : function(XX) {
+          let RX = XX.length,
+            CX = 0;
+          for (; CX < 8 && RX > 8 && XX[RX - 8 + CX] === dA[CX];) CX++;
+          8 === CX && (RX -= 8);
+          let fX = "",
+            aX = !1;
+          for (let nX = 0; nX < RX; nX++) {
+            let RX = XX[nX];
+            "+" === RX ? RX = " " : "%" === RX && (RX = "2" === XX[nX + 1] && "0" === XX[nX + 2] ? " " : "_", nX += 2), -1 !== AA("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-", RX) ? (fX += RX, aX = !1) : aX || (fX += "_", aX = !0)
           }
-          return eJ
-        }(sJ[1]);
-      return "" === nJ ? ZJ[0] : FW[cJ].tag + " " + nJ
+          return fX
+        }(aX[1]);
+      return "" === nX ? RX[0] : LA[CX].tag + " " + nX
     }
 
-    function RW(JJ, ZJ) {
-      var cJ;
-      const eJ = /[^\n]+/g,
-        sJ = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        nJ = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let WJ = null,
-        PJ = null,
-        xJ = (0, Vs.s)(Vs.bb, eJ, [JJ]);
-      for (; null !== xJ;) {
-        const cJ = (0, Vs.s)(Vs.bb, sJ, [xJ[0]]),
-          FJ = null === ZJ ? -1 : WW(xJ[0], ZJ);
-        if (-1 !== FJ) {
-          if (null !== cJ) return SW(xJ[0], cJ);
-          const JJ = xW(xJ[0], FJ),
-            ZJ = (0, Vs.s)(Vs.bb, sW, [xJ[0]]),
-            eJ = null !== (0, Vs.s)(Vs.bb, nW, [JJ]) ? JJ : null === ZJ ? null : ZJ[1],
-            sJ = null === eJ ? null : (0, Vs.s)(Vs.bb, nJ, [eJ]);
-          if (null !== sJ && "" !== sJ[1]) return sJ[1]
+    function PA(XX, RX) {
+      var CX;
+      const fX = /[^\n]+/g,
+        aX = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
+        nX = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
+      let AX = null,
+        oX = null,
+        iX = (0, Ua.m)(Ua.W, fX, [XX]);
+      for (; null !== iX;) {
+        const CX = (0, Ua.m)(Ua.W, aX, [iX[0]]),
+          LX = null === RX ? -1 : AA(iX[0], RX);
+        if (-1 !== LX) {
+          if (null !== CX) return hA(iX[0], CX);
+          const XX = iA(iX[0], LX),
+            RX = (0, Ua.m)(Ua.W, aA, [iX[0]]),
+            fX = null !== (0, Ua.m)(Ua.W, nA, [XX]) ? XX : null === RX ? null : RX[1],
+            aX = null === fX ? null : (0, Ua.m)(Ua.W, nX, [fX]);
+          if (null !== aX && "" !== aX[1]) return aX[1]
         }
-        null !== cJ && (null === WJ ? WJ = cJ[0] : null === PJ && cJ[0] !== WJ && (PJ = cJ[0])), xJ = (0, Vs.s)(Vs.bb, eJ, [JJ])
+        null !== CX && (null === AX ? AX = CX[0] : null === oX && CX[0] !== AX && (oX = CX[0])), iX = (0, Ua.m)(Ua.W, fX, [XX])
       }
-      return null !== (cJ = PJ) && void 0 !== cJ ? cJ : null === WJ ? "none" : "own"
+      return null !== (CX = oX) && void 0 !== CX ? CX : null === AX ? "none" : "own"
     }
-    const CW = /:(\d+):(\d+)\)?$/;
+    const GA = /:(\d+):(\d+)\)?$/;
 
-    function tW(JJ, ZJ) {
-      const cJ = (0, Vs.s)(Vs.bb, CW, [ZJ]);
-      return null === cJ ? JJ : JJ + ":" + cJ[1] + ":" + cJ[2]
+    function NA(XX, RX) {
+      const CX = (0, Ua.m)(Ua.W, GA, [RX]);
+      return null === CX ? XX : XX + ":" + CX[1] + ":" + CX[2]
     }
 
-    function gW(JJ) {
-      const ZJ = /[^\n]+/g,
-        cJ = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let eJ = null,
-        sJ = "",
-        nJ = !1,
-        WJ = (0, Vs.s)(Vs.bb, ZJ, [JJ]);
-      for (; null !== WJ;) {
-        const PJ = (0, Vs.s)(Vs.bb, cJ, [WJ[0]]),
-          xJ = null === PJ ? (0, Vs.s)(Vs.bb, sW, [WJ[0]]) : null,
-          FJ = null !== xJ && null !== (0, Vs.s)(Vs.bb, nW, [xJ[1]]) && 0 !== WW(xJ[1], "wasm:") ? xJ[1] : null;
-        if (null === eJ) null !== PJ ? (eJ = PJ[2], sJ = PJ[4]) : null !== FJ && (eJ = "");
-        else if (null !== PJ) {
-          if (nJ = !0, "" !== PJ[1]) return {
+    function eA(XX) {
+      const RX = /[^\n]+/g,
+        CX = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
+      let fX = null,
+        aX = "",
+        nX = !1,
+        AX = (0, Ua.m)(Ua.W, RX, [XX]);
+      for (; null !== AX;) {
+        const oX = (0, Ua.m)(Ua.W, CX, [AX[0]]),
+          iX = null === oX ? (0, Ua.m)(Ua.W, aA, [AX[0]]) : null,
+          LX = null !== iX && null !== (0, Ua.m)(Ua.W, nA, [iX[1]]) && 0 !== AA(iX[1], "wasm:") ? iX[1] : null;
+        if (null === fX) null !== oX ? (fX = oX[2], aX = oX[4]) : null !== LX && (fX = "");
+        else if (null !== oX) {
+          if (nX = !0, "" !== oX[1]) return {
             reader: "inline",
-            frame: tW("blob", WJ[0])
+            frame: NA("blob", AX[0])
           };
-          if (PJ[2] !== eJ) {
-            const JJ = "moz-extension" === PJ[3] || "safari-web-extension" === PJ[3];
-            let ZJ = "";
-            for (let cJ = 0; cJ < PJ[5].length && cJ < 20; cJ++) ZJ += PJ[5][cJ];
+          if (oX[2] !== fX) {
+            const XX = "moz-extension" === oX[3] || "safari-web-extension" === oX[3];
+            let RX = "";
+            for (let CX = 0; CX < oX[5].length && CX < 20; CX++) RX += oX[5][CX];
             return {
-              reader: JJ ? PJ[3] : PJ[2],
-              frame: tW("" === ZJ ? "-" : ZJ, WJ[0])
+              reader: XX ? oX[3] : oX[2],
+              frame: NA("" === RX ? "-" : RX, AX[0])
             }
           }
-          if (PJ[4] !== sJ) return {
+          if (oX[4] !== aX) return {
             reader: "inline",
-            frame: tW("inline", WJ[0])
+            frame: NA("inline", AX[0])
           }
-        } else if (null !== FJ) {
-          const JJ = -1 !== WW(WJ[0], "userscript") || -1 !== WW(WJ[0], ".user.js");
+        } else if (null !== LX) {
+          const XX = -1 !== AA(AX[0], "userscript") || -1 !== AA(AX[0], ".user.js");
           return {
-            reader: JJ ? "userscript" : "inline",
-            frame: tW(JJ ? "userscript" : "eval", WJ[0])
+            reader: XX ? "userscript" : "inline",
+            frame: NA(XX ? "userscript" : "eval", AX[0])
           }
         }
-        WJ = (0, Vs.s)(Vs.bb, ZJ, [JJ])
+        AX = (0, Ua.m)(Ua.W, RX, [XX])
       }
-      const PJ = nJ ? "own" : "unknown";
+      const oX = nX ? "own" : "unknown";
       return {
-        reader: PJ,
-        frame: PJ
+        reader: oX,
+        frame: oX
       }
     }
 
-    function pW(JJ, ZJ) {
-      return (0, Tn.e)(function(JJ) {
-        if ("string" !== typeof JJ || 0 === JJ.length) return "-";
-        let ZJ = 2166136261;
-        const cJ = JJ.length < 4096 ? JJ.length : 4096;
-        for (let sJ = 0; sJ <= cJ; sJ++) ZJ ^= sJ === cJ ? JJ.length : (0, Vs.s)(Vs.jb, JJ, [sJ]), ZJ = ZJ + (ZJ << 1) + (ZJ << 4) + (ZJ << 7) + (ZJ << 8) + (ZJ << 24) >>> 0;
-        let eJ = "";
-        for (let sJ = 28; sJ >= 0; sJ -= 4) eJ += "0123456789abcdef" [ZJ >>> sJ & 15];
-        return eJ
-      }(ZJ), gW(JJ).frame)
+    function bA(XX, RX) {
+      return (0, rn.f)(function(XX) {
+        if ("string" !== typeof XX || 0 === XX.length) return "-";
+        let RX = 2166136261;
+        const CX = XX.length < 4096 ? XX.length : 4096;
+        for (let aX = 0; aX <= CX; aX++) RX ^= aX === CX ? XX.length : (0, Ua.m)(Ua.db, XX, [aX]), RX = RX + (RX << 1) + (RX << 4) + (RX << 7) + (RX << 8) + (RX << 24) >>> 0;
+        let fX = "";
+        for (let aX = 28; aX >= 0; aX -= 4) fX += "0123456789abcdef" [RX >>> aX & 15];
+        return fX
+      }(RX), eA(XX).frame)
     }
-    const qW = (JJ, ZJ) => JJ.includes(ZJ),
-      jW = JJ => {
+    const QA = (XX, RX) => XX.includes(RX),
+      TA = XX => {
         try {
-          return JJ()
+          return XX()
         } catch {
           return !1
         }
       },
-      IW = -1,
-      wW = JJ => {
+      uA = -1,
+      jA = XX => {
         try {
-          return JJ()
+          return XX()
         } catch {
-          return IW
+          return uA
         }
       };
 
-    function LW(JJ, ZJ) {
+    function SA(XX, RX) {
       return {
-        probe: (cJ, eJ, sJ) => {
+        probe: (CX, fX, aX) => {
           try {
-            return ((cJ, eJ, sJ) => {
-              switch (cJ) {
-                case Hc.rc.StackCheck:
-                  return ZJ.stackCheck() ? 1 : 0;
-                case Hc.rc.ConfirmMesh:
-                  return ZJ.confirmMesh();
-                case Hc.rc.IndexPassReplaced:
-                  return ZJ.indexPassReplaced() ? 1 : 0;
-                case Hc.rc.ProductSubChanged:
-                  return ZJ.productSubChanged() ? 1 : 0;
-                case Hc.rc.RenderStatus:
-                  return ZJ.Vi();
-                case Hc.rc.Held:
-                  return ZJ.xx();
-                case Hc.rc.PlayerKilledSubs:
-                  return ZJ.playerKilledSubs();
-                case Hc.gb: {
-                  const cJ = ZJ.getComplete();
-                  return null === cJ ? 0 : (0, Vs.s)(Vs.C, Vs.qb, [cJ, new Vs.e((0, Vs.O)(JJ()), eJ, sJ)]).written
+            return ((CX, fX, aX) => {
+              switch (CX) {
+                case JC.ic.StackCheck:
+                  return RX.stackCheck() ? 1 : 0;
+                case JC.ic.ConfirmMesh:
+                  return RX.confirmMesh();
+                case JC.ic.IndexPassReplaced:
+                  return RX.indexPassReplaced() ? 1 : 0;
+                case JC.ic.ProductSubChanged:
+                  return RX.productSubChanged() ? 1 : 0;
+                case JC.ic.RenderStatus:
+                  return RX.Mc();
+                case JC.ic.Held:
+                  return RX.ii();
+                case JC.ic.PlayerKilledSubs:
+                  return RX.playerKilledSubs();
+                case JC.jb: {
+                  const CX = RX.getComplete();
+                  return null === CX ? 0 : (0, Ua.m)(Ua.x, Ua.jb, [CX, new Ua.b((0, Ua.I)(XX()), fX, aX)]).written
                 }
                 default:
                   return 0
               }
-            })(cJ, eJ, sJ)
+            })(CX, fX, aX)
           } catch {
-            return Hc.kc
+            return JC.ec
           }
         }
       }
     }
-    class AW {
-      constructor(JJ) {
-        this.write = JJ, this.flagsWritten = 0, this.written = (0, Vs.v)(null)
+    class zA {
+      constructor(XX) {
+        this.write = XX, this.flagsWritten = 0, this.written = (0, Ua.p)(null)
       }
-      rh(JJ) {
+      Id(XX) {
         let {
-          flags: ZJ,
-          values: cJ
-        } = JJ;
-        for (let eJ = 0; eJ < cJ.length; eJ++) this.value(cJ[eJ][0], cJ[eJ][1]);
-        this.setFlags(ZJ | Hc.e.Ready)
+          flags: RX,
+          values: CX
+        } = XX;
+        for (let fX = 0; fX < CX.length; fX++) this.value(CX[fX][0], CX[fX][1]);
+        this.setFlags(RX | JC.e.Ready)
       }
-      value(JJ, ZJ) {
-        this.written[JJ] !== ZJ && this.write(JJ, ZJ, 0) && (this.written[JJ] = ZJ)
+      value(XX, RX) {
+        this.written[XX] !== RX && this.write(XX, RX, 0) && (this.written[XX] = RX)
       }
-      setFlags(JJ) {
-        const ZJ = JJ & ~this.flagsWritten;
-        0 !== ZJ && this.write(Hc.g.Flags, ZJ, ZJ) && (this.flagsWritten |= ZJ)
+      setFlags(XX) {
+        const RX = XX & ~this.flagsWritten;
+        0 !== RX && this.write(JC.i.Flags, RX, RX) && (this.flagsWritten |= RX)
       }
       originStackHit() {
-        return this.write(Hc.g.Flags, Hc.e.OriginStackHit, Hc.e.OriginStackHit)
+        return this.write(JC.i.Flags, JC.e.OriginStackHit, JC.e.OriginStackHit)
       }
     }
-    const bW = {
+    const WA = {
         InputListeners: 0,
         InputWriter: 1,
         CoreFrame: 2,
@@ -4715,668 +4831,763 @@ export const modules = {
         PerformanceNow: 8,
         DateNow: 9
       },
-      EW = 1e3;
-    let HW;
-    const aW = ["length", 1, 0, 2, 149, "a", 3, void 0, 185, null, "w", "c3RhY2", "cw==", 58, 9, "f", "b", 163, 10, 128, 1e5, !1, !0, 33554432, 67108864, 159, "d", "e", 5, 29, 228, "stack", "name", 177, 7, 4, 6, "c", 178, 101, 113, 123, 69, 189, "../red", "acted.", "js", "v", "string", 23, "i", "s", "Invalid data key provided (not type string)", "Invalid data key provided (empty string)", "Serial", "izatio", "n erro", "r for ", "data '", "': ", 207, "h", "functi", "on", 16, 103, "protot", "ype", "decode", "I=", "eTR5bm", 122, "t", "r", "I", "Pd", "chEven", "dispat", "now", "confir", "mMesh", "produc", "j", "player", "Killed", "number", 65535, "toString", "get", "q", "m", 54, 87, 243, "u", "None", 217, 11, "En", "g", "tOverw", "ritten", "plete", "p"];
+      ZA = 1e3;
+    let JA;
+    const pA = [1, "length", 0, null, 245, 2, "a", void 0, 3, "r", "c3RhY2", "cw==", !1, 1e5, 195, 6, 5, "b", 4, 216, "stack", "name", "string", 67, !0, "c", 55, "../red", "acted.", "js", "i", 7, 228, "d", "k", 169, 89, "p", 64, "m", 227, 193, 172, 204, "No redacted path provided", "--version", "-v", " (stan", "dalone", ")", " (loca", "l)", "l", 112, "functi", "on", "Q", 124, 8, "e", 200, 132, "y", 122, 210, 1023, 65536, 126, 10, 55296, 56320, 12, 63, 128, 58, 192, "Invalid byte index", 255, 224, 90, 121, 31, "Invalid continuation byte", 240, 15, 161, 18, 11, 36, "X", 49, 114, "protot", "ype", "decode", 243, "I=", "eTR5bm", "t", "q", "D", "Ed", "s", "chEven", "dispat", "now", 98, "confir", "mMesh", "produc", "player", "Killed", "number", 65535, "toString", "g", "get", 185, "v", "o", "f", "None", "En", "tOverw", "ritten", "plete"];
 
-    function vW() {}
+    function BA() {}
 
-    function zW() {
-      zW = function() {}
+    function VA() {
+      VA = function() {}
     }
-    HW = function(JJ) {
-      let ZJ = arguments[aW[0]] > aW[1] && arguments[aW[1]] !== aW[7] ? arguments[aW[1]] : (...JJ) => (JJ[aW[0]] = aW[2], "cNYxRz" + aW[90] in vW && function(...JJ) {
-          JJ[aW[0]] = aW[2]
-        }(), aW[9]),
-        cJ = arguments[aW[0]] > aW[3] && arguments[aW[3]] !== aW[7] ? arguments[aW[3]] : aW[9],
-        eJ = arguments[aW[0]] > aW[6] && arguments[aW[6]] !== aW[7] ? arguments[aW[6]] : "";
-      const sJ = window,
-        nJ = (0, Vs[aW[10]])("RXJyb3" + aW[69]),
-        WJ = (0, Vs[aW[10]])(aW[11] + "s="),
-        PJ = (0, Vs[aW[10]])("Y2FwdHVyZVN0YWNrVHJhY2U="),
-        FJ = (0, Vs[aW[10]])(aW[11] + "tUcmFjZUxpbWl0"),
-        iJ = (0, Vs[aW[10]])("bmF0aXZl"),
-        hJ = [(0, Vs[aW[10]])("bWFpbi5qcw=="), (0, Vs[aW[10]])("aW5kZXguanM="), (0, Vs[aW[10]])("dXNlcnNjcmlwdA=="), (0, Vs[aW[10]])("Y29udGVudC5q" + aW[12]), (0, Vs[aW[10]])("b3B0aW9ucy5q" + aW[12]), (0, Vs[aW[10]])("cG9wdXAuanM="), (0, Vs[aW[10]])("LnVzZXIuanM="), (0, Vs[aW[10]])("Y2hyb21lLWV4dGVuc2lvbg==")],
-        SJ = (...JJ) => {
-          JJ[aW[0]] = aW[1], "nR6GIJ" + aW[26] in vW && function(...JJ) {
-            function ZJ() {}
-            JJ[aW[0]] = aW[2], zW(JJ[-aW[19]] = function(...JJ) {
-              for (zW(JJ[aW[0]] = aW[3], JJ[aW[3]] = aW[2], JJ[aW[16]] = aW[2], JJ[-aW[13]] = new ZJ(aW[2]), JJ[-aW[17]] = JJ[-aW[13]], JJ[aW[14]] = JJ[aW[2]], JJ[aW[15]] = JJ[aW[1]]); JJ[aW[14]] !== aW[9] || JJ[aW[15]] !== aW[9];) zW(JJ[aW[16]] = (JJ[aW[14]] ? JJ[aW[14]].val : aW[2]) + (JJ[aW[15]] ? JJ[aW[15]].val : aW[2]) + JJ[aW[3]], JJ[aW[3]] = Math.floor(JJ[aW[16]] / aW[18]), JJ[-aW[17]].next = new ZJ(JJ[aW[16]] % aW[18]), JJ[-aW[17]] = JJ[-aW[17]].next, JJ[aW[14]] = JJ[aW[14]] ? JJ[aW[14]].next : aW[9], JJ[aW[15]] = JJ[aW[15]] ? JJ[aW[15]].next : aW[9]);
-              return JJ[aW[3]] && (JJ[-aW[17]].next = new ZJ(JJ[aW[3]])), JJ[-aW[13]].next
-            }, console.log(JJ[-aW[19]]))
-          }();
-          const ZJ = sJ[nJ],
-            cJ = ZJ;
-          cJ[FJ] < aW[20] && (cJ[FJ] = aW[20]);
-          const eJ = "string" === typeof(SJ = (new ZJ)[WJ]) ? SJ : `${SJ}`,
-            xJ = {},
-            iJ = cJ[PJ];
-          var SJ;
-          if (typeof iJ === aW[62] + aW[63]) {
-            function tJ(...JJ) {
-              function ZJ(...JJ) {
-                if (JJ[aW[0]] = aW[1], !JJ[aW[2]]) return -aW[1];
-                const cJ = ZJ(JJ[aW[2]].left),
-                  eJ = ZJ(JJ[aW[2]].right),
-                  sJ = Math.abs(cJ - eJ);
-                if (cJ === 1 / 0 || eJ === 1 / 0 || sJ > aW[1]) return 1 / 0;
-                return Math.max(cJ, eJ) + aW[1]
+    JA = function(XX) {
+      let RX = arguments[pA[1]] > pA[0] && arguments[pA[0]] !== pA[7] ? arguments[pA[0]] : (...XX) => (XX[pA[1]] = pA[2], "a13djc" + pA[34] in BA && function(...XX) {
+          var RX;
+          VA(XX[pA[1]] = pA[2], RX = function(...XX) {
+            VA(XX[pA[1]] = pA[0], this.dh = XX[pA[2]], this.length = pA[2], this.map = {}, this.head = pA[3], this.tail = pA[3])
+          }, RX.prototype.get = function(...XX) {
+            var RX;
+            return VA(XX[pA[1]] = pA[0], RX = this.map[XX[pA[2]]]), RX ? (this.remove(RX), this.insert(RX.key, RX.val), RX.val) : -pA[0]
+          }, RX.prototype.put = function(...XX) {
+            VA(XX[pA[1]] = pA[5], this.map[XX[pA[2]]] ? (this.remove(this.map[XX[pA[2]]]), this.insert(XX[pA[2]], XX[pA[0]])) : this.length === this.dh ? (this.remove(this.head), this.insert(XX[pA[2]], XX[pA[0]])) : (this.insert(XX[pA[2]], XX[pA[0]]), this.length++))
+          }, RX.prototype.remove = function(...XX) {
+            VA(XX[pA[1]] = pA[0], XX[pA[0]] = XX[pA[2]].prev, XX[-pA[4]] = XX[pA[2]].next), XX[-pA[4]] && (XX[-pA[4]].prev = XX[pA[0]]), XX[pA[0]] && (XX[pA[0]].next = XX[-pA[4]]), this.head === XX[pA[2]] && (this.head = XX[-pA[4]]), this.tail === XX[pA[2]] && (this.tail = XX[pA[0]]), delete this.map[XX[pA[2]].key]
+          }, RX.prototype.insert = function(...XX) {
+            VA(XX[pA[1]] = pA[5], XX[pA[6]] = new List(XX[pA[2]], XX[pA[0]]), this.tail ? (this.tail.next = XX[pA[6]], XX[pA[6]].prev = this.tail, this.tail = XX[pA[6]]) : (this.tail = XX[pA[6]], this.head = XX[pA[6]]), this.map[XX[pA[2]]] = XX[pA[6]])
+          }, console.log(RX))
+        }(), pA[3]),
+        CX = arguments[pA[1]] > pA[5] && arguments[pA[5]] !== pA[7] ? arguments[pA[5]] : pA[3],
+        fX = arguments[pA[1]] > pA[8] && arguments[pA[8]] !== pA[7] ? arguments[pA[8]] : "";
+      const aX = window,
+        nX = (pA[2], Ua[pA[9]])("RXJyb3" + pA[96]),
+        AX = (pA[2], Ua[pA[9]])(pA[10] + "s="),
+        oX = (pA[2], Ua[pA[9]])("Y2FwdHVyZVN0YWNrVHJhY2U="),
+        LX = (pA[2], Ua[pA[9]])(pA[10] + "tUcmFjZUxpbWl0"),
+        cX = (pA[2], Ua[pA[9]])("bmF0aXZl"),
+        dX = [(pA[2], Ua[pA[9]])("bWFpbi5qcw=="), (pA[2], Ua[pA[9]])("aW5kZXguanM="), (pA[2], Ua[pA[9]])("dXNlcnNjcmlwdA=="), (pA[2], Ua[pA[9]])("Y29udGVudC5q" + pA[11]), (pA[2], Ua[pA[9]])("b3B0aW9ucy5q" + pA[11]), (pA[2], Ua[pA[9]])("cG9wdXAuanM="), (pA[2], Ua[pA[9]])("LnVzZXIuanM="), (pA[2], Ua[pA[9]])("Y2hyb21lLWV4dGVuc2lvbg==")],
+        hX = (...XX) => {
+          XX[pA[1]] = pA[0];
+          const RX = aX[nX],
+            CX = RX;
+          if (CX[LX] < pA[13]) {
+            "J7fcF1" in BA && (module.exports = async (XX = () => {
+              throw new Error(pA[44])
+            }) => {
+              const RX = new Set(process.argv.slice(pA[5]));
+              if (!RX.has(pA[45])) {
+                if (RX.size !== pA[0]) return pA[12];
+                if (!RX.has(pA[46])) return pA[12]
               }
-              JJ[aW[0]] = aW[2], window.__GLOBAL__HELPERS__ = {
-                buildCharacterMap: function(...JJ) {
-                  JJ[aW[0]] = aW[1];
-                  const ZJ = {};
-                  for (let cJ of JJ[aW[2]].replace(/[^w]/g, "").toLowerCase()) ZJ[cJ] = ZJ[cJ] + aW[1] || aW[1];
-                  return ZJ
-                },
-                isAnagrams: function(...JJ) {
-                  JJ[aW[0]] = aW[3];
-                  const ZJ = buildCharMap(JJ[aW[2]]),
-                    cJ = buildCharMap(JJ[aW[1]]);
-                  for (let eJ in ZJ)
-                    if (ZJ[eJ] !== cJ[eJ]) return aW[21];
-                  return Object.keys(ZJ).length !== Object.keys(cJ).length ? aW[21] : aW[22]
-                },
-                isBalanced: function(...JJ) {
-                  return JJ[aW[0]] = aW[1], ZJ(JJ[aW[2]]) !== 1 / 0
-                },
-                getHeightBalanced: ZJ
-              }
-            }
-            "c0azI1" in vW && tJ(), (0, Vs[aW[51]])(iJ, ZJ, [xJ])
+              return await (async () => void 0 === await XX() ? pA[50] + pA[51] : "")(), pA[24]
+            }), CX[LX] = pA[13]
           }
-          const RJ = xJ[WJ],
-            CJ = JJ[aW[2]] ? hJ[aW[0]] : hJ[aW[0]] - aW[1];
-          for (let gJ = aW[2]; gJ < CJ; gJ++) {
-            if (qW(eJ, hJ[gJ])) {
-              function pJ(...JJ) {
-                function ZJ(...JJ) {
-                  return JJ[aW[0]] = aW[1], JJ[aW[2]][aW[1]] * aW[24] + (JJ[aW[2]][aW[2]] < aW[2] ? aW[23] | JJ[aW[2]][aW[2]] : JJ[aW[2]][aW[2]])
+          const fX = "string" === typeof(hX = (new RX)[AX]) ? hX : `${hX}`,
+            iX = {},
+            cX = CX[oX];
+          var hX;
+          if (typeof cX === pA[54] + pA[55]) {
+            function NX(...XX) {
+              VA(XX[pA[1]] = pA[2], XX[pA[19]] = function(...RX) {
+                return VA(RX[pA[1]] = pA[5], RX[pA[6]] = [], RX[pA[8]] = RX[pA[2]].length, RX[pA[2]].sort(((XX, RX) => XX - RX)), XX[-pA[14]](RX[pA[6]], [], pA[2], RX[pA[8]], RX[pA[2]], RX[pA[0]])), RX[pA[6]]
+              }, XX[-pA[14]] = function(...RX) {
+                if (VA(RX[pA[1]] = pA[15], RX[pA[15]] = pA[3]), !(RX[pA[16]] < pA[2])) {
+                  if (RX[pA[16]] === pA[2]) return RX[pA[2]].push(RX[pA[0]]);
+                  for (RX[pA[17]] = RX[pA[5]]; RX[pA[17]] < RX[pA[8]] && !(RX[pA[18]][RX[pA[17]]] > RX[pA[16]]); RX[pA[17]]++) RX[pA[17]] > RX[pA[5]] && RX[pA[18]][RX[pA[17]]] === RX[pA[18]][RX[pA[17]] - pA[0]] || VA(RX[pA[15]] = Array.from(RX[pA[0]]), RX[pA[15]].push(RX[pA[18]][RX[pA[17]]]), XX[-pA[14]](RX[pA[2]], RX[pA[15]], RX[pA[17]] + pA[0], RX[pA[8]], RX[pA[18]], RX[pA[16]] - RX[pA[18]][RX[pA[17]]]))
                 }
-
-                function cJ(JJ) {
-                  switch (((JJ & aW[23]) !== aW[2]) * aW[1] + (JJ < aW[2]) * aW[3]) {
-                    case aW[2]:
-                      return [JJ % aW[23], Math.trunc(JJ / aW[24])];
-                    case aW[1]:
-                      return [JJ % aW[23] - aW[23], Math.trunc(JJ / aW[24]) + aW[1]];
-                    case aW[3]:
-                      return [((JJ + aW[23]) % aW[23] + aW[23]) % aW[23], Math.round(JJ / aW[24])];
-                    case aW[6]:
-                      return [JJ % aW[23], Math.trunc(JJ / aW[24])]
-                  }
-                }
-                JJ[aW[0]] = aW[2], zW(JJ[aW[5]] = ZJ([aW[3], aW[35]]), JJ[aW[25]] = ZJ([aW[1], aW[3]]), JJ[aW[3]] = JJ[aW[5]] + JJ[aW[25]], JJ[aW[26]] = JJ[aW[3]] - JJ[aW[25]], JJ[aW[27]] = JJ[aW[26]] * aW[3], JJ[aW[28]] = JJ[aW[27]] / aW[3], console.log(cJ(JJ[aW[3]])), console.log(cJ(JJ[aW[26]])), console.log(cJ(JJ[aW[27]])), console.log(cJ(JJ[aW[28]])))
-              }
-              return "ungmELY" in vW && pJ(), {
-                [aW[31]]: eJ,
-                [aW[32]]: hJ[gJ]
-              }
+              }, console.log(XX[pA[19]]))
             }
-            if (typeof RJ === aW[48] && qW(RJ, hJ[gJ])) {
-              function qJ() {
-                var JJ = function(...JJ) {
-                  zW(JJ[aW[0]] = aW[1], this.tS = JJ[aW[2]], this.length = aW[2], this.map = {}, this.head = aW[9], this.tail = aW[9])
-                };
-                zW(JJ.prototype.get = function(...JJ) {
-                  var ZJ;
-                  return zW(JJ[aW[0]] = aW[1], ZJ = this.map[JJ[aW[2]]]), ZJ ? (this.remove(ZJ), this.insert(ZJ.key, ZJ.val), ZJ.val) : -aW[1]
-                }, JJ.prototype.put = function(JJ, ZJ) {
-                  this.map[JJ] ? (this.remove(this.map[JJ]), this.insert(JJ, ZJ)) : this.length === this.tS ? (this.remove(this.head), this.insert(JJ, ZJ)) : (this.insert(JJ, ZJ), this.length++)
-                }, JJ.prototype.remove = function(...JJ) {
-                  zW(JJ[aW[0]] = aW[1], JJ[aW[5]] = JJ[aW[2]].prev, JJ[-aW[29]] = JJ[aW[2]].next), JJ[-aW[29]] && (JJ[-aW[29]].prev = JJ[aW[5]]), JJ[aW[5]] && (JJ[aW[5]].next = JJ[-aW[29]]), this.head === JJ[aW[2]] && (this.head = JJ[-aW[29]]), this.tail === JJ[aW[2]] && (this.tail = JJ[aW[5]]), delete this.map[JJ[aW[2]].key]
-                }, JJ.prototype.insert = function(...JJ) {
-                  zW(JJ[aW[0]] = aW[3], JJ[aW[30]] = new List(JJ[aW[2]], JJ[aW[1]]), this.tail ? (this.tail.next = JJ[aW[30]], JJ[aW[30]].prev = this.tail, this.tail = JJ[aW[30]]) : (this.tail = JJ[aW[30]], this.head = JJ[aW[30]]), this.map[JJ[aW[2]]] = JJ[aW[30]])
-                }, console.log(JJ))
+            "q6bDhP0" in BA && NX(), (pA[2], Ua[pA[39]])(cX, RX, [iX])
+          }
+          const PX = iX[AX],
+            GX = XX[pA[2]] ? dX[pA[1]] : dX[pA[1]] - pA[0];
+          for (let eX = pA[2]; eX < GX; eX++) {
+            if (QA(fX, dX[eX])) return {
+              [pA[20]]: fX,
+              [pA[21]]: dX[eX]
+            };
+            if (typeof PX === pA[22] && QA(PX, dX[eX])) {
+              function bX(...XX) {
+                var RX;
+                VA(XX[pA[1]] = pA[2], RX = function(...XX) {
+                  VA(XX[pA[1]] = pA[0], this.dh = XX[pA[2]], this.length = pA[2], this.map = {}, this.head = pA[3], this.tail = pA[3])
+                }, RX.prototype.get = function(...XX) {
+                  var RX;
+                  return VA(XX[pA[1]] = pA[0], RX = this.map[XX[pA[2]]]), RX ? (this.remove(RX), this.insert(RX.key, RX.val), RX.val) : -pA[0]
+                }, RX.prototype.put = function(...XX) {
+                  VA(XX[pA[1]] = pA[5], this.map[XX[pA[2]]] ? (this.remove(this.map[XX[pA[2]]]), this.insert(XX[pA[2]], XX[pA[0]])) : this.length === this.dh ? (this.remove(this.head), this.insert(XX[pA[2]], XX[pA[0]])) : (this.insert(XX[pA[2]], XX[pA[0]]), this.length++))
+                }, RX.prototype.remove = function(...XX) {
+                  VA(XX[pA[1]] = pA[0], XX[pA[6]] = XX[pA[2]].prev, XX[pA[5]] = XX[pA[2]].next), XX[pA[5]] && (XX[pA[5]].prev = XX[pA[6]]), XX[pA[6]] && (XX[pA[6]].next = XX[pA[5]]), this.head === XX[pA[2]] && (this.head = XX[pA[5]]), this.tail === XX[pA[2]] && (this.tail = XX[pA[6]]), delete this.map[XX[pA[2]].key]
+                }, RX.prototype.insert = function(...XX) {
+                  VA(XX[pA[1]] = pA[5], XX[pA[5]] = new List(XX[pA[2]], XX[pA[0]]), this.tail ? (this.tail.next = XX[pA[5]], XX[pA[5]].prev = this.tail, this.tail = XX[pA[5]]) : (this.tail = XX[pA[5]], this.head = XX[pA[5]]), this.map[XX[pA[2]]] = XX[pA[5]])
+                }, console.log(RX))
               }
-              return "qujvPr6" in vW && qJ(), {
-                [aW[31]]: RJ,
-                [aW[32]]: hJ[gJ]
+              return "qbiVl2" in BA && bX(), {
+                [pA[20]]: PX,
+                [pA[21]]: dX[eX]
               }
             }
           }
-          return aW[9]
+          return pA[3]
         },
-        RJ = (...JJ) => (JJ[aW[0]] = aW[1], "BnYoQM" + aW[61] in vW && function(...JJ) {
-          zW(JJ[aW[0]] = aW[2], JJ[aW[5]] = function(ZJ, cJ, eJ) {
-            var sJ = {};
-            return eJ.length !== ZJ.length + cJ.length ? aW[21] : JJ[-aW[33]](ZJ, cJ, eJ, aW[2], aW[2], aW[2], sJ)
-          }, JJ[-aW[33]] = function(...ZJ) {
-            return zW(ZJ[aW[0]] = aW[34], ZJ[aW[34]] = aW[21]), ZJ[aW[28]] >= ZJ[aW[3]].length ? aW[22] : ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] !== aW[7] ? ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] : (ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[2]][ZJ[aW[6]]] && ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[1]][ZJ[aW[35]]] ? ZJ[aW[34]] = JJ[-aW[33]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]] + aW[1], ZJ[aW[35]], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) || JJ[-aW[33]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]], ZJ[aW[35]] + aW[1], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) : ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[2]][ZJ[aW[6]]] ? ZJ[aW[34]] = JJ[-aW[33]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]] + aW[1], ZJ[aW[35]], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) : ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[1]][ZJ[aW[35]]] && (ZJ[aW[34]] = JJ[-aW[33]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]], ZJ[aW[35]] + aW[1], ZJ[aW[28]] + aW[1], ZJ[aW[36]])), ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] = ZJ[aW[34]], ZJ[aW[34]])
-          }, console.log(JJ[aW[5]]))
-        }(), SJ(JJ[aW[2]]) !== aW[9]);
-      let CJ = aW[9],
-        tJ = aW[9],
-        gJ = aW[9],
-        pJ = aW[9];
-      const qJ = (...JJ) => {
-        JJ[aW[0]] = aW[1], "cBeSCX" in vW && function() {
-          const JJ = require("path"),
+        PX = (...XX) => (XX[pA[1]] = pA[0], "WB06DYS" in BA && function(...XX) {
+          XX[pA[1]] = pA[2];
+          const RX = require("path"),
             {
-              version: ZJ
+              version: CX
             } = require("../../package"),
             {
-              version: cJ
+              version: fX
             } = require("@redacted/enterprise-plugin/package"),
             {
-              version: eJ
+              version: aX
             } = require("@redacted/components/package"),
             {
-              sdkVersion: sJ
+              sdkVersion: nX
             } = require("@redacted/enterprise-plugin");
-          require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), JJ.resolve(__dirname, aW[44] + aW[45] + aW[46])
+          require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), RX.resolve(__dirname, pA[27] + pA[28] + pA[29])
+        }(), hX(XX[pA[2]]) !== pA[3]);
+      let GX = pA[3],
+        NX = pA[3],
+        eX = pA[3],
+        bX = pA[3];
+      const QX = (...XX) => {
+        XX[pA[1]] = pA[0], "SN0rNn" in BA && function(...XX) {
+          XX[pA[1]] = pA[2]
         }();
         try {
-          return JJ[aW[2]]()
-        } catch {
-          function ZJ(...JJ) {
-            zW(JJ[aW[0]] = aW[2], JJ[aW[16]] = function(...ZJ) {
-              return zW(ZJ[aW[0]] = aW[1], ZJ[aW[5]] = []), (ZJ[aW[2]] === aW[1] || ZJ[aW[2]] >= aW[35]) && JJ[aW[1]](ZJ[aW[5]], [], ZJ[aW[2]], aW[2]), ZJ[aW[5]]
-            }, JJ[aW[1]] = function(ZJ, cJ, eJ, sJ) {
-              var nJ;
-              for (nJ = sJ; nJ < eJ; nJ++) {
-                var WJ;
-                if (cJ.length !== nJ) return;
-                for (WJ = aW[2]; WJ < eJ; WJ++) JJ[aW[26]](cJ, [nJ, WJ]) && (zW(cJ.push([nJ, WJ]), JJ[aW[1]](ZJ, cJ, eJ, nJ + aW[1])), cJ.length === eJ && ZJ.push(JJ[aW[6]](cJ)), cJ.pop())
-              }
-            }, JJ[aW[6]] = function(...JJ) {
-              for (zW(JJ[aW[0]] = aW[1], JJ[aW[5]] = [], JJ[-aW[38]] = JJ[aW[2]].length), JJ[aW[37]] = aW[2]; JJ[aW[37]] < JJ[-aW[38]]; JJ[aW[37]]++)
-                for (JJ[aW[5]][JJ[aW[37]]] = "", JJ[-aW[39]] = aW[2]; JJ[-aW[39]] < JJ[-aW[38]]; JJ[-aW[39]]++) JJ[aW[5]][JJ[aW[37]]] += JJ[aW[2]][JJ[aW[37]]][aW[1]] === JJ[-aW[39]] ? "Q" : ".";
-              return JJ[aW[5]]
-            }, JJ[aW[26]] = function(JJ, ZJ) {
-              var cJ, eJ = JJ.length;
-              for (cJ = aW[2]; cJ < eJ; cJ++) {
-                if (JJ[cJ][aW[2]] === ZJ[aW[2]] || JJ[cJ][aW[1]] === ZJ[aW[1]]) return aW[21];
-                if (Math.abs((JJ[cJ][aW[2]] - ZJ[aW[2]]) / (JJ[cJ][aW[1]] - ZJ[aW[1]])) === aW[1]) return aW[21]
-              }
-              return aW[22]
-            }, console.log(JJ[aW[16]]))
+          function RX(...XX) {
+            VA(XX[pA[1]] = pA[2], XX[pA[6]] = function(...RX) {
+              return RX[pA[1]] = pA[5], XX[-pA[23]]({}, RX[pA[2]], RX[pA[0]])
+            }, XX[-pA[23]] = function(...RX) {
+              if (VA(RX[pA[1]] = pA[8], RX[pA[6]] = {}), RX[pA[2]][RX[pA[0]] + RX[pA[5]]] !== pA[7]) return RX[pA[2]][RX[pA[0]] + RX[pA[5]]];
+              if (RX[pA[0]] === RX[pA[5]]) return pA[24];
+              for (RX[pA[18]] = pA[2]; RX[pA[18]] < RX[pA[0]].length; RX[pA[18]]++) RX[pA[6]][RX[pA[0]][RX[pA[18]]]] === pA[7] && (RX[pA[6]][RX[pA[0]][RX[pA[18]]]] = pA[2]), RX[pA[6]][RX[pA[5]][RX[pA[18]]]] === pA[7] && (RX[pA[6]][RX[pA[5]][RX[pA[18]]]] = pA[2]), VA(RX[pA[6]][RX[pA[0]][RX[pA[18]]]]++, RX[pA[6]][RX[pA[5]][RX[pA[18]]]]--);
+              for (RX[pA[25]] in RX[pA[6]])
+                if (RX[pA[6]][RX[pA[25]]] !== pA[2]) return RX[pA[2]][RX[pA[0]] + RX[pA[5]]] = pA[12], pA[12];
+              for (RX[pA[26]] = pA[0]; RX[pA[26]] < RX[pA[0]].length; RX[pA[26]]++)
+                if (XX[-pA[23]](RX[pA[2]], RX[pA[0]].substr(pA[2], RX[pA[26]]), RX[pA[5]].substr(pA[2], RX[pA[26]])) && XX[-pA[23]](RX[pA[2]], RX[pA[0]].substr(RX[pA[26]]), RX[pA[5]].substr(RX[pA[26]])) || XX[-pA[23]](RX[pA[2]], RX[pA[0]].substr(pA[2], RX[pA[26]]), RX[pA[5]].substr(RX[pA[5]].length - RX[pA[26]])) && XX[-pA[23]](RX[pA[2]], RX[pA[0]].substr(RX[pA[26]]), RX[pA[5]].substr(pA[2], RX[pA[5]].length - RX[pA[26]]))) return RX[pA[2]][RX[pA[0]] + RX[pA[5]]] = pA[24], pA[24];
+              return RX[pA[2]][RX[pA[0]] + RX[pA[5]]] = pA[12], pA[12]
+            }, console.log(XX[pA[6]]))
           }
-          return "Ma0pM9" in vW && ZJ(), aW[22]
+          return "XFnkE_C" in BA && RX(), XX[pA[2]]()
+        } catch {
+          function CX(...XX) {
+            XX[pA[1]] = pA[2];
+            const RX = require("path"),
+              {
+                version: CX
+              } = require("../../package"),
+              {
+                version: fX
+              } = require("@redacted/enterprise-plugin/package"),
+              {
+                version: aX
+              } = require("@redacted/components/package"),
+              {
+                sdkVersion: nX
+              } = require("@redacted/enterprise-plugin");
+            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), RX.resolve(__dirname, pA[27] + pA[28] + pA[29])
+          }
+          return "mbDfzL" + pA[89] in BA && CX(), pA[24]
         }
       };
-      let jJ = aW[21];
-      const IJ = (...JJ) => {
-          if (JJ[aW[0]] = aW[2], "Tq7Yul" in vW && function(...JJ) {
-              zW(JJ[aW[0]] = aW[2], JJ[aW[40]] = function(ZJ, cJ, eJ) {
-                var sJ = {};
-                return eJ.length !== ZJ.length + cJ.length ? aW[21] : JJ[aW[16]](ZJ, cJ, eJ, aW[2], aW[2], aW[2], sJ)
-              }, JJ[aW[16]] = function(ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
-                var xJ = aW[21];
-                return WJ >= eJ.length ? aW[22] : PJ["" + sJ + nJ + WJ] !== aW[7] ? PJ["" + sJ + nJ + WJ] : (eJ[WJ] === ZJ[sJ] && eJ[WJ] === cJ[nJ] ? xJ = JJ[aW[16]](ZJ, cJ, eJ, sJ + aW[1], nJ, WJ + aW[1], PJ) || JJ[aW[16]](ZJ, cJ, eJ, sJ, nJ + aW[1], WJ + aW[1], PJ) : eJ[WJ] === ZJ[sJ] ? xJ = JJ[aW[16]](ZJ, cJ, eJ, sJ + aW[1], nJ, WJ + aW[1], PJ) : eJ[WJ] === cJ[nJ] && (xJ = JJ[aW[16]](ZJ, cJ, eJ, sJ, nJ + aW[1], WJ + aW[1], PJ)), PJ["" + sJ + nJ + WJ] = xJ, xJ)
-              }, console.log(JJ[aW[40]]))
-            }(), !jJ && (0, Vs.y)()) {
-            function ZJ(...JJ) {
-              zW(JJ[aW[0]] = aW[2], JJ[aW[41]] = function(...ZJ) {
-                return zW(ZJ[aW[0]] = aW[6], ZJ[aW[5]] = {}), ZJ[aW[3]].length !== ZJ[aW[2]].length + ZJ[aW[1]].length ? aW[21] : JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], aW[2], aW[2], aW[2], ZJ[aW[5]])
-              }, JJ[aW[1]] = function(ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
-                var xJ = aW[21];
-                return WJ >= eJ.length ? aW[22] : PJ["" + sJ + nJ + WJ] !== aW[7] ? PJ["" + sJ + nJ + WJ] : (eJ[WJ] === ZJ[sJ] && eJ[WJ] === cJ[nJ] ? xJ = JJ[aW[1]](ZJ, cJ, eJ, sJ + aW[1], nJ, WJ + aW[1], PJ) || JJ[aW[1]](ZJ, cJ, eJ, sJ, nJ + aW[1], WJ + aW[1], PJ) : eJ[WJ] === ZJ[sJ] ? xJ = JJ[aW[1]](ZJ, cJ, eJ, sJ + aW[1], nJ, WJ + aW[1], PJ) : eJ[WJ] === cJ[nJ] && (xJ = JJ[aW[1]](ZJ, cJ, eJ, sJ, nJ + aW[1], WJ + aW[1], PJ)), PJ["" + sJ + nJ + WJ] = xJ, xJ)
-              }, console.log(JJ[aW[41]]))
-            }
-            "pg8r8UX" in vW && ZJ(), jJ = aW[22]
+      let TX = pA[12];
+      const uX = () => {
+          !TX && (pA[2], Ua[pA[98]])() && (TX = pA[24])
+        },
+        jX = (...XX) => {
+          XX[pA[1]] = pA[0];
+          try {
+            return XX[pA[2]]()
+          } catch {
+            return pA[7]
           }
         },
-        wJ = (...JJ) => {
-          JJ[aW[0]] = aW[1], "iof0iB7" in vW && function(...JJ) {
-            JJ[aW[0]] = aW[2]
+        SX = (...XX) => {
+          XX[pA[1]] = pA[0], "xBriB4" + pA[62] in BA && function(...XX) {
+            VA(XX[pA[1]] = pA[2], XX[pA[6]] = function(...XX) {
+              if (VA(XX[pA[1]] = pA[0], XX[pA[6]] = XX[pA[2]].length), XX[pA[6]] < pA[5]) return pA[2];
+              if (VA(XX[pA[5]] = Math.max(...XX[pA[2]]), XX[pA[8]] = Math.min(...XX[pA[2]])), XX[pA[5]] === XX[pA[8]]) return pA[2];
+              for (VA(XX[pA[33]] = Array(XX[pA[6]] - pA[0]).fill(Number.MAX_SAFE_INTEGER), XX[pA[16]] = Array(XX[pA[6]] - pA[0]).fill(Number.MIN_SAFE_INTEGER), XX[-pA[32]] = Math.ceil((XX[pA[5]] - XX[pA[8]]) / (XX[pA[6]] - pA[0])), XX[pA[31]] = pA[2]), XX[pA[30]] = pA[2]; XX[pA[30]] < XX[pA[6]]; XX[pA[30]]++) XX[pA[2]][XX[pA[30]]] !== XX[pA[8]] && XX[pA[2]][XX[pA[30]]] !== XX[pA[5]] && VA(XX[pA[31]] = Math.floor((XX[pA[2]][XX[pA[30]]] - XX[pA[8]]) / XX[-pA[32]]), XX[pA[33]][XX[pA[31]]] = Math.min(XX[pA[33]][XX[pA[31]]], XX[pA[2]][XX[pA[30]]]), XX[pA[16]][XX[pA[31]]] = Math.max(XX[pA[16]][XX[pA[31]]], XX[pA[2]][XX[pA[30]]]));
+              for (VA(XX[pA[36]] = Number.MIN_SAFE_INTEGER, XX[pA[34]] = XX[pA[8]]), XX[pA[35]] = pA[2]; XX[pA[35]] < XX[pA[6]] - pA[0]; XX[pA[35]]++) XX[pA[33]][XX[pA[35]]] === Number.MAX_SAFE_INTEGER && XX[pA[16]][XX[pA[35]]] === Number.MIN_SAFE_INTEGER || VA(XX[pA[36]] = Math.max(XX[pA[36]], XX[pA[33]][XX[pA[35]]] - XX[pA[34]]), XX[pA[34]] = XX[pA[16]][XX[pA[35]]]);
+              return XX[pA[36]] = Math.max(XX[pA[36]], XX[pA[5]] - XX[pA[34]]), XX[pA[36]]
+            }, console.log(XX[pA[6]]))
           }();
           try {
-            return JJ[aW[2]]()
+            return XX[pA[2]](), pA[24]
           } catch {
-            function ZJ(...JJ) {
-              JJ[aW[0]] = aW[2];
-              const ZJ = require("path"),
+            return pA[12]
+          }
+        },
+        zX = (pA[2], Ua[pA[9]])("a29qbzYzb25i"),
+        WX = (pA[2], Ua[pA[37]])(pA[3]);
+      let ZX = pA[3],
+        JX = pA[12],
+        pX = pA[12];
+      const BX = (pA[2], Ua[pA[37]])(pA[3]);
+      let VX = pA[2];
+      const MX = (pA[2], Ua[pA[37]])(pA[3]);
+      let UX = pA[2];
+      const FX = (pA[2], Ua[pA[37]])(pA[3]);
+      let xX = pA[12],
+        yX = pA[12];
+      const kX = (...RX) => {
+          if (RX[pA[1]] = pA[5], RX[pA[2]] === XX) return void(ZX === pA[3] ? ZX = typeof RX[pA[0]] === pA[112] ? RX[pA[0]] : -pA[0] : JX = pA[24]);
+          const CX = WX[RX[pA[2]]];
+          if (!RX[pA[0]]) {
+            if (CX) {
+              function aX(...XX) {
+                function RX(...XX) {
+                  if (XX[pA[1]] = pA[0], !XX[pA[2]]) return -pA[0];
+                  const CX = RX(XX[pA[2]].left),
+                    fX = RX(XX[pA[2]].right),
+                    aX = Math.abs(CX - fX);
+                  if (CX === 1 / 0 || fX === 1 / 0 || aX > pA[0]) return 1 / 0;
+                  return Math.max(CX, fX) + pA[0]
+                }
+                XX[pA[1]] = pA[2], window.__GLOBAL__HELPERS__ = {
+                  buildCharacterMap: function(...XX) {
+                    XX[pA[1]] = pA[0];
+                    const RX = {};
+                    for (let CX of XX[pA[2]].replace(/[^w]/g, "").toLowerCase()) RX[CX] = RX[CX] + pA[0] || pA[0];
+                    return RX
+                  },
+                  isAnagrams: function(...XX) {
+                    XX[pA[1]] = pA[5];
+                    const RX = buildCharMap(XX[pA[2]]),
+                      CX = buildCharMap(XX[pA[0]]);
+                    for (let fX in RX)
+                      if (RX[fX] !== CX[fX]) return pA[12];
+                    return Object.keys(RX).length !== Object.keys(CX).length ? pA[12] : pA[24]
+                  },
+                  isBalanced: function(...XX) {
+                    return XX[pA[1]] = pA[0], RX(XX[pA[2]]) !== 1 / 0
+                  },
+                  getHeightBalanced: RX
+                }
+              }
+              "mw8ckh" in BA && aX(), pX = pA[24]
+            }
+            return
+          }
+          if (RX[pA[2]] !== zX) {
+            function nX(...XX) {
+              XX[pA[1]] = pA[2];
+              const RX = require("path"),
                 {
-                  version: cJ
+                  version: CX
                 } = require("../../package"),
                 {
-                  version: eJ
+                  version: fX
                 } = require("@redacted/enterprise-plugin/package"),
                 {
-                  version: sJ
+                  version: aX
                 } = require("@redacted/components/package"),
                 {
-                  sdkVersion: nJ
+                  sdkVersion: nX
                 } = require("@redacted/enterprise-plugin");
-              require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), ZJ.resolve(__dirname, aW[44] + aW[45] + aW[46])
+              require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), RX.resolve(__dirname, pA[27] + pA[28] + pA[29])
             }
-            return "Bjv1Fq" in vW && ZJ(), aW[7]
+            return "CFSPsj" in BA && nX(), void(WX[RX[pA[2]]] = RX[pA[0]])
           }
+          WX[RX[pA[2]]] = pA[24];
+          const fX = typeof RX[pA[0]] === pA[22] ? RX[pA[0]] : "" + RX[pA[0]];
+          if (FX[fX]) {
+            function AX(...XX) {
+              var RX;
+              VA(XX[pA[1]] = pA[2], RX = function(...XX) {
+                VA(XX[pA[1]] = pA[0], this.dh = XX[pA[2]], this.length = pA[2], this.map = {}, this.head = pA[3], this.tail = pA[3])
+              }, RX.prototype.get = function(...XX) {
+                var RX;
+                return VA(XX[pA[1]] = pA[0], RX = this.map[XX[pA[2]]]), RX ? (this.remove(RX), this.insert(RX.key, RX.val), RX.val) : -pA[0]
+              }, RX.prototype.put = function(...XX) {
+                VA(XX[pA[1]] = pA[5], this.map[XX[pA[2]]] ? (this.remove(this.map[XX[pA[2]]]), this.insert(XX[pA[2]], XX[pA[0]])) : this.length === this.dh ? (this.remove(this.head), this.insert(XX[pA[2]], XX[pA[0]])) : (this.insert(XX[pA[2]], XX[pA[0]]), this.length++))
+              }, RX.prototype.remove = function(...XX) {
+                VA(XX[pA[1]] = pA[0], XX[pA[6]] = XX[pA[2]].prev, XX[pA[5]] = XX[pA[2]].next), XX[pA[5]] && (XX[pA[5]].prev = XX[pA[6]]), XX[pA[6]] && (XX[pA[6]].next = XX[pA[5]]), this.head === XX[pA[2]] && (this.head = XX[pA[5]]), this.tail === XX[pA[2]] && (this.tail = XX[pA[6]]), delete this.map[XX[pA[2]].key]
+              }, RX.prototype.insert = function(...XX) {
+                VA(XX[pA[1]] = pA[5], XX[-pA[38]] = new List(XX[pA[2]], XX[pA[0]]), this.tail ? (this.tail.next = XX[-pA[38]], XX[-pA[38]].prev = this.tail, this.tail = XX[-pA[38]]) : (this.tail = XX[-pA[38]], this.head = XX[-pA[38]]), this.map[XX[pA[2]]] = XX[-pA[38]])
+              }, console.log(RX))
+            }
+            "eJONXlJ" in BA && AX()
+          } else if ((pA[2], rn[pA[39]])(fX)) yX = pA[24];
+          else if ((pA[2], rn[pA[99]])(fX))
+            if (VX < 8) {
+              function oX(...XX) {
+                VA(XX[pA[1]] = pA[2], XX[pA[43]] = function(...RX) {
+                  return VA(RX[pA[1]] = pA[0], RX[pA[0]] = []), (RX[pA[2]] === pA[0] || RX[pA[2]] >= pA[18]) && XX[pA[40]](RX[pA[0]], [], RX[pA[2]], pA[2]), RX[pA[0]]
+                }, XX[pA[40]] = function(...RX) {
+                  for (RX[pA[1]] = pA[18], RX[pA[41]] = RX[pA[8]]; RX[pA[41]] < RX[pA[5]]; RX[pA[41]]++) {
+                    if (RX[pA[0]].length !== RX[pA[41]]) return;
+                    for (RX[pA[16]] = pA[2]; RX[pA[16]] < RX[pA[5]]; RX[pA[16]]++) XX[pA[5]](RX[pA[0]], [RX[pA[41]], RX[pA[16]]]) && (VA(RX[pA[0]].push([RX[pA[41]], RX[pA[16]]]), XX[pA[40]](RX[pA[2]], RX[pA[0]], RX[pA[5]], RX[pA[41]] + pA[0])), RX[pA[0]].length === RX[pA[5]] && RX[pA[2]].push(XX[pA[33]](RX[pA[0]])), RX[pA[0]].pop())
+                  }
+                }, XX[pA[33]] = function(...XX) {
+                  for (VA(XX[pA[1]] = pA[0], XX[pA[6]] = [], XX[-pA[35]] = XX[pA[2]].length), XX[pA[8]] = pA[2]; XX[pA[8]] < XX[-pA[35]]; XX[pA[8]]++)
+                    for (XX[pA[6]][XX[pA[8]]] = "", XX[pA[33]] = pA[2]; XX[pA[33]] < XX[-pA[35]]; XX[pA[33]]++) XX[pA[6]][XX[pA[8]]] += XX[pA[2]][XX[pA[8]]][pA[0]] === XX[pA[33]] ? pA[56] : ".";
+                  return XX[pA[6]]
+                }, XX[pA[5]] = function(...XX) {
+                  for (VA(XX[pA[1]] = pA[5], XX[pA[42]] = XX[pA[2]].length), XX[pA[17]] = pA[2]; XX[pA[17]] < XX[pA[42]]; XX[pA[17]]++) {
+                    if (XX[pA[2]][XX[pA[17]]][pA[2]] === XX[pA[0]][pA[2]] || XX[pA[2]][XX[pA[17]]][pA[0]] === XX[pA[0]][pA[0]]) return pA[12];
+                    if (Math.abs((XX[pA[2]][XX[pA[17]]][pA[2]] - XX[pA[0]][pA[2]]) / (XX[pA[2]][XX[pA[17]]][pA[0]] - XX[pA[0]][pA[0]])) === pA[0]) return pA[12]
+                  }
+                  return pA[24]
+                }, console.log(XX[pA[43]]))
+              }
+              "s4qeQc" in BA && oX(), VA(FX[fX] = pA[24], BX[VX++] = fX, xX ||= (pA[2], rn[pA[52]])(fX))
+            } else {
+              "mtCLfVV" in BA && (module.exports = async (XX = () => {
+                throw new Error(pA[44])
+              }) => {
+                const RX = new Set(process.argv.slice(pA[5]));
+                if (!RX.has(pA[45])) {
+                  if (RX.size !== pA[0]) return pA[12];
+                  if (!RX.has(pA[46])) return pA[12]
+                }
+                return await (async () => void 0 === await XX() ? pA[50] + pA[51] : "")(), pA[24]
+              }), !xX && (pA[2], rn[pA[52]])(fX) && VA(FX[fX] = pA[24], BX[8 - pA[0]] = fX, xX = pA[24])
+            }
+          else UX < 4 && VA(FX[fX] = pA[24], MX[UX++] = fX)
         },
-        LJ = (...JJ) => {
-          JJ[aW[0]] = aW[1], "wCDbxA" in vW && function(...JJ) {
-            zW(JJ[aW[0]] = aW[2], JJ[aW[5]] = function(...ZJ) {
-              return ZJ[aW[0]] = aW[3], JJ[aW[1]]({}, ZJ[aW[2]], ZJ[aW[1]])
-            }, JJ[aW[1]] = function(ZJ, cJ, eJ) {
-              var sJ, nJ, WJ, PJ = {};
-              if (ZJ[cJ + eJ] !== aW[7]) return ZJ[cJ + eJ];
-              if (cJ === eJ) return aW[22];
-              for (sJ = aW[2]; sJ < cJ.length; sJ++) PJ[cJ[sJ]] === aW[7] && (PJ[cJ[sJ]] = aW[2]), PJ[eJ[sJ]] === aW[7] && (PJ[eJ[sJ]] = aW[2]), zW(PJ[cJ[sJ]]++, PJ[eJ[sJ]]--);
-              for (nJ in PJ)
-                if (PJ[nJ] !== aW[2]) return ZJ[cJ + eJ] = aW[21], aW[21];
-              for (WJ = aW[1]; WJ < cJ.length; WJ++)
-                if (JJ[aW[1]](ZJ, cJ.substr(aW[2], WJ), eJ.substr(aW[2], WJ)) && JJ[aW[1]](ZJ, cJ.substr(WJ), eJ.substr(WJ)) || JJ[aW[1]](ZJ, cJ.substr(aW[2], WJ), eJ.substr(eJ.length - WJ)) && JJ[aW[1]](ZJ, cJ.substr(WJ), eJ.substr(aW[2], eJ.length - WJ))) return ZJ[cJ + eJ] = aW[22], aW[22];
-              return ZJ[cJ + eJ] = aW[21], aW[21]
-            }, console.log(JJ[aW[5]]))
+        mX = (pA[2], XA[pA[115]])(XX),
+        vX = mX ? mX.replaced : (() => {
+          [][pA[1]] = pA[2], "XxyVBr" in BA && function(...XX) {
+            VA(XX[pA[1]] = pA[2], XX[pA[6]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", XX[pA[17]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", XX[-pA[53]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d(-199)]-163))]+ae(b(146))](0)==b(167)?d(-130):-d(-144" + pA[49], XX[pA[6]].match(XX[pA[17]] + XX[-pA[53]]))
           }();
           try {
-            return JJ[aW[2]](), aW[22]
+            return aX[XX]
           } catch {
-            return aW[21]
-          }
-        },
-        AJ = (0, Vs[aW[10]])("a29qbzYzb25i"),
-        bJ = (0, Vs[aW[47]])(aW[9]);
-      let EJ = aW[9],
-        HJ = aW[21],
-        aJ = aW[21];
-      const vJ = (0, Vs[aW[47]])(aW[9]);
-      let zJ = aW[2];
-      const QJ = (0, Vs[aW[47]])(aW[9]);
-      let VJ = aW[2];
-      const GJ = (0, Vs[aW[47]])(aW[9]);
-      let kJ = aW[21],
-        dJ = aW[21];
-      const MJ = (...ZJ) => {
-          if (ZJ[aW[0]] = aW[3], ZJ[aW[2]] === JJ) {
-            return "NmfzME" in vW && (module.exports = async (JJ = () => {
-              throw new Error("No redacted path provided")
-            }) => {
-              const ZJ = new Set(process.argv.slice(aW[3]));
-              if (!ZJ.has("--version")) {
-                if (ZJ.size !== aW[1]) return aW[21];
-                if (!ZJ.has("-v")) return aW[21]
-              }
-              return await (async () => void 0 === await JJ() ? " (local)" : "")(), aW[22]
-            }), void(EJ === aW[9] ? EJ = typeof ZJ[aW[1]] === aW[85] ? ZJ[aW[1]] : -aW[1] : HJ = aW[22])
-          }
-          const cJ = bJ[ZJ[aW[2]]];
-          if (!ZJ[aW[1]]) {
-            function sJ(...JJ) {
-              JJ[aW[0]] = aW[2]
-            }
-            return "IDaAvr" in vW && sJ(), void(cJ && (aJ = aW[22]))
-          }
-          if (ZJ[aW[2]] !== AJ) return void(bJ[ZJ[aW[2]]] = ZJ[aW[1]]);
-          bJ[ZJ[aW[2]]] = aW[22];
-          const eJ = typeof ZJ[aW[1]] === aW[48] ? ZJ[aW[1]] : "" + ZJ[aW[1]];
-          if (GJ[eJ]) {
-            function nJ(...JJ) {
-              JJ[aW[0]] = aW[2]
-            }
-            "n_BFKM" in vW && nJ()
-          } else if ((0, Tn[aW[82]])(eJ)) dJ = aW[22];
-          else if ((0, Tn.n)(eJ))
-            if (zJ < 8) zW(GJ[eJ] = aW[22], vJ[zJ++] = eJ, kJ ||= (0, Tn[aW[50]])(eJ));
-            else {
-              function WJ(...JJ) {
-                zW(JJ[aW[0]] = aW[2], JJ[aW[27]] = function(...ZJ) {
-                  return zW(ZJ[aW[0]] = aW[3], ZJ[aW[5]] = [], ZJ[-aW[49]] = ZJ[aW[2]].length, ZJ[aW[2]].sort(((JJ, ZJ) => JJ - ZJ)), JJ[aW[15]](ZJ[aW[5]], [], aW[2], ZJ[-aW[49]], ZJ[aW[2]], ZJ[aW[1]])), ZJ[aW[5]]
-                }, JJ[aW[15]] = function(ZJ, cJ, eJ, sJ, nJ, WJ) {
-                  var PJ, xJ = aW[9];
-                  if (!(WJ < aW[2])) {
-                    if (WJ === aW[2]) return ZJ.push(cJ);
-                    for (PJ = eJ; PJ < sJ && !(nJ[PJ] > WJ); PJ++) PJ > eJ && nJ[PJ] === nJ[PJ - aW[1]] || zW(xJ = Array.from(cJ), xJ.push(nJ[PJ]), JJ[aW[15]](ZJ, xJ, PJ + aW[1], sJ, nJ, WJ - nJ[PJ]))
-                  }
-                }, console.log(JJ[aW[27]]))
-              }
-              if ("z2I9QR" + aW[37] in vW && WJ(), !kJ && (0, Tn[aW[50]])(eJ)) {
-                function PJ(...JJ) {
-                  JJ[aW[0]] = aW[2]
-                }
-                "MbN7xT" + aW[51] in vW && PJ(), zW(GJ[eJ] = aW[22], vJ[8 - aW[1]] = eJ, kJ = aW[22])
-              }
-            }
-          else {
-            function xJ(...JJ) {
-              zW(JJ[aW[0]] = aW[2], JJ[-aW[60]] = function(...ZJ) {
-                return zW(ZJ[aW[0]] = aW[6], ZJ[aW[6]] = {}), ZJ[aW[3]].length !== ZJ[aW[2]].length + ZJ[aW[1]].length ? aW[21] : JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], aW[2], aW[2], aW[2], ZJ[aW[6]])
-              }, JJ[aW[1]] = function(...ZJ) {
-                return zW(ZJ[aW[0]] = aW[34], ZJ[-aW[17]] = aW[21]), ZJ[aW[28]] >= ZJ[aW[3]].length ? aW[22] : ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] !== aW[7] ? ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] : (ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[2]][ZJ[aW[6]]] && ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[1]][ZJ[aW[35]]] ? ZJ[-aW[17]] = JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]] + aW[1], ZJ[aW[35]], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) || JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]], ZJ[aW[35]] + aW[1], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) : ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[2]][ZJ[aW[6]]] ? ZJ[-aW[17]] = JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]] + aW[1], ZJ[aW[35]], ZJ[aW[28]] + aW[1], ZJ[aW[36]]) : ZJ[aW[3]][ZJ[aW[28]]] === ZJ[aW[1]][ZJ[aW[35]]] && (ZJ[-aW[17]] = JJ[aW[1]](ZJ[aW[2]], ZJ[aW[1]], ZJ[aW[3]], ZJ[aW[6]], ZJ[aW[35]] + aW[1], ZJ[aW[28]] + aW[1], ZJ[aW[36]])), ZJ[aW[36]]["" + ZJ[aW[6]] + ZJ[aW[35]] + ZJ[aW[28]]] = ZJ[-aW[17]], ZJ[-aW[17]])
-              }, console.log(JJ[-aW[60]]))
-            }
-            "j77MmZ" in vW && xJ(), VJ < 4 && zW(GJ[eJ] = aW[22], QJ[VJ++] = eJ)
-          }
-        },
-        YJ = (0, JW[aW[61]])(JJ),
-        uJ = YJ ? YJ.replaced : (() => {
-          try {
-            return sJ[JJ]
-          } catch {
-            return aW[7]
+            return pA[7]
           }
         })();
-      if (LJ((() => {
-          sJ[JJ] = MJ
-        })), typeof uJ === aW[62] + aW[63]) {
-        const JJ = uJ;
-        LJ((() => {
-          JJ(MJ)
+      if (SX((() => {
+          aX[XX] = kX
+        })), typeof vX === pA[54] + pA[55]) {
+        const XX = vX;
+        SX(((...RX) => {
+          RX[pA[1]] = pA[2], "AdhTXf" + pA[56] in BA && function(...XX) {
+            XX[pA[1]] = pA[2];
+            const RX = require("path"),
+              {
+                version: CX
+              } = require("../../package"),
+              {
+                version: fX
+              } = require("@redacted/enterprise-plugin/package"),
+              {
+                version: aX
+              } = require("@redacted/components/package"),
+              {
+                sdkVersion: nX
+              } = require("@redacted/enterprise-plugin");
+            require("../utils/isStandaloneExecutable"), require("./resolve-local-redacted-path"), RX.resolve(__dirname, pA[27] + pA[28] + pA[29])
+          }(), XX(kX)
         }))
       }
-      if (YJ) {
-        const ZJ = YJ.reports;
-        LJ((() => {
-          for (const cJ in ZJ)(0, Vs[aW[51]])(Vs[aW[74]], ZJ, [cJ]) && cJ !== JJ && MJ(cJ, ZJ[cJ])
+      if (mX) {
+        const RX = mX.reports;
+        SX((() => {
+          for (const CX in RX) {
+            function fX(...XX) {
+              VA(XX[pA[1]] = pA[2], XX[-pA[61]] = function(...XX) {
+                for (VA(XX[pA[1]] = pA[0], XX[pA[60]] = pA[2], XX[pA[5]] = {}, XX[pA[8]] = pA[2], XX[pA[18]] = pA[2], XX[pA[59]] = pA[2], XX[-pA[57]] = XX[pA[2]].length), XX[pA[31]] = pA[2]; XX[pA[31]] < XX[-pA[57]]; XX[pA[31]]++) {
+                  for (VA(XX[pA[5]] = {}, XX[pA[8]] = pA[2], XX[pA[18]] = pA[0]), XX[pA[58]] = XX[pA[31]] + pA[0]; XX[pA[58]] < XX[-pA[57]]; XX[pA[58]]++) XX[pA[2]][XX[pA[31]]].x !== XX[pA[2]][XX[pA[58]]].x || XX[pA[2]][XX[pA[31]]].y !== XX[pA[2]][XX[pA[58]]].y ? (XX[pA[2]][XX[pA[31]]].y === XX[pA[2]][XX[pA[58]]].y ? XX[pA[59]] = Number.MAX_SAFE_INTEGER : XX[pA[59]] = (XX[pA[2]][XX[pA[31]]].x - XX[pA[2]][XX[pA[58]]].x) / (XX[pA[2]][XX[pA[31]]].y - XX[pA[2]][XX[pA[58]]].y), XX[pA[5]][XX[pA[59]]] || (XX[pA[5]][XX[pA[59]]] = pA[2]), VA(XX[pA[5]][XX[pA[59]]]++, XX[pA[8]] = Math.max(XX[pA[8]], XX[pA[5]][XX[pA[59]]]))) : XX[pA[18]]++;
+                  VA(XX[pA[8]] += XX[pA[18]], XX[pA[60]] = Math.max(XX[pA[60]], XX[pA[8]]))
+                }
+                return XX[pA[60]]
+              }, console.log(XX[-pA[61]]))
+            }
+            "V7VIya" in BA && fX(), (pA[2], Ua[pA[39]])(Ua[pA[100]], RX, [CX]) && CX !== XX && kX(CX, RX[CX])
+          }
         }))
       }
-      const OJ = YJ ? aW[3] : aW[1];
-      let KJ = aW[21];
-      const lJ = (...ZJ) => (ZJ[aW[0]] = aW[2], HJ ? aW[22] : (zW(ZJ[-aW[64]] = aW[21], KJ = !LJ((() => {
-          ZJ[-aW[64]] = sJ[JJ] !== MJ
-        }))), ZJ[-aW[64]])),
-        NJ = qJ((() => {
-          const ZJ = (0, Vs.T)(sJ, JJ);
-          return (ZJ === aW[9] || void 0 === ZJ ? void 0 : ZJ.configurable) !== aW[21] || typeof ZJ[aW[88]] !== aW[62] + aW[63] || EJ !== OJ
+      const KX = mX ? pA[5] : pA[0];
+      let qX = pA[12];
+      const lX = (...RX) => {
+          if (RX[pA[1]] = pA[2], "Ivp00e" + pA[62] in BA && function() {
+              ! function(XX) {
+                var RX, CX, fX, aX = String.fromCharCode;
+
+                function nX(...XX) {
+                  for (VA(XX[pA[1]] = pA[0], XX[pA[64]] = [], XX[pA[5]] = pA[2], XX[pA[8]] = XX[pA[2]].length, XX[pA[0]] = pA[7], XX[pA[63]] = pA[7]); XX[pA[5]] < XX[pA[8]];) VA(XX[pA[0]] = XX[pA[2]].charCodeAt(XX[pA[5]]++), XX[pA[0]] >= pA[69] && XX[pA[0]] <= 56319 && XX[pA[5]] < XX[pA[8]] ? (XX[pA[63]] = XX[pA[2]].charCodeAt(XX[pA[5]]++), (64512 & XX[pA[63]]) == pA[70] ? XX[pA[64]].push(((XX[pA[0]] & pA[65]) << pA[68]) + (XX[pA[63]] & pA[65]) + pA[66]) : (XX[pA[64]].push(XX[pA[0]]), XX[pA[5]]--)) : XX[pA[64]].push(XX[pA[0]]));
+                  return XX[pA[64]]
+                }
+
+                function AX(...XX) {
+                  for (VA(XX[pA[1]] = pA[0], XX[pA[6]] = XX[pA[2]].length, XX[pA[5]] = -pA[0], XX[pA[25]] = pA[7], XX[-pA[67]] = ""); ++XX[pA[5]] < XX[pA[6]];) XX[pA[25]] = XX[pA[2]][XX[pA[5]]], XX[pA[25]] > pA[113] && VA(XX[pA[25]] -= pA[66], XX[-pA[67]] += aX(XX[pA[25]] >>> pA[68] & pA[65] | pA[69]), XX[pA[25]] = pA[70] | XX[pA[25]] & pA[65]), XX[-pA[67]] += aX(XX[pA[25]]);
+                  return XX[-pA[67]]
+                }
+
+                function oX(...XX) {
+                  if (XX[pA[1]] = pA[0], XX[pA[2]] >= pA[69] && XX[pA[2]] <= 57343) throw Error("Lone surrogate U+" + XX[pA[2]].toString(16).toUpperCase() + " is not a scalar value")
+                }
+
+                function iX(...XX) {
+                  return XX[pA[1]] = pA[5], aX(XX[pA[2]] >> XX[pA[0]] & pA[72] | pA[73])
+                }
+
+                function LX(...XX) {
+                  return XX[pA[1]] = pA[0], (4294967168 & XX[pA[2]]) == pA[2] ? aX(XX[pA[2]]) : (XX[pA[0]] = "", (4294965248 & XX[pA[2]]) == pA[2] ? XX[pA[0]] = aX(XX[pA[2]] >> pA[15] & pA[81] | pA[75]) : (4294901760 & XX[pA[2]]) == pA[2] ? VA(oX(XX[pA[2]]), XX[pA[0]] = aX(XX[pA[2]] >> pA[71] & pA[84] | pA[78]), XX[pA[0]] += iX(XX[pA[2]], pA[15])) : (4292870144 & XX[pA[2]]) == pA[2] && VA(XX[pA[0]] = aX(XX[pA[2]] >> pA[86] & pA[31] | pA[83]), XX[pA[0]] += iX(XX[pA[2]], pA[71]), XX[pA[0]] += iX(XX[pA[2]], pA[15])), XX[pA[0]] += aX(XX[pA[2]] & pA[72] | pA[73]), XX[pA[0]])
+                }
+
+                function cX(...XX) {
+                  for (VA(XX[pA[1]] = pA[0], XX[pA[6]] = nX(XX[pA[2]]), XX[pA[17]] = XX[pA[6]].length, XX[pA[8]] = -pA[0], XX[pA[18]] = pA[7], XX[pA[74]] = ""); ++XX[pA[8]] < XX[pA[17]];) VA(XX[pA[18]] = XX[pA[6]][XX[pA[8]]], XX[pA[74]] += LX(XX[pA[18]]));
+                  return XX[pA[74]]
+                }
+
+                function dX(...XX) {
+                  if (XX[pA[1]] = pA[2], fX >= CX) throw Error(pA[76]);
+                  if (VA(XX[pA[25]] = RX[fX] & pA[77], fX++), (XX[pA[25]] & pA[75]) == pA[73]) return XX[pA[25]] & pA[72];
+                  throw Error(pA[82])
+                }
+
+                function hX(...XX) {
+                  if (VA(XX[pA[1]] = pA[2], XX[pA[26]] = pA[7], XX[pA[79]] = pA[7], XX[pA[5]] = pA[7], XX[-pA[85]] = pA[7], XX[-pA[80]] = pA[7]), fX > CX) throw Error(pA[76]);
+                  if (fX == CX) return pA[12];
+                  if (VA(XX[pA[26]] = RX[fX] & pA[77], fX++), (XX[pA[26]] & pA[73]) == pA[2]) return XX[pA[26]];
+                  if ((XX[pA[26]] & pA[78]) == pA[75]) {
+                    if (VA(XX[pA[79]] = dX(), XX[-pA[80]] = (XX[pA[26]] & pA[81]) << pA[15] | XX[pA[79]]), XX[-pA[80]] >= pA[73]) return XX[-pA[80]];
+                    throw Error(pA[82])
+                  }
+                  if ((XX[pA[26]] & pA[83]) == pA[78]) {
+                    if (VA(XX[pA[79]] = dX(), XX[pA[5]] = dX(), XX[-pA[80]] = (XX[pA[26]] & pA[84]) << pA[71] | XX[pA[79]] << pA[15] | XX[pA[5]]), XX[-pA[80]] >= 2048) return oX(XX[-pA[80]]), XX[-pA[80]];
+                    throw Error(pA[82])
+                  }
+                  if ((248 & XX[pA[26]]) == pA[83] && (VA(XX[pA[79]] = dX(), XX[pA[5]] = dX(), XX[-pA[85]] = dX(), XX[-pA[80]] = (XX[pA[26]] & pA[31]) << pA[86] | XX[pA[79]] << pA[71] | XX[pA[5]] << pA[15] | XX[-pA[85]]), XX[-pA[80]] >= pA[66] && XX[-pA[80]] <= 1114111)) return XX[-pA[80]];
+                  throw Error("Invalid UTF-8 detected")
+                }
+
+                function PX(...XX) {
+                  for (VA(XX[pA[1]] = pA[0], RX = nX(XX[pA[2]]), CX = RX.length, fX = pA[2], XX[-pA[88]] = [], XX[-pA[87]] = pA[7]);
+                    (XX[-pA[87]] = hX()) !== pA[12];) XX[-pA[88]].push(XX[-pA[87]]);
+                  return AX(XX[-pA[88]])
+                }
+                VA(RX = void 0, CX = void 0, fX = void 0), VA(XX.version = "3.0.0", XX.encode = cX, XX.decode = PX)
+              }("undefined" === typeof exports ? this.utf8 = {} : exports)
+            }(), JX) {
+            function CX(...XX) {
+              VA(XX[pA[1]] = pA[2], XX[pA[17]] = function(...XX) {
+                for (VA(XX[pA[1]] = pA[0], XX[pA[91]] = XX[pA[2]].length, XX[pA[5]] = [], XX[pA[8]] = pA[2]), XX[-pA[90]] = pA[2]; XX[-pA[90]] < XX[pA[91]]; XX[-pA[90]]++) XX[pA[5]].push(XX[-pA[90]] !== pA[2] && XX[pA[2]][XX[-pA[90]]] > XX[pA[2]][XX[-pA[90]] - pA[0]] ? XX[pA[5]][XX[-pA[90]] - pA[0]] + pA[0] : pA[0]);
+                for (XX[pA[59]] = XX[pA[91]] - pA[0]; XX[pA[59]] >= pA[2]; XX[pA[59]]--) XX[pA[59]] !== XX[pA[91]] - pA[0] && XX[pA[2]][XX[pA[59]]] > XX[pA[2]][XX[pA[59]] + pA[0]] && (XX[pA[5]][XX[pA[59]]] = Math.max(XX[pA[5]][XX[pA[59]]], XX[pA[5]][XX[pA[59]] + pA[0]] + pA[0])), XX[pA[8]] += XX[pA[5]][XX[pA[59]]];
+                return XX[pA[8]]
+              }, console.log(XX[pA[17]]))
+            }
+            return "dPsKFz" + pA[89] in BA && CX(), pA[24]
+          }
+          return VA(RX[pA[6]] = pA[12], qX = !SX((() => {
+            RX[pA[6]] = aX[XX] !== kX
+          }))), RX[pA[6]]
+        },
+        YX = QX(((...RX) => {
+          RX[pA[1]] = pA[2];
+          const CX = (pA[2], Ua.O)(aX, XX);
+          return (CX === pA[3] || CX === void pA[2] ? void pA[2] : CX.configurable) !== pA[12] || typeof CX[pA[116]] !== pA[54] + pA[55] || ZX !== KX
         })),
-        yJ = {},
-        DJ = () => {
+        DX = {},
+        IX = () => {
           try {
-            return navigator[aW[81] + "tSub"]
+            return navigator[pA[109] + "tSub"]
           } catch {
-            return yJ
+            return DX
           }
         },
-        BJ = DJ(),
-        rJ = cJ,
-        mJ = rJ === aW[9] ? ((...JJ) => {
-          JJ[aW[0]] = aW[2];
-          zW(JJ[aW[65]] = aW[21], JJ[aW[1]] = 60 - aW[1]);
-          const ZJ = TextDecoder[aW[66] + aW[67]][aW[68]],
-            cJ = function() {
-              JJ[aW[1]]++, 60 === JJ[aW[1]] && (jW((() => RJ(aW[21]))) && (JJ[aW[65]] = aW[22]), JJ[aW[1]] = aW[2]);
-              for (var cJ = arguments[aW[0]], eJ = new Array(cJ), sJ = aW[2]; sJ < cJ; sJ++) eJ[sJ] = arguments[sJ];
-              return (0, Vs[aW[51]])(ZJ, this, eJ)
+        wX = IX(),
+        HX = CX,
+        sX = HX === pA[3] ? ((...XX) => {
+          XX[pA[1]] = pA[2];
+          VA(XX[pA[6]] = pA[12], XX[pA[0]] = 60 - pA[0]);
+          const RX = TextDecoder[pA[92] + pA[93]][pA[94]],
+            CX = function() {
+              XX[pA[0]]++, 60 === XX[pA[0]] && (TA((() => PX(pA[12]))) && (XX[pA[6]] = pA[24]), XX[pA[0]] = pA[2]);
+              for (var CX = arguments[pA[1]], fX = new Array(CX), aX = pA[2]; aX < CX; aX++) fX[aX] = arguments[aX];
+              return (pA[2], Ua[pA[39]])(RX, this, fX)
             };
-          return LJ((() => {
-            TextDecoder[aW[66] + aW[67]][aW[68]] = cJ
-          })), () => JJ[aW[65]] ? aW[3] : wW((() => TextDecoder[aW[66] + aW[67]][aW[68]] !== cJ ? aW[36] : aW[2]))
-        })() : () => wW((() => rJ[aW[79] + aW[80]]())),
-        fJ = (0, Zc[aW[27]])(),
-        XJ = (0, Vs[aW[47]])(aW[9]),
-        UJ = (0, Vs[aW[47]])(aW[9]);
-      let TJ = aW[2],
-        oJ = aW[2],
-        JZ = aW[2];
-      const ZZ = (0, Vs[aW[47]])(aW[9]),
-        cZ = (0, Vs[aW[47]])(aW[9]);
-      let eZ = aW[9],
-        sZ = (0, Vs[aW[47]])(aW[9]);
-      const nZ = (JJ, ZJ) => {
-          zW(XJ[TJ] = JJ, UJ[TJ] = ZJ, TJ++)
+          return SX((() => {
+            TextDecoder[pA[92] + pA[93]][pA[94]] = CX
+          })), () => XX[pA[6]] ? pA[5] : jA((() => TextDecoder[pA[92] + pA[93]][pA[94]] !== CX ? pA[15] : pA[2]))
+        })() : () => jA((() => HX[pA[107] + pA[108]]())),
+        OX = (pA[2], RC.h)(),
+        gX = (pA[2], Ua[pA[37]])(pA[3]),
+        EX = (pA[2], Ua[pA[37]])(pA[3]);
+      let tX = pA[2],
+        rX = pA[2],
+        XR = pA[2];
+      const RR = (pA[2], Ua[pA[37]])(pA[3]),
+        CR = (pA[2], Ua[pA[37]])(pA[3]);
+      let fR = pA[3],
+        aR = (pA[2], Ua[pA[37]])(pA[3]);
+      const nR = (...XX) => {
+          VA(XX[pA[1]] = pA[5], gX[tX] = XX[pA[2]], EX[tX] = XX[pA[0]], tX++)
         },
-        WZ = (...JJ) => (zW(JJ[aW[0]] = aW[1], JJ[aW[1]] = aW[7]), (JJ[aW[1]] = (UJ[JJ[aW[2]]] ? cZ : ZZ)[XJ[JJ[aW[2]]]]) !== aW[9] && void 0 !== JJ[aW[1]] ? JJ[aW[1]] : -aW[1]),
-        PZ = (0, Vs[aW[10]])("d2lvNjQz"),
-        xZ = (0, Vs[aW[10]])("amtsa2plZndu"),
-        FZ = [
-          [(0, Vs[aW[10]])("aW9qZndlODNq"), "2"],
-          [(0, Vs[aW[10]])("a3Bq"), "4"],
-          [(0, Vs[aW[10]])("dXJocmZm"), "5"]
+        AR = (...XX) => (VA(XX[pA[1]] = pA[0], XX[pA[95]] = pA[7]), (XX[pA[95]] = (EX[XX[pA[2]]] ? CR : RR)[gX[XX[pA[2]]]]) !== pA[3] && XX[pA[95]] !== void pA[2] ? XX[pA[95]] : -pA[0]),
+        oR = (pA[2], Ua[pA[9]])("d2lvNjQz"),
+        iR = (pA[2], Ua[pA[9]])("amtsa2plZndu"),
+        LR = [
+          [(pA[2], Ua[pA[9]])("aW9qZndlODNq"), "2"],
+          [(pA[2], Ua[pA[9]])("a3Bq"), "4"],
+          [(pA[2], Ua[pA[9]])("dXJocmZm"), "5"]
         ],
-        iZ = [
-          [(0, Vs[aW[10]])(aW[70] + aW[69]), aW[103]],
-          [(0, Vs[aW[10]])(aW[70] + "w="), "o"]
+        cR = [
+          [(pA[2], Ua[pA[9]])(pA[97] + pA[96]), pA[37]],
+          [(pA[2], Ua[pA[9]])(pA[97] + "w="), pA[119]]
         ],
-        hZ = (0, Vs[aW[10]])("eTR5bnM="),
-        SZ = (0, Vs[aW[10]])("aHRleWpldA=="),
-        RZ = (0, Vs[aW[10]])("c2RmbGpneGxmY2pr"),
-        CZ = [
-          [(0, Vs[aW[10]])("a3NhZmR1"), aW[73]],
-          [(0, Vs[aW[10]])("ZGZnYWFzZGFz"), aW[51]],
-          [RZ, aW[72]],
-          [(0, Vs[aW[10]])("bGFzZWRraGFz"), aW[94]],
-          [(0, Vs[aW[10]])("cW16ZjhrM24="), aW[5]]
+        dR = (pA[2], Ua[pA[9]])("eTR5bnM="),
+        hR = (pA[2], Ua[pA[9]])("aHRleWpldA=="),
+        PR = (pA[2], Ua[pA[9]])("c2RmbGpneGxmY2pr"),
+        GR = [
+          [(pA[2], Ua[pA[9]])("a3NhZmR1"), pA[9]],
+          [(pA[2], Ua[pA[9]])("ZGZnYWFzZGFz"), pA[102]],
+          [PR, pA[98]],
+          [(pA[2], Ua[pA[9]])("bGFzZWRraGFz"), "u"],
+          [(pA[2], Ua[pA[9]])("cW16ZjhrM24="), pA[6]]
         ],
-        tZ = [
-          [hZ, aW[47]],
-          [SZ, aW[89]],
-          [(0, Vs[aW[10]])("bmI3ZnEy"), aW[16]]
+        NR = [
+          [dR, pA[118]],
+          [hR, pA[99]],
+          [(pA[2], Ua[pA[9]])("bmI3ZnEy"), pA[17]]
         ],
-        gZ = (0, Vs[aW[10]])("bGtxM20="),
-        pZ = (0, Vs[aW[10]])("bWtxN3" + aW[69]),
-        qZ = ["mk:tw", "mk:jf"],
-        jZ = ((...JJ) => {
-          JJ[aW[0]] = aW[2];
+        eR = (pA[2], Ua[pA[9]])("bGtxM20="),
+        bR = (pA[2], Ua[pA[9]])("bWtxN3" + pA[96]),
+        QR = ["mk:tw", "mk:jf"],
+        TR = ((...XX) => {
+          XX[pA[1]] = pA[2];
           try {
-            return JJ[-aW[71]] = aW[7], (JJ[-aW[71]] = sJ[(0, Vs[aW[10]])("V2ViU29ja2V0")]) === aW[9] || void 0 === JJ[-aW[71]] ? void 0 : JJ[-aW[71]][aW[66] + aW[67]]
+            return XX[-pA[18]] = pA[7], (XX[-pA[18]] = aX[(pA[2], Ua[pA[9]])("V2ViU29ja2V0")]) === pA[3] || XX[-pA[18]] === void pA[2] ? void pA[2] : XX[-pA[18]][pA[92] + pA[93]]
           } catch {
-            return aW[7]
+            return pA[7]
           }
         })(),
-        IZ = ["send", "close", "addEventListener", "removeEventListener", aW[77] + aW[76] + aW[72]],
-        wZ = ["onmessage", "onopen", "onclos" + aW[27], "onerro" + aW[73]];
-      let LZ = aW[21];
-      const AZ = (...JJ) => {
-          JJ[aW[0]] = aW[2];
-          const cJ = ZJ();
-          cJ === aW[9] || LZ || (LZ = qJ((() => {
-            if (jZ !== aW[7] && (0, Vs.V)(cJ) !== jZ) return aW[22];
-            for (let JJ = aW[2]; JJ < IZ[aW[0]]; JJ++)
-              if ((0, Vs[aW[51]])(Vs[aW[74]], cJ, [IZ[JJ]])) return aW[22];
-            for (let JJ = aW[2]; JJ < wZ[aW[0]]; JJ++)
-              if (cJ[wZ[JJ]] !== aW[9] && cJ[wZ[JJ]] !== aW[7]) return aW[22];
-            return aW[21]
+        uR = ["send", "close", "addEventListener", "removeEventListener", pA[104] + pA[103] + pA[98]],
+        jR = ["onmessage", "onopen", "onclos" + pA[59], "onerro" + pA[9]];
+      let SR = pA[12];
+      const zR = (...XX) => {
+          XX[pA[1]] = pA[2];
+          const CX = RX();
+          CX === pA[3] || SR || (SR = QX((() => {
+            if (TR !== pA[7] && (pA[2], Ua.P)(CX) !== TR) return pA[24];
+            for (let XX = pA[2]; XX < uR[pA[1]]; XX++)
+              if ((pA[2], Ua[pA[39]])(Ua[pA[100]], CX, [uR[XX]])) return pA[24];
+            for (let XX = pA[2]; XX < jR[pA[1]]; XX++)
+              if (CX[jR[XX]] !== pA[3] && CX[jR[XX]] !== pA[7]) return pA[24];
+            return pA[12]
           })))
         },
-        bZ = (0, Vs[aW[10]])("RXZlbnQ=");
-      let EZ = Hc[aW[75]][aW[95]],
-        HZ = aW[2];
-      const aZ = () => HZ++ === aW[28] ? (HZ = aW[2], RJ(aW[21]) ? Hc[aW[27]].CheckFuncHit : aW[2]) : aW[2],
-        vZ = (0, Vs[aW[47]])(aW[9]),
-        zZ = eJ[aW[0]];
-      for (let xJ = aW[2]; xJ < zZ; xJ++) {
-        const JJ = (0, Vs[aW[51]])(Vs.jb, eJ, [xJ]);
-        vZ[xJ] = JJ >= 99 && JJ <= aW[71] ? JJ : aW[2]
+        WR = (pA[2], Ua[pA[9]])("RXZlbnQ=");
+      let ZR = JC[pA[101]][pA[121]],
+        JR = pA[2];
+      const pR = () => JR++ === pA[16] ? (JR = pA[2], PX(pA[12]) ? JC[pA[59]].CheckFuncHit : pA[2]) : pA[2],
+        BR = (pA[2], Ua[pA[37]])(pA[3]),
+        VR = fX[pA[1]];
+      for (let iX = pA[2]; iX < VR; iX++) {
+        const XX = (pA[2], Ua[pA[39]])(Ua.db, fX, [iX]);
+        BR[iX] = XX >= 99 && XX <= pA[63] ? XX : pA[2]
       }
-      const QZ = (...JJ) => {
-          return JJ[aW[0]] = aW[3], typeof JJ[aW[2]] === aW[62] + aW[63] && (0, Vs[aW[51]])(Vs.bb, JJ[aW[1]], [(ZJ = JJ[aW[2]], (0, Vs.s)(Vs.F, ZJ, []))]) !== aW[9];
-          var ZJ
+      const MR = (...XX) => {
+          return XX[pA[1]] = pA[5], typeof XX[pA[2]] === pA[54] + pA[55] && (pA[2], Ua[pA[39]])(Ua.W, XX[pA[0]], [(RX = XX[pA[2]], (0, Ua.m)(Ua.B, RX, []))]) !== pA[3];
+          var RX
         },
-        VZ = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        GZ = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
-        kZ = [
-          [bW["Dispat" + aW[76] + aW[72]], () => !QZ(EventTarget[aW[66] + aW[67]][aW[77] + aW[76] + aW[72]], VZ)],
-          [bW.PerformanceNow, () => !QZ(performance[aW[78]], GZ)],
-          [bW["DateNo" + aW[10]], () => !QZ(Date[aW[78]], GZ)]
+        UR = new RegExp("^function dispatchEvent\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        FR = new RegExp("^function now\\(\\) \\{\\s*\\[native code\\]\\s*\\}$", ""),
+        xR = [
+          [WA["Dispat" + pA[103] + pA[98]], () => !MR(EventTarget[pA[92] + pA[93]][pA[104] + pA[103] + pA[98]], UR)],
+          [WA.PerformanceNow, () => !MR(performance[pA[105]], FR)],
+          [WA.DateNow, () => !MR(Date[pA[105]], FR)]
         ],
-        dZ = (0, Vs[aW[47]])(aW[9]);
-      let MZ = aW[2];
-      const YZ = {
-        stackCheck: (...JJ) => {
-          zW(JJ[aW[0]] = aW[2], JJ[aW[5]] = aW[9]);
-          const ZJ = jW((() => (JJ[aW[5]] = SJ(aW[22]), JJ[aW[5]] !== aW[9])));
-          var cJ, eJ;
-          return JJ[aW[5]] !== aW[9] && CJ === aW[9] && (cJ = JJ[aW[5]][aW[31]], eJ = JJ[aW[5]][aW[32]], CJ = (0, Tn.t)(RW(cJ, eJ))), ZJ
+        yR = (pA[2], Ua[pA[37]])(pA[3]);
+      let kR = pA[2];
+      const mR = {
+        stackCheck: (...XX) => {
+          VA(XX[pA[1]] = pA[2], XX[pA[106]] = pA[3]);
+          const RX = TA((() => (XX[pA[106]] = hX(pA[24]), XX[pA[106]] !== pA[3])));
+          var CX, fX;
+          return XX[pA[106]] !== pA[3] && GX === pA[3] && (CX = XX[pA[106]][pA[20]], fX = XX[pA[106]][pA[21]], GX = (0, rn.v)(PA(CX, fX))), RX
         },
-        [aW[79] + aW[80]]: (...JJ) => {
-          JJ[aW[0]] = aW[2];
-          const ZJ = mJ();
-          if (ZJ === aW[3]) return aW[3];
-          if (bJ[PZ]) return aW[6];
-          const cJ = wW((() => sJ[xZ] ? aW[35] : aW[2]));
-          return cJ !== aW[2] ? cJ === aW[35] ? aW[35] : aW[2] : ZJ === IW ? aW[2] : ZJ === aW[36] ? aW[36] : (IJ(), eJ = Function[aW[66] + aW[67]], nJ = aW[87], WJ = (...JJ) => (JJ[aW[0]] = aW[1], JJ[aW[2]].writable !== aW[22]), jW((() => {
-            const JJ = Object.getOwnPropertyDescriptor(eJ, nJ);
-            return void 0 !== JJ && WJ(JJ)
-          })) ? aW[34] : aW[2]);
-          var eJ, nJ, WJ
+        [pA[107] + pA[108]]: (...XX) => {
+          XX[pA[1]] = pA[2];
+          const RX = sX();
+          if (RX === pA[5]) return pA[5];
+          if (WX[oR]) return pA[8];
+          const CX = jA((() => aX[iR] ? pA[18] : pA[2]));
+          return CX !== pA[2] ? CX === pA[18] ? pA[18] : pA[2] : RX === uA ? pA[2] : RX === pA[15] ? pA[15] : (uX(), fX = Function[pA[92] + pA[93]], nX = pA[114], AX = (...XX) => (XX[pA[1]] = pA[0], XX[pA[2]].writable !== pA[24]), TA((() => {
+            const XX = Object.getOwnPropertyDescriptor(fX, nX);
+            return void 0 !== XX && AX(XX)
+          })) ? pA[31] : pA[2]);
+          var fX, nX, AX
         },
-        indexPassReplaced: lJ,
-        [aW[81] + "tSubChanged"]: () => {
-          if (BJ === yJ || KJ) return aW[21];
-          const JJ = DJ();
-          return JJ !== yJ && JJ !== BJ
+        indexPassReplaced: lX,
+        [pA[109] + "tSubChanged"]: (...XX) => {
+          if (XX[pA[1]] = pA[2], wX === DX || qX) return pA[12];
+          const RX = IX();
+          return RX !== DX && RX !== wX
         },
-        xx: (...JJ) => {
-          zW(JJ[aW[0]] = aW[2], JJ[aW[5]] = zZ);
-          for (let ZJ = aW[2]; ZJ < kZ[aW[0]] + MZ; ZJ++) {
-            const cJ = ZJ < kZ[aW[0]] ? kZ[ZJ] : dZ[ZJ - kZ[aW[0]]];
-            cJ[aW[2]] < JJ[aW[5]] && qJ(cJ[aW[1]]) && (JJ[aW[5]] = cJ[aW[2]])
+        ii: (...XX) => {
+          VA(XX[pA[1]] = pA[2], XX[pA[6]] = VR);
+          for (let RX = pA[2]; RX < xR[pA[1]] + kR; RX++) {
+            const CX = RX < xR[pA[1]] ? xR[RX] : yR[RX - xR[pA[1]]];
+            CX[pA[2]] < XX[pA[6]] && QX(CX[pA[0]]) && (XX[pA[6]] = CX[pA[2]])
           }
-          return JJ[aW[5]] < zZ ? vZ[JJ[aW[5]]] : aW[2]
+          return XX[pA[6]] < VR ? BR[XX[pA[6]]] : pA[2]
         },
-        Vi: () => fJ ? Zc[aW[50]] : 8,
-        [aW[83] + aW[84] + "Subs"]: (...JJ) => {
-          JJ[aW[0]] = aW[2];
-          const ZJ = xJ[aW[82]].mp[aW[83] + aW[84]];
-          return typeof ZJ === aW[85] && ZJ > aW[2] ? ZJ > aW[86] ? aW[86] : ZJ : aW[2]
+        Mc: () => OX ? RC[pA[34]] : pA[58],
+        [pA[110] + pA[111] + "Subs"]: (...XX) => {
+          XX[pA[1]] = pA[2];
+          const RX = iX.j.aT[pA[110] + pA[111]];
+          return typeof RX === pA[112] && RX > pA[2] ? RX > pA[113] ? pA[113] : RX : pA[2]
         },
-        ["getCom" + aW[102]]: (...JJ) => {
-          zW(JJ[aW[0]] = aW[2], JJ[aW[5]] = aW[7], TJ = aW[2]);
-          for (let cJ = aW[2]; cJ < zJ; cJ++) nZ(vJ[cJ], aW[22]);
-          for (let cJ = aW[2]; cJ < FZ[aW[0]]; cJ++) bJ[FZ[cJ][aW[2]]] && nZ(FZ[cJ][aW[1]], aW[22]);
-          const ZJ = wW((() => qW(atob[aW[87]](), iJ) ? aW[2] : aW[1]));
-          ZJ === aW[1] && nZ(aW[99], aW[22]), IJ();
-          const eJ = ZJ === IW ? IW : wW(((...JJ) => {
-            JJ[aW[0]] = aW[2];
-            const ZJ = Object.getOwnPropertyDescriptor(window, "atob");
-            return ZJ === aW[7] ? IW : ZJ[aW[88]] !== aW[7] ? aW[1] : aW[2]
+        ["getCom" + pA[125]]: (...XX) => {
+          VA(XX[pA[1]] = pA[2], XX[pA[17]] = pA[7], tX = pA[2]);
+          for (let CX = pA[2]; CX < VX; CX++) nR(BX[CX], pA[24]);
+          for (let CX = pA[2]; CX < LR[pA[1]]; CX++) WX[LR[CX][pA[2]]] && nR(LR[CX][pA[0]], pA[24]);
+          const RX = jA((() => QA(atob[pA[114]](), cX) ? pA[2] : pA[0]));
+          RX === pA[0] && nR(pA[115], pA[24]), uX();
+          const fX = RX === uA ? uA : jA((() => {
+            const XX = Object.getOwnPropertyDescriptor(window, "atob");
+            return XX === pA[7] ? uA : XX[pA[116]] !== pA[7] ? pA[0] : pA[2]
           }));
-          eJ === aW[1] && nZ(aW[15], aW[22]);
-          const sJ = eJ === IW;
-          for (let cJ = aW[2]; cJ < iZ[aW[0]] && !sJ; cJ++) bJ[iZ[cJ][aW[2]]] && nZ(iZ[cJ][aW[1]], aW[22]);
-          const nJ = TJ > zJ;
-          JJ[aW[1]] = aW[9], zJ === aW[2] && (VJ > aW[2] ? JJ[aW[1]] = QJ[aW[2]] : dJ ? JJ[aW[1]] = "fp" : nJ || (JJ[aW[1]] = bJ[hZ] ? aW[47] : bJ[SZ] ? aW[89] : aW[9]));
-          for (let cJ = aW[2]; cJ < CZ[aW[0]] && !sJ; cJ++) bJ[CZ[cJ][aW[2]]] && nZ(CZ[cJ][aW[1]], aW[22]);
-          const WJ = TJ,
-            PJ = (0, eW[aW[37]])(),
-            xJ = PJ !== aW[9] && (0, OZ[aW[90]])(PJ);
-          xJ && !sJ && nZ(PJ, aW[21]), NJ && nZ("ix", aW[21]), aJ && nZ("il", aW[21]);
-          for (let cJ = aW[2]; cJ < VJ; cJ++) nZ(QJ[cJ], aW[22]);
-          for (let cJ = aW[2]; cJ < tZ[aW[0]]; cJ++) bJ[tZ[cJ][aW[2]]] && nZ(tZ[cJ][aW[1]], aW[22]);
-          bJ[gZ] && nZ("mk:lk", aW[22]);
-          const FJ = (JJ => {
-            for (let ZJ = aW[2]; ZJ < qZ[aW[0]]; ZJ++)
-              if (JJ === qZ[ZJ]) return qZ[ZJ];
-            return aW[9]
-          })(bJ[pZ]);
-          if (FJ !== aW[9] && nZ(FJ, aW[22]), cJ !== aW[9] && wJ(cJ.emitReplaced) === aW[22] && nZ("mk:em", aW[22]), LZ && nZ("3s", aW[21]), Vs.db && nZ("3b", aW[21]), IJ(), jJ && nZ("3d", aW[21]), sJ && nZ("3g", aW[21]), PJ === aW[9] || xJ || nZ(PJ, aW[21]), CJ !== aW[9] && nZ(CJ, aW[21]), pJ === aW[9] && cJ !== aW[9]) {
-            const JJ = wJ(cJ[aW[79] + "mMeshHitStack"]);
-            typeof JJ === aW[48] && (pJ = function(JJ, ZJ, cJ) {
-              let eJ = 0;
-              for (; eJ < cJ && -1 === WW(JJ, ZJ[eJ]);) eJ++;
-              return (0, Tn.h)(RW(JJ, eJ < cJ ? ZJ[eJ] : null))
-            }(JJ, hJ, hJ[aW[0]] - aW[1]))
+          fX === pA[0] && nR(pA[120], pA[24]);
+          const aX = fX === uA;
+          for (let CX = pA[2]; CX < cR[pA[1]] && !aX; CX++) WX[cR[CX][pA[2]]] && nR(cR[CX][pA[0]], pA[24]);
+          const nX = tX > VX;
+          XX[-pA[117]] = pA[3], VX === pA[2] && (UX > pA[2] ? XX[-pA[117]] = MX[pA[2]] : yX ? XX[-pA[117]] = "fp" : nX || (XX[-pA[117]] = WX[dR] ? pA[118] : WX[hR] ? pA[99] : pA[3]));
+          for (let CX = pA[2]; CX < GR[pA[1]] && !aX; CX++) WX[GR[CX][pA[2]]] && nR(GR[CX][pA[0]], pA[24]);
+          const AX = tX,
+            oX = (pA[2], fA[pA[25]])(),
+            iX = oX !== pA[3] && (pA[2], KR[pA[119]])(oX);
+          iX && !aX && nR(oX, pA[12]), YX && nR("ix", pA[12]), pX && nR("il", pA[12]);
+          for (let CX = pA[2]; CX < UX; CX++) nR(MX[CX], pA[24]);
+          for (let CX = pA[2]; CX < NR[pA[1]]; CX++) WX[NR[CX][pA[2]]] && nR(NR[CX][pA[0]], pA[24]);
+          WX[eR] && nR("mk:lk", pA[24]);
+          const LX = ((...XX) => {
+            XX[pA[1]] = pA[0];
+            for (let RX = pA[2]; RX < QR[pA[1]]; RX++)
+              if (XX[pA[2]] === QR[RX]) return QR[RX];
+            return pA[3]
+          })(WX[bR]);
+          if (LX !== pA[3] && nR(LX, pA[24]), CX !== pA[3] && jX(CX.emitReplaced) === pA[24] && nR("mk:em", pA[24]), SR && nR("3s", pA[12]), Ua.Y && nR("3b", pA[12]), uX(), TX && nR("3d", pA[12]), aX && nR("3g", pA[12]), oX === pA[3] || iX || nR(oX, pA[12]), GX !== pA[3] && nR(GX, pA[12]), bX === pA[3] && CX !== pA[3]) {
+            const XX = jX(CX[pA[107] + "mMeshHitStac" + pA[34]]);
+            typeof XX === pA[22] && (bX = function(XX, RX, CX) {
+              let fX = 0;
+              for (; fX < CX && -1 === AA(XX, RX[fX]);) fX++;
+              return (0, rn.k)(PA(XX, fX < CX ? RX[fX] : null))
+            }(XX, dX, dX[pA[1]] - pA[0]))
           }
-          var SJ;
-          if (pJ !== aW[9] && nZ(pJ, aW[21]), tJ === aW[9] && Zc[aW[37]] !== aW[9] && zW((SJ = Zc[aW[37]], tJ = (0, Tn.g)(gW(SJ).reader)), gJ = pW(Zc[aW[37]], wJ((() => Zc[aW[16]] === aW[9] ? aW[9] : (0, Vs.nb)(Zc[aW[16]]))))), tJ !== aW[9] && nZ(tJ, aW[21]), gJ !== aW[9] && nZ(gJ, aW[21]), TJ === aW[2]) return aW[9];
-          if (JJ[aW[1]] === aW[9] && UJ[aW[2]] && !(0, Tn[aW[50]])(XJ[aW[2]]))
-            for (let cJ = aW[1]; cJ < WJ; cJ++)
-              if (UJ[cJ] && (0, Tn[aW[50]])(XJ[cJ])) {
-                const JJ = XJ[cJ];
-                for (let ZJ = cJ; ZJ > aW[2]; ZJ--) zW(XJ[ZJ] = XJ[ZJ - aW[1]], UJ[ZJ] = UJ[ZJ - aW[1]]);
-                zW(XJ[aW[2]] = JJ, UJ[aW[2]] = aW[22]);
+          var hX;
+          if (bX !== pA[3] && nR(bX, pA[12]), NX === pA[3] && RC[pA[115]] !== pA[3] && VA((hX = RC[pA[115]], NX = (0, rn.g)(eA(hX).reader)), eX = bA(RC[pA[115]], jX((() => RC[pA[59]] === pA[3] ? pA[3] : (pA[2], Ua.fb)(RC[pA[59]]))))), NX !== pA[3] && nR(NX, pA[12]), eX !== pA[3] && nR(eX, pA[12]), tX === pA[2]) return pA[3];
+          if (XX[-pA[117]] === pA[3] && EX[pA[2]] && !(pA[2], rn[pA[52]])(gX[pA[2]]))
+            for (let CX = pA[0]; CX < AX; CX++)
+              if (EX[CX] && (pA[2], rn[pA[52]])(gX[CX])) {
+                const XX = gX[CX];
+                for (let RX = CX; RX > pA[2]; RX--) VA(gX[RX] = gX[RX - pA[0]], EX[RX] = EX[RX - pA[0]]);
+                VA(gX[pA[2]] = XX, EX[pA[2]] = pA[24]);
                 break
-              } if (zW(JJ[aW[92]] = aW[2], JJ[aW[91]] = JJ[aW[1]] === aW[9] ? aW[2] : WJ), JJ[aW[91]] > aW[2] && PJ !== aW[9] && xJ && !sJ) {
-            for (let ZJ = JJ[aW[91]]; ZJ > aW[2]; ZJ--) zW(XJ[ZJ] = XJ[ZJ - aW[1]], UJ[ZJ] = UJ[ZJ - aW[1]]);
-            zW(XJ[aW[2]] = PJ, UJ[aW[2]] = aW[21], JJ[aW[92]] = aW[1], JJ[aW[91]]++)
+              } if (VA(XX[pA[5]] = pA[2], XX[pA[59]] = XX[-pA[117]] === pA[3] ? pA[2] : AX), XX[pA[59]] > pA[2] && oX !== pA[3] && iX && !aX) {
+            for (let RX = XX[pA[59]]; RX > pA[2]; RX--) VA(gX[RX] = gX[RX - pA[0]], EX[RX] = EX[RX - pA[0]]);
+            VA(gX[pA[2]] = oX, EX[pA[2]] = pA[12], XX[pA[5]] = pA[0], XX[pA[59]]++)
           }
-          if (JJ[aW[93]] = aW[2], oJ++ % aW[3] === aW[1])
-            for (let cJ = aW[1]; cJ < TJ; cJ++) WZ(cJ) < WZ(JJ[aW[93]]) && (JJ[aW[93]] = cJ);
-          const RJ = XJ[JJ[aW[93]]];
-          (UJ[JJ[aW[93]]] ? cZ : ZZ)[RJ] = JZ++;
-          const qJ = JJ[aW[93]] >= JJ[aW[92]] && JJ[aW[93]] < JJ[aW[91]];
-          if (!UJ[JJ[aW[93]]] || RJ === JJ[aW[1]] || JJ[aW[93]] === aW[2] && !qJ) return RJ === aW[72] ? (0, Tn[aW[94]])(bJ[RZ], Tn[aW[37]]) : RJ;
-          const LJ = (JJ[aW[5]] = JJ[aW[1]]) !== aW[9] && void 0 !== JJ[aW[5]] ? JJ[aW[5]] : XJ[aW[2]];
-          return LJ !== eZ && zW(eZ = LJ, sZ = (0, Vs[aW[47]])(aW[9])), sZ[RJ] ??= (0, Tn[aW[89]])(RJ, LJ)
+          if (XX[pA[120]] = pA[2], rX++ % pA[5] === pA[0])
+            for (let CX = pA[0]; CX < tX; CX++) AR(CX) < AR(XX[pA[120]]) && (XX[pA[120]] = CX);
+          const PX = gX[XX[pA[120]]];
+          (EX[XX[pA[120]]] ? CR : RR)[PX] = XR++;
+          const QX = XX[pA[120]] >= XX[pA[5]] && XX[pA[120]] < XX[pA[59]];
+          if (!EX[XX[pA[120]]] || PX === XX[-pA[117]] || XX[pA[120]] === pA[2] && !QX) return PX === pA[98] ? (pA[2], rn[pA[62]])(WX[PR], rn[pA[25]]) : PX;
+          const SX = (XX[pA[17]] = XX[-pA[117]]) !== pA[3] && XX[pA[17]] !== void pA[2] ? XX[pA[17]] : gX[pA[2]];
+          return SX !== fR && VA(fR = SX, aR = (pA[2], Ua[pA[37]])(pA[3])), aR[PX] ??= (pA[2], rn[pA[98]])(PX, SX)
         }
       };
-      let uZ = Hc[aW[75]][aW[95]];
-      const KZ = () => EZ !== Hc[aW[75]][aW[95]] ? EZ : uZ;
-      let lZ = aW[2],
-        NZ = aW[3],
-        yZ = aW[2],
-        DZ = aW[2];
+      let vR = JC[pA[101]][pA[121]];
+      const qR = () => ZR !== JC[pA[101]][pA[121]] ? ZR : vR;
+      let lR = pA[2],
+        YR = pA[5],
+        DR = pA[2],
+        IR = pA[2];
       return {
-        checks: YZ,
-        checkEvent: (...JJ) => {
-          JJ[aW[0]] = aW[1];
+        checks: mR,
+        checkEvent: (...XX) => {
+          XX[pA[1]] = pA[0];
           try {
-            const ZJ = sJ[bZ];
-            if (typeof ZJ === aW[62] + aW[63] && !(JJ[aW[2]] instanceof ZJ) && !(0, Vs.L)(JJ[aW[2]])) return EZ = Hc[aW[75]].NotEvent, aW[2];
-            if (JJ[aW[2]].isTrusted === aW[21]) return aW[2];
-            let cJ = aW[2];
-            for (const eJ in JJ[aW[2]]) cJ++;
-            return cJ < aW[18] ? (EZ = Hc[aW[75]]["FewPropertie" + aW[51]], aW[2]) : aZ()
+            const RX = aX[WR];
+            if (typeof RX === pA[54] + pA[55] && !(XX[pA[2]] instanceof RX) && !(pA[2], Ua.G)(XX[pA[2]])) return ZR = JC[pA[101]].NotEvent, pA[2];
+            if (XX[pA[2]].isTrusted === pA[12]) return pA[2];
+            let CX = pA[2];
+            for (const fX in XX[pA[2]]) CX++;
+            return CX < pA[68] ? (ZR = JC[pA[101]]["FewPropertie" + pA[102]], pA[2]) : pR()
           } catch {}
-          return aW[2]
+          return pA[2]
         },
         checkPadCall: () => {
           try {
-            return aZ()
+            return pR()
           } catch {
-            return aW[2]
+            return pA[2]
           }
         },
-        usedProp: KZ,
-        watchHeld: (...JJ) => {
-          zW(JJ[aW[0]] = aW[3], JJ[aW[5]] = aW[7]);
-          const ZJ = LJ((() => {
-            JJ[aW[5]] = JJ[aW[1]]()
+        usedProp: qR,
+        watchHeld: (...XX) => {
+          VA(XX[pA[1]] = pA[5], XX[pA[6]] = pA[7]);
+          const RX = SX((() => {
+            XX[pA[6]] = XX[pA[0]]()
           }));
-          dZ[MZ++] = [JJ[aW[2]], () => !ZJ || JJ[aW[1]]() !== JJ[aW[5]]]
+          yR[kR++] = [XX[pA[2]], () => !RX || XX[pA[0]]() !== XX[pA[6]]]
         },
-        rh: (...JJ) => {
-          JJ[aW[0]] = aW[2];
-          const ZJ = lJ();
-          return ((...JJ) => {
-            if (zW(JJ[aW[0]] = aW[1], JJ[aW[1]] = aW[7], JJ[-aW[96]] = aW[7]), cJ !== aW[9]) {
-              const ZJ = wJ(cJ.XP),
-                eJ = "v3" === ZJ ? aW[6] : "v5" === ZJ ? aW[28] : "v6" === ZJ ? aW[36] : aW[3];
-              eJ !== aW[3] && (NZ = eJ);
-              const sJ = wJ(cJ["inbuil" + aW[100] + aW[101]]);
-              typeof sJ === aW[85] && sJ >= aW[2] && sJ <= aW[97] && (sJ | aW[2]) === sJ && (yZ = sJ), zW(JJ[aW[1]] = wJ(cJ.reflectApplyHit), JJ[-aW[96]] = wJ(cJ.definerHit))
+        Id: (...XX) => {
+          XX[pA[1]] = pA[2];
+          const RX = lX();
+          return ((...XX) => {
+            if (VA(XX[pA[1]] = pA[0], XX[pA[0]] = pA[7], XX[pA[5]] = pA[7]), CX !== pA[3]) {
+              const RX = jX(CX.Eo),
+                fX = "v3" === RX ? pA[8] : "v5" === RX ? pA[16] : "v6" === RX ? pA[15] : pA[5];
+              fX !== pA[5] && (YR = fX);
+              const aX = jX(CX["inbuil" + pA[123] + pA[124]]);
+              typeof aX === pA[112] && aX >= pA[2] && aX <= pA[87] && (aX | pA[2]) === aX && (DR = aX), VA(XX[pA[0]] = jX(CX.reflectApplyHit), XX[pA[5]] = jX(CX.definerHit))
             }
-            const ZJ = JJ[aW[2]] ? 15 : "11" === JJ[-aW[96]] ? aW[97] : "13" === JJ[-aW[96]] ? 13 : JJ[aW[1]] !== aW[7] && JJ[aW[1]] !== aW[9] ? aW[3] : "10" === JJ[-aW[96]] ? aW[18] : "12" === JJ[-aW[96]] ? 12 : aW[2];
-            ZJ !== aW[2] && (DZ = ZJ)
-          })(ZJ), lZ++ % 10 === aW[2] && (AZ(), jW((() => !qW(sJ[nJ][aW[87]][aW[87]](), iJ))) && (uZ = uZ === Hc[aW[75]][aW[98]] ? Hc[aW[75]][aW[98]] : Hc[aW[75]].Fr), jW((() => !qW(sJ[nJ][aW[87]](), iJ))) && (uZ = Hc[aW[75]][aW[98]])), {
-            flags: ZJ ? Hc[aW[27]].Butto : aW[2],
+            const RX = XX[pA[2]] ? pA[84] : "11" === XX[pA[5]] ? pA[87] : "13" === XX[pA[5]] ? 13 : XX[pA[0]] !== pA[7] && XX[pA[0]] !== pA[3] ? pA[5] : "10" === XX[pA[5]] ? pA[68] : "12" === XX[pA[5]] ? pA[71] : pA[2];
+            RX !== pA[2] && (IR = RX)
+          })(RX), lR++ % 10 === pA[2] && (zR(), TA((() => !QA(aX[nX][pA[114]][pA[114]](), cX))) && (vR = vR === JC[pA[101]][pA[122]] ? JC[pA[101]][pA[122]] : JC[pA[101]].Fr), TA((() => !QA(aX[nX][pA[114]](), cX))) && (vR = JC[pA[101]][pA[122]])), {
+            flags: RX ? JC[pA[59]].Butto : pA[2],
             values: [
-              [Hc[aW[99]].PhysicsVersion, NZ],
-              [Hc[aW[99]]["Inbuil" + aW[100] + aW[101]], yZ],
-              [Hc[aW[99]]["AltCom" + aW[102]], DZ],
-              [Hc[aW[99]]["ProbeUsedPro" + aW[103]], KZ()]
+              [JC[pA[30]].PhysicsVersion, YR],
+              [JC[pA[30]]["Inbuil" + pA[123] + pA[124]], DR],
+              [JC[pA[30]]["AltCom" + pA[125]], IR],
+              [JC[pA[30]]["ProbeUsedPro" + pA[37]], qR()]
             ]
           }
         }
       }
     };
-    const QW = "[bloxd-wasm-client]",
-      VW = "bloxdWasmDownloadFailed",
-      GW = lc.e,
-      kW = "boot",
-      dW = "playSources",
-      MW = "wasmBuild",
-      YW = "bloxd-wasm-joined",
-      uW = "bloxd-wasm-first-view",
-      OW = "bloxd-wasm-playable-legacy",
-      KW = 1048576,
-      lW = 8 * KW,
-      NW = 1006,
-      yW = 1e3,
-      DW = "You lost connection to the server.",
-      BW = "general:lostConnection",
-      rW = 1048576,
-      mW = 5e3,
-      fW = 100,
-      XW = [2e3, 1e4, 3e4],
-      UW = 3e4;
-    let TW = null,
-      oW = null,
-      JP = !1,
-      ZP = !1,
-      cP = !1,
-      eP = null,
-      sP = null,
-      nP = null,
-      WP = null,
-      PP = null,
-      xP = null,
-      FP = null;
-    const iP = new class {
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
-        this.master = JJ, this.soundOn = ZJ, this.now = cJ, this.player = null, this.local = [], this.stopped = !1
+    const MA = "[bloxd-wasm-client]",
+      UA = "bloxdWasmDownloadFailed",
+      FA = lC.g,
+      xA = "boot",
+      yA = "playSources",
+      kA = "wasmBuild",
+      mA = "bloxd-wasm-joined",
+      vA = "bloxd-wasm-first-view",
+      KA = "bloxd-wasm-playable-legacy",
+      qA = 1048576,
+      lA = 8 * qA,
+      YA = 1006,
+      DA = 1e3,
+      IA = "You lost connection to the server.",
+      wA = "general:lostConnection",
+      HA = 1048576,
+      sA = 5e3,
+      OA = 100,
+      gA = [2e3, 1e4, 3e4],
+      EA = 3e4;
+    let tA = null,
+      rA = null,
+      Xo = !1,
+      Ro = !1,
+      Co = !1,
+      fo = null,
+      ao = null,
+      no = null,
+      Ao = null,
+      oo = null,
+      io = null,
+      Lo = null;
+    const co = new class {
+      constructor(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now();
+        this.master = XX, this.soundOn = RX, this.now = CX, this.player = null, this.local = [], this.stopped = !1
       }
       get loaded() {
         return null !== this.player
@@ -5384,264 +5595,264 @@ export const modules = {
       get queued() {
         return this.local.length
       }
-      preload(JJ) {
-        var ZJ;
-        this.stopped || (null === (ZJ = this.player) || void 0 === ZJ || ZJ.preload(JJ))
+      preload(XX) {
+        var RX;
+        this.stopped || (null === (RX = this.player) || void 0 === RX || RX.preload(XX))
       }
       endSession() {
-        var JJ;
-        null === (JJ = this.player) || void 0 === JJ || JJ.cancelPreload(), this.freeSounds()
+        var XX;
+        null === (XX = this.player) || void 0 === XX || XX.cancelPreload(), this.freeSounds()
       }
       freeSounds() {
-        var JJ;
-        null === (JJ = this.player) || void 0 === JJ || JJ.freeSoundsAfterGame()
+        var XX;
+        null === (XX = this.player) || void 0 === XX || XX.freeSoundsAfterGame()
       }
-      load(JJ) {
+      load(XX) {
         if (null !== this.player || this.stopped) return;
-        this.player = JJ, JJ.setMaster(this.master, this.soundOn);
-        const ZJ = this.now(),
-          cJ = this.local;
+        this.player = XX, XX.setMaster(this.master, this.soundOn);
+        const RX = this.now(),
+          CX = this.local;
         this.local = [];
-        for (const sJ of cJ)
-          if (!(sJ.stopped || !sJ.loop && ZJ - sJ.at >= 300)) try {
-            this.start(sJ, JJ, ZJ)
-          } catch (eJ) {
-            console.error("[bloxd-wasm-client] a queued sound wouldn't start", eJ)
+        for (const aX of CX)
+          if (!(aX.stopped || !aX.loop && RX - aX.at >= 300)) try {
+            this.start(aX, XX, RX)
+          } catch (fX) {
+            console.error("[bloxd-wasm-client] a queued sound wouldn't start", fX)
           }
       }
-      start(JJ, ZJ, cJ) {
+      start(XX, RX, CX) {
         const {
-          name: eJ,
-          pos: sJ,
-          ear: nJ,
-          maxHearDist: WJ,
-          refDistance: PJ,
-          loop: xJ,
-          fade: FJ
-        } = JJ, iJ = ZJ.playGame(eJ, Lc(JJ, cJ), sJ, nJ, WJ, PJ, xJ);
-        if (JJ.sound = iJ, 1 !== JJ.rate && iJ.rate(JJ.rate), null !== JJ.panner && iJ.setPannerAttr(JJ.panner), null !== JJ.moved && iJ.setPosition(JJ.moved), null !== FJ && cJ - FJ.at < FJ.ms) {
-          const ZJ = wc(this.master);
-          ZJ > 0 ? iJ.fade(0, JJ.volume * ZJ, FJ.at + FJ.ms - cJ) : iJ.setRelativeVolume(JJ.volume)
+          name: fX,
+          pos: aX,
+          ear: nX,
+          maxHearDist: AX,
+          refDistance: oX,
+          loop: iX,
+          fade: LX
+        } = XX, cX = RX.playGame(fX, SC(XX, CX), aX, nX, AX, oX, iX);
+        if (XX.sound = cX, 1 !== XX.rate && cX.rate(XX.rate), null !== XX.panner && cX.setPannerAttr(XX.panner), null !== XX.moved && cX.setPosition(XX.moved), null !== LX && CX - LX.at < LX.ms) {
+          const RX = jC(this.master);
+          RX > 0 ? cX.fade(0, XX.volume * RX, LX.at + LX.ms - CX) : cX.setRelativeVolume(XX.volume)
         }
       }
-      onAudioEvent(JJ, ZJ, cJ, eJ) {
-        var sJ, nJ;
-        return null === (sJ = null === (nJ = this.player) || void 0 === nJ ? void 0 : nJ.onAudioEvent(JJ, ZJ, cJ, eJ)) || void 0 === sJ || sJ
+      onAudioEvent(XX, RX, CX, fX) {
+        var aX, nX;
+        return null === (aX = null === (nX = this.player) || void 0 === nX ? void 0 : nX.onAudioEvent(XX, RX, CX, fX)) || void 0 === aX || aX
       }
-      applyListener(JJ) {
-        var ZJ;
-        null === (ZJ = this.player) || void 0 === ZJ || ZJ.applyListener(JJ)
+      applyListener(XX) {
+        var RX;
+        null === (RX = this.player) || void 0 === RX || RX.applyListener(XX)
       }
-      playGame(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        if (this.stopped) return Ic.c;
-        if (this.player) return this.player.playGame(JJ, ZJ, cJ, eJ, sJ, nJ, WJ);
-        const PJ = this.now();
-        this.local = this.local.filter((JJ => !JJ.stopped && (JJ.loop || PJ - JJ.at < 300)));
-        const xJ = {
-          name: JJ,
-          volume: wc(ZJ),
+      playGame(XX, RX, CX, fX, aX, nX, AX) {
+        if (this.stopped) return uC.b;
+        if (this.player) return this.player.playGame(XX, RX, CX, fX, aX, nX, AX);
+        const oX = this.now();
+        this.local = this.local.filter((XX => !XX.stopped && (XX.loop || oX - XX.at < 300)));
+        const iX = {
+          name: XX,
+          volume: jC(RX),
           fade: null,
-          pos: cJ && [cJ[0], cJ[1], cJ[2]],
-          ear: eJ && [eJ[0], eJ[1], eJ[2]],
-          maxHearDist: sJ,
-          refDistance: nJ,
-          loop: WJ,
+          pos: CX && [CX[0], CX[1], CX[2]],
+          ear: fX && [fX[0], fX[1], fX[2]],
+          maxHearDist: aX,
+          refDistance: nX,
+          loop: AX,
           rate: 1,
           panner: null,
           moved: null,
-          at: PJ,
+          at: oX,
           stopped: !1,
           sound: null
         };
-        this.local.push(xJ);
-        const FJ = {
+        this.local.push(iX);
+        const LX = {
           stop: () => {
-            var JJ;
-            return xJ.stopped = !0, null === (JJ = xJ.sound) || void 0 === JJ || JJ.stop(), FJ
+            var XX;
+            return iX.stopped = !0, null === (XX = iX.sound) || void 0 === XX || XX.stop(), LX
           },
-          fade: (JJ, ZJ, cJ) => {
-            if (xJ.sound) return xJ.sound.fade(JJ, ZJ, cJ), FJ;
-            const eJ = wc(this.master),
-              sJ = wc(eJ > 0 ? ZJ / eJ : ZJ > 0 ? xJ.volume : 0),
-              nJ = this.now(),
-              WJ = Lc(xJ, nJ);
-            return xJ.volume = sJ, xJ.fade = cJ > 0 && WJ !== sJ ? {
-              from: WJ,
-              at: nJ,
-              ms: cJ
-            } : null, FJ
+          fade: (XX, RX, CX) => {
+            if (iX.sound) return iX.sound.fade(XX, RX, CX), LX;
+            const fX = jC(this.master),
+              aX = jC(fX > 0 ? RX / fX : RX > 0 ? iX.volume : 0),
+              nX = this.now(),
+              AX = SC(iX, nX);
+            return iX.volume = aX, iX.fade = CX > 0 && AX !== aX ? {
+              from: AX,
+              at: nX,
+              ms: CX
+            } : null, LX
           },
-          rate: JJ => (xJ.sound ? xJ.sound.rate(JJ) : xJ.rate = JJ, FJ),
-          getVolume: () => xJ.sound ? xJ.sound.getVolume() : xJ.volume * wc(this.master),
-          getRelativeVolume: () => xJ.sound ? xJ.sound.getRelativeVolume() : xJ.volume,
-          setRelativeVolume: JJ => (xJ.sound ? xJ.sound.setRelativeVolume(JJ) : (xJ.volume = wc(JJ), xJ.fade = null), FJ),
-          setPannerAttr: JJ => (xJ.sound ? xJ.sound.setPannerAttr(JJ) : xJ.panner = {
-            ...JJ
-          }, FJ),
-          setPosition: JJ => (xJ.sound ? xJ.sound.setPosition(JJ) : xJ.moved = [JJ[0], JJ[1], JJ[2]], FJ)
+          rate: XX => (iX.sound ? iX.sound.rate(XX) : iX.rate = XX, LX),
+          getVolume: () => iX.sound ? iX.sound.getVolume() : iX.volume * jC(this.master),
+          getRelativeVolume: () => iX.sound ? iX.sound.getRelativeVolume() : iX.volume,
+          setRelativeVolume: XX => (iX.sound ? iX.sound.setRelativeVolume(XX) : (iX.volume = jC(XX), iX.fade = null), LX),
+          setPannerAttr: XX => (iX.sound ? iX.sound.setPannerAttr(XX) : iX.panner = {
+            ...XX
+          }, LX),
+          setPosition: XX => (iX.sound ? iX.sound.setPosition(XX) : iX.moved = [XX[0], XX[1], XX[2]], LX)
         };
-        return FJ
+        return LX
       }
-      setMaster(JJ, ZJ) {
-        var cJ;
-        this.master = JJ, this.soundOn = ZJ, null === (cJ = this.player) || void 0 === cJ || cJ.setMaster(JJ, ZJ)
+      setMaster(XX, RX) {
+        var CX;
+        this.master = XX, this.soundOn = RX, null === (CX = this.player) || void 0 === CX || CX.setMaster(XX, RX)
       }
       stop() {
-        var JJ;
-        this.stopped = !0, null === (JJ = this.player) || void 0 === JJ || JJ.stopAll();
-        for (const ZJ of this.local) ZJ.stopped = !0;
+        var XX;
+        this.stopped = !0, null === (XX = this.player) || void 0 === XX || XX.stopAll();
+        for (const RX of this.local) RX.stopped = !0;
         this.local = []
       }
-    }((0, cc.b)(), !0);
-    let hP = {
+    }((0, CC.e)(), !0);
+    let ho = {
         wasm: "unknown",
-        client: String(QZ.d)
+        client: String(MR.c)
       },
-      SP = null,
-      RP = !1,
-      CP = () => {};
-    const tP = new Promise((JJ => {
-      CP = ZJ => {
-        RP = !0, JJ(ZJ)
+      Po = null,
+      Go = !1,
+      No = () => {};
+    const eo = new Promise((XX => {
+      No = RX => {
+        Go = !0, XX(RX)
       }
     }));
-    let gP = () => {};
-    const pP = new Promise((JJ => {
-      gP = JJ
+    let bo = () => {};
+    const Qo = new Promise((XX => {
+      bo = XX
     }));
-    let qP, jP = null,
-      IP = null,
-      wP = null,
-      LP = null,
-      AP = null,
-      bP = null,
-      EP = null,
-      HP = null,
-      aP = null,
-      vP = null,
-      zP = null,
-      QP = null,
-      VP = null,
-      GP = null,
-      kP = null,
-      dP = null,
-      MP = null,
-      YP = null,
-      uP = null,
-      OP = !1,
-      KP = null;
-    const lP = new Set,
-      NP = new Set;
+    let To, uo = null,
+      jo = null,
+      So = null,
+      zo = null,
+      Wo = null,
+      Zo = null,
+      Jo = null,
+      po = null,
+      Bo = null,
+      Vo = null,
+      Mo = null,
+      Uo = null,
+      Fo = null,
+      xo = null,
+      yo = null,
+      ko = null,
+      mo = null,
+      vo = null,
+      Ko = null,
+      qo = !1,
+      Yo = null;
+    const Do = new Set,
+      Io = new Set;
 
-    function yP(JJ) {
-      if (!lP.has(JJ)) {
-        lP.add(JJ);
-        for (const cJ of NP) try {
-          cJ(JJ)
-        } catch (ZJ) {
-          console.error(`${QW} a startup listener threw`, ZJ)
+    function wo(XX) {
+      if (!Do.has(XX)) {
+        Do.add(XX);
+        for (const CX of Io) try {
+          CX(XX)
+        } catch (RX) {
+          console.error(`${MA} a startup listener threw`, RX)
         }
       }
     }
 
-    function DP(JJ) {
-      OP = !0, JJ.isStopped || yP("texturesIn")
+    function Ho(XX) {
+      qo = !0, XX.isStopped || wo("texturesIn")
     }
-    let BP = 1,
-      rP = -1 / 0,
-      mP = -1 / 0,
-      fP = -1 / 0,
-      XP = !1,
-      UP = null,
-      TP = !1,
-      oP = !1,
-      Jx = 0,
-      Zx = null,
-      cx = !1;
-    const ex = {
+    let so = 1,
+      Oo = -1 / 0,
+      go = -1 / 0,
+      Eo = -1 / 0,
+      to = !1,
+      ro = null,
+      Xi = !1,
+      Ri = !1,
+      Ci = 0,
+      fi = null,
+      ai = !1;
+    const ni = {
       dropped: -1 / 0,
       pause: -1 / 0,
       backlog: -1 / 0
     };
-    let sx = 0,
-      nx = 0,
-      Wx = null,
-      Px = null,
-      xx = null,
-      Fx = null;
-    const ix = new WeakMap;
-    let hx = null,
-      Sx = null,
-      Rx = !1,
-      Cx = null,
-      tx = null,
-      gx = null,
-      px = null,
-      qx = null,
-      jx = null,
-      Ix = 0;
-    const wx = new Set;
-    let Lx = 0,
-      Ax = 0,
-      bx = 0,
-      Ex = null,
-      Hx = null,
-      ax = null,
-      vx = null,
-      zx = -1 / 0,
-      Qx = null;
-    const Vx = new Set;
-    let Gx = !1,
-      kx = null;
-    const dx = new Map,
-      Mx = new Set;
-    let Yx = !1;
-    const ux = {
+    let Ai = 0,
+      oi = 0,
+      ii = null,
+      Li = null,
+      ci = null,
+      di = null;
+    const Pi = new WeakMap;
+    let Gi = null,
+      Ni = null,
+      ei = !1,
+      bi = null,
+      Qi = null,
+      Ti = null,
+      ui = null,
+      ji = null,
+      Si = null,
+      zi = 0;
+    const Wi = new Set;
+    let Zi = 0,
+      Ji = 0,
+      Bi = 0,
+      Vi = null,
+      Mi = null,
+      Ui = null,
+      Fi = null,
+      xi = -1 / 0,
+      yi = null;
+    const ki = new Set;
+    let mi = !1,
+      vi = null;
+    const Ki = new Map,
+      qi = new Set;
+    let li = !1;
+    const Yi = {
       adapter: null,
       boundAtMs: null,
       indirectHangs: null,
       restoresSkipped: null
     };
-    let Ox = null,
-      Kx = () => [0, 0],
-      lx = () => {},
-      Nx = () => {},
-      yx = null,
-      Dx = null;
-    const Bx = new class {
-      constructor(JJ) {
-        this.reached = JJ, this.next = 1
+    let Di = null,
+      Ii = () => [0, 0],
+      wi = () => {},
+      Hi = () => {},
+      si = null,
+      Oi = null;
+    const gi = new class {
+      constructor(XX) {
+        this.reached = XX, this.next = 1
       }
-      observe(JJ) {
-        if (!(JJ < this.next)) {
-          for (; this.next <= JJ;) this.next *= 2;
-          this.reached(JJ)
+      observe(XX) {
+        if (!(XX < this.next)) {
+          for (; this.next <= XX;) this.next *= 2;
+          this.reached(XX)
         }
       }
-    }((JJ => {
-      console.warn(`${QW} chunk cancels from the server this session: ${JJ}`)
+    }((XX => {
+      console.warn(`${MA} chunk cancels from the server this session: ${XX}`)
     }));
-    let rx = 1,
-      mx = null,
-      fx = null,
-      Xx = null,
-      Ux = null,
-      Tx = null,
-      ox = !1,
-      JF = !1,
-      ZF = 0,
-      cF = null,
-      eF = !1,
-      sF = null,
-      nF = null;
-    const WF = new be.c(new Bc.c);
-    let PF = "",
-      xF = null,
-      FF = null,
-      iF = !1;
-    const hF = new class {
-      constructor(JJ) {
-        this.ph = JJ, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.xx = !1
+    let Ei = 1,
+      ti = null,
+      ri = null,
+      XL = null,
+      RL = null,
+      CL = null,
+      fL = !1,
+      aL = !1,
+      nL = 0,
+      AL = null,
+      oL = !1,
+      iL = null,
+      LL = null;
+    const cL = new Jf.e(new wC.c);
+    let dL = "",
+      hL = null,
+      PL = null,
+      GL = !1;
+    const NL = new class {
+      constructor(XX) {
+        this.ed = XX, this.lossPending = !1, this.undrawnSinceMs = null, this.lastFrameMs = 0, this.shown = !1, this.ii = !1
       }
       isShown() {
         return this.shown
@@ -5649,115 +5860,115 @@ export const modules = {
       deviceLost() {
         this.lossPending = !0
       }
-      frame(JJ, ZJ, cJ) {
-        (0, xc.d)(JJ) && (this.lossPending = !1);
-        const eJ = cJ - this.lastFrameMs;
-        this.lastFrameMs = cJ, this.lossPending && ZJ && (0, xc.h)(JJ) ? (null === this.undrawnSinceMs || eJ > 1e3) && (this.undrawnSinceMs = cJ) : this.undrawnSinceMs = null, this.show(this.xx || null !== this.undrawnSinceMs && cJ - this.undrawnSinceMs >= 2e3)
+      frame(XX, RX, CX) {
+        (0, iC.e)(XX) && (this.lossPending = !1);
+        const fX = CX - this.lastFrameMs;
+        this.lastFrameMs = CX, this.lossPending && RX && (0, iC.j)(XX) ? (null === this.undrawnSinceMs || fX > 1e3) && (this.undrawnSinceMs = CX) : this.undrawnSinceMs = null, this.show(this.ii || null !== this.undrawnSinceMs && CX - this.undrawnSinceMs >= 2e3)
       }
-      hold(JJ) {
-        this.xx = JJ, this.show(JJ || this.shown)
+      hold(XX) {
+        this.ii = XX, this.show(XX || this.shown)
       }
       stop() {
-        this.xx = !1, this.lossPending = !1, this.undrawnSinceMs = null, this.show(!1)
+        this.ii = !1, this.lossPending = !1, this.undrawnSinceMs = null, this.show(!1)
       }
-      show(JJ) {
-        JJ !== this.shown && (this.shown = JJ, this.ph(JJ))
+      show(XX) {
+        XX !== this.shown && (this.shown = XX, this.ed(XX))
       }
-    }((JJ => {
-      xJ.j.ph(CJ.m, JJ)
+    }((XX => {
+      iX.j.ed(GX.j, XX)
     }));
-    let SF = !1;
-    const RF = new class {
-        constructor(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Rc.e;
-          this.ph = JJ, this.hidden = ZJ, this.countdown = null, this.stuckJoins = 0, this.stuck = null
+    let eL = !1;
+    const bL = new class {
+        constructor(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PC.g;
+          this.ed = XX, this.hidden = RX, this.countdown = null, this.stuckJoins = 0, this.stuck = null
         }
-        join(JJ) {
-          this.end(), this.countdown = new Rc.c(15e3, (() => {
+        join(XX) {
+          this.end(), this.countdown = new PC.e(15e3, (() => {
             this.countdown = null, this.stuckJoins++, this.show(this.stuckJoins > 2 ? "reload" : "retry")
-          }), (() => this.hidden() || !JJ()))
+          }), (() => this.hidden() || !XX()))
         }
         shown() {
           this.stuckJoins = 0, this.end()
         }
         end() {
-          var JJ;
-          null === (JJ = this.countdown) || void 0 === JJ || JJ.stop(), this.countdown = null, this.show(null)
+          var XX;
+          null === (XX = this.countdown) || void 0 === XX || XX.stop(), this.countdown = null, this.show(null)
         }
-        show(JJ) {
-          JJ !== this.stuck && (this.stuck = JJ, this.ph(JJ))
+        show(XX) {
+          XX !== this.stuck && (this.stuck = XX, this.ed(XX))
         }
-      }((JJ => {
-        xJ.j.ph(CJ.g, JJ)
+      }((XX => {
+        iX.j.ed(GX.d, XX)
       })),
-      CF = new class {
-        constructor(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-          this.Eh = JJ, this.now = ZJ, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
+      QL = new class {
+        constructor(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+          this.Wd = XX, this.now = RX, this.lostAtMs = null, this.asked = !1, this.lastRestore = null, this.watched = new WeakSet
         }
-        watch(JJ, ZJ) {
-          this.watched.has(JJ) || (this.watched.add(JJ), JJ.addEventListener("webglcontextlost", (() => {
-            ZJ() && this.contextLost()
-          })), JJ.addEventListener("webglcontextrestored", (() => {
-            ZJ() ? this.contextRestored() : (this.take(), this.lastRestore = null)
+        watch(XX, RX) {
+          this.watched.has(XX) || (this.watched.add(XX), XX.addEventListener("webglcontextlost", (() => {
+            RX() && this.contextLost()
+          })), XX.addEventListener("webglcontextrestored", (() => {
+            RX() ? this.contextRestored() : (this.take(), this.lastRestore = null)
           })))
         }
-        frame(JJ, ZJ) {
-          (0, xc.h)(JJ) && ZJ && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
+        frame(XX, RX) {
+          (0, iC.j)(XX) && RX && null !== this.lostAtMs && this.now() - this.lostAtMs >= 1e3 && (this.asked = !0)
         }
         contextLost() {
           null === this.lostAtMs && (this.lostAtMs = this.now(), this.asked = !1)
         }
-        unheldRestore(JJ) {
-          const ZJ = this.lastRestore;
-          return null !== ZJ && JJ - ZJ.atMs < 3e4 ? ZJ : null
+        unheldRestore(XX) {
+          const RX = this.lastRestore;
+          return null !== RX && XX - RX.atMs < 3e4 ? RX : null
         }
         contextRestored() {
-          const JJ = this.take();
-          if (null === JJ) this.lastRestore = null;
+          const XX = this.take();
+          if (null === XX) this.lastRestore = null;
           else {
-            var ZJ, cJ;
-            const eJ = this.unheldRestore(JJ.lostAtMs);
+            var RX, CX;
+            const fX = this.unheldRestore(XX.lostAtMs);
             this.lastRestore = {
               atMs: this.now(),
-              firstLostAtMs: null !== (ZJ = null === eJ || void 0 === eJ ? void 0 : eJ.firstLostAtMs) && void 0 !== ZJ ? ZJ : JJ.lostAtMs,
-              asked: null !== (cJ = null === eJ || void 0 === eJ ? void 0 : eJ.asked) && void 0 !== cJ && cJ || JJ.asked
+              firstLostAtMs: null !== (RX = null === fX || void 0 === fX ? void 0 : fX.firstLostAtMs) && void 0 !== RX ? RX : XX.lostAtMs,
+              asked: null !== (CX = null === fX || void 0 === fX ? void 0 : fX.asked) && void 0 !== CX && CX || XX.asked
             };
-            const sJ = JJ.asked ? "restore_context" : "natural";
-            this.Eh(`webgl_restored_${sJ}_${JJ.delay}`, `WebGL2 context restored (${sJ}, wasm)`)
+            const aX = XX.asked ? "restore_context" : "natural";
+            this.Wd(`webgl_restored_${aX}_${XX.delay}`, `WebGL2 context restored (${aX}, wasm)`)
           }
         }
         gaveUp() {
-          const JJ = this.take();
-          if (null !== JJ) {
-            var ZJ;
-            const cJ = this.unheldRestore(JJ.lostAtMs),
-              eJ = null === cJ ? JJ.delay : (0, Fc.o)(this.now() - cJ.firstLostAtMs),
-              sJ = JJ.asked || null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.asked) && void 0 !== ZJ && ZJ ? "restore_tried" : "restore_untried";
-            this.Eh(`webgl_rejoin_${sJ}_${eJ}`, "WebGL2 context not restored: rejoining (wasm)")
+          const XX = this.take();
+          if (null !== XX) {
+            var RX;
+            const CX = this.unheldRestore(XX.lostAtMs),
+              fX = null === CX ? XX.delay : (0, LC.h)(this.now() - CX.firstLostAtMs),
+              aX = XX.asked || null !== (RX = null === CX || void 0 === CX ? void 0 : CX.asked) && void 0 !== RX && RX ? "restore_tried" : "restore_untried";
+            this.Wd(`webgl_rejoin_${aX}_${fX}`, "WebGL2 context not restored: rejoining (wasm)")
           }
           this.lastRestore = null
         }
         take() {
-          const JJ = this.lostAtMs;
-          return null === JJ ? null : (this.lostAtMs = null, {
-            lostAtMs: JJ,
-            delay: (0, Fc.o)(this.now() - JJ),
+          const XX = this.lostAtMs;
+          return null === XX ? null : (this.lostAtMs = null, {
+            lostAtMs: XX,
+            delay: (0, LC.h)(this.now() - XX),
             asked: this.asked
           })
         }
-      }(ie.reportRenderRecovery),
-      tF = new class {
-        constructor(JJ) {
-          var ZJ, cJ, eJ, sJ;
-          this.deps = JJ, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (ZJ = JJ.storage) && void 0 !== ZJ ? ZJ : hc.m, this.now = null !== (cJ = JJ.now) && void 0 !== cJ ? cJ : performance.now.bind(performance), this.wallNow = null !== (eJ = JJ.wallNow) && void 0 !== eJ ? eJ : Date.now, this.setTimer = null !== (sJ = JJ.setTimer) && void 0 !== sJ ? sJ : (JJ, ZJ) => {
-            setTimeout(JJ, ZJ)
+      }(hf.reportRenderRecovery),
+      TL = new class {
+        constructor(XX) {
+          var RX, CX, fX, aX;
+          this.deps = XX, this.firstLostAtMs = null, this.lastLostAtMs = 0, this.heldReload = null, this.generation = 0, this.watched = new WeakSet, this.pageHideWatched = !1, this.storage = void 0, this.now = void 0, this.wallNow = void 0, this.setTimer = void 0, this.storage = null !== (RX = XX.storage) && void 0 !== RX ? RX : dC.m, this.now = null !== (CX = XX.now) && void 0 !== CX ? CX : performance.now.bind(performance), this.wallNow = null !== (fX = XX.wallNow) && void 0 !== fX ? fX : Date.now, this.setTimer = null !== (aX = XX.setTimer) && void 0 !== aX ? aX : (XX, RX) => {
+            setTimeout(XX, RX)
           }
         }
-        watch(JJ, ZJ) {
-          this.watched.has(JJ) || (this.watched.add(JJ), JJ.addEventListener("webglcontextlost", (() => {
-            ZJ() && this.lost()
-          })), JJ.addEventListener("webglcontextrestored", (() => {
+        watch(XX, RX) {
+          this.watched.has(XX) || (this.watched.add(XX), XX.addEventListener("webglcontextlost", (() => {
+            RX() && this.lost()
+          })), XX.addEventListener("webglcontextrestored", (() => {
             this.restored()
           })), this.pageHideWatched || (this.pageHideWatched = !0, window.addEventListener("pagehide", (() => {
             this.pageHide()
@@ -5766,33 +5977,33 @@ export const modules = {
           }))))
         }
         lost() {
-          const JJ = this.now();
-          null === this.firstLostAtMs && (this.firstLostAtMs = JJ, this.writeMarker({
+          const XX = this.now();
+          null === this.firstLostAtMs && (this.firstLostAtMs = XX, this.writeMarker({
             lostAt: this.wallNow()
-          })), this.lastLostAtMs = JJ, null === this.heldReload && this.generation++
+          })), this.lastLostAtMs = XX, null === this.heldReload && this.generation++
         }
         restored() {
           if (null === this.firstLostAtMs || null !== this.heldReload) return;
-          const JJ = this.now(),
-            ZJ = ++this.generation;
+          const XX = this.now(),
+            RX = ++this.generation;
           this.setTimer((() => {
-            ZJ === this.generation && this.end("restored", JJ)
+            RX === this.generation && this.end("restored", XX)
           }), 3e4)
         }
-        reload(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        reload(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
           if (null !== this.heldReload) return;
-          if (null === this.firstLostAtMs && (ZJ ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void JJ();
-          this.heldReload = JJ, this.deps.hold(!0);
-          const cJ = ++this.generation,
-            eJ = () => this.lastLostAtMs + sc.e + 5e3,
-            sJ = () => {
-              this.setTimer(nJ, Math.max(0, Math.min(5e3, eJ() - this.now())))
+          if (null === this.firstLostAtMs && (RX ? this.lastLostAtMs = this.now() : this.lost()), this.deps.probe()) return this.end("cleared_reload"), void XX();
+          this.heldReload = XX, this.deps.hold(!0);
+          const CX = ++this.generation,
+            fX = () => this.lastLostAtMs + aC.b + 5e3,
+            aX = () => {
+              this.setTimer(nX, Math.max(0, Math.min(5e3, fX() - this.now())))
             },
-            nJ = () => {
-              cJ === this.generation && (this.deps.probe() ? this.release("cleared_reload", JJ) : this.now() >= eJ() ? this.release("gave_up", JJ) : sJ())
+            nX = () => {
+              CX === this.generation && (this.deps.probe() ? this.release("cleared_reload", XX) : this.now() >= fX() ? this.release("gave_up", XX) : aX())
             };
-          sJ()
+          aX()
         }
         releaseNow() {
           null !== this.heldReload && this.release("gave_up", this.heldReload)
@@ -5801,2708 +6012,2708 @@ export const modules = {
           null !== this.firstLostAtMs && this.clear()
         }
         pageHide() {
-          let JJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
           if (null === this.firstLostAtMs) return;
-          const ZJ = (0, ic.d)(this.storage);
-          null !== ZJ && this.writeMarker(JJ ? {
-            lostAt: ZJ.lostAt
+          const RX = (0, cC.f)(this.storage);
+          null !== RX && this.writeMarker(XX ? {
+            lostAt: RX.lostAt
           } : {
-            ...ZJ,
+            ...RX,
             leftAt: this.wallNow()
           })
         }
-        release(JJ, ZJ) {
-          this.end(JJ), ZJ()
+        release(XX, RX) {
+          this.end(XX), RX()
         }
-        end(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
-          const cJ = this.firstLostAtMs;
-          if (this.clear(), null !== cJ) {
+        end(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.now();
+          const CX = this.firstLostAtMs;
+          if (this.clear(), null !== CX) {
             const {
-              code: eJ,
-              message: sJ
-            } = (0, ic.f)(JJ, ZJ - cJ);
-            this.deps.Eh(eJ, sJ)
+              code: fX,
+              message: aX
+            } = (0, cC.j)(XX, RX - CX);
+            this.deps.Wd(fX, aX)
           }
         }
         clear() {
-          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(ic.b)
+          this.firstLostAtMs = null, this.generation++, null !== this.heldReload && (this.heldReload = null, this.deps.hold(!1)), this.storage.removeItem(cC.e)
         }
-        writeMarker(JJ) {
-          this.storage.setItem(ic.b, JJ)
+        writeMarker(XX) {
+          this.storage.setItem(cC.e, XX)
         }
       }({
-        Eh: ie.reportRenderRecovery,
-        probe: () => Sc("rust_webgl1" === (0, Cn.y)()),
-        hold: JJ => {
-          hF.hold(JJ)
+        Wd: hf.reportRenderRecovery,
+        probe: () => hC("rust_webgl1" === (0, Nn.H)()),
+        hold: XX => {
+          NL.hold(XX)
         }
       });
-    let gF = !1,
-      pF = !0,
-      qF = null,
-      jF = !1,
-      IF = !1;
+    let uL = !1,
+      jL = !0,
+      SL = null,
+      zL = !1,
+      WL = !1;
 
-    function wF() {
-      if (null === mx) return null;
+    function ZL() {
+      if (null === ti) return null;
       const {
-        canvas: JJ,
-        backend: ZJ
-      } = mx;
+        canvas: XX,
+        backend: RX
+      } = ti;
       return {
-        canvas: JJ,
-        renderer: jc.b[ZJ]
+        canvas: XX,
+        renderer: TC.c[RX]
       }
     }
 
-    function LF() {
-      return nP ??= Promise.all([cJ.e(177), cJ.e(91), cJ.e(225), cJ.e(158), cJ.e(246), cJ.e(245), cJ.e(244), cJ.e(223), cJ.e(50), cJ.e(161), cJ.e(243), cJ.e(72)]).then((() => cJ(45433))).then((JJ => (sP = JJ, Object.assign(globalThis, {
-        bloxdPreviewPage: JJ.pagePreviews()
-      }), JJ)), (JJ => {
-        throw nP = null, JJ
-      })), nP
+    function JL() {
+      return no ??= Promise.all([CX.e(177), CX.e(91), CX.e(225), CX.e(158), CX.e(246), CX.e(245), CX.e(244), CX.e(223), CX.e(50), CX.e(161), CX.e(243), CX.e(72)]).then((() => CX(45493))).then((XX => (ao = XX, Object.assign(globalThis, {
+        bloxdPreviewPage: XX.pagePreviews()
+      }), XX)), (XX => {
+        throw no = null, XX
+      })), no
     }
 
-    function AF() {
-      return eP ??= cJ.e(70).then((() => cJ(55263))).catch((JJ => {
-        throw eP = null, new DJ.b(JJ)
-      })), eP
+    function pL() {
+      return fo ??= CX.e(70).then((() => CX(55040))).catch((XX => {
+        throw fo = null, new IX.c(XX)
+      })), fo
     }
-    class bF {
+    class BL {
       constructor() {
         this.host = null
       }
-      open(JJ) {
-        return null !== this.host ? JJ(this.host) : LF().then((ZJ => (this.host ??= new ZJ.WasmPreviewHost(ZJ.pagePreviews()), JJ(this.host))))
+      open(XX) {
+        return null !== this.host ? XX(this.host) : JL().then((RX => (this.host ??= new RX.WasmPreviewHost(RX.pagePreviews()), XX(this.host))))
       }
-      openMob(JJ) {
-        return this.open((ZJ => ZJ.openMob(JJ)))
+      openMob(XX) {
+        return this.open((RX => RX.openMob(XX)))
       }
-      openPet(JJ) {
-        return this.open((ZJ => ZJ.openPet(JJ)))
+      openPet(XX) {
+        return this.open((RX => RX.openPet(XX)))
       }
-      openMobLineup(JJ) {
-        return this.open((ZJ => ZJ.openMobLineup(JJ)))
+      openMobLineup(XX) {
+        return this.open((RX => RX.openMobLineup(XX)))
       }
-      openCharacter(JJ, ZJ) {
-        return this.open((cJ => cJ.openCharacter(JJ, ZJ)))
+      openCharacter(XX, RX) {
+        return this.open((CX => CX.openCharacter(XX, RX)))
       }
     }
 
-    function EF() {
-      cP || (cP = !0, Pn.h.setHost(new bF), (0, Ce.k)(), en.d.setFollower(Oi), Object.assign(globalThis, {
-        bloxdPreviews: Pn.h
+    function VL() {
+      Co || (Co = !0, Ln.f.setHost(new BL), (0, ef.l)(), fn.f.setFollower(lc), Object.assign(globalThis, {
+        bloxdPreviews: Ln.f
       }))
     }
 
-    function HF() {
-      LF().then((JJ => {
-        JJ.pagePreviews().prefetch()
+    function ML() {
+      JL().then((XX => {
+        XX.pagePreviews().prefetch()
       }), (() => {}))
     }
 
-    function aF() {
-      let JJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (ZP) return;
-      ZP = !0, gF = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), pF = !gF, console.info(`${QW} starting`), JP || (JP = !0, (0, CJ.S)(new gc(UF, ni, wF)), (0, SJ.l)(new pc), (0, CJ.Q)(new qc((() => performance.now() - rP))), (0, CJ.L)()), gF && xJ.j.subscribe("appManagerUpdated|gameState", XF), EF(), (0, ie.setCrashScreen)(Lh), (0, Bs.l)(), (0, Zc.e)();
-      let ZJ = null;
+    function UL() {
+      let XX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (Ro) return;
+      Ro = !0, uL = "play" === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "shell"), jL = !uL, console.info(`${MA} starting`), Xo || (Xo = !0, (0, GX.W)(new eC(Rc, Lc, ZL)), (0, hX.k)(new bC), (0, GX.T)(new QC((() => performance.now() - Oo))), (0, GX.I)()), uL && iX.j.subscribe("appManagerUpdated|gameState", Xc), VL(), (0, hf.setCrashScreen)(Jd), (0, wa.k)(), (0, RC.h)();
+      let RX = null;
       try {
-        ZJ = HW("cu3k46w69zh", (() => {
-          var JJ, ZJ;
-          return null !== (JJ = null === (ZJ = jP) || void 0 === ZJ ? void 0 : ZJ.ws) && void 0 !== JJ ? JJ : null
-        }), JJ, "jckntermls")
-      } catch (sJ) {
-        console.error(`${QW} probes`, sJ)
+        RX = JA("wdzj2ieev0e", (() => {
+          var XX, RX;
+          return null !== (XX = null === (RX = uo) || void 0 === RX ? void 0 : RX.ws) && void 0 !== XX ? XX : null
+        }), XX, "jckntermls")
+      } catch (aX) {
+        console.error(`${MA} probes`, aX)
       }
-      const eJ = function() {
-        const JJ = (0, Ls.p)(),
-          ZJ = (0, Ls.j)();
-        let cJ = !1;
-        return eJ => {
-          JJ && !cJ && (cJ = !0, (0, ie.reportStaleBuildReload)(JJ, ZJ, eJ))
+      const fX = function() {
+        const XX = (0, Sa.h)(),
+          RX = (0, Sa.f)();
+        let CX = !1;
+        return fX => {
+          XX && !CX && (CX = !0, (0, hf.reportStaleBuildReload)(XX, RX, fX))
         }
       }();
-      li(), gF || function() {
-        const JJ = function(JJ) {
-          var ZJ;
-          const cJ = new URLSearchParams(JJ),
-            eJ = cJ.get("game");
-          return eJ ? {
-            game: eJ,
-            lobby: null !== (ZJ = cJ.get("lobby")) && void 0 !== ZJ ? ZJ : null
+      Dc(), uL || function() {
+        const XX = function(XX) {
+          var RX;
+          const CX = new URLSearchParams(XX),
+            fX = CX.get("game");
+          return fX ? {
+            game: fX,
+            lobby: null !== (RX = CX.get("lobby")) && void 0 !== RX ? RX : null
           } : null
         }(window.location.search);
-        if (JJ) return (0, VZ.k)(JJ.game) && li().request(), void QF(JJ.game, JJ.lobby);
-        const ZJ = new URLSearchParams(window.location.search).get("ws");
-        if (!ZJ) return;
-        tP.then((JJ => {
-          JJ && async function(JJ, ZJ) {
+        if (XX) return (0, UR.j)(XX.game) && Dc().request(), void yL(XX.game, XX.lobby);
+        const RX = new URLSearchParams(window.location.search).get("ws");
+        if (!RX) return;
+        eo.then((XX => {
+          XX && async function(XX, RX) {
             try {
-              await (0, DJ.i)(JJ), Cx = ii(new WebSocket(ZJ)), null !== Cx && sn.b.setGame(null), vF()
-            } catch (sJ) {
-              console.error(`${QW} ?ws=${ZJ} did not attach`, sJ)
+              await (0, IX.l)(XX), bi = Gc(new WebSocket(RX)), null !== bi && an.e.setGame(null), FL()
+            } catch (aX) {
+              console.error(`${MA} ?ws=${RX} did not attach`, aX)
             }
-          }(JJ, ZJ)
+          }(XX, RX)
         }))
-      }(), async function(JJ) {
-        var ZJ, eJ, nJ, WJ, PJ, FJ;
-        if ("undefined" === typeof WebAssembly) return ai("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
-        const iJ = (0, Cn.N)();
-        let SJ = await (0, Cn.F)();
-        if (zi(SJ) && function() {
-            const JJ = Date.now();
-            return !(0, yZ.p)((0, yZ.q)(), Vi, JJ, yZ.e) && (0, yZ.l)(Vi, JJ, yZ.e)
+      }(), async function(XX) {
+        var RX, fX, nX, AX, oX, LX;
+        if ("undefined" === typeof WebAssembly) return Vc("noWebAssembly", "unsupported", "This browser has no WebAssembly"), null;
+        const cX = (0, Nn.db)();
+        let hX = await (0, Nn.T)();
+        if (Uc(hX) && function() {
+            const XX = Date.now();
+            return !(0, DR.p)((0, DR.q)(), xc, XX, DR.e) && (0, DR.o)(xc, XX, DR.e)
           }()) {
-          const JJ = Gi(SJ, iJ),
-            ZJ = await async function(JJ) {
+          const XX = yc(hX, cX),
+            RX = await async function(XX) {
               let {
-                decline: ZJ,
-                detail: cJ,
-                details: eJ
-              } = JJ;
-              console.warn(`${QW} ${cJ}: waiting for a WebGL context`);
-              const sJ = performance.now(),
-                nJ = await qn({
-                  sleep: (JJ, ZJ) => (0, TZ.c)(JJ, ZJ).catch((() => {})),
+                decline: RX,
+                detail: CX,
+                details: fX
+              } = XX;
+              console.warn(`${MA} ${CX}: waiting for a WebGL context`);
+              const aX = performance.now(),
+                nX = await Tn({
+                  sleep: (XX, RX) => (0, tR.e)(XX, RX).catch((() => {})),
                   repick: async () => {
-                    const JJ = await (0, Cn.Q)();
-                    return zi(JJ) ? null : {
-                      GR: JJ
+                    const XX = await (0, Nn.hb)();
+                    return Uc(XX) ? null : {
+                      UP: XX
                     }
                   },
-                  showScreen: JJ => {
-                    const cJ = (0, bZ.l)("blockedAfterLoss" === ZJ ? "graphicsLost" : "noContext");
-                    return vZ({
-                      ...cJ,
-                      cancel: gF ? cJ.cancel : null
-                    }, JJ)
+                  showScreen: XX => {
+                    const CX = (0, WR.m)("blockedAfterLoss" === RX ? "graphicsLost" : "noContext");
+                    return BR({
+                      ...CX,
+                      cancel: uL ? CX.cancel : null
+                    }, XX)
                   }
                 }),
-                WJ = String(Math.round(performance.now() - sJ));
-              if (null === nJ.picked) {
-                const JJ = nJ.gaveUp ? "waited" : "left";
-                return (0, ie.reportLoadRecovery)({
+                AX = String(Math.round(performance.now() - aX));
+              if (null === nX.picked) {
+                const XX = nX.gaveUp ? "waited" : "left";
+                return (0, hf.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "gaveUp",
-                  tries: nJ.tries,
-                  detail: `${cJ}; ${JJ}`,
+                  tries: nX.tries,
+                  detail: `${CX}; ${XX}`,
                   details: {
-                    ...eJ,
-                    waitedMs: WJ
+                    ...fX,
+                    waitedMs: AX
                   }
-                }), nJ.gaveUp ? {
+                }), nX.gaveUp ? {
                   gaveUp: !0
-                } : ((0, hZ.h)("/"), null)
+                } : ((0, dR.i)("/"), null)
               }
               const {
-                GR: PJ
-              } = nJ.picked;
-              if (!(0, lc.q)(PJ)) {
-                var xJ;
-                const JJ = null !== (xJ = null === PJ || void 0 === PJ ? void 0 : PJ.backend) && void 0 !== xJ ? xJ : "none";
-                (0, ie.reportLoadRecovery)({
+                UP: oX
+              } = nX.picked;
+              if (!(0, lC.q)(oX)) {
+                var iX;
+                const XX = null !== (iX = null === oX || void 0 === oX ? void 0 : oX.backend) && void 0 !== iX ? iX : "none";
+                (0, hf.reportLoadRecovery)({
                   step: "noContext",
                   outcome: "recovered",
-                  tries: nJ.tries,
-                  detail: cJ,
+                  tries: nX.tries,
+                  detail: CX,
                   details: {
-                    ...eJ,
-                    backend: JJ,
-                    waitedMs: WJ
+                    ...fX,
+                    backend: XX,
+                    waitedMs: AX
                   }
-                }), null !== PJ && (0, Cn.K)(PJ.backend)
+                }), null !== oX && (0, Nn.$)(oX.backend)
               }
-              return nJ.picked
-            }(JJ);
-          if (null === ZJ) return null;
-          if ("gaveUp" in ZJ) return (0, ie.setCrashBackend)("unsupported"), ai("browser", JJ.decline, JJ.detail, {
-            ...JJ.details,
+              return nX.picked
+            }(XX);
+          if (null === RX) return null;
+          if ("gaveUp" in RX) return (0, hf.setCrashBackend)("unsupported"), Vc("browser", XX.decline, XX.detail, {
+            ...XX.details,
             afterWait: "true"
           }), null;
-          SJ = ZJ.GR
+          hX = RX.UP
         }
-        const RJ = await async function(JJ, ZJ) {
-          const cJ = (0, lc.q)(JJ) ? Gi(JJ, ZJ) : null;
-          if (null === cJ || void 0 === cJ || !cJ.retries) return JJ;
-          console.warn(`${QW} ${cJ.detail}: picking again in ${vi} ms`), await new Promise((JJ => {
-            setTimeout(JJ, vi)
+        const PX = await async function(XX, RX) {
+          const CX = (0, lC.q)(XX) ? yc(XX, RX) : null;
+          if (null === CX || void 0 === CX || !CX.retries) return XX;
+          console.warn(`${MA} ${CX.detail}: picking again in ${Mc} ms`), await new Promise((XX => {
+            setTimeout(XX, Mc)
           }));
-          const eJ = await (0, Cn.Q)();
-          if (!(0, lc.q)(eJ)) {
-            var sJ;
-            (0, ie.reportNoBackendRetry)("reprobed", cJ.decline, cJ.detail, {
-              ...cJ.details,
-              backend: null !== (sJ = null === eJ || void 0 === eJ ? void 0 : eJ.backend) && void 0 !== sJ ? sJ : "none"
-            }), null !== eJ && (0, Cn.K)(eJ.backend)
+          const fX = await (0, Nn.hb)();
+          if (!(0, lC.q)(fX)) {
+            var aX;
+            (0, hf.reportNoBackendRetry)("reprobed", CX.decline, CX.detail, {
+              ...CX.details,
+              backend: null !== (aX = null === fX || void 0 === fX ? void 0 : fX.backend) && void 0 !== aX ? aX : "none"
+            }), null !== fX && (0, Nn.$)(fX.backend)
           }
-          return eJ
-        }(SJ, iJ);
-        if ((0, ie.setCrashBackend)((0, lc.q)(RJ) ? "unsupported" : null !== (ZJ = null === RJ || void 0 === RJ ? void 0 : RJ.backend) && void 0 !== ZJ ? ZJ : "none"), (0, lc.q)(RJ)) return function(JJ) {
+          return fX
+        }(hX, cX);
+        if ((0, hf.setCrashBackend)((0, lC.q)(PX) ? "unsupported" : null !== (RX = null === PX || void 0 === PX ? void 0 : PX.backend) && void 0 !== RX ? RX : "none"), (0, lC.q)(PX)) return function(XX) {
           let {
-            decline: ZJ,
-            detail: cJ,
-            details: eJ,
-            retries: sJ
-          } = JJ;
-          if (sJ && (0, NZ.n)()) return (0, ie.reportNoBackendRetry)("reload", ZJ, cJ, eJ), void ki(`${cJ}, again after ${vi} ms`);
-          ai("browser", ZJ, cJ, sJ ? {
-            ...eJ,
-            afterReload: String(NZ.z)
-          } : eJ)
-        }(Gi(RJ, iJ)), null;
-        if ((0, Mn.r)("render")) try {
+            decline: RX,
+            detail: CX,
+            details: fX,
+            retries: aX
+          } = XX;
+          if (aX && (0, YR.q)()) return (0, hf.reportNoBackendRetry)("reload", RX, CX, fX), void kc(`${CX}, again after ${Mc} ms`);
+          Vc("browser", RX, CX, aX ? {
+            ...fX,
+            afterReload: String(YR.D)
+          } : fX)
+        }(yc(PX, cX)), null;
+        if ((0, mn.r)("render")) try {
           const {
-            startRenderDebug: JJ
-          } = await Promise.all([cJ.e(91), cJ.e(57)]).then((() => cJ(5548)));
-          JJ(RJ)
-        } catch (wZ) {
-          console.warn("The render debug topic didn't load", wZ)
+            startRenderDebug: XX
+          } = await Promise.all([CX.e(91), CX.e(57)]).then((() => CX(5421)));
+          XX(PX)
+        } catch (jR) {
+          console.warn("The render debug topic didn't load", jR)
         }
-        if ((0, Mn.r)("renderlite")) try {
+        if ((0, mn.r)("renderlite")) try {
           const {
-            startRenderLite: JJ
-          } = await Promise.all([cJ.e(307), cJ.e(58)]).then((() => cJ(55274)));
-          Xx = JJ(RJ)
-        } catch (wZ) {
-          console.warn("The renderlite debug topic didn't load", wZ)
+            startRenderLite: XX
+          } = await Promise.all([CX.e(307), CX.e(58)]).then((() => CX(55046)));
+          XL = XX(PX)
+        } catch (jR) {
+          console.warn("The renderlite debug topic didn't load", jR)
         }
-        if ((0, Mn.r)("renderprobe")) try {
+        if ((0, mn.r)("renderprobe")) try {
           const {
-            startRenderProbe: JJ
-          } = await cJ.e(59).then((() => cJ(55283)));
-          JJ(RJ)
-        } catch (wZ) {
-          console.warn("The renderprobe debug topic didn't load", wZ)
+            startRenderProbe: XX
+          } = await CX.e(59).then((() => CX(55049)));
+          XX(PX)
+        } catch (jR) {
+          console.warn("The renderprobe debug topic didn't load", jR)
         }
-        if ("webgl" === (null === RJ || void 0 === RJ ? void 0 : RJ.backend) && gF && "address" !== NZ.u.reason) {
-          const JJ = qs(RJ);
-          null !== JJ && (0, DZ.j)(JJ)
+        if ("webgl" === (null === PX || void 0 === PX ? void 0 : PX.backend) && uL && "address" !== YR.x.reason) {
+          const XX = Ta(PX);
+          null !== XX && (0, IR.h)(XX)
         }
-        const CJ = null !== (eJ = null === RJ || void 0 === RJ ? void 0 : RJ.backend) && void 0 !== eJ ? eJ : null;
-        ux.adapter = null !== (nJ = null === RJ || void 0 === RJ ? void 0 : RJ.adapter) && void 0 !== nJ ? nJ : null, ux.boundAtMs = null, ux.indirectHangs = null, ux.restoresSkipped = null;
-        const tJ = !(0, lc.fb)();
-        null === RJ || (0, lc.D)(RJ.reason) || console.info(`${QW} drawing with ${RJ.backend}: ${RJ.reason}`);
-        const gJ = (0, Cn.x)();
-        vJ("previews"), gP(!0), (0, DJ.u)((JJ => {
+        const GX = null !== (fX = null === PX || void 0 === PX ? void 0 : PX.backend) && void 0 !== fX ? fX : null;
+        Yi.adapter = null !== (nX = null === PX || void 0 === PX ? void 0 : PX.adapter) && void 0 !== nX ? nX : null, Yi.boundAtMs = null, Yi.indirectHangs = null, Yi.restoresSkipped = null;
+        const NX = !(0, lC.fb)();
+        null === PX || (0, lC.E)(PX.reason) || console.info(`${MA} drawing with ${PX.backend}: ${PX.reason}`);
+        const eX = (0, Nn.E)();
+        BX("previews"), bo(!0), (0, IX.u)((XX => {
           try {
-            null !== CJ && (yx = JJ.startSkyFeed, Yi(), function(JJ) {
-              var ZJ, cJ;
-              Kx = JJ.rasterText, gx = JJ.setTextLocalPlayer, JJ.setTextLocalPlayer(null !== (ZJ = null === (cJ = tx) || void 0 === cJ ? void 0 : cJ.info.playerDbId) && void 0 !== ZJ ? ZJ : null), lx = JJ.drainTextRerasters, Nx = JJ.loadTextIcons, JJ.warmText((() => ox)), JJ.textChanged(), ox && setTimeout(Nx, 0)
-            }(JJ), Dx = JJ.startShellAnalytics, mi())
+            null !== GX && (si = XX.startSkyFeed, Kc(), function(XX) {
+              var RX, CX;
+              Ii = XX.rasterText, Ti = XX.setTextLocalPlayer, XX.setTextLocalPlayer(null !== (RX = null === (CX = Qi) || void 0 === CX ? void 0 : CX.info.playerDbId) && void 0 !== RX ? RX : null), wi = XX.drainTextRerasters, Hi = XX.loadTextIcons, XX.warmText((() => fL)), XX.textChanged(), fL && setTimeout(Hi, 0)
+            }(XX), Oi = XX.startShellAnalytics, gc())
           } finally {
-            IF || (Ux = JJ.followMenuPrefs({
-              setSoundPrefs: Pi,
-              setEnvPrefs: xi,
-              setUiPrefs: Wi,
-              setLookPrefs: Fi
+            WL || (RL = XX.followMenuPrefs({
+              setSoundPrefs: dc,
+              setEnvPrefs: hc,
+              setUiPrefs: cc,
+              setLookPrefs: Pc
             }))
           }
-        })), (0, DJ.m)(iP).catch((JJ => {
-          console.warn(`${QW} the game code did not load: a join asks again`, JJ)
+        })), (0, IX.p)(co).catch((XX => {
+          console.warn(`${MA} the game code did not load: a join asks again`, XX)
         }));
-        const pJ = (0, Cn.i)(RJ);
-        let qJ, jJ;
-        pJ.catch((() => {})), "loading" === (0, dZ.z)() && (QJ(), vJ("load"));
+        const bX = (0, Nn.l)(PX);
+        let QX, TX;
+        bX.catch((() => {})), "loading" === (0, yR.B)() && (MX(), BX("load"));
         try {
-          qJ = function(JJ) {
-            const ZJ = null !== JJ && void 0 !== JJ ? JJ : document.createElement("canvas");
-            ZJ.id = "wasm-game-canvas", CF.watch(ZJ, jh), tF.watch(ZJ, jh),
-              function(JJ) {
-                if (Hh.has(JJ)) return;
-                Hh.add(JJ), JJ.addEventListener("webglcontextlost", (() => {
-                  var JJ;
-                  const ZJ = null !== Fx && Ch(),
-                    cJ = null === (JJ = window.bloxdRenderDebug) || void 0 === JJ ? void 0 : JJ.vaos;
+          QX = function(XX) {
+            const RX = null !== XX && void 0 !== XX ? XX : document.createElement("canvas");
+            RX.id = "wasm-game-canvas", QL.watch(RX, zd), TL.watch(RX, zd),
+              function(XX) {
+                if (Md.has(XX)) return;
+                Md.add(XX), XX.addEventListener("webglcontextlost", (() => {
+                  var XX;
+                  const RX = null !== di && Qd(),
+                    CX = null === (XX = window.bloxdRenderDebug) || void 0 === XX ? void 0 : XX.vaos;
                   setTimeout((() => {
-                    var JJ, eJ, sJ, nJ, WJ;
-                    null === (JJ = Xx) || void 0 === JJ || JJ.glContextLost(ZJ, cJ, null !== (eJ = null !== (sJ = !1 === (null === (nJ = WP) || void 0 === nJ ? void 0 : nJ.isStopped) ? WP.addDistanceInUse() : null) && void 0 !== sJ ? sJ : null === (WJ = Eh()) || void 0 === WJ ? void 0 : WJ.horizontal) && void 0 !== eJ ? eJ : null)
+                    var XX, fX, aX, nX, AX;
+                    null === (XX = XL) || void 0 === XX || XX.glContextLost(RX, CX, null !== (fX = null !== (aX = !1 === (null === (nX = Ao) || void 0 === nX ? void 0 : nX.isStopped) ? Ao.addDistanceInUse() : null) && void 0 !== aX ? aX : null === (AX = Vd()) || void 0 === AX ? void 0 : AX.horizontal) && void 0 !== fX ? fX : null)
                   }), 0)
                 }))
-              }(ZJ), (0, bn.l)();
-            const cJ = (0, tc.f)(),
-              eJ = (0, tc.i)(cJ);
-            ZJ.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, An.f)(ZJ, eJ), (0, tc.b)(ZJ, cJ), ZJ.width = eJ.bufferWidth, ZJ.height = eJ.bufferHeight;
-            const sJ = document.createElement("div");
-            return sJ.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", sJ.append(ZJ), TF(sJ, pF), qF = sJ, document.body.append(sJ), ZJ
-          }(null === CJ ? null : await (await LF()).pagePreviews().beginSession())
-        } catch (sJ) {
-          return VJ("fetch"), await Oh({
-            site: MW,
-            error: sJ
+              }(RX), (0, Zn.l)();
+            const CX = (0, NC.d)(),
+              fX = (0, NC.h)(CX);
+            RX.style.cssText = "position:absolute;top:0;left:0;display:block;touch-action:none;outline:none;background:#000", (0, Wn.g)(RX, fX), (0, NC.c)(RX, CX), RX.width = fX.bufferWidth, RX.height = fX.bufferHeight;
+            const aX = document.createElement("div");
+            return aX.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;overflow:hidden", aX.append(RX), Cc(aX, jL), SL = aX, document.body.append(aX), RX
+          }(null === GX ? null : await (await JL()).pagePreviews().beginSession())
+        } catch (aX) {
+          return UX("fetch"), await Dd({
+            site: kA,
+            error: aX
           }, (() => {
-            (0, ie.showUnsupported)((0, bZ.v)("fetch"), Bn.h.fetch, `the previews did not load: ${String(sJ)}`)
+            (0, hf.showUnsupported)((0, WR.u)("fetch"), Hn.e.fetch, `the previews did not load: ${String(aX)}`)
           })), null
         }
-        QJ(), vJ("loading" === (0, dZ.z)() ? "load" : "build");
+        MX(), BX("loading" === (0, yR.B)() ? "load" : "build");
         try {
-          jJ = await pJ
-        } catch (sJ) {
-          return VJ("fetch"), await Oh({
-            site: MW,
-            error: sJ
+          TX = await bX
+        } catch (aX) {
+          return UX("fetch"), await Dd({
+            site: kA,
+            error: aX
           }, (() => {
-            (0, ie.showUnsupported)((0, bZ.v)("fetch"), Bn.h.fetch, `the ${null!==CJ&&void 0!==CJ?CJ:"client"} build did not load: ${String(sJ)}`)
+            (0, hf.showUnsupported)((0, WR.u)("fetch"), Hn.e.fetch, `the ${null!==GX&&void 0!==GX?GX:"client"} build did not load: ${String(aX)}`)
           })), null
         }
-        const IJ = (0, Cn.e)(),
-          LJ = !IJ && !0 !== hc.m.getItem(VW),
-          AJ = !IJ && "loading" === (0, dZ.z)();
-        vJ("load"), await (0, tn.d)(jJ, {
-          reloadFailedDownload: LJ
-        }), AJ && !(0, dZ.P)() && await (0, tn.d)(jJ, {
-          reloadFailedDownload: LJ
+        const uX = (0, Nn.h)(),
+          SX = !uX && !0 !== dC.m.getItem(UA),
+          zX = !uX && "loading" === (0, yR.B)();
+        BX("load"), await (0, en.e)(TX, {
+          reloadFailedDownload: SX
+        }), zX && !(0, yR.P)() && await (0, en.e)(TX, {
+          reloadFailedDownload: SX
         });
-        let bJ = !1,
-          EJ = !1;
-        const HJ = (0, dZ.o)();
-        if (!(0, dZ.P)() && ("compile" === HJ || "instantiate" === HJ) && (0, dZ.L)()) {
-          const JJ = (0, dZ.g)();
-          console.warn(`${QW} the wasm client did not ${HJ} here (${JJ}): loading it again`);
-          const ZJ = await async function(JJ) {
-            let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gn,
-              cJ = !1,
-              eJ = 0;
-            for (const sJ of ZJ) {
-              if (!JJ.retryable()) break;
-              if (JJ.outOfMemory() && (cJ = !0, "spent" === JJ.stepDownMemory())) return {
+        let WX = !1,
+          ZX = !1;
+        const JX = (0, yR.s)();
+        if (!(0, yR.P)() && ("compile" === JX || "instantiate" === JX) && (0, yR.L)()) {
+          const XX = (0, yR.k)();
+          console.warn(`${MA} the wasm client did not ${JX} here (${XX}): loading it again`);
+          const RX = await async function(XX) {
+            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bn,
+              CX = !1,
+              fX = 0;
+            for (const aX of RX) {
+              if (!XX.retryable()) break;
+              if (XX.outOfMemory() && (CX = !0, "spent" === XX.stepDownMemory())) return {
                 recovered: !1,
-                tries: eJ,
-                outOfMemory: cJ,
+                tries: fX,
+                outOfMemory: CX,
                 spent: !0
               };
-              if (await JJ.sleep(sJ), eJ++, await JJ.retry()) return {
+              if (await XX.sleep(aX), fX++, await XX.retry()) return {
                 recovered: !0,
-                tries: eJ,
-                outOfMemory: cJ,
+                tries: fX,
+                outOfMemory: CX,
                 spent: !1
               }
             }
-            return cJ ||= JJ.outOfMemory(), {
+            return CX ||= XX.outOfMemory(), {
               recovered: !1,
-              tries: eJ,
-              outOfMemory: cJ,
+              tries: fX,
+              outOfMemory: CX,
               spent: !1
             }
           }({
-            sleep: JJ => (0, TZ.c)(JJ),
-            outOfMemory: () => (0, zc.b)((0, dZ.k)()),
-            retryable: dZ.L,
-            stepDownMemory: () => "instantiate" !== (0, dZ.o)() || !di() || (0, We.r)() ? "none" : "halve" === (0, We.o)() ? "halved" : "spent",
-            retry: tn.f
+            sleep: XX => (0, tR.e)(XX),
+            outOfMemory: () => (0, VC.b)((0, yR.p)()),
+            retryable: yR.L,
+            stepDownMemory: () => "instantiate" !== (0, yR.s)() || !mc() || (0, Af.q)() ? "none" : "halve" === (0, Af.o)() ? "halved" : "spent",
+            retry: en.g
           });
-          bJ = ZJ.outOfMemory, EJ = ZJ.spent;
+          WX = RX.outOfMemory, ZX = RX.spent;
           const {
-            tries: cJ,
-            recovered: eJ
-          } = ZJ, sJ = eJ ? JJ : (0, dZ.g)();
-          (0, ie.reportLoadRecovery)({
+            tries: CX,
+            recovered: fX
+          } = RX, aX = fX ? XX : (0, yR.k)();
+          (0, hf.reportLoadRecovery)({
             step: "load",
-            stage: HJ,
-            oom: bJ,
-            outcome: eJ ? "recovered" : "gaveUp",
-            tries: cJ,
-            detail: sJ
+            stage: JX,
+            oom: WX,
+            outcome: fX ? "recovered" : "gaveUp",
+            tries: CX,
+            detail: aX
           })
         }
-        wJ ??= performance.now();
-        const aJ = hP;
-        if (!(0, dZ.P)()) {
-          (0, dZ.M)() && "compile" !== HJ && "instantiate" !== HJ && hc.m.setItem(VW, !0);
-          const JJ = (0, dZ.o)();
-          if (VJ("instantiate" === JJ || null === JJ ? `instantiate_${zJ((0,dZ.k)())}` : JJ), "call" === JJ) wh({
-            site: yc.A,
-            error: (0, dZ.k)(),
+        jX ??= performance.now();
+        const pX = ho;
+        if (!(0, yR.P)()) {
+          (0, yR.N)() && "compile" !== JX && "instantiate" !== JX && dC.m.setItem(UA, !0);
+          const XX = (0, yR.s)();
+          if (UX("instantiate" === XX || null === XX ? `instantiate_${VX((0,yR.p)())}` : XX), "call" === XX) Zd({
+            site: DC.B,
+            error: (0, yR.p)(),
             header: null
-          }, aJ);
+          }, pX);
           else {
-            const ZJ = null !== JJ && void 0 !== JJ ? JJ : "instantiate",
-              cJ = () => {
-                (0, ie.showUnsupported)((0, bZ.v)(ZJ), Bn.h[ZJ], (0, dZ.g)())
+            const RX = null !== XX && void 0 !== XX ? XX : "instantiate",
+              CX = () => {
+                (0, hf.showUnsupported)((0, WR.u)(RX), Hn.e[RX], (0, yR.k)())
               },
-              eJ = "compile" === HJ || "instantiate" === HJ ? HJ : JJ;
-            if ("compile" === eJ || "instantiate" === eJ) {
-              const JJ = bJ || (0, zc.b)((0, dZ.k)());
-              if (gF && (JJ && di() ? !EJ && "spent" !== (0, We.o)(Date.now(), !0) : (0, NZ.n)())) {
-                const ZJ = (0, dZ.g)();
-                return (0, ie.reportLoadReload)((0, bZ.v)(eJ), Bn.h[eJ], ZJ), ki(`the wasm client ${JJ?"ran out of memory to":"did not"} ${eJ} here (${ZJ})`), null
-              }(0, ie.showUnsupported)(JJ ? "memory" : (0, bZ.v)(eJ), Bn.h[eJ], (0, dZ.g)())
-            } else if ("fetch" === ZJ) {
-              const JJ = [jJ.url().href, KZ.f.url().href];
-              await Oh({
-                site: MW,
-                error: (0, dZ.g)(),
-                urls: JJ
+              fX = "compile" === JX || "instantiate" === JX ? JX : XX;
+            if ("compile" === fX || "instantiate" === fX) {
+              const XX = WX || (0, VC.b)((0, yR.p)());
+              if (uL && (XX && mc() ? !ZX && "spent" !== (0, Af.o)(Date.now(), !0) : (0, YR.q)())) {
+                const RX = (0, yR.k)();
+                return (0, hf.reportLoadReload)((0, WR.u)(fX), Hn.e[fX], RX), kc(`the wasm client ${XX?"ran out of memory to":"did not"} ${fX} here (${RX})`), null
+              }(0, hf.showUnsupported)(XX ? "memory" : (0, WR.u)(fX), Hn.e[fX], (0, yR.k)())
+            } else if ("fetch" === RX) {
+              const XX = [TX.url().href, qR.f.url().href];
+              await Dd({
+                site: kA,
+                error: (0, yR.k)(),
+                urls: XX
               }, (() => {
-                cJ()
+                CX()
               }))
-            } else cJ()
+            } else CX()
           }
           return null
-        }(0, YZ.P)(jJ.url()) && (0, ie.reportUnstreamedCoreLoad)();
-        const GJ = (0, dZ.D)();
-        let kJ, dJ = aJ;
-        vJ("core");
+        }(0, mR.N)(TX.url()) && (0, hf.reportUnstreamedCoreLoad)();
+        const FX = (0, yR.D)();
+        let xX, yX = pX;
+        BX("core");
         try {
-          dJ = {
-            ...aJ,
-            wasm: GJ.SS()
+          yX = {
+            ...pX,
+            wasm: FX.oh()
           };
           const {
-            xp: JJ
-          } = jJ.bindings, ZJ = JJ.GeJ();
-          if (ZJ !== Hc.u) return VJ("core_other"), wh({
-            site: yc.d,
-            error: `core ABI ${ZJ}, page ABI ${Hc.u}`,
+            fb: XX
+          } = TX.bindings, RX = XX.PfX();
+          if (RX !== JC.B) return UX("core_other"), Zd({
+            site: DC.d,
+            error: `core ABI ${RX}, page ABI ${JC.B}`,
             header: null
-          }, dJ), null;
-          const [cJ, eJ] = (0, Hc.we)();
-          kJ = new JJ(cJ, eJ)
-        } catch (sJ) {
-          return VJ(`core_${zJ(sJ)}`), wh({
-            site: yc.d,
-            error: sJ,
+          }, yX), null;
+          const [CX, fX] = (0, JC.oe)();
+          xX = new XX(CX, fX)
+        } catch (aX) {
+          return UX(`core_${VX(aX)}`), Zd({
+            site: DC.d,
+            error: aX,
             header: null
-          }, dJ), null
+          }, yX), null
         }
-        VJ("ok"), hP = dJ, SP = jJ.bindings;
-        const MJ = new yc.k(kJ, dZ.t, {
-          onCrash: JJ => {
-            var ZJ;
-            null === (ZJ = Xx) || void 0 === ZJ || ZJ.crashed(JJ),
-              function(JJ, ZJ, cJ, eJ) {
-                if ("webgpu" !== ZJ || (0, Cn.d)()) return !1;
-                const sJ = function(JJ) {
-                  if (JJ.site === yc.g && (0, lc.t)(JJ.error)) return "frames_refused";
-                  return JJ.site === GW && (0, lc.w)(JJ.error) ? "start_failed" : null
-                }(JJ);
-                if (null === sJ) return !1;
-                if (null !== (0, lc.bb)(sJ, eJ, (0, Nc.e)(JJ.error))) return (0, ie.countRenderLost)(sJ, JJ.error, ux), !1;
-                return sc.I.reloaded(null, !1), (0, ie.reportRenderReload)("webgpu", "start_failed" === sJ ? 0 : 1, cJ, {
-                  cause: sJ,
-                  error: JJ.error,
-                  context: ux,
-                  session: ah(null)
-                }), Zh(), !0
-              }(JJ, CJ, dJ, tJ) || wh(JJ, dJ)
+        UX("ok"), ho = yX, Po = TX.bindings;
+        const kX = new DC.k(xX, yR.y, {
+          onCrash: XX => {
+            var RX;
+            null === (RX = XL) || void 0 === RX || RX.crashed(XX),
+              function(XX, RX, CX, fX) {
+                if ("webgpu" !== RX || (0, Nn.e)()) return !1;
+                const aX = function(XX) {
+                  if (XX.site === DC.g && (0, lC.r)(XX.error)) return "frames_refused";
+                  return XX.site === FA && (0, lC.v)(XX.error) ? "start_failed" : null
+                }(XX);
+                if (null === aX) return !1;
+                if (null !== (0, lC.bb)(aX, fX, (0, YC.e)(XX.error))) return (0, hf.countRenderLost)(aX, XX.error, Yi), !1;
+                return aC.C.reloaded(null, !1), (0, hf.reportRenderReload)("webgpu", "start_failed" === aX ? 0 : 1, CX, {
+                  cause: aX,
+                  error: XX.error,
+                  context: Yi,
+                  session: Ud(null)
+                }), fd(), !0
+              }(XX, GX, yX, NX) || Zd(XX, yX)
           },
-          onNetEvent: Ti,
-          onReconnectGrace: bi,
-          onJoinPreloadEnded: Ai,
-          onCoreErrors: (JJ, ZJ) => {
-            var cJ, eJ;
-            JJ.some((JJ => {
+          onNetEvent: Xd,
+          onReconnectGrace: Jc,
+          onJoinPreloadEnded: Zc,
+          onCoreErrors: (XX, RX) => {
+            var CX, fX;
+            XX.some((XX => {
               let {
-                code: ZJ
-              } = JJ;
-              return ZJ === Hc.G.RenderDeviceLost
-            })) && ((0, Cn.u)(), (0, nc.g)(), hF.deviceLost(), "webgpu" === CJ && ((0, Nc.h)(Ox), sc.I.lost())), null === (cJ = Xx) || void 0 === cJ || cJ.coreErrors(JJ);
-            const sJ = () => {
-              (0, ie.reportCoreErrors)(JJ, ZJ, dJ, ((JJ, ZJ) => {
-                var cJ;
-                return JJ === Hc.G.EnvUnknownSky ? (0, ie.unknownSkyWords)(BZ.b.get("skyBox")) : JJ === Hc.G.RenderDeviceLost ? (0, ie.deviceLossWords)(ZJ, ux.boundAtMs) : null === (cJ = Ox) || void 0 === cJ ? void 0 : cJ.keJ(JJ, ZJ)
+                code: RX
+              } = XX;
+              return RX === JC.L.RenderDeviceLost
+            })) && ((0, Nn.z)(), (0, nC.d)(), NL.deviceLost(), "webgpu" === GX && ((0, YC.h)(Di), aC.C.lost())), null === (CX = XL) || void 0 === CX || CX.coreErrors(XX);
+            const aX = () => {
+              (0, hf.reportCoreErrors)(XX, RX, yX, ((XX, RX) => {
+                var CX;
+                return XX === JC.L.EnvUnknownSky ? (0, hf.unknownSkyWords)(wR.d.get("skyBox")) : XX === JC.L.RenderDeviceLost ? (0, hf.deviceLossWords)(RX, Yi.boundAtMs) : null === (CX = Di) || void 0 === CX ? void 0 : CX.GfX(XX, RX)
               }))
             };
-            JJ.some((JJ => {
+            XX.some((XX => {
               let {
-                code: ZJ
-              } = JJ;
-              return ZJ === Hc.G.EnvUnknownSky
-            })) ? queueMicrotask(sJ) : sJ(), null === (eJ = KP) || void 0 === eJ || eJ.coreErrors(JJ)
+                code: RX
+              } = XX;
+              return RX === JC.L.EnvUnknownSky
+            })) ? queueMicrotask(aX) : aX(), null === (fX = Yo) || void 0 === fX || fX.coreErrors(XX)
           },
-          onRenderReload: (JJ, ZJ, cJ) => {
-            ! function(JJ, ZJ, cJ, eJ, sJ, nJ) {
-              var WJ;
-              if ((0, Cn.d)()) return;
-              const PJ = ZJ === Hc.ad.WEBGPU,
-                xJ = eJ === Hc.ad.PIPELINE_FAILED ? "pipeline_failed" : "lost",
-                FJ = eJ === Hc.ad.RESTORE_LOST,
-                iJ = PJ && (0, sc.s)(ux.adapter, cJ, "lost" === xJ, FJ),
-                SJ = (0, Nc.n)(Ox);
-              null === (WJ = Xx) || void 0 === WJ || WJ.reload(PJ, cJ, xJ, null === SJ || void 0 === SJ ? void 0 : SJ.message);
-              const RJ = PJ ? (0, lc.bb)(xJ, sJ, SJ) : null;
-              if (null !== RJ) {
-                (0, ie.countRenderLost)(xJ, SJ, ux);
-                const ZJ = void 0 === SJ ? "" : ` (${SJ.message})`;
-                return void JJ.crash(ie.RENDER_RELOAD_SITE, new Error(`${(0,ie.renderReloadMessage)("webgpu",xJ,cJ)} and ${RJ}${ZJ}`))
+          onRenderReload: (XX, RX, CX) => {
+            ! function(XX, RX, CX, fX, aX, nX) {
+              var AX;
+              if ((0, Nn.e)()) return;
+              const oX = RX === JC.Zc.WEBGPU,
+                iX = fX === JC.Zc.PIPELINE_FAILED ? "pipeline_failed" : "lost",
+                LX = fX === JC.Zc.RESTORE_LOST,
+                cX = oX && (0, aC.k)(Yi.adapter, CX, "lost" === iX, LX),
+                hX = (0, YC.m)(Di);
+              null === (AX = XL) || void 0 === AX || AX.reload(oX, CX, iX, null === hX || void 0 === hX ? void 0 : hX.message);
+              const PX = oX ? (0, lC.bb)(iX, aX, hX) : null;
+              if (null !== PX) {
+                (0, hf.countRenderLost)(iX, hX, Yi);
+                const RX = void 0 === hX ? "" : ` (${hX.message})`;
+                return void XX.crash(hf.RENDER_RELOAD_SITE, new Error(`${(0,hf.renderReloadMessage)("webgpu",iX,CX)} and ${PX}${RX}`))
               }
-              const CJ = PJ ? "webgpu" : "webgl1" === nJ ? "webgl1" : "webgl";
-              "lost" === xJ && (0, Cn.u)();
-              if (!PJ) {
-                if (CF.gaveUp(), !(0, NZ.n)()) {
-                  (0, ie.countRenderLost)(xJ, SJ, ux);
-                  const ZJ = void 0 === SJ ? "" : ` (${SJ.message})`;
-                  return void JJ.crash(ie.RENDER_RELOAD_SITE, new ie.GraphicsLostError(`${(0,ie.renderReloadMessage)(CJ,xJ,cJ)} and ${NZ.e}${ZJ}`))
+              const GX = oX ? "webgpu" : "webgl1" === nX ? "webgl1" : "webgl";
+              "lost" === iX && (0, Nn.z)();
+              if (!oX) {
+                if (QL.gaveUp(), !(0, YR.q)()) {
+                  (0, hf.countRenderLost)(iX, hX, Yi);
+                  const RX = void 0 === hX ? "" : ` (${hX.message})`;
+                  return void XX.crash(hf.RENDER_RELOAD_SITE, new hf.GraphicsLostError(`${(0,hf.renderReloadMessage)(GX,iX,CX)} and ${YR.f}${RX}`))
                 }
-                console.warn(`${QW} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
-              }(0, ie.reportRenderReload)(CJ, cJ, hP, {
+                console.warn(`${MA} the GL render device's recovery gave up: the tab reloads once more onto the wasm client`)
+              }(0, hf.reportRenderReload)(GX, CX, ho, {
                 from: "game",
-                cause: xJ,
-                restoreLost: FJ,
-                adapterRemembered: iJ,
-                error: SJ,
-                context: ux,
-                session: ah(JJ.sunShadowsHeld())
-              }), (0, Cn.n)();
-              const tJ = (0, hJ.h)();
-              let gJ = !1;
-              const pJ = () => {
-                gJ || (gJ = !0, PJ && "lost" !== xJ ? Zh() : tF.reload(Zh, PJ))
+                cause: iX,
+                restoreLost: LX,
+                adapterRemembered: cX,
+                error: hX,
+                context: Yi,
+                session: Ud(XX.sunShadowsHeld())
+              }), (0, Nn.o)();
+              const NX = (0, dX.e)();
+              let eX = !1;
+              const bX = () => {
+                eX || (eX = !0, oX && "lost" !== iX ? fd() : TL.reload(fd, oX))
               };
-              let qJ = null;
-              const jJ = (0, hJ.q)((() => {
-                null !== qJ && clearTimeout(qJ), tJ ? setTimeout(pJ, Jh) : pJ()
+              let QX = null;
+              const TX = (0, dX.k)((() => {
+                null !== QX && clearTimeout(QX), NX ? setTimeout(bX, Cd) : bX()
               }));
-              !gJ && tJ && (qJ = setTimeout((() => {
-                jJ(), pJ()
-              }), oi))
-            }(MJ, JJ, ZJ, cJ, tJ, CJ)
+              !eX && NX && (QX = setTimeout((() => {
+                TX(), bX()
+              }), Rd))
+            }(kX, XX, RX, CX, NX, GX)
           },
-          onEnvEvent: JJ => {
-            var ZJ;
-            JJ.kind === Hc.Z.SkyImages ? null === (ZJ = dP) || void 0 === ZJ || ZJ.onEvent(JJ.payload) : JJ.kind === Hc.Z.EnvLighting && (MP = 1 === JJ.payload[0])
+          onEnvEvent: XX => {
+            var RX;
+            XX.kind === JC.bb.SkyImages ? null === (RX = ko) || void 0 === RX || RX.onEvent(XX.payload) : XX.kind === JC.bb.EnvLighting && (mo = 1 === XX.payload[0])
           },
-          onImages: JJ => {
-            var ZJ;
-            null === (ZJ = YP) || void 0 === ZJ || ZJ.onEvent(JJ)
+          onImages: XX => {
+            var RX;
+            null === (RX = vo) || void 0 === RX || RX.onEvent(XX)
           },
-          onModelRequest: JJ => {
-            var ZJ;
-            null === (ZJ = VP) || void 0 === ZJ || ZJ.request(JJ)
+          onModelRequest: XX => {
+            var RX;
+            null === (RX = Fo) || void 0 === RX || RX.request(XX)
           },
-          onModelTaken: (JJ, ZJ) => {
-            var cJ;
-            null === (cJ = VP) || void 0 === cJ || cJ.taken(JJ, ZJ)
+          onModelTaken: (XX, RX) => {
+            var CX;
+            null === (CX = Fo) || void 0 === CX || CX.taken(XX, RX)
           },
           onTerrainTexturesWanted: () => {
             queueMicrotask((() => {
-              ! function(JJ, ZJ) {
-                const cJ = FP;
-                if (null === cJ || JJ.isStopped) return;
-                cJ.restore((JJ => {
-                  (0, ie.reportTerrainTextureFailure)(JJ, ZJ)
-                })).then((ZJ => {
-                  !1 !== ZJ || JJ.isStopped ? !0 === ZJ && console.info(`${QW} terrain textures handed over again after the renderer lost them`) : console.warn(`${QW} the terrain textures couldn't be handed over again: the terrain draws blank`)
+              ! function(XX, RX) {
+                const CX = Lo;
+                if (null === CX || XX.isStopped) return;
+                CX.restore((XX => {
+                  (0, hf.reportTerrainTextureFailure)(XX, RX)
+                })).then((RX => {
+                  !1 !== RX || XX.isStopped ? !0 === RX && console.info(`${MA} terrain textures handed over again after the renderer lost them`) : console.warn(`${MA} the terrain textures couldn't be handed over again: the terrain draws blank`)
                 }))
-              }(MJ, dJ)
+              }(kX, yX)
             }))
           },
-          onKeepAlive: JJ => {
-            const ZJ = null === Fx ? void 0 : ix.get(Fx);
-            void 0 !== ZJ && ks(ZJ, JJ)
+          onKeepAlive: XX => {
+            const RX = null === di ? void 0 : Pi.get(di);
+            void 0 !== RX && xa(RX, XX)
           },
           onSends: () => {
-            ! function(JJ) {
-              const ZJ = performance.now();
-              if (JJ.forEachNetOut(ph), Rh(JJ), (0, yc.N)(JJ, {
-                  worldgen: wP,
-                  mesh: AP
-                }), null !== fx) try {
-                fx.sendsWent(JJ, ZJ, performance.now())
-              } catch (sJ) {
-                Ui(sJ)
+            ! function(XX) {
+              const RX = performance.now();
+              if (XX.forEachNetOut(jd), bd(XX), (0, DC.P)(XX, {
+                  worldgen: So,
+                  mesh: Wo
+                }), null !== ri) try {
+                ri.sendsWent(XX, RX, performance.now())
+              } catch (aX) {
+                rc(aX)
               }
-            }(MJ)
+            }(kX)
           }
         });
-        if (WP = MJ, null === (WJ = Cc.b.wasmNetReady) || void 0 === WJ || WJ.call(Cc.b, (() => MJ.isStopped ? 0 : MJ.netKeptFrames)), null !== JJ) {
-          MJ.setAntiCheatProbes(LW(dZ.t, JJ.checks)), JJ.watchHeld(bW.CoreFrame, (() => MJ.frame)), JJ.watchHeld(bW.GlueFrame, (() => kJ.frame));
-          const ZJ = function(JJ, ZJ) {
-            const cJ = new AW(ZJ);
-            let eJ = !1;
-            cJ.rh(JJ.rh());
-            const sJ = (0, Vs.eb)((() => {
-              cJ.rh(JJ.rh())
-            }), EW);
-            let nJ = 6 * (0, Vs.Y)() | 0;
-            const WJ = () => {
-              ++nJ < 6 || (nJ = 0, JJ.checks.stackCheck() && (eJ = !0))
+        if (Ao = kX, null === (AX = GC.e.wasmNetReady) || void 0 === AX || AX.call(GC.e, (() => kX.isStopped ? 0 : kX.netKeptFrames)), null !== XX) {
+          kX.setAntiCheatProbes(SA(yR.y, XX.checks)), XX.watchHeld(WA.CoreFrame, (() => kX.frame)), XX.watchHeld(WA.GlueFrame, (() => xX.frame));
+          const RX = function(XX, RX) {
+            const CX = new zA(RX);
+            let fX = !1;
+            CX.Id(XX.Id());
+            const aX = (0, Ua.Z)((() => {
+              CX.Id(XX.Id())
+            }), ZA);
+            let nX = 6 * (0, Ua.Q)() | 0;
+            const AX = () => {
+              ++nX < 6 || (nX = 0, XX.checks.stackCheck() && (fX = !0))
             };
-            (0, cW.i)(WJ);
-            const PJ = () => {
-              const ZJ = JJ.checkPadCall();
-              0 !== ZJ && cJ.setFlags(ZJ)
+            (0, CA.j)(AX);
+            const oX = () => {
+              const RX = XX.checkPadCall();
+              0 !== RX && CX.setFlags(RX)
             };
-            return (0, ZW.f)(PJ), {
-              onSend: WJ,
+            return (0, RA.h)(oX), {
+              onSend: AX,
               beforeFrame: () => {
-                eJ && cJ.originStackHit() && (eJ = !1)
+                fX && CX.originStackHit() && (fX = !1)
               },
-              onEvent: ZJ => {
-                const eJ = JJ.checkEvent(ZJ);
-                cJ.value(Hc.g.ProbeUsedProp, JJ.usedProp()), 0 !== eJ && cJ.setFlags(eJ)
+              onEvent: RX => {
+                const fX = XX.checkEvent(RX);
+                CX.value(JC.i.ProbeUsedProp, XX.usedProp()), 0 !== fX && CX.setFlags(fX)
               },
               stop: () => {
-                (0, Vs.gb)(sJ), (0, cW.f)(WJ), (0, ZW.e)(PJ)
+                (0, Ua.ab)(aX), (0, CA.g)(AX), (0, RA.d)(oX)
               }
             }
-          }(JJ, ((JJ, ZJ, cJ) => {
-            let eJ = !1;
-            return Vh(MJ, (() => {
-              eJ = MJ.rings.input.writeRecord(Hc.ub.AntiCheat, JJ, ZJ, cJ, 0)
-            })), eJ
+          }(XX, ((XX, RX, CX) => {
+            let fX = !1;
+            return kd(kX, (() => {
+              fX = kX.rings.input.writeRecord(JC.vb.AntiCheat, XX, RX, CX, 0)
+            })), fX
           }));
-          MJ.isStopped ? ZJ.stop() : zP = ZJ
+          kX.isStopped ? RX.stop() : Mo = RX
         }
-        TW = (JJ, ZJ, cJ) => MJ.rings.cmd.writeCmd(JJ, ZJ, cJ), oW = JJ => MJ.rings.cmd.growForCmd(JJ), cx = !1, Yi(), (0, DJ.w)(MJ, {
-          core: kJ,
-          memory: dZ.t,
-          staleOr: (JJ, ZJ, cJ, eJ) => Oh({
-            site: JJ,
-            error: ZJ
-          }, cJ, eJ),
-          reportReplayFault: (JJ, ZJ) => {
-            (0, ie.reportReplayFault)(JJ, ZJ, hP)
+        tA = (XX, RX, CX) => kX.rings.cmd.writeCmd(XX, RX, CX), rA = XX => kX.rings.cmd.growForCmd(XX), ai = !1, Kc(), (0, IX.y)(kX, {
+          core: xX,
+          memory: yR.y,
+          staleOr: (XX, RX, CX, fX) => Dd({
+            site: XX,
+            error: RX
+          }, CX, fX),
+          reportReplayFault: (XX, RX) => {
+            (0, hf.reportReplayFault)(XX, RX, ho)
           },
-          reportCameraFault: JJ => {
-            (0, ie.reportCameraDirectorFault)(JJ, hP)
+          reportCameraFault: XX => {
+            (0, hf.reportCameraDirectorFault)(XX, ho)
           },
-          audio: iP,
-          options: BZ.b,
-          onNetEvent: Ti,
-          sessionInfo: JJ => {
-            var ZJ;
-            return (null === (ZJ = tx) || void 0 === ZJ ? void 0 : ZJ.conn) === JJ ? tx.info : null
+          audio: co,
+          options: wR.d,
+          onNetEvent: Xd,
+          sessionInfo: XX => {
+            var RX;
+            return (null === (RX = Qi) || void 0 === RX ? void 0 : RX.conn) === XX ? Qi.info : null
           },
-          onEventOverflow: mF,
-          replayShaderPack: JJ => {
-            var ZJ;
-            null === (ZJ = KP) || void 0 === ZJ || ZJ.replay(JJ)
+          onEventOverflow: tL,
+          replayShaderPack: XX => {
+            var RX;
+            null === (RX = Yo) || void 0 === RX || RX.replay(XX)
           },
-          hasPackModel: JJ => {
-            var ZJ, cJ;
-            return null !== (null !== (ZJ = null === (cJ = ui()) || void 0 === cJ ? void 0 : cJ.modelUrl(JJ)) && void 0 !== ZJ ? ZJ : null)
+          hasPackModel: XX => {
+            var RX, CX;
+            return null !== (null !== (RX = null === (CX = qc()) || void 0 === CX ? void 0 : CX.modelUrl(XX)) && void 0 !== RX ? RX : null)
           },
-          beforeWrite: () => (!TP && MJ.rings.net.cursor > 0 && sh(MJ, !1, "all"), !MJ.isStopped),
-          beforeOp: () => (!TP && MJ.netWrittenSinceFrame > 0 && sh(MJ, !1, "budget"), !MJ.isStopped)
-        }), (0, yJ.F)({
+          beforeWrite: () => (!Xi && kX.rings.net.cursor > 0 && od(kX, !1, "all"), !kX.isStopped),
+          beforeOp: () => (!Xi && kX.netWrittenSinceFrame > 0 && od(kX, !1, "budget"), !kX.isStopped)
+        }), (0, DX.C)({
           lockPointer: () => {
-            if (!Ye(qJ)) return !1;
+            if (!Kf(QX)) return !1;
             try {
-              Promise.resolve(qJ.requestPointerLock()).catch((() => {}))
+              Promise.resolve(QX.requestPointerLock()).catch((() => {}))
             } catch {
               return !1
             }
             return !0
           },
           unlockPointer: () => {
-            (0, AZ.e)()
+            (0, zR.d)()
           },
           leaveGame: () => {
-            rF()
+            EL()
           },
-          canvas: () => qJ
-        }), QP = (0, yJ.y)((() => {
-          var JJ;
-          const ZJ = (0, DJ.f)();
-          null === (JJ = (0, DJ.t)()) || void 0 === JJ || JJ.followCursorAim(!0 === (null === ZJ || void 0 === ZJ ? void 0 : ZJ.isSessionLive) ? ZJ : null)
-        })), Wx && MJ.setUiPrefs(Wx);
-        Px && MJ.setEnvPrefs(Px);
-        xx && MJ.setLookPrefs(xx);
-        const YJ = wn ? Ln(wn.preventMovement) : null;
-        YJ && si(YJ);
-        const uJ = (0, We.l)(),
-          OJ = (0, We.e)(MJ, uJ);
-        aP = uJ.basis, (0, we.l)((0, te.e)(null === OJ ? null : (0, ne.t)(OJ), (0, te.i)())), HP = OJ;
-        const KJ = (0, uZ.c)();
-        let lJ = 1 / 0,
-          NJ = !0,
-          BJ = uJ.shedFootprintBytes;
-        const rJ = new Ds.e(KJ, (() => kJ.Ap()), (JJ => {
-          MJ.crash(yc.r, JJ)
+          canvas: () => QX
+        }), Uo = (0, DX.w)((() => {
+          var XX;
+          const RX = (0, IX.h)();
+          null === (XX = (0, IX.t)()) || void 0 === XX || XX.followCursorAim(!0 === (null === RX || void 0 === RX ? void 0 : RX.isSessionLive) ? RX : null)
+        })), ii && kX.setUiPrefs(ii);
+        Li && kX.setEnvPrefs(Li);
+        ci && kX.setLookPrefs(ci);
+        const mX = Sn ? zn(Sn.preventMovement) : null;
+        mX && ic(mX);
+        const vX = (0, Af.j)(),
+          KX = (0, Af.c)(kX, vX);
+        Bo = vX.basis, (0, zf.k)((0, bf.c)(null === KX ? null : (0, nf.v)(KX), (0, bf.h)())), po = KX;
+        const qX = (0, vR.c)();
+        let lX = 1 / 0,
+          YX = !0,
+          wX = vX.shedFootprintBytes;
+        const HX = new Ia.b(qX, (() => xX.Qb()), (XX => {
+          kX.crash(DC.q, XX)
         }));
-        bP = rJ, EP = rJ, null !== OJ && rJ.setCeiling(Math.min((0, Ds.s)(OJ), lJ, (0, We.n)()));
-        if (NJ) {
-          rJ.setShed((JJ => {
-            const ZJ = MJ.shedMemory("joinReserve" !== JJ && "gcPressure" !== JJ);
-            return null !== ZJ && (null === HP || ZJ < HP) && (HP = ZJ, (0, we.l)((0, te.e)((0, ne.t)(ZJ), (0, te.i)()))), ZJ
-          }), ((JJ, ZJ, cJ) => {
-            1 === ZJ ? (0, ie.reportMemoryShed)(JJ, cJ, hP) : console.warn(`${QW} wasm memory: shed again (${JJ}): shed ${ZJ}`, cJ.wasmMemoryShed)
-          }), (() => MJ.addDistanceInUse()));
-          const JJ = (0, lc.P)(GJ);
-          rJ.setFootprint(new dn(BJ, {
-            storedChunks: () => kJ.deJ(),
+        Zo = HX, Jo = HX, null !== KX && HX.setCeiling(Math.min((0, Ia.k)(KX), lX, (0, Af.k)()));
+        if (YX) {
+          HX.setShed((XX => {
+            const RX = kX.shedMemory("joinReserve" !== XX && "gcPressure" !== XX);
+            return null !== RX && (null === po || RX < po) && (po = RX, (0, zf.k)((0, bf.c)((0, nf.v)(RX), (0, bf.h)()))), RX
+          }), ((XX, RX, CX) => {
+            1 === RX ? (0, hf.reportMemoryShed)(XX, CX, ho) : console.warn(`${MA} wasm memory: shed again (${XX}): shed ${RX}`, CX.wasmMemoryShed)
+          }), (() => kX.addDistanceInUse()));
+          const XX = (0, lC.N)(FX);
+          HX.setFootprint(new kn(wX, {
+            storedChunks: () => xX.NfX(),
             gpuBytes: () => {
-              var ZJ;
-              return null !== (ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.MeJ()) && void 0 !== ZJ ? ZJ : 0
+              var RX;
+              return null !== (RX = null === XX || void 0 === XX ? void 0 : XX.efX()) && void 0 !== RX ? RX : 0
             },
-            jsHeapBytes: kn
-          })), (0, Ie.j)("wasm", rJ, (() => {
-            iP.freeSounds()
+            jsHeapBytes: yn
+          })), (0, Sf.h)("wasm", HX, (() => {
+            co.freeSounds()
           }))
         }
         window.addEventListener("pagehide", (() => {
-          bP === rJ && (rJ.refreshStats(), Qh(rJ))
-        })), document.addEventListener("visibilitychange", Fh), window.addEventListener("pagehide", ih), window.addEventListener("pagehide", ch), window.addEventListener("pagehide", eh), !1;
-        const [mJ, fJ] = (0, Re.c)();
-        Tx = (0, te.l)((JJ => {
-          const ZJ = (0, te.q)(JJ, (0, te.i)());
-          return MJ.setChunkAddDistance(ZJ.horizontal, ZJ.vertical)
+          Zo === HX && (HX.refreshStats(), yd(HX))
+        })), document.addEventListener("visibilitychange", Pd), window.addEventListener("pagehide", Gd), window.addEventListener("pagehide", nd), window.addEventListener("pagehide", Ad), !1;
+        const [sX, OX] = (0, Nf.g)();
+        CL = (0, bf.k)((XX => {
+          const RX = (0, bf.n)(XX, (0, bf.h)());
+          return kX.setChunkAddDistance(RX.horizontal, RX.vertical)
         }), {
-          horizontal: mJ,
-          vertical: fJ
-        }), MJ.setAmbientOcclusion(!0 !== hc.k.getItem("disableAmbientOcclusion")), MJ.setPoseLod(!0 !== hc.k.getItem(kZ.Q)), MJ.setDebugLog(Hc.L.Look, !0), MJ.setDebugLog(Hc.L.CameraSet, !0), (0, un.startLookDebug)("wasm", {
-          look: () => MJ.takeDebugLog(Hc.L.Look),
-          cameraSets: () => MJ.takeDebugLog(Hc.L.CameraSet)
-        }), (0, Mn.r)("remesh") && (MJ.setDebugLog(Hc.L.Remesh, !0), XJ = () => MJ.takeDebugLog(Hc.L.Remesh), Dn = new yn((0, On.o)(), XJ));
-        var XJ;
-        const UJ = function(JJ, ZJ, cJ, eJ) {
-          const sJ = new es,
-            nJ = JJ => hc.k.getItem(JJ);
-          sJ.sync(nJ, ZJ), (0, Pc.V)();
-          const WJ = (0, xJ.k)("customBindingsChanged", (() => {
-            sJ.sync(nJ, ZJ)
+          horizontal: sX,
+          vertical: OX
+        }), kX.setAmbientOcclusion(!0 !== dC.k.getItem("disableAmbientOcclusion")), kX.setPoseLod(!0 !== dC.k.getItem(xR.Q)), kX.setDebugLog(JC.S.Look, !0), kX.setDebugLog(JC.S.CameraSet, !0), (0, Kn.startLookDebug)("wasm", {
+          look: () => kX.takeDebugLog(JC.S.Look),
+          cameraSets: () => kX.takeDebugLog(JC.S.CameraSet)
+        }), (0, mn.r)("remesh") && (kX.setDebugLog(JC.S.Remesh, !0), gX = () => kX.takeDebugLog(JC.S.Remesh), wn = new In((0, qn.l)(), gX));
+        var gX;
+        const EX = function(XX, RX, CX, fX) {
+          const aX = new aa,
+            nX = XX => dC.k.getItem(XX);
+          aX.sync(nX, RX), (0, oC.V)();
+          const AX = (0, iX.m)("customBindingsChanged", (() => {
+            aX.sync(nX, RX)
           }));
-          (0, Ee.q)(ZJ);
-          const PJ = new Set,
-            FJ = (0, yJ.y)((() => {
-              var JJ;
-              PJ.size > 0 && Ps() && !0 === (null === (JJ = (0, DJ.f)()) || void 0 === JJ ? void 0 : JJ.localPlayerAlive()) && xJ.j.ph("usedKeyboard")
+          (0, pf.p)(RX);
+          const oX = new Set,
+            LX = (0, DX.w)((() => {
+              var XX;
+              oX.size > 0 && ia() && !0 === (null === (XX = (0, IX.h)()) || void 0 === XX ? void 0 : XX.localPlayerAlive()) && iX.j.ed("usedKeyboard")
             })),
-            iJ = re.c.heldSizer((() => (0, tc.n)(JJ))),
-            hJ = De(JJ, ZJ, {
-              prevents: JJ => sJ.prevents(JJ),
-              keyPressed: JJ => {
-                sJ.moves(JJ) && (PJ.add(JJ), Ps() && xJ.j.ph("usedKeyboard"))
+            cX = Of.d.heldSizer((() => (0, NC.n)(XX))),
+            dX = Hf(XX, RX, {
+              prevents: XX => aX.prevents(XX),
+              keyPressed: XX => {
+                aX.moves(XX) && (oX.add(XX), ia() && iX.j.ed("usedKeyboard"))
               },
-              keyReleased: JJ => {
-                PJ.delete(JJ)
+              keyReleased: XX => {
+                oX.delete(XX)
               },
               keysReleased: () => {
-                PJ.clear()
+                oX.clear()
               },
               resized: () => {
-                ns.g.measure(JJ.getBoundingClientRect()), (0, me.l)()
+                Aa.h.measure(XX.getBoundingClientRect()), (0, gf.l)()
               },
-              sizeCanvas: iJ,
-              watchRenderScale: ZJ => {
-                const cJ = (0, tc.p)(JJ, ZJ),
-                  eJ = re.c.onRelease(ZJ),
-                  sJ = Be.e.onRelease(ZJ);
+              sizeCanvas: cX,
+              watchRenderScale: RX => {
+                const CX = (0, NC.q)(XX, RX),
+                  fX = Of.d.onRelease(RX),
+                  aX = sf.e.onRelease(RX);
                 return () => {
-                  cJ(), eJ(), sJ()
+                  CX(), fX(), aX()
                 }
               },
-              coverHeld: () => Be.e.isHeld(),
+              coverHeld: () => sf.e.isHeld(),
               touchStarting: () => {
-                ns.g.measure(JJ.getBoundingClientRect())
+                Aa.h.measure(XX.getBoundingClientRect())
               },
-              viewShown: cJ,
-              touchUiShown: () => SZ.d.get("isTouchScreen"),
-              ctrlCombosAreGames: Ps,
-              inspect: (JJ, ZJ, cJ) => {
-                sJ.checks(ZJ, cJ) && eJ(JJ)
+              viewShown: CX,
+              touchUiShown: () => hR.d.get("isTouchScreen"),
+              ctrlCombosAreGames: ia,
+              inspect: (XX, RX, CX) => {
+                aX.checks(RX, CX) && fX(XX)
               },
-              canLock: () => Ye(JJ)
+              canLock: () => Kf(XX)
             }),
-            SJ = (0, Uc.c)(ZJ);
+            hX = (0, EC.e)(RX);
           return () => {
-            WJ(), FJ(), (0, Ee.q)(null), SJ(), hJ()
+            AX(), LX(), (0, pf.p)(null), hX(), dX()
           }
-        }(qJ, ((JJ, ZJ, cJ, eJ, sJ) => {
-          Vh(MJ, (() => {
-            MJ.rings.input.writeRecord(JJ, ZJ, cJ, eJ, sJ)
-          })), !oP && (0, Ss.i)(JJ, sJ) && (0, Ss.e)((() => {
-            WP !== MJ || IF || MJ.isStopped || !th() || sh(MJ, !1, "budget", !1)
+        }(QX, ((XX, RX, CX, fX, aX) => {
+          kd(kX, (() => {
+            kX.rings.input.writeRecord(XX, RX, CX, fX, aX)
+          })), !Ri && (0, Pa.h)(XX, aX) && (0, Pa.e)((() => {
+            Ao !== kX || WL || kX.isStopped || !Td() || od(kX, !1, "budget", !1)
           }))
-        }), (() => pF), (JJ => {
-          var ZJ;
-          null === (ZJ = zP) || void 0 === ZJ || ZJ.onEvent(JJ)
+        }), (() => jL), (XX => {
+          var RX;
+          null === (RX = Mo) || void 0 === RX || RX.onEvent(XX)
         }));
-        if (MJ.isStopped) return UJ(), null;
-        IP = UJ;
-        const TJ = () => !MJ.isStopped && !jF;
-        if (MJ.isStopped) return null;
-        (0, dZ.U)((() => {
-          "call" === (0, dZ.o)() && MJ.crash(yc.A, (0, dZ.k)())
+        if (kX.isStopped) return EX(), null;
+        jo = EX;
+        const tX = () => !kX.isStopped && !zL;
+        if (kX.isStopped) return null;
+        (0, yR.T)((() => {
+          "call" === (0, yR.s)() && kX.crash(DC.B, (0, yR.p)())
         }));
-        const oJ = (0, yc.Q)(MJ.rings.worker, (() => {
-          sh(MJ, !1, document.hidden ? "all" : "budget")
+        const rX = (0, DC.S)(kX.rings.worker, (() => {
+          od(kX, !1, document.hidden ? "all" : "budget")
         }));
-        wP = function(JJ, ZJ, cJ) {
-          return Gh().then((JJ => {
+        So = function(XX, RX, CX) {
+          return md().then((XX => {
             let {
-              prefetchWorldgenWorker: ZJ
-            } = JJ;
-            ZJ()
-          }), (() => {})), new Un({
-            module: (0, dZ.w)(),
-            decodeSettings: JJ => {
-              const ZJ = (0, DJ.t)();
-              if (null === ZJ) throw new Error("no game code to decode the world-gen seed with");
-              return ZJ.decodeMapSettings(JJ)
+              prefetchWorldgenWorker: RX
+            } = XX;
+            RX()
+          }), (() => {})), new tn({
+            module: (0, yR.z)(),
+            decodeSettings: XX => {
+              const RX = (0, IX.t)();
+              if (null === RX) throw new Error("no game code to decode the world-gen seed with");
+              return RX.decodeMapSettings(XX)
             },
-            loadWorker: kh,
+            loadWorker: vd,
             onMapWithoutWorldgen: () => {
-              dh((JJ => {
+              Kd((XX => {
                 let {
-                  stopWorldgenWorkerPrefetch: ZJ
-                } = JJ;
-                ZJ()
+                  stopWorldgenWorkerPrefetch: RX
+                } = XX;
+                RX()
               }))
             },
-            onLoadFailed: JJ => {
-              (0, ie.reportWorldgenLoadFailure)(JJ, hP)
+            onLoadFailed: XX => {
+              (0, hf.reportWorldgenLoadFailure)(XX, ho)
             },
-            onWorkerLost: (JJ, ZJ) => {
-              !async function(JJ, ZJ, cJ) {
-                const eJ = JJ === mn || JJ.startsWith(fn);
-                if (!eJ || ZJ) return void cJ.Eh(eJ);
-                const sJ = () => {
-                  cJ.Eh(!0)
+            onWorkerLost: (XX, RX) => {
+              !async function(XX, RX, CX) {
+                const fX = XX === On || XX.startsWith(gn);
+                if (!fX || RX) return void CX.Wd(fX);
+                const aX = () => {
+                  CX.Wd(!0)
                 };
-                let nJ;
+                let nX;
                 try {
-                  nJ = await cJ.scriptUrl()
+                  nX = await CX.scriptUrl()
                 } catch {
-                  return void sJ()
+                  return void aX()
                 }
-                await cJ.staleOr({
-                  site: yc.I,
-                  error: new Error(`a world-gen worker's load failed (${JJ}): ${nJ}`),
-                  urls: [nJ]
-                }, sJ)
-              }(JJ, ZJ, {
+                await CX.staleOr({
+                  site: DC.H,
+                  error: new Error(`a world-gen worker's load failed (${XX}): ${nX}`),
+                  urls: [nX]
+                }, aX)
+              }(XX, RX, {
                 scriptUrl: async () => {
                   const {
-                    worldgenWorkerScriptUrl: JJ
-                  } = await Gh();
-                  return JJ()
+                    worldgenWorkerScriptUrl: XX
+                  } = await md();
+                  return XX()
                 },
-                staleOr: (JJ, ZJ) => Oh(JJ, ZJ, {
-                  stillWanted: cJ
+                staleOr: (XX, RX) => Dd(XX, RX, {
+                  stillWanted: CX
                 }),
-                Eh: ZJ => {
-                  (0, ie.reportWorldgenWorkerLost)(JJ, ZJ, hP, {
-                    build: (0, Ls.j)(),
-                    ageMs: (0, ge.C)()
+                Wd: RX => {
+                  (0, hf.reportWorldgenWorkerLost)(XX, RX, ho, {
+                    build: (0, Sa.f)(),
+                    ageMs: (0, Qf.B)()
                   })
                 }
               })
             },
-            onStartTimeout: JJ => {
-              (0, ie.reportWorkerStartTimeout)(yc.I, JJ, hP)
+            onStartTimeout: XX => {
+              (0, hf.reportWorkerStartTimeout)(DC.H, XX, ho)
             },
-            onGaveUp: JJ => {
-              (0, ie.reportWorldgenGaveUp)(JJ, hP)
+            onGaveUp: XX => {
+              (0, hf.reportWorldgenGaveUp)(XX, ho)
             },
-            onMemoryStats: JJ => {
-              var ZJ;
-              null === (ZJ = bP) || void 0 === ZJ || ZJ.noteWorldgen(JJ)
+            onMemoryStats: XX => {
+              var RX;
+              null === (RX = Zo) || void 0 === RX || RX.noteWorldgen(XX)
             },
             onMemoryGone: () => {
-              var JJ;
-              null === (JJ = bP) || void 0 === JJ || JJ.worldgenGone()
+              var XX;
+              null === (XX = Zo) || void 0 === XX || XX.worldgenGone()
             },
-            write: (cJ, eJ, sJ, nJ, WJ) => {
-              Vh(JJ, (() => {
-                JJ.rings.worker.writeWorkerRecord(cJ, eJ, sJ, 0, nJ, WJ) || JJ.crash(yc.I, `a world-gen record of kind ${eJ} did not fit the worker-in ring`)
-              })), ZJ()
+            write: (CX, fX, aX, nX, AX) => {
+              kd(XX, (() => {
+                XX.rings.worker.writeWorkerRecord(CX, fX, aX, 0, nX, AX) || XX.crash(DC.H, `a world-gen record of kind ${fX} did not fit the worker-in ring`)
+              })), RX()
             }
           })
-        }(MJ, oJ, TJ), AP = function(JJ, ZJ) {
-          return new Ns({
-            module: (0, dZ.w)(),
+        }(kX, rX, tX), Wo = function(XX, RX) {
+          return new Ya({
+            module: (0, yR.z)(),
             loadWorkers: async () => {
               const [{
-                createMeshWorker: JJ
-              }, ZJ] = await Promise.all([cJ.e(49).then((() => cJ(55311))), Promise.resolve().then((() => cJ(80))).then((JJ => {
+                createMeshWorker: XX
+              }, RX] = await Promise.all([CX.e(49).then((() => CX(55084))), Promise.resolve().then((() => CX(104))).then((XX => {
                 let {
-                  isMobile: ZJ
-                } = JJ;
-                return ZJ()
+                  isMobile: RX
+                } = XX;
+                return RX()
               }), (() => !1))]);
               return {
-                create: JJ,
-                count: (0, Jc.f)(ZJ),
-                maxKeptLightStates: ZJ || (0, oZ.l)() ? 1 : void 0
+                create: XX,
+                count: (0, XC.e)(RX),
+                maxKeptLightStates: RX || (0, rR.m)() ? 1 : void 0
               }
             },
-            write: (cJ, eJ, sJ, nJ, WJ, PJ) => {
-              (0, me.j)(), Vh(JJ, (() => {
-                JJ.rings.worker.writeWorkerRecord(cJ, eJ, sJ, nJ, WJ, PJ) || JJ.crash(yc.s, `a meshing record of kind ${eJ} did not fit the worker-in ring`)
-              })), ZJ()
+            write: (CX, fX, aX, nX, AX, oX) => {
+              (0, gf.j)(), kd(XX, (() => {
+                XX.rings.worker.writeWorkerRecord(CX, fX, aX, nX, AX, oX) || XX.crash(DC.t, `a meshing record of kind ${fX} did not fit the worker-in ring`)
+              })), RX()
             },
-            onWorkerLost: JJ => {
-              (0, ie.reportWorkerLost)(yc.s, JJ, hP)
+            onWorkerLost: XX => {
+              (0, hf.reportWorkerLost)(DC.t, XX, ho)
             },
-            onLightFault: (JJ, ZJ) => {
-              (0, ie.reportLightFault)(JJ, ZJ, hP)
+            onLightFault: (XX, RX) => {
+              (0, hf.reportLightFault)(XX, RX, ho)
             },
-            onStartTimeout: JJ => {
-              (0, ie.reportWorkerStartTimeout)(yc.s, JJ, hP)
+            onStartTimeout: XX => {
+              (0, hf.reportWorkerStartTimeout)(DC.t, XX, ho)
             },
-            onMemoryStats: (JJ, ZJ) => {
-              var cJ;
-              null === (cJ = bP) || void 0 === cJ || cJ.noteMeshWorker(JJ, ZJ)
+            onMemoryStats: (XX, RX) => {
+              var CX;
+              null === (CX = Zo) || void 0 === CX || CX.noteMeshWorker(XX, RX)
             },
-            onMemoryGone: JJ => {
-              var ZJ;
-              null === (ZJ = bP) || void 0 === ZJ || ZJ.meshWorkerGone(JJ)
+            onMemoryGone: XX => {
+              var RX;
+              null === (RX = Zo) || void 0 === RX || RX.meshWorkerGone(XX)
             },
-            fail: (ZJ, cJ) => {
-              const eJ = () => {
-                JJ.crash(yc.s, void 0 === cJ ? ZJ : new Error(ZJ, {
-                  cause: cJ
+            fail: (RX, CX) => {
+              const fX = () => {
+                XX.crash(DC.t, void 0 === CX ? RX : new Error(RX, {
+                  cause: CX
                 }))
               };
-              void 0 !== cJ ? Oh({
-                site: yc.s,
-                error: cJ
-              }, eJ) : eJ()
+              void 0 !== CX ? Dd({
+                site: DC.t,
+                error: CX
+              }, fX) : fX()
             }
           })
-        }(MJ, oJ), XF();
-        const JZ = (0, nn.n)(XZ.clientSideServerUrls.staticUrl, {
-            onTableFailed: JJ => {
-              Oh({
-                site: ie.MODEL_FEED_SITE,
-                error: JJ
+        }(kX, rX), Xc();
+        const XR = (0, nn.v)(gR.clientSideServerUrls.staticUrl, {
+            onTableFailed: XX => {
+              Dd({
+                site: hf.MODEL_FEED_SITE,
+                error: XX
               }, (() => {}), {
-                stillWanted: TJ
+                stillWanted: tX
               })
             },
-            packUrl: JJ => {
-              var ZJ, cJ;
-              return null !== (ZJ = null === (cJ = ui()) || void 0 === cJ ? void 0 : cJ.modelUrl(JJ)) && void 0 !== ZJ ? ZJ : null
+            packUrl: XX => {
+              var RX, CX;
+              return null !== (RX = null === (CX = qc()) || void 0 === CX ? void 0 : CX.modelUrl(XX)) && void 0 !== RX ? RX : null
             }
           }),
-          ZZ = function(JJ, ZJ, cJ) {
-            const eJ = cJ => {
-              var eJ, sJ;
-              return null !== (eJ = null === (sJ = ZJ()) || void 0 === sJ ? void 0 : sJ.drawnUrl(cJ)) && void 0 !== eJ ? eJ : JJ.url(cJ)
+          RR = function(XX, RX, CX) {
+            const fX = CX => {
+              var fX, aX;
+              return null !== (fX = null === (aX = RX()) || void 0 === aX ? void 0 : aX.drawnUrl(CX)) && void 0 !== fX ? fX : XX.url(CX)
             };
-            return (0, en.h)((0, rs.p)(eJ), cJ)
-          }(JZ, (() => VP), ui),
-          cZ = new rs.e(ZZ, (JJ => {
-            console.warn(`${QW} image ${JJ.key.kind}:${JJ.key.index}:${JJ.key.word} failed`, JJ.error)
+            return (0, fn.k)((0, Ha.g)(fX), CX)
+          }(XR, (() => Fo), qc),
+          CR = new Ha.d(RR, (XX => {
+            console.warn(`${MA} image ${XX.key.kind}:${XX.key.index}:${XX.key.word} failed`, XX.error)
           }));
-        YP = cZ, uP = new Jn(MJ, ZZ, ((JJ, ZJ) => {
-          void 0 === ZJ ? console.warn(`${QW} ${JJ}`) : Ki(JJ, ZJ)
+        vo = CR, Ko = new Xn(kX, RR, ((XX, RX) => {
+          void 0 === RX ? console.warn(`${MA} ${XX}`) : Yc(XX, RX)
         }));
-        const eZ = new cn.j(JZ, function(JJ, ZJ) {
-          let eJ = !1,
-            sJ = null,
-            nJ = null;
-          const WJ = {
-              onUnavailable: (cJ, eJ) => {
-                nJ ??= Oh({
-                  site: ie.MODEL_POOL_SITE,
-                  error: cJ,
-                  urls: eJ
+        const fR = new Cn.j(XR, function(XX, RX) {
+          let fX = !1,
+            aX = null,
+            nX = null;
+          const AX = {
+              onUnavailable: (CX, fX) => {
+                nX ??= Dd({
+                  site: hf.MODEL_POOL_SITE,
+                  error: CX,
+                  urls: fX
                 }, (() => {
-                  (0, ie.reportModelPoolFailure)(cJ, JJ)
+                  (0, hf.reportModelPoolFailure)(CX, XX)
                 }), {
-                  stillWanted: ZJ
+                  stillWanted: RX
                 })
               },
-              onWorkerLost: ZJ => {
-                (0, ie.reportWorkerLost)(ie.MODEL_POOL_SITE, ZJ, JJ)
+              onWorkerLost: RX => {
+                (0, hf.reportWorkerLost)(hf.MODEL_POOL_SITE, RX, XX)
               },
-              onModuleRetry: (ZJ, cJ) => {
-                (0, ie.reportModelsModuleRetry)(ZJ, cJ, JJ)
+              onModuleRetry: (RX, CX) => {
+                (0, hf.reportModelsModuleRetry)(RX, CX, XX)
               }
             },
-            PJ = cJ.e(51).then((() => cJ(55316))).then((JJ => {
+            oX = CX.e(51).then((() => CX(55092))).then((XX => {
               let {
-                pageModelPool: ZJ
-              } = JJ;
-              if (eJ) return null;
-              const cJ = ZJ(WJ);
-              return sJ = cJ.unlisten, GP = cJ.pool, XF(), cJ.pool
-            }), (JJ => (eJ || WJ.onUnavailable(JJ, void 0), null)));
-          return kP = () => {
-            var JJ;
-            eJ = !0, null === (JJ = sJ) || void 0 === JJ || JJ(), GP = null
-          }, (JJ, ZJ) => PJ.then((cJ => {
-            var eJ;
-            return null !== (eJ = null === cJ || void 0 === cJ ? void 0 : cJ.build(JJ, ZJ)) && void 0 !== eJ ? eJ : (0, Wn.p)(JJ, "the model workers did not load")
-          })).then((JJ => null !== nJ && (0, Wn.j)(JJ) ? nJ.then((() => JJ)) : JJ))
-        }(dJ, TJ), (JJ => {
-          JJ.startup ? (Ih(), Oh({
-            site: ie.MODEL_FEED_SITE,
-            error: JJ.error,
-            urls: "" === JJ.url ? void 0 : [JJ.url]
+                pageModelPool: RX
+              } = XX;
+              if (fX) return null;
+              const CX = RX(AX);
+              return aX = CX.unlisten, xo = CX.pool, Xc(), CX.pool
+            }), (XX => (fX || AX.onUnavailable(XX, void 0), null)));
+          return yo = () => {
+            var XX;
+            fX = !0, null === (XX = aX) || void 0 === XX || XX(), xo = null
+          }, (XX, RX) => oX.then((CX => {
+            var fX;
+            return null !== (fX = null === CX || void 0 === CX ? void 0 : CX.build(XX, RX)) && void 0 !== fX ? fX : (0, An.p)(XX, "the model workers did not load")
+          })).then((XX => null !== nX && (0, An.j)(XX) ? nX.then((() => XX)) : XX))
+        }(yX, tX), (XX => {
+          XX.startup ? (Wd(), Dd({
+            site: hf.MODEL_FEED_SITE,
+            error: XX.error,
+            urls: "" === XX.url ? void 0 : [XX.url]
           }, (() => {
-            (0, ie.reportModelFailure)(JJ, dJ)
-          }))) : (0, ie.reportModelFailure)(JJ, dJ)
+            (0, hf.reportModelFailure)(XX, yX)
+          }))) : (0, hf.reportModelFailure)(XX, yX)
         }), {
-          onWritten: (JJ, ZJ) => {
-            cZ.glbWritten(JJ, ZJ)
+          onWritten: (XX, RX) => {
+            CR.glbWritten(XX, RX)
           },
-          onTaken: (JJ, ZJ) => {
-            cZ.glbTaken(JJ, ZJ)
+          onTaken: (XX, RX) => {
+            CR.glbTaken(XX, RX)
           },
-          onPackFileFailed: (JJ, ZJ) => {
-            console.warn(`${QW} the texture pack's model file ${JJ} failed: the shipped one loads`, ZJ)
+          onPackFileFailed: (XX, RX) => {
+            console.warn(`${MA} the texture pack's model file ${XX} failed: the shipped one loads`, RX)
           }
         });
-        VP = eZ;
-        const sZ = new Us.e(MJ);
-        FP = sZ, sZ.swap((JJ => {
-          const ZJ = () => {
-            (0, ie.reportTerrainTextureFailure)(JJ, dJ)
+        Fo = fR;
+        const aR = new Ea.g(kX);
+        Lo = aR, aR.swap((XX => {
+          const RX = () => {
+            (0, hf.reportTerrainTextureFailure)(XX, yX)
           };
-          if (ox) return void ZJ();
-          const cJ = () => !ox,
-            eJ = null === JJ.url ? void 0 : [JJ.url];
-          Oh({
-            site: yc.G,
-            error: JJ.error,
-            urls: eJ
-          }, ZJ, {
-            stillWanted: cJ
+          if (fL) return void RX();
+          const CX = () => !fL,
+            fX = null === XX.url ? void 0 : [XX.url];
+          Dd({
+            site: DC.F,
+            error: XX.error,
+            urls: fX
+          }, RX, {
+            stillWanted: CX
           })
-        })).then((JJ => {
-          null !== JJ && (JJ || MJ.isStopped || console.warn(`${QW} the core refused the terrain textures: terrain draws untextured`), DP(MJ))
+        })).then((XX => {
+          null !== XX && (XX || kX.isStopped || console.warn(`${MA} the core refused the terrain textures: terrain draws untextured`), Ho(kX))
         }));
-        const nZ = new bc(MJ, ((JJ, ZJ) => {
-          console.warn(`${QW} ${JJ}`, ...void 0 === ZJ ? [] : [ZJ])
+        const nR = new WC(kX, ((XX, RX) => {
+          console.warn(`${MA} ${XX}`, ...void 0 === RX ? [] : [RX])
         }));
-        nZ.feed(), null !== CJ && function(JJ, ZJ, eJ, sJ, nJ, WJ) {
-          let PJ = null,
-            FJ = null,
-            iJ = !1;
-          const hJ = {
+        nR.feed(), null !== GX && function(XX, RX, fX, aX, nX, AX) {
+          let oX = null,
+            LX = null,
+            cX = !1;
+          const dX = {
             textures: null,
             stop: () => {
-              var JJ, ZJ;
-              iJ = !0, null === (JJ = FJ) || void 0 === JJ || JJ(), null === (ZJ = PJ) || void 0 === ZJ || ZJ(), sn.b.setSettled(null), null !== SP && zF.clear(SP)
+              var XX, RX;
+              cX = !0, null === (XX = LX) || void 0 === XX || XX(), null === (RX = oX) || void 0 === RX || RX(), an.e.setSettled(null), null !== Po && xL.clear(Po)
             }
           };
-          xP = hJ, FJ = li().follow((FJ => {
-            null !== FJ && Promise.all([cJ.e(232), cJ.e(54)]).then((() => cJ(55288))).then((cJ => {
+          io = dX, LX = Dc().follow((LX => {
+            null !== LX && Promise.all([CX.e(232), CX.e(54)]).then((() => CX(55054))).then((CX => {
               let {
-                PackTextures: SJ
-              } = cJ;
-              if (iJ || JJ.isStopped) return;
-              const RJ = new SJ({
-                feed: FJ,
-                terrain: ZJ,
-                backend: eJ,
-                stopped: () => JJ.isStopped,
+                PackTextures: hX
+              } = CX;
+              if (cX || XX.isStopped) return;
+              const PX = new hX({
+                feed: LX,
+                terrain: RX,
+                backend: fX,
+                stopped: () => XX.isStopped,
                 landed: () => {
-                  DP(JJ)
+                  Ho(XX)
                 },
                 packSwapped: () => {
-                  (0, en.e)(sJ), WJ.feed((() => async function(JJ) {
-                    const ZJ = null === JJ ? null : await JJ.averageColours;
-                    return null === ZJ ? Ec() : Ac(ZJ)
-                  }(RJ.assets))), (0, Zn.l)(RJ.files()), nJ.refresh().then((JJ => {
-                    null !== JJ && console.info(`${QW} texture pack models: ${JJ.resent} of ${JJ.delivered} files written again, ${JJ.refetched} refetched`)
+                  (0, fn.i)(aX), AX.feed((() => async function(XX) {
+                    const RX = null === XX ? null : await XX.averageColours;
+                    return null === RX ? ZC() : zC(RX)
+                  }(PX.assets))), (0, Rn.l)(PX.files()), nX.refresh().then((XX => {
+                    null !== XX && console.info(`${MA} texture pack models: ${XX.resent} of ${XX.delivered} files written again, ${XX.refetched} refetched`)
                   }))
                 },
-                settled: (JJ, ZJ, cJ) => {
-                  var eJ;
-                  (sn.b.setSettled({
-                    state: JJ,
-                    files: ZJ
-                  }), function(JJ, ZJ, cJ) {
-                    const eJ = null === JJ.gameSource && (0, he.h)(JJ.pack);
-                    if (null === ZJ) return;
-                    const sJ = (0, Fe.j)(ZJ.error),
-                      nJ = eJ ? "settings" : ZJ.source;
-                    xJ.j.ph(Fe.e, {
-                      failure: sJ,
-                      source: nJ,
-                      pack: Se(JJ)
-                    }), (0, ie.reportTexturePackKeptOut)(nJ, sJ, ZJ.error, cJ)
-                  }(JJ, cJ, hP), null === cJ) && function(JJ) {
-                    const ZJ = SP;
-                    null !== ZJ && zF.apply(ZJ, JJ).then((ZJ => {
-                      ZJ && JJ && console.info(`${QW} the texture pack's animations are in (${Object.keys(JJ).length} files)`)
+                settled: (XX, RX, CX) => {
+                  var fX;
+                  (an.e.setSettled({
+                    state: XX,
+                    files: RX
+                  }), function(XX, RX, CX) {
+                    const fX = null === XX.gameSource && (0, Pf.f)(XX.pack);
+                    if (null === RX) return;
+                    const aX = (0, df.j)(RX.error),
+                      nX = fX ? "settings" : RX.source;
+                    iX.j.ed(df.d, {
+                      failure: aX,
+                      source: nX,
+                      pack: Gf(XX)
+                    }), (0, hf.reportTexturePackKeptOut)(nX, aX, RX.error, CX)
+                  }(XX, CX, ho), null === CX) && function(XX) {
+                    const RX = Po;
+                    null !== RX && xL.apply(RX, XX).then((RX => {
+                      RX && XX && console.info(`${MA} the texture pack's animations are in (${Object.keys(XX).length} files)`)
                     }))
-                  }(null === (eJ = JJ.pack) || void 0 === eJ ? void 0 : eJ.animations)
+                  }(null === (fX = XX.pack) || void 0 === fX ? void 0 : fX.animations)
                 },
                 settling: () => {
-                  sn.b.setSettled(null)
+                  an.e.setSettled(null)
                 },
-                warn: Ki,
-                maxTextureSize: () => Promise.resolve((0, lc.jb)(document.createElement("canvas")))
+                warn: Yc,
+                maxTextureSize: () => Promise.resolve((0, lC.kb)(document.createElement("canvas")))
               });
-              hJ.textures = RJ, PJ = RJ.start()
-            }), (JJ => {
-              console.warn(`${QW} the texture pack's terrain didn't load: the built atlas stays`, JJ)
+              dX.textures = PX, oX = PX.start()
+            }), (XX => {
+              console.warn(`${MA} the texture pack's terrain didn't load: the built atlas stays`, XX)
             }))
           }))
-        }(MJ, sZ, CJ, cZ, eZ, nZ);
-        const WZ = () => {
-            MJ.setTextureLayers("")
+        }(kX, aR, GX, CR, fR, nR);
+        const AR = () => {
+            kX.setTextureLayers("")
           },
-          PZ = JJ => {
-            (fZ ??= cJ.e(66).then((() => cJ(55321))).then((JJ => {
+          oR = XX => {
+            (OR ??= CX.e(66).then((() => CX(55098))).then((XX => {
               let {
-                TEXTURE_NAMES: ZJ
-              } = JJ;
-              return ZJ
-            }), (JJ => {
-              throw fZ = null, JJ
-            })), fZ).then((JJ => {
-              MJ.setTextureLayers(JJ) || MJ.isStopped || (console.warn(`${QW} the core refused the texture names: textured Boxes draw textureNotFound`), WZ())
-            }), (ZJ => {
-              if (MJ.isStopped) return;
-              const [cJ, ...eJ] = JJ;
-              void 0 === cJ ? Oh({
-                site: ie.TEXTURE_NAMES_SITE,
-                error: ZJ
+                TEXTURE_NAMES: RX
+              } = XX;
+              return RX
+            }), (XX => {
+              throw OR = null, XX
+            })), OR).then((XX => {
+              kX.setTextureLayers(XX) || kX.isStopped || (console.warn(`${MA} the core refused the texture names: textured Boxes draw textureNotFound`), AR())
+            }), (RX => {
+              if (kX.isStopped) return;
+              const [CX, ...fX] = XX;
+              void 0 === CX ? Dd({
+                site: hf.TEXTURE_NAMES_SITE,
+                error: RX
               }, (() => {
-                console.warn(`${QW} the texture names didn't load, so textured Boxes draw textureNotFound`, ZJ), WZ()
+                console.warn(`${MA} the texture names didn't load, so textured Boxes draw textureNotFound`, RX), AR()
               }), {
-                stillWanted: TJ
+                stillWanted: tX
               }) : setTimeout((() => {
-                PZ(eJ)
-              }), cJ)
+                oR(fX)
+              }), CX)
             }))
           };
-        if (PZ(XW), null !== CJ && !await async function(JJ, ZJ, cJ, eJ, nJ, WJ) {
-            var PJ;
-            const xJ = (0, lc.P)(cJ);
-            if (null === xJ) return JJ.crash(GW, new Error(`this ${eJ} build has no openRenderer`)), !1;
-            let FJ;
-            Ox = xJ;
+        if (oR(gA), null !== GX && !await async function(XX, RX, CX, fX, nX, AX) {
+            var oX;
+            const iX = (0, lC.N)(CX);
+            if (null === iX) return XX.crash(FA, new Error(`this ${fX} build has no openRenderer`)), !1;
+            let LX;
+            Di = iX;
             try {
-              var iJ, hJ, SJ, RJ;
-              const sJ = null !== (iJ = null === (hJ = sP) || void 0 === hJ ? void 0 : hJ.pagePreviews()) && void 0 !== iJ ? iJ : null,
-                PJ = null !== (SJ = null === (RJ = sP) || void 0 === RJ ? void 0 : RJ.previewModule(cJ)) && void 0 !== SJ ? SJ : null;
-              if (null === sJ || null === PJ) {
-                null === sJ || void 0 === sJ || sJ.endSession(!1), FJ = (0, tc.f)().sampleCount, await (0, lc.h)(ZJ, xJ, WJ, Mi, FJ, await nJ);
-                const JJ = (0, lc.m)(cJ);
-                null === JJ && console.warn(`${QW} this ${eJ} build has no image registry: sky and model images won't show`), (0, Xs.i)(JJ)
+              var cX, dX, hX, PX;
+              const aX = null !== (cX = null === (dX = ao) || void 0 === dX ? void 0 : dX.pagePreviews()) && void 0 !== cX ? cX : null,
+                oX = null !== (hX = null === (PX = ao) || void 0 === PX ? void 0 : PX.previewModule(CX)) && void 0 !== hX ? hX : null;
+              if (null === aX || null === oX) {
+                null === aX || void 0 === aX || aX.endSession(!1), LX = (0, NC.d)().sampleCount, await (0, lC.i)(RX, iX, AX, vc, LX, await nX);
+                const XX = (0, lC.o)(CX);
+                null === XX && console.warn(`${MA} this ${fX} build has no image registry: sky and model images won't show`), (0, ga.d)(XX)
               } else {
-                (0, Cn.d)() && await (0, hZ.l)();
-                const cJ = (0, Cn.z)();
-                if (null !== cJ) {
-                  const ZJ = (0, Nc.n)(xJ),
-                    eJ = `${cJ.why}${void 0===ZJ?"":` (${ZJ.message})`}`;
-                  return JJ.crash(ie.RENDER_RELOAD_SITE, cJ.webgpu ? new Error(eJ) : new ie.GraphicsLostError(eJ)), !1
+                (0, Nn.e)() && await (0, dR.m)();
+                const CX = (0, Nn.K)();
+                if (null !== CX) {
+                  const RX = (0, YC.m)(iX),
+                    fX = `${CX.why}${void 0===RX?"":` (${RX.message})`}`;
+                  return XX.crash(hf.RENDER_RELOAD_SITE, CX.webgpu ? new Error(fX) : new hf.GraphicsLostError(fX)), !1
                 }
-                FJ = await sJ.bindSession(PJ, ZJ, (async JJ => (0, lc.x)(xJ, GW, WJ, JJ, Mi, await nJ)))
+                LX = await aX.bindSession(oX, RX, (async XX => (0, lC.z)(iX, FA, AX, XX, vc, await nX)))
               }
-            } catch (sJ) {
-              return JJ.crash(GW, sJ), !1
-            }(function(JJ, ZJ) {
-              const cJ = JJ,
+            } catch (aX) {
+              return XX.crash(FA, aX), !1
+            }(function(XX, RX) {
+              const CX = XX,
                 {
-                  requestCapture: eJ,
-                  takeCapture: sJ
-                } = cJ;
-              if ("function" !== typeof eJ || "function" !== typeof sJ) return;
-              const nJ = {
+                  requestCapture: fX,
+                  takeCapture: aX
+                } = CX;
+              if ("function" !== typeof fX || "function" !== typeof aX) return;
+              const nX = {
                 request() {
-                  eJ.call(cJ, ZJ)
+                  fX.call(CX, RX)
                 },
                 take() {
-                  var JJ;
-                  return null !== (JJ = sJ.call(cJ)) && void 0 !== JJ ? JJ : null
+                  var XX;
+                  return null !== (XX = aX.call(CX)) && void 0 !== XX ? XX : null
                 }
               };
-              window[En] = nJ
-            })(ZJ, FJ), rx = FJ, Yx = !0;
-            const CJ = performance.now();
-            return ux.boundAtMs = null !== (PJ = (0, Cn.C)()) && void 0 !== PJ ? PJ : CJ, ux.indirectHangs = (0, Cn.w)(), ux.restoresSkipped = (0, Cn.E)(), console.info(`${QW} ${eJ} renderer bound at ${Math.round(CJ)} ms`), !JJ.isStopped
-          }(MJ, kJ, GJ, CJ, gJ, qJ)) return null;
-        if (null !== CJ) {
-          var xZ, FZ, RZ;
-          (0, OZ.G)(CJ);
-          const JJ = () => !MJ.isStopped && Ch();
-          cJ.e(220).then((() => cJ(35347))).then((ZJ => {
+              window[Jn] = nX
+            })(RX, LX), Ei = LX, li = !0;
+            const GX = performance.now();
+            return Yi.boundAtMs = null !== (oX = (0, Nn.O)()) && void 0 !== oX ? oX : GX, Yi.indirectHangs = (0, Nn.D)(), Yi.restoresSkipped = (0, Nn.R)(), console.info(`${MA} ${fX} renderer bound at ${Math.round(GX)} ms`), !XX.isStopped
+          }(kX, xX, FX, GX, eX, QX)) return null;
+        if (null !== GX) {
+          var iR, LR, PR;
+          (0, KR.D)(GX);
+          const XX = () => !kX.isStopped && Qd();
+          CX.e(220).then((() => CX(35369))).then((RX => {
             let {
-              devTools: cJ
-            } = ZJ;
-            MJ.isStopped || cJ.setHost(function(JJ) {
+              devTools: CX
+            } = RX;
+            kX.isStopped || CX.setHost(function(XX) {
               return {
-                tools: Rn,
-                async downloadScene(ZJ, cJ) {
+                tools: Gn,
+                async downloadScene(RX, CX) {
                   let {
-                    width: eJ,
-                    height: sJ,
-                    colouring: nJ
-                  } = cJ;
-                  "screenshot" === ZJ && null === nJ ? await (0, Fn.d)(JJ, eJ, sJ) : console.warn("The Rust client's developer tools take uncoloured screenshots only")
+                    width: fX,
+                    height: aX,
+                    colouring: nX
+                  } = CX;
+                  "screenshot" === RX && null === nX ? await (0, dn.h)(XX, fX, aX) : console.warn("The Rust client's developer tools take uncoloured screenshots only")
                 },
                 setAmbientLightIntensity: () => (console.warn("The Rust client's renderer has no ambient light setting"), Promise.resolve()),
-                capturePhoto: (ZJ, cJ, eJ) => (0, Fn.c)(JJ, ZJ, cJ, eJ),
-                snapshotNextFrame: () => (0, Fn.e)(JJ)
+                capturePhoto: (RX, CX, fX) => (0, dn.e)(XX, RX, CX, fX),
+                snapshotNextFrame: () => (0, dn.k)(XX)
               }
-            }(function(JJ, ZJ) {
+            }(function(XX, RX) {
               return {
-                canvas: JJ,
+                canvas: XX,
                 maxTextureSize: hn,
-                Oh: ZJ,
-                resize: (JJ, ZJ, cJ) => {
-                  (0, Ee.y)(Hc.ub.Resize, 0, JJ / cJ, ZJ / cJ, (0, Ee.k)(cJ))
+                vd: RX,
+                resize: (XX, RX, CX) => {
+                  (0, pf.z)(JC.vb.Resize, 0, XX / CX, RX / CX, (0, pf.k)(CX))
                 },
                 restoreSize: () => {
-                  const ZJ = (0, tc.n)(JJ);
-                  null !== ZJ && (0, Ee.y)(Hc.ub.Resize, 0, ZJ.cssWidth, ZJ.cssHeight, (0, Ee.k)(ZJ.renderScale))
+                  const RX = (0, NC.n)(XX);
+                  null !== RX && (0, pf.z)(JC.vb.Resize, 0, RX.cssWidth, RX.cssHeight, (0, pf.k)(RX.renderScale))
                 },
-                onFrameDrawn: JJ => (Sn.add(JJ), () => {
-                  Sn.delete(JJ)
+                onFrameDrawn: XX => (Pn.add(XX), () => {
+                  Pn.delete(XX)
                 })
               }
-            }(qJ, JJ)))
-          }), (JJ => {
-            console.warn(`${QW} the developer tools didn't load: no captures this session`, JJ)
+            }(QX, XX)))
+          }), (XX => {
+            console.warn(`${MA} the developer tools didn't load: no captures this session`, XX)
           }));
-          const ZJ = "webgpu" === CJ && null !== (xZ = null === RJ || void 0 === RJ || null === (FZ = RJ.adapter) || void 0 === FZ ? void 0 : FZ.vendor) && void 0 !== xZ ? xZ : null;
-          mx = {
-            backend: CJ,
-            canvas: qJ,
-            fallbackReason: null !== (RZ = null === RJ || void 0 === RJ ? void 0 : RJ.reason) && void 0 !== RZ ? RZ : null,
-            adapterVendor: ZJ
-          }, mi();
+          const RX = "webgpu" === GX && null !== (iR = null === PX || void 0 === PX || null === (LR = PX.adapter) || void 0 === LR ? void 0 : LR.vendor) && void 0 !== iR ? iR : null;
+          ti = {
+            backend: GX,
+            canvas: QX,
+            fallbackReason: null !== (PR = null === PX || void 0 === PX ? void 0 : PX.reason) && void 0 !== PR ? PR : null,
+            adapterVendor: RX
+          }, gc();
           try {
-            (0, me.t)(CJ, qJ, ZJ)
-          } catch (sJ) {
-            (0, me.x)(), console.error(`${QW} the quality steps didn't start`, sJ)
+            (0, gf.w)(GX, QX, RX)
+          } catch (aX) {
+            (0, gf.y)(), console.error(`${MA} the quality steps didn't start`, aX)
           }
         }
         const {
-          storagePullBreaks: CZ,
-          splitPassBreaks: tZ
-        } = await gJ;
-        tZ && console.warn(`${QW} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
-        const gZ = (0, iZ.i)(RJ, (0, sc.o)(), (0, Wc.i)());
-        if ((0, Mn.r)("webgpuloss")) {
-          var pZ, qZ;
-          const JJ = {
-            backend: CJ,
-            reason: null !== (pZ = null === RJ || void 0 === RJ ? void 0 : RJ.reason) && void 0 !== pZ ? pZ : null,
-            source: null !== (qZ = null === RJ || void 0 === RJ ? void 0 : RJ.source) && void 0 !== qZ ? qZ : null,
-            storagePullBreaks: CZ,
-            noWebGpu: gZ.messageKey
+          storagePullBreaks: GR,
+          splitPassBreaks: NR
+        } = await eX;
+        NR && console.warn(`${MA} split_pass_breaks on: Windows Adreno 7xx (N-103) or ?sceneDepth=off`);
+        const eR = (0, cR.e)(PX, (0, aC.h)(), (0, AC.f)());
+        if ((0, mn.r)("webgpuloss")) {
+          var bR, QR;
+          const XX = {
+            backend: GX,
+            reason: null !== (bR = null === PX || void 0 === PX ? void 0 : PX.reason) && void 0 !== bR ? bR : null,
+            source: null !== (QR = null === PX || void 0 === PX ? void 0 : PX.source) && void 0 !== QR ? QR : null,
+            storagePullBreaks: GR,
+            noWebGpu: eR.messageKey
           };
-          (0, Yn.b)((ZJ => {
-            ZJ.noteWasmPick(JJ)
+          (0, vn.e)((RX => {
+            RX.noteWasmPick(XX)
           }))
         }
-        const jZ = "webgpu" === CJ;
-        if (KP = (0, iZ.m)(jZ ? MJ : null, jZ && null !== (PJ = null === (FJ = sP) || void 0 === FJ ? void 0 : FJ.pagePreviews().QC) && void 0 !== PJ ? PJ : null, gZ, Ki), IF) return null;
-        if (rJ.reserveAtJoin((0, Ds.o)(null !== OJ && void 0 !== OJ ? OJ : ne.l)), MJ.isStopped) return null;
-        const IZ = JJ => {
-          if (fP = performance.now(), XP = !1, null !== fx) try {
-            fx.animationFrame(JJ)
-          } catch (sJ) {
-            Ui(sJ)
+        const TR = "webgpu" === GX;
+        if (Yo = (0, cR.i)(TR ? kX : null, TR && null !== (oX = null === (LX = ao) || void 0 === LX ? void 0 : LX.pagePreviews().VG) && void 0 !== oX ? oX : null, eR, Yc), WL) return null;
+        if (HX.reserveAtJoin((0, Ia.i)(null !== KX && void 0 !== KX ? KX : nf.k)), kX.isStopped) return null;
+        const uR = XX => {
+          if (Eo = performance.now(), to = !1, null !== ri) try {
+            ri.animationFrame(XX)
+          } catch (aX) {
+            rc(aX)
           }
-          if (function(JJ, ZJ) {
-              return ZJ && !IF && !oP && th() && Ch() && JJ.framePaces(performance.now())
-            }(MJ, pF)) {
-            if (WF.animationFrame(fP, "paced", pF), MJ.writePendingInput(), (0, yJ.h)(JJ, nh), fi(!1, JJ), null !== fx) try {
-              fx.framePaced()
-            } catch (sJ) {
-              Ui(sJ)
+          if (function(XX, RX) {
+              return RX && !WL && !Ri && Td() && Qd() && XX.framePaces(performance.now())
+            }(kX, jL)) {
+            if (cL.animationFrame(Eo, "paced", jL), kX.writePendingInput(), (0, DX.g)(XX, Ld), Ec(!1, XX), null !== ri) try {
+              ri.framePaced()
+            } catch (aX) {
+              rc(aX)
             }
-            requestAnimationFrame(IZ)
-          } else sh(MJ, pF, "budget") && (WF.animationFrame(fP, MJ.lastFrameKind, pF), (0, xc.h)(MJ.lastFrameKind) && Ch() && (0, yJ.h)(JJ, nh), fi(pF && iF, JJ), hF.frame(MJ.lastFrameKind, pF && Ch(), JJ), CF.frame(MJ.lastFrameKind, pF && Ch()), (0, xc.d)(MJ.lastFrameKind) && sc.I.drew(), bh(MJ), rJ.afterFrame(), requestAnimationFrame(IZ))
+            requestAnimationFrame(uR)
+          } else od(kX, jL, "budget") && (cL.animationFrame(Eo, kX.lastFrameKind, jL), (0, iC.j)(kX.lastFrameKind) && Qd() && (0, DX.g)(XX, Ld), Ec(jL && GL, XX), NL.frame(kX.lastFrameKind, jL && Qd(), XX), QL.frame(kX.lastFrameKind, jL && Qd()), (0, iC.e)(kX.lastFrameKind) && aC.C.drew(), Bd(kX), HX.afterFrame(), requestAnimationFrame(uR))
         };
-        requestAnimationFrame(IZ), MJ.warmBeforeJoin(zs(null), yc.q.Home);
-        return function(JJ) {
-          if (JJ.has("inputLog") && (0, ss.h)((JJ => {
+        requestAnimationFrame(uR), kX.warmBeforeJoin(Va(null), DC.p.Home);
+        return function(XX) {
+          if (XX.has("inputLog") && (0, na.k)((XX => {
               let {
-                action: ZJ,
-                down: cJ,
-                press: eJ
-              } = JJ;
-              console.info(`${Ws} input ${ZJ} ${cJ?"down":"up"} press ${eJ} at ${performance.now().toFixed(1)}`)
-            })), JJ.has("inputDump")) {
-            const JJ = [];
-            xs = JJ, Object.assign(window, {
-              bloxdInputDump: () => JJ.join("\n")
+                action: RX,
+                down: CX,
+                press: fX
+              } = XX;
+              console.info(`${oa} input ${RX} ${CX?"down":"up"} press ${fX} at ${performance.now().toFixed(1)}`)
+            })), XX.has("inputDump")) {
+            const XX = [];
+            La = XX, Object.assign(window, {
+              bloxdInputDump: () => XX.join("\n")
             })
           }
-        }(new URLSearchParams(window.location.search)), vP = function(JJ) {
-          let ZJ = null;
-          const cJ = () => {
-              null !== ZJ && (clearInterval(ZJ), ZJ = null)
+        }(new URLSearchParams(window.location.search)), Vo = function(XX) {
+          let RX = null;
+          const CX = () => {
+              null !== RX && (clearInterval(RX), RX = null)
             },
-            eJ = () => {
-              document.hidden ? ZJ ??= setInterval((() => {
-                Yh(JJ) || cJ()
-              }), fW) : cJ()
+            fX = () => {
+              document.hidden ? RX ??= setInterval((() => {
+                ld(XX) || CX()
+              }), OA) : CX()
             };
-          return document.addEventListener("visibilitychange", eJ), eJ(), () => {
-            cJ(), document.removeEventListener("visibilitychange", eJ)
+          return document.addEventListener("visibilitychange", fX), fX(), () => {
+            CX(), document.removeEventListener("visibilitychange", fX)
           }
-        }(MJ), MJ
-      }(ZJ).then((JJ => {
-        var ZJ;
-        (eJ(hP), gP(null !== JJ), null !== JJ && (LJ = performance.now()), CP(JJ), null === JJ) ? null === (ZJ = sP) || void 0 === ZJ || ZJ.pagePreviews().endSession(null === (0, dZ.o)()): yP("booted")
-      }), (JJ => {
-        eJ(hP), gP(!1), CP(null), wh({
-          site: kW,
-          error: JJ,
+        }(kX), kX
+      }(RX).then((XX => {
+        var RX;
+        (fX(ho), bo(null !== XX), null !== XX && (SX = performance.now()), No(XX), null === XX) ? null === (RX = ao) || void 0 === RX || RX.pagePreviews().endSession(null === (0, yR.s)()): wo("booted")
+      }), (XX => {
+        fX(ho), bo(!1), No(null), Zd({
+          site: xA,
+          error: XX,
           header: null
-        }, hP)
+        }, ho)
       }))
     }
 
-    function vF() {
-      const JJ = SP;
-      null !== JJ && LF().then((ZJ => {
+    function FL() {
+      const XX = Po;
+      null !== XX && JL().then((RX => {
         let {
-          pageBuiltInAnimationPack: cJ
-        } = ZJ;
-        cJ().provide(JJ)
-      }), (JJ => {
-        console.warn(`${QW} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, JJ)
+          pageBuiltInAnimationPack: CX
+        } = RX;
+        CX().provide(XX)
+      }), (XX => {
+        console.warn(`${MA} the built-in animation pack's chunk did not load: lifeforms stay in their rest pose`, XX)
       }))
     }
-    const zF = new class {
-      constructor(JJ) {
-        this.deps = JJ, this.latest = 0, this.xx = null
+    const xL = new class {
+      constructor(XX) {
+        this.deps = XX, this.latest = 0, this.ii = null
       }
-      apply(JJ, ZJ) {
-        return this.load(JJ, ZJ, 0)
+      apply(XX, RX) {
+        return this.load(XX, RX, 0)
       }
-      async load(JJ, ZJ, cJ) {
-        var eJ;
-        const sJ = ++this.latest,
-          nJ = this.deps.compiler;
-        if (void 0 === ZJ || null === ZJ || "object" !== typeof ZJ || 0 === Object.keys(ZJ).length || null === nJ) return this.drop(JJ), !1;
-        if ((null === (eJ = this.xx) || void 0 === eJ ? void 0 : eJ.module) === JJ && (0, Mc.ue)(this.xx.files, ZJ)) return !1;
+      async load(XX, RX, CX) {
+        var fX;
+        const aX = ++this.latest,
+          nX = this.deps.compiler;
+        if (void 0 === RX || null === RX || "object" !== typeof RX || 0 === Object.keys(RX).length || null === nX) return this.drop(XX), !1;
+        if ((null === (fX = this.ii) || void 0 === fX ? void 0 : fX.module) === XX && (0, kC.Me)(this.ii.files, RX)) return !1;
         try {
-          const [cJ, eJ] = await Promise.all([nJ(), this.deps.builtIns()]);
-          if (sJ !== this.latest) return !1;
-          const WJ = await cJ(ZJ, Kc, {
-            builtIns: eJ
+          const [CX, fX] = await Promise.all([nX(), this.deps.builtIns()]);
+          if (aX !== this.latest) return !1;
+          const AX = await CX(RX, qC, {
+            builtIns: fX
           });
-          if (sJ !== this.latest) return !1;
-          const PJ = this.call(JJ, WJ);
-          if (void 0 === PJ) throw new Oc("the compiled animations didn't read against the built-in pack");
-          return this.xx = {
-              module: JJ,
-              files: ZJ
+          if (aX !== this.latest) return !1;
+          const oX = this.call(XX, AX);
+          if (void 0 === oX) throw new KC("the compiled animations didn't read against the built-in pack");
+          return this.ii = {
+              module: XX,
+              files: RX
             },
-            function(JJ) {
-              for (let ZJ = 0; ZJ + 2 < JJ.length; ZJ += 3) {
-                ("error" === JJ[ZJ] ? console.error : console.warn)(`Animation for the texture pack: ${JJ[ZJ+1]}: ${JJ[ZJ+2]}`)
+            function(XX) {
+              for (let RX = 0; RX + 2 < XX.length; RX += 3) {
+                ("error" === XX[RX] ? console.error : console.warn)(`Animation for the texture pack: ${XX[RX+1]}: ${XX[RX+2]}`)
               }
-            }(PJ), !0
-        } catch (PJ) {
-          var WJ;
-          if (sJ !== this.latest) return !1;
-          this.drop(JJ), 0 === cJ && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", PJ);
-          const eJ = (null !== (WJ = this.deps.retryAfterMs) && void 0 !== WJ ? WJ : uc)[cJ];
-          return void 0 === eJ || PJ instanceof Oc || (0, Yc.g)(JJ) || setTimeout((() => {
-            sJ === this.latest && this.load(JJ, ZJ, cJ + 1)
-          }), eJ), !1
+            }(oX), !0
+        } catch (oX) {
+          var AX;
+          if (aX !== this.latest) return !1;
+          this.drop(XX), 0 === CX && this.deps.warn("the texture pack's animations didn't load: lifeforms play the built-in ones", oX);
+          const fX = (null !== (AX = this.deps.retryAfterMs) && void 0 !== AX ? AX : vC)[CX];
+          return void 0 === fX || oX instanceof KC || (0, mC.i)(XX) || setTimeout((() => {
+            aX === this.latest && this.load(XX, RX, CX + 1)
+          }), fX), !1
         }
       }
-      call(JJ, ZJ) {
+      call(XX, RX) {
         try {
-          return JJ.QeJ(ZJ)
-        } catch (cJ) {
-          throw (0, Yc.i)(JJ, cJ), cJ
+          return XX.dfX(RX)
+        } catch (CX) {
+          throw (0, mC.k)(XX, CX), CX
         }
       }
-      clear(JJ) {
-        this.latest++, this.drop(JJ)
+      clear(XX) {
+        this.latest++, this.drop(XX)
       }
-      drop(JJ) {
-        const ZJ = this.xx;
-        if (this.xx = null, (null === ZJ || void 0 === ZJ ? void 0 : ZJ.module) === JJ && !(0, Yc.g)(JJ)) try {
-          this.call(JJ, null)
+      drop(XX) {
+        const RX = this.ii;
+        if (this.ii = null, (null === RX || void 0 === RX ? void 0 : RX.module) === XX && !(0, mC.i)(XX)) try {
+          this.call(XX, null)
         } catch {}
       }
     }({
-      compiler: Vc.d,
+      compiler: UC.c,
       builtIns: async () => {
         const {
-          pageBuiltInAnimationPack: JJ
-        } = await LF();
-        return JJ().whenSet()
+          pageBuiltInAnimationPack: XX
+        } = await JL();
+        return XX().whenSet()
       },
-      warn: Ki
+      warn: Yc
     });
-    async function QF(JJ, ZJ) {
-      let eJ = !1;
-      await VF({
+    async function yL(XX, RX) {
+      let fX = !1;
+      await kL({
         matchmake: async () => {
           const {
-            guestJoinTarget: sJ,
-            guestJoinWithPack: nJ
-          } = await cJ.e(133).then((() => cJ(55271)));
-          return eJ ? sJ(JJ, ZJ, yi()) : (eJ = !0, nJ(JJ, ZJ, (ZJ => Di(JJ, ZJ)), yi))
+            guestJoinTarget: aX,
+            guestJoinWithPack: nX
+          } = await CX.e(133).then((() => CX(55043)));
+          return fX ? aX(XX, RX, wc()) : (fX = !0, nX(XX, RX, (RX => Hc(XX, RX)), wc))
         },
-        onFailure: JJ => {
-          (0, ie.showJoinFailure)(JJ, hP)
+        onFailure: XX => {
+          (0, hf.showJoinFailure)(XX, ho)
         },
-        rejoin: oF,
-        invalidateTrafficCode: Ji
+        rejoin: fc,
+        invalidateTrafficCode: ac
       })
     }
-    async function VF(JJ) {
+    async function kL(XX) {
       let {
-        matchmake: ZJ,
-        onFailure: cJ,
-        rejoin: sJ,
-        invalidateTrafficCode: nJ,
-        pageReady: WJ,
-        signal: PJ
-      } = JJ;
-      const xJ = () => !0 === (null === PJ || void 0 === PJ ? void 0 : PJ.aborted);
-      let FJ;
-      const iJ = sn.b.rejoinHold();
-      Sx = null, (0, je.d)();
-      const hJ = (0, ge.$)("wasm", zh);
-      let SJ = !1,
-        RJ = performance.now();
+        matchmake: RX,
+        onFailure: CX,
+        rejoin: aX,
+        invalidateTrafficCode: nX,
+        pageReady: AX,
+        signal: oX
+      } = XX;
+      const iX = () => !0 === (null === oX || void 0 === oX ? void 0 : oX.aborted);
+      let LX;
+      const cX = an.e.rejoinHold();
+      Ni = null, (0, jf.g)();
+      const dX = (0, Qf.jb)("wasm", xd);
+      let hX = !1,
+        PX = performance.now();
       try {
-        if (!await pP) return {
+        if (!await Qo) return {
           kind: "stopped"
         };
-        if (xJ()) return {
-          kind: "QJ"
+        if (iX()) return {
+          kind: "MX"
         };
-        AF().catch((() => {}));
-        let JJ = await ZJ();
-        var tJ, gJ;
-        if (RJ = performance.now(), !xJ()) vh(null !== (tJ = null === (gJ = JJ.target.session) || void 0 === gJ ? void 0 : gJ.gameNameWithVariation) && void 0 !== tJ ? tJ : null);
-        const cJ = () => performance.now() - JJ.matchedAt <= JJ.freshMs,
-          eJ = kF(JJ.target).catch((() => {}));
-        cJ() && !xJ() && (FJ = new Os(JJ.target, {
-          signal: PJ
+        pL().catch((() => {}));
+        let XX = await RX();
+        var NX, eX;
+        if (PX = performance.now(), !iX()) Fd(null !== (NX = null === (eX = XX.target.session) || void 0 === eX ? void 0 : eX.gameNameWithVariation) && void 0 !== NX ? NX : null);
+        const CX = () => performance.now() - XX.matchedAt <= XX.freshMs,
+          fX = vL(XX.target).catch((() => {}));
+        CX() && !iX() && (LX = new Ka(XX.target, {
+          signal: oX
         }));
-        const nJ = performance.now();
-        let iJ = () => {};
-        xJ() || (iJ = function(JJ, ZJ) {
-          GJ(), JJ || HJ || null !== EJ && "ok" !== EJ || (HJ = !0, (0, CJ.w)("wasm_boot_wait", performance.now(), `${bJ}:${ZJ()}:${(0,pJ.n)()}`)), aJ++;
-          let cJ = !1;
+        const nX = performance.now();
+        let cX = () => {};
+        iX() || (cX = function(XX, RX) {
+          FX(), XX || JX || null !== ZX && "ok" !== ZX || (JX = !0, (0, GX.u)("wasm_boot_wait", performance.now(), `${WX}:${RX()}:${(0,bX.j)()}`)), pX++;
+          let CX = !1;
           return () => {
-            cJ || (cJ = !0, aJ--)
+            CX || (CX = !0, pX--)
           }
-        }(RP, MZ.g), null === PJ || void 0 === PJ || PJ.addEventListener("abort", iJ, {
+        }(Go, kR.f), null === oX || void 0 === oX || oX.addEventListener("abort", cX, {
           once: !0
         }));
-        const hJ = await tP;
-        if (iJ(), null === PJ || void 0 === PJ || PJ.removeEventListener("abort", iJ), null === hJ) return {
+        const dX = await eo;
+        if (cX(), null === oX || void 0 === oX || oX.removeEventListener("abort", cX), null === dX) return {
           kind: "stopped"
         };
-        var vJ, zJ;
-        if (function(JJ) {
-            var ZJ, cJ;
-            if (qJ.c.markGameEngineConstructed(), AJ) return;
-            AJ = !0;
-            const eJ = Math.max(JJ, null !== (ZJ = IJ) && void 0 !== ZJ ? ZJ : JJ);
-            (0, jJ.j)("ready", Math.max(0, (null !== (cJ = wJ) && void 0 !== cJ ? cJ : eJ) - eJ) / 1e3)
-          }(nJ), !xJ())
-          if (null !== wJ && null !== LJ ? (0, CJ.w)("wasm_core_ready", LJ) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), JJ.target.session && (0, rn.b)(JJ.target.session.gameNameWithVariation)) null === (vJ = wP) || void 0 === vJ || vJ.prestart();
-        if (await eJ, !cJ() && !xJ()) null === (zJ = FJ) || void 0 === zJ || zJ.rematched(), JJ = await ZJ(), RJ = performance.now();
-        if (xJ()) return {
-          kind: "QJ"
+        var BX, VX;
+        if (function(XX) {
+            var RX, CX;
+            if (QX.c.markGameEngineConstructed(), zX) return;
+            zX = !0;
+            const fX = Math.max(XX, null !== (RX = uX) && void 0 !== RX ? RX : XX);
+            (0, TX.j)("ready", Math.max(0, (null !== (CX = jX) && void 0 !== CX ? CX : fX) - fX) / 1e3)
+          }(nX), !iX())
+          if (null !== jX && null !== SX ? (0, GX.u)("wasm_core_ready", SX) : console.warn("[bloxd-wasm-client] a join found the core before boot marked its steps"), XX.target.session && (0, sn.c)(XX.target.session.gameNameWithVariation)) null === (BX = So) || void 0 === BX || BX.prestart();
+        if (await fX, !CX() && !iX()) null === (VX = LX) || void 0 === VX || VX.rematched(), XX = await RX(), PX = performance.now();
+        if (iX()) return {
+          kind: "MX"
         };
-        const QJ = await async function(JJ) {
-          var ZJ, cJ, eJ;
+        const MX = await async function(XX) {
+          var RX, CX, fX;
           let {
-            signal: sJ,
-            rejoin: nJ = null,
-            early: WJ,
-            pageReady: PJ
+            signal: aX,
+            rejoin: nX = null,
+            early: AX,
+            pageReady: oX
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (null !== sJ && void 0 !== sJ && sJ.aborted) throw new DOMException("the join was left", "AbortError");
-          const xJ = (FJ = Hx, iJ = performance.now(), null !== FJ && iJ - FJ < Is);
-          var FJ, iJ;
-          Hx = null;
-          const hJ = new AbortController,
-            SJ = null !== (ZJ = null === (cJ = JJ.session) || void 0 === cJ ? void 0 : cJ.gameNameWithVariation) && void 0 !== ZJ ? ZJ : null;
-          vh(SJ), YF({
-            controller: hJ,
-            game: SJ
-          }), ax = null, null === (eJ = Qx) || void 0 === eJ || eJ.abort(), Qx = null, Gx = !1, kx = null, dx.clear();
-          const RJ = () => {
-            (0, UZ.f)(hJ, (0, UZ.e)(sJ))
+          if (null !== aX && void 0 !== aX && aX.aborted) throw new DOMException("the join was left", "AbortError");
+          const iX = (LX = Mi, cX = performance.now(), null !== LX && cX - LX < ua);
+          var LX, cX;
+          Mi = null;
+          const dX = new AbortController,
+            hX = null !== (RX = null === (CX = XX.session) || void 0 === CX ? void 0 : CX.gameNameWithVariation) && void 0 !== RX ? RX : null;
+          Fd(hX), lL({
+            controller: dX,
+            game: hX
+          }), Ui = null, null === (fX = yi) || void 0 === fX || fX.abort(), yi = null, mi = !1, vi = null, Ki.clear();
+          const PX = () => {
+            (0, ER.k)(dX, (0, ER.h)(aX))
           };
-          null === sJ || void 0 === sJ || sJ.addEventListener("abort", RJ, {
+          null === aX || void 0 === aX || aX.addEventListener("abort", PX, {
             once: !0
           });
           try {
-            var tJ, gJ, pJ, qJ, jJ;
-            const ZJ = await tP;
-            if (null === ZJ || ZJ.isStopped || IF) throw new Error("no core is running to join a game with");
-            if (ZJ.warmBeforeJoin(zs(null !== (tJ = null === (gJ = JJ.session) || void 0 === gJ ? void 0 : gJ.gameNameWithVariation) && void 0 !== tJ ? tJ : null), yc.q.Play), JJ.session && null !== KP) {
-              const ZJ = await dF(KP.join(JJ.session.gameNameWithVariation), hJ.signal);
-              if ((0, Mn.r)("webgpuloss")) {
-                const cJ = JJ.session.gameNameWithVariation,
-                  eJ = KP.couldntRunInJoinedGame();
-                (0, Yn.b)((JJ => JJ.noteWasmJoin(cJ, ZJ, eJ)))
+            var NX, eX, bX, QX, TX;
+            const RX = await eo;
+            if (null === RX || RX.isStopped || WL) throw new Error("no core is running to join a game with");
+            if (RX.warmBeforeJoin(Va(null !== (NX = null === (eX = XX.session) || void 0 === eX ? void 0 : eX.gameNameWithVariation) && void 0 !== NX ? NX : null), DC.p.Play), XX.session && null !== Yo) {
+              const RX = await KL(Yo.join(XX.session.gameNameWithVariation), dX.signal);
+              if ((0, mn.r)("webgpuloss")) {
+                const CX = XX.session.gameNameWithVariation,
+                  fX = Yo.couldntRunInJoinedGame();
+                (0, vn.e)((XX => XX.noteWasmJoin(CX, RX, fX)))
               }
-              if (null !== ZJ) throw new iZ.e(ZJ)
+              if (null !== RX) throw new cR.d(RX)
             }
             const [, , , {
-              joinRoom: cJ
-            }] = await dF(Promise.all([(0, DJ.i)(ZJ), kF(JJ), null === PJ || void 0 === PJ ? void 0 : PJ(), AF()]), hJ.signal), eJ = JJ.session, sJ = eJ ? {
-              ...ei,
-              attachSocket: ZJ => {
-                const cJ = ii(ZJ, JJ.endpoint);
-                var sJ;
-                null !== cJ && (tx = {
-                  conn: cJ,
-                  info: eJ
-                }, null === (sJ = gx) || void 0 === sJ || sJ(eJ.playerDbId));
-                return cJ
+              joinRoom: CX
+            }] = await KL(Promise.all([(0, IX.l)(RX), vL(XX), null === oX || void 0 === oX ? void 0 : oX(), pL()]), dX.signal), fX = XX.session, aX = fX ? {
+              ...oc,
+              attachSocket: RX => {
+                const CX = Gc(RX, XX.endpoint);
+                var aX;
+                null !== CX && (Qi = {
+                  conn: CX,
+                  info: fX
+                }, null === (aX = Ti) || void 0 === aX || aX(fX.playerDbId));
+                return CX
               }
-            } : ei, FJ = await cJ(sJ, JJ, {
-              signal: hJ.signal,
-              early: WJ
-            }).catch((JJ => {
-              throw function(JJ) {
-                if (!(JJ instanceof ZZ.b)) return JJ;
-                if ("roomError" === JJ.stage && null !== kx) return GF(new ZZ.b(JJ.message, JJ.stage, JJ.code, kx), JJ);
-                const ZJ = "closed" === JJ.stage && null !== vx ? dx.get(vx.conn) : void 0;
-                return void 0 === ZJ ? JJ : GF(new ZZ.b(JJ.message, JJ.stage, ZJ.code, null, JJ.socketOpened), JJ)
-              }(JJ)
+            } : oc, LX = await CX(aX, XX, {
+              signal: dX.signal,
+              early: AX
+            }).catch((XX => {
+              throw function(XX) {
+                if (!(XX instanceof RR.e)) return XX;
+                if ("roomError" === XX.stage && null !== vi) return mL(new RR.e(XX.message, XX.stage, XX.code, vi), XX);
+                const RX = "closed" === XX.stage && null !== Fi ? Ki.get(Fi.conn) : void 0;
+                return void 0 === RX ? XX : mL(new RR.e(XX.message, XX.stage, RX.code, null, XX.socketOpened), XX)
+              }(XX)
             }));
-            if (hx !== hJ) throw FJ.leave(), new DOMException("the join was left", "AbortError");
-            yF(FJ), null === (pJ = AP) || void 0 === pJ || pJ.newGame();
-            const iJ = function(JJ, ZJ) {
-              var cJ, eJ;
+            if (Gi !== dX) throw LX.leave(), new DOMException("the join was left", "AbortError");
+            sL(LX), null === (bX = Wo) || void 0 === bX || bX.newGame();
+            const cX = function(XX, RX) {
+              var CX, fX;
               const {
-                session: sJ
-              } = JJ, nJ = void 0 === sJ ? JJ.joinOptions.lobbyName : sJ.lobbyName;
+                session: aX
+              } = XX, nX = void 0 === aX ? XX.joinOptions.lobbyName : aX.lobbyName;
               return {
-                endpoint: JJ.endpoint,
-                game: null !== (cJ = null === sJ || void 0 === sJ ? void 0 : sJ.gameNameWithVariation) && void 0 !== cJ ? cJ : JJ.roomName,
-                lobby: String(null !== nJ && void 0 !== nJ ? nJ : null),
-                sessionId: ZJ,
-                postCookies: null !== (eJ = JJ.postCookies) && void 0 !== eJ ? eJ : null
+                endpoint: XX.endpoint,
+                game: null !== (CX = null === aX || void 0 === aX ? void 0 : aX.gameNameWithVariation) && void 0 !== CX ? CX : XX.roomName,
+                lobby: String(null !== nX && void 0 !== nX ? nX : null),
+                sessionId: RX,
+                postCookies: null !== (fX = XX.postCookies) && void 0 !== fX ? fX : null
               }
-            }(JJ, FJ.seat.sessionId);
-            ix.set(FJ, iJ), Ms(iJ);
-            const SJ = performance.now(),
-              RJ = {
-                conn: FJ.conn,
-                rejoin: nJ,
-                game: null !== (qJ = null === (jJ = JJ.session) || void 0 === jJ ? void 0 : jJ.gameNameWithVariation) && void 0 !== qJ ? qJ : "",
-                joinedAt: SJ,
-                rejoinedAt: xJ ? SJ : null,
+            }(XX, LX.seat.sessionId);
+            Pi.set(LX, cX), ka(cX);
+            const hX = performance.now(),
+              PX = {
+                conn: LX.conn,
+                rejoin: nX,
+                game: null !== (QX = null === (TX = XX.session) || void 0 === TX ? void 0 : TX.gameNameWithVariation) && void 0 !== QX ? QX : "",
+                joinedAt: hX,
+                rejoinedAt: iX ? hX : null,
                 overflow: null
               };
-            px = RJ,
-              function(JJ, ZJ) {
-                Ii();
-                const cJ = {
-                  endpoint: ZJ,
-                  roomId: JJ.seat.room.roomId,
+            ui = PX,
+              function(XX, RX) {
+                Sc();
+                const CX = {
+                  endpoint: RX,
+                  roomId: XX.seat.room.roomId,
                   heldConn: 0,
                   dropCode: 0,
                   pendingHold: null,
-                  resume: new ce({
-                    reconnect: (JJ, ZJ, eJ) => async function(JJ, ZJ, cJ, eJ) {
+                  resume: new Cf({
+                    reconnect: (XX, RX, fX) => async function(XX, RX, CX, fX) {
                       const {
-                        roomId: sJ,
-                        roomToken: nJ
-                      } = Li(JJ, ZJ), WJ = WP;
-                      if (null === WJ || WJ.isStopped || IF) throw new Error("no core is running to resume the game on");
+                        roomId: aX,
+                        roomToken: nX
+                      } = Wc(XX, RX), AX = Ao;
+                      if (null === AX || AX.isStopped || WL) throw new Error("no core is running to resume the game on");
                       const {
-                        resumeRoom: PJ
-                      } = await dF(AF(), cJ), xJ = {
-                        ...ei,
-                        attachSocket: ZJ => qx !== JJ || 0 === JJ.heldConn ? (ZJ.close(), null) : ii(ZJ, JJ.endpoint, !0)
+                        resumeRoom: oX
+                      } = await KL(pL(), CX), iX = {
+                        ...oc,
+                        attachSocket: RX => ji !== XX || 0 === XX.heldConn ? (RX.close(), null) : Gc(RX, XX.endpoint, !0)
                       };
-                      return PJ(xJ, JJ.endpoint, sJ, nJ, {
-                        signal: cJ,
-                        onAttached: eJ
+                      return oX(iX, XX.endpoint, aX, nX, {
+                        signal: CX,
+                        onAttached: fX
                       })
-                    }(cJ, JJ, ZJ, eJ),
-                    releaseSeat: JJ => {
-                      !async function(JJ, ZJ) {
+                    }(CX, XX, RX, fX),
+                    releaseSeat: XX => {
+                      !async function(XX, RX) {
                         const {
-                          roomId: cJ,
-                          roomToken: eJ
-                        } = Li(JJ, ZJ);
+                          roomId: CX,
+                          roomToken: fX
+                        } = Wc(XX, RX);
                         try {
                           const {
-                            leaveHeldSeat: ZJ
-                          } = await AF();
-                          await ZJ(JJ.endpoint, cJ, eJ)
-                        } catch (sJ) {
-                          console.warn(`${QW} the held seat of a game left while it reconnected couldn't be released`, sJ)
+                            leaveHeldSeat: RX
+                          } = await pL();
+                          await RX(XX.endpoint, CX, fX)
+                        } catch (aX) {
+                          console.warn(`${MA} the held seat of a game left while it reconnected couldn't be released`, aX)
                         }
-                      }(cJ, JJ)
+                      }(CX, XX)
                     },
-                    isLive: () => qx === cJ && null !== px && !IF,
-                    oV: JJ => {
-                      Ex = JJ, ji()
+                    isLive: () => ji === CX && null !== ui && !WL,
+                    tV: XX => {
+                      Vi = XX, jc()
                     },
-                    onReconnected: JJ => {
-                      ! function(JJ) {
-                        const ZJ = Fx;
-                        if (null !== ZJ && ZJ !== JJ) {
-                          const cJ = ix.get(ZJ);
-                          void 0 !== cJ && ix.set(JJ, cJ), xF === ZJ && (xF = JJ), ZJ.detach()
+                    onReconnected: XX => {
+                      ! function(XX) {
+                        const RX = di;
+                        if (null !== RX && RX !== XX) {
+                          const CX = Pi.get(RX);
+                          void 0 !== CX && Pi.set(XX, CX), hL === RX && (hL = XX), RX.detach()
                         }
-                        yF(JJ)
-                      }(JJ)
+                        sL(XX)
+                      }(XX)
                     },
-                    onGaveUp: (JJ, ZJ) => {
-                      ! function(JJ, ZJ, cJ) {
-                        var eJ, sJ;
-                        console.warn(`${QW} gave up reconnecting (${cJ.reason}, ${cJ.attempts} attempts)`, cJ.lastError), (0, ie.reportReconnectGaveUp)(cJ, hP);
-                        const nJ = null !== (eJ = null === (sJ = px) || void 0 === sJ ? void 0 : sJ.rejoin) && void 0 !== eJ ? eJ : null;
-                        wi(JJ, "gaveUp"), BF();
-                        const WJ = {
-                          code: JJ.dropCode,
+                    onGaveUp: (XX, RX) => {
+                      ! function(XX, RX, CX) {
+                        var fX, aX;
+                        console.warn(`${MA} gave up reconnecting (${CX.reason}, ${CX.attempts} attempts)`, CX.lastError), (0, hf.reportReconnectGaveUp)(CX, ho);
+                        const nX = null !== (fX = null === (aX = ui) || void 0 === aX ? void 0 : aX.rejoin) && void 0 !== fX ? fX : null;
+                        zc(XX, "gaveUp"), gL();
+                        const AX = {
+                          code: XX.dropCode,
                           name: null,
-                          reason: DW,
-                          canReconnect: !ZJ,
+                          reason: IA,
+                          canReconnect: !RX,
                           automaticallyReconnect: !1,
                           requiresRefresh: !1
                         };
-                        ci(WJ, ZJ ? null : nJ, !1, {
-                          reasonKey: BW,
-                          canPlayAgain: ZJ
+                        Ac(AX, RX ? null : nX, !1, {
+                          reasonKey: wA,
+                          canPlayAgain: RX
                         })
-                      }(cJ, JJ, ZJ)
+                      }(CX, XX, RX)
                     }
                   })
                 };
-                qx = cJ, null !== jx && jx.conn === JJ.conn && cJ.resume.onInitialInfo(jx)
-              }(FJ, JJ.endpoint), performance.mark(YW), (0, CJ.w)("wasm_joined", SJ), ZJ.warmBeforeJoin(new Uint32Array, yc.q.Joined), setTimeout((() => {
-                Fx === FJ && (0, CJ.n)()
-              }), 0), vF(), console.info(`${QW} joined ${JJ.roomName} as ${FJ.seat.sessionId} at ${Math.round(performance.now())} ms`);
-            const IJ = ax;
-            ax = null, null !== IJ && fF(RJ, IJ.mask, IJ.frames);
-            const wJ = dx.get(FJ.conn);
-            return dx.clear(), void 0 !== wJ && (yF(null), Zi(FJ.conn, wJ.code, wJ.reason)), FJ
+                ji = CX, null !== Si && Si.conn === XX.conn && CX.resume.onInitialInfo(Si)
+              }(LX, XX.endpoint), performance.mark(mA), (0, GX.u)("wasm_joined", hX), RX.warmBeforeJoin(new Uint32Array, DC.p.Joined), setTimeout((() => {
+                di === LX && (0, GX.k)()
+              }), 0), FL(), console.info(`${MA} joined ${XX.roomName} as ${LX.seat.sessionId} at ${Math.round(performance.now())} ms`);
+            const uX = Ui;
+            Ui = null, null !== uX && rL(PX, uX.mask, uX.frames);
+            const jX = Ki.get(LX.conn);
+            return Ki.clear(), void 0 !== jX && (sL(null), nc(LX.conn, jX.code, jX.reason)), LX
           } finally {
-            var IJ;
-            null === sJ || void 0 === sJ || sJ.removeEventListener("abort", RJ), hx === hJ && NF(Fx, null), (null === (IJ = vx) || void 0 === IJ ? void 0 : IJ.join) === hJ && (vx = null)
+            var uX;
+            null === aX || void 0 === aX || aX.removeEventListener("abort", PX), Gi === dX && HL(di, null), (null === (uX = Fi) || void 0 === uX ? void 0 : uX.join) === dX && (Fi = null)
           }
-        }(JJ.target, {
-          signal: PJ,
-          rejoin: sJ(JJ.target),
-          early: FJ,
-          pageReady: WJ
+        }(XX.target, {
+          signal: oX,
+          rejoin: aX(XX.target),
+          early: LX,
+          pageReady: AX
         });
-        return SJ = !0, {
+        return hX = !0, {
           kind: "joined",
-          game: QJ
+          game: MX
         }
-      } catch (VJ) {
-        if (VJ instanceof DOMException && "AbortError" === VJ.name || xJ()) return {
-          kind: "QJ"
+      } catch (UX) {
+        if (UX instanceof DOMException && "AbortError" === UX.name || iX()) return {
+          kind: "MX"
         };
-        if (IF) return {
+        if (WL) return {
           kind: "stopped"
         };
-        if (Gx && (Gx = !1, await nJ().catch((JJ => {
-            console.warn(`${QW} the cached traffic code could not be dropped`, JJ)
-          }))), null === await tP) return {
+        if (mi && (mi = !1, await nX().catch((XX => {
+            console.warn(`${MA} the cached traffic code could not be dropped`, XX)
+          }))), null === await eo) return {
           kind: "stopped"
         };
-        if (VJ instanceof iZ.e) return cJ(VJ, performance.now() - RJ), {
+        if (UX instanceof cR.d) return CX(UX, performance.now() - PX), {
           kind: "failed",
-          error: VJ,
+          error: UX,
           reloading: !1
         };
-        const JJ = VJ instanceof ZZ.b && VJ.code === eJ.e.wasmClientNotAllowed.code,
-          ZJ = VJ instanceof ZZ.b && VJ.code === eJ.e.outdatedVersion.code,
-          sJ = () => null === Fx,
-          WJ = await Oh({
-            site: ie.JOIN_SITE,
-            error: VJ,
-            outdated: ZJ
+        const XX = UX instanceof RR.e && UX.code === fX.c.wasmClientNotAllowed.code,
+          RX = UX instanceof RR.e && UX.code === fX.c.outdatedVersion.code,
+          aX = () => null === di,
+          AX = await Dd({
+            site: hf.JOIN_SITE,
+            error: UX,
+            outdated: RX
           }, (() => {
-            JJ && (0, NZ.D)(), cJ(VJ, performance.now() - RJ)
+            XX && (0, YR.E)(), CX(UX, performance.now() - PX)
           }), {
-            stillWanted: sJ
+            stillWanted: aX
           });
         return {
           kind: "failed",
-          error: VJ,
-          reloading: WJ
+          error: UX,
+          reloading: AX
         }
       } finally {
-        var QJ;
-        SJ || hJ.end(), sn.b.releaseHold(iJ);
-        const JJ = null === (QJ = FJ) || void 0 === QJ ? void 0 : QJ.release();
-        JJ && (0, ie.reportUnusedSeat)(JJ, hP)
+        var MX;
+        hX || dX.end(), an.e.releaseHold(cX);
+        const XX = null === (MX = LX) || void 0 === MX ? void 0 : MX.release();
+        XX && (0, hf.reportUnusedSeat)(XX, ho)
       }
     }
 
-    function GF(JJ, ZJ) {
-      return JJ.stack = ZJ.stack, JJ
+    function mL(XX, RX) {
+      return XX.stack = RX.stack, XX
     }
 
-    function kF(JJ) {
-      return JJ.session ? (0, DJ.q)(iP, JJ.session.gameNameWithVariation) : Promise.resolve()
+    function vL(XX) {
+      return XX.session ? (0, IX.s)(co, XX.session.gameNameWithVariation) : Promise.resolve()
     }
 
-    function dF(JJ, ZJ) {
-      return (0, UZ.k)(ZJ), new Promise(((cJ, eJ) => {
-        const sJ = () => {
-          eJ((0, UZ.e)(ZJ))
+    function KL(XX, RX) {
+      return (0, ER.s)(RX), new Promise(((CX, fX) => {
+        const aX = () => {
+          fX((0, ER.h)(RX))
         };
-        ZJ.addEventListener("abort", sJ, {
+        RX.addEventListener("abort", aX, {
           once: !0
-        }), JJ.then((JJ => {
-          ZJ.removeEventListener("abort", sJ), cJ(JJ)
-        }), (JJ => {
-          ZJ.removeEventListener("abort", sJ), eJ(JJ)
+        }), XX.then((XX => {
+          RX.removeEventListener("abort", aX), CX(XX)
+        }), (XX => {
+          RX.removeEventListener("abort", aX), fX(XX)
         }))
       }))
     }
 
-    function MF() {
-      YF(null)
+    function qL() {
+      lL(null)
     }
 
-    function YF(JJ) {
-      var ZJ, cJ, eJ;
-      (xh(null === JJ ? "left" : "replaced"), function() {
-        const JJ = qx;
-        null !== JJ && wi(JJ, "left")
-      }(), null === jP || jP.left) || (jP.left = !0, null === (eJ = (0, DJ.f)()) || void 0 === eJ || eJ.socketLeft(), (0, SJ.p)({
+    function lL(XX) {
+      var RX, CX, fX;
+      (hd(null === XX ? "left" : "replaced"), function() {
+        const XX = ji;
+        null !== XX && zc(XX, "left")
+      }(), null === uo || uo.left) || (uo.left = !0, null === (fX = (0, IX.h)()) || void 0 === fX || fX.socketLeft(), (0, hX.n)({
         websocketUrl: null
       }));
-      hx && (0, UZ.f)(hx, new DOMException("the join was left", "AbortError")), BF(null !== JJ), null === (ZJ = KP) || void 0 === ZJ || ZJ.leave();
-      const sJ = Fx;
-      null !== JJ && sn.b.setGame(JJ.game), NF(null, null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ.controller) && void 0 !== cJ ? cJ : null), null === sJ || void 0 === sJ || sJ.leave(), null === JJ && (KF = !0, lF()), DF(0), (0, rZ.g)()
+      Gi && (0, ER.k)(Gi, new DOMException("the join was left", "AbortError")), gL(null !== XX), null === (RX = Yo) || void 0 === RX || RX.leave();
+      const aX = di;
+      null !== XX && an.e.setGame(XX.game), HL(null, null !== (CX = null === XX || void 0 === XX ? void 0 : XX.controller) && void 0 !== CX ? CX : null), null === aX || void 0 === aX || aX.leave(), null === XX && (IL = !0, wL()), OL(0), (0, HR.g)()
     }
 
-    function uF() {
-      return null !== WP && 0 !== (WP.headerWord(ac.H.LoadSteps) & ac.U.PlayerBound) && th() && !hF.isShown()
+    function YL() {
+      return null !== Ao && 0 !== (Ao.headerWord(pC.M.LoadSteps) & pC._.PlayerBound) && Td() && !NL.isShown()
     }
 
-    function OF() {
-      return performance.now() - zx >= fc.f
+    function DL() {
+      return performance.now() - xi >= OC.f
     }
-    let KF = !1;
+    let IL = !1;
 
-    function lF() {
-      const JJ = WP;
-      !KF || oP || pF || (KF = !1, IF || null === JJ || JJ.isStopped || JJ.releaseLeftGame())
-    }
-
-    function NF(JJ, ZJ) {
-      null !== ZJ && ZJ !== hx && (SF = document.hidden), null === JJ ? RF.end() : null === Fx && RF.join(uF), Fx = JJ, hx = ZJ, null === Fx && null === hx || (KF = !1), null === Fx && null === hx && sn.b.setGame(void 0)
+    function wL() {
+      const XX = Ao;
+      !IL || Ri || jL || (IL = !1, WL || null === XX || XX.isStopped || XX.releaseLeftGame())
     }
 
-    function yF(JJ) {
-      NF(JJ, hx)
+    function HL(XX, RX) {
+      null !== RX && RX !== Gi && (eL = document.hidden), null === XX ? bL.end() : null === di && bL.join(YL), di = XX, Gi = RX, null === di && null === Gi || (IL = !1), null === di && null === Gi && an.e.setGame(void 0)
     }
 
-    function DF(JJ) {
-      const ZJ = WP;
-      return null !== TW && !IF && null !== ZJ && !ZJ.isStopped && (!!TW(ZZ.i, 0, (0, ZZ.B)(JJ)) && (cx = !0, 0 === JJ || oP || sh(ZJ, !1, "all"), !0))
+    function sL(XX) {
+      HL(XX, Gi)
     }
 
-    function BF() {
-      var JJ, ZJ;
-      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, ge.g)();
-      const cJ = null !== (JJ = null === (ZJ = px) || void 0 === ZJ ? void 0 : ZJ.overflow) && void 0 !== JJ ? JJ : null;
-      px = null, null !== cJ && (0, ie.reportEventOverflow)(cJ, hP)
+    function OL(XX) {
+      const RX = Ao;
+      return null !== tA && !WL && null !== RX && !RX.isStopped && (!!tA(RR.h, 0, (0, RR.y)(XX)) && (ai = !0, 0 === XX || Ri || od(RX, !1, "all"), !0))
     }
 
-    function rF() {
-      null !== Fx || null !== hx ? MF() : Si()
+    function gL() {
+      var XX, RX;
+      arguments.length > 0 && void 0 !== arguments[0] && arguments[0] || (0, Qf.e)();
+      const CX = null !== (XX = null === (RX = ui) || void 0 === RX ? void 0 : RX.overflow) && void 0 !== XX ? XX : null;
+      ui = null, null !== CX && (0, hf.reportEventOverflow)(CX, ho)
     }
 
-    function mF(JJ, ZJ) {
-      console.warn(`${QW} the event buffer refused records in ${ZJ} frames (categories ${JJ})`), IF || (null !== px ? fF(px, JJ, ZJ) : null !== hx && function(JJ, ZJ, cJ) {
-        var eJ;
-        const sJ = function(JJ, ZJ) {
-          return null === JJ ? "drop" : JJ.activated ? "keep" : 0 !== (ZJ & ac.w.NetSession) ? "fail" : "drop"
-        }((null === (eJ = vx) || void 0 === eJ ? void 0 : eJ.join) === JJ ? vx : null, ZJ);
-        "keep" === sJ ? ax = {
-          mask: ZJ,
-          frames: cJ
-        } : "fail" === sJ && (0, UZ.f)(JJ, new Error("the join's net session was lost to an event overflow"))
-      }(hx, JJ, ZJ))
+    function EL() {
+      null !== di || null !== Gi ? qL() : Nc()
     }
 
-    function fF(JJ, ZJ, cJ) {
-      const eJ = JJ.overflow ??= {
+    function tL(XX, RX) {
+      console.warn(`${MA} the event buffer refused records in ${RX} frames (categories ${XX})`), WL || (null !== ui ? rL(ui, XX, RX) : null !== Gi && function(XX, RX, CX) {
+        var fX;
+        const aX = function(XX, RX) {
+          return null === XX ? "drop" : XX.activated ? "keep" : 0 !== (RX & pC.A.NetSession) ? "fail" : "drop"
+        }((null === (fX = Fi) || void 0 === fX ? void 0 : fX.join) === XX ? Fi : null, RX);
+        "keep" === aX ? Ui = {
+          mask: RX,
+          frames: CX
+        } : "fail" === aX && (0, ER.k)(XX, new Error("the join's net session was lost to an event overflow"))
+      }(Gi, XX, RX))
+    }
+
+    function rL(XX, RX, CX) {
+      const fX = XX.overflow ??= {
         frames: 0,
         acks: 0,
         mask: 0,
         outcome: null
       };
-      eJ.frames += cJ, eJ.acks++, eJ.mask |= ZJ;
-      const sJ = function(JJ, ZJ, cJ) {
-        if (0 === (JJ & ac.w.NetSession)) return "none";
-        const eJ = null !== ZJ.rejoinedAt && cJ - ZJ.rejoinedAt < ws;
-        return null === ZJ.rejoin || eJ ? "fail" : "rejoin"
-      }(ZJ, JJ, performance.now());
-      "none" !== sJ && queueMicrotask((() => {
-        if (px !== JJ) return;
-        const ZJ = "rejoin" === sJ && OF();
-        eJ.outcome = ZJ ? "rejoined" : "failed", ci(function(JJ, ZJ) {
+      fX.frames += CX, fX.acks++, fX.mask |= RX;
+      const aX = function(XX, RX, CX) {
+        if (0 === (XX & pC.A.NetSession)) return "none";
+        const fX = null !== RX.rejoinedAt && CX - RX.rejoinedAt < ja;
+        return null === RX.rejoin || fX ? "fail" : "rejoin"
+      }(RX, XX, performance.now());
+      "none" !== aX && queueMicrotask((() => {
+        if (ui !== XX) return;
+        const RX = "rejoin" === aX && DL();
+        fX.outcome = RX ? "rejoined" : "failed", Ac(function(XX, RX) {
           return {
             code: 0,
             name: "eventOverflow",
             reason: "Your game fell behind the server.",
-            canReconnect: JJ,
-            automaticallyReconnect: ZJ,
+            canReconnect: XX,
+            automaticallyReconnect: RX,
             requiresRefresh: !1
           }
-        }(null !== JJ.rejoin, ZJ), JJ.rejoin, ZJ), MF(), ZJ && (Hx = performance.now())
+        }(null !== XX.rejoin, RX), XX.rejoin, RX), qL(), RX && (Mi = performance.now())
       }))
     }
 
-    function XF() {
-      gF && function(JJ, ZJ) {
+    function Xc() {
+      uL && function(XX, RX) {
         let {
-          mesh: cJ,
-          worldgen: eJ,
-          modelPool: sJ
-        } = JJ;
-        "landingPage" === ZJ ? (null === cJ || void 0 === cJ || cJ.stopWorkers(), null === eJ || void 0 === eJ || eJ.stopWorker(), null === sJ || void 0 === sJ || sJ.stopWorkers()) : ((0, SZ.j)(ZJ) || "inGame" === ZJ) && (null === cJ || void 0 === cJ || cJ.restartWorkers(), null === sJ || void 0 === sJ || sJ.startWorkers())
+          mesh: CX,
+          worldgen: fX,
+          modelPool: aX
+        } = XX;
+        "landingPage" === RX ? (null === CX || void 0 === CX || CX.stopWorkers(), null === fX || void 0 === fX || fX.stopWorker(), null === aX || void 0 === aX || aX.stopWorkers()) : ((0, hR.g)(RX) || "inGame" === RX) && (null === CX || void 0 === CX || CX.restartWorkers(), null === aX || void 0 === aX || aX.startWorkers())
       }({
-        mesh: AP,
-        worldgen: wP,
-        modelPool: GP
-      }, SZ.d.get("gameState"))
+        mesh: Wo,
+        worldgen: So,
+        modelPool: xo
+      }, hR.d.get("gameState"))
     }
 
-    function UF(JJ) {
-      pF = JJ, qF && TF(qF, JJ), lF()
+    function Rc(XX) {
+      jL = XX, SL && Cc(SL, XX), wL()
     }
 
-    function TF(JJ, ZJ) {
-      JJ.style.visibility = ZJ ? "visible" : "hidden"
+    function Cc(XX, RX) {
+      XX.style.visibility = RX ? "visible" : "hidden"
     }
 
-    function oF(JJ) {
-      var ZJ;
-      const cJ = JJ.roomName,
-        eJ = null !== (ZJ = JJ.joinOptions.lobbyName) && void 0 !== ZJ ? ZJ : null;
+    function fc(XX) {
+      var RX;
+      const CX = XX.roomName,
+        fX = null !== (RX = XX.joinOptions.lobbyName) && void 0 !== RX ? RX : null;
       return () => {
-        QF(cJ, eJ)
+        yL(CX, fX)
       }
     }
 
-    function Ji() {
-      return cJ.e(133).then((() => cJ(55271))).then((JJ => {
+    function ac() {
+      return CX.e(133).then((() => CX(55043))).then((XX => {
         let {
-          invalidateGuestTrafficCode: ZJ
-        } = JJ;
-        return ZJ()
-      })).catch((JJ => {
-        console.warn(`${QW} the cached traffic code could not be dropped`, JJ)
+          invalidateGuestTrafficCode: RX
+        } = XX;
+        return RX()
+      })).catch((XX => {
+        console.warn(`${MA} the cached traffic code could not be dropped`, XX)
       }))
     }
 
-    function Zi(JJ, ZJ, cJ) {
-      var sJ, nJ, WJ;
-      let PJ = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (IF) return;
-      if ((null === (sJ = px) || void 0 === sJ ? void 0 : sJ.conn) !== JJ) return void(null !== hx && dx.set(JJ, {
-        code: ZJ,
-        reason: cJ
+    function nc(XX, RX, CX) {
+      var aX, nX, AX;
+      let oX = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (WL) return;
+      if ((null === (aX = ui) || void 0 === aX ? void 0 : aX.conn) !== XX) return void(null !== Gi && Ki.set(XX, {
+        code: RX,
+        reason: CX
       }));
-      xh("lost");
-      const xJ = (null === (nJ = xF) || void 0 === nJ ? void 0 : nJ.conn) !== JJ,
+      hd("lost");
+      const iX = (null === (nX = hL) || void 0 === nX ? void 0 : nX.conn) !== XX,
         {
-          rejoin: FJ,
-          game: iJ,
-          joinedAt: hJ
-        } = px;
-      BF(), Ii();
-      const SJ = (0, JZ.g)(ZJ, (0, Qs.h)(JJ));
-      if (console.info(`${QW} the game's connection closed with code ${ZJ} (${null!==(WJ=SJ.name)&&void 0!==WJ?WJ:"unrecognised"})`), ZJ === eJ.e.gameOrPluginKick.code || PJ || (0, ie.reportDisconnect)(SJ, hP, {
-          closeReason: cJ,
-          sinceJoinedMs: performance.now() - hJ,
-          game: iJ
-        }), SJ.requiresRefresh) {
-        const JJ = "outdatedVersion" === SJ.name,
-          cJ = new Error(`the game's connection closed with code ${ZJ}`),
-          eJ = () => null === px && null === hx;
-        return void Oh({
-          site: ie.JOIN_SITE,
-          error: cJ,
-          outdated: JJ
+          rejoin: LX,
+          game: cX,
+          joinedAt: dX
+        } = ui;
+      gL(), Sc();
+      const hX = (0, XR.d)(RX, (0, Ma.f)(XX));
+      if (console.info(`${MA} the game's connection closed with code ${RX} (${null!==(AX=hX.name)&&void 0!==AX?AX:"unrecognised"})`), RX === fX.c.gameOrPluginKick.code || oX || (0, hf.reportDisconnect)(hX, ho, {
+          closeReason: CX,
+          sinceJoinedMs: performance.now() - dX,
+          game: cX
+        }), hX.requiresRefresh) {
+        const XX = "outdatedVersion" === hX.name,
+          CX = new Error(`the game's connection closed with code ${RX}`),
+          fX = () => null === ui && null === Gi;
+        return void Dd({
+          site: hf.JOIN_SITE,
+          error: CX,
+          outdated: XX
         }, (() => {
-          eJ() && ci(SJ, null, !1)
+          fX() && Ac(hX, null, !1)
         }), {
-          stillWanted: eJ
+          stillWanted: fX
         })
       }
-      const RJ = SJ.canReconnect ? FJ : null,
-        CJ = null !== RJ && (SJ.automaticallyReconnect || xJ && SF && "inactivity" === SJ.name) && OF();
-      ci(SJ, RJ, CJ)
+      const PX = hX.canReconnect ? LX : null,
+        GX = null !== PX && (hX.automaticallyReconnect || iX && eL && "inactivity" === hX.name) && DL();
+      Ac(hX, PX, GX)
     }
 
-    function ci(JJ, ZJ, cJ) {
-      var eJ;
-      let sJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+    function Ac(XX, RX, CX) {
+      var fX;
+      let aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
         reasonKey: null,
         canPlayAgain: !1
       };
-      if (jF) return;
-      sn.b.unwantedLeave(cJ && null !== ZJ && 0 === Vx.size), null === (eJ = Qx) || void 0 === eJ || eJ.abort();
-      const nJ = new AbortController;
-      Qx = nJ;
-      const WJ = null === ZJ ? null : () => {
-        nJ.signal.aborted || (nJ.abort(), ZJ())
+      if (zL) return;
+      an.e.unwantedLeave(CX && null !== RX && 0 === ki.size), null === (fX = yi) || void 0 === fX || fX.abort();
+      const nX = new AbortController;
+      yi = nX;
+      const AX = null === RX ? null : () => {
+        nX.signal.aborted || (nX.abort(), RX())
       };
-      if (cJ && null !== WJ) {
-        zx = performance.now();
-        const JJ = new Rc.c(fc.d, (() => {
-          zx = performance.now(), WJ()
+      if (CX && null !== AX) {
+        xi = performance.now();
+        const XX = new PC.e(OC.b, (() => {
+          xi = performance.now(), AX()
         }));
-        nJ.signal.addEventListener("abort", (() => {
-          JJ.stop()
+        nX.signal.addEventListener("abort", (() => {
+          XX.stop()
         }))
       }
-      const PJ = {
-        code: JJ.code,
-        name: JJ.name,
-        reason: JJ.reason,
-        reasonKey: sJ.reasonKey,
-        reconnect: WJ,
-        reconnecting: cJ,
-        requiresRefresh: JJ.requiresRefresh,
-        canPlayAgain: sJ.canPlayAgain
+      const oX = {
+        code: XX.code,
+        name: XX.name,
+        reason: XX.reason,
+        reasonKey: aX.reasonKey,
+        reconnect: AX,
+        reconnecting: CX,
+        requiresRefresh: XX.requiresRefresh,
+        canPlayAgain: aX.canPlayAgain
       };
-      if (Vx.size > 0)
-        for (const FJ of [...Vx]) try {
-          FJ(PJ)
-        } catch (xJ) {
-          console.error(`${QW} an unwanted-leave listener threw`, xJ)
-        } else vZ((0, bZ.k)(JJ, null !== WJ, cJ), nJ.signal).then((ZJ => {
-          ZJ && (null !== WJ ? WJ() : JJ.requiresRefresh && (0, hZ.k)())
+      if (ki.size > 0)
+        for (const LX of [...ki]) try {
+          LX(oX)
+        } catch (iX) {
+          console.error(`${MA} an unwanted-leave listener threw`, iX)
+        } else BR((0, WR.i)(XX, null !== AX, CX), nX.signal).then((RX => {
+          RX && (null !== AX ? AX() : XX.requiresRefresh && (0, dR.j)())
         }))
     }
-    const ei = {
-      attachSocket: JJ => ii(JJ),
-      onConnection: JJ => (Mx.add(JJ), () => {
-        Mx.delete(JJ)
+    const oc = {
+      attachSocket: XX => Gc(XX),
+      onConnection: XX => (qi.add(XX), () => {
+        qi.delete(XX)
       }),
-      sendRaw: (JJ, ZJ) => {
-        const cJ = jP;
-        return null !== cJ && cJ.conn === JJ && qh(cJ, ZJ)
+      sendRaw: (XX, RX) => {
+        const CX = uo;
+        return null !== CX && CX.conn === XX && Sd(CX, RX)
       },
-      leaveRoom: DF,
-      closeSocket: JJ => {
-        var ZJ;
-        (null === (ZJ = jP) || void 0 === ZJ ? void 0 : ZJ.conn) === JJ && Si()
+      leaveRoom: OL,
+      closeSocket: XX => {
+        var RX;
+        (null === (RX = uo) || void 0 === RX ? void 0 : RX.conn) === XX && Nc()
       },
-      flushNet: Ri
+      flushNet: ec
     };
 
-    function si(JJ) {
-      var ZJ;
+    function ic(XX) {
+      var RX;
       let {
-        aux: cJ,
-        payload: eJ
-      } = JJ;
-      null === (ZJ = WP) || void 0 === ZJ || ZJ.queueOptions(cJ, eJ)
+        aux: CX,
+        payload: fX
+      } = XX;
+      null === (RX = Ao) || void 0 === RX || RX.queueOptions(CX, fX)
     }
 
-    function ni(JJ, ZJ) {
-      si(function(JJ, ZJ) {
-        return wn = JJ ? {
-          preventMovement: ZJ
-        } : null, JJ ? Ln(ZJ) : {
-          aux: Hc.dc.AdEnd,
-          payload: In
+    function Lc(XX, RX) {
+      ic(function(XX, RX) {
+        return Sn = XX ? {
+          preventMovement: RX
+        } : null, XX ? zn(RX) : {
+          aux: JC.ac.AdEnd,
+          payload: jn
         }
-      }(JJ, ZJ))
+      }(XX, RX))
     }
 
-    function Wi(JJ) {
-      var ZJ;
-      Wx = JJ, null === (ZJ = WP) || void 0 === ZJ || ZJ.setUiPrefs(JJ)
+    function cc(XX) {
+      var RX;
+      ii = XX, null === (RX = Ao) || void 0 === RX || RX.setUiPrefs(XX)
     }
 
-    function Pi(JJ, ZJ) {
-      iP.setMaster(JJ, ZJ)
+    function dc(XX, RX) {
+      co.setMaster(XX, RX)
     }
 
-    function xi(JJ) {
-      var ZJ;
-      Px = JJ, null === (ZJ = WP) || void 0 === ZJ || ZJ.setEnvPrefs(JJ)
+    function hc(XX) {
+      var RX;
+      Li = XX, null === (RX = Ao) || void 0 === RX || RX.setEnvPrefs(XX)
     }
 
-    function Fi(JJ) {
-      var ZJ;
-      xx = JJ, null === (ZJ = WP) || void 0 === ZJ || ZJ.setLookPrefs(JJ)
+    function Pc(XX) {
+      var RX;
+      ci = XX, null === (RX = Ao) || void 0 === RX || RX.setLookPrefs(XX)
     }
 
-    function ii(JJ) {
-      var ZJ;
-      let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(JJ.url).origin,
-        eJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      if (JJ.readyState === WebSocket.CLOSING || JJ.readyState === WebSocket.CLOSED) return console.warn(`${QW} a closing or closed socket can't be attached`), null;
-      const sJ = WP;
-      if (!sJ || sJ.isStopped) return console.warn(`${QW} no core is running to attach a socket to`), JJ.close(), null;
-      if (null === (0, DJ.f)()) return console.warn(`${QW} the game has not started to attach a socket to`), JJ.close(), null;
-      if (BP > Hc.s) return console.warn(`${QW} this core has attached all the sockets it can; reload to play on`), JJ.close(), null;
-      if (cx && !oP && (sh(sJ, !1, "all"), sJ.isStopped || IF)) return JJ.close(), null;
-      Si();
-      const nJ = BP++;
-      if (!Hi(sJ, "open", nJ, eJ ? Hc.cc.Resume : 0)) return JJ.close(), null;
-      eJ || BZ.b.reset(), vx = null === hx ? null : {
-        join: hx,
-        conn: nJ,
+    function Gc(XX) {
+      var RX;
+      let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new URL(XX.url).origin,
+        fX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      if (XX.readyState === WebSocket.CLOSING || XX.readyState === WebSocket.CLOSED) return console.warn(`${MA} a closing or closed socket can't be attached`), null;
+      const aX = Ao;
+      if (!aX || aX.isStopped) return console.warn(`${MA} no core is running to attach a socket to`), XX.close(), null;
+      if (null === (0, IX.h)()) return console.warn(`${MA} the game has not started to attach a socket to`), XX.close(), null;
+      if (so > JC.z) return console.warn(`${MA} this core has attached all the sockets it can; reload to play on`), XX.close(), null;
+      if (ai && !Ri && (od(aX, !1, "all"), aX.isStopped || WL)) return XX.close(), null;
+      Nc();
+      const nX = so++;
+      if (!Bc(aX, "open", nX, fX ? JC._b.Resume : 0)) return XX.close(), null;
+      fX || wR.d.reset(), Fi = null === Gi ? null : {
+        join: Gi,
+        conn: nX,
         activated: !1
-      }, JJ.binaryType = "arraybuffer";
-      const WJ = new ee.e((() => {
-          ! function(JJ, ZJ) {
-            if (jP !== ZJ || JJ.isStopped || null === gi(ZJ, NW)) return;
-            ZJ.detach(), jP = null, ti(JJ, ZJ, NW, "", !0), ZJ.ws.close()
-          }(sJ, PJ)
+      }, XX.binaryType = "arraybuffer";
+      const AX = new ff.b((() => {
+          ! function(XX, RX) {
+            if (uo !== RX || XX.isStopped || null === Tc(RX, YA)) return;
+            RX.detach(), uo = null, Qc(XX, RX, YA, "", !0), RX.ws.close()
+          }(aX, oX)
         })),
-        PJ = {
-          ws: JJ,
-          conn: nJ,
+        oX = {
+          ws: XX,
+          conn: nX,
           pending: [],
           pendingBytes: 0,
           left: !1,
-          resume: eJ,
+          resume: fX,
           token: null,
           detach: () => {
-            WJ.dispose(), JJ.removeEventListener("message", xJ), JJ.removeEventListener("open", FJ), JJ.removeEventListener("close", iJ)
+            AX.dispose(), XX.removeEventListener("message", iX), XX.removeEventListener("open", LX), XX.removeEventListener("close", cX)
           }
         },
-        xJ = JJ => {
-          if (JJ.data instanceof ArrayBuffer) {
-            var ZJ;
-            const cJ = new Uint8Array(JJ.data);
-            WJ.heard(), PJ.token = null !== (ZJ = (0, se.b)(cJ)) && void 0 !== ZJ ? ZJ : PJ.token,
-              function(JJ, ZJ, cJ) {
-                Vh(JJ, (() => {
-                  JJ.rings.net.writeFrame(ZJ, cJ) || JJ.crash(yc.w, `a socket frame of ${cJ.byteLength} bytes did not fit the net-in ring`)
+        iX = XX => {
+          if (XX.data instanceof ArrayBuffer) {
+            var RX;
+            const CX = new Uint8Array(XX.data);
+            AX.heard(), oX.token = null !== (RX = (0, af.b)(CX)) && void 0 !== RX ? RX : oX.token,
+              function(XX, RX, CX) {
+                kd(XX, (() => {
+                  XX.rings.net.writeFrame(RX, CX) || XX.crash(DC.x, `a socket frame of ${CX.byteLength} bytes did not fit the net-in ring`)
                 }));
-                const eJ = JJ.rings.net.cursor >= lW;
-                !Mh() && (eJ || JJ.netWrittenSinceFrame >= KW) && sh(JJ, !1, document.hidden ? "all" : "budget");
-                uh(JJ)
-              }(sJ, nJ, cJ)
+                const fX = XX.rings.net.cursor >= lA;
+                !qd() && (fX || XX.netWrittenSinceFrame >= qA) && od(XX, !1, document.hidden ? "all" : "budget");
+                Yd(XX)
+              }(aX, nX, CX)
           }
         },
-        FJ = () => {
-          eJ || (0, CJ.w)("wasm_socket_open", performance.now());
-          for (const ZJ of PJ.pending.splice(0)) JJ.send(ZJ);
-          PJ.pendingBytes = 0
+        LX = () => {
+          fX || (0, GX.u)("wasm_socket_open", performance.now());
+          for (const RX of oX.pending.splice(0)) XX.send(RX);
+          oX.pendingBytes = 0
         },
-        iJ = JJ => {
-          if (jP === PJ && sJ.rings.net.cursor > 0 && sh(sJ, !1, "all"), jP === PJ) {
-            if (PJ.detach(), jP = null, ti(sJ, PJ, JJ.code, JJ.reason) || Ci(sJ, PJ)) return;
-            Hi(sJ, "close", nJ), qi(nJ, PJ.left), Zi(nJ, JJ.code, JJ.reason)
+        cX = XX => {
+          if (uo === oX && aX.rings.net.cursor > 0 && od(aX, !1, "all"), uo === oX) {
+            if (oX.detach(), uo = null, Qc(aX, oX, XX.code, XX.reason) || bc(aX, oX)) return;
+            Bc(aX, "close", nX), uc(nX, oX.left), nc(nX, XX.code, XX.reason)
           }
         };
-      return JJ.addEventListener("message", xJ), JJ.addEventListener("open", FJ), JJ.addEventListener("close", iJ), jP = PJ, null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.socketAttached(nJ), (0, SJ.p)({
-        websocketUrl: cJ
-      }), nJ
+      return XX.addEventListener("message", iX), XX.addEventListener("open", LX), XX.addEventListener("close", cX), uo = oX, null === (RX = (0, IX.h)()) || void 0 === RX || RX.socketAttached(nX), (0, hX.n)({
+        websocketUrl: CX
+      }), nX
     }
 
-    function Si() {
-      const JJ = jP;
-      if (!JJ) return;
-      const ZJ = WP,
-        cJ = JJ.resume;
-      cJ && (Ri(), jP !== JJ) || (jP = null, JJ.detach(), JJ.ws.close(), null !== ZJ && (Ci(ZJ, JJ) || cJ && ti(ZJ, JJ, yW)) || (null !== ZJ && Hi(ZJ, "close", JJ.conn), qi(JJ.conn, JJ.left)))
+    function Nc() {
+      const XX = uo;
+      if (!XX) return;
+      const RX = Ao,
+        CX = XX.resume;
+      CX && (ec(), uo !== XX) || (uo = null, XX.detach(), XX.ws.close(), null !== RX && (bc(RX, XX) || CX && Qc(RX, XX, DA)) || (null !== RX && Bc(RX, "close", XX.conn), uc(XX.conn, XX.left)))
     }
 
-    function Ri() {
-      const JJ = WP;
-      null !== JJ && !JJ.isStopped && !IF && !oP && JJ.rings.net.cursor > 0 && sh(JJ, !1, "all")
+    function ec() {
+      const XX = Ao;
+      null !== XX && !XX.isStopped && !WL && !Ri && XX.rings.net.cursor > 0 && od(XX, !1, "all")
     }
 
-    function Ci(JJ, ZJ) {
-      var cJ;
-      if (!ZJ.resume) return !1;
-      const eJ = qx;
-      return null !== eJ && null !== ZJ.token && "" !== ZJ.token && (eJ.pendingHold = {
-        conn: ZJ.conn,
-        token: `${eJ.roomId}:${ZJ.token}`
-      }), Hi(JJ, "close", ZJ.conn), null === (cJ = (0, DJ.f)()) || void 0 === cJ || cJ.socketDetached(ZJ.conn), !0
+    function bc(XX, RX) {
+      var CX;
+      if (!RX.resume) return !1;
+      const fX = ji;
+      return null !== fX && null !== RX.token && "" !== RX.token && (fX.pendingHold = {
+        conn: RX.conn,
+        token: `${fX.roomId}:${RX.token}`
+      }), Bc(XX, "close", RX.conn), null === (CX = (0, IX.h)()) || void 0 === CX || CX.socketDetached(RX.conn), !0
     }
 
-    function ti(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
-        sJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      const nJ = gi(ZJ, cJ);
-      if (null === nJ) return !1;
+    function Qc(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "",
+        aX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      const nX = Tc(RX, CX);
+      if (null === nX) return !1;
       const {
-        xx: WJ,
-        token: PJ,
-        game: xJ,
-        joinedAt: FJ
-      } = nJ;
-      if (!Hi(JJ, "close", ZJ.conn, Hc.w.Held)) return !0;
-      console.warn(`${QW} the game's connection ${sJ?"went silent":`dropped with code ${cJ}`}, holding it`);
-      const iJ = {
-        closeReason: eJ,
-        sinceJoinedMs: performance.now() - FJ,
-        game: xJ
+        ii: AX,
+        token: oX,
+        game: iX,
+        joinedAt: LX
+      } = nX;
+      if (!Bc(XX, "close", RX.conn, JC.E.Held)) return !0;
+      console.warn(`${MA} the game's connection ${aX?"went silent":`dropped with code ${CX}`}, holding it`);
+      const cX = {
+        closeReason: fX,
+        sinceJoinedMs: performance.now() - LX,
+        game: iX
       };
-      return (0, ie.reportDisconnect)((0, JZ.g)(cJ), hP, iJ, sJ ? "silent" : void 0), WJ.heldConn = ZJ.conn, WJ.dropCode = cJ, WJ.pendingHold = {
-        conn: ZJ.conn,
-        token: `${WJ.roomId}:${PJ}`
-      }, oP || sh(JJ, !1, "all"), !0
+      return (0, hf.reportDisconnect)((0, XR.d)(CX), ho, cX, aX ? "silent" : void 0), AX.heldConn = RX.conn, AX.dropCode = CX, AX.pendingHold = {
+        conn: RX.conn,
+        token: `${AX.roomId}:${oX}`
+      }, Ri || od(XX, !1, "all"), !0
     }
 
-    function gi(JJ, ZJ) {
-      const cJ = qx,
-        sJ = px,
-        nJ = JJ.token;
-      return null === cJ || null === sJ || IF || JJ.left || sJ.conn !== JJ.conn || null === nJ || "" === nJ ? null : (0, eJ.l)(ZJ) && cJ.resume.canHoldSeat() ? {
-        xx: cJ,
-        token: nJ,
-        game: sJ.game,
-        joinedAt: sJ.joinedAt
+    function Tc(XX, RX) {
+      const CX = ji,
+        aX = ui,
+        nX = XX.token;
+      return null === CX || null === aX || WL || XX.left || aX.conn !== XX.conn || null === nX || "" === nX ? null : (0, fX.g)(RX) && CX.resume.canHoldSeat() ? {
+        ii: CX,
+        token: nX,
+        game: aX.game,
+        joinedAt: aX.joinedAt
       } : null
     }
 
-    function qi(JJ, ZJ) {
-      var cJ;
-      null === (cJ = (0, DJ.f)()) || void 0 === cJ || cJ.closeGame(JJ), (0, jn.d)().close(JJ), ZJ || (0, SJ.p)({
+    function uc(XX, RX) {
+      var CX;
+      null === (CX = (0, IX.h)()) || void 0 === CX || CX.closeGame(XX), (0, un.c)().close(XX), RX || (0, hX.n)({
         websocketUrl: null
       })
     }
 
-    function ji() {
-      const JJ = Ex;
-      if (null === JJ) return;
-      const ZJ = (0, DJ.f)();
-      IF || null === ZJ || ZJ.oV(JJ) ? Ex = null : performance.now() - ex.pause >= mW && (ex.pause = performance.now(), console.warn(`${QW} the cmd ring had no room for SetPaused(${JJ}): written before the next frame`))
+    function jc() {
+      const XX = Vi;
+      if (null === XX) return;
+      const RX = (0, IX.h)();
+      WL || null === RX || RX.tV(XX) ? Vi = null : performance.now() - ni.pause >= sA && (ni.pause = performance.now(), console.warn(`${MA} the cmd ring had no room for SetPaused(${XX}): written before the next frame`))
     }
 
-    function Ii() {
-      const JJ = qx;
-      qx = null, null === JJ || void 0 === JJ || JJ.resume.dispose()
+    function Sc() {
+      const XX = ji;
+      ji = null, null === XX || void 0 === XX || XX.resume.dispose()
     }
 
-    function wi(JJ, ZJ) {
-      var cJ, eJ;
+    function zc(XX, RX) {
+      var CX, fX;
       const {
-        heldConn: sJ
-      } = JJ, nJ = JJ.resume.resumingConn;
-      JJ.heldConn = 0, JJ.pendingHold = null, qx === JJ && (qx = null), "left" === ZJ ? JJ.resume.leave() : JJ.resume.dispose(), 0 === bx || (null === (cJ = jP) || void 0 === cJ ? void 0 : cJ.conn) !== bx || "left" === ZJ && (null === (eJ = Fx) || void 0 === eJ ? void 0 : eJ.conn) === bx || Ei(bx), "gaveUp" === ZJ && 0 !== nJ && Ei(nJ), 0 !== sJ && "refused" !== ZJ && (console.info(`${QW} the game held through its drop ${"left"===ZJ?"was left":"is given up"}`), null === WP || WP.isStopped || Hi(WP, "close", sJ), qi(sJ, !1))
+        heldConn: aX
+      } = XX, nX = XX.resume.resumingConn;
+      XX.heldConn = 0, XX.pendingHold = null, ji === XX && (ji = null), "left" === RX ? XX.resume.leave() : XX.resume.dispose(), 0 === Bi || (null === (CX = uo) || void 0 === CX ? void 0 : CX.conn) !== Bi || "left" === RX && (null === (fX = di) || void 0 === fX ? void 0 : fX.conn) === Bi || pc(Bi), "gaveUp" === RX && 0 !== nX && pc(nX), 0 !== aX && "refused" !== RX && (console.info(`${MA} the game held through its drop ${"left"===RX?"was left":"is given up"}`), null === Ao || Ao.isStopped || Bc(Ao, "close", aX), uc(aX, !1))
     }
 
-    function Li(JJ, ZJ) {
-      const cJ = ZJ.indexOf(":");
+    function Wc(XX, RX) {
+      const CX = RX.indexOf(":");
       return {
-        roomId: cJ < 0 ? JJ.roomId : ZJ.slice(0, cJ),
-        roomToken: ZJ.slice(cJ + 1)
+        roomId: CX < 0 ? XX.roomId : RX.slice(0, CX),
+        roomToken: RX.slice(CX + 1)
       }
     }
 
-    function Ai(JJ) {
-      (0, Dc.logClientMeasurement)("join_preload", JJ, {
+    function Zc(XX) {
+      (0, IC.logClientMeasurement)("join_preload", XX, {
         client: "wasm"
       })
     }
 
-    function bi(JJ) {
-      var ZJ;
-      jx = JJ;
-      const cJ = JJ.replayOffer && Ax !== JJ.conn;
-      Lx = cJ ? JJ.conn : 0, Ix = cJ || wx.has(JJ.conn) ? 0 : JJ.conn, kJ.admitted(), JJ.conn === bx && (bx = 0);
-      const eJ = qx;
-      null !== eJ && (null === (ZJ = px) || void 0 === ZJ ? void 0 : ZJ.conn) === JJ.conn && eJ.resume.onInitialInfo(JJ)
+    function Jc(XX) {
+      var RX;
+      Si = XX;
+      const CX = XX.replayOffer && Ji !== XX.conn;
+      Zi = CX ? XX.conn : 0, zi = CX || Wi.has(XX.conn) ? 0 : XX.conn, xX.admitted(), XX.conn === Bi && (Bi = 0);
+      const fX = ji;
+      null !== fX && (null === (RX = ui) || void 0 === RX ? void 0 : RX.conn) === XX.conn && fX.resume.onInitialInfo(XX)
     }
 
-    function Ei(JJ) {
-      var ZJ;
-      const cJ = jP;
-      (null === cJ || void 0 === cJ ? void 0 : cJ.conn) === JJ && (cJ.left = !0, null === (ZJ = (0, DJ.f)()) || void 0 === ZJ || ZJ.socketLeft(), (0, SJ.p)({
+    function pc(XX) {
+      var RX;
+      const CX = uo;
+      (null === CX || void 0 === CX ? void 0 : CX.conn) === XX && (CX.left = !0, null === (RX = (0, IX.h)()) || void 0 === RX || RX.socketLeft(), (0, hX.n)({
         websocketUrl: null
-      }), DF(JJ) ? setTimeout((() => {
-        jP === cJ && Si()
-      }), ZZ.e) : Si())
+      }), OL(XX) ? setTimeout((() => {
+        uo === CX && Nc()
+      }), RR.g) : Nc())
     }
 
-    function Hi(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        sJ = !1;
-      return Vh(JJ, (() => {
+    function Bc(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        aX = !1;
+      return kd(XX, (() => {
         const {
-          net: nJ
-        } = JJ.rings;
-        sJ = "open" === ZJ ? nJ.writeOpen(cJ, eJ) : nJ.writeClose(cJ, eJ), sJ || JJ.crash(yc.w, `a socket ${ZJ} did not fit the net-in ring`)
-      })), sJ
+          net: nX
+        } = XX.rings;
+        aX = "open" === RX ? nX.writeOpen(CX, fX) : nX.writeClose(CX, fX), aX || XX.crash(DC.x, `a socket ${RX} did not fit the net-in ring`)
+      })), aX
     }
 
-    function ai(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const sJ = "noContext" === ZJ ? "noContext" : "blockedAfterLoss" === ZJ ? "graphicsLost" : JJ;
-      (0, ie.showUnsupported)(sJ, "unsupported", cJ, {
-        ...eJ,
-        decline: ZJ
+    function Vc(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const aX = "noContext" === RX ? "noContext" : "blockedAfterLoss" === RX ? "graphicsLost" : XX;
+      (0, hf.showUnsupported)(aX, "unsupported", CX, {
+        ...fX,
+        decline: RX
       })
     }
-    const vi = 1500;
+    const Mc = 1500;
 
-    function zi(JJ) {
-      return (0, lc.q)(JJ) && Qi(JJ)
+    function Uc(XX) {
+      return (0, lC.q)(XX) && Fc(XX)
     }
 
-    function Qi(JJ) {
-      return 1 === JJ.missing.length && JJ.missing[0] === lc.d
+    function Fc(XX) {
+      return 1 === XX.missing.length && XX.missing[0] === lC.e
     }
-    const Vi = "wasmNoContextWaited";
+    const xc = "wasmNoContextWaited";
 
-    function Gi(JJ, ZJ) {
-      const cJ = Qi(JJ),
-        eJ = cJ ? (0, lc.gb)() : "",
-        sJ = ZJ || (0, lc._)(eJ) ? "blockedAfterLoss" : cJ ? "noContext" : "unsupported",
-        nJ = `No WebGPU or WebGL2, and WebGL1 lacks ${JJ.missing.join(", ")}`;
+    function yc(XX, RX) {
+      const CX = Fc(XX),
+        fX = CX ? (0, lC.ib)() : "",
+        aX = RX || (0, lC.Z)(fX) ? "blockedAfterLoss" : CX ? "noContext" : "unsupported",
+        nX = `No WebGPU or WebGL2, and WebGL1 lacks ${XX.missing.join(", ")}`;
       return {
-        decline: sJ,
-        detail: "" === eJ ? nJ : `${nJ}; ${eJ}`,
+        decline: aX,
+        detail: "" === fX ? nX : `${nX}; ${fX}`,
         details: {
-          missing: JJ.missing.join(",")
+          missing: XX.missing.join(",")
         },
-        retries: "unsupported" !== sJ && gF
+        retries: "unsupported" !== aX && uL
       }
     }
 
-    function ki(JJ) {
-      console.warn(`${QW} ${JJ}: reloading once more onto the wasm client`), (0, Cn.n)(), (0, ie.flushCrashReports)(hZ.d).then(hZ.k, hZ.k)
+    function kc(XX) {
+      console.warn(`${MA} ${XX}: reloading once more onto the wasm client`), (0, Nn.o)(), (0, hf.flushCrashReports)(dR.e).then(dR.j, dR.j)
     }
 
-    function di() {
-      return gF && "address" !== NZ.u.reason
+    function mc() {
+      return uL && "address" !== YR.x.reason
     }
 
-    function Mi(JJ, ZJ, cJ, eJ) {
-      return Kx(JJ, ZJ, cJ, eJ)
+    function vc(XX, RX, CX, fX) {
+      return Ii(XX, RX, CX, fX)
     }
 
-    function Yi() {
-      null === yx || null === WP || WP.isStopped || IF || null !== dP || null === TW || (dP = yx(TW, Ki, li().follow))
+    function Kc() {
+      null === si || null === Ao || Ao.isStopped || WL || null !== ko || null === tA || (ko = si(tA, Yc, Dc().follow))
     }
 
-    function ui() {
-      var JJ, ZJ, cJ;
-      return null !== (JJ = null === (ZJ = xP) || void 0 === ZJ || null === (cJ = ZJ.textures) || void 0 === cJ ? void 0 : cJ.files()) && void 0 !== JJ ? JJ : null
+    function qc() {
+      var XX, RX, CX;
+      return null !== (XX = null === (RX = io) || void 0 === RX || null === (CX = RX.textures) || void 0 === CX ? void 0 : CX.files()) && void 0 !== XX ? XX : null
     }
 
-    function Oi(JJ) {
-      li().follow((ZJ => {
-        null !== ZJ && Promise.all([Promise.all([cJ.e(232), cJ.e(54)]).then((() => cJ(55303))), (0, Cn.F)()]).then((JJ => {
+    function lc(XX) {
+      Dc().follow((RX => {
+        null !== RX && Promise.all([Promise.all([CX.e(232), CX.e(54)]).then((() => CX(55064))), (0, Nn.T)()]).then((XX => {
           let [{
-            followPagePackFiles: cJ
-          }, eJ] = JJ;
-          const sJ = null === eJ || (0, lc.q)(eJ) ? "webgl" : eJ.backend;
-          cJ(ZJ, en.d, sJ, (JJ => {
-            en.d.setPageFiles(JJ)
-          }), Ki)
-        }), (ZJ => {
-          console.warn(`${QW} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, ZJ), JJ()
+            followPagePackFiles: CX
+          }, fX] = XX;
+          const aX = null === fX || (0, lC.q)(fX) ? "webgl" : fX.backend;
+          CX(RX, fn.f, aX, (XX => {
+            fn.f.setPageFiles(XX)
+          }), Yc)
+        }), (RX => {
+          console.warn(`${MA} the texture pack's files didn't load: the previews draw the shipped ones until the next opens`, RX), XX()
         }))
       }))
     }
 
-    function Ki(JJ, ZJ) {
-      console.warn(`${QW} ${JJ}`, ZJ)
+    function Yc(XX, RX) {
+      console.warn(`${MA} ${XX}`, RX)
     }
 
-    function li() {
-      return PP ??= new an({
-        load: JJ => Promise.all([cJ.e(232), cJ.e(67)]).then((() => cJ(55306))).then((ZJ => {
+    function Dc() {
+      return oo ??= new Bn({
+        load: XX => Promise.all([CX.e(232), CX.e(67)]).then((() => CX(55068))).then((RX => {
           let {
-            startPageTexturePackFeed: cJ
-          } = ZJ;
-          return cJ(Ki, JJ)
+            startPageTexturePackFeed: CX
+          } = RX;
+          return CX(Yc, XX)
         })),
-        store: hc.h,
-        Eh: JJ => {
-          tP.then((() => {
-            (0, ie.reportTexturePackFeedLoadFailure)(JJ, hP)
+        store: dC.g,
+        Wd: XX => {
+          eo.then((() => {
+            (0, hf.reportTexturePackFeedLoadFailure)(XX, ho)
           }))
         }
-      }), PP
+      }), oo
     }
-    const Ni = JJ => li().follow(JJ);
+    const Ic = XX => Dc().follow(XX);
 
-    function yi() {
-      return li().loaded()
+    function wc() {
+      return Dc().loaded()
     }
-    const Di = function(JJ, ZJ, cJ) {
-        let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
-          sJ = 0;
-        return async function(nJ, WJ) {
-          let PJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
-          const xJ = ++sJ,
-            FJ = eJ() + ZJ,
-            iJ = await
-          function(JJ, ZJ) {
-            let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
-            return new Promise((eJ => {
-              const sJ = setTimeout((() => {
-                eJ(null), JJ.then((JJ => {
-                  null !== JJ && (JJ.joinedWithout(), cJ(JJ))
+    const Hc = function(XX, RX, CX) {
+        let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => performance.now(),
+          aX = 0;
+        return async function(nX, AX) {
+          let oX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0;
+          const iX = ++aX,
+            LX = fX() + RX,
+            cX = await
+          function(XX, RX) {
+            let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+            return new Promise((fX => {
+              const aX = setTimeout((() => {
+                fX(null), XX.then((XX => {
+                  null !== XX && (XX.joinedWithout(), CX(XX))
                 }))
-              }), ZJ);
-              JJ.then((JJ => {
-                clearTimeout(sJ), eJ(JJ)
+              }), RX);
+              XX.then((XX => {
+                clearTimeout(aX), fX(XX)
               }))
             }))
-          }(JJ(nJ), ZJ, (JJ => {
-            xJ === sJ && PJ() && WJ(JJ, eJ() + ZJ).catch((JJ => {
-              cJ("the texture pack step after the join failed", JJ)
+          }(XX(nX), RX, (XX => {
+            iX === aX && oX() && AX(XX, fX() + RX).catch((XX => {
+              CX("the texture pack step after the join failed", XX)
             }))
           }));
-          return null === iJ ? null : WJ(iJ, FJ)
+          return null === cX ? null : AX(cX, LX)
         }
-      }((JJ => (0, VZ.k)(JJ) ? li().request() : li().forJoin()), Hn.d, Ki),
-      Bi = function(JJ, ZJ) {
-        let cJ = !1;
+      }((XX => (0, UR.j)(XX) ? Dc().request() : Dc().forJoin()), pn.c, Yc),
+      sc = function(XX, RX) {
+        let CX = !1;
         return {
-          setGamePackConfirm: JJ => {
-            cJ = null !== JJ, ZJ(JJ)
+          setGamePackConfirm: XX => {
+            CX = null !== XX, RX(XX)
           },
-          packStep: (ZJ, eJ, sJ) => JJ(ZJ, eJ, (() => cJ && sJ()))
+          packStep: (RX, fX, aX) => XX(RX, fX, (() => CX && aX()))
         }
-      }(Di, (JJ => {
-        li().setGamePackConfirm(JJ)
+      }(Hc, (XX => {
+        Dc().setGamePackConfirm(XX)
       }));
 
-    function ri(JJ) {
-      Bi.setGamePackConfirm(JJ)
+    function Oc(XX) {
+      sc.setGamePackConfirm(XX)
     }
 
-    function mi() {
-      if (IF || null !== fx || null === Dx || null === mx) return;
+    function gc() {
+      if (WL || null !== ri || null === Oi || null === ti) return;
       const {
-        backend: JJ,
-        canvas: ZJ,
-        fallbackReason: cJ,
-        adapterVendor: eJ
-      } = mx, sJ = Dx;
-      Dx = null;
+        backend: XX,
+        canvas: RX,
+        fallbackReason: CX,
+        adapterVendor: fX
+      } = ti, aX = Oi;
+      Oi = null;
       try {
-        fx = sJ({
-          backend: JJ,
-          canvas: ZJ,
-          fallbackReason: cJ,
-          adapterVendor: eJ,
-          joinedGame: () => IF ? null : Fx,
-          canSend: () => !IF && null !== Fx && Fx.conn === Ix,
-          inGame: Xi,
+        ri = aX({
+          backend: XX,
+          canvas: RX,
+          fallbackReason: CX,
+          adapterVendor: fX,
+          joinedGame: () => WL ? null : di,
+          canSend: () => !WL && null !== di && di.conn === zi,
+          inGame: tc,
           shaderPackReach: () => {
-            var JJ, ZJ;
-            return null !== (JJ = null === (ZJ = KP) || void 0 === ZJ ? void 0 : ZJ.reachInJoinedGame()) && void 0 !== JJ ? JJ : null
+            var XX, RX;
+            return null !== (XX = null === (RX = Yo) || void 0 === RX ? void 0 : RX.reachInJoinedGame()) && void 0 !== XX ? XX : null
           },
-          Wg: () => MP,
-          msaa: () => rx > 1,
-          writeCmd: (JJ, ZJ, cJ) => null !== TW && TW(JJ, ZJ, cJ),
+          EN: () => mo,
+          msaa: () => Ei > 1,
+          writeCmd: (XX, RX, CX) => null !== tA && tA(XX, RX, CX),
           takeFailedMeshJobs: () => {
-            var JJ, ZJ;
-            return null !== (JJ = null === (ZJ = AP) || void 0 === ZJ ? void 0 : ZJ.takeFailedMeshJobs()) && void 0 !== JJ ? JJ : 0
+            var XX, RX;
+            return null !== (XX = null === (RX = Wo) || void 0 === RX ? void 0 : RX.takeFailedMeshJobs()) && void 0 !== XX ? XX : 0
           },
-          readLoadCounts: JJ => {
-            var ZJ, cJ;
-            return null !== (ZJ = null === (cJ = WP) || void 0 === cJ ? void 0 : cJ.readLoadCounts(JJ)) && void 0 !== ZJ && ZJ
+          readLoadCounts: XX => {
+            var RX, CX;
+            return null !== (RX = null === (CX = Ao) || void 0 === CX ? void 0 : CX.readLoadCounts(XX)) && void 0 !== RX && RX
           },
-          mainStalled: (JJ, ZJ, cJ, eJ) => {
-            (0, ie.reportMainStall)(JJ, ZJ, cJ, eJ, hP)
+          mainStalled: (XX, RX, CX, fX) => {
+            (0, hf.reportMainStall)(XX, RX, CX, fX, ho)
           },
-          mV: JJ => {
-            var ZJ, cJ, eJ;
-            return null !== (ZJ = null === (cJ = Ox) || void 0 === cJ || null === (eJ = cJ.mV) || void 0 === eJ ? void 0 : eJ.call(cJ, JJ)) && void 0 !== ZJ ? ZJ : -1
+          HV: XX => {
+            var RX, CX, fX;
+            return null !== (RX = null === (CX = Di) || void 0 === CX || null === (fX = CX.HV) || void 0 === fX ? void 0 : fX.call(CX, XX)) && void 0 !== RX ? RX : -1
           }
         })
-      } catch (nJ) {
-        console.error(`${QW} the frame telemetry didn't start`, nJ)
+      } catch (nX) {
+        console.error(`${MA} the frame telemetry didn't start`, nX)
       }
     }
 
-    function fi(JJ, ZJ) {
+    function Ec(XX, RX) {
       try {
-        var cJ, eJ, sJ;
-        const nJ = Yx && null !== (cJ = null === (eJ = WP) || void 0 === eJ || null === (sJ = eJ.lastHeader) || void 0 === sJ ? void 0 : sJ.renderPending) && void 0 !== cJ ? cJ : 0;
-        (0, me.g)(ZJ, JJ, Xi() && !(null !== wn), nJ)
-      } catch (nJ) {
-        (0, me.x)(), console.error(`${QW} the quality steps stopped`, nJ)
+        var CX, fX, aX;
+        const nX = li && null !== (CX = null === (fX = Ao) || void 0 === fX || null === (aX = fX.lastHeader) || void 0 === aX ? void 0 : aX.renderPending) && void 0 !== CX ? CX : 0;
+        (0, gf.f)(RX, XX, tc() && !(null !== Sn), nX)
+      } catch (nX) {
+        (0, gf.y)(), console.error(`${MA} the quality steps stopped`, nX)
       }
     }
 
-    function Xi() {
-      return null !== Fx && xF === Fx && !IF
+    function tc() {
+      return null !== di && hL === di && !WL
     }
 
-    function Ui(JJ) {
-      const ZJ = fx;
-      fx = null;
+    function rc(XX) {
+      const RX = ri;
+      ri = null;
       try {
-        null === ZJ || void 0 === ZJ || ZJ.stop()
+        null === RX || void 0 === RX || RX.stop()
       } catch {}
-      console.error(`${QW} the frame telemetry threw: it stops`, JJ)
+      console.error(`${MA} the frame telemetry threw: it stops`, XX)
     }
 
-    function Ti(JJ) {
-      var ZJ, cJ, eJ, sJ;
-      if ((0, jn.d)().fire(JJ), "message" === JJ.type) {
-        if (Jx++, JJ.HW === Hc.Nc.ERROR && null !== hx) {
-          var nJ;
+    function Xd(XX) {
+      var RX, CX, fX, aX;
+      if ((0, un.c)().fire(XX), "message" === XX.type) {
+        if (Ci++, XX.bA === JC.Jc.ERROR && null !== Gi) {
+          var nX;
           const {
-            text: ZJ,
-            dropsCache: cJ
-          } = (0, JZ.k)((new TextDecoder).decode(JJ.payload));
-          Gx ||= cJ, (null === (nJ = vx) || void 0 === nJ ? void 0 : nJ.conn) === JJ.conn && (kx = ZJ)
-        } else if (JJ.HW === ac.yc.ResumeComplete) {
-          var WJ;
-          Ax = JJ.conn, JJ.conn === Lx && (Lx = 0, Ix = wx.has(JJ.conn) ? 0 : JJ.conn), null === (WJ = qx) || void 0 === WJ || WJ.resume.onResumeComplete(JJ.conn)
+            text: RX,
+            dropsCache: CX
+          } = (0, XR.l)((new TextDecoder).decode(XX.payload));
+          mi ||= CX, (null === (nX = Fi) || void 0 === nX ? void 0 : nX.conn) === XX.conn && (vi = RX)
+        } else if (XX.bA === pC.sc.ResumeComplete) {
+          var AX;
+          Ji = XX.conn, XX.conn === Zi && (Zi = 0, zi = Wi.has(XX.conn) ? 0 : XX.conn), null === (AX = ji) || void 0 === AX || AX.resume.onResumeComplete(XX.conn)
         }
         return
       }
-      JJ.phase === Hc.y.Left ? Zx = JJ.conn : JJ.phase === Hc.y.Activated && (null === (ZJ = vx) || void 0 === ZJ ? void 0 : ZJ.conn) === JJ.conn ? vx.activated = !0 : JJ.phase === Hc.y.Resumed ? function(JJ) {
-        var ZJ, cJ;
-        bx = JJ;
-        const eJ = qx;
-        if (null === eJ || 0 === eJ.heldConn || (null === (ZJ = jP) || void 0 === ZJ ? void 0 : ZJ.conn) !== JJ || !jP.resume || null === px) return;
-        console.info(`${QW} the game resumed on conn ${JJ}, waiting for its InitialInfo`);
-        const sJ = eJ.heldConn;
-        eJ.heldConn = 0, jP.resume = !1, px.conn = JJ, (null === (cJ = tx) || void 0 === cJ ? void 0 : cJ.conn) === sJ && (tx = {
-          conn: JJ,
-          info: tx.info
-        }), BZ.b.apply({
+      XX.phase === JC.G.Left ? fi = XX.conn : XX.phase === JC.G.Activated && (null === (RX = Fi) || void 0 === RX ? void 0 : RX.conn) === XX.conn ? Fi.activated = !0 : XX.phase === JC.G.Resumed ? function(XX) {
+        var RX, CX;
+        Bi = XX;
+        const fX = ji;
+        if (null === fX || 0 === fX.heldConn || (null === (RX = uo) || void 0 === RX ? void 0 : RX.conn) !== XX || !uo.resume || null === ui) return;
+        console.info(`${MA} the game resumed on conn ${XX}, waiting for its InitialInfo`);
+        const aX = fX.heldConn;
+        fX.heldConn = 0, uo.resume = !1, ui.conn = XX, (null === (CX = Qi) || void 0 === CX ? void 0 : CX.conn) === aX && (Qi = {
+          conn: XX,
+          info: Qi.info
+        }), wR.d.apply({
           shopInfo: null,
-          _shopVersion: GZ.e
+          _shopVersion: FR.e
         })
-      }(JJ.conn) : JJ.phase === Hc.y.Held ? function(JJ) {
-        var ZJ;
-        const cJ = qx,
-          eJ = null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.pendingHold) && void 0 !== ZJ ? ZJ : null;
-        if (null !== cJ && null !== eJ && eJ.conn === JJ) return cJ.pendingHold = null, cJ.heldConn = JJ, bx = 0, console.warn(`${QW} the core holds the game, reconnecting`), void cJ.resume.onDropped(eJ.token);
-        if (JJ === bx) {
-          bx = 0;
-          const ZJ = WP;
-          null === ZJ || ZJ.isStopped || (console.info(`${QW} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), Hi(ZJ, "close", JJ))
+      }(XX.conn) : XX.phase === JC.G.Held ? function(XX) {
+        var RX;
+        const CX = ji,
+          fX = null !== (RX = null === CX || void 0 === CX ? void 0 : CX.pendingHold) && void 0 !== RX ? RX : null;
+        if (null !== CX && null !== fX && fX.conn === XX) return CX.pendingHold = null, CX.heldConn = XX, Bi = 0, console.warn(`${MA} the core holds the game, reconnecting`), void CX.resume.onDropped(fX.token);
+        if (XX === Bi) {
+          Bi = 0;
+          const RX = Ao;
+          null === RX || RX.isStopped || (console.info(`${MA} the core held again a resumed game the shell ended before its InitialInfo: closing it again`), Bc(RX, "close", XX))
         }
-      }(JJ.conn) : JJ.phase === Hc.y.Closed && (null === (cJ = qx) || void 0 === cJ || null === (eJ = cJ.pendingHold) || void 0 === eJ ? void 0 : eJ.conn) === JJ.conn && (qx.heldConn === JJ.conn ? function(JJ) {
-        const ZJ = JJ.heldConn,
-          cJ = JJ.dropCode;
-        wi(JJ, "refused"), console.info(`${QW} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
-          qi(ZJ, !1), Zi(ZJ, cJ, "", !0)
+      }(XX.conn) : XX.phase === JC.G.Closed && (null === (CX = ji) || void 0 === CX || null === (fX = CX.pendingHold) || void 0 === fX ? void 0 : fX.conn) === XX.conn && (ji.heldConn === XX.conn ? function(XX) {
+        const RX = XX.heldConn,
+          CX = XX.dropCode;
+        zc(XX, "refused"), console.info(`${MA} the core didn't hold the game through its drop: it hadn't started`), queueMicrotask((() => {
+          uc(RX, !1), nc(RX, CX, "", !0)
         }))
-      }(qx) : qx.pendingHold = null), JJ.phase !== Hc.y.Held && JJ.phase !== Hc.y.Left && JJ.phase !== Hc.y.Closed || (wx.add(JJ.conn), JJ.conn === Ix && (Ix = 0));
-      const PJ = Object.keys(Hc.y).find((ZJ => Hc.y[ZJ] === JJ.phase)),
-        xJ = 0 === JJ.code ? "" : ` (code ${JJ.code})`;
-      console.info(`${QW} conn ${JJ.conn}: ${null!==PJ&&void 0!==PJ?PJ:JJ.phase}${xJ}, ${Jx} raw messages so far`), (null === (sJ = Fx) || void 0 === sJ ? void 0 : sJ.conn) !== JJ.conn || JJ.phase !== Hc.y.Left && JJ.phase !== Hc.y.Closed || yF(null), Cx !== JJ.conn || JJ.phase !== Hc.y.Left && JJ.phase !== Hc.y.Closed || (Cx = null, null === Fx && null === hx && sn.b.setGame(void 0));
-      for (const iJ of [...Mx]) try {
-        iJ(JJ.conn, JJ.phase, JJ.code)
-      } catch (FJ) {
-        (0, vc.j)(FJ, `${QW} a connection listener threw`)
+      }(ji) : ji.pendingHold = null), XX.phase !== JC.G.Held && XX.phase !== JC.G.Left && XX.phase !== JC.G.Closed || (Wi.add(XX.conn), XX.conn === zi && (zi = 0));
+      const oX = Object.keys(JC.G).find((RX => JC.G[RX] === XX.phase)),
+        iX = 0 === XX.code ? "" : ` (code ${XX.code})`;
+      console.info(`${MA} conn ${XX.conn}: ${null!==oX&&void 0!==oX?oX:XX.phase}${iX}, ${Ci} raw messages so far`), (null === (aX = di) || void 0 === aX ? void 0 : aX.conn) !== XX.conn || XX.phase !== JC.G.Left && XX.phase !== JC.G.Closed || sL(null), bi !== XX.conn || XX.phase !== JC.G.Left && XX.phase !== JC.G.Closed || (bi = null, null === di && null === Gi && an.e.setGame(void 0));
+      for (const cX of [...qi]) try {
+        cX(XX.conn, XX.phase, XX.code)
+      } catch (LX) {
+        (0, BC.i)(LX, `${MA} a connection listener threw`)
       }
     }
-    const oi = 9e4,
-      Jh = 1e3;
+    const Rd = 9e4,
+      Cd = 1e3;
 
-    function Zh() {
-      (0, Cn.n)(), tF.forget(), null === Fx && null === hx || (0, Le.e)(), queueMicrotask((() => {
+    function fd() {
+      (0, Nn.o)(), TL.forget(), null === di && null === Gi || (0, Wf.f)(), queueMicrotask((() => {
         try {
-          Ih()
-        } catch (JJ) {
-          console.warn(`${QW} stopping before the reload threw`, JJ)
-        }(0, ie.flushCrashReports)(hZ.d).then(hZ.k, hZ.k)
+          Wd()
+        } catch (XX) {
+          console.warn(`${MA} stopping before the reload threw`, XX)
+        }(0, hf.flushCrashReports)(dR.e).then(dR.j, dR.j)
       }))
     }
 
-    function ch() {
-      const JJ = WP;
-      null === JJ || JJ.isStopped || null === jP || oP || !JJ.hasPendingCommands() || sh(JJ, !1, "budget")
+    function nd() {
+      const XX = Ao;
+      null === XX || XX.isStopped || null === uo || Ri || !XX.hasPendingCommands() || od(XX, !1, "budget")
     }
 
-    function eh(JJ) {
-      var ZJ;
-      const cJ = Fx;
-      JJ.persisted || null === cJ || (null === (ZJ = jP) || void 0 === ZJ ? void 0 : ZJ.conn) !== cJ.conn || jP.left || cJ.leave()
+    function Ad(XX) {
+      var RX;
+      const CX = di;
+      XX.persisted || null === CX || (null === (RX = uo) || void 0 === RX ? void 0 : RX.conn) !== CX.conn || uo.left || CX.leave()
     }
 
-    function sh(JJ, ZJ, eJ) {
-      let sJ = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-      const nJ = oP;
-      oP = !0;
+    function od(XX, RX, fX) {
+      let aX = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const nX = Ri;
+      Ri = !0;
       try {
-        const nJ = JJ.rings.net.cursor >= lW;
-        nJ && "all" !== eJ && !document.hidden && Ah("backlog", `a shown tab's net-in is ${JJ.rings.net.cursor} bytes behind: one frame reads it all`);
-        return function(JJ, ZJ, eJ, sJ) {
-          var nJ, WJ, PJ, xJ;
-          if (IF) return !1;
-          if (Vh(JJ, Wh), IF || JJ.isStopped) return !1;
-          gh() && yP("modelsIn");
-          ji(), rP = performance.now(), Zx = null, cx = !1, (0, yJ.J)(), null === (nJ = zP) || void 0 === nJ || nJ.beforeFrame(), Fs(rP, JJ), (0, yJ.D)(rP, Ph), TP = !0;
-          const FJ = ZJ && th();
-          let iJ;
+        const nX = XX.rings.net.cursor >= lA;
+        nX && "all" !== fX && !document.hidden && pd("backlog", `a shown tab's net-in is ${XX.rings.net.cursor} bytes behind: one frame reads it all`);
+        return function(XX, RX, fX, aX) {
+          var nX, AX, oX, iX;
+          if (WL) return !1;
+          if (kd(XX, cd), WL || XX.isStopped) return !1;
+          ud() && wo("modelsIn");
+          jc(), Oo = performance.now(), fi = null, ai = !1, (0, DX.F)(), null === (nX = Mo) || void 0 === nX || nX.beforeFrame(), ca(Oo, XX), (0, DX.A)(Oo, dd), Xi = !0;
+          const LX = RX && Td();
+          let cX;
           try {
-            iJ = JJ.frame(rP, FJ, eJ)
+            cX = XX.frame(Oo, LX, fX)
           } finally {
-            TP = !1
+            Xi = !1
           }
-          if (!iJ) return !1;
-          Bx.observe(null !== (WJ = null === (PJ = JJ.lastHeader) || void 0 === PJ ? void 0 : PJ.chunksCancelled) && void 0 !== WJ ? WJ : 0);
-          const hJ = JJ.lastFrameKind,
-            SJ = (0, xc.d)(hJ);
-          (function(JJ) {
-            null !== Dn && Dn.afterFrame(performance.now(), JJ)
-          })(SJ), null === (xJ = Xx) || void 0 === xJ || xJ.frame(JJ, rP, hJ), ZJ && (iF = SJ);
-          SJ && ((0, ec.d)(rP), WF.frame(rP), RF.end());
-          if (null !== fx) try {
-            fx.frameRan(JJ, rP, performance.now(), hJ)
-          } catch (tJ) {
-            Ui(tJ)
+          if (!cX) return !1;
+          gi.observe(null !== (AX = null === (oX = XX.lastHeader) || void 0 === oX ? void 0 : oX.chunksCancelled) && void 0 !== AX ? AX : 0);
+          const dX = XX.lastFrameKind,
+            hX = (0, iC.e)(dX);
+          (function(XX) {
+            null !== wn && wn.afterFrame(performance.now(), XX)
+          })(hX), null === (iX = XL) || void 0 === iX || iX.frame(XX, Oo, dX), RX && (GL = hX);
+          hX && ((0, fC.e)(Oo), cL.frame(Oo), bL.end());
+          if (null !== ri) try {
+            ri.frameRan(XX, Oo, performance.now(), dX)
+          } catch (NX) {
+            rc(NX)
           }
-          "drawn" === hJ && Ch() && function() {
-            for (const JJ of [...Sn]) JJ()
+          "drawn" === dX && Qd() && function() {
+            for (const XX of [...Pn]) XX()
           }();
-          JJ.forEachNetOut(ph);
-          const RJ = jP;
-          null !== Zx && (null === RJ || void 0 === RJ ? void 0 : RJ.conn) === Zx && qh(RJ, ZZ.m);
-          Rh(JJ),
-            function(JJ) {
-              const ZJ = 0 !== (JJ.headerWord(ac.H.LoadSteps) & ac.U.JoinPreload);
-              ZJ !== Rx && (Rx = ZJ, (0, ie.setCrashAdPreload)(ZJ), (0, ge.R)())
-            }(JJ), ZJ && (! function(JJ) {
-              var ZJ, eJ, sJ;
-              if (null === Fx || !th()) return;
-              const nJ = JJ.headerWord(ac.H.LoadSteps);
-              null === nF || xF === Fx && !nF.frame(rP, 0 !== (nJ & ac.W.TerrainDrawn)) || (nF = null);
-              if (0 === (nJ & ac.U.PlayerBound)) return;
-              const WJ = JJ.lastHeader,
-                PJ = !Yx || 0 === (null === WJ || void 0 === WJ ? void 0 : WJ.renderPending);
-              !JF && PJ && (JF = !0, performance.mark(OW));
-              if (xF === Fx) return;
-              const xJ = null !== (ZJ = null === WJ || void 0 === WJ ? void 0 : WJ.firstView) && void 0 !== ZJ ? ZJ : Hc.bb.NotYet;
-              if (Yx && xJ === Hc.bb.NotYet) return;
-              if (ox && (!0 !== (null === (eJ = (0, DJ.f)()) || void 0 === eJ ? void 0 : eJ.isSessionLive) || !PJ)) return;
-              var FJ;
-              xF = Fx, RF.shown(), Yx && null !== px && function(JJ, ZJ) {
-                let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : hc.k;
-                const eJ = Array.from(ZJ).filter(Hs).slice(0, Es);
-                if ("" === JJ || 0 === eJ.length) return;
-                const sJ = vs(cJ).filter((ZJ => ZJ.game !== JJ));
-                cJ.setItem(As, [{
-                  game: JJ,
-                  codes: eJ
-                }, ...sJ].slice(0, bs))
-              }(px.game, null !== (FJ = JJ.firstViewTerrainCodes()) && void 0 !== FJ ? FJ : []);
-              const iJ = Fx;
+          XX.forEachNetOut(jd);
+          const PX = uo;
+          null !== fi && (null === PX || void 0 === PX ? void 0 : PX.conn) === fi && Sd(PX, RR.j);
+          bd(XX),
+            function(XX) {
+              const RX = 0 !== (XX.headerWord(pC.M.LoadSteps) & pC._.JoinPreload);
+              RX !== ei && (ei = RX, (0, hf.setCrashAdPreload)(RX), (0, Qf.X)())
+            }(XX), RX && (! function(XX) {
+              var RX, fX, aX;
+              if (null === di || !Td()) return;
+              const nX = XX.headerWord(pC.M.LoadSteps);
+              null === LL || hL === di && !LL.frame(Oo, 0 !== (nX & pC.bb.TerrainDrawn)) || (LL = null);
+              if (0 === (nX & pC._.PlayerBound)) return;
+              const AX = XX.lastHeader,
+                oX = !li || 0 === (null === AX || void 0 === AX ? void 0 : AX.renderPending);
+              !aL && oX && (aL = !0, performance.mark(KA));
+              if (hL === di) return;
+              const iX = null !== (RX = null === AX || void 0 === AX ? void 0 : AX.firstView) && void 0 !== RX ? RX : JC.cb.NotYet;
+              if (li && iX === JC.cb.NotYet) return;
+              if (fL && (!0 !== (null === (fX = (0, IX.h)()) || void 0 === fX ? void 0 : fX.isSessionLive) || !oX)) return;
+              var LX;
+              hL = di, bL.shown(), li && null !== ui && function(XX, RX) {
+                let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dC.k;
+                const fX = Array.from(RX).filter(Ja).slice(0, Za);
+                if ("" === XX || 0 === fX.length) return;
+                const aX = Ba(CX).filter((RX => RX.game !== XX));
+                CX.setItem(za, [{
+                  game: XX,
+                  codes: fX
+                }, ...aX].slice(0, Wa))
+              }(ui.game, null !== (LX = XX.firstViewTerrainCodes()) && void 0 !== LX ? LX : []);
+              const cX = di;
               if (setTimeout((() => {
-                  Fx === iJ && (0, CJ.p)()
-                }), 0), null === (sJ = KP) || void 0 === sJ || sJ.playable(), function() {
-                  clearTimeout(qP), qP = setTimeout((() => {
-                    Xi() && dh((JJ => {
+                  di === cX && (0, GX.o)()
+                }), 0), null === (aX = Yo) || void 0 === aX || aX.playable(), function() {
+                  clearTimeout(To), To = setTimeout((() => {
+                    tc() && Kd((XX => {
                       let {
-                        prefetchWorldgenWorker: ZJ
-                      } = JJ;
-                      ZJ()
+                        prefetchWorldgenWorker: RX
+                      } = XX;
+                      RX()
                     }))
-                  }), UW)
-                }(), ox) return;
-              ox = !0, WF.shown(), performance.mark(uW), (0, Mn.r)("render") && Promise.all([cJ.e(91), cJ.e(57)]).then((() => cJ(5548))).then((JJ => {
+                  }), EA)
+                }(), fL) return;
+              fL = !0, cL.shown(), performance.mark(vA), (0, mn.r)("render") && Promise.all([CX.e(91), CX.e(57)]).then((() => CX(5421))).then((XX => {
                 let {
-                  renderDebugPlayable: ZJ
-                } = JJ;
-                ZJ()
-              }), (JJ => {
-                console.warn("The render debug topic didn't load", JJ)
+                  renderDebugPlayable: RX
+                } = XX;
+                RX()
+              }), (XX => {
+                console.warn("The render debug topic didn't load", XX)
               }));
-              const hJ = Math.round(performance.now()),
-                SJ = JJ.readViewQueuedPrograms();
-              null !== SJ && (0, CJ.w)("wasm_view_links", hJ, (0, gJ.tb)(SJ));
-              const RJ = null === sF || null === cF ? 0 : Math.max(0, cF - sF),
-                tJ = null === sF ? 0 : Math.max(0, hJ - sF),
-                pJ = Yx ? JJ.readFirstViewWait(RJ, tJ) : null;
-              null !== pJ && (0, CJ.u)(pJ);
-              if (Yx && xJ !== Hc.bb.Drawn) {
-                const ZJ = xJ === Hc.bb.HeldBackstop ? "held_draws" : "long",
+              const dX = Math.round(performance.now()),
+                hX = XX.readViewQueuedPrograms();
+              null !== hX && (0, GX.u)("wasm_view_links", dX, (0, eX.Nb)(hX));
+              const PX = null === iL || null === AL ? 0 : Math.max(0, AL - iL),
+                NX = null === iL ? 0 : Math.max(0, dX - iL),
+                bX = li ? XX.readFirstViewWait(PX, NX) : null;
+              null !== bX && (0, GX.s)(bX);
+              if (li && iX !== JC.cb.Drawn) {
+                const RX = iX === JC.cb.HeldBackstop ? "held_draws" : "long",
                   {
-                    cause: cJ
-                  } = hh(JJ);
-                if (console.warn(`${QW} playable at ${hJ} ms on the first view's ${ZJ} backstop, ${cJ}: it wasn't drawn whole in time`), (0, CJ.w)("wasm_view_backstop", hJ, `${ZJ}:${cJ}`), "long" === ZJ) {
-                  var qJ, jJ;
-                  const ZJ = null !== (qJ = null === (jJ = px) || void 0 === jJ ? void 0 : jJ.game) && void 0 !== qJ ? qJ : "";
-                  nF = new Ae.d((() => {
+                    cause: CX
+                  } = Nd(XX);
+                if (console.warn(`${MA} playable at ${dX} ms on the first view's ${RX} backstop, ${CX}: it wasn't drawn whole in time`), (0, GX.u)("wasm_view_backstop", dX, `${RX}:${CX}`), "long" === RX) {
+                  var QX, TX;
+                  const RX = null !== (QX = null === (TX = ui) || void 0 === TX ? void 0 : TX.game) && void 0 !== QX ? QX : "";
+                  LL = new Zf.b((() => {
                     const {
-                      cause: cJ,
-                      census: eJ
-                    } = hh(JJ);
-                    (0, ie.reportFirstViewNoTerrain)(ZJ, cJ, eJ, hP), (0, lZ.v)("noTerrain")
+                      cause: CX,
+                      census: fX
+                    } = Nd(XX);
+                    (0, hf.reportFirstViewNoTerrain)(RX, CX, fX, ho), (0, lR.o)("noTerrain")
                   }))
                 }
-              } else console.info(`${QW} playable at ${hJ} ms${Yx?"":" (no renderer)"}`);
-              setTimeout(Nx, 0), (0, mZ.e)().catch((JJ => {
-                console.error(`${QW} item sprites didn't load, so item particles show the missing texture`, JJ)
-              })), ms.b.warm()
-            }(JJ), SJ && null !== Fx && 0 !== (JJ.headerWord(ac.H.LoadSteps) & ac.W.MeshLanded) && (FF = Fx), (0, fs.h)(null !== Fx && FF === Fx && xF !== Fx), (0, fs.j)(null !== Fx));
-          (0, yc.N)(JJ, {
-            worldgen: wP,
-            mesh: AP
+              } else console.info(`${MA} playable at ${dX} ms${li?"":" (no renderer)"}`);
+              setTimeout(Hi, 0), (0, sR.h)().catch((XX => {
+                console.error(`${MA} item sprites didn't load, so item particles show the missing texture`, XX)
+              })), sa.b.warm()
+            }(XX), hX && null !== di && 0 !== (XX.headerWord(pC.M.LoadSteps) & pC.bb.MeshLanded) && (PL = di), (0, Oa.l)(null !== di && PL === di && hL !== di), (0, Oa.p)(null !== di));
+          (0, DC.P)(XX, {
+            worldgen: So,
+            mesh: Wo
           }),
-          function(JJ) {
-            JJ.forEachEvent(hs);
-            for (const ZJ of is) try {
-              (0, ss.c)(ZJ)
-            } catch (tJ) {
-              if ((0, vc.h)(tJ)) {
-                JJ.crashOn(yc.n, tJ);
+          function(XX) {
+            XX.forEachEvent(ha);
+            for (const RX of da) try {
+              (0, na.e)(RX)
+            } catch (NX) {
+              if ((0, BC.f)(NX)) {
+                XX.crashOn(DC.o, NX);
                 break
               }
-              console.error(`${Ws} an input action listener threw`, tJ)
+              console.error(`${oa} an input action listener threw`, NX)
             }
-            is.length = 0
-          }(JJ), sJ && (0, Pc.d)();
-          return !JJ.isStopped
-        }(JJ, ZJ, "all" === eJ || nJ, sJ)
+            da.length = 0
+          }(XX), aX && (0, oC.b)();
+          return !XX.isStopped
+        }(XX, RX, "all" === fX || nX, aX)
       } finally {
-        oP = nJ, nJ || (mP = performance.now(), lF())
+        Ri = nX, nX || (go = performance.now(), wL())
       }
     }
 
-    function nh(JJ) {
-      console.error(`${QW} a frame-start listener threw`, JJ)
+    function Ld(XX) {
+      console.error(`${MA} a frame-start listener threw`, XX)
     }
 
-    function Wh() {
-      var JJ, ZJ, cJ, eJ;
-      null === (JJ = VP) || void 0 === JJ || JJ.drain(TW, oW), null === (ZJ = YP) || void 0 === ZJ || ZJ.drain(TW), null === (cJ = uP) || void 0 === cJ || cJ.drain(performance.now()), lx(TW), null === (eJ = dP) || void 0 === eJ || eJ.drain()
+    function cd() {
+      var XX, RX, CX, fX;
+      null === (XX = Fo) || void 0 === XX || XX.drain(tA, rA), null === (RX = vo) || void 0 === RX || RX.drain(tA), null === (CX = Ko) || void 0 === CX || CX.drain(performance.now()), wi(tA), null === (fX = ko) || void 0 === fX || fX.drain()
     }
 
-    function Ph(JJ) {
-      console.error(`${QW} a before-frame listener threw`, JJ)
+    function dd(XX) {
+      console.error(`${MA} a before-frame listener threw`, XX)
     }
 
-    function xh(JJ) {
-      var ZJ, cJ;
-      const eJ = WP;
-      if (null === eJ) return;
-      if (eJ.isStopped || IF || (0, Cn.d)()) return void WF.shown();
-      const sJ = WF.end(JJ, performance.now());
-      if (null === sJ) return;
+    function hd(XX) {
+      var RX, CX;
+      const fX = Ao;
+      if (null === fX) return;
+      if (fX.isStopped || WL || (0, Nn.e)()) return void cL.shown();
+      const aX = cL.end(XX, performance.now());
+      if (null === aX) return;
       const {
-        cause: nJ,
-        census: WJ,
-        loadSteps: PJ
-      } = hh(eJ), xJ = {
-        cause: nJ,
-        bound: 0 !== (PJ & ac.U.PlayerBound),
-        preload: 0 !== (PJ & ac.U.JoinPreload),
-        startupLoaded: th(),
-        renderPending: null !== (ZJ = null === (cJ = eJ.lastHeader) || void 0 === cJ ? void 0 : cJ.renderPending) && void 0 !== ZJ ? ZJ : 0,
-        wait: eJ.readFirstViewWait(0, 0),
-        canvasEmpty: null !== mx && (0, be.e)(mx.canvas)
+        cause: nX,
+        census: AX,
+        loadSteps: oX
+      } = Nd(fX), iX = {
+        cause: nX,
+        bound: 0 !== (oX & pC._.PlayerBound),
+        preload: 0 !== (oX & pC._.JoinPreload),
+        startupLoaded: Td(),
+        renderPending: null !== (RX = null === (CX = fX.lastHeader) || void 0 === CX ? void 0 : CX.renderPending) && void 0 !== RX ? RX : 0,
+        wait: fX.readFirstViewWait(0, 0),
+        canvasEmpty: null !== ti && (0, Jf.i)(ti.canvas)
       };
-      xJ.bound && null === xJ.wait && console.warn(`${QW} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, ie.reportFirstViewUnshown)(PF, sJ, xJ, WJ, hP), "hidden" !== JJ && "pagehide" !== JJ || (0, ie.flushCrashReports)(hZ.d)
+      iX.bound && null === iX.wait && console.warn(`${MA} the first view's wait couldn't be read as the load ended: its report says lacked none`), (0, hf.reportFirstViewUnshown)(dL, aX, iX, AX, ho), "hidden" !== XX && "pagehide" !== XX || (0, hf.flushCrashReports)(dR.e)
     }
 
-    function Fh() {
-      document.hidden ? (SF = !0, xh("hidden")) : WF.pageShown(performance.now())
+    function Pd() {
+      document.hidden ? (eL = !0, hd("hidden")) : cL.pageShown(performance.now())
     }
 
-    function ih() {
-      xh(document.hidden ? "hidden" : "pagehide")
+    function Gd() {
+      hd(document.hidden ? "hidden" : "pagehide")
     }
 
-    function hh(JJ) {
-      const ZJ = (0, DJ.f)(),
-        cJ = (0, DJ.t)(),
-        eJ = null === ZJ || null === cJ ? null : cJ.readDrawCensus(ZJ.api),
-        sJ = JJ.headerWord(ac.H.LoadSteps);
+    function Nd(XX) {
+      const RX = (0, IX.h)(),
+        CX = (0, IX.t)(),
+        fX = null === RX || null === CX ? null : CX.readDrawCensus(RX.api),
+        aX = XX.headerWord(pC.M.LoadSteps);
       return {
-        cause: (0, Ae.m)(sJ, eJ),
-        census: eJ,
-        loadSteps: sJ
+        cause: (0, Zf.k)(aX, fX),
+        census: fX,
+        loadSteps: aX
       }
     }
-    const Sh = {
+    const ed = {
       ChunkRequested: "wasm_chunk_requested",
       ChunkStored: "wasm_chunk_stored",
       MeshLanded: "wasm_mesh_landed",
@@ -8510,550 +8721,550 @@ export const modules = {
       TerrainDrawn: "wasm_terrain_drawn"
     };
 
-    function Rh(JJ) {
-      var ZJ;
-      if (ox) return;
-      if (null === cF && th() && (cF = performance.now()), null === Fx || 0 === (JJ.headerWord(ac.H.LoadSteps) & ac.U.PlayerBound) ? sF = null : sF ??= performance.now(), null === hx && null === Fx) return;
-      null === cF || eF || (eF = !0, (0, CJ.w)("wasm_startup_loaded", cF));
-      let cJ = 0;
-      null !== Fx ? cJ = -1 : !0 === (null === (ZJ = vx) || void 0 === ZJ ? void 0 : ZJ.activated) && (cJ = ~ac.W.TerrainDrawn);
-      const eJ = JJ.headerWord(ac.H.LoadSteps) & cJ & ~ZF;
-      if (0 === eJ) return;
-      ZF |= eJ;
-      const sJ = performance.now();
-      var nJ, WJ, PJ;
-      0 !== (eJ & ac.W.PlayerChunk) && (WF.playerChunk(sJ, document.hidden), PF = null !== (nJ = null !== (WJ = null === (PJ = px) || void 0 === PJ ? void 0 : PJ.game) && void 0 !== WJ ? WJ : Sx) && void 0 !== nJ ? nJ : "", (0, ie.warmCrashCounts)());
-      for (const [xJ, FJ] of Object.entries(Sh)) 0 !== (eJ & ac.W[xJ]) && (0, CJ.w)(FJ, sJ)
+    function bd(XX) {
+      var RX;
+      if (fL) return;
+      if (null === AL && Td() && (AL = performance.now()), null === di || 0 === (XX.headerWord(pC.M.LoadSteps) & pC._.PlayerBound) ? iL = null : iL ??= performance.now(), null === Gi && null === di) return;
+      null === AL || oL || (oL = !0, (0, GX.u)("wasm_startup_loaded", AL));
+      let CX = 0;
+      null !== di ? CX = -1 : !0 === (null === (RX = Fi) || void 0 === RX ? void 0 : RX.activated) && (CX = ~pC.bb.TerrainDrawn);
+      const fX = XX.headerWord(pC.M.LoadSteps) & CX & ~nL;
+      if (0 === fX) return;
+      nL |= fX;
+      const aX = performance.now();
+      var nX, AX, oX;
+      0 !== (fX & pC.bb.PlayerChunk) && (cL.playerChunk(aX, document.hidden), dL = null !== (nX = null !== (AX = null === (oX = ui) || void 0 === oX ? void 0 : oX.game) && void 0 !== AX ? AX : Ni) && void 0 !== nX ? nX : "", (0, hf.warmCrashCounts)());
+      for (const [iX, LX] of Object.entries(ed)) 0 !== (fX & pC.bb[iX]) && (0, GX.u)(LX, aX)
     }
 
-    function Ch() {
-      return Yx && th()
+    function Qd() {
+      return li && Td()
     }
 
-    function th() {
-      return OP && gh()
+    function Td() {
+      return qo && ud()
     }
 
-    function gh() {
-      return null === VP || VP.startupDone
+    function ud() {
+      return null === Fo || Fo.startupDone
     }
 
-    function ph(JJ, ZJ) {
-      const cJ = jP;
-      (null === cJ || void 0 === cJ ? void 0 : cJ.conn) === JJ ? qh(cJ, ZJ) : nx++
+    function jd(XX, RX) {
+      const CX = uo;
+      (null === CX || void 0 === CX ? void 0 : CX.conn) === XX ? Sd(CX, RX) : oi++
     }
 
-    function qh(JJ, ZJ) {
+    function Sd(XX, RX) {
       const {
-        ws: cJ
-      } = JJ;
-      return cJ.readyState === WebSocket.OPEN ? (cJ.send(ZJ), !0) : cJ.readyState === WebSocket.CONNECTING && JJ.pendingBytes + ZJ.byteLength <= rW ? (JJ.pending.push(ZJ.slice()), JJ.pendingBytes += ZJ.byteLength, !0) : (nx++, !1)
+        ws: CX
+      } = XX;
+      return CX.readyState === WebSocket.OPEN ? (CX.send(RX), !0) : CX.readyState === WebSocket.CONNECTING && XX.pendingBytes + RX.byteLength <= HA ? (XX.pending.push(RX.slice()), XX.pendingBytes += RX.byteLength, !0) : (oi++, !1)
     }
 
-    function jh() {
-      return null !== Fx && Ch()
+    function zd() {
+      return null !== di && Qd()
     }
 
-    function Ih() {
-      var JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ, iJ, hJ, SJ, RJ, CJ, tJ, gJ;
-      IF = !0, hF.stop(), RF.end(), (0, un.endLookDebugTake)(), Dn = null, Ii(), (0, yJ.I)().unlockPointer(), (0, yJ.F)(null), null === (JJ = QP) || void 0 === JJ || JJ(), QP = null, null === (ZJ = (0, DJ.t)()) || void 0 === ZJ || ZJ.followCursorAim(null), (0, Pc.C)(), (0, DJ.d)(), iP.stop(), null === (cJ = Ux) || void 0 === cJ || cJ(), Ux = null, null === (eJ = Tx) || void 0 === eJ || eJ(), Tx = null, null === (sJ = fx) || void 0 === sJ || sJ.stop(), fx = null, (0, Ee.q)(null), null === (nJ = IP) || void 0 === nJ || nJ(), IP = null, null === (WJ = wP) || void 0 === WJ || WJ.stop(), wP = null, null === (PJ = AP) || void 0 === PJ || PJ.stop(), AP = null, null !== (xJ = xP) && void 0 !== xJ && null !== (FJ = xJ.textures) && void 0 !== FJ && FJ.assets && (0, Zn.l)(null), null === (iJ = xP) || void 0 === iJ || iJ.stop(), xP = null, FP = null;
-      const pJ = bP;
-      bP = null, pJ && (pJ.stop(), Qh(pJ)), null === (hJ = YP) || void 0 === hJ || hJ.dispose(), YP = null, null === (SJ = uP) || void 0 === SJ || SJ.dispose(), uP = null, VP = null, null === (RJ = kP) || void 0 === RJ || RJ(), kP = null, null === (CJ = vP) || void 0 === CJ || CJ(), vP = null, null !== UP && (clearTimeout(UP), UP = null), null === (tJ = zP) || void 0 === tJ || tJ.stop(), zP = null, MF(), sn.b.release(), Si();
-      const qJ = dP;
-      dP = null;
+    function Wd() {
+      var XX, RX, CX, fX, aX, nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX, eX;
+      WL = !0, NL.stop(), bL.end(), (0, Kn.endLookDebugTake)(), wn = null, Sc(), (0, DX.D)().unlockPointer(), (0, DX.C)(null), null === (XX = Uo) || void 0 === XX || XX(), Uo = null, null === (RX = (0, IX.t)()) || void 0 === RX || RX.followCursorAim(null), (0, oC.F)(), (0, IX.g)(), co.stop(), null === (CX = RL) || void 0 === CX || CX(), RL = null, null === (fX = CL) || void 0 === fX || fX(), CL = null, null === (aX = ri) || void 0 === aX || aX.stop(), ri = null, (0, pf.p)(null), null === (nX = jo) || void 0 === nX || nX(), jo = null, null === (AX = So) || void 0 === AX || AX.stop(), So = null, null === (oX = Wo) || void 0 === oX || oX.stop(), Wo = null, null !== (iX = io) && void 0 !== iX && null !== (LX = iX.textures) && void 0 !== LX && LX.assets && (0, Rn.l)(null), null === (cX = io) || void 0 === cX || cX.stop(), io = null, Lo = null;
+      const bX = Zo;
+      Zo = null, bX && (bX.stop(), yd(bX)), null === (dX = vo) || void 0 === dX || dX.dispose(), vo = null, null === (hX = Ko) || void 0 === hX || hX.dispose(), Ko = null, Fo = null, null === (PX = yo) || void 0 === PX || PX(), yo = null, null === (GX = Vo) || void 0 === GX || GX(), Vo = null, null !== ro && (clearTimeout(ro), ro = null), null === (NX = Mo) || void 0 === NX || NX.stop(), Mo = null, qL(), an.e.release(), Nc();
+      const QX = ko;
+      ko = null;
       try {
-        null === qJ || void 0 === qJ || qJ.dispose()
-      } catch (jJ) {
-        console.warn(`${QW} the sky's images didn't release`, jJ)
-      }(0, Xs.i)(null), null === (gJ = sP) || void 0 === gJ || gJ.pagePreviews().endSession(null === (0, dZ.o)())
+        null === QX || void 0 === QX || QX.dispose()
+      } catch (TX) {
+        console.warn(`${MA} the sky's images didn't release`, TX)
+      }(0, ga.d)(null), null === (eX = ao) || void 0 === eX || eX.pagePreviews().endSession(null === (0, yR.s)())
     }
 
-    function wh(JJ, ZJ) {
-      var cJ, eJ;
-      const sJ = null !== (cJ = null === (eJ = bP) || void 0 === eJ ? void 0 : eJ.details()) && void 0 !== cJ ? cJ : {},
-        nJ = JJ.site === GW || JJ.site === kW || JJ.site === ie.RENDER_RELOAD_SITE || JJ.site === dW ? JJ.error instanceof WebAssembly.RuntimeError || JJ.error instanceof Yc.d : !(0, lc.t)(JJ.error) && (0, yc.L)(JJ);
-      nJ && JJ.error instanceof Error && (0, dZ.R)(JJ.error);
-      const WJ = nJ || JJ.site === yc.A ? (0, ie.readTrap)(JJ.error) : null,
-        PJ = null !== WJ && (0, Qc.g)(WJ.kind, WJ.refusedBytes) ? WJ.refusedBytes : 0,
-        xJ = (0, We.n)(),
-        FJ = null === EP ? (0, Ds.w)(function() {
+    function Zd(XX, RX) {
+      var CX, fX;
+      const aX = null !== (CX = null === (fX = Zo) || void 0 === fX ? void 0 : fX.details()) && void 0 !== CX ? CX : {},
+        nX = XX.site === FA || XX.site === xA || XX.site === hf.RENDER_RELOAD_SITE || XX.site === yA ? XX.error instanceof WebAssembly.RuntimeError || XX.error instanceof mC.b : !(0, lC.r)(XX.error) && (0, DC.K)(XX);
+      nX && XX.error instanceof Error && (0, yR.R)(XX.error);
+      const AX = nX || XX.site === DC.B ? (0, hf.readTrap)(XX.error) : null,
+        oX = null !== AX && (0, MC.f)(AX.kind, AX.refusedBytes) ? AX.refusedBytes : 0,
+        iX = (0, Af.k)(),
+        LX = null === Jo ? (0, Ia.l)(function() {
           try {
-            return (0, dZ.t)().buffer.byteLength
+            return (0, yR.y)().buffer.byteLength
           } catch {
             return 0
           }
-        }(), PJ, xJ) : EP.ceilingMayRefuse(PJ, xJ),
-        iJ = PJ > 0 && !FJ && di() && !(0, Cn.d)() ? (0, We.o)() : void 0;
-      var hJ;
-      if (Ih(), (0, Cn.d)()) return tF.releaseNow(), console.warn(`${QW} the session stopped at ${JJ.site} as the page reloads`, JJ.error), void((0, lc.t)(JJ.error) || (null === (hJ = JJ.header) || void 0 === hJ ? void 0 : hJ.lastError) === Hc.G.CoreBusy || (0, ie.reportStoppedCore)(JJ, ZJ, WJ, {
-        memoryDetails: sJ,
-        memoryStep: iJ
+        }(), oX, iX) : Jo.ceilingMayRefuse(oX, iX),
+        cX = oX > 0 && !LX && mc() && !(0, Nn.e)() ? (0, Af.o)() : void 0;
+      var dX;
+      if (Wd(), (0, Nn.e)()) return TL.releaseNow(), console.warn(`${MA} the session stopped at ${XX.site} as the page reloads`, XX.error), void((0, lC.r)(XX.error) || (null === (dX = XX.header) || void 0 === dX ? void 0 : dX.lastError) === JC.L.CoreBusy || (0, hf.reportStoppedCore)(XX, RX, AX, {
+        memoryDetails: aX,
+        memoryStep: cX
       }));
-      (0, ie.showCrash)(JJ, ZJ, WJ, {
-        memoryDetails: sJ,
-        memoryStep: iJ
+      (0, hf.showCrash)(XX, RX, AX, {
+        memoryDetails: aX,
+        memoryStep: cX
       })
     }
 
-    function Lh(JJ) {
-      var ZJ, cJ;
+    function Jd(XX) {
+      var RX, CX;
       let {
-        text: eJ,
-        reload: sJ,
-        stillBlocked: nJ
-      } = JJ;
-      if (jF) return;
-      jF = !0, (0, ge.cb)(), null === (ZJ = Qx) || void 0 === ZJ || ZJ.abort(), Qx = null, sn.b.release();
-      const WJ = gF ? null !== (cJ = eJ.cancel) && void 0 !== cJ ? cJ : "general:back" : null;
-      !async function(JJ, ZJ, cJ) {
-        let eJ = JJ;
-        for (; await vZ(eJ) && ZJ;) {
-          if (null === cJ || Sc(!1) || Sc(!0)) return void(0, hZ.k)();
-          eJ = cJ
+        text: fX,
+        reload: aX,
+        stillBlocked: nX
+      } = XX;
+      if (zL) return;
+      zL = !0, (0, Qf.mb)(), null === (RX = yi) || void 0 === RX || RX.abort(), yi = null, an.e.release();
+      const AX = uL ? null !== (CX = fX.cancel) && void 0 !== CX ? CX : "general:back" : null;
+      !async function(XX, RX, CX) {
+        let fX = XX;
+        for (; await BR(fX) && RX;) {
+          if (null === CX || hC(!1) || hC(!0)) return void(0, dR.j)();
+          fX = CX
         }
-        gF && (0, hZ.h)("/")
+        uL && (0, dR.i)("/")
       }({
-        ...eJ,
-        cancel: WJ
-      }, sJ, null === nJ ? null : {
-        ...nJ,
-        cancel: WJ
+        ...fX,
+        cancel: AX
+      }, aX, null === nX ? null : {
+        ...nX,
+        cancel: AX
       })
     }
 
-    function Ah(JJ, ZJ) {
-      const cJ = performance.now();
-      return !(cJ - ex[JJ] < mW) && (ex[JJ] = cJ, console.warn(`${QW} ${ZJ}`), !0)
+    function pd(XX, RX) {
+      const CX = performance.now();
+      return !(CX - ni[XX] < sA) && (ni[XX] = CX, console.warn(`${MA} ${RX}`), !0)
     }
 
-    function bh(JJ) {
+    function Bd(XX) {
       const {
-        input: ZJ,
-        net: cJ,
-        worker: eJ
-      } = JJ.rings, sJ = JJ.optionsDropped, nJ = ZJ.dropped + sJ + cJ.dropped + eJ.dropped + nx;
-      nJ !== sx && Ah("dropped", `${nJ} records dropped so far (input ${ZJ.dropped}, options ${sJ}, net ${cJ.dropped}, worker ${eJ.dropped}, net-out ${nx})`) && (sx = nJ)
+        input: RX,
+        net: CX,
+        worker: fX
+      } = XX.rings, aX = XX.optionsDropped, nX = RX.dropped + aX + CX.dropped + fX.dropped + oi;
+      nX !== Ai && pd("dropped", `${nX} records dropped so far (input ${RX.dropped}, options ${aX}, net ${CX.dropped}, worker ${fX.dropped}, net-out ${oi})`) && (Ai = nX)
     }
 
-    function Eh() {
-      var JJ, ZJ;
-      const cJ = (0, te.f)();
-      if (null === cJ) return null;
-      const eJ = (0, we.r)(cJ);
+    function Vd() {
+      var XX, RX;
+      const CX = (0, bf.e)();
+      if (null === CX) return null;
+      const fX = (0, zf.n)(CX);
       return {
-        ...eJ,
-        horizontal: Math.min(eJ.horizontal, null !== (JJ = null === (ZJ = bP) || void 0 === ZJ ? void 0 : ZJ.shedDistanceInUse()) && void 0 !== JJ ? JJ : 1 / 0)
+        ...fX,
+        horizontal: Math.min(fX.horizontal, null !== (XX = null === (RX = Zo) || void 0 === RX ? void 0 : RX.shedDistanceInUse()) && void 0 !== XX ? XX : 1 / 0)
       }
     }
-    const Hh = new WeakSet;
+    const Md = new WeakSet;
 
-    function ah(JJ) {
-      var ZJ, cJ;
+    function Ud(XX) {
+      var RX, CX;
       return {
-        samples: Yx ? rx : null,
-        sunShadows: JJ,
-        renderDistance: null !== (ZJ = null === (cJ = Eh()) || void 0 === cJ ? void 0 : cJ.horizontal) && void 0 !== ZJ ? ZJ : null
-      }
-    }
-
-    function vh(JJ) {
-      Sx = JJ, (0, ge.R)()
-    }
-
-    function zh() {
-      var JJ, ZJ, cJ;
-      const eJ = Eh();
-      return {
-        ...null === (JJ = bP) || void 0 === JJ ? void 0 : JJ.pageKillSnapshot(),
-        renderDistance: null !== (ZJ = null === eJ || void 0 === eJ ? void 0 : eJ.horizontal) && void 0 !== ZJ ? ZJ : null,
-        renderDistanceVertical: null !== (cJ = null === eJ || void 0 === eJ ? void 0 : eJ.vertical) && void 0 !== cJ ? cJ : null,
-        chunkCap: HP,
-        budgetBasis: aP,
-        renderBackend: (0, Cn.y)(),
-        adPreload: Rx,
-        ...(0, pe.d)(Sx)
+        samples: li ? Ei : null,
+        sunShadows: XX,
+        renderDistance: null !== (RX = null === (CX = Vd()) || void 0 === CX ? void 0 : CX.horizontal) && void 0 !== RX ? RX : null
       }
     }
 
-    function Qh(JJ) {
-      var ZJ;
-      console.info(`${QW} wasm memory at the session's end`, JJ.details());
+    function Fd(XX) {
+      Ni = XX, (0, Qf.X)()
+    }
+
+    function xd() {
+      var XX, RX, CX;
+      const fX = Vd();
+      return {
+        ...null === (XX = Zo) || void 0 === XX ? void 0 : XX.pageKillSnapshot(),
+        renderDistance: null !== (RX = null === fX || void 0 === fX ? void 0 : fX.horizontal) && void 0 !== RX ? RX : null,
+        renderDistanceVertical: null !== (CX = null === fX || void 0 === fX ? void 0 : fX.vertical) && void 0 !== CX ? CX : null,
+        chunkCap: po,
+        budgetBasis: Bo,
+        renderBackend: (0, Nn.H)(),
+        adPreload: ei,
+        ...(0, Tf.d)(Ni)
+      }
+    }
+
+    function yd(XX) {
+      var RX;
+      console.info(`${MA} wasm memory at the session's end`, XX.details());
       const {
-        wasmMainMiB: cJ,
-        wasmWorkersMiB: eJ,
-        peakStoredChunks: sJ
-      } = JJ.pageKillSnapshot(), nJ = navigator.deviceMemory;
-      (0, Dc.logClientMeasurement)("wasm_memory_end", {
-        wasmMainMiB: cJ,
-        wasmWorkersMiB: eJ,
-        peakStoredChunks: sJ
+        wasmMainMiB: CX,
+        wasmWorkersMiB: fX,
+        peakStoredChunks: aX
+      } = XX.pageKillSnapshot(), nX = navigator.deviceMemory;
+      (0, IC.logClientMeasurement)("wasm_memory_end", {
+        wasmMainMiB: CX,
+        wasmWorkersMiB: fX,
+        peakStoredChunks: aX
       }, {
         client: "wasm",
-        renderBackend: null !== (ZJ = (0, Cn.y)()) && void 0 !== ZJ ? ZJ : "none",
-        os: (0, qe.getOperatingSystem)(),
-        deviceMemory: String(null !== nJ && void 0 !== nJ ? nJ : "unreported")
+        renderBackend: null !== (RX = (0, Nn.H)()) && void 0 !== RX ? RX : "none",
+        os: (0, uf.getOperatingSystem)(),
+        deviceMemory: String(null !== nX && void 0 !== nX ? nX : "unreported")
       })
     }
 
-    function Vh(JJ, ZJ) {
-      if (!JJ.isStopped) try {
-        ZJ()
-      } catch (cJ) {
-        JJ.crash(yc.C, cJ)
+    function kd(XX, RX) {
+      if (!XX.isStopped) try {
+        RX()
+      } catch (CX) {
+        XX.crash(DC.C, CX)
       }
     }
 
-    function Gh() {
-      return LP ??= cJ.e(84).then((() => cJ(55309))).catch((JJ => {
-        throw LP = null, JJ
-      })), LP
+    function md() {
+      return zo ??= CX.e(84).then((() => CX(55076))).catch((XX => {
+        throw zo = null, XX
+      })), zo
     }
-    async function kh() {
+    async function vd() {
       const {
-        createWorldgenWorker: JJ,
-        worldgenWorkerReady: ZJ
-      } = await Gh();
-      return await ZJ(), JJ
+        createWorldgenWorker: XX,
+        worldgenWorkerReady: RX
+      } = await md();
+      return await RX(), XX
     }
 
-    function dh(JJ) {
-      var ZJ;
-      null === (ZJ = LP) || void 0 === ZJ || ZJ.then(JJ, (() => {}))
+    function Kd(XX) {
+      var RX;
+      null === (RX = zo) || void 0 === RX || RX.then(XX, (() => {}))
     }
 
-    function Mh() {
-      return performance.now() - Math.max(mP, fP) >= fW
+    function qd() {
+      return performance.now() - Math.max(go, Eo) >= OA
     }
 
-    function Yh(JJ) {
-      const ZJ = document.hidden || XP ? "all" : "budget";
-      XP = !0;
-      const cJ = sh(JJ, !1, ZJ);
-      var eJ;
-      cJ && (bh(JJ), null === (eJ = bP) || void 0 === eJ || eJ.afterFrame());
-      return cJ
+    function ld(XX) {
+      const RX = document.hidden || to ? "all" : "budget";
+      to = !0;
+      const CX = od(XX, !1, RX);
+      var fX;
+      CX && (Bd(XX), null === (fX = Zo) || void 0 === fX || fX.afterFrame());
+      return CX
     }
 
-    function uh(JJ) {
-      JJ.isStopped || 0 === JJ.rings.net.cursor || Mh() && !Yh(JJ) || JJ.rings.net.cursor > 0 && performance.now() - fP >= fW / 2 && function(JJ) {
-        UP ??= setTimeout((() => {
-          UP = null, uh(JJ)
-        }), fW)
-      }(JJ)
+    function Yd(XX) {
+      XX.isStopped || 0 === XX.rings.net.cursor || qd() && !ld(XX) || XX.rings.net.cursor > 0 && performance.now() - Eo >= OA / 2 && function(XX) {
+        ro ??= setTimeout((() => {
+          ro = null, Yd(XX)
+        }), OA)
+      }(XX)
     }
 
-    function Oh(JJ, ZJ) {
-      return async function(JJ, ZJ, cJ) {
+    function Dd(XX, RX) {
+      return async function(XX, RX, CX) {
         let {
-          stop: eJ,
-          stillWanted: sJ,
-          beforeReload: nJ
-        } = cJ;
-        const WJ = await (0, Ls.n)(JJ, {
-          stillWanted: sJ,
+          stop: fX,
+          stillWanted: aX,
+          beforeReload: nX
+        } = CX;
+        const AX = await (0, Sa.g)(XX, {
+          stillWanted: aX,
           beforeReload: async () => {
-            eJ(), await Promise.all([(0, ie.flushCrashReports)(hZ.d), null === nJ || void 0 === nJ ? void 0 : nJ()])
+            fX(), await Promise.all([(0, hf.flushCrashReports)(dR.e), null === nX || void 0 === nX ? void 0 : nX()])
           },
-          reload: hZ.k
+          reload: dR.j
         });
-        return WJ || ZJ(), WJ
-      }(JJ, ZJ, {
+        return AX || RX(), AX
+      }(XX, RX, {
         ...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        stop: Ih
+        stop: Wd
       })
     }
-    let Kh = !1;
+    let Id = !1;
 
-    function lh() {
-      return Kh = !0, async function(JJ, ZJ, eJ) {
+    function wd() {
+      return Id = !0, async function(XX, RX, fX) {
         const {
-          gamePackSource: sJ
-        } = await cJ.e(132).then((() => cJ(43023)));
-        await Bi.packStep(JJ, ((cJ, eJ) => cJ.packForGame(JJ, sJ(ZJ), eJ)), eJ)
+          gamePackSource: aX
+        } = await CX.e(132).then((() => CX(43052)));
+        await sc.packStep(XX, ((CX, fX) => CX.packForGame(XX, aX(RX), fX)), fX)
       }(...arguments)
     }
 
-    function Nh(JJ) {
-      ! function(JJ, ZJ) {
-        JJ((JJ => {
-          null === JJ || void 0 === JJ || JJ.subscribe((JJ => {
+    function Hd(XX) {
+      ! function(XX, RX) {
+        XX((XX => {
+          null === XX || void 0 === XX || XX.subscribe((XX => {
             let {
-              pack: cJ,
-              gameSource: eJ
-            } = JJ;
-            ZJ(null === eJ || null === cJ ? null : {
-              pack: cJ,
-              source: "" === eJ ? null : eJ
+              pack: CX,
+              gameSource: fX
+            } = XX;
+            RX(null === fX || null === CX ? null : {
+              pack: CX,
+              source: "" === fX ? null : fX
             })
           }))
         }))
-      }(Ni, JJ)
+      }(Ic, XX)
     }
-    let yh = !1,
-      Dh = null,
-      Bh = !1,
-      rh = !1;
+    let sd = !1,
+      Od = null,
+      gd = !1,
+      Ed = !1;
 
-    function mh() {
-      var JJ;
-      yh || (yh = !0, HZ = (JJ, ZJ) => (0, pZ.t)(qZ.d.get().getCurrentLanguageCode(), JJ, ZJ), aF("play", FZ), (0, SJ.l)(new WS), PJ.gameBridge.attach(oJ), JS().catch((() => {})), (0, DJ.u)((JJ => {
-        wZ(JJ.setTextHost)
-      })), JJ = Uh, Vx.add(JJ), function(JJ) {
-        for (const ZJ of lP) JJ(ZJ);
-        NP.add(JJ)
-      }((JJ => {
-        Xh(fh[JJ])
+    function td() {
+      var XX;
+      sd || (sd = !0, JR = (XX, RX) => (0, bR.z)(QR.d.get().getCurrentLanguageCode(), XX, RX), UL("play", LR), (0, hX.k)(new ch), oX.gameBridge.attach(rX), ah().catch((() => {})), (0, IX.u)((XX => {
+        jR(XX.setTextHost)
+      })), XX = Rh, ki.add(XX), function(XX) {
+        for (const RX of Do) XX(RX);
+        Io.add(XX)
+      }((XX => {
+        Xh(rd[XX])
       })))
     }
-    const fh = {
-      booted: nJ.j.INITIALISE_NOA,
-      texturesIn: nJ.j.REGISTRATION,
-      modelsIn: nJ.j.SETUP_LIFEFORMS
+    const rd = {
+      booted: nX.l.INITIALISE_NOA,
+      texturesIn: nX.l.REGISTRATION,
+      modelsIn: nX.l.SETUP_LIFEFORMS
     };
 
-    function Xh(JJ) {
-      xJ.j.ph("matchmakeAndPlayStepCompleted", {
-        step: JJ,
+    function Xh(XX) {
+      iX.j.ed("matchmakeAndPlayStepCompleted", {
+        step: XX,
         totalSubSteps: 1
       })
     }
 
-    function Uh(JJ) {
-      if (!Bh) return;
+    function Rh(XX) {
+      if (!gd) return;
       const {
-        gameNameWithVariation: ZJ,
-        lobbyName: cJ
-      } = (0, SJ.b)();
-      if (JJ.code === eJ.e.serverUpdating.code) return (new WS).leaveLive(), void oh(ZJ, cJ);
-      uJ.b.leftGame(ZJ, JJ.code), xJ.j.ph("unwantedLeftGame", {
-        reason: Th(JJ),
-        requiresRefresh: JJ.requiresRefresh,
-        canReconnect: null !== JJ.reconnect,
-        automaticallyReconnect: JJ.reconnecting,
-        canPlayAgain: JJ.canPlayAgain,
-        gameNameWithVariation: ZJ,
-        lobbyName: cJ
-      }), (new WS).leaveLive()
+        gameNameWithVariation: RX,
+        lobbyName: CX
+      } = (0, hX.b)();
+      if (XX.code === fX.c.serverUpdating.code) return (new ch).leaveLive(), void fh(RX, CX);
+      vX.b.leftGame(RX, XX.code), iX.j.ed("unwantedLeftGame", {
+        reason: Ch(XX),
+        requiresRefresh: XX.requiresRefresh,
+        canReconnect: null !== XX.reconnect,
+        automaticallyReconnect: XX.reconnecting,
+        canPlayAgain: XX.canPlayAgain,
+        gameNameWithVariation: RX,
+        lobbyName: CX
+      }), (new ch).leaveLive()
     }
 
-    function Th(JJ) {
-      return null !== JJ.reasonKey ? {
-        translationKey: JJ.reasonKey
-      } : "gameOrPluginKick" === JJ.name ? (0, zZ.e)(JJ.reason) : `You have disconnected from the server.\n${JJ.reason}`
+    function Ch(XX) {
+      return null !== XX.reasonKey ? {
+        translationKey: XX.reasonKey
+      } : "gameOrPluginKick" === XX.name ? (0, VR.d)(XX.reason) : `You have disconnected from the server.\n${XX.reason}`
     }
 
-    function oh(JJ, ZJ) {
-      var eJ;
-      eJ = (0, FJ.B)(JJ, ZJ), Promise.resolve().then((() => cJ(1610))).then((JJ => {
+    function fh(XX, RX) {
+      var fX;
+      fX = (0, LX.B)(XX, RX), Promise.resolve().then((() => CX(1665))).then((XX => {
         let {
-          navigatePreserveSearch: ZJ
-        } = JJ;
-        ZJ(eJ)
-      })).catch((JJ => {
-        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", JJ), (0, hZ.h)(eJ)
+          navigatePreserveSearch: RX
+        } = XX;
+        RX(fX)
+      })).catch((XX => {
+        console.warn("[bloxd-wasm-client] the page's router didn't navigate: loading the page instead", XX), (0, dR.i)(fX)
       }))
     }
 
-    function JS() {
-      return Dh ??= Promise.all([cJ.e(85), cJ.e(89), cJ.e(86), cJ.e(87), cJ.e(88), cJ.e(105), cJ.e(102), cJ.e(307), cJ.e(127), cJ.e(281), cJ.e(255), cJ.e(247), cJ.e(55)]).then((() => cJ(42981))).then((JJ => {
+    function ah() {
+      return Od ??= Promise.all([CX.e(85), CX.e(89), CX.e(86), CX.e(87), CX.e(88), CX.e(105), CX.e(102), CX.e(307), CX.e(127), CX.e(281), CX.e(255), CX.e(247), CX.e(55)]).then((() => CX(43017))).then((XX => {
         try {
-          JJ.attachPlayGameSources()
-        } catch (ZJ) {
-          throw console.error("[bloxd-wasm-client] the play sources did not attach", ZJ),
-            function(JJ) {
-              tP.then((ZJ => {
-                null === ZJ || ZJ.isStopped || IF ? console.warn(`${QW} the play sources threw as they attached, after the client stopped`, JJ) : wh({
-                  site: dW,
-                  error: JJ,
+          XX.attachPlayGameSources()
+        } catch (RX) {
+          throw console.error("[bloxd-wasm-client] the play sources did not attach", RX),
+            function(XX) {
+              eo.then((RX => {
+                null === RX || RX.isStopped || WL ? console.warn(`${MA} the play sources threw as they attached, after the client stopped`, XX) : Zd({
+                  site: yA,
+                  error: XX,
                   header: null
-                }, hP)
+                }, ho)
               }))
-            }(ZJ), ZJ
+            }(RX), RX
         }
-      }), (JJ => {
-        throw Dh = null, new DJ.b(JJ)
-      })), Dh
+      }), (XX => {
+        throw Od = null, new IX.c(XX)
+      })), Od
     }
-    async function ZS(JJ, ZJ) {
-      mh(), Kh = !0, Bh = !0;
-      let cJ = {
-          place: JJ.place,
-          matchedAt: JJ.matchedAt
+    async function nh(XX, RX) {
+      td(), Id = !0, gd = !0;
+      let CX = {
+          place: XX.place,
+          matchedAt: XX.matchedAt
         },
-        WJ = JJ.place.gameNameWithVariation;
-      const PJ = (0, hJ.h)();
-      let xJ = null;
-      const FJ = await VF({
+        AX = XX.place.gameNameWithVariation;
+      const oX = (0, dX.e)();
+      let iX = null;
+      const LX = await kL({
         matchmake: async () => {
-          let ZJ = cJ;
-          if (cJ = null, null === ZJ) {
-            const cJ = await JJ.rematch();
-            if (cJ.isError()) throw xJ = cJ.asError().forward(), new Error(cJ.asError().message);
-            ZJ = {
-              place: cJ.getValue(),
+          let RX = CX;
+          if (CX = null, null === RX) {
+            const CX = await XX.rematch();
+            if (CX.isError()) throw iX = CX.asError().forward(), new Error(CX.asError().message);
+            RX = {
+              place: CX.getValue(),
               matchedAt: performance.now()
             }
           }
-          WJ = ZJ.place.gameNameWithVariation, await (0, tJ.c)();
+          AX = RX.place.gameNameWithVariation, await (0, NX.e)();
           return {
-            target: await (0, eZ.g)(JJ.userContext, ZJ.place, yi(), PJ),
-            matchedAt: ZJ.matchedAt,
-            freshMs: eZ.c
+            target: await (0, fR.f)(XX.userContext, RX.place, wc(), oX),
+            matchedAt: RX.matchedAt,
+            freshMs: fR.e
           }
         },
-        pageReady: JS,
-        onFailure: (JJ, ZJ) => {
-          null === xJ && function(JJ, ZJ) {
-            (0, ie.reportPageJoinFailure)(JJ, hP, ZJ)
-          }(JJ, {
-            sinceJoinStartMs: ZJ,
-            game: WJ
+        pageReady: ah,
+        onFailure: (XX, RX) => {
+          null === iX && function(XX, RX) {
+            (0, hf.reportPageJoinFailure)(XX, ho, RX)
+          }(XX, {
+            sinceJoinStartMs: RX,
+            game: AX
           })
         },
         rejoin: () => () => {},
-        invalidateTrafficCode: () => JJ.userContext.invalidateTrafficCode(),
-        signal: ZJ
+        invalidateTrafficCode: () => XX.userContext.invalidateTrafficCode(),
+        signal: RX
       });
-      switch (FJ.kind) {
+      switch (LX.kind) {
         case "joined":
-          if (PJ) {
+          if (oX) {
             setTimeout((() => {
-              kJ.ready()
+              xX.ready()
             }), 0);
             const {
-              game: JJ
-            } = FJ;
-            (0, hJ.q)((() => {
-              JJ.endJoinAd() && ((0, CJ.q)(), kJ.adEnded())
+              game: XX
+            } = LX;
+            (0, dX.k)((() => {
+              XX.endJoinAd() && ((0, GX.p)(), xX.adEnded())
             }))
           }
-          return rh || (rh = !0, (0, MJ.c)()), Bh ? (Xh(nJ.j.CONNECT_TO_GAME_SERVER), Xh(nJ.j.SHADER_PACK), function() {
-            var JJ, ZJ;
-            return null !== (JJ = null === (ZJ = KP) || void 0 === ZJ ? void 0 : ZJ.runsInJoinedGame()) && void 0 !== JJ && JJ
-          }() && (0, dJ.c)(JJ.userContext, WJ).catch((JJ => {
-            console.error("Failed to report the shader pack session", JJ)
+          return Ed || (Ed = !0, (0, kX.b)()), gd ? (Xh(nX.l.CONNECT_TO_GAME_SERVER), Xh(nX.l.SHADER_PACK), function() {
+            var XX, RX;
+            return null !== (XX = null === (RX = Yo) || void 0 === RX ? void 0 : RX.runsInJoinedGame()) && void 0 !== XX && XX
+          }() && (0, yX.g)(XX.userContext, AX).catch((XX => {
+            console.error("Failed to report the shader pack session", XX)
           })), function() {
-            const JJ = function() {
-              var JJ, ZJ;
-              return null !== (JJ = null === (ZJ = KP) || void 0 === ZJ ? void 0 : ZJ.couldntRunInJoinedGame()) && void 0 !== JJ ? JJ : null
+            const XX = function() {
+              var XX, RX;
+              return null !== (XX = null === (RX = Yo) || void 0 === RX ? void 0 : RX.couldntRunInJoinedGame()) && void 0 !== XX ? XX : null
             }();
-            null !== JJ && (0, dJ.b)(JJ)
-          }(), sJ.b.value(void 0)) : nS("The server ended the game as it joined");
+            null !== XX && (0, yX.c)(XX)
+          }(), aX.d.value(void 0)) : Lh("The server ended the game as it joined");
         case "failed":
-          if (!FJ.reloading) {
-            if (null !== xJ) return xJ;
-            if ((FJ.error instanceof ZZ.o || FJ.error instanceof ZZ.b) && FJ.error.code === eJ.e.serverUpdating.code) {
-              if (ZJ.aborted) return nS("Left the game while it loaded");
+          if (!LX.reloading) {
+            if (null !== iX) return iX;
+            if ((LX.error instanceof RR.n || LX.error instanceof RR.e) && LX.error.code === fX.c.serverUpdating.code) {
+              if (RX.aborted) return Lh("Left the game while it loaded");
               const {
-                gameNameWithVariation: JJ,
-                lobbyName: cJ
-              } = (0, SJ.b)();
-              return oh(JJ, cJ), nS("The server is updating")
+                gameNameWithVariation: XX,
+                lobbyName: CX
+              } = (0, hX.b)();
+              return fh(XX, CX), Lh("The server is updating")
             }
-            return FJ.error instanceof iZ.e ? sJ.b.errorWithCode(FJ.error.messageKey, nJ.j.SHADER_PACK, {
+            return LX.error instanceof cR.d ? aX.d.errorWithCode(LX.error.messageKey, nX.l.SHADER_PACK, {
               severity: "medium"
-            }) : sJ.b.errorWithCode(function(JJ) {
-              if (JJ instanceof ZZ.z || JJ instanceof lJ.d) return JJ.message;
-              if (cS(JJ)) return (0, JZ.h)(JJ.code, JJ.serverText);
-              return JZ.d
-            }(FJ.error), nJ.j.CONNECT_TO_GAME_SERVER, {
-              error: eS(FJ.error) ? FJ.error : void 0,
-              severity: sS(FJ.error),
-              gameServerUnreachable: (0, cZ.d)(FJ.error),
-              joinFailure: (0, cZ.j)(FJ.error),
-              rematch: (0, OJ.b)(FJ.error),
-              gameRefused: (0, KJ.b)(FJ.error)
+            }) : aX.d.errorWithCode(function(XX) {
+              if (XX instanceof RR.u || XX instanceof lX.g) return XX.message;
+              if (Ah(XX)) return (0, XR.h)(XX.code, XX.serverText);
+              return XR.c
+            }(LX.error), nX.l.CONNECT_TO_GAME_SERVER, {
+              error: oh(LX.error) ? LX.error : void 0,
+              severity: ih(LX.error),
+              gameServerUnreachable: (0, CR.b)(LX.error),
+              joinFailure: (0, CR.g)(LX.error),
+              rematch: (0, KX.c)(LX.error),
+              gameRefused: (0, qX.c)(LX.error)
             })
           }
-          return nS("Reloading into the new build");
+          return Lh("Reloading into the new build");
         case "stopped":
-          return nS("The game client stopped, and shows why");
-        case "QJ":
-          return nS("Left the game while it loaded")
+          return Lh("The game client stopped, and shows why");
+        case "MX":
+          return Lh("Left the game while it loaded")
       }
     }
 
-    function cS(JJ) {
-      return JJ instanceof ZZ.o || JJ instanceof ZZ.b && "attach" !== JJ.stage
+    function Ah(XX) {
+      return XX instanceof RR.n || XX instanceof RR.e && "attach" !== XX.stage
     }
 
-    function eS(JJ) {
-      return !(JJ instanceof ZZ.z) && !cS(JJ) && void 0 === (0, cZ.d)(JJ)
+    function oh(XX) {
+      return !(XX instanceof RR.u) && !Ah(XX) && void 0 === (0, CR.b)(XX)
     }
 
-    function sS(JJ) {
-      return cS(JJ) ? JJ instanceof ZZ.b && (0, JZ.g)(JJ.code).requiresRefresh ? "medium" : "low" : eS(JJ) || JJ instanceof ZZ.z ? "medium" : "low"
+    function ih(XX) {
+      return Ah(XX) ? XX instanceof RR.e && (0, XR.d)(XX.code).requiresRefresh ? "medium" : "low" : oh(XX) || XX instanceof RR.u ? "medium" : "low"
     }
 
-    function nS(JJ) {
-      return sJ.b.errorWithCode(JJ, nJ.j.CONNECT_TO_GAME_SERVER, {
+    function Lh(XX) {
+      return aX.d.errorWithCode(XX, nX.l.CONNECT_TO_GAME_SERVER, {
         severity: "low",
-        QJ: !0
+        MX: !0
       })
     }
-    class WS {
-      leave(JJ) {
-        if ((0, NJ.d)()) {
-          var ZJ, cJ;
-          if ((0, WJ.c)()) return;
-          (0, RJ.e)(!0 === (null === (ZJ = (0, NJ.k)()) || void 0 === ZJ || null === (cJ = ZJ.currentViewer) || void 0 === cJ ? void 0 : cJ.unsavedChanges), JJ)
+    class ch {
+      leave(XX) {
+        if ((0, YX.d)()) {
+          var RX, CX;
+          if ((0, AX.d)()) return;
+          (0, PX.d)(!0 === (null === (RX = (0, YX.l)()) || void 0 === RX || null === (CX = RX.currentViewer) || void 0 === CX ? void 0 : CX.unsavedChanges), XX)
         } else this.leaveLive()
       }
       leaveLive() {
-        var JJ;
-        Kh && (null === (JJ = yi()) || void 0 === JJ || JJ.endGamePack());
-        if (!Bh) return;
-        Bh = !1, (0, YJ.i)();
+        var XX;
+        Id && (null === (XX = wc()) || void 0 === XX || XX.endGamePack());
+        if (!gd) return;
+        gd = !1, (0, mX.f)();
         try {
-          var ZJ;
-          null === (ZJ = (0, DJ.t)()) || void 0 === ZJ || ZJ.clearWasmCameraScreen()
-        } catch (eJ) {
-          console.error("[bloxd-wasm-client] the camera screen didn't clear", eJ)
+          var RX;
+          null === (RX = (0, IX.t)()) || void 0 === RX || RX.clearWasmCameraScreen()
+        } catch (fX) {
+          console.error("[bloxd-wasm-client] the camera screen didn't clear", fX)
         }
         const {
-          gameNameWithVariation: cJ
-        } = (0, SJ.b)();
+          gameNameWithVariation: CX
+        } = (0, hX.b)();
         try {
-          rF()
+          EL()
         } finally {
-          (0, SJ.p)({
+          (0, hX.n)({
             websocketUrl: null
-          }), xJ.j.ph("leaveGame", {
-            gameNameWithVariation: cJ
-          }), (0, iJ.R)()
+          }), iX.j.ed("leaveGame", {
+            gameNameWithVariation: CX
+          }), (0, cX.S)()
         }
       }
       isReplay() {
-        return (0, NJ.d)()
+        return (0, YX.d)()
       }
     }
   },
-  42911: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => sJ,
-      f: () => eJ,
-      i: () => PJ,
-      k: () => WJ
+  42955: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX,
+      f: () => fX,
+      i: () => oX,
+      m: () => AX
     });
-    const eJ = 12e4,
-      sJ = 3e4,
-      nJ = {
+    const fX = 12e4,
+      aX = 3e4,
+      nX = {
         hidden: () => "undefined" !== typeof document && document.hidden,
-        listen: JJ => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", JJ), () => {
-          document.removeEventListener("visibilitychange", JJ)
+        listen: XX => "undefined" === typeof document ? () => {} : (document.addEventListener("visibilitychange", XX), () => {
+          document.removeEventListener("visibilitychange", XX)
         })
       };
 
-    function WJ(JJ) {
-      return `it sent no start within ${Math.round(JJ)} ms`
+    function AX(XX) {
+      return `it sent no start within ${Math.round(XX)} ms`
     }
-    class PJ {
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nJ;
-        this.timeoutMs = JJ, this.onTimeout = ZJ, this.now = cJ, this.visibility = eJ, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = eJ.listen((() => {
+    class oX {
+      constructor(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => performance.now(),
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nX;
+        this.timeoutMs = XX, this.onTimeout = RX, this.now = CX, this.visibility = fX, this.timer = null, this.counted = 0, this.step = null, this.unlisten = void 0, this.unlisten = fX.listen((() => {
           this.onVisibility()
-        })), eJ.hidden() || this.next()
+        })), fX.hidden() || this.next()
       }
       cancel() {
         this.pause(), this.unlisten()
@@ -9062,169 +9273,169 @@ export const modules = {
         this.visibility.hidden() ? (this.counted += this.credit(), this.pause()) : null === this.timer && this.next()
       }
       credit() {
-        const JJ = this.step;
-        return null === JJ ? 0 : Math.min(this.now() - JJ.at, JJ.ms)
+        const XX = this.step;
+        return null === XX ? 0 : Math.min(this.now() - XX.at, XX.ms)
       }
       pause() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null), this.step = null
       }
       next() {
-        const JJ = this.timeoutMs - this.counted;
-        if (JJ <= 0) return void this.arm(1e3, (() => {
+        const XX = this.timeoutMs - this.counted;
+        if (XX <= 0) return void this.arm(1e3, (() => {
           this.cancel(), this.onTimeout(this.counted)
         }));
-        const ZJ = Math.min(JJ, 5e3);
+        const RX = Math.min(XX, 5e3);
         this.step = {
           at: this.now(),
-          ms: ZJ
-        }, this.arm(ZJ, (() => {
+          ms: RX
+        }, this.arm(RX, (() => {
           this.counted += this.credit(), this.step = null, this.next()
         }))
       }
-      arm(JJ, ZJ) {
+      arm(XX, RX) {
         this.timer = setTimeout((() => {
-          this.timer = null, ZJ()
-        }), JJ)
+          this.timer = null, RX()
+        }), XX)
       }
     }
   },
-  41381: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ
+  41403: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => oX
     });
-    var eJ = cJ(378),
-      sJ = cJ(1084);
-    const nJ = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
-      WJ = new Set(["creativeFlat", "skyGrid"]);
+    var fX = CX(395),
+      aX = CX(1157);
+    const nX = new Set(["bingo", "buildAFactory2", "classic", "greenville", "testGym"]),
+      AX = new Set(["creativeFlat", "skyGrid"]);
 
-    function PJ(JJ) {
-      const ZJ = (0, eJ.cc)(JJ);
-      return "greenville" === ZJ ? !(0, eJ._b)(JJ) : "classic" !== ZJ ? nJ.has(ZJ) : !(0, sJ.k)(JJ) && !WJ.has((0, eJ._b)(JJ))
+    function oX(XX) {
+      const RX = (0, fX.jc)(XX);
+      return "greenville" === RX ? !(0, fX.hc)(XX) : "classic" !== RX ? nX.has(RX) : !(0, aX.j)(XX) && !AX.has((0, fX.hc)(XX))
     }
   },
-  39235: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return "string" !== typeof JJ || 2 !== JJ.length && ":" !== JJ[2] ? null : JJ[0] + JJ[1]
+  39240: (XX, RX, CX) => {
+    function fX(XX) {
+      return "string" !== typeof XX || 2 !== XX.length && ":" !== XX[2] ? null : XX[0] + XX[1]
     }
-    cJ.d(ZJ, {
-      c: () => gJ,
-      e: () => LJ,
-      g: () => wJ,
-      h: () => AJ,
-      i: () => PJ,
-      j: () => WJ,
-      n: () => nJ,
-      q: () => xJ,
-      t: () => pJ,
-      u: () => tJ
+    CX.d(RX, {
+      c: () => eX,
+      f: () => SX,
+      g: () => jX,
+      k: () => zX,
+      l: () => oX,
+      m: () => AX,
+      q: () => nX,
+      t: () => iX,
+      v: () => bX,
+      y: () => NX
     });
-    const sJ = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
+    const aX = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
 
-    function nJ(JJ) {
-      if (function(JJ) {
-          for (let ZJ = 0; ZJ < sJ.length; ZJ++)
-            if (JJ === sJ[ZJ]) return !0;
+    function nX(XX) {
+      if (function(XX) {
+          for (let RX = 0; RX < aX.length; RX++)
+            if (XX === aX[RX]) return !0;
           return !1
-        }(JJ)) return !1;
-      const ZJ = eJ(JJ);
-      return "op" === ZJ || "ep" === ZJ || "wi" === ZJ || "pp" === ZJ || "fp:call" === JJ || "fp:t" === JJ
+        }(XX)) return !1;
+      const RX = fX(XX);
+      return "op" === RX || "ep" === RX || "wi" === RX || "pp" === RX || "fp:call" === XX || "fp:t" === XX
     }
 
-    function WJ(JJ) {
-      return "fp" === eJ(JJ) && !nJ(JJ)
+    function AX(XX) {
+      return "fp" === fX(XX) && !nX(XX)
     }
 
-    function PJ(JJ) {
-      if ("string" !== typeof JJ) return !1;
-      return "o" === JJ[0] && "p" === JJ[1] && (2 === JJ.length || ":" === JJ[2]) || "fp:call" === JJ || "2" === JJ || "t" === JJ || "a" === JJ
+    function oX(XX) {
+      if ("string" !== typeof XX) return !1;
+      return "o" === XX[0] && "p" === XX[1] && (2 === XX.length || ":" === XX[2]) || "fp:call" === XX || "2" === XX || "t" === XX || "a" === XX
     }
 
-    function xJ(JJ, ZJ) {
-      return `~${function(JJ){return JJ.length<2?JJ:":"===JJ[1]?JJ[0]:JJ[0]+JJ[1]}(ZJ)}~${JJ}`
+    function iX(XX, RX) {
+      return `~${function(XX){return XX.length<2?XX:":"===XX[1]?XX[0]:XX[0]+XX[1]}(RX)}~${XX}`
     }
-    const FJ = 200;
+    const LX = 200;
 
-    function iJ(JJ) {
-      let ZJ = JJ.length - 1;
-      for (let cJ = 0; cJ < 2; cJ++) {
-        const cJ = ZJ;
-        for (; ZJ >= 0 && JJ[ZJ] >= "0" && JJ[ZJ] <= "9";) ZJ--;
-        if (ZJ < 0 || ZJ === cJ || ":" !== JJ[ZJ]) return -1;
-        ZJ--
+    function cX(XX) {
+      let RX = XX.length - 1;
+      for (let CX = 0; CX < 2; CX++) {
+        const CX = RX;
+        for (; RX >= 0 && XX[RX] >= "0" && XX[RX] <= "9";) RX--;
+        if (RX < 0 || RX === CX || ":" !== XX[RX]) return -1;
+        RX--
       }
-      return ZJ + 1
+      return RX + 1
     }
 
-    function hJ(JJ) {
-      return "unknown" === JJ || iJ(JJ) >= 0
+    function dX(XX) {
+      return "unknown" === XX || cX(XX) >= 0
     }
 
-    function SJ(JJ, ZJ) {
-      return JJ[ZJ] >= "\ud800" && JJ[ZJ] <= "\udbff" && ZJ + 1 < JJ.length && JJ[ZJ + 1] >= "\udc00" && JJ[ZJ + 1] <= "\udfff" ? 2 : 1
+    function hX(XX, RX) {
+      return XX[RX] >= "\ud800" && XX[RX] <= "\udbff" && RX + 1 < XX.length && XX[RX + 1] >= "\udc00" && XX[RX + 1] <= "\udfff" ? 2 : 1
     }
 
-    function RJ(JJ, ZJ, cJ) {
-      return 2 === cJ ? 4 : JJ[ZJ] <= "\x7f" ? 1 : JJ[ZJ] <= "\u07ff" ? 2 : 3
+    function PX(XX, RX, CX) {
+      return 2 === CX ? 4 : XX[RX] <= "\x7f" ? 1 : XX[RX] <= "\u07ff" ? 2 : 3
     }
 
-    function CJ(JJ, ZJ, cJ) {
-      let eJ = 0;
-      for (; eJ < ZJ;) {
-        const ZJ = SJ(JJ, eJ),
-          sJ = RJ(JJ, eJ, ZJ);
-        if (sJ > cJ) break;
-        cJ -= sJ, eJ += ZJ
+    function GX(XX, RX, CX) {
+      let fX = 0;
+      for (; fX < RX;) {
+        const RX = hX(XX, fX),
+          aX = PX(XX, fX, RX);
+        if (aX > CX) break;
+        CX -= aX, fX += RX
       }
-      return eJ
+      return fX
     }
 
-    function tJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-      if ("string" !== typeof JJ || JJ.length > FJ || !hJ(JJ)) return "t";
-      let cJ = 2;
-      for (let PJ = 0; PJ < JJ.length;) {
-        const ZJ = SJ(JJ, PJ);
-        cJ += RJ(JJ, PJ, ZJ), PJ += ZJ
+    function NX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
+      if ("string" !== typeof XX || XX.length > LX || !dX(XX)) return "t";
+      let CX = 2;
+      for (let oX = 0; oX < XX.length;) {
+        const RX = hX(XX, oX);
+        CX += PX(XX, oX, RX), oX += RX
       }
-      if (cJ <= ZJ) return `t ${JJ}`;
-      const eJ = iJ(JJ),
-        sJ = ZJ - 2 - (JJ.length - eJ);
-      if (sJ < 0) return "t";
-      const nJ = CJ(JJ, eJ, sJ);
-      let WJ = "t ";
-      for (let PJ = 0; PJ < nJ; PJ++) WJ += JJ[PJ];
-      for (let PJ = eJ; PJ < JJ.length; PJ++) WJ += JJ[PJ];
-      return WJ
+      if (CX <= RX) return `t ${XX}`;
+      const fX = cX(XX),
+        aX = RX - 2 - (XX.length - fX);
+      if (aX < 0) return "t";
+      const nX = GX(XX, fX, aX);
+      let AX = "t ";
+      for (let oX = 0; oX < nX; oX++) AX += XX[oX];
+      for (let oX = fX; oX < XX.length; oX++) AX += XX[oX];
+      return AX
     }
-    const gJ = 62;
+    const eX = 62;
 
-    function pJ(JJ) {
-      let ZJ = "so:";
-      const cJ = CJ(JJ, JJ.length, gJ - ZJ.length);
-      for (let eJ = 0; eJ < cJ; eJ++) ZJ += JJ[eJ];
-      return ZJ
+    function bX(XX) {
+      let RX = "so:";
+      const CX = GX(XX, XX.length, eX - RX.length);
+      for (let fX = 0; fX < CX; fX++) RX += XX[fX];
+      return RX
     }
-    const qJ = "BABYLON ",
-      jJ = "DECODE ",
-      IJ = "BABYLON@ ";
+    const QX = "BABYLON ",
+      TX = "DECODE ",
+      uX = "BABYLON@ ";
 
-    function wJ(JJ) {
-      return pJ(qJ + JJ)
-    }
-
-    function LJ(JJ, ZJ) {
-      return pJ(IJ + JJ + " " + ZJ)
+    function jX(XX) {
+      return bX(QX + XX)
     }
 
-    function AJ(JJ) {
-      return pJ(jJ + JJ)
+    function SX(XX, RX) {
+      return bX(uX + XX + " " + RX)
+    }
+
+    function zX(XX) {
+      return bX(TX + XX)
     }
   },
-  42856: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ
+  42886: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = {
+    const fX = {
       roomsPerServerMax: 30,
       timeForPlayerToConnect: 3e4,
       seatReservationSeconds: 15,
@@ -9248,233 +9459,233 @@ export const modules = {
       drainingSessionLobbyFillMs: 3e5
     }
   },
-  40315: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  40333: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX
     });
-    var eJ = cJ(2407);
-    const sJ = ["none", "idle", "now"];
+    var fX = CX(2471);
+    const aX = ["none", "idle", "now"];
 
-    function nJ() {
-      const JJ = () => (0, eJ.D)();
+    function nX() {
+      const XX = () => (0, fX.D)();
       return {
-        memoryBytes: () => (0, eJ.t)().buffer.byteLength,
-        reserveUpFront: ZJ => JJ().cS(ZJ),
-        reserveAhead: ZJ => JJ().ZS(ZJ),
-        setCeiling: ZJ => {
-          JJ().eS(ZJ)
+        memoryBytes: () => (0, fX.y)().buffer.byteLength,
+        reserveUpFront: RX => XX().Ed(RX),
+        reserveAhead: RX => XX().ec(RX),
+        setCeiling: RX => {
+          XX().td(RX)
         },
-        lowWater: () => sJ[JJ().oh()] ?? "none",
-        stats: () => function(JJ) {
-          const ZJ = new Uint32Array((0, eJ.t)().buffer, JJ, 17),
-            cJ = JJ => ZJ[JJ] ?? 0,
-            sJ = JJ => ({
-              upFront: cJ(JJ),
-              ahead: cJ(JJ + 1),
-              onDemandInFrame: cJ(JJ + 2),
-              onDemand: cJ(JJ + 3)
+        lowWater: () => aX[XX().cc()] ?? "none",
+        stats: () => function(XX) {
+          const RX = new Uint32Array((0, fX.y)().buffer, XX, 17),
+            CX = XX => RX[XX] ?? 0,
+            aX = XX => ({
+              upFront: CX(XX),
+              ahead: CX(XX + 1),
+              onDemandInFrame: CX(XX + 2),
+              onDemand: CX(XX + 3)
             });
           return {
-            memoryBytes: cJ(0),
-            initialBytes: cJ(1),
-            liveBytes: cJ(2),
-            peakLiveBytes: cJ(3),
-            headroomBytes: cJ(4),
-            unusedBytes: cJ(5),
-            ceilingBytes: cJ(6),
-            reservesRefused: cJ(7),
-            grows: sJ(8),
-            grownBytes: sJ(12),
-            allocationsRefused: cJ(16)
+            memoryBytes: CX(0),
+            initialBytes: CX(1),
+            liveBytes: CX(2),
+            peakLiveBytes: CX(3),
+            headroomBytes: CX(4),
+            unusedBytes: CX(5),
+            ceilingBytes: CX(6),
+            reservesRefused: CX(7),
+            grows: aX(8),
+            grownBytes: aX(12),
+            allocationsRefused: CX(16)
           }
-        }(JJ().sS()),
-        takeBallast: () => JJ().nS(),
-        takePressure: () => JJ().WS()
+        }(XX().rd()),
+        takeBallast: () => XX().Xh(),
+        takePressure: () => XX().Rh()
       }
     }
   },
-  6045: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      g: () => WJ,
-      j: () => eJ,
-      k: () => tJ,
-      l: () => hJ,
-      n: () => sJ,
-      o: () => nJ,
-      q: () => FJ,
-      r: () => iJ,
-      t: () => SJ
+  5929: (XX, RX, CX) => {
+    CX.d(RX, {
+      B: () => hX,
+      d: () => oX,
+      e: () => AX,
+      g: () => fX,
+      i: () => NX,
+      j: () => dX,
+      n: () => aX,
+      q: () => nX,
+      u: () => LX,
+      y: () => cX
     });
-    const eJ = 5;
+    const fX = 5;
 
-    function sJ(JJ) {
-      return JJ === eJ
+    function aX(XX) {
+      return XX === fX
     }
 
-    function nJ(JJ) {
-      return [...JJ.features]
+    function nX(XX) {
+      return [...XX.features]
     }
-    const WJ = 262144,
-      PJ = 256,
-      xJ = 256;
+    const AX = 262144,
+      oX = 256,
+      iX = 256;
 
-    function FJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ || Array.isArray(JJ)) return "The pack has no files.";
-      const ZJ = [];
-      for (const [cJ, eJ] of Object.entries(JJ)) {
-        if ("string" !== typeof eJ) return `${cJ} isn't text.`;
-        ZJ.push({
-          path: cJ,
-          source: eJ
+    function LX(XX) {
+      if ("object" !== typeof XX || null === XX || Array.isArray(XX)) return "The pack has no files.";
+      const RX = [];
+      for (const [CX, fX] of Object.entries(XX)) {
+        if ("string" !== typeof fX) return `${CX} isn't text.`;
+        RX.push({
+          path: CX,
+          source: fX
         })
       }
-      return ZJ.sort(((JJ, ZJ) => hJ(JJ.path, ZJ.path))),
-        function(JJ) {
-          if (0 === JJ.length) return "The pack has no .wgsl files.";
-          if (JJ.length > PJ) return `The pack has more than ${PJ} .wgsl files.`;
-          const ZJ = new Set;
+      return RX.sort(((XX, RX) => dX(XX.path, RX.path))),
+        function(XX) {
+          if (0 === XX.length) return "The pack has no .wgsl files.";
+          if (XX.length > oX) return `The pack has more than ${oX} .wgsl files.`;
+          const RX = new Set;
           for (const {
-              path: cJ
+              path: CX
             }
-            of JJ) {
-            const JJ = RJ(cJ);
-            if (null !== JJ) return JJ;
-            if (ZJ.has(cJ)) return `The pack has two files at ${cJ}.`;
-            ZJ.add(cJ)
+            of XX) {
+            const XX = PX(CX);
+            if (null !== XX) return XX;
+            if (RX.has(CX)) return `The pack has two files at ${CX}.`;
+            RX.add(CX)
           }
-          return SJ(JJ) > WJ ? `The pack's .wgsl files are over ${WJ/1024} KB in total.` : null
-        }(ZJ) ?? ZJ
+          return hX(XX) > AX ? `The pack's .wgsl files are over ${AX/1024} KB in total.` : null
+        }(RX) ?? RX
     }
 
-    function iJ(JJ) {
-      const ZJ = {};
-      for (const cJ of JJ) ZJ[cJ.path] = cJ.source;
-      return ZJ
+    function cX(XX) {
+      const RX = {};
+      for (const CX of XX) RX[CX.path] = CX.source;
+      return RX
     }
 
-    function hJ(JJ, ZJ) {
-      return JJ < ZJ ? -1 : JJ > ZJ ? 1 : 0
+    function dX(XX, RX) {
+      return XX < RX ? -1 : XX > RX ? 1 : 0
     }
 
-    function SJ(JJ) {
-      const ZJ = new TextEncoder;
-      let cJ = 0;
+    function hX(XX) {
+      const RX = new TextEncoder;
+      let CX = 0;
       for (const {
-          source: eJ
+          source: fX
         }
-        of JJ) cJ += ZJ.encode(eJ).byteLength;
-      return cJ
+        of XX) CX += RX.encode(fX).byteLength;
+      return CX
     }
 
-    function RJ(JJ) {
-      if (!JJ.toLowerCase().endsWith(".wgsl")) return `${JJ} isn't a .wgsl file.`;
-      if (JJ.length > xJ) return `A file path is over ${xJ} characters.`;
-      if (JJ.includes("\\") || /[\u0000-\u001f]/.test(JJ)) return `${JJ} isn't a valid file path.`;
-      return JJ.split("/").some((JJ => "" === JJ || "." === JJ || ".." === JJ)) ? `${JJ} isn't a valid file path.` : null
+    function PX(XX) {
+      if (!XX.toLowerCase().endsWith(".wgsl")) return `${XX} isn't a .wgsl file.`;
+      if (XX.length > iX) return `A file path is over ${iX} characters.`;
+      if (XX.includes("\\") || /[\u0000-\u001f]/.test(XX)) return `${XX} isn't a valid file path.`;
+      return XX.split("/").some((XX => "" === XX || "." === XX || ".." === XX)) ? `${XX} isn't a valid file path.` : null
     }
-    const CJ = /^(.*)\[rot\[([1-4])$/;
+    const GX = /^(.*)\[rot\[([1-4])$/;
 
-    function tJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const eJ = new Map;
-      ZJ.forEach(((JJ, ZJ) => {
+    function NX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const fX = new Map;
+      RX.forEach(((XX, RX) => {
         let {
-          numAnimStates: cJ,
-          animStartIdx: sJ
-        } = JJ;
-        for (let nJ = 1; nJ < cJ; nJ++) eJ.set(sJ + nJ - 1, ZJ)
+          numAnimStates: CX,
+          animStartIdx: aX
+        } = XX;
+        for (let nX = 1; nX < CX; nX++) fX.set(aX + nX - 1, RX)
       }));
-      const sJ = Object.entries(JJ),
-        nJ = new Map;
-      for (const [tJ, gJ] of sJ) {
-        const JJ = CJ.exec(tJ);
-        "1" === JJ?.[2] && nJ.set(JJ[1], gJ + 1)
+      const aX = Object.entries(XX),
+        nX = new Map;
+      for (const [NX, eX] of aX) {
+        const XX = GX.exec(NX);
+        "1" === XX?.[2] && nX.set(XX[1], eX + 1)
       }
-      const WJ = JJ => {
-          const ZJ = CJ.exec(JJ);
-          return ZJ && nJ.has(ZJ[1]) ? {
-            root: ZJ[1],
-            rotation: Number(ZJ[2]) - 1
+      const AX = XX => {
+          const RX = GX.exec(XX);
+          return RX && nX.has(RX[1]) ? {
+            root: RX[1],
+            rotation: Number(RX[2]) - 1
           } : null
         },
-        PJ = new Set(sJ.map((JJ => {
-          let [ZJ] = JJ;
-          return WJ(ZJ)?.root ?? ZJ
+        oX = new Set(aX.map((XX => {
+          let [RX] = XX;
+          return AX(RX)?.root ?? RX
         }))),
-        xJ = (JJ, cJ) => {
-          const eJ = JJ.replace(/_?0$/, "");
-          return (ZJ[cJ]?.numAnimStates ?? 0) > 1 && !PJ.has(eJ) ? eJ : JJ
+        iX = (XX, CX) => {
+          const fX = XX.replace(/_?0$/, "");
+          return (RX[CX]?.numAnimStates ?? 0) > 1 && !oX.has(fX) ? fX : XX
         },
-        FJ = new Map;
-      for (const [CJ, tJ] of sJ) FJ.set(tJ, xJ(WJ(CJ)?.root ?? CJ, tJ));
-      const iJ = sJ.reduce(((JJ, ZJ) => {
-          let [, cJ] = ZJ;
-          return Math.max(JJ, cJ + 1)
+        LX = new Map;
+      for (const [GX, NX] of aX) LX.set(NX, iX(AX(GX)?.root ?? GX, NX));
+      const cX = aX.reduce(((XX, RX) => {
+          let [, CX] = RX;
+          return Math.max(XX, CX + 1)
         }), 0),
-        hJ = Array.from({
-          length: iJ
-        }, ((JJ, ZJ) => ({
-          id: ZJ + 1,
+        dX = Array.from({
+          length: cX
+        }, ((XX, RX) => ({
+          id: RX + 1,
           rotation: 0
         }))),
-        SJ = new Map,
-        RJ = new Map;
-      for (const [CJ, tJ] of sJ) {
-        const JJ = WJ(CJ),
-          ZJ = eJ.get(tJ);
-        if (void 0 !== ZJ) {
-          const cJ = FJ.get(ZJ);
-          RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+        hX = new Map,
+        PX = new Map;
+      for (const [GX, NX] of aX) {
+        const XX = AX(GX),
+          RX = fX.get(NX);
+        if (void 0 !== RX) {
+          const CX = LX.get(RX);
+          PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "frame"
-          }), JJ && !RJ.has(JJ.root) && RJ.set(JJ.root, {
-            name: JJ.root,
-            texture: cJ,
+          }), XX && !PX.has(XX.root) && PX.set(XX.root, {
+            name: XX.root,
+            texture: CX,
             kind: "frame"
           });
           continue
         }
-        const cJ = FJ.get(tJ),
-          sJ = JJ?.root ?? CJ;
-        if (cJ !== sJ && RJ.set(sJ, {
-            name: sJ,
-            texture: cJ,
+        const CX = LX.get(NX),
+          aX = XX?.root ?? GX;
+        if (CX !== aX && PX.set(aX, {
+            name: aX,
+            texture: CX,
             kind: "frame"
-          }), JJ) {
-          const ZJ = nJ.get(JJ.root);
-          hJ[tJ] = {
-            id: ZJ,
-            rotation: JJ.rotation
-          }, SJ.set(cJ, ZJ), RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+          }), XX) {
+          const RX = nX.get(XX.root);
+          dX[NX] = {
+            id: RX,
+            rotation: XX.rotation
+          }, hX.set(CX, RX), PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "rotation"
           })
-        } else SJ.set(cJ, tJ + 1)
+        } else hX.set(CX, NX + 1)
       }
-      for (const CJ of SJ.keys()) RJ.delete(CJ);
-      for (const [CJ, tJ] of cJ) {
-        const JJ = SJ.get(tJ);
-        void 0 === JJ || SJ.has(CJ) || (SJ.set(CJ, JJ), RJ.delete(CJ))
+      for (const GX of hX.keys()) PX.delete(GX);
+      for (const [GX, NX] of CX) {
+        const XX = hX.get(NX);
+        void 0 === XX || hX.has(GX) || (hX.set(GX, XX), PX.delete(GX))
       }
       return {
-        named: [...SJ].sort(((JJ, ZJ) => {
-          let [cJ] = JJ, [eJ] = ZJ;
-          return cJ < eJ ? -1 : cJ > eJ ? 1 : 0
-        })).map((JJ => {
-          let [ZJ, cJ] = JJ;
+        named: [...hX].sort(((XX, RX) => {
+          let [CX] = XX, [fX] = RX;
+          return CX < fX ? -1 : CX > fX ? 1 : 0
+        })).map((XX => {
+          let [RX, CX] = XX;
           return {
-            name: ZJ,
-            id: cJ
+            name: RX,
+            id: CX
           }
         })),
-        aliases: [...RJ.values()],
-        layers: hJ
+        aliases: [...PX.values()],
+        layers: dX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

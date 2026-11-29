@@ -1,126 +1,126 @@
 export const id = 110;
 export const ids = [110];
 export const modules = {
-  5730: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      Howl: () => sJ.Howl,
-      Howler: () => sJ.Howler,
-      musicOutput: () => gJ,
-      readyAudioContext: () => pJ
+  5599: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      Howl: () => aX.Howl,
+      Howler: () => aX.Howler,
+      musicOutput: () => eX,
+      readyAudioContext: () => bX
     });
-    var eJ, sJ = cJ(5734),
-      nJ = cJ(4764),
-      WJ = cJ(5477);
-    const PJ = sJ.Howler;
+    var fX, aX = CX(5602),
+      nX = CX(4674),
+      AX = CX(5350);
+    const oX = aX.Howler;
 
-    function xJ() {
-      var JJ, ZJ;
-      if (PJ.ctx || !PJ.usingWebAudio || "undefined" === typeof AudioContext || !(0, WJ.j)()) return;
-      const cJ = navigator.audioSession;
-      let eJ;
-      "auto" === (null === cJ || void 0 === cJ ? void 0 : cJ.type) && (cJ.type = "ambient");
+    function iX() {
+      var XX, RX;
+      if (oX.ctx || !oX.usingWebAudio || "undefined" === typeof AudioContext || !(0, AX.i)()) return;
+      const CX = navigator.audioSession;
+      let fX;
+      "auto" === (null === CX || void 0 === CX ? void 0 : CX.type) && (CX.type = "ambient");
       try {
-        eJ = new AudioContext({
+        fX = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const sJ = eJ.createGain();
-      sJ.gain.setValueAtTime(PJ._muted ? 0 : null !== (JJ = PJ._volume) && void 0 !== JJ ? JJ : 1, eJ.currentTime), sJ.connect(eJ.destination), PJ.ctx = eJ, PJ.masterGain = sJ, null === (ZJ = PJ._setup) || void 0 === ZJ || ZJ.call(PJ)
+      const aX = fX.createGain();
+      aX.gain.setValueAtTime(oX._muted ? 0 : null !== (XX = oX._volume) && void 0 !== XX ? XX : 1, fX.currentTime), aX.connect(fX.destination), oX.ctx = fX, oX.masterGain = aX, null === (RX = oX._setup) || void 0 === RX || RX.call(oX)
     }
-    PJ._mobileUnloaded = !0;
-    const FJ = PJ.volume.bind(sJ.Howler);
-    PJ.volume = function() {
-      return xJ(), FJ(...arguments)
+    oX._mobileUnloaded = !0;
+    const LX = oX.volume.bind(aX.Howler);
+    oX.volume = function() {
+      return iX(), LX(...arguments)
     };
-    const iJ = PJ.mute.bind(sJ.Howler);
-    PJ.mute = JJ => (xJ(), iJ(JJ));
-    const hJ = sJ.Howl.prototype,
-      SJ = hJ.init;
+    const cX = oX.mute.bind(aX.Howler);
+    oX.mute = XX => (iX(), cX(XX));
+    const dX = aX.Howl.prototype,
+      hX = dX.init;
 
-    function RJ() {
-      for (; PJ._html5AudioPool.length < PJ.html5PoolSize;) {
-        const JJ = new Audio;
-        JJ._unlocked = !0, PJ._releaseHtml5Audio(JJ)
+    function PX() {
+      for (; oX._html5AudioPool.length < oX.html5PoolSize;) {
+        const XX = new Audio;
+        XX._unlocked = !0, oX._releaseHtml5Audio(XX)
       }
-      for (const ZJ of PJ._howls)
-        if (!ZJ._webAudio)
-          for (const cJ of ZJ._getSoundIds()) {
-            var JJ;
-            const eJ = null === (JJ = ZJ._soundById(cJ)) || void 0 === JJ ? void 0 : JJ._node;
-            eJ && !eJ._unlocked && (eJ._unlocked = !0, eJ.load())
+      for (const RX of oX._howls)
+        if (!RX._webAudio)
+          for (const CX of RX._getSoundIds()) {
+            var XX;
+            const fX = null === (XX = RX._soundById(CX)) || void 0 === XX ? void 0 : XX._node;
+            fX && !fX._unlocked && (fX._unlocked = !0, fX.load())
           }
     }
-    hJ.init = function(JJ) {
-      return xJ(), SJ.call(this, JJ)
-    }, (0, WJ.j)() && (PJ._unlockAudio = () => {
-      const JJ = PJ.ctx;
-      if (PJ._audioUnlocked || !JJ) return;
-      PJ.autoUnlock = !1;
-      const ZJ = JJ.createBuffer(1, 1, 22050);
-      PJ._scratchBuffer = ZJ;
-      const cJ = new AbortController;
-      let eJ = "afterPaint";
-      const sJ = () => {
-          var eJ;
-          if (PJ._audioUnlocked) return;
-          null === (eJ = PJ._autoResume) || void 0 === eJ || eJ.call(PJ);
-          const sJ = JJ.createBufferSource();
-          sJ.buffer = ZJ, sJ.connect(JJ.destination), sJ.start(0), JJ.resume().catch((() => {})), sJ.onended = () => {
-            sJ.disconnect(0), PJ._audioUnlocked = !0, cJ.abort();
-            for (const JJ of PJ._howls) JJ._emit("unlock")
+    dX.init = function(XX) {
+      return iX(), hX.call(this, XX)
+    }, (0, AX.i)() && (oX._unlockAudio = () => {
+      const XX = oX.ctx;
+      if (oX._audioUnlocked || !XX) return;
+      oX.autoUnlock = !1;
+      const RX = XX.createBuffer(1, 1, 22050);
+      oX._scratchBuffer = RX;
+      const CX = new AbortController;
+      let fX = "afterPaint";
+      const aX = () => {
+          var fX;
+          if (oX._audioUnlocked) return;
+          null === (fX = oX._autoResume) || void 0 === fX || fX.call(oX);
+          const aX = XX.createBufferSource();
+          aX.buffer = RX, aX.connect(XX.destination), aX.start(0), XX.resume().catch((() => {})), aX.onended = () => {
+            aX.disconnect(0), oX._audioUnlocked = !0, CX.abort();
+            for (const XX of oX._howls) XX._emit("unlock")
           }
         },
-        xJ = () => {
-          RJ(), sJ()
+        iX = () => {
+          PX(), aX()
         },
-        FJ = ZJ => {
-          if (RJ(), "inTap" === eJ) {
-            if ("running" === JJ.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), sJ()
-          } else "afterPaint" === eJ && (eJ = "queued", (0, nJ.b)(ZJ.timeStamp, (() => {
-            eJ = "inTap", sJ()
+        LX = RX => {
+          if (PX(), "inTap" === fX) {
+            if ("running" === XX.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), aX()
+          } else "afterPaint" === fX && (fX = "queued", (0, nX.b)(RX.timeStamp, (() => {
+            fX = "inTap", aX()
           })))
         };
-      for (const nJ of ["touchstart", "touchend"]) document.addEventListener(nJ, xJ, {
+      for (const nX of ["touchstart", "touchend"]) document.addEventListener(nX, iX, {
         capture: !0,
-        signal: cJ.signal
+        signal: CX.signal
       });
-      for (const nJ of WJ.d) document.addEventListener(nJ, FJ, {
+      for (const nX of AX.d) document.addEventListener(nX, LX, {
         capture: !0,
-        signal: cJ.signal
+        signal: CX.signal
       })
     });
-    let CJ = 0;
-    const tJ = null === (eJ = PJ._autoSuspend) || void 0 === eJ ? void 0 : eJ.bind(sJ.Howler);
+    let GX = 0;
+    const NX = null === (fX = oX._autoSuspend) || void 0 === fX ? void 0 : fX.bind(aX.Howler);
 
-    function gJ() {
-      pJ();
+    function eX() {
+      bX();
       const {
-        ctx: JJ,
-        masterGain: ZJ
-      } = PJ;
-      return JJ && ZJ ? {
-        ctx: JJ,
-        destination: ZJ,
-        holdAwake: JJ => {
-          var ZJ, cJ;
-          (CJ += JJ ? 1 : -1, JJ) ? null === (ZJ = PJ._autoResume) || void 0 === ZJ || ZJ.call(PJ): null === (cJ = PJ._autoSuspend) || void 0 === cJ || cJ.call(PJ)
+        ctx: XX,
+        masterGain: RX
+      } = oX;
+      return XX && RX ? {
+        ctx: XX,
+        destination: RX,
+        holdAwake: XX => {
+          var RX, CX;
+          (GX += XX ? 1 : -1, XX) ? null === (RX = oX._autoResume) || void 0 === RX || RX.call(oX): null === (CX = oX._autoSuspend) || void 0 === CX || CX.call(oX)
         },
         wake: () => {
-          var ZJ;
-          "running" !== JJ.state && (null === (ZJ = PJ._autoResume) || void 0 === ZJ || ZJ.call(PJ), JJ.resume().catch((() => {})))
+          var RX;
+          "running" !== XX.state && (null === (RX = oX._autoResume) || void 0 === RX || RX.call(oX), XX.resume().catch((() => {})))
         }
       } : null
     }
 
-    function pJ() {
-      var JJ;
-      (PJ.volume(), PJ.ctx && PJ.autoUnlock) && (null === (JJ = PJ._unlockAudio) || void 0 === JJ || JJ.call(PJ))
+    function bX() {
+      var XX;
+      (oX.volume(), oX.ctx && oX.autoUnlock) && (null === (XX = oX._unlockAudio) || void 0 === XX || XX.call(oX))
     }
-    tJ && (PJ._autoSuspend = () => CJ > 0 ? sJ.Howler : tJ())
+    NX && (oX._autoSuspend = () => GX > 0 ? aX.Howler : NX())
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

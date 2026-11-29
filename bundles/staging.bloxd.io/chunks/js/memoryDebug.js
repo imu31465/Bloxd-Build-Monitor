@@ -1,66 +1,66 @@
 export const id = 48;
 export const ids = [48];
 export const modules = {
-  5585: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      startMemoryDebug: () => iJ
+  5457: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      startMemoryDebug: () => cX
     });
-    var eJ = cJ(2407),
-      sJ = cJ(4010);
-    const nJ = 6e4,
-      WJ = 5,
-      PJ = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
-    var xJ = cJ(680);
-    const FJ = [];
+    var fX = CX(2471),
+      aX = CX(3947);
+    const nX = 6e4,
+      AX = 5,
+      oX = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
+    var iX = CX(713);
+    const LX = [];
 
-    function iJ() {
-      (0, sJ.t)() && (0, sJ.z)(SJ), hJ(), setInterval(hJ, nJ)
+    function cX() {
+      (0, aX.t)() && (0, aX.B)(hX), dX(), setInterval(dX, nX)
     }
 
-    function hJ() {
-      var JJ;
+    function dX() {
+      var XX;
       const {
-        client: ZJ,
-        playedS: cJ,
-        snapshot: nJ
-      } = (0, xJ.u)(), iJ = null !== (JJ = nJ.wasmMainMiB) && void 0 !== JJ ? JJ : function() {
+        client: RX,
+        playedS: CX,
+        snapshot: nX
+      } = (0, iX.q)(), cX = null !== (XX = nX.wasmMainMiB) && void 0 !== XX ? XX : function() {
         try {
-          return (0, xJ.T)((0, eJ.t)().buffer.byteLength)
+          return (0, iX.$)((0, fX.y)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), hJ = function(JJ) {
+      }(), dX = function(XX) {
         let {
-          client: ZJ,
-          playedS: cJ,
-          hidden: eJ,
-          snapshot: sJ
-        } = JJ;
-        const nJ = [`client=${null!==ZJ&&void 0!==ZJ?ZJ:"none"}`];
-        null !== cJ && nJ.push(`playedS=${cJ}`);
-        const WJ = sJ.pageAgeS;
-        "number" === typeof WJ && nJ.push(`pageAgeS=${WJ}`), nJ.push("hidden=" + (eJ ? 1 : 0));
-        for (const xJ of PJ) {
-          const JJ = sJ[xJ];
-          "number" === typeof JJ && Number.isFinite(JJ) && nJ.push(`${xJ}=${JJ}`)
+          client: RX,
+          playedS: CX,
+          hidden: fX,
+          snapshot: aX
+        } = XX;
+        const nX = [`client=${null!==RX&&void 0!==RX?RX:"none"}`];
+        null !== CX && nX.push(`playedS=${CX}`);
+        const AX = aX.pageAgeS;
+        "number" === typeof AX && nX.push(`pageAgeS=${AX}`), nX.push("hidden=" + (fX ? 1 : 0));
+        for (const iX of oX) {
+          const XX = aX[iX];
+          "number" === typeof XX && Number.isFinite(XX) && nX.push(`${iX}=${XX}`)
         }
-        return nJ.join(" ")
+        return nX.join(" ")
       }({
-        client: ZJ,
-        playedS: cJ,
+        client: RX,
+        playedS: CX,
         hidden: document.hidden,
         snapshot: {
-          ...nJ,
-          wasmMainMiB: iJ
+          ...nX,
+          wasmMainMiB: cX
         }
       });
-      (0, sJ.t)() ? (FJ.push(hJ), FJ.length >= WJ && SJ()) : (0, sJ.l)("memory", hJ)
+      (0, aX.t)() ? (LX.push(dX), LX.length >= AX && hX()) : (0, aX.n)("memory", dX)
     }
 
-    function SJ() {
-      for (const JJ of FJ.splice(0))(0, sJ.l)("memory", JJ)
+    function hX() {
+      for (const XX of LX.splice(0))(0, aX.n)("memory", XX)
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

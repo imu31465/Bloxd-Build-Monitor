@@ -1,294 +1,294 @@
 export const id = 15;
 export const ids = [15];
 export const modules = {
-  38352: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => bJ,
-      h: () => LJ,
-      l: () => AJ,
-      n: () => CJ
+  38341: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => WX,
+      h: () => SX,
+      j: () => zX,
+      k: () => GX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(45),
-      WJ = cJ(56),
-      PJ = cJ(1447),
-      xJ = cJ(1536),
-      FJ = cJ(1440),
-      iJ = cJ(1308),
-      hJ = cJ(1201),
-      SJ = cJ(38361),
-      RJ = cJ(1317);
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(58),
+      AX = CX(82),
+      oX = CX(1521),
+      iX = CX(1590),
+      LX = CX(1517),
+      cX = CX(1356),
+      dX = CX(1275),
+      hX = CX(38349),
+      PX = CX(1373);
 
-    function CJ(JJ) {
-      const [ZJ, cJ] = (0, nJ.useState)((() => (0, SJ.j)(JJ)));
-      return (0, nJ.useEffect)((() => (cJ((0, SJ.j)(JJ)), (0, SJ.I)((() => {
-        cJ((0, SJ.j)(JJ))
-      })))), [JJ]), ZJ
+    function GX(XX) {
+      const [RX, CX] = (0, nX.useState)((() => (0, hX.p)(XX)));
+      return (0, nX.useEffect)((() => (CX((0, hX.p)(XX)), (0, hX.L)((() => {
+        CX((0, hX.p)(XX))
+      })))), [XX]), RX
     }
 
-    function tJ(JJ, ZJ) {
-      "function" === typeof JJ ? JJ(ZJ) : JJ && (JJ.current = ZJ)
+    function NX(XX, RX) {
+      "function" === typeof XX ? XX(RX) : XX && (XX.current = RX)
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        tutorial: ZJ,
-        step: cJ,
-        enabled: eJ = !0
-      } = JJ;
-      const sJ = CJ(ZJ);
-      return eJ && sJ === cJ
+        tutorial: RX,
+        step: CX,
+        enabled: fX = !0
+      } = XX;
+      const aX = GX(RX);
+      return fX && aX === CX
     }
 
-    function pJ(JJ, ZJ) {
-      const cJ = (0, SJ.m)(JJ),
-        eJ = cJ.indexOf(ZJ);
-      return !cJ.slice(eJ + 1).some((ZJ => (0, SJ.v)(JJ, ZJ)))
+    function bX(XX, RX) {
+      const CX = (0, hX.r)(XX),
+        fX = CX.indexOf(RX);
+      return !CX.slice(fX + 1).some((RX => (0, hX.y)(XX, RX)))
     }
 
-    function qJ(JJ, ZJ, cJ, eJ) {
+    function QX(XX, RX, CX, fX) {
       let {
-        tutorial: sJ,
-        step: nJ,
-        waitForClick: WJ = !1,
-        onPrevious: PJ
-      } = JJ;
-      const xJ = ZJ && (0, SJ.r)(sJ, nJ),
-        FJ = ZJ && !pJ(sJ, nJ),
-        hJ = WJ ? eJ : cJ;
-      let RJ = null;
-      xJ ? RJ = () => {
-        null === PJ || void 0 === PJ || PJ(), (0, SJ.q)(sJ, nJ)
-      } : FJ && (RJ = () => {
-        (0, SJ.h)(sJ)
-      }), (0, iJ.r)("popup", null !== hJ && void 0 !== hJ ? hJ : cJ, RJ, ZJ && null !== hJ, null, xJ ? void 0 : "controller:menusSkipTutorial")
+        tutorial: aX,
+        step: nX,
+        waitForClick: AX = !1,
+        onPrevious: oX
+      } = XX;
+      const iX = RX && (0, hX.u)(aX, nX),
+        LX = RX && !bX(aX, nX),
+        dX = AX ? fX : CX;
+      let PX = null;
+      iX ? PX = () => {
+        null === oX || void 0 === oX || oX(), (0, hX.t)(aX, nX)
+      } : LX && (PX = () => {
+        (0, hX.n)(aX)
+      }), (0, cX.q)("popup", null !== dX && void 0 !== dX ? dX : CX, PX, RX && null !== dX, null, iX ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function jJ(JJ) {
+    function TX(XX) {
       let {
-        tutorial: ZJ,
-        step: cJ,
-        text: eJ,
-        waitForClick: sJ = !1,
-        onPrevious: nJ
-      } = JJ;
+        tutorial: RX,
+        step: CX,
+        text: fX,
+        waitForClick: aX = !1,
+        onPrevious: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, hJ.y)(), PJ = pJ(ZJ, cJ);
-      return (0, RJ.jsxs)(RJ.Fragment, {
-        children: [(0, RJ.jsx)("div", {
+        t: AX
+      } = (0, dX.E)(), oX = bX(RX, CX);
+      return (0, PX.jsxs)(PX.Fragment, {
+        children: [(0, PX.jsx)("div", {
           className: "TutorialStepText",
-          children: eJ
-        }), (0, RJ.jsxs)("div", {
+          children: fX
+        }), (0, PX.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, SJ.r)(ZJ, cJ) && (0, RJ.jsx)(xJ.i, {
+          children: [(0, hX.u)(RX, CX) && (0, PX.jsx)(iX.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === nJ || void 0 === nJ || nJ(), (0, SJ.q)(ZJ, cJ)
+              null === nX || void 0 === nX || nX(), (0, hX.t)(RX, CX)
             },
-            children: WJ("tutorial:back")
-          }), !sJ && (0, RJ.jsx)(xJ.e, {
+            children: AX("tutorial:back")
+          }), !aX && (0, PX.jsx)(iX.d, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, SJ.d)(cJ)
+              (0, hX.g)(CX)
             },
             padDefaultFocus: !0,
-            children: WJ(PJ ? "tutorial:done" : "tutorial:next")
-          }), !PJ && (0, RJ.jsx)(xJ.i, {
+            children: AX(oX ? "tutorial:done" : "tutorial:next")
+          }), !oX && (0, PX.jsx)(iX.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, SJ.h)(ZJ)
+              (0, hX.n)(RX)
             },
-            children: WJ("tutorial:skip")
+            children: AX("tutorial:skip")
           })]
         })]
       })
     }
-    const IJ = 6;
+    const uX = 6;
 
-    function wJ(JJ) {
+    function jX(XX) {
       let {
-        rect: ZJ,
-        margin: cJ
-      } = JJ;
-      const eJ = Math.max(0, ZJ.top - cJ),
-        sJ = ZJ.bottom + cJ,
-        nJ = Math.max(0, ZJ.left - cJ),
-        WJ = ZJ.right + cJ;
-      return (0, RJ.jsxs)(RJ.Fragment, {
-        children: [(0, RJ.jsx)("div", {
+        rect: RX,
+        margin: CX
+      } = XX;
+      const fX = Math.max(0, RX.top - CX),
+        aX = RX.bottom + CX,
+        nX = Math.max(0, RX.left - CX),
+        AX = RX.right + CX;
+      return (0, PX.jsxs)(PX.Fragment, {
+        children: [(0, PX.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: eJ
+            height: fX
           }
-        }), (0, RJ.jsx)("div", {
+        }), (0, PX.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: sJ,
+            top: aX,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, RJ.jsx)("div", {
+        }), (0, PX.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: eJ,
+            top: fX,
             left: 0,
-            width: nJ,
-            height: sJ - eJ
+            width: nX,
+            height: aX - fX
           }
-        }), (0, RJ.jsx)("div", {
+        }), (0, PX.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: eJ,
-            left: WJ,
+            top: fX,
+            left: AX,
             right: 0,
-            height: sJ - eJ
+            height: aX - fX
           }
         })]
       })
     }
 
-    function LJ(JJ) {
+    function SX(XX) {
       let {
-        target: ZJ,
-        placement: cJ,
-        boxRef: eJ,
-        className: xJ,
-        spotlight: iJ = !0,
-        spotlightMargin: hJ = IJ,
-        children: SJ
-      } = JJ;
+        target: RX,
+        placement: CX,
+        boxRef: fX,
+        className: iX,
+        spotlight: cX = !0,
+        spotlightMargin: dX = uX,
+        children: hX
+      } = XX;
       const {
-        getArrowProps: CJ,
-        getTooltipProps: tJ,
-        setTooltipRef: gJ,
-        setTriggerRef: pJ,
-        update: qJ
-      } = (0, PJ.e)({
-        placement: cJ,
+        getArrowProps: GX,
+        getTooltipProps: NX,
+        setTooltipRef: eX,
+        setTriggerRef: bX,
+        update: QX
+      } = (0, oX.e)({
+        placement: CX,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, hJ]
+        offset: [0, dX]
       });
-      (0, nJ.useLayoutEffect)((() => {
-        pJ(ZJ)
-      }), [ZJ, pJ]);
-      const jJ = function(JJ, ZJ) {
-        const [cJ, eJ] = (0, nJ.useState)(null);
-        return (0, nJ.useEffect)((() => {
-          if (!ZJ || !JJ) return void eJ(null);
-          let cJ = 0,
-            sJ = null;
-          const nJ = () => {
-            const ZJ = JJ.getBoundingClientRect();
-            sJ && ZJ.left === sJ.left && ZJ.top === sJ.top && ZJ.width === sJ.width && ZJ.height === sJ.height || (sJ = ZJ, eJ(ZJ)), cJ = requestAnimationFrame(nJ)
+      (0, nX.useLayoutEffect)((() => {
+        bX(RX)
+      }), [RX, bX]);
+      const TX = function(XX, RX) {
+        const [CX, fX] = (0, nX.useState)(null);
+        return (0, nX.useEffect)((() => {
+          if (!RX || !XX) return void fX(null);
+          let CX = 0,
+            aX = null;
+          const nX = () => {
+            const RX = XX.getBoundingClientRect();
+            aX && RX.left === aX.left && RX.top === aX.top && RX.width === aX.width && RX.height === aX.height || (aX = RX, fX(RX)), CX = requestAnimationFrame(nX)
           };
-          return nJ(), () => {
-            cancelAnimationFrame(cJ)
+          return nX(), () => {
+            cancelAnimationFrame(CX)
           }
-        }), [JJ, ZJ]), cJ
-      }(ZJ, iJ);
-      (0, nJ.useEffect)((() => {
-        null === qJ || void 0 === qJ || qJ()
-      }), [jJ, qJ]), (0, nJ.useEffect)((() => {
-        if (iJ || !ZJ || !qJ) return;
-        const JJ = new ResizeObserver((() => {
-          qJ()
+        }), [XX, RX]), CX
+      }(RX, cX);
+      (0, nX.useEffect)((() => {
+        null === QX || void 0 === QX || QX()
+      }), [TX, QX]), (0, nX.useEffect)((() => {
+        if (cX || !RX || !QX) return;
+        const XX = new ResizeObserver((() => {
+          QX()
         }));
-        return JJ.observe(ZJ), ZJ.parentElement && JJ.observe(ZJ.parentElement), () => {
-          JJ.disconnect()
+        return XX.observe(RX), RX.parentElement && XX.observe(RX.parentElement), () => {
+          XX.disconnect()
         }
-      }), [ZJ, iJ, qJ]), (0, nJ.useEffect)((() => {
-        iJ && (null === ZJ || void 0 === ZJ || ZJ.scrollIntoView({
+      }), [RX, cX, QX]), (0, nX.useEffect)((() => {
+        cX && (null === RX || void 0 === RX || RX.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [ZJ, iJ]);
-      const LJ = (0, nJ.useCallback)((JJ => {
-        gJ(JJ), eJ && (eJ.current = JJ)
-      }), [gJ, eJ]);
-      return (0, WJ.createPortal)((0, RJ.jsxs)(RJ.Fragment, {
-        children: [jJ && (0, RJ.jsx)(wJ, {
-          rect: jJ,
-          margin: hJ
-        }), (0, RJ.jsxs)("div", {
-          ref: LJ,
-          ...tJ({
-            className: sJ()("tooltip-container SmallTextLight TutorialStep", xJ)
+      }), [RX, cX]);
+      const SX = (0, nX.useCallback)((XX => {
+        eX(XX), fX && (fX.current = XX)
+      }), [eX, fX]);
+      return (0, AX.createPortal)((0, PX.jsxs)(PX.Fragment, {
+        children: [TX && (0, PX.jsx)(jX, {
+          rect: TX,
+          margin: dX
+        }), (0, PX.jsxs)("div", {
+          ref: SX,
+          ...NX({
+            className: aX()("tooltip-container SmallTextLight TutorialStep", iX)
           }),
-          children: [SJ, (0, RJ.jsx)("div", {
-            ...CJ({
+          children: [hX, (0, PX.jsx)("div", {
+            ...GX({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, FJ.h)())
+      }), (0, LX.i)())
     }
-    const AJ = (0, nJ.forwardRef)((function(JJ, ZJ) {
+    const zX = (0, nX.forwardRef)((function(XX, RX) {
       let {
-        placement: cJ = "right",
-        children: eJ,
-        ...sJ
-      } = JJ;
-      const WJ = gJ(sJ),
-        PJ = (0, nJ.useRef)(null),
-        xJ = (0, nJ.useRef)(null);
-      qJ(sJ, WJ, PJ, xJ);
-      const [FJ, iJ] = (0, nJ.useState)(null), hJ = eJ.ref, SJ = (0, nJ.useCallback)((JJ => {
-        xJ.current = JJ, iJ(JJ), tJ(ZJ, JJ), tJ(hJ, JJ)
-      }), [ZJ, hJ]);
-      return (0, RJ.jsxs)(RJ.Fragment, {
-        children: [(0, nJ.cloneElement)(eJ, {
-          ref: SJ
-        }), WJ && (0, RJ.jsx)(LJ, {
-          target: FJ,
-          placement: cJ,
-          boxRef: PJ,
-          children: (0, RJ.jsx)(jJ, {
-            ...sJ
+        placement: CX = "right",
+        children: fX,
+        ...aX
+      } = XX;
+      const AX = eX(aX),
+        oX = (0, nX.useRef)(null),
+        iX = (0, nX.useRef)(null);
+      QX(aX, AX, oX, iX);
+      const [LX, cX] = (0, nX.useState)(null), dX = fX.ref, hX = (0, nX.useCallback)((XX => {
+        iX.current = XX, cX(XX), NX(RX, XX), NX(dX, XX)
+      }), [RX, dX]);
+      return (0, PX.jsxs)(PX.Fragment, {
+        children: [(0, nX.cloneElement)(fX, {
+          ref: hX
+        }), AX && (0, PX.jsx)(SX, {
+          target: LX,
+          placement: CX,
+          boxRef: oX,
+          children: (0, PX.jsx)(TX, {
+            ...aX
           })
         })]
       })
     }));
 
-    function bJ(JJ) {
-      const ZJ = gJ(JJ),
-        cJ = (0, nJ.useRef)(null);
-      return qJ(JJ, ZJ, cJ, null), ZJ ? (0, WJ.createPortal)((0, RJ.jsx)("div", {
+    function WX(XX) {
+      const RX = eX(XX),
+        CX = (0, nX.useRef)(null);
+      return QX(XX, RX, CX, null), RX ? (0, AX.createPortal)((0, PX.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, RJ.jsx)("div", {
-          ref: cJ,
+        children: (0, PX.jsx)("div", {
+          ref: CX,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, RJ.jsx)(jJ, {
-            ...JJ
+          children: (0, PX.jsx)(TX, {
+            ...XX
           })
         })
-      }), (0, FJ.h)()) : null
+      }), (0, LX.i)()) : null
     }
   },
-  40090: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  40117: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX
     });
-    const eJ = 4,
-      sJ = 12e3,
-      nJ = 1e3;
-    class WJ {
+    const fX = 4,
+      aX = 12e3,
+      nX = 1e3;
+    class AX {
       constructor() {
         let {
-          limit: JJ = eJ,
-          windowMs: ZJ = sJ,
-          spacingMs: cJ = nJ,
-          now: WJ = Date.now
+          limit: XX = fX,
+          windowMs: RX = aX,
+          spacingMs: CX = nX,
+          now: AX = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = JJ, this.windowMs = ZJ, this.spacingMs = cJ, this.now = WJ
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = XX, this.windowMs = RX, this.spacingMs = CX, this.now = AX
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -297,61 +297,61 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const JJ of this.priority) JJ.flush();
+        for (const XX of this.priority) XX.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const JJ = this.now();
-        this.sent.push(JJ), this.lastSentAt = JJ, this.schedule(), this.notify()
+        const XX = this.now();
+        this.sent.push(XX), this.lastSentAt = XX, this.schedule(), this.notify()
       }
-      addPriority(JJ) {
-        return this.priority.add(JJ), () => {
-          this.priority.delete(JJ)
+      addPriority(XX) {
+        return this.priority.add(XX), () => {
+          this.priority.delete(XX)
         }
       }
-      subscribe(JJ) {
-        return this.listeners.add(JJ), () => {
-          this.listeners.delete(JJ)
+      subscribe(XX) {
+        return this.listeners.add(XX), () => {
+          this.listeners.delete(XX)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const JJ of this.priority)
-          if (JJ.waiting()) return !0;
+        for (const XX of this.priority)
+          if (XX.waiting()) return !0;
         return !1
       }
       prune() {
-        const JJ = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= JJ;) this.sent.shift()
+        const XX = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= XX;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const JJ = this.now(),
-          ZJ = this.lastSentAt + this.spacingMs,
-          cJ = Math.min(ZJ > JJ ? ZJ : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        cJ !== 1 / 0 && (this.timer = setTimeout((() => {
+        const XX = this.now(),
+          RX = this.lastSentAt + this.spacingMs,
+          CX = Math.min(RX > XX ? RX : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        CX !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, cJ - JJ)))
+        }), Math.max(0, CX - XX)))
       }
       notify() {
-        for (const JJ of this.listeners) JJ()
+        for (const XX of this.listeners) XX()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  40052: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ
+  40073: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => fX
     });
-    class eJ {
-      constructor(JJ, ZJ, cJ) {
-        this.ph = JJ, this.beforeOpen = ZJ, this.afterClose = cJ, this.open = !1, this.KC = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.KC && (this.open = !0, this.beforeOpen(this), this.emit())
+    class fX {
+      constructor(XX, RX, CX) {
+        this.ed = XX, this.beforeOpen = RX, this.afterClose = CX, this.open = !1, this.vG = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.vG && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -364,234 +364,234 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(JJ) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(JJ)
+      closePanel(XX) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(XX)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.KC = !0
+        this.open = !1, this.emit(), this.vG = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.KC || (this.snapshot = this.buildSnapshot(), this.ph(this.snapshot))
+        this.vG || (this.snapshot = this.buildSnapshot(), this.ed(this.snapshot))
       }
     }
   },
-  40942: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => ic
+  40952: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => cC
     });
-    var eJ = cJ(45);
-    var sJ = cJ(16),
-      nJ = cJ(2064),
-      WJ = cJ(18),
-      PJ = cJ(3511),
-      xJ = cJ(1116),
-      FJ = cJ.n(xJ),
-      iJ = cJ(1532),
-      hJ = cJ(1201),
-      SJ = cJ(5337),
-      RJ = cJ(1418),
-      CJ = cJ(1536),
-      tJ = cJ(2072),
-      gJ = cJ(1440),
-      pJ = cJ(2046),
-      qJ = cJ(2132),
-      jJ = cJ(202);
-    const IJ = cJ(40947),
-      wJ = Object.fromEntries(IJ.keys().map((JJ => [JJ.replace(/^\.\/(.*)\.webp$/, "$1"), IJ(JJ)]))),
-      LJ = new Set;
+    var fX = CX(58);
+    var aX = CX(23),
+      nX = CX(2122),
+      AX = CX(27),
+      oX = CX(3483),
+      iX = CX(1189),
+      LX = CX.n(iX),
+      cX = CX(1585),
+      dX = CX(1275),
+      hX = CX(5233),
+      PX = CX(1501),
+      GX = CX(1590),
+      NX = CX(2124),
+      eX = CX(1517),
+      bX = CX(2113),
+      QX = CX(2188),
+      TX = CX(219);
+    const uX = CX(40960),
+      jX = Object.fromEntries(uX.keys().map((XX => [XX.replace(/^\.\/(.*)\.webp$/, "$1"), uX(XX)]))),
+      SX = new Set;
 
-    function AJ(JJ, ZJ) {
-      const cJ = ZJ ? JJ : `${JJ}-uncaught`,
-        eJ = (0, jJ.b)(wJ, cJ);
-      return void 0 !== eJ || LJ.has(cJ) || (LJ.add(cJ), console.warn(`Containment Breach has no mugshot ${cJ}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), eJ
+    function zX(XX, RX) {
+      const CX = RX ? XX : `${XX}-uncaught`,
+        fX = (0, TX.d)(jX, CX);
+      return void 0 !== fX || SX.has(CX) || (SX.add(CX), console.warn(`Containment Breach has no mugshot ${CX}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), fX
     }
-    var bJ = cJ(1317);
-    const EJ = "containmentBreach",
-      HJ = "Gold Coin";
+    var WX = CX(1373);
+    const ZX = "containmentBreach",
+      JX = "Gold Coin";
 
-    function aJ(JJ) {
+    function pX(XX) {
       let {
-        open: ZJ,
-        onDismiss: cJ,
-        title: eJ,
-        className: sJ,
-        decor: nJ,
-        headerExtra: WJ,
-        status: PJ,
-        statusRefused: xJ = !1,
-        children: iJ
-      } = JJ;
-      const hJ = `${sJ}Title`;
-      return (0, bJ.jsx)(SJ.e, {
-        show: ZJ,
-        close: cJ,
+        open: RX,
+        onDismiss: CX,
+        title: fX,
+        className: aX,
+        decor: nX,
+        headerExtra: AX,
+        status: oX,
+        statusRefused: iX = !1,
+        children: cX
+      } = XX;
+      const dX = `${aX}Title`;
+      return (0, WX.jsx)(hX.b, {
+        show: RX,
+        close: CX,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, bJ.jsxs)("section", {
-          className: FJ()("ContainmentBoardPanel", sJ),
+        children: (0, WX.jsxs)("section", {
+          className: LX()("ContainmentBoardPanel", aX),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": hJ,
-          children: [nJ && (0, bJ.jsx)("div", {
+          "aria-labelledby": dX,
+          children: [nX && (0, WX.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: nJ
-          }), (0, bJ.jsxs)("header", {
+            children: nX
+          }), (0, WX.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, bJ.jsx)("h2", {
-              id: hJ,
+            children: [(0, WX.jsx)("h2", {
+              id: dX,
               className: "VisuallyHidden",
-              children: eJ
-            }), WJ, (0, bJ.jsx)(CJ.m, {
-              onClick: cJ
+              children: fX
+            }), AX, (0, WX.jsx)(GX.j, {
+              onClick: CX
             })]
-          }), (0, bJ.jsx)("div", {
+          }), (0, WX.jsx)("div", {
             className: "BoardBody",
-            children: iJ
-          }), void 0 !== PJ && (0, bJ.jsx)("footer", {
-            className: FJ()("BoardStatus", {
-              Refused: xJ
+            children: cX
+          }), void 0 !== oX && (0, WX.jsx)("footer", {
+            className: LX()("BoardStatus", {
+              Refused: iX
             }),
-            children: PJ
+            children: oX
           })]
         })
       })
     }
 
-    function vJ(JJ) {
+    function BX(XX) {
       let {
-        itemName: ZJ
-      } = JJ;
-      return (0, bJ.jsx)(tJ.b, {
-        itemName: ZJ,
+        itemName: RX
+      } = XX;
+      return (0, WX.jsx)(NX.b, {
+        itemName: RX,
         amount: 0
       })
     }
 
-    function zJ(JJ) {
+    function VX(XX) {
       let {
-        anomalyId: ZJ,
-        caught: cJ
-      } = JJ;
-      const sJ = (0, eJ.useRef)(null);
-      return (0, RJ.b)(sJ, !cJ), (0, bJ.jsx)("span", {
-        ref: sJ,
-        className: FJ()("BoardMugshot", {
-          Uncaught: !cJ
+        anomalyId: RX,
+        caught: CX
+      } = XX;
+      const aX = (0, fX.useRef)(null);
+      return (0, PX.b)(aX, !CX), (0, WX.jsx)("span", {
+        ref: aX,
+        className: LX()("BoardMugshot", {
+          Uncaught: !CX
         }),
-        children: (0, bJ.jsx)("img", {
-          src: AJ(ZJ, cJ),
+        children: (0, WX.jsx)("img", {
+          src: zX(RX, CX),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function QJ(JJ) {
+    function MX(XX) {
       let {
-        itemName: ZJ,
-        amount: cJ,
-        xx: eJ,
-        inTile: sJ = !1
-      } = JJ;
-      return (0, bJ.jsx)(gJ.e, {
+        itemName: RX,
+        amount: CX,
+        ii: fX,
+        inTile: aX = !1
+      } = XX;
+      return (0, WX.jsx)(eX.e, {
         delayShow: 200,
-        hoverOnly: sJ,
+        hoverOnly: aX,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, bJ.jsx)(GJ, {
-          itemName: ZJ,
-          amount: cJ,
-          xx: eJ
+        tooltipInner: (0, WX.jsx)(FX, {
+          itemName: RX,
+          amount: CX,
+          ii: fX
         }),
-        children: (0, bJ.jsxs)("span", {
-          className: FJ()("BoardChip", {
-            Short: void 0 !== eJ && eJ < cJ
+        children: (0, WX.jsxs)("span", {
+          className: LX()("BoardChip", {
+            Short: void 0 !== fX && fX < CX
           }),
-          children: [(0, bJ.jsx)("span", {
+          children: [(0, WX.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, bJ.jsx)(vJ, {
-              itemName: ZJ
+            children: (0, WX.jsx)(BX, {
+              itemName: RX
             })
-          }), cJ.toLocaleString()]
+          }), CX.toLocaleString()]
         })
       })
     }
-    const VJ = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const UX = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function GJ(JJ) {
-      var ZJ;
+    function FX(XX) {
+      var RX;
       let {
-        itemName: cJ,
-        amount: eJ,
-        xx: sJ
-      } = JJ;
+        itemName: CX,
+        amount: fX,
+        ii: aX
+      } = XX;
       const {
-        t: nJ
-      } = (0, hJ.y)(), WJ = (0, qJ.d)("itemInfo", (JJ => JJ[cJ])), {
-        lore: PJ,
-        droppedBy: xJ
-      } = function(JJ) {
-        if ("string" !== typeof JJ) return {
-          lore: JJ,
+        t: nX
+      } = (0, dX.E)(), AX = (0, QX.g)("itemInfo", (XX => XX[CX])), {
+        lore: oX,
+        droppedBy: iX
+      } = function(XX) {
+        if ("string" !== typeof XX) return {
+          lore: XX,
           droppedBy: null
         };
-        const ZJ = VJ.exec(JJ);
-        return null === ZJ ? {
-          lore: JJ,
+        const RX = UX.exec(XX);
+        return null === RX ? {
+          lore: XX,
           droppedBy: null
         } : {
-          lore: "" === ZJ[1] ? void 0 : ZJ[1],
-          droppedBy: ZJ[2]
+          lore: "" === RX[1] ? void 0 : RX[1],
+          droppedBy: RX[2]
         }
-      }(null === WJ || void 0 === WJ ? void 0 : WJ.description);
-      return (0, bJ.jsxs)("div", {
+      }(null === AX || void 0 === AX ? void 0 : AX.description);
+      return (0, WX.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, bJ.jsxs)("div", {
+        children: [(0, WX.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, bJ.jsx)("span", {
+          children: [(0, WX.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, bJ.jsx)(vJ, {
-              itemName: cJ
+            children: (0, WX.jsx)(BX, {
+              itemName: CX
             })
-          }), (0, bJ.jsx)(pJ.b, {
-            text: null !== (ZJ = null === WJ || void 0 === WJ ? void 0 : WJ.displayName) && void 0 !== ZJ ? ZJ : cJ,
+          }), (0, WX.jsx)(bX.e, {
+            text: null !== (RX = null === AX || void 0 === AX ? void 0 : AX.displayName) && void 0 !== RX ? RX : CX,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== PJ || null !== xJ) && (0, bJ.jsxs)("div", {
+        }), (void 0 !== oX || null !== iX) && (0, WX.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== PJ && (0, bJ.jsx)(pJ.b, {
-            text: PJ,
+          children: [void 0 !== oX && (0, WX.jsx)(bX.e, {
+            text: oX,
             className: "BoardChipTooltipDescription"
-          }), null !== xJ && (0, bJ.jsxs)("span", {
+          }), null !== iX && (0, WX.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, bJ.jsx)("span", {
+            children: [(0, WX.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: nJ(`${EJ}:chipDroppedBy`)
-            }), xJ]
+              children: nX(`${ZX}:chipDroppedBy`)
+            }), iX]
           })]
-        }), void 0 !== sJ && (0, bJ.jsxs)("div", {
-          className: FJ()("BoardChipTooltipHeld", {
-            Short: sJ < eJ
+        }), void 0 !== aX && (0, WX.jsxs)("div", {
+          className: LX()("BoardChipTooltipHeld", {
+            Short: aX < fX
           }),
-          children: [(0, bJ.jsx)("span", {
+          children: [(0, WX.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: nJ(`${EJ}:chipYouHave`)
-          }), (0, bJ.jsxs)("span", {
+            children: nX(`${ZX}:chipYouHave`)
+          }), (0, WX.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, bJ.jsx)("span", {
+            children: [(0, WX.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: sJ.toLocaleString()
-            }), ` / ${eJ.toLocaleString()}`]
-          }), (0, bJ.jsx)("span", {
+              children: aX.toLocaleString()
+            }), ` / ${fX.toLocaleString()}`]
+          }), (0, WX.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, bJ.jsx)("span", {
+            children: (0, WX.jsx)("span", {
               style: {
-                width: (eJ > 0 ? 100 * Math.min(1, sJ / eJ) : 100) + "%"
+                width: (fX > 0 ? 100 * Math.min(1, aX / fX) : 100) + "%"
               }
             })
           })]
@@ -599,81 +599,81 @@ export const modules = {
       })
     }
 
-    function kJ(JJ) {
+    function xX(XX) {
       let {
-        icon: ZJ,
-        name: cJ,
-        selected: eJ,
-        locked: sJ,
-        className: nJ,
-        buttonRef: WJ,
-        onSelect: PJ,
-        children: xJ
-      } = JJ;
-      return (0, bJ.jsxs)("button", {
-        ref: WJ,
+        icon: RX,
+        name: CX,
+        selected: fX,
+        locked: aX,
+        className: nX,
+        buttonRef: AX,
+        onSelect: oX,
+        children: iX
+      } = XX;
+      return (0, WX.jsxs)("button", {
+        ref: AX,
         type: "button",
-        className: FJ()("BoardTile", nJ, {
-          Selected: eJ,
-          Locked: sJ
+        className: LX()("BoardTile", nX, {
+          Selected: fX,
+          Locked: aX
         }),
-        onClick: PJ,
-        children: [(0, bJ.jsx)("span", {
+        onClick: oX,
+        children: [(0, WX.jsx)("span", {
           className: "BoardTileIcon",
-          children: ZJ
-        }), (0, bJ.jsx)("span", {
+          children: RX
+        }), (0, WX.jsx)("span", {
           className: "BoardTileName",
-          children: cJ
-        }), xJ]
+          children: CX
+        }), iX]
       })
     }
 
-    function dJ(JJ) {
+    function yX(XX) {
       let {
-        icon: ZJ,
-        name: cJ,
-        children: eJ
-      } = JJ;
-      return (0, bJ.jsxs)("header", {
+        icon: RX,
+        name: CX,
+        children: fX
+      } = XX;
+      return (0, WX.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, bJ.jsx)("span", {
+        children: [(0, WX.jsx)("span", {
           className: "BoardDetailIcon",
-          children: ZJ
-        }), (0, bJ.jsxs)("div", {
+          children: RX
+        }), (0, WX.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, bJ.jsx)("h3", {
-            children: cJ
-          }), (0, bJ.jsx)("span", {
+          children: [(0, WX.jsx)("h3", {
+            children: CX
+          }), (0, WX.jsx)("span", {
             className: "BoardDetailStatus",
-            children: eJ
+            children: fX
           })]
         })]
       })
     }
 
-    function MJ(JJ) {
+    function kX(XX) {
       let {
-        coins: ZJ,
-        children: cJ
-      } = JJ;
-      return (0, bJ.jsxs)("div", {
+        coins: RX,
+        children: CX
+      } = XX;
+      return (0, WX.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, bJ.jsx)(QJ, {
-          itemName: HJ,
-          amount: ZJ
-        }), cJ]
+        children: [(0, WX.jsx)(MX, {
+          itemName: JX,
+          amount: RX
+        }), CX]
       })
     }
-    var YJ = cJ(40052);
-    const uJ = "containmentCodexView";
-    class OJ extends YJ.b {
+    var mX = CX(40073);
+    const vX = "containmentCodexView";
+    class KX extends mX.d {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = JJ => {
-          this.selectedId = JJ, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = XX => {
+          this.selectedId = XX, this.emit()
         }
       }
-      yh(JJ) {
-        this.entries = JJ.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      ld(XX) {
+        this.entries = XX.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -683,55 +683,55 @@ export const modules = {
         }
       }
     }
-    const KJ = {
-        codexAnyDifficulty: `${EJ}:codexNeedsAny`,
-        codexNormalOnly: `${EJ}:codexNeedsNormal`,
-        codexHardOnly: `${EJ}:codexNeedsHard`
+    const qX = {
+        codexAnyDifficulty: `${ZX}:codexNeedsAny`,
+        codexNormalOnly: `${ZX}:codexNeedsNormal`,
+        codexHardOnly: `${ZX}:codexNeedsHard`
       },
-      lJ = {
+      lX = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      NJ = {
-        codexContained: `${EJ}:codexContainedBadge`,
-        codexEncountered: `${EJ}:codexEncounteredBadge`,
-        codexUnidentified: `${EJ}:codexUnidentifiedBadge`
+      YX = {
+        codexContained: `${ZX}:codexContainedBadge`,
+        codexEncountered: `${ZX}:codexEncounteredBadge`,
+        codexUnidentified: `${ZX}:codexUnidentifiedBadge`
       },
-      yJ = ["94%", "81%", "88%", "46%", "72%"];
+      DX = ["94%", "81%", "88%", "46%", "72%"];
 
-    function DJ(JJ) {
+    function IX(XX) {
       let {
-        entry: ZJ
-      } = JJ;
+        entry: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, hJ.y)();
-      return (0, bJ.jsx)("span", {
-        className: FJ()("BoardBadge", lJ[ZJ.codexEntryState]),
-        children: cJ(NJ[ZJ.codexEntryState])
+        t: CX
+      } = (0, dX.E)();
+      return (0, WX.jsx)("span", {
+        className: LX()("BoardBadge", lX[RX.codexEntryState]),
+        children: CX(YX[RX.codexEntryState])
       })
     }
 
-    function BJ(JJ) {
+    function wX(XX) {
       const {
-        t: ZJ
-      } = (0, hJ.y)();
-      return "codexUnidentified" === JJ.codexEntryState ? ZJ(`${EJ}:codexUnidentifiedName`) : JJ.codexEntryName
+        t: RX
+      } = (0, dX.E)();
+      return "codexUnidentified" === XX.codexEntryState ? RX(`${ZX}:codexUnidentifiedName`) : XX.codexEntryName
     }
 
-    function rJ(JJ) {
+    function HX(XX) {
       let {
-        entry: ZJ
-      } = JJ;
-      return "codexUnidentified" === ZJ.codexEntryState ? (0, bJ.jsx)(vJ, {
+        entry: RX
+      } = XX;
+      return "codexUnidentified" === RX.codexEntryState ? (0, WX.jsx)(BX, {
         itemName: "Book"
-      }) : (0, bJ.jsxs)("span", {
+      }) : (0, WX.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, bJ.jsx)(zJ, {
-          anomalyId: ZJ.codexEntryId,
-          caught: "codexContained" === ZJ.codexEntryState
-        }), (0, bJ.jsx)("img", {
+        children: [(0, WX.jsx)(VX, {
+          anomalyId: RX.codexEntryId,
+          caught: "codexContained" === RX.codexEntryState
+        }), (0, WX.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -740,27 +740,27 @@ export const modules = {
       })
     }
 
-    function mJ(JJ) {
+    function sX(XX) {
       let {
-        entry: ZJ,
-        selected: cJ,
-        onSelect: eJ
-      } = JJ;
-      const sJ = "codexUnidentified" === ZJ.codexEntryState;
-      return (0, bJ.jsxs)(kJ, {
-        icon: (0, bJ.jsx)(rJ, {
-          entry: ZJ
+        entry: RX,
+        selected: CX,
+        onSelect: fX
+      } = XX;
+      const aX = "codexUnidentified" === RX.codexEntryState;
+      return (0, WX.jsxs)(xX, {
+        icon: (0, WX.jsx)(HX, {
+          entry: RX
         }),
-        name: BJ(ZJ),
-        selected: cJ,
-        locked: sJ,
-        className: FJ()("CodexFolder", lJ[ZJ.codexEntryState]),
+        name: wX(RX),
+        selected: CX,
+        locked: aX,
+        className: LX()("CodexFolder", lX[RX.codexEntryState]),
         onSelect: () => {
-          eJ(ZJ.codexEntryId)
+          fX(RX.codexEntryId)
         },
-        children: [!sJ && (0, bJ.jsx)(DJ, {
-          entry: ZJ
-        }), sJ && (0, bJ.jsx)("img", {
+        children: [!aX && (0, WX.jsx)(IX, {
+          entry: RX
+        }), aX && (0, WX.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -769,176 +769,176 @@ export const modules = {
       })
     }
 
-    function fJ(JJ) {
+    function OX(XX) {
       let {
-        count: ZJ
-      } = JJ;
-      const cJ = [];
-      for (let eJ = Math.min(ZJ, 25); eJ > 0; eJ -= 5) cJ.push(Math.min(eJ, 5));
-      return (0, bJ.jsx)("span", {
+        count: RX
+      } = XX;
+      const CX = [];
+      for (let fX = Math.min(RX, 25); fX > 0; fX -= 5) CX.push(Math.min(fX, 5));
+      return (0, WX.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: cJ.map(((JJ, ZJ) => (0, bJ.jsx)("span", {
-          className: FJ()("CodexTallyGroup", {
-            Gate: 5 === JJ
+        children: CX.map(((XX, RX) => (0, WX.jsx)("span", {
+          className: LX()("CodexTallyGroup", {
+            Gate: 5 === XX
           }),
           children: Array.from({
-            length: Math.min(JJ, 4)
-          }, ((JJ, ZJ) => (0, bJ.jsx)("span", {
+            length: Math.min(XX, 4)
+          }, ((XX, RX) => (0, WX.jsx)("span", {
             className: "CodexTallyMark"
-          }, ZJ)))
-        }, ZJ)))
+          }, RX)))
+        }, RX)))
       })
     }
 
-    function XJ(JJ) {
+    function gX(XX) {
       let {
-        contained: ZJ,
-        total: cJ
-      } = JJ;
+        contained: RX,
+        total: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)();
-      return (0, bJ.jsxs)("div", {
+        t: fX
+      } = (0, dX.E)();
+      return (0, WX.jsxs)("div", {
         className: "CodexProgress",
-        children: [eJ(`${EJ}:codexProgress`, {
-          contained: String(ZJ),
-          total: String(cJ)
-        }), (0, bJ.jsx)("span", {
+        children: [fX(`${ZX}:codexProgress`, {
+          contained: String(RX),
+          total: String(CX)
+        }), (0, WX.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, bJ.jsx)("span", {
+          children: (0, WX.jsx)("span", {
             style: {
-              width: ZJ / cJ * 100 + "%"
+              width: RX / CX * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function UJ(JJ) {
+    function EX(XX) {
       let {
-        entry: ZJ,
-        fileNumber: cJ
-      } = JJ;
+        entry: RX,
+        fileNumber: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)(), sJ = "codexContained" === ZJ.codexEntryState;
-      return (0, bJ.jsx)("section", {
+        t: fX
+      } = (0, dX.E)(), aX = "codexContained" === RX.codexEntryState;
+      return (0, WX.jsx)("section", {
         className: "BoardDetail",
-        children: (0, bJ.jsxs)("article", {
-          className: FJ()("CodexDossier", lJ[ZJ.codexEntryState]),
-          children: [(0, bJ.jsx)("span", {
+        children: (0, WX.jsxs)("article", {
+          className: LX()("CodexDossier", lX[RX.codexEntryState]),
+          children: [(0, WX.jsx)("span", {
             className: "CodexFileNumber",
-            children: eJ(`${EJ}:codexFileNumber`, {
-              number: String(cJ).padStart(3, "0")
+            children: fX(`${ZX}:codexFileNumber`, {
+              number: String(CX).padStart(3, "0")
             })
-          }), (0, bJ.jsx)(dJ, {
-            icon: (0, bJ.jsx)(rJ, {
-              entry: ZJ
+          }), (0, WX.jsx)(yX, {
+            icon: (0, WX.jsx)(HX, {
+              entry: RX
             }),
-            name: BJ(ZJ),
-            children: (0, bJ.jsx)(DJ, {
-              entry: ZJ
+            name: wX(RX),
+            children: (0, WX.jsx)(IX, {
+              entry: RX
             })
-          }), sJ && (0, bJ.jsxs)(bJ.Fragment, {
-            children: [(0, bJ.jsx)("p", {
+          }), aX && (0, WX.jsxs)(WX.Fragment, {
+            children: [(0, WX.jsx)("p", {
               className: "BoardDescription",
-              children: ZJ.codexEntryLore
-            }), (0, bJ.jsxs)("p", {
+              children: RX.codexEntryLore
+            }), (0, WX.jsxs)("p", {
               className: "CodexTally",
-              children: [eJ(`${EJ}:codexContainments`, {
-                count: String(ZJ.codexEntryContainedCount)
-              }), (0, bJ.jsx)(fJ, {
-                count: ZJ.codexEntryContainedCount
+              children: [fX(`${ZX}:codexContainments`, {
+                count: String(RX.codexEntryContainedCount)
+              }), (0, WX.jsx)(OX, {
+                count: RX.codexEntryContainedCount
               })]
-            }), (0, bJ.jsx)("span", {
+            }), (0, WX.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: eJ(`${EJ}:codexContainedBadge`)
+              children: fX(`${ZX}:codexContainedBadge`)
             })]
-          }), !sJ && (0, bJ.jsxs)(bJ.Fragment, {
-            children: [(0, bJ.jsxs)("div", {
+          }), !aX && (0, WX.jsxs)(WX.Fragment, {
+            children: [(0, WX.jsxs)("div", {
               className: "CodexRedaction",
-              children: [yJ.map((JJ => (0, bJ.jsx)("span", {
+              children: [DX.map((XX => (0, WX.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: JJ
+                  width: XX
                 }
-              }, JJ))), (0, bJ.jsx)("p", {
+              }, XX))), (0, WX.jsx)("p", {
                 className: "CodexRedacted",
-                children: eJ(`${EJ}:codexRedacted`)
+                children: fX(`${ZX}:codexRedacted`)
               })]
-            }), "" !== ZJ.codexEntryHint && (0, bJ.jsxs)("aside", {
+            }), "" !== RX.codexEntryHint && (0, WX.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, bJ.jsx)("h4", {
-                children: eJ(`${EJ}:codexHintLabel`)
-              }), (0, bJ.jsx)("p", {
-                children: ZJ.codexEntryHint
+              children: [(0, WX.jsx)("h4", {
+                children: fX(`${ZX}:codexHintLabel`)
+              }), (0, WX.jsx)("p", {
+                children: RX.codexEntryHint
               })]
-            }), (0, bJ.jsx)("p", {
+            }), (0, WX.jsx)("p", {
               className: "CodexClearance",
-              children: eJ(KJ[ZJ.codexEntryDifficulty])
+              children: fX(qX[RX.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function TJ(JJ) {
+    function tX(XX) {
       let {
-        controller: ZJ
-      } = JJ;
-      const cJ = (0, iJ.h)(uJ, ZJ.getSnapshot()),
+        controller: RX
+      } = XX;
+      const CX = (0, cX.d)(vX, RX.getSnapshot()),
         {
-          t: eJ
-        } = (0, hJ.y)();
-      if (0 === cJ.entries.length) return null;
-      const sJ = cJ.entries.find((JJ => JJ.codexEntryId === cJ.selectedId)),
-        nJ = cJ.entries.filter((JJ => "codexContained" === JJ.codexEntryState)).length,
-        WJ = cJ.entries.map((JJ => JJ.codexEntryId)).sort().indexOf(sJ.codexEntryId) + 1;
-      return (0, bJ.jsxs)(aJ, {
-        open: cJ.open,
-        onDismiss: ZJ.dismiss,
-        title: eJ(`${EJ}:codexTitle`),
+          t: fX
+        } = (0, dX.E)();
+      if (0 === CX.entries.length) return null;
+      const aX = CX.entries.find((XX => XX.codexEntryId === CX.selectedId)),
+        nX = CX.entries.filter((XX => "codexContained" === XX.codexEntryState)).length,
+        AX = CX.entries.map((XX => XX.codexEntryId)).sort().indexOf(aX.codexEntryId) + 1;
+      return (0, WX.jsxs)(pX, {
+        open: CX.open,
+        onDismiss: RX.dismiss,
+        title: fX(`${ZX}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, bJ.jsx)(XJ, {
-          contained: nJ,
-          total: cJ.entries.length
+        headerExtra: (0, WX.jsx)(gX, {
+          contained: nX,
+          total: CX.entries.length
         }),
-        children: [(0, bJ.jsx)("div", {
+        children: [(0, WX.jsx)("div", {
           className: "BoardTiles",
-          children: cJ.entries.map((JJ => (0, bJ.jsx)(mJ, {
-            entry: JJ,
-            selected: JJ === sJ,
-            onSelect: ZJ.select
-          }, JJ.codexEntryId)))
-        }), (0, bJ.jsx)(UJ, {
-          entry: sJ,
-          fileNumber: WJ
+          children: CX.entries.map((XX => (0, WX.jsx)(sX, {
+            entry: XX,
+            selected: XX === aX,
+            onSelect: RX.select
+          }, XX.codexEntryId)))
+        }), (0, WX.jsx)(EX, {
+          entry: aX,
+          fileNumber: AX
         })]
       })
     }
-    var oJ = cJ(378);
-    class JZ extends YJ.b {
-      constructor(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        super(JJ, ZJ, cJ), this.pacer = eJ, this.command = sJ, this.predict = nJ, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribePacer = void 0, this.select = JJ => {
-          this.selectedId = JJ, this.emit()
-        }, this.act = (JJ, ZJ) => {
-          if (!this.open || null === this.board || !this.pacer.send(`${this.command} ${JJ} ${ZJ}`, this.rollBack)) return;
-          const cJ = this.predict(this.board, JJ, ZJ);
-          null !== cJ && (this.board = cJ.board, this.notice = cJ.notice, this.emit())
+    var rX = CX(395);
+    class XR extends mX.d {
+      constructor(XX, RX, CX, fX, aX, nX) {
+        super(XX, RX, CX), this.pacer = fX, this.command = aX, this.predict = nX, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribePacer = void 0, this.select = XX => {
+          this.selectedId = XX, this.emit()
+        }, this.act = (XX, RX) => {
+          if (!this.open || null === this.board || !this.pacer.send(`${this.command} ${XX} ${RX}`, this.rollBack)) return;
+          const CX = this.predict(this.board, XX, RX);
+          null !== CX && (this.board = CX.board, this.notice = CX.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribePacer = eJ.subscribe((() => {
+        }, this.unsubscribePacer = fX.subscribe((() => {
           this.emit()
         }))
       }
-      yh(JJ) {
-        const ZJ = this.messageOpens(JJ);
-        if (ZJ && this.open) return this.board === this.confirmed && (this.board = JJ), this.confirmed = JJ, void this.emit();
-        if (this.board = JJ, this.confirmed = JJ, this.pacer.onReply(), ZJ) return this.notice = null, this.selectedId = this.openingSelection(JJ), void this.show();
-        const cJ = this.messageNotice(JJ);
-        null !== cJ && (this.notice = cJ), this.emit()
+      ld(XX) {
+        const RX = this.messageOpens(XX);
+        if (RX && this.open) return this.board === this.confirmed && (this.board = XX), this.confirmed = XX, void this.emit();
+        if (this.board = XX, this.confirmed = XX, this.pacer.onReply(), RX) return this.notice = null, this.selectedId = this.openingSelection(XX), void this.show();
+        const CX = this.messageNotice(XX);
+        null !== CX && (this.notice = CX), this.emit()
       }
       dispose() {
         this.unsubscribePacer(), super.dispose()
@@ -948,153 +948,153 @@ export const modules = {
       }
     }
 
-    function ZZ(JJ, ZJ) {
-      return JJ.loadoutCoins >= ZJ.loadoutCostCoins && ZJ.loadoutCostParts.every((ZJ => function(JJ, ZJ) {
-        return cZ(JJ, ZJ).loadoutHeldPartAmount
-      }(JJ, ZJ.loadoutPartCurrency) >= ZJ.loadoutPartAmount))
+    function RR(XX, RX) {
+      return XX.loadoutCoins >= RX.loadoutCostCoins && RX.loadoutCostParts.every((RX => function(XX, RX) {
+        return CR(XX, RX).loadoutHeldPartAmount
+      }(XX, RX.loadoutPartCurrency) >= RX.loadoutPartAmount))
     }
 
-    function cZ(JJ, ZJ) {
-      return JJ.loadoutHeldParts.find((JJ => JJ.loadoutHeldPartCurrency === ZJ))
+    function CR(XX, RX) {
+      return XX.loadoutHeldParts.find((XX => XX.loadoutHeldPartCurrency === RX))
     }
 
-    function eZ(JJ, ZJ) {
-      return JJ.loadoutSlots.find((JJ => JJ.loadoutSlotKind === ZJ))
+    function fR(XX, RX) {
+      return XX.loadoutSlots.find((XX => XX.loadoutSlotKind === RX))
     }
 
-    function sZ(JJ) {
-      return JJ.loadoutPerks.filter((JJ => JJ.loadoutPerkEquipped)).length >= JJ.loadoutMaxPerks
+    function aR(XX) {
+      return XX.loadoutPerks.filter((XX => XX.loadoutPerkEquipped)).length >= XX.loadoutMaxPerks
     }
 
-    function nZ(JJ, ZJ, cJ) {
-      for (const sJ of JJ.loadoutSlots) {
-        const eJ = sJ.loadoutSlotOptions.find((JJ => JJ.loadoutOptionId === cJ));
-        if (eJ) return "loadoutArmour" === sJ.loadoutSlotKind ? PZ(JJ, sJ, eJ, ZJ) : WZ(JJ, sJ, eJ, ZJ)
+    function nR(XX, RX, CX) {
+      for (const aX of XX.loadoutSlots) {
+        const fX = aX.loadoutSlotOptions.find((XX => XX.loadoutOptionId === CX));
+        if (fX) return "loadoutArmour" === aX.loadoutSlotKind ? oR(XX, aX, fX, RX) : AR(XX, aX, fX, RX)
       }
-      const eJ = JJ.loadoutPerks.find((JJ => JJ.loadoutPerkId === cJ));
-      return eJ ? function(JJ, ZJ, cJ) {
-        const eJ = ZJ.loadoutPerkOwned,
-          sJ = ZJ.loadoutPerkEquipped,
-          nJ = ZJ.loadoutPerkName,
-          WJ = sZ(JJ);
-        if ("loadoutUnlock" === cJ) {
-          if (eJ || !ZZ(JJ, ZJ.loadoutPerkCost)) return null;
-          const cJ = {
-            ...ZJ,
+      const fX = XX.loadoutPerks.find((XX => XX.loadoutPerkId === CX));
+      return fX ? function(XX, RX, CX) {
+        const fX = RX.loadoutPerkOwned,
+          aX = RX.loadoutPerkEquipped,
+          nX = RX.loadoutPerkName,
+          AX = aR(XX);
+        if ("loadoutUnlock" === CX) {
+          if (fX || !RR(XX, RX.loadoutPerkCost)) return null;
+          const CX = {
+            ...RX,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !WJ
+            loadoutPerkEquipped: !AX
           };
           return {
-            board: FZ(iZ(JJ, ZJ.loadoutPerkCost), cJ),
-            notice: hZ(WJ ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", nJ)
+            board: LR(cR(XX, RX.loadoutPerkCost), CX),
+            notice: dR(AX ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", nX)
           }
         }
-        if ("loadoutUpgrade" === cJ || !eJ || "loadoutEquip" === cJ === sJ || !sJ && WJ) return null;
+        if ("loadoutUpgrade" === CX || !fX || "loadoutEquip" === CX === aX || !aX && AX) return null;
         return {
-          board: FZ(JJ, {
-            ...ZJ,
-            loadoutPerkEquipped: !sJ
+          board: LR(XX, {
+            ...RX,
+            loadoutPerkEquipped: !aX
           }),
-          notice: hZ(sJ ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", nJ)
+          notice: dR(aX ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", nX)
         }
-      }(JJ, eJ, ZJ) : null
+      }(XX, fX, RX) : null
     }
 
-    function WZ(JJ, ZJ, cJ, eJ) {
-      const sJ = cJ.loadoutOptionOwnedTier,
-        nJ = cJ.loadoutOptionName;
-      if ("loadoutEquip" === eJ) return 0 === sJ ? null : {
-        board: xZ(JJ, ZJ, cJ.loadoutOptionId, null),
-        notice: hZ("loadoutNoticeEquipped", nJ)
+    function AR(XX, RX, CX, fX) {
+      const aX = CX.loadoutOptionOwnedTier,
+        nX = CX.loadoutOptionName;
+      if ("loadoutEquip" === fX) return 0 === aX ? null : {
+        board: iR(XX, RX, CX.loadoutOptionId, null),
+        notice: dR("loadoutNoticeEquipped", nX)
       };
-      const WJ = "loadoutUnlock" === eJ;
-      if (WJ && 0 !== sJ || "loadoutUpgrade" === eJ && (0 === sJ || sJ >= cJ.loadoutOptionTiers.length) || "loadoutUnequip" === eJ) return null;
-      const PJ = cJ.loadoutOptionTiers[sJ].loadoutTierCost;
-      if (!ZZ(JJ, PJ)) return null;
-      const xJ = {
-          ...cJ,
-          loadoutOptionOwnedTier: sJ + 1
+      const AX = "loadoutUnlock" === fX;
+      if (AX && 0 !== aX || "loadoutUpgrade" === fX && (0 === aX || aX >= CX.loadoutOptionTiers.length) || "loadoutUnequip" === fX) return null;
+      const oX = CX.loadoutOptionTiers[aX].loadoutTierCost;
+      if (!RR(XX, oX)) return null;
+      const iX = {
+          ...CX,
+          loadoutOptionOwnedTier: aX + 1
         },
-        FJ = WJ ? cJ.loadoutOptionId : ZJ.loadoutSlotEquippedId;
+        LX = AX ? CX.loadoutOptionId : RX.loadoutSlotEquippedId;
       return {
-        board: xZ(iZ(JJ, PJ), ZJ, FJ, xJ),
-        notice: WJ ? hZ("loadoutNoticeUnlocked", nJ) : hZ("loadoutNoticeUpgraded", nJ, sJ + 1)
+        board: iR(cR(XX, oX), RX, LX, iX),
+        notice: AX ? dR("loadoutNoticeUnlocked", nX) : dR("loadoutNoticeUpgraded", nX, aX + 1)
       }
     }
 
-    function PZ(JJ, ZJ, cJ, eJ) {
-      const sJ = cJ.loadoutOptionOwnedTier > 0,
-        nJ = cJ.loadoutOptionName;
-      if ("loadoutEquip" === eJ && sJ) return {
-        board: xZ(JJ, ZJ, cJ.loadoutOptionId, null),
-        notice: hZ("loadoutNoticeEquipped", nJ)
+    function oR(XX, RX, CX, fX) {
+      const aX = CX.loadoutOptionOwnedTier > 0,
+        nX = CX.loadoutOptionName;
+      if ("loadoutEquip" === fX && aX) return {
+        board: iR(XX, RX, CX.loadoutOptionId, null),
+        notice: dR("loadoutNoticeEquipped", nX)
       };
-      const WJ = cJ.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== eJ || sJ || !ZZ(JJ, WJ) ? null : {
-        board: xZ(iZ(JJ, WJ), ZJ, cJ.loadoutOptionId, {
-          ...cJ,
+      const AX = CX.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== fX || aX || !RR(XX, AX) ? null : {
+        board: iR(cR(XX, AX), RX, CX.loadoutOptionId, {
+          ...CX,
           loadoutOptionOwnedTier: 1
         }),
-        notice: hZ("loadoutNoticeUnlocked", nJ)
+        notice: dR("loadoutNoticeUnlocked", nX)
       }
     }
 
-    function xZ(JJ, ZJ, cJ, eJ) {
-      const sJ = {
-        ...ZJ,
-        loadoutSlotEquippedId: cJ,
-        loadoutSlotOptions: ZJ.loadoutSlotOptions.map((JJ => null !== eJ && JJ.loadoutOptionId === eJ.loadoutOptionId ? eJ : JJ))
+    function iR(XX, RX, CX, fX) {
+      const aX = {
+        ...RX,
+        loadoutSlotEquippedId: CX,
+        loadoutSlotOptions: RX.loadoutSlotOptions.map((XX => null !== fX && XX.loadoutOptionId === fX.loadoutOptionId ? fX : XX))
       };
       return {
-        ...JJ,
-        loadoutSlots: JJ.loadoutSlots.map((JJ => JJ === ZJ ? sJ : JJ))
+        ...XX,
+        loadoutSlots: XX.loadoutSlots.map((XX => XX === RX ? aX : XX))
       }
     }
 
-    function FZ(JJ, ZJ) {
+    function LR(XX, RX) {
       return {
-        ...JJ,
-        loadoutPerks: JJ.loadoutPerks.map((JJ => JJ.loadoutPerkId === ZJ.loadoutPerkId ? ZJ : JJ))
+        ...XX,
+        loadoutPerks: XX.loadoutPerks.map((XX => XX.loadoutPerkId === RX.loadoutPerkId ? RX : XX))
       }
     }
 
-    function iZ(JJ, ZJ) {
+    function cR(XX, RX) {
       return {
-        ...JJ,
-        loadoutCoins: JJ.loadoutCoins - ZJ.loadoutCostCoins,
-        loadoutHeldParts: JJ.loadoutHeldParts.map((JJ => {
-          const cJ = ZJ.loadoutCostParts.find((ZJ => ZJ.loadoutPartCurrency === JJ.loadoutHeldPartCurrency));
-          return cJ ? {
-            ...JJ,
-            loadoutHeldPartAmount: JJ.loadoutHeldPartAmount - cJ.loadoutPartAmount
-          } : JJ
+        ...XX,
+        loadoutCoins: XX.loadoutCoins - RX.loadoutCostCoins,
+        loadoutHeldParts: XX.loadoutHeldParts.map((XX => {
+          const CX = RX.loadoutCostParts.find((RX => RX.loadoutPartCurrency === XX.loadoutHeldPartCurrency));
+          return CX ? {
+            ...XX,
+            loadoutHeldPartAmount: XX.loadoutHeldPartAmount - CX.loadoutPartAmount
+          } : XX
         }))
       }
     }
 
-    function hZ(JJ, ZJ) {
+    function dR(XX, RX) {
       return {
-        loadoutNoticeKey: JJ,
+        loadoutNoticeKey: XX,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: ZJ,
+        loadoutNoticeName: RX,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const SZ = "containmentLoadoutView";
-    class RZ extends JZ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        super(JJ, ZJ, cJ, eJ, "loadout", nZ), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = JJ => {
-          this.slot = JJ, this.selectedId = CZ(this.board, JJ), this.emit()
+    const hR = "containmentLoadoutView";
+    class PR extends XR {
+      constructor(XX, RX, CX, fX) {
+        super(XX, RX, CX, fX, "loadout", nR), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = XX => {
+          this.slot = XX, this.selectedId = GR(this.board, XX), this.emit()
         }
       }
-      messageOpens(JJ) {
-        return JJ.loadoutMessageOpens
+      messageOpens(XX) {
+        return XX.loadoutMessageOpens
       }
-      messageNotice(JJ) {
-        return JJ.loadoutNotice
+      messageNotice(XX) {
+        return XX.loadoutNotice
       }
-      openingSelection(JJ) {
-        return CZ(JJ, this.slot)
+      openingSelection(XX) {
+        return GR(XX, this.slot)
       }
       buildSnapshot() {
         return {
@@ -1108,765 +1108,765 @@ export const modules = {
       }
     }
 
-    function CZ(JJ, ZJ) {
-      if ("loadoutPerks" === ZJ) {
-        var cJ;
-        const ZJ = JJ.loadoutPerks;
-        return (null !== (cJ = ZJ.find((JJ => JJ.loadoutPerkEquipped))) && void 0 !== cJ ? cJ : ZJ[0]).loadoutPerkId
+    function GR(XX, RX) {
+      if ("loadoutPerks" === RX) {
+        var CX;
+        const RX = XX.loadoutPerks;
+        return (null !== (CX = RX.find((XX => XX.loadoutPerkEquipped))) && void 0 !== CX ? CX : RX[0]).loadoutPerkId
       }
-      return eZ(JJ, ZJ).loadoutSlotEquippedId
+      return fR(XX, RX).loadoutSlotEquippedId
     }
-    const tZ = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var gZ = cJ(38352),
-      pZ = cJ(1308);
-    const qZ = {
-        loadoutPrimary: `${EJ}:loadoutSlotPrimary`,
-        loadoutSecondary: `${EJ}:loadoutSlotSecondary`,
-        loadoutOffensive: `${EJ}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${EJ}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${EJ}:loadoutSlotArmour`,
-        loadoutPerks: `${EJ}:loadoutSlotPerks`
+    const NR = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var eR = CX(38341),
+      bR = CX(1356);
+    const QR = {
+        loadoutPrimary: `${ZX}:loadoutSlotPrimary`,
+        loadoutSecondary: `${ZX}:loadoutSlotSecondary`,
+        loadoutOffensive: `${ZX}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${ZX}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${ZX}:loadoutSlotArmour`,
+        loadoutPerks: `${ZX}:loadoutSlotPerks`
       },
-      jZ = {
+      TR = {
         section: "right",
-        GR: "bottom",
+        UP: "bottom",
         act: "top"
       },
-      IZ = (0, eJ.createContext)({
+      uR = (0, fX.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function wZ() {
+    function jR() {
       const {
-        step: JJ,
-        targetRef: ZJ
-      } = (0, eJ.useContext)(IZ);
-      return (cJ, eJ) => (null === JJ || void 0 === JJ ? void 0 : JJ.kind) === cJ && JJ.id === eJ ? ZJ : void 0
+        step: XX,
+        targetRef: RX
+      } = (0, fX.useContext)(uR);
+      return (CX, fX) => (null === XX || void 0 === XX ? void 0 : XX.kind) === CX && XX.id === fX ? RX : void 0
     }
 
-    function LZ(JJ, ZJ) {
-      const cJ = ZJ.loadoutTargetId;
-      if ("loadoutPerks" === ZJ.loadoutTargetSection) {
-        const ZJ = JJ.loadoutPerks.find((JJ => JJ.loadoutPerkId === cJ));
+    function SR(XX, RX) {
+      const CX = RX.loadoutTargetId;
+      if ("loadoutPerks" === RX.loadoutTargetSection) {
+        const RX = XX.loadoutPerks.find((XX => XX.loadoutPerkId === CX));
         return {
-          name: ZJ.loadoutPerkName,
-          owned: ZJ.loadoutPerkOwned,
-          equipped: ZJ.loadoutPerkEquipped
+          name: RX.loadoutPerkName,
+          owned: RX.loadoutPerkOwned,
+          equipped: RX.loadoutPerkEquipped
         }
       }
-      const eJ = eZ(JJ, ZJ.loadoutTargetSection),
-        sJ = eJ.loadoutSlotOptions.find((JJ => JJ.loadoutOptionId === cJ));
+      const fX = fR(XX, RX.loadoutTargetSection),
+        aX = fX.loadoutSlotOptions.find((XX => XX.loadoutOptionId === CX));
       return {
-        name: sJ.loadoutOptionName,
-        owned: sJ.loadoutOptionOwnedTier > 0,
-        equipped: eJ.loadoutSlotEquippedId === cJ
+        name: aX.loadoutOptionName,
+        owned: aX.loadoutOptionOwnedTier > 0,
+        equipped: fX.loadoutSlotEquippedId === CX
       }
     }
 
-    function AZ(JJ, ZJ, cJ, eJ) {
-      const [sJ, nJ] = JJ(`${EJ}:${ZJ}`, {
-        [cJ]: "\x01"
+    function zR(XX, RX, CX, fX) {
+      const [aX, nX] = XX(`${ZX}:${RX}`, {
+        [CX]: "\x01"
       }).split("\x01");
-      return (0, bJ.jsxs)(bJ.Fragment, {
-        children: [sJ, (0, bJ.jsx)("span", {
+      return (0, WX.jsxs)(WX.Fragment, {
+        children: [aX, (0, WX.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: eJ
-        }), nJ]
+          children: fX
+        }), nX]
       })
     }
 
-    function bZ(JJ) {
+    function WR(XX) {
       let {
-        view: ZJ,
-        onDismiss: cJ,
-        children: sJ
-      } = JJ;
+        view: RX,
+        onDismiss: CX,
+        children: aX
+      } = XX;
       const {
-        t: nJ
-      } = (0, hJ.y)(), WJ = ZJ.loadout, PJ = ZJ.open ? WJ.loadoutWalkthrough.map((JJ => ({
-        target: JJ,
-        info: LZ(WJ, JJ)
-      }))).find((JJ => {
+        t: nX
+      } = (0, dX.E)(), AX = RX.loadout, oX = RX.open ? AX.loadoutWalkthrough.map((XX => ({
+        target: XX,
+        info: SR(AX, XX)
+      }))).find((XX => {
         let {
-          info: ZJ
-        } = JJ;
-        return !ZJ.equipped
+          info: RX
+        } = XX;
+        return !RX.equipped
       })) : void 0;
-      let xJ = null,
-        FJ = null;
-      if (void 0 !== PJ) {
+      let iX = null,
+        LX = null;
+      if (void 0 !== oX) {
         const {
-          target: JJ,
-          info: cJ
-        } = PJ;
-        ZJ.slot !== JJ.loadoutTargetSection ? (xJ = {
+          target: XX,
+          info: CX
+        } = oX;
+        RX.slot !== XX.loadoutTargetSection ? (iX = {
           kind: "section",
-          id: JJ.loadoutTargetSection
-        }, FJ = AZ(nJ, "loadoutWalkthroughSection", "section", nJ(qZ[JJ.loadoutTargetSection]))) : ZJ.selectedId !== JJ.loadoutTargetId ? (xJ = {
-          kind: "GR",
-          id: JJ.loadoutTargetId
-        }, FJ = AZ(nJ, "loadoutWalkthroughPick", "name", cJ.name)) : (xJ = {
+          id: XX.loadoutTargetSection
+        }, LX = zR(nX, "loadoutWalkthroughSection", "section", nX(QR[XX.loadoutTargetSection]))) : RX.selectedId !== XX.loadoutTargetId ? (iX = {
+          kind: "UP",
+          id: XX.loadoutTargetId
+        }, LX = zR(nX, "loadoutWalkthroughPick", "name", CX.name)) : (iX = {
           kind: "act",
-          id: JJ.loadoutTargetId
-        }, FJ = AZ(nJ, cJ.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", cJ.name))
+          id: XX.loadoutTargetId
+        }, LX = zR(nX, CX.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", CX.name))
       }
-      const iJ = null === xJ ? null : function(JJ) {
-          return `${JJ.kind}:${JJ.id}`
-        }(xJ),
-        [SJ, RJ] = (0, eJ.useState)(null),
-        CJ = (0, eJ.useCallback)((JJ => {
-          RJ((ZJ => null !== JJ ? {
-            key: iJ,
-            node: JJ
-          } : (null === ZJ || void 0 === ZJ ? void 0 : ZJ.key) === iJ ? null : ZJ))
-        }), [iJ]),
-        tJ = null !== iJ && (null === SJ || void 0 === SJ ? void 0 : SJ.key) === iJ ? SJ.node : null;
-      return (0, bJ.jsxs)(IZ.Provider, {
+      const cX = null === iX ? null : function(XX) {
+          return `${XX.kind}:${XX.id}`
+        }(iX),
+        [hX, PX] = (0, fX.useState)(null),
+        GX = (0, fX.useCallback)((XX => {
+          PX((RX => null !== XX ? {
+            key: cX,
+            node: XX
+          } : (null === RX || void 0 === RX ? void 0 : RX.key) === cX ? null : RX))
+        }), [cX]),
+        NX = null !== cX && (null === hX || void 0 === hX ? void 0 : hX.key) === cX ? hX.node : null;
+      return (0, WX.jsxs)(uR.Provider, {
         value: {
-          step: xJ,
-          targetRef: CJ
+          step: iX,
+          targetRef: GX
         },
-        children: [sJ, null !== xJ && null !== tJ && (0, bJ.jsx)(EZ, {
-          target: tJ,
-          placement: jZ[xJ.kind],
-          onDismiss: cJ,
-          children: FJ
-        }, iJ)]
+        children: [aX, null !== iX && null !== NX && (0, WX.jsx)(ZR, {
+          target: NX,
+          placement: TR[iX.kind],
+          onDismiss: CX,
+          children: LX
+        }, cX)]
       })
     }
 
-    function EZ(JJ) {
+    function ZR(XX) {
       let {
-        target: ZJ,
-        placement: cJ,
-        onDismiss: sJ,
-        children: nJ
-      } = JJ;
+        target: RX,
+        placement: CX,
+        onDismiss: aX,
+        children: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, hJ.y)(), PJ = (0, eJ.useRef)(ZJ);
-      return PJ.current = ZJ, (0, pZ.r)("popup", PJ, sJ), (0, bJ.jsxs)(gZ.h, {
-        target: ZJ,
-        placement: cJ,
+        t: AX
+      } = (0, dX.E)(), oX = (0, fX.useRef)(RX);
+      return oX.current = RX, (0, bR.q)("popup", oX, aX), (0, WX.jsxs)(eR.h, {
+        target: RX,
+        placement: CX,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, bJ.jsxs)("div", {
+        children: [(0, WX.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, bJ.jsx)("img", {
+          children: [(0, WX.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: tZ,
+            src: NR,
             alt: "",
             draggable: !1
-          }), (0, bJ.jsx)("span", {
+          }), (0, WX.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: WJ(`${EJ}:operatorName`)
-          }), (0, bJ.jsx)(CJ.m, {
-            onClick: sJ,
-            ariaLabel: WJ(`${EJ}:loadoutWalkthroughClose`),
+            children: AX(`${ZX}:operatorName`)
+          }), (0, WX.jsx)(GX.j, {
+            onClick: aX,
+            ariaLabel: AX(`${ZX}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, bJ.jsx)("p", {
+        }), (0, WX.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: nJ
+          children: nX
         })]
       })
     }
-    const HZ = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const JR = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function aZ(JJ) {
+    function pR(XX) {
       let {
-        cost: ZJ,
-        loadout: cJ
-      } = JJ;
+        cost: RX,
+        loadout: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)();
-      return ZJ.loadoutCostCoins <= 0 && 0 === ZJ.loadoutCostParts.length ? (0, bJ.jsx)("span", {
+        t: fX
+      } = (0, dX.E)();
+      return RX.loadoutCostCoins <= 0 && 0 === RX.loadoutCostParts.length ? (0, WX.jsx)("span", {
         className: "LoadoutCost",
-        children: eJ(`${EJ}:loadoutFree`)
-      }) : (0, bJ.jsxs)("span", {
+        children: fX(`${ZX}:loadoutFree`)
+      }) : (0, WX.jsxs)("span", {
         className: "LoadoutCost",
-        children: [ZJ.loadoutCostCoins > 0 && (0, bJ.jsx)(QJ, {
-          itemName: HJ,
-          amount: ZJ.loadoutCostCoins,
-          xx: cJ.loadoutCoins
-        }), ZJ.loadoutCostParts.map((JJ => {
-          const ZJ = cZ(cJ, JJ.loadoutPartCurrency);
-          return (0, bJ.jsx)(QJ, {
-            itemName: ZJ.loadoutHeldPartItem,
-            amount: JJ.loadoutPartAmount,
-            xx: ZJ.loadoutHeldPartAmount
-          }, JJ.loadoutPartCurrency)
+        children: [RX.loadoutCostCoins > 0 && (0, WX.jsx)(MX, {
+          itemName: JX,
+          amount: RX.loadoutCostCoins,
+          ii: CX.loadoutCoins
+        }), RX.loadoutCostParts.map((XX => {
+          const RX = CR(CX, XX.loadoutPartCurrency);
+          return (0, WX.jsx)(MX, {
+            itemName: RX.loadoutHeldPartItem,
+            amount: XX.loadoutPartAmount,
+            ii: RX.loadoutHeldPartAmount
+          }, XX.loadoutPartCurrency)
         }))]
       })
     }
-    const vZ = {
-      loadoutStatFireRate: `${EJ}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${EJ}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${EJ}:loadoutUnitSeconds`
+    const BR = {
+      loadoutStatFireRate: `${ZX}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${ZX}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${ZX}:loadoutUnitSeconds`
     };
 
-    function zZ(JJ) {
-      return "loadoutStatPotency" === JJ.loadoutStatKind ? (0, oJ.S)(JJ.loadoutStatValue) : String(JJ.loadoutStatValue)
+    function VR(XX) {
+      return "loadoutStatPotency" === XX.loadoutStatKind ? (0, rX.bb)(XX.loadoutStatValue) : String(XX.loadoutStatValue)
     }
 
-    function QZ(JJ) {
-      var ZJ;
+    function MR(XX) {
+      var RX;
       let {
-        option: cJ
-      } = JJ;
+        option: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)(), sJ = cJ.loadoutOptionTiers, nJ = null === (ZJ = sJ[0]) || void 0 === ZJ ? void 0 : ZJ.loadoutTierStats.map((JJ => JJ.loadoutStatKind));
-      if (!nJ || 0 === nJ.length) return null;
-      const WJ = cJ.loadoutOptionOwnedTier,
-        PJ = (JJ, ZJ) => {
-          var cJ;
-          return null === (cJ = sJ[JJ]) || void 0 === cJ ? void 0 : cJ.loadoutTierStats.find((JJ => JJ.loadoutStatKind === ZJ))
+        t: fX
+      } = (0, dX.E)(), aX = CX.loadoutOptionTiers, nX = null === (RX = aX[0]) || void 0 === RX ? void 0 : RX.loadoutTierStats.map((XX => XX.loadoutStatKind));
+      if (!nX || 0 === nX.length) return null;
+      const AX = CX.loadoutOptionOwnedTier,
+        oX = (XX, RX) => {
+          var CX;
+          return null === (CX = aX[XX]) || void 0 === CX ? void 0 : CX.loadoutTierStats.find((XX => XX.loadoutStatKind === RX))
         };
-      return (0, bJ.jsxs)("table", {
+      return (0, WX.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, bJ.jsx)("thead", {
-          children: (0, bJ.jsxs)("tr", {
-            children: [(0, bJ.jsx)("th", {}), sJ.map(((JJ, ZJ) => (0, bJ.jsx)("th", {
-              className: FJ()({
-                Current: ZJ + 1 === WJ,
-                Next: ZJ === WJ
+        children: [(0, WX.jsx)("thead", {
+          children: (0, WX.jsxs)("tr", {
+            children: [(0, WX.jsx)("th", {}), aX.map(((XX, RX) => (0, WX.jsx)("th", {
+              className: LX()({
+                Current: RX + 1 === AX,
+                Next: RX === AX
               }),
-              children: eJ(`${EJ}:loadoutTier`, {
-                tier: (0, oJ.S)(ZJ + 1)
+              children: fX(`${ZX}:loadoutTier`, {
+                tier: (0, rX.bb)(RX + 1)
               })
-            }, ZJ)))]
+            }, RX)))]
           })
-        }), (0, bJ.jsx)("tbody", {
-          children: nJ.map((JJ => {
-            const ZJ = vZ[JJ];
-            return (0, bJ.jsxs)("tr", {
-              children: [(0, bJ.jsxs)("th", {
+        }), (0, WX.jsx)("tbody", {
+          children: nX.map((XX => {
+            const RX = BR[XX];
+            return (0, WX.jsxs)("tr", {
+              children: [(0, WX.jsxs)("th", {
                 scope: "row",
-                children: [eJ(`${EJ}:${JJ}`), ZJ && (0, bJ.jsx)("span", {
+                children: [fX(`${ZX}:${XX}`), RX && (0, WX.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: eJ(ZJ)
+                  children: fX(RX)
                 })]
-              }), sJ.map(((ZJ, cJ) => {
-                const eJ = PJ(cJ, JJ),
-                  sJ = cJ > 0 ? PJ(cJ - 1, JJ) : void 0,
-                  nJ = eJ && sJ ? eJ.loadoutStatValue - sJ.loadoutStatValue : 0,
-                  xJ = HZ.has(JJ) ? nJ < 0 : nJ > 0,
-                  iJ = cJ === WJ;
-                return (0, bJ.jsxs)("td", {
-                  className: FJ()({
-                    Current: cJ + 1 === WJ,
-                    Next: iJ,
-                    Gain: xJ,
-                    Owned: cJ < WJ
+              }), aX.map(((RX, CX) => {
+                const fX = oX(CX, XX),
+                  aX = CX > 0 ? oX(CX - 1, XX) : void 0,
+                  nX = fX && aX ? fX.loadoutStatValue - aX.loadoutStatValue : 0,
+                  iX = JR.has(XX) ? nX < 0 : nX > 0,
+                  cX = CX === AX;
+                return (0, WX.jsxs)("td", {
+                  className: LX()({
+                    Current: CX + 1 === AX,
+                    Next: cX,
+                    Gain: iX,
+                    Owned: CX < AX
                   }),
-                  children: [iJ && xJ && (0, bJ.jsx)("span", {
+                  children: [cX && iX && (0, WX.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: nJ < 0 ? "\u25bc" : "\u25b2"
-                  }), eJ ? zZ(eJ) : "-"]
-                }, cJ)
+                    children: nX < 0 ? "\u25bc" : "\u25b2"
+                  }), fX ? VR(fX) : "-"]
+                }, CX)
               }))]
-            }, JJ)
+            }, XX)
           }))
         })]
       })
     }
 
-    function VZ(JJ) {
+    function UR(XX) {
       let {
-        view: ZJ,
-        controller: cJ,
-        slot: eJ,
-        option: sJ
-      } = JJ;
+        view: RX,
+        controller: CX,
+        slot: fX,
+        option: aX
+      } = XX;
       const {
-        t: nJ
-      } = (0, hJ.y)(), WJ = ZJ.loadout, PJ = sJ.loadoutOptionOwnedTier, xJ = sJ.loadoutOptionTiers.length, FJ = eJ.loadoutSlotEquippedId === sJ.loadoutOptionId, iJ = PJ < xJ ? sJ.loadoutOptionTiers[PJ].loadoutTierCost : null, SJ = null !== iJ && ZZ(WJ, iJ), RJ = sJ.loadoutOptionId, tJ = wZ();
-      return (0, bJ.jsxs)(bJ.Fragment, {
-        children: [(0, bJ.jsx)(kZ, {
-          icon: sJ.loadoutOptionIcon,
-          name: sJ.loadoutOptionName,
-          status: 0 === PJ ? nJ(`${EJ}:loadoutLocked`) : xJ > 1 ? nJ(`${EJ}:loadoutTier`, {
-            tier: (0, oJ.S)(PJ)
+        t: nX
+      } = (0, dX.E)(), AX = RX.loadout, oX = aX.loadoutOptionOwnedTier, iX = aX.loadoutOptionTiers.length, LX = fX.loadoutSlotEquippedId === aX.loadoutOptionId, cX = oX < iX ? aX.loadoutOptionTiers[oX].loadoutTierCost : null, hX = null !== cX && RR(AX, cX), PX = aX.loadoutOptionId, NX = jR();
+      return (0, WX.jsxs)(WX.Fragment, {
+        children: [(0, WX.jsx)(xR, {
+          icon: aX.loadoutOptionIcon,
+          name: aX.loadoutOptionName,
+          status: 0 === oX ? nX(`${ZX}:loadoutLocked`) : iX > 1 ? nX(`${ZX}:loadoutTier`, {
+            tier: (0, rX.bb)(oX)
           }) : null,
-          locked: 0 === PJ,
-          equipped: FJ
-        }), (0, bJ.jsx)("p", {
+          locked: 0 === oX,
+          equipped: LX
+        }), (0, WX.jsx)("p", {
           className: "BoardDescription",
-          children: sJ.loadoutOptionDescription
-        }), (0, bJ.jsx)(QZ, {
-          option: sJ
-        }), (0, bJ.jsxs)("div", {
-          ref: tJ("act", RJ),
+          children: aX.loadoutOptionDescription
+        }), (0, WX.jsx)(MR, {
+          option: aX
+        }), (0, WX.jsxs)("div", {
+          ref: NX("act", PX),
           className: "BoardActions",
-          children: [null !== iJ && (0, bJ.jsxs)("div", {
+          children: [null !== cX && (0, WX.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, bJ.jsx)(aZ, {
-              cost: iJ,
-              loadout: WJ
-            }), (0, bJ.jsx)(CJ.o, {
-              disabled: !SJ || ZJ.pending,
+            children: [(0, WX.jsx)(pR, {
+              cost: cX,
+              loadout: AX
+            }), (0, WX.jsx)(GX.n, {
+              disabled: !hX || RX.pending,
               onClick: () => {
-                cJ.act(0 === PJ ? "loadoutUnlock" : "loadoutUpgrade", RJ)
+                CX.act(0 === oX ? "loadoutUnlock" : "loadoutUpgrade", PX)
               },
-              children: 0 === PJ ? nJ(`${EJ}:loadoutUnlock`) : nJ(`${EJ}:loadoutUpgrade`, {
-                tier: (0, oJ.S)(PJ + 1)
+              children: 0 === oX ? nX(`${ZX}:loadoutUnlock`) : nX(`${ZX}:loadoutUpgrade`, {
+                tier: (0, rX.bb)(oX + 1)
               })
             })]
-          }), null === iJ && xJ > 1 && (0, bJ.jsx)("span", {
+          }), null === cX && iX > 1 && (0, WX.jsx)("span", {
             className: "BoardHint",
-            children: nJ(`${EJ}:loadoutMaxed`)
-          }), PJ > 0 && !FJ && (0, bJ.jsx)(CJ.e, {
-            disabled: ZJ.pending,
+            children: nX(`${ZX}:loadoutMaxed`)
+          }), oX > 0 && !LX && (0, WX.jsx)(GX.d, {
+            disabled: RX.pending,
             onClick: () => {
-              cJ.act("loadoutEquip", RJ)
+              CX.act("loadoutEquip", PX)
             },
-            children: nJ(`${EJ}:loadoutEquip`)
+            children: nX(`${ZX}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function GZ(JJ) {
+    function FR(XX) {
       let {
-        view: ZJ,
-        controller: cJ,
-        perk: eJ
-      } = JJ;
+        view: RX,
+        controller: CX,
+        perk: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, hJ.y)(), nJ = ZJ.loadout, WJ = sZ(nJ), PJ = eJ.loadoutPerkId, xJ = wZ();
-      return (0, bJ.jsxs)(bJ.Fragment, {
-        children: [(0, bJ.jsx)(kZ, {
-          icon: eJ.loadoutPerkIcon,
-          name: eJ.loadoutPerkName,
-          status: eJ.loadoutPerkOwned ? null : sJ(`${EJ}:loadoutLocked`),
-          locked: !eJ.loadoutPerkOwned,
-          equipped: eJ.loadoutPerkEquipped
-        }), (0, bJ.jsx)("p", {
+        t: aX
+      } = (0, dX.E)(), nX = RX.loadout, AX = aR(nX), oX = fX.loadoutPerkId, iX = jR();
+      return (0, WX.jsxs)(WX.Fragment, {
+        children: [(0, WX.jsx)(xR, {
+          icon: fX.loadoutPerkIcon,
+          name: fX.loadoutPerkName,
+          status: fX.loadoutPerkOwned ? null : aX(`${ZX}:loadoutLocked`),
+          locked: !fX.loadoutPerkOwned,
+          equipped: fX.loadoutPerkEquipped
+        }), (0, WX.jsx)("p", {
           className: "BoardDescription",
-          children: eJ.loadoutPerkDescription
-        }), (0, bJ.jsxs)("div", {
-          ref: xJ("act", PJ),
+          children: fX.loadoutPerkDescription
+        }), (0, WX.jsxs)("div", {
+          ref: iX("act", oX),
           className: "BoardActions",
-          children: [!eJ.loadoutPerkOwned && (0, bJ.jsxs)("div", {
+          children: [!fX.loadoutPerkOwned && (0, WX.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, bJ.jsx)(aZ, {
-              cost: eJ.loadoutPerkCost,
-              loadout: nJ
-            }), (0, bJ.jsx)(CJ.o, {
-              disabled: !ZZ(nJ, eJ.loadoutPerkCost) || ZJ.pending,
+            children: [(0, WX.jsx)(pR, {
+              cost: fX.loadoutPerkCost,
+              loadout: nX
+            }), (0, WX.jsx)(GX.n, {
+              disabled: !RR(nX, fX.loadoutPerkCost) || RX.pending,
               onClick: () => {
-                cJ.act("loadoutUnlock", PJ)
+                CX.act("loadoutUnlock", oX)
               },
-              children: sJ(`${EJ}:loadoutUnlock`)
+              children: aX(`${ZX}:loadoutUnlock`)
             })]
-          }), eJ.loadoutPerkOwned && !eJ.loadoutPerkEquipped && (0, bJ.jsx)(CJ.e, {
-            disabled: WJ || ZJ.pending,
+          }), fX.loadoutPerkOwned && !fX.loadoutPerkEquipped && (0, WX.jsx)(GX.d, {
+            disabled: AX || RX.pending,
             onClick: () => {
-              cJ.act("loadoutEquip", PJ)
+              CX.act("loadoutEquip", oX)
             },
-            children: sJ(`${EJ}:loadoutEquip`)
-          }), eJ.loadoutPerkOwned && !eJ.loadoutPerkEquipped && WJ && (0, bJ.jsx)("span", {
+            children: aX(`${ZX}:loadoutEquip`)
+          }), fX.loadoutPerkOwned && !fX.loadoutPerkEquipped && AX && (0, WX.jsx)("span", {
             className: "BoardHint",
-            children: sJ(`${EJ}:loadoutSocketsFullHint`)
-          }), eJ.loadoutPerkEquipped && (0, bJ.jsx)(CJ.X, {
-            disabled: ZJ.pending,
+            children: aX(`${ZX}:loadoutSocketsFullHint`)
+          }), fX.loadoutPerkEquipped && (0, WX.jsx)(GX.R, {
+            disabled: RX.pending,
             onClick: () => {
-              cJ.act("loadoutUnequip", PJ)
+              CX.act("loadoutUnequip", oX)
             },
-            children: sJ(`${EJ}:loadoutUnequip`)
+            children: aX(`${ZX}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function kZ(JJ) {
+    function xR(XX) {
       let {
-        icon: ZJ,
-        name: cJ,
-        status: eJ,
-        locked: sJ,
-        equipped: nJ
-      } = JJ;
+        icon: RX,
+        name: CX,
+        status: fX,
+        locked: aX,
+        equipped: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, hJ.y)();
-      return (0, bJ.jsxs)(dJ, {
-        icon: (0, bJ.jsx)(vJ, {
-          itemName: ZJ
+        t: AX
+      } = (0, dX.E)();
+      return (0, WX.jsxs)(yX, {
+        icon: (0, WX.jsx)(BX, {
+          itemName: RX
         }),
-        name: cJ,
-        children: [null !== eJ && (0, bJ.jsx)("span", {
-          className: FJ()("LoadoutStatusText", {
-            Locked: sJ
+        name: CX,
+        children: [null !== fX && (0, WX.jsx)("span", {
+          className: LX()("LoadoutStatusText", {
+            Locked: aX
           }),
-          children: eJ
-        }), nJ && (0, bJ.jsx)("span", {
+          children: fX
+        }), nX && (0, WX.jsx)("span", {
           className: "BoardBadge",
-          children: WJ(`${EJ}:loadoutEquippedBadge`)
+          children: AX(`${ZX}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function dZ(JJ) {
+    function yR(XX) {
       let {
-        view: ZJ,
-        controller: cJ
-      } = JJ;
-      const eJ = ZJ.loadout;
-      if ("loadoutPerks" === ZJ.slot) {
-        const JJ = eJ.loadoutPerks.find((JJ => JJ.loadoutPerkId === ZJ.selectedId));
-        return (0, bJ.jsx)("section", {
+        view: RX,
+        controller: CX
+      } = XX;
+      const fX = RX.loadout;
+      if ("loadoutPerks" === RX.slot) {
+        const XX = fX.loadoutPerks.find((XX => XX.loadoutPerkId === RX.selectedId));
+        return (0, WX.jsx)("section", {
           className: "BoardDetail",
-          children: JJ && (0, bJ.jsx)(GZ, {
-            view: ZJ,
-            controller: cJ,
-            perk: JJ
+          children: XX && (0, WX.jsx)(FR, {
+            view: RX,
+            controller: CX,
+            perk: XX
           })
         })
       }
-      const sJ = eZ(eJ, ZJ.slot),
-        nJ = sJ.loadoutSlotOptions.find((JJ => JJ.loadoutOptionId === ZJ.selectedId));
-      return (0, bJ.jsx)("section", {
+      const aX = fR(fX, RX.slot),
+        nX = aX.loadoutSlotOptions.find((XX => XX.loadoutOptionId === RX.selectedId));
+      return (0, WX.jsx)("section", {
         className: "BoardDetail",
-        children: nJ && (0, bJ.jsx)(VZ, {
-          view: ZJ,
-          controller: cJ,
-          slot: sJ,
-          option: nJ
+        children: nX && (0, WX.jsx)(UR, {
+          view: RX,
+          controller: CX,
+          slot: aX,
+          option: nX
         })
       })
     }
 
-    function MZ(JJ) {
+    function kR(XX) {
       let {
-        owned: ZJ,
-        total: cJ
-      } = JJ;
-      return cJ <= 1 ? null : (0, bJ.jsx)("span", {
+        owned: RX,
+        total: CX
+      } = XX;
+      return CX <= 1 ? null : (0, WX.jsx)("span", {
         className: "LoadoutPips",
         children: Array.from({
-          length: cJ
-        }, ((JJ, cJ) => (0, bJ.jsx)("span", {
-          className: FJ()("LoadoutPip", {
-            Filled: cJ < ZJ
+          length: CX
+        }, ((XX, CX) => (0, WX.jsx)("span", {
+          className: LX()("LoadoutPip", {
+            Filled: CX < RX
           })
-        }, cJ)))
+        }, CX)))
       })
     }
 
-    function YZ(JJ) {
+    function mR(XX) {
       let {
-        view: ZJ,
-        controller: cJ
-      } = JJ;
+        view: RX,
+        controller: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)(), sJ = ZJ.loadout, nJ = wZ();
-      return (0, bJ.jsxs)("nav", {
+        t: fX
+      } = (0, dX.E)(), aX = RX.loadout, nX = jR();
+      return (0, WX.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": eJ(`${EJ}:loadoutKit`),
-        children: [sJ.loadoutSlots.map((JJ => {
-          const sJ = JJ.loadoutSlotOptions.find((ZJ => ZJ.loadoutOptionId === JJ.loadoutSlotEquippedId));
-          return (0, bJ.jsxs)("button", {
-            ref: nJ("section", JJ.loadoutSlotKind),
+        "aria-label": fX(`${ZX}:loadoutKit`),
+        children: [aX.loadoutSlots.map((XX => {
+          const aX = XX.loadoutSlotOptions.find((RX => RX.loadoutOptionId === XX.loadoutSlotEquippedId));
+          return (0, WX.jsxs)("button", {
+            ref: nX("section", XX.loadoutSlotKind),
             type: "button",
-            className: FJ()("LoadoutKitSlot", {
-              Selected: ZJ.slot === JJ.loadoutSlotKind
+            className: LX()("LoadoutKitSlot", {
+              Selected: RX.slot === XX.loadoutSlotKind
             }),
             onClick: () => {
-              cJ.selectSlot(JJ.loadoutSlotKind)
+              CX.selectSlot(XX.loadoutSlotKind)
             },
-            children: [(0, bJ.jsx)("span", {
+            children: [(0, WX.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: sJ && (0, bJ.jsx)(vJ, {
-                itemName: sJ.loadoutOptionIcon
+              children: aX && (0, WX.jsx)(BX, {
+                itemName: aX.loadoutOptionIcon
               })
-            }), (0, bJ.jsxs)("span", {
+            }), (0, WX.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, bJ.jsxs)("span", {
+              children: [(0, WX.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, bJ.jsx)("span", {
+                children: [(0, WX.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: eJ(qZ[JJ.loadoutSlotKind])
-                }), sJ && (0, bJ.jsx)(MZ, {
-                  owned: sJ.loadoutOptionOwnedTier,
-                  total: sJ.loadoutOptionTiers.length
+                  children: fX(QR[XX.loadoutSlotKind])
+                }), aX && (0, WX.jsx)(kR, {
+                  owned: aX.loadoutOptionOwnedTier,
+                  total: aX.loadoutOptionTiers.length
                 })]
-              }), (0, bJ.jsx)("span", {
+              }), (0, WX.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === sJ || void 0 === sJ ? void 0 : sJ.loadoutOptionName
+                children: null === aX || void 0 === aX ? void 0 : aX.loadoutOptionName
               })]
             })]
-          }, JJ.loadoutSlotKind)
-        })), (0, bJ.jsx)(uZ, {
-          view: ZJ,
-          controller: cJ
+          }, XX.loadoutSlotKind)
+        })), (0, WX.jsx)(vR, {
+          view: RX,
+          controller: CX
         })]
       })
     }
 
-    function uZ(JJ) {
+    function vR(XX) {
       let {
-        view: ZJ,
-        controller: cJ
-      } = JJ;
+        view: RX,
+        controller: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, hJ.y)(), sJ = ZJ.loadout, nJ = sJ.loadoutPerks.filter((JJ => JJ.loadoutPerkEquipped)), WJ = wZ();
-      return (0, bJ.jsxs)("button", {
-        ref: WJ("section", "loadoutPerks"),
+        t: fX
+      } = (0, dX.E)(), aX = RX.loadout, nX = aX.loadoutPerks.filter((XX => XX.loadoutPerkEquipped)), AX = jR();
+      return (0, WX.jsxs)("button", {
+        ref: AX("section", "loadoutPerks"),
         type: "button",
-        className: FJ()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === ZJ.slot
+        className: LX()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === RX.slot
         }),
         onClick: () => {
-          cJ.selectSlot("loadoutPerks")
+          CX.selectSlot("loadoutPerks")
         },
-        children: [(0, bJ.jsxs)("span", {
+        children: [(0, WX.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, bJ.jsx)("span", {
+          children: [(0, WX.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: eJ(qZ.loadoutPerks)
-          }), (0, bJ.jsx)("span", {
+            children: fX(QR.loadoutPerks)
+          }), (0, WX.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: eJ(`${EJ}:loadoutPerkCount`, {
-              equipped: String(nJ.length),
-              max: String(sJ.loadoutMaxPerks)
+            children: fX(`${ZX}:loadoutPerkCount`, {
+              equipped: String(nX.length),
+              max: String(aX.loadoutMaxPerks)
             })
           })]
-        }), (0, bJ.jsx)("span", {
+        }), (0, WX.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: sJ.loadoutMaxPerks
-          }, ((JJ, ZJ) => {
-            const cJ = nJ[ZJ];
-            return (0, bJ.jsxs)("span", {
-              className: FJ()("LoadoutSocket", {
-                Filled: cJ,
-                Empty: !cJ
+            length: aX.loadoutMaxPerks
+          }, ((XX, RX) => {
+            const CX = nX[RX];
+            return (0, WX.jsxs)("span", {
+              className: LX()("LoadoutSocket", {
+                Filled: CX,
+                Empty: !CX
               }),
-              children: [(0, bJ.jsx)("span", {
+              children: [(0, WX.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: cJ && (0, bJ.jsx)(vJ, {
-                  itemName: cJ.loadoutPerkIcon
+                children: CX && (0, WX.jsx)(BX, {
+                  itemName: CX.loadoutPerkIcon
                 })
-              }), (0, bJ.jsx)("span", {
+              }), (0, WX.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: cJ ? cJ.loadoutPerkName : eJ(`${EJ}:loadoutPerkSocketEmpty`)
+                children: CX ? CX.loadoutPerkName : fX(`${ZX}:loadoutPerkSocketEmpty`)
               })]
-            }, ZJ)
+            }, RX)
           }))
         })]
       })
     }
 
-    function OZ(JJ) {
+    function KR(XX) {
       let {
-        icon: ZJ,
-        name: cJ,
-        selected: eJ,
-        equipped: sJ,
-        locked: nJ,
-        ownedTier: WJ,
-        tiers: PJ,
-        buttonRef: xJ,
-        onSelect: FJ
-      } = JJ;
+        icon: RX,
+        name: CX,
+        selected: fX,
+        equipped: aX,
+        locked: nX,
+        ownedTier: AX,
+        tiers: oX,
+        buttonRef: iX,
+        onSelect: LX
+      } = XX;
       const {
-        t: iJ
-      } = (0, hJ.y)();
-      return (0, bJ.jsxs)(kJ, {
-        icon: (0, bJ.jsx)(vJ, {
-          itemName: ZJ
+        t: cX
+      } = (0, dX.E)();
+      return (0, WX.jsxs)(xX, {
+        icon: (0, WX.jsx)(BX, {
+          itemName: RX
         }),
-        name: cJ,
-        selected: eJ,
-        locked: nJ,
-        buttonRef: xJ,
-        onSelect: FJ,
-        children: [sJ && (0, bJ.jsx)("span", {
+        name: CX,
+        selected: fX,
+        locked: nX,
+        buttonRef: iX,
+        onSelect: LX,
+        children: [aX && (0, WX.jsx)("span", {
           className: "BoardBadge",
-          children: iJ(`${EJ}:loadoutEquippedBadge`)
-        }), nJ && (0, bJ.jsx)("span", {
+          children: cX(`${ZX}:loadoutEquippedBadge`)
+        }), nX && (0, WX.jsx)("span", {
           className: "BoardBadge Muted",
-          children: iJ(`${EJ}:loadoutLocked`)
-        }), !nJ && (0, bJ.jsx)(MZ, {
-          owned: WJ,
-          total: PJ
+          children: cX(`${ZX}:loadoutLocked`)
+        }), !nX && (0, WX.jsx)(kR, {
+          owned: AX,
+          total: oX
         })]
       })
     }
 
-    function KZ(JJ) {
+    function qR(XX) {
       let {
-        view: ZJ,
-        controller: cJ
-      } = JJ;
-      const eJ = ZJ.loadout,
-        sJ = wZ();
-      if ("loadoutPerks" === ZJ.slot) return (0, bJ.jsx)("div", {
+        view: RX,
+        controller: CX
+      } = XX;
+      const fX = RX.loadout,
+        aX = jR();
+      if ("loadoutPerks" === RX.slot) return (0, WX.jsx)("div", {
         className: "BoardTiles",
-        children: eJ.loadoutPerks.map((JJ => (0, bJ.jsx)(OZ, {
-          icon: JJ.loadoutPerkIcon,
-          name: JJ.loadoutPerkName,
-          selected: ZJ.selectedId === JJ.loadoutPerkId,
-          equipped: JJ.loadoutPerkEquipped,
-          locked: !JJ.loadoutPerkOwned,
+        children: fX.loadoutPerks.map((XX => (0, WX.jsx)(KR, {
+          icon: XX.loadoutPerkIcon,
+          name: XX.loadoutPerkName,
+          selected: RX.selectedId === XX.loadoutPerkId,
+          equipped: XX.loadoutPerkEquipped,
+          locked: !XX.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: sJ("GR", JJ.loadoutPerkId),
+          buttonRef: aX("UP", XX.loadoutPerkId),
           onSelect: () => {
-            cJ.select(JJ.loadoutPerkId)
+            CX.select(XX.loadoutPerkId)
           }
-        }, JJ.loadoutPerkId)))
+        }, XX.loadoutPerkId)))
       });
-      const nJ = eZ(eJ, ZJ.slot);
-      return (0, bJ.jsx)("div", {
+      const nX = fR(fX, RX.slot);
+      return (0, WX.jsx)("div", {
         className: "BoardTiles",
-        children: nJ.loadoutSlotOptions.map((JJ => (0, bJ.jsx)(OZ, {
-          icon: JJ.loadoutOptionIcon,
-          name: JJ.loadoutOptionName,
-          selected: ZJ.selectedId === JJ.loadoutOptionId,
-          equipped: nJ.loadoutSlotEquippedId === JJ.loadoutOptionId,
-          locked: 0 === JJ.loadoutOptionOwnedTier,
-          ownedTier: JJ.loadoutOptionOwnedTier,
-          tiers: JJ.loadoutOptionTiers.length,
-          buttonRef: sJ("GR", JJ.loadoutOptionId),
+        children: nX.loadoutSlotOptions.map((XX => (0, WX.jsx)(KR, {
+          icon: XX.loadoutOptionIcon,
+          name: XX.loadoutOptionName,
+          selected: RX.selectedId === XX.loadoutOptionId,
+          equipped: nX.loadoutSlotEquippedId === XX.loadoutOptionId,
+          locked: 0 === XX.loadoutOptionOwnedTier,
+          ownedTier: XX.loadoutOptionOwnedTier,
+          tiers: XX.loadoutOptionTiers.length,
+          buttonRef: aX("UP", XX.loadoutOptionId),
           onSelect: () => {
-            cJ.select(JJ.loadoutOptionId)
+            CX.select(XX.loadoutOptionId)
           }
-        }, JJ.loadoutOptionId)))
+        }, XX.loadoutOptionId)))
       })
     }
 
-    function lZ(JJ) {
+    function lR(XX) {
       let {
-        loadout: ZJ
-      } = JJ;
-      return (0, bJ.jsx)(MJ, {
-        coins: ZJ.loadoutCoins,
-        children: ZJ.loadoutHeldParts.filter((JJ => JJ.loadoutHeldPartAmount > 0)).map((JJ => (0, bJ.jsx)(QJ, {
-          itemName: JJ.loadoutHeldPartItem,
-          amount: JJ.loadoutHeldPartAmount
-        }, JJ.loadoutHeldPartCurrency)))
+        loadout: RX
+      } = XX;
+      return (0, WX.jsx)(kX, {
+        coins: RX.loadoutCoins,
+        children: RX.loadoutHeldParts.filter((XX => XX.loadoutHeldPartAmount > 0)).map((XX => (0, WX.jsx)(MX, {
+          itemName: XX.loadoutHeldPartItem,
+          amount: XX.loadoutHeldPartAmount
+        }, XX.loadoutHeldPartCurrency)))
       })
     }
 
-    function NZ(JJ) {
+    function YR(XX) {
       let {
-        controller: ZJ
-      } = JJ;
-      const cJ = (0, iJ.h)(SZ, ZJ.getSnapshot()),
+        controller: RX
+      } = XX;
+      const CX = (0, cX.d)(hR, RX.getSnapshot()),
         {
-          t: eJ
-        } = (0, hJ.y)();
-      if (null === cJ.loadout) return null;
-      const sJ = cJ.notice;
-      return (0, bJ.jsx)(bZ, {
-        view: cJ,
-        onDismiss: ZJ.dismiss,
-        children: (0, bJ.jsxs)(aJ, {
-          open: cJ.open,
-          onDismiss: ZJ.dismiss,
-          title: eJ(`${EJ}:loadoutTitle`),
+          t: fX
+        } = (0, dX.E)();
+      if (null === CX.loadout) return null;
+      const aX = CX.notice;
+      return (0, WX.jsx)(WR, {
+        view: CX,
+        onDismiss: RX.dismiss,
+        children: (0, WX.jsxs)(pX, {
+          open: CX.open,
+          onDismiss: RX.dismiss,
+          title: fX(`${ZX}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, bJ.jsx)(lZ, {
-            loadout: cJ.loadout
+          headerExtra: (0, WX.jsx)(lR, {
+            loadout: CX.loadout
           }),
-          statusRefused: null === sJ || void 0 === sJ ? void 0 : sJ.loadoutNoticeRefused,
-          status: (0, bJ.jsxs)(bJ.Fragment, {
-            children: [(0, bJ.jsx)("span", {
+          statusRefused: null === aX || void 0 === aX ? void 0 : aX.loadoutNoticeRefused,
+          status: (0, WX.jsxs)(WX.Fragment, {
+            children: [(0, WX.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: eJ(`${EJ}:loadoutRadioBadge`)
-            }), null !== sJ && eJ(`${EJ}:${sJ.loadoutNoticeKey}`, {
-              name: sJ.loadoutNoticeName,
-              tier: (0, oJ.S)(sJ.loadoutNoticeTier),
-              max: String(cJ.loadout.loadoutMaxPerks)
+              children: fX(`${ZX}:loadoutRadioBadge`)
+            }), null !== aX && fX(`${ZX}:${aX.loadoutNoticeKey}`, {
+              name: aX.loadoutNoticeName,
+              tier: (0, rX.bb)(aX.loadoutNoticeTier),
+              max: String(CX.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, bJ.jsx)(YZ, {
-            view: cJ,
-            controller: ZJ
-          }), (0, bJ.jsx)(KZ, {
-            view: cJ,
-            controller: ZJ
-          }), (0, bJ.jsx)(dZ, {
-            view: cJ,
-            controller: ZJ
+          children: [(0, WX.jsx)(mR, {
+            view: CX,
+            controller: RX
+          }), (0, WX.jsx)(qR, {
+            view: CX,
+            controller: RX
+          }), (0, WX.jsx)(yR, {
+            view: CX,
+            controller: RX
           })]
         })
       })
     }
 
-    function yZ(JJ, ZJ, cJ) {
-      const eJ = JJ.locatorEntries.find((JJ => JJ.locatorEntryId === cJ));
-      if (!eJ) return null;
-      const sJ = eJ.locatorEntryName;
-      if ("locatorDisarm" === ZJ) return eJ.locatorEntryArmed ? {
-        board: DZ(JJ, null),
-        notice: BZ("locatorNoticeDisarmed", sJ)
+    function DR(XX, RX, CX) {
+      const fX = XX.locatorEntries.find((XX => XX.locatorEntryId === CX));
+      if (!fX) return null;
+      const aX = fX.locatorEntryName;
+      if ("locatorDisarm" === RX) return fX.locatorEntryArmed ? {
+        board: IR(XX, null),
+        notice: wR("locatorNoticeDisarmed", aX)
       } : null;
-      if ("locatorArm" === ZJ) return eJ.locatorEntryOwned && !eJ.locatorEntryArmed ? {
-        board: DZ(JJ, cJ),
-        notice: BZ("locatorNoticeArmed", sJ)
+      if ("locatorArm" === RX) return fX.locatorEntryOwned && !fX.locatorEntryArmed ? {
+        board: IR(XX, CX),
+        notice: wR("locatorNoticeArmed", aX)
       } : null;
-      if (eJ.locatorEntryOwned || JJ.locatorCoins < eJ.locatorEntryPrice) return null;
-      const nJ = DZ({
-        ...JJ,
-        locatorCoins: JJ.locatorCoins - eJ.locatorEntryPrice
-      }, cJ);
+      if (fX.locatorEntryOwned || XX.locatorCoins < fX.locatorEntryPrice) return null;
+      const nX = IR({
+        ...XX,
+        locatorCoins: XX.locatorCoins - fX.locatorEntryPrice
+      }, CX);
       return {
         board: {
-          ...nJ,
-          locatorEntries: nJ.locatorEntries.map((JJ => JJ.locatorEntryId === cJ ? {
-            ...JJ,
+          ...nX,
+          locatorEntries: nX.locatorEntries.map((XX => XX.locatorEntryId === CX ? {
+            ...XX,
             locatorEntryOwned: !0
-          } : JJ))
+          } : XX))
         },
-        notice: BZ("locatorNoticeBought", sJ)
+        notice: wR("locatorNoticeBought", aX)
       }
     }
 
-    function DZ(JJ, ZJ) {
+    function IR(XX, RX) {
       return {
-        ...JJ,
-        locatorEntries: JJ.locatorEntries.map((JJ => {
-          const cJ = JJ.locatorEntryId === ZJ;
-          return JJ.locatorEntryArmed === cJ ? JJ : {
-            ...JJ,
-            locatorEntryArmed: cJ
+        ...XX,
+        locatorEntries: XX.locatorEntries.map((XX => {
+          const CX = XX.locatorEntryId === RX;
+          return XX.locatorEntryArmed === CX ? XX : {
+            ...XX,
+            locatorEntryArmed: CX
           }
         }))
       }
     }
 
-    function BZ(JJ, ZJ) {
+    function wR(XX, RX) {
       return {
-        locatorNoticeKey: JJ,
+        locatorNoticeKey: XX,
         locatorNoticeRefused: !1,
-        locatorNoticeName: ZJ
+        locatorNoticeName: RX
       }
     }
-    const rZ = "containmentLocatorView";
-    class mZ extends JZ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        super(JJ, ZJ, cJ, eJ, "locator", yZ), this.snapshot = this.buildSnapshot()
+    const HR = "containmentLocatorView";
+    class sR extends XR {
+      constructor(XX, RX, CX, fX) {
+        super(XX, RX, CX, fX, "locator", DR), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(JJ) {
-        return JJ.locatorMessageOpens
+      messageOpens(XX) {
+        return XX.locatorMessageOpens
       }
-      messageNotice(JJ) {
-        return JJ.locatorNotice
+      messageNotice(XX) {
+        return XX.locatorNotice
       }
-      openingSelection(JJ) {
-        var ZJ;
-        const cJ = JJ.locatorEntries;
-        return (null !== (ZJ = cJ.find((JJ => JJ.locatorEntryArmed))) && void 0 !== ZJ ? ZJ : cJ[0]).locatorEntryId
+      openingSelection(XX) {
+        var RX;
+        const CX = XX.locatorEntries;
+        return (null !== (RX = CX.find((XX => XX.locatorEntryArmed))) && void 0 !== RX ? RX : CX[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1878,245 +1878,245 @@ export const modules = {
         }
       }
     }
-    const fZ = {
-        locatorContained: `${EJ}:locatorFlavourContained`,
-        locatorEncountered: `${EJ}:locatorFlavourEncountered`,
-        locatorUnseen: `${EJ}:locatorFlavourUnseen`
+    const OR = {
+        locatorContained: `${ZX}:locatorFlavourContained`,
+        locatorEncountered: `${ZX}:locatorFlavourEncountered`,
+        locatorUnseen: `${ZX}:locatorFlavourUnseen`
       },
-      XZ = {
+      gR = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${EJ}:locatorAttunedNormal`,
-        codexHardOnly: `${EJ}:locatorAttunedHard`
+        codexNormalOnly: `${ZX}:locatorAttunedNormal`,
+        codexHardOnly: `${ZX}:locatorAttunedHard`
       };
 
-    function UZ() {
-      return (0, bJ.jsx)(bJ.Fragment, {
+    function ER() {
+      return (0, WX.jsx)(WX.Fragment, {
         children: Array.from({
           length: 5
-        }, ((JJ, ZJ) => (0, bJ.jsx)("span", {
+        }, ((XX, RX) => (0, WX.jsx)("span", {
           className: "LocatorFly",
-          children: (0, bJ.jsx)("img", {
+          children: (0, WX.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, ZJ)))
+        }, RX)))
       })
     }
 
-    function TZ(JJ) {
+    function tR(XX) {
       let {
-        entry: ZJ
-      } = JJ;
+        entry: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, hJ.y)();
-      return ZJ.locatorEntryArmed ? (0, bJ.jsx)("span", {
+        t: CX
+      } = (0, dX.E)();
+      return RX.locatorEntryArmed ? (0, WX.jsx)("span", {
         className: "BoardBadge Armed",
-        children: cJ(`${EJ}:locatorArmedBadge`)
-      }) : ZJ.locatorEntryOwned ? (0, bJ.jsx)("span", {
+        children: CX(`${ZX}:locatorArmedBadge`)
+      }) : RX.locatorEntryOwned ? (0, WX.jsx)("span", {
         className: "BoardBadge",
-        children: cJ(`${EJ}:locatorOwnedBadge`)
+        children: CX(`${ZX}:locatorOwnedBadge`)
       }) : null
     }
 
-    function oZ(JJ) {
+    function rR(XX) {
       let {
-        entry: ZJ,
-        coins: cJ,
-        inTile: eJ = !1
-      } = JJ;
-      return (0, bJ.jsx)(QJ, {
-        itemName: HJ,
-        amount: ZJ.locatorEntryPrice,
-        xx: cJ,
-        inTile: eJ
+        entry: RX,
+        coins: CX,
+        inTile: fX = !1
+      } = XX;
+      return (0, WX.jsx)(MX, {
+        itemName: JX,
+        amount: RX.locatorEntryPrice,
+        ii: CX,
+        inTile: fX
       })
     }
 
-    function Jc(JJ) {
+    function XC(XX) {
       let {
-        view: ZJ,
-        controller: cJ,
-        entry: eJ
-      } = JJ;
+        view: RX,
+        controller: CX,
+        entry: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, hJ.y)(), nJ = eJ.locatorEntryId, WJ = ZJ.locators.locatorEntries.find((JJ => JJ.locatorEntryArmed && JJ !== eJ));
-      return (0, bJ.jsxs)("div", {
+        t: aX
+      } = (0, dX.E)(), nX = fX.locatorEntryId, AX = RX.locators.locatorEntries.find((XX => XX.locatorEntryArmed && XX !== fX));
+      return (0, WX.jsxs)("div", {
         className: "BoardActions",
-        children: [eJ.locatorEntryArmed && (0, bJ.jsx)(CJ.X, {
-          disabled: ZJ.pending,
+        children: [fX.locatorEntryArmed && (0, WX.jsx)(GX.R, {
+          disabled: RX.pending,
           onClick: () => {
-            cJ.act("locatorDisarm", nJ)
+            CX.act("locatorDisarm", nX)
           },
-          children: sJ(`${EJ}:locatorDisarm`)
-        }), eJ.locatorEntryOwned && !eJ.locatorEntryArmed && (0, bJ.jsx)(CJ.e, {
-          disabled: ZJ.pending,
+          children: aX(`${ZX}:locatorDisarm`)
+        }), fX.locatorEntryOwned && !fX.locatorEntryArmed && (0, WX.jsx)(GX.d, {
+          disabled: RX.pending,
           onClick: () => {
-            cJ.act("locatorArm", nJ)
+            CX.act("locatorArm", nX)
           },
-          children: sJ(`${EJ}:locatorArm`)
-        }), !eJ.locatorEntryOwned && (0, bJ.jsxs)("div", {
+          children: aX(`${ZX}:locatorArm`)
+        }), !fX.locatorEntryOwned && (0, WX.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, bJ.jsx)(oZ, {
-            entry: eJ,
-            coins: ZJ.locators.locatorCoins
-          }), (0, bJ.jsx)(CJ.o, {
-            disabled: ZJ.locators.locatorCoins < eJ.locatorEntryPrice || ZJ.pending,
+          children: [(0, WX.jsx)(rR, {
+            entry: fX,
+            coins: RX.locators.locatorCoins
+          }), (0, WX.jsx)(GX.n, {
+            disabled: RX.locators.locatorCoins < fX.locatorEntryPrice || RX.pending,
             onClick: () => {
-              cJ.act("locatorBuy", nJ)
+              CX.act("locatorBuy", nX)
             },
-            children: sJ(`${EJ}:locatorBuy`)
+            children: aX(`${ZX}:locatorBuy`)
           })]
-        }), WJ && !eJ.locatorEntryArmed && (0, bJ.jsx)("span", {
+        }), AX && !fX.locatorEntryArmed && (0, WX.jsx)("span", {
           className: "BoardHint",
-          children: sJ(`${EJ}:locatorReplacesHint`, {
-            name: WJ.locatorEntryName
+          children: aX(`${ZX}:locatorReplacesHint`, {
+            name: AX.locatorEntryName
           })
         })]
       })
     }
 
-    function Zc(JJ) {
+    function RC(XX) {
       let {
-        entry: ZJ
-      } = JJ;
-      return "locatorUnseen" === ZJ.locatorEntryStanding ? (0, bJ.jsx)(vJ, {
+        entry: RX
+      } = XX;
+      return "locatorUnseen" === RX.locatorEntryStanding ? (0, WX.jsx)(BX, {
         itemName: "Compass"
-      }) : (0, bJ.jsx)(zJ, {
-        anomalyId: ZJ.locatorEntryId,
-        caught: "locatorContained" === ZJ.locatorEntryStanding
+      }) : (0, WX.jsx)(VX, {
+        anomalyId: RX.locatorEntryId,
+        caught: "locatorContained" === RX.locatorEntryStanding
       })
     }
 
-    function cc(JJ) {
+    function CC(XX) {
       let {
-        view: ZJ,
-        controller: cJ,
-        entry: eJ
-      } = JJ;
+        view: RX,
+        controller: CX,
+        entry: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, hJ.y)(), nJ = XZ[eJ.locatorEntryDifficulty];
-      return (0, bJ.jsxs)("section", {
+        t: aX
+      } = (0, dX.E)(), nX = gR[fX.locatorEntryDifficulty];
+      return (0, WX.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, bJ.jsxs)("div", {
-          className: FJ()("LocatorLabel", {
-            Armed: eJ.locatorEntryArmed
+        children: [(0, WX.jsxs)("div", {
+          className: LX()("LocatorLabel", {
+            Armed: fX.locatorEntryArmed
           }),
-          children: [(0, bJ.jsx)(dJ, {
-            icon: (0, bJ.jsx)(Zc, {
-              entry: eJ
+          children: [(0, WX.jsx)(yX, {
+            icon: (0, WX.jsx)(RC, {
+              entry: fX
             }),
-            name: sJ(`${EJ}:locatorName`, {
-              name: eJ.locatorEntryName
+            name: aX(`${ZX}:locatorName`, {
+              name: fX.locatorEntryName
             }),
-            children: (0, bJ.jsx)(TZ, {
-              entry: eJ
+            children: (0, WX.jsx)(tR, {
+              entry: fX
             })
-          }), (0, bJ.jsx)("p", {
+          }), (0, WX.jsx)("p", {
             className: "BoardDescription",
-            children: sJ(eJ.locatorEntryArmed ? `${EJ}:locatorFlavourArmed` : fZ[eJ.locatorEntryStanding])
-          }), null !== nJ && (0, bJ.jsx)("p", {
+            children: aX(fX.locatorEntryArmed ? `${ZX}:locatorFlavourArmed` : OR[fX.locatorEntryStanding])
+          }), null !== nX && (0, WX.jsx)("p", {
             className: "LocatorAttuned",
-            children: sJ(nJ)
-          }), (0, bJ.jsx)("p", {
+            children: aX(nX)
+          }), (0, WX.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: sJ(`${EJ}:locatorUsage`)
+            children: aX(`${ZX}:locatorUsage`)
           })]
-        }), (0, bJ.jsx)(Jc, {
-          view: ZJ,
-          controller: cJ,
-          entry: eJ
+        }), (0, WX.jsx)(XC, {
+          view: RX,
+          controller: CX,
+          entry: fX
         })]
       })
     }
 
-    function ec(JJ) {
+    function fC(XX) {
       let {
-        controller: ZJ
-      } = JJ;
-      const cJ = (0, iJ.h)(rZ, ZJ.getSnapshot()),
+        controller: RX
+      } = XX;
+      const CX = (0, cX.d)(HR, RX.getSnapshot()),
         {
-          t: eJ
-        } = (0, hJ.y)(),
-        sJ = cJ.locators;
-      if (null === sJ) return null;
-      const nJ = sJ.locatorEntries.find((JJ => JJ.locatorEntryId === cJ.selectedId)),
-        WJ = cJ.notice;
-      return (0, bJ.jsxs)(aJ, {
-        open: cJ.open,
-        onDismiss: ZJ.dismiss,
-        title: eJ(`${EJ}:locatorTitle`),
+          t: fX
+        } = (0, dX.E)(),
+        aX = CX.locators;
+      if (null === aX) return null;
+      const nX = aX.locatorEntries.find((XX => XX.locatorEntryId === CX.selectedId)),
+        AX = CX.notice;
+      return (0, WX.jsxs)(pX, {
+        open: CX.open,
+        onDismiss: RX.dismiss,
+        title: fX(`${ZX}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, bJ.jsx)(UZ, {}),
-        headerExtra: (0, bJ.jsx)(MJ, {
-          coins: sJ.locatorCoins
+        decor: (0, WX.jsx)(ER, {}),
+        headerExtra: (0, WX.jsx)(kX, {
+          coins: aX.locatorCoins
         }),
-        statusRefused: null === WJ || void 0 === WJ ? void 0 : WJ.locatorNoticeRefused,
-        status: (0, bJ.jsxs)(bJ.Fragment, {
-          children: [(0, bJ.jsx)("span", {
+        statusRefused: null === AX || void 0 === AX ? void 0 : AX.locatorNoticeRefused,
+        status: (0, WX.jsxs)(WX.Fragment, {
+          children: [(0, WX.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: eJ(`${EJ}:locatorKeeperName`)
-          }), null !== WJ && eJ(`${EJ}:${WJ.locatorNoticeKey}`, {
-            name: WJ.locatorNoticeName
+            children: fX(`${ZX}:locatorKeeperName`)
+          }), null !== AX && fX(`${ZX}:${AX.locatorNoticeKey}`, {
+            name: AX.locatorNoticeName
           })]
         }),
-        children: [(0, bJ.jsx)("div", {
+        children: [(0, WX.jsx)("div", {
           className: "BoardTiles",
-          children: sJ.locatorEntries.map((JJ => (0, bJ.jsxs)(kJ, {
-            icon: (0, bJ.jsx)(Zc, {
-              entry: JJ
+          children: aX.locatorEntries.map((XX => (0, WX.jsxs)(xX, {
+            icon: (0, WX.jsx)(RC, {
+              entry: XX
             }),
-            name: JJ.locatorEntryName,
-            selected: JJ === nJ,
+            name: XX.locatorEntryName,
+            selected: XX === nX,
             locked: !1,
-            className: FJ()("LocatorTag", {
-              Armed: JJ.locatorEntryArmed
+            className: LX()("LocatorTag", {
+              Armed: XX.locatorEntryArmed
             }),
             onSelect: () => {
-              ZJ.select(JJ.locatorEntryId)
+              RX.select(XX.locatorEntryId)
             },
-            children: [(0, bJ.jsx)(TZ, {
-              entry: JJ
-            }), !JJ.locatorEntryOwned && (0, bJ.jsx)(oZ, {
-              entry: JJ,
-              coins: sJ.locatorCoins,
+            children: [(0, WX.jsx)(tR, {
+              entry: XX
+            }), !XX.locatorEntryOwned && (0, WX.jsx)(rR, {
+              entry: XX,
+              coins: aX.locatorCoins,
               inTile: !0
             })]
-          }, JJ.locatorEntryId)))
-        }), (0, bJ.jsx)(cc, {
-          view: cJ,
-          controller: ZJ,
-          entry: nJ
+          }, XX.locatorEntryId)))
+        }), (0, WX.jsx)(CC, {
+          view: CX,
+          controller: RX,
+          entry: nX
         })]
       })
     }
 
-    function sc(JJ) {
+    function aC(XX) {
       let {
-        loadout: ZJ,
-        codex: cJ,
-        locator: eJ
-      } = JJ;
-      return (0, bJ.jsxs)(bJ.Fragment, {
-        children: [(0, bJ.jsx)(NZ, {
-          controller: ZJ
-        }), (0, bJ.jsx)(TJ, {
-          controller: cJ
-        }), (0, bJ.jsx)(ec, {
-          controller: eJ
+        loadout: RX,
+        codex: CX,
+        locator: fX
+      } = XX;
+      return (0, WX.jsxs)(WX.Fragment, {
+        children: [(0, WX.jsx)(YR, {
+          controller: RX
+        }), (0, WX.jsx)(tX, {
+          controller: CX
+        }), (0, WX.jsx)(fC, {
+          controller: fX
         })]
       })
     }
-    var nc = cJ(40090);
-    class Wc {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.sendCommand = JJ, this.budget = void 0, this.awaitingReply = !1, this.replyTimer = null, this.listeners = new Set, this.budget = new nc.b({
+    var nC = CX(40117);
+    class AC {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.sendCommand = XX, this.budget = void 0, this.awaitingReply = !1, this.replyTimer = null, this.listeners = new Set, this.budget = new nC.e({
           spacingMs: 0,
-          now: ZJ
+          now: RX
         }), this.budget.subscribe((() => {
           this.notify()
         }))
@@ -2124,17 +2124,17 @@ export const modules = {
       isPending() {
         return this.awaitingReply || this.budget.isPacing()
       }
-      send(JJ, ZJ) {
+      send(XX, RX) {
         return !this.isPending() && (this.awaitingReply = !0, this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, this.awaitingReply = !1, ZJ(), this.notify()
-        }), 8e3), this.budget.start(), this.sendCommand(JJ), !0)
+          this.replyTimer = null, this.awaitingReply = !1, RX(), this.notify()
+        }), 8e3), this.budget.start(), this.sendCommand(XX), !0)
       }
       onReply() {
         this.awaitingReply = !1, this.clearReplyTimer()
       }
-      subscribe(JJ) {
-        return this.listeners.add(JJ), () => {
-          this.listeners.delete(JJ)
+      subscribe(XX) {
+        return this.listeners.add(XX), () => {
+          this.listeners.delete(XX)
         }
       }
       dispose() {
@@ -2144,348 +2144,348 @@ export const modules = {
         null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null)
       }
       notify() {
-        for (const JJ of this.listeners) JJ()
+        for (const XX of this.listeners) XX()
       }
     }
-    var Pc = cJ(40081);
-    const xc = new Map([
-      ["npc_general", tZ],
-      ["npc_tentacle_guy", Pc]
+    var oC = CX(40102);
+    const iC = new Map([
+      ["npc_general", NR],
+      ["npc_tentacle_guy", oC]
     ]);
 
-    function Fc(JJ) {
-      const ZJ = xc.get(JJ);
-      if (void 0 === ZJ) return null;
-      const cJ = document.createElement("img");
-      return cJ.src = ZJ, cJ.alt = "", cJ.draggable = !1, cJ.style.imageRendering = "pixelated", cJ
+    function LC(XX) {
+      const RX = iC.get(XX);
+      if (void 0 === RX) return null;
+      const CX = document.createElement("img");
+      return CX.src = RX, CX.alt = "", CX.draggable = !1, CX.style.imageRendering = "pixelated", CX
     }
-    const ic = function() {
-      let JJ, ZJ = !1,
-        cJ = null,
-        xJ = null;
-      const FJ = [],
-        iJ = JJ => {
-          for (const ZJ of FJ) ZJ !== JJ && ZJ.close();
-          (0, PJ.C)()
+    const cC = function() {
+      let XX, RX = !1,
+        CX = null,
+        iX = null;
+      const LX = [],
+        cX = XX => {
+          for (const RX of LX) RX !== XX && RX.close();
+          (0, oX.x)()
         },
-        hJ = JJ => {
-          JJ && (0, PJ.r)()
+        dX = XX => {
+          XX && (0, oX.i)()
         },
-        SJ = new Wc((ZJ => {
-          JJ.sendCommand(ZJ)
+        hX = new AC((RX => {
+          XX.sendCommand(RX)
         })),
-        RJ = new RZ((JJ => {
-          WJ.j.ph(SZ, JJ, !0)
-        }), iJ, hJ, SJ),
-        CJ = new OJ((JJ => {
-          WJ.j.ph(uJ, JJ, !0)
-        }), iJ, hJ),
-        tJ = new mZ((JJ => {
-          WJ.j.ph(rZ, JJ, !0)
-        }), iJ, hJ, SJ);
-      FJ.push(RJ, CJ, tJ);
+        PX = new PR((XX => {
+          AX.j.ed(hR, XX, !0)
+        }), cX, dX, hX),
+        GX = new KX((XX => {
+          AX.j.ed(vX, XX, !0)
+        }), cX, dX),
+        NX = new sR((XX => {
+          AX.j.ed(HR, XX, !0)
+        }), cX, dX, hX);
+      LX.push(PX, GX, NX);
       return {
-        onCreate: ZJ => {
-          JJ = ZJ, cJ = (0, PJ.P)(null, {
-            content: (0, eJ.createElement)(sc, {
-              loadout: RJ,
-              codex: CJ,
-              locator: tJ
+        onCreate: RX => {
+          XX = RX, CX = (0, oX.J)(null, {
+            content: (0, fX.createElement)(aC, {
+              loadout: PX,
+              codex: GX,
+              locator: NX
             }),
             onClose: () => {
-              for (const JJ of FJ) JJ.close()
+              for (const XX of LX) XX.close()
             }
-          }), xJ = (0, nJ.e)(Fc)
+          }), iX = (0, nX.d)(LC)
         },
-        onReceivedMessageFromServer: (JJ, ZJ) => {
-          "containmentLoadout" === JJ ? RJ.yh(ZJ) : "containmentLoadoutClose" === JJ ? RJ.isOpen() && (RJ.close(), (0, PJ.n)()) : "containmentCodex" === JJ ? CJ.yh(ZJ) : "containmentLocator" === JJ && tJ.yh(ZJ)
+        onReceivedMessageFromServer: (XX, RX) => {
+          "containmentLoadout" === XX ? PX.ld(RX) : "containmentLoadoutClose" === XX ? PX.isOpen() && (PX.close(), (0, oX.h)()) : "containmentCodex" === XX ? GX.ld(RX) : "containmentLocator" === XX && NX.ld(RX)
         },
-        rh: () => {
-          ZJ || sJ.d.get("loadingOverlayVisible") || (ZJ = !0, JJ.sendCommand("containmentEntered"))
+        Id: () => {
+          RX || aX.d.get("loadingOverlayVisible") || (RX = !0, XX.sendCommand("containmentEntered"))
         },
         onClose: () => {
-          var JJ, ZJ;
-          null === (JJ = cJ) || void 0 === JJ || JJ(), cJ = null, null === (ZJ = xJ) || void 0 === ZJ || ZJ(), xJ = null;
-          for (const cJ of FJ) cJ.dispose();
-          SJ.dispose()
+          var XX, RX;
+          null === (XX = CX) || void 0 === XX || XX(), CX = null, null === (RX = iX) || void 0 === RX || RX(), iX = null;
+          for (const CX of LX) CX.dispose();
+          hX.dispose()
         }
       }
     }
   },
-  38361: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      D: () => YJ,
-      E: () => kJ,
-      I: () => uJ,
-      c: () => xJ,
-      d: () => vJ,
-      f: () => PJ,
-      h: () => GJ,
-      j: () => HJ,
-      m: () => LJ,
-      q: () => VJ,
-      r: () => QJ,
-      v: () => EJ,
-      x: () => dJ,
-      z: () => MJ
+  38349: (XX, RX, CX) => {
+    CX.d(RX, {
+      D: () => kX,
+      H: () => mX,
+      K: () => xX,
+      L: () => vX,
+      c: () => iX,
+      g: () => BX,
+      k: () => oX,
+      n: () => FX,
+      p: () => JX,
+      r: () => SX,
+      t: () => UX,
+      u: () => MX,
+      y: () => ZX,
+      z: () => yX
     });
-    var eJ = cJ(31);
-    const sJ = {
+    var fX = CX(34);
+    const aX = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      nJ = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      WJ = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      PJ = nJ.filter((JJ => "docsButton" !== JJ)),
-      xJ = WJ.filter((JJ => "aiHelperButton" !== JJ)),
-      FJ = "codeEditorTutorials",
-      iJ = {
+      nX = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      AX = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      oX = nX.filter((XX => "docsButton" !== XX)),
+      iX = AX.filter((XX => "aiHelperButton" !== XX)),
+      LX = "codeEditorTutorials",
+      cX = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      hJ = {
+      dX = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let SJ = null,
-      RJ = null;
-    const CJ = new Set,
-      tJ = new Set;
-    let gJ = null;
-    const pJ = new Set,
-      qJ = new Set;
+    let hX = null,
+      PX = null;
+    const GX = new Set,
+      NX = new Set;
+    let eX = null;
+    const bX = new Set,
+      QX = new Set;
 
-    function jJ() {
-      qJ.forEach((JJ => {
-        JJ()
+    function TX() {
+      QX.forEach((XX => {
+        XX()
       }))
     }
 
-    function IJ() {
-      if (!SJ) {
-        const JJ = eJ.k.getItem(FJ);
-        SJ = {
+    function uX() {
+      if (!hX) {
+        const XX = fX.k.getItem(LX);
+        hX = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof JJ && null !== JJ ? JJ : {}
+          ..."object" === typeof XX && null !== XX ? XX : {}
         }
       }
-      return SJ
+      return hX
     }
 
-    function wJ(JJ) {
-      const ZJ = IJ();
-      ZJ[JJ] || (SJ = {
-        ...ZJ,
-        [JJ]: !0
-      }, eJ.k.setItem(FJ, SJ))
+    function jX(XX) {
+      const RX = uX();
+      RX[XX] || (hX = {
+        ...RX,
+        [XX]: !0
+      }, fX.k.setItem(LX, hX))
     }
 
-    function LJ(JJ) {
-      return "docsOverview" === JJ ? nJ : "aiHelperOverview" === JJ ? WJ : RJ ? sJ[RJ] : []
+    function SX(XX) {
+      return "docsOverview" === XX ? nX : "aiHelperOverview" === XX ? AX : PX ? aX[PX] : []
     }
 
-    function AJ(JJ) {
-      return ("worldCodeButton" !== JJ || !IJ().worldCodeIntroShown) && !pJ.has(JJ)
+    function zX(XX) {
+      return ("worldCodeButton" !== XX || !uX().worldCodeIntroShown) && !bX.has(XX)
     }
 
-    function bJ(JJ) {
-      var ZJ;
-      return (null === (ZJ = gJ) || void 0 === ZJ ? void 0 : ZJ.name) === JJ ? gJ.stepsDone : CJ
+    function WX(XX) {
+      var RX;
+      return (null === (RX = eX) || void 0 === RX ? void 0 : RX.name) === XX ? eX.stepsDone : GX
     }
 
-    function EJ(JJ, ZJ) {
-      if (! function(JJ) {
-          return gJ ? gJ.name === JJ : "welcome" === JJ
-        }(JJ) || !AJ(ZJ) || bJ(JJ).has(ZJ)) return !1;
-      if (gJ) return !0;
-      const cJ = iJ[ZJ];
-      return cJ ? !IJ()[cJ] || tJ.has(ZJ) : !IJ()[hJ[JJ]]
+    function ZX(XX, RX) {
+      if (! function(XX) {
+          return eX ? eX.name === XX : "welcome" === XX
+        }(XX) || !zX(RX) || WX(XX).has(RX)) return !1;
+      if (eX) return !0;
+      const CX = cX[RX];
+      return CX ? !uX()[CX] || NX.has(RX) : !uX()[dX[XX]]
     }
 
-    function HJ(JJ) {
-      var ZJ;
-      return null !== (ZJ = LJ(JJ).find((ZJ => EJ(JJ, ZJ)))) && void 0 !== ZJ ? ZJ : null
+    function JX(XX) {
+      var RX;
+      return null !== (RX = SX(XX).find((RX => ZX(XX, RX)))) && void 0 !== RX ? RX : null
     }
 
-    function aJ(JJ) {
-      var ZJ;
-      wJ(hJ[JJ]), (null === (ZJ = gJ) || void 0 === ZJ ? void 0 : ZJ.name) === JJ && (gJ = null)
+    function pX(XX) {
+      var RX;
+      jX(dX[XX]), (null === (RX = eX) || void 0 === RX ? void 0 : RX.name) === XX && (eX = null)
     }
 
-    function vJ(JJ) {
-      const ZJ = (gJ ? [gJ.name] : ["welcome", "docsOverview"]).find((ZJ => HJ(ZJ) === JJ));
-      if (!ZJ) return;
-      bJ(ZJ).add(JJ);
-      const cJ = iJ[JJ];
-      cJ && (wJ(cJ), gJ || tJ.add(JJ)), null === HJ(ZJ) && aJ(ZJ), jJ()
+    function BX(XX) {
+      const RX = (eX ? [eX.name] : ["welcome", "docsOverview"]).find((RX => JX(RX) === XX));
+      if (!RX) return;
+      WX(RX).add(XX);
+      const CX = cX[XX];
+      CX && (jX(CX), eX || NX.add(XX)), null === JX(RX) && pX(RX), TX()
     }
 
-    function zJ(JJ, ZJ) {
-      const cJ = LJ(JJ),
-        eJ = bJ(JJ);
-      for (let sJ = cJ.indexOf(ZJ) - 1; sJ >= 0; sJ--)
-        if (eJ.has(cJ[sJ]) && AJ(cJ[sJ])) return cJ[sJ];
+    function VX(XX, RX) {
+      const CX = SX(XX),
+        fX = WX(XX);
+      for (let aX = CX.indexOf(RX) - 1; aX >= 0; aX--)
+        if (fX.has(CX[aX]) && zX(CX[aX])) return CX[aX];
       return null
     }
 
-    function QJ(JJ, ZJ) {
-      return null !== zJ(JJ, ZJ)
+    function MX(XX, RX) {
+      return null !== VX(XX, RX)
     }
 
-    function VJ(JJ, ZJ) {
-      const cJ = zJ(JJ, ZJ);
-      cJ && (bJ(JJ).delete(cJ), jJ())
+    function UX(XX, RX) {
+      const CX = VX(XX, RX);
+      CX && (WX(XX).delete(CX), TX())
     }
 
-    function GJ(JJ) {
-      aJ(JJ), "welcome" === JJ && LJ("welcome").forEach((JJ => {
-        const ZJ = iJ[JJ];
-        ZJ && wJ(ZJ)
-      })), jJ()
+    function FX(XX) {
+      pX(XX), "welcome" === XX && SX("welcome").forEach((XX => {
+        const RX = cX[XX];
+        RX && jX(RX)
+      })), TX()
     }
 
-    function kJ(JJ) {
-      gJ = {
-        name: JJ,
+    function xX(XX) {
+      eX = {
+        name: XX,
         stepsDone: new Set
-      }, jJ()
+      }, TX()
     }
 
-    function dJ() {
-      (gJ || 0 !== CJ.size || 0 !== tJ.size) && (gJ = null, CJ.clear(), tJ.clear(), jJ())
+    function yX() {
+      (eX || 0 !== GX.size || 0 !== NX.size) && (eX = null, GX.clear(), NX.clear(), TX())
     }
 
-    function MJ(JJ, ZJ) {
-      const cJ = ZJ ? JJ : RJ === JJ ? null : RJ;
-      cJ !== RJ && (RJ = cJ, jJ())
+    function kX(XX, RX) {
+      const CX = RX ? XX : PX === XX ? null : PX;
+      CX !== PX && (PX = CX, TX())
     }
 
-    function YJ(JJ, ZJ) {
-      pJ.has(JJ) === ZJ && (ZJ ? pJ.delete(JJ) : pJ.add(JJ), jJ())
+    function mX(XX, RX) {
+      bX.has(XX) === RX && (RX ? bX.delete(XX) : bX.add(XX), TX())
     }
 
-    function uJ(JJ) {
-      return qJ.add(JJ), () => {
-        qJ.delete(JJ)
+    function vX(XX) {
+      return QX.add(XX), () => {
+        QX.delete(XX)
       }
     }
   },
-  40947: (JJ, ZJ, cJ) => {
-    var eJ = {
-      "./breach-zero-uncaught.webp": 40951,
-      "./breach-zero.webp": 40960,
-      "./brood-father-uncaught.webp": 40966,
-      "./brood-father.webp": 40970,
-      "./carousel-uncaught.webp": 40974,
-      "./carousel.webp": 40982,
-      "./deadlock-uncaught.webp": 40991,
-      "./deadlock.webp": 40997,
-      "./doom-warlord-uncaught.webp": 41004,
-      "./doom-warlord.webp": 41009,
-      "./frost-revenant-uncaught.webp": 41014,
-      "./frost-revenant.webp": 41023,
-      "./hollow-choir-uncaught.webp": 41027,
-      "./hollow-choir.webp": 41035,
-      "./magma-warden-uncaught.webp": 41038,
-      "./magma-warden.webp": 41045,
-      "./patient-zero-uncaught.webp": 41053,
-      "./patient-zero.webp": 41057,
-      "./siege-engine-uncaught.webp": 41061,
-      "./siege-engine.webp": 41067,
-      "./warp-stalker-uncaught.webp": 41074,
-      "./warp-stalker.webp": 41078
+  40960: (XX, RX, CX) => {
+    var fX = {
+      "./breach-zero-uncaught.webp": 40968,
+      "./breach-zero.webp": 40972,
+      "./brood-father-uncaught.webp": 40978,
+      "./brood-father.webp": 40986,
+      "./carousel-uncaught.webp": 40991,
+      "./carousel.webp": 40996,
+      "./deadlock-uncaught.webp": 41004,
+      "./deadlock.webp": 41009,
+      "./doom-warlord-uncaught.webp": 41015,
+      "./doom-warlord.webp": 41023,
+      "./frost-revenant-uncaught.webp": 41030,
+      "./frost-revenant.webp": 41036,
+      "./hollow-choir-uncaught.webp": 41041,
+      "./hollow-choir.webp": 41048,
+      "./magma-warden-uncaught.webp": 41052,
+      "./magma-warden.webp": 41058,
+      "./patient-zero-uncaught.webp": 41060,
+      "./patient-zero.webp": 41062,
+      "./siege-engine-uncaught.webp": 41070,
+      "./siege-engine.webp": 41079,
+      "./warp-stalker-uncaught.webp": 41081,
+      "./warp-stalker.webp": 41083
     };
 
-    function sJ(JJ) {
-      var ZJ = nJ(JJ);
-      return cJ(ZJ)
+    function aX(XX) {
+      var RX = nX(XX);
+      return CX(RX)
     }
 
-    function nJ(JJ) {
-      if (!cJ.o(eJ, JJ)) {
-        var ZJ = new Error("Cannot find module '" + JJ + "'");
-        throw ZJ.code = "MODULE_NOT_FOUND", ZJ
+    function nX(XX) {
+      if (!CX.o(fX, XX)) {
+        var RX = new Error("Cannot find module '" + XX + "'");
+        throw RX.code = "MODULE_NOT_FOUND", RX
       }
-      return eJ[JJ]
+      return fX[XX]
     }
-    sJ.keys = function() {
-      return Object.keys(eJ)
-    }, sJ.resolve = nJ, JJ.exports = sJ, sJ.id = 40947
+    aX.keys = function() {
+      return Object.keys(fX)
+    }, aX.resolve = nX, XX.exports = aX, aX.id = 40960
   },
-  40951: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  40968: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  40960: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  40972: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  40966: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  40978: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  40970: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  40986: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  40974: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  40991: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  40982: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  40996: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  40991: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  41004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  40997: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  41009: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  41004: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  41015: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  41009: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  41023: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  41014: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  41030: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  41023: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  41036: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  41027: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  41041: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  41035: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  41048: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  41038: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  41052: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  41045: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  41058: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  41053: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  41060: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  41057: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  41062: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  41061: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  41070: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  41067: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  41079: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  41074: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  41081: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  41078: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+  41083: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   },
-  40081: JJ => {
-    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  40102: XX => {
+    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

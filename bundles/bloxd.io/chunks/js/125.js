@@ -1,52 +1,52 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  37807: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      CreateCustomLobby: () => zJ
+  37762: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      CreateCustomLobby: () => VX
     });
-    cJ(37815);
-    var eJ = cJ(5438),
-      sJ = cJ(45),
-      nJ = cJ(1803),
-      WJ = cJ(1116),
-      PJ = cJ.n(WJ),
-      xJ = cJ(4426),
-      FJ = cJ(1140),
-      iJ = cJ(1215),
-      hJ = cJ(5399),
-      SJ = cJ(1536),
-      RJ = cJ(37820),
-      CJ = cJ(1201),
-      tJ = cJ(1389),
-      gJ = cJ(1610),
-      pJ = cJ(16),
-      qJ = cJ(1545),
-      jJ = cJ(640),
-      IJ = cJ(5810),
-      wJ = cJ(829),
-      LJ = cJ(1266),
-      AJ = cJ(1247),
-      bJ = cJ(5823),
-      EJ = cJ(1409),
-      HJ = cJ(37829),
-      aJ = cJ(37832),
-      vJ = cJ(1317);
+    CX(37766);
+    var fX = CX(5316),
+      aX = CX(58),
+      nX = CX(1860),
+      AX = CX(1189),
+      oX = CX.n(AX),
+      iX = CX(4354),
+      LX = CX(1216),
+      cX = CX(1288),
+      dX = CX(5280),
+      hX = CX(1590),
+      PX = CX(37772),
+      GX = CX(1275),
+      NX = CX(1466),
+      eX = CX(1665),
+      bX = CX(23),
+      QX = CX(1593),
+      TX = CX(685),
+      uX = CX(5670),
+      jX = CX(879),
+      SX = CX(1329),
+      zX = CX(1314),
+      WX = CX(5679),
+      ZX = CX(1482),
+      JX = CX(37780),
+      pX = CX(37782),
+      BX = CX(1373);
 
-    function zJ(JJ) {
-      var ZJ, cJ, WJ, zJ;
+    function VX(XX) {
+      var RX, CX, AX, VX;
       let {
-        gameNameWithVariation: QJ,
-        close: VJ,
-        initialDefaultGamemode: GJ
-      } = JJ;
+        gameNameWithVariation: MX,
+        close: UX,
+        initialDefaultGamemode: FX
+      } = XX;
       const {
-        t: kJ
-      } = (0, CJ.y)(), dJ = (0, gJ.useNavigatePreserveSearch)(), [MJ, YJ] = (0, sJ.useState)("Enter"), [uJ, OJ] = (0, sJ.useState)(""), KJ = sJ.useRef(null), lJ = null === (ZJ = wJ.d[QJ]) || void 0 === ZJ ? void 0 : ZJ.showWorldsInsteadOfCustomLobbies, NJ = lJ ? 1 : null === (cJ = wJ.d[QJ]) || void 0 === cJ ? void 0 : cJ.customLobbyCustomSchematicLimit, [yJ, DJ] = (0, sJ.useState)(!lJ);
-      GJ || (GJ = "classic_creative" === QJ || "classic_creativeFlat" === QJ ? "creative" : "classic" === QJ ? "peaceful" : "survival");
-      const BJ = {
+        t: xX
+      } = (0, GX.E)(), yX = (0, eX.useNavigatePreserveSearch)(), [kX, mX] = (0, aX.useState)("Enter"), [vX, KX] = (0, aX.useState)(""), qX = aX.useRef(null), lX = null === (RX = jX.c[MX]) || void 0 === RX ? void 0 : RX.showWorldsInsteadOfCustomLobbies, YX = lX ? 1 : null === (CX = jX.c[MX]) || void 0 === CX ? void 0 : CX.customLobbyCustomSchematicLimit, [DX, IX] = (0, aX.useState)(!lX);
+      FX || (FX = "classic_creative" === MX || "classic_creativeFlat" === MX ? "creative" : "classic" === MX ? "peaceful" : "survival");
+      const wX = {
         baseOptions: {
-          gameNameWithVariation: lJ ? "classic" : QJ,
+          gameNameWithVariation: lX ? "classic" : MX,
           name: "",
           visibility: "unlisted"
         },
@@ -56,13 +56,13 @@ export const modules = {
           emojis: ""
         },
         mapOptions: {
-          mapType: "classic_creativeFlat" === QJ ? "flat" : "default",
+          mapType: "classic_creativeFlat" === MX ? "flat" : "default",
           schematicIdList: []
         },
         worldOptions: null
       };
-      lJ && (BJ.worldOptions = {
-        defaultGamemode: GJ,
+      lX && (wX.worldOptions = {
+        defaultGamemode: FX,
         disableProtectors: !1,
         spawnProtection: !0,
         disableTpRequests: !1,
@@ -78,640 +78,640 @@ export const modules = {
         enableSpawnReset: !1,
         enableDayNight: !0
       });
-      const [rJ, mJ] = (0, sJ.useState)(BJ), [fJ, XJ] = (0, sJ.useState)(null);
+      const [HX, sX] = (0, aX.useState)(wX), [OX, gX] = (0, aX.useState)(null);
 
-      function UJ(JJ, ZJ) {
-        mJ({
-          ...rJ,
+      function EX(XX, RX) {
+        sX({
+          ...HX,
           baseOptions: {
-            ...rJ.baseOptions,
-            [JJ]: ZJ
+            ...HX.baseOptions,
+            [XX]: RX
           }
         })
       }
 
-      function TJ(JJ, ZJ) {
-        mJ({
-          ...rJ,
+      function tX(XX, RX) {
+        sX({
+          ...HX,
           listedOptions: {
-            ...rJ.listedOptions,
-            [JJ]: ZJ
+            ...HX.listedOptions,
+            [XX]: RX
           }
         })
       }
 
-      function oJ(JJ, ZJ) {
-        mJ({
-          ...rJ,
+      function rX(XX, RX) {
+        sX({
+          ...HX,
           worldOptions: {
-            ...rJ.worldOptions,
-            [JJ]: ZJ
+            ...HX.worldOptions,
+            [XX]: RX
           }
         })
       }
 
-      function JZ(JJ) {
-        mJ({
-          ...rJ,
+      function XR(XX) {
+        sX({
+          ...HX,
           mapOptions: {
-            ...rJ.mapOptions,
-            ...JJ
+            ...HX.mapOptions,
+            ...XX
           }
         })
-      }(0, sJ.useEffect)((() => {
-        hJ.c.getNewStarterName().then((JJ => {
-          mJ((ZJ => "" !== ZJ.baseOptions.name ? ZJ : {
-            ...ZJ,
+      }(0, aX.useEffect)((() => {
+        dX.d.getNewStarterName().then((XX => {
+          sX((RX => "" !== RX.baseOptions.name ? RX : {
+            ...RX,
             baseOptions: {
-              ...ZJ.baseOptions,
-              name: JJ
+              ...RX.baseOptions,
+              name: XX
             }
           }))
-        })).catch((JJ => {
-          console.error("Error getting new starter name:", JJ)
+        })).catch((XX => {
+          console.error("Error getting new starter name:", XX)
         }))
-      }), []), (0, sJ.useEffect)((() => {
-        "customSchematic" === rJ.mapOptions.mapType && null === fJ && (0, FJ.postJsonWithMetricsCookiesAndJsonResponse)(`${iJ.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+      }), []), (0, aX.useEffect)((() => {
+        "customSchematic" === HX.mapOptions.mapType && null === OX && (0, LX.postJsonWithMetricsCookiesAndJsonResponse)(`${cX.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
           retries: 0,
           minTimeout: 3e3
-        }).then((JJ => {
-          XJ(JJ)
+        }).then((XX => {
+          gX(XX)
         }))
-      }), [rJ.mapOptions.mapType, fJ]);
-      const ZZ = {
+      }), [HX.mapOptions.mapType, OX]);
+      const RR = {
           tpRequests: {
-            isEnabled: () => !rJ.worldOptions.disableTpRequests,
-            Xw: JJ => {
-              oJ("disableTpRequests", !JJ)
+            isEnabled: () => !HX.worldOptions.disableTpRequests,
+            OW: XX => {
+              rX("disableTpRequests", !XX)
             }
           },
           spawnProtection: {
-            isEnabled: () => rJ.worldOptions.spawnProtection,
-            Xw: JJ => {
-              oJ("spawnProtection", JJ)
+            isEnabled: () => HX.worldOptions.spawnProtection,
+            OW: XX => {
+              rX("spawnProtection", XX)
             }
           },
           spawnReset: {
-            isEnabled: () => rJ.worldOptions.enableSpawnReset,
-            Xw: JJ => {
-              oJ("enableSpawnReset", JJ)
+            isEnabled: () => HX.worldOptions.enableSpawnReset,
+            OW: XX => {
+              rX("enableSpawnReset", XX)
             }
           },
           smpMarketplace: {
-            isEnabled: () => rJ.worldOptions.enableSmpMarketplace,
-            Xw: JJ => {
-              oJ("enableSmpMarketplace", JJ)
+            isEnabled: () => HX.worldOptions.enableSmpMarketplace,
+            OW: XX => {
+              rX("enableSmpMarketplace", XX)
             }
           },
           survivalGuns: {
-            isEnabled: () => rJ.worldOptions.enableSurvivalGuns,
-            Xw: JJ => {
-              oJ("enableSurvivalGuns", JJ)
+            isEnabled: () => HX.worldOptions.enableSurvivalGuns,
+            OW: XX => {
+              rX("enableSurvivalGuns", XX)
             }
           },
           fallDamage: {
-            isEnabled: () => !rJ.worldOptions.disableFallDamage,
-            Xw: JJ => {
-              oJ("disableFallDamage", !JJ)
+            isEnabled: () => !HX.worldOptions.disableFallDamage,
+            OW: XX => {
+              rX("disableFallDamage", !XX)
             }
           },
           dayNight: {
-            isEnabled: () => rJ.worldOptions.enableDayNight,
-            Xw: JJ => {
-              oJ("enableDayNight", JJ)
+            isEnabled: () => HX.worldOptions.enableDayNight,
+            OW: XX => {
+              rX("enableDayNight", XX)
             }
           }
         },
-        cZ = "Enter" !== MJ,
-        eZ = (0, vJ.jsx)(IJ.c, {
+        CR = "Enter" !== kX,
+        fR = (0, BX.jsx)(uX.g, {
           className: "NameInput",
           label: "general:name",
-          disabled: "Enter" !== MJ,
-          children: (0, vJ.jsx)(nJ.d, {
-            domRef: KJ,
-            onValueChange: (JJ, ZJ) => {
-              const cJ = (0, AJ.mb)(JJ);
-              UJ("name", cJ), KJ.current.value = cJ
+          disabled: "Enter" !== kX,
+          children: (0, BX.jsx)(nX.c, {
+            domRef: qX,
+            onValueChange: (XX, RX) => {
+              const CX = (0, zX.lb)(XX);
+              EX("name", CX), qX.current.value = CX
             },
-            maxLength: AJ.K,
-            defaultValue: rJ.baseOptions.name
+            maxLength: zX.G,
+            defaultValue: HX.baseOptions.name
           })
         });
-      return (0, vJ.jsxs)("div", {
-        className: PJ()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === MJ,
-          AdvancedMode: yJ
+      return (0, BX.jsxs)("div", {
+        className: oX()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === kX,
+          AdvancedMode: DX
         }),
-        children: ["Success" === MJ && (0, vJ.jsxs)("div", {
+        children: ["Success" === kX && (0, BX.jsxs)("div", {
           className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, vJ.jsxs)("div", {
+          children: [(0, BX.jsxs)("div", {
             className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, vJ.jsx)(EJ.e, {
+            children: [(0, BX.jsx)(ZX.c, {
               name: "check"
-            }), (0, vJ.jsx)(qJ.e, {})]
-          }), (0, vJ.jsx)("div", {
+            }), (0, BX.jsx)(QX.d, {})]
+          }), (0, BX.jsx)("div", {
             className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, vJ.jsx)(SJ.o, {
+            children: (0, BX.jsx)(hX.n, {
               padDefaultFocus: !0,
               onClick: () => {
-                (0, pJ.m)("worldCreation"), dJ((0, tJ.c)(QJ, rJ.baseOptions.name))
+                (0, bX.k)("worldCreation"), yX((0, NX.b)(MX, HX.baseOptions.name))
               },
-              children: kJ("homePage:joinLobbyName", {
-                lobbyName: rJ.baseOptions.name
+              children: xX("homePage:joinLobbyName", {
+                lobbyName: HX.baseOptions.name
               })
             })
           })]
-        }), (0, vJ.jsx)("div", {
+        }), (0, BX.jsx)("div", {
           className: "CreateCustomLobbyTitleContainer",
-          children: (0, vJ.jsx)("div", {
+          children: (0, BX.jsx)("div", {
             className: "CreateCustomLobbyTitle",
-            children: kJ(lJ ? "homePage:createWorld" : "homePage:createCustomLobby")
+            children: xX(lX ? "homePage:createWorld" : "homePage:createCustomLobby")
           })
-        }), (0, vJ.jsx)(aJ.b, {
-          locked: cZ,
-          children: (0, vJ.jsxs)("div", {
+        }), (0, BX.jsx)(pX.d, {
+          locked: CR,
+          children: (0, BX.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [!yJ && eZ, yJ && (0, vJ.jsxs)("div", {
+            children: [!DX && fR, DX && (0, BX.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, vJ.jsx)("div", {
+              children: [(0, BX.jsx)("div", {
                 className: "SectionTitle",
-                children: kJ("customLobby:generalOptions")
-              }), (0, vJ.jsxs)("div", {
+                children: xX("customLobby:generalOptions")
+              }), (0, BX.jsxs)("div", {
                 className: "SectionBody",
-                children: [eZ, (0, vJ.jsx)(IJ.c, {
+                children: [fR, (0, BX.jsx)(uX.g, {
                   label: "customLobby:visibility",
-                  circleInfoText: kJ("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(xJ.d, {
-                    options: eJ.s.map((JJ => ({
-                      value: JJ,
-                      label: eJ.f[JJ]
+                  circleInfoText: xX("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(iX.d, {
+                    options: fX.o.map((XX => ({
+                      value: XX,
+                      label: fX.d[XX]
                     }))),
-                    value: rJ.baseOptions.visibility,
-                    onChange: JJ => {
-                      UJ("visibility", JJ.value)
+                    value: HX.baseOptions.visibility,
+                    onChange: XX => {
+                      EX("visibility", XX.value)
                     }
                   })
                 })]
               })]
-            }), lJ && (0, vJ.jsx)(HJ.c, {
-              value: rJ.worldOptions.defaultGamemode,
-              onChange: JJ => {
-                oJ("defaultGamemode", JJ)
+            }), lX && (0, BX.jsx)(JX.b, {
+              value: HX.worldOptions.defaultGamemode,
+              onChange: XX => {
+                rX("defaultGamemode", XX)
               },
-              showAll: yJ,
-              disabled: cZ
-            }), (lJ || !(0, jJ.G)(NJ) && NJ > 0) && (0, vJ.jsx)(HJ.d, {
-              mapTypes: lJ ? eJ.G : eJ.o,
-              value: rJ.mapOptions.mapType,
-              onChange: JJ => {
-                const ZJ = {
-                  mapType: JJ
+              showAll: DX,
+              disabled: CR
+            }), (lX || !(0, TX.E)(YX) && YX > 0) && (0, BX.jsx)(JX.c, {
+              mapTypes: lX ? fX.D : fX.m,
+              value: HX.mapOptions.mapType,
+              onChange: XX => {
+                const RX = {
+                  mapType: XX
                 };
-                "customSchematic" !== JJ && (ZJ.schematicIdList = []), JZ(ZJ)
+                "customSchematic" !== XX && (RX.schematicIdList = []), XR(RX)
               },
-              showAll: yJ,
-              disabled: cZ,
-              children: "customSchematic" === rJ.mapOptions.mapType && (0, vJ.jsxs)(vJ.Fragment, {
-                children: [(0, vJ.jsxs)("div", {
+              showAll: DX,
+              disabled: CR,
+              children: "customSchematic" === HX.mapOptions.mapType && (0, BX.jsxs)(BX.Fragment, {
+                children: [(0, BX.jsxs)("div", {
                   className: "SchematicListTitle AnimFadeIn",
-                  children: [lJ && kJ("customLobby:selectWorldSchematic"), !lJ && kJ("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: NJ
+                  children: [lX && xX("customLobby:selectWorldSchematic"), !lX && xX("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: YX
                   })]
-                }), (0, vJ.jsx)("div", {
-                  className: PJ()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== MJ
+                }), (0, BX.jsx)("div", {
+                  className: oX()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== kX
                   }),
-                  children: (0, vJ.jsx)(RJ.c, {
-                    loading: null === fJ,
-                    schematics: null !== fJ && void 0 !== fJ ? fJ : [],
-                    onSchematicPicked: function(JJ) {
-                      const ZJ = rJ.mapOptions.schematicIdList;
-                      if (ZJ.includes(JJ.schematicId)) JZ({
-                        schematicIdList: ZJ.filter((ZJ => ZJ !== JJ.schematicId))
+                  children: (0, BX.jsx)(PX.e, {
+                    loading: null === OX,
+                    schematics: null !== OX && void 0 !== OX ? OX : [],
+                    onSchematicPicked: function(XX) {
+                      const RX = HX.mapOptions.schematicIdList;
+                      if (RX.includes(XX.schematicId)) XR({
+                        schematicIdList: RX.filter((RX => RX !== XX.schematicId))
                       });
                       else {
-                        if (NJ && rJ.mapOptions.schematicIdList.length >= NJ) return;
-                        JZ({
-                          schematicIdList: [...rJ.mapOptions.schematicIdList, JJ.schematicId]
+                        if (YX && HX.mapOptions.schematicIdList.length >= YX) return;
+                        XR({
+                          schematicIdList: [...HX.mapOptions.schematicIdList, XX.schematicId]
                         })
                       }
                     },
-                    selectedSchematicIdList: rJ.mapOptions.schematicIdList,
+                    selectedSchematicIdList: HX.mapOptions.schematicIdList,
                     disableAutoExport: !0
                   })
                 })]
               })
-            }), yJ && (0, vJ.jsxs)("div", {
+            }), DX && (0, BX.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, vJ.jsx)("div", {
+              children: [(0, BX.jsx)("div", {
                 className: "SectionTitle",
-                children: kJ("customLobby:listedOptions")
-              }), (0, vJ.jsxs)("div", {
+                children: xX("customLobby:listedOptions")
+              }), (0, BX.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, vJ.jsx)(IJ.c, {
+                children: [(0, BX.jsx)(uX.g, {
                   label: "general:description",
                   className: "CustomLobbyDescription",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(nJ.d, {
-                    onValueChange: (JJ, ZJ) => {
-                      TJ("description", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(nX.c, {
+                    onValueChange: (XX, RX) => {
+                      tX("description", XX)
                     },
                     maxLength: 100,
-                    defaultValue: rJ.listedOptions.description
+                    defaultValue: HX.listedOptions.description
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "general:color",
                   circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)("div", {
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)("div", {
                     className: "OtherInput",
-                    children: (0, vJ.jsx)("input", {
+                    children: (0, BX.jsx)("input", {
                       type: "color",
-                      value: rJ.listedOptions.color,
-                      onChange: JJ => {
-                        TJ("color", JJ.target.value)
+                      value: HX.listedOptions.color,
+                      onChange: XX => {
+                        tX("color", XX.target.value)
                       }
                     })
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "general:emojis",
                   circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(nJ.d, {
-                    onValueChange: (JJ, ZJ) => {
-                      TJ("emojis", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(nX.c, {
+                    onValueChange: (XX, RX) => {
+                      tX("emojis", XX)
                     },
                     maxLength: 6,
-                    defaultValue: rJ.listedOptions.emojis
+                    defaultValue: HX.listedOptions.emojis
                   })
                 })]
               })]
-            }), yJ && lJ && (0, vJ.jsxs)("div", {
+            }), DX && lX && (0, BX.jsxs)("div", {
               className: "BloxdForm",
-              children: [(0, vJ.jsx)("div", {
+              children: [(0, BX.jsx)("div", {
                 className: "SectionTitle",
-                children: kJ("customLobby:advancedOptions")
-              }), (0, vJ.jsxs)("div", {
+                children: xX("customLobby:advancedOptions")
+              }), (0, BX.jsxs)("div", {
                 className: "SectionBody",
-                children: [(0, vJ.jsx)(IJ.c, {
+                children: [(0, BX.jsx)(uX.g, {
                   label: "classic:worldGenSeed",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(nJ.d, {
-                    onValueChange: (JJ, ZJ) => {
-                      oJ("worldGenSeed", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(nX.c, {
+                    onValueChange: (XX, RX) => {
+                      rX("worldGenSeed", XX)
                     },
-                    maxLength: AJ.K
+                    maxLength: zX.G
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:disableProtectors",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(IJ.b, {
-                    checked: rJ.worldOptions.disableProtectors,
-                    setChecked: JJ => {
-                      oJ("disableProtectors", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(uX.d, {
+                    checked: HX.worldOptions.disableProtectors,
+                    setChecked: XX => {
+                      rX("disableProtectors", XX)
                     }
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(IJ.b, {
-                    checked: rJ.worldOptions.disableTribeCreation,
-                    setChecked: JJ => {
-                      oJ("disableTribeCreation", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(uX.d, {
+                    checked: HX.worldOptions.disableTribeCreation,
+                    setChecked: XX => {
+                      rX("disableTribeCreation", XX)
                     }
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:voidDeathHeight",
                   circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)("input", {
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)("input", {
                     type: "number",
-                    max: LJ.A,
-                    value: null !== (WJ = rJ.worldOptions.voidDeathHeight) && void 0 !== WJ ? WJ : "",
-                    onChange: JJ => {
-                      const ZJ = parseInt(JJ.target.value);
-                      oJ("voidDeathHeight", isNaN(ZJ) ? null : ZJ)
+                    max: SX.D,
+                    value: null !== (AX = HX.worldOptions.voidDeathHeight) && void 0 !== AX ? AX : "",
+                    onChange: XX => {
+                      const RX = parseInt(XX.target.value);
+                      rX("voidDeathHeight", isNaN(RX) ? null : RX)
                     }
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(IJ.b, {
-                    checked: rJ.worldOptions.disableLobbySpawn,
-                    setChecked: JJ => {
-                      oJ("disableLobbySpawn", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(uX.d, {
+                    checked: HX.worldOptions.disableLobbySpawn,
+                    setChecked: XX => {
+                      rX("disableLobbySpawn", XX)
                     }
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:worldBorder",
                   circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)("input", {
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)("input", {
                     type: "number",
-                    min: LJ.H,
-                    max: LJ.C,
-                    value: null !== (zJ = rJ.worldOptions.worldBorder) && void 0 !== zJ ? zJ : "",
-                    onChange: JJ => {
-                      const ZJ = parseInt(JJ.target.value);
-                      oJ("worldBorder", isNaN(ZJ) ? null : ZJ)
+                    min: SX.I,
+                    max: SX.F,
+                    value: null !== (VX = HX.worldOptions.worldBorder) && void 0 !== VX ? VX : "",
+                    onChange: XX => {
+                      const RX = parseInt(XX.target.value);
+                      rX("worldBorder", isNaN(RX) ? null : RX)
                     }
                   })
-                }), (0, vJ.jsx)(IJ.c, {
+                }), (0, BX.jsx)(uX.g, {
                   label: "classic:disableMobs",
-                  disabled: "Enter" !== MJ,
-                  children: (0, vJ.jsx)(IJ.b, {
-                    checked: rJ.worldOptions.disableMobs,
-                    setChecked: JJ => {
-                      oJ("disableMobs", JJ)
+                  disabled: "Enter" !== kX,
+                  children: (0, BX.jsx)(uX.d, {
+                    checked: HX.worldOptions.disableMobs,
+                    setChecked: XX => {
+                      rX("disableMobs", XX)
                     }
                   })
                 })]
               })]
-            }), lJ && (0, vJ.jsx)(bJ.d, {
-              callbacks: ZZ,
-              disabled: "Enter" !== MJ,
-              advancedMode: yJ
+            }), lX && (0, BX.jsx)(WX.e, {
+              callbacks: RR,
+              disabled: "Enter" !== kX,
+              advancedMode: DX
             })]
           })
-        }), (0, vJ.jsxs)("div", {
+        }), (0, BX.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, vJ.jsx)(SJ.o, {
+          children: [(0, BX.jsx)(hX.n, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: "Enter" !== MJ,
+            loading: "Enter" !== kX,
             onClick: () => {
               !async function() {
-                if ("Enter" === MJ) {
-                  YJ("Loading"), OJ("");
+                if ("Enter" === kX) {
+                  mX("Loading"), KX("");
                   try {
-                    await hJ.c.createCustomLobby(rJ), YJ("Success")
-                  } catch (JJ) {
-                    OJ(JJ.message), console.error(JJ.message), YJ("Enter")
+                    await dX.d.createCustomLobby(HX), mX("Success")
+                  } catch (XX) {
+                    KX(XX.message), console.error(XX.message), mX("Enter")
                   }
                 }
               }()
             },
-            children: kJ("general:create")
-          }), lJ && (0, vJ.jsx)("div", {
+            children: xX("general:create")
+          }), lX && (0, BX.jsx)("div", {
             className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": cZ || void 0,
-            children: (0, vJ.jsx)(IJ.c, {
+            "data-pad-ignore": CR || void 0,
+            children: (0, BX.jsx)(uX.g, {
               label: "customLobby:showAdvancedOptions",
-              disabled: cZ,
+              disabled: CR,
               onLabelClick: () => {
-                DJ(!yJ)
+                IX(!DX)
               },
-              children: (0, vJ.jsx)(IJ.b, {
-                checked: yJ,
-                setChecked: DJ
+              children: (0, BX.jsx)(uX.d, {
+                checked: DX,
+                setChecked: IX
               })
             })
-          }), uJ && (0, vJ.jsx)("div", {
+          }), vX && (0, BX.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: uJ
+            children: vX
           })]
         })]
       })
     }
   },
-  37832: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => xJ
+  37782: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => iX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(45),
-      WJ = cJ(5387),
-      PJ = cJ(1317);
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(58),
+      AX = CX(5268),
+      oX = CX(1373);
 
-    function xJ(JJ) {
+    function iX(XX) {
       let {
-        locked: ZJ,
-        children: cJ
-      } = JJ;
-      const eJ = (0, nJ.useRef)(null),
-        xJ = (0, WJ.b)(eJ, "y");
-      return (0, PJ.jsx)("div", {
-        ref: eJ,
-        className: sJ()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: xJ.before,
-          CreateCustomLobbyBodyMoreBelow: xJ.after
+        locked: RX,
+        children: CX
+      } = XX;
+      const fX = (0, nX.useRef)(null),
+        iX = (0, AX.c)(fX, "y");
+      return (0, oX.jsx)("div", {
+        ref: fX,
+        className: aX()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: iX.before,
+          CreateCustomLobbyBodyMoreBelow: iX.after
         }),
-        "data-pad-ignore": ZJ || void 0,
-        children: cJ
+        "data-pad-ignore": RX || void 0,
+        children: CX
       })
     }
   },
-  37820: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => iJ,
-      g: () => SJ
+  37772: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => cX,
+      g: () => hX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1427),
-      nJ = cJ(1201),
-      WJ = cJ(1400),
-      PJ = cJ(4820),
-      xJ = cJ(5807),
-      FJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1503),
+      nX = CX(1275),
+      AX = CX(1479),
+      oX = CX(4726),
+      iX = CX(5665),
+      LX = CX(1373);
 
-    function iJ(JJ) {
+    function cX(XX) {
       let {
-        loading: ZJ,
-        schematics: cJ,
-        onSchematicPicked: eJ,
-        selectedSchematicIdList: sJ = [],
-        disableAutoExport: xJ
-      } = JJ;
+        loading: RX,
+        schematics: CX,
+        onSchematicPicked: fX,
+        selectedSchematicIdList: aX = [],
+        disableAutoExport: iX
+      } = XX;
       const {
-        t: iJ
-      } = (0, nJ.y)();
-      return (0, FJ.jsxs)("div", {
+        t: cX
+      } = (0, nX.E)();
+      return (0, LX.jsxs)("div", {
         className: "SchematicList",
-        children: [ZJ && (0, FJ.jsx)(WJ.d, {}), !ZJ && 0 === cJ.length && (0, FJ.jsx)("div", {
+        children: [RX && (0, LX.jsx)(AX.c, {}), !RX && 0 === CX.length && (0, LX.jsx)("div", {
           className: "NoSchematicsText",
-          children: iJ("worldBuilder:noSavedSchematic")
-        }), !ZJ && cJ.map((JJ => (0, FJ.jsx)(PJ.h, {
+          children: cX("worldBuilder:noSavedSchematic")
+        }), !RX && CX.map((XX => (0, LX.jsx)(oX.f, {
           source: {
             type: "schematic",
-            schematic: JJ
+            schematic: XX
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            eJ(JJ)
+            fX(XX)
           },
-          isSelected: sJ.includes(JJ.schematicId),
+          isSelected: aX.includes(XX.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: JJ.isAutoExported && xJ,
+          disabled: XX.isAutoExported && iX,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, JJ.schematicId)))]
+        }, XX.schematicId)))]
       })
     }
 
-    function hJ(JJ) {
+    function dX(XX) {
       let {
-        ownedSchematics: ZJ,
-        currentWorldSchematicId: cJ,
-        onClose: sJ
-      } = JJ;
+        ownedSchematics: RX,
+        currentWorldSchematicId: CX,
+        onClose: aX
+      } = XX;
       const {
-        t: WJ
-      } = (0, nJ.y)(), [PJ, hJ] = (0, eJ.useState)(null);
-      return (0, FJ.jsxs)("div", {
+        t: AX
+      } = (0, nX.E)(), [oX, dX] = (0, fX.useState)(null);
+      return (0, LX.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === PJ && (0, FJ.jsxs)(FJ.Fragment, {
-          children: [(0, FJ.jsx)("h1", {
+        children: [null === oX && (0, LX.jsxs)(LX.Fragment, {
+          children: [(0, LX.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: WJ("worldBuilder:schematicList")
-          }), (0, FJ.jsx)("h2", {
+            children: AX("worldBuilder:schematicList")
+          }), (0, LX.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: WJ("worldBuilder:clickSchematicForOptions")
-          }), (0, FJ.jsx)("div", {
+            children: AX("worldBuilder:clickSchematicForOptions")
+          }), (0, LX.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, FJ.jsx)(iJ, {
+            children: (0, LX.jsx)(cX, {
               loading: !1,
-              schematics: ZJ,
-              onSchematicPicked: JJ => {
-                hJ(JJ)
+              schematics: RX,
+              onSchematicPicked: XX => {
+                dX(XX)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== PJ && (0, FJ.jsx)(xJ.i, {
-          schematic: PJ,
-          inSourceWorld: PJ.schematicId === cJ,
-          onSchematicUpdate: JJ => {
-            hJ(JJ)
+        }), null !== oX && (0, LX.jsx)(iX.l, {
+          schematic: oX,
+          inSourceWorld: oX.schematicId === CX,
+          onSchematicUpdate: XX => {
+            dX(XX)
           },
           onClose: () => {
-            hJ(null), sJ()
+            dX(null), aX()
           }
         })]
       })
     }
 
-    function SJ(JJ) {
+    function hX(XX) {
       let {
-        ownedSchematics: ZJ,
-        currentWorldSchematicId: cJ,
-        onClose: eJ
-      } = JJ;
-      sJ.NotificationProvider.showCustomPopup({
-        body: JJ => (0, FJ.jsx)(hJ, {
-          ownedSchematics: ZJ,
-          currentWorldSchematicId: cJ,
-          onClose: JJ
+        ownedSchematics: RX,
+        currentWorldSchematicId: CX,
+        onClose: fX
+      } = XX;
+      aX.NotificationProvider.showCustomPopup({
+        body: XX => (0, LX.jsx)(dX, {
+          ownedSchematics: RX,
+          currentWorldSchematicId: CX,
+          onClose: XX
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: eJ,
+        onClose: fX,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  37829: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => FJ,
-      d: () => iJ
+  37780: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => LX,
+      c: () => cX
     });
-    cJ(45);
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(5438),
-      WJ = cJ(365),
-      PJ = cJ(1201),
-      xJ = cJ(1317);
+    CX(58);
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(5316),
+      AX = CX(381),
+      oX = CX(1275),
+      iX = CX(1373);
 
-    function FJ(JJ) {
+    function LX(XX) {
       let {
-        value: ZJ,
-        onChange: cJ,
-        showAll: eJ,
-        disabled: FJ = !1
-      } = JJ;
+        value: RX,
+        onChange: CX,
+        showAll: fX,
+        disabled: LX = !1
+      } = XX;
       const {
-        t: iJ
-      } = (0, PJ.y)();
-      return (0, xJ.jsxs)("div", {
-        className: sJ()("BloxdForm GamemodeForm", {
-          BasicOptions: !eJ
+        t: cX
+      } = (0, oX.E)();
+      return (0, iX.jsxs)("div", {
+        className: aX()("BloxdForm GamemodeForm", {
+          BasicOptions: !fX
         }),
-        children: [(0, xJ.jsx)("div", {
+        children: [(0, iX.jsx)("div", {
           className: "SectionTitle",
-          children: iJ("classic:defaultGamemode")
-        }), (0, xJ.jsx)("div", {
+          children: cX("classic:defaultGamemode")
+        }), (0, iX.jsx)("div", {
           className: "SectionBody",
-          children: nJ.E.map((JJ => eJ || (0, nJ.x)(JJ) ? (0, xJ.jsx)("button", {
+          children: nX.A.map((XX => fX || (0, nX.t)(XX) ? (0, iX.jsx)("button", {
             type: "button",
-            className: sJ()("WorldGamemode", {
-              Selected: ZJ === JJ
+            className: aX()("WorldGamemode", {
+              Selected: RX === XX
             }),
-            disabled: FJ,
+            disabled: LX,
             onClick: () => {
-              cJ(JJ)
+              CX(XX)
             },
             style: {
-              "--background-image": `url(${WJ.v[JJ]})`
+              "--background-image": `url(${AX.v[XX]})`
             },
-            children: WJ.r[JJ]
-          }, JJ) : null))
+            children: AX.s[XX]
+          }, XX) : null))
         })]
       })
     }
 
-    function iJ(JJ) {
+    function cX(XX) {
       let {
-        mapTypes: ZJ,
-        value: cJ,
-        onChange: eJ,
-        showAll: FJ,
-        disabled: iJ = !1,
-        children: hJ
-      } = JJ;
+        mapTypes: RX,
+        value: CX,
+        onChange: fX,
+        showAll: LX,
+        disabled: cX = !1,
+        children: dX
+      } = XX;
       const {
-        t: SJ
-      } = (0, PJ.y)();
-      return (0, xJ.jsxs)("div", {
-        className: sJ()("BloxdForm MapTypeForm", {
-          BasicOptions: !FJ
+        t: hX
+      } = (0, oX.E)();
+      return (0, iX.jsxs)("div", {
+        className: aX()("BloxdForm MapTypeForm", {
+          BasicOptions: !LX
         }),
-        children: [(0, xJ.jsx)("div", {
+        children: [(0, iX.jsx)("div", {
           className: "SectionTitle",
-          children: SJ("customLobby:mapType")
-        }), (0, xJ.jsx)("div", {
+          children: hX("customLobby:mapType")
+        }), (0, iX.jsx)("div", {
           className: "SectionBody",
-          children: ZJ.map((JJ => FJ || (0, nJ.y)(JJ) ? (0, xJ.jsx)("button", {
+          children: RX.map((XX => LX || (0, nX.v)(XX) ? (0, iX.jsx)("button", {
             type: "button",
-            className: sJ()("MapType", {
-              Selected: cJ === JJ
+            className: aX()("MapType", {
+              Selected: CX === XX
             }),
-            disabled: iJ,
+            disabled: cX,
             onClick: () => {
-              eJ(JJ)
+              fX(XX)
             },
             style: {
-              "--background-image": `url(${WJ.m[JJ]})`
+              "--background-image": `url(${AX.n[XX]})`
             },
-            children: WJ.i[JJ]
-          }, JJ) : null))
-        }), hJ]
+            children: AX.k[XX]
+          }, XX) : null))
+        }), dX]
       })
     }
   },
-  5932: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ,
-      h: () => nJ
+  5786: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX,
+      e: () => nX
     });
-    var eJ = cJ(5875);
-    const sJ = "Air",
-      nJ = Object.freeze(new eJ.f(sJ, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var fX = CX(5745);
+    const aX = "Air",
+      nX = Object.freeze(new fX.f(aX, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  37815: () => {}
+  37766: () => {}
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

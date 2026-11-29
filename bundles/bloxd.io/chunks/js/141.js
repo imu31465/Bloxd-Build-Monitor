@@ -1,44 +1,44 @@
-/*! For license information please see 75ii39.141.769d0c9c.chunk.js.LICENSE.txt */
+/*! For license information please see rsoc6a.141.13abe8d4.chunk.js.LICENSE.txt */
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  7505: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      Graph: () => KJ,
-      debug: () => zc,
-      default: () => Vc,
-      graphlib: () => nJ,
-      layout: () => Rc,
-      util: () => Qc,
-      version: () => nZ
+  7367: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      Graph: () => qX,
+      debug: () => VC,
+      default: () => UC,
+      graphlib: () => nX,
+      layout: () => PC,
+      util: () => MC,
+      version: () => nR
     });
-    var eJ = Object.defineProperty,
-      sJ = (JJ, ZJ, cJ) => ((JJ, ZJ, cJ) => ZJ in JJ ? eJ(JJ, ZJ, {
+    var fX = Object.defineProperty,
+      aX = (XX, RX, CX) => ((XX, RX, CX) => RX in XX ? fX(XX, RX, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: cJ
-      }) : JJ[ZJ] = cJ)(JJ, "symbol" != typeof ZJ ? ZJ + "" : ZJ, cJ),
-      nJ = {};
-    ((JJ, ZJ) => {
-      for (var cJ in ZJ) eJ(JJ, cJ, {
-        get: ZJ[cJ],
+        value: CX
+      }) : XX[RX] = CX)(XX, "symbol" != typeof RX ? RX + "" : RX, CX),
+      nX = {};
+    ((XX, RX) => {
+      for (var CX in RX) fX(XX, CX, {
+        get: RX[CX],
         enumerable: !0
       })
-    })(nJ, {
-      Graph: () => KJ,
-      alg: () => pJ
+    })(nX, {
+      Graph: () => qX,
+      alg: () => bX
     });
-    var WJ = Object.defineProperty,
-      PJ = (JJ, ZJ) => {
-        for (var cJ in ZJ) WJ(JJ, cJ, {
-          get: ZJ[cJ],
+    var AX = Object.defineProperty,
+      oX = (XX, RX) => {
+        for (var CX in RX) AX(XX, CX, {
+          get: RX[CX],
           enumerable: !0
         })
       },
-      xJ = class {
-        constructor(JJ) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, JJ && (this._isDirected = !("directed" in JJ) || JJ.directed, this._isMultigraph = "multigraph" in JJ && JJ.multigraph, this._isCompound = "compound" in JJ && JJ.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      iX = class {
+        constructor(XX) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, XX && (this._isDirected = !("directed" in XX) || XX.directed, this._isMultigraph = "multigraph" in XX && XX.multigraph, this._isCompound = "compound" in XX && XX.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(JJ) {
-          return this._label = JJ, this
+        setGraph(XX) {
+          return this._label = XX, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(JJ) {
-          return this._defaultNodeLabelFn = "function" != typeof JJ ? () => JJ : JJ, this
+        setDefaultNodeLabel(XX) {
+          return this._defaultNodeLabelFn = "function" != typeof XX ? () => XX : XX, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((JJ => 0 === Object.keys(this._in[JJ]).length))
+          return this.nodes().filter((XX => 0 === Object.keys(this._in[XX]).length))
         }
         sinks() {
-          return this.nodes().filter((JJ => 0 === Object.keys(this._out[JJ]).length))
+          return this.nodes().filter((XX => 0 === Object.keys(this._out[XX]).length))
         }
-        setNodes(JJ, ZJ) {
-          return JJ.forEach((JJ => {
-            void 0 !== ZJ ? this.setNode(JJ, ZJ) : this.setNode(JJ)
+        setNodes(XX, RX) {
+          return XX.forEach((XX => {
+            void 0 !== RX ? this.setNode(XX, RX) : this.setNode(XX)
           })), this
         }
-        setNode(JJ, ZJ) {
-          return JJ in this._nodes ? (arguments.length > 1 && (this._nodes[JJ] = ZJ), this) : (this._nodes[JJ] = arguments.length > 1 ? ZJ : this._defaultNodeLabelFn(JJ), this._isCompound && (this._parent[JJ] = "\0", this._children[JJ] = {}, this._children["\0"][JJ] = !0), this._in[JJ] = {}, this._preds[JJ] = {}, this._out[JJ] = {}, this._sucs[JJ] = {}, ++this._nodeCount, this)
+        setNode(XX, RX) {
+          return XX in this._nodes ? (arguments.length > 1 && (this._nodes[XX] = RX), this) : (this._nodes[XX] = arguments.length > 1 ? RX : this._defaultNodeLabelFn(XX), this._isCompound && (this._parent[XX] = "\0", this._children[XX] = {}, this._children["\0"][XX] = !0), this._in[XX] = {}, this._preds[XX] = {}, this._out[XX] = {}, this._sucs[XX] = {}, ++this._nodeCount, this)
         }
-        node(JJ) {
-          return this._nodes[JJ]
+        node(XX) {
+          return this._nodes[XX]
         }
-        hasNode(JJ) {
-          return JJ in this._nodes
+        hasNode(XX) {
+          return XX in this._nodes
         }
-        removeNode(JJ) {
-          if (JJ in this._nodes) {
-            let ZJ = JJ => this.removeEdge(this._edgeObjs[JJ]);
-            delete this._nodes[JJ], this._isCompound && (this._removeFromParentsChildList(JJ), delete this._parent[JJ], this.children(JJ).forEach((JJ => {
-              this.setParent(JJ)
-            })), delete this._children[JJ]), Object.keys(this._in[JJ]).forEach(ZJ), delete this._in[JJ], delete this._preds[JJ], Object.keys(this._out[JJ]).forEach(ZJ), delete this._out[JJ], delete this._sucs[JJ], --this._nodeCount
+        removeNode(XX) {
+          if (XX in this._nodes) {
+            let RX = XX => this.removeEdge(this._edgeObjs[XX]);
+            delete this._nodes[XX], this._isCompound && (this._removeFromParentsChildList(XX), delete this._parent[XX], this.children(XX).forEach((XX => {
+              this.setParent(XX)
+            })), delete this._children[XX]), Object.keys(this._in[XX]).forEach(RX), delete this._in[XX], delete this._preds[XX], Object.keys(this._out[XX]).forEach(RX), delete this._out[XX], delete this._sucs[XX], --this._nodeCount
           }
           return this
         }
-        setParent(JJ, ZJ) {
+        setParent(XX, RX) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === ZJ) ZJ = "\0";
+          if (void 0 === RX) RX = "\0";
           else {
-            for (let cJ = ZJ += ""; void 0 !== cJ; cJ = this.parent(cJ))
-              if (cJ === JJ) throw new Error("Setting " + ZJ + " as parent of " + JJ + " would create a cycle");
-            this.setNode(ZJ)
+            for (let CX = RX += ""; void 0 !== CX; CX = this.parent(CX))
+              if (CX === XX) throw new Error("Setting " + RX + " as parent of " + XX + " would create a cycle");
+            this.setNode(RX)
           }
-          return this.setNode(JJ), this._removeFromParentsChildList(JJ), this._parent[JJ] = ZJ, this._children[ZJ][JJ] = !0, this
+          return this.setNode(XX), this._removeFromParentsChildList(XX), this._parent[XX] = RX, this._children[RX][XX] = !0, this
         }
-        parent(JJ) {
+        parent(XX) {
           if (this._isCompound) {
-            let ZJ = this._parent[JJ];
-            if ("\0" !== ZJ) return ZJ
+            let RX = this._parent[XX];
+            if ("\0" !== RX) return RX
           }
         }
         children() {
-          let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let ZJ = this._children[JJ];
-            if (ZJ) return Object.keys(ZJ)
+            let RX = this._children[XX];
+            if (RX) return Object.keys(RX)
           } else {
-            if ("\0" === JJ) return this.nodes();
-            if (this.hasNode(JJ)) return []
+            if ("\0" === XX) return this.nodes();
+            if (this.hasNode(XX)) return []
           }
           return []
         }
-        predecessors(JJ) {
-          let ZJ = this._preds[JJ];
-          if (ZJ) return Object.keys(ZJ)
+        predecessors(XX) {
+          let RX = this._preds[XX];
+          if (RX) return Object.keys(RX)
         }
-        successors(JJ) {
-          let ZJ = this._sucs[JJ];
-          if (ZJ) return Object.keys(ZJ)
+        successors(XX) {
+          let RX = this._sucs[XX];
+          if (RX) return Object.keys(RX)
         }
-        neighbors(JJ) {
-          let ZJ = this.predecessors(JJ);
-          if (ZJ) {
-            let cJ = new Set(ZJ),
-              eJ = this.successors(JJ);
-            if (eJ)
-              for (let JJ of eJ) cJ.add(JJ);
-            return Array.from(cJ.values())
+        neighbors(XX) {
+          let RX = this.predecessors(XX);
+          if (RX) {
+            let CX = new Set(RX),
+              fX = this.successors(XX);
+            if (fX)
+              for (let XX of fX) CX.add(XX);
+            return Array.from(CX.values())
           }
         }
-        isLeaf(JJ) {
-          var ZJ;
-          let cJ;
-          return cJ = this.isDirected() ? this.successors(JJ) : this.neighbors(JJ), 0 === (null != (ZJ = null == cJ ? void 0 : cJ.length) ? ZJ : 0)
+        isLeaf(XX) {
+          var RX;
+          let CX;
+          return CX = this.isDirected() ? this.successors(XX) : this.neighbors(XX), 0 === (null != (RX = null == CX ? void 0 : CX.length) ? RX : 0)
         }
-        filterNodes(JJ) {
-          let ZJ = new this.constructor({
+        filterNodes(XX) {
+          let RX = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          ZJ.setGraph(this.graph()), Object.entries(this._nodes).forEach((cJ => {
-            let [eJ, sJ] = cJ;
-            JJ(eJ) && ZJ.setNode(eJ, sJ)
-          })), Object.values(this._edgeObjs).forEach((JJ => {
-            ZJ.hasNode(JJ.v) && ZJ.hasNode(JJ.w) && ZJ.setEdge(JJ, this.edge(JJ))
+          RX.setGraph(this.graph()), Object.entries(this._nodes).forEach((CX => {
+            let [fX, aX] = CX;
+            XX(fX) && RX.setNode(fX, aX)
+          })), Object.values(this._edgeObjs).forEach((XX => {
+            RX.hasNode(XX.v) && RX.hasNode(XX.w) && RX.setEdge(XX, this.edge(XX))
           }));
-          let cJ = {},
-            eJ = JJ => {
-              let sJ = this.parent(JJ);
-              return !sJ || ZJ.hasNode(sJ) ? (cJ[JJ] = sJ, sJ) : sJ in cJ ? cJ[sJ] : eJ(sJ)
+          let CX = {},
+            fX = XX => {
+              let aX = this.parent(XX);
+              return !aX || RX.hasNode(aX) ? (CX[XX] = aX, aX) : aX in CX ? CX[aX] : fX(aX)
             };
-          return this._isCompound && ZJ.nodes().forEach((JJ => ZJ.setParent(JJ, eJ(JJ)))), ZJ
+          return this._isCompound && RX.nodes().forEach((XX => RX.setParent(XX, fX(XX)))), RX
         }
-        setDefaultEdgeLabel(JJ) {
-          return this._defaultEdgeLabelFn = "function" != typeof JJ ? () => JJ : JJ, this
+        setDefaultEdgeLabel(XX) {
+          return this._defaultEdgeLabelFn = "function" != typeof XX ? () => XX : XX, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(JJ, ZJ) {
-          return JJ.reduce(((JJ, cJ) => (void 0 !== ZJ ? this.setEdge(JJ, cJ, ZJ) : this.setEdge(JJ, cJ), cJ))), this
+        setPath(XX, RX) {
+          return XX.reduce(((XX, CX) => (void 0 !== RX ? this.setEdge(XX, CX, RX) : this.setEdge(XX, CX), CX))), this
         }
-        setEdge(JJ, ZJ, cJ, eJ) {
-          let sJ, nJ, WJ, PJ, xJ = !1;
-          "object" == typeof JJ && null !== JJ && "v" in JJ ? (sJ = JJ.v, nJ = JJ.w, WJ = JJ.name, 2 === arguments.length && (PJ = ZJ, xJ = !0)) : (sJ = JJ, nJ = ZJ, WJ = eJ, arguments.length > 2 && (PJ = cJ, xJ = !0)), sJ = "" + sJ, nJ = "" + nJ, void 0 !== WJ && (WJ = "" + WJ);
-          let iJ = hJ(this._isDirected, sJ, nJ, WJ);
-          if (iJ in this._edgeLabels) return xJ && (this._edgeLabels[iJ] = PJ), this;
-          if (void 0 !== WJ && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(sJ), this.setNode(nJ), this._edgeLabels[iJ] = xJ ? PJ : this._defaultEdgeLabelFn(sJ, nJ, WJ);
-          let SJ = function(JJ, ZJ, cJ, eJ) {
-            let sJ = "" + ZJ,
-              nJ = "" + cJ;
-            if (!JJ && sJ > nJ) {
-              let JJ = sJ;
-              sJ = nJ, nJ = JJ
+        setEdge(XX, RX, CX, fX) {
+          let aX, nX, AX, oX, iX = !1;
+          "object" == typeof XX && null !== XX && "v" in XX ? (aX = XX.v, nX = XX.w, AX = XX.name, 2 === arguments.length && (oX = RX, iX = !0)) : (aX = XX, nX = RX, AX = fX, arguments.length > 2 && (oX = CX, iX = !0)), aX = "" + aX, nX = "" + nX, void 0 !== AX && (AX = "" + AX);
+          let cX = dX(this._isDirected, aX, nX, AX);
+          if (cX in this._edgeLabels) return iX && (this._edgeLabels[cX] = oX), this;
+          if (void 0 !== AX && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(aX), this.setNode(nX), this._edgeLabels[cX] = iX ? oX : this._defaultEdgeLabelFn(aX, nX, AX);
+          let hX = function(XX, RX, CX, fX) {
+            let aX = "" + RX,
+              nX = "" + CX;
+            if (!XX && aX > nX) {
+              let XX = aX;
+              aX = nX, nX = XX
             }
-            let WJ = {
-              v: sJ,
-              w: nJ
+            let AX = {
+              v: aX,
+              w: nX
             };
-            return eJ && (WJ.name = eJ), WJ
-          }(this._isDirected, sJ, nJ, WJ);
-          return sJ = SJ.v, nJ = SJ.w, Object.freeze(SJ), this._edgeObjs[iJ] = SJ, FJ(this._preds[nJ], sJ), FJ(this._sucs[sJ], nJ), this._in[nJ][iJ] = SJ, this._out[sJ][iJ] = SJ, this._edgeCount++, this
+            return fX && (AX.name = fX), AX
+          }(this._isDirected, aX, nX, AX);
+          return aX = hX.v, nX = hX.w, Object.freeze(hX), this._edgeObjs[cX] = hX, LX(this._preds[nX], aX), LX(this._sucs[aX], nX), this._in[nX][cX] = hX, this._out[aX][cX] = hX, this._edgeCount++, this
         }
-        edge(JJ, ZJ, cJ) {
-          let eJ = 1 === arguments.length ? SJ(this._isDirected, JJ) : hJ(this._isDirected, JJ, ZJ, cJ);
-          return this._edgeLabels[eJ]
+        edge(XX, RX, CX) {
+          let fX = 1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX);
+          return this._edgeLabels[fX]
         }
-        edgeAsObj(JJ, ZJ, cJ) {
-          let eJ = 1 === arguments.length ? this.edge(JJ) : this.edge(JJ, ZJ, cJ);
-          return "object" != typeof eJ || null === eJ ? {
-            label: eJ
-          } : eJ
+        edgeAsObj(XX, RX, CX) {
+          let fX = 1 === arguments.length ? this.edge(XX) : this.edge(XX, RX, CX);
+          return "object" != typeof fX || null === fX ? {
+            label: fX
+          } : fX
         }
-        hasEdge(JJ, ZJ, cJ) {
-          return (1 === arguments.length ? SJ(this._isDirected, JJ) : hJ(this._isDirected, JJ, ZJ, cJ)) in this._edgeLabels
+        hasEdge(XX, RX, CX) {
+          return (1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX)) in this._edgeLabels
         }
-        removeEdge(JJ, ZJ, cJ) {
-          let eJ = 1 === arguments.length ? SJ(this._isDirected, JJ) : hJ(this._isDirected, JJ, ZJ, cJ),
-            sJ = this._edgeObjs[eJ];
-          if (sJ) {
-            let JJ = sJ.v,
-              ZJ = sJ.w;
-            delete this._edgeLabels[eJ], delete this._edgeObjs[eJ], iJ(this._preds[ZJ], JJ), iJ(this._sucs[JJ], ZJ), delete this._in[ZJ][eJ], delete this._out[JJ][eJ], this._edgeCount--
+        removeEdge(XX, RX, CX) {
+          let fX = 1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX),
+            aX = this._edgeObjs[fX];
+          if (aX) {
+            let XX = aX.v,
+              RX = aX.w;
+            delete this._edgeLabels[fX], delete this._edgeObjs[fX], cX(this._preds[RX], XX), cX(this._sucs[XX], RX), delete this._in[RX][fX], delete this._out[XX][fX], this._edgeCount--
           }
           return this
         }
-        inEdges(JJ, ZJ) {
-          return this.isDirected() ? this.filterEdges(this._in[JJ], JJ, ZJ) : this.nodeEdges(JJ, ZJ)
+        inEdges(XX, RX) {
+          return this.isDirected() ? this.filterEdges(this._in[XX], XX, RX) : this.nodeEdges(XX, RX)
         }
-        outEdges(JJ, ZJ) {
-          return this.isDirected() ? this.filterEdges(this._out[JJ], JJ, ZJ) : this.nodeEdges(JJ, ZJ)
+        outEdges(XX, RX) {
+          return this.isDirected() ? this.filterEdges(this._out[XX], XX, RX) : this.nodeEdges(XX, RX)
         }
-        nodeEdges(JJ, ZJ) {
-          if (JJ in this._nodes) return this.filterEdges({
-            ...this._in[JJ],
-            ...this._out[JJ]
-          }, JJ, ZJ)
+        nodeEdges(XX, RX) {
+          if (XX in this._nodes) return this.filterEdges({
+            ...this._in[XX],
+            ...this._out[XX]
+          }, XX, RX)
         }
-        _removeFromParentsChildList(JJ) {
-          delete this._children[this._parent[JJ]][JJ]
+        _removeFromParentsChildList(XX) {
+          delete this._children[this._parent[XX]][XX]
         }
-        filterEdges(JJ, ZJ, cJ) {
-          if (!JJ) return;
-          let eJ = Object.values(JJ);
-          return cJ ? eJ.filter((JJ => JJ.v === ZJ && JJ.w === cJ || JJ.v === cJ && JJ.w === ZJ)) : eJ
+        filterEdges(XX, RX, CX) {
+          if (!XX) return;
+          let fX = Object.values(XX);
+          return CX ? fX.filter((XX => XX.v === RX && XX.w === CX || XX.v === CX && XX.w === RX)) : fX
         }
       };
 
-    function FJ(JJ, ZJ) {
-      JJ[ZJ] ? JJ[ZJ]++ : JJ[ZJ] = 1
+    function LX(XX, RX) {
+      XX[RX] ? XX[RX]++ : XX[RX] = 1
     }
 
-    function iJ(JJ, ZJ) {
-      void 0 !== JJ[ZJ] && !--JJ[ZJ] && delete JJ[ZJ]
+    function cX(XX, RX) {
+      void 0 !== XX[RX] && !--XX[RX] && delete XX[RX]
     }
 
-    function hJ(JJ, ZJ, cJ, eJ) {
-      let sJ = "" + ZJ,
-        nJ = "" + cJ;
-      if (!JJ && sJ > nJ) {
-        let JJ = sJ;
-        sJ = nJ, nJ = JJ
+    function dX(XX, RX, CX, fX) {
+      let aX = "" + RX,
+        nX = "" + CX;
+      if (!XX && aX > nX) {
+        let XX = aX;
+        aX = nX, nX = XX
       }
-      return sJ + "\x01" + nJ + "\x01" + (void 0 === eJ ? "\0" : eJ)
+      return aX + "\x01" + nX + "\x01" + (void 0 === fX ? "\0" : fX)
     }
 
-    function SJ(JJ, ZJ) {
-      return hJ(JJ, ZJ.v, ZJ.w, ZJ.name)
+    function hX(XX, RX) {
+      return dX(XX, RX.v, RX.w, RX.name)
     }
 
-    function RJ(JJ) {
-      let ZJ = {
+    function PX(XX) {
+      let RX = {
           options: {
-            directed: JJ.isDirected(),
-            multigraph: JJ.isMultigraph(),
-            compound: JJ.isCompound()
+            directed: XX.isDirected(),
+            multigraph: XX.isMultigraph(),
+            compound: XX.isCompound()
           },
-          nodes: CJ(JJ),
-          edges: tJ(JJ)
+          nodes: GX(XX),
+          edges: NX(XX)
         },
-        cJ = JJ.graph();
-      return void 0 !== cJ && (ZJ.value = structuredClone(cJ)), ZJ
+        CX = XX.graph();
+      return void 0 !== CX && (RX.value = structuredClone(CX)), RX
     }
 
-    function CJ(JJ) {
-      return JJ.nodes().map((ZJ => {
-        let cJ = JJ.node(ZJ),
-          eJ = JJ.parent(ZJ),
-          sJ = {
-            v: ZJ
+    function GX(XX) {
+      return XX.nodes().map((RX => {
+        let CX = XX.node(RX),
+          fX = XX.parent(RX),
+          aX = {
+            v: RX
           };
-        return void 0 !== cJ && (sJ.value = cJ), void 0 !== eJ && (sJ.parent = eJ), sJ
+        return void 0 !== CX && (aX.value = CX), void 0 !== fX && (aX.parent = fX), aX
       }))
     }
 
-    function tJ(JJ) {
-      return JJ.edges().map((ZJ => {
-        let cJ = JJ.edge(ZJ),
-          eJ = {
-            v: ZJ.v,
-            w: ZJ.w
+    function NX(XX) {
+      return XX.edges().map((RX => {
+        let CX = XX.edge(RX),
+          fX = {
+            v: RX.v,
+            w: RX.w
           };
-        return void 0 !== ZJ.name && (eJ.name = ZJ.name), void 0 !== cJ && (eJ.value = cJ), eJ
+        return void 0 !== RX.name && (fX.name = RX.name), void 0 !== CX && (fX.value = CX), fX
       }))
     }
 
-    function gJ(JJ) {
-      let ZJ = new xJ(JJ.options);
-      return void 0 !== JJ.value && ZJ.setGraph(JJ.value), JJ.nodes.forEach((JJ => {
-        ZJ.setNode(JJ.v, JJ.value), JJ.parent && ZJ.setParent(JJ.v, JJ.parent)
-      })), JJ.edges.forEach((JJ => {
-        ZJ.setEdge({
-          v: JJ.v,
-          w: JJ.w,
-          name: JJ.name
-        }, JJ.value)
-      })), ZJ
+    function eX(XX) {
+      let RX = new iX(XX.options);
+      return void 0 !== XX.value && RX.setGraph(XX.value), XX.nodes.forEach((XX => {
+        RX.setNode(XX.v, XX.value), XX.parent && RX.setParent(XX.v, XX.parent)
+      })), XX.edges.forEach((XX => {
+        RX.setEdge({
+          v: XX.v,
+          w: XX.w,
+          name: XX.name
+        }, XX.value)
+      })), RX
     }
-    PJ({}, {
-      read: () => gJ,
-      write: () => RJ
+    oX({}, {
+      read: () => eX,
+      write: () => PX
     });
-    var pJ = {};
-    PJ(pJ, {
-      CycleException: () => zJ,
-      bellmanFord: () => jJ,
-      components: () => IJ,
-      dijkstra: () => AJ,
-      dijkstraAll: () => bJ,
-      findCycles: () => HJ,
-      floydWarshall: () => vJ,
-      isAcyclic: () => VJ,
-      postorder: () => MJ,
-      preorder: () => YJ,
-      prim: () => uJ,
-      shortestPaths: () => OJ,
-      tarjan: () => EJ,
-      topsort: () => QJ
+    var bX = {};
+    oX(bX, {
+      CycleException: () => VX,
+      bellmanFord: () => TX,
+      components: () => uX,
+      dijkstra: () => zX,
+      dijkstraAll: () => WX,
+      findCycles: () => JX,
+      floydWarshall: () => BX,
+      isAcyclic: () => UX,
+      postorder: () => kX,
+      preorder: () => mX,
+      prim: () => vX,
+      shortestPaths: () => KX,
+      tarjan: () => ZX,
+      topsort: () => MX
     });
-    var qJ = () => 1;
+    var QX = () => 1;
 
-    function jJ(JJ, ZJ, cJ, eJ) {
-      return function(JJ, ZJ, cJ, eJ) {
-        let sJ, nJ = {},
-          WJ = 0,
-          PJ = JJ.nodes(),
-          xJ = function(JJ) {
-            let ZJ = nJ[JJ.v],
-              eJ = nJ[JJ.w];
-            if (!ZJ || !eJ) return;
-            let WJ = cJ(JJ);
-            ZJ.distance + WJ < eJ.distance && (nJ[JJ.w] = {
-              distance: ZJ.distance + WJ,
-              predecessor: JJ.v
-            }, sJ = !0)
+    function TX(XX, RX, CX, fX) {
+      return function(XX, RX, CX, fX) {
+        let aX, nX = {},
+          AX = 0,
+          oX = XX.nodes(),
+          iX = function(XX) {
+            let RX = nX[XX.v],
+              fX = nX[XX.w];
+            if (!RX || !fX) return;
+            let AX = CX(XX);
+            RX.distance + AX < fX.distance && (nX[XX.w] = {
+              distance: RX.distance + AX,
+              predecessor: XX.v
+            }, aX = !0)
           },
-          FJ = function() {
-            PJ.forEach((function(JJ) {
-              eJ(JJ).forEach((function(ZJ) {
-                let cJ = ZJ.v === JJ ? ZJ.v : ZJ.w,
-                  eJ = cJ === ZJ.v ? ZJ.w : ZJ.v;
-                xJ({
-                  v: cJ,
-                  w: eJ
+          LX = function() {
+            oX.forEach((function(XX) {
+              fX(XX).forEach((function(RX) {
+                let CX = RX.v === XX ? RX.v : RX.w,
+                  fX = CX === RX.v ? RX.w : RX.v;
+                iX({
+                  v: CX,
+                  w: fX
                 })
               }))
             }))
           };
-        PJ.forEach((function(JJ) {
-          let cJ = JJ === ZJ ? 0 : Number.POSITIVE_INFINITY;
-          nJ[JJ] = {
-            distance: cJ,
+        oX.forEach((function(XX) {
+          let CX = XX === RX ? 0 : Number.POSITIVE_INFINITY;
+          nX[XX] = {
+            distance: CX,
             predecessor: ""
           }
         }));
-        let iJ = PJ.length;
-        for (let hJ = 1; hJ < iJ && (sJ = !1, WJ++, FJ(), sJ); hJ++);
-        if (WJ === iJ - 1 && (sJ = !1, FJ(), sJ)) throw new Error("The graph contains a negative weight cycle");
-        return nJ
-      }(JJ, String(ZJ), cJ || qJ, eJ || function(ZJ) {
-        var cJ;
-        return null != (cJ = JJ.outEdges(ZJ)) ? cJ : []
+        let cX = oX.length;
+        for (let dX = 1; dX < cX && (aX = !1, AX++, LX(), aX); dX++);
+        if (AX === cX - 1 && (aX = !1, LX(), aX)) throw new Error("The graph contains a negative weight cycle");
+        return nX
+      }(XX, String(RX), CX || QX, fX || function(RX) {
+        var CX;
+        return null != (CX = XX.outEdges(RX)) ? CX : []
       })
     }
 
-    function IJ(JJ) {
-      let ZJ, cJ = {},
-        eJ = [];
+    function uX(XX) {
+      let RX, CX = {},
+        fX = [];
 
-      function sJ(eJ) {
-        var nJ, WJ;
-        eJ in cJ || (cJ[eJ] = !0, ZJ.push(eJ), null == (nJ = JJ.successors(eJ)) || nJ.forEach(sJ), null == (WJ = JJ.predecessors(eJ)) || WJ.forEach(sJ))
+      function aX(fX) {
+        var nX, AX;
+        fX in CX || (CX[fX] = !0, RX.push(fX), null == (nX = XX.successors(fX)) || nX.forEach(aX), null == (AX = XX.predecessors(fX)) || AX.forEach(aX))
       }
-      return JJ.nodes().forEach((function(JJ) {
-        ZJ = [], sJ(JJ), ZJ.length && eJ.push(ZJ)
-      })), eJ
+      return XX.nodes().forEach((function(XX) {
+        RX = [], aX(XX), RX.length && fX.push(RX)
+      })), fX
     }
-    var wJ = class {
+    var jX = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((JJ => JJ.key))
+          return this._arr.map((XX => XX.key))
         }
-        has(JJ) {
-          return JJ in this._keyIndices
+        has(XX) {
+          return XX in this._keyIndices
         }
-        priority(JJ) {
-          let ZJ = this._keyIndices[JJ];
-          if (void 0 !== ZJ) return this._arr[ZJ].priority
+        priority(XX) {
+          let RX = this._keyIndices[XX];
+          if (void 0 !== RX) return this._arr[RX].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(JJ, ZJ) {
-          let cJ = this._keyIndices,
-            eJ = String(JJ);
-          if (!(eJ in cJ)) {
-            let JJ = this._arr,
-              sJ = JJ.length;
-            return cJ[eJ] = sJ, JJ.push({
-              key: eJ,
-              priority: ZJ
-            }), this._decrease(sJ), !0
+        add(XX, RX) {
+          let CX = this._keyIndices,
+            fX = String(XX);
+          if (!(fX in CX)) {
+            let XX = this._arr,
+              aX = XX.length;
+            return CX[fX] = aX, XX.push({
+              key: fX,
+              priority: RX
+            }), this._decrease(aX), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let JJ = this._arr.pop();
-          return delete this._keyIndices[JJ.key], this._heapify(0), JJ.key
+          let XX = this._arr.pop();
+          return delete this._keyIndices[XX.key], this._heapify(0), XX.key
         }
-        decrease(JJ, ZJ) {
-          let cJ = this._keyIndices[JJ];
-          if (void 0 === cJ) throw new Error(`Key not found: ${JJ}`);
-          let eJ = this._arr[cJ].priority;
-          if (ZJ > eJ) throw new Error(`New priority is greater than current priority. Key: ${JJ} Old: ${eJ} New: ${ZJ}`);
-          this._arr[cJ].priority = ZJ, this._decrease(cJ)
+        decrease(XX, RX) {
+          let CX = this._keyIndices[XX];
+          if (void 0 === CX) throw new Error(`Key not found: ${XX}`);
+          let fX = this._arr[CX].priority;
+          if (RX > fX) throw new Error(`New priority is greater than current priority. Key: ${XX} Old: ${fX} New: ${RX}`);
+          this._arr[CX].priority = RX, this._decrease(CX)
         }
-        _heapify(JJ) {
-          let ZJ = this._arr,
-            cJ = 2 * JJ,
-            eJ = cJ + 1,
-            sJ = JJ;
-          cJ < ZJ.length && (sJ = ZJ[cJ].priority < ZJ[sJ].priority ? cJ : sJ, eJ < ZJ.length && (sJ = ZJ[eJ].priority < ZJ[sJ].priority ? eJ : sJ), sJ !== JJ && (this._swap(JJ, sJ), this._heapify(sJ)))
+        _heapify(XX) {
+          let RX = this._arr,
+            CX = 2 * XX,
+            fX = CX + 1,
+            aX = XX;
+          CX < RX.length && (aX = RX[CX].priority < RX[aX].priority ? CX : aX, fX < RX.length && (aX = RX[fX].priority < RX[aX].priority ? fX : aX), aX !== XX && (this._swap(XX, aX), this._heapify(aX)))
         }
-        _decrease(JJ) {
-          let ZJ, cJ = this._arr,
-            eJ = cJ[JJ].priority;
-          for (; 0 !== JJ && (ZJ = JJ >> 1, !(cJ[ZJ].priority < eJ));) this._swap(JJ, ZJ), JJ = ZJ
+        _decrease(XX) {
+          let RX, CX = this._arr,
+            fX = CX[XX].priority;
+          for (; 0 !== XX && (RX = XX >> 1, !(CX[RX].priority < fX));) this._swap(XX, RX), XX = RX
         }
-        _swap(JJ, ZJ) {
-          let cJ = this._arr,
-            eJ = this._keyIndices,
-            sJ = cJ[JJ],
-            nJ = cJ[ZJ];
-          cJ[JJ] = nJ, cJ[ZJ] = sJ, eJ[nJ.key] = JJ, eJ[sJ.key] = ZJ
+        _swap(XX, RX) {
+          let CX = this._arr,
+            fX = this._keyIndices,
+            aX = CX[XX],
+            nX = CX[RX];
+          CX[XX] = nX, CX[RX] = aX, fX[nX.key] = XX, fX[aX.key] = RX
         }
       },
-      LJ = () => 1;
+      SX = () => 1;
 
-    function AJ(JJ, ZJ, cJ, eJ) {
-      return function(JJ, ZJ, cJ, eJ) {
-        let sJ, nJ, WJ = {},
-          PJ = new wJ,
-          xJ = function(JJ) {
-            let ZJ = JJ.v !== sJ ? JJ.v : JJ.w,
-              eJ = WJ[ZJ];
-            if (!eJ) return;
-            let xJ = cJ(JJ),
-              FJ = nJ.distance + xJ;
-            if (xJ < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + JJ + " Weight: " + xJ);
-            FJ < eJ.distance && (eJ.distance = FJ, eJ.predecessor = sJ, PJ.decrease(ZJ, FJ))
+    function zX(XX, RX, CX, fX) {
+      return function(XX, RX, CX, fX) {
+        let aX, nX, AX = {},
+          oX = new jX,
+          iX = function(XX) {
+            let RX = XX.v !== aX ? XX.v : XX.w,
+              fX = AX[RX];
+            if (!fX) return;
+            let iX = CX(XX),
+              LX = nX.distance + iX;
+            if (iX < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + XX + " Weight: " + iX);
+            LX < fX.distance && (fX.distance = LX, fX.predecessor = aX, oX.decrease(RX, LX))
           };
-        for (JJ.nodes().forEach((function(JJ) {
-            let cJ = JJ === ZJ ? 0 : Number.POSITIVE_INFINITY;
-            WJ[JJ] = {
-              distance: cJ,
+        for (XX.nodes().forEach((function(XX) {
+            let CX = XX === RX ? 0 : Number.POSITIVE_INFINITY;
+            AX[XX] = {
+              distance: CX,
               predecessor: ""
-            }, PJ.add(JJ, cJ)
-          })); PJ.size() > 0;) {
-          sJ = PJ.removeMin();
-          let JJ = WJ[sJ];
-          if (!JJ || JJ.distance === Number.POSITIVE_INFINITY) break;
-          nJ = JJ, eJ(sJ).forEach(xJ)
+            }, oX.add(XX, CX)
+          })); oX.size() > 0;) {
+          aX = oX.removeMin();
+          let XX = AX[aX];
+          if (!XX || XX.distance === Number.POSITIVE_INFINITY) break;
+          nX = XX, fX(aX).forEach(iX)
         }
-        return WJ
-      }(JJ, String(ZJ), cJ || LJ, eJ || function(ZJ) {
-        var cJ;
-        return null != (cJ = JJ.outEdges(ZJ)) ? cJ : []
+        return AX
+      }(XX, String(RX), CX || SX, fX || function(RX) {
+        var CX;
+        return null != (CX = XX.outEdges(RX)) ? CX : []
       })
     }
 
-    function bJ(JJ, ZJ, cJ) {
-      return JJ.nodes().reduce((function(eJ, sJ) {
-        return eJ[sJ] = AJ(JJ, sJ, ZJ, cJ), eJ
+    function WX(XX, RX, CX) {
+      return XX.nodes().reduce((function(fX, aX) {
+        return fX[aX] = zX(XX, aX, RX, CX), fX
       }), {})
     }
 
-    function EJ(JJ) {
-      let ZJ = 0,
-        cJ = [],
-        eJ = {},
-        sJ = [];
+    function ZX(XX) {
+      let RX = 0,
+        CX = [],
+        fX = {},
+        aX = [];
 
-      function nJ(WJ) {
-        var PJ;
-        let xJ = eJ[WJ] = {
+      function nX(AX) {
+        var oX;
+        let iX = fX[AX] = {
           onStack: !0,
-          lowlink: ZJ,
-          index: ZJ++
+          lowlink: RX,
+          index: RX++
         };
-        if (cJ.push(WJ), null == (PJ = JJ.successors(WJ)) || PJ.forEach((function(JJ) {
-            if (JJ in eJ) {
-              let ZJ = eJ[JJ];
-              null != ZJ && ZJ.onStack && (xJ.lowlink = Math.min(xJ.lowlink, ZJ.index))
+        if (CX.push(AX), null == (oX = XX.successors(AX)) || oX.forEach((function(XX) {
+            if (XX in fX) {
+              let RX = fX[XX];
+              null != RX && RX.onStack && (iX.lowlink = Math.min(iX.lowlink, RX.index))
             } else {
-              nJ(JJ);
-              let ZJ = eJ[JJ];
-              ZJ && (xJ.lowlink = Math.min(xJ.lowlink, ZJ.lowlink))
+              nX(XX);
+              let RX = fX[XX];
+              RX && (iX.lowlink = Math.min(iX.lowlink, RX.lowlink))
             }
-          })), xJ.lowlink === xJ.index) {
-          let JJ, ZJ = [];
+          })), iX.lowlink === iX.index) {
+          let XX, RX = [];
           do {
-            JJ = cJ.pop();
-            let sJ = eJ[JJ];
-            sJ && (sJ.onStack = !1), ZJ.push(JJ)
-          } while (WJ !== JJ);
-          sJ.push(ZJ)
+            XX = CX.pop();
+            let aX = fX[XX];
+            aX && (aX.onStack = !1), RX.push(XX)
+          } while (AX !== XX);
+          aX.push(RX)
         }
       }
-      return JJ.nodes().forEach((function(JJ) {
-        JJ in eJ || nJ(JJ)
-      })), sJ
+      return XX.nodes().forEach((function(XX) {
+        XX in fX || nX(XX)
+      })), aX
     }
 
-    function HJ(JJ) {
-      return EJ(JJ).filter((function(ZJ) {
-        var cJ;
-        let eJ = ZJ[0];
-        return !!eJ && (ZJ.length > 1 || 1 === ZJ.length && (null != (cJ = JJ.outEdges(eJ, eJ)) ? cJ : []).length > 0)
+    function JX(XX) {
+      return ZX(XX).filter((function(RX) {
+        var CX;
+        let fX = RX[0];
+        return !!fX && (RX.length > 1 || 1 === RX.length && (null != (CX = XX.outEdges(fX, fX)) ? CX : []).length > 0)
       }))
     }
-    var aJ = () => 1;
+    var pX = () => 1;
 
-    function vJ(JJ, ZJ, cJ) {
-      return function(JJ, ZJ, cJ) {
-        let eJ = {},
-          sJ = JJ.nodes();
-        return sJ.forEach((function(JJ) {
-          let nJ = {};
-          eJ[JJ] = nJ, nJ[JJ] = {
+    function BX(XX, RX, CX) {
+      return function(XX, RX, CX) {
+        let fX = {},
+          aX = XX.nodes();
+        return aX.forEach((function(XX) {
+          let nX = {};
+          fX[XX] = nX, nX[XX] = {
             distance: 0,
             predecessor: ""
-          }, sJ.forEach((function(ZJ) {
-            JJ !== ZJ && (nJ[ZJ] = {
+          }, aX.forEach((function(RX) {
+            XX !== RX && (nX[RX] = {
               distance: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), cJ(JJ).forEach((function(cJ) {
-            let eJ = cJ.v === JJ ? cJ.w : cJ.v,
-              sJ = ZJ(cJ);
-            nJ[eJ] = {
-              distance: sJ,
-              predecessor: JJ
+          })), CX(XX).forEach((function(CX) {
+            let fX = CX.v === XX ? CX.w : CX.v,
+              aX = RX(CX);
+            nX[fX] = {
+              distance: aX,
+              predecessor: XX
             }
           }))
-        })), sJ.forEach((function(JJ) {
-          let ZJ = eJ[JJ];
-          ZJ && sJ.forEach((function(cJ) {
-            let nJ = eJ[cJ];
-            nJ && sJ.forEach((function(cJ) {
-              let eJ = nJ[JJ],
-                sJ = ZJ[cJ],
-                WJ = nJ[cJ];
-              if (eJ && sJ && WJ) {
-                let JJ = eJ.distance + sJ.distance;
-                JJ < WJ.distance && (WJ.distance = JJ, WJ.predecessor = sJ.predecessor)
+        })), aX.forEach((function(XX) {
+          let RX = fX[XX];
+          RX && aX.forEach((function(CX) {
+            let nX = fX[CX];
+            nX && aX.forEach((function(CX) {
+              let fX = nX[XX],
+                aX = RX[CX],
+                AX = nX[CX];
+              if (fX && aX && AX) {
+                let XX = fX.distance + aX.distance;
+                XX < AX.distance && (AX.distance = XX, AX.predecessor = aX.predecessor)
               }
             }))
           }))
-        })), eJ
-      }(JJ, ZJ || aJ, cJ || function(ZJ) {
-        var cJ;
-        return null != (cJ = JJ.outEdges(ZJ)) ? cJ : []
+        })), fX
+      }(XX, RX || pX, CX || function(RX) {
+        var CX;
+        return null != (CX = XX.outEdges(RX)) ? CX : []
       })
     }
-    var zJ = class extends Error {
-      constructor(JJ) {
-        super(JJ), this.name = "CycleException"
+    var VX = class extends Error {
+      constructor(XX) {
+        super(XX), this.name = "CycleException"
       }
     };
 
-    function QJ(JJ) {
-      let ZJ = {},
-        cJ = {},
-        eJ = [];
-      if (JJ.sinks().forEach((function sJ(nJ) {
-          var WJ;
-          if (nJ in cJ) throw new zJ;
-          nJ in ZJ || (cJ[nJ] = !0, ZJ[nJ] = !0, null == (WJ = JJ.predecessors(nJ)) || WJ.forEach(sJ), delete cJ[nJ], eJ.push(nJ))
-        })), Object.keys(ZJ).length !== JJ.nodeCount()) throw new zJ;
-      return eJ
+    function MX(XX) {
+      let RX = {},
+        CX = {},
+        fX = [];
+      if (XX.sinks().forEach((function aX(nX) {
+          var AX;
+          if (nX in CX) throw new VX;
+          nX in RX || (CX[nX] = !0, RX[nX] = !0, null == (AX = XX.predecessors(nX)) || AX.forEach(aX), delete CX[nX], fX.push(nX))
+        })), Object.keys(RX).length !== XX.nodeCount()) throw new VX;
+      return fX
     }
 
-    function VJ(JJ) {
+    function UX(XX) {
       try {
-        QJ(JJ)
-      } catch (ZJ) {
-        if (ZJ instanceof zJ) return !1;
-        throw ZJ
+        MX(XX)
+      } catch (RX) {
+        if (RX instanceof VX) return !1;
+        throw RX
       }
       return !0
     }
 
-    function GJ(JJ, ZJ, cJ, eJ, sJ) {
-      Array.isArray(ZJ) || (ZJ = [ZJ]);
-      let nJ = ZJ => {
-          var cJ;
-          return null != (cJ = JJ.isDirected() ? JJ.successors(ZJ) : JJ.neighbors(ZJ)) ? cJ : []
+    function FX(XX, RX, CX, fX, aX) {
+      Array.isArray(RX) || (RX = [RX]);
+      let nX = RX => {
+          var CX;
+          return null != (CX = XX.isDirected() ? XX.successors(RX) : XX.neighbors(RX)) ? CX : []
         },
-        WJ = {};
-      return ZJ.forEach((function(ZJ) {
-        if (!JJ.hasNode(ZJ)) throw new Error("Graph does not have node: " + ZJ);
-        sJ = kJ(JJ, ZJ, "post" === cJ, WJ, nJ, eJ, sJ)
-      })), sJ
+        AX = {};
+      return RX.forEach((function(RX) {
+        if (!XX.hasNode(RX)) throw new Error("Graph does not have node: " + RX);
+        aX = xX(XX, RX, "post" === CX, AX, nX, fX, aX)
+      })), aX
     }
 
-    function kJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-      return ZJ in eJ || (eJ[ZJ] = !0, cJ || (WJ = nJ(WJ, ZJ)), sJ(ZJ).forEach((function(ZJ) {
-        WJ = kJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ)
-      })), cJ && (WJ = nJ(WJ, ZJ))), WJ
+    function xX(XX, RX, CX, fX, aX, nX, AX) {
+      return RX in fX || (fX[RX] = !0, CX || (AX = nX(AX, RX)), aX(RX).forEach((function(RX) {
+        AX = xX(XX, RX, CX, fX, aX, nX, AX)
+      })), CX && (AX = nX(AX, RX))), AX
     }
 
-    function dJ(JJ, ZJ, cJ) {
-      return GJ(JJ, ZJ, cJ, (function(JJ, ZJ) {
-        return JJ.push(ZJ), JJ
+    function yX(XX, RX, CX) {
+      return FX(XX, RX, CX, (function(XX, RX) {
+        return XX.push(RX), XX
       }), [])
     }
 
-    function MJ(JJ, ZJ) {
-      return dJ(JJ, ZJ, "post")
+    function kX(XX, RX) {
+      return yX(XX, RX, "post")
     }
 
-    function YJ(JJ, ZJ) {
-      return dJ(JJ, ZJ, "pre")
+    function mX(XX, RX) {
+      return yX(XX, RX, "pre")
     }
 
-    function uJ(JJ, ZJ) {
-      var cJ;
-      let eJ, sJ = new xJ,
-        nJ = {},
-        WJ = new wJ;
+    function vX(XX, RX) {
+      var CX;
+      let fX, aX = new iX,
+        nX = {},
+        AX = new jX;
 
-      function PJ(JJ) {
-        let cJ = JJ.v === eJ ? JJ.w : JJ.v,
-          sJ = WJ.priority(cJ);
-        if (void 0 !== sJ) {
-          let PJ = ZJ(JJ);
-          PJ < sJ && (nJ[cJ] = eJ, WJ.decrease(cJ, PJ))
+      function oX(XX) {
+        let CX = XX.v === fX ? XX.w : XX.v,
+          aX = AX.priority(CX);
+        if (void 0 !== aX) {
+          let oX = RX(XX);
+          oX < aX && (nX[CX] = fX, AX.decrease(CX, oX))
         }
       }
-      if (0 === JJ.nodeCount()) return sJ;
-      JJ.nodes().forEach((function(JJ) {
-        WJ.add(JJ, Number.POSITIVE_INFINITY), sJ.setNode(JJ)
+      if (0 === XX.nodeCount()) return aX;
+      XX.nodes().forEach((function(XX) {
+        AX.add(XX, Number.POSITIVE_INFINITY), aX.setNode(XX)
       }));
-      let FJ = JJ.nodes()[0];
-      void 0 !== FJ && WJ.decrease(FJ, 0);
-      let iJ = !1;
-      for (; WJ.size() > 0;) {
-        if (eJ = WJ.removeMin(), eJ in nJ) sJ.setEdge(eJ, nJ[eJ]);
+      let LX = XX.nodes()[0];
+      void 0 !== LX && AX.decrease(LX, 0);
+      let cX = !1;
+      for (; AX.size() > 0;) {
+        if (fX = AX.removeMin(), fX in nX) aX.setEdge(fX, nX[fX]);
         else {
-          if (iJ) throw new Error("Input graph is not connected: " + JJ);
-          iJ = !0
+          if (cX) throw new Error("Input graph is not connected: " + XX);
+          cX = !0
         }
-        null == (cJ = JJ.nodeEdges(eJ)) || cJ.forEach(PJ)
+        null == (CX = XX.nodeEdges(fX)) || CX.forEach(oX)
       }
-      return sJ
+      return aX
     }
 
-    function OJ(JJ, ZJ, cJ, eJ) {
-      return function(JJ, ZJ, cJ, eJ) {
-        if (void 0 === cJ) return AJ(JJ, ZJ, cJ, eJ);
-        let sJ = !1,
-          nJ = JJ.nodes();
-        for (let WJ = 0; WJ < nJ.length; WJ++) {
-          let PJ = nJ[WJ];
-          if (void 0 === PJ) continue;
-          let xJ = eJ(PJ);
-          for (let JJ = 0; JJ < xJ.length; JJ++) {
-            let ZJ = xJ[JJ];
-            if (!ZJ) continue;
-            let eJ = ZJ.v === PJ ? ZJ.v : ZJ.w;
-            cJ({
-              v: eJ,
-              w: eJ === ZJ.v ? ZJ.w : ZJ.v
-            }) < 0 && (sJ = !0)
+    function KX(XX, RX, CX, fX) {
+      return function(XX, RX, CX, fX) {
+        if (void 0 === CX) return zX(XX, RX, CX, fX);
+        let aX = !1,
+          nX = XX.nodes();
+        for (let AX = 0; AX < nX.length; AX++) {
+          let oX = nX[AX];
+          if (void 0 === oX) continue;
+          let iX = fX(oX);
+          for (let XX = 0; XX < iX.length; XX++) {
+            let RX = iX[XX];
+            if (!RX) continue;
+            let fX = RX.v === oX ? RX.v : RX.w;
+            CX({
+              v: fX,
+              w: fX === RX.v ? RX.w : RX.v
+            }) < 0 && (aX = !0)
           }
-          if (sJ) return jJ(JJ, ZJ, cJ, eJ)
+          if (aX) return TX(XX, RX, CX, fX)
         }
-        return AJ(JJ, ZJ, cJ, eJ)
-      }(JJ, ZJ, cJ, null != eJ ? eJ : ZJ => {
-        var cJ;
-        return null != (cJ = JJ.outEdges(ZJ)) ? cJ : []
+        return zX(XX, RX, CX, fX)
+      }(XX, RX, CX, null != fX ? fX : RX => {
+        var CX;
+        return null != (CX = XX.outEdges(RX)) ? CX : []
       })
     }
-    var KJ = xJ;
+    var qX = iX;
 
-    function lJ(JJ, ZJ, cJ, eJ) {
-      let sJ = eJ;
-      for (; JJ.hasNode(sJ);) sJ = oJ(eJ);
-      return cJ.dummy = ZJ, JJ.setNode(sJ, cJ), sJ
+    function lX(XX, RX, CX, fX) {
+      let aX = fX;
+      for (; XX.hasNode(aX);) aX = rX(fX);
+      return CX.dummy = RX, XX.setNode(aX, CX), aX
     }
 
-    function NJ(JJ) {
-      let ZJ = new KJ({
-        multigraph: JJ.isMultigraph()
-      }).setGraph(JJ.graph());
-      return JJ.nodes().forEach((cJ => {
-        JJ.children(cJ).length || ZJ.setNode(cJ, JJ.node(cJ))
-      })), JJ.edges().forEach((cJ => {
-        ZJ.setEdge(cJ, JJ.edge(cJ))
-      })), ZJ
+    function YX(XX) {
+      let RX = new qX({
+        multigraph: XX.isMultigraph()
+      }).setGraph(XX.graph());
+      return XX.nodes().forEach((CX => {
+        XX.children(CX).length || RX.setNode(CX, XX.node(CX))
+      })), XX.edges().forEach((CX => {
+        RX.setEdge(CX, XX.edge(CX))
+      })), RX
     }
 
-    function yJ(JJ, ZJ) {
-      let cJ, eJ, sJ = JJ.x,
-        nJ = JJ.y,
-        WJ = ZJ.x - sJ,
-        PJ = ZJ.y - nJ,
-        xJ = JJ.width / 2,
-        FJ = JJ.height / 2;
-      if (!WJ && !PJ) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(PJ) * xJ > Math.abs(WJ) * FJ ? (PJ < 0 && (FJ = -FJ), cJ = FJ * WJ / PJ, eJ = FJ) : (WJ < 0 && (xJ = -xJ), cJ = xJ, eJ = xJ * PJ / WJ), {
-        x: sJ + cJ,
-        y: nJ + eJ
+    function DX(XX, RX) {
+      let CX, fX, aX = XX.x,
+        nX = XX.y,
+        AX = RX.x - aX,
+        oX = RX.y - nX,
+        iX = XX.width / 2,
+        LX = XX.height / 2;
+      if (!AX && !oX) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(oX) * iX > Math.abs(AX) * LX ? (oX < 0 && (LX = -LX), CX = LX * AX / oX, fX = LX) : (AX < 0 && (iX = -iX), CX = iX, fX = iX * oX / AX), {
+        x: aX + CX,
+        y: nX + fX
       }
     }
 
-    function DJ(JJ) {
-      let ZJ = JZ(fJ(JJ) + 1).map((() => []));
-      return JJ.nodes().forEach((cJ => {
-        let eJ = JJ.node(cJ),
-          sJ = eJ.rank;
-        void 0 !== sJ && (ZJ[sJ] || (ZJ[sJ] = []), ZJ[sJ][eJ.order] = cJ)
-      })), ZJ
+    function IX(XX) {
+      let RX = XR(OX(XX) + 1).map((() => []));
+      return XX.nodes().forEach((CX => {
+        let fX = XX.node(CX),
+          aX = fX.rank;
+        void 0 !== aX && (RX[aX] || (RX[aX] = []), RX[aX][fX.order] = CX)
+      })), RX
     }
 
-    function BJ(JJ, ZJ, cJ, eJ) {
-      let sJ = {
+    function wX(XX, RX, CX, fX) {
+      let aX = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (sJ.rank = cJ, sJ.order = eJ), lJ(JJ, "border", sJ, ZJ)
+      return arguments.length >= 4 && (aX.rank = CX, aX.order = fX), lX(XX, "border", aX, RX)
     }
-    var rJ = 65535;
+    var HX = 65535;
 
-    function mJ(JJ, ZJ) {
-      if (ZJ.length > rJ) {
-        let cJ = function(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rJ,
-            cJ = [];
-          for (let eJ = 0; eJ < JJ.length; eJ += ZJ) {
-            let sJ = JJ.slice(eJ, eJ + ZJ);
-            cJ.push(sJ)
+    function sX(XX, RX) {
+      if (RX.length > HX) {
+        let CX = function(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HX,
+            CX = [];
+          for (let fX = 0; fX < XX.length; fX += RX) {
+            let aX = XX.slice(fX, fX + RX);
+            CX.push(aX)
           }
-          return cJ
-        }(ZJ);
-        return JJ(...cJ.map((ZJ => JJ(...ZJ))))
+          return CX
+        }(RX);
+        return XX(...CX.map((RX => XX(...RX))))
       }
-      return JJ(...ZJ)
+      return XX(...RX)
     }
 
-    function fJ(JJ) {
-      let ZJ = JJ.nodes().map((ZJ => {
-        let cJ = JJ.node(ZJ).rank;
-        return void 0 === cJ ? Number.MIN_VALUE : cJ
+    function OX(XX) {
+      let RX = XX.nodes().map((RX => {
+        let CX = XX.node(RX).rank;
+        return void 0 === CX ? Number.MIN_VALUE : CX
       }));
-      return mJ(Math.max, ZJ)
+      return sX(Math.max, RX)
     }
 
-    function XJ(JJ, ZJ) {
-      let cJ = Date.now();
+    function gX(XX, RX) {
+      let CX = Date.now();
       try {
-        return ZJ()
+        return RX()
       } finally {
-        console.log(JJ + " time: " + (Date.now() - cJ) + "ms")
+        console.log(XX + " time: " + (Date.now() - CX) + "ms")
       }
     }
 
-    function UJ(JJ, ZJ) {
-      return ZJ()
+    function EX(XX, RX) {
+      return RX()
     }
-    var TJ = 0;
+    var tX = 0;
 
-    function oJ(JJ) {
-      return JJ + "" + ++TJ
-    }
-
-    function JZ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == ZJ && (ZJ = JJ, JJ = 0);
-      let eJ = JJ => JJ < ZJ;
-      cJ < 0 && (eJ = JJ => ZJ < JJ);
-      let sJ = [];
-      for (let nJ = JJ; eJ(nJ); nJ += cJ) sJ.push(nJ);
-      return sJ
+    function rX(XX) {
+      return XX + "" + ++tX
     }
 
-    function ZZ(JJ, ZJ) {
-      let cJ = {};
-      for (let eJ of ZJ) void 0 !== JJ[eJ] && (cJ[eJ] = JJ[eJ]);
-      return cJ
+    function XR(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == RX && (RX = XX, XX = 0);
+      let fX = XX => XX < RX;
+      CX < 0 && (fX = XX => RX < XX);
+      let aX = [];
+      for (let nX = XX; fX(nX); nX += CX) aX.push(nX);
+      return aX
     }
 
-    function cZ(JJ, ZJ) {
-      let cJ;
-      return cJ = "string" == typeof ZJ ? JJ => JJ[ZJ] : ZJ, Object.entries(JJ).reduce(((JJ, ZJ) => {
-        let [eJ, sJ] = ZJ;
-        return JJ[eJ] = cJ(sJ, eJ), JJ
+    function RR(XX, RX) {
+      let CX = {};
+      for (let fX of RX) void 0 !== XX[fX] && (CX[fX] = XX[fX]);
+      return CX
+    }
+
+    function CR(XX, RX) {
+      let CX;
+      return CX = "string" == typeof RX ? XX => XX[RX] : RX, Object.entries(XX).reduce(((XX, RX) => {
+        let [fX, aX] = RX;
+        return XX[fX] = CX(aX, fX), XX
       }), {})
     }
-    var eZ = "\0";
+    var fR = "\0";
 
-    function sZ(JJ, ZJ, cJ) {
-      var eJ, sJ, nJ, WJ, PJ, xJ;
-      if (!(JJ && ZJ && cJ && "edge" === ZJ.dummy && "edge" === cJ.dummy && ZJ.edgeObj && cJ.edgeObj && JJ[ZJ.edgeObj.v] && JJ[cJ.edgeObj.v] && JJ[ZJ.edgeObj.w] && JJ[cJ.edgeObj.w])) return 0;
-      let FJ = !0;
-      ZJ.edgeObj.w === cJ.edgeObj.w && (FJ = !1);
-      let iJ = FJ ? null != (sJ = null == (eJ = JJ[ZJ.edgeObj.v]) ? void 0 : eJ.rank) ? sJ : NaN : null != (WJ = null == (nJ = JJ[ZJ.edgeObj.w]) ? void 0 : nJ.rank) ? WJ : NaN,
-        hJ = Object.entries(JJ).find((JJ => {
-          var cJ, eJ;
-          return (null == (cJ = JJ[1].edgeObj) ? void 0 : cJ.v) === ZJ.edgeObj.v && (null == (eJ = JJ[1].edgeObj) ? void 0 : eJ.w) === ZJ.edgeObj.w && JJ[1].rank === iJ
+    function aR(XX, RX, CX) {
+      var fX, aX, nX, AX, oX, iX;
+      if (!(XX && RX && CX && "edge" === RX.dummy && "edge" === CX.dummy && RX.edgeObj && CX.edgeObj && XX[RX.edgeObj.v] && XX[CX.edgeObj.v] && XX[RX.edgeObj.w] && XX[CX.edgeObj.w])) return 0;
+      let LX = !0;
+      RX.edgeObj.w === CX.edgeObj.w && (LX = !1);
+      let cX = LX ? null != (aX = null == (fX = XX[RX.edgeObj.v]) ? void 0 : fX.rank) ? aX : NaN : null != (AX = null == (nX = XX[RX.edgeObj.w]) ? void 0 : nX.rank) ? AX : NaN,
+        dX = Object.entries(XX).find((XX => {
+          var CX, fX;
+          return (null == (CX = XX[1].edgeObj) ? void 0 : CX.v) === RX.edgeObj.v && (null == (fX = XX[1].edgeObj) ? void 0 : fX.w) === RX.edgeObj.w && XX[1].rank === cX
         })),
-        SJ = Object.entries(JJ).find((JJ => {
-          var ZJ, eJ;
-          return (null == (ZJ = JJ[1].edgeObj) ? void 0 : ZJ.v) === cJ.edgeObj.v && (null == (eJ = JJ[1].edgeObj) ? void 0 : eJ.w) === cJ.edgeObj.w && JJ[1].rank === iJ
+        hX = Object.entries(XX).find((XX => {
+          var RX, fX;
+          return (null == (RX = XX[1].edgeObj) ? void 0 : RX.v) === CX.edgeObj.v && (null == (fX = XX[1].edgeObj) ? void 0 : fX.w) === CX.edgeObj.w && XX[1].rank === cX
         }));
-      if (!hJ || !SJ) return 0;
-      let RJ = null != (PJ = hJ[1].order) ? PJ : NaN,
-        CJ = null != (xJ = SJ[1].order) ? xJ : NaN;
-      return isNaN(RJ - CJ) ? 0 : RJ - CJ
+      if (!dX || !hX) return 0;
+      let PX = null != (oX = dX[1].order) ? oX : NaN,
+        GX = null != (iX = hX[1].order) ? iX : NaN;
+      return isNaN(PX - GX) ? 0 : PX - GX
     }
-    var nZ = "3.1.1";
+    var nR = "3.1.1";
 
-    function WZ(JJ) {
-      JJ._prev._next = JJ._next, JJ._next._prev = JJ._prev, delete JJ._next, delete JJ._prev
+    function AR(XX) {
+      XX._prev._next = XX._next, XX._next._prev = XX._prev, delete XX._next, delete XX._prev
     }
 
-    function PZ(JJ, ZJ) {
-      if ("_next" !== JJ && "_prev" !== JJ) return ZJ
+    function oR(XX, RX) {
+      if ("_next" !== XX && "_prev" !== XX) return RX
     }
-    var xZ = class {
+    var iR = class {
         constructor() {
-          sJ(this, "_sentinel");
-          let JJ = {};
-          JJ._next = JJ._prev = JJ, this._sentinel = JJ
+          aX(this, "_sentinel");
+          let XX = {};
+          XX._next = XX._prev = XX, this._sentinel = XX
         }
         dequeue() {
-          let JJ = this._sentinel,
-            ZJ = JJ._prev;
-          if (ZJ !== JJ) return WZ(ZJ), ZJ
+          let XX = this._sentinel,
+            RX = XX._prev;
+          if (RX !== XX) return AR(RX), RX
         }
-        enqueue(JJ) {
-          let ZJ = this._sentinel;
-          JJ._prev && JJ._next && WZ(JJ), JJ._next = ZJ._next, ZJ._next._prev = JJ, ZJ._next = JJ, JJ._prev = ZJ
+        enqueue(XX) {
+          let RX = this._sentinel;
+          XX._prev && XX._next && AR(XX), XX._next = RX._next, RX._next._prev = XX, RX._next = XX, XX._prev = RX
         }
         toString() {
-          let JJ = [],
-            ZJ = this._sentinel,
-            cJ = ZJ._prev;
-          for (; cJ !== ZJ;) JJ.push(JSON.stringify(cJ, PZ)), cJ = cJ._prev;
-          return "[" + JJ.join(", ") + "]"
+          let XX = [],
+            RX = this._sentinel,
+            CX = RX._prev;
+          for (; CX !== RX;) XX.push(JSON.stringify(CX, oR)), CX = CX._prev;
+          return "[" + XX.join(", ") + "]"
         }
       },
-      FZ = () => 1;
+      LR = () => 1;
 
-    function iZ(JJ, ZJ) {
-      if (JJ.nodeCount() <= 1) return [];
-      let cJ = function(JJ, ZJ) {
-        let cJ = new KJ,
-          eJ = 0,
-          sJ = 0;
-        JJ.nodes().forEach((JJ => {
-          cJ.setNode(JJ, {
-            v: JJ,
+    function cR(XX, RX) {
+      if (XX.nodeCount() <= 1) return [];
+      let CX = function(XX, RX) {
+        let CX = new qX,
+          fX = 0,
+          aX = 0;
+        XX.nodes().forEach((XX => {
+          CX.setNode(XX, {
+            v: XX,
             in: 0,
             out: 0
           })
-        })), JJ.edges().forEach((JJ => {
-          let nJ = cJ.edge(JJ.v, JJ.w) || 0,
-            WJ = ZJ(JJ),
-            PJ = nJ + WJ;
-          cJ.setEdge(JJ.v, JJ.w, PJ);
-          let xJ = cJ.node(JJ.v),
-            FJ = cJ.node(JJ.w);
-          sJ = Math.max(sJ, xJ.out += WJ), eJ = Math.max(eJ, FJ.in += WJ)
+        })), XX.edges().forEach((XX => {
+          let nX = CX.edge(XX.v, XX.w) || 0,
+            AX = RX(XX),
+            oX = nX + AX;
+          CX.setEdge(XX.v, XX.w, oX);
+          let iX = CX.node(XX.v),
+            LX = CX.node(XX.w);
+          aX = Math.max(aX, iX.out += AX), fX = Math.max(fX, LX.in += AX)
         }));
-        let nJ = function(JJ) {
-            let ZJ = [];
-            for (let cJ = 0; cJ < JJ; cJ++) ZJ.push(cJ);
-            return ZJ
-          }(sJ + eJ + 3).map((() => new xZ)),
-          WJ = eJ + 1;
-        return cJ.nodes().forEach((JJ => {
-          SZ(nJ, WJ, cJ.node(JJ))
+        let nX = function(XX) {
+            let RX = [];
+            for (let CX = 0; CX < XX; CX++) RX.push(CX);
+            return RX
+          }(aX + fX + 3).map((() => new iR)),
+          AX = fX + 1;
+        return CX.nodes().forEach((XX => {
+          hR(nX, AX, CX.node(XX))
         })), {
-          graph: cJ,
-          buckets: nJ,
-          zeroIdx: WJ
+          graph: CX,
+          buckets: nX,
+          zeroIdx: AX
         }
-      }(JJ, ZJ || FZ);
-      return function(JJ, ZJ, cJ) {
-        var eJ;
-        let sJ, nJ = [],
-          WJ = ZJ[ZJ.length - 1],
-          PJ = ZJ[0];
-        for (; JJ.nodeCount();) {
-          for (; sJ = PJ.dequeue();) hZ(JJ, ZJ, cJ, sJ);
-          for (; sJ = WJ.dequeue();) hZ(JJ, ZJ, cJ, sJ);
-          if (JJ.nodeCount())
-            for (let WJ = ZJ.length - 2; WJ > 0; --WJ)
-              if (sJ = null == (eJ = ZJ[WJ]) ? void 0 : eJ.dequeue(), sJ) {
-                nJ = nJ.concat(hZ(JJ, ZJ, cJ, sJ, !0) || []);
+      }(XX, RX || LR);
+      return function(XX, RX, CX) {
+        var fX;
+        let aX, nX = [],
+          AX = RX[RX.length - 1],
+          oX = RX[0];
+        for (; XX.nodeCount();) {
+          for (; aX = oX.dequeue();) dR(XX, RX, CX, aX);
+          for (; aX = AX.dequeue();) dR(XX, RX, CX, aX);
+          if (XX.nodeCount())
+            for (let AX = RX.length - 2; AX > 0; --AX)
+              if (aX = null == (fX = RX[AX]) ? void 0 : fX.dequeue(), aX) {
+                nX = nX.concat(dR(XX, RX, CX, aX, !0) || []);
                 break
               }
         }
-        return nJ
-      }(cJ.graph, cJ.buckets, cJ.zeroIdx).flatMap((ZJ => JJ.outEdges(ZJ.v, ZJ.w) || []))
+        return nX
+      }(CX.graph, CX.buckets, CX.zeroIdx).flatMap((RX => XX.outEdges(RX.v, RX.w) || []))
     }
 
-    function hZ(JJ, ZJ, cJ, eJ, sJ) {
-      let nJ = [],
-        WJ = sJ ? nJ : void 0;
-      return (JJ.inEdges(eJ.v) || []).forEach((eJ => {
-        let WJ = JJ.edge(eJ),
-          PJ = JJ.node(eJ.v);
-        sJ && nJ.push({
-          v: eJ.v,
-          w: eJ.w
-        }), PJ.out -= WJ, SZ(ZJ, cJ, PJ)
-      })), (JJ.outEdges(eJ.v) || []).forEach((eJ => {
-        let sJ = JJ.edge(eJ),
-          nJ = eJ.w,
-          WJ = JJ.node(nJ);
-        WJ.in -= sJ, SZ(ZJ, cJ, WJ)
-      })), JJ.removeNode(eJ.v), WJ
+    function dR(XX, RX, CX, fX, aX) {
+      let nX = [],
+        AX = aX ? nX : void 0;
+      return (XX.inEdges(fX.v) || []).forEach((fX => {
+        let AX = XX.edge(fX),
+          oX = XX.node(fX.v);
+        aX && nX.push({
+          v: fX.v,
+          w: fX.w
+        }), oX.out -= AX, hR(RX, CX, oX)
+      })), (XX.outEdges(fX.v) || []).forEach((fX => {
+        let aX = XX.edge(fX),
+          nX = fX.w,
+          AX = XX.node(nX);
+        AX.in -= aX, hR(RX, CX, AX)
+      })), XX.removeNode(fX.v), AX
     }
 
-    function SZ(JJ, ZJ, cJ) {
-      var eJ, sJ, nJ;
-      cJ.out ? cJ.in ? null == (nJ = JJ[cJ.out - cJ.in + ZJ]) || nJ.enqueue(cJ) : null == (sJ = JJ[JJ.length - 1]) || sJ.enqueue(cJ) : null == (eJ = JJ[0]) || eJ.enqueue(cJ)
+    function hR(XX, RX, CX) {
+      var fX, aX, nX;
+      CX.out ? CX.in ? null == (nX = XX[CX.out - CX.in + RX]) || nX.enqueue(CX) : null == (aX = XX[XX.length - 1]) || aX.enqueue(CX) : null == (fX = XX[0]) || fX.enqueue(CX)
     }
 
-    function RZ(JJ, ZJ) {
-      var cJ;
-      ("greedy" === JJ.graph().acyclicer ? iZ(JJ, (cJ = JJ, JJ => cJ.edge(JJ).weight)) : function(JJ, ZJ) {
-        let cJ = [],
-          eJ = {},
-          sJ = {};
+    function PR(XX, RX) {
+      var CX;
+      ("greedy" === XX.graph().acyclicer ? cR(XX, (CX = XX, XX => CX.edge(XX).weight)) : function(XX, RX) {
+        let CX = [],
+          fX = {},
+          aX = {};
 
-        function nJ(ZJ) {
-          Object.hasOwn(sJ, ZJ) || (sJ[ZJ] = !0, eJ[ZJ] = !0, JJ.outEdges(ZJ).forEach((JJ => {
-            Object.hasOwn(eJ, JJ.w) ? cJ.push(JJ) : nJ(JJ.w)
-          })), delete eJ[ZJ])
+        function nX(RX) {
+          Object.hasOwn(aX, RX) || (aX[RX] = !0, fX[RX] = !0, XX.outEdges(RX).forEach((XX => {
+            Object.hasOwn(fX, XX.w) ? CX.push(XX) : nX(XX.w)
+          })), delete fX[RX])
         }
 
-        function WJ(nJ) {
-          var PJ;
-          Object.hasOwn(sJ, nJ) || (sJ[nJ] = !0, eJ[nJ] = !0, null == (PJ = JJ.outEdges(nJ)) || PJ.forEach((sJ => {
-            var PJ, xJ;
-            Object.hasOwn(eJ, sJ.w) || (null == (PJ = ZJ.node(nJ)) ? void 0 : PJ.rank) > (null == (xJ = ZJ.node(sJ.w)) ? void 0 : xJ.rank) && function(JJ, ZJ, cJ) {
-              let eJ = new Set;
+        function AX(nX) {
+          var oX;
+          Object.hasOwn(aX, nX) || (aX[nX] = !0, fX[nX] = !0, null == (oX = XX.outEdges(nX)) || oX.forEach((aX => {
+            var oX, iX;
+            Object.hasOwn(fX, aX.w) || (null == (oX = RX.node(nX)) ? void 0 : oX.rank) > (null == (iX = RX.node(aX.w)) ? void 0 : iX.rank) && function(XX, RX, CX) {
+              let fX = new Set;
 
-              function sJ(ZJ) {
-                var nJ;
-                if (JJ.sources().includes(ZJ)) return !0;
-                eJ.add(ZJ);
-                for (let WJ of null != (nJ = JJ.inEdges(ZJ)) ? nJ : [])
-                  if ((WJ.v !== cJ.v || WJ.w !== cJ.w) && !eJ.has(WJ.v) && sJ(WJ.v)) return !0;
+              function aX(RX) {
+                var nX;
+                if (XX.sources().includes(RX)) return !0;
+                fX.add(RX);
+                for (let AX of null != (nX = XX.inEdges(RX)) ? nX : [])
+                  if ((AX.v !== CX.v || AX.w !== CX.w) && !fX.has(AX.v) && aX(AX.v)) return !0;
                 return !1
               }
-              return sJ(ZJ)
-            }(JJ, sJ.w, sJ) ? cJ.push(sJ) : WJ(sJ.w)
-          })), delete eJ[nJ])
+              return aX(RX)
+            }(XX, aX.w, aX) ? CX.push(aX) : AX(aX.w)
+          })), delete fX[nX])
         }
-        let PJ = nJ;
-        return ZJ && "function" == typeof ZJ.node && (PJ = WJ), JJ.sources().forEach(PJ), JJ.nodes().forEach(PJ), cJ
-      }(JJ, null != ZJ ? ZJ : null)).forEach((ZJ => {
-        let cJ = JJ.edge(ZJ);
-        JJ.removeEdge(ZJ), cJ.forwardName = ZJ.name, cJ.reversed = !0, JJ.setEdge(ZJ.w, ZJ.v, cJ, oJ("rev"))
+        let oX = nX;
+        return RX && "function" == typeof RX.node && (oX = AX), XX.sources().forEach(oX), XX.nodes().forEach(oX), CX
+      }(XX, null != RX ? RX : null)).forEach((RX => {
+        let CX = XX.edge(RX);
+        XX.removeEdge(RX), CX.forwardName = RX.name, CX.reversed = !0, XX.setEdge(RX.w, RX.v, CX, rX("rev"))
       }))
     }
 
-    function CZ(JJ) {
-      JJ.graph().dummyChains = [], JJ.edges().forEach((ZJ => function(JJ, ZJ) {
-        let cJ, eJ, sJ, nJ = ZJ.v,
-          WJ = JJ.node(nJ).rank,
-          PJ = ZJ.w,
-          xJ = JJ.node(PJ).rank,
-          FJ = ZJ.name,
-          iJ = JJ.edge(ZJ),
-          hJ = iJ.labelRank;
-        if (xJ === WJ + 1) return;
-        for (JJ.removeEdge(ZJ), sJ = 0, ++WJ; WJ < xJ; ++sJ, ++WJ) iJ.points = [], eJ = {
+    function GR(XX) {
+      XX.graph().dummyChains = [], XX.edges().forEach((RX => function(XX, RX) {
+        let CX, fX, aX, nX = RX.v,
+          AX = XX.node(nX).rank,
+          oX = RX.w,
+          iX = XX.node(oX).rank,
+          LX = RX.name,
+          cX = XX.edge(RX),
+          dX = cX.labelRank;
+        if (iX === AX + 1) return;
+        for (XX.removeEdge(RX), aX = 0, ++AX; AX < iX; ++aX, ++AX) cX.points = [], fX = {
           width: 0,
           height: 0,
-          edgeLabel: iJ,
-          edgeObj: ZJ,
-          rank: WJ
-        }, cJ = lJ(JJ, "edge", eJ, "_d"), WJ === hJ && (eJ.width = iJ.width, eJ.height = iJ.height, eJ.dummy = "edge-label", eJ.labelpos = iJ.labelpos), JJ.setEdge(nJ, cJ, {
-          weight: iJ.weight
-        }, FJ), 0 === sJ && JJ.graph().dummyChains.push(cJ), nJ = cJ;
-        JJ.setEdge(nJ, PJ, {
-          weight: iJ.weight
-        }, FJ)
-      }(JJ, ZJ)))
+          edgeLabel: cX,
+          edgeObj: RX,
+          rank: AX
+        }, CX = lX(XX, "edge", fX, "_d"), AX === dX && (fX.width = cX.width, fX.height = cX.height, fX.dummy = "edge-label", fX.labelpos = cX.labelpos), XX.setEdge(nX, CX, {
+          weight: cX.weight
+        }, LX), 0 === aX && XX.graph().dummyChains.push(CX), nX = CX;
+        XX.setEdge(nX, oX, {
+          weight: cX.weight
+        }, LX)
+      }(XX, RX)))
     }
 
-    function tZ(JJ) {
-      let ZJ = {};
-      JJ.sources().forEach((function cJ(eJ) {
-        let sJ = JJ.node(eJ);
-        if (Object.hasOwn(ZJ, eJ)) return sJ.rank;
-        ZJ[eJ] = !0;
-        let nJ = JJ.outEdges(eJ),
-          WJ = nJ ? nJ.map((ZJ => null == ZJ ? Number.POSITIVE_INFINITY : cJ(ZJ.w) - JJ.edge(ZJ).minlen)) : [],
-          PJ = mJ(Math.min, WJ);
-        return PJ === Number.POSITIVE_INFINITY && (PJ = 0), sJ.rank = PJ
+    function NR(XX) {
+      let RX = {};
+      XX.sources().forEach((function CX(fX) {
+        let aX = XX.node(fX);
+        if (Object.hasOwn(RX, fX)) return aX.rank;
+        RX[fX] = !0;
+        let nX = XX.outEdges(fX),
+          AX = nX ? nX.map((RX => null == RX ? Number.POSITIVE_INFINITY : CX(RX.w) - XX.edge(RX).minlen)) : [],
+          oX = sX(Math.min, AX);
+        return oX === Number.POSITIVE_INFINITY && (oX = 0), aX.rank = oX
       }))
     }
 
-    function gZ(JJ, ZJ) {
-      return JJ.node(ZJ.w).rank - JJ.node(ZJ.v).rank - JJ.edge(ZJ).minlen
+    function eR(XX, RX) {
+      return XX.node(RX.w).rank - XX.node(RX.v).rank - XX.edge(RX).minlen
     }
-    var pZ = function(JJ) {
-      let ZJ = new KJ({
+    var bR = function(XX) {
+      let RX = new qX({
           directed: !1
         }),
-        cJ = JJ.nodes();
-      if (0 === cJ.length) throw new Error("Graph must have at least one node");
-      let eJ, sJ, nJ = cJ[0],
-        WJ = JJ.nodeCount();
-      for (ZJ.setNode(nJ, {}); qZ(ZJ, JJ) < WJ && (eJ = jZ(ZJ, JJ), eJ);) sJ = ZJ.hasNode(eJ.v) ? gZ(JJ, eJ) : -gZ(JJ, eJ), IZ(ZJ, JJ, sJ);
-      return ZJ
+        CX = XX.nodes();
+      if (0 === CX.length) throw new Error("Graph must have at least one node");
+      let fX, aX, nX = CX[0],
+        AX = XX.nodeCount();
+      for (RX.setNode(nX, {}); QR(RX, XX) < AX && (fX = TR(RX, XX), fX);) aX = RX.hasNode(fX.v) ? eR(XX, fX) : -eR(XX, fX), uR(RX, XX, aX);
+      return RX
     };
 
-    function qZ(JJ, ZJ) {
-      return JJ.nodes().forEach((function cJ(eJ) {
-        let sJ = ZJ.nodeEdges(eJ);
-        sJ && sJ.forEach((sJ => {
-          let nJ = sJ.v,
-            WJ = eJ === nJ ? sJ.w : nJ;
-          !JJ.hasNode(WJ) && !gZ(ZJ, sJ) && (JJ.setNode(WJ, {}), JJ.setEdge(eJ, WJ, {}), cJ(WJ))
+    function QR(XX, RX) {
+      return XX.nodes().forEach((function CX(fX) {
+        let aX = RX.nodeEdges(fX);
+        aX && aX.forEach((aX => {
+          let nX = aX.v,
+            AX = fX === nX ? aX.w : nX;
+          !XX.hasNode(AX) && !eR(RX, aX) && (XX.setNode(AX, {}), XX.setEdge(fX, AX, {}), CX(AX))
         }))
-      })), JJ.nodeCount()
+      })), XX.nodeCount()
     }
 
-    function jZ(JJ, ZJ) {
-      return ZJ.edges().reduce(((cJ, eJ) => {
-        let sJ = Number.POSITIVE_INFINITY;
-        return JJ.hasNode(eJ.v) !== JJ.hasNode(eJ.w) && (sJ = gZ(ZJ, eJ)), sJ < cJ[0] ? [sJ, eJ] : cJ
+    function TR(XX, RX) {
+      return RX.edges().reduce(((CX, fX) => {
+        let aX = Number.POSITIVE_INFINITY;
+        return XX.hasNode(fX.v) !== XX.hasNode(fX.w) && (aX = eR(RX, fX)), aX < CX[0] ? [aX, fX] : CX
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function IZ(JJ, ZJ, cJ) {
-      JJ.nodes().forEach((JJ => ZJ.node(JJ).rank += cJ))
+    function uR(XX, RX, CX) {
+      XX.nodes().forEach((XX => RX.node(XX).rank += CX))
     }
     var {
-      preorder: wZ,
-      postorder: LZ
-    } = pJ, AZ = bZ;
+      preorder: jR,
+      postorder: SR
+    } = bX, zR = WR;
 
-    function bZ(JJ) {
-      JJ = function(JJ) {
-        let ZJ = (new KJ).setGraph(JJ.graph());
-        return JJ.nodes().forEach((cJ => ZJ.setNode(cJ, JJ.node(cJ)))), JJ.edges().forEach((cJ => {
-          let eJ = ZJ.edge(cJ.v, cJ.w) || {
+    function WR(XX) {
+      XX = function(XX) {
+        let RX = (new qX).setGraph(XX.graph());
+        return XX.nodes().forEach((CX => RX.setNode(CX, XX.node(CX)))), XX.edges().forEach((CX => {
+          let fX = RX.edge(CX.v, CX.w) || {
               weight: 0,
               minlen: 1
             },
-            sJ = JJ.edge(cJ);
-          ZJ.setEdge(cJ.v, cJ.w, {
-            weight: eJ.weight + sJ.weight,
-            minlen: Math.max(eJ.minlen, sJ.minlen)
+            aX = XX.edge(CX);
+          RX.setEdge(CX.v, CX.w, {
+            weight: fX.weight + aX.weight,
+            minlen: Math.max(fX.minlen, aX.minlen)
           })
-        })), ZJ
-      }(JJ), tZ(JJ);
-      let ZJ, cJ, eJ = pZ(JJ);
-      for (aZ(eJ), EZ(eJ, JJ); ZJ = zZ(eJ);) cJ = QZ(eJ, JJ, ZJ), VZ(eJ, JJ, ZJ, cJ)
+        })), RX
+      }(XX), NR(XX);
+      let RX, CX, fX = bR(XX);
+      for (pR(fX), ZR(fX, XX); RX = VR(fX);) CX = MR(fX, XX, RX), UR(fX, XX, RX, CX)
     }
 
-    function EZ(JJ, ZJ) {
-      let cJ = LZ(JJ, JJ.nodes());
-      cJ = cJ.slice(0, cJ.length - 1), cJ.forEach((cJ => function(JJ, ZJ, cJ) {
-        let eJ = JJ.node(cJ).parent,
-          sJ = JJ.edge(cJ, eJ);
-        sJ.cutvalue = HZ(JJ, ZJ, cJ)
-      }(JJ, ZJ, cJ)))
+    function ZR(XX, RX) {
+      let CX = SR(XX, XX.nodes());
+      CX = CX.slice(0, CX.length - 1), CX.forEach((CX => function(XX, RX, CX) {
+        let fX = XX.node(CX).parent,
+          aX = XX.edge(CX, fX);
+        aX.cutvalue = JR(XX, RX, CX)
+      }(XX, RX, CX)))
     }
 
-    function HZ(JJ, ZJ, cJ) {
-      let eJ = JJ.node(cJ).parent,
-        sJ = !0,
-        nJ = ZJ.edge(cJ, eJ),
-        WJ = 0;
-      nJ || (sJ = !1, nJ = ZJ.edge(eJ, cJ)), WJ = nJ.weight;
-      let PJ = ZJ.nodeEdges(cJ);
-      return PJ && PJ.forEach((nJ => {
-        let PJ = nJ.v === cJ,
-          xJ = PJ ? nJ.w : nJ.v;
-        if (xJ !== eJ) {
-          let eJ = PJ === sJ,
-            FJ = ZJ.edge(nJ).weight;
-          if (WJ += eJ ? FJ : -FJ, function(JJ, ZJ, cJ) {
-              return JJ.hasEdge(ZJ, cJ)
-            }(JJ, cJ, xJ)) {
-            let ZJ = JJ.edge(cJ, xJ).cutvalue;
-            WJ += eJ ? -ZJ : ZJ
+    function JR(XX, RX, CX) {
+      let fX = XX.node(CX).parent,
+        aX = !0,
+        nX = RX.edge(CX, fX),
+        AX = 0;
+      nX || (aX = !1, nX = RX.edge(fX, CX)), AX = nX.weight;
+      let oX = RX.nodeEdges(CX);
+      return oX && oX.forEach((nX => {
+        let oX = nX.v === CX,
+          iX = oX ? nX.w : nX.v;
+        if (iX !== fX) {
+          let fX = oX === aX,
+            LX = RX.edge(nX).weight;
+          if (AX += fX ? LX : -LX, function(XX, RX, CX) {
+              return XX.hasEdge(RX, CX)
+            }(XX, CX, iX)) {
+            let RX = XX.edge(CX, iX).cutvalue;
+            AX += fX ? -RX : RX
           }
         }
-      })), WJ
+      })), AX
     }
 
-    function aZ(JJ, ZJ) {
-      arguments.length < 2 && (ZJ = JJ.nodes()[0]), vZ(JJ, {}, 1, ZJ)
+    function pR(XX, RX) {
+      arguments.length < 2 && (RX = XX.nodes()[0]), BR(XX, {}, 1, RX)
     }
 
-    function vZ(JJ, ZJ, cJ, eJ, sJ) {
-      let nJ = cJ,
-        WJ = JJ.node(eJ);
-      ZJ[eJ] = !0;
-      let PJ = JJ.neighbors(eJ);
-      return PJ && PJ.forEach((sJ => {
-        Object.hasOwn(ZJ, sJ) || (cJ = vZ(JJ, ZJ, cJ, sJ, eJ))
-      })), WJ.low = nJ, WJ.lim = cJ++, sJ ? WJ.parent = sJ : delete WJ.parent, cJ
+    function BR(XX, RX, CX, fX, aX) {
+      let nX = CX,
+        AX = XX.node(fX);
+      RX[fX] = !0;
+      let oX = XX.neighbors(fX);
+      return oX && oX.forEach((aX => {
+        Object.hasOwn(RX, aX) || (CX = BR(XX, RX, CX, aX, fX))
+      })), AX.low = nX, AX.lim = CX++, aX ? AX.parent = aX : delete AX.parent, CX
     }
 
-    function zZ(JJ) {
-      return JJ.edges().find((ZJ => JJ.edge(ZJ).cutvalue < 0))
+    function VR(XX) {
+      return XX.edges().find((RX => XX.edge(RX).cutvalue < 0))
     }
 
-    function QZ(JJ, ZJ, cJ) {
-      let eJ = cJ.v,
-        sJ = cJ.w;
-      ZJ.hasEdge(eJ, sJ) || (eJ = cJ.w, sJ = cJ.v);
-      let nJ = JJ.node(eJ),
-        WJ = JJ.node(sJ),
-        PJ = nJ,
-        xJ = !1;
-      return nJ.lim > WJ.lim && (PJ = WJ, xJ = !0), ZJ.edges().filter((ZJ => xJ === GZ(JJ, JJ.node(ZJ.v), PJ) && xJ !== GZ(JJ, JJ.node(ZJ.w), PJ))).reduce(((JJ, cJ) => gZ(ZJ, cJ) < gZ(ZJ, JJ) ? cJ : JJ))
+    function MR(XX, RX, CX) {
+      let fX = CX.v,
+        aX = CX.w;
+      RX.hasEdge(fX, aX) || (fX = CX.w, aX = CX.v);
+      let nX = XX.node(fX),
+        AX = XX.node(aX),
+        oX = nX,
+        iX = !1;
+      return nX.lim > AX.lim && (oX = AX, iX = !0), RX.edges().filter((RX => iX === FR(XX, XX.node(RX.v), oX) && iX !== FR(XX, XX.node(RX.w), oX))).reduce(((XX, CX) => eR(RX, CX) < eR(RX, XX) ? CX : XX))
     }
 
-    function VZ(JJ, ZJ, cJ, eJ) {
-      let sJ = cJ.v,
-        nJ = cJ.w;
-      JJ.removeEdge(sJ, nJ), JJ.setEdge(eJ.v, eJ.w, {}), aZ(JJ), EZ(JJ, ZJ),
-        function(JJ, ZJ) {
-          let cJ = JJ.nodes().find((ZJ => !JJ.node(ZJ).parent));
-          if (!cJ) return;
-          let eJ = wZ(JJ, [cJ]);
-          eJ = eJ.slice(1), eJ.forEach((cJ => {
-            let eJ = JJ.node(cJ).parent,
-              sJ = ZJ.edge(cJ, eJ),
-              nJ = !1;
-            sJ || (sJ = ZJ.edge(eJ, cJ), nJ = !0), ZJ.node(cJ).rank = ZJ.node(eJ).rank + (nJ ? sJ.minlen : -sJ.minlen)
+    function UR(XX, RX, CX, fX) {
+      let aX = CX.v,
+        nX = CX.w;
+      XX.removeEdge(aX, nX), XX.setEdge(fX.v, fX.w, {}), pR(XX), ZR(XX, RX),
+        function(XX, RX) {
+          let CX = XX.nodes().find((RX => !XX.node(RX).parent));
+          if (!CX) return;
+          let fX = jR(XX, [CX]);
+          fX = fX.slice(1), fX.forEach((CX => {
+            let fX = XX.node(CX).parent,
+              aX = RX.edge(CX, fX),
+              nX = !1;
+            aX || (aX = RX.edge(fX, CX), nX = !0), RX.node(CX).rank = RX.node(fX).rank + (nX ? aX.minlen : -aX.minlen)
           }))
-        }(JJ, ZJ)
+        }(XX, RX)
     }
 
-    function GZ(JJ, ZJ, cJ) {
-      return cJ.low <= ZJ.lim && ZJ.lim <= cJ.lim
+    function FR(XX, RX, CX) {
+      return CX.low <= RX.lim && RX.lim <= CX.lim
     }
-    bZ.initLowLimValues = aZ, bZ.initCutValues = EZ, bZ.calcCutValue = HZ, bZ.leaveEdge = zZ, bZ.enterEdge = QZ, bZ.exchangeEdges = VZ;
-    var kZ = function(JJ) {
-      let ZJ = JJ.graph().ranker;
-      if ("function" == typeof ZJ) return ZJ(JJ);
-      switch (ZJ) {
+    WR.initLowLimValues = pR, WR.initCutValues = ZR, WR.calcCutValue = JR, WR.leaveEdge = VR, WR.enterEdge = MR, WR.exchangeEdges = UR;
+    var xR = function(XX) {
+      let RX = XX.graph().ranker;
+      if ("function" == typeof RX) return RX(XX);
+      switch (RX) {
         case "network-simplex":
         default:
-          MZ(JJ);
+          kR(XX);
           break;
         case "tight-tree":
-          ! function(JJ) {
-            tZ(JJ), pZ(JJ)
-          }(JJ);
+          ! function(XX) {
+            NR(XX), bR(XX)
+          }(XX);
           break;
         case "longest-path":
-          dZ(JJ);
+          yR(XX);
         case "none":
       }
     };
-    var dZ = tZ;
+    var yR = NR;
 
-    function MZ(JJ) {
-      AZ(JJ)
+    function kR(XX) {
+      zR(XX)
     }
-    var YZ = function(JJ) {
-      let ZJ = function(JJ) {
-          let ZJ = {},
-            cJ = 0;
+    var mR = function(XX) {
+      let RX = function(XX) {
+          let RX = {},
+            CX = 0;
 
-          function eJ(sJ) {
-            let nJ = cJ;
-            JJ.children(sJ).forEach(eJ), ZJ[sJ] = {
-              low: nJ,
-              lim: cJ++
+          function fX(aX) {
+            let nX = CX;
+            XX.children(aX).forEach(fX), RX[aX] = {
+              low: nX,
+              lim: CX++
             }
           }
-          return JJ.children(eZ).forEach(eJ), ZJ
-        }(JJ),
-        cJ = JJ.graph();
-      if (!Array.isArray(cJ.dummyChains)) return;
-      cJ.dummyChains.forEach((cJ => {
-        let eJ = JJ.node(cJ),
-          sJ = eJ.edgeObj,
-          nJ = function(JJ, ZJ, cJ, eJ) {
-            let sJ, nJ = [],
-              WJ = [],
-              PJ = Math.min(ZJ[cJ].low, ZJ[eJ].low),
-              xJ = Math.max(ZJ[cJ].lim, ZJ[eJ].lim);
-            sJ = cJ;
+          return XX.children(fR).forEach(fX), RX
+        }(XX),
+        CX = XX.graph();
+      if (!Array.isArray(CX.dummyChains)) return;
+      CX.dummyChains.forEach((CX => {
+        let fX = XX.node(CX),
+          aX = fX.edgeObj,
+          nX = function(XX, RX, CX, fX) {
+            let aX, nX = [],
+              AX = [],
+              oX = Math.min(RX[CX].low, RX[fX].low),
+              iX = Math.max(RX[CX].lim, RX[fX].lim);
+            aX = CX;
             do {
-              sJ = JJ.parent(sJ), nJ.push(sJ)
-            } while (sJ && (ZJ[sJ].low > PJ || xJ > ZJ[sJ].lim));
-            let FJ = sJ,
-              iJ = eJ;
+              aX = XX.parent(aX), nX.push(aX)
+            } while (aX && (RX[aX].low > oX || iX > RX[aX].lim));
+            let LX = aX,
+              cX = fX;
             for (;
-              (iJ = JJ.parent(iJ)) !== FJ;) WJ.push(iJ);
+              (cX = XX.parent(cX)) !== LX;) AX.push(cX);
             return {
-              path: nJ.concat(WJ.reverse()),
-              lca: FJ
+              path: nX.concat(AX.reverse()),
+              lca: LX
             }
-          }(JJ, ZJ, sJ.v, sJ.w),
-          WJ = nJ.path,
-          PJ = nJ.lca,
-          xJ = 0,
-          FJ = WJ[xJ],
-          iJ = !0;
-        for (; cJ !== sJ.w;) {
-          if (eJ = JJ.node(cJ), iJ) {
+          }(XX, RX, aX.v, aX.w),
+          AX = nX.path,
+          oX = nX.lca,
+          iX = 0,
+          LX = AX[iX],
+          cX = !0;
+        for (; CX !== aX.w;) {
+          if (fX = XX.node(CX), cX) {
             for (;
-              (FJ = WJ[xJ]) !== PJ && JJ.node(FJ).maxRank < eJ.rank;) xJ++;
-            FJ === PJ && (iJ = !1)
+              (LX = AX[iX]) !== oX && XX.node(LX).maxRank < fX.rank;) iX++;
+            LX === oX && (cX = !1)
           }
-          if (!iJ) {
-            for (; xJ < WJ.length - 1 && JJ.node(WJ[xJ + 1]).minRank <= eJ.rank;) xJ++;
-            FJ = WJ[xJ]
+          if (!cX) {
+            for (; iX < AX.length - 1 && XX.node(AX[iX + 1]).minRank <= fX.rank;) iX++;
+            LX = AX[iX]
           }
-          void 0 !== FJ && JJ.setParent(cJ, FJ), cJ = JJ.successors(cJ)[0]
+          void 0 !== LX && XX.setParent(CX, LX), CX = XX.successors(CX)[0]
         }
       }))
     };
 
-    function uZ(JJ) {
-      let ZJ = lJ(JJ, "root", {}, "_root"),
-        cJ = function(JJ) {
-          let ZJ = {};
+    function vR(XX) {
+      let RX = lX(XX, "root", {}, "_root"),
+        CX = function(XX) {
+          let RX = {};
 
-          function cJ(eJ, sJ) {
-            let nJ = JJ.children(eJ);
-            nJ && nJ.length && nJ.forEach((JJ => cJ(JJ, sJ + 1))), ZJ[eJ] = sJ
+          function CX(fX, aX) {
+            let nX = XX.children(fX);
+            nX && nX.length && nX.forEach((XX => CX(XX, aX + 1))), RX[fX] = aX
           }
-          return JJ.children(eZ).forEach((JJ => cJ(JJ, 1))), ZJ
-        }(JJ),
-        eJ = Object.values(cJ),
-        sJ = mJ(Math.max, eJ) - 1,
-        nJ = 2 * sJ + 1;
-      JJ.graph().nestingRoot = ZJ, JJ.edges().forEach((ZJ => JJ.edge(ZJ).minlen *= nJ));
-      let WJ = function(JJ) {
-        return JJ.edges().reduce(((ZJ, cJ) => ZJ + JJ.edge(cJ).weight), 0)
-      }(JJ) + 1;
-      JJ.children(eZ).forEach((eJ => {
-        OZ(JJ, ZJ, nJ, WJ, sJ, cJ, eJ)
-      })), JJ.graph().nodeRankFactor = nJ
+          return XX.children(fR).forEach((XX => CX(XX, 1))), RX
+        }(XX),
+        fX = Object.values(CX),
+        aX = sX(Math.max, fX) - 1,
+        nX = 2 * aX + 1;
+      XX.graph().nestingRoot = RX, XX.edges().forEach((RX => XX.edge(RX).minlen *= nX));
+      let AX = function(XX) {
+        return XX.edges().reduce(((RX, CX) => RX + XX.edge(CX).weight), 0)
+      }(XX) + 1;
+      XX.children(fR).forEach((fX => {
+        KR(XX, RX, nX, AX, aX, CX, fX)
+      })), XX.graph().nodeRankFactor = nX
     }
 
-    function OZ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-      var PJ;
-      let xJ = JJ.children(WJ);
-      if (!xJ.length) return void(WJ !== ZJ && JJ.setEdge(ZJ, WJ, {
+    function KR(XX, RX, CX, fX, aX, nX, AX) {
+      var oX;
+      let iX = XX.children(AX);
+      if (!iX.length) return void(AX !== RX && XX.setEdge(RX, AX, {
         weight: 0,
-        minlen: cJ
+        minlen: CX
       }));
-      let FJ = BJ(JJ, "_bt"),
-        iJ = BJ(JJ, "_bb"),
-        hJ = JJ.node(WJ);
-      JJ.setParent(FJ, WJ), hJ.borderTop = FJ, JJ.setParent(iJ, WJ), hJ.borderBottom = iJ, xJ.forEach((PJ => {
-        var xJ;
-        OZ(JJ, ZJ, cJ, eJ, sJ, nJ, PJ);
-        let hJ = JJ.node(PJ),
-          SJ = hJ.borderTop ? hJ.borderTop : PJ,
-          RJ = hJ.borderBottom ? hJ.borderBottom : PJ,
-          CJ = hJ.borderTop ? eJ : 2 * eJ,
-          tJ = SJ !== RJ ? 1 : sJ - (null != (xJ = nJ[WJ]) ? xJ : 0) + 1;
-        JJ.setEdge(FJ, SJ, {
-          weight: CJ,
-          minlen: tJ,
+      let LX = wX(XX, "_bt"),
+        cX = wX(XX, "_bb"),
+        dX = XX.node(AX);
+      XX.setParent(LX, AX), dX.borderTop = LX, XX.setParent(cX, AX), dX.borderBottom = cX, iX.forEach((oX => {
+        var iX;
+        KR(XX, RX, CX, fX, aX, nX, oX);
+        let dX = XX.node(oX),
+          hX = dX.borderTop ? dX.borderTop : oX,
+          PX = dX.borderBottom ? dX.borderBottom : oX,
+          GX = dX.borderTop ? fX : 2 * fX,
+          NX = hX !== PX ? 1 : aX - (null != (iX = nX[AX]) ? iX : 0) + 1;
+        XX.setEdge(LX, hX, {
+          weight: GX,
+          minlen: NX,
           nestingEdge: !0
-        }), JJ.setEdge(RJ, iJ, {
-          weight: CJ,
-          minlen: tJ,
+        }), XX.setEdge(PX, cX, {
+          weight: GX,
+          minlen: NX,
           nestingEdge: !0
         })
-      })), JJ.parent(WJ) || JJ.setEdge(ZJ, FJ, {
+      })), XX.parent(AX) || XX.setEdge(RX, LX, {
         weight: 0,
-        minlen: sJ + (null != (PJ = nJ[WJ]) ? PJ : 0)
+        minlen: aX + (null != (oX = nX[AX]) ? oX : 0)
       })
     }
-    var KZ = function(JJ) {
-      JJ.children(eZ).forEach((function ZJ(cJ) {
-        let eJ = JJ.children(cJ),
-          sJ = JJ.node(cJ);
-        if (eJ.length && eJ.forEach(ZJ), sJ && Object.hasOwn(sJ, "minRank")) {
-          sJ.borderLeft = [], sJ.borderRight = [];
-          for (let ZJ = sJ.minRank, eJ = sJ.maxRank + 1; ZJ < eJ; ++ZJ) lZ(JJ, "borderLeft", "_bl", cJ, sJ, ZJ), lZ(JJ, "borderRight", "_br", cJ, sJ, ZJ)
+    var qR = function(XX) {
+      XX.children(fR).forEach((function RX(CX) {
+        let fX = XX.children(CX),
+          aX = XX.node(CX);
+        if (fX.length && fX.forEach(RX), aX && Object.hasOwn(aX, "minRank")) {
+          aX.borderLeft = [], aX.borderRight = [];
+          for (let RX = aX.minRank, fX = aX.maxRank + 1; RX < fX; ++RX) lR(XX, "borderLeft", "_bl", CX, aX, RX), lR(XX, "borderRight", "_br", CX, aX, RX)
         }
       }))
     };
 
-    function lZ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      let WJ = {
+    function lR(XX, RX, CX, fX, aX, nX) {
+      let AX = {
           width: 0,
           height: 0,
-          rank: nJ,
-          borderType: ZJ
+          rank: nX,
+          borderType: RX
         },
-        PJ = sJ[ZJ][nJ - 1],
-        xJ = lJ(JJ, "border", WJ, cJ);
-      sJ[ZJ][nJ] = xJ, JJ.setParent(xJ, eJ), PJ && JJ.setEdge(PJ, xJ, {
+        oX = aX[RX][nX - 1],
+        iX = lX(XX, "border", AX, CX);
+      aX[RX][nX] = iX, XX.setParent(iX, fX), oX && XX.setEdge(oX, iX, {
         weight: 1
       })
     }
 
-    function NZ(JJ) {
-      var ZJ;
-      let cJ = null == (ZJ = JJ.graph().rankdir) ? void 0 : ZJ.toLowerCase();
-      ("bt" === cJ || "rl" === cJ) && function(JJ) {
-        JJ.nodes().forEach((ZJ => BZ(JJ.node(ZJ)))), JJ.edges().forEach((ZJ => {
-          var cJ;
-          let eJ = JJ.edge(ZJ);
-          null == (cJ = eJ.points) || cJ.forEach(BZ), Object.hasOwn(eJ, "y") && BZ(eJ)
+    function YR(XX) {
+      var RX;
+      let CX = null == (RX = XX.graph().rankdir) ? void 0 : RX.toLowerCase();
+      ("bt" === CX || "rl" === CX) && function(XX) {
+        XX.nodes().forEach((RX => wR(XX.node(RX)))), XX.edges().forEach((RX => {
+          var CX;
+          let fX = XX.edge(RX);
+          null == (CX = fX.points) || CX.forEach(wR), Object.hasOwn(fX, "y") && wR(fX)
         }))
-      }(JJ), ("lr" === cJ || "rl" === cJ) && (function(JJ) {
-        JJ.nodes().forEach((ZJ => rZ(JJ.node(ZJ)))), JJ.edges().forEach((ZJ => {
-          var cJ;
-          let eJ = JJ.edge(ZJ);
-          null == (cJ = eJ.points) || cJ.forEach(rZ), Object.hasOwn(eJ, "x") && rZ(eJ)
+      }(XX), ("lr" === CX || "rl" === CX) && (function(XX) {
+        XX.nodes().forEach((RX => HR(XX.node(RX)))), XX.edges().forEach((RX => {
+          var CX;
+          let fX = XX.edge(RX);
+          null == (CX = fX.points) || CX.forEach(HR), Object.hasOwn(fX, "x") && HR(fX)
         }))
-      }(JJ), yZ(JJ))
+      }(XX), DR(XX))
     }
 
-    function yZ(JJ) {
-      JJ.nodes().forEach((ZJ => DZ(JJ.node(ZJ)))), JJ.edges().forEach((ZJ => DZ(JJ.edge(ZJ))))
+    function DR(XX) {
+      XX.nodes().forEach((RX => IR(XX.node(RX)))), XX.edges().forEach((RX => IR(XX.edge(RX))))
     }
 
-    function DZ(JJ) {
-      let ZJ = JJ.width;
-      JJ.width = JJ.height, JJ.height = ZJ
+    function IR(XX) {
+      let RX = XX.width;
+      XX.width = XX.height, XX.height = RX
     }
 
-    function BZ(JJ) {
-      JJ.y = -JJ.y
+    function wR(XX) {
+      XX.y = -XX.y
     }
 
-    function rZ(JJ) {
-      let ZJ = JJ.x;
-      JJ.x = JJ.y, JJ.y = ZJ
+    function HR(XX) {
+      let RX = XX.x;
+      XX.x = XX.y, XX.y = RX
     }
 
-    function mZ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        cJ = {},
-        eJ = JJ.nodes().filter((ZJ => !JJ.children(ZJ).length)),
-        sJ = eJ.map((ZJ => JJ.node(ZJ).rank)),
-        nJ = JZ(mJ(Math.max, sJ) + 1).map((() => []));
-      return eJ.sort(((ZJ, cJ) => JJ.node(ZJ).rank - JJ.node(cJ).rank)).forEach((function eJ(sJ) {
-        if (cJ[sJ]) return;
-        cJ[sJ] = !0;
-        let WJ = JJ.node(sJ);
-        nJ[WJ.rank].push(sJ);
-        let PJ = JJ.successors(sJ);
-        PJ && [...PJ].sort(((cJ, eJ) => function(cJ, eJ) {
-          let sJ = JJ.node(cJ),
-            nJ = JJ.node(eJ);
-          return sZ(ZJ, sJ, nJ)
-        }(cJ, eJ))).forEach(eJ)
-      })), nJ
+    function sR(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        CX = {},
+        fX = XX.nodes().filter((RX => !XX.children(RX).length)),
+        aX = fX.map((RX => XX.node(RX).rank)),
+        nX = XR(sX(Math.max, aX) + 1).map((() => []));
+      return fX.sort(((RX, CX) => XX.node(RX).rank - XX.node(CX).rank)).forEach((function fX(aX) {
+        if (CX[aX]) return;
+        CX[aX] = !0;
+        let AX = XX.node(aX);
+        nX[AX.rank].push(aX);
+        let oX = XX.successors(aX);
+        oX && [...oX].sort(((CX, fX) => function(CX, fX) {
+          let aX = XX.node(CX),
+            nX = XX.node(fX);
+          return aR(RX, aX, nX)
+        }(CX, fX))).forEach(fX)
+      })), nX
     }
 
-    function fZ(JJ, ZJ) {
-      let cJ = 0;
-      for (let eJ = 1; eJ < ZJ.length; ++eJ) cJ += XZ(JJ, ZJ[eJ - 1], ZJ[eJ]);
-      return cJ
+    function OR(XX, RX) {
+      let CX = 0;
+      for (let fX = 1; fX < RX.length; ++fX) CX += gR(XX, RX[fX - 1], RX[fX]);
+      return CX
     }
 
-    function XZ(JJ, ZJ, cJ) {
-      let eJ = function(JJ, ZJ) {
-          return JJ.reduce(((JJ, cJ, eJ) => (JJ[cJ] = ZJ[eJ], JJ)), {})
-        }(cJ, cJ.map(((JJ, ZJ) => ZJ))),
-        sJ = ZJ.flatMap((ZJ => {
-          let cJ = JJ.outEdges(ZJ);
-          return cJ ? cJ.map((ZJ => ({
-            pos: eJ[ZJ.w],
-            weight: JJ.edge(ZJ).weight
-          }))).sort(((JJ, ZJ) => JJ.pos - ZJ.pos)) : []
+    function gR(XX, RX, CX) {
+      let fX = function(XX, RX) {
+          return XX.reduce(((XX, CX, fX) => (XX[CX] = RX[fX], XX)), {})
+        }(CX, CX.map(((XX, RX) => RX))),
+        aX = RX.flatMap((RX => {
+          let CX = XX.outEdges(RX);
+          return CX ? CX.map((RX => ({
+            pos: fX[RX.w],
+            weight: XX.edge(RX).weight
+          }))).sort(((XX, RX) => XX.pos - RX.pos)) : []
         })),
-        nJ = 1;
-      for (; nJ < cJ.length;) nJ <<= 1;
-      let WJ = 2 * nJ - 1;
-      nJ -= 1;
-      let PJ = new Array(WJ).fill(0),
-        xJ = 0;
-      return sJ.forEach((JJ => {
-        let ZJ = JJ.pos + nJ;
-        PJ[ZJ] += JJ.weight;
-        let cJ = 0;
-        for (; ZJ > 0;) ZJ % 2 && (cJ += PJ[ZJ + 1]), ZJ = ZJ - 1 >> 1, PJ[ZJ] += JJ.weight;
-        xJ += JJ.weight * cJ
-      })), xJ
+        nX = 1;
+      for (; nX < CX.length;) nX <<= 1;
+      let AX = 2 * nX - 1;
+      nX -= 1;
+      let oX = new Array(AX).fill(0),
+        iX = 0;
+      return aX.forEach((XX => {
+        let RX = XX.pos + nX;
+        oX[RX] += XX.weight;
+        let CX = 0;
+        for (; RX > 0;) RX % 2 && (CX += oX[RX + 1]), RX = RX - 1 >> 1, oX[RX] += XX.weight;
+        iX += XX.weight * CX
+      })), iX
     }
 
-    function UZ(JJ, ZJ) {
-      let cJ = {};
-      return JJ.forEach(((JJ, ZJ) => {
-          let eJ = {
+    function ER(XX, RX) {
+      let CX = {};
+      return XX.forEach(((XX, RX) => {
+          let fX = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [JJ.v],
-            i: ZJ
+            vs: [XX.v],
+            i: RX
           };
-          void 0 !== JJ.barycenter && (eJ.barycenter = JJ.barycenter, eJ.weight = JJ.weight), cJ[JJ.v] = eJ
-        })), ZJ.edges().forEach((JJ => {
-          let ZJ = cJ[JJ.v],
-            eJ = cJ[JJ.w];
-          void 0 !== ZJ && void 0 !== eJ && (eJ.indegree++, ZJ.out.push(eJ))
+          void 0 !== XX.barycenter && (fX.barycenter = XX.barycenter, fX.weight = XX.weight), CX[XX.v] = fX
+        })), RX.edges().forEach((XX => {
+          let RX = CX[XX.v],
+            fX = CX[XX.w];
+          void 0 !== RX && void 0 !== fX && (fX.indegree++, RX.out.push(fX))
         })),
-        function(JJ) {
-          let ZJ = [];
+        function(XX) {
+          let RX = [];
 
-          function cJ(JJ) {
-            return ZJ => {
-              ZJ.merged || (void 0 === ZJ.barycenter || void 0 === JJ.barycenter || ZJ.barycenter >= JJ.barycenter) && function(JJ, ZJ) {
-                let cJ = 0,
-                  eJ = 0;
-                JJ.weight && (cJ += JJ.barycenter * JJ.weight, eJ += JJ.weight), ZJ.weight && (cJ += ZJ.barycenter * ZJ.weight, eJ += ZJ.weight), JJ.vs = ZJ.vs.concat(JJ.vs), JJ.barycenter = cJ / eJ, JJ.weight = eJ, JJ.i = Math.min(ZJ.i, JJ.i), ZJ.merged = !0
-              }(JJ, ZJ)
+          function CX(XX) {
+            return RX => {
+              RX.merged || (void 0 === RX.barycenter || void 0 === XX.barycenter || RX.barycenter >= XX.barycenter) && function(XX, RX) {
+                let CX = 0,
+                  fX = 0;
+                XX.weight && (CX += XX.barycenter * XX.weight, fX += XX.weight), RX.weight && (CX += RX.barycenter * RX.weight, fX += RX.weight), XX.vs = RX.vs.concat(XX.vs), XX.barycenter = CX / fX, XX.weight = fX, XX.i = Math.min(RX.i, XX.i), RX.merged = !0
+              }(XX, RX)
             }
           }
 
-          function eJ(ZJ) {
-            return cJ => {
-              cJ.in.push(ZJ), 0 === --cJ.indegree && JJ.push(cJ)
+          function fX(RX) {
+            return CX => {
+              CX.in.push(RX), 0 === --CX.indegree && XX.push(CX)
             }
           }
-          for (; JJ.length;) {
-            let sJ = JJ.pop();
-            ZJ.push(sJ), sJ.in.reverse().forEach(cJ(sJ)), sJ.out.forEach(eJ(sJ))
+          for (; XX.length;) {
+            let aX = XX.pop();
+            RX.push(aX), aX.in.reverse().forEach(CX(aX)), aX.out.forEach(fX(aX))
           }
-          return ZJ.filter((JJ => !JJ.merged)).map((JJ => ZZ(JJ, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(cJ).filter((JJ => !JJ.indegree)))
+          return RX.filter((XX => !XX.merged)).map((XX => RR(XX, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(CX).filter((XX => !XX.indegree)))
     }
 
-    function TZ(JJ, ZJ, cJ, eJ, sJ) {
-      let nJ = {},
-        WJ = null,
-        PJ = null,
-        xJ = sJ;
-      "boolean" == typeof ZJ ? (xJ = ZJ, nJ = {}) : ZJ && (nJ = ZJ, WJ = null != cJ ? cJ : null, PJ = null != eJ ? eJ : null);
-      let FJ = function(JJ, ZJ) {
-          let cJ = {
+    function tR(XX, RX, CX, fX, aX) {
+      let nX = {},
+        AX = null,
+        oX = null,
+        iX = aX;
+      "boolean" == typeof RX ? (iX = RX, nX = {}) : RX && (nX = RX, AX = null != CX ? CX : null, oX = null != fX ? fX : null);
+      let LX = function(XX, RX) {
+          let CX = {
             lhs: [],
             rhs: []
           };
-          return JJ.forEach((JJ => {
-            ZJ(JJ) ? cJ.lhs.push(JJ) : cJ.rhs.push(JJ)
-          })), cJ
-        }(JJ, (JJ => Object.hasOwn(JJ, "barycenter"))),
-        iJ = FJ.lhs,
-        hJ = FJ.rhs.sort(((JJ, ZJ) => ZJ.i - JJ.i)),
-        SJ = [],
-        RJ = 0,
-        CJ = 0,
-        tJ = 0;
-      iJ.sort(function(JJ, ZJ, cJ) {
-        return (eJ, sJ) => {
-          if (eJ.barycenter < sJ.barycenter) return -1;
-          if (eJ.barycenter > sJ.barycenter) return 1;
-          if (JJ && ("string" == typeof eJ.vs[0] || "string" == typeof sJ.vs[0])) {
-            let cJ = JJ.node(eJ.vs[0]),
-              nJ = JJ.node(sJ.vs[0]),
-              WJ = sZ(ZJ, cJ, nJ);
-            if (0 !== WJ) return WJ
+          return XX.forEach((XX => {
+            RX(XX) ? CX.lhs.push(XX) : CX.rhs.push(XX)
+          })), CX
+        }(XX, (XX => Object.hasOwn(XX, "barycenter"))),
+        cX = LX.lhs,
+        dX = LX.rhs.sort(((XX, RX) => RX.i - XX.i)),
+        hX = [],
+        PX = 0,
+        GX = 0,
+        NX = 0;
+      cX.sort(function(XX, RX, CX) {
+        return (fX, aX) => {
+          if (fX.barycenter < aX.barycenter) return -1;
+          if (fX.barycenter > aX.barycenter) return 1;
+          if (XX && ("string" == typeof fX.vs[0] || "string" == typeof aX.vs[0])) {
+            let CX = XX.node(fX.vs[0]),
+              nX = XX.node(aX.vs[0]),
+              AX = aR(RX, CX, nX);
+            if (0 !== AX) return AX
           }
-          return cJ ? sJ.i - eJ.i : eJ.i - sJ.i
+          return CX ? aX.i - fX.i : fX.i - aX.i
         }
-      }(PJ, WJ, !!xJ));
-      for (let [pJ, qJ] of Object.entries(nJ)) {
-        let JJ = iJ.findIndex((JJ => JJ.vs[0] === pJ));
-        iJ.splice(JJ + 1, 0, qJ)
+      }(oX, AX, !!iX));
+      for (let [bX, QX] of Object.entries(nX)) {
+        let XX = cX.findIndex((XX => XX.vs[0] === bX));
+        cX.splice(XX + 1, 0, QX)
       }
-      tJ = oZ(SJ, hJ, tJ), iJ.forEach((JJ => {
-        tJ += JJ.vs.length, SJ.push(JJ.vs), RJ += JJ.barycenter * JJ.weight, CJ += JJ.weight, tJ = oZ(SJ, hJ, tJ)
+      NX = rR(hX, dX, NX), cX.forEach((XX => {
+        NX += XX.vs.length, hX.push(XX.vs), PX += XX.barycenter * XX.weight, GX += XX.weight, NX = rR(hX, dX, NX)
       }));
-      let gJ = {
-        vs: SJ.flat(1)
+      let eX = {
+        vs: hX.flat(1)
       };
-      return CJ && (gJ.barycenter = RJ / CJ, gJ.weight = CJ), gJ
+      return GX && (eX.barycenter = PX / GX, eX.weight = GX), eX
     }
 
-    function oZ(JJ, ZJ, cJ) {
-      let eJ;
-      for (; ZJ.length && (eJ = ZJ[ZJ.length - 1]).i <= cJ;) ZJ.pop(), JJ.push(eJ.vs), cJ++;
-      return cJ
+    function rR(XX, RX, CX) {
+      let fX;
+      for (; RX.length && (fX = RX[RX.length - 1]).i <= CX;) RX.pop(), XX.push(fX.vs), CX++;
+      return CX
     }
 
-    function Jc(JJ, ZJ, cJ, eJ, sJ) {
-      var nJ, WJ, PJ, xJ, FJ, iJ, hJ, SJ, RJ, CJ, tJ;
-      let gJ = null,
-        pJ = sJ;
-      "boolean" == typeof eJ ? (pJ = eJ, gJ = null) : void 0 !== eJ && (gJ = eJ);
-      let qJ = JJ.children(ZJ),
-        jJ = JJ.node(ZJ),
-        IJ = jJ ? jJ.borderLeft : void 0,
-        wJ = jJ ? jJ.borderRight : void 0,
-        LJ = {};
-      IJ && (qJ = qJ.filter((JJ => JJ !== IJ && JJ !== wJ)));
-      let AJ = function(JJ) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((ZJ => {
-          let cJ = JJ.inEdges(ZJ);
-          if (!cJ || !cJ.length) return {
-            v: ZJ
+    function XC(XX, RX, CX, fX, aX) {
+      var nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX;
+      let eX = null,
+        bX = aX;
+      "boolean" == typeof fX ? (bX = fX, eX = null) : void 0 !== fX && (eX = fX);
+      let QX = XX.children(RX),
+        TX = XX.node(RX),
+        uX = TX ? TX.borderLeft : void 0,
+        jX = TX ? TX.borderRight : void 0,
+        SX = {};
+      uX && (QX = QX.filter((XX => XX !== uX && XX !== jX)));
+      let zX = function(XX) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((RX => {
+          let CX = XX.inEdges(RX);
+          if (!CX || !CX.length) return {
+            v: RX
           };
           {
-            let eJ = cJ.reduce(((ZJ, cJ) => {
-              let eJ = JJ.edge(cJ),
-                sJ = JJ.node(cJ.v);
+            let fX = CX.reduce(((RX, CX) => {
+              let fX = XX.edge(CX),
+                aX = XX.node(CX.v);
               return {
-                sum: ZJ.sum + eJ.weight * sJ.order,
-                weight: ZJ.weight + eJ.weight
+                sum: RX.sum + fX.weight * aX.order,
+                weight: RX.weight + fX.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: ZJ,
-              barycenter: eJ.sum / eJ.weight,
-              weight: eJ.weight
+              v: RX,
+              barycenter: fX.sum / fX.weight,
+              weight: fX.weight
             }
           }
         }))
-      }(JJ, qJ);
-      AJ.forEach((ZJ => {
-        if (JJ.children(ZJ.v).length) {
+      }(XX, QX);
+      zX.forEach((RX => {
+        if (XX.children(RX.v).length) {
           let {
-            result: eJ
-          } = Jc(JJ, ZJ.v, cJ, gJ, pJ);
-          LJ[ZJ.v] = eJ, Object.hasOwn(eJ, "barycenter") && function(JJ, ZJ) {
-            void 0 !== JJ.barycenter ? (JJ.barycenter = (JJ.barycenter * JJ.weight + ZJ.barycenter * ZJ.weight) / (JJ.weight + ZJ.weight), JJ.weight += ZJ.weight) : (JJ.barycenter = ZJ.barycenter, JJ.weight = ZJ.weight)
-          }(ZJ, eJ)
+            result: fX
+          } = XC(XX, RX.v, CX, eX, bX);
+          SX[RX.v] = fX, Object.hasOwn(fX, "barycenter") && function(XX, RX) {
+            void 0 !== XX.barycenter ? (XX.barycenter = (XX.barycenter * XX.weight + RX.barycenter * RX.weight) / (XX.weight + RX.weight), XX.weight += RX.weight) : (XX.barycenter = RX.barycenter, XX.weight = RX.weight)
+          }(RX, fX)
         }
       }));
-      let bJ = UZ(AJ, cJ);
-      ! function(JJ, ZJ) {
-        JJ.forEach((JJ => {
-          JJ.vs = JJ.vs.flatMap((JJ => ZJ[JJ] ? ZJ[JJ].vs : JJ))
+      let WX = ER(zX, CX);
+      ! function(XX, RX) {
+        XX.forEach((XX => {
+          XX.vs = XX.vs.flatMap((XX => RX[XX] ? RX[XX].vs : XX))
         }))
-      }(bJ, LJ);
-      let EJ = {},
-        HJ = !1;
-      for (let vJ = 0; vJ < bJ.length; vJ++)
-        for (let ZJ = vJ + 1; ZJ < bJ.length; ZJ++)
-          if (bJ[vJ] && bJ[ZJ] && null != (nJ = bJ[vJ]) && nJ.barycenter && null != (WJ = bJ[ZJ]) && WJ.barycenter && (null == (PJ = bJ[vJ]) ? void 0 : PJ.barycenter) === bJ[ZJ].barycenter) {
-            let cJ = null != (FJ = null == (xJ = bJ[vJ]) ? void 0 : xJ.vs[0]) ? FJ : "",
-              eJ = null != (hJ = null == (iJ = bJ[ZJ]) ? void 0 : iJ.vs[0]) ? hJ : "",
-              sJ = JJ.node(cJ),
-              nJ = JJ.node(eJ);
-            if ("edge" === sJ.dummy && "edge" === nJ.dummy && (null == (SJ = sJ.edgeObj) ? void 0 : SJ.v) === (null == (RJ = nJ.edgeObj) ? void 0 : RJ.v) && (null == (CJ = sJ.edgeObj) ? void 0 : CJ.w) === (null == (tJ = nJ.edgeObj) ? void 0 : tJ.w)) {
-              if (sJ.edgeLabel.reversed) {
-                EJ[eJ] = bJ[vJ], bJ.splice(vJ, 1), vJ--;
+      }(WX, SX);
+      let ZX = {},
+        JX = !1;
+      for (let BX = 0; BX < WX.length; BX++)
+        for (let RX = BX + 1; RX < WX.length; RX++)
+          if (WX[BX] && WX[RX] && null != (nX = WX[BX]) && nX.barycenter && null != (AX = WX[RX]) && AX.barycenter && (null == (oX = WX[BX]) ? void 0 : oX.barycenter) === WX[RX].barycenter) {
+            let CX = null != (LX = null == (iX = WX[BX]) ? void 0 : iX.vs[0]) ? LX : "",
+              fX = null != (dX = null == (cX = WX[RX]) ? void 0 : cX.vs[0]) ? dX : "",
+              aX = XX.node(CX),
+              nX = XX.node(fX);
+            if ("edge" === aX.dummy && "edge" === nX.dummy && (null == (hX = aX.edgeObj) ? void 0 : hX.v) === (null == (PX = nX.edgeObj) ? void 0 : PX.v) && (null == (GX = aX.edgeObj) ? void 0 : GX.w) === (null == (NX = nX.edgeObj) ? void 0 : NX.w)) {
+              if (aX.edgeLabel.reversed) {
+                ZX[fX] = WX[BX], WX.splice(BX, 1), BX--;
                 break
               }
-              EJ[cJ] = bJ[ZJ], bJ.splice(ZJ, 1), ZJ--
-            } else HJ = !0
-          } let aJ = TZ(bJ, EJ, gJ, JJ, pJ);
-      if (IJ && wJ) {
-        aJ.vs = [IJ, aJ.vs, wJ].flat(1);
-        let ZJ = JJ.predecessors(IJ);
-        if (ZJ && ZJ.length) {
-          let cJ = JJ.node(ZJ[0]),
-            eJ = JJ.predecessors(wJ),
-            sJ = JJ.node(eJ[0]);
-          Object.hasOwn(aJ, "barycenter") || (aJ.barycenter = 0, aJ.weight = 0), aJ.barycenter = (aJ.barycenter * aJ.weight + cJ.order + sJ.order) / (aJ.weight + 2), aJ.weight += 2
+              ZX[CX] = WX[RX], WX.splice(RX, 1), RX--
+            } else JX = !0
+          } let pX = tR(WX, ZX, eX, XX, bX);
+      if (uX && jX) {
+        pX.vs = [uX, pX.vs, jX].flat(1);
+        let RX = XX.predecessors(uX);
+        if (RX && RX.length) {
+          let CX = XX.node(RX[0]),
+            fX = XX.predecessors(jX),
+            aX = XX.node(fX[0]);
+          Object.hasOwn(pX, "barycenter") || (pX.barycenter = 0, pX.weight = 0), pX.barycenter = (pX.barycenter * pX.weight + CX.order + aX.order) / (pX.weight + 2), pX.weight += 2
         }
       }
-      return Object.defineProperty(aJ, "result", {
-        value: aJ,
+      return Object.defineProperty(pX, "result", {
+        value: pX,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(aJ, "usedBias", {
-        value: HJ,
+      }), Object.defineProperty(pX, "usedBias", {
+        value: JX,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), aJ
+      }), pX
     }
 
-    function Zc(JJ, ZJ, cJ, eJ) {
-      eJ || (eJ = JJ.nodes());
-      let sJ = function(JJ) {
-          let ZJ;
-          for (; JJ.hasNode(ZJ = oJ("_root")););
-          return ZJ
-        }(JJ),
-        nJ = new KJ({
+    function RC(XX, RX, CX, fX) {
+      fX || (fX = XX.nodes());
+      let aX = function(XX) {
+          let RX;
+          for (; XX.hasNode(RX = rX("_root")););
+          return RX
+        }(XX),
+        nX = new qX({
           compound: !0
         }).setGraph({
-          root: sJ
-        }).setDefaultNodeLabel((ZJ => JJ.node(ZJ)));
-      return eJ.forEach((eJ => {
-        let WJ = JJ.node(eJ),
-          PJ = JJ.parent(eJ);
-        if (WJ.rank === ZJ || WJ.minRank <= ZJ && ZJ <= WJ.maxRank) {
-          nJ.setNode(eJ), nJ.setParent(eJ, PJ || sJ);
-          let xJ = JJ[cJ](eJ);
-          xJ && xJ.forEach((ZJ => {
-            let cJ = ZJ.v === eJ ? ZJ.w : ZJ.v,
-              sJ = nJ.edge(cJ, eJ),
-              WJ = void 0 !== sJ ? sJ.weight : 0;
-            nJ.setEdge(cJ, eJ, {
-              weight: JJ.edge(ZJ).weight + WJ
+          root: aX
+        }).setDefaultNodeLabel((RX => XX.node(RX)));
+      return fX.forEach((fX => {
+        let AX = XX.node(fX),
+          oX = XX.parent(fX);
+        if (AX.rank === RX || AX.minRank <= RX && RX <= AX.maxRank) {
+          nX.setNode(fX), nX.setParent(fX, oX || aX);
+          let iX = XX[CX](fX);
+          iX && iX.forEach((RX => {
+            let CX = RX.v === fX ? RX.w : RX.v,
+              aX = nX.edge(CX, fX),
+              AX = void 0 !== aX ? aX.weight : 0;
+            nX.setEdge(CX, fX, {
+              weight: XX.edge(RX).weight + AX
             })
-          })), Object.hasOwn(WJ, "minRank") && nJ.setNode(eJ, {
-            borderLeft: WJ.borderLeft[ZJ],
-            borderRight: WJ.borderRight[ZJ]
+          })), Object.hasOwn(AX, "minRank") && nX.setNode(fX, {
+            borderLeft: AX.borderLeft[RX],
+            borderRight: AX.borderRight[RX]
           })
         }
-      })), nJ
+      })), nX
     }
 
-    function cc(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof ZJ.customOrder) return void ZJ.customOrder(JJ, cc);
-      let eJ = fJ(JJ),
-        sJ = ec(JJ, JZ(1, eJ + 1), "inEdges"),
-        nJ = ec(JJ, JZ(eJ - 1, -1, -1), "outEdges"),
-        WJ = mZ(JJ, cJ);
-      if (nc(JJ, WJ), ZJ.disableOptimalOrderHeuristic) return;
-      let PJ, xJ = Number.POSITIVE_INFINITY,
-        FJ = ZJ.constraints || [];
-      for (let iJ = 0, hJ = 0; hJ < 4; ++iJ, ++hJ) {
-        sc(iJ % 2 ? sJ : nJ, iJ % 4 >= 2, FJ, cJ), WJ = DJ(JJ);
-        let ZJ = fZ(JJ, WJ);
-        ZJ < xJ ? (hJ = 0, PJ = Object.assign({}, WJ), xJ = ZJ) : ZJ === xJ && (PJ = structuredClone(WJ))
+    function CC(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof RX.customOrder) return void RX.customOrder(XX, CC);
+      let fX = OX(XX),
+        aX = fC(XX, XR(1, fX + 1), "inEdges"),
+        nX = fC(XX, XR(fX - 1, -1, -1), "outEdges"),
+        AX = sR(XX, CX);
+      if (nC(XX, AX), RX.disableOptimalOrderHeuristic) return;
+      let oX, iX = Number.POSITIVE_INFINITY,
+        LX = RX.constraints || [];
+      for (let cX = 0, dX = 0; dX < 4; ++cX, ++dX) {
+        aC(cX % 2 ? aX : nX, cX % 4 >= 2, LX, CX), AX = IX(XX);
+        let RX = OR(XX, AX);
+        RX < iX ? (dX = 0, oX = Object.assign({}, AX), iX = RX) : RX === iX && (oX = structuredClone(AX))
       }
-      nc(JJ, PJ)
+      nC(XX, oX)
     }
 
-    function ec(JJ, ZJ, cJ) {
-      let eJ = new Map,
-        sJ = (JJ, ZJ) => {
-          eJ.has(JJ) || eJ.set(JJ, []), eJ.get(JJ).push(ZJ)
+    function fC(XX, RX, CX) {
+      let fX = new Map,
+        aX = (XX, RX) => {
+          fX.has(XX) || fX.set(XX, []), fX.get(XX).push(RX)
         };
-      for (let nJ of JJ.nodes()) {
-        let ZJ = JJ.node(nJ);
-        if ("number" == typeof ZJ.rank && sJ(ZJ.rank, nJ), "number" == typeof ZJ.minRank && "number" == typeof ZJ.maxRank)
-          for (let JJ = ZJ.minRank; JJ <= ZJ.maxRank; JJ++) JJ !== ZJ.rank && sJ(JJ, nJ)
+      for (let nX of XX.nodes()) {
+        let RX = XX.node(nX);
+        if ("number" == typeof RX.rank && aX(RX.rank, nX), "number" == typeof RX.minRank && "number" == typeof RX.maxRank)
+          for (let XX = RX.minRank; XX <= RX.maxRank; XX++) XX !== RX.rank && aX(XX, nX)
       }
-      return ZJ.map((function(ZJ) {
-        return Zc(JJ, ZJ, cJ, eJ.get(ZJ) || [])
+      return RX.map((function(RX) {
+        return RC(XX, RX, CX, fX.get(RX) || [])
       }))
     }
 
-    function sc(JJ, ZJ, cJ, eJ) {
-      let sJ = !0,
-        nJ = new KJ;
-      JJ.forEach((function(JJ) {
-        cJ.forEach((JJ => nJ.setEdge(JJ.left, JJ.right)));
-        let WJ = JJ.graph().root,
+    function aC(XX, RX, CX, fX) {
+      let aX = !0,
+        nX = new qX;
+      XX.forEach((function(XX) {
+        CX.forEach((XX => nX.setEdge(XX.left, XX.right)));
+        let AX = XX.graph().root,
           {
-            result: PJ,
-            usedBias: xJ
-          } = Jc(JJ, WJ, nJ, eJ, sJ);
-        ZJ && xJ && (sJ = !sJ), PJ.vs.forEach(((ZJ, cJ) => JJ.node(ZJ).order = cJ)),
-          function(JJ, ZJ, cJ) {
-            let eJ, sJ = {};
-            cJ.forEach((cJ => {
-              let nJ, WJ, PJ = JJ.parent(cJ);
-              for (; PJ;) {
-                if (nJ = JJ.parent(PJ), nJ ? (WJ = sJ[nJ], sJ[nJ] = PJ) : (WJ = eJ, eJ = PJ), WJ && WJ !== PJ) return void ZJ.setEdge(WJ, PJ);
-                PJ = nJ
+            result: oX,
+            usedBias: iX
+          } = XC(XX, AX, nX, fX, aX);
+        RX && iX && (aX = !aX), oX.vs.forEach(((RX, CX) => XX.node(RX).order = CX)),
+          function(XX, RX, CX) {
+            let fX, aX = {};
+            CX.forEach((CX => {
+              let nX, AX, oX = XX.parent(CX);
+              for (; oX;) {
+                if (nX = XX.parent(oX), nX ? (AX = aX[nX], aX[nX] = oX) : (AX = fX, fX = oX), AX && AX !== oX) return void RX.setEdge(AX, oX);
+                oX = nX
               }
             }))
-          }(JJ, nJ, PJ.vs)
+          }(XX, nX, oX.vs)
       }))
     }
 
-    function nc(JJ, ZJ) {
-      Object.values(ZJ).forEach((ZJ => ZJ.forEach(((ZJ, cJ) => JJ.node(ZJ).order = cJ))))
+    function nC(XX, RX) {
+      Object.values(RX).forEach((RX => RX.forEach(((RX, CX) => XX.node(RX).order = CX))))
     }
 
-    function Wc(JJ, ZJ, cJ) {
-      if (ZJ > cJ) {
-        let JJ = ZJ;
-        ZJ = cJ, cJ = JJ
+    function AC(XX, RX, CX) {
+      if (RX > CX) {
+        let XX = RX;
+        RX = CX, CX = XX
       }
-      let eJ = JJ[ZJ];
-      eJ || (JJ[ZJ] = eJ = {}), eJ[cJ] = !0
+      let fX = XX[RX];
+      fX || (XX[RX] = fX = {}), fX[CX] = !0
     }
 
-    function Pc(JJ, ZJ, cJ) {
-      if (ZJ > cJ) {
-        let JJ = ZJ;
-        ZJ = cJ, cJ = JJ
+    function oC(XX, RX, CX) {
+      if (RX > CX) {
+        let XX = RX;
+        RX = CX, CX = XX
       }
-      let eJ = JJ[ZJ];
-      return void 0 !== eJ && Object.hasOwn(eJ, cJ)
+      let fX = XX[RX];
+      return void 0 !== fX && Object.hasOwn(fX, CX)
     }
 
-    function xc(JJ, ZJ, cJ, eJ) {
-      let sJ = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        nJ = {},
-        WJ = function(JJ, ZJ, cJ, eJ) {
-          let sJ = new KJ,
-            nJ = JJ.graph(),
-            WJ = function(JJ, ZJ, cJ) {
-              return (eJ, sJ, nJ) => {
-                let WJ, PJ = eJ.node(sJ),
-                  xJ = eJ.node(nJ),
-                  FJ = 0;
-                if (FJ += PJ.width / 2, Object.hasOwn(PJ, "labelpos")) switch (PJ.labelpos.toLowerCase()) {
+    function iC(XX, RX, CX, fX) {
+      let aX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        nX = {},
+        AX = function(XX, RX, CX, fX) {
+          let aX = new qX,
+            nX = XX.graph(),
+            AX = function(XX, RX, CX) {
+              return (fX, aX, nX) => {
+                let AX, oX = fX.node(aX),
+                  iX = fX.node(nX),
+                  LX = 0;
+                if (LX += oX.width / 2, Object.hasOwn(oX, "labelpos")) switch (oX.labelpos.toLowerCase()) {
                   case "l":
-                    WJ = -PJ.width / 2;
+                    AX = -oX.width / 2;
                     break;
                   case "r":
-                    WJ = PJ.width / 2
+                    AX = oX.width / 2
                 }
-                if (WJ && (FJ += cJ ? WJ : -WJ), WJ = void 0, FJ += (PJ.dummy ? ZJ : JJ) / 2, FJ += (xJ.dummy ? ZJ : JJ) / 2, FJ += xJ.width / 2, Object.hasOwn(xJ, "labelpos")) switch (xJ.labelpos.toLowerCase()) {
+                if (AX && (LX += CX ? AX : -AX), AX = void 0, LX += (oX.dummy ? RX : XX) / 2, LX += (iX.dummy ? RX : XX) / 2, LX += iX.width / 2, Object.hasOwn(iX, "labelpos")) switch (iX.labelpos.toLowerCase()) {
                   case "l":
-                    WJ = xJ.width / 2;
+                    AX = iX.width / 2;
                     break;
                   case "r":
-                    WJ = -xJ.width / 2
+                    AX = -iX.width / 2
                 }
-                return WJ && (FJ += cJ ? WJ : -WJ), FJ
+                return AX && (LX += CX ? AX : -AX), LX
               }
-            }(nJ.nodesep, nJ.edgesep, eJ);
-          return ZJ.forEach((ZJ => {
-            let eJ;
-            ZJ.forEach((ZJ => {
-              let nJ = cJ[ZJ];
-              if (void 0 !== nJ) {
-                if (sJ.setNode(nJ), void 0 !== eJ) {
-                  let PJ = cJ[eJ];
-                  if (void 0 !== PJ) {
-                    let cJ = sJ.edge(PJ, nJ);
-                    sJ.setEdge(PJ, nJ, Math.max(WJ(JJ, ZJ, eJ), cJ || 0))
+            }(nX.nodesep, nX.edgesep, fX);
+          return RX.forEach((RX => {
+            let fX;
+            RX.forEach((RX => {
+              let nX = CX[RX];
+              if (void 0 !== nX) {
+                if (aX.setNode(nX), void 0 !== fX) {
+                  let oX = CX[fX];
+                  if (void 0 !== oX) {
+                    let CX = aX.edge(oX, nX);
+                    aX.setEdge(oX, nX, Math.max(AX(XX, RX, fX), CX || 0))
                   }
                 }
-                eJ = ZJ
+                fX = RX
               }
             }))
-          })), sJ
-        }(JJ, ZJ, cJ, sJ),
-        PJ = sJ ? "borderLeft" : "borderRight";
+          })), aX
+        }(XX, RX, CX, aX),
+        oX = aX ? "borderLeft" : "borderRight";
 
-      function xJ(JJ, ZJ) {
-        let cJ = WJ.nodes().slice(),
-          eJ = {},
-          sJ = cJ.pop();
-        for (; sJ;) {
-          if (eJ[sJ]) JJ(sJ);
+      function iX(XX, RX) {
+        let CX = AX.nodes().slice(),
+          fX = {},
+          aX = CX.pop();
+        for (; aX;) {
+          if (fX[aX]) XX(aX);
           else {
-            eJ[sJ] = !0, cJ.push(sJ);
-            for (let JJ of ZJ(sJ)) cJ.push(JJ)
+            fX[aX] = !0, CX.push(aX);
+            for (let XX of RX(aX)) CX.push(XX)
           }
-          sJ = cJ.pop()
+          aX = CX.pop()
         }
       }
-      return xJ((function(JJ) {
-        let ZJ = WJ.inEdges(JJ);
-        nJ[JJ] = ZJ ? ZJ.reduce(((JJ, ZJ) => {
-          var cJ;
-          let eJ = null != (cJ = nJ[ZJ.v]) ? cJ : 0,
-            sJ = WJ.edge(ZJ);
-          return Math.max(JJ, eJ + (void 0 !== sJ ? sJ : 0))
+      return iX((function(XX) {
+        let RX = AX.inEdges(XX);
+        nX[XX] = RX ? RX.reduce(((XX, RX) => {
+          var CX;
+          let fX = null != (CX = nX[RX.v]) ? CX : 0,
+            aX = AX.edge(RX);
+          return Math.max(XX, fX + (void 0 !== aX ? aX : 0))
         }), 0) : 0
-      }), (function(JJ) {
-        return WJ.predecessors(JJ) || []
-      })), xJ((function(ZJ) {
-        let cJ = WJ.outEdges(ZJ),
-          eJ = Number.POSITIVE_INFINITY;
-        cJ && (eJ = cJ.reduce(((JJ, ZJ) => {
-          let cJ = nJ[ZJ.w],
-            eJ = WJ.edge(ZJ);
-          return Math.min(JJ, (void 0 !== cJ ? cJ : 0) - (void 0 !== eJ ? eJ : 0))
+      }), (function(XX) {
+        return AX.predecessors(XX) || []
+      })), iX((function(RX) {
+        let CX = AX.outEdges(RX),
+          fX = Number.POSITIVE_INFINITY;
+        CX && (fX = CX.reduce(((XX, RX) => {
+          let CX = nX[RX.w],
+            fX = AX.edge(RX);
+          return Math.min(XX, (void 0 !== CX ? CX : 0) - (void 0 !== fX ? fX : 0))
         }), Number.POSITIVE_INFINITY));
-        let sJ = JJ.node(ZJ);
-        eJ !== Number.POSITIVE_INFINITY && sJ.borderType !== PJ && (nJ[ZJ] = Math.max(void 0 !== nJ[ZJ] ? nJ[ZJ] : 0, eJ))
-      }), (function(JJ) {
-        return WJ.successors(JJ) || []
-      })), Object.keys(eJ).forEach((JJ => {
-        var ZJ;
-        let eJ = cJ[JJ];
-        void 0 !== eJ && (nJ[JJ] = null != (ZJ = nJ[eJ]) ? ZJ : 0)
-      })), nJ
+        let aX = XX.node(RX);
+        fX !== Number.POSITIVE_INFINITY && aX.borderType !== oX && (nX[RX] = Math.max(void 0 !== nX[RX] ? nX[RX] : 0, fX))
+      }), (function(XX) {
+        return AX.successors(XX) || []
+      })), Object.keys(fX).forEach((XX => {
+        var RX;
+        let fX = CX[XX];
+        void 0 !== fX && (nX[XX] = null != (RX = nX[fX]) ? RX : 0)
+      })), nX
     }
 
-    function Fc(JJ, ZJ) {
-      let cJ, eJ = DJ(JJ),
-        sJ = Object.assign(function(JJ, ZJ) {
-          let cJ = {};
-          return ZJ.length && ZJ.reduce((function(ZJ, eJ) {
-            let sJ = 0,
-              nJ = 0,
-              WJ = ZJ.length,
-              PJ = eJ[eJ.length - 1];
-            return eJ.forEach(((ZJ, xJ) => {
-              let FJ = function(JJ, ZJ) {
-                  if (JJ.node(ZJ).dummy) {
-                    let cJ = JJ.predecessors(ZJ);
-                    if (cJ) return cJ.find((ZJ => JJ.node(ZJ).dummy))
+    function LC(XX, RX) {
+      let CX, fX = IX(XX),
+        aX = Object.assign(function(XX, RX) {
+          let CX = {};
+          return RX.length && RX.reduce((function(RX, fX) {
+            let aX = 0,
+              nX = 0,
+              AX = RX.length,
+              oX = fX[fX.length - 1];
+            return fX.forEach(((RX, iX) => {
+              let LX = function(XX, RX) {
+                  if (XX.node(RX).dummy) {
+                    let CX = XX.predecessors(RX);
+                    if (CX) return CX.find((RX => XX.node(RX).dummy))
                   }
-                }(JJ, ZJ),
-                iJ = FJ ? JJ.node(FJ).order : WJ;
-              (FJ || ZJ === PJ) && (eJ.slice(nJ, xJ + 1).forEach((ZJ => {
-                let eJ = JJ.predecessors(ZJ);
-                eJ && eJ.forEach((eJ => {
-                  let nJ = JJ.node(eJ),
-                    WJ = nJ.order;
-                  (WJ < sJ || iJ < WJ) && (!nJ.dummy || !JJ.node(ZJ).dummy) && Wc(cJ, eJ, ZJ)
+                }(XX, RX),
+                cX = LX ? XX.node(LX).order : AX;
+              (LX || RX === oX) && (fX.slice(nX, iX + 1).forEach((RX => {
+                let fX = XX.predecessors(RX);
+                fX && fX.forEach((fX => {
+                  let nX = XX.node(fX),
+                    AX = nX.order;
+                  (AX < aX || cX < AX) && (!nX.dummy || !XX.node(RX).dummy) && AC(CX, fX, RX)
                 }))
-              })), nJ = xJ + 1, sJ = iJ)
-            })), eJ
-          })), cJ
-        }(JJ, eJ), function(JJ, ZJ) {
-          let cJ = {};
+              })), nX = iX + 1, aX = cX)
+            })), fX
+          })), CX
+        }(XX, fX), function(XX, RX) {
+          let CX = {};
 
-          function eJ(ZJ, eJ, sJ, nJ, WJ) {
-            JZ(eJ, sJ).forEach((eJ => {
-              let sJ = ZJ[eJ];
-              if (void 0 !== sJ && JJ.node(sJ).dummy) {
-                let ZJ = JJ.predecessors(sJ);
-                ZJ && ZJ.forEach((ZJ => {
-                  if (void 0 === ZJ) return;
-                  let eJ = JJ.node(ZJ);
-                  eJ.dummy && (eJ.order < nJ || eJ.order > WJ) && Wc(cJ, ZJ, sJ)
+          function fX(RX, fX, aX, nX, AX) {
+            XR(fX, aX).forEach((fX => {
+              let aX = RX[fX];
+              if (void 0 !== aX && XX.node(aX).dummy) {
+                let RX = XX.predecessors(aX);
+                RX && RX.forEach((RX => {
+                  if (void 0 === RX) return;
+                  let fX = XX.node(RX);
+                  fX.dummy && (fX.order < nX || fX.order > AX) && AC(CX, RX, aX)
                 }))
               }
             }))
           }
-          return ZJ.length && ZJ.reduce((function(ZJ, cJ) {
-            let sJ = -1,
-              nJ = -1,
-              WJ = 0;
-            return cJ.forEach(((PJ, xJ) => {
-              if ("border" === JJ.node(PJ).dummy) {
-                let ZJ = JJ.predecessors(PJ);
-                if (ZJ && ZJ.length) {
-                  let PJ = ZJ[0];
-                  if (void 0 === PJ) return;
-                  nJ = JJ.node(PJ).order, eJ(cJ, WJ, xJ, sJ, nJ), WJ = xJ, sJ = nJ
+          return RX.length && RX.reduce((function(RX, CX) {
+            let aX = -1,
+              nX = -1,
+              AX = 0;
+            return CX.forEach(((oX, iX) => {
+              if ("border" === XX.node(oX).dummy) {
+                let RX = XX.predecessors(oX);
+                if (RX && RX.length) {
+                  let oX = RX[0];
+                  if (void 0 === oX) return;
+                  nX = XX.node(oX).order, fX(CX, AX, iX, aX, nX), AX = iX, aX = nX
                 }
               }
-              eJ(cJ, WJ, cJ.length, nJ, ZJ.length)
-            })), cJ
-          })), cJ
-        }(JJ, eJ)),
-        nJ = {};
-      ["u", "d"].forEach((WJ => {
-        cJ = "u" === WJ ? eJ : Object.values(eJ).reverse(), ["l", "r"].forEach((eJ => {
-          "r" === eJ && (cJ = cJ.map((JJ => Object.values(JJ).reverse())));
-          let PJ = function(JJ, ZJ, cJ, eJ, sJ) {
-              let nJ = {},
-                WJ = {},
-                PJ = {};
-              return ZJ.forEach((JJ => {
-                JJ.forEach(((JJ, ZJ) => {
-                  nJ[JJ] = JJ, WJ[JJ] = JJ, PJ[JJ] = ZJ
+              fX(CX, AX, CX.length, nX, RX.length)
+            })), CX
+          })), CX
+        }(XX, fX)),
+        nX = {};
+      ["u", "d"].forEach((AX => {
+        CX = "u" === AX ? fX : Object.values(fX).reverse(), ["l", "r"].forEach((fX => {
+          "r" === fX && (CX = CX.map((XX => Object.values(XX).reverse())));
+          let oX = function(XX, RX, CX, fX, aX) {
+              let nX = {},
+                AX = {},
+                oX = {};
+              return RX.forEach((XX => {
+                XX.forEach(((XX, RX) => {
+                  nX[XX] = XX, AX[XX] = XX, oX[XX] = RX
                 }))
-              })), ZJ.forEach((ZJ => {
-                let xJ = -1,
-                  FJ = -1,
-                  iJ = !1,
-                  hJ = ZJ,
-                  SJ = ZJ.findIndex((ZJ => (null == sJ ? void 0 : sJ.includes(ZJ)) || ic(ZJ, JJ, sJ)));
-                SJ > 0 && (hJ = [ZJ[SJ], ...ZJ.slice(0, SJ), ...ZJ.slice(SJ + 1)], iJ = !0), hJ.forEach((ZJ => {
-                  var hJ;
-                  let SJ = eJ(ZJ);
-                  if (SJ && SJ.length) {
-                    null != sJ && sJ.includes(ZJ) && (SJ = SJ.filter((ZJ => ic(ZJ, JJ, sJ))));
-                    let eJ = SJ.sort(((JJ, ZJ) => {
-                        let cJ = PJ[JJ],
-                          eJ = PJ[ZJ];
-                        return (void 0 !== cJ ? cJ : 0) - (void 0 !== eJ ? eJ : 0)
+              })), RX.forEach((RX => {
+                let iX = -1,
+                  LX = -1,
+                  cX = !1,
+                  dX = RX,
+                  hX = RX.findIndex((RX => (null == aX ? void 0 : aX.includes(RX)) || cC(RX, XX, aX)));
+                hX > 0 && (dX = [RX[hX], ...RX.slice(0, hX), ...RX.slice(hX + 1)], cX = !0), dX.forEach((RX => {
+                  var dX;
+                  let hX = fX(RX);
+                  if (hX && hX.length) {
+                    null != aX && aX.includes(RX) && (hX = hX.filter((RX => cC(RX, XX, aX))));
+                    let fX = hX.sort(((XX, RX) => {
+                        let CX = oX[XX],
+                          fX = oX[RX];
+                        return (void 0 !== CX ? CX : 0) - (void 0 !== fX ? fX : 0)
                       })),
-                      RJ = (eJ.length - 1) / 2;
-                    for (let JJ = Math.floor(RJ), sJ = Math.ceil(RJ); JJ <= sJ; ++JJ) {
-                      let sJ = eJ[JJ];
-                      if (void 0 === sJ) continue;
-                      let SJ = PJ[sJ];
-                      if (void 0 !== SJ && WJ[ZJ] === ZJ && xJ < SJ && PJ[sJ] !== FJ && !Pc(cJ, ZJ, sJ)) {
-                        let JJ = nJ[sJ];
-                        void 0 !== JJ && (WJ[sJ] = ZJ, WJ[ZJ] = nJ[ZJ] = JJ, xJ = SJ, iJ && (xJ = -1, FJ = null != (hJ = PJ[sJ]) ? hJ : -1, iJ = !1))
+                      PX = (fX.length - 1) / 2;
+                    for (let XX = Math.floor(PX), aX = Math.ceil(PX); XX <= aX; ++XX) {
+                      let aX = fX[XX];
+                      if (void 0 === aX) continue;
+                      let hX = oX[aX];
+                      if (void 0 !== hX && AX[RX] === RX && iX < hX && oX[aX] !== LX && !oC(CX, RX, aX)) {
+                        let XX = nX[aX];
+                        void 0 !== XX && (AX[aX] = RX, AX[RX] = nX[RX] = XX, iX = hX, cX && (iX = -1, LX = null != (dX = oX[aX]) ? dX : -1, cX = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: nJ,
-                align: WJ
+                root: nX,
+                align: AX
               }
-            }(JJ, cJ, sJ, (ZJ => ("u" === WJ ? JJ.predecessors(ZJ) : JJ.successors(ZJ)) || []), ZJ),
-            xJ = xc(JJ, cJ, PJ.root, PJ.align, "r" === eJ);
-          "r" === eJ && (xJ = cZ(xJ, (JJ => -JJ))), nJ[WJ + eJ] = xJ
+            }(XX, CX, aX, (RX => ("u" === AX ? XX.predecessors(RX) : XX.successors(RX)) || []), RX),
+            iX = iC(XX, CX, oX.root, oX.align, "r" === fX);
+          "r" === fX && (iX = CR(iX, (XX => -XX))), nX[AX + fX] = iX
         }))
       }));
-      let WJ = function(JJ, ZJ) {
-        return Object.values(ZJ).reduce(((ZJ, cJ) => {
-          let eJ = Number.NEGATIVE_INFINITY,
-            sJ = Number.POSITIVE_INFINITY;
-          Object.entries(cJ).forEach((ZJ => {
-            let [cJ, nJ] = ZJ, WJ = function(JJ, ZJ) {
-              return JJ.node(ZJ).width
-            }(JJ, cJ) / 2;
-            eJ = Math.max(nJ + WJ, eJ), sJ = Math.min(nJ - WJ, sJ)
+      let AX = function(XX, RX) {
+        return Object.values(RX).reduce(((RX, CX) => {
+          let fX = Number.NEGATIVE_INFINITY,
+            aX = Number.POSITIVE_INFINITY;
+          Object.entries(CX).forEach((RX => {
+            let [CX, nX] = RX, AX = function(XX, RX) {
+              return XX.node(RX).width
+            }(XX, CX) / 2;
+            fX = Math.max(nX + AX, fX), aX = Math.min(nX - AX, aX)
           }));
-          let nJ = eJ - sJ;
-          return nJ < ZJ[0] && (ZJ = [nJ, cJ]), ZJ
+          let nX = fX - aX;
+          return nX < RX[0] && (RX = [nX, CX]), RX
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(JJ, nJ);
-      return function(JJ, ZJ) {
-          let cJ = Object.values(ZJ),
-            eJ = mJ(Math.min, cJ),
-            sJ = mJ(Math.max, cJ);
-          ["u", "d"].forEach((cJ => {
-            ["l", "r"].forEach((nJ => {
-              let WJ = cJ + nJ,
-                PJ = JJ[WJ];
-              if (!PJ || PJ === ZJ) return;
-              let xJ = Object.values(PJ),
-                FJ = eJ - mJ(Math.min, xJ);
-              "l" !== nJ && (FJ = sJ - mJ(Math.max, xJ)), FJ && (JJ[WJ] = cZ(PJ, (JJ => JJ + FJ)))
+      }(XX, nX);
+      return function(XX, RX) {
+          let CX = Object.values(RX),
+            fX = sX(Math.min, CX),
+            aX = sX(Math.max, CX);
+          ["u", "d"].forEach((CX => {
+            ["l", "r"].forEach((nX => {
+              let AX = CX + nX,
+                oX = XX[AX];
+              if (!oX || oX === RX) return;
+              let iX = Object.values(oX),
+                LX = fX - sX(Math.min, iX);
+              "l" !== nX && (LX = aX - sX(Math.max, iX)), LX && (XX[AX] = CR(oX, (XX => XX + LX)))
             }))
           }))
-        }(nJ, WJ),
-        function(JJ) {
-          let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            cJ = JJ.ul;
-          return cJ ? cZ(cJ, ((cJ, eJ) => {
-            var sJ, nJ;
-            if (ZJ) {
-              let cJ = ZJ.toLowerCase(),
-                sJ = JJ[cJ];
-              if (sJ && void 0 !== sJ[eJ]) return sJ[eJ]
+        }(nX, AX),
+        function(XX) {
+          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            CX = XX.ul;
+          return CX ? CR(CX, ((CX, fX) => {
+            var aX, nX;
+            if (RX) {
+              let CX = RX.toLowerCase(),
+                aX = XX[CX];
+              if (aX && void 0 !== aX[fX]) return aX[fX]
             }
-            let WJ = Object.values(JJ).map((JJ => {
-              let ZJ = JJ[eJ];
-              return void 0 !== ZJ ? ZJ : 0
-            })).sort(((JJ, ZJ) => JJ - ZJ));
-            return ((null != (sJ = WJ[1]) ? sJ : 0) + (null != (nJ = WJ[2]) ? nJ : 0)) / 2
+            let AX = Object.values(XX).map((XX => {
+              let RX = XX[fX];
+              return void 0 !== RX ? RX : 0
+            })).sort(((XX, RX) => XX - RX));
+            return ((null != (aX = AX[1]) ? aX : 0) + (null != (nX = AX[2]) ? nX : 0)) / 2
           })) : {}
-        }(nJ, JJ.graph().align)
+        }(nX, XX.graph().align)
     }
 
-    function ic(JJ, ZJ, cJ) {
-      var eJ;
-      if (!cJ) return !1;
-      let sJ = null == (eJ = ZJ.node(JJ)) ? void 0 : eJ.edgeObj;
-      if (!sJ || ZJ.node(JJ).edgeLabel.reversed) return !1;
-      let nJ = cJ.indexOf(null == sJ ? void 0 : sJ.v),
-        WJ = cJ.indexOf(null == sJ ? void 0 : sJ.w);
-      return -1 !== nJ && -1 !== WJ && nJ === (WJ + 1) % cJ.length || nJ === (WJ - 1) % cJ.length
+    function cC(XX, RX, CX) {
+      var fX;
+      if (!CX) return !1;
+      let aX = null == (fX = RX.node(XX)) ? void 0 : fX.edgeObj;
+      if (!aX || RX.node(XX).edgeLabel.reversed) return !1;
+      let nX = CX.indexOf(null == aX ? void 0 : aX.v),
+        AX = CX.indexOf(null == aX ? void 0 : aX.w);
+      return -1 !== nX && -1 !== AX && nX === (AX + 1) % CX.length || nX === (AX - 1) % CX.length
     }
 
-    function hc(JJ, ZJ) {
-      (function(JJ) {
-        let ZJ = DJ(JJ),
-          cJ = JJ.graph(),
-          eJ = cJ.ranksep,
-          sJ = cJ.rankalign,
-          nJ = 0;
-        ZJ.forEach((ZJ => {
-          let cJ = ZJ.reduce(((ZJ, cJ) => {
-            var eJ;
-            let sJ = null != (eJ = JJ.node(cJ).height) ? eJ : 0;
-            return ZJ > sJ ? ZJ : sJ
+    function dC(XX, RX) {
+      (function(XX) {
+        let RX = IX(XX),
+          CX = XX.graph(),
+          fX = CX.ranksep,
+          aX = CX.rankalign,
+          nX = 0;
+        RX.forEach((RX => {
+          let CX = RX.reduce(((RX, CX) => {
+            var fX;
+            let aX = null != (fX = XX.node(CX).height) ? fX : 0;
+            return RX > aX ? RX : aX
           }), 0);
-          ZJ.forEach((ZJ => {
-            let eJ = JJ.node(ZJ);
-            eJ.y = "top" === sJ ? nJ + eJ.height / 2 : "bottom" === sJ ? nJ + cJ - eJ.height / 2 : nJ + cJ / 2
-          })), nJ += cJ + eJ
+          RX.forEach((RX => {
+            let fX = XX.node(RX);
+            fX.y = "top" === aX ? nX + fX.height / 2 : "bottom" === aX ? nX + CX - fX.height / 2 : nX + CX / 2
+          })), nX += CX + fX
         }))
-      })(JJ = NJ(JJ)), Object.entries(Fc(JJ, ZJ)).forEach((ZJ => {
-        let [cJ, eJ] = ZJ;
-        return JJ.node(cJ).x = eJ
+      })(XX = YX(XX)), Object.entries(LC(XX, RX)).forEach((RX => {
+        let [CX, fX] = RX;
+        return XX.node(CX).x = fX
       }))
     }
-    var Sc = new WeakMap;
+    var hC = new WeakMap;
 
-    function Rc(JJ) {
-      return tc(JJ, UJ, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), JJ
+    function PC(XX) {
+      return NC(XX, EX, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), XX
     }
 
-    function Cc(JJ, ZJ, cJ) {
-      let eJ = ZJ;
-      for (; void 0 !== eJ;) {
-        let ZJ = JJ.parent(eJ);
-        if (ZJ === cJ) return eJ;
-        eJ = ZJ
+    function GC(XX, RX, CX) {
+      let fX = RX;
+      for (; void 0 !== fX;) {
+        let RX = XX.parent(fX);
+        if (RX === CX) return fX;
+        fX = RX
       }
     }
 
-    function tc(JJ, ZJ, cJ) {
-      var eJ;
-      let sJ = JJ.nodes().filter((ZJ => JJ.children(ZJ).length)),
-        nJ = {};
-      sJ.forEach((eJ => {
-        let sJ = JJ.node(eJ);
-        if (sJ && sJ.rankdir) {
-          let WJ = new KJ({
+    function NC(XX, RX, CX) {
+      var fX;
+      let aX = XX.nodes().filter((RX => XX.children(RX).length)),
+        nX = {};
+      aX.forEach((fX => {
+        let aX = XX.node(fX);
+        if (aX && aX.rankdir) {
+          let AX = new qX({
             multigraph: !0,
             compound: !0
           });
-          WJ.setGraph({
-            rankdir: sJ.rankdir
+          AX.setGraph({
+            rankdir: aX.rankdir
           });
-          let PJ = JJ.children(eJ);
-          PJ.forEach((ZJ => {
-            let cJ = {
-              ...JJ.node(ZJ)
+          let oX = XX.children(fX);
+          oX.forEach((RX => {
+            let CX = {
+              ...XX.node(RX)
             };
-            WJ.setNode(ZJ, cJ);
-            let sJ = JJ.parent(ZJ);
-            sJ && sJ !== eJ && PJ.includes(sJ) && WJ.setParent(ZJ, sJ)
+            AX.setNode(RX, CX);
+            let aX = XX.parent(RX);
+            aX && aX !== fX && oX.includes(aX) && AX.setParent(RX, aX)
           }));
-          let xJ = new Set;
-          JJ.edges().forEach((ZJ => {
-            let cJ = Cc(JJ, ZJ.v, eJ),
-              sJ = Cc(JJ, ZJ.w, eJ);
-            if (cJ && sJ && cJ !== sJ) {
-              let eJ = `${cJ}\0${sJ}`;
-              xJ.has(eJ) || (xJ.add(eJ), WJ.setEdge(cJ, sJ, {
-                ...JJ.edge(ZJ)
+          let iX = new Set;
+          XX.edges().forEach((RX => {
+            let CX = GC(XX, RX.v, fX),
+              aX = GC(XX, RX.w, fX);
+            if (CX && aX && CX !== aX) {
+              let fX = `${CX}\0${aX}`;
+              iX.has(fX) || (iX.add(fX), AX.setEdge(CX, aX, {
+                ...XX.edge(RX)
               }))
             }
-          })), tc(WJ, ZJ, cJ);
-          let FJ = Hc(WJ);
-          gc(FJ, ZJ, cJ, null), pc(WJ, FJ);
-          let iJ = 1 / 0,
-            hJ = 1 / 0,
-            SJ = -1 / 0,
-            RJ = -1 / 0;
-          WJ.nodes().forEach((JJ => {
-            if (JJ === eJ) return;
-            let ZJ = WJ.node(JJ);
-            ZJ && "number" == typeof ZJ.x && "number" == typeof ZJ.y && "number" == typeof ZJ.width && "number" == typeof ZJ.height && (iJ = Math.min(iJ, ZJ.x - ZJ.width / 2), SJ = Math.max(SJ, ZJ.x + ZJ.width / 2), hJ = Math.min(hJ, ZJ.y - ZJ.height / 2), RJ = Math.max(RJ, ZJ.y + ZJ.height / 2))
-          })), (!isFinite(iJ) || !isFinite(hJ) || !isFinite(SJ) || !isFinite(RJ)) && (iJ = hJ = 0, SJ = RJ = 0);
-          let CJ = SJ - iJ,
-            tJ = RJ - hJ;
-          nJ[eJ] = {
-            minX: iJ,
-            he: hJ,
-            maxX: SJ,
-            Se: RJ,
-            width: CJ,
-            height: tJ,
-            offsetX: iJ,
-            offsetY: hJ
-          }, sJ._dagreClusterSubgraph = WJ
+          })), NC(AX, RX, CX);
+          let LX = JC(AX);
+          eC(LX, RX, CX, null), bC(AX, LX);
+          let cX = 1 / 0,
+            dX = 1 / 0,
+            hX = -1 / 0,
+            PX = -1 / 0;
+          AX.nodes().forEach((XX => {
+            if (XX === fX) return;
+            let RX = AX.node(XX);
+            RX && "number" == typeof RX.x && "number" == typeof RX.y && "number" == typeof RX.width && "number" == typeof RX.height && (cX = Math.min(cX, RX.x - RX.width / 2), hX = Math.max(hX, RX.x + RX.width / 2), dX = Math.min(dX, RX.y - RX.height / 2), PX = Math.max(PX, RX.y + RX.height / 2))
+          })), (!isFinite(cX) || !isFinite(dX) || !isFinite(hX) || !isFinite(PX)) && (cX = dX = 0, hX = PX = 0);
+          let GX = hX - cX,
+            NX = PX - dX;
+          nX[fX] = {
+            minX: cX,
+            Nf: dX,
+            maxX: hX,
+            ef: PX,
+            width: GX,
+            height: NX,
+            offsetX: cX,
+            offsetY: dX
+          }, aX._dagreClusterSubgraph = AX
         }
       }));
-      let WJ = [],
-        PJ = new Map;
-      sJ.forEach((ZJ => {
-        let cJ = JJ.node(ZJ);
-        cJ && cJ.rankdir && nJ[ZJ] && PJ.set(ZJ, (JJ.children(ZJ) || []).filter((JJ => JJ !== ZJ)))
+      let AX = [],
+        oX = new Map;
+      aX.forEach((RX => {
+        let CX = XX.node(RX);
+        CX && CX.rankdir && nX[RX] && oX.set(RX, (XX.children(RX) || []).filter((XX => XX !== RX)))
       }));
-      let xJ = new Set([...PJ.values()].flat()),
-        FJ = new Map;
-      PJ.forEach(((ZJ, cJ) => {
-        xJ.has(cJ) || FJ.set(cJ, (ZJ => {
-          let cJ = [],
-            eJ = (JJ.children(ZJ) || []).filter((JJ => JJ !== ZJ));
-          for (; eJ.length > 0;) {
-            let ZJ = eJ.shift();
-            cJ.push(ZJ), (JJ.children(ZJ) || []).filter((JJ => JJ !== ZJ)).forEach((JJ => eJ.push(JJ)))
+      let iX = new Set([...oX.values()].flat()),
+        LX = new Map;
+      oX.forEach(((RX, CX) => {
+        iX.has(CX) || LX.set(CX, (RX => {
+          let CX = [],
+            fX = (XX.children(RX) || []).filter((XX => XX !== RX));
+          for (; fX.length > 0;) {
+            let RX = fX.shift();
+            CX.push(RX), (XX.children(RX) || []).filter((XX => XX !== RX)).forEach((XX => fX.push(XX)))
           }
-          return cJ
-        })(cJ))
+          return CX
+        })(CX))
       }));
-      let iJ = new Set([...FJ.values()].flat()),
-        hJ = JJ => {
-          for (let [ZJ, cJ] of FJ)
-            if (cJ.includes(JJ)) return ZJ;
-          return JJ
+      let cX = new Set([...LX.values()].flat()),
+        dX = XX => {
+          for (let [RX, CX] of LX)
+            if (CX.includes(XX)) return RX;
+          return XX
         },
-        SJ = [];
-      JJ.edges().forEach((ZJ => {
-        (iJ.has(ZJ.v) || iJ.has(ZJ.w)) && SJ.push({
-          edge: ZJ,
-          label: JJ.edge(ZJ)
+        hX = [];
+      XX.edges().forEach((RX => {
+        (cX.has(RX.v) || cX.has(RX.w)) && hX.push({
+          edge: RX,
+          label: XX.edge(RX)
         })
       }));
-      let RJ = new Map;
-      iJ.forEach((ZJ => {
-        let cJ = JJ.parent(ZJ);
-        RJ.set(ZJ, "string" == typeof cJ ? cJ : void 0)
-      })), FJ.forEach(((ZJ, cJ) => {
-        let eJ = JJ.node(cJ),
-          sJ = [];
-        ZJ.forEach((ZJ => {
-          let cJ = JJ.node(ZJ);
-          cJ && (sJ.push({
-            id: ZJ,
-            node: cJ,
-            parent: RJ.get(ZJ)
-          }), JJ.removeNode(ZJ))
+      let PX = new Map;
+      cX.forEach((RX => {
+        let CX = XX.parent(RX);
+        PX.set(RX, "string" == typeof CX ? CX : void 0)
+      })), LX.forEach(((RX, CX) => {
+        let fX = XX.node(CX),
+          aX = [];
+        RX.forEach((RX => {
+          let CX = XX.node(RX);
+          CX && (aX.push({
+            id: RX,
+            node: CX,
+            parent: PX.get(RX)
+          }), XX.removeNode(RX))
         }));
-        let PJ = SJ.filter((JJ => {
+        let oX = hX.filter((XX => {
             let {
-              edge: cJ
-            } = JJ;
-            return ZJ.includes(cJ.v) || ZJ.includes(cJ.w)
+              edge: CX
+            } = XX;
+            return RX.includes(CX.v) || RX.includes(CX.w)
           })),
-          xJ = nJ[cJ];
-        eJ && (WJ.push({
-          clusterId: cJ,
-          subgraph: eJ._dagreClusterSubgraph,
-          bounds: xJ,
-          children: ZJ,
-          removedNodes: sJ,
-          removedEdges: PJ
-        }), eJ.width = xJ.width, eJ.height = xJ.height)
+          iX = nX[CX];
+        fX && (AX.push({
+          clusterId: CX,
+          subgraph: fX._dagreClusterSubgraph,
+          bounds: iX,
+          children: RX,
+          removedNodes: aX,
+          removedEdges: oX
+        }), fX.width = iX.width, fX.height = iX.height)
       }));
-      let CJ = new Set;
-      SJ.forEach((ZJ => {
+      let GX = new Set;
+      hX.forEach((RX => {
         let {
-          edge: cJ,
-          label: eJ
-        } = ZJ, sJ = hJ(cJ.v), nJ = hJ(cJ.w);
-        if (sJ !== nJ && JJ.hasNode(sJ) && JJ.hasNode(nJ)) {
-          let ZJ = `${sJ}\0${nJ}`;
-          CJ.has(ZJ) || (CJ.add(ZJ), JJ.setEdge(sJ, nJ, {
-            ...eJ,
+          edge: CX,
+          label: fX
+        } = RX, aX = dX(CX.v), nX = dX(CX.w);
+        if (aX !== nX && XX.hasNode(aX) && XX.hasNode(nX)) {
+          let RX = `${aX}\0${nX}`;
+          GX.has(RX) || (GX.add(RX), XX.setEdge(aX, nX, {
+            ...fX,
             width: 0,
             height: 0
           }))
         }
       }));
-      let tJ = Hc(JJ),
-        gJ = gc(tJ, ZJ, cJ, null != (eJ = Sc.get(JJ)) ? eJ : null);
-      Sc.set(JJ, gJ), pc(JJ, tJ), CJ.forEach((ZJ => {
-        let cJ = ZJ.indexOf("\0"),
-          eJ = ZJ.slice(0, cJ),
-          sJ = ZJ.slice(cJ + 1);
-        JJ.hasEdge(eJ, sJ) && JJ.removeEdge(eJ, sJ)
-      })), WJ.forEach((ZJ => {
+      let NX = JC(XX),
+        eX = eC(NX, RX, CX, null != (fX = hC.get(XX)) ? fX : null);
+      hC.set(XX, eX), bC(XX, NX), GX.forEach((RX => {
+        let CX = RX.indexOf("\0"),
+          fX = RX.slice(0, CX),
+          aX = RX.slice(CX + 1);
+        XX.hasEdge(fX, aX) && XX.removeEdge(fX, aX)
+      })), AX.forEach((RX => {
         let {
-          clusterId: cJ,
-          subgraph: eJ,
-          bounds: sJ,
-          removedNodes: nJ,
-          removedEdges: WJ
-        } = ZJ;
-        var PJ, xJ;
-        let FJ = JJ.node(cJ),
-          iJ = null != (PJ = null == FJ ? void 0 : FJ.x) ? PJ : 0,
-          hJ = null != (xJ = null == FJ ? void 0 : FJ.y) ? xJ : 0,
-          SJ = (sJ.minX + sJ.maxX) / 2,
-          RJ = (sJ.he + sJ.Se) / 2;
-        nJ.forEach((ZJ => {
+          clusterId: CX,
+          subgraph: fX,
+          bounds: aX,
+          removedNodes: nX,
+          removedEdges: AX
+        } = RX;
+        var oX, iX;
+        let LX = XX.node(CX),
+          cX = null != (oX = null == LX ? void 0 : LX.x) ? oX : 0,
+          dX = null != (iX = null == LX ? void 0 : LX.y) ? iX : 0,
+          hX = (aX.minX + aX.maxX) / 2,
+          PX = (aX.Nf + aX.ef) / 2;
+        nX.forEach((RX => {
           let {
-            id: cJ,
-            node: eJ,
-            parent: sJ
-          } = ZJ;
-          JJ.setNode(cJ, eJ), void 0 !== sJ && JJ.setParent(cJ, sJ)
-        })), WJ.forEach((ZJ => {
+            id: CX,
+            node: fX,
+            parent: aX
+          } = RX;
+          XX.setNode(CX, fX), void 0 !== aX && XX.setParent(CX, aX)
+        })), AX.forEach((RX => {
           let {
-            edge: cJ,
-            label: eJ
-          } = ZJ;
-          JJ.setEdge(cJ, eJ)
-        })), eJ.nodes().forEach((ZJ => {
-          if (ZJ === cJ) return;
-          let sJ = eJ.node(ZJ),
-            nJ = JJ.node(ZJ);
-          nJ && sJ && "number" == typeof sJ.x && "number" == typeof sJ.y && (nJ.x = iJ + (sJ.x - SJ), nJ.y = hJ + (sJ.y - RJ))
-        })), delete FJ._dagreClusterSubgraph
-      })), sJ.forEach((ZJ => {
-        var cJ, eJ;
-        let sJ = JJ.node(ZJ),
-          WJ = nJ[ZJ];
-        if (sJ && sJ.rankdir && sJ._dagreClusterSubgraph && WJ) {
-          let nJ = sJ._dagreClusterSubgraph,
-            PJ = null != (cJ = sJ.x) ? cJ : 0,
-            xJ = null != (eJ = sJ.y) ? eJ : 0,
-            FJ = (WJ.minX + WJ.maxX) / 2,
-            iJ = (WJ.he + WJ.Se) / 2;
-          nJ.nodes().forEach((cJ => {
-            if (cJ === ZJ) return;
-            let eJ = nJ.node(cJ),
-              sJ = JJ.node(cJ);
-            if (sJ && eJ && "number" == typeof eJ.x && "number" == typeof eJ.y) {
-              let JJ = eJ.x - FJ,
-                ZJ = eJ.y - iJ;
-              sJ.x = PJ + JJ, sJ.y = xJ + ZJ
+            edge: CX,
+            label: fX
+          } = RX;
+          XX.setEdge(CX, fX)
+        })), fX.nodes().forEach((RX => {
+          if (RX === CX) return;
+          let aX = fX.node(RX),
+            nX = XX.node(RX);
+          nX && aX && "number" == typeof aX.x && "number" == typeof aX.y && (nX.x = cX + (aX.x - hX), nX.y = dX + (aX.y - PX))
+        })), delete LX._dagreClusterSubgraph
+      })), aX.forEach((RX => {
+        var CX, fX;
+        let aX = XX.node(RX),
+          AX = nX[RX];
+        if (aX && aX.rankdir && aX._dagreClusterSubgraph && AX) {
+          let nX = aX._dagreClusterSubgraph,
+            oX = null != (CX = aX.x) ? CX : 0,
+            iX = null != (fX = aX.y) ? fX : 0,
+            LX = (AX.minX + AX.maxX) / 2,
+            cX = (AX.Nf + AX.ef) / 2;
+          nX.nodes().forEach((CX => {
+            if (CX === RX) return;
+            let fX = nX.node(CX),
+              aX = XX.node(CX);
+            if (aX && fX && "number" == typeof fX.x && "number" == typeof fX.y) {
+              let XX = fX.x - LX,
+                RX = fX.y - cX;
+              aX.x = oX + XX, aX.y = iX + RX
             }
-          })), delete sJ._dagreClusterSubgraph
+          })), delete aX._dagreClusterSubgraph
         }
       }))
     }
 
-    function gc(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var sJ, nJ;
-      let WJ = !1 !== (null == cJ ? void 0 : cJ.useDynamic),
-        PJ = WJ && null != (sJ = null == eJ ? void 0 : eJ.graph) ? sJ : null,
-        xJ = WJ && null != (nJ = null == eJ ? void 0 : eJ.rawNodes) ? nJ : null;
-      ZJ("    makeSpaceForEdgeLabels", (() => function(JJ) {
-        let ZJ = JJ.graph();
-        ZJ.ranksep /= 2, JJ.edges().forEach((cJ => {
-          var eJ;
-          let sJ = JJ.edge(cJ);
-          sJ.minlen *= 2, "c" !== (null != (eJ = sJ.labelpos) ? eJ : "r").toLowerCase() && ("TB" === ZJ.rankdir || "BT" === ZJ.rankdir ? sJ.width += sJ.labeloffset : sJ.height += sJ.labeloffset)
+    function eC(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var aX, nX;
+      let AX = !1 !== (null == CX ? void 0 : CX.useDynamic),
+        oX = AX && null != (aX = null == fX ? void 0 : fX.graph) ? aX : null,
+        iX = AX && null != (nX = null == fX ? void 0 : fX.rawNodes) ? nX : null;
+      RX("    makeSpaceForEdgeLabels", (() => function(XX) {
+        let RX = XX.graph();
+        RX.ranksep /= 2, XX.edges().forEach((CX => {
+          var fX;
+          let aX = XX.edge(CX);
+          aX.minlen *= 2, "c" !== (null != (fX = aX.labelpos) ? fX : "r").toLowerCase() && ("TB" === RX.rankdir || "BT" === RX.rankdir ? aX.width += aX.labeloffset : aX.height += aX.labeloffset)
         }))
-      }(JJ))), ZJ("    removeSelfEdges", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          if (ZJ.v === ZJ.w) {
-            let cJ = JJ.node(ZJ.v);
-            cJ.selfEdges || (cJ.selfEdges = []), cJ.selfEdges.push({
-              e: ZJ,
-              label: JJ.edge(ZJ)
-            }), JJ.removeEdge(ZJ)
+      }(XX))), RX("    removeSelfEdges", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          if (RX.v === RX.w) {
+            let CX = XX.node(RX.v);
+            CX.selfEdges || (CX.selfEdges = []), CX.selfEdges.push({
+              e: RX,
+              label: XX.edge(RX)
+            }), XX.removeEdge(RX)
           }
         }))
-      }(JJ))), ZJ("    acyclic", (() => RZ(JJ, PJ))), ZJ("    nestingGraph.run", (() => uZ(JJ))), ZJ("    rank", (() => kZ(NJ(JJ)))), ZJ("    injectEdgeLabelProxies", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          let cJ = JJ.edge(ZJ);
-          if (cJ.width && cJ.height) {
-            let cJ = JJ.node(ZJ.v),
-              eJ = {
-                rank: (JJ.node(ZJ.w).rank - cJ.rank) / 2 + cJ.rank,
-                e: ZJ
+      }(XX))), RX("    acyclic", (() => PR(XX, oX))), RX("    nestingGraph.run", (() => vR(XX))), RX("    rank", (() => xR(YX(XX)))), RX("    injectEdgeLabelProxies", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          let CX = XX.edge(RX);
+          if (CX.width && CX.height) {
+            let CX = XX.node(RX.v),
+              fX = {
+                rank: (XX.node(RX.w).rank - CX.rank) / 2 + CX.rank,
+                e: RX
               };
-            lJ(JJ, "edge-proxy", eJ, "_ep")
+            lX(XX, "edge-proxy", fX, "_ep")
           }
         }))
-      }(JJ))), ZJ("    removeEmptyRanks", (() => function(JJ) {
-        let ZJ = JJ.nodes().map((ZJ => JJ.node(ZJ).rank)).filter((JJ => void 0 !== JJ)),
-          cJ = mJ(Math.min, ZJ),
-          eJ = [];
-        JJ.nodes().forEach((ZJ => {
-          let sJ = JJ.node(ZJ).rank - cJ;
-          eJ[sJ] || (eJ[sJ] = []), eJ[sJ].push(ZJ)
+      }(XX))), RX("    removeEmptyRanks", (() => function(XX) {
+        let RX = XX.nodes().map((RX => XX.node(RX).rank)).filter((XX => void 0 !== XX)),
+          CX = sX(Math.min, RX),
+          fX = [];
+        XX.nodes().forEach((RX => {
+          let aX = XX.node(RX).rank - CX;
+          fX[aX] || (fX[aX] = []), fX[aX].push(RX)
         }));
-        let sJ = 0,
-          nJ = JJ.graph().nodeRankFactor;
-        Array.from(eJ).forEach(((ZJ, cJ) => {
-          void 0 === ZJ && cJ % nJ !== 0 ? --sJ : void 0 !== ZJ && sJ && ZJ.forEach((ZJ => JJ.node(ZJ).rank += sJ))
+        let aX = 0,
+          nX = XX.graph().nodeRankFactor;
+        Array.from(fX).forEach(((RX, CX) => {
+          void 0 === RX && CX % nX !== 0 ? --aX : void 0 !== RX && aX && RX.forEach((RX => XX.node(RX).rank += aX))
         }))
-      }(JJ))), ZJ("    nestingGraph.cleanup", (() => function(JJ) {
-        let ZJ = JJ.graph();
-        JJ.removeNode(ZJ.nestingRoot), delete ZJ.nestingRoot, JJ.edges().forEach((ZJ => {
-          JJ.edge(ZJ).nestingEdge && JJ.removeEdge(ZJ)
+      }(XX))), RX("    nestingGraph.cleanup", (() => function(XX) {
+        let RX = XX.graph();
+        XX.removeNode(RX.nestingRoot), delete RX.nestingRoot, XX.edges().forEach((RX => {
+          XX.edge(RX).nestingEdge && XX.removeEdge(RX)
         }))
-      }(JJ))), ZJ("    normalizeRanks", (() => function(JJ) {
-        let ZJ = JJ.nodes().map((ZJ => {
-            let cJ = JJ.node(ZJ).rank;
-            return void 0 === cJ ? Number.MAX_VALUE : cJ
+      }(XX))), RX("    normalizeRanks", (() => function(XX) {
+        let RX = XX.nodes().map((RX => {
+            let CX = XX.node(RX).rank;
+            return void 0 === CX ? Number.MAX_VALUE : CX
           })),
-          cJ = mJ(Math.min, ZJ);
-        JJ.nodes().forEach((ZJ => {
-          let eJ = JJ.node(ZJ);
-          Object.hasOwn(eJ, "rank") && (eJ.rank -= cJ)
+          CX = sX(Math.min, RX);
+        XX.nodes().forEach((RX => {
+          let fX = XX.node(RX);
+          Object.hasOwn(fX, "rank") && (fX.rank -= CX)
         }))
-      }(JJ))), ZJ("    assignRankMinMax", (() => function(JJ) {
-        let ZJ = 0;
-        JJ.nodes().forEach((cJ => {
-          let eJ = JJ.node(cJ);
-          eJ.borderTop && (eJ.minRank = JJ.node(eJ.borderTop).rank, eJ.maxRank = JJ.node(eJ.borderBottom).rank, ZJ = Math.max(ZJ, eJ.maxRank))
-        })), JJ.graph().maxRank = ZJ
-      }(JJ))), ZJ("    removeEdgeLabelProxies", (() => function(JJ) {
-        JJ.nodes().forEach((ZJ => {
-          let cJ = JJ.node(ZJ);
-          if ("edge-proxy" === cJ.dummy) {
-            let eJ = cJ;
-            JJ.edge(eJ.e).labelRank = cJ.rank, JJ.removeNode(ZJ)
+      }(XX))), RX("    assignRankMinMax", (() => function(XX) {
+        let RX = 0;
+        XX.nodes().forEach((CX => {
+          let fX = XX.node(CX);
+          fX.borderTop && (fX.minRank = XX.node(fX.borderTop).rank, fX.maxRank = XX.node(fX.borderBottom).rank, RX = Math.max(RX, fX.maxRank))
+        })), XX.graph().maxRank = RX
+      }(XX))), RX("    removeEdgeLabelProxies", (() => function(XX) {
+        XX.nodes().forEach((RX => {
+          let CX = XX.node(RX);
+          if ("edge-proxy" === CX.dummy) {
+            let fX = CX;
+            XX.edge(fX.e).labelRank = CX.rank, XX.removeNode(RX)
           }
         }))
-      }(JJ))), ZJ("    normalize.run", (() => CZ(JJ))), ZJ("    parentDummyChains", (() => YZ(JJ))), ZJ("    addBorderSegments", (() => KZ(JJ))), ZJ("    order", (() => cc(JJ, cJ, xJ))), ZJ("    insertSelfEdges", (() => function(JJ) {
-        DJ(JJ).forEach((ZJ => {
-          let cJ = 0;
-          ZJ.forEach(((ZJ, eJ) => {
-            let sJ = JJ.node(ZJ);
-            "number" != typeof sJ.rank && (sJ.rank = 0), sJ.order = eJ + cJ, (sJ.selfEdges || []).forEach((ZJ => {
-              lJ(JJ, "selfedge", {
-                width: ZJ.label.width,
-                height: ZJ.label.height,
-                rank: sJ.rank,
-                order: eJ + ++cJ,
-                e: ZJ.e,
-                edgeLabel: ZJ.label
-              }, "_se"), (!Array.isArray(ZJ.label.points) || 7 !== ZJ.label.points.length) && (ZJ.label.points = [{
+      }(XX))), RX("    normalize.run", (() => GR(XX))), RX("    parentDummyChains", (() => mR(XX))), RX("    addBorderSegments", (() => qR(XX))), RX("    order", (() => CC(XX, CX, iX))), RX("    insertSelfEdges", (() => function(XX) {
+        IX(XX).forEach((RX => {
+          let CX = 0;
+          RX.forEach(((RX, fX) => {
+            let aX = XX.node(RX);
+            "number" != typeof aX.rank && (aX.rank = 0), aX.order = fX + CX, (aX.selfEdges || []).forEach((RX => {
+              lX(XX, "selfedge", {
+                width: RX.label.width,
+                height: RX.label.height,
+                rank: aX.rank,
+                order: fX + ++CX,
+                e: RX.e,
+                edgeLabel: RX.label
+              }, "_se"), (!Array.isArray(RX.label.points) || 7 !== RX.label.points.length) && (RX.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete sJ.selfEdges
+            })), delete aX.selfEdges
           }))
         }))
-      }(JJ))), ZJ("    adjustCoordinateSystem", (() => function(JJ) {
-        var ZJ;
-        let cJ = null == (ZJ = JJ.graph().rankdir) ? void 0 : ZJ.toLowerCase();
-        ("lr" === cJ || "rl" === cJ) && yZ(JJ)
-      }(JJ))), ZJ("    position", (() => hc(JJ, cJ.corePath))), ZJ("    positionSelfEdges", (() => function(JJ) {
-        JJ.nodes().forEach((ZJ => {
-          let cJ = JJ.node(ZJ),
-            eJ = JJ => "number" == typeof JJ && isFinite(JJ);
-          if ("selfedge" === cJ.dummy) {
-            let sJ = cJ,
-              nJ = JJ.node(sJ.e.v),
-              WJ = eJ(null == nJ ? void 0 : nJ.x) ? nJ.x : 0,
-              PJ = eJ(null == nJ ? void 0 : nJ.y) ? nJ.y : 0,
-              xJ = eJ(null == nJ ? void 0 : nJ.width) ? nJ.width : 0,
-              FJ = eJ(null == nJ ? void 0 : nJ.height) ? nJ.height : 0,
-              iJ = eJ(cJ.x) ? cJ.x : WJ,
-              hJ = eJ(cJ.y) ? cJ.y : PJ,
-              SJ = xJ / 2,
-              RJ = FJ / 2;
-            sJ.edgeLabel.points = [{
-              x: iJ + SJ,
-              y: hJ - RJ
+      }(XX))), RX("    adjustCoordinateSystem", (() => function(XX) {
+        var RX;
+        let CX = null == (RX = XX.graph().rankdir) ? void 0 : RX.toLowerCase();
+        ("lr" === CX || "rl" === CX) && DR(XX)
+      }(XX))), RX("    position", (() => dC(XX, CX.corePath))), RX("    positionSelfEdges", (() => function(XX) {
+        XX.nodes().forEach((RX => {
+          let CX = XX.node(RX),
+            fX = XX => "number" == typeof XX && isFinite(XX);
+          if ("selfedge" === CX.dummy) {
+            let aX = CX,
+              nX = XX.node(aX.e.v),
+              AX = fX(null == nX ? void 0 : nX.x) ? nX.x : 0,
+              oX = fX(null == nX ? void 0 : nX.y) ? nX.y : 0,
+              iX = fX(null == nX ? void 0 : nX.width) ? nX.width : 0,
+              LX = fX(null == nX ? void 0 : nX.height) ? nX.height : 0,
+              cX = fX(CX.x) ? CX.x : AX,
+              dX = fX(CX.y) ? CX.y : oX,
+              hX = iX / 2,
+              PX = LX / 2;
+            aX.edgeLabel.points = [{
+              x: cX + hX,
+              y: dX - PX
             }, {
-              x: iJ + SJ,
-              y: hJ - RJ
+              x: cX + hX,
+              y: dX - PX
             }, {
-              x: iJ,
-              y: hJ
+              x: cX,
+              y: dX
             }, {
-              x: iJ - SJ,
-              y: hJ + RJ
+              x: cX - hX,
+              y: dX + PX
             }, {
-              x: iJ - SJ,
-              y: hJ + RJ
+              x: cX - hX,
+              y: dX + PX
             }, {
-              x: iJ,
-              y: hJ
+              x: cX,
+              y: dX
             }, {
-              x: iJ,
-              y: hJ
-            }], sJ.edgeLabel.x = iJ, sJ.edgeLabel.y = hJ, JJ.setEdge(sJ.e, sJ.edgeLabel), JJ.removeNode(ZJ)
-          } else cJ && Array.isArray(cJ.selfEdges) && cJ.selfEdges.forEach((JJ => {
-            if (!Array.isArray(JJ.label.points) || 7 !== JJ.label.points.length) {
-              let ZJ = eJ(cJ.x) ? cJ.x : 0,
-                sJ = eJ(cJ.y) ? cJ.y : 0,
-                nJ = (eJ(cJ.width) ? cJ.width : 0) / 2,
-                WJ = (eJ(cJ.height) ? cJ.height : 0) / 2;
-              JJ.label.points = [{
-                x: ZJ + nJ,
-                y: sJ - WJ
+              x: cX,
+              y: dX
+            }], aX.edgeLabel.x = cX, aX.edgeLabel.y = dX, XX.setEdge(aX.e, aX.edgeLabel), XX.removeNode(RX)
+          } else CX && Array.isArray(CX.selfEdges) && CX.selfEdges.forEach((XX => {
+            if (!Array.isArray(XX.label.points) || 7 !== XX.label.points.length) {
+              let RX = fX(CX.x) ? CX.x : 0,
+                aX = fX(CX.y) ? CX.y : 0,
+                nX = (fX(CX.width) ? CX.width : 0) / 2,
+                AX = (fX(CX.height) ? CX.height : 0) / 2;
+              XX.label.points = [{
+                x: RX + nX,
+                y: aX - AX
               }, {
-                x: ZJ + nJ,
-                y: sJ - WJ
+                x: RX + nX,
+                y: aX - AX
               }, {
-                x: ZJ,
-                y: sJ
+                x: RX,
+                y: aX
               }, {
-                x: ZJ - nJ,
-                y: sJ + WJ
+                x: RX - nX,
+                y: aX + AX
               }, {
-                x: ZJ - nJ,
-                y: sJ + WJ
+                x: RX - nX,
+                y: aX + AX
               }, {
-                x: ZJ,
-                y: sJ
+                x: RX,
+                y: aX
               }, {
-                x: ZJ,
-                y: sJ
+                x: RX,
+                y: aX
               }]
             }
           }))
         }))
-      }(JJ)));
-      let FJ = JSON.parse(JSON.stringify(JJ._nodes));
-      return ZJ("    removeBorderNodes", (() => function(JJ) {
-        JJ.nodes().forEach((ZJ => {
-          if (JJ.children(ZJ).length) {
-            let cJ = JJ.node(ZJ),
-              eJ = JJ.node(cJ.borderTop),
-              sJ = JJ.node(cJ.borderBottom),
-              nJ = JJ.node(cJ.borderLeft[cJ.borderLeft.length - 1]),
-              WJ = JJ.node(cJ.borderRight[cJ.borderRight.length - 1]);
-            cJ.width = Math.abs(WJ.x - nJ.x), cJ.height = Math.abs(sJ.y - eJ.y), cJ.x = nJ.x + cJ.width / 2, cJ.y = eJ.y + cJ.height / 2
+      }(XX)));
+      let LX = JSON.parse(JSON.stringify(XX._nodes));
+      return RX("    removeBorderNodes", (() => function(XX) {
+        XX.nodes().forEach((RX => {
+          if (XX.children(RX).length) {
+            let CX = XX.node(RX),
+              fX = XX.node(CX.borderTop),
+              aX = XX.node(CX.borderBottom),
+              nX = XX.node(CX.borderLeft[CX.borderLeft.length - 1]),
+              AX = XX.node(CX.borderRight[CX.borderRight.length - 1]);
+            CX.width = Math.abs(AX.x - nX.x), CX.height = Math.abs(aX.y - fX.y), CX.x = nX.x + CX.width / 2, CX.y = fX.y + CX.height / 2
           }
-        })), JJ.nodes().forEach((ZJ => {
-          "border" === JJ.node(ZJ).dummy && JJ.removeNode(ZJ)
+        })), XX.nodes().forEach((RX => {
+          "border" === XX.node(RX).dummy && XX.removeNode(RX)
         }))
-      }(JJ))), ZJ("    normalize.undo", (() => function(JJ) {
-        JJ.graph().dummyChains.forEach((ZJ => {
-          let cJ, eJ = JJ.node(ZJ),
-            sJ = eJ.edgeLabel;
-          for (JJ.setEdge(eJ.edgeObj, sJ); eJ.dummy;) cJ = JJ.successors(ZJ)[0], JJ.removeNode(ZJ), sJ.points.push({
-            x: eJ.x,
-            y: eJ.y
-          }), "edge-label" === eJ.dummy && (sJ.x = eJ.x, sJ.y = eJ.y, sJ.width = eJ.width, sJ.height = eJ.height), ZJ = cJ, eJ = JJ.node(ZJ)
+      }(XX))), RX("    normalize.undo", (() => function(XX) {
+        XX.graph().dummyChains.forEach((RX => {
+          let CX, fX = XX.node(RX),
+            aX = fX.edgeLabel;
+          for (XX.setEdge(fX.edgeObj, aX); fX.dummy;) CX = XX.successors(RX)[0], XX.removeNode(RX), aX.points.push({
+            x: fX.x,
+            y: fX.y
+          }), "edge-label" === fX.dummy && (aX.x = fX.x, aX.y = fX.y, aX.width = fX.width, aX.height = fX.height), RX = CX, fX = XX.node(RX)
         }))
-      }(JJ))), ZJ("    fixupEdgeLabelCoords", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          let cJ = JJ.edge(ZJ);
-          if (Object.hasOwn(cJ, "x")) switch (("l" === cJ.labelpos || "r" === cJ.labelpos) && (cJ.width -= cJ.labeloffset), cJ.labelpos) {
+      }(XX))), RX("    fixupEdgeLabelCoords", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          let CX = XX.edge(RX);
+          if (Object.hasOwn(CX, "x")) switch (("l" === CX.labelpos || "r" === CX.labelpos) && (CX.width -= CX.labeloffset), CX.labelpos) {
             case "l":
-              cJ.x -= cJ.width / 2 + cJ.labeloffset;
+              CX.x -= CX.width / 2 + CX.labeloffset;
               break;
             case "r":
-              cJ.x += cJ.width / 2 + cJ.labeloffset
+              CX.x += CX.width / 2 + CX.labeloffset
           }
         }))
-      }(JJ))), ZJ("    undoCoordinateSystem", (() => NZ(JJ))), ZJ("    translateGraph", (() => function(JJ) {
-        let ZJ = Number.POSITIVE_INFINITY,
-          cJ = 0,
-          eJ = Number.POSITIVE_INFINITY,
-          sJ = 0,
-          nJ = JJ.graph(),
-          WJ = nJ.marginx || 0,
-          PJ = nJ.marginy || 0;
+      }(XX))), RX("    undoCoordinateSystem", (() => YR(XX))), RX("    translateGraph", (() => function(XX) {
+        let RX = Number.POSITIVE_INFINITY,
+          CX = 0,
+          fX = Number.POSITIVE_INFINITY,
+          aX = 0,
+          nX = XX.graph(),
+          AX = nX.marginx || 0,
+          oX = nX.marginy || 0;
 
-        function xJ(JJ) {
-          let nJ = JJ.x,
-            WJ = JJ.y,
-            PJ = JJ.width,
-            xJ = JJ.height;
-          ZJ = Math.min(ZJ, nJ - PJ / 2), cJ = Math.max(cJ, nJ + PJ / 2), eJ = Math.min(eJ, WJ - xJ / 2), sJ = Math.max(sJ, WJ + xJ / 2)
+        function iX(XX) {
+          let nX = XX.x,
+            AX = XX.y,
+            oX = XX.width,
+            iX = XX.height;
+          RX = Math.min(RX, nX - oX / 2), CX = Math.max(CX, nX + oX / 2), fX = Math.min(fX, AX - iX / 2), aX = Math.max(aX, AX + iX / 2)
         }
-        JJ.nodes().forEach((ZJ => xJ(JJ.node(ZJ)))), JJ.edges().forEach((ZJ => {
-          let cJ = JJ.edge(ZJ);
-          Object.hasOwn(cJ, "x") && xJ(cJ)
-        })), ZJ -= WJ, eJ -= PJ, JJ.nodes().forEach((cJ => {
-          let sJ = JJ.node(cJ);
-          sJ.x -= ZJ, sJ.y -= eJ
-        })), JJ.edges().forEach((cJ => {
-          let sJ = JJ.edge(cJ);
-          sJ.points.forEach((JJ => {
-            JJ.x -= ZJ, JJ.y -= eJ
-          })), Object.hasOwn(sJ, "x") && (sJ.x -= ZJ), Object.hasOwn(sJ, "y") && (sJ.y -= eJ)
-        })), nJ.width = cJ - ZJ + WJ, nJ.height = sJ - eJ + PJ
-      }(JJ))), ZJ("    assignNodeIntersects", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          if (ZJ.v === ZJ.w) return;
-          let cJ, eJ, sJ = JJ.edge(ZJ),
-            nJ = JJ.node(ZJ.v),
-            WJ = JJ.node(ZJ.w);
-          sJ.points ? (cJ = sJ.points[0], eJ = sJ.points[sJ.points.length - 1]) : (sJ.points = [], cJ = WJ, eJ = nJ), sJ.points.unshift(yJ(nJ, cJ)), sJ.points.push(yJ(WJ, eJ))
+        XX.nodes().forEach((RX => iX(XX.node(RX)))), XX.edges().forEach((RX => {
+          let CX = XX.edge(RX);
+          Object.hasOwn(CX, "x") && iX(CX)
+        })), RX -= AX, fX -= oX, XX.nodes().forEach((CX => {
+          let aX = XX.node(CX);
+          aX.x -= RX, aX.y -= fX
+        })), XX.edges().forEach((CX => {
+          let aX = XX.edge(CX);
+          aX.points.forEach((XX => {
+            XX.x -= RX, XX.y -= fX
+          })), Object.hasOwn(aX, "x") && (aX.x -= RX), Object.hasOwn(aX, "y") && (aX.y -= fX)
+        })), nX.width = CX - RX + AX, nX.height = aX - fX + oX
+      }(XX))), RX("    assignNodeIntersects", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          if (RX.v === RX.w) return;
+          let CX, fX, aX = XX.edge(RX),
+            nX = XX.node(RX.v),
+            AX = XX.node(RX.w);
+          aX.points ? (CX = aX.points[0], fX = aX.points[aX.points.length - 1]) : (aX.points = [], CX = AX, fX = nX), aX.points.unshift(DX(nX, CX)), aX.points.push(DX(AX, fX))
         }))
-      }(JJ))), ZJ("    reversePoints", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          let cJ = JJ.edge(ZJ);
-          cJ.reversed && cJ.points.reverse()
+      }(XX))), RX("    reversePoints", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          let CX = XX.edge(RX);
+          CX.reversed && CX.points.reverse()
         }))
-      }(JJ))), ZJ("    acyclic.undo", (() => function(JJ) {
-        JJ.edges().forEach((ZJ => {
-          let cJ = JJ.edge(ZJ);
-          if (cJ.reversed) {
-            JJ.removeEdge(ZJ);
-            let eJ = cJ.forwardName;
-            delete cJ.reversed, delete cJ.forwardName, JJ.setEdge(ZJ.w, ZJ.v, cJ, eJ)
+      }(XX))), RX("    acyclic.undo", (() => function(XX) {
+        XX.edges().forEach((RX => {
+          let CX = XX.edge(RX);
+          if (CX.reversed) {
+            XX.removeEdge(RX);
+            let fX = CX.forwardName;
+            delete CX.reversed, delete CX.forwardName, XX.setEdge(RX.w, RX.v, CX, fX)
           }
         }))
-      }(JJ))), {
-        graph: JJ,
-        rawNodes: FJ
+      }(XX))), {
+        graph: XX,
+        rawNodes: LX
       }
     }
 
-    function pc(JJ, ZJ) {
-      JJ.nodes().forEach((cJ => {
-        let eJ = JJ.node(cJ),
-          sJ = ZJ.node(cJ);
-        eJ && (eJ.x = sJ.x, eJ.y = sJ.y, eJ.order = sJ.order, eJ.rank = sJ.rank, ZJ.children(cJ).length && (eJ.width = sJ.width, eJ.height = sJ.height))
-      })), JJ.edges().forEach((cJ => {
-        let eJ = JJ.edge(cJ),
-          sJ = ZJ.edge(cJ);
-        eJ.points = sJ.points, Object.hasOwn(sJ, "x") && (eJ.x = sJ.x, eJ.y = sJ.y)
-      })), JJ.graph().width = ZJ.graph().width, JJ.graph().height = ZJ.graph().height
+    function bC(XX, RX) {
+      XX.nodes().forEach((CX => {
+        let fX = XX.node(CX),
+          aX = RX.node(CX);
+        fX && (fX.x = aX.x, fX.y = aX.y, fX.order = aX.order, fX.rank = aX.rank, RX.children(CX).length && (fX.width = aX.width, fX.height = aX.height))
+      })), XX.edges().forEach((CX => {
+        let fX = XX.edge(CX),
+          aX = RX.edge(CX);
+        fX.points = aX.points, Object.hasOwn(aX, "x") && (fX.x = aX.x, fX.y = aX.y)
+      })), XX.graph().width = RX.graph().width, XX.graph().height = RX.graph().height
     }
-    var qc = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      jc = {
+    var QC = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      TC = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      Ic = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      wc = ["width", "height", "rank"],
-      Lc = {
+      uC = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      jC = ["width", "height", "rank"],
+      SC = {
         width: 0,
         height: 0
       },
-      Ac = ["minlen", "weight", "width", "height", "labeloffset"],
-      bc = {
+      zC = ["minlen", "weight", "width", "height", "labeloffset"],
+      WC = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      Ec = ["labelpos"];
+      ZC = ["labelpos"];
 
-    function Hc(JJ) {
-      let ZJ = new KJ({
+    function JC(XX) {
+      let RX = new qX({
           multigraph: !0,
           compound: !0
         }),
-        cJ = vc(JJ.graph());
-      return ZJ.setGraph(Object.assign({}, jc, ac(cJ, qc), ZZ(cJ, Ic))), JJ.nodes().forEach((cJ => {
-        let eJ = ac(vc(JJ.node(cJ)), wc);
-        Object.keys(Lc).forEach((JJ => {
-          void 0 === eJ[JJ] && (eJ[JJ] = Lc[JJ])
-        })), ZJ.setNode(cJ, eJ);
-        let sJ = JJ.parent(cJ);
-        void 0 !== sJ && ZJ.setParent(cJ, sJ)
-      })), JJ.edges().forEach((cJ => {
-        let eJ = vc(JJ.edge(cJ));
-        ZJ.setEdge(cJ, Object.assign({}, bc, ac(eJ, Ac), ZZ(eJ, Ec)))
-      })), ZJ
+        CX = BC(XX.graph());
+      return RX.setGraph(Object.assign({}, TC, pC(CX, QC), RR(CX, uC))), XX.nodes().forEach((CX => {
+        let fX = pC(BC(XX.node(CX)), jC);
+        Object.keys(SC).forEach((XX => {
+          void 0 === fX[XX] && (fX[XX] = SC[XX])
+        })), RX.setNode(CX, fX);
+        let aX = XX.parent(CX);
+        void 0 !== aX && RX.setParent(CX, aX)
+      })), XX.edges().forEach((CX => {
+        let fX = BC(XX.edge(CX));
+        RX.setEdge(CX, Object.assign({}, WC, pC(fX, zC), RR(fX, ZC)))
+      })), RX
     }
 
-    function ac(JJ, ZJ) {
-      return cZ(ZZ(JJ, ZJ), Number)
+    function pC(XX, RX) {
+      return CR(RR(XX, RX), Number)
     }
 
-    function vc(JJ) {
-      let ZJ = {};
-      return JJ && Object.entries(JJ).forEach((JJ => {
-        let [cJ, eJ] = JJ;
-        "string" == typeof cJ && (cJ = cJ.toLowerCase()), ZJ[cJ] = eJ
-      })), ZJ
+    function BC(XX) {
+      let RX = {};
+      return XX && Object.entries(XX).forEach((XX => {
+        let [CX, fX] = XX;
+        "string" == typeof CX && (CX = CX.toLowerCase()), RX[CX] = fX
+      })), RX
     }
 
-    function zc(JJ) {
-      let ZJ = DJ(JJ),
-        cJ = new KJ({
+    function VC(XX) {
+      let RX = IX(XX),
+        CX = new qX({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return JJ.nodes().forEach((ZJ => {
-        cJ.setNode(ZJ, {
-          label: ZJ
-        }), cJ.setParent(ZJ, "layer" + JJ.node(ZJ).rank)
-      })), JJ.edges().forEach((JJ => cJ.setEdge(JJ.v, JJ.w, {}, JJ.name))), ZJ.forEach(((JJ, ZJ) => {
-        let eJ = "layer" + ZJ;
-        cJ.setNode(eJ, {
+      return XX.nodes().forEach((RX => {
+        CX.setNode(RX, {
+          label: RX
+        }), CX.setParent(RX, "layer" + XX.node(RX).rank)
+      })), XX.edges().forEach((XX => CX.setEdge(XX.v, XX.w, {}, XX.name))), RX.forEach(((XX, RX) => {
+        let fX = "layer" + RX;
+        CX.setNode(fX, {
           rank: "same"
-        }), JJ.reduce(((JJ, ZJ) => (cJ.setEdge(JJ, ZJ, {
+        }), XX.reduce(((XX, RX) => (CX.setEdge(XX, RX, {
           style: "invis"
-        }), ZJ)))
-      })), cJ
+        }), RX)))
+      })), CX
     }
-    var Qc = {
-        time: XJ,
-        notime: UJ
+    var MC = {
+        time: gX,
+        notime: EX
       },
-      Vc = {
-        graphlib: nJ,
-        version: nZ,
-        layout: Rc,
-        debug: zc,
+      UC = {
+        graphlib: nX,
+        version: nR,
+        layout: PC,
+        debug: VC,
         util: {
-          time: XJ,
-          notime: UJ
+          time: gX,
+          notime: EX
         }
       }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

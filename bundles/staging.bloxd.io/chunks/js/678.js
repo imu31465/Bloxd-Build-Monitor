@@ -1,28 +1,28 @@
 export const id = 678;
 export const ids = [678];
 export const modules = {
-  64975: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return JJ.features.has("timestamp-query")
+  64875: (XX, RX, CX) => {
+    function fX(XX) {
+      return XX.features.has("timestamp-query")
     }
 
-    function sJ(JJ) {
-      return eJ(JJ) ? {
-        device: JJ,
-        markerPipeline: JJ.createComputePipeline({
+    function aX(XX) {
+      return fX(XX) ? {
+        device: XX,
+        markerPipeline: XX.createComputePipeline({
           layout: "auto",
           compute: {
-            module: JJ.createShaderModule({
+            module: XX.createShaderModule({
               code: "@compute @workgroup_size(1) fn main() {}"
             }),
             entryPoint: "main"
           }
         }),
-        querySet: JJ.createQuerySet({
+        querySet: XX.createQuerySet({
           type: "timestamp",
           count: 2
         }),
-        resolveBuf: JJ.createBuffer({
+        resolveBuf: XX.createBuffer({
           size: 16,
           usage: GPUBufferUsage.QUERY_RESOLVE | GPUBufferUsage.COPY_SRC
         }),
@@ -32,57 +32,57 @@ export const modules = {
       } : null
     }
 
-    function nJ(JJ, ZJ) {
-      const cJ = ZJ.beginComputePass({
+    function nX(XX, RX) {
+      const CX = RX.beginComputePass({
         timestampWrites: {
-          querySet: JJ.querySet,
+          querySet: XX.querySet,
           beginningOfPassWriteIndex: 0
         }
       });
-      cJ.setPipeline(JJ.markerPipeline), cJ.dispatchWorkgroups(1), cJ.end()
+      CX.setPipeline(XX.markerPipeline), CX.dispatchWorkgroups(1), CX.end()
     }
 
-    function WJ(JJ, ZJ) {
-      const cJ = ZJ.beginComputePass({
+    function AX(XX, RX) {
+      const CX = RX.beginComputePass({
         timestampWrites: {
-          querySet: JJ.querySet,
+          querySet: XX.querySet,
           endOfPassWriteIndex: 1
         }
       });
-      cJ.setPipeline(JJ.markerPipeline), cJ.dispatchWorkgroups(1), cJ.end()
+      CX.setPipeline(XX.markerPipeline), CX.dispatchWorkgroups(1), CX.end()
     }
 
-    function PJ(JJ) {
-      if (JJ.inFlight > 3) return;
-      const ZJ = JJ.device,
-        cJ = JJ.pool.pop() ?? ZJ.createBuffer({
+    function oX(XX) {
+      if (XX.inFlight > 3) return;
+      const RX = XX.device,
+        CX = XX.pool.pop() ?? RX.createBuffer({
           size: 16,
           usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ
         }),
-        eJ = ZJ.createCommandEncoder();
-      eJ.resolveQuerySet(JJ.querySet, 0, 2, JJ.resolveBuf, 0), eJ.copyBufferToBuffer(JJ.resolveBuf, 0, cJ, 0, 16), ZJ.queue.submit([eJ.finish()]), JJ.inFlight++, cJ.mapAsync(GPUMapMode.READ).then((() => {
-        const ZJ = new BigInt64Array(cJ.getMappedRange()),
-          eJ = Number(ZJ[1] - ZJ[0]) / 1e6;
-        eJ >= 0 && eJ < 5e3 && (JJ.lastMs = JJ.lastMs > 0 ? .8 * JJ.lastMs + .2 * eJ : eJ), cJ.unmap(), JJ.pool.push(cJ), JJ.inFlight--
+        fX = RX.createCommandEncoder();
+      fX.resolveQuerySet(XX.querySet, 0, 2, XX.resolveBuf, 0), fX.copyBufferToBuffer(XX.resolveBuf, 0, CX, 0, 16), RX.queue.submit([fX.finish()]), XX.inFlight++, CX.mapAsync(GPUMapMode.READ).then((() => {
+        const RX = new BigInt64Array(CX.getMappedRange()),
+          fX = Number(RX[1] - RX[0]) / 1e6;
+        fX >= 0 && fX < 5e3 && (XX.lastMs = XX.lastMs > 0 ? .8 * XX.lastMs + .2 * fX : fX), CX.unmap(), XX.pool.push(CX), XX.inFlight--
       }), (() => {
-        JJ.inFlight--
+        XX.inFlight--
       }))
     }
 
-    function xJ(JJ) {
-      JJ.querySet.destroy(), JJ.resolveBuf.destroy();
-      for (const ZJ of JJ.pool) ZJ.destroy();
-      JJ.pool.length = 0
+    function iX(XX) {
+      XX.querySet.destroy(), XX.resolveBuf.destroy();
+      for (const RX of XX.pool) RX.destroy();
+      XX.pool.length = 0
     }
-    cJ.r(ZJ), cJ.d(ZJ, {
-      createGpuFrameTimer: () => sJ,
-      destroyGpuFrameTimer: () => xJ,
-      gpuFrameTimerBegin: () => nJ,
-      gpuFrameTimerEnd: () => WJ,
-      gpuFrameTimerResolve: () => PJ,
-      gpuTimingSupportedFor: () => eJ
+    CX.r(RX), CX.d(RX, {
+      createGpuFrameTimer: () => aX,
+      destroyGpuFrameTimer: () => iX,
+      gpuFrameTimerBegin: () => nX,
+      gpuFrameTimerEnd: () => AX,
+      gpuFrameTimerResolve: () => oX,
+      gpuTimingSupportedFor: () => fX
     })
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

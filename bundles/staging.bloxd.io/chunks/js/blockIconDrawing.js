@@ -1,497 +1,497 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  37958: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      drawBlockIcon: () => qJ,
-      drawBlockIconUrl: () => jJ,
-      getDrawnBlockIcon: () => pJ,
-      resetBlockIconDrawingForTests: () => CJ
+  37908: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      drawBlockIcon: () => QX,
+      drawBlockIconUrl: () => TX,
+      getDrawnBlockIcon: () => bX,
+      resetBlockIconDrawingForTests: () => GX
     });
-    var eJ = cJ(37963);
-    const sJ = {
+    var fX = CX(37910);
+    const aX = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      nJ = {
+      nX = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      WJ = {
+      AX = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const PJ = 1e-6;
+    const oX = 1e-6;
 
-    function xJ(JJ, ZJ, cJ, eJ) {
+    function iX(XX, RX, CX, fX) {
       let {
-        origin: sJ,
-        across: nJ,
-        down: WJ,
-        texture: xJ,
-        rect: [FJ, iJ, hJ, SJ],
-        shade: RJ
-      } = eJ;
-      const CJ = nJ.x * WJ.y - nJ.y * WJ.x;
-      if (Math.abs(CJ) < 1e-9) return;
-      const tJ = [sJ.x, sJ.x + nJ.x, sJ.x + WJ.x, sJ.x + nJ.x + WJ.x],
-        gJ = [sJ.y, sJ.y + nJ.y, sJ.y + WJ.y, sJ.y + nJ.y + WJ.y],
-        pJ = Math.max(0, Math.floor(Math.min(...tJ))),
-        qJ = Math.min(cJ - 1, Math.ceil(Math.max(...tJ))),
-        jJ = Math.max(0, Math.floor(Math.min(...gJ))),
-        IJ = Math.min(cJ - 1, Math.ceil(Math.max(...gJ)));
-      for (let wJ = jJ; wJ <= IJ; wJ++)
-        for (let eJ = pJ; eJ <= qJ; eJ++) {
-          const tJ = eJ + .5 - sJ.x,
-            gJ = wJ + .5 - sJ.y,
-            pJ = (tJ * WJ.y - gJ * WJ.x) / CJ,
-            qJ = (nJ.x * gJ - nJ.y * tJ) / CJ;
-          if (pJ < -PJ || pJ > 1 + PJ || qJ < -PJ || qJ > 1 + PJ) continue;
-          const jJ = wJ * cJ + eJ;
-          ZJ[jJ] = 1;
-          const IJ = FJ + Math.min(Math.max(pJ, 0), 1) * (hJ - FJ),
-            LJ = iJ + Math.min(Math.max(qJ, 0), 1) * (SJ - iJ),
-            AJ = Math.min(xJ.width - 1, Math.floor(IJ * xJ.width)),
-            bJ = 4 * (Math.min(xJ.height - 1, Math.floor(LJ * xJ.height)) * xJ.width + AJ),
-            EJ = xJ.pixels[bJ + 3] / 255;
-          if (0 === EJ) continue;
-          const HJ = 4 * jJ,
-            aJ = JJ[HJ + 3] / 255 * (1 - EJ),
-            vJ = EJ + aJ;
-          for (let ZJ = 0; ZJ < 3; ZJ++) JJ[HJ + ZJ] = (xJ.pixels[bJ + ZJ] * RJ * EJ + JJ[HJ + ZJ] * aJ) / vJ;
-          JJ[HJ + 3] = 255 * vJ
+        origin: aX,
+        across: nX,
+        down: AX,
+        texture: iX,
+        rect: [LX, cX, dX, hX],
+        shade: PX
+      } = fX;
+      const GX = nX.x * AX.y - nX.y * AX.x;
+      if (Math.abs(GX) < 1e-9) return;
+      const NX = [aX.x, aX.x + nX.x, aX.x + AX.x, aX.x + nX.x + AX.x],
+        eX = [aX.y, aX.y + nX.y, aX.y + AX.y, aX.y + nX.y + AX.y],
+        bX = Math.max(0, Math.floor(Math.min(...NX))),
+        QX = Math.min(CX - 1, Math.ceil(Math.max(...NX))),
+        TX = Math.max(0, Math.floor(Math.min(...eX))),
+        uX = Math.min(CX - 1, Math.ceil(Math.max(...eX)));
+      for (let jX = TX; jX <= uX; jX++)
+        for (let fX = bX; fX <= QX; fX++) {
+          const NX = fX + .5 - aX.x,
+            eX = jX + .5 - aX.y,
+            bX = (NX * AX.y - eX * AX.x) / GX,
+            QX = (nX.x * eX - nX.y * NX) / GX;
+          if (bX < -oX || bX > 1 + oX || QX < -oX || QX > 1 + oX) continue;
+          const TX = jX * CX + fX;
+          RX[TX] = 1;
+          const uX = LX + Math.min(Math.max(bX, 0), 1) * (dX - LX),
+            SX = cX + Math.min(Math.max(QX, 0), 1) * (hX - cX),
+            zX = Math.min(iX.width - 1, Math.floor(uX * iX.width)),
+            WX = 4 * (Math.min(iX.height - 1, Math.floor(SX * iX.height)) * iX.width + zX),
+            ZX = iX.pixels[WX + 3] / 255;
+          if (0 === ZX) continue;
+          const JX = 4 * TX,
+            pX = XX[JX + 3] / 255 * (1 - ZX),
+            BX = ZX + pX;
+          for (let RX = 0; RX < 3; RX++) XX[JX + RX] = (iX.pixels[WX + RX] * PX * ZX + XX[JX + RX] * pX) / BX;
+          XX[JX + 3] = 255 * BX
         }
     }
-    var FJ = cJ(37968);
-    const iJ = new Map,
-      hJ = new Map,
-      SJ = new Map,
-      RJ = new Map;
+    var LX = CX(37918);
+    const cX = new Map,
+      dX = new Map,
+      hX = new Map,
+      PX = new Map;
 
-    function CJ() {
-      iJ.clear(), hJ.clear(), SJ.clear(), RJ.clear()
+    function GX() {
+      cX.clear(), dX.clear(), hX.clear(), PX.clear()
     }
 
-    function tJ(JJ, ZJ, cJ) {
-      return `${ZJ}|${cJ}|${JJ}`
+    function NX(XX, RX, CX) {
+      return `${RX}|${CX}|${XX}`
     }
 
-    function gJ(JJ, ZJ, cJ) {
-      let eJ = JJ.get(ZJ);
-      return void 0 === eJ && (eJ = cJ().catch((cJ => {
-        throw JJ.delete(ZJ), cJ
-      })), JJ.set(ZJ, eJ)), eJ
+    function eX(XX, RX, CX) {
+      let fX = XX.get(RX);
+      return void 0 === fX && (fX = CX().catch((CX => {
+        throw XX.delete(RX), CX
+      })), XX.set(RX, fX)), fX
     }
 
-    function pJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return hJ.get(tJ(JJ, ZJ, cJ))
+    function bX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return dX.get(NX(XX, RX, CX))
     }
 
-    function qJ(JJ, ZJ, cJ, eJ) {
-      const sJ = tJ(JJ, ZJ, cJ);
-      return gJ(iJ, sJ, (async () => {
-        const nJ = await IJ(eJ(JJ), ZJ, cJ);
-        return hJ.set(sJ, nJ), nJ
+    function QX(XX, RX, CX, fX) {
+      const aX = NX(XX, RX, CX);
+      return eX(cX, aX, (async () => {
+        const nX = await uX(fX(XX), RX, CX);
+        return dX.set(aX, nX), nX
       }))
     }
 
-    function jJ(JJ, ZJ, cJ, eJ) {
-      return gJ(SJ, tJ(JJ, ZJ, cJ), (async () => {
-        var sJ;
-        const nJ = eJ(JJ);
-        return null !== (sJ = await (0, FJ.b)(nJ, ZJ, cJ)) && void 0 !== sJ ? sJ : (await IJ(nJ, ZJ, cJ)).toDataURL()
+    function TX(XX, RX, CX, fX) {
+      return eX(hX, NX(XX, RX, CX), (async () => {
+        var aX;
+        const nX = fX(XX);
+        return null !== (aX = await (0, LX.d)(nX, RX, CX)) && void 0 !== aX ? aX : (await uX(nX, RX, CX)).toDataURL()
       }))
     }
-    async function IJ(JJ, ZJ, cJ) {
+    async function uX(XX, RX, CX) {
       let {
-        top: PJ,
-        left: FJ,
-        right: iJ,
-        itemType: hJ
-      } = JJ;
-      const [SJ, RJ, CJ] = await Promise.all([wJ(PJ), wJ(FJ), wJ(iJ)]), tJ = function(JJ, ZJ, cJ, sJ) {
-        const nJ = (0, eJ.h)(cJ, sJ),
-          WJ = nJ * eJ.e.across,
-          PJ = nJ * eJ.e.down,
-          FJ = nJ * eJ.e.up,
-          iJ = Math.max(...ZJ.boxes.map((JJ => JJ[4]))),
-          hJ = cJ / 2,
-          SJ = PJ + (cJ - PJ - PJ - iJ * FJ) / 2,
-          RJ = (JJ, ZJ, cJ) => ({
-            x: hJ + (JJ - cJ) * WJ,
-            y: SJ - PJ + (JJ + cJ) * PJ + (iJ - ZJ) * FJ
+        top: oX,
+        left: LX,
+        right: cX,
+        itemType: dX
+      } = XX;
+      const [hX, PX, GX] = await Promise.all([jX(oX), jX(LX), jX(cX)]), NX = function(XX, RX, CX, aX) {
+        const nX = (0, fX.i)(CX, aX),
+          AX = nX * fX.d.across,
+          oX = nX * fX.d.down,
+          LX = nX * fX.d.up,
+          cX = Math.max(...RX.boxes.map((XX => XX[4]))),
+          dX = CX / 2,
+          hX = oX + (CX - oX - oX - cX * LX) / 2,
+          PX = (XX, RX, CX) => ({
+            x: dX + (XX - CX) * AX,
+            y: hX - oX + (XX + CX) * oX + (cX - RX) * LX
           }),
-          CJ = (JJ, cJ, eJ, sJ, nJ, WJ) => ({
-            origin: JJ,
+          GX = (XX, CX, fX, aX, nX, AX) => ({
+            origin: XX,
             across: {
-              x: cJ.x - JJ.x,
-              y: cJ.y - JJ.y
+              x: CX.x - XX.x,
+              y: CX.y - XX.y
             },
             down: {
-              x: eJ.x - JJ.x,
-              y: eJ.y - JJ.y
+              x: fX.x - XX.x,
+              y: fX.y - XX.y
             },
-            texture: sJ,
-            rect: ZJ.cropFaces ? nJ : [0, 0, 1, 1],
-            shade: WJ
+            texture: aX,
+            rect: RX.cropFaces ? nX : [0, 0, 1, 1],
+            shade: AX
           }),
-          tJ = new Uint8ClampedArray(cJ * cJ * 4),
-          gJ = new Uint8Array(cJ * cJ),
-          pJ = eJ.f;
-        for (const [eJ, qJ, jJ, IJ, wJ, LJ] of ZJ.boxes) {
-          const ZJ = CJ(RJ(IJ, wJ, LJ), RJ(IJ, wJ, jJ), RJ(IJ, qJ, LJ), JJ.right, [1 - LJ, 1 - wJ, 1 - jJ, 1 - qJ], pJ.right),
-            sJ = CJ(RJ(eJ, wJ, LJ), RJ(IJ, wJ, LJ), RJ(eJ, qJ, LJ), JJ.left, [eJ, 1 - wJ, IJ, 1 - qJ], pJ.left),
-            nJ = CJ(RJ(eJ, wJ, jJ), RJ(IJ, wJ, jJ), RJ(eJ, wJ, LJ), JJ.top, [eJ, jJ, IJ, LJ], pJ.top);
-          for (const JJ of [ZJ, sJ, nJ]) xJ(tJ, gJ, cJ, JJ)
+          NX = new Uint8ClampedArray(CX * CX * 4),
+          eX = new Uint8Array(CX * CX),
+          bX = fX.g;
+        for (const [fX, QX, TX, uX, jX, SX] of RX.boxes) {
+          const RX = GX(PX(uX, jX, SX), PX(uX, jX, TX), PX(uX, QX, SX), XX.right, [1 - SX, 1 - jX, 1 - TX, 1 - QX], bX.right),
+            aX = GX(PX(fX, jX, SX), PX(uX, jX, SX), PX(fX, QX, SX), XX.left, [fX, 1 - jX, uX, 1 - QX], bX.left),
+            nX = GX(PX(fX, jX, TX), PX(uX, jX, TX), PX(fX, jX, SX), XX.top, [fX, TX, uX, SX], bX.top);
+          for (const XX of [RX, aX, nX]) iX(NX, eX, CX, XX)
         }
-        return (0, eJ.i)(tJ, cJ, sJ, (JJ => 1 === gJ[JJ])), tJ
+        return (0, fX.m)(NX, CX, aX, (XX => 1 === eX[XX])), NX
       }({
-        top: SJ,
-        left: RJ,
-        right: CJ
-      }, function(JJ) {
-        return "SlabBlock" === JJ ? nJ : "StairsBlock" === JJ ? WJ : sJ
-      }(hJ), ZJ, cJ), gJ = document.createElement("canvas");
-      gJ.width = ZJ, gJ.height = ZJ;
-      const pJ = gJ.getContext("2d");
-      if (!pJ) throw new Error("Failed to get 2D context");
-      return pJ.putImageData(new ImageData(tJ, ZJ, ZJ), 0, 0), gJ
+        top: hX,
+        left: PX,
+        right: GX
+      }, function(XX) {
+        return "SlabBlock" === XX ? nX : "StairsBlock" === XX ? AX : aX
+      }(dX), RX, CX), eX = document.createElement("canvas");
+      eX.width = RX, eX.height = RX;
+      const bX = eX.getContext("2d");
+      if (!bX) throw new Error("Failed to get 2D context");
+      return bX.putImageData(new ImageData(NX, RX, RX), 0, 0), eX
     }
 
-    function wJ(JJ) {
-      return gJ(RJ, JJ, (async () => {
-        const ZJ = await (0, FJ.h)(JJ),
-          cJ = document.createElement("canvas");
-        cJ.width = ZJ.width, cJ.height = ZJ.height;
-        const eJ = cJ.getContext("2d");
-        if (!eJ) throw new Error("Failed to get 2D context");
-        return eJ.drawImage(ZJ, 0, 0), {
-          width: ZJ.width,
-          height: ZJ.height,
-          pixels: eJ.getImageData(0, 0, ZJ.width, ZJ.height).data
+    function jX(XX) {
+      return eX(PX, XX, (async () => {
+        const RX = await (0, LX.k)(XX),
+          CX = document.createElement("canvas");
+        CX.width = RX.width, CX.height = RX.height;
+        const fX = CX.getContext("2d");
+        if (!fX) throw new Error("Failed to get 2D context");
+        return fX.drawImage(RX, 0, 0), {
+          width: RX.width,
+          height: RX.height,
+          pixels: fX.getImageData(0, 0, RX.width, RX.height).data
         }
       }))
     }
   },
-  37968: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => aJ,
-      c: () => vJ,
-      g: () => wJ,
-      h: () => jJ,
-      i: () => LJ
+  37918: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => pX,
+      e: () => BX,
+      h: () => jX,
+      k: () => TX,
+      l: () => SX
     });
-    var eJ = cJ(289),
-      sJ = cJ(80);
-    const nJ = new(cJ(37972).d)(new URL(cJ.p + cJ.u(3), cJ.b), {
+    var fX = CX(305),
+      aX = CX(104);
+    const nX = new(CX(37920).e)(new URL(CX.p + CX.u(3), CX.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var WJ = cJ(1777),
-      PJ = cJ(2318);
-    const xJ = 1e4,
-      FJ = 3e4;
-    let iJ = null,
-      hJ = null,
-      SJ = null,
-      RJ = !1,
-      CJ = 0;
-    const tJ = new Map;
-    let gJ = null;
-    const pJ = new Map,
-      qJ = new Map;
+    var AX = CX(1837),
+      oX = CX(2371);
+    const iX = 1e4,
+      LX = 3e4;
+    let cX = null,
+      dX = null,
+      hX = null,
+      PX = !1,
+      GX = 0;
+    const NX = new Map;
+    let eX = null;
+    const bX = new Map,
+      QX = new Map;
 
-    function jJ(JJ) {
-      const ZJ = new Promise(((ZJ, cJ) => {
-        const eJ = new Image;
-        eJ.crossOrigin = "anonymous", eJ.fetchPriority = "high", eJ.onload = () => {
-          ZJ(eJ)
-        }, eJ.onerror = () => {
-          cJ(new Error(`A block icon's texture did not load: ${JJ.slice(0,100)}`))
-        }, eJ.src = JJ
+    function TX(XX) {
+      const RX = new Promise(((RX, CX) => {
+        const fX = new Image;
+        fX.crossOrigin = "anonymous", fX.fetchPriority = "high", fX.onload = () => {
+          RX(fX)
+        }, fX.onerror = () => {
+          CX(new Error(`A block icon's texture did not load: ${XX.slice(0,100)}`))
+        }, fX.src = XX
       }));
-      return (0, PJ.e)(ZJ)
+      return (0, oX.i)(RX)
     }
 
-    function IJ(JJ) {
-      var ZJ, cJ;
-      RJ || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${JJ}`), RJ = !0, null === (ZJ = iJ) || void 0 === ZJ || ZJ.terminate(), iJ = null, hJ = null, pJ.clear(), qJ.clear();
-      for (const eJ of tJ.values()) eJ(null);
-      tJ.clear(), null === (cJ = gJ) || void 0 === cJ || cJ()
+    function uX(XX) {
+      var RX, CX;
+      PX || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${XX}`), PX = !0, null === (RX = cX) || void 0 === RX || RX.terminate(), cX = null, dX = null, bX.clear(), QX.clear();
+      for (const fX of NX.values()) fX(null);
+      NX.clear(), null === (CX = eX) || void 0 === CX || CX()
     }
 
-    function wJ() {
-      return null !== hJ
+    function jX() {
+      return null !== dX
     }
 
-    function LJ() {
-      return SJ ??= async function() {
+    function SX() {
+      return hX ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === eJ.e.ios_icon_worker_v1 && (0, sJ.isWebKit)()) return;
+        if ("page" === fX.d.ios_icon_worker_v1 && (0, aX.isWebKit)()) return;
         try {
-          iJ = await async function() {
-            return await nJ.ready(), nJ.start()
+          cX = await async function() {
+            return await nX.ready(), nX.start()
           }()
-        } catch (PJ) {
-          return void IJ(`did not start (${String(PJ)})`)
+        } catch (oX) {
+          return void uX(`did not start (${String(oX)})`)
         }
-        let JJ = () => {};
-        const ZJ = new Promise((ZJ => {
-          JJ = ZJ
+        let XX = () => {};
+        const RX = new Promise((RX => {
+          XX = RX
         }));
-        iJ.onmessage = ZJ => {
+        cX.onmessage = RX => {
           let {
-            data: cJ
-          } = ZJ;
-          if ("started" === cJ.type) hJ = iJ, JJ();
-          else if ("failed" === cJ.type) IJ(`failed a draw (${cJ.message})`);
+            data: CX
+          } = RX;
+          if ("started" === CX.type) dX = cX, XX();
+          else if ("failed" === CX.type) uX(`failed a draw (${CX.message})`);
           else {
-            var eJ, sJ;
-            null === (eJ = tJ.get(cJ.id)) || void 0 === eJ || eJ(cJ.url), tJ.delete(cJ.id), null === (sJ = gJ) || void 0 === sJ || sJ()
+            var fX, aX;
+            null === (fX = NX.get(CX.id)) || void 0 === fX || fX(CX.url), NX.delete(CX.id), null === (aX = eX) || void 0 === aX || aX()
           }
-        }, iJ.onerror = ZJ => {
-          ZJ.preventDefault(), IJ(`stopped (${ZJ.message||"its script did not load or run"})`), JJ()
+        }, cX.onerror = RX => {
+          RX.preventDefault(), uX(`stopped (${RX.message||"its script did not load or run"})`), XX()
         };
-        const cJ = `did not start in ${FJ/1e3} s`;
-        await (0, WJ.f)(ZJ, FJ, cJ).catch((() => {
-          IJ(cJ)
+        const CX = `did not start in ${LX/1e3} s`;
+        await (0, AX.j)(RX, LX, CX).catch((() => {
+          uX(CX)
         }))
-      }(), SJ
+      }(), hX
     }
 
-    function AJ() {
-      if (null !== gJ || 0 === tJ.size) return;
-      const JJ = new Promise((JJ => {
-          gJ = JJ
+    function zX() {
+      if (null !== eX || 0 === NX.size) return;
+      const XX = new Promise((XX => {
+          eX = XX
         })),
-        ZJ = `did not answer in ${xJ/1e3} s`;
-      (0, WJ.f)(JJ, xJ, ZJ).then((() => {
-        gJ = null, AJ()
+        RX = `did not answer in ${iX/1e3} s`;
+      (0, AX.j)(XX, iX, RX).then((() => {
+        eX = null, zX()
       }), (() => {
-        gJ = null, IJ(ZJ)
+        eX = null, uX(RX)
       }))
     }
 
-    function bJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      JJ.postMessage(ZJ, cJ)
+    function WX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      XX.postMessage(RX, CX)
     }
 
-    function EJ(JJ, ZJ, cJ, eJ) {
-      let sJ = ZJ.get(cJ);
-      return void 0 === sJ && (sJ = eJ().then((async ZJ => {
+    function ZX(XX, RX, CX, fX) {
+      let aX = RX.get(CX);
+      return void 0 === aX && (aX = fX().then((async RX => {
         let {
-          image: cJ,
-          request: eJ
-        } = ZJ;
+          image: CX,
+          request: fX
+        } = RX;
         try {
-          const ZJ = await createImageBitmap(cJ);
-          bJ(JJ, eJ(ZJ), [ZJ])
-        } catch (sJ) {
-          IJ(`could not take an image (${String(sJ)})`)
+          const RX = await createImageBitmap(CX);
+          WX(XX, fX(RX), [RX])
+        } catch (aX) {
+          uX(`could not take an image (${String(aX)})`)
         }
-      })), sJ.catch((() => {
-        ZJ.get(cJ) === sJ && ZJ.delete(cJ)
-      })), ZJ.set(cJ, sJ)), sJ
+      })), aX.catch((() => {
+        RX.get(CX) === aX && RX.delete(CX)
+      })), RX.set(CX, aX)), aX
     }
-    async function HJ(JJ, ZJ) {
-      LJ();
-      const cJ = hJ;
-      if (null === cJ) return null;
-      if (await JJ(cJ), hJ !== cJ) return null;
-      const eJ = ++CJ;
-      return new Promise((JJ => {
-        tJ.set(eJ, JJ), bJ(cJ, ZJ(eJ)), AJ()
+    async function JX(XX, RX) {
+      SX();
+      const CX = dX;
+      if (null === CX) return null;
+      if (await XX(CX), dX !== CX) return null;
+      const fX = ++GX;
+      return new Promise((XX => {
+        NX.set(fX, XX), WX(CX, RX(fX)), zX()
       }))
     }
 
-    function aJ(JJ, ZJ, cJ) {
-      return HJ((ZJ => Promise.all([JJ.top, JJ.left, JJ.right].map((JJ => function(JJ, ZJ) {
-        return EJ(JJ, pJ, ZJ, (async () => ({
-          image: await jJ(ZJ),
-          request: JJ => ({
+    function pX(XX, RX, CX) {
+      return JX((RX => Promise.all([XX.top, XX.left, XX.right].map((XX => function(XX, RX) {
+        return ZX(XX, bX, RX, (async () => ({
+          image: await TX(RX),
+          request: XX => ({
             type: "texture",
-            url: ZJ,
-            bitmap: JJ
+            url: RX,
+            bitmap: XX
           })
         })))
-      }(ZJ, JJ))))), (eJ => ({
+      }(RX, XX))))), (fX => ({
         type: "draw",
-        id: eJ,
-        ...JJ,
-        size: ZJ,
-        outlineWidth: cJ
+        id: fX,
+        ...XX,
+        size: RX,
+        outlineWidth: CX
       })))
     }
 
-    function vJ(JJ, ZJ, cJ, eJ) {
-      return HJ((cJ => function(JJ, ZJ, cJ) {
-        return EJ(JJ, qJ, ZJ, (async () => {
+    function BX(XX, RX, CX, fX) {
+      return JX((CX => function(XX, RX, CX) {
+        return ZX(XX, QX, RX, (async () => {
           const {
-            texture: JJ,
-            ...eJ
-          } = await cJ();
+            texture: XX,
+            ...fX
+          } = await CX();
           return {
-            image: await jJ(JJ),
-            request: JJ => ({
+            image: await TX(XX),
+            request: XX => ({
               type: "model",
-              name: ZJ,
-              bitmap: JJ,
-              geometry: eJ
+              name: RX,
+              bitmap: XX,
+              geometry: fX
             })
           }
         }))
-      }(cJ, JJ, ZJ)), (ZJ => ({
+      }(CX, XX, RX)), (RX => ({
         type: "drawModel",
-        id: ZJ,
-        name: JJ,
-        size: cJ,
-        outlineWidth: eJ
+        id: RX,
+        name: XX,
+        size: CX,
+        outlineWidth: fX
       })))
     }
   },
-  37963: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ,
-      f: () => xJ,
-      h: () => WJ,
-      i: () => SJ,
-      j: () => FJ
+  37910: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => fX,
+      g: () => iX,
+      i: () => AX,
+      m: () => hX,
+      q: () => LX
     });
-    const eJ = {
+    const fX = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      sJ = .6,
-      nJ = {
-        width: 2 * eJ.across,
-        height: 2 * eJ.down + eJ.up
+      aX = .6,
+      nX = {
+        width: 2 * fX.across,
+        height: 2 * fX.down + fX.up
       };
 
-    function WJ(JJ, ZJ) {
-      const cJ = ZJ > 0 ? ZJ + 1 : 0,
-        WJ = JJ * sJ - ZJ / eJ.across;
-      return Math.max(0, Math.min(WJ, (JJ - 2 * cJ) / nJ.height))
+    function AX(XX, RX) {
+      const CX = RX > 0 ? RX + 1 : 0,
+        AX = XX * aX - RX / fX.across;
+      return Math.max(0, Math.min(AX, (XX - 2 * CX) / nX.height))
     }
-    const PJ = [15, 15, 15],
-      xJ = {
+    const oX = [15, 15, 15],
+      iX = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function FJ(JJ, ZJ, cJ, eJ) {
+    function LX(XX, RX, CX, fX) {
       const {
-        vertices: sJ,
-        uvs: PJ,
-        indices: xJ,
-        shades: FJ
-      } = JJ, iJ = function(JJ, ZJ) {
-        const cJ = WJ(JJ, ZJ),
-          eJ = nJ.width * cJ,
-          sJ = nJ.height * cJ;
+        vertices: aX,
+        uvs: oX,
+        indices: iX,
+        shades: LX
+      } = XX, cX = function(XX, RX) {
+        const CX = AX(XX, RX),
+          fX = nX.width * CX,
+          aX = nX.height * CX;
         return {
-          left: (JJ - eJ) / 2,
-          top: (JJ - sJ) / 2,
-          width: eJ,
-          height: sJ
+          left: (XX - fX) / 2,
+          top: (XX - aX) / 2,
+          width: fX,
+          height: aX
         }
-      }(cJ, eJ), hJ = new Float32Array(sJ.length);
-      for (let nJ = 0; nJ < sJ.length; nJ += 3) hJ[nJ] = iJ.left + sJ[nJ] * iJ.width, hJ[nJ + 1] = iJ.top + sJ[nJ + 1] * iJ.height, hJ[nJ + 2] = sJ[nJ + 2];
-      const RJ = new Float32Array(cJ * cJ).fill(-1 / 0),
-        CJ = new Uint8ClampedArray(cJ * cJ * 4),
-        tJ = 255 * JJ.alphaCutoff;
-      for (let nJ = 0; nJ < xJ.length; nJ += 3) {
-        const [JJ, eJ, sJ] = [xJ[nJ], xJ[nJ + 1], xJ[nJ + 2]], [WJ, iJ, SJ] = [3 * JJ, 3 * eJ, 3 * sJ], [gJ, pJ, qJ, jJ, IJ, wJ] = [hJ[WJ], hJ[WJ + 1], hJ[iJ], hJ[iJ + 1], hJ[SJ], hJ[SJ + 1]], LJ = (qJ - gJ) * (wJ - pJ) - (IJ - gJ) * (jJ - pJ);
-        if (Math.abs(LJ) < 1e-9) continue;
-        const AJ = FJ[nJ / 3],
-          [bJ, EJ, HJ, aJ, vJ, zJ] = [PJ[2 * JJ], PJ[2 * JJ + 1], PJ[2 * eJ], PJ[2 * eJ + 1], PJ[2 * sJ], PJ[2 * sJ + 1]],
-          QJ = Math.max(0, Math.floor(Math.min(gJ, qJ, IJ))),
-          VJ = Math.min(cJ - 1, Math.ceil(Math.max(gJ, qJ, IJ))),
-          GJ = Math.max(0, Math.floor(Math.min(pJ, jJ, wJ))),
-          kJ = Math.min(cJ - 1, Math.ceil(Math.max(pJ, jJ, wJ)));
-        for (let nJ = GJ; nJ <= kJ; nJ++)
-          for (let JJ = QJ; JJ <= VJ; JJ++) {
-            const [eJ, sJ] = [JJ + .5, nJ + .5], PJ = ((eJ - gJ) * (wJ - pJ) - (IJ - gJ) * (sJ - pJ)) / LJ, xJ = ((qJ - gJ) * (sJ - pJ) - (eJ - gJ) * (jJ - pJ)) / LJ, FJ = 1 - PJ - xJ;
-            if (FJ < 0 || PJ < 0 || xJ < 0) continue;
-            const QJ = FJ * hJ[WJ + 2] + PJ * hJ[iJ + 2] + xJ * hJ[SJ + 2],
-              VJ = nJ * cJ + JJ;
-            if (QJ <= RJ[VJ]) continue;
-            const GJ = Math.max(0, Math.min(ZJ.width - 1, Math.floor((FJ * bJ + PJ * HJ + xJ * vJ) * ZJ.width))),
-              kJ = 4 * (Math.max(0, Math.min(ZJ.height - 1, Math.floor((FJ * EJ + PJ * aJ + xJ * zJ) * ZJ.height))) * ZJ.width + GJ);
-            ZJ.pixels[kJ + 3] < tJ || (RJ[VJ] = QJ, CJ[4 * VJ] = ZJ.pixels[kJ] * AJ, CJ[4 * VJ + 1] = ZJ.pixels[kJ + 1] * AJ, CJ[4 * VJ + 2] = ZJ.pixels[kJ + 2] * AJ, CJ[4 * VJ + 3] = 255)
+      }(CX, fX), dX = new Float32Array(aX.length);
+      for (let nX = 0; nX < aX.length; nX += 3) dX[nX] = cX.left + aX[nX] * cX.width, dX[nX + 1] = cX.top + aX[nX + 1] * cX.height, dX[nX + 2] = aX[nX + 2];
+      const PX = new Float32Array(CX * CX).fill(-1 / 0),
+        GX = new Uint8ClampedArray(CX * CX * 4),
+        NX = 255 * XX.alphaCutoff;
+      for (let nX = 0; nX < iX.length; nX += 3) {
+        const [XX, fX, aX] = [iX[nX], iX[nX + 1], iX[nX + 2]], [AX, cX, hX] = [3 * XX, 3 * fX, 3 * aX], [eX, bX, QX, TX, uX, jX] = [dX[AX], dX[AX + 1], dX[cX], dX[cX + 1], dX[hX], dX[hX + 1]], SX = (QX - eX) * (jX - bX) - (uX - eX) * (TX - bX);
+        if (Math.abs(SX) < 1e-9) continue;
+        const zX = LX[nX / 3],
+          [WX, ZX, JX, pX, BX, VX] = [oX[2 * XX], oX[2 * XX + 1], oX[2 * fX], oX[2 * fX + 1], oX[2 * aX], oX[2 * aX + 1]],
+          MX = Math.max(0, Math.floor(Math.min(eX, QX, uX))),
+          UX = Math.min(CX - 1, Math.ceil(Math.max(eX, QX, uX))),
+          FX = Math.max(0, Math.floor(Math.min(bX, TX, jX))),
+          xX = Math.min(CX - 1, Math.ceil(Math.max(bX, TX, jX)));
+        for (let nX = FX; nX <= xX; nX++)
+          for (let XX = MX; XX <= UX; XX++) {
+            const [fX, aX] = [XX + .5, nX + .5], oX = ((fX - eX) * (jX - bX) - (uX - eX) * (aX - bX)) / SX, iX = ((QX - eX) * (aX - bX) - (fX - eX) * (TX - bX)) / SX, LX = 1 - oX - iX;
+            if (LX < 0 || oX < 0 || iX < 0) continue;
+            const MX = LX * dX[AX + 2] + oX * dX[cX + 2] + iX * dX[hX + 2],
+              UX = nX * CX + XX;
+            if (MX <= PX[UX]) continue;
+            const FX = Math.max(0, Math.min(RX.width - 1, Math.floor((LX * WX + oX * JX + iX * BX) * RX.width))),
+              xX = 4 * (Math.max(0, Math.min(RX.height - 1, Math.floor((LX * ZX + oX * pX + iX * VX) * RX.height))) * RX.width + FX);
+            RX.pixels[xX + 3] < NX || (PX[UX] = MX, GX[4 * UX] = RX.pixels[xX] * zX, GX[4 * UX + 1] = RX.pixels[xX + 1] * zX, GX[4 * UX + 2] = RX.pixels[xX + 2] * zX, GX[4 * UX + 3] = 255)
           }
       }
-      return SJ(CJ, cJ, eJ), CJ
+      return hX(GX, CX, fX), GX
     }
-    let iJ = NaN,
-      hJ = new Int32Array(0);
+    let cX = NaN,
+      dX = new Int32Array(0);
 
-    function SJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ZJ => 0 !== JJ[4 * ZJ + 3];
-      const sJ = new Uint8Array(ZJ * ZJ);
-      for (let PJ = 0; PJ < ZJ * ZJ; PJ++) sJ[PJ] = eJ(PJ) ? 1 : 0;
-      const nJ = (JJ, cJ) => JJ >= 0 && cJ >= 0 && JJ < ZJ && cJ < ZJ && 0 === sJ[cJ * ZJ + JJ],
-        WJ = new Float32Array(ZJ * ZJ).fill(1 / 0),
-        xJ = function(JJ) {
-          if (JJ !== iJ) {
-            const ZJ = Math.ceil(JJ + 1),
-              cJ = [];
-            for (let eJ = -ZJ; eJ <= ZJ; eJ++)
-              for (let sJ = -ZJ; sJ <= ZJ; sJ++) {
-                const ZJ = sJ * sJ + eJ * eJ;
-                ZJ > 0 && ZJ < (JJ + 1) ** 2 && cJ.push(sJ, eJ, ZJ)
+    function hX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RX => 0 !== XX[4 * RX + 3];
+      const aX = new Uint8Array(RX * RX);
+      for (let oX = 0; oX < RX * RX; oX++) aX[oX] = fX(oX) ? 1 : 0;
+      const nX = (XX, CX) => XX >= 0 && CX >= 0 && XX < RX && CX < RX && 0 === aX[CX * RX + XX],
+        AX = new Float32Array(RX * RX).fill(1 / 0),
+        iX = function(XX) {
+          if (XX !== cX) {
+            const RX = Math.ceil(XX + 1),
+              CX = [];
+            for (let fX = -RX; fX <= RX; fX++)
+              for (let aX = -RX; aX <= RX; aX++) {
+                const RX = aX * aX + fX * fX;
+                RX > 0 && RX < (XX + 1) ** 2 && CX.push(aX, fX, RX)
               }
-            iJ = JJ, hJ = Int32Array.from(cJ)
+            cX = XX, dX = Int32Array.from(CX)
           }
-          return hJ
-        }(cJ);
-      for (let PJ = 0; PJ < ZJ; PJ++)
-        for (let JJ = 0; JJ < ZJ; JJ++) {
-          if (1 === sJ[PJ * ZJ + JJ] && (nJ(JJ - 1, PJ) || nJ(JJ + 1, PJ) || nJ(JJ, PJ - 1) || nJ(JJ, PJ + 1)))
-            for (let cJ = 0; cJ < xJ.length; cJ += 3) {
-              const eJ = JJ + xJ[cJ],
-                sJ = PJ + xJ[cJ + 1];
-              if (eJ >= 0 && sJ >= 0 && eJ < ZJ && sJ < ZJ) {
-                const JJ = sJ * ZJ + eJ;
-                WJ[JJ] = Math.min(WJ[JJ], xJ[cJ + 2])
+          return dX
+        }(CX);
+      for (let oX = 0; oX < RX; oX++)
+        for (let XX = 0; XX < RX; XX++) {
+          if (1 === aX[oX * RX + XX] && (nX(XX - 1, oX) || nX(XX + 1, oX) || nX(XX, oX - 1) || nX(XX, oX + 1)))
+            for (let CX = 0; CX < iX.length; CX += 3) {
+              const fX = XX + iX[CX],
+                aX = oX + iX[CX + 1];
+              if (fX >= 0 && aX >= 0 && fX < RX && aX < RX) {
+                const XX = aX * RX + fX;
+                AX[XX] = Math.min(AX[XX], iX[CX + 2])
               }
             }
         }
-      for (let FJ = 0; FJ < ZJ * ZJ; FJ++) 1 !== sJ[FJ] && WJ[FJ] !== 1 / 0 && (JJ.set(PJ, 4 * FJ), JJ[4 * FJ + 3] = Math.round(255 * Math.min(1, cJ + 1 - Math.sqrt(WJ[FJ]))))
+      for (let LX = 0; LX < RX * RX; LX++) 1 !== aX[LX] && AX[LX] !== 1 / 0 && (XX.set(oX, 4 * LX), XX[4 * LX + 3] = Math.round(255 * Math.min(1, CX + 1 - Math.sqrt(AX[LX]))))
     }
   },
-  37972: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => sJ
+  37920: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX
     });
-    const eJ = {
-      wait: function(JJ) {
-        return new Promise((ZJ => {
-          setTimeout(ZJ, JJ)
+    const fX = {
+      wait: function(XX) {
+        return new Promise((RX => {
+          setTimeout(RX, XX)
         }))
       },
       stallMs: 2e4
     };
-    class sJ {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : eJ;
-        this.url = JJ, this.options = ZJ, this.timing = cJ, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = JJ
+    class aX {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fX;
+        this.url = XX, this.options = RX, this.timing = CX, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = XX
       }
       ready() {
         if (null === this.fetched) {
-          const JJ = new AbortController;
-          this.fetchAbort = JJ, this.fetched = this.fetchWithRetries(JJ.signal).then((ZJ => (this.fetchAbort === JJ && (this.fetchAbort = null), ZJ)))
+          const XX = new AbortController;
+          this.fetchAbort = XX, this.fetched = this.fetchWithRetries(XX.signal).then((RX => (this.fetchAbort === XX && (this.fetchAbort = null), RX)))
         }
         return this.fetched
       }
@@ -507,51 +507,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(JJ) {
-        for (let ZJ = 0;; ZJ++) {
-          const cJ = new URL(this.url);
-          if (ZJ > 0 && cJ.searchParams.set("cache-bust", `${Date.now()}-${ZJ}`), await this.fetchWhole(cJ, JJ)) return this.scriptUrl = cJ, !0;
-          if (ZJ >= 3 || JJ.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** ZJ), JJ.aborted) return !1
+      async fetchWithRetries(XX) {
+        for (let RX = 0;; RX++) {
+          const CX = new URL(this.url);
+          if (RX > 0 && CX.searchParams.set("cache-bust", `${Date.now()}-${RX}`), await this.fetchWhole(CX, XX)) return this.scriptUrl = CX, !0;
+          if (RX >= 3 || XX.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** RX), XX.aborted) return !1
         }
       }
-      async fetchWhole(JJ, ZJ) {
-        const cJ = new AbortController;
-        let eJ;
-        const sJ = () => {
-            clearTimeout(eJ), eJ = setTimeout((() => {
-              cJ.abort()
+      async fetchWhole(XX, RX) {
+        const CX = new AbortController;
+        let fX;
+        const aX = () => {
+            clearTimeout(fX), fX = setTimeout((() => {
+              CX.abort()
             }), this.timing.stallMs)
           },
-          nJ = () => {
-            cJ.abort()
+          nX = () => {
+            CX.abort()
           };
-        ZJ.addEventListener("abort", nJ, {
+        RX.addEventListener("abort", nX, {
           once: !0
-        }), sJ();
+        }), aX();
         try {
-          var WJ;
-          const ZJ = await fetch(JJ, {
-            signal: cJ.signal
+          var AX;
+          const RX = await fetch(XX, {
+            signal: CX.signal
           });
-          if (!ZJ.ok) return !1;
-          const eJ = null === (WJ = ZJ.body) || void 0 === WJ ? void 0 : WJ.getReader();
-          if (!eJ) return !1;
+          if (!RX.ok) return !1;
+          const fX = null === (AX = RX.body) || void 0 === AX ? void 0 : AX.getReader();
+          if (!fX) return !1;
           for (;;) {
             const {
-              done: JJ
-            } = await eJ.read();
-            if (JJ) return !0;
-            sJ()
+              done: XX
+            } = await fX.read();
+            if (XX) return !0;
+            aX()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(eJ), ZJ.removeEventListener("abort", nJ)
+          clearTimeout(fX), RX.removeEventListener("abort", nX)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,42 +1,42 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  42462: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => Qc
+  42461: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => MC
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ);
-    const WJ = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
-      PJ = 3e3;
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX);
+    const AX = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"],
+      oX = 3e3;
 
-    function xJ(JJ) {
-      return JJ.down && JJ.inPlay && !JJ.bound
+    function iX(XX) {
+      return XX.down && XX.inPlay && !XX.bound
     }
 
-    function FJ(JJ, ZJ) {
-      let cJ = 0,
-        eJ = JJ.length;
-      for (; cJ < eJ;) {
-        const sJ = cJ + eJ >> 1;
-        JJ[sJ].atMs <= ZJ ? cJ = sJ + 1 : eJ = sJ
+    function LX(XX, RX) {
+      let CX = 0,
+        fX = XX.length;
+      for (; CX < fX;) {
+        const aX = CX + fX >> 1;
+        XX[aX].atMs <= RX ? CX = aX + 1 : fX = aX
       }
-      return cJ - 1
+      return CX - 1
     }
 
-    function iJ(JJ) {
+    function cX(XX) {
       let {
-        code: ZJ,
-        unbound: cJ
-      } = JJ;
-      return `${ZJ}:${cJ}`
+        code: RX,
+        unbound: CX
+      } = XX;
+      return `${RX}:${CX}`
     }
 
-    function hJ(JJ, ZJ) {
-      return ZJ[1] - JJ[1] || (JJ[0] < ZJ[0] ? -1 : 1)
+    function dX(XX, RX) {
+      return RX[1] - XX[1] || (XX[0] < RX[0] ? -1 : 1)
     }
-    const SJ = {
+    const hX = {
       Mouse1: "Left click",
       Mouse2: "Middle click",
       Mouse3: "Right click",
@@ -71,370 +71,370 @@ export const modules = {
       Unidentified: "Another key"
     };
 
-    function RJ(JJ) {
-      var ZJ;
-      const cJ = SJ[JJ];
-      if (void 0 !== cJ) return cJ;
-      const eJ = null !== (ZJ = /^(?:Key|Digit)(.)$/.exec(JJ)) && void 0 !== ZJ ? ZJ : /^Numpad(.+)$/.exec(JJ);
-      return null !== eJ ? JJ.startsWith("Numpad") ? `Num ${eJ[1]}` : eJ[1] : JJ
+    function PX(XX) {
+      var RX;
+      const CX = hX[XX];
+      if (void 0 !== CX) return CX;
+      const fX = null !== (RX = /^(?:Key|Digit)(.)$/.exec(XX)) && void 0 !== RX ? RX : /^Numpad(.+)$/.exec(XX);
+      return null !== fX ? XX.startsWith("Numpad") ? `Num ${fX[1]}` : fX[1] : XX
     }
-    const CJ = 250,
-      tJ = 60;
-    var gJ = cJ(1317);
-    const pJ = 6;
+    const GX = 250,
+      NX = 60;
+    var eX = CX(1373);
+    const bX = 6;
 
-    function qJ(JJ) {
-      const ZJ = Math.max(0, Math.floor(JJ / 1e3)),
-        cJ = Math.floor(ZJ / 3600),
-        eJ = Math.floor(ZJ % 3600 / 60),
-        sJ = String(ZJ % 60).padStart(2, "0");
-      return cJ > 0 ? `${cJ}:${String(eJ).padStart(2,"0")}:${sJ}` : `${eJ}:${sJ}`
-    }
-
-    function jJ(JJ, ZJ) {
-      return getComputedStyle(JJ).getPropertyValue(ZJ).trim()
+    function QX(XX) {
+      const RX = Math.max(0, Math.floor(XX / 1e3)),
+        CX = Math.floor(RX / 3600),
+        fX = Math.floor(RX % 3600 / 60),
+        aX = String(RX % 60).padStart(2, "0");
+      return CX > 0 ? `${CX}:${String(fX).padStart(2,"0")}:${aX}` : `${fX}:${aX}`
     }
 
-    function IJ(JJ, ZJ) {
-      switch (JJ.kind) {
+    function TX(XX, RX) {
+      return getComputedStyle(XX).getPropertyValue(RX).trim()
+    }
+
+    function uX(XX, RX) {
+      switch (XX.kind) {
         case "note":
-          return JJ.label;
+          return XX.label;
         case "hidden":
-          return ZJ.tabHidden;
+          return RX.tabHidden;
         default:
-          return ZJ[JJ.kind]
+          return RX[XX.kind]
       }
     }
 
-    function wJ(JJ) {
+    function jX(XX) {
       let {
-        draw: ZJ,
-        className: cJ
-      } = JJ;
-      const sJ = (0, eJ.useRef)(null);
-      return (0, eJ.useEffect)((() => {
-        const JJ = sJ.current,
-          cJ = JJ.getContext("2d");
-        if (null === ZJ || null === cJ) return;
+        draw: RX,
+        className: CX
+      } = XX;
+      const aX = (0, fX.useRef)(null);
+      return (0, fX.useEffect)((() => {
+        const XX = aX.current,
+          CX = XX.getContext("2d");
+        if (null === RX || null === CX) return;
         const {
-          clientWidth: eJ,
-          clientHeight: nJ
-        } = JJ, WJ = window.devicePixelRatio;
-        JJ.width = Math.round(eJ * WJ), JJ.height = Math.round(nJ * WJ), cJ.setTransform(WJ, 0, 0, WJ, 0, 0), ZJ(cJ, eJ, nJ, JJ)
-      }), [ZJ]), (0, gJ.jsx)("canvas", {
-        ref: sJ,
-        className: cJ
+          clientWidth: fX,
+          clientHeight: nX
+        } = XX, AX = window.devicePixelRatio;
+        XX.width = Math.round(fX * AX), XX.height = Math.round(nX * AX), CX.setTransform(AX, 0, 0, AX, 0, 0), RX(CX, fX, nX, XX)
+      }), [RX]), (0, eX.jsx)("canvas", {
+        ref: aX,
+        className: CX
       })
     }
 
-    function LJ(JJ) {
+    function SX(XX) {
       let {
-        controller: ZJ,
-        frames: cJ,
-        input: sJ,
-        markers: nJ,
-        inactiveRanges: WJ,
-        videoGaps: FJ,
-        labels: iJ
-      } = JJ;
+        controller: RX,
+        frames: CX,
+        input: aX,
+        markers: nX,
+        inactiveRanges: AX,
+        videoGaps: LX,
+        labels: cX
+      } = XX;
       const {
-        timeline: SJ
-      } = ZJ, LJ = (0, eJ.useRef)(null), [AJ, bJ] = (0, eJ.useState)(0), [EJ, HJ] = (0, eJ.useState)(null), aJ = (0, eJ.useRef)(null), vJ = Math.max(1, SJ.durationMs);
-      ! function(JJ, ZJ, cJ) {
-        (0, eJ.useEffect)((() => {
-          let eJ = 0,
-            sJ = NaN;
-          const nJ = () => {
-            var WJ;
-            eJ = requestAnimationFrame(nJ);
-            const PJ = (null !== (WJ = ZJ.current) && void 0 !== WJ ? WJ : JJ.getPositionMs()) / Math.max(1, JJ.timeline.durationMs) * 100;
-            PJ !== sJ && (sJ = PJ, cJ.current.style.setProperty("--brv-position", `${PJ}%`))
+        timeline: hX
+      } = RX, SX = (0, fX.useRef)(null), [zX, WX] = (0, fX.useState)(0), [ZX, JX] = (0, fX.useState)(null), pX = (0, fX.useRef)(null), BX = Math.max(1, hX.durationMs);
+      ! function(XX, RX, CX) {
+        (0, fX.useEffect)((() => {
+          let fX = 0,
+            aX = NaN;
+          const nX = () => {
+            var AX;
+            fX = requestAnimationFrame(nX);
+            const oX = (null !== (AX = RX.current) && void 0 !== AX ? AX : XX.getPositionMs()) / Math.max(1, XX.timeline.durationMs) * 100;
+            oX !== aX && (aX = oX, CX.current.style.setProperty("--brv-position", `${oX}%`))
           };
-          return nJ(), () => {
-            cancelAnimationFrame(eJ)
+          return nX(), () => {
+            cancelAnimationFrame(fX)
           }
-        }), [JJ])
-      }(ZJ, aJ, LJ), (0, eJ.useEffect)((() => {
-        const JJ = LJ.current,
-          ZJ = new ResizeObserver((() => {
-            bJ(JJ.clientWidth)
+        }), [XX])
+      }(RX, pX, SX), (0, fX.useEffect)((() => {
+        const XX = SX.current,
+          RX = new ResizeObserver((() => {
+            WX(XX.clientWidth)
           }));
-        return ZJ.observe(JJ), () => {
-          ZJ.disconnect()
+        return RX.observe(XX), () => {
+          RX.disconnect()
         }
       }), []);
-      const zJ = (0, eJ.useMemo)((() => 0 === AJ ? null : function(JJ, ZJ, cJ) {
-          const eJ = Math.max(1, Math.min(cJ, Math.floor(ZJ.durationMs / CJ))),
-            sJ = ZJ.durationMs / eJ,
-            nJ = new Array(eJ).fill(0);
-          for (const WJ of JJ) ZJ.contains(WJ.atMs) && nJ[Math.min(eJ - 1, Math.floor(ZJ.toPosition(WJ.atMs) / sJ))]++;
+      const VX = (0, fX.useMemo)((() => 0 === zX ? null : function(XX, RX, CX) {
+          const fX = Math.max(1, Math.min(CX, Math.floor(RX.durationMs / GX))),
+            aX = RX.durationMs / fX,
+            nX = new Array(fX).fill(0);
+          for (const AX of XX) RX.contains(AX.atMs) && nX[Math.min(fX - 1, Math.floor(RX.toPosition(AX.atMs) / aX))]++;
           return {
-            bucketMs: sJ,
-            fps: nJ.map((JJ => 0 === JJ ? null : 1e3 * JJ / sJ))
+            bucketMs: aX,
+            fps: nX.map((XX => 0 === XX ? null : 1e3 * XX / aX))
           }
-        }(cJ, SJ, Math.round(AJ))), [cJ, SJ, AJ]),
-        QJ = ZJ.lowFps,
-        VJ = (0, eJ.useMemo)((() => null === zJ ? null : (JJ, ZJ, cJ, eJ) => {
-          ! function(JJ, ZJ, cJ, eJ, sJ, nJ) {
-            JJ.clearRect(0, 0, cJ, eJ);
-            const WJ = cJ / ZJ.fps.length;
-            ZJ.fps.forEach(((ZJ, cJ) => {
-              if (null === ZJ) return;
-              const PJ = Math.max(1, Math.min(ZJ, tJ) / tJ * eJ);
-              JJ.fillStyle = ZJ < sJ ? nJ.lowFps : nJ.fps, JJ.fillRect(cJ * WJ, eJ - PJ, Math.max(1, WJ), PJ)
+        }(CX, hX, Math.round(zX))), [CX, hX, zX]),
+        MX = RX.lowFps,
+        UX = (0, fX.useMemo)((() => null === VX ? null : (XX, RX, CX, fX) => {
+          ! function(XX, RX, CX, fX, aX, nX) {
+            XX.clearRect(0, 0, CX, fX);
+            const AX = CX / RX.fps.length;
+            RX.fps.forEach(((RX, CX) => {
+              if (null === RX) return;
+              const oX = Math.max(1, Math.min(RX, NX) / NX * fX);
+              XX.fillStyle = RX < aX ? nX.lowFps : nX.fps, XX.fillRect(CX * AX, fX - oX, Math.max(1, AX), oX)
             }))
-          }(JJ, zJ, ZJ, cJ, QJ, {
-            fps: jJ(eJ, "--brv-fps"),
-            lowFps: jJ(eJ, "--brv-low-fps")
+          }(XX, VX, RX, CX, MX, {
+            fps: TX(fX, "--brv-fps"),
+            lowFps: TX(fX, "--brv-low-fps")
           })
-        }), [zJ, QJ]),
-        GJ = (0, eJ.useMemo)((() => {
-          if (0 === AJ || !sJ.inputRecorded) return null;
-          const JJ = function(JJ, ZJ, cJ) {
-            const eJ = Math.max(1, ZJ.durationMs) / cJ,
-              sJ = new Array(cJ).fill(0),
-              nJ = new Array(cJ).fill(0);
-            for (const WJ of JJ) {
-              if (!WJ.down || !ZJ.contains(WJ.atMs)) continue;
-              const JJ = Math.min(cJ - 1, Math.floor(ZJ.toPosition(WJ.atMs) / eJ));
-              sJ[JJ]++, xJ(WJ) && nJ[JJ]++
+        }), [VX, MX]),
+        FX = (0, fX.useMemo)((() => {
+          if (0 === zX || !aX.inputRecorded) return null;
+          const XX = function(XX, RX, CX) {
+            const fX = Math.max(1, RX.durationMs) / CX,
+              aX = new Array(CX).fill(0),
+              nX = new Array(CX).fill(0);
+            for (const AX of XX) {
+              if (!AX.down || !RX.contains(AX.atMs)) continue;
+              const XX = Math.min(CX - 1, Math.floor(RX.toPosition(AX.atMs) / fX));
+              aX[XX]++, iX(AX) && nX[XX]++
             }
             return {
-              presses: sJ,
-              unbound: nJ
+              presses: aX,
+              unbound: nX
             }
-          }(sJ.keys, SJ, Math.max(1, Math.round(AJ)));
-          return (ZJ, cJ, eJ, sJ) => {
-            ! function(JJ, ZJ, cJ, eJ, sJ) {
-              JJ.clearRect(0, 0, cJ, eJ);
-              const nJ = cJ / ZJ.presses.length;
-              ZJ.presses.forEach(((cJ, WJ) => {
-                if (0 === cJ) return;
-                const PJ = ZJ.unbound[WJ] > 0;
-                JJ.globalAlpha = PJ ? 1 : Math.min(1, .35 + .15 * cJ), JJ.fillStyle = PJ ? sJ.unbound : sJ.presses, JJ.fillRect(WJ * nJ, 0, Math.max(PJ ? 2 : 1, nJ), eJ)
-              })), JJ.globalAlpha = 1
-            }(ZJ, JJ, cJ, eJ, {
-              presses: jJ(sJ, "--brv-key-press"),
-              unbound: jJ(sJ, "--brv-key-unbound")
+          }(aX.keys, hX, Math.max(1, Math.round(zX)));
+          return (RX, CX, fX, aX) => {
+            ! function(XX, RX, CX, fX, aX) {
+              XX.clearRect(0, 0, CX, fX);
+              const nX = CX / RX.presses.length;
+              RX.presses.forEach(((CX, AX) => {
+                if (0 === CX) return;
+                const oX = RX.unbound[AX] > 0;
+                XX.globalAlpha = oX ? 1 : Math.min(1, .35 + .15 * CX), XX.fillStyle = oX ? aX.unbound : aX.presses, XX.fillRect(AX * nX, 0, Math.max(oX ? 2 : 1, nX), fX)
+              })), XX.globalAlpha = 1
+            }(RX, XX, CX, fX, {
+              presses: TX(aX, "--brv-key-press"),
+              unbound: TX(aX, "--brv-key-unbound")
             })
           }
-        }), [sJ, SJ, AJ]),
-        kJ = (0, eJ.useMemo)((() => function(JJ) {
-          const ZJ = [];
-          for (const eJ of JJ) {
-            var cJ;
-            if (!xJ(eJ)) continue;
-            let JJ = ZJ.at(-1);
-            (void 0 === JJ || eJ.atMs - JJ.endMs > PJ) && (JJ = {
-              startMs: eJ.atMs,
-              endMs: eJ.atMs,
+        }), [aX, hX, zX]),
+        xX = (0, fX.useMemo)((() => function(XX) {
+          const RX = [];
+          for (const fX of XX) {
+            var CX;
+            if (!iX(fX)) continue;
+            let XX = RX.at(-1);
+            (void 0 === XX || fX.atMs - XX.endMs > oX) && (XX = {
+              startMs: fX.atMs,
+              endMs: fX.atMs,
               counts: new Map
-            }, ZJ.push(JJ)), JJ.endMs = eJ.atMs, JJ.counts.set(eJ.code, (null !== (cJ = JJ.counts.get(eJ.code)) && void 0 !== cJ ? cJ : 0) + 1)
+            }, RX.push(XX)), XX.endMs = fX.atMs, XX.counts.set(fX.code, (null !== (CX = XX.counts.get(fX.code)) && void 0 !== CX ? CX : 0) + 1)
           }
-          return ZJ.map((JJ => {
+          return RX.map((XX => {
             let {
-              startMs: ZJ,
-              endMs: cJ,
-              counts: eJ
-            } = JJ;
+              startMs: RX,
+              endMs: CX,
+              counts: fX
+            } = XX;
             return {
-              startMs: ZJ,
-              endMs: cJ,
-              keys: [...eJ].sort(hJ)
+              startMs: RX,
+              endMs: CX,
+              keys: [...fX].sort(dX)
             }
           }))
-        }(sJ.keys.filter((JJ => SJ.contains(JJ.atMs))))), [sJ.keys, SJ]),
-        dJ = JJ => SJ.toPosition(JJ) / vJ * 100,
-        MJ = JJ => dJ(JJ) / 100 * AJ,
-        YJ = JJ => {
-          const ZJ = LJ.current.getBoundingClientRect();
+        }(aX.keys.filter((XX => hX.contains(XX.atMs))))), [aX.keys, hX]),
+        yX = XX => hX.toPosition(XX) / BX * 100,
+        kX = XX => yX(XX) / 100 * zX,
+        mX = XX => {
+          const RX = SX.current.getBoundingClientRect();
           return {
-            px: JJ - ZJ.left,
-            positionMs: Math.max(0, Math.min(ZJ.width, JJ - ZJ.left)) / ZJ.width * vJ
+            px: XX - RX.left,
+            positionMs: Math.max(0, Math.min(RX.width, XX - RX.left)) / RX.width * BX
           }
         },
-        uJ = null === EJ || 0 === AJ ? null : {
-          px: EJ,
-          positionMs: Math.max(0, Math.min(AJ, EJ)) / AJ * vJ
+        vX = null === ZX || 0 === zX ? null : {
+          px: ZX,
+          positionMs: Math.max(0, Math.min(zX, ZX)) / zX * BX
         },
-        OJ = null === uJ || null === zJ ? null : function(JJ, ZJ) {
-          const cJ = Math.max(0, Math.min(JJ.fps.length - 1, Math.floor(ZJ / JJ.bucketMs))),
-            eJ = JJ.fps[cJ];
-          return null === eJ ? null : Math.round(eJ)
-        }(zJ, uJ.positionMs),
-        KJ = null !== uJ && FJ.some((JJ => uJ.px >= MJ(JJ.startMs) && uJ.px < MJ(JJ.endMs))),
-        lJ = null === uJ ? void 0 : nJ.find((JJ => {
-          var ZJ;
-          return uJ.px >= MJ(JJ.atMs) - pJ && uJ.px <= MJ(null !== (ZJ = JJ.endMs) && void 0 !== ZJ ? ZJ : JJ.atMs) + pJ
+        KX = null === vX || null === VX ? null : function(XX, RX) {
+          const CX = Math.max(0, Math.min(XX.fps.length - 1, Math.floor(RX / XX.bucketMs))),
+            fX = XX.fps[CX];
+          return null === fX ? null : Math.round(fX)
+        }(VX, vX.positionMs),
+        qX = null !== vX && LX.some((XX => vX.px >= kX(XX.startMs) && vX.px < kX(XX.endMs))),
+        lX = null === vX ? void 0 : nX.find((XX => {
+          var RX;
+          return vX.px >= kX(XX.atMs) - bX && vX.px <= kX(null !== (RX = XX.endMs) && void 0 !== RX ? RX : XX.atMs) + bX
         })),
-        NJ = null === uJ ? void 0 : kJ.find((JJ => uJ.px >= MJ(JJ.startMs) - pJ && uJ.px <= MJ(JJ.endMs) + pJ));
-      return (0, gJ.jsxs)("div", {
-        ref: LJ,
-        className: sJ.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
-        onPointerDown: JJ => {
-          JJ.currentTarget.setPointerCapture(JJ.pointerId);
-          const ZJ = YJ(JJ.clientX);
-          HJ(ZJ.px), aJ.current = ZJ.positionMs
+        YX = null === vX ? void 0 : xX.find((XX => vX.px >= kX(XX.startMs) - bX && vX.px <= kX(XX.endMs) + bX));
+      return (0, eX.jsxs)("div", {
+        ref: SX,
+        className: aX.inputRecorded ? "brv-seekbar brv-seekbar-with-input" : "brv-seekbar",
+        onPointerDown: XX => {
+          XX.currentTarget.setPointerCapture(XX.pointerId);
+          const RX = mX(XX.clientX);
+          JX(RX.px), pX.current = RX.positionMs
         },
-        onPointerMove: JJ => {
-          const ZJ = YJ(JJ.clientX);
-          HJ(ZJ.px), null !== aJ.current && (aJ.current = ZJ.positionMs)
+        onPointerMove: XX => {
+          const RX = mX(XX.clientX);
+          JX(RX.px), null !== pX.current && (pX.current = RX.positionMs)
         },
-        onPointerUp: JJ => {
-          null !== aJ.current && (ZJ.seekToPosition(YJ(JJ.clientX).positionMs), aJ.current = null)
+        onPointerUp: XX => {
+          null !== pX.current && (RX.seekToPosition(mX(XX.clientX).positionMs), pX.current = null)
         },
         onPointerCancel: () => {
-          aJ.current = null, HJ(null)
+          pX.current = null, JX(null)
         },
         onPointerLeave: () => {
-          HJ(null)
+          JX(null)
         },
-        children: [(0, gJ.jsxs)("div", {
+        children: [(0, eX.jsxs)("div", {
           className: "brv-seekbar-track",
-          children: [(0, gJ.jsx)(wJ, {
-            draw: VJ,
+          children: [(0, eX.jsx)(jX, {
+            draw: UX,
             className: "brv-seekbar-canvas"
-          }), WJ.map((JJ => {
-            const ZJ = dJ(JJ.startMs);
-            return (0, gJ.jsx)("div", {
+          }), AX.map((XX => {
+            const RX = yX(XX.startMs);
+            return (0, eX.jsx)("div", {
               className: "brv-seekbar-inactive",
               style: {
-                left: `${ZJ}%`,
-                width: dJ(JJ.endMs) - ZJ + "%"
+                left: `${RX}%`,
+                width: yX(XX.endMs) - RX + "%"
               }
-            }, JJ.startMs)
-          })), FJ.map((JJ => {
-            const ZJ = dJ(JJ.startMs);
-            return (0, gJ.jsx)("div", {
+            }, XX.startMs)
+          })), LX.map((XX => {
+            const RX = yX(XX.startMs);
+            return (0, eX.jsx)("div", {
               className: "brv-seekbar-video-gap",
               style: {
-                left: `${ZJ}%`,
-                width: dJ(JJ.endMs) - ZJ + "%"
+                left: `${RX}%`,
+                width: yX(XX.endMs) - RX + "%"
               }
-            }, JJ.startMs)
-          })), (0, gJ.jsx)("div", {
+            }, XX.startMs)
+          })), (0, eX.jsx)("div", {
             className: "brv-seekbar-progress"
-          }), null !== uJ && (0, gJ.jsx)("div", {
+          }), null !== vX && (0, eX.jsx)("div", {
             className: "brv-seekbar-hover",
             style: {
-              left: uJ.px
+              left: vX.px
             }
           })]
-        }), sJ.inputRecorded && (0, gJ.jsx)(wJ, {
-          draw: GJ,
+        }), aX.inputRecorded && (0, eX.jsx)(jX, {
+          draw: FX,
           className: "brv-seekbar-input"
-        }), (0, gJ.jsx)("div", {
+        }), (0, eX.jsx)("div", {
           className: "brv-seekbar-markers",
-          children: nJ.map(((JJ, ZJ) => {
-            var cJ;
-            const eJ = dJ(JJ.atMs),
-              sJ = void 0 !== JJ.endMs;
-            return (0, gJ.jsx)("div", {
-              className: `brv-marker brv-marker-${JJ.kind}${sJ?" brv-marker-range":""}`,
+          children: nX.map(((XX, RX) => {
+            var CX;
+            const fX = yX(XX.atMs),
+              aX = void 0 !== XX.endMs;
+            return (0, eX.jsx)("div", {
+              className: `brv-marker brv-marker-${XX.kind}${aX?" brv-marker-range":""}`,
               style: {
-                left: `${eJ}%`,
-                width: sJ ? dJ(null !== (cJ = JJ.endMs) && void 0 !== cJ ? cJ : JJ.atMs) - eJ + "%" : void 0
+                left: `${fX}%`,
+                width: aX ? yX(null !== (CX = XX.endMs) && void 0 !== CX ? CX : XX.atMs) - fX + "%" : void 0
               }
-            }, ZJ)
+            }, RX)
           }))
-        }), (0, gJ.jsx)("div", {
+        }), (0, eX.jsx)("div", {
           className: "brv-seekbar-playhead"
-        }), null !== uJ && (0, gJ.jsxs)("div", {
+        }), null !== vX && (0, eX.jsxs)("div", {
           className: "brv-tooltip",
           style: {
-            left: uJ.px
+            left: vX.px
           },
-          children: [qJ(uJ.positionMs), null !== OJ && ` \xb7 ${iJ.fps(OJ)}`, void 0 !== lJ && ` \xb7 ${IJ(lJ,iJ)}`, KJ && ` \xb7 ${iJ.videoGap}`, void 0 !== NJ && ` \xb7 ${iJ.unboundKeys((yJ=NJ.keys,yJ.map((JJ=>{let[ZJ,cJ]=JJ;return cJ>1?`${RJ(ZJ)} \xd7${cJ}`:RJ(ZJ)})).join(", ")))}`]
+          children: [QX(vX.positionMs), null !== KX && ` \xb7 ${cX.fps(KX)}`, void 0 !== lX && ` \xb7 ${uX(lX,cX)}`, qX && ` \xb7 ${cX.videoGap}`, void 0 !== YX && ` \xb7 ${cX.unboundKeys((DX=YX.keys,DX.map((XX=>{let[RX,CX]=XX;return CX>1?`${PX(RX)} \xd7${CX}`:PX(RX)})).join(", ")))}`]
         })]
       });
-      var yJ
+      var DX
     }
-    var AJ = cJ(5499),
-      bJ = cJ(1201),
-      EJ = cJ(5375),
-      HJ = cJ(1400),
-      aJ = cJ(1536),
-      vJ = cJ(1409),
-      zJ = cJ(7574),
-      QJ = cJ(6082),
-      VJ = cJ(6076);
-    const GJ = [.5, 1, 2, 4, 8, 16];
-    var kJ = cJ(42467);
+    var zX = CX(5379),
+      WX = CX(1275),
+      ZX = CX(5251),
+      JX = CX(1479),
+      pX = CX(1590),
+      BX = CX(1482),
+      VX = CX(7446),
+      MX = CX(5970),
+      UX = CX(5964);
+    const FX = [.5, 1, 2, 4, 8, 16];
+    var xX = CX(42465);
 
-    function dJ(JJ) {
-      const ZJ = JJ.filter((JJ => JJ.endMs > JJ.startMs)).sort(((JJ, ZJ) => JJ.startMs - ZJ.startMs)),
-        cJ = [];
-      for (const eJ of ZJ) {
-        const JJ = cJ.at(-1);
-        void 0 !== JJ && eJ.startMs <= JJ.endMs ? JJ.endMs = Math.max(JJ.endMs, eJ.endMs) : cJ.push({
-          ...eJ
+    function yX(XX) {
+      const RX = XX.filter((XX => XX.endMs > XX.startMs)).sort(((XX, RX) => XX.startMs - RX.startMs)),
+        CX = [];
+      for (const fX of RX) {
+        const XX = CX.at(-1);
+        void 0 !== XX && fX.startMs <= XX.endMs ? XX.endMs = Math.max(XX.endMs, fX.endMs) : CX.push({
+          ...fX
         })
       }
-      return cJ
+      return CX
     }
-    class MJ {
-      constructor(JJ) {
-        this.Mg = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.Mg = dJ(JJ), this.positionStarts = [];
-        let ZJ = 0;
-        for (const cJ of this.Mg) this.positionStarts.push(ZJ), ZJ += cJ.endMs - cJ.startMs;
-        this.durationMs = ZJ
+    class kX {
+      constructor(XX) {
+        this.Je = void 0, this.durationMs = void 0, this.positionStarts = void 0, this.Je = yX(XX), this.positionStarts = [];
+        let RX = 0;
+        for (const CX of this.Je) this.positionStarts.push(RX), RX += CX.endMs - CX.startMs;
+        this.durationMs = RX
       }
       get startMs() {
-        var JJ, ZJ;
-        return null !== (JJ = null === (ZJ = this.Mg[0]) || void 0 === ZJ ? void 0 : ZJ.startMs) && void 0 !== JJ ? JJ : 0
+        var XX, RX;
+        return null !== (XX = null === (RX = this.Je[0]) || void 0 === RX ? void 0 : RX.startMs) && void 0 !== XX ? XX : 0
       }
       get endMs() {
-        var JJ, ZJ;
-        return null !== (JJ = null === (ZJ = this.Mg.at(-1)) || void 0 === ZJ ? void 0 : ZJ.endMs) && void 0 !== JJ ? JJ : 0
+        var XX, RX;
+        return null !== (XX = null === (RX = this.Je.at(-1)) || void 0 === RX ? void 0 : RX.endMs) && void 0 !== XX ? XX : 0
       }
-      toPosition(JJ) {
-        for (let ZJ = 0; ZJ < this.Mg.length; ZJ++) {
-          const cJ = this.Mg[ZJ];
-          if (JJ < cJ.endMs) return this.positionStarts[ZJ] + Math.max(0, JJ - cJ.startMs)
+      toPosition(XX) {
+        for (let RX = 0; RX < this.Je.length; RX++) {
+          const CX = this.Je[RX];
+          if (XX < CX.endMs) return this.positionStarts[RX] + Math.max(0, XX - CX.startMs)
         }
         return this.durationMs
       }
-      toTime(JJ) {
-        const ZJ = Math.max(0, Math.min(this.durationMs, JJ));
-        for (let cJ = this.Mg.length - 1; cJ >= 0; cJ--)
-          if (ZJ >= this.positionStarts[cJ]) return this.Mg[cJ].startMs + (ZJ - this.positionStarts[cJ]);
+      toTime(XX) {
+        const RX = Math.max(0, Math.min(this.durationMs, XX));
+        for (let CX = this.Je.length - 1; CX >= 0; CX--)
+          if (RX >= this.positionStarts[CX]) return this.Je[CX].startMs + (RX - this.positionStarts[CX]);
         return this.startMs
       }
-      contains(JJ) {
-        return this.Mg.some((ZJ => JJ >= ZJ.startMs && JJ < ZJ.endMs))
+      contains(XX) {
+        return this.Je.some((RX => XX >= RX.startMs && XX < RX.endMs))
       }
-      nextPlayableTime(JJ) {
-        for (const ZJ of this.Mg) {
-          if (JJ < ZJ.startMs) return ZJ.startMs;
-          if (JJ < ZJ.endMs) return JJ
+      nextPlayableTime(XX) {
+        for (const RX of this.Je) {
+          if (XX < RX.startMs) return RX.startMs;
+          if (XX < RX.endMs) return XX
         }
         return null
       }
     }
 
-    function YJ(JJ) {
-      return [...JJ].sort(((JJ, ZJ) => JJ.startMs - ZJ.startMs))
+    function mX(XX) {
+      return [...XX].sort(((XX, RX) => XX.startMs - RX.startMs))
     }
 
-    function uJ(JJ, ZJ) {
-      let cJ = 1 / 0,
-        eJ = -1 / 0;
-      const sJ = JJ => {
-        cJ = Math.min(cJ, JJ), eJ = Math.max(eJ, JJ)
+    function vX(XX, RX) {
+      let CX = 1 / 0,
+        fX = -1 / 0;
+      const aX = XX => {
+        CX = Math.min(CX, XX), fX = Math.max(fX, XX)
       };
-      for (const nJ of [...JJ.videoSegments, ...JJ.telemetryChunks]) sJ(nJ.startMs), sJ(nJ.endMs);
-      for (const nJ of JJ.domEvents) sJ(ZJ.toEpoch(nJ.timestamp));
-      return cJ < eJ ? {
-        startMs: cJ,
-        endMs: eJ
+      for (const nX of [...XX.videoSegments, ...XX.telemetryChunks]) aX(nX.startMs), aX(nX.endMs);
+      for (const nX of XX.domEvents) aX(RX.toEpoch(nX.timestamp));
+      return CX < fX ? {
+        startMs: CX,
+        endMs: fX
       } : {
         startMs: 0,
         endMs: 0
       }
     }
-    class OJ {
-      constructor(JJ, ZJ) {
-        this.wallNowMs = ZJ, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = JJ, this.anchorWallMs = ZJ()
+    class KX {
+      constructor(XX, RX) {
+        this.wallNowMs = RX, this.anchorTimeMs = void 0, this.anchorWallMs = void 0, this.playingState = !1, this.speedState = 1, this.anchorTimeMs = XX, this.anchorWallMs = RX()
       }
       get playing() {
         return this.playingState
@@ -445,8 +445,8 @@ export const modules = {
       timeMs() {
         return this.timeAtWall(this.wallNowMs())
       }
-      timeAtWall(JJ) {
-        return this.playingState ? this.anchorTimeMs + (JJ - this.anchorWallMs) * this.speedState : this.anchorTimeMs
+      timeAtWall(XX) {
+        return this.playingState ? this.anchorTimeMs + (XX - this.anchorWallMs) * this.speedState : this.anchorTimeMs
       }
       play() {
         this.reanchor(), this.playingState = !0
@@ -454,119 +454,119 @@ export const modules = {
       pause() {
         this.reanchor(), this.playingState = !1
       }
-      seek(JJ) {
-        this.anchorTimeMs = JJ, this.anchorWallMs = this.wallNowMs()
+      seek(XX) {
+        this.anchorTimeMs = XX, this.anchorWallMs = this.wallNowMs()
       }
-      setSpeed(JJ) {
-        this.reanchor(), this.speedState = JJ
+      setSpeed(XX) {
+        this.reanchor(), this.speedState = XX
       }
       reanchor() {
-        const JJ = this.wallNowMs();
-        this.anchorTimeMs = this.timeAtWall(JJ), this.anchorWallMs = JJ
+        const XX = this.wallNowMs();
+        this.anchorTimeMs = this.timeAtWall(XX), this.anchorWallMs = XX
       }
     }
-    const KJ = "bloxd-clock";
-    class lJ {
-      constructor(JJ) {
+    const qX = "bloxd-clock";
+    class lX {
+      constructor(XX) {
         this.samples = void 0, this.samples = [];
-        for (const cJ of JJ) {
-          var ZJ;
-          const JJ = cJ.data;
-          cJ.type === kJ.b.Custom && (null === JJ || void 0 === JJ ? void 0 : JJ.tag) === KJ && "number" === typeof(null === (ZJ = JJ.payload) || void 0 === ZJ ? void 0 : ZJ.epochMs) && this.samples.push({
-            domMs: cJ.timestamp,
-            offsetMs: JJ.payload.epochMs - cJ.timestamp
+        for (const CX of XX) {
+          var RX;
+          const XX = CX.data;
+          CX.type === xX.c.Custom && (null === XX || void 0 === XX ? void 0 : XX.tag) === qX && "number" === typeof(null === (RX = XX.payload) || void 0 === RX ? void 0 : RX.epochMs) && this.samples.push({
+            domMs: CX.timestamp,
+            offsetMs: XX.payload.epochMs - CX.timestamp
           })
         }
-        this.samples.sort(((JJ, ZJ) => JJ.domMs - ZJ.domMs))
+        this.samples.sort(((XX, RX) => XX.domMs - RX.domMs))
       }
-      toEpoch(JJ) {
-        return JJ + this.offsetAtDom(JJ)
+      toEpoch(XX) {
+        return XX + this.offsetAtDom(XX)
       }
-      toDom(JJ) {
-        return JJ - this.offsetAtDom(JJ)
+      toDom(XX) {
+        return XX - this.offsetAtDom(XX)
       }
-      offsetAtDom(JJ) {
-        var ZJ, cJ;
-        let eJ = 0,
-          sJ = this.samples.length - 1;
-        for (; eJ < sJ;) {
-          const ZJ = Math.ceil((eJ + sJ) / 2);
-          this.samples[ZJ].domMs <= JJ ? eJ = ZJ : sJ = ZJ - 1
+      offsetAtDom(XX) {
+        var RX, CX;
+        let fX = 0,
+          aX = this.samples.length - 1;
+        for (; fX < aX;) {
+          const RX = Math.ceil((fX + aX) / 2);
+          this.samples[RX].domMs <= XX ? fX = RX : aX = RX - 1
         }
-        return null !== (ZJ = null === (cJ = this.samples[eJ]) || void 0 === cJ ? void 0 : cJ.offsetMs) && void 0 !== ZJ ? ZJ : 0
+        return null !== (RX = null === (CX = this.samples[fX]) || void 0 === CX ? void 0 : CX.offsetMs) && void 0 !== RX ? RX : 0
       }
     }
-    const NJ = new Set([kJ.e.MouseMove, kJ.e.MouseInteraction, kJ.e.Scroll, kJ.e.Input, kJ.e.TouchMove, kJ.e.Drag]),
-      yJ = "bloxd-active",
-      DJ = "player_death",
-      BJ = "error",
-      rJ = {
+    const YX = new Set([xX.d.MouseMove, xX.d.MouseInteraction, xX.d.Scroll, xX.d.Input, xX.d.TouchMove, xX.d.Drag]),
+      DX = "bloxd-active",
+      IX = "player_death",
+      wX = "error",
+      HX = {
         $exception: "error",
-        [BJ]: "error",
+        [wX]: "error",
         death: "death",
-        [DJ]: "death"
+        [IX]: "death"
       };
 
-    function mJ(JJ, ZJ, cJ) {
-      return function(JJ, ZJ) {
-        const cJ = [];
-        for (const eJ of JJ) {
-          let JJ = eJ.startMs;
-          for (const sJ of ZJ) sJ.endMs <= JJ || sJ.startMs >= eJ.endMs || (sJ.startMs > JJ && cJ.push({
-            startMs: JJ,
-            endMs: sJ.startMs
-          }), JJ = Math.max(JJ, sJ.endMs));
-          JJ < eJ.endMs && cJ.push({
-            startMs: JJ,
-            endMs: eJ.endMs
+    function sX(XX, RX, CX) {
+      return function(XX, RX) {
+        const CX = [];
+        for (const fX of XX) {
+          let XX = fX.startMs;
+          for (const aX of RX) aX.endMs <= XX || aX.startMs >= fX.endMs || (aX.startMs > XX && CX.push({
+            startMs: XX,
+            endMs: aX.startMs
+          }), XX = Math.max(XX, aX.endMs));
+          XX < fX.endMs && CX.push({
+            startMs: XX,
+            endMs: fX.endMs
           })
         }
-        return cJ
-      }(function(JJ) {
-        const ZJ = [];
-        for (const cJ of JJ) {
-          const JJ = ZJ.at(-1);
-          void 0 !== JJ && cJ.atMs - JJ.endMs <= 5e3 ? JJ.endMs = cJ.atMs : ZJ.push({
-            startMs: cJ.atMs,
-            endMs: cJ.atMs
+        return CX
+      }(function(XX) {
+        const RX = [];
+        for (const CX of XX) {
+          const XX = RX.at(-1);
+          void 0 !== XX && CX.atMs - XX.endMs <= 5e3 ? XX.endMs = CX.atMs : RX.push({
+            startMs: CX.atMs,
+            endMs: CX.atMs
           })
         }
-        return ZJ
-      }(JJ), dJ([...ZJ, ...cJ])).filter((JJ => JJ.endMs - JJ.startMs >= 1e3))
+        return RX
+      }(XX), yX([...RX, ...CX])).filter((XX => XX.endMs - XX.startMs >= 1e3))
     }
 
-    function fJ(JJ) {
-      var ZJ, cJ, eJ;
-      return JJ.type === kJ.b.IncrementalSnapshot ? NJ.has(null !== (cJ = null === (eJ = JJ.data) || void 0 === eJ ? void 0 : eJ.source) && void 0 !== cJ ? cJ : -1) : JJ.type === kJ.b.Custom && (null === (ZJ = JJ.data) || void 0 === ZJ ? void 0 : ZJ.tag) === yJ
+    function OX(XX) {
+      var RX, CX, fX;
+      return XX.type === xX.c.IncrementalSnapshot ? YX.has(null !== (CX = null === (fX = XX.data) || void 0 === fX ? void 0 : fX.source) && void 0 !== CX ? CX : -1) : XX.type === xX.c.Custom && (null === (RX = XX.data) || void 0 === RX ? void 0 : RX.tag) === DX
     }
 
-    function XJ(JJ, ZJ) {
-      const cJ = [];
-      for (const WJ of JJ)
-        if (WJ.type === kJ.b.Custom) {
-          var eJ;
-          const JJ = null === (eJ = WJ.data) || void 0 === eJ ? void 0 : eJ.tag,
-            sJ = void 0 === JJ ? void 0 : rJ[JJ];
-          void 0 !== sJ && cJ.push({
-            kind: sJ,
-            atMs: ZJ.toEpoch(WJ.timestamp)
+    function gX(XX, RX) {
+      const CX = [];
+      for (const AX of XX)
+        if (AX.type === xX.c.Custom) {
+          var fX;
+          const XX = null === (fX = AX.data) || void 0 === fX ? void 0 : fX.tag,
+            aX = void 0 === XX ? void 0 : HX[XX];
+          void 0 !== aX && CX.push({
+            kind: aX,
+            atMs: RX.toEpoch(AX.timestamp)
           })
-        } else if (WJ.type === kJ.b.Plugin) {
-        var sJ, nJ;
-        const JJ = WJ.data;
-        "rrweb/console@1" !== (null === JJ || void 0 === JJ ? void 0 : JJ.plugin) || "error" !== (null === (sJ = JJ.payload) || void 0 === sJ ? void 0 : sJ.level) && "assert" !== (null === (nJ = JJ.payload) || void 0 === nJ ? void 0 : nJ.level) || cJ.push({
+        } else if (AX.type === xX.c.Plugin) {
+        var aX, nX;
+        const XX = AX.data;
+        "rrweb/console@1" !== (null === XX || void 0 === XX ? void 0 : XX.plugin) || "error" !== (null === (aX = XX.payload) || void 0 === aX ? void 0 : aX.level) && "assert" !== (null === (nX = XX.payload) || void 0 === nX ? void 0 : nX.level) || CX.push({
           kind: "error",
-          atMs: ZJ.toEpoch(WJ.timestamp)
+          atMs: RX.toEpoch(AX.timestamp)
         })
       }
-      return cJ
+      return CX
     }
-    const UJ = 3e6;
-    class TJ {
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UJ;
-        this.fetchUrls = JJ, this.onUrls = ZJ, this.wallNowMs = cJ, this.refreshableAfterMs = eJ, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = cJ()
+    const EX = 3e6;
+    class tX {
+      constructor(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : EX;
+        this.fetchUrls = XX, this.onUrls = RX, this.wallNowMs = CX, this.refreshableAfterMs = fX, this.lastRefreshWallMs = -1 / 0, this.urlsFetchedAtWallMs = void 0, this.inFlight = !1, this.timer = null, this.destroyed = !1, this.urlsFetchedAtWallMs = CX()
       }
       get refreshing() {
         return this.inFlight
@@ -574,91 +574,91 @@ export const modules = {
       request() {
         if (null === this.fetchUrls || this.destroyed || null !== this.timer || this.inFlight) return;
         if (this.wallNowMs() - this.urlsFetchedAtWallMs < this.refreshableAfterMs) return;
-        const JJ = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
-        JJ > 0 ? this.timer = setTimeout((() => {
+        const XX = this.lastRefreshWallMs + 6e4 - this.wallNowMs();
+        XX > 0 ? this.timer = setTimeout((() => {
           this.timer = null, this.request()
-        }), JJ) : this.start(this.fetchUrls)
+        }), XX) : this.start(this.fetchUrls)
       }
       destroy() {
         this.destroyed = !0, null !== this.timer && clearTimeout(this.timer)
       }
-      start(JJ) {
+      start(XX) {
         this.inFlight = !0;
-        const ZJ = this.wallNowMs();
-        this.lastRefreshWallMs = ZJ;
-        let cJ = !1;
-        JJ().then((JJ => {
-          this.destroyed || (this.urlsFetchedAtWallMs = ZJ, this.onUrls(JJ))
-        })).catch((JJ => {
-          console.error("Failed to refresh the replay's URLs.", JJ), cJ = !0
+        const RX = this.wallNowMs();
+        this.lastRefreshWallMs = RX;
+        let CX = !1;
+        XX().then((XX => {
+          this.destroyed || (this.urlsFetchedAtWallMs = RX, this.onUrls(XX))
+        })).catch((XX => {
+          console.error("Failed to refresh the replay's URLs.", XX), CX = !0
         })).finally((() => {
-          this.inFlight = !1, cJ && this.request()
+          this.inFlight = !1, CX && this.request()
         }))
       }
     }
-    class oJ {
-      constructor(JJ, ZJ) {
-        let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
-          eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : UJ;
-        this.source = JJ, this.description = ZJ, this.wallNowMs = cJ, this.refreshableAfterMs = eJ, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
+    class rX {
+      constructor(XX, RX) {
+        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now,
+          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : EX;
+        this.source = XX, this.description = RX, this.wallNowMs = CX, this.refreshableAfterMs = fX, this.entries = new Map, this.unavailable = new Set, this.inFlight = !1, this.failedFetches = 0, this.retryAtWallMs = -1 / 0, this.destroyed = !1
       }
-      reset(JJ) {
+      reset(XX) {
         this.entries.clear(), this.unavailable.clear(), this.failedFetches = 0, this.retryAtWallMs = -1 / 0;
-        const ZJ = this.wallNowMs();
-        for (const cJ of JJ) this.entries.set(cJ.sequence, {
-          urls: cJ,
-          fetchedAtWallMs: ZJ
+        const RX = this.wallNowMs();
+        for (const CX of XX) this.entries.set(CX.sequence, {
+          urls: CX,
+          fetchedAtWallMs: RX
         })
       }
-      get(JJ) {
-        const ZJ = this.getFresh(JJ);
-        return null !== ZJ ? ZJ : null === this.source || this.unavailable.has(JJ) || this.failedFetches > 0 ? "failed" : "pending"
+      get(XX) {
+        const RX = this.getFresh(XX);
+        return null !== RX ? RX : null === this.source || this.unavailable.has(XX) || this.failedFetches > 0 ? "failed" : "pending"
       }
-      needs(JJ) {
-        return null === this.getFresh(JJ) && !this.unavailable.has(JJ)
+      needs(XX) {
+        return null === this.getFresh(XX) && !this.unavailable.has(XX)
       }
-      request(JJ) {
+      request(XX) {
         if (null === this.source || this.inFlight || this.failedFetches >= 3 || this.wallNowMs() < this.retryAtWallMs) return;
-        const ZJ = JJ.filter((JJ => this.needs(JJ)));
-        ZJ.length > 0 && this.fetch(this.source, ZJ.slice(0, this.source.maxSequences))
+        const RX = XX.filter((XX => this.needs(XX)));
+        RX.length > 0 && this.fetch(this.source, RX.slice(0, this.source.maxSequences))
       }
       destroy() {
         this.destroyed = !0
       }
-      getFresh(JJ) {
-        const ZJ = this.entries.get(JJ);
-        return void 0 === ZJ ? null : null === this.source || this.wallNowMs() - ZJ.fetchedAtWallMs < this.refreshableAfterMs ? ZJ.urls : null
+      getFresh(XX) {
+        const RX = this.entries.get(XX);
+        return void 0 === RX ? null : null === this.source || this.wallNowMs() - RX.fetchedAtWallMs < this.refreshableAfterMs ? RX.urls : null
       }
-      fetch(JJ, ZJ) {
+      fetch(XX, RX) {
         this.inFlight = !0;
-        const cJ = this.wallNowMs();
-        JJ.load(ZJ).then((JJ => {
+        const CX = this.wallNowMs();
+        XX.load(RX).then((XX => {
           if (this.destroyed) return;
           this.failedFetches = 0;
-          const eJ = new Set;
-          for (const ZJ of JJ) this.entries.set(ZJ.sequence, {
-            urls: ZJ,
-            fetchedAtWallMs: cJ
-          }), eJ.add(ZJ.sequence);
-          for (const cJ of ZJ) eJ.has(cJ) || (console.warn(`Replay sequence ${cJ} has no ${this.description}.`), this.unavailable.add(cJ))
-        })).catch((JJ => {
-          console.error(`Failed to fetch the replay's ${this.description}.`, JJ), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
+          const fX = new Set;
+          for (const RX of XX) this.entries.set(RX.sequence, {
+            urls: RX,
+            fetchedAtWallMs: CX
+          }), fX.add(RX.sequence);
+          for (const CX of RX) fX.has(CX) || (console.warn(`Replay sequence ${CX} has no ${this.description}.`), this.unavailable.add(CX))
+        })).catch((XX => {
+          console.error(`Failed to fetch the replay's ${this.description}.`, XX), this.failedFetches++, this.retryAtWallMs = this.wallNowMs() + 6e4
         })).finally((() => {
           this.inFlight = !1
         }))
       }
     }
-    class JZ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        let sJ = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          nJ = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
-          WJ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : UJ;
-        this.load = ZJ, this.onLoaded = cJ, this.onFailed = eJ, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = ZZ([]), this.hidden = [], this.destroyed = !1, this.chunks = [...JJ].sort(((JJ, ZJ) => JJ.startMs - ZJ.startMs)).map((JJ => ({
-          chunk: JJ,
+    class XR {
+      constructor(XX, RX, CX, fX) {
+        let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          nX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : Date.now,
+          AX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : EX;
+        this.load = RX, this.onLoaded = CX, this.onFailed = fX, this.chunks = void 0, this.urls = void 0, this.loading = 0, this.merged = RR([]), this.hidden = [], this.destroyed = !1, this.chunks = [...XX].sort(((XX, RX) => XX.startMs - RX.startMs)).map((XX => ({
+          chunk: XX,
           status: "idle",
           attempts: 0,
           telemetry: null
-        }))), this.urls = new oJ(sJ, "telemetry URLs", nJ, WJ), this.urls.reset(eZ(JJ))
+        }))), this.urls = new rX(aX, "telemetry URLs", nX, AX), this.urls.reset(fR(XX))
       }
       get telemetry() {
         return this.merged
@@ -667,145 +667,145 @@ export const modules = {
         return this.hidden
       }
       get loadedCount() {
-        return this.chunks.filter((JJ => "loaded" === JJ.status)).length
+        return this.chunks.filter((XX => "loaded" === XX.status)).length
       }
-      update(JJ, ZJ, cJ) {
+      update(XX, RX, CX) {
         if (null === this.load || this.destroyed) return;
-        const eJ = ZJ.toPosition(JJ),
-          sJ = ZJ.toTime(eJ - 1e4),
-          nJ = ZJ.toTime(eJ + 6e4 * Math.max(1, cJ)),
-          WJ = ZJ.toTime(eJ + 12e4 * Math.max(1, cJ)),
-          PJ = this.chunks.filter((JJ => "idle" === JJ.status && JJ.chunk.endMs >= sJ && JJ.chunk.startMs <= WJ)).sort(((ZJ, cJ) => sZ(JJ, ZJ.chunk) - sZ(JJ, cJ.chunk)));
-        this.urls.request(PJ.flatMap((JJ => {
-          var ZJ;
+        const fX = RX.toPosition(XX),
+          aX = RX.toTime(fX - 1e4),
+          nX = RX.toTime(fX + 6e4 * Math.max(1, CX)),
+          AX = RX.toTime(fX + 12e4 * Math.max(1, CX)),
+          oX = this.chunks.filter((XX => "idle" === XX.status && XX.chunk.endMs >= aX && XX.chunk.startMs <= AX)).sort(((RX, CX) => aR(XX, RX.chunk) - aR(XX, CX.chunk)));
+        this.urls.request(oX.flatMap((XX => {
+          var RX;
           let {
-            chunk: cJ
-          } = JJ;
-          return null !== (ZJ = cJ.sequence) && void 0 !== ZJ ? ZJ : []
+            chunk: CX
+          } = XX;
+          return null !== (RX = CX.sequence) && void 0 !== RX ? RX : []
         })));
-        for (const xJ of PJ) {
+        for (const iX of oX) {
           if (this.loading >= 3) return;
-          const JJ = xJ.chunk.startMs <= nJ ? this.getUrl(xJ.chunk) : null;
-          null !== JJ && this.startLoad(xJ, JJ, this.load)
+          const XX = iX.chunk.startMs <= nX ? this.getUrl(iX.chunk) : null;
+          null !== XX && this.startLoad(iX, XX, this.load)
         }
       }
-      replaceUrls(JJ) {
-        this.urls.reset(eZ(JJ));
-        for (const ZJ of this.chunks) {
-          const cJ = JJ.find((JJ => JJ.startMs === ZJ.chunk.startMs && JJ.endMs === ZJ.chunk.endMs));
-          void 0 !== cJ && (ZJ.chunk = cJ, "failed" === ZJ.status && (ZJ.status = "idle"))
+      replaceUrls(XX) {
+        this.urls.reset(fR(XX));
+        for (const RX of this.chunks) {
+          const CX = XX.find((XX => XX.startMs === RX.chunk.startMs && XX.endMs === RX.chunk.endMs));
+          void 0 !== CX && (RX.chunk = CX, "failed" === RX.status && (RX.status = "idle"))
         }
       }
       destroy() {
         this.destroyed = !0, this.urls.destroy()
       }
-      getUrl(JJ) {
-        var ZJ;
-        if (void 0 === JJ.sequence) return null !== (ZJ = JJ.url) && void 0 !== ZJ ? ZJ : null;
-        const cJ = this.urls.get(JJ.sequence);
-        return "string" === typeof cJ ? null : cJ.url
+      getUrl(XX) {
+        var RX;
+        if (void 0 === XX.sequence) return null !== (RX = XX.url) && void 0 !== RX ? RX : null;
+        const CX = this.urls.get(XX.sequence);
+        return "string" === typeof CX ? null : CX.url
       }
-      startLoad(JJ, ZJ, cJ) {
-        JJ.status = "loading", JJ.attempts++, this.loading++, cJ(ZJ).then((ZJ => {
-          this.destroyed || (JJ.status = "loaded", JJ.telemetry = ZJ, this.merge(), this.onLoaded())
-        })).catch((ZJ => {
-          this.destroyed || (console.error(`Failed to load replay telemetry for ${JJ.chunk.startMs}-${JJ.chunk.endMs}.`, ZJ), JJ.status = JJ.attempts < 2 ? "idle" : "failed", this.onFailed())
+      startLoad(XX, RX, CX) {
+        XX.status = "loading", XX.attempts++, this.loading++, CX(RX).then((RX => {
+          this.destroyed || (XX.status = "loaded", XX.telemetry = RX, this.merge(), this.onLoaded())
+        })).catch((RX => {
+          this.destroyed || (console.error(`Failed to load replay telemetry for ${XX.chunk.startMs}-${XX.chunk.endMs}.`, RX), XX.status = XX.attempts < 2 ? "idle" : "failed", this.onFailed())
         })).finally((() => {
           this.loading--
         }))
       }
       merge() {
-        const JJ = [];
-        let ZJ = !1;
-        for (const eJ of this.chunks) {
-          const cJ = JJ.at(-1);
-          if (null === eJ.telemetry) {
-            ZJ = !1;
+        const XX = [];
+        let RX = !1;
+        for (const fX of this.chunks) {
+          const CX = XX.at(-1);
+          if (null === fX.telemetry) {
+            RX = !1;
             continue
           }
-          const sJ = cZ(eJ.telemetry, eJ.chunk);
-          void 0 !== cJ && ZJ && eJ.chunk.startMs <= cJ.endMs + 1e3 ? (cJ.telemetry.push(sJ), cJ.endMs = eJ.chunk.endMs) : (JJ.push({
-            telemetry: [sJ],
-            endMs: eJ.chunk.endMs
-          }), ZJ = !0)
+          const aX = CR(fX.telemetry, fX.chunk);
+          void 0 !== CX && RX && fX.chunk.startMs <= CX.endMs + 1e3 ? (CX.telemetry.push(aX), CX.endMs = fX.chunk.endMs) : (XX.push({
+            telemetry: [aX],
+            endMs: fX.chunk.endMs
+          }), RX = !0)
         }
-        const cJ = JJ.map((JJ => function(JJ, ZJ) {
-          const cJ = JJ.actions.at(-1);
-          if (void 0 === cJ || 0 === cJ.bits) return JJ;
+        const CX = XX.map((XX => function(XX, RX) {
+          const CX = XX.actions.at(-1);
+          if (void 0 === CX || 0 === CX.bits) return XX;
           return {
-            ...JJ,
-            actions: [...JJ.actions, {
-              atMs: ZJ,
+            ...XX,
+            actions: [...XX.actions, {
+              atMs: RX,
               bits: 0
             }]
           }
-        }(ZZ(JJ.telemetry), JJ.endMs)));
-        this.merged = ZZ(cJ), this.hidden = cJ.flatMap(((ZJ, cJ) => function(JJ, ZJ) {
-          const cJ = [];
-          let eJ = null;
+        }(RR(XX.telemetry), XX.endMs)));
+        this.merged = RR(CX), this.hidden = CX.flatMap(((RX, CX) => function(XX, RX) {
+          const CX = [];
+          let fX = null;
           for (const {
-              atMs: sJ,
-              event: nJ
+              atMs: aX,
+              event: nX
             }
-            of JJ.events) "hidden" === nJ && null === eJ ? eJ = sJ : "visible" === nJ && null !== eJ && (cJ.push({
-            startMs: eJ,
-            endMs: sJ
-          }), eJ = null);
-          return null !== eJ && cJ.push({
-            startMs: eJ,
-            endMs: ZJ
-          }), dJ(cJ)
-        }(ZJ, JJ[cJ].endMs)))
+            of XX.events) "hidden" === nX && null === fX ? fX = aX : "visible" === nX && null !== fX && (CX.push({
+            startMs: fX,
+            endMs: aX
+          }), fX = null);
+          return null !== fX && CX.push({
+            startMs: fX,
+            endMs: RX
+          }), yX(CX)
+        }(RX, XX[CX].endMs)))
       }
     }
 
-    function ZZ(JJ) {
+    function RR(XX) {
       return {
-        inputRecorded: JJ.some((JJ => JJ.keys.length > 0)),
-        frames: JJ.flatMap((JJ => JJ.frames)),
-        states: JJ.flatMap((JJ => JJ.states)),
-        events: JJ.flatMap((JJ => JJ.events)),
-        actions: JJ.flatMap((JJ => JJ.actions)),
-        keys: JJ.flatMap((JJ => JJ.keys))
+        inputRecorded: XX.some((XX => XX.keys.length > 0)),
+        frames: XX.flatMap((XX => XX.frames)),
+        states: XX.flatMap((XX => XX.states)),
+        events: XX.flatMap((XX => XX.events)),
+        actions: XX.flatMap((XX => XX.actions)),
+        keys: XX.flatMap((XX => XX.keys))
       }
     }
 
-    function cZ(JJ, ZJ) {
+    function CR(XX, RX) {
       const {
-        actions: cJ
-      } = JJ;
-      return !JJ.inputRecorded || cJ.length > 0 && cJ[0].atMs <= ZJ.startMs + 1 ? JJ : {
-        ...JJ,
+        actions: CX
+      } = XX;
+      return !XX.inputRecorded || CX.length > 0 && CX[0].atMs <= RX.startMs + 1 ? XX : {
+        ...XX,
         actions: [{
-          atMs: ZJ.startMs,
+          atMs: RX.startMs,
           bits: 0
-        }, ...cJ]
+        }, ...CX]
       }
     }
 
-    function eZ(JJ) {
-      return JJ.flatMap((JJ => {
+    function fR(XX) {
+      return XX.flatMap((XX => {
         let {
-          sequence: ZJ,
-          url: cJ
-        } = JJ;
-        return void 0 === ZJ || void 0 === cJ ? [] : [{
-          sequence: ZJ,
-          url: cJ
+          sequence: RX,
+          url: CX
+        } = XX;
+        return void 0 === RX || void 0 === CX ? [] : [{
+          sequence: RX,
+          url: CX
         }]
       }))
     }
 
-    function sZ(JJ, ZJ) {
-      return JJ < ZJ.startMs ? ZJ.startMs - JJ : JJ > ZJ.endMs ? 2 * (JJ - ZJ.endMs) : 0
+    function aR(XX, RX) {
+      return XX < RX.startMs ? RX.startMs - XX : XX > RX.endMs ? 2 * (XX - RX.endMs) : 0
     }
-    class nZ {
-      constructor(JJ, ZJ, cJ, eJ) {
-        this.data = JJ, this.domClock = ZJ, this.timeline = cJ, this.options = eJ, this.telemetry = void 0, this.activityTimes = void 0, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.activityTimes = function(JJ, ZJ) {
-          return JJ.filter(fJ).map((JJ => ZJ.toEpoch(JJ.timestamp)))
-        }(JJ.domEvents, ZJ), this.telemetry = new JZ(JJ.telemetryChunks, eJ.loadTelemetryChunk, (() => {
+    class nR {
+      constructor(XX, RX, CX, fX) {
+        this.data = XX, this.domClock = RX, this.timeline = CX, this.options = fX, this.telemetry = void 0, this.activityTimes = void 0, this.markerList = [], this.inactiveRangeList = [], this.videoGapRanges = [], this.activityTimes = function(XX, RX) {
+          return XX.filter(OX).map((XX => RX.toEpoch(XX.timestamp)))
+        }(XX.domEvents, RX), this.telemetry = new XR(XX.telemetryChunks, fX.loadTelemetryChunk, (() => {
           this.rebuild()
-        }), eJ.onTelemetryFailed, eJ.telemetryUrls), this.rebuild()
+        }), fX.onTelemetryFailed, fX.telemetryUrls), this.rebuild()
       }
       get markers() {
         return this.markerList
@@ -825,257 +825,257 @@ export const modules = {
       get telemetryChunksLoaded() {
         return this.telemetry.loadedCount
       }
-      update(JJ, ZJ) {
-        this.telemetry.update(JJ, this.timeline, ZJ)
+      update(XX, RX) {
+        this.telemetry.update(XX, this.timeline, RX)
       }
-      replaceTelemetryUrls(JJ) {
-        this.telemetry.replaceUrls(JJ)
+      replaceTelemetryUrls(XX) {
+        this.telemetry.replaceUrls(XX)
       }
       destroy() {
         this.telemetry.destroy()
       }
-      isHiddenAt(JJ) {
-        return this.telemetry.hiddenRanges.some(WZ(JJ))
+      isHiddenAt(XX) {
+        return this.telemetry.hiddenRanges.some(AR(XX))
       }
-      isVideoGapAt(JJ) {
-        return this.videoGapRanges.some(WZ(JJ))
+      isVideoGapAt(XX) {
+        return this.videoGapRanges.some(AR(XX))
       }
       rebuild() {
-        const JJ = this.telemetry.telemetry,
-          ZJ = this.telemetry.hiddenRanges;
-        this.videoGapRanges = mJ(JJ.frames, this.data.videoSegments, ZJ), this.inactiveRangeList = function(JJ, ZJ, cJ, eJ) {
-          const sJ = [...ZJ];
-          if (JJ.length > 0) {
-            const ZJ = [cJ.startMs, ...JJ, cJ.endMs];
-            for (let JJ = 1; JJ < ZJ.length; JJ++) {
-              const cJ = ZJ[JJ - 1],
-                nJ = ZJ[JJ] - 1e3;
-              nJ - cJ >= eJ && sJ.push({
-                startMs: cJ,
-                endMs: nJ
+        const XX = this.telemetry.telemetry,
+          RX = this.telemetry.hiddenRanges;
+        this.videoGapRanges = sX(XX.frames, this.data.videoSegments, RX), this.inactiveRangeList = function(XX, RX, CX, fX) {
+          const aX = [...RX];
+          if (XX.length > 0) {
+            const RX = [CX.startMs, ...XX, CX.endMs];
+            for (let XX = 1; XX < RX.length; XX++) {
+              const CX = RX[XX - 1],
+                nX = RX[XX] - 1e3;
+              nX - CX >= fX && aX.push({
+                startMs: CX,
+                endMs: nX
               })
             }
           }
-          return dJ(sJ).filter((JJ => JJ.endMs - JJ.startMs >= eJ))
-        }(this.activityTimes, ZJ, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(JJ) {
+          return yX(aX).filter((XX => XX.endMs - XX.startMs >= fX))
+        }(this.activityTimes, RX, this.timeline, this.options.inactivityThresholdMs), this.markerList = function(XX) {
           const {
-            timeline: ZJ
-          } = JJ;
-          return [...XJ(JJ.domEvents, JJ.domClock), ...JJ.telemetry.events.filter((JJ => {
+            timeline: RX
+          } = XX;
+          return [...gX(XX.domEvents, XX.domClock), ...XX.telemetry.events.filter((XX => {
             let {
-              event: ZJ
-            } = JJ;
-            return "contextLost" === ZJ
-          })).map((JJ => {
+              event: RX
+            } = XX;
+            return "contextLost" === RX
+          })).map((XX => {
             let {
-              atMs: ZJ
-            } = JJ;
+              atMs: RX
+            } = XX;
             return {
               kind: "graphicsCrash",
-              atMs: ZJ
+              atMs: RX
             }
-          })), ...JJ.hidden.map((JJ => ({
+          })), ...XX.hidden.map((XX => ({
             kind: "hidden",
-            atMs: JJ.startMs,
-            endMs: JJ.endMs
-          }))), ...JJ.extraMarkers].filter((JJ => JJ.atMs >= ZJ.startMs && JJ.atMs <= ZJ.endMs && (ZJ.contains(JJ.atMs) || ZJ.contains(JJ.atMs - 1)))).sort(((JJ, ZJ) => JJ.atMs - ZJ.atMs))
+            atMs: XX.startMs,
+            endMs: XX.endMs
+          }))), ...XX.extraMarkers].filter((XX => XX.atMs >= RX.startMs && XX.atMs <= RX.endMs && (RX.contains(XX.atMs) || RX.contains(XX.atMs - 1)))).sort(((XX, RX) => XX.atMs - RX.atMs))
         }({
           domEvents: this.data.domEvents,
           domClock: this.domClock,
-          telemetry: JJ,
+          telemetry: XX,
           extraMarkers: this.data.markers,
-          hidden: ZJ,
+          hidden: RX,
           timeline: this.timeline
         })
       }
     }
 
-    function WZ(JJ) {
-      return ZJ => JJ >= ZJ.startMs && JJ < ZJ.endMs
+    function AR(XX) {
+      return RX => XX >= RX.startMs && XX < RX.endMs
     }
-    class PZ {
+    class oR {
       constructor() {
         this.addedAt = new Map, this.settleQueued = !1, this.plugin = {
-          handler: (JJ, ZJ, cJ) => {
+          handler: (XX, RX, CX) => {
             let {
-              replayer: eJ
-            } = cJ;
-            this.record(JJ), ZJ && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
-              this.settleQueued = !1, this.settle(eJ)
+              replayer: fX
+            } = CX;
+            this.record(XX), RX && !this.settleQueued && (this.settleQueued = !0, queueMicrotask((() => {
+              this.settleQueued = !1, this.settle(fX)
             })))
           }
         }
       }
-      settle(JJ) {
-        const ZJ = JJ.iframe.contentDocument;
-        if (null === ZJ || void 0 === ZJ || !ZJ.documentElement.classList.contains("rrweb-paused")) return;
-        const cJ = JJ.getMetaData().startTime + JJ.getCurrentTime();
-        ! function(JJ, ZJ, cJ, eJ) {
-          for (const sJ of JJ) {
-            const JJ = sJ.effect,
-              nJ = cJ.get(ZJ.getId(JJ.target)),
-              WJ = void 0 === nJ ? 1 / 0 : eJ - nJ,
-              PJ = Math.min(Math.max(WJ, Number(sJ.currentTime)), Number(JJ.getComputedTiming().endTime));
-            Number.isFinite(PJ) && (sJ.currentTime = PJ)
+      settle(XX) {
+        const RX = XX.iframe.contentDocument;
+        if (null === RX || void 0 === RX || !RX.documentElement.classList.contains("rrweb-paused")) return;
+        const CX = XX.getMetaData().startTime + XX.getCurrentTime();
+        ! function(XX, RX, CX, fX) {
+          for (const aX of XX) {
+            const XX = aX.effect,
+              nX = CX.get(RX.getId(XX.target)),
+              AX = void 0 === nX ? 1 / 0 : fX - nX,
+              oX = Math.min(Math.max(AX, Number(aX.currentTime)), Number(XX.getComputedTiming().endTime));
+            Number.isFinite(oX) && (aX.currentTime = oX)
           }
-        }(ZJ.getAnimations(), JJ.getMirror(), this.addedAt, cJ)
+        }(RX.getAnimations(), XX.getMirror(), this.addedAt, CX)
       }
-      record(JJ) {
-        if (JJ.type === kJ.b.FullSnapshot) this.addedAt.clear();
-        else if (JJ.type === kJ.b.IncrementalSnapshot && JJ.data.source === kJ.e.Mutation) {
+      record(XX) {
+        if (XX.type === xX.c.FullSnapshot) this.addedAt.clear();
+        else if (XX.type === xX.c.IncrementalSnapshot && XX.data.source === xX.d.Mutation) {
           for (const {
-              id: ZJ
+              id: RX
             }
-            of JJ.data.removes) this.addedAt.delete(ZJ);
+            of XX.data.removes) this.addedAt.delete(RX);
           for (const {
-              node: ZJ
+              node: RX
             }
-            of JJ.data.adds) this.addedAt.set(ZJ.id, JJ.timestamp)
+            of XX.data.adds) this.addedAt.set(RX.id, XX.timestamp)
         }
       }
     }
-    const xZ = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
-      FZ = new Set(["srcset", "imagesrcset"]),
-      iZ = new Set(["to", "from", "by", "values"]),
-      hZ = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
-      SZ = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
-      RZ = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
-      CZ = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
-      tZ = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
-      gZ = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
-      pZ = /^data:image\/(?!svg)/i,
-      qZ = "about:invalid";
+    const iR = new Set(["src", "href", "xlink:href", "poster", "data", "background", "lowsrc", "dynsrc", "manifest", "icon", "action", "formaction", "ping", "codebase", "archive", "longdesc", "rr_src", "rr_dataurl"]),
+      LR = new Set(["srcset", "imagesrcset"]),
+      cR = new Set(["to", "from", "by", "values"]),
+      dR = new Set(["srcdoc", "http-equiv", "attributionsrc"]),
+      hR = /url\(\s*(?:"([^"]*)"|'([^']*)'|([^"')\s]*))\s*\)|@import\s*(?:"([^"]*)"|'([^']*)')|"\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^"]*)"|'\s*((?:[a-z][a-z\d+.-]*:|\/\/)[^']*)'/gi,
+      PR = /url\(|@import|image-set|\\|["']\s*(?:[a-z][a-z\d+.-]*:|\/\/)/i,
+      GR = /\\(?:([\da-f]{1,6})\s?|(.))/gis,
+      NR = /url\(|@import(?!\s*"")|\/\\|\\[/\\]/i,
+      eR = /^(?:[a-z][a-z\d+.-]*:|\/\/|\\\\)/i,
+      bR = /^data:image\/(?!svg)/i,
+      QR = "about:invalid";
 
-    function jZ(JJ, ZJ) {
+    function TR(XX, RX) {
       let {
-        hosts: cJ
-      } = ZJ, eJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const sJ = JJ.trim();
-      if (/[\\\u0000-\u001f]/.test(sJ)) return !1;
-      if (!gZ.test(sJ)) return !0;
-      let nJ;
+        hosts: CX
+      } = RX, fX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const aX = XX.trim();
+      if (/[\\\u0000-\u001f]/.test(aX)) return !1;
+      if (!eR.test(aX)) return !0;
+      let nX;
       try {
-        nJ = new URL(sJ.startsWith("//") ? `https:${sJ}` : sJ)
+        nX = new URL(aX.startsWith("//") ? `https:${aX}` : aX)
       } catch {
         return !1
       }
-      return "data:" === nJ.protocol ? eJ ? "text/css" !== sJ.slice(5).split(/[,;]/)[0].trim().toLowerCase() : pZ.test(sJ) : "blob:" === nJ.protocol || ("http:" === nJ.protocol || "https:" === nJ.protocol) && cJ.some((JJ => nJ.hostname === JJ || nJ.hostname.endsWith(`.${JJ}`)))
+      return "data:" === nX.protocol ? fX ? "text/css" !== aX.slice(5).split(/[,;]/)[0].trim().toLowerCase() : bR.test(aX) : "blob:" === nX.protocol || ("http:" === nX.protocol || "https:" === nX.protocol) && CX.some((XX => nX.hostname === XX || nX.hostname.endsWith(`.${XX}`)))
     }
 
-    function IZ(JJ, ZJ) {
-      return JJ.replace(SZ, (function(JJ) {
-        for (var cJ = arguments.length, eJ = new Array(cJ > 1 ? cJ - 1 : 0), sJ = 1; sJ < cJ; sJ++) eJ[sJ - 1] = arguments[sJ];
-        if (jZ(eJ.slice(0, 7).find((JJ => "string" === typeof JJ)), ZJ, !0)) return JJ;
-        const nJ = JJ.slice(0, 4).toLowerCase();
-        return "url(" === nJ ? `url("${qZ}")` : "@imp" === nJ ? `@import "${qZ}"` : `"${qZ}"`
+    function uR(XX, RX) {
+      return XX.replace(hR, (function(XX) {
+        for (var CX = arguments.length, fX = new Array(CX > 1 ? CX - 1 : 0), aX = 1; aX < CX; aX++) fX[aX - 1] = arguments[aX];
+        if (TR(fX.slice(0, 7).find((XX => "string" === typeof XX)), RX, !0)) return XX;
+        const nX = XX.slice(0, 4).toLowerCase();
+        return "url(" === nX ? `url("${QR}")` : "@imp" === nX ? `@import "${QR}"` : `"${QR}"`
       }))
     }
 
-    function wZ(JJ) {
-      return tZ.test(JJ.replace(SZ, '""'))
+    function jR(XX) {
+      return NR.test(XX.replace(hR, '""'))
     }
 
-    function LZ(JJ) {
-      let ZJ = "between";
-      for (let cJ = 0; cJ < JJ.length; cJ++) {
-        const eJ = JJ[cJ];
-        if ("/" === eJ && "*" === JJ[cJ + 1]) {
-          if (cJ = JJ.indexOf("*/", cJ + 2), -1 === cJ) return "open";
-          cJ++, ZJ = "between"
-        } else if ('"' === eJ || "'" === eJ) {
-          for (cJ++; cJ < JJ.length && JJ[cJ] !== eJ && !/[\n\r\f]/.test(JJ[cJ]); cJ++) "\\" === JJ[cJ] && cJ++;
-          if (cJ >= JJ.length) return "open";
-          ZJ = "token"
-        } else "\\" === eJ ? (cJ++, ZJ = "token") : ";" === eJ || "{" === eJ || "}" === eJ ? ZJ = "between" : /\s/.test(eJ) || (ZJ = "token")
+    function SR(XX) {
+      let RX = "between";
+      for (let CX = 0; CX < XX.length; CX++) {
+        const fX = XX[CX];
+        if ("/" === fX && "*" === XX[CX + 1]) {
+          if (CX = XX.indexOf("*/", CX + 2), -1 === CX) return "open";
+          CX++, RX = "between"
+        } else if ('"' === fX || "'" === fX) {
+          for (CX++; CX < XX.length && XX[CX] !== fX && !/[\n\r\f]/.test(XX[CX]); CX++) "\\" === XX[CX] && CX++;
+          if (CX >= XX.length) return "open";
+          RX = "token"
+        } else "\\" === fX ? (CX++, RX = "token") : ";" === fX || "{" === fX || "}" === fX ? RX = "between" : /\s/.test(fX) || (RX = "token")
       }
-      return ZJ
+      return RX
     }
 
-    function AZ(JJ, ZJ) {
-      const cJ = IZ(JJ, ZJ);
-      if (wZ(cJ) || "open" === LZ(cJ)) return "";
-      if (!cJ.includes("\\")) return cJ;
-      const eJ = function(JJ) {
-        return JJ.replace(CZ, ((JJ, ZJ, cJ) => void 0 !== ZJ ? String.fromCodePoint(Math.min(parseInt(ZJ, 16), 1114111)) : null !== cJ && void 0 !== cJ ? cJ : ""))
-      }(cJ);
-      return IZ(eJ, ZJ) !== eJ || wZ(eJ) ? "" : cJ
+    function zR(XX, RX) {
+      const CX = uR(XX, RX);
+      if (jR(CX) || "open" === SR(CX)) return "";
+      if (!CX.includes("\\")) return CX;
+      const fX = function(XX) {
+        return XX.replace(GR, ((XX, RX, CX) => void 0 !== RX ? String.fromCodePoint(Math.min(parseInt(RX, 16), 1114111)) : null !== CX && void 0 !== CX ? CX : ""))
+      }(CX);
+      return uR(fX, RX) !== fX || jR(fX) ? "" : CX
     }
 
-    function bZ(JJ, ZJ) {
-      const cJ = RZ.test(JJ) ? AZ(JJ, ZJ) : JJ;
-      return cJ.split("/* rr_split */").every((JJ => "between" === LZ(JJ))) ? cJ : ""
+    function WR(XX, RX) {
+      const CX = PR.test(XX) ? zR(XX, RX) : XX;
+      return CX.split("/* rr_split */").every((XX => "between" === SR(XX))) ? CX : ""
     }
 
-    function EZ(JJ, ZJ, cJ) {
-      if ("string" === typeof ZJ) {
-        const eJ = JJ.toLowerCase();
-        if (hZ.has(eJ)) return null;
-        if (FZ.has(eJ)) return function(JJ, ZJ) {
-          return JJ.split(",").every((JJ => {
-            const cJ = JJ.trim().split(/\s+/)[0];
-            return void 0 === cJ || "" === cJ || jZ(cJ, ZJ)
+    function ZR(XX, RX, CX) {
+      if ("string" === typeof RX) {
+        const fX = XX.toLowerCase();
+        if (dR.has(fX)) return null;
+        if (LR.has(fX)) return function(XX, RX) {
+          return XX.split(",").every((XX => {
+            const CX = XX.trim().split(/\s+/)[0];
+            return void 0 === CX || "" === CX || TR(CX, RX)
           }))
-        }(ZJ, cJ) ? ZJ : null;
-        if (iZ.has(eJ)) {
-          return ZJ.split(";").every((JJ => jZ(JJ, cJ))) ? EZ("", ZJ, cJ) : null
+        }(RX, CX) ? RX : null;
+        if (cR.has(fX)) {
+          return RX.split(";").every((XX => TR(XX, CX))) ? ZR("", RX, CX) : null
         }
-        return xZ.has(eJ) ? jZ(ZJ, cJ) ? ZJ : null : "_csstext" === eJ ? bZ(ZJ, cJ) : RZ.test(ZJ) ? AZ(ZJ, cJ) : ZJ
+        return iR.has(fX) ? TR(RX, CX) ? RX : null : "_csstext" === fX ? WR(RX, CX) : PR.test(RX) ? zR(RX, CX) : RX
       }
-      if (Array.isArray(ZJ)) return ZJ.map((JJ => EZ("", JJ, cJ)));
-      if (null !== ZJ && "object" === typeof ZJ) {
-        const eJ = "style" === JJ.toLowerCase(),
-          sJ = {};
-        for (const [JJ, WJ] of Object.entries(ZJ)) sJ[JJ] = EZ(eJ ? "" : JJ, WJ, cJ);
+      if (Array.isArray(RX)) return RX.map((XX => ZR("", XX, CX)));
+      if (null !== RX && "object" === typeof RX) {
+        const fX = "style" === XX.toLowerCase(),
+          aX = {};
+        for (const [XX, AX] of Object.entries(RX)) aX[XX] = ZR(fX ? "" : XX, AX, CX);
         const {
-          id: nJ
-        } = sJ;
-        if ("number" === typeof nJ && cJ.styleTextIds.has(nJ))
-          for (const JJ of ["textContent", "value"]) {
-            const ZJ = sJ[JJ];
-            "string" === typeof ZJ && (sJ[JJ] = bZ(ZJ, cJ))
+          id: nX
+        } = aX;
+        if ("number" === typeof nX && CX.styleTextIds.has(nX))
+          for (const XX of ["textContent", "value"]) {
+            const RX = aX[XX];
+            "string" === typeof RX && (aX[XX] = WR(RX, CX))
           }
-        return sJ
+        return aX
       }
-      return ZJ
+      return RX
     }
 
-    function HZ(JJ, ZJ) {
-      const cJ = (JJ, eJ) => {
-        if (null === JJ || "object" !== typeof JJ) return;
-        const sJ = JJ;
-        if (ZJ(sJ, eJ), Array.isArray(sJ.childNodes))
-          for (const ZJ of sJ.childNodes) cJ(ZJ, sJ.id)
+    function JR(XX, RX) {
+      const CX = (XX, fX) => {
+        if (null === XX || "object" !== typeof XX) return;
+        const aX = XX;
+        if (RX(aX, fX), Array.isArray(aX.childNodes))
+          for (const RX of aX.childNodes) CX(RX, aX.id)
       };
-      for (const eJ of JJ) {
-        const JJ = eJ.data;
-        if (eJ.type === kJ.b.FullSnapshot) cJ(null === JJ || void 0 === JJ ? void 0 : JJ.node, null);
-        else if (eJ.type === kJ.b.IncrementalSnapshot && Array.isArray(null === JJ || void 0 === JJ ? void 0 : JJ.adds))
-          for (const ZJ of JJ.adds) cJ(null === ZJ || void 0 === ZJ ? void 0 : ZJ.node, null === ZJ || void 0 === ZJ ? void 0 : ZJ.parentId)
+      for (const fX of XX) {
+        const XX = fX.data;
+        if (fX.type === xX.c.FullSnapshot) CX(null === XX || void 0 === XX ? void 0 : XX.node, null);
+        else if (fX.type === xX.c.IncrementalSnapshot && Array.isArray(null === XX || void 0 === XX ? void 0 : XX.adds))
+          for (const RX of XX.adds) CX(null === RX || void 0 === RX ? void 0 : RX.node, null === RX || void 0 === RX ? void 0 : RX.parentId)
       }
     }
 
-    function aZ(JJ) {
-      const ZJ = new Set,
-        cJ = [];
-      HZ(JJ, ((JJ, eJ) => {
+    function pR(XX) {
+      const RX = new Set,
+        CX = [];
+      JR(XX, ((XX, fX) => {
         let {
-          id: sJ,
-          tagName: nJ
-        } = JJ;
-        "number" === typeof sJ && ("string" === typeof nJ && "style" === nJ.toLowerCase() && ZJ.add(sJ), cJ.push({
-          id: sJ,
-          parentId: eJ
+          id: aX,
+          tagName: nX
+        } = XX;
+        "number" === typeof aX && ("string" === typeof nX && "style" === nX.toLowerCase() && RX.add(aX), CX.push({
+          id: aX,
+          parentId: fX
         }))
       }));
-      const eJ = new Set;
+      const fX = new Set;
       for (const {
-          id: sJ,
-          parentId: nJ
+          id: aX,
+          parentId: nX
         }
-        of cJ) "number" === typeof nJ && ZJ.has(nJ) && eJ.add(sJ);
-      return eJ
+        of CX) "number" === typeof nX && RX.has(nX) && fX.add(aX);
+      return fX
     }
-    const vZ = {
+    const BR = {
         coarse: {
           pointer: "coarse",
           "any-pointer": "coarse",
@@ -1089,135 +1089,135 @@ export const modules = {
           "any-hover": "hover"
         }
       },
-      zZ = {
+      VR = {
         pointer: ["none", "coarse", "fine"],
         "any-pointer": ["none", "coarse", "fine"],
         hover: ["none", "hover"],
         "any-hover": ["none", "hover"]
       },
-      QZ = "(min-width: 0px)",
-      VZ = "(not (min-width: 0px))",
-      GZ = /@media\b[^{;]*/gi,
-      kZ = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
-      dZ = new Set(["_cssText", "rule", "replace", "replaceSync"]);
+      MR = "(min-width: 0px)",
+      UR = "(not (min-width: 0px))",
+      FR = /@media\b[^{;]*/gi,
+      xR = /\(\s*((?:any-)?(?:pointer|hover))\s*(?::\s*([a-z]+)\s*)?\)/gi,
+      yR = new Set(["_cssText", "rule", "replace", "replaceSync"]);
 
-    function MZ(JJ, ZJ) {
-      return JJ.replace(GZ, (JJ => JJ.replace(kZ, ((JJ, cJ, eJ) => {
-        const sJ = cJ.toLowerCase(),
-          nJ = vZ[ZJ][sJ];
-        if (void 0 === eJ) return "none" === nJ ? VZ : QZ;
-        const WJ = eJ.toLowerCase();
-        return zZ[sJ].includes(WJ) ? WJ === nJ ? QZ : VZ : JJ
+    function kR(XX, RX) {
+      return XX.replace(FR, (XX => XX.replace(xR, ((XX, CX, fX) => {
+        const aX = CX.toLowerCase(),
+          nX = BR[RX][aX];
+        if (void 0 === fX) return "none" === nX ? UR : MR;
+        const AX = fX.toLowerCase();
+        return VR[aX].includes(AX) ? AX === nX ? MR : UR : XX
       }))))
     }
 
-    function YZ(JJ) {
-      const ZJ = JJ.attributes,
-        cJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.rel,
-        eJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.href;
-      return "link" === JJ.tagName && "string" === typeof cJ && cJ.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof eJ ? eJ : null
+    function mR(XX) {
+      const RX = XX.attributes,
+        CX = null === RX || void 0 === RX ? void 0 : RX.rel,
+        fX = null === RX || void 0 === RX ? void 0 : RX.href;
+      return "link" === XX.tagName && "string" === typeof CX && CX.toLowerCase().split(/\s+/).includes("stylesheet") && "string" === typeof fX ? fX : null
     }
 
-    function uZ(JJ) {
-      const ZJ = new Map;
-      HZ(JJ, (JJ => {
-        const cJ = YZ(JJ);
-        null !== cJ && ZJ.set(JJ.id, cJ)
+    function vR(XX) {
+      const RX = new Map;
+      JR(XX, (XX => {
+        const CX = mR(XX);
+        null !== CX && RX.set(XX.id, CX)
       }));
-      const cJ = new Map;
-      for (const sJ of JJ) {
-        const JJ = sJ.data;
-        if (sJ.type === kJ.b.IncrementalSnapshot && (null === JJ || void 0 === JJ ? void 0 : JJ.source) === kJ.e.Mutation)
-          for (const sJ of null !== (eJ = JJ.attributes) && void 0 !== eJ ? eJ : []) {
-            var eJ;
-            const JJ = sJ.attributes._cssText,
-              nJ = ZJ.get(sJ.id);
-            "string" !== typeof JJ || void 0 === nJ || cJ.has(nJ) || cJ.set(nJ, JJ)
+      const CX = new Map;
+      for (const aX of XX) {
+        const XX = aX.data;
+        if (aX.type === xX.c.IncrementalSnapshot && (null === XX || void 0 === XX ? void 0 : XX.source) === xX.d.Mutation)
+          for (const aX of null !== (fX = XX.attributes) && void 0 !== fX ? fX : []) {
+            var fX;
+            const XX = aX.attributes._cssText,
+              nX = RX.get(aX.id);
+            "string" !== typeof XX || void 0 === nX || CX.has(nX) || CX.set(nX, XX)
           }
       }
-      return cJ
+      return CX
     }
 
-    function OZ(JJ, ZJ, cJ) {
-      var eJ;
-      if ("string" === typeof JJ) return null !== cJ.pointer && dZ.has(ZJ) ? MZ(JJ, cJ.pointer) : JJ;
-      if (Array.isArray(JJ)) {
-        let ZJ = !1;
-        const eJ = JJ.map((JJ => {
-          const eJ = OZ(JJ, "", cJ);
-          return ZJ ||= eJ !== JJ, eJ
+    function KR(XX, RX, CX) {
+      var fX;
+      if ("string" === typeof XX) return null !== CX.pointer && yR.has(RX) ? kR(XX, CX.pointer) : XX;
+      if (Array.isArray(XX)) {
+        let RX = !1;
+        const fX = XX.map((XX => {
+          const fX = KR(XX, "", CX);
+          return RX ||= fX !== XX, fX
         }));
-        return ZJ ? eJ : JJ
+        return RX ? fX : XX
       }
-      if (null === JJ || "object" !== typeof JJ) return JJ;
-      const sJ = function(JJ, ZJ) {
-        const cJ = JJ.attributes,
-          eJ = YZ(JJ),
-          sJ = null !== eJ && void 0 === (null === cJ || void 0 === cJ ? void 0 : cJ._cssText) ? ZJ.sheets.get(eJ) : void 0;
-        return void 0 === sJ ? JJ : {
-          ...JJ,
+      if (null === XX || "object" !== typeof XX) return XX;
+      const aX = function(XX, RX) {
+        const CX = XX.attributes,
+          fX = mR(XX),
+          aX = null !== fX && void 0 === (null === CX || void 0 === CX ? void 0 : CX._cssText) ? RX.sheets.get(fX) : void 0;
+        return void 0 === aX ? XX : {
+          ...XX,
           attributes: {
-            ...cJ,
-            _cssText: sJ
+            ...CX,
+            _cssText: aX
           }
         }
-      }(JJ, cJ);
-      let nJ = null;
-      for (const [PJ, xJ] of Object.entries(sJ)) {
-        const JJ = OZ(xJ, PJ, cJ);
-        JJ !== xJ && (nJ ??= {
-          ...sJ
-        }, nJ[PJ] = JJ)
+      }(XX, CX);
+      let nX = null;
+      for (const [oX, iX] of Object.entries(aX)) {
+        const XX = KR(iX, oX, CX);
+        XX !== iX && (nX ??= {
+          ...aX
+        }, nX[oX] = XX)
       }
       const {
-        id: WJ
-      } = sJ;
-      if (null !== cJ.pointer && "number" === typeof WJ && cJ.styleTextIds.has(WJ))
-        for (const PJ of ["textContent", "value"]) {
-          const JJ = sJ[PJ],
-            ZJ = "string" === typeof JJ ? MZ(JJ, cJ.pointer) : JJ;
-          ZJ !== JJ && (nJ ??= {
-            ...sJ
-          }, nJ[PJ] = ZJ)
+        id: AX
+      } = aX;
+      if (null !== CX.pointer && "number" === typeof AX && CX.styleTextIds.has(AX))
+        for (const oX of ["textContent", "value"]) {
+          const XX = aX[oX],
+            RX = "string" === typeof XX ? kR(XX, CX.pointer) : XX;
+          RX !== XX && (nX ??= {
+            ...aX
+          }, nX[oX] = RX)
         }
-      return null !== (eJ = nJ) && void 0 !== eJ ? eJ : sJ
+      return null !== (fX = nX) && void 0 !== fX ? fX : aX
     }
-    const KZ = "brv-styles",
-      lZ = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
-      NZ = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${lZ.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
-    class yZ {
-      static create(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ) {
-        if (!ZJ.some((JJ => JJ.type === kJ.b.FullSnapshot))) return null;
-        const xJ = function(JJ, ZJ) {
-          const cJ = {
-            sheets: uZ(JJ),
-            styleTextIds: aZ(JJ),
-            pointer: ZJ
+    const qR = "brv-styles",
+      lR = [".brv-video-layer { position: absolute !important; margin: 0 !important; padding: 0 !important; border: 0 !important; }", ".brv-video-layer { overflow: hidden !important; pointer-events: none !important; background: none !important; transform: none !important; }", ".brv-video { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-video { object-fit: fill !important; visibility: hidden !important; }", ".brv-video.brv-video-shown { visibility: visible !important; }", ".brv-still { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; margin: 0 !important; }", ".brv-still { object-fit: fill !important; visibility: hidden !important; max-width: none !important; }", ".brv-still.brv-still-shown { visibility: visible !important; }"],
+      YR = `\n.brv-player {\n\t--brv-bg: #22283b;\n\t--brv-panel: #2b3249;\n\t--brv-text: #f2f2f2;\n\t--brv-muted: #a4a4a4;\n\t--brv-accent: #ffb914;\n\t--brv-track: #3c4b68;\n\t--brv-fps: #1dd06d;\n\t--brv-low-fps: #e34f4f;\n\t--brv-inactive: rgba(164, 164, 164, 0.18);\n\t--brv-video-gap: rgba(10, 12, 20, 0.62);\n\t--brv-marker-error: #fc6464;\n\t--brv-marker-death: #6ec1ff;\n\t--brv-marker-note: #fcd373;\n\t--brv-key-press: #a4a4a4;\n\t--brv-key-unbound: #ff5a5a;\n\tdisplay: flex;\n\tflex-direction: column;\n\tmin-height: 0;\n\tbackground: var(--brv-bg);\n\tcolor: var(--brv-text);\n\tfont: inherit;\n\toutline: none;\n\tuser-select: none;\n}\n.brv-player:focus-visible { box-shadow: inset 0 0 0 2px var(--brv-accent); }\n.brv-player:fullscreen { width: 100%; height: 100%; }\n.brv-viewport { position: relative; flex: 1 1 auto; min-height: 12rem; overflow: hidden; background: #000; cursor: pointer; }\n.brv-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.brv-stage .replayer-wrapper { position: relative; }\n.brv-stage .replayer-wrapper > iframe { position: relative; z-index: 1; display: block; border: 0; background: transparent; color-scheme: normal; pointer-events: none; }\n.brv-stage .replayer-mouse { position: absolute; z-index: 2; width: 20px; height: 20px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 11-7 1 4 8-3 1-4-8-5 5z' fill='%23fff' stroke='%23000' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat center / contain; transition: left 0.05s linear, top 0.05s linear; }\n.brv-stage .replayer-mouse.touch-device { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: none; border: 3px solid transparent; border-radius: 50%; }\n.brv-stage .replayer-mouse.touch-device.touch-active { border-color: color-mix(in srgb, var(--brv-accent) 90%, transparent); }\n.brv-stage .replayer-mouse-tail { position: absolute; pointer-events: none; }\n${lR.join("\n")}\n.brv-video-layer { z-index: 0; }\n.brv-stage-video-only .brv-video-layer { inset: 0; }\n.brv-overlay { position: absolute; inset: 0; z-index: 3; display: flex; align-items: center; justify-content: center; padding: 1rem; text-align: center; color: var(--brv-text); background: rgba(0, 0, 0, 0.55); pointer-events: none; }\n.brv-seekbar { position: relative; height: 2.75rem; margin: 0.5rem 0.75rem 0; cursor: pointer; touch-action: none; }\n.brv-seekbar-track { position: absolute; left: 0; right: 0; top: 0; height: 1.75rem; background: var(--brv-track); overflow: hidden; }\n.brv-seekbar-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.85; }\n.brv-seekbar-video-gap { position: absolute; top: 0; bottom: 0; background: var(--brv-video-gap); box-shadow: inset 0 -2px 0 var(--brv-muted); }\n.brv-seekbar-inactive { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, var(--brv-inactive) 0 4px, transparent 4px 8px); }\n.brv-seekbar-progress { position: absolute; left: 0; top: 0; bottom: 0; width: var(--brv-position, 0); background: color-mix(in srgb, var(--brv-accent) 18%, transparent); pointer-events: none; }\n.brv-seekbar-hover { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(255, 255, 255, 0.6); pointer-events: none; }\n.brv-seekbar-playhead { position: absolute; left: var(--brv-position, 0); top: -3px; bottom: -3px; width: 3px; margin-left: -1px; background: var(--brv-accent); pointer-events: none; }\n.brv-seekbar-markers { position: absolute; left: 0; right: 0; top: 1.75rem; height: 1rem; }\n.brv-seekbar-with-input { height: 3.25rem; }\n.brv-seekbar-input { position: absolute; left: 0; top: calc(1.75rem + 2px); width: 100%; height: 0.4rem; background: color-mix(in srgb, var(--brv-track) 55%, transparent); }\n.brv-seekbar-with-input .brv-seekbar-markers { top: calc(2.15rem + 4px); }\n.brv-input { position: absolute; right: 0.75rem; bottom: 0.75rem; z-index: 3; display: flex; flex-direction: column; align-items: flex-end; gap: 0.4rem; pointer-events: none; font-size: 0.8rem; }\n.brv-input-slot { display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }\n.brv-input-press { padding: 0.15rem 0.5rem; color: var(--brv-text); background: rgba(0, 0, 0, 0.7); white-space: nowrap; }\n.brv-input-press-unbound { background: color-mix(in srgb, var(--brv-key-unbound) 85%, black); font-weight: bold; }\n.brv-input-devices { display: flex; align-items: flex-end; gap: 0.5rem; padding: 0.4rem; background: rgba(0, 0, 0, 0.7); }\n.brv-keys { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }\n.brv-keys-row { display: flex; gap: 0.2rem; }\n.brv-key { min-width: 1.6rem; height: 1.6rem; padding: 0 0.3rem; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; color: var(--brv-muted); border: 1px solid var(--brv-muted); font-size: 0.7rem; }\n.brv-key-wide { min-width: 4.5rem; }\n.brv-key-held { color: #000; background: var(--brv-accent); border-color: var(--brv-accent); }\n.brv-mouse { position: relative; width: 2.4rem; height: 3.4rem; border: 1px solid var(--brv-muted); border-radius: 1.05rem 1.05rem 0.9rem 0.9rem; overflow: hidden; } /* round by design: the mouse's body */\n.brv-mouse-left, .brv-mouse-right { position: absolute; top: 0; width: 50%; height: 45%; box-sizing: border-box; border-bottom: 1px solid var(--brv-muted); }\n.brv-mouse-left { left: 0; border-right: 1px solid var(--brv-muted); }\n.brv-mouse-right { right: 0; }\n.brv-mouse-middle { position: absolute; left: calc(50% - 0.2rem); top: 0.35rem; z-index: 1; width: 0.4rem; height: 0.7rem; box-sizing: border-box; border: 1px solid var(--brv-muted); border-radius: 0.2rem; background: var(--brv-bg); } /* round by design: the scroll wheel */\n.brv-mouse .brv-key-held { background: var(--brv-accent); }\n.brv-marker { position: absolute; top: 2px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--brv-marker-note); }\n.brv-marker-range { margin-left: 0; height: 4px; top: 4px; min-width: 3px; }\n.brv-marker-error, .brv-marker-graphicsCrash { background: var(--brv-marker-error); }\n.brv-marker-death { background: var(--brv-marker-death); }\n.brv-marker-hidden { background: var(--brv-muted); }\n.brv-tooltip { position: absolute; bottom: calc(100% + 6px); transform: translateX(-50%); padding: 0.2rem 0.45rem; white-space: nowrap; font-size: 0.75rem; background: rgba(0, 0, 0, 0.85); pointer-events: none; z-index: 4; }\n.brv-chapters { display: flex; gap: 0.35rem; flex-wrap: wrap; margin: 0.25rem 0.75rem 0; }\n.brv-chapter { padding: 0.15rem 0.5rem; font: inherit; font-size: 0.75rem; color: var(--brv-text); background: var(--brv-panel); border: 1px solid transparent; cursor: pointer; }\n.brv-chapter.brv-chapter-current { border-color: var(--brv-accent); }\n.brv-controls { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; padding: 0.5rem 0.75rem 0.75rem; }\n.brv-button { display: inline-flex; align-items: center; justify-content: center; gap: 0.3rem; min-width: 2.25rem; height: 2.25rem; padding: 0 0.55rem; font: inherit; font-size: 0.85rem; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-button:hover { filter: brightness(1.2); }\n.brv-button svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }\n.brv-time { font-variant-numeric: tabular-nums; font-size: 0.85rem; color: var(--brv-muted); margin-right: auto; }\n.brv-speed { height: 2.25rem; padding: 0 0.4rem; font: inherit; font-size: 0.85rem; font-variant-numeric: tabular-nums; color: var(--brv-text); background: var(--brv-panel); border: 0; cursor: pointer; }\n.brv-speed:hover { filter: brightness(1.2); }\n.brv-speed option { color: var(--brv-text); background: var(--brv-bg); }\n.brv-switch { display: inline-flex; align-items: center; gap: 0.45rem; height: 2.25rem; padding: 0 0.6rem; font: inherit; font-size: 0.85rem; color: var(--brv-muted); background: transparent; border: 0; cursor: pointer; }\n.brv-switch:hover { color: var(--brv-text); }\n.brv-switch[aria-checked="true"] { color: var(--brv-text); }\n.brv-switch-track { position: relative; width: 1.9rem; height: 1.05rem; background: var(--brv-track); transition: background 0.15s; }\n.brv-switch-track::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.05rem - 4px); height: calc(1.05rem - 4px); background: var(--brv-text); transition: transform 0.15s; }\n.brv-switch[aria-checked="true"] .brv-switch-track { background: var(--brv-accent); }\n.brv-switch[aria-checked="true"] .brv-switch-track::after { transform: translateX(0.85rem); }\n.brv-player button:focus-visible, .brv-speed:focus-visible { outline: 2px solid var(--brv-accent); outline-offset: 1px; }\n`;
+    class DR {
+      static create(XX, RX, CX, fX, aX, nX, AX, oX) {
+        if (!RX.some((XX => XX.type === xX.c.FullSnapshot))) return null;
+        const iX = function(XX, RX) {
+          const CX = {
+            sheets: vR(XX),
+            styleTextIds: pR(XX),
+            pointer: RX
           };
-          return JJ.map((JJ => {
-            if (JJ.type !== kJ.b.FullSnapshot && JJ.type !== kJ.b.IncrementalSnapshot) return JJ;
-            const ZJ = OZ(JJ.data, "data", cJ);
-            return ZJ === JJ.data ? JJ : {
-              ...JJ,
-              data: ZJ
+          return XX.map((XX => {
+            if (XX.type !== xX.c.FullSnapshot && XX.type !== xX.c.IncrementalSnapshot) return XX;
+            const RX = KR(XX.data, "data", CX);
+            return RX === XX.data ? XX : {
+              ...XX,
+              data: RX
             }
           }))
-        }(function(JJ, ZJ) {
-          const cJ = {
-            hosts: ZJ,
-            styleTextIds: aZ(JJ)
+        }(function(XX, RX) {
+          const CX = {
+            hosts: RX,
+            styleTextIds: pR(XX)
           };
-          return JJ.map((JJ => JJ.type === kJ.b.Meta ? JJ : {
-            ...JJ,
-            data: EZ("data", JJ.data, cJ)
+          return XX.map((XX => XX.type === xX.c.Meta ? XX : {
+            ...XX,
+            data: ZR("data", XX.data, CX)
           }))
-        }(ZJ, nJ), cJ);
-        return new yZ(JJ, xJ, eJ, sJ, WJ, PJ)
+        }(RX, nX), CX);
+        return new DR(XX, iX, fX, aX, AX, oX)
       }
-      constructor(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        var WJ, PJ, xJ, FJ;
-        this.domClock = cJ, this.canvasSelectors = eJ, this.videoLayer = sJ, this.replayer = void 0, this.pausedAnimations = new PZ, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (WJ = null === (PJ = ZJ[0]) || void 0 === PJ ? void 0 : PJ.timestamp) && void 0 !== WJ ? WJ : 0, this.lastDomMs = null !== (xJ = null === (FJ = ZJ.at(-1)) || void 0 === FJ ? void 0 : FJ.timestamp) && void 0 !== xJ ? xJ : 0, this.replayer = new kJ.g(ZJ, {
-          root: JJ,
+      constructor(XX, RX, CX, fX, aX, nX) {
+        var AX, oX, iX, LX;
+        this.domClock = CX, this.canvasSelectors = fX, this.videoLayer = aX, this.replayer = void 0, this.pausedAnimations = new oR, this.firstDomMs = void 0, this.lastDomMs = void 0, this.lastCanvasRectMs = -1 / 0, this.lastDomCheckMs = -1 / 0, this.firstDomMs = null !== (AX = null === (oX = RX[0]) || void 0 === oX ? void 0 : oX.timestamp) && void 0 !== AX ? AX : 0, this.lastDomMs = null !== (iX = null === (LX = RX.at(-1)) || void 0 === LX ? void 0 : LX.timestamp) && void 0 !== iX ? iX : 0, this.replayer = new xX.f(RX, {
+          root: XX,
           speed: 1,
           skipInactive: !1,
           mouseTail: !1,
@@ -1225,30 +1225,30 @@ export const modules = {
           triggerFocus: !1,
           pauseAnimation: !0,
           plugins: [this.pausedAnimations.plugin],
-          insertStyleRules: lZ
-        }), this.replayer.on("resize", (JJ => {
+          insertStyleRules: lR
+        }), this.replayer.on("resize", (XX => {
           const {
-            width: ZJ,
-            height: cJ
-          } = JJ;
-          nJ({
-            width: ZJ,
-            height: cJ
+            width: RX,
+            height: CX
+          } = XX;
+          nX({
+            width: RX,
+            height: CX
           })
         })), this.replayer.on("fullsnapshot-rebuilded", (() => {
           this.invalidateCanvasRect(), this.pausedAnimations.settle(this.replayer)
         }))
       }
-      sync(JJ, ZJ) {
-        const cJ = this.domOffsetAt(JJ);
-        ZJ ? this.replayer.play(cJ) : this.replayer.pause(cJ), this.lastDomCheckMs = performance.now()
+      sync(XX, RX) {
+        const CX = this.domOffsetAt(XX);
+        RX ? this.replayer.play(CX) : this.replayer.pause(CX), this.lastDomCheckMs = performance.now()
       }
-      update(JJ, ZJ, cJ) {
-        cJ - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = cJ, this.placeVideoOverCanvas()), ZJ && cJ - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = cJ, this.checkDrift(JJ))
+      update(XX, RX, CX) {
+        CX - this.lastCanvasRectMs >= 250 && (this.lastCanvasRectMs = CX, this.placeVideoOverCanvas()), RX && CX - this.lastDomCheckMs >= 500 && (this.lastDomCheckMs = CX, this.checkDrift(XX))
       }
-      setSpeed(JJ) {
+      setSpeed(XX) {
         this.replayer.setConfig({
-          speed: JJ
+          speed: XX
         })
       }
       invalidateCanvasRect() {
@@ -1257,283 +1257,283 @@ export const modules = {
       destroy() {
         this.replayer.destroy()
       }
-      domOffsetAt(JJ) {
-        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(JJ)) - this.firstDomMs)
+      domOffsetAt(XX) {
+        return Math.max(0, Math.min(this.lastDomMs + 1, this.domClock.toDom(XX)) - this.firstDomMs)
       }
-      checkDrift(JJ) {
-        const ZJ = this.domOffsetAt(JJ);
-        ZJ >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - ZJ) > 400 && this.replayer.play(ZJ)
+      checkDrift(XX) {
+        const RX = this.domOffsetAt(XX);
+        RX >= this.lastDomMs - this.firstDomMs || Math.abs(this.replayer.getCurrentTime() - RX) > 400 && this.replayer.play(RX)
       }
       placeVideoOverCanvas() {
-        const JJ = this.replayer.iframe.contentDocument,
-          ZJ = null === JJ ? null : function(JJ, ZJ) {
-            for (const cJ of ZJ) {
-              const ZJ = JJ.querySelector(cJ);
-              if (null !== ZJ) return ZJ
+        const XX = this.replayer.iframe.contentDocument,
+          RX = null === XX ? null : function(XX, RX) {
+            for (const CX of RX) {
+              const RX = XX.querySelector(CX);
+              if (null !== RX) return RX
             }
             return null
-          }(JJ, this.canvasSelectors),
-          cJ = this.videoLayer.element;
-        null !== ZJ ? (cJ.previousSibling !== ZJ && ZJ.after(cJ), cJ.style.display = "", cJ.style.left = `${ZJ.offsetLeft}px`, cJ.style.top = `${ZJ.offsetTop}px`, cJ.style.width = `${ZJ.offsetWidth}px`, cJ.style.height = `${ZJ.offsetHeight}px`) : cJ.style.display = "none"
+          }(XX, this.canvasSelectors),
+          CX = this.videoLayer.element;
+        null !== RX ? (CX.previousSibling !== RX && RX.after(CX), CX.style.display = "", CX.style.left = `${RX.offsetLeft}px`, CX.style.top = `${RX.offsetTop}px`, CX.style.width = `${RX.offsetWidth}px`, CX.style.height = `${RX.offsetHeight}px`) : CX.style.display = "none"
       }
     }
-    const DZ = {
+    const IR = {
       width: 1280,
       height: 720
     };
-    class BZ {
-      constructor(JJ, ZJ) {
-        this.root = JJ, this.onViewportChanged = ZJ, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", JJ.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
+    class wR {
+      constructor(XX, RX) {
+        this.root = XX, this.onViewportChanged = RX, this.element = void 0, this.viewport = null, this.resizeObserver = void 0, this.element = document.createElement("div"), this.element.className = "brv-stage", XX.appendChild(this.element), this.resizeObserver = new ResizeObserver((() => {
           this.fit()
-        })), this.resizeObserver.observe(JJ)
+        })), this.resizeObserver.observe(XX)
       }
-      setViewport(JJ) {
-        var ZJ;
-        null === JJ || JJ.width <= 0 || JJ.height <= 0 || JJ.width === (null === (ZJ = this.viewport) || void 0 === ZJ ? void 0 : ZJ.width) && JJ.height === this.viewport.height || (this.viewport = JJ, this.element.style.width = `${JJ.width}px`, this.element.style.height = `${JJ.height}px`, this.onViewportChanged(), this.fit())
+      setViewport(XX) {
+        var RX;
+        null === XX || XX.width <= 0 || XX.height <= 0 || XX.width === (null === (RX = this.viewport) || void 0 === RX ? void 0 : RX.width) && XX.height === this.viewport.height || (this.viewport = XX, this.element.style.width = `${XX.width}px`, this.element.style.height = `${XX.height}px`, this.onViewportChanged(), this.fit())
       }
       destroy() {
         this.resizeObserver.disconnect(), this.element.remove()
       }
       fit() {
-        var JJ;
-        const ZJ = null !== (JJ = this.viewport) && void 0 !== JJ ? JJ : DZ,
-          cJ = this.root.getBoundingClientRect(),
-          eJ = Math.min(cJ.width / ZJ.width, cJ.height / ZJ.height),
-          sJ = (cJ.width - ZJ.width * eJ) / 2,
-          nJ = (cJ.height - ZJ.height * eJ) / 2;
-        this.element.style.transform = `translate(${sJ}px, ${nJ}px) scale(${eJ})`
+        var XX;
+        const RX = null !== (XX = this.viewport) && void 0 !== XX ? XX : IR,
+          CX = this.root.getBoundingClientRect(),
+          fX = Math.min(CX.width / RX.width, CX.height / RX.height),
+          aX = (CX.width - RX.width * fX) / 2,
+          nX = (CX.height - RX.height * fX) / 2;
+        this.element.style.transform = `translate(${aX}px, ${nX}px) scale(${fX})`
       }
     }
-    class rZ {
-      constructor(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
-          cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UJ;
-        this.urls = void 0, this.urls = new oJ(JJ, "video URLs", ZJ, cJ)
+    class HR {
+      constructor(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now,
+          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : EX;
+        this.urls = void 0, this.urls = new rX(XX, "video URLs", RX, CX)
       }
-      reset(JJ) {
-        this.urls.reset(JJ.flatMap((JJ => {
-          var ZJ;
-          return null !== (ZJ = function(JJ) {
-            return "url" in JJ ? null === JJ.url ? null : {
-              sequence: JJ.sequence,
-              url: JJ.url
-            } : void 0 === JJ.partUrls ? null : {
-              sequence: JJ.sequence,
-              partUrls: JJ.partUrls
+      reset(XX) {
+        this.urls.reset(XX.flatMap((XX => {
+          var RX;
+          return null !== (RX = function(XX) {
+            return "url" in XX ? null === XX.url ? null : {
+              sequence: XX.sequence,
+              url: XX.url
+            } : void 0 === XX.partUrls ? null : {
+              sequence: XX.sequence,
+              partUrls: XX.partUrls
             }
-          }(JJ)) && void 0 !== ZJ ? ZJ : []
+          }(XX)) && void 0 !== RX ? RX : []
         })))
       }
-      get(JJ) {
-        return this.urls.get(JJ)
+      get(XX) {
+        return this.urls.get(XX)
       }
-      update(JJ, ZJ, cJ) {
-        this.urls.request(function(JJ, ZJ, cJ, eJ) {
-          return JJ.filter((JJ => JJ.endMs > ZJ && JJ.startMs < ZJ + cJ && eJ(JJ.sequence))).map((JJ => JJ.sequence))
-        }(JJ, ZJ, 12e4 * Math.max(1, cJ), (JJ => this.urls.needs(JJ))))
+      update(XX, RX, CX) {
+        this.urls.request(function(XX, RX, CX, fX) {
+          return XX.filter((XX => XX.endMs > RX && XX.startMs < RX + CX && fX(XX.sequence))).map((XX => XX.sequence))
+        }(XX, RX, 12e4 * Math.max(1, CX), (XX => this.urls.needs(XX))))
       }
       destroy() {
         this.urls.destroy()
       }
     }
-    async function mZ(JJ, ZJ, cJ) {
-      const eJ = [];
-      let sJ = JJ.length,
-        nJ = 0;
+    async function sR(XX, RX, CX) {
+      const fX = [];
+      let aX = XX.length,
+        nX = 0;
       return await Promise.all(Array.from({
-        length: Math.min(3, JJ.length)
+        length: Math.min(3, XX.length)
       }, (() => (async () => {
-        for (; nJ < sJ;) {
-          const PJ = nJ++;
+        for (; nX < aX;) {
+          const oX = nX++;
           try {
-            eJ[PJ] = await ZJ(JJ[PJ], cJ)
-          } catch (WJ) {
-            if (cJ.aborted) throw WJ;
-            console.warn(`Replay video part ${PJ} failed to load; playing the parts before it.`, WJ), sJ = Math.min(sJ, PJ)
+            fX[oX] = await RX(XX[oX], CX)
+          } catch (AX) {
+            if (CX.aborted) throw AX;
+            console.warn(`Replay video part ${oX} failed to load; playing the parts before it.`, AX), aX = Math.min(aX, oX)
           }
         }
-      })()))), eJ.slice(0, sJ)
+      })()))), fX.slice(0, aX)
     }
 
-    function fZ(JJ) {
-      const ZJ = [];
-      let cJ = 0;
-      for (const iJ of JJ) ZJ.push(cJ), cJ += iJ.byteLength;
-      let eJ = 0;
-      const sJ = cJ => {
-          for (; ZJ[eJ] > cJ;) eJ--;
-          for (; eJ + 1 < ZJ.length && ZJ[eJ + 1] <= cJ;) eJ++;
-          return JJ[eJ][cJ - ZJ[eJ]]
+    function OR(XX) {
+      const RX = [];
+      let CX = 0;
+      for (const cX of XX) RX.push(CX), CX += cX.byteLength;
+      let fX = 0;
+      const aX = CX => {
+          for (; RX[fX] > CX;) fX--;
+          for (; fX + 1 < RX.length && RX[fX + 1] <= CX;) fX++;
+          return XX[fX][CX - RX[fX]]
         },
-        nJ = JJ => sJ(JJ) * 2 ** 24 + 65536 * sJ(JJ + 1) + 256 * sJ(JJ + 2) + sJ(JJ + 3);
-      let WJ = 0,
-        PJ = !1,
-        xJ = !1,
-        FJ = 0;
-      for (; WJ + 8 <= cJ;) {
-        const JJ = String.fromCharCode(sJ(WJ + 4), sJ(WJ + 5), sJ(WJ + 6), sJ(WJ + 7));
-        let ZJ = nJ(WJ);
-        if (1 === ZJ) {
-          if (WJ + 16 > cJ) break;
-          ZJ = nJ(WJ + 8) * 2 ** 32 + nJ(WJ + 12)
-        } else 0 === ZJ && (ZJ = cJ - WJ);
-        if (ZJ < 8 || WJ + ZJ > cJ) break;
-        WJ += ZJ, "moov" === JJ ? PJ = !0 : "moof" === JJ ? xJ = !0 : "mdat" === JJ && xJ ? (xJ = !1, FJ = WJ) : !xJ && FJ > 0 && (FJ = WJ)
+        nX = XX => aX(XX) * 2 ** 24 + 65536 * aX(XX + 1) + 256 * aX(XX + 2) + aX(XX + 3);
+      let AX = 0,
+        oX = !1,
+        iX = !1,
+        LX = 0;
+      for (; AX + 8 <= CX;) {
+        const XX = String.fromCharCode(aX(AX + 4), aX(AX + 5), aX(AX + 6), aX(AX + 7));
+        let RX = nX(AX);
+        if (1 === RX) {
+          if (AX + 16 > CX) break;
+          RX = nX(AX + 8) * 2 ** 32 + nX(AX + 12)
+        } else 0 === RX && (RX = CX - AX);
+        if (RX < 8 || AX + RX > CX) break;
+        AX += RX, "moov" === XX ? oX = !0 : "moof" === XX ? iX = !0 : "mdat" === XX && iX ? (iX = !1, LX = AX) : !iX && LX > 0 && (LX = AX)
       }
-      return PJ && FJ > 0 ? FJ : null
+      return oX && LX > 0 ? LX : null
     }
-    async function XZ(JJ, ZJ) {
-      const cJ = await fetch(JJ, {
-        signal: ZJ
+    async function gR(XX, RX) {
+      const CX = await fetch(XX, {
+        signal: RX
       });
-      if (!cJ.ok) throw new Error(`HTTP ${cJ.status}`);
-      return cJ.arrayBuffer()
+      if (!CX.ok) throw new Error(`HTTP ${CX.status}`);
+      return CX.arrayBuffer()
     }
-    class UZ {
+    class ER {
       constructor() {
-        let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XZ,
-          ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-        this.fetchPart = JJ, this.tS = ZJ, this.blobs = new Map
+        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gR,
+          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+        this.fetchPart = XX, this.dh = RX, this.blobs = new Map
       }
-      get(JJ, ZJ) {
-        const cJ = TZ(JJ, ZJ),
-          eJ = this.blobs.get(cJ);
-        return void 0 === eJ ? null : (this.remember(cJ, eJ), eJ)
+      get(XX, RX) {
+        const CX = tR(XX, RX),
+          fX = this.blobs.get(CX);
+        return void 0 === fX ? null : (this.remember(CX, fX), fX)
       }
-      async load(JJ, ZJ, cJ) {
-        const eJ = await mZ(ZJ, this.fetchPart, cJ),
-          sJ = function(JJ) {
-            const ZJ = JJ.map((JJ => new Uint8Array(JJ))),
-              cJ = fZ(ZJ);
-            return null === cJ ? null : new Blob(function(JJ, ZJ) {
-              const cJ = [];
-              let eJ = ZJ;
-              for (const sJ of JJ) {
-                if (eJ <= 0) break;
-                cJ.push(sJ.byteLength <= eJ ? sJ : sJ.subarray(0, eJ)), eJ -= sJ.byteLength
+      async load(XX, RX, CX) {
+        const fX = await sR(RX, this.fetchPart, CX),
+          aX = function(XX) {
+            const RX = XX.map((XX => new Uint8Array(XX))),
+              CX = OR(RX);
+            return null === CX ? null : new Blob(function(XX, RX) {
+              const CX = [];
+              let fX = RX;
+              for (const aX of XX) {
+                if (fX <= 0) break;
+                CX.push(aX.byteLength <= fX ? aX : aX.subarray(0, fX)), fX -= aX.byteLength
               }
-              return cJ
-            }(ZJ, cJ), {
+              return CX
+            }(RX, CX), {
               type: "video/mp4"
             })
-          }(eJ);
-        return null !== sJ && eJ.length === ZJ.length && this.remember(TZ(JJ, ZJ.length), sJ), sJ
+          }(fX);
+        return null !== aX && fX.length === RX.length && this.remember(tR(XX, RX.length), aX), aX
       }
-      remember(JJ, ZJ) {
-        this.blobs.delete(JJ), this.blobs.set(JJ, ZJ), this.blobs.size > this.tS && this.blobs.delete(this.blobs.keys().next().value)
+      remember(XX, RX) {
+        this.blobs.delete(XX), this.blobs.set(XX, RX), this.blobs.size > this.dh && this.blobs.delete(this.blobs.keys().next().value)
       }
     }
 
-    function TZ(JJ, ZJ) {
-      return `${JJ}/${ZJ}`
+    function tR(XX, RX) {
+      return `${XX}/${RX}`
     }
 
-    function oZ(JJ) {
-      const ZJ = function(JJ) {
-        return JJ.map(((ZJ, cJ) => {
-          const eJ = JJ[cJ + 1];
-          return void 0 === eJ ? ZJ.endMs : Math.min(ZJ.endMs, eJ.startMs)
+    function rR(XX) {
+      const RX = function(XX) {
+        return XX.map(((RX, CX) => {
+          const fX = XX[CX + 1];
+          return void 0 === fX ? RX.endMs : Math.min(RX.endMs, fX.startMs)
         }))
-      }(JJ);
-      return JJ.map(((JJ, cJ) => ({
-        ...JJ,
-        endMs: ZJ[cJ]
-      }))).filter((JJ => JJ.endMs > JJ.startMs))
+      }(XX);
+      return XX.map(((XX, CX) => ({
+        ...XX,
+        endMs: RX[CX]
+      }))).filter((XX => XX.endMs > XX.startMs))
     }
 
-    function Jc(JJ, ZJ) {
-      let cJ = 0,
-        eJ = JJ.length - 1;
-      for (; cJ <= eJ;) {
-        const sJ = cJ + eJ >> 1,
-          nJ = JJ[sJ];
-        if (ZJ < nJ.startMs) eJ = sJ - 1;
+    function XC(XX, RX) {
+      let CX = 0,
+        fX = XX.length - 1;
+      for (; CX <= fX;) {
+        const aX = CX + fX >> 1,
+          nX = XX[aX];
+        if (RX < nX.startMs) fX = aX - 1;
         else {
-          if (!(ZJ >= nJ.endMs)) return nJ;
-          cJ = sJ + 1
+          if (!(RX >= nX.endMs)) return nX;
+          CX = aX + 1
         }
       }
       return null
     }
 
-    function Zc(JJ, ZJ) {
-      return (ZJ - JJ.startMs) / 1e3
+    function RC(XX, RX) {
+      return (RX - XX.startMs) / 1e3
     }
 
-    function cc(JJ) {
-      return Math.max(.4, .1 * JJ)
+    function CC(XX) {
+      return Math.max(.4, .1 * XX)
     }
 
-    function ec(JJ) {
-      return Math.max(.0625, Math.min(16, JJ))
+    function fC(XX) {
+      return Math.max(.0625, Math.min(16, XX))
     }
-    class sc {
-      constructor(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-        this.still = ZJ, this.clock = cJ, this.frameDurationS = eJ, this.wallNowMs = sJ, this.onLoadFailed = WJ, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
+    class aC {
+      constructor(XX, RX, CX, fX, aX, nX, AX) {
+        this.still = RX, this.clock = CX, this.frameDurationS = fX, this.wallNowMs = aX, this.onLoadFailed = AX, this.element = void 0, this.slots = new Map, this.shown = null, this.seekLatencyS = .15, this.lastSeekWallMs = -1 / 0, this.lastPresented = null, this.stats = {
           frames: 0,
           sumAbsDriftMs: 0,
           maxAbsDriftMs: 0,
           withinOneFrame: 0,
           seeks: 0
-        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new UZ, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = oZ(JJ), this.segmentUrls = new rZ(nJ), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
+        }, this.failed = new Set, this.segments = void 0, this.segmentUrls = void 0, this.blobs = new ER, this.stillImage = void 0, this.stillShown = !1, this.failedStillUrl = null, this.segments = rR(XX), this.segmentUrls = new HR(nX), this.segmentUrls.reset(this.segments), this.element = document.createElement("div"), this.element.className = "brv-video-layer", this.stillImage = document.createElement("img"), this.stillImage.className = "brv-still", this.stillImage.alt = "", this.stillImage.addEventListener("error", (() => {
           console.warn("Replay still failed to load."), this.failedStillUrl = this.stillImage.getAttribute("src"), this.stillImage.removeAttribute("src"), this.onLoadFailed()
         })), this.element.appendChild(this.stillImage)
       }
       get visible() {
         return null !== this.shown || this.stillShown
       }
-      getVideoSizeAt(JJ) {
-        var ZJ, cJ;
-        const eJ = null !== (ZJ = null !== (cJ = Jc(this.segments, JJ)) && void 0 !== cJ ? cJ : this.segments.find((ZJ => ZJ.startMs > JJ))) && void 0 !== ZJ ? ZJ : this.segments.at(-1);
-        return void 0 === eJ ? null : {
-          width: eJ.width,
-          height: eJ.height
+      getVideoSizeAt(XX) {
+        var RX, CX;
+        const fX = null !== (RX = null !== (CX = XC(this.segments, XX)) && void 0 !== CX ? CX : this.segments.find((RX => RX.startMs > XX))) && void 0 !== RX ? RX : this.segments.at(-1);
+        return void 0 === fX ? null : {
+          width: fX.width,
+          height: fX.height
         }
       }
-      failedAt(JJ) {
-        const ZJ = Jc(this.segments, JJ);
-        return null !== ZJ && this.failed.has(ZJ.sequence)
+      failedAt(XX) {
+        const RX = XC(this.segments, XX);
+        return null !== RX && this.failed.has(RX.sequence)
       }
-      replaceSegments(JJ, ZJ) {
-        for (const cJ of this.slots.values()) this.release(cJ);
-        this.slots.clear(), this.failed.clear(), this.segments = oZ(JJ), this.segmentUrls.reset(this.segments), this.still = ZJ
+      replaceSegments(XX, RX) {
+        for (const CX of this.slots.values()) this.release(CX);
+        this.slots.clear(), this.failed.clear(), this.segments = rR(XX), this.segmentUrls.reset(this.segments), this.still = RX
       }
-      update(JJ) {
-        var ZJ, cJ;
-        this.segmentUrls.update(this.segments, JJ, this.clock.speed);
-        const eJ = Jc(this.segments, JJ),
-          sJ = function(JJ, ZJ) {
-            const cJ = JJ.find((JJ => JJ.startMs > ZJ));
-            return void 0 === cJ ? null : cJ.startMs - ZJ <= ("parts" in cJ ? 15e3 : 8e3) ? cJ : null
-          }(this.segments, JJ);
-        this.evictExcept([eJ, sJ, null !== (ZJ = null === (cJ = this.shown) || void 0 === cJ ? void 0 : cJ.segment) && void 0 !== ZJ ? ZJ : null]), null !== sJ && this.getSlot(sJ), this.showStill(null === eJ ? function(JJ, ZJ, cJ) {
-          if (null === ZJ) return null;
-          const eJ = JJ.at(-1);
-          return void 0 === eJ ? cJ >= ZJ.atMs - 1e4 ? ZJ : null : cJ >= eJ.endMs && Math.abs(ZJ.atMs - eJ.endMs) <= 1e4 ? ZJ : null
-        }(this.segments, this.still, JJ) : null);
-        const nJ = null === eJ ? null : this.getSlot(eJ);
-        if (null !== nJ) {
-          this.sync(nJ, Zc(nJ.segment, JJ)), nJ.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !nJ.video.seeking && this.show(nJ);
-          for (const JJ of this.slots.values()) JJ === nJ || JJ.video.paused || JJ.video.pause()
+      update(XX) {
+        var RX, CX;
+        this.segmentUrls.update(this.segments, XX, this.clock.speed);
+        const fX = XC(this.segments, XX),
+          aX = function(XX, RX) {
+            const CX = XX.find((XX => XX.startMs > RX));
+            return void 0 === CX ? null : CX.startMs - RX <= ("parts" in CX ? 15e3 : 8e3) ? CX : null
+          }(this.segments, XX);
+        this.evictExcept([fX, aX, null !== (RX = null === (CX = this.shown) || void 0 === CX ? void 0 : CX.segment) && void 0 !== RX ? RX : null]), null !== aX && this.getSlot(aX), this.showStill(null === fX ? function(XX, RX, CX) {
+          if (null === RX) return null;
+          const fX = XX.at(-1);
+          return void 0 === fX ? CX >= RX.atMs - 1e4 ? RX : null : CX >= fX.endMs && Math.abs(RX.atMs - fX.endMs) <= 1e4 ? RX : null
+        }(this.segments, this.still, XX) : null);
+        const nX = null === fX ? null : this.getSlot(fX);
+        if (null !== nX) {
+          this.sync(nX, RC(nX.segment, XX)), nX.video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA && !nX.video.seeking && this.show(nX);
+          for (const XX of this.slots.values()) XX === nX || XX.video.paused || XX.video.pause()
         } else {
-          null === eJ && this.show(null);
-          for (const JJ of this.slots.values()) JJ.video.pause()
+          null === fX && this.show(null);
+          for (const XX of this.slots.values()) XX.video.pause()
         }
       }
       getSyncStats() {
         const {
-          frames: JJ,
-          sumAbsDriftMs: ZJ,
-          maxAbsDriftMs: cJ,
-          withinOneFrame: eJ,
-          seeks: sJ
+          frames: XX,
+          sumAbsDriftMs: RX,
+          maxAbsDriftMs: CX,
+          withinOneFrame: fX,
+          seeks: aX
         } = this.stats;
         return {
-          frames: JJ,
-          meanAbsDriftMs: 0 === JJ ? 0 : ZJ / JJ,
-          maxAbsDriftMs: cJ,
-          withinOneFrame: 0 === JJ ? 1 : eJ / JJ,
-          seeks: sJ
+          frames: XX,
+          meanAbsDriftMs: 0 === XX ? 0 : RX / XX,
+          maxAbsDriftMs: CX,
+          withinOneFrame: 0 === XX ? 1 : fX / XX,
+          seeks: aX
         }
       }
       resetSyncStats() {
@@ -1549,181 +1549,181 @@ export const modules = {
         this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null
       }
       destroy() {
-        for (const JJ of this.slots.values()) this.release(JJ);
+        for (const XX of this.slots.values()) this.release(XX);
         this.slots.clear(), this.segmentUrls.destroy(), this.element.remove()
       }
-      sync(JJ, ZJ) {
+      sync(XX, RX) {
         const {
-          video: cJ
-        } = JJ;
-        if (cJ.seeking) return;
+          video: CX
+        } = XX;
+        if (CX.seeking) return;
         const {
-          playing: eJ,
-          speed: sJ
-        } = this.clock, nJ = eJ && sJ < 16, WJ = function(JJ) {
+          playing: fX,
+          speed: aX
+        } = this.clock, nX = fX && aX < 16, AX = function(XX) {
           let {
-            targetS: ZJ,
-            currentS: cJ,
-            playing: eJ,
-            speed: sJ,
-            frameDurationS: nJ
-          } = JJ;
-          const WJ = cJ - ZJ;
-          if (!eJ) return Math.abs(WJ) > nJ / 2 ? {
+            targetS: RX,
+            currentS: CX,
+            playing: fX,
+            speed: aX,
+            frameDurationS: nX
+          } = XX;
+          const AX = CX - RX;
+          if (!fX) return Math.abs(AX) > nX / 2 ? {
             kind: "seek",
-            mediaTimeS: ZJ
+            mediaTimeS: RX
           } : {
             kind: "none"
           };
-          if (Math.abs(WJ) > cc(sJ)) return {
+          if (Math.abs(AX) > CC(aX)) return {
             kind: "seek",
-            mediaTimeS: ZJ
+            mediaTimeS: RX
           };
-          if (Math.abs(WJ) < nJ / 4) return {
+          if (Math.abs(AX) < nX / 4) return {
             kind: "rate",
-            playbackRate: ec(sJ)
+            playbackRate: fC(aX)
           };
-          const PJ = sJ - WJ / .5;
+          const oX = aX - AX / .5;
           return {
             kind: "rate",
-            playbackRate: ec(Math.max(.5 * sJ, Math.min(1.5 * sJ, PJ)))
+            playbackRate: fC(Math.max(.5 * aX, Math.min(1.5 * aX, oX)))
           }
         }({
-          targetS: ZJ,
-          currentS: cJ.currentTime,
-          playing: nJ,
-          speed: sJ,
+          targetS: RX,
+          currentS: CX.currentTime,
+          playing: nX,
+          speed: aX,
           frameDurationS: this.frameDurationS
         });
-        if ("seek" === WJ.kind) {
-          const ZJ = this.seekLatencyS * sJ,
-            PJ = eJ ? nJ ? Math.min(ZJ, cc(sJ) / 2) : ZJ : 0;
-          JJ.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, nJ && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), cJ.currentTime = Math.max(0, WJ.mediaTimeS + PJ)
-        } else "rate" === WJ.kind && Math.abs(cJ.playbackRate - WJ.playbackRate) > .001 && (cJ.playbackRate = WJ.playbackRate);
-        nJ && cJ.paused && cJ.currentTime < cJ.duration ? (cJ.playbackRate = ec(sJ), cJ.play().catch((JJ => {
-          console.warn("Replay video refused to play.", JJ)
-        }))) : nJ || cJ.paused || cJ.pause()
+        if ("seek" === AX.kind) {
+          const RX = this.seekLatencyS * aX,
+            oX = fX ? nX ? Math.min(RX, CC(aX) / 2) : RX : 0;
+          XX.seekStartedWallMs = this.wallNowMs(), this.stats.seeks++, nX && (this.lastSeekWallMs = this.wallNowMs(), this.lastPresented = null), CX.currentTime = Math.max(0, AX.mediaTimeS + oX)
+        } else "rate" === AX.kind && Math.abs(CX.playbackRate - AX.playbackRate) > .001 && (CX.playbackRate = AX.playbackRate);
+        nX && CX.paused && CX.currentTime < CX.duration ? (CX.playbackRate = fC(aX), CX.play().catch((XX => {
+          console.warn("Replay video refused to play.", XX)
+        }))) : nX || CX.paused || CX.pause()
       }
-      getSlot(JJ) {
-        const ZJ = this.slots.get(JJ.sequence);
-        if (void 0 !== ZJ) return ZJ;
-        const cJ = "parts" in JJ ? this.blobs.get(JJ.sequence, JJ.parts) : null,
-          eJ = null === cJ ? this.segmentUrls.get(JJ.sequence) : null;
-        if ("pending" === eJ) return null;
-        if ("failed" === eJ) return this.failed.has(JJ.sequence) || (console.error(`Replay video segment ${JJ.sequence} has no URLs to load.`), this.markFailed(JJ)), null;
-        const sJ = document.createElement("video");
-        sJ.className = "brv-video", sJ.muted = !0, sJ.playsInline = !0, sJ.preload = "auto", sJ.disablePictureInPicture = !0;
-        const nJ = {
-          segment: JJ,
-          video: sJ,
+      getSlot(XX) {
+        const RX = this.slots.get(XX.sequence);
+        if (void 0 !== RX) return RX;
+        const CX = "parts" in XX ? this.blobs.get(XX.sequence, XX.parts) : null,
+          fX = null === CX ? this.segmentUrls.get(XX.sequence) : null;
+        if ("pending" === fX) return null;
+        if ("failed" === fX) return this.failed.has(XX.sequence) || (console.error(`Replay video segment ${XX.sequence} has no URLs to load.`), this.markFailed(XX)), null;
+        const aX = document.createElement("video");
+        aX.className = "brv-video", aX.muted = !0, aX.playsInline = !0, aX.preload = "auto", aX.disablePictureInPicture = !0;
+        const nX = {
+          segment: XX,
+          video: aX,
           seekStartedWallMs: null,
           objectUrl: null,
           abort: new AbortController
         };
-        return null !== cJ ? this.playBlob(nJ, cJ) : null !== eJ && ("url" in eJ ? sJ.src = eJ.url : this.loadParts(nJ, eJ.partUrls)), sJ.addEventListener("seeked", (() => {
-          if (null !== nJ.seekStartedWallMs) {
-            const JJ = (this.wallNowMs() - nJ.seekStartedWallMs) / 1e3;
-            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, JJ), nJ.seekStartedWallMs = null
+        return null !== CX ? this.playBlob(nX, CX) : null !== fX && ("url" in fX ? aX.src = fX.url : this.loadParts(nX, fX.partUrls)), aX.addEventListener("seeked", (() => {
+          if (null !== nX.seekStartedWallMs) {
+            const XX = (this.wallNowMs() - nX.seekStartedWallMs) / 1e3;
+            this.seekLatencyS = .7 * this.seekLatencyS + .3 * Math.min(1, XX), nX.seekStartedWallMs = null
           }
-        })), sJ.addEventListener("loadeddata", (() => {
-          this.slots.get(JJ.sequence) === nJ && this.failed.delete(JJ.sequence)
-        })), sJ.addEventListener("error", (() => {
-          this.slots.get(JJ.sequence) === nJ && (console.error(`Replay video segment ${JJ.sequence} failed to load.`, sJ.error), this.markFailed(JJ))
-        })), this.watchFrames(nJ), this.element.appendChild(sJ), this.slots.set(JJ.sequence, nJ), nJ
+        })), aX.addEventListener("loadeddata", (() => {
+          this.slots.get(XX.sequence) === nX && this.failed.delete(XX.sequence)
+        })), aX.addEventListener("error", (() => {
+          this.slots.get(XX.sequence) === nX && (console.error(`Replay video segment ${XX.sequence} failed to load.`, aX.error), this.markFailed(XX))
+        })), this.watchFrames(nX), this.element.appendChild(aX), this.slots.set(XX.sequence, nX), nX
       }
-      loadParts(JJ, ZJ) {
-        this.blobs.load(JJ.segment.sequence, ZJ, JJ.abort.signal).then((ZJ => {
-          if (this.slots.get(JJ.segment.sequence) === JJ) return null === ZJ ? (console.error(`Replay video segment ${JJ.segment.sequence} has no playable parts.`), void this.markFailed(JJ.segment)) : void this.playBlob(JJ, ZJ)
-        }), (ZJ => {
-          this.slots.get(JJ.segment.sequence) === JJ && (console.error(`Replay video segment ${JJ.segment.sequence} failed to load.`, ZJ), this.markFailed(JJ.segment))
+      loadParts(XX, RX) {
+        this.blobs.load(XX.segment.sequence, RX, XX.abort.signal).then((RX => {
+          if (this.slots.get(XX.segment.sequence) === XX) return null === RX ? (console.error(`Replay video segment ${XX.segment.sequence} has no playable parts.`), void this.markFailed(XX.segment)) : void this.playBlob(XX, RX)
+        }), (RX => {
+          this.slots.get(XX.segment.sequence) === XX && (console.error(`Replay video segment ${XX.segment.sequence} failed to load.`, RX), this.markFailed(XX.segment))
         }))
       }
-      playBlob(JJ, ZJ) {
-        JJ.objectUrl = URL.createObjectURL(ZJ), JJ.video.src = JJ.objectUrl
+      playBlob(XX, RX) {
+        XX.objectUrl = URL.createObjectURL(RX), XX.video.src = XX.objectUrl
       }
-      markFailed(JJ) {
-        this.failed.add(JJ.sequence), this.onLoadFailed()
+      markFailed(XX) {
+        this.failed.add(XX.sequence), this.onLoadFailed()
       }
-      showStill(JJ) {
-        const ZJ = null !== JJ && JJ.url !== this.failedStillUrl ? JJ : null;
-        null !== ZJ && this.stillImage.getAttribute("src") !== ZJ.url && (this.stillImage.src = ZJ.url);
-        const cJ = null !== ZJ && this.stillImage.complete && this.stillImage.naturalWidth > 0;
-        cJ !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", cJ), this.stillShown = cJ)
+      showStill(XX) {
+        const RX = null !== XX && XX.url !== this.failedStillUrl ? XX : null;
+        null !== RX && this.stillImage.getAttribute("src") !== RX.url && (this.stillImage.src = RX.url);
+        const CX = null !== RX && this.stillImage.complete && this.stillImage.naturalWidth > 0;
+        CX !== this.stillShown && (this.stillImage.classList.toggle("brv-still-shown", CX), this.stillShown = CX)
       }
-      show(JJ) {
-        var ZJ;
-        this.shown !== JJ && (null === (ZJ = this.shown) || void 0 === ZJ || ZJ.video.classList.remove("brv-video-shown"), null === JJ || void 0 === JJ || JJ.video.classList.add("brv-video-shown"), this.shown = JJ)
+      show(XX) {
+        var RX;
+        this.shown !== XX && (null === (RX = this.shown) || void 0 === RX || RX.video.classList.remove("brv-video-shown"), null === XX || void 0 === XX || XX.video.classList.add("brv-video-shown"), this.shown = XX)
       }
-      evictExcept(JJ) {
-        for (const [ZJ, cJ] of this.slots) JJ.includes(cJ.segment) || (this.release(cJ), this.slots.delete(ZJ))
+      evictExcept(XX) {
+        for (const [RX, CX] of this.slots) XX.includes(CX.segment) || (this.release(CX), this.slots.delete(RX))
       }
-      release(JJ) {
-        this.shown === JJ && (this.shown = null), JJ.abort.abort(), JJ.video.pause(), JJ.video.removeAttribute("src"), JJ.video.load(), JJ.video.remove(), null !== JJ.objectUrl && URL.revokeObjectURL(JJ.objectUrl)
+      release(XX) {
+        this.shown === XX && (this.shown = null), XX.abort.abort(), XX.video.pause(), XX.video.removeAttribute("src"), XX.video.load(), XX.video.remove(), null !== XX.objectUrl && URL.revokeObjectURL(XX.objectUrl)
       }
-      watchFrames(JJ) {
+      watchFrames(XX) {
         const {
-          video: ZJ
-        } = JJ;
-        if ("function" !== typeof ZJ.requestVideoFrameCallback) return;
-        const cJ = (eJ, sJ) => {
-          if (!this.slots.has(JJ.segment.sequence)) return;
-          const nJ = ZJ.ownerDocument.defaultView,
-            WJ = null === nJ ? 0 : nJ.performance.timeOrigin - performance.timeOrigin,
-            PJ = Zc(JJ.segment, this.clock.timeAtWall(sJ.expectedDisplayTime + WJ)),
-            xJ = this.lastPresented,
-            FJ = this.wallNowMs() - this.lastSeekWallMs > 1e3;
-          if (null !== xJ && xJ.slot === JJ && FJ && this.clock.playing && sJ.mediaTime > xJ.mediaTimeS) {
-            const JJ = Math.abs(function(JJ, ZJ, cJ) {
-              return cJ < JJ ? 1e3 * (cJ - JJ) : 1e3 * Math.max(0, cJ - ZJ)
-            }(xJ.mediaTimeS, sJ.mediaTime, xJ.clockMediaTimeS));
-            this.stats.frames++, this.stats.sumAbsDriftMs += JJ, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, JJ), JJ <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
+          video: RX
+        } = XX;
+        if ("function" !== typeof RX.requestVideoFrameCallback) return;
+        const CX = (fX, aX) => {
+          if (!this.slots.has(XX.segment.sequence)) return;
+          const nX = RX.ownerDocument.defaultView,
+            AX = null === nX ? 0 : nX.performance.timeOrigin - performance.timeOrigin,
+            oX = RC(XX.segment, this.clock.timeAtWall(aX.expectedDisplayTime + AX)),
+            iX = this.lastPresented,
+            LX = this.wallNowMs() - this.lastSeekWallMs > 1e3;
+          if (null !== iX && iX.slot === XX && LX && this.clock.playing && aX.mediaTime > iX.mediaTimeS) {
+            const XX = Math.abs(function(XX, RX, CX) {
+              return CX < XX ? 1e3 * (CX - XX) : 1e3 * Math.max(0, CX - RX)
+            }(iX.mediaTimeS, aX.mediaTime, iX.clockMediaTimeS));
+            this.stats.frames++, this.stats.sumAbsDriftMs += XX, this.stats.maxAbsDriftMs = Math.max(this.stats.maxAbsDriftMs, XX), XX <= 1e3 * this.frameDurationS && this.stats.withinOneFrame++
           }
           this.lastPresented = {
-            slot: JJ,
-            mediaTimeS: sJ.mediaTime,
-            clockMediaTimeS: PJ
-          }, ZJ.requestVideoFrameCallback(cJ)
+            slot: XX,
+            mediaTimeS: aX.mediaTime,
+            clockMediaTimeS: oX
+          }, RX.requestVideoFrameCallback(CX)
         };
-        ZJ.requestVideoFrameCallback(cJ)
+        RX.requestVideoFrameCallback(CX)
       }
     }
-    const nc = 1 / 30,
-      Wc = ["#noa-canvas", "#noa-container"];
-    class Pc {
-      constructor(JJ, ZJ) {
-        var cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ;
-        let iJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.rh = () => {
-          this.frame = requestAnimationFrame(this.rh);
-          const JJ = performance.now();
+    const nC = 1 / 30,
+      AC = ["#noa-canvas", "#noa-container"];
+    class oC {
+      constructor(XX, RX) {
+        var CX, fX, aX, nX, AX, oX, iX, LX;
+        let cX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.timeline = void 0, this.chapters = void 0, this.lowFps = void 0, this.stage = void 0, this.clock = void 0, this.annotations = void 0, this.videoLayer = void 0, this.domLayer = void 0, this.listeners = new Set, this.skipInactive = !0, this.ended = !1, this.frame = 0, this.lastState = null, this.urlRefresher = void 0, this.Id = () => {
+          this.frame = requestAnimationFrame(this.Id);
+          const XX = performance.now();
           this.applySkips();
-          const ZJ = this.clock.timeMs();
-          this.annotations.update(ZJ, this.clock.speed), this.videoLayer.update(ZJ), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(ZJ)) : this.domLayer.update(ZJ, this.clock.playing, JJ);
-          const cJ = this.getState();
-          (null === this.lastState || function(JJ, ZJ) {
-            return Object.keys(JJ).some((cJ => "positionMs" === cJ ? Math.floor(JJ.positionMs / 1e3) !== Math.floor(ZJ.positionMs / 1e3) : JJ[cJ] !== ZJ[cJ]))
-          }(cJ, this.lastState)) && this.emitState(cJ)
+          const RX = this.clock.timeMs();
+          this.annotations.update(RX, this.clock.speed), this.videoLayer.update(RX), null === this.domLayer ? this.stage.setViewport(this.videoLayer.getVideoSizeAt(RX)) : this.domLayer.update(RX, this.clock.playing, XX);
+          const CX = this.getState();
+          (null === this.lastState || function(XX, RX) {
+            return Object.keys(XX).some((CX => "positionMs" === CX ? Math.floor(XX.positionMs / 1e3) !== Math.floor(RX.positionMs / 1e3) : XX[CX] !== RX[CX]))
+          }(CX, this.lastState)) && this.emitState(CX)
         };
-        const hJ = () => performance.now();
-        this.lowFps = null !== (cJ = iJ.lowFps) && void 0 !== cJ ? cJ : 25;
-        const SJ = new lJ(ZJ.domEvents);
-        this.timeline = new MJ(ZJ.windows.length > 0 ? ZJ.windows : [uJ(ZJ, SJ)]), this.chapters = [...ZJ.chapters].sort(((JJ, ZJ) => JJ.startMs - ZJ.startMs)), this.annotations = new nZ(ZJ, SJ, this.timeline, {
-          inactivityThresholdMs: null !== (eJ = iJ.inactivityThresholdMs) && void 0 !== eJ ? eJ : 1e4,
-          loadTelemetryChunk: null !== (sJ = iJ.loadTelemetryChunk) && void 0 !== sJ ? sJ : null,
-          telemetryUrls: null !== (nJ = iJ.telemetryUrls) && void 0 !== nJ ? nJ : null,
+        const dX = () => performance.now();
+        this.lowFps = null !== (CX = cX.lowFps) && void 0 !== CX ? CX : 25;
+        const hX = new lX(RX.domEvents);
+        this.timeline = new kX(RX.windows.length > 0 ? RX.windows : [vX(RX, hX)]), this.chapters = [...RX.chapters].sort(((XX, RX) => XX.startMs - RX.startMs)), this.annotations = new nR(RX, hX, this.timeline, {
+          inactivityThresholdMs: null !== (fX = cX.inactivityThresholdMs) && void 0 !== fX ? fX : 1e4,
+          loadTelemetryChunk: null !== (aX = cX.loadTelemetryChunk) && void 0 !== aX ? aX : null,
+          telemetryUrls: null !== (nX = cX.telemetryUrls) && void 0 !== nX ? nX : null,
           onTelemetryFailed: () => {
             this.urlRefresher.request()
           }
-        }), this.urlRefresher = new TJ(null !== (WJ = iJ.refreshUrls) && void 0 !== WJ ? WJ : null, (JJ => {
-          this.videoLayer.replaceSegments(YJ(JJ.videoSegments), JJ.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(JJ.telemetryChunks)
-        })), this.clock = new OJ(this.timeline.startMs, hJ), this.stage = new BZ(JJ, (() => {
-          var JJ;
-          null === (JJ = this.domLayer) || void 0 === JJ || JJ.invalidateCanvasRect()
-        })), this.videoLayer = new sc(YJ(ZJ.videoSegments), ZJ.still, this.clock, nc, hJ, null !== (PJ = iJ.segmentUrls) && void 0 !== PJ ? PJ : null, (() => {
+        }), this.urlRefresher = new tX(null !== (AX = cX.refreshUrls) && void 0 !== AX ? AX : null, (XX => {
+          this.videoLayer.replaceSegments(mX(XX.videoSegments), XX.still), this.videoLayer.noteClockJump(), this.annotations.replaceTelemetryUrls(XX.telemetryChunks)
+        })), this.clock = new KX(this.timeline.startMs, dX), this.stage = new wR(XX, (() => {
+          var XX;
+          null === (XX = this.domLayer) || void 0 === XX || XX.invalidateCanvasRect()
+        })), this.videoLayer = new aC(mX(RX.videoSegments), RX.still, this.clock, nC, dX, null !== (oX = cX.segmentUrls) && void 0 !== oX ? oX : null, (() => {
           this.urlRefresher.request()
-        })), this.domLayer = yZ.create(this.stage.element, ZJ.domEvents, ZJ.recordedPointer, SJ, null !== (xJ = iJ.canvasSelectors) && void 0 !== xJ ? xJ : Wc, null !== (FJ = iJ.resourceHosts) && void 0 !== FJ ? FJ : [], this.videoLayer, (JJ => {
-          this.stage.setViewport(JJ)
-        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.rh()
+        })), this.domLayer = DR.create(this.stage.element, RX.domEvents, RX.recordedPointer, hX, null !== (iX = cX.canvasSelectors) && void 0 !== iX ? iX : AC, null !== (LX = cX.resourceHosts) && void 0 !== LX ? LX : [], this.videoLayer, (XX => {
+          this.stage.setViewport(XX)
+        })), null === this.domLayer && (this.stage.element.classList.add("brv-stage-video-only"), this.stage.element.appendChild(this.videoLayer.element)), this.syncDom(), this.Id()
       }
       get markers() {
         return this.annotations.markers
@@ -1740,21 +1740,21 @@ export const modules = {
       get input() {
         return this.annotations.input
       }
-      subscribe(JJ) {
-        return this.listeners.add(JJ), JJ(this.getState()), () => {
-          this.listeners.delete(JJ)
+      subscribe(XX) {
+        return this.listeners.add(XX), XX(this.getState()), () => {
+          this.listeners.delete(XX)
         }
       }
       getState() {
-        const JJ = this.clock.timeMs();
+        const XX = this.clock.timeMs();
         return {
-          positionMs: this.timeline.toPosition(JJ),
+          positionMs: this.timeline.toPosition(XX),
           durationMs: this.timeline.durationMs,
           playing: this.clock.playing,
           speed: this.clock.speed,
           skipInactive: this.skipInactive,
           ended: this.ended,
-          notice: this.getNotice(JJ),
+          notice: this.getNotice(XX),
           telemetryChunksLoaded: this.annotations.telemetryChunksLoaded
         }
       }
@@ -1776,74 +1776,74 @@ export const modules = {
       togglePlay() {
         this.clock.playing ? this.pause() : this.play()
       }
-      seekToPosition(JJ) {
-        this.seekToTime(this.timeline.toTime(JJ))
+      seekToPosition(XX) {
+        this.seekToTime(this.timeline.toTime(XX))
       }
-      seekBy(JJ) {
-        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + JJ)
+      seekBy(XX) {
+        this.seekToPosition(this.timeline.toPosition(this.clock.timeMs()) + XX)
       }
-      stepFrame(JJ) {
-        this.clock.pause(), this.seekBy(JJ * nc * 1e3)
+      stepFrame(XX) {
+        this.clock.pause(), this.seekBy(XX * nC * 1e3)
       }
-      setSpeed(JJ) {
-        var ZJ;
-        this.clock.setSpeed(JJ), null === (ZJ = this.domLayer) || void 0 === ZJ || ZJ.setSpeed(JJ), this.emit()
+      setSpeed(XX) {
+        var RX;
+        this.clock.setSpeed(XX), null === (RX = this.domLayer) || void 0 === RX || RX.setSpeed(XX), this.emit()
       }
-      setSkipInactive(JJ) {
-        this.skipInactive = JJ, this.emit()
+      setSkipInactive(XX) {
+        this.skipInactive = XX, this.emit()
       }
-      goToChapter(JJ) {
-        const ZJ = this.clock.timeMs(),
-          cJ = 1 === JJ ? this.chapters.find((JJ => JJ.startMs > ZJ + 500)) : this.chapters.findLast((JJ => JJ.startMs < ZJ - 2e3));
-        void 0 !== cJ && this.seekToTime(cJ.startMs)
+      goToChapter(XX) {
+        const RX = this.clock.timeMs(),
+          CX = 1 === XX ? this.chapters.find((XX => XX.startMs > RX + 500)) : this.chapters.findLast((XX => XX.startMs < RX - 2e3));
+        void 0 !== CX && this.seekToTime(CX.startMs)
       }
       destroy() {
-        var JJ;
-        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (JJ = this.domLayer) || void 0 === JJ || JJ.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
+        var XX;
+        cancelAnimationFrame(this.frame), this.urlRefresher.destroy(), this.annotations.destroy(), null === (XX = this.domLayer) || void 0 === XX || XX.destroy(), this.videoLayer.destroy(), this.stage.destroy(), this.listeners.clear()
       }
-      getNotice(JJ) {
-        return this.annotations.isHiddenAt(JJ) ? "tabHidden" : this.videoLayer.failedAt(JJ) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(JJ) ? "videoGap" : null : "nothingToShow"
+      getNotice(XX) {
+        return this.annotations.isHiddenAt(XX) ? "tabHidden" : this.videoLayer.failedAt(XX) && !this.urlRefresher.refreshing ? "videoFailed" : null !== this.domLayer || this.videoLayer.visible ? this.annotations.isVideoGapAt(XX) ? "videoGap" : null : "nothingToShow"
       }
       applySkips() {
-        var JJ;
+        var XX;
         if (!this.clock.playing) return;
-        const ZJ = this.clock.timeMs(),
-          cJ = this.timeline.nextPlayableTime(ZJ);
-        if (null === cJ) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
-        const eJ = this.skipInactive ? this.annotations.inactiveRanges.find((JJ => cJ >= JJ.startMs && cJ < JJ.endMs - 500)) : void 0,
-          sJ = null !== (JJ = null === eJ || void 0 === eJ ? void 0 : eJ.endMs) && void 0 !== JJ ? JJ : cJ;
-        sJ !== ZJ && this.seekToTime(sJ)
+        const RX = this.clock.timeMs(),
+          CX = this.timeline.nextPlayableTime(RX);
+        if (null === CX) return this.clock.pause(), this.clock.seek(this.timeline.endMs), this.ended = !0, this.syncDom(), void this.emit();
+        const fX = this.skipInactive ? this.annotations.inactiveRanges.find((XX => CX >= XX.startMs && CX < XX.endMs - 500)) : void 0,
+          aX = null !== (XX = null === fX || void 0 === fX ? void 0 : fX.endMs) && void 0 !== XX ? XX : CX;
+        aX !== RX && this.seekToTime(aX)
       }
-      seekToTime(JJ) {
-        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, JJ))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
+      seekToTime(XX) {
+        this.ended = !1, this.clock.seek(Math.max(this.timeline.startMs, Math.min(this.timeline.endMs, XX))), this.videoLayer.noteClockJump(), this.syncDom(), this.emit()
       }
       syncDom() {
-        var JJ;
-        null === (JJ = this.domLayer) || void 0 === JJ || JJ.sync(this.clock.timeMs(), this.clock.playing)
+        var XX;
+        null === (XX = this.domLayer) || void 0 === XX || XX.sync(this.clock.timeMs(), this.clock.playing)
       }
       emit() {
         this.emitState(this.getState())
       }
-      emitState(JJ) {
-        this.lastState = JJ;
-        for (const ZJ of this.listeners) ZJ(JJ)
+      emitState(XX) {
+        this.lastState = XX;
+        for (const RX of this.listeners) RX(XX)
       }
     }
-    const xc = 2500,
-      Fc = 5;
+    const iC = 2500,
+      LC = 5;
 
-    function ic(JJ) {
+    function cC(XX) {
       let {
-        label: ZJ,
-        xx: cJ,
-        wide: eJ = !1
-      } = JJ;
-      return (0, gJ.jsx)("span", {
-        className: `brv-key${cJ?" brv-key-held":""}${eJ?" brv-key-wide":""}`,
-        children: ZJ
+        label: RX,
+        ii: CX,
+        wide: fX = !1
+      } = XX;
+      return (0, eX.jsx)("span", {
+        className: `brv-key${CX?" brv-key-held":""}${fX?" brv-key-wide":""}`,
+        children: RX
       })
     }
-    const hc = [{
+    const dC = [{
       action: "primary",
       className: "brv-mouse-left"
     }, {
@@ -1854,136 +1854,136 @@ export const modules = {
       className: "brv-mouse-right"
     }];
 
-    function Sc(JJ) {
-      const [ZJ, cJ] = (0, eJ.useState)({
+    function hC(XX) {
+      const [RX, CX] = (0, fX.useState)({
         bits: 0,
         presses: []
       });
-      return (0, eJ.useEffect)((() => {
-        let ZJ = 0,
-          eJ = "";
-        const sJ = () => {
-          ZJ = requestAnimationFrame(sJ);
-          const nJ = JJ.timeline.toTime(JJ.getPositionMs()),
+      return (0, fX.useEffect)((() => {
+        let RX = 0,
+          fX = "";
+        const aX = () => {
+          RX = requestAnimationFrame(aX);
+          const nX = XX.timeline.toTime(XX.getPositionMs()),
             {
-              actions: WJ,
-              keys: PJ
-            } = JJ.input,
-            SJ = function(JJ, ZJ) {
-              const cJ = FJ(JJ, ZJ);
-              return cJ < 0 ? 0 : JJ[cJ].bits
-            }(WJ, nJ),
-            RJ = function(JJ, ZJ, cJ, eJ) {
-              const sJ = Math.floor(ZJ / cJ) * cJ,
-                nJ = new Map;
-              for (let WJ = FJ(JJ, sJ + cJ); WJ >= 0 && JJ[WJ].atMs >= sJ; WJ--) {
-                const ZJ = JJ[WJ];
-                if (!ZJ.down || !ZJ.inPlay || ZJ.atMs === sJ + cJ) continue;
-                const eJ = {
-                    code: ZJ.code,
-                    unbound: xJ(ZJ)
+              actions: AX,
+              keys: oX
+            } = XX.input,
+            hX = function(XX, RX) {
+              const CX = LX(XX, RX);
+              return CX < 0 ? 0 : XX[CX].bits
+            }(AX, nX),
+            PX = function(XX, RX, CX, fX) {
+              const aX = Math.floor(RX / CX) * CX,
+                nX = new Map;
+              for (let AX = LX(XX, aX + CX); AX >= 0 && XX[AX].atMs >= aX; AX--) {
+                const RX = XX[AX];
+                if (!RX.down || !RX.inPlay || RX.atMs === aX + CX) continue;
+                const fX = {
+                    code: RX.code,
+                    unbound: iX(RX)
                   },
-                  PJ = iJ(eJ),
-                  FJ = nJ.get(PJ);
-                void 0 === FJ ? nJ.set(PJ, {
-                  key: eJ,
+                  oX = cX(fX),
+                  LX = nX.get(oX);
+                void 0 === LX ? nX.set(oX, {
+                  key: fX,
                   presses: 1
-                }) : FJ.presses++
+                }) : LX.presses++
               }
-              return [...nJ].sort(((JJ, ZJ) => hJ([JJ[0], JJ[1].presses], [ZJ[0], ZJ[1].presses]))).slice(0, eJ).map((JJ => {
+              return [...nX].sort(((XX, RX) => dX([XX[0], XX[1].presses], [RX[0], RX[1].presses]))).slice(0, fX).map((XX => {
                 let [, {
-                  key: ZJ
-                }] = JJ;
-                return ZJ
+                  key: RX
+                }] = XX;
+                return RX
               }))
-            }(PJ, nJ, xc, Fc),
-            CJ = `${SJ};${RJ.map((JJ=>iJ(JJ))).join(",")}`;
-          CJ !== eJ && (eJ = CJ, cJ({
-            bits: SJ,
-            presses: RJ
+            }(oX, nX, iC, LC),
+            GX = `${hX};${PX.map((XX=>cX(XX))).join(",")}`;
+          GX !== fX && (fX = GX, CX({
+            bits: hX,
+            presses: PX
           }))
         };
-        return sJ(), () => {
-          cancelAnimationFrame(ZJ)
+        return aX(), () => {
+          cancelAnimationFrame(RX)
         }
-      }), [JJ]), ZJ
+      }), [XX]), RX
     }
 
-    function Rc(JJ) {
+    function PC(XX) {
       let {
-        controller: ZJ,
-        labels: cJ
-      } = JJ;
+        controller: RX,
+        labels: CX
+      } = XX;
       const {
-        bits: eJ,
-        presses: sJ
-      } = Sc(ZJ), nJ = JJ => function(JJ, ZJ) {
-        return 0 !== (JJ & 1 << WJ.indexOf(ZJ))
-      }(eJ, JJ);
-      return (0, gJ.jsxs)("div", {
+        bits: fX,
+        presses: aX
+      } = hC(RX), nX = XX => function(XX, RX) {
+        return 0 !== (XX & 1 << AX.indexOf(RX))
+      }(fX, XX);
+      return (0, eX.jsxs)("div", {
         className: "brv-input",
         "aria-hidden": !0,
-        children: [(0, gJ.jsx)("div", {
+        children: [(0, eX.jsx)("div", {
           className: "brv-input-slot",
-          children: sJ.map((JJ => {
-            const ZJ = RJ(JJ.code);
-            return (0, gJ.jsx)("span", {
-              className: JJ.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
-              children: JJ.unbound ? cJ.unboundKey(ZJ) : ZJ
-            }, iJ(JJ))
+          children: aX.map((XX => {
+            const RX = PX(XX.code);
+            return (0, eX.jsx)("span", {
+              className: XX.unbound ? "brv-input-press brv-input-press-unbound" : "brv-input-press",
+              children: XX.unbound ? CX.unboundKey(RX) : RX
+            }, cX(XX))
           }))
-        }), (0, gJ.jsxs)("div", {
+        }), (0, eX.jsxs)("div", {
           className: "brv-input-devices",
-          children: [(0, gJ.jsxs)("div", {
+          children: [(0, eX.jsxs)("div", {
             className: "brv-keys",
-            children: [(0, gJ.jsx)("div", {
+            children: [(0, eX.jsx)("div", {
               className: "brv-keys-row",
-              children: (0, gJ.jsx)(ic, {
+              children: (0, eX.jsx)(cC, {
                 label: "W",
-                xx: nJ("forward")
+                ii: nX("forward")
               })
-            }), (0, gJ.jsxs)("div", {
+            }), (0, eX.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, gJ.jsx)(ic, {
+              children: [(0, eX.jsx)(cC, {
                 label: "A",
-                xx: nJ("left")
-              }), (0, gJ.jsx)(ic, {
+                ii: nX("left")
+              }), (0, eX.jsx)(cC, {
                 label: "S",
-                xx: nJ("backward")
-              }), (0, gJ.jsx)(ic, {
+                ii: nX("backward")
+              }), (0, eX.jsx)(cC, {
                 label: "D",
-                xx: nJ("right")
+                ii: nX("right")
               })]
-            }), (0, gJ.jsxs)("div", {
+            }), (0, eX.jsxs)("div", {
               className: "brv-keys-row",
-              children: [(0, gJ.jsx)(ic, {
+              children: [(0, eX.jsx)(cC, {
                 label: "Shift",
-                xx: nJ("sprint")
-              }), (0, gJ.jsx)(ic, {
+                ii: nX("sprint")
+              }), (0, eX.jsx)(cC, {
                 label: "Ctrl",
-                xx: nJ("crouch")
-              }), (0, gJ.jsx)(ic, {
+                ii: nX("crouch")
+              }), (0, eX.jsx)(cC, {
                 label: "Space",
-                xx: nJ("jump"),
+                ii: nX("jump"),
                 wide: !0
               })]
             })]
-          }), (0, gJ.jsx)("div", {
+          }), (0, eX.jsx)("div", {
             className: "brv-mouse",
-            children: hc.map((JJ => {
+            children: dC.map((XX => {
               let {
-                action: ZJ,
-                className: cJ
-              } = JJ;
-              return (0, gJ.jsx)("span", {
-                className: `${cJ}${nJ(ZJ)?" brv-key-held":""}`
-              }, ZJ)
+                action: RX,
+                className: CX
+              } = XX;
+              return (0, eX.jsx)("span", {
+                className: `${CX}${nX(RX)?" brv-key-held":""}`
+              }, RX)
             }))
           })]
         })]
       })
     }
-    const Cc = {
+    const GC = {
       play: "Play (space)",
       pause: "Pause (space)",
       speed: "Playback speed",
@@ -1996,113 +1996,113 @@ export const modules = {
       error: "Error",
       graphicsCrash: "The game's graphics crashed",
       death: "Died",
-      fps: JJ => `${JJ} FPS`,
+      fps: XX => `${XX} FPS`,
       keys: "Keys",
-      unboundKey: JJ => `${JJ} does nothing here`,
-      unboundKeys: JJ => `${JJ} did nothing`
+      unboundKey: XX => `${XX} does nothing here`,
+      unboundKeys: XX => `${XX} did nothing`
     };
 
-    function tc(JJ) {
+    function NC(XX) {
       let {
-        path: ZJ
-      } = JJ;
-      return (0, gJ.jsx)("svg", {
+        path: RX
+      } = XX;
+      return (0, eX.jsx)("svg", {
         viewBox: "0 0 24 24",
         "aria-hidden": !0,
-        children: (0, gJ.jsx)("path", {
-          d: ZJ
+        children: (0, eX.jsx)("path", {
+          d: RX
         })
       })
     }
-    const gc = {
+    const eC = {
       play: "M7 4v16l13-8z",
       pause: "M6 4h4v16H6zm8 0h4v16h-4z",
       fullscreen: "M4 4h6v2H6v4H4zm10 0h6v6h-2V6h-4zM4 14h2v4h4v2H4zm14 0h2v6h-6v-2h4z"
     };
 
-    function pc(JJ) {
+    function bC(XX) {
       let {
-        label: ZJ,
-        onClick: cJ,
-        children: eJ
-      } = JJ;
-      return (0, gJ.jsx)("button", {
+        label: RX,
+        onClick: CX,
+        children: fX
+      } = XX;
+      return (0, eX.jsx)("button", {
         type: "button",
         className: "brv-button",
-        title: ZJ,
-        "aria-label": ZJ,
-        onClick: cJ,
-        children: eJ
+        title: RX,
+        "aria-label": RX,
+        onClick: CX,
+        children: fX
       })
     }
 
-    function qc(JJ) {
+    function QC(XX) {
       if (!document.fullscreenEnabled) return;
-      (document.fullscreenElement === JJ ? document.exitFullscreen() : JJ.requestFullscreen()).catch((JJ => {
-        console.warn("Couldn't toggle fullscreen.", JJ)
+      (document.fullscreenElement === XX ? document.exitFullscreen() : XX.requestFullscreen()).catch((XX => {
+        console.warn("Couldn't toggle fullscreen.", XX)
       }))
     }
 
-    function jc(JJ) {
+    function TC(XX) {
       let {
-        data: ZJ,
-        className: cJ,
-        autoPlay: sJ = !1,
-        options: nJ,
-        labels: WJ = Cc,
-        onController: PJ
-      } = JJ;
-      const xJ = (0, eJ.useRef)(null),
-        FJ = (0, eJ.useRef)(null),
-        iJ = (0, eJ.useRef)(nJ);
-      iJ.current = nJ;
-      const hJ = (0, eJ.useRef)(sJ);
-      hJ.current = sJ;
-      const SJ = (0, eJ.useRef)(PJ);
-      SJ.current = PJ;
-      const [RJ, CJ] = (0, eJ.useState)(null), [tJ, pJ] = (0, eJ.useState)(null), [jJ, IJ] = (0, eJ.useState)(!0), wJ = () => {
-        IJ((JJ => !JJ))
+        data: RX,
+        className: CX,
+        autoPlay: aX = !1,
+        options: nX,
+        labels: AX = GC,
+        onController: oX
+      } = XX;
+      const iX = (0, fX.useRef)(null),
+        LX = (0, fX.useRef)(null),
+        cX = (0, fX.useRef)(nX);
+      cX.current = nX;
+      const dX = (0, fX.useRef)(aX);
+      dX.current = aX;
+      const hX = (0, fX.useRef)(oX);
+      hX.current = oX;
+      const [PX, GX] = (0, fX.useState)(null), [NX, bX] = (0, fX.useState)(null), [TX, uX] = (0, fX.useState)(!0), jX = () => {
+        uX((XX => !XX))
       };
-      (0, eJ.useEffect)((() => {
-        var JJ;
-        ! function(JJ) {
-          if (null !== JJ.getElementById(KZ)) return;
-          const ZJ = JJ.createElement("style");
-          ZJ.id = KZ, ZJ.textContent = NZ, JJ.head.appendChild(ZJ)
+      (0, fX.useEffect)((() => {
+        var XX;
+        ! function(XX) {
+          if (null !== XX.getElementById(qR)) return;
+          const RX = XX.createElement("style");
+          RX.id = qR, RX.textContent = YR, XX.head.appendChild(RX)
         }(document);
-        const cJ = new Pc(xJ.current, ZJ, iJ.current),
-          eJ = cJ.subscribe(pJ);
-        return CJ(cJ), null === (JJ = SJ.current) || void 0 === JJ || JJ.call(SJ, cJ), hJ.current && cJ.play(), FJ.current.focus({
+        const CX = new oC(iX.current, RX, cX.current),
+          fX = CX.subscribe(bX);
+        return GX(CX), null === (XX = hX.current) || void 0 === XX || XX.call(hX, CX), dX.current && CX.play(), LX.current.focus({
           preventScroll: !0
         }), () => {
-          var JJ;
-          eJ(), cJ.destroy(), null === (JJ = SJ.current) || void 0 === JJ || JJ.call(SJ, null)
+          var XX;
+          fX(), CX.destroy(), null === (XX = hX.current) || void 0 === XX || XX.call(hX, null)
         }
-      }), [ZJ]);
-      const AJ = null !== RJ && RJ.input.inputRecorded,
-        bJ = null === RJ || null === tJ ? void 0 : RJ.chapters.findLast((JJ => RJ.timeline.toPosition(JJ.startMs) <= tJ.positionMs));
-      return (0, gJ.jsxs)("div", {
-        ref: FJ,
-        className: void 0 === cJ ? "brv-player" : `brv-player ${cJ}`,
+      }), [RX]);
+      const zX = null !== PX && PX.input.inputRecorded,
+        WX = null === PX || null === NX ? void 0 : PX.chapters.findLast((XX => PX.timeline.toPosition(XX.startMs) <= NX.positionMs));
+      return (0, eX.jsxs)("div", {
+        ref: LX,
+        className: void 0 === CX ? "brv-player" : `brv-player ${CX}`,
         tabIndex: 0,
-        onKeyDown: JJ => {
-          if (JJ.target instanceof HTMLSelectElement) return;
-          if (" " === JJ.key && JJ.target !== JJ.currentTarget && JJ.target instanceof HTMLButtonElement) return;
-          const ZJ = function(JJ) {
+        onKeyDown: XX => {
+          if (XX.target instanceof HTMLSelectElement) return;
+          if (" " === XX.key && XX.target !== XX.currentTarget && XX.target instanceof HTMLButtonElement) return;
+          const RX = function(XX) {
             let {
-              key: ZJ,
-              shiftKey: cJ,
-              ctrlKey: eJ,
-              metaKey: sJ,
-              altKey: nJ
-            } = JJ;
-            if (eJ || sJ || nJ) return null;
-            const WJ = Number(ZJ) - 1;
-            if (/^[1-9]$/.test(ZJ) && WJ < GJ.length) return {
+              key: RX,
+              shiftKey: CX,
+              ctrlKey: fX,
+              metaKey: aX,
+              altKey: nX
+            } = XX;
+            if (fX || aX || nX) return null;
+            const AX = Number(RX) - 1;
+            if (/^[1-9]$/.test(RX) && AX < FX.length) return {
               type: "setSpeed",
-              speed: GJ[WJ]
+              speed: FX[AX]
             };
-            switch (ZJ.toLowerCase()) {
+            switch (RX.toLowerCase()) {
               case " ":
               case "k":
                 return {
@@ -2110,11 +2110,11 @@ export const modules = {
                 };
               case "arrowleft":
                 return {
-                  type: "seekBy", deltaMs: cJ ? -1e3 : -5e3
+                  type: "seekBy", deltaMs: CX ? -1e3 : -5e3
                 };
               case "arrowright":
                 return {
-                  type: "seekBy", deltaMs: cJ ? 1e3 : 5e3
+                  type: "seekBy", deltaMs: CX ? 1e3 : 5e3
                 };
               case "j":
                 return {
@@ -2134,7 +2134,7 @@ export const modules = {
                 };
               case "n":
                 return {
-                  type: "chapter", direction: cJ ? -1 : 1
+                  type: "chapter", direction: CX ? -1 : 1
                 };
               case "s":
                 return {
@@ -2151,265 +2151,265 @@ export const modules = {
               default:
                 return null
             }
-          }(JJ);
-          null !== ZJ && null !== RJ && null !== tJ && (JJ.preventDefault(), function(JJ, ZJ, cJ, eJ) {
-            switch (ZJ.type) {
+          }(XX);
+          null !== RX && null !== PX && null !== NX && (XX.preventDefault(), function(XX, RX, CX, fX) {
+            switch (RX.type) {
               case "togglePlay":
-                JJ.togglePlay();
+                XX.togglePlay();
                 break;
               case "seekBy":
-                JJ.seekBy(ZJ.deltaMs);
+                XX.seekBy(RX.deltaMs);
                 break;
               case "stepFrame":
-                JJ.stepFrame(ZJ.direction);
+                XX.stepFrame(RX.direction);
                 break;
               case "setSpeed":
-                JJ.setSpeed(ZJ.speed);
+                XX.setSpeed(RX.speed);
                 break;
               case "chapter":
-                JJ.goToChapter(ZJ.direction);
+                XX.goToChapter(RX.direction);
                 break;
               case "toggleSkipInactive":
-                JJ.setSkipInactive(!cJ.skipInactive);
+                XX.setSkipInactive(!CX.skipInactive);
                 break;
               case "toggleFullscreen":
-                qc(eJ.root);
+                QC(fX.root);
                 break;
               case "toggleKeys":
-                eJ.toggleKeys()
+                fX.toggleKeys()
             }
-          }(RJ, ZJ, tJ, {
-            root: JJ.currentTarget,
-            toggleKeys: wJ
+          }(PX, RX, NX, {
+            root: XX.currentTarget,
+            toggleKeys: jX
           }))
         },
-        children: [(0, gJ.jsxs)("div", {
-          ref: xJ,
+        children: [(0, eX.jsxs)("div", {
+          ref: iX,
           className: "brv-viewport",
           onClick: () => {
-            null === RJ || void 0 === RJ || RJ.togglePlay()
+            null === PX || void 0 === PX || PX.togglePlay()
           },
-          children: [null !== tJ && null !== tJ.notice && (0, gJ.jsx)("div", {
+          children: [null !== NX && null !== NX.notice && (0, eX.jsx)("div", {
             className: "brv-overlay",
-            children: WJ[tJ.notice]
-          }), null !== RJ && jJ && AJ && (0, gJ.jsx)(Rc, {
-            controller: RJ,
-            labels: WJ
+            children: AX[NX.notice]
+          }), null !== PX && TX && zX && (0, eX.jsx)(PC, {
+            controller: PX,
+            labels: AX
           })]
-        }), null !== RJ && null !== tJ && (0, gJ.jsxs)(gJ.Fragment, {
-          children: [(0, gJ.jsx)(LJ, {
-            controller: RJ,
-            frames: RJ.frames,
-            input: RJ.input,
-            markers: RJ.markers,
-            inactiveRanges: RJ.inactiveRanges,
-            videoGaps: RJ.videoGaps,
-            labels: WJ
-          }), RJ.chapters.length > 1 && (0, gJ.jsx)("div", {
+        }), null !== PX && null !== NX && (0, eX.jsxs)(eX.Fragment, {
+          children: [(0, eX.jsx)(SX, {
+            controller: PX,
+            frames: PX.frames,
+            input: PX.input,
+            markers: PX.markers,
+            inactiveRanges: PX.inactiveRanges,
+            videoGaps: PX.videoGaps,
+            labels: AX
+          }), PX.chapters.length > 1 && (0, eX.jsx)("div", {
             className: "brv-chapters",
-            children: RJ.chapters.map((JJ => (0, gJ.jsxs)("button", {
+            children: PX.chapters.map((XX => (0, eX.jsxs)("button", {
               type: "button",
-              className: JJ === bJ ? "brv-chapter brv-chapter-current" : "brv-chapter",
+              className: XX === WX ? "brv-chapter brv-chapter-current" : "brv-chapter",
               onClick: () => {
-                RJ.seekToPosition(RJ.timeline.toPosition(JJ.startMs))
+                PX.seekToPosition(PX.timeline.toPosition(XX.startMs))
               },
-              children: [JJ.label, " \xb7 ", qJ(JJ.endMs - JJ.startMs)]
-            }, JJ.startMs)))
-          }), (0, gJ.jsxs)("div", {
+              children: [XX.label, " \xb7 ", QX(XX.endMs - XX.startMs)]
+            }, XX.startMs)))
+          }), (0, eX.jsxs)("div", {
             className: "brv-controls",
-            children: [(0, gJ.jsx)(pc, {
-              label: tJ.playing ? WJ.pause : WJ.play,
+            children: [(0, eX.jsx)(bC, {
+              label: NX.playing ? AX.pause : AX.play,
               onClick: () => {
-                RJ.togglePlay()
+                PX.togglePlay()
               },
-              children: (0, gJ.jsx)(tc, {
-                path: tJ.playing ? gc.pause : gc.play
+              children: (0, eX.jsx)(NC, {
+                path: NX.playing ? eC.pause : eC.play
               })
-            }), (0, gJ.jsxs)("span", {
+            }), (0, eX.jsxs)("span", {
               className: "brv-time",
-              children: [qJ(tJ.positionMs), " / ", qJ(tJ.durationMs)]
-            }), (0, gJ.jsx)("select", {
+              children: [QX(NX.positionMs), " / ", QX(NX.durationMs)]
+            }), (0, eX.jsx)("select", {
               className: "brv-speed",
-              value: tJ.speed,
-              title: `${WJ.speed} (1-${GJ.length})`,
-              "aria-label": WJ.speed,
-              onChange: JJ => {
-                RJ.setSpeed(Number(JJ.target.value))
+              value: NX.speed,
+              title: `${AX.speed} (1-${FX.length})`,
+              "aria-label": AX.speed,
+              onChange: XX => {
+                PX.setSpeed(Number(XX.target.value))
               },
-              children: GJ.map((JJ => (0, gJ.jsxs)("option", {
-                value: JJ,
-                children: [JJ, "x"]
-              }, JJ)))
-            }), (0, gJ.jsxs)("button", {
+              children: FX.map((XX => (0, eX.jsxs)("option", {
+                value: XX,
+                children: [XX, "x"]
+              }, XX)))
+            }), (0, eX.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": tJ.skipInactive,
-              title: `${WJ.skipInactive} (S)`,
+              "aria-checked": NX.skipInactive,
+              title: `${AX.skipInactive} (S)`,
               onClick: () => {
-                RJ.setSkipInactive(!tJ.skipInactive)
+                PX.setSkipInactive(!NX.skipInactive)
               },
-              children: [(0, gJ.jsx)("span", {
+              children: [(0, eX.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), WJ.skipInactive]
-            }), AJ && (0, gJ.jsxs)("button", {
+              }), AX.skipInactive]
+            }), zX && (0, eX.jsxs)("button", {
               type: "button",
               role: "switch",
               className: "brv-switch",
-              "aria-checked": jJ,
-              title: `${WJ.keys} (I)`,
-              onClick: wJ,
-              children: [(0, gJ.jsx)("span", {
+              "aria-checked": TX,
+              title: `${AX.keys} (I)`,
+              onClick: jX,
+              children: [(0, eX.jsx)("span", {
                 className: "brv-switch-track",
                 "aria-hidden": !0
-              }), WJ.keys]
-            }), document.fullscreenEnabled && (0, gJ.jsx)(pc, {
-              label: WJ.fullscreen,
+              }), AX.keys]
+            }), document.fullscreenEnabled && (0, eX.jsx)(bC, {
+              label: AX.fullscreen,
               onClick: () => {
-                qc(FJ.current)
+                QC(LX.current)
               },
-              children: (0, gJ.jsx)(tc, {
-                path: gc.fullscreen
+              children: (0, eX.jsx)(NC, {
+                path: eC.fullscreen
               })
             })]
           })]
         })]
       })
     }
-    var Ic = cJ(6067);
-    const wc = ["bloxd.io", window.location.hostname];
+    var uC = CX(5960);
+    const jC = ["bloxd.io", window.location.hostname];
 
-    function Lc(JJ) {
+    function SC(XX) {
       let {
-        gameAnalyticsId: ZJ,
-        recordingId: cJ,
-        userContext: sJ,
-        autoPlay: nJ
-      } = JJ;
+        gameAnalyticsId: RX,
+        recordingId: CX,
+        userContext: aX,
+        autoPlay: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, bJ.y)(), [PJ, xJ] = (0, eJ.useState)({
+        t: AX
+      } = (0, WX.E)(), [oX, iX] = (0, fX.useState)({
         status: "loading"
-      }), [FJ, iJ] = (0, eJ.useState)(0), hJ = (0, eJ.useMemo)((() => function(JJ) {
+      }), [LX, cX] = (0, fX.useState)(0), dX = (0, fX.useMemo)((() => function(XX) {
         return {
-          play: JJ("studio:replayPlay"),
-          pause: JJ("studio:replayPause"),
-          speed: JJ("studio:replaySpeed"),
-          skipInactive: JJ("studio:replaySkipIdle"),
-          fullscreen: JJ("studio:replayFullscreen"),
-          tabHidden: JJ("studio:replayTabHidden"),
-          videoFailed: JJ("studio:replayVideoFailed"),
-          nothingToShow: JJ("studio:replayNothingToShow"),
-          videoGap: JJ("studio:replayVideoGap"),
-          error: JJ("general:error"),
-          graphicsCrash: JJ("studio:replayMarkerGraphicsCrash"),
-          death: JJ("studio:replayMarkerDeath"),
-          fps: ZJ => JJ("studio:replayFps", {
-            fps: ZJ
+          play: XX("studio:replayPlay"),
+          pause: XX("studio:replayPause"),
+          speed: XX("studio:replaySpeed"),
+          skipInactive: XX("studio:replaySkipIdle"),
+          fullscreen: XX("studio:replayFullscreen"),
+          tabHidden: XX("studio:replayTabHidden"),
+          videoFailed: XX("studio:replayVideoFailed"),
+          nothingToShow: XX("studio:replayNothingToShow"),
+          videoGap: XX("studio:replayVideoGap"),
+          error: XX("general:error"),
+          graphicsCrash: XX("studio:replayMarkerGraphicsCrash"),
+          death: XX("studio:replayMarkerDeath"),
+          fps: RX => XX("studio:replayFps", {
+            fps: RX
           }),
-          keys: JJ("studio:replayKeys"),
-          unboundKey: ZJ => JJ("studio:replayUnboundKey", {
-            key: ZJ
+          keys: XX("studio:replayKeys"),
+          unboundKey: RX => XX("studio:replayUnboundKey", {
+            key: RX
           }),
-          unboundKeys: ZJ => JJ("studio:replayUnboundKeys", {
-            keys: ZJ
+          unboundKeys: RX => XX("studio:replayUnboundKeys", {
+            keys: RX
           })
         }
-      }(WJ)), [WJ]), SJ = (0, eJ.useMemo)((() => ({
-        resourceHosts: wc,
-        loadTelemetryChunk: zJ.w,
-        refreshUrls: async () => (0, zJ.r)(await Ic.e.getReplay(sJ, ZJ, cJ)),
+      }(AX)), [AX]), hX = (0, fX.useMemo)((() => ({
+        resourceHosts: jC,
+        loadTelemetryChunk: VX.y,
+        refreshUrls: async () => (0, VX.p)(await uC.e.getReplay(aX, RX, CX)),
         segmentUrls: {
-          load: async JJ => (await Ic.e.getReplaySegmentUrls(sJ, ZJ, cJ, JJ, [])).videoSegments,
-          maxSequences: VJ.e
+          load: async XX => (await uC.e.getReplaySegmentUrls(aX, RX, CX, XX, [])).videoSegments,
+          maxSequences: UX.b
         },
         telemetryUrls: {
-          load: async JJ => (await Ic.e.getReplaySegmentUrls(sJ, ZJ, cJ, [], JJ)).telemetrySegments,
-          maxSequences: VJ.l
+          load: async XX => (await uC.e.getReplaySegmentUrls(aX, RX, CX, [], XX)).telemetrySegments,
+          maxSequences: UX.i
         }
-      })), [ZJ, cJ]);
-      return (0, eJ.useEffect)((() => {
-        let JJ = !1;
-        return xJ({
+      })), [RX, CX]);
+      return (0, fX.useEffect)((() => {
+        let XX = !1;
+        return iX({
           status: "loading"
-        }), (0, zJ.A)({
-          getReplay: () => Ic.e.getReplay(sJ, ZJ, cJ),
-          loadDomEvents: zJ.u,
+        }), (0, VX.z)({
+          getReplay: () => uC.e.getReplay(aX, RX, CX),
+          loadDomEvents: VX.w,
           onPreparing: () => {
-            xJ({
+            iX({
               status: "preparing"
             })
           },
-          wait: JJ => new Promise((ZJ => {
-            setTimeout(ZJ, JJ)
+          wait: XX => new Promise((RX => {
+            setTimeout(RX, XX)
           })),
-          isCancelled: () => JJ
-        }).then((ZJ => {
-          if (!JJ && null !== ZJ) {
-            const JJ = (0, zJ.s)(ZJ.replay, ZJ.domEvents, (JJ => WJ("studio:replayVisit", {
-              number: JJ
+          isCancelled: () => XX
+        }).then((RX => {
+          if (!XX && null !== RX) {
+            const XX = (0, VX.t)(RX.replay, RX.domEvents, (XX => AX("studio:replayVisit", {
+              number: XX
             })));
-            xJ({
+            iX({
               status: "loaded",
-              value: JJ
+              value: XX
             })
           }
-        })).catch((ZJ => {
-          console.error("Failed to load studio replay", ZJ), JJ || xJ({
+        })).catch((RX => {
+          console.error("Failed to load studio replay", RX), XX || iX({
             status: "error",
-            message: (0, zJ.k)(ZJ, WJ("studio:replayLoadFailed"))
+            message: (0, VX.k)(RX, AX("studio:replayLoadFailed"))
           })
         })), () => {
-          JJ = !0
+          XX = !0
         }
-      }), [ZJ, cJ, FJ]), "loading" === PJ.status ? (0, gJ.jsx)("div", {
+      }), [RX, CX, LX]), "loading" === oX.status ? (0, eX.jsx)("div", {
         className: "StudioReplaysMessage",
-        children: (0, gJ.jsx)(HJ.d, {})
-      }) : "preparing" === PJ.status ? (0, gJ.jsxs)("div", {
+        children: (0, eX.jsx)(JX.c, {})
+      }) : "preparing" === oX.status ? (0, eX.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [(0, gJ.jsx)(HJ.d, {}), WJ("studio:replayPreparing")]
-      }) : "error" === PJ.status ? (0, gJ.jsxs)("div", {
+        children: [(0, eX.jsx)(JX.c, {}), AX("studio:replayPreparing")]
+      }) : "error" === oX.status ? (0, eX.jsxs)("div", {
         className: "StudioReplaysMessage",
-        children: [PJ.message, (0, gJ.jsx)(aJ.X, {
+        children: [oX.message, (0, eX.jsx)(pX.R, {
           onClick: () => {
-            iJ((JJ => JJ + 1))
+            cX((XX => XX + 1))
           },
-          children: WJ("general:tryAgain")
+          children: AX("general:tryAgain")
         })]
-      }) : (0, gJ.jsx)(jc, {
+      }) : (0, eX.jsx)(TC, {
         className: "StudioReplayPlayer",
-        data: PJ.value,
-        labels: hJ,
-        options: SJ,
-        autoPlay: nJ || FJ > 0
+        data: oX.value,
+        labels: dX,
+        options: hX,
+        autoPlay: nX || LX > 0
       })
     }
 
-    function Ac(JJ) {
+    function zC(XX) {
       let {
-        onPlay: ZJ
-      } = JJ;
+        onPlay: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, bJ.y)();
-      return (0, gJ.jsx)("button", {
+        t: CX
+      } = (0, WX.E)();
+      return (0, eX.jsx)("button", {
         type: "button",
         className: "StudioReplayPlaceholder",
-        "aria-label": cJ("general:play"),
-        onClick: ZJ,
-        children: (0, gJ.jsx)("span", {
+        "aria-label": CX("general:play"),
+        onClick: RX,
+        children: (0, eX.jsx)("span", {
           className: "StudioReplayPlaceholderPlay",
-          children: (0, gJ.jsx)(vJ.e, {
+          children: (0, eX.jsx)(BX.c, {
             name: "play"
           })
         })
       })
     }
-    const bc = zJ.J.replay,
-      Ec = zJ.J.filters,
-      Hc = zJ.J.endedAt,
-      ac = {
+    const WC = VX.L.replay,
+      ZC = VX.L.filters,
+      JC = VX.L.endedAt,
+      pC = {
         newPlayers: "studio:replaysFilterNewPlayers",
         quickQuits: "studio:replaysFilterQuickQuits",
         neverMoved: "studio:replaysFilterNeverMoved",
@@ -2420,7 +2420,7 @@ export const modules = {
         chromebooks: "studio:replaysFilterChromebooks",
         errors: "studio:replaysFilterErrors"
       },
-      vc = {
+      BC = {
         mobile: "studio:replayTagMobile",
         tablet: "studio:replayTagTablet",
         chromebook: "studio:replayTagChromebook",
@@ -2433,204 +2433,204 @@ export const modules = {
         error: "studio:replayTagError"
       };
 
-    function zc(JJ) {
+    function VC(XX) {
       let {
-        item: ZJ,
-        selected: cJ,
-        onSelect: eJ
-      } = JJ;
+        item: RX,
+        selected: CX,
+        onSelect: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, bJ.y)(), WJ = (0, zJ.n)(ZJ);
-      return (0, gJ.jsxs)("button", {
+        t: aX
+      } = (0, WX.E)(), AX = (0, VX.l)(RX);
+      return (0, eX.jsxs)("button", {
         type: "button",
-        className: nJ()("StudioReplayListItem", {
-          StudioReplayListItemSelected: cJ
+        className: nX()("StudioReplayListItem", {
+          StudioReplayListItemSelected: CX
         }),
-        onClick: eJ,
-        children: [(0, gJ.jsxs)("div", {
+        onClick: fX,
+        children: [(0, eX.jsxs)("div", {
           className: "StudioReplayListItemTop",
-          children: [(0, gJ.jsx)("span", {
-            children: (0, zJ.g)(ZJ.startedAtMs)
-          }), (0, gJ.jsx)("span", {
+          children: [(0, eX.jsx)("span", {
+            children: (0, VX.i)(RX.startedAtMs)
+          }), (0, eX.jsx)("span", {
             className: "StudioReplayListItemDuration",
-            children: qJ(ZJ.inGameDurationMs)
+            children: QX(RX.inGameDurationMs)
           })]
-        }), WJ.length > 0 && (0, gJ.jsx)("div", {
+        }), AX.length > 0 && (0, eX.jsx)("div", {
           className: "StudioReplayListItemTags",
-          children: WJ.map((JJ => (0, gJ.jsx)("span", {
-            className: nJ()("StudioReplayTag", `StudioReplayTag-${JJ}`),
-            children: sJ(vc[JJ])
-          }, JJ)))
+          children: AX.map((XX => (0, eX.jsx)("span", {
+            className: nX()("StudioReplayTag", `StudioReplayTag-${XX}`),
+            children: aX(BC[XX])
+          }, XX)))
         })]
       })
     }
 
-    function Qc(JJ) {
+    function MC(XX) {
       let {
-        gameAnalyticsId: ZJ,
-        userContext: cJ,
-        availability: eJ
-      } = JJ;
+        gameAnalyticsId: RX,
+        userContext: CX,
+        availability: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, bJ.y)();
-      return "on" === eJ ? (0, gJ.jsx)(Vc, {
-        gameAnalyticsId: ZJ,
-        userContext: cJ
-      }) : "failed" === eJ ? (0, gJ.jsxs)("div", {
+        t: aX
+      } = (0, WX.E)();
+      return "on" === fX ? (0, eX.jsx)(UC, {
+        gameAnalyticsId: RX,
+        userContext: CX
+      }) : "failed" === fX ? (0, eX.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, gJ.jsx)(vJ.e, {
+        children: [(0, eX.jsx)(BX.c, {
           name: "face-dizzy"
-        }), sJ("studio:replaysStartFailed"), (0, gJ.jsx)(aJ.X, {
+        }), aX("studio:replaysStartFailed"), (0, eX.jsx)(pX.R, {
           onClick: () => {
-            AJ.c.startNow()
+            zX.d.startNow()
           },
-          children: sJ("general:tryAgain")
+          children: aX("general:tryAgain")
         })]
-      }) : (0, gJ.jsx)("div", {
+      }) : (0, eX.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, gJ.jsx)(HJ.d, {})
+        children: (0, eX.jsx)(JX.c, {})
       })
     }
 
-    function Vc(JJ) {
-      var ZJ, cJ;
+    function UC(XX) {
+      var RX, CX;
       let {
-        gameAnalyticsId: sJ,
-        userContext: WJ
-      } = JJ;
+        gameAnalyticsId: aX,
+        userContext: AX
+      } = XX;
       const {
-        t: PJ
-      } = (0, bJ.y)(), xJ = function(JJ, ZJ) {
+        t: oX
+      } = (0, WX.E)(), iX = function(XX, RX) {
         const {
-          t: cJ
-        } = (0, bJ.y)(), [sJ, nJ] = (0, eJ.useState)({
+          t: CX
+        } = (0, WX.E)(), [aX, nX] = (0, fX.useState)({
           status: "loading"
         });
-        return (0, eJ.useEffect)((() => {
-          let eJ = !1;
-          return nJ({
+        return (0, fX.useEffect)((() => {
+          let fX = !1;
+          return nX({
             status: "loading"
-          }), Ic.e.listReplays(ZJ, JJ).then((JJ => {
-            eJ || nJ({
+          }), uC.e.listReplays(RX, XX).then((XX => {
+            fX || nX({
               status: "loaded",
-              value: JJ
+              value: XX
             })
-          })).catch((JJ => {
-            console.error("Failed to list studio replays", JJ), eJ || nJ({
+          })).catch((XX => {
+            console.error("Failed to list studio replays", XX), fX || nX({
               status: "error",
-              message: (0, zJ.k)(JJ, cJ("studio:replaysLoadFailed"))
+              message: (0, VX.k)(XX, CX("studio:replaysLoadFailed"))
             })
           })), () => {
-            eJ = !0
+            fX = !0
           }
-        }), [JJ]), sJ
-      }(sJ, WJ), [FJ, iJ] = (0, EJ.k)(), hJ = (0, zJ.G)(FJ.get(Ec)), SJ = (0, zJ.F)(FJ.get(Hc)), RJ = FJ.get(bc), CJ = "loaded" === xJ.status ? (0, zJ.c)(xJ.value.recordings, hJ, SJ) : [], tJ = "loaded" === xJ.status ? (0, zJ.L)(xJ.value.recordings, CJ, RJ) : [], pJ = null !== (ZJ = null !== RJ && void 0 !== RJ ? RJ : null === (cJ = tJ[0]) || void 0 === cJ ? void 0 : cJ.recordingId) && void 0 !== ZJ ? ZJ : null, [qJ, jJ] = (0, eJ.useState)(RJ), [IJ, wJ] = (0, eJ.useState)(!1), LJ = (0, eJ.useRef)(null), AJ = (0, eJ.useRef)(null !== RJ), VJ = (0, eJ.useRef)(null);
+        }), [XX]), aX
+      }(aX, AX), [LX, cX] = (0, ZX.l)(), dX = (0, VX.G)(LX.get(ZC)), hX = (0, VX.E)(LX.get(JC)), PX = LX.get(WC), GX = "loaded" === iX.status ? (0, VX.c)(iX.value.recordings, dX, hX) : [], NX = "loaded" === iX.status ? (0, VX.O)(iX.value.recordings, GX, PX) : [], bX = null !== (RX = null !== PX && void 0 !== PX ? PX : null === (CX = NX[0]) || void 0 === CX ? void 0 : CX.recordingId) && void 0 !== RX ? RX : null, [QX, TX] = (0, fX.useState)(PX), [uX, jX] = (0, fX.useState)(!1), SX = (0, fX.useRef)(null), zX = (0, fX.useRef)(null !== PX), UX = (0, fX.useRef)(null);
 
-      function GJ(JJ) {
-        JJ === qJ && JJ === pJ || (VJ.current = null, AJ.current = !0, wJ(!0), jJ(JJ), iJ((ZJ => {
-          (0, EJ.g)(ZJ, bc, JJ)
+      function FX(XX) {
+        XX === QX && XX === bX || (UX.current = null, zX.current = !0, jX(!0), TX(XX), cX((RX => {
+          (0, ZX.h)(RX, WC, XX)
         }), {
           push: !0
         }))
       }
 
-      function kJ(JJ) {
-        let ZJ = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        pJ !== qJ && (VJ.current = pJ), iJ((cJ => {
-          (0, EJ.g)(cJ, bc, pJ), (0, EJ.g)(cJ, Ec, (0, zJ.f)(JJ)), ZJ && (0, EJ.g)(cJ, Hc, null)
+      function xX(XX) {
+        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        bX !== QX && (UX.current = bX), cX((CX => {
+          (0, ZX.h)(CX, WC, bX), (0, ZX.h)(CX, ZC, (0, VX.f)(XX)), RX && (0, ZX.h)(CX, JC, null)
         }))
       }
-      if ((0, eJ.useEffect)((() => {
-          null !== RJ && RJ !== VJ.current && jJ(RJ)
-        }), [RJ]), (0, eJ.useEffect)((() => {
-          AJ.current && null !== LJ.current && (AJ.current = !1, LJ.current.scrollIntoView({
+      if ((0, fX.useEffect)((() => {
+          null !== PX && PX !== UX.current && TX(PX)
+        }), [PX]), (0, fX.useEffect)((() => {
+          zX.current && null !== SX.current && (zX.current = !1, SX.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           }))
-        }), [qJ, xJ.status]), "loading" === xJ.status) return (0, gJ.jsx)("div", {
+        }), [QX, iX.status]), "loading" === iX.status) return (0, eX.jsx)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: (0, gJ.jsx)(HJ.d, {})
+        children: (0, eX.jsx)(JX.c, {})
       });
-      if ("error" === xJ.status) return (0, gJ.jsxs)("div", {
+      if ("error" === iX.status) return (0, eX.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, gJ.jsx)(vJ.e, {
+        children: [(0, eX.jsx)(BX.c, {
           name: "face-dizzy"
-        }), xJ.message]
+        }), iX.message]
       });
       const {
-        recordings: dJ,
-        dailyQuota: MJ
-      } = xJ.value;
-      if (0 === dJ.length) return (0, gJ.jsxs)("div", {
+        recordings: yX,
+        dailyQuota: kX
+      } = iX.value;
+      if (0 === yX.length) return (0, eX.jsxs)("div", {
         className: "StudioReplaysTab StudioReplaysMessage",
-        children: [(0, gJ.jsx)(vJ.e, {
+        children: [(0, eX.jsx)(BX.c, {
           name: "video"
-        }), PJ(0 === MJ ? "studio:replaysOff" : "studio:replaysEmpty")]
+        }), oX(0 === kX ? "studio:replaysOff" : "studio:replaysEmpty")]
       });
-      const YJ = zJ.H.filter((JJ => dJ.some((ZJ => (0, zJ.E)(ZJ, JJ))))),
-        uJ = pJ !== qJ;
-      return (0, gJ.jsxs)("div", {
+      const mX = VX.J.filter((XX => yX.some((RX => (0, VX.B)(RX, XX))))),
+        vX = bX !== QX;
+      return (0, eX.jsxs)("div", {
         className: "StudioReplaysTab",
-        children: [(0, gJ.jsxs)("div", {
+        children: [(0, eX.jsxs)("div", {
           className: "StudioReplaysToolbar",
-          children: [null !== SJ && (0, gJ.jsxs)(aJ.X, {
+          children: [null !== hX && (0, eX.jsxs)(pX.R, {
             active: !0,
             onClick: () => {
-              kJ(hJ, !0)
+              xX(dX, !0)
             },
-            children: [PJ("studio:replaysFilterEndedAt", {
-              minutes: (0, QJ.y)(SJ.minute, SJ.orLonger ? SJ.minute : 1 / 0)
-            }), (0, gJ.jsx)(vJ.e, {
+            children: [oX("studio:replaysFilterEndedAt", {
+              minutes: (0, MX.v)(hX.minute, hX.orLonger ? hX.minute : 1 / 0)
+            }), (0, eX.jsx)(BX.c, {
               name: "xmark"
             })]
-          }), YJ.map((JJ => (0, gJ.jsx)(aJ.X, {
-            active: hJ.includes(JJ),
+          }), mX.map((XX => (0, eX.jsx)(pX.R, {
+            active: dX.includes(XX),
             onClick: () => {
-              ! function(JJ) {
-                kJ(hJ.includes(JJ) ? hJ.filter((ZJ => ZJ !== JJ)) : [...hJ, JJ])
-              }(JJ)
+              ! function(XX) {
+                xX(dX.includes(XX) ? dX.filter((RX => RX !== XX)) : [...dX, XX])
+              }(XX)
             },
-            children: PJ(ac[JJ])
-          }, JJ))), MJ > 0 && (0, gJ.jsx)("span", {
+            children: oX(pC[XX])
+          }, XX))), kX > 0 && (0, eX.jsx)("span", {
             className: "StudioReplaysQuota",
-            children: PJ("studio:replaysQuota", {
-              count: MJ
+            children: oX("studio:replaysQuota", {
+              count: kX
             })
           })]
-        }), (0, gJ.jsxs)("div", {
+        }), (0, eX.jsxs)("div", {
           className: "StudioReplaysBody",
-          children: [(0, gJ.jsxs)("div", {
+          children: [(0, eX.jsxs)("div", {
             className: "StudioReplaysList",
-            children: [0 === CJ.length && (0, gJ.jsxs)("div", {
+            children: [0 === GX.length && (0, eX.jsxs)("div", {
               className: "StudioReplaysListEmpty",
-              children: [PJ("studio:replaysNoMatch"), (0, gJ.jsx)(aJ.X, {
+              children: [oX("studio:replaysNoMatch"), (0, eX.jsx)(pX.R, {
                 onClick: () => {
-                  kJ([], !0)
+                  xX([], !0)
                 },
-                children: PJ("studio:replaysClearFilters")
+                children: oX("studio:replaysClearFilters")
               })]
-            }), tJ.map((JJ => (0, gJ.jsx)(zc, {
-              item: JJ,
-              selected: JJ.recordingId === pJ,
+            }), NX.map((XX => (0, eX.jsx)(VC, {
+              item: XX,
+              selected: XX.recordingId === bX,
               onSelect: () => {
-                GJ(JJ.recordingId)
+                FX(XX.recordingId)
               }
-            }, JJ.recordingId)))]
-          }), null !== pJ && (0, gJ.jsxs)("div", {
-            ref: LJ,
-            className: nJ()("StudioReplayViewer", {
-              StudioReplayViewerWaiting: uJ
+            }, XX.recordingId)))]
+          }), null !== bX && (0, eX.jsxs)("div", {
+            ref: SX,
+            className: nX()("StudioReplayViewer", {
+              StudioReplayViewerWaiting: vX
             }),
-            children: [!uJ && (0, gJ.jsx)(Lc, {
-              gameAnalyticsId: sJ,
-              recordingId: pJ,
-              userContext: WJ,
-              autoPlay: IJ
-            }, pJ), uJ && (0, gJ.jsx)(Ac, {
+            children: [!vX && (0, eX.jsx)(SC, {
+              gameAnalyticsId: aX,
+              recordingId: bX,
+              userContext: AX,
+              autoPlay: uX
+            }, bX), vX && (0, eX.jsx)(zC, {
               onPlay: () => {
-                GJ(pJ)
+                FX(bX)
               }
             })]
           })]
@@ -2640,4 +2640,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,132 +1,132 @@
 export const id = 162;
 export const ids = [162];
 export const modules = {
-  7704: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => IJ,
-      f: () => wJ,
-      h: () => qJ,
-      j: () => pJ
+  7611: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => uX,
+      g: () => jX,
+      h: () => QX,
+      j: () => bX
     });
-    var eJ = cJ(7710);
-    const sJ = 6,
-      nJ = 3,
-      WJ = 1,
-      PJ = 2,
-      xJ = 4,
-      FJ = 8,
-      iJ = 16,
-      hJ = 32,
-      SJ = 64,
-      RJ = 128,
-      CJ = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
+    var fX = CX(7618);
+    const aX = 6,
+      nX = 3,
+      AX = 1,
+      oX = 2,
+      iX = 4,
+      LX = 8,
+      cX = 16,
+      dX = 32,
+      hX = 64,
+      PX = 128,
+      GX = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
 
-    function tJ(JJ) {
-      if (!JJ) return 0;
-      const ZJ = CJ.indexOf(JJ);
-      if (ZJ <= 0) throw new Error(`"${JJ}" is not a shader pack hook function`);
-      return ZJ
+    function NX(XX) {
+      if (!XX) return 0;
+      const RX = GX.indexOf(XX);
+      if (RX <= 0) throw new Error(`"${XX}" is not a shader pack hook function`);
+      return RX
     }
 
-    function gJ(JJ) {
-      if (0 === JJ) return null;
-      const ZJ = CJ[JJ];
-      if (void 0 === ZJ) throw new Error(`${JJ} is not a shader pack hook function id`);
-      return ZJ
+    function eX(XX) {
+      if (0 === XX) return null;
+      const RX = GX[XX];
+      if (void 0 === RX) throw new Error(`${XX} is not a shader pack hook function id`);
+      return RX
     }
 
-    function pJ(JJ) {
-      const ZJ = eJ.b.length;
+    function bX(XX) {
+      const RX = fX.d.length;
       return {
-        strict: JJ >= ZJ,
-        program: eJ.b[JJ % ZJ]
+        strict: XX >= RX,
+        program: fX.d[XX % RX]
       }
     }
 
-    function qJ(JJ) {
-      return Number(JJ.strict) * eJ.b.length + eJ.b.indexOf(JJ.program)
+    function QX(XX) {
+      return Number(XX.strict) * fX.d.length + fX.d.indexOf(XX.program)
     }
 
-    function jJ(JJ) {
-      return "" === JJ ? [] : JJ.split(" ")
+    function TX(XX) {
+      return "" === XX ? [] : XX.split(" ")
     }
 
-    function IJ(JJ) {
-      const ZJ = {
-        variantFlags: new Uint8Array(sJ),
-        hooks: new Uint8Array(sJ * nJ),
-        moduleCodes: Array(sJ).fill(""),
-        reads: Array(2 * sJ).fill("")
+    function uX(XX) {
+      const RX = {
+        variantFlags: new Uint8Array(aX),
+        hooks: new Uint8Array(aX * nX),
+        moduleCodes: Array(aX).fill(""),
+        reads: Array(2 * aX).fill("")
       };
-      for (const cJ of JJ) {
-        const JJ = qJ(cJ.key),
-          eJ = (JJ, ZJ) => null === cJ.hooks.surface || cJ.reads.fragment.includes(JJ) ? 0 : ZJ;
-        ZJ.variantFlags[JJ] = (cJ.sceneDepth ? WJ : 0) | (cJ.movesVertices ? PJ : 0) | (cJ.sunShadow ? xJ : 0) | (cJ.airShadow ? FJ : 0) | (cJ.discards ? iJ : 0) | eJ("localPosition", hJ) | eJ("enchantSpeed", SJ) | eJ("enchantTier", RJ), ZJ.hooks[JJ * nJ] = tJ(cJ.hooks.vertex), ZJ.hooks[JJ * nJ + 1] = tJ(cJ.hooks.surface), ZJ.hooks[JJ * nJ + 2] = tJ(cJ.hooks.light), ZJ.moduleCodes[JJ] = cJ.moduleCode, ZJ.reads[2 * JJ] = cJ.reads.vertex.join(" "), ZJ.reads[2 * JJ + 1] = cJ.reads.fragment.join(" ")
+      for (const CX of XX) {
+        const XX = QX(CX.key),
+          fX = (XX, RX) => null === CX.hooks.surface || CX.reads.fragment.includes(XX) ? 0 : RX;
+        RX.variantFlags[XX] = (CX.sceneDepth ? AX : 0) | (CX.movesVertices ? oX : 0) | (CX.sunShadow ? iX : 0) | (CX.airShadow ? LX : 0) | (CX.discards ? cX : 0) | fX("localPosition", dX) | fX("enchantSpeed", hX) | fX("enchantTier", PX), RX.hooks[XX * nX] = NX(CX.hooks.vertex), RX.hooks[XX * nX + 1] = NX(CX.hooks.surface), RX.hooks[XX * nX + 2] = NX(CX.hooks.light), RX.moduleCodes[XX] = CX.moduleCode, RX.reads[2 * XX] = CX.reads.vertex.join(" "), RX.reads[2 * XX + 1] = CX.reads.fragment.join(" ")
       }
-      return ZJ
+      return RX
     }
 
-    function wJ(JJ) {
+    function jX(XX) {
       const {
-        hooks: ZJ,
-        moduleCodes: cJ,
-        reads: eJ
-      } = JJ;
-      return Array.from(JJ.variantFlags, ((JJ, sJ) => {
-        const hJ = sJ * nJ;
+        hooks: RX,
+        moduleCodes: CX,
+        reads: fX
+      } = XX;
+      return Array.from(XX.variantFlags, ((XX, aX) => {
+        const dX = aX * nX;
         return {
-          key: pJ(sJ),
+          key: bX(aX),
           hooks: {
-            vertex: gJ(ZJ[hJ]),
-            surface: gJ(ZJ[hJ + 1]),
-            light: gJ(ZJ[hJ + 2])
+            vertex: eX(RX[dX]),
+            surface: eX(RX[dX + 1]),
+            light: eX(RX[dX + 2])
           },
-          moduleCode: cJ[sJ],
-          sceneDepth: 0 !== (JJ & WJ),
-          sunShadow: 0 !== (JJ & xJ),
-          airShadow: 0 !== (JJ & FJ),
-          movesVertices: 0 !== (JJ & PJ),
-          discards: 0 !== (JJ & iJ),
+          moduleCode: CX[aX],
+          sceneDepth: 0 !== (XX & AX),
+          sunShadow: 0 !== (XX & iX),
+          airShadow: 0 !== (XX & LX),
+          movesVertices: 0 !== (XX & oX),
+          discards: 0 !== (XX & cX),
           reads: {
-            vertex: jJ(eJ[2 * sJ]),
-            fragment: jJ(eJ[2 * sJ + 1])
+            vertex: TX(fX[2 * aX]),
+            fragment: TX(fX[2 * aX + 1])
           }
         }
       }))
     }
   },
-  42783: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      C: () => RJ,
-      F: () => CJ,
-      d: () => sJ,
-      e: () => eJ,
-      i: () => SJ,
-      j: () => iJ,
-      k: () => gJ,
-      n: () => nJ,
-      r: () => PJ,
-      t: () => xJ,
-      x: () => WJ,
-      z: () => tJ
+  42815: (XX, RX, CX) => {
+    CX.d(RX, {
+      C: () => GX,
+      d: () => aX,
+      f: () => fX,
+      i: () => hX,
+      j: () => cX,
+      k: () => eX,
+      n: () => nX,
+      q: () => oX,
+      t: () => iX,
+      v: () => AX,
+      w: () => NX,
+      z: () => PX
     });
-    const eJ = 3,
-      sJ = 0,
-      nJ = 1,
-      WJ = 2,
-      PJ = {
+    const fX = 3,
+      aX = 0,
+      nX = 1,
+      AX = 2,
+      oX = {
         uniform: 3,
-        tR: 4,
+        GP: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      xJ = 10,
-      FJ = "BloxdPackInputs",
-      iJ = "bloxdPackInputs",
-      hJ = [{
+      iX = 10,
+      LX = "BloxdPackInputs",
+      cX = "bloxdPackInputs",
+      dX = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -151,99 +151,99 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      SJ = 80;
+      hX = 80;
 
-    function RJ() {
-      const JJ = hJ.map((JJ => {
+    function PX() {
+      const XX = dX.map((XX => {
         let {
-          name: ZJ,
-          type: cJ
-        } = JJ;
-        return `    ${ZJ}: ${cJ},\n`
+          name: RX,
+          type: CX
+        } = XX;
+        return `    ${RX}: ${CX},\n`
       })).join("");
-      return `struct ${FJ} {\n${JJ}}\n@group(${eJ}) @binding(${sJ}) var<uniform> ${iJ}: ${FJ};\n`
+      return `struct ${LX} {\n${XX}}\n@group(${fX}) @binding(${aX}) var<uniform> ${cX}: ${LX};\n`
     }
 
-    function CJ(JJ, ZJ) {
-      const cJ = new DataView(JJ, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, SJ),
-        [eJ, sJ, nJ, WJ, PJ, xJ] = hJ;
-      cJ.setFloat32(eJ.offset, ZJ.seconds, !0), cJ.setUint32(sJ.offset, ZJ.lit ? 1 : 0, !0);
-      for (let FJ = 0; FJ < 3; FJ++) cJ.setInt32(nJ.offset + 4 * FJ, ZJ.renderOffset[FJ], !0), cJ.setFloat32(WJ.offset + 4 * FJ, ZJ.NJJ[FJ], !0), cJ.setFloat32(PJ.offset + 4 * FJ, ZJ.eyePosition[FJ], !0), cJ.setFloat32(xJ.offset + 4 * FJ, ZJ.shadowDirection[FJ], !0)
+    function GX(XX, RX) {
+      const CX = new DataView(XX, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, hX),
+        [fX, aX, nX, AX, oX, iX] = dX;
+      CX.setFloat32(fX.offset, RX.seconds, !0), CX.setUint32(aX.offset, RX.lit ? 1 : 0, !0);
+      for (let LX = 0; LX < 3; LX++) CX.setInt32(nX.offset + 4 * LX, RX.renderOffset[LX], !0), CX.setFloat32(AX.offset + 4 * LX, RX.TXX[LX], !0), CX.setFloat32(oX.offset + 4 * LX, RX.eyePosition[LX], !0), CX.setFloat32(iX.offset + 4 * LX, RX.shadowDirection[LX], !0)
     }
 
-    function tJ(JJ) {
-      const ZJ = new Uint32Array(Math.max(1, JJ.length));
-      return JJ.forEach(((JJ, cJ) => {
+    function NX(XX) {
+      const RX = new Uint32Array(Math.max(1, XX.length));
+      return XX.forEach(((XX, CX) => {
         let {
-          id: eJ,
-          rotation: sJ
-        } = JJ;
-        ZJ[cJ] = 65535 & eJ | (3 & sJ) << 16
-      })), ZJ
+          id: fX,
+          rotation: aX
+        } = XX;
+        RX[CX] = 65535 & fX | (3 & aX) << 16
+      })), RX
     }
-    const gJ = {
+    const eX = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  7710: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ,
-      c: () => WJ,
-      d: () => PJ,
-      e: () => sJ,
-      h: () => nJ
+  7618: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => fX,
+      e: () => AX,
+      h: () => oX,
+      l: () => aX,
+      n: () => nX
     });
-    const eJ = ["terrain", "liquid", "model"];
+    const fX = ["terrain", "liquid", "model"];
 
-    function sJ() {
-      const JJ = [];
-      for (const ZJ of [!1, !0])
-        for (const cJ of eJ) JJ.push({
-          strict: ZJ,
-          program: cJ
+    function aX() {
+      const XX = [];
+      for (const RX of [!1, !0])
+        for (const CX of fX) XX.push({
+          strict: RX,
+          program: CX
         });
-      return JJ
+      return XX
     }
 
-    function nJ(JJ) {
-      return `${JJ.strict?"strict":"allow"}.${JJ.program}`
+    function nX(XX) {
+      return `${XX.strict?"strict":"allow"}.${XX.program}`
     }
 
-    function WJ(JJ) {
-      return !JJ.hooks.vertex && !JJ.hooks.surface && !JJ.hooks.light
+    function AX(XX) {
+      return !XX.hooks.vertex && !XX.hooks.surface && !XX.hooks.light
     }
 
-    function PJ(JJ, ZJ) {
-      return "off" !== ZJ && (null === JJ || JJ.some((JJ => JJ.key.strict === ("strict" === ZJ) && !WJ(JJ))))
+    function oX(XX, RX) {
+      return "off" !== RX && (null === XX || XX.some((XX => XX.key.strict === ("strict" === RX) && !AX(XX))))
     }
   },
-  45415: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      SHADER_PACK_INPUTS_BINDING: () => nJ.d,
-      SHADER_PACK_INPUTS_GROUP: () => nJ.e,
-      SHADER_PACK_INPUTS_SIZE: () => nJ.i,
-      SHADER_PACK_INPUTS_VAR: () => nJ.j,
-      SHADER_PACK_MODES: () => nJ.k,
-      SHADER_PACK_PROGRAMS: () => eJ.b,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => nJ.n,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => nJ.r,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => nJ.t,
-      SHADER_PACK_TEXTURES_BINDING: () => nJ.x,
-      encodeTextureLayers: () => nJ.z,
-      flattenVariants: () => sJ.e,
-      isVariantOff: () => eJ.c,
-      packRunsIn: () => eJ.d,
-      shaderPackInputsWgsl: () => nJ.C,
-      shaderPackVariantKeys: () => eJ.e,
-      variantKeyId: () => eJ.h,
-      writeShaderPackInputs: () => nJ.F
+  45478: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      SHADER_PACK_INPUTS_BINDING: () => nX.d,
+      SHADER_PACK_INPUTS_GROUP: () => nX.f,
+      SHADER_PACK_INPUTS_SIZE: () => nX.i,
+      SHADER_PACK_INPUTS_VAR: () => nX.j,
+      SHADER_PACK_MODES: () => nX.k,
+      SHADER_PACK_PROGRAMS: () => fX.d,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => nX.n,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => nX.q,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => nX.t,
+      SHADER_PACK_TEXTURES_BINDING: () => nX.v,
+      encodeTextureLayers: () => nX.w,
+      flattenVariants: () => aX.c,
+      isVariantOff: () => fX.e,
+      packRunsIn: () => fX.h,
+      shaderPackInputsWgsl: () => nX.z,
+      shaderPackVariantKeys: () => fX.l,
+      variantKeyId: () => fX.n,
+      writeShaderPackInputs: () => nX.C
     });
-    var eJ = cJ(7710),
-      sJ = cJ(7704),
-      nJ = cJ(42783)
+    var fX = CX(7618),
+      aX = CX(7611),
+      nX = CX(42815)
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

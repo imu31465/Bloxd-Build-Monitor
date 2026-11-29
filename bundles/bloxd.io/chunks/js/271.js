@@ -1,107 +1,107 @@
 export const id = 271;
 export const ids = [271];
 export const modules = {
-  39230: (JJ, ZJ, cJ) => {
-    var eJ = cJ(39232);
+  39226: (XX, RX, CX) => {
+    var fX = CX(39234);
 
-    function sJ(JJ) {
-      for (var ZJ, cJ, sJ = 0, nJ = JJ.length, WJ = 0; WJ < JJ.length;) {
-        for (ZJ = JJ[WJ], cJ = 0; WJ < nJ && JJ[WJ] === ZJ;) ++WJ, ++cJ;
-        sJ += eJ.log2(cJ) / 7 | 0, sJ += eJ.log2(ZJ >>> 0) / 7 | 0, sJ += 2
+    function aX(XX) {
+      for (var RX, CX, aX = 0, nX = XX.length, AX = 0; AX < XX.length;) {
+        for (RX = XX[AX], CX = 0; AX < nX && XX[AX] === RX;) ++AX, ++CX;
+        aX += fX.log2(CX) / 7 | 0, aX += fX.log2(RX >>> 0) / 7 | 0, aX += 2
       }
-      return sJ
+      return aX
     }
-    ZJ.size = sJ, ZJ.encode = function(JJ, ZJ) {
-      ZJ || (ZJ = new Uint8Array(sJ(JJ)));
-      for (var cJ, eJ, nJ = 0, WJ = ZJ.length, PJ = 0; PJ < JJ.length;) {
-        for (cJ = JJ[PJ], eJ = 0; PJ < JJ.length && JJ[PJ] === cJ;) ++PJ, ++eJ;
-        for (; nJ < WJ && eJ >= 128;) ZJ[nJ++] = 128 + (127 & eJ), eJ >>>= 7;
-        if (nJ >= WJ) throw new Error("RLE buffer overflow");
-        for (ZJ[nJ++] = eJ, cJ >>>= 0; nJ < WJ && cJ >= 128;) ZJ[nJ++] = 128 + (127 & cJ), cJ >>>= 7;
-        if (nJ >= WJ) throw new Error("RLE buffer overflow");
-        ZJ[nJ++] = cJ
+    RX.size = aX, RX.encode = function(XX, RX) {
+      RX || (RX = new Uint8Array(aX(XX)));
+      for (var CX, fX, nX = 0, AX = RX.length, oX = 0; oX < XX.length;) {
+        for (CX = XX[oX], fX = 0; oX < XX.length && XX[oX] === CX;) ++oX, ++fX;
+        for (; nX < AX && fX >= 128;) RX[nX++] = 128 + (127 & fX), fX >>>= 7;
+        if (nX >= AX) throw new Error("RLE buffer overflow");
+        for (RX[nX++] = fX, CX >>>= 0; nX < AX && CX >= 128;) RX[nX++] = 128 + (127 & CX), CX >>>= 7;
+        if (nX >= AX) throw new Error("RLE buffer overflow");
+        RX[nX++] = CX
       }
-      return ZJ
-    }, ZJ.decode = function(JJ, ZJ) {
-      for (var cJ, eJ, sJ, nJ, WJ = ZJ.length, PJ = JJ.length, xJ = 0, FJ = 0; FJ < PJ;) {
-        for (cJ = 0, eJ = 0; FJ < PJ && JJ[FJ] >= 128;) cJ += (127 & JJ[FJ++]) << eJ, eJ += 7;
-        if (cJ += JJ[FJ++] << eJ, FJ >= PJ) throw new Error("RLE buffer underrun");
-        if (xJ + cJ > WJ) throw new Error("Chunk buffer overflow");
-        for (sJ = 0, eJ = 0; FJ < PJ && JJ[FJ] >= 128;) sJ += (127 & JJ[FJ++]) << eJ, eJ += 7;
-        if (FJ >= PJ) throw new Error("RLE buffer underrun");
-        for (sJ += JJ[FJ++] << eJ, nJ = 0; nJ < cJ; ++nJ) ZJ[xJ++] = sJ
+      return RX
+    }, RX.decode = function(XX, RX) {
+      for (var CX, fX, aX, nX, AX = RX.length, oX = XX.length, iX = 0, LX = 0; LX < oX;) {
+        for (CX = 0, fX = 0; LX < oX && XX[LX] >= 128;) CX += (127 & XX[LX++]) << fX, fX += 7;
+        if (CX += XX[LX++] << fX, LX >= oX) throw new Error("RLE buffer underrun");
+        if (iX + CX > AX) throw new Error("Chunk buffer overflow");
+        for (aX = 0, fX = 0; LX < oX && XX[LX] >= 128;) aX += (127 & XX[LX++]) << fX, fX += 7;
+        if (LX >= oX) throw new Error("RLE buffer underrun");
+        for (aX += XX[LX++] << fX, nX = 0; nX < CX; ++nX) RX[iX++] = aX
       }
-      return ZJ
+      return RX
     }
   },
-  39232: (JJ, ZJ) => {
-    function cJ(JJ) {
-      var ZJ = 32;
-      return (JJ &= -JJ) && ZJ--, 65535 & JJ && (ZJ -= 16), 16711935 & JJ && (ZJ -= 8), 252645135 & JJ && (ZJ -= 4), 858993459 & JJ && (ZJ -= 2), 1431655765 & JJ && (ZJ -= 1), ZJ
+  39234: (XX, RX) => {
+    function CX(XX) {
+      var RX = 32;
+      return (XX &= -XX) && RX--, 65535 & XX && (RX -= 16), 16711935 & XX && (RX -= 8), 252645135 & XX && (RX -= 4), 858993459 & XX && (RX -= 2), 1431655765 & XX && (RX -= 1), RX
     }
-    ZJ.INT_BITS = 32, ZJ.INT_MAX = 2147483647, ZJ.INT_MIN = -1 << 31, ZJ.sign = function(JJ) {
-      return (JJ > 0) - (JJ < 0)
-    }, ZJ.abs = function(JJ) {
-      var ZJ = JJ >> 31;
-      return (JJ ^ ZJ) - ZJ
-    }, ZJ.min = function(JJ, ZJ) {
-      return ZJ ^ (JJ ^ ZJ) & -(JJ < ZJ)
-    }, ZJ.max = function(JJ, ZJ) {
-      return JJ ^ (JJ ^ ZJ) & -(JJ < ZJ)
-    }, ZJ.isPow2 = function(JJ) {
-      return !(JJ & JJ - 1) && !!JJ
-    }, ZJ.log2 = function(JJ) {
-      var ZJ, cJ;
-      return ZJ = (JJ > 65535) << 4, ZJ |= cJ = ((JJ >>>= ZJ) > 255) << 3, ZJ |= cJ = ((JJ >>>= cJ) > 15) << 2, (ZJ |= cJ = ((JJ >>>= cJ) > 3) << 1) | (JJ >>>= cJ) >> 1
-    }, ZJ.log10 = function(JJ) {
-      return JJ >= 1e9 ? 9 : JJ >= 1e8 ? 8 : JJ >= 1e7 ? 7 : JJ >= 1e6 ? 6 : JJ >= 1e5 ? 5 : JJ >= 1e4 ? 4 : JJ >= 1e3 ? 3 : JJ >= 100 ? 2 : JJ >= 10 ? 1 : 0
-    }, ZJ.popCount = function(JJ) {
-      return 16843009 * ((JJ = (858993459 & (JJ -= JJ >>> 1 & 1431655765)) + (JJ >>> 2 & 858993459)) + (JJ >>> 4) & 252645135) >>> 24
-    }, ZJ.countTrailingZeros = cJ, ZJ.nextPow2 = function(JJ) {
-      return JJ += 0 === JJ, --JJ, JJ |= JJ >>> 1, JJ |= JJ >>> 2, JJ |= JJ >>> 4, JJ |= JJ >>> 8, (JJ |= JJ >>> 16) + 1
-    }, ZJ.prevPow2 = function(JJ) {
-      return JJ |= JJ >>> 1, JJ |= JJ >>> 2, JJ |= JJ >>> 4, JJ |= JJ >>> 8, (JJ |= JJ >>> 16) - (JJ >>> 1)
-    }, ZJ.parity = function(JJ) {
-      return JJ ^= JJ >>> 16, JJ ^= JJ >>> 8, JJ ^= JJ >>> 4, 27030 >>> (JJ &= 15) & 1
+    RX.INT_BITS = 32, RX.INT_MAX = 2147483647, RX.INT_MIN = -1 << 31, RX.sign = function(XX) {
+      return (XX > 0) - (XX < 0)
+    }, RX.abs = function(XX) {
+      var RX = XX >> 31;
+      return (XX ^ RX) - RX
+    }, RX.min = function(XX, RX) {
+      return RX ^ (XX ^ RX) & -(XX < RX)
+    }, RX.max = function(XX, RX) {
+      return XX ^ (XX ^ RX) & -(XX < RX)
+    }, RX.isPow2 = function(XX) {
+      return !(XX & XX - 1) && !!XX
+    }, RX.log2 = function(XX) {
+      var RX, CX;
+      return RX = (XX > 65535) << 4, RX |= CX = ((XX >>>= RX) > 255) << 3, RX |= CX = ((XX >>>= CX) > 15) << 2, (RX |= CX = ((XX >>>= CX) > 3) << 1) | (XX >>>= CX) >> 1
+    }, RX.log10 = function(XX) {
+      return XX >= 1e9 ? 9 : XX >= 1e8 ? 8 : XX >= 1e7 ? 7 : XX >= 1e6 ? 6 : XX >= 1e5 ? 5 : XX >= 1e4 ? 4 : XX >= 1e3 ? 3 : XX >= 100 ? 2 : XX >= 10 ? 1 : 0
+    }, RX.popCount = function(XX) {
+      return 16843009 * ((XX = (858993459 & (XX -= XX >>> 1 & 1431655765)) + (XX >>> 2 & 858993459)) + (XX >>> 4) & 252645135) >>> 24
+    }, RX.countTrailingZeros = CX, RX.nextPow2 = function(XX) {
+      return XX += 0 === XX, --XX, XX |= XX >>> 1, XX |= XX >>> 2, XX |= XX >>> 4, XX |= XX >>> 8, (XX |= XX >>> 16) + 1
+    }, RX.prevPow2 = function(XX) {
+      return XX |= XX >>> 1, XX |= XX >>> 2, XX |= XX >>> 4, XX |= XX >>> 8, (XX |= XX >>> 16) - (XX >>> 1)
+    }, RX.parity = function(XX) {
+      return XX ^= XX >>> 16, XX ^= XX >>> 8, XX ^= XX >>> 4, 27030 >>> (XX &= 15) & 1
     };
-    var eJ = new Array(256);
-    ! function(JJ) {
-      for (var ZJ = 0; ZJ < 256; ++ZJ) {
-        var cJ = ZJ,
-          eJ = ZJ,
-          sJ = 7;
-        for (cJ >>>= 1; cJ; cJ >>>= 1) eJ <<= 1, eJ |= 1 & cJ, --sJ;
-        JJ[ZJ] = eJ << sJ & 255
+    var fX = new Array(256);
+    ! function(XX) {
+      for (var RX = 0; RX < 256; ++RX) {
+        var CX = RX,
+          fX = RX,
+          aX = 7;
+        for (CX >>>= 1; CX; CX >>>= 1) fX <<= 1, fX |= 1 & CX, --aX;
+        XX[RX] = fX << aX & 255
       }
-    }(eJ), ZJ.reverse = function(JJ) {
-      return eJ[255 & JJ] << 24 | eJ[JJ >>> 8 & 255] << 16 | eJ[JJ >>> 16 & 255] << 8 | eJ[JJ >>> 24 & 255]
-    }, ZJ.interleave2 = function(JJ, ZJ) {
-      return (JJ = 1431655765 & ((JJ = 858993459 & ((JJ = 252645135 & ((JJ = 16711935 & ((JJ &= 65535) | JJ << 8)) | JJ << 4)) | JJ << 2)) | JJ << 1)) | (ZJ = 1431655765 & ((ZJ = 858993459 & ((ZJ = 252645135 & ((ZJ = 16711935 & ((ZJ &= 65535) | ZJ << 8)) | ZJ << 4)) | ZJ << 2)) | ZJ << 1)) << 1
-    }, ZJ.deinterleave2 = function(JJ, ZJ) {
-      return (JJ = 65535 & ((JJ = 16711935 & ((JJ = 252645135 & ((JJ = 858993459 & ((JJ = JJ >>> ZJ & 1431655765) | JJ >>> 1)) | JJ >>> 2)) | JJ >>> 4)) | JJ >>> 16)) << 16 >> 16
-    }, ZJ.interleave3 = function(JJ, ZJ, cJ) {
-      return JJ = 1227133513 & ((JJ = 3272356035 & ((JJ = 251719695 & ((JJ = 4278190335 & ((JJ &= 1023) | JJ << 16)) | JJ << 8)) | JJ << 4)) | JJ << 2), (JJ |= (ZJ = 1227133513 & ((ZJ = 3272356035 & ((ZJ = 251719695 & ((ZJ = 4278190335 & ((ZJ &= 1023) | ZJ << 16)) | ZJ << 8)) | ZJ << 4)) | ZJ << 2)) << 1) | (cJ = 1227133513 & ((cJ = 3272356035 & ((cJ = 251719695 & ((cJ = 4278190335 & ((cJ &= 1023) | cJ << 16)) | cJ << 8)) | cJ << 4)) | cJ << 2)) << 2
-    }, ZJ.deinterleave3 = function(JJ, ZJ) {
-      return (JJ = 1023 & ((JJ = 4278190335 & ((JJ = 251719695 & ((JJ = 3272356035 & ((JJ = JJ >>> ZJ & 1227133513) | JJ >>> 2)) | JJ >>> 4)) | JJ >>> 8)) | JJ >>> 16)) << 22 >> 22
-    }, ZJ.nextCombination = function(JJ) {
-      var ZJ = JJ | JJ - 1;
-      return ZJ + 1 | (~ZJ & -~ZJ) - 1 >>> cJ(JJ) + 1
+    }(fX), RX.reverse = function(XX) {
+      return fX[255 & XX] << 24 | fX[XX >>> 8 & 255] << 16 | fX[XX >>> 16 & 255] << 8 | fX[XX >>> 24 & 255]
+    }, RX.interleave2 = function(XX, RX) {
+      return (XX = 1431655765 & ((XX = 858993459 & ((XX = 252645135 & ((XX = 16711935 & ((XX &= 65535) | XX << 8)) | XX << 4)) | XX << 2)) | XX << 1)) | (RX = 1431655765 & ((RX = 858993459 & ((RX = 252645135 & ((RX = 16711935 & ((RX &= 65535) | RX << 8)) | RX << 4)) | RX << 2)) | RX << 1)) << 1
+    }, RX.deinterleave2 = function(XX, RX) {
+      return (XX = 65535 & ((XX = 16711935 & ((XX = 252645135 & ((XX = 858993459 & ((XX = XX >>> RX & 1431655765) | XX >>> 1)) | XX >>> 2)) | XX >>> 4)) | XX >>> 16)) << 16 >> 16
+    }, RX.interleave3 = function(XX, RX, CX) {
+      return XX = 1227133513 & ((XX = 3272356035 & ((XX = 251719695 & ((XX = 4278190335 & ((XX &= 1023) | XX << 16)) | XX << 8)) | XX << 4)) | XX << 2), (XX |= (RX = 1227133513 & ((RX = 3272356035 & ((RX = 251719695 & ((RX = 4278190335 & ((RX &= 1023) | RX << 16)) | RX << 8)) | RX << 4)) | RX << 2)) << 1) | (CX = 1227133513 & ((CX = 3272356035 & ((CX = 251719695 & ((CX = 4278190335 & ((CX &= 1023) | CX << 16)) | CX << 8)) | CX << 4)) | CX << 2)) << 2
+    }, RX.deinterleave3 = function(XX, RX) {
+      return (XX = 1023 & ((XX = 4278190335 & ((XX = 251719695 & ((XX = 3272356035 & ((XX = XX >>> RX & 1227133513) | XX >>> 2)) | XX >>> 4)) | XX >>> 8)) | XX >>> 16)) << 22 >> 22
+    }, RX.nextCombination = function(XX) {
+      var RX = XX | XX - 1;
+      return RX + 1 | (~RX & -~RX) - 1 >>> CX(XX) + 1
     }
   },
-  41777: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      emptyColumnHeight: () => jJ,
-      loadHeatmapSchematic: () => IJ,
-      readSchematicBlocks: () => wJ
+  41773: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      emptyColumnHeight: () => TX,
+      loadHeatmapSchematic: () => uX,
+      readSchematicBlocks: () => jX
     });
-    var eJ = cJ(2507),
-      sJ = cJ.n(eJ),
-      nJ = cJ(2461),
-      WJ = cJ(39230),
-      PJ = cJ(186),
-      xJ = cJ(5835),
-      FJ = cJ(41125);
-    const iJ = [{
+    var fX = CX(2558),
+      aX = CX.n(fX),
+      nX = CX(2512),
+      AX = CX(39226),
+      oX = CX(210),
+      iX = CX(5691),
+      LX = CX(41152);
+    const cX = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      hJ = [{
+      dX = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: iJ
+          fields: cX
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: iJ
+          fields: cX
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...iJ, {
+            fields: [...cX, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      SJ = sJ().Type.forSchema({
+      hX = aX().Type.forSchema({
         type: "record",
-        fields: hJ
+        fields: dX
       }),
-      RJ = sJ().Type.forSchema({
+      PX = aX().Type.forSchema({
         type: "record",
-        fields: [...hJ, {
+        fields: [...dX, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...iJ, {
+              fields: [...cX, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,213 +161,213 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: iJ
+            fields: cX
           }
         }]
       }),
-      CJ = 2,
-      tJ = 6,
-      gJ = 16,
-      pJ = 4096,
-      qJ = PJ.h.kh,
-      jJ = -2147483648;
-    async function IJ(JJ) {
-      const ZJ = await (0, FJ.e)(),
-        cJ = await wJ(new Uint8Array(await JJ.arrayBuffer()), (JJ => ZJ.get(JJ)));
+      GX = 2,
+      NX = 6,
+      eX = 16,
+      bX = 4096,
+      QX = oX.d.Ud,
+      TX = -2147483648;
+    async function uX(XX) {
+      const RX = await (0, LX.c)(),
+        CX = await jX(new Uint8Array(await XX.arrayBuffer()), (XX => RX.get(XX)));
       return {
-        surface: cJ.surface,
-        topDown: AJ(cJ.columnTops)
+        surface: CX.surface,
+        topDown: zX(CX.columnTops)
       }
     }
-    async function wJ(JJ, ZJ) {
-      var cJ;
-      if (JJ.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const eJ = new DataView(JJ.buffer, JJ.byteOffset, JJ.byteLength).getUint32(0, !0);
-      if (eJ > tJ) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const sJ = (eJ >= CJ ? RJ : SJ).decode(nJ.qh.from(JJ.subarray(4)), 0).value;
-      if (!sJ) throw new Error("The file isn't a schematic.");
-      if (0 === sJ.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const PJ = null !== (cJ = sJ.pasteOffset) && void 0 !== cJ ? cJ : {
+    async function jX(XX, RX) {
+      var CX;
+      if (XX.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const fX = new DataView(XX.buffer, XX.byteOffset, XX.byteLength).getUint32(0, !0);
+      if (fX > NX) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const aX = (fX >= GX ? PX : hX).decode(nX.bd.from(XX.subarray(4)), 0).value;
+      if (!aX) throw new Error("The file isn't a schematic.");
+      if (0 === aX.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const oX = null !== (CX = aX.pasteOffset) && void 0 !== CX ? CX : {
           x: 0,
           y: 0,
           z: 0
         },
-        xJ = [PJ.x, PJ.y, PJ.z].map((JJ => Math.floor(JJ / qJ))),
-        FJ = sJ.chunkData.map((JJ => ({
-          x: JJ.x + xJ[0],
-          y: JJ.y + xJ[1],
-          z: JJ.z + xJ[2],
-          rle: JJ.rle
+        iX = [oX.x, oX.y, oX.z].map((XX => Math.floor(XX / QX))),
+        LX = aX.chunkData.map((XX => ({
+          x: XX.x + iX[0],
+          y: XX.y + iX[1],
+          z: XX.z + iX[2],
+          rle: XX.rle
         }))),
-        iJ = new Map;
-      for (const [nJ, SJ] of FJ.entries()) {
-        const JJ = new Uint16Array(qJ ** 3);
-        WJ.decode(SJ.rle, JJ), iJ.set(`${SJ.x},${SJ.y},${SJ.z}`, JJ), nJ % gJ === gJ - 1 && await bJ()
+        cX = new Map;
+      for (const [nX, hX] of LX.entries()) {
+        const XX = new Uint16Array(QX ** 3);
+        AX.decode(hX.rle, XX), cX.set(`${hX.x},${hX.y},${hX.z}`, XX), nX % eX === eX - 1 && await WX()
       }
-      const hJ = (JJ, ZJ, cJ) => JJ * qJ * qJ + ZJ * qJ + cJ,
-        pJ = (JJ, ZJ, cJ) => {
-          var eJ, sJ;
-          const nJ = Math.floor(JJ / qJ),
-            WJ = Math.floor(ZJ / qJ),
-            PJ = Math.floor(cJ / qJ);
-          return null !== (eJ = null === (sJ = iJ.get(`${nJ},${WJ},${PJ}`)) || void 0 === sJ ? void 0 : sJ[hJ(JJ - nJ * qJ, ZJ - WJ * qJ, cJ - PJ * qJ)]) && void 0 !== eJ ? eJ : 0
+      const dX = (XX, RX, CX) => XX * QX * QX + RX * QX + CX,
+        bX = (XX, RX, CX) => {
+          var fX, aX;
+          const nX = Math.floor(XX / QX),
+            AX = Math.floor(RX / QX),
+            oX = Math.floor(CX / QX);
+          return null !== (fX = null === (aX = cX.get(`${nX},${AX},${oX}`)) || void 0 === aX ? void 0 : aX[dX(XX - nX * QX, RX - AX * QX, CX - oX * QX)]) && void 0 !== fX ? fX : 0
         },
-        IJ = new Map,
-        wJ = [],
-        AJ = [];
-      for (const [nJ, WJ] of FJ.entries()) {
-        const JJ = iJ.get(`${WJ.x},${WJ.y},${WJ.z}`),
-          cJ = [WJ.x * qJ, WJ.y * qJ, WJ.z * qJ],
-          eJ = (ZJ, eJ, sJ) => ZJ < 0 || eJ < 0 || sJ < 0 || ZJ >= qJ || eJ >= qJ || sJ >= qJ ? pJ(cJ[0] + ZJ, cJ[1] + eJ, cJ[2] + sJ) : JJ[hJ(ZJ, eJ, sJ)],
-          sJ = `${WJ.x},${WJ.z}`;
-        let PJ = IJ.get(sJ);
-        void 0 === PJ && (PJ = {
-          chunkX: WJ.x,
-          chunkZ: WJ.z,
-          heights: new Int32Array(qJ * qJ).fill(jJ),
-          colours: new Uint8Array(qJ * qJ * 3)
-        }, IJ.set(sJ, PJ));
-        for (let nJ = 0; nJ < qJ; nJ++)
-          for (let sJ = 0; sJ < qJ; sJ++)
-            for (let WJ = 0; WJ < qJ; WJ++) {
-              const xJ = JJ[hJ(nJ, sJ, WJ)];
-              if (0 === xJ) continue;
-              const FJ = cJ[0] + nJ,
-                iJ = cJ[1] + sJ,
-                SJ = cJ[2] + WJ,
-                RJ = ZJ(xJ);
-              if (null === RJ) continue;
-              const CJ = WJ * qJ + nJ;
-              iJ > PJ.heights[CJ] && (PJ.heights[CJ] = iJ, PJ.colours.set(RJ, 3 * CJ));
-              !LJ(xJ) && (LJ(eJ(nJ + 1, sJ, WJ)) || LJ(eJ(nJ - 1, sJ, WJ)) || LJ(eJ(nJ, sJ + 1, WJ)) || LJ(eJ(nJ, sJ - 1, WJ)) || LJ(eJ(nJ, sJ, WJ + 1)) || LJ(eJ(nJ, sJ, WJ - 1))) && (wJ.push(FJ, iJ, SJ), AJ.push(RJ[0], RJ[1], RJ[2]))
+        uX = new Map,
+        jX = [],
+        zX = [];
+      for (const [nX, AX] of LX.entries()) {
+        const XX = cX.get(`${AX.x},${AX.y},${AX.z}`),
+          CX = [AX.x * QX, AX.y * QX, AX.z * QX],
+          fX = (RX, fX, aX) => RX < 0 || fX < 0 || aX < 0 || RX >= QX || fX >= QX || aX >= QX ? bX(CX[0] + RX, CX[1] + fX, CX[2] + aX) : XX[dX(RX, fX, aX)],
+          aX = `${AX.x},${AX.z}`;
+        let oX = uX.get(aX);
+        void 0 === oX && (oX = {
+          chunkX: AX.x,
+          chunkZ: AX.z,
+          heights: new Int32Array(QX * QX).fill(TX),
+          colours: new Uint8Array(QX * QX * 3)
+        }, uX.set(aX, oX));
+        for (let nX = 0; nX < QX; nX++)
+          for (let aX = 0; aX < QX; aX++)
+            for (let AX = 0; AX < QX; AX++) {
+              const iX = XX[dX(nX, aX, AX)];
+              if (0 === iX) continue;
+              const LX = CX[0] + nX,
+                cX = CX[1] + aX,
+                hX = CX[2] + AX,
+                PX = RX(iX);
+              if (null === PX) continue;
+              const GX = AX * QX + nX;
+              cX > oX.heights[GX] && (oX.heights[GX] = cX, oX.colours.set(PX, 3 * GX));
+              !SX(iX) && (SX(fX(nX + 1, aX, AX)) || SX(fX(nX - 1, aX, AX)) || SX(fX(nX, aX + 1, AX)) || SX(fX(nX, aX - 1, AX)) || SX(fX(nX, aX, AX + 1)) || SX(fX(nX, aX, AX - 1))) && (jX.push(LX, cX, hX), zX.push(PX[0], PX[1], PX[2]))
             }
-        nJ % gJ === gJ - 1 && await bJ()
+        nX % eX === eX - 1 && await WX()
       }
-      if (0 === wJ.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === jX.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: sJ.name,
+        name: aX.name,
         surface: {
-          positions: Int32Array.from(wJ),
-          colours: Uint8Array.from(AJ),
-          count: wJ.length / 3
+          positions: Int32Array.from(jX),
+          colours: Uint8Array.from(zX),
+          count: jX.length / 3
         },
-        columnTops: [...IJ.values()]
+        columnTops: [...uX.values()]
       }
     }
 
-    function LJ(JJ) {
-      if (0 === JJ) return !0;
-      const ZJ = xJ.k[JJ];
-      return void 0 === ZJ || ZJ.BR || ZJ.transTex || !1 === ZJ.solid
+    function SX(XX) {
+      if (0 === XX) return !0;
+      const RX = iX.k[XX];
+      return void 0 === RX || RX.DP || RX.transTex || !1 === RX.solid
     }
 
-    function AJ(JJ) {
-      let ZJ = 1 / 0,
-        cJ = -1 / 0,
-        eJ = 1 / 0,
-        sJ = -1 / 0;
+    function zX(XX) {
+      let RX = 1 / 0,
+        CX = -1 / 0,
+        fX = 1 / 0,
+        aX = -1 / 0;
       for (const {
-          chunkX: CJ,
-          chunkZ: tJ,
-          heights: gJ
+          chunkX: GX,
+          chunkZ: NX,
+          heights: eX
         }
-        of JJ) gJ.forEach(((JJ, nJ) => {
-        if (JJ === jJ) return;
-        const WJ = CJ * qJ + nJ % qJ,
-          PJ = tJ * qJ + Math.floor(nJ / qJ);
-        ZJ = Math.min(ZJ, WJ), cJ = Math.max(cJ, WJ), eJ = Math.min(eJ, PJ), sJ = Math.max(sJ, PJ)
+        of XX) eX.forEach(((XX, nX) => {
+        if (XX === TX) return;
+        const AX = GX * QX + nX % QX,
+          oX = NX * QX + Math.floor(nX / QX);
+        RX = Math.min(RX, AX), CX = Math.max(CX, AX), fX = Math.min(fX, oX), aX = Math.max(aX, oX)
       }));
-      const nJ = cJ - ZJ + 1,
-        WJ = sJ - eJ + 1,
-        PJ = Math.max(1, Math.ceil(nJ / pJ), Math.ceil(WJ / pJ)),
-        xJ = Math.ceil(nJ / PJ),
-        FJ = Math.ceil(WJ / PJ),
-        iJ = document.createElement("canvas");
-      iJ.width = xJ, iJ.height = FJ;
-      const hJ = iJ.getContext("2d");
-      if (!hJ) throw new Error("Couldn't draw the schematic from above.");
-      const SJ = hJ.createImageData(xJ, FJ),
-        RJ = new Int32Array(xJ * FJ).fill(jJ);
+      const nX = CX - RX + 1,
+        AX = aX - fX + 1,
+        oX = Math.max(1, Math.ceil(nX / bX), Math.ceil(AX / bX)),
+        iX = Math.ceil(nX / oX),
+        LX = Math.ceil(AX / oX),
+        cX = document.createElement("canvas");
+      cX.width = iX, cX.height = LX;
+      const dX = cX.getContext("2d");
+      if (!dX) throw new Error("Couldn't draw the schematic from above.");
+      const hX = dX.createImageData(iX, LX),
+        PX = new Int32Array(iX * LX).fill(TX);
       for (const {
-          chunkX: CJ,
-          chunkZ: tJ,
-          heights: gJ,
-          colours: pJ
+          chunkX: GX,
+          chunkZ: NX,
+          heights: eX,
+          colours: bX
         }
-        of JJ) gJ.forEach(((JJ, ZJ) => {
-        const sJ = CJ * qJ + ZJ % qJ,
-          nJ = tJ * qJ + Math.floor(ZJ / qJ),
-          WJ = Math.floor((nJ - eJ) / PJ) * xJ + Math.floor((cJ - sJ) / PJ);
-        JJ === jJ || JJ <= RJ[WJ] || (RJ[WJ] = JJ, SJ.data.set(pJ.subarray(3 * ZJ, 3 * ZJ + 3), 4 * WJ), SJ.data[4 * WJ + 3] = 255)
+        of XX) eX.forEach(((XX, RX) => {
+        const aX = GX * QX + RX % QX,
+          nX = NX * QX + Math.floor(RX / QX),
+          AX = Math.floor((nX - fX) / oX) * iX + Math.floor((CX - aX) / oX);
+        XX === TX || XX <= PX[AX] || (PX[AX] = XX, hX.data.set(bX.subarray(3 * RX, 3 * RX + 3), 4 * AX), hX.data[4 * AX + 3] = 255)
       }));
-      return hJ.putImageData(SJ, 0, 0), {
-        maxX: cJ,
-        minZ: eJ,
-        width: xJ * PJ,
-        depth: FJ * PJ,
-        canvas: iJ
+      return dX.putImageData(hX, 0, 0), {
+        maxX: CX,
+        minZ: fX,
+        width: iX * oX,
+        depth: LX * oX,
+        canvas: cX
       }
     }
 
-    function bJ() {
-      return new Promise((JJ => {
-        setTimeout(JJ, 0)
+    function WX() {
+      return new Promise((XX => {
+        setTimeout(XX, 0)
       }))
     }
   },
-  41125: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  41152: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX
     });
-    var eJ = cJ(41127);
-    async function sJ() {
+    var fX = CX(41156);
+    async function aX() {
       const {
-        averageColors: JJ
-      } = await cJ.e(235).then((() => cJ(35566)));
-      return new eJ.b(JJ)
+        averageColors: XX
+      } = await CX.e(235).then((() => CX(35613)));
+      return new fX.c(XX)
     }
   },
-  41127: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ,
-      c: () => WJ
+  41156: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => oX,
+      g: () => AX
     });
-    var eJ = cJ(5835);
-    const sJ = {
+    var fX = CX(5691);
+    const aX = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      nJ = [150, 150, 150],
-      WJ = -2147483648;
-    class PJ {
-      constructor(JJ) {
-        this.averages = JJ, this.byId = new Map
+      nX = [150, 150, 150],
+      AX = -2147483648;
+    class oX {
+      constructor(XX) {
+        this.averages = XX, this.byId = new Map
       }
-      get(JJ) {
-        var ZJ, cJ, WJ, PJ, xJ;
-        const FJ = this.byId.get(JJ);
-        if (void 0 !== FJ) return FJ;
-        const iJ = null !== (ZJ = null === (cJ = eJ.k[JJ]) || void 0 === cJ ? void 0 : cJ.name) && void 0 !== ZJ ? ZJ : "",
-          hJ = iJ.split("|")[0],
-          SJ = null !== (WJ = this.averages[iJ]) && void 0 !== WJ ? WJ : this.averages[hJ],
-          RJ = null !== (PJ = null !== (xJ = null === SJ || void 0 === SJ ? void 0 : SJ[0]) && void 0 !== xJ ? xJ : sJ[hJ]) && void 0 !== PJ ? PJ : 0 === (null === SJ || void 0 === SJ ? void 0 : SJ.length) ? null : nJ;
-        return this.byId.set(JJ, RJ), RJ
+      get(XX) {
+        var RX, CX, AX, oX, iX;
+        const LX = this.byId.get(XX);
+        if (void 0 !== LX) return LX;
+        const cX = null !== (RX = null === (CX = fX.k[XX]) || void 0 === CX ? void 0 : CX.name) && void 0 !== RX ? RX : "",
+          dX = cX.split("|")[0],
+          hX = null !== (AX = this.averages[cX]) && void 0 !== AX ? AX : this.averages[dX],
+          PX = null !== (oX = null !== (iX = null === hX || void 0 === hX ? void 0 : hX[0]) && void 0 !== iX ? iX : aX[dX]) && void 0 !== oX ? oX : 0 === (null === hX || void 0 === hX ? void 0 : hX.length) ? null : nX;
+        return this.byId.set(XX, PX), PX
       }
       getDrawnIds() {
-        const JJ = new Uint8Array(65536);
-        for (let ZJ = 1; ZJ < 65536; ZJ++) void 0 !== eJ.k[ZJ] && null !== this.get(ZJ) && (JJ[ZJ] = 1);
-        return JJ
+        const XX = new Uint8Array(65536);
+        for (let RX = 1; RX < 65536; RX++) void 0 !== fX.k[RX] && null !== this.get(RX) && (XX[RX] = 1);
+        return XX
       }
-      drawPixel(JJ, ZJ, cJ, eJ, sJ, nJ) {
-        const PJ = function(JJ, ZJ, cJ) {
-            const eJ = JJ - ZJ + (JJ - cJ);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * eJ))
-          }(eJ, sJ === WJ ? eJ : sJ, nJ === WJ ? eJ : nJ),
-          xJ = this.get(cJ);
-        JJ[ZJ] = xJ[0] * PJ, JJ[ZJ + 1] = xJ[1] * PJ, JJ[ZJ + 2] = xJ[2] * PJ, JJ[ZJ + 3] = 255
+      drawPixel(XX, RX, CX, fX, aX, nX) {
+        const oX = function(XX, RX, CX) {
+            const fX = XX - RX + (XX - CX);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * fX))
+          }(fX, aX === AX ? fX : aX, nX === AX ? fX : nX),
+          iX = this.get(CX);
+        XX[RX] = iX[0] * oX, XX[RX + 1] = iX[1] * oX, XX[RX + 2] = iX[2] * oX, XX[RX + 3] = 255
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

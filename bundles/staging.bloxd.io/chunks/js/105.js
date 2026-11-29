@@ -1,60 +1,60 @@
 export const id = 105;
 export const ids = [105, 106];
 export const modules = {
-  5685: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      $: () => xJ,
-      $b: () => YJ,
-      Ab: () => yJ,
-      C: () => WJ,
-      Eb: () => KJ,
-      F: () => PJ,
-      G: () => eJ,
-      H: () => nJ,
-      Hb: () => dJ,
-      I: () => IJ,
-      Lb: () => uJ,
-      M: () => TJ,
-      P: () => hJ,
-      Pb: () => MJ,
-      Rb: () => gJ,
-      T: () => SJ,
-      Tb: () => vJ,
-      U: () => iJ,
-      W: () => FJ,
-      Xb: () => aJ,
-      Z: () => wJ,
-      db: () => tJ,
-      dc: () => DJ,
-      e: () => qJ,
-      eb: () => CJ,
-      h: () => pJ,
-      hb: () => zJ,
-      hc: () => OJ,
-      j: () => XJ,
-      kb: () => VJ,
-      kc: () => lJ,
-      l: () => jJ,
-      m: () => fJ,
-      n: () => RJ,
-      nb: () => GJ,
-      oc: () => NJ,
-      qc: () => EJ,
-      r: () => bJ,
-      rb: () => QJ,
-      t: () => mJ,
-      tc: () => HJ,
-      ub: () => kJ,
-      uc: () => rJ,
-      w: () => AJ,
-      xc: () => sJ,
-      y: () => LJ,
-      yb: () => BJ,
-      yc: () => UJ
+  5538: (XX, RX, CX) => {
+    CX.d(RX, {
+      $b: () => IX,
+      A: () => zX,
+      Bb: () => wX,
+      D: () => SX,
+      Eb: () => DX,
+      F: () => AX,
+      Gb: () => qX,
+      H: () => oX,
+      Hb: () => yX,
+      I: () => fX,
+      Jb: () => vX,
+      Lb: () => kX,
+      M: () => nX,
+      Mb: () => eX,
+      O: () => uX,
+      Pb: () => BX,
+      Q: () => tX,
+      Tb: () => pX,
+      U: () => dX,
+      W: () => hX,
+      Xb: () => mX,
+      _: () => cX,
+      bb: () => LX,
+      cc: () => KX,
+      e: () => QX,
+      eb: () => jX,
+      f: () => bX,
+      gb: () => iX,
+      gc: () => lX,
+      j: () => gX,
+      jb: () => NX,
+      kc: () => YX,
+      mb: () => GX,
+      mc: () => ZX,
+      n: () => TX,
+      nc: () => JX,
+      o: () => OX,
+      ob: () => VX,
+      pb: () => UX,
+      pc: () => HX,
+      rc: () => aX,
+      s: () => PX,
+      sc: () => EX,
+      tb: () => FX,
+      u: () => WX,
+      ub: () => MX,
+      x: () => sX,
+      xb: () => xX
     });
-    const eJ = 32,
-      sJ = 33.333333333333336,
-      nJ = {
+    const fX = 32,
+      aX = 33.333333333333336,
+      nX = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -88,36 +88,36 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      WJ = {
+      AX = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      PJ = {
+      oX = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      xJ = {
+      iX = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      FJ = {
+      LX = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
         MeshLanded: 8,
         PlayerChunk: 16
       },
-      iJ = {
+      cX = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      hJ = 14,
-      SJ = {
+      dX = 14,
+      hX = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -133,14 +133,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      RJ = {
+      PX = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      CJ = 8,
-      tJ = 1,
-      gJ = {
+      GX = 8,
+      NX = 1,
+      eX = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -149,16 +149,16 @@ export const modules = {
         Replaced: 5,
         Emptied: 6
       },
-      pJ = 6,
-      qJ = 1,
-      jJ = {
+      bX = 6,
+      QX = 1,
+      TX = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      IJ = {
+      uX = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -186,12 +186,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      wJ = {
+      jX = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      LJ = {
+      SX = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -245,7 +245,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      AJ = {
+      zX = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -255,10 +255,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      bJ = 4,
-      EJ = 4,
-      HJ = 65535,
-      aJ = {
+      WX = 4,
+      ZX = 4,
+      JX = 65535,
+      pX = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -271,7 +271,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      vJ = {
+      BX = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -279,12 +279,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      zJ = 88,
-      QJ = 0,
-      VJ = 24,
-      GJ = 48,
-      kJ = 80,
-      dJ = {
+      VX = 88,
+      MX = 0,
+      UX = 24,
+      FX = 48,
+      xX = 80,
+      yX = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -295,18 +295,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      MJ = {
+      kX = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      YJ = {
+      mX = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      uJ = {
+      vX = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -324,34 +324,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      OJ = {
+      KX = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      KJ = 65535,
-      lJ = {
+      qX = 65535,
+      lX = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      NJ = {
+      YX = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      yJ = 2,
-      DJ = {
+      DX = 2,
+      IX = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      BJ = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      rJ = {
+      wX = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      HX = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -365,7 +365,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      mJ = {
+      sX = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -392,7 +392,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      fJ = {
+      OX = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -550,8 +550,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      XJ = 8,
-      UJ = {
+      gX = 8,
+      EX = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -577,129 +577,129 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      TJ = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      tX = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  5680: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      Ab: () => UJ,
-      Bc: () => eJ.kb,
-      C: () => TJ,
-      Cd: () => aJ,
-      Ce: () => qZ,
-      De: () => CJ,
-      Eb: () => eJ.P,
-      Ec: () => eJ.nb,
-      G: () => eJ.m,
-      Gc: () => eJ.rb,
-      Gd: () => eJ.qc,
-      H: () => FJ,
-      Hd: () => eJ.tc,
-      Ib: () => cZ,
-      Jc: () => eJ.ub,
-      Kb: () => sZ,
-      Kc: () => eJ.Eb,
-      L: () => eJ.n,
-      Ld: () => eJ.xc,
-      Mb: () => eJ.T,
-      Mc: () => gZ,
-      Nb: () => sJ.f,
-      Nc: () => SZ,
-      O: () => JZ,
-      Od: () => nJ,
-      Pb: () => EJ,
-      Pd: () => pJ,
-      Qd: () => iZ,
-      Rc: () => WZ,
-      S: () => eJ.r,
-      Sc: () => eJ.Hb,
-      Sd: () => KJ,
-      Tb: () => uJ,
-      Vc: () => eJ.Lb,
-      Vd: () => NJ,
-      W: () => XJ,
-      Xb: () => QJ,
-      Yc: () => eJ.Pb,
-      Yd: () => OJ,
-      Z: () => eJ.y,
-      Zb: () => vJ,
-      _b: () => eJ.Z,
-      ad: () => oJ,
-      ae: () => BJ,
-      b: () => eZ,
-      bb: () => eJ.C,
-      cc: () => VJ,
-      cd: () => eJ.Tb,
-      db: () => eJ.F,
-      dc: () => LJ,
-      de: () => yJ,
-      e: () => gJ,
-      ee: () => mJ,
-      fb: () => hJ,
-      g: () => tJ,
-      gb: () => jJ,
-      gc: () => xZ,
-      gd: () => eJ.Xb,
-      he: () => rJ,
-      i: () => hZ,
-      ib: () => eJ.G,
-      k: () => HJ,
-      kc: () => IJ,
-      kd: () => eJ.$b,
-      l: () => bJ,
-      le: () => FZ,
-      m: () => eJ.j,
-      mb: () => eJ.H,
-      mc: () => RZ,
-      ne: () => pZ,
-      ob: () => lJ,
-      oc: () => sJ.l,
-      od: () => eJ.hc,
-      oe: () => wJ,
-      pb: () => PZ,
-      q: () => CZ,
-      rb: () => iJ,
-      rc: () => qJ,
-      s: () => zJ,
-      sd: () => eJ.kc,
-      se: () => fJ,
-      te: () => MJ,
-      u: () => WJ,
-      ub: () => eJ.I,
-      uc: () => nZ,
-      ue: () => dJ,
-      vb: () => DJ,
-      ve: () => kJ,
-      w: () => GJ,
-      wd: () => eJ.oc,
-      we: () => xJ,
-      y: () => tZ,
-      yb: () => ZZ,
-      yc: () => eJ.hb,
-      yd: () => SJ,
-      ye: () => YJ
+  5536: (XX, RX, CX) => {
+    CX.d(RX, {
+      Ac: () => fX.xb,
+      B: () => AX,
+      Bb: () => EX,
+      Bd: () => nX,
+      E: () => FX,
+      Eb: () => fX.U,
+      Ec: () => fX.Gb,
+      Ed: () => bX,
+      G: () => NR,
+      Gc: () => eR,
+      Gd: () => cR,
+      Hb: () => CR,
+      Hd: () => qX,
+      Ib: () => aR,
+      Id: () => YX,
+      J: () => tX,
+      Jb: () => fX.W,
+      Jc: () => hR,
+      Kb: () => aX.h,
+      L: () => fX.o,
+      Mc: () => AR,
+      Md: () => KX,
+      Nb: () => ZX,
+      Nc: () => fX.Hb,
+      Nd: () => wX,
+      P: () => LX,
+      Qb: () => vX,
+      Rc: () => fX.Jb,
+      Rd: () => DX,
+      S: () => fX.s,
+      Td: () => sX,
+      U: () => XR,
+      Ub: () => MX,
+      Vc: () => fX.Lb,
+      Xb: () => BX,
+      Xd: () => HX,
+      Y: () => fX.u,
+      Yb: () => fX.eb,
+      Yd: () => LR,
+      Zc: () => rX,
+      Zd: () => bR,
+      _b: () => UX,
+      ab: () => gX,
+      ac: () => SX,
+      b: () => fR,
+      bb: () => fX.D,
+      bd: () => fX.Pb,
+      be: () => jX,
+      cb: () => fX.F,
+      cc: () => iR,
+      cd: () => fX.Tb,
+      ce: () => OX,
+      e: () => eX,
+      eb: () => fX.H,
+      ec: () => uX,
+      fc: () => PR,
+      fe: () => kX,
+      gd: () => fX.Xb,
+      hb: () => dX,
+      hc: () => aX.l,
+      i: () => NX,
+      ic: () => QX,
+      id: () => fX.cc,
+      jb: () => TX,
+      je: () => yX,
+      kb: () => fX.I,
+      lb: () => fX.M,
+      m: () => dR,
+      mc: () => nR,
+      md: () => fX.gc,
+      me: () => xX,
+      nb: () => lX,
+      oc: () => fX.ob,
+      od: () => fX.kc,
+      oe: () => iX,
+      p: () => JX,
+      pe: () => mX,
+      qb: () => oR,
+      qe: () => QR,
+      rc: () => fX.pb,
+      s: () => WX,
+      sd: () => hX,
+      se: () => GX,
+      t: () => fX.j,
+      ub: () => cX,
+      ud: () => pX,
+      v: () => GR,
+      vb: () => fX.O,
+      vc: () => fX.tb,
+      wb: () => IX,
+      wd: () => fX.mc,
+      xb: () => RR,
+      xd: () => fX.nc,
+      z: () => VX,
+      zc: () => fX.ub,
+      zd: () => fX.rc
     });
-    var eJ = cJ(5685),
-      sJ = cJ(3445);
-    const nJ = Math.round(1e3 / eJ.xc),
-      WJ = 4,
-      PJ = 2;
+    var fX = CX(5538),
+      aX = CX(3440);
+    const nX = Math.round(1e3 / fX.rc),
+      AX = 4,
+      oX = 2;
 
-    function xJ() {
-      return crypto.getRandomValues(new Uint32Array(PJ))
+    function iX() {
+      return crypto.getRandomValues(new Uint32Array(oX))
     }
-    const FJ = {
+    const LX = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      iJ = 16,
-      hJ = {
+      cX = 16,
+      dX = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      SJ = 3,
-      RJ = {
+      hX = 3,
+      PX = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -707,17 +707,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function CJ(JJ) {
-      return (JJ.nametagsHidden ? AJ.NametagsHidden : 0) | (JJ.crouchToggle ? AJ.CrouchToggle : 0) | (JJ.bhopDisabled ? AJ.BhopDisabled : 0) | (JJ.disableBobbing ? AJ.DisableBobbing : 0) | (null !== JJ.ezTowering ? AJ.EzTowering : 0) | ("jump" === JJ.ezTowering ? AJ.EzTowerJump : 0) | (JJ.ezBridging ? AJ.EzBridging : 0) | (JJ.showChunkBorders ? AJ.ShowChunkBorders : 0) | (JJ.touchWalk ? AJ.TouchWalk : 0) | (JJ.edgeGuard ? AJ.EdgeGuard : 0) | (JJ.edgeGuardLong ? AJ.EdgeGuardLong : 0)
+    function GX(XX) {
+      return (XX.nametagsHidden ? zX.NametagsHidden : 0) | (XX.crouchToggle ? zX.CrouchToggle : 0) | (XX.bhopDisabled ? zX.BhopDisabled : 0) | (XX.disableBobbing ? zX.DisableBobbing : 0) | (null !== XX.ezTowering ? zX.EzTowering : 0) | ("jump" === XX.ezTowering ? zX.EzTowerJump : 0) | (XX.ezBridging ? zX.EzBridging : 0) | (XX.showChunkBorders ? zX.ShowChunkBorders : 0) | (XX.touchWalk ? zX.TouchWalk : 0) | (XX.edgeGuard ? zX.EdgeGuard : 0) | (XX.edgeGuardLong ? zX.EdgeGuardLong : 0)
     }
-    const tJ = {
+    const NX = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      gJ = {
+      eX = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -725,7 +725,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      pJ = {
+      bX = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -734,7 +734,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      qJ = {
+      QX = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -743,25 +743,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      jJ = 5,
-      IJ = 4294967295;
+      TX = 5,
+      uX = 4294967295;
 
-    function wJ(JJ) {
-      const ZJ = {
+    function jX(XX) {
+      const RX = {
         off: 0,
-        lit: RJ.CellLight,
-        all: RJ.CellLight | RJ.CellLightUnlit
-      } [JJ.cellLight];
-      return (JJ.showFog ? RJ.ShowFog : 0) | (JJ.lighting ? RJ.Lighting : 0) | (JJ.chunkFade ? RJ.ChunkFade : 0) | ZJ
+        lit: PX.CellLight,
+        all: PX.CellLight | PX.CellLightUnlit
+      } [XX.cellLight];
+      return (XX.showFog ? PX.ShowFog : 0) | (XX.lighting ? PX.Lighting : 0) | (XX.chunkFade ? PX.ChunkFade : 0) | RX
     }
-    const LJ = {
+    const SX = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      AJ = {
+      zX = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -775,50 +775,50 @@ export const modules = {
         EzTowerJump: 1024,
         All: 2047
       },
-      bJ = {
+      WX = {
         Release: 1,
         KeepTouches: 2
       },
-      EJ = {
+      ZX = {
         Point: 1,
         Stamped: 2
       },
-      HJ = {
+      JX = {
         Add: 1,
         Clear: 2
       },
-      aJ = 1,
-      vJ = 8,
-      zJ = 16777215,
-      QJ = 4,
-      VJ = {
+      pX = 1,
+      BX = 8,
+      VX = 16777215,
+      MX = 4,
+      UX = {
         Resume: 1
       },
-      GJ = {
+      FX = {
         Held: 1
       };
 
-    function kJ(JJ, ZJ) {
-      return (JJ | ZJ << 8) >>> 0
+    function xX(XX, RX) {
+      return (XX | RX << 8) >>> 0
     }
 
-    function dJ(JJ) {
-      return 255 & JJ
+    function yX(XX) {
+      return 255 & XX
     }
 
-    function MJ(JJ) {
-      return JJ >>> 8
+    function kX(XX) {
+      return XX >>> 8
     }
 
-    function YJ(JJ) {
-      return JJ + 3 & -4
+    function mX(XX) {
+      return XX + 3 & -4
     }
-    const uJ = 16777216,
-      OJ = 20;
-    const KJ = 8,
-      lJ = 8,
-      NJ = 16777216,
-      yJ = {
+    const vX = 16777216,
+      KX = 20;
+    const qX = 8,
+      lX = 8,
+      YX = 16777216,
+      DX = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -826,19 +826,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      DJ = {
+      IX = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      BJ = 16,
-      rJ = {
+      wX = 16,
+      HX = {
         Lost: 0,
         Gone: 1
       },
-      mJ = {
+      sX = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -846,18 +846,18 @@ export const modules = {
         Retire: 5
       };
 
-    function fJ(JJ) {
-      return JJ === mJ.WorldgenSeed || JJ === mJ.Generate
+    function OX(XX) {
+      return XX === sX.WorldgenSeed || XX === sX.Generate
     }
-    const XJ = 4,
-      UJ = 99,
-      TJ = {
+    const gX = 4,
+      EX = 99,
+      tX = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      oJ = {
+      rX = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -866,7 +866,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      JZ = {
+      XR = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -876,7 +876,7 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      ZZ = {
+      RR = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -884,40 +884,40 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      cZ = 12,
-      eZ = 16,
-      sZ = 4,
-      nZ = 12,
-      WZ = {
+      CR = 12,
+      fR = 16,
+      aR = 4,
+      nR = 12,
+      AR = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      PZ = 4,
-      xZ = 8,
-      FZ = 8,
-      iZ = {
+      oR = 4,
+      iR = 8,
+      LR = 8,
+      cR = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      hZ = {
+      dR = {
         Crit: 1,
         HitSelf: 2
       },
-      SZ = {
+      hR = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      RZ = {
+      PR = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      CZ = 12,
-      tZ = {
+      GR = 12,
+      NR = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -926,56 +926,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      gZ = 67108864;
+      eR = 67108864;
 
-    function pZ(JJ) {
-      for (const [ZJ, cJ] of Object.entries(eJ.m))
-        if (cJ === JJ) return ZJ;
-      return `Unknown${JJ}`
+    function bR(XX) {
+      for (const [RX, CX] of Object.entries(fX.o))
+        if (CX === XX) return RX;
+      return `Unknown${XX}`
     }
 
-    function qZ(JJ) {
+    function QR(XX) {
       return {
-        status: JJ[eJ.H.Status],
-        lastError: JJ[eJ.H.LastError],
-        lastErrorDetail: JJ[eJ.H.LastErrorDetail],
-        errorCount: JJ[eJ.H.ErrorCount],
-        frameIndex: JJ[eJ.H.FrameIndex],
-        tickIndex: JJ[eJ.H.TickIndex],
-        renderPending: JJ[eJ.H.RenderPending],
-        firstView: JJ[eJ.H.FirstView],
-        chunksCancelled: JJ[eJ.H.ChunksCancelled]
+        status: XX[fX.M.Status],
+        lastError: XX[fX.M.LastError],
+        lastErrorDetail: XX[fX.M.LastErrorDetail],
+        errorCount: XX[fX.M.ErrorCount],
+        frameIndex: XX[fX.M.FrameIndex],
+        tickIndex: XX[fX.M.TickIndex],
+        renderPending: XX[fX.M.RenderPending],
+        firstView: XX[fX.M.FirstView],
+        chunksCancelled: XX[fX.M.ChunksCancelled]
       }
     }
   },
-  5674: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => WJ,
-      g: () => nJ,
-      h: () => sJ
+  5532: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX,
+      i: () => nX,
+      j: () => aX
     });
-    var eJ = cJ(5680);
+    var fX = CX(5536);
 
-    function sJ(JJ) {
-      return "none" !== JJ
+    function aX(XX) {
+      return "none" !== XX
     }
 
-    function nJ(JJ, ZJ) {
-      if (!JJ) return "none";
-      switch (ZJ) {
-        case eJ.db.Drawn:
+    function nX(XX, RX) {
+      if (!XX) return "none";
+      switch (RX) {
+        case fX.eb.Drawn:
           return "drawn";
-        case eJ.db.Paced:
+        case fX.eb.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function WJ(JJ) {
-      return "drawn" === JJ
+    function AX(XX) {
+      return "drawn" === XX
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

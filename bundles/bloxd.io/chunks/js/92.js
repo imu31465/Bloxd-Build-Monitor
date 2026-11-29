@@ -1,485 +1,485 @@
 export const id = 92;
 export const ids = [92, 220, 221];
 export const modules = {
-  35339: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      EverythingMenu: () => bi
+  35363: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      EverythingMenu: () => Jc
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(1201),
-      PJ = cJ(1409),
-      xJ = cJ(2242),
-      FJ = cJ(1536),
-      iJ = cJ(1125),
-      hJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(1275),
+      oX = CX(1482),
+      iX = CX(2298),
+      LX = CX(1590),
+      cX = CX(1200),
+      dX = CX(1373);
 
-    function SJ(JJ) {
+    function hX(XX) {
       let {
-        items: ZJ,
-        link: cJ,
-        onClick: eJ,
-        selectedItemId: sJ,
-        className: SJ,
-        padStartsOnTab: RJ = !0
-      } = JJ;
+        items: RX,
+        link: CX,
+        onClick: fX,
+        selectedItemId: aX,
+        className: hX,
+        padStartsOnTab: PX = !0
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), tJ = (0, iJ.i)(), gJ = [];
-      for (const nJ of ZJ) {
-        var pJ;
-        const JJ = gJ[gJ.length - 1];
-        var qJ;
-        if (JJ && JJ.title === (null !== (pJ = nJ.section) && void 0 !== pJ ? pJ : null)) JJ.items.push(nJ);
-        else gJ.push({
-          title: null !== (qJ = nJ.section) && void 0 !== qJ ? qJ : null,
-          items: [nJ]
+        t: GX
+      } = (0, AX.E)(), NX = (0, cX.i)(), eX = [];
+      for (const nX of RX) {
+        var bX;
+        const XX = eX[eX.length - 1];
+        var QX;
+        if (XX && XX.title === (null !== (bX = nX.section) && void 0 !== bX ? bX : null)) XX.items.push(nX);
+        else eX.push({
+          title: null !== (QX = nX.section) && void 0 !== QX ? QX : null,
+          items: [nX]
         })
       }
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("MenuSideBarBody", SJ),
+      return (0, dX.jsxs)("div", {
+        className: nX()("MenuSideBarBody", hX),
         "data-pad-tabs": "2",
-        children: [gJ.map(((JJ, ZJ) => {
-          var cJ;
-          return (0, hJ.jsxs)("div", {
+        children: [eX.map(((XX, RX) => {
+          var CX;
+          return (0, dX.jsxs)("div", {
             className: "MenuSideBarSection",
-            children: [JJ.title && (0, hJ.jsx)("div", {
+            children: [XX.title && (0, dX.jsx)("div", {
               className: "MenuSideBarSectionTitle",
-              children: CJ(JJ.title)
-            }), JJ.items.map((JJ => {
-              var ZJ;
-              const cJ = !!JJ.iconElement || !!JJ.faIcon;
-              return (0, hJ.jsxs)("div", {
+              children: GX(XX.title)
+            }), XX.items.map((XX => {
+              var RX;
+              const CX = !!XX.iconElement || !!XX.faIcon;
+              return (0, dX.jsxs)("div", {
                 "data-pad-tab": !0,
-                "data-pad-selected": sJ === JJ.id ? "true" : void 0,
-                "data-pad-default-focus": RJ && sJ === JJ.id || void 0,
-                className: nJ()("MenuSideBarBodyTab", {
-                  ActiveMenuSideBarBodyTab: sJ === JJ.id
+                "data-pad-selected": aX === XX.id ? "true" : void 0,
+                "data-pad-default-focus": PX && aX === XX.id || void 0,
+                className: nX()("MenuSideBarBodyTab", {
+                  ActiveMenuSideBarBodyTab: aX === XX.id
                 }),
                 onClick: () => {
-                  eJ(JJ.id)
+                  fX(XX.id)
                 },
-                children: [cJ && (0, hJ.jsx)("div", {
+                children: [CX && (0, dX.jsx)("div", {
                   className: "MenuSideBarBodyTabIcon",
-                  children: null !== (ZJ = JJ.iconElement) && void 0 !== ZJ ? ZJ : (0, hJ.jsx)(PJ.e, {
-                    name: JJ.faIcon
+                  children: null !== (RX = XX.iconElement) && void 0 !== RX ? RX : (0, dX.jsx)(oX.c, {
+                    name: XX.faIcon
                   })
-                }), (!tJ || !cJ) && (0, hJ.jsx)("div", {
-                  children: CJ(JJ.title)
-                }), JJ.redDot && (0, hJ.jsx)(xJ.b, {
+                }), (!NX || !CX) && (0, dX.jsx)("div", {
+                  children: GX(XX.title)
+                }), XX.redDot && (0, dX.jsx)(iX.d, {
                   top: "-0.2rem",
                   right: "-1rem"
                 })]
-              }, JJ.id)
+              }, XX.id)
             }))]
-          }, null !== (cJ = JJ.title) && void 0 !== cJ ? cJ : ZJ)
-        })), cJ && (0, hJ.jsxs)("div", {
-          ...(0, FJ.cb)(),
+          }, null !== (CX = XX.title) && void 0 !== CX ? CX : RX)
+        })), CX && (0, dX.jsxs)("div", {
+          ...(0, LX.X)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: cJ.onClick,
-          children: [(0, hJ.jsx)("div", {
+          onClick: CX.onClick,
+          children: [(0, dX.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, hJ.jsx)(PJ.e, {
-              name: cJ.faIcon
+            children: (0, dX.jsx)(oX.c, {
+              name: CX.faIcon
             })
-          }), (0, hJ.jsx)("div", {
-            children: CJ(cJ.title)
-          }), (0, hJ.jsx)(PJ.e, {
+          }), (0, dX.jsx)("div", {
+            children: GX(CX.title)
+          }), (0, dX.jsx)(oX.c, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
         })]
       })
     }
-    var RJ = cJ(3063),
-      CJ = cJ(1138),
-      tJ = cJ(3482),
-      gJ = cJ(4417),
-      pJ = cJ(80),
-      qJ = cJ(2085),
-      jJ = cJ(3223),
-      IJ = cJ(3226),
-      wJ = cJ(1803),
-      LJ = cJ(1400),
-      AJ = cJ(6009),
-      bJ = cJ(16),
-      EJ = cJ(35347);
+    var PX = CX(3059),
+      GX = CX(1213),
+      NX = CX(3460),
+      eX = CX(4334),
+      bX = CX(104),
+      QX = CX(2140),
+      TX = CX(3219),
+      uX = CX(3221),
+      jX = CX(1860),
+      SX = CX(1479),
+      zX = CX(5869),
+      WX = CX(23),
+      ZX = CX(35369);
 
-    function HJ(JJ) {
+    function JX(XX) {
       let {
-        setApplySettingsCallback: ZJ
-      } = JJ;
+        setApplySettingsCallback: RX
+      } = XX;
       const {
-        clientEscMenuOptions: cJ
-      } = (0, bJ.n)(["clientEscMenuOptions"]), [sJ, nJ] = (0, eJ.useState)(!1), [WJ, PJ] = (0, eJ.useState)(!1), [xJ, iJ] = (0, eJ.useState)(6400), [SJ, RJ] = (0, eJ.useState)(3600), [CJ, tJ] = (0, eJ.useState)(!1), [gJ, pJ] = (0, eJ.useState)(!1);
+        clientEscMenuOptions: CX
+      } = (0, WX.n)(["clientEscMenuOptions"]), [aX, nX] = (0, fX.useState)(!1), [AX, oX] = (0, fX.useState)(!1), [iX, cX] = (0, fX.useState)(6400), [hX, PX] = (0, fX.useState)(3600), [GX, NX] = (0, fX.useState)(!1), [eX, bX] = (0, fX.useState)(!1);
 
-      function qJ(JJ) {
-        const ZJ = "screenshot" === JJ ? PJ : nJ;
-        ZJ(!0);
-        const cJ = CJ ? "normals" : gJ ? "depth" : null;
-        EJ.devTools.downloadScene(JJ, {
-          width: xJ,
-          height: SJ,
-          colouring: cJ
-        }).catch((JJ => {
-          console.error("Couldn't download the scene", JJ)
+      function QX(XX) {
+        const RX = "screenshot" === XX ? oX : nX;
+        RX(!0);
+        const CX = GX ? "normals" : eX ? "depth" : null;
+        ZX.devTools.downloadScene(XX, {
+          width: iX,
+          height: hX,
+          colouring: CX
+        }).catch((XX => {
+          console.error("Couldn't download the scene", XX)
         })).finally((() => {
-          ZJ(!1)
+          RX(!1)
         }))
       }
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "DeveloperToolsCategory",
-        children: [(0, hJ.jsx)(AJ.b, {
+        children: [(0, dX.jsx)(zX.e, {
           label: "Disable Ambient Occlusion",
-          checked: cJ.disableAmbientOcclusion,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              disableAmbientOcclusion: JJ
-            }), ZJ((() => AJ.h))
+          checked: CX.disableAmbientOcclusion,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              disableAmbientOcclusion: XX
+            }), RX((() => zX.l))
           },
           circleInfoText: "Disables ambient occlusion which is the shadow effect that makes corners and crevices darker."
-        }), EJ.devTools.supports("ambientLight") && (0, hJ.jsx)(AJ.f, {
+        }), ZX.devTools.supports("ambientLight") && (0, dX.jsx)(zX.k, {
           name: "Ambient Lighting Intensity",
           min: 0,
           max: 1,
           step: .01,
-          initValue: cJ.ambientLightIntensity,
-          onChange: JJ => {
-            EJ.devTools.setAmbientLightIntensity(JJ).then((() => {
-              bJ.d.setClientEscMenuOptions({
-                ambientLightIntensity: JJ
+          initValue: CX.ambientLightIntensity,
+          onChange: XX => {
+            ZX.devTools.setAmbientLightIntensity(XX).then((() => {
+              WX.d.setClientEscMenuOptions({
+                ambientLightIntensity: XX
               })
-            })).catch((JJ => {
-              console.error("Couldn't set the ambient light", JJ)
+            })).catch((XX => {
+              console.error("Couldn't set the ambient light", XX)
             }))
           },
           circleInfoText: "Sets the intensity of the white ambient light in the scene. The default is 0.5."
-        }), EJ.devTools.supports("weaponRaycasts") && (0, hJ.jsx)(AJ.b, {
+        }), ZX.devTools.supports("weaponRaycasts") && (0, dX.jsx)(zX.e, {
           label: "Show Weapon Raycasts",
-          checked: cJ.showWeaponRaycasts,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              showWeaponRaycasts: JJ
+          checked: CX.showWeaponRaycasts,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              showWeaponRaycasts: XX
             })
           },
           circleInfoText: "Draws debug lines for the raw raycasts used by locally fired weapons."
-        }), EJ.devTools.supports("sceneDownload") && (0, hJ.jsxs)("div", {
+        }), ZX.devTools.supports("sceneDownload") && (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "SettingBox WarningBorder",
-            children: [(0, hJ.jsx)(AJ.b, {
+            children: [(0, dX.jsx)(zX.e, {
               label: "Apply normal-based coloring",
-              checked: CJ,
-              onClick: JJ => {
-                tJ(JJ), JJ && pJ(!1)
+              checked: GX,
+              onClick: XX => {
+                NX(XX), XX && bX(!1)
               },
               circleInfoText: "Colors faces based on their normal direction (red=X, green=Y, blue=Z)."
-            }), (0, hJ.jsx)(AJ.b, {
+            }), (0, dX.jsx)(zX.e, {
               label: "Apply depth-based coloring",
-              checked: gJ,
-              onClick: JJ => {
-                pJ(JJ), JJ && tJ(!1)
+              checked: eX,
+              onClick: XX => {
+                bX(XX), XX && NX(!1)
               },
               circleInfoText: "Colors from white (near) to black (far) based on distance from camera. Only works for screenshot export."
-            }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsxs)("div", {
               className: "SettingBox DeveloperToolsCategoryScreenshotSettings",
-              children: [(0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)("div", {
                 className: "SettingLabel",
                 children: "Screenshot size in pixels (width x height)"
-              }), (0, hJ.jsx)(wJ.d, {
+              }), (0, dX.jsx)(jX.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (JJ, ZJ) => {
-                  const cJ = parseInt(JJ) || 6400;
-                  iJ(cJ)
+                onValueChange: (XX, RX) => {
+                  const CX = parseInt(XX) || 6400;
+                  cX(CX)
                 },
                 placeholderText: "width",
                 maxLength: 10,
-                defaultValue: xJ.toString()
-              }), (0, hJ.jsx)("span", {
+                defaultValue: iX.toString()
+              }), (0, dX.jsx)("span", {
                 children: "X"
-              }), (0, hJ.jsx)(wJ.d, {
+              }), (0, dX.jsx)(jX.c, {
                 className: "SettingsTextInput SmallTextLight",
-                onValueChange: (JJ, ZJ) => {
-                  const cJ = parseInt(JJ) || 3600;
-                  RJ(cJ)
+                onValueChange: (XX, RX) => {
+                  const CX = parseInt(XX) || 3600;
+                  PX(CX)
                 },
                 placeholderText: "height",
                 maxLength: 10,
-                defaultValue: SJ.toString()
+                defaultValue: hX.toString()
               })]
-            }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsxs)("div", {
               className: "DeveloperToolsCategoryExportButtons",
-              children: [(0, hJ.jsxs)(FJ.e, {
+              children: [(0, dX.jsxs)(LX.d, {
                 onClick: () => {
-                  qJ("screenshot")
+                  QX("screenshot")
                 },
-                disabled: WJ,
-                children: [WJ && (0, hJ.jsx)(LJ.d, {}), "Download Screenshot"]
-              }), (0, hJ.jsxs)(FJ.e, {
+                disabled: AX,
+                children: [AX && (0, dX.jsx)(SX.c, {}), "Download Screenshot"]
+              }), (0, dX.jsxs)(LX.d, {
                 onClick: () => {
-                  qJ("glb")
+                  QX("glb")
                 },
-                disabled: sJ,
-                children: [sJ && (0, hJ.jsx)(LJ.d, {}), "Download GLB"]
+                disabled: aX,
+                children: [aX && (0, dX.jsx)(SX.c, {}), "Download GLB"]
               })]
             })]
-          }), (0, hJ.jsx)("div", {
+          }), (0, dX.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
             children: 'To download GLB of scene with textures you need to "Disable Block Texture Atlas" in graphic settings first (you will need to reload the page to apply the setting).'
           })]
         })]
       })
     }
-    var aJ = cJ(119),
-      vJ = cJ(1140),
-      zJ = cJ(35363),
-      QJ = cJ(4215),
-      VJ = cJ(1610),
-      GJ = cJ(1297),
-      kJ = cJ(1259),
-      dJ = cJ(2205),
-      MJ = cJ(1591),
-      YJ = cJ(378),
-      uJ = cJ(620),
-      OJ = cJ(3334),
-      KJ = cJ(3338);
-    const lJ = "store:retiredRankEnds";
+    var pX = CX(148),
+      BX = CX(1216),
+      VX = CX(35377),
+      MX = CX(4140),
+      UX = CX(1665),
+      FX = CX(1348),
+      xX = CX(1323),
+      yX = CX(2264),
+      kX = CX(1649),
+      mX = CX(395),
+      vX = CX(658),
+      KX = CX(3326),
+      qX = CX(3333);
+    const lX = "store:retiredRankEnds";
 
-    function NJ(JJ) {
+    function YX(XX) {
       let {
-        until: ZJ,
-        className: cJ
-      } = JJ;
+        until: RX,
+        className: CX
+      } = XX;
       const {
-        t: eJ,
-        selectedLanguage: sJ
-      } = (0, WJ.y)(), nJ = new Date(ZJ).toLocaleDateString((0, WJ.l)(sJ.code, lJ), {
+        t: fX,
+        selectedLanguage: aX
+      } = (0, AX.E)(), nX = new Date(RX).toLocaleDateString((0, AX.p)(aX.code, lX), {
         year: "numeric",
         month: "short",
         day: "numeric"
       });
-      return (0, hJ.jsx)("span", {
-        className: cJ,
-        children: eJ(lJ, {
-          date: nJ
+      return (0, dX.jsx)("span", {
+        className: CX,
+        children: fX(lX, {
+          date: nX
         })
       })
     }
-    var yJ = cJ(3237),
-      DJ = cJ(4258),
-      BJ = cJ(4250),
-      rJ = cJ(202),
-      mJ = cJ(1757),
-      fJ = cJ(1278),
-      XJ = cJ(4272);
+    var DX = CX(3228),
+      IX = CX(4164),
+      wX = CX(4159),
+      HX = CX(219),
+      sX = CX(1812),
+      OX = CX(1335),
+      gX = CX(4175);
 
-    function UJ(JJ, ZJ, cJ) {
-      const eJ = uJ.q[(0, uJ.k)(uJ.q, ZJ)],
-        sJ = void 0 === eJ ? void 0 : (0, rJ.b)(JJ.entitlements, eJ.entitlementId);
-      return void 0 === sJ || null === sJ.expiresAt || (0, BJ.f)(sJ) <= cJ ? null : sJ.willRenew && null === sJ.billingIssueDetectedAt ? {
+    function EX(XX, RX, CX) {
+      const fX = vX.q[(0, vX.n)(vX.q, RX)],
+        aX = void 0 === fX ? void 0 : (0, HX.d)(XX.entitlements, fX.entitlementId);
+      return void 0 === aX || null === aX.expiresAt || (0, wX.e)(aX) <= CX ? null : aX.willRenew && null === aX.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(sJ.expiresAt, cJ)
+        at: Math.max(aX.expiresAt, CX)
       } : {
         renews: !1,
-        at: (0, BJ.f)(sJ)
+        at: (0, wX.e)(aX)
       }
     }
-    var TJ = cJ(4232),
-      oJ = cJ(4241);
-    const JZ = {
+    var tX = CX(4151),
+      rX = CX(4153);
+    const XR = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function ZZ(JJ) {
-      return JJ instanceof DJ.d && "storeUnavailable" === JJ.code ? (console.warn("Billing: the store didn't take a subscription change:", JJ), "store:subscriptionStoreUnavailable") : JJ instanceof DJ.d && "subscriptionActionUnavailable" === JJ.code ? (console.warn("Billing: a subscription action billing no longer offers:", JJ), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", JJ), "store:subscriptionChangeFailed")
+    function RR(XX) {
+      return XX instanceof IX.d && "storeUnavailable" === XX.code ? (console.warn("Billing: the store didn't take a subscription change:", XX), "store:subscriptionStoreUnavailable") : XX instanceof IX.d && "subscriptionActionUnavailable" === XX.code ? (console.warn("Billing: a subscription action billing no longer offers:", XX), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", XX), "store:subscriptionChangeFailed")
     }
-    async function cZ() {
+    async function CR() {
       try {
-        var JJ;
+        var XX;
         const {
-          offering: ZJ
-        } = await (0, oJ.getBillingClient)().getOfferings((0, OJ.r)(uJ.g.id).placementId);
-        return null !== (JJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.packages.find(TJ.isPricedPackage)) && void 0 !== JJ ? JJ : null
-      } catch (ZJ) {
-        return console.warn("Billing: loading the rank plan's price failed:", ZJ), null
+          offering: RX
+        } = await (0, rX.getBillingClient)().getOfferings((0, KX.j)(vX.g.id).placementId);
+        return null !== (XX = null === RX || void 0 === RX ? void 0 : RX.packages.find(tX.isPricedPackage)) && void 0 !== XX ? XX : null
+      } catch (RX) {
+        return console.warn("Billing: loading the rank plan's price failed:", RX), null
       }
     }
 
-    function eZ(JJ) {
+    function fR(XX) {
       const {
-        userContext: ZJ
-      } = (0, CJ.b)(), {
-        superRankInfo: cJ
-      } = ZJ, sJ = (0, yJ.usePurchasesAllowed)(), nJ = (0, YJ.Nc)(cJ), WJ = JJ && sJ && (nJ || ZJ.ranksMayChange), [PJ, xJ] = (0, eJ.useState)(null), [FJ, iJ] = (0, eJ.useState)(!1), [hJ, SJ] = (0, eJ.useState)(!1), [RJ, tJ] = (0, eJ.useState)(null);
-      (0, eJ.useEffect)((() => {
-        if (!WJ) return;
-        let JJ = !1;
-        const cJ = () => {
-          Promise.all([(0, oJ.getBillingClient)().getSubscriptions(), cZ()]).then((cJ => {
-            let [eJ, sJ] = cJ;
-            JJ || (xJ({
-              for: ZJ,
-              answer: eJ,
-              pkg: sJ
-            }), iJ(!1))
-          }), (ZJ => {
-            console.error("Billing: loading the player's subscriptions failed:", ZJ), JJ || iJ(!0)
+        userContext: RX
+      } = (0, GX.e)(), {
+        superRankInfo: CX
+      } = RX, aX = (0, DX.usePurchasesAllowed)(), nX = (0, mX.Wc)(CX), AX = XX && aX && (nX || RX.ranksMayChange), [oX, iX] = (0, fX.useState)(null), [LX, cX] = (0, fX.useState)(!1), [dX, hX] = (0, fX.useState)(!1), [PX, NX] = (0, fX.useState)(null);
+      (0, fX.useEffect)((() => {
+        if (!AX) return;
+        let XX = !1;
+        const CX = () => {
+          Promise.all([(0, rX.getBillingClient)().getSubscriptions(), CR()]).then((CX => {
+            let [fX, aX] = CX;
+            XX || (iX({
+              for: RX,
+              answer: fX,
+              pkg: aX
+            }), cX(!1))
+          }), (RX => {
+            console.error("Billing: loading the player's subscriptions failed:", RX), XX || cX(!0)
           }))
         };
-        cJ();
-        const eJ = mJ.e.addRefetchListener("billing", cJ);
+        CX();
+        const fX = sX.e.addRefetchListener("billing", CX);
         return () => {
-          JJ = !0, eJ()
+          XX = !0, fX()
         }
-      }), [WJ, ZJ]);
-      const gJ = WJ && nJ && null !== PJ && PJ.for === ZJ ? function(JJ, ZJ, cJ, eJ) {
-        var sJ;
+      }), [AX, RX]);
+      const eX = AX && nX && null !== oX && oX.for === RX ? function(XX, RX, CX, fX) {
+        var aX;
         const {
-          customerInfo: nJ,
-          actions: WJ
-        } = JJ, PJ = uJ.q[(0, uJ.k)(uJ.q, ZJ)], xJ = void 0 === PJ ? void 0 : (0, rJ.b)(nJ.entitlements, PJ.entitlementId), FJ = UJ(nJ, ZJ, eJ);
-        if (void 0 === xJ || null === FJ) return null;
-        const iJ = Object.entries(nJ.subscriptions).find((JJ => {
-          let [, ZJ] = JJ;
-          return ZJ.productId === xJ.productId && ZJ.store === xJ.store && !(0, BJ.l)(ZJ.status)
+          customerInfo: nX,
+          actions: AX
+        } = XX, oX = vX.q[(0, vX.n)(vX.q, RX)], iX = void 0 === oX ? void 0 : (0, HX.d)(nX.entitlements, oX.entitlementId), LX = EX(nX, RX, fX);
+        if (void 0 === iX || null === LX) return null;
+        const cX = Object.entries(nX.subscriptions).find((XX => {
+          let [, RX] = XX;
+          return RX.productId === iX.productId && RX.store === iX.store && !(0, wX.k)(RX.status)
         }));
-        if (void 0 === iJ) return null;
-        const [hJ, SJ] = iJ, RJ = (null === cJ || void 0 === cJ ? void 0 : cJ.productId) === SJ.productId && SJ.store === (0, yJ.getBillingStore)();
+        if (void 0 === cX) return null;
+        const [dX, hX] = cX, PX = (null === CX || void 0 === CX ? void 0 : CX.productId) === hX.productId && hX.store === (0, DX.getBillingStore)();
         return {
-          key: hJ,
-          tierId: ZJ,
-          info: SJ,
-          actions: null !== (sJ = (0, rJ.b)(WJ, hJ)) && void 0 !== sJ ? sJ : JZ,
-          date: FJ,
-          pkg: RJ ? cJ : null
+          key: dX,
+          tierId: RX,
+          info: hX,
+          actions: null !== (aX = (0, HX.d)(AX, dX)) && void 0 !== aX ? aX : XR,
+          date: LX,
+          pkg: PX ? CX : null
         }
-      }(PJ.answer, cJ.tier, PJ.pkg, Date.now()) : null;
+      }(oX.answer, CX.tier, oX.pkg, Date.now()) : null;
       return {
-        subscription: gJ,
-        loadFailed: WJ && nJ && FJ,
-        busy: hJ,
-        errorKey: RJ,
-        change: async function(JJ) {
-          if (null === gJ || hJ) return;
-          SJ(!0), tJ(null);
-          const cJ = (0, oJ.getBillingClient)();
+        subscription: eX,
+        loadFailed: AX && nX && LX,
+        busy: dX,
+        errorKey: PX,
+        change: async function(XX) {
+          if (null === eX || dX) return;
+          hX(!0), NX(null);
+          const CX = (0, rX.getBillingClient)();
           try {
-            const eJ = await ("cancel" === JJ ? cJ.cancelSubscription(gJ.key) : cJ.resumeSubscription(gJ.key));
-            xJ({
-              for: ZJ,
-              answer: eJ,
-              pkg: gJ.pkg
-            }), (0, XJ.f)()
-          } catch (eJ) {
-            tJ(ZZ(eJ))
+            const fX = await ("cancel" === XX ? CX.cancelSubscription(eX.key) : CX.resumeSubscription(eX.key));
+            iX({
+              for: RX,
+              answer: fX,
+              pkg: eX.pkg
+            }), (0, gX.e)()
+          } catch (fX) {
+            NX(RR(fX))
           } finally {
-            SJ(!1)
+            hX(!1)
           }
         },
         openManagePage: async function() {
-          if (null === gJ || hJ) return;
-          const JJ = window.open("", "_blank");
-          SJ(!0), tJ(null);
+          if (null === eX || dX) return;
+          const XX = window.open("", "_blank");
+          hX(!0), NX(null);
           try {
-            const ZJ = await (0, oJ.getBillingClient)().subscriptionManagementUrl(gJ.key, fJ.d.get().getCurrentLanguageCode());
-            null === JJ ? window.open(ZJ, "_blank", "noopener") : (JJ.opener = null, JJ.location.href = ZJ)
-          } catch (ZJ) {
-            null === JJ || void 0 === JJ || JJ.close(), tJ(ZZ(ZJ))
+            const RX = await (0, rX.getBillingClient)().subscriptionManagementUrl(eX.key, OX.d.get().getCurrentLanguageCode());
+            null === XX ? window.open(RX, "_blank", "noopener") : (XX.opener = null, XX.location.href = RX)
+          } catch (RX) {
+            null === XX || void 0 === XX || XX.close(), NX(RR(RX))
           } finally {
-            SJ(!1)
+            hX(!1)
           }
         }
       }
     }
-    var sZ = cJ(1427),
-      nZ = cJ(4294);
+    var aR = CX(1503),
+      nR = CX(4200);
 
-    function WZ(JJ, ZJ) {
-      return new Date(JJ).toLocaleDateString(ZJ, {
+    function AR(XX, RX) {
+      return new Date(XX).toLocaleDateString(RX, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function PZ(JJ) {
+    function oR(XX) {
       let {
-        showing: ZJ,
-        className: cJ
-      } = JJ;
+        showing: RX,
+        className: CX
+      } = XX;
       const {
-        t: eJ,
-        selectedLanguage: sJ
-      } = (0, WJ.y)(), {
-        subscription: xJ,
-        loadFailed: iJ,
-        busy: SJ,
-        errorKey: RJ,
-        change: CJ,
-        openManagePage: tJ
-      } = eZ(ZJ);
-      if (iJ) return (0, hJ.jsx)("div", {
-        className: nJ()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", cJ),
-        children: eJ("store:subscriptionLoadFailed")
+        t: fX,
+        selectedLanguage: aX
+      } = (0, AX.E)(), {
+        subscription: iX,
+        loadFailed: cX,
+        busy: hX,
+        errorKey: PX,
+        change: GX,
+        openManagePage: NX
+      } = fR(RX);
+      if (cX) return (0, dX.jsx)("div", {
+        className: nX()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", CX),
+        children: fX("store:subscriptionLoadFailed")
       });
-      if (null === xJ) return null;
+      if (null === iX) return null;
       const {
-        date: gJ,
-        info: pJ,
-        actions: qJ,
-        pkg: jJ
-      } = xJ, IJ = gJ.renews ? "store:renewsOn" : "store:endsOn", wJ = WZ(gJ.at, (0, WJ.l)(sJ.code, IJ)), LJ = eJ((0, OJ.r)(xJ.tierId).nameKey), AJ = null !== pJ.billingIssueDetectedAt;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("RankSubscriptionManage", cJ),
-        children: [(0, hJ.jsxs)("div", {
+        date: eX,
+        info: bX,
+        actions: QX,
+        pkg: TX
+      } = iX, uX = eX.renews ? "store:renewsOn" : "store:endsOn", jX = AR(eX.at, (0, AX.p)(aX.code, uX)), SX = fX((0, KX.j)(iX.tierId).nameKey), zX = null !== bX.billingIssueDetectedAt;
+      return (0, dX.jsxs)("div", {
+        className: nX()("RankSubscriptionManage", CX),
+        children: [(0, dX.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [eJ(IJ, {
-            date: wJ
-          }), gJ.renews && null !== jJ && (0, yJ.subscriptionsSold)() && (0, hJ.jsxs)(hJ.Fragment, {
-            children: [" \xb7 ", eJ("store:pricePerMonth", {
-              price: (0, nZ.f)(jJ)
+          children: [fX(uX, {
+            date: jX
+          }), eX.renews && null !== TX && (0, DX.subscriptionsSold)() && (0, dX.jsxs)(dX.Fragment, {
+            children: [" \xb7 ", fX("store:pricePerMonth", {
+              price: (0, nR.f)(TX)
             })]
           })]
-        }), AJ && (0, hJ.jsxs)("div", {
+        }), zX && (0, dX.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, hJ.jsx)(PJ.e, {
+          children: [(0, dX.jsx)(oX.c, {
             name: "triangle-exclamation"
-          }), " ", eJ("store:paymentFailing", {
-            rank: LJ
+          }), " ", fX("store:paymentFailing", {
+            rank: SX
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [qJ.manage && (0, hJ.jsx)(FJ.i, {
-            disabled: SJ,
+          children: [QX.manage && (0, dX.jsx)(LX.h, {
+            disabled: hX,
             onClick: () => {
-              tJ()
+              NX()
             },
-            children: eJ(AJ ? "store:updatePayment" : "payments:manageSubscription")
-          }), qJ.resume && (0, hJ.jsx)(FJ.e, {
-            loading: SJ,
+            children: fX(zX ? "store:updatePayment" : "payments:manageSubscription")
+          }), QX.resume && (0, dX.jsx)(LX.d, {
+            loading: hX,
             onClick: () => {
-              CJ("resume")
+              GX("resume")
             },
-            children: eJ("store:resumeSubscription")
-          }), qJ.cancel && (0, hJ.jsx)(FJ.Q, {
-            loading: SJ,
+            children: fX("store:resumeSubscription")
+          }), QX.cancel && (0, dX.jsx)(LX.I, {
+            loading: hX,
             onClick: () => {
-              (async function(JJ, ZJ, cJ) {
-                const eJ = Date.now() >= JJ.info.currentPeriodEnd;
-                return !0 === await sZ.NotificationProvider.showPromptPopup({
+              (async function(XX, RX, CX) {
+                const fX = Date.now() >= XX.info.currentPeriodEnd;
+                return !0 === await aR.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: eJ ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: fX ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: ZJ
+                      rank: RX
                     },
                     subtitle: {
-                      rank: ZJ,
-                      date: cJ
+                      rank: RX,
+                      date: CX
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -489,143 +489,143 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              })(xJ, LJ, WZ(pJ.currentPeriodEnd, (0, WJ.l)(sJ.code, "store:cancelKeepsUntil"))).then((JJ => {
-                JJ && CJ("cancel")
+              })(iX, SX, AR(bX.currentPeriodEnd, (0, AX.p)(aX.code, "store:cancelKeepsUntil"))).then((XX => {
+                XX && GX("cancel")
               }))
             },
-            children: eJ("store:cancelSubscription")
+            children: fX("store:cancelSubscription")
           })]
-        }), null !== RJ && (0, hJ.jsx)("div", {
+        }), null !== PX && (0, dX.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: eJ(RJ)
+          children: fX(PX)
         })]
       })
     }
-    var xZ = cJ(3232),
-      FZ = cJ(3858),
-      iZ = cJ(1777);
-    async function hZ() {
+    var iR = CX(3224),
+      LR = CX(3784),
+      cR = CX(1837);
+    async function dR() {
       try {
-        return function(JJ) {
-          const ZJ = new Map;
+        return function(XX) {
+          const RX = new Map;
           for (const {
-              store: cJ,
-              status: eJ,
-              autoRenewStatus: sJ,
-              managementUrl: nJ
+              store: CX,
+              status: fX,
+              autoRenewStatus: aX,
+              managementUrl: nX
             }
-            of Object.values(JJ.subscriptions)) !(0, BJ.j)(cJ) || (0, BJ.l)(eJ) || "willNotRenew" === sJ || ZJ.has(cJ) || ZJ.set(cJ, null !== nJ && void 0 !== nJ ? nJ : BJ.n[cJ]);
-          return Array.from(ZJ, (JJ => {
-            let [ZJ, cJ] = JJ;
+            of Object.values(XX.subscriptions)) !(0, wX.g)(CX) || (0, wX.k)(fX) || "willNotRenew" === aX || RX.has(CX) || RX.set(CX, null !== nX && void 0 !== nX ? nX : wX.n[CX]);
+          return Array.from(RX, (XX => {
+            let [RX, CX] = XX;
             return {
-              store: ZJ,
-              managementUrl: cJ
+              store: RX,
+              managementUrl: CX
             }
           }))
-        }(await (0, iZ.f)((0, oJ.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (JJ) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", JJ), null
+        }(await (0, cR.j)((0, rX.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (XX) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", XX), null
       }
     }
 
-    function SZ(JJ) {
+    function hR(XX) {
       const {
-        t: ZJ,
-        selectedLanguage: cJ
-      } = (0, WJ.y)(), {
-        userContext: sJ
-      } = (0, CJ.b)(), {
-        superRankInfo: nJ
-      } = sJ, PJ = (0, yJ.usePurchasesAllowed)(), xJ = JJ && ((0, YJ.Nc)(nJ) || sJ.ranksMayChange) && PJ, {
-        accountId: FJ,
-        data: iJ
-      } = (0, FZ.i)(XJ.b, xJ);
-      if ((0, eJ.useEffect)((() => {
-          if (xJ) return XJ.b.watchAccount(), mJ.e.addRefetchListener("billing", (JJ => {
-            "reconnected" === JJ ? XJ.b.refreshAfterReconnect() : XJ.b.refresh()
+        t: RX,
+        selectedLanguage: CX
+      } = (0, AX.E)(), {
+        userContext: aX
+      } = (0, GX.e)(), {
+        superRankInfo: nX
+      } = aX, oX = (0, DX.usePurchasesAllowed)(), iX = XX && ((0, mX.Wc)(nX) || aX.ranksMayChange) && oX, {
+        accountId: LX,
+        data: cX
+      } = (0, LR.j)(gX.d, iX);
+      if ((0, fX.useEffect)((() => {
+          if (iX) return gX.d.watchAccount(), sX.e.addRefetchListener("billing", (XX => {
+            "reconnected" === XX ? gX.d.refreshAfterReconnect() : gX.d.refresh()
           }))
-        }), [xJ]), !xJ || !(0, YJ.Nc)(nJ) || null === iJ || FJ !== sJ.whamm) return null;
-      const hJ = UJ(iJ, nJ.tier, Date.now());
-      if (null === hJ) return null;
-      const SJ = hJ.renews ? "store:renewsOn" : "store:endsOn",
-        RJ = (0, WJ.c)(cJ.code, SJ, hJ.at, {
+        }), [iX]), !iX || !(0, mX.Wc)(nX) || null === cX || LX !== aX.whamm) return null;
+      const dX = EX(cX, nX.tier, Date.now());
+      if (null === dX) return null;
+      const hX = dX.renews ? "store:renewsOn" : "store:endsOn",
+        PX = (0, AX.f)(CX.code, hX, dX.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        tJ = (0, yJ.getBillingStore)(),
-        gJ = null !== tJ && (0, BJ.j)(tJ) ? function(JJ, ZJ) {
-          var cJ;
-          const eJ = Object.values(JJ.subscriptions).find((JJ => JJ.store === ZJ && !(0, BJ.l)(JJ.status)));
-          return void 0 === eJ ? null : null !== (cJ = eJ.managementUrl) && void 0 !== cJ ? cJ : BJ.n[ZJ]
-        }(iJ, tJ) : null;
+        NX = (0, DX.getBillingStore)(),
+        eX = null !== NX && (0, wX.g)(NX) ? function(XX, RX) {
+          var CX;
+          const fX = Object.values(XX.subscriptions).find((XX => XX.store === RX && !(0, wX.k)(XX.status)));
+          return void 0 === fX ? null : null !== (CX = fX.managementUrl) && void 0 !== CX ? CX : wX.n[RX]
+        }(cX, NX) : null;
       return {
-        text: ZJ(SJ, {
-          date: RJ
+        text: RX(hX, {
+          date: PX
         }),
-        manageUrl: gJ
+        manageUrl: eX
       }
     }
-    var RZ = cJ(1440),
-      CZ = cJ(1233),
-      tZ = cJ(5760),
-      gZ = cJ(1572),
-      pZ = cJ(5005),
-      qZ = cJ(3423);
+    var PR = CX(1517),
+      GR = CX(1303),
+      NR = CX(5623),
+      eR = CX(1619),
+      bR = CX(4886),
+      QR = CX(3417);
 
-    function jZ(JJ) {
+    function TR(XX) {
       let {
-        showing: ZJ
-      } = JJ;
+        showing: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), {
-        data: eJ,
-        failed: sJ
-      } = (0, FZ.i)(pZ.f, ZJ);
-      return 0 === (null === eJ || void 0 === eJ ? void 0 : eJ.length) || null === eJ && !sJ ? null : (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)(), {
+        data: fX,
+        failed: aX
+      } = (0, LR.j)(bR.f, RX);
+      return 0 === (null === fX || void 0 === fX ? void 0 : fX.length) || null === fX && !aX ? null : (0, dX.jsxs)("div", {
         className: "SettingBox AccountSettingsPaymentHistory",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: cJ("paymentHistory:title")
-        }), null === eJ && sJ && (0, hJ.jsx)("div", {
+          children: CX("paymentHistory:title")
+        }), null === fX && aX && (0, dX.jsx)("div", {
           className: "AccountSettingsPaymentHistoryError",
-          children: cJ("paymentHistory:loadFailed")
-        }), null !== eJ && (0, hJ.jsx)("ul", {
+          children: CX("paymentHistory:loadFailed")
+        }), null !== fX && (0, dX.jsx)("ul", {
           className: "PaymentHistoryList",
-          children: eJ.map((JJ => (0, hJ.jsxs)("li", {
+          children: fX.map((XX => (0, dX.jsxs)("li", {
             className: "PaymentHistoryEntry",
-            children: [(0, hJ.jsx)(qZ.e, {
-              entry: JJ
-            }), (0, hJ.jsxs)("div", {
+            children: [(0, dX.jsx)(QR.d, {
+              entry: XX
+            }), (0, dX.jsxs)("div", {
               className: "PaymentHistoryEntryText",
-              children: [(0, hJ.jsx)("div", {
-                children: (0, qZ.j)(cJ, JJ)
-              }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)("div", {
+                children: (0, QR.g)(CX, XX)
+              }), (0, dX.jsxs)("div", {
                 className: "PaymentHistoryEntryDate",
-                children: [new Date(JJ.at).toLocaleDateString(), "number" === typeof JJ.orderId && ` \xb7 ${cJ("paymentHistory:order",{orderId:JJ.orderId})}`]
+                children: [new Date(XX.at).toLocaleDateString(), "number" === typeof XX.orderId && ` \xb7 ${CX("paymentHistory:order",{orderId:XX.orderId})}`]
               })]
             })]
-          }, (0, pZ.e)(JJ))))
+          }, (0, bR.e)(XX))))
         })]
       })
     }
-    var IZ = cJ(3246),
-      wZ = cJ(2295);
+    var uR = CX(3232),
+      jR = CX(2348);
 
-    function LZ() {
-      (0, wZ.d)({
+    function SR() {
+      (0, jR.c)({
         titleKey: "payments:logInToRestore"
       })
     }
 
-    function AZ(JJ) {
+    function zR(XX) {
       let {
-        status: ZJ
-      } = JJ;
-      switch (ZJ) {
+        status: RX
+      } = XX;
+      switch (RX) {
         case "restored":
-          return (0, XJ.f)(), {
+          return (0, gX.e)(), {
             key: "payments:purchasesRestored",
             failed: !1
           };
@@ -638,898 +638,898 @@ export const modules = {
       }
     }
 
-    function bZ() {
-      const JJ = (0, oJ.usePageBillingClient)(),
+    function WR() {
+      const XX = (0, rX.usePageBillingClient)(),
         {
-          userContext: ZJ
-        } = (0, CJ.b)(),
-        [cJ, sJ] = (0, eJ.useState)(!1),
-        [nJ, WJ] = (0, eJ.useState)(null);
+          userContext: RX
+        } = (0, GX.e)(),
+        [CX, aX] = (0, fX.useState)(!1),
+        [nX, AX] = (0, fX.useState)(null);
       return {
-        restoring: cJ,
-        notice: nJ,
+        restoring: CX,
+        notice: nX,
         restore: () => {
-          ZJ.isLoggedIn() ? (sJ(!0), WJ(null), JJ.restorePurchases().then(AZ, (JJ => JJ instanceof DJ.d && "loginRequired" === JJ.code ? (LZ(), null) : function(JJ) {
-            return JJ instanceof DJ.d && "storeBusy" === JJ.code ? {
+          RX.isLoggedIn() ? (aX(!0), AX(null), XX.restorePurchases().then(zR, (XX => XX instanceof IX.d && "loginRequired" === XX.code ? (SR(), null) : function(XX) {
+            return XX instanceof IX.d && "storeBusy" === XX.code ? {
               key: "payments:storeBusy",
               failed: !0
-            } : (console.error("Billing: restoring purchases failed:", JJ), (0, XJ.f)(), {
+            } : (console.error("Billing: restoring purchases failed:", XX), (0, gX.e)(), {
               key: "payments:restoreFailed",
               failed: !0
             })
-          }(JJ))).then(WJ).finally((() => {
-            sJ(!1)
-          }))) : LZ()
+          }(XX))).then(AX).finally((() => {
+            aX(!1)
+          }))) : SR()
         }
       }
     }
 
-    function EZ(JJ) {
+    function ZR(XX) {
       let {
-        restoring: ZJ,
-        notice: cJ,
-        restore: sJ
-      } = JJ;
+        restoring: RX,
+        notice: CX,
+        restore: aX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)(), xJ = (0, yJ.usePurchasesAllowed)(), iJ = (0, yJ.getBillingStore)(), SJ = (0, eJ.useRef)(null);
-      return (0, eJ.useEffect)((() => {
-        var JJ;
-        null === (JJ = SJ.current) || void 0 === JJ || JJ.scrollIntoView({
+        t: oX
+      } = (0, AX.E)(), iX = (0, DX.usePurchasesAllowed)(), cX = (0, DX.getBillingStore)(), hX = (0, fX.useRef)(null);
+      return (0, fX.useEffect)((() => {
+        var XX;
+        null === (XX = hX.current) || void 0 === XX || XX.scrollIntoView({
           block: "nearest"
         })
-      }), [cJ]), xJ && (0, IZ.d)(iJ) ? (0, hJ.jsxs)("div", {
+      }), [CX]), iX && (0, uR.d)(cX) ? (0, dX.jsxs)("div", {
         className: "AccountSettingsRestorePurchases",
-        children: [(0, hJ.jsx)(FJ.i, {
+        children: [(0, dX.jsx)(LX.h, {
           className: "AccountSettingsRestorePurchasesButton",
-          loading: ZJ,
-          onClick: sJ,
-          children: PJ("payments:restorePurchases")
-        }), null !== cJ && (0, hJ.jsx)("div", {
-          ref: SJ,
-          className: nJ()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
-            AccountSettingsRestorePurchasesFailed: cJ.failed
+          loading: RX,
+          onClick: aX,
+          children: oX("payments:restorePurchases")
+        }), null !== CX && (0, dX.jsx)("div", {
+          ref: hX,
+          className: nX()("AccountSettingsRestorePurchasesNotice SmallTextBold", {
+            AccountSettingsRestorePurchasesFailed: CX.failed
           }),
-          children: PJ(cJ.key)
+          children: oX(CX.key)
         })]
       }) : null
     }
-    var HZ = cJ(2036),
-      aZ = cJ(1273),
-      vZ = cJ(1215),
-      zZ = cJ(1377),
-      QZ = cJ(365),
-      VZ = cJ(3625);
-    const GZ = {
+    var JR = CX(2105),
+      pR = CX(1332),
+      BR = CX(1288),
+      VR = CX(1445),
+      MR = CX(381),
+      UR = CX(3587);
+    const FR = {
       appStore: {
         name: "App Store",
-        ...QZ.Yb.appStore
+        ...MR.gc.appStore
       },
       googlePlay: {
         name: "Google Play",
-        ...QZ.Yb.googlePlay
+        ...MR.gc.googlePlay
       },
       discord: {
         name: "Discord",
-        ...QZ.Yb.discord
+        ...MR.gc.discord
       }
     };
 
-    function kZ(JJ) {
+    function xR(XX) {
       let {
-        warning: ZJ,
-        subscriptions: cJ
-      } = JJ;
+        warning: RX,
+        subscriptions: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return null !== cJ && 0 === cJ.length ? (0, hJ.jsx)(hJ.Fragment, {
-        children: eJ(ZJ)
-      }) : (0, hJ.jsxs)("div", {
+        t: fX
+      } = (0, AX.E)();
+      return null !== CX && 0 === CX.length ? (0, dX.jsx)(dX.Fragment, {
+        children: fX(RX)
+      }) : (0, dX.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [eJ(ZJ), null === cJ && (0, hJ.jsx)("div", {
+        children: [fX(RX), null === CX && (0, dX.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: eJ("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== cJ && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)("div", {
+          children: fX("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== CX && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: eJ("auth:deleteAccountStoreSubscriptions")
-          }), (0, hJ.jsx)(VZ.c, {
+            children: fX("auth:deleteAccountStoreSubscriptions")
+          }), (0, dX.jsx)(UR.b, {
             className: "DeleteAccountSubtitleLinks",
-            links: cJ.map((JJ => {
+            links: CX.map((XX => {
               let {
-                store: ZJ,
-                managementUrl: cJ
-              } = JJ;
+                store: RX,
+                managementUrl: CX
+              } = XX;
               return {
-                ...GZ[ZJ],
-                url: cJ
+                ...FR[RX],
+                url: CX
               }
             }))
           })]
         })]
       })
     }
-    var dZ = cJ(5499);
+    var yR = CX(5379);
 
-    function MZ(JJ) {
+    function kR(XX) {
       let {
-        showing: ZJ
-      } = JJ;
+        showing: RX
+      } = XX;
       const {
-        userContext: cJ,
-        isUserContextUpdating: sJ
-      } = (0, CJ.b)(), {
-        t: nJ
-      } = (0, WJ.y)(), [PJ, xJ] = (0, eJ.useState)(!1), [iJ, SJ] = (0, eJ.useState)(null), RJ = (0, eJ.useRef)(ZJ);
-      (0, eJ.useEffect)((() => (RJ.current = ZJ, () => {
-        RJ.current = !1
-      })), [ZJ]);
-      const tJ = sJ || PJ;
-      return (0, hJ.jsxs)("div", {
+        userContext: CX,
+        isUserContextUpdating: aX
+      } = (0, GX.e)(), {
+        t: nX
+      } = (0, AX.E)(), [oX, iX] = (0, fX.useState)(!1), [cX, hX] = (0, fX.useState)(null), PX = (0, fX.useRef)(RX);
+      (0, fX.useEffect)((() => (PX.current = RX, () => {
+        PX.current = !1
+      })), [RX]);
+      const NX = aX || oX;
+      return (0, dX.jsxs)("div", {
         className: "AccountSettingsDeleteAccountButtonContainer",
-        children: [(0, hJ.jsxs)(FJ.Q, {
+        children: [(0, dX.jsxs)(LX.I, {
           onClick: async function() {
-            if (!PJ) {
-              xJ(!0);
+            if (!oX) {
+              iX(!0);
               try {
-                const JJ = await async function() {
-                  const [JJ, ZJ] = await Promise.all([(0, HZ.c)(cJ.availableUserContextTypes) ? hZ() : [], uZ(cJ)]);
-                  if (!RJ.current) return aZ.b.ok();
-                  const eJ = (0, GJ.e)(cJ.getPlayerName(), !pJ.featureFlags.canSeeRealPlayerNames);
-                  if (!0 !== await sZ.NotificationProvider.showPromptPopup({
+                const XX = await async function() {
+                  const [XX, RX] = await Promise.all([(0, JR.b)(CX.availableUserContextTypes) ? dR() : [], vR(CX)]);
+                  if (!PX.current) return pR.d.ok();
+                  const fX = (0, FX.d)(CX.getPlayerName(), !bX.featureFlags.canSeeRealPlayerNames);
+                  if (!0 !== await aR.NotificationProvider.showPromptPopup({
                       title: "auth:deleteAccountPopupTitleNamed",
                       textOpts: {
                         title: {
-                          playerName: eJ
+                          playerName: fX
                         }
                       },
-                      subtitle: (0, hJ.jsx)(kZ, {
-                        warning: YZ(cJ.isLoggedIn(), ZJ),
-                        subscriptions: JJ
+                      subtitle: (0, dX.jsx)(xR, {
+                        warning: mR(CX.isLoggedIn(), RX),
+                        subscriptions: XX
                       }),
                       confirmText: "auth:deleteAccount",
                       destructive: !0,
-                      typedConfirm: ZJ ? nJ("auth:deleteAccountTypedConfirm", {
-                        playerName: eJ
+                      typedConfirm: RX ? nX("auth:deleteAccountTypedConfirm", {
+                        playerName: fX
                       }) : void 0,
                       confirmTooltip: "auth:deleteAccountPopupConfirmTooltip",
                       cancelText: "general:cancel",
                       cancelTooltip: "auth:deleteAccountPopupCancelTooltip"
-                    }).getResult()) return aZ.b.ok();
-                  const sJ = await (0, vJ.postJsonWithMetricsCookiesAndJsonResponse)(`${vZ.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
-                    gameState: bJ.d.get("gameState")
+                    }).getResult()) return pR.d.ok();
+                  const aX = await (0, BX.postJsonWithMetricsCookiesAndJsonResponse)(`${BR.clientSideServerUrls.indexUrl}/index/metrics/revoke-cookies`, {
+                    gameState: WX.d.get("gameState")
                   }, {
                     retries: 3
-                  }, cJ.getMetricsCookies());
-                  if (sJ.error) return aZ.b.error(sJ.error);
-                  (0, aJ.isDiscordClient)() && (await zZ.l.discordActivity()).exit("User deleted their account");
-                  return dZ.c.stopRecordingHere("the player deleted their account", {
+                  }, CX.getMetricsCookies());
+                  if (aX.error) return pR.d.error(aX.error);
+                  (0, pX.isDiscordClient)() && (await VR.i.discordActivity()).exit("User deleted their account");
+                  return yR.d.stopRecordingHere("the player deleted their account", {
                     forget: !0
-                  }), (0, vJ.forgetStoredGuestAccount)(cJ.whamm), (0, vJ.forceGlobalSignOut)(!0), aZ.b.ok()
-                }(), ZJ = JJ.isError() ? JJ.asError().message : null;
-                SJ(ZJ)
-              } catch (JJ) {
-                console.error("Failed to delete account:", JJ), SJ(nJ("auth:genericDeleteAccountError"))
+                  }), (0, BX.forgetStoredGuestAccount)(CX.whamm), (0, BX.forceGlobalSignOut)(!0), pR.d.ok()
+                }(), RX = XX.isError() ? XX.asError().message : null;
+                hX(RX)
+              } catch (XX) {
+                console.error("Failed to delete account:", XX), hX(nX("auth:genericDeleteAccountError"))
               }
-              xJ(!1)
+              iX(!1)
             }
           },
           className: "AccountSettingsDeleteAccountButton",
-          disabled: tJ,
-          children: [tJ && (0, hJ.jsx)("div", {
+          disabled: NX,
+          children: [NX && (0, dX.jsx)("div", {
             className: "DeletingAccountLoader",
-            children: (0, hJ.jsx)(LJ.d, {})
-          }), nJ("auth:deleteAccount")]
-        }), iJ && (0, hJ.jsx)("div", {
+            children: (0, dX.jsx)(SX.c, {})
+          }), nX("auth:deleteAccount")]
+        }), cX && (0, dX.jsx)("div", {
           className: "DeleteAccountError",
-          children: iJ
+          children: cX
         })]
       })
     }
 
-    function YZ(JJ, ZJ) {
-      return (0, aJ.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : JJ ? "auth:deleteAccountLossWarning" : ZJ ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
+    function mR(XX, RX) {
+      return (0, pX.isDiscordClient)() ? "auth:discordActivityDeleteAccountLossWarning" : XX ? "auth:deleteAccountLossWarning" : RX ? "auth:deleteGuestAccountLossWarning" : "auth:deleteGuestAccountWarning"
     }
-    async function uZ(JJ) {
+    async function vR(XX) {
       try {
         const {
-          accountCreatedAt: ZJ
-        } = await (0, iZ.f)(MJ.b.getPlayerProfile(JJ, {
-          lowerCaseName: JJ.getPlayerName().toLowerCase()
+          accountCreatedAt: RX
+        } = await (0, cR.j)(kX.b.getPlayerProfile(XX, {
+          lowerCaseName: XX.getPlayerName().toLowerCase()
         }), 5e3, "The player's profile got no answer in 5 s");
-        return null !== ZJ && Date.now() - ZJ >= 7 * YJ.j
-      } catch (ZJ) {
-        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", ZJ), !0
+        return null !== RX && Date.now() - RX >= 7 * mX.k
+      } catch (RX) {
+        return console.error("Delete Account: loading the account's age failed, so the prompt asks for its name:", RX), !0
       }
     }
-    var OZ = cJ(4911),
-      KZ = cJ(4931),
-      lZ = cJ(4925);
+    var KR = CX(4825),
+      qR = CX(4839),
+      lR = CX(4833);
 
-    function NZ(JJ) {
+    function YR(XX) {
       let {
-        showing: ZJ
-      } = JJ;
+        showing: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), {
-        data: eJ,
-        failed: sJ
-      } = (0, FZ.i)(OZ.c, ZJ), nJ = null === eJ ? null : (0, OZ.f)(eJ);
-      return (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)(), {
+        data: fX,
+        failed: aX
+      } = (0, LR.j)(KR.d, RX), nX = null === fX ? null : (0, KR.e)(fX);
+      return (0, dX.jsxs)("div", {
         className: "SettingBox BlockedAndIgnoredPlayers",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: cJ("settingsMenu:blockedAndIgnoredPlayers")
-        }), null === nJ && !sJ && (0, hJ.jsx)(LJ.d, {}), null === nJ && sJ && (0, hJ.jsxs)("div", {
+          children: CX("settingsMenu:blockedAndIgnoredPlayers")
+        }), null === nX && !aX && (0, dX.jsx)(SX.c, {}), null === nX && aX && (0, dX.jsxs)("div", {
           className: "BlockedAndIgnoredPlayersError",
-          children: [cJ("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, hJ.jsx)(FJ.e, {
+          children: [CX("settingsMenu:blockedAndIgnoredPlayersLoadFailed"), (0, dX.jsx)(LX.d, {
             className: "SmallTextLight",
             onClick: () => {
-              OZ.c.refresh()
+              KR.d.refresh()
             },
-            children: cJ("general:tryAgain")
+            children: CX("general:tryAgain")
           })]
-        }), 0 === (null === nJ || void 0 === nJ ? void 0 : nJ.length) && (0, hJ.jsx)("div", {
+        }), 0 === (null === nX || void 0 === nX ? void 0 : nX.length) && (0, dX.jsx)("div", {
           className: "BlockedAndIgnoredPlayersEmpty",
-          children: cJ("settingsMenu:noBlockedOrIgnoredPlayers")
-        }), null !== nJ && nJ.length > 0 && (0, hJ.jsx)("ul", {
+          children: CX("settingsMenu:noBlockedOrIgnoredPlayers")
+        }), null !== nX && nX.length > 0 && (0, dX.jsx)("ul", {
           className: "BlockedAndIgnoredPlayersList",
-          children: nJ.map((JJ => {
+          children: nX.map((XX => {
             let {
-              name: ZJ,
-              exclusion: eJ
-            } = JJ;
-            const sJ = lZ.e[eJ];
-            return (0, hJ.jsxs)("li", {
+              name: RX,
+              exclusion: fX
+            } = XX;
+            const aX = lR.f[fX];
+            return (0, dX.jsxs)("li", {
               className: "BlockedAndIgnoredPlayer",
-              children: [(0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)("div", {
                 className: "BlockedAndIgnoredPlayerName",
-                children: ZJ
-              }), (0, hJ.jsx)(FJ.i, {
+                children: RX
+              }), (0, dX.jsx)(LX.h, {
                 className: "SmallTextLight",
                 onClick: () => {
-                  (0, KZ.h)(sJ, ZJ, {
+                  (0, qR.e)(aX, RX, {
                     chatMessage: null
                   })
                 },
-                children: cJ(lZ.i[sJ].text)
+                children: CX(lR.i[aX].text)
               })]
-            }, ZJ)
+            }, RX)
           }))
         })]
       })
     }
-    const yZ = (0, eJ.memo)((function(JJ) {
-      var ZJ, cJ;
+    const DR = (0, fX.memo)((function(XX) {
+      var RX, CX;
       let {
-        showing: sJ,
-        inGame: xJ
-      } = JJ;
+        showing: aX,
+        inGame: iX
+      } = XX;
       const {
-        t: iJ,
-        selectedLanguage: SJ
-      } = (0, WJ.y)(), {
-        hideSocialLocationFrom: tJ
-      } = (0, bJ.n)(["hideSocialLocationFrom"]), gJ = (0, yJ.usePurchasesAllowed)(), qJ = bZ(), jJ = (0, RJ.e)(), {
-        userContext: IJ,
-        isUserContextUpdating: EJ
-      } = (0, CJ.b)(), [HJ, lJ] = (0, eJ.useState)(null !== (ZJ = IJ.getPlayerName()) && void 0 !== ZJ ? ZJ : ""), [DJ, BJ] = (0, eJ.useState)(null), {
-        purchasing: rJ,
-        outcome: mJ,
-        purchase: fJ
-      } = (0, QJ.b)("/super-rank-welcome"), XJ = (0, YJ.yc)((0, WJ.l)(SJ.code, "general:timeLeft"), IJ.superRankInfo), UJ = null === (cJ = SZ(sJ)) || void 0 === cJ ? void 0 : cJ.text, TJ = Date.now(), oJ = (0, KJ.k)(TJ), JZ = (0, OJ.A)(TJ), ZZ = (0, KJ.g)(TJ), cZ = (0, OJ.r)(oJ.id), eZ = ZZ && (0, hJ.jsxs)(FJ.o, {
+        t: cX,
+        selectedLanguage: hX
+      } = (0, AX.E)(), {
+        hideSocialLocationFrom: NX
+      } = (0, WX.n)(["hideSocialLocationFrom"]), eX = (0, DX.usePurchasesAllowed)(), QX = WR(), TX = (0, PX.b)(), {
+        userContext: uX,
+        isUserContextUpdating: ZX
+      } = (0, GX.e)(), [JX, lX] = (0, fX.useState)(null !== (RX = uX.getPlayerName()) && void 0 !== RX ? RX : ""), [IX, wX] = (0, fX.useState)(null), {
+        purchasing: HX,
+        outcome: sX,
+        purchase: OX
+      } = (0, MX.e)("/super-rank-welcome"), gX = (0, mX.zc)((0, AX.p)(hX.code, "general:timeLeft"), uX.superRankInfo), EX = null === (CX = hR(aX)) || void 0 === CX ? void 0 : CX.text, tX = Date.now(), rX = (0, qX.g)(tX), XR = (0, KX.t)(tX), RR = (0, qX.e)(tX), CR = (0, KX.j)(rX.id), fR = RR && (0, dX.jsxs)(LX.n, {
         className: "AccountSettingsSuperRankProlong",
         onClick: () => {
-          (0, xZ.h)({
+          (0, iR.p)({
             mode: "gift",
             source: "accountSettings",
             openItem: "superRank"
           })
         },
-        children: [(0, hJ.jsx)(PJ.e, {
+        children: [(0, dX.jsx)(oX.c, {
           name: "bolt"
-        }), iJ(cZ.giftKey)]
-      }), sZ = (0, OJ.n)(IJ.getPlayerRanks(), TJ), nZ = (0, OJ.u)(IJ.superRankInfo, TJ), WZ = oJ.id !== uJ.u.id, FZ = WZ && !sZ && (0, YJ.Nc)(IJ.superRankInfo) ? IJ.superRankInfo : null, iZ = XJ ? iJ("general:timeLeft", {
-        time: XJ
-      }) : !(WZ && gJ) && UJ, [hZ, pZ] = (0, eJ.useState)(!1), [qZ, IZ] = (0, eJ.useState)(!1), wZ = (0, eJ.useRef)(null), LZ = (0, eJ.useRef)(null), AZ = (0, dJ.d)({
+        }), cX(CR.giftKey)]
+      }), aR = (0, KX.g)(uX.getPlayerRanks(), tX), nR = (0, KX.m)(uX.superRankInfo, tX), AR = rX.id !== vX.r.id, LR = AR && !aR && (0, mX.Wc)(uX.superRankInfo) ? uX.superRankInfo : null, cR = gX ? cX("general:timeLeft", {
+        time: gX
+      }) : !(AR && eX) && EX, [dR, bR] = (0, fX.useState)(!1), [QR, uR] = (0, fX.useState)(!1), jR = (0, fX.useRef)(null), SR = (0, fX.useRef)(null), zR = (0, yX.i)({
         showProgressUpdateMessage: !0,
         enabled: !0
-      }), HZ = null === AZ, aZ = null !== AZ && void 0 !== AZ ? AZ : [], vZ = IJ !== vJ.NULL_USER_CONTEXT && !IJ.isLoggedIn(), zZ = vZ && 0 !== (null === AZ || void 0 === AZ ? void 0 : AZ.length), [QZ, VZ] = (0, eJ.useState)([]), [GZ, kZ] = (0, eJ.useState)(!1), dZ = IJ.playerHasRank("youtuber"), YZ = (0, eJ.useCallback)((() => MJ.b.getPlayerProfile(IJ, {
-        lowerCaseName: IJ.getPlayerName().toLowerCase()
-      }).then((JJ => {
-        VZ(JJ.socialLinks)
-      })).catch((JJ => {
-        console.error("Failed to refresh social links", JJ)
-      }))), [IJ]);
+      }), JR = null === zR, pR = null !== zR && void 0 !== zR ? zR : [], BR = uX !== BX.NULL_USER_CONTEXT && !uX.isLoggedIn(), VR = BR && 0 !== (null === zR || void 0 === zR ? void 0 : zR.length), [MR, UR] = (0, fX.useState)([]), [FR, xR] = (0, fX.useState)(!1), yR = uX.playerHasRank("youtuber"), mR = (0, fX.useCallback)((() => kX.b.getPlayerProfile(uX, {
+        lowerCaseName: uX.getPlayerName().toLowerCase()
+      }).then((XX => {
+        UR(XX.socialLinks)
+      })).catch((XX => {
+        console.error("Failed to refresh social links", XX)
+      }))), [uX]);
 
-      function uZ(JJ) {
-        JJ !== HJ && ((0, GJ.o)(JJ) ? (JJ = (0, GJ.r)(JJ), BJ(iJ("homePage:nameCharacters"))) : BJ(null), wZ.current && (wZ.current.value = JJ), lJ(JJ))
+      function vR(XX) {
+        XX !== JX && ((0, FX.n)(XX) ? (XX = (0, FX.r)(XX), wX(cX("homePage:nameCharacters"))) : wX(null), jR.current && (jR.current.value = XX), lX(XX))
       }
-      return (0, eJ.useEffect)((() => (!0 === sJ ? (clearInterval(LZ.current), LZ.current = setInterval(jJ, 1e3)) : clearInterval(LZ.current), () => {
-        clearInterval(LZ.current)
-      })), [sJ, jJ]), (0, eJ.useEffect)((() => {
-        var JJ;
-        lJ(null !== (JJ = IJ.getPlayerName()) && void 0 !== JJ ? JJ : "")
-      }), [IJ]), (0, eJ.useEffect)((() => {
-        if (!sJ || !dZ || EJ) return;
-        let JJ = !1;
-        return kZ(!0), VZ([]), MJ.b.getPlayerProfile(IJ, {
-          lowerCaseName: IJ.getPlayerName().toLowerCase()
-        }).then((ZJ => {
-          JJ || VZ(ZJ.socialLinks)
-        })).catch((JJ => {
-          console.error("Failed to load social links", JJ)
+      return (0, fX.useEffect)((() => (!0 === aX ? (clearInterval(SR.current), SR.current = setInterval(TX, 1e3)) : clearInterval(SR.current), () => {
+        clearInterval(SR.current)
+      })), [aX, TX]), (0, fX.useEffect)((() => {
+        var XX;
+        lX(null !== (XX = uX.getPlayerName()) && void 0 !== XX ? XX : "")
+      }), [uX]), (0, fX.useEffect)((() => {
+        if (!aX || !yR || ZX) return;
+        let XX = !1;
+        return xR(!0), UR([]), kX.b.getPlayerProfile(uX, {
+          lowerCaseName: uX.getPlayerName().toLowerCase()
+        }).then((RX => {
+          XX || UR(RX.socialLinks)
+        })).catch((XX => {
+          console.error("Failed to load social links", XX)
         })).finally((() => {
-          JJ || kZ(!1)
+          XX || xR(!1)
         })), () => {
-          JJ = !0
+          XX = !0
         }
-      }), [sJ, dZ, EJ, IJ]), (0, hJ.jsxs)("div", {
-        className: nJ()("SettingsMenuRightInner AccountSettings", {
-          AccountSettingsLocked: xJ
+      }), [aX, yR, ZX, uX]), (0, dX.jsxs)("div", {
+        className: nX()("SettingsMenuRightInner AccountSettings", {
+          AccountSettingsLocked: iX
         }),
-        children: [xJ && (0, hJ.jsx)("div", {
+        children: [iX && (0, dX.jsx)("div", {
           className: "AccountSettingsInGameWarning",
-          children: iJ("settingsMenu:accountSettingsInGameWarning")
-        }), (0, hJ.jsxs)("div", {
+          children: cX("settingsMenu:accountSettingsInGameWarning")
+        }), (0, dX.jsxs)("div", {
           className: "SettingBox SetAccountNameDiv SmallTextLight",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsNameLabel",
-            children: [iJ("homePage:discordNamePopupTitle"), (0, hJ.jsxs)(VJ.LinkPreserveSearch, {
+            children: [cX("homePage:discordNamePopupTitle"), (0, dX.jsxs)(UX.LinkPreserveSearch, {
               className: "AccountSettingsViewProfile",
-              to: (0, kJ.h)({
-                name: IJ.getPlayerName()
+              to: (0, xX.i)({
+                name: uX.getPlayerName()
               }),
               onClick: () => {
-                bJ.d.set({
+                WX.d.set({
                   openEverythingMenuName: null
                 })
               },
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "arrow-up-right-from-square"
-              }), " ", iJ("profileCard:viewProfile")]
+              }), " ", cX("profileCard:viewProfile")]
             })]
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "EnterAccNameDivWrapper",
             "data-pad-initial-area": !0,
-            children: [(0, hJ.jsxs)("div", {
+            children: [(0, dX.jsxs)("div", {
               className: "EnterAccNameInputRow",
-              children: [pJ.featureFlags.canChangeName && (0, hJ.jsx)(wJ.d, {
+              children: [bX.featureFlags.canChangeName && (0, dX.jsx)(jX.c, {
                 className: "EnterName",
-                placeholderText: iJ("homePage:enterName"),
-                maxLength: GJ.l,
-                defaultValue: HJ,
-                onValueChange: JJ => {
-                  uZ(JJ)
+                placeholderText: cX("homePage:enterName"),
+                maxLength: FX.j,
+                defaultValue: JX,
+                onValueChange: XX => {
+                  vR(XX)
                 },
-                forcedText: hZ || !pJ.featureFlags.canChangeName ? HJ : null,
+                forcedText: dR || !bX.featureFlags.canChangeName ? JX : null,
                 blurOnEnter: !0,
-                domRef: wZ
-              }), (0, hJ.jsx)(FJ.e, {
+                domRef: jR
+              }), (0, dX.jsx)(LX.d, {
                 className: "ChooseRandomNameButton",
                 onClick: () => {
-                  uZ((0, GJ.h)())
+                  vR((0, FX.h)())
                 },
-                children: (0, hJ.jsx)(PJ.e, {
+                children: (0, dX.jsx)(oX.c, {
                   name: "dice",
                   className: "ChooseRandomNameIcon"
                 })
-              }), !pJ.featureFlags.canChangeName && (0, hJ.jsx)("div", {
+              }), !bX.featureFlags.canChangeName && (0, dX.jsx)("div", {
                 className: "EnterName NoInput",
-                children: (0, GJ.e)(HJ, !pJ.featureFlags.canSeeRealPlayerNames)
+                children: (0, FX.d)(JX, !bX.featureFlags.canSeeRealPlayerNames)
               })]
-            }), (0, hJ.jsx)(FJ.e, {
+            }), (0, dX.jsx)(LX.d, {
               className: "ChooseNameButton",
-              disabled: hZ || HJ === IJ.getPlayerName(),
+              disabled: dR || JX === uX.getPlayerName(),
               onClick: () => {
-                HJ.length < GJ.n ? BJ(iJ("homePage:changeNameMinLengthError", {
-                  length: GJ.n
-                })) : HJ.length > GJ.l ? BJ(iJ("homePage:changeNameMaxLengthError", {
-                  length: GJ.l
-                })) : (pZ(!0), BJ(null), (0, zJ.l)(IJ, HJ).then((JJ => {
-                  pZ(!1), "taken" === JJ.outcome ? BJ(iJ("homePage:nameTaken")) : "refused" === JJ.outcome ? BJ(JJ.message) : "failed" === JJ.outcome && BJ(iJ((0, zJ.i)(JJ.failure)))
+                JX.length < FX.m ? wX(cX("homePage:changeNameMinLengthError", {
+                  length: FX.m
+                })) : JX.length > FX.j ? wX(cX("homePage:changeNameMaxLengthError", {
+                  length: FX.j
+                })) : (bR(!0), wX(null), (0, VX.i)(uX, JX).then((XX => {
+                  bR(!1), "taken" === XX.outcome ? wX(cX("homePage:nameTaken")) : "refused" === XX.outcome ? wX(XX.message) : "failed" === XX.outcome && wX(cX((0, VX.f)(XX.failure)))
                 })))
               },
-              children: iJ("general:choose")
+              children: cX("general:choose")
             })]
-          }), DJ && (0, hJ.jsx)("div", {
+          }), IX && (0, dX.jsx)("div", {
             className: "ChooseAccNameError",
-            children: DJ
+            children: IX
           })]
-        }), (0, hJ.jsx)(AJ.b, {
+        }), (0, dX.jsx)(zX.e, {
           label: (() => {
-            if ((0, CZ.o)(tJ)) {
-              const JJ = (0, WJ.l)(SJ.code, "general:timeLeft"),
-                ZJ = (0, YJ.fb)(JJ, Date.now(), tJ + CZ.n);
-              return `${iJ("settingsMenu:hideSocialLocation")} (${iJ("general:timeLeft",{time:ZJ})})`
+            if ((0, GR.n)(NX)) {
+              const XX = (0, AX.p)(hX.code, "general:timeLeft"),
+                RX = (0, mX.qb)(XX, Date.now(), NX + GR.j);
+              return `${cX("settingsMenu:hideSocialLocation")} (${cX("general:timeLeft",{time:RX})})`
             }
-            return iJ("settingsMenu:hideSocialLocation")
+            return cX("settingsMenu:hideSocialLocation")
           })(),
           onClick: () => {
-            const JJ = !(0, CZ.o)(tJ);
-            (0, gZ.reportAnalyticsClick)({
+            const XX = !(0, GR.n)(NX);
+            (0, eR.reportAnalyticsClick)({
               id: "social.hide_location",
-              value: JJ ? "on" : "off"
-            }), IZ(!0), MJ.b.setHideSocialLocation(IJ, JJ).then((() => {
-              bJ.d.set({
-                hideSocialLocationFrom: JJ ? Date.now() : null
+              value: XX ? "on" : "off"
+            }), uR(!0), kX.b.setHideSocialLocation(uX, XX).then((() => {
+              WX.d.set({
+                hideSocialLocationFrom: XX ? Date.now() : null
               })
             })).finally((() => {
-              IZ(!1)
+              uR(!1)
             }))
           },
-          checked: (0, CZ.o)(tJ),
-          disabled: qZ
-        }), dZ && (0, hJ.jsxs)("div", {
+          checked: (0, GR.n)(NX),
+          disabled: QR
+        }), yR && (0, dX.jsxs)("div", {
           className: "SettingBox AccountSettingsSocialLinks",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: iJ("settingsMenu:socialLinks")
-          }), GZ && (0, hJ.jsx)(LJ.d, {}), !GZ && (0, hJ.jsx)(tZ.d, {
-            socialLinks: QZ,
+            children: cX("settingsMenu:socialLinks")
+          }), FR && (0, dX.jsx)(SX.c, {}), !FR && (0, dX.jsx)(NR.c, {
+            socialLinks: MR,
             editable: !0,
-            userContext: IJ,
-            onLinksUpdated: YZ
+            userContext: uX,
+            onLinksUpdated: mR
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "AccountSettingsLabel",
-            children: iJ(zZ ? "auth:loginOrSwitchAccount" : "auth:login")
-          }), HZ && (0, hJ.jsx)(LJ.d, {}), !HZ && 0 === aZ.length && (0, hJ.jsx)("div", {
+            children: cX(VR ? "auth:loginOrSwitchAccount" : "auth:login")
+          }), JR && (0, dX.jsx)(SX.c, {}), !JR && 0 === pR.length && (0, dX.jsx)("div", {
             className: "NoLoginOptions",
-            children: iJ("auth:noLoginOptions")
-          }), !HZ && aZ.length > 0 && "crazygames" !== aJ.siteUsed && (0, hJ.jsx)("div", {
+            children: cX("auth:noLoginOptions")
+          }), !JR && pR.length > 0 && "crazygames" !== pX.siteUsed && (0, dX.jsx)("div", {
             className: "AccountSettingsLoginButtons",
-            children: aZ
-          }), !HZ && aZ.length > 0 && "crazygames" === aJ.siteUsed && (0, hJ.jsxs)("div", {
+            children: pR
+          }), !JR && pR.length > 0 && "crazygames" === pX.siteUsed && (0, dX.jsxs)("div", {
             className: "AccountSettingsLoginButtons",
-            children: [aZ[0], aZ.length > 1 && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsxs)("div", {
+            children: [pR[0], pR.length > 1 && (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsxs)("div", {
                 className: "LegacyLoginOptionsHeader",
-                children: [(0, hJ.jsx)("span", {
+                children: [(0, dX.jsx)("span", {
                   className: "LegacyLoginOptionsTitle",
-                  children: iJ("auth:legacyLoginOptions")
-                }), (0, hJ.jsx)(RZ.c, {
+                  children: cX("auth:legacyLoginOptions")
+                }), (0, dX.jsx)(PR.c, {
                   className: "LegacyLoginOptionsInfoIcon",
-                  hoverInfo: iJ("auth:legacyLoginOptionsInfo")
+                  hoverInfo: cX("auth:legacyLoginOptionsInfo")
                 })]
-              }), (0, hJ.jsx)("div", {
+              }), (0, dX.jsx)("div", {
                 className: "LegacyAccountSettingsLoginButtons",
-                children: aZ.slice(1)
+                children: pR.slice(1)
               })]
             })]
-          }), pJ.featureFlags.useLogin && (null !== IJ.loggedInInfo || IJ.isLoggedIn()) && (0, hJ.jsxs)(hJ.Fragment, {
-            children: [(0, hJ.jsx)("div", {
+          }), bX.featureFlags.useLogin && (null !== uX.loggedInInfo || uX.isLoggedIn()) && (0, dX.jsxs)(dX.Fragment, {
+            children: [(0, dX.jsx)("div", {
               className: "AccountSettingsLoginDivider"
-            }), (0, hJ.jsxs)(FJ.Q, {
+            }), (0, dX.jsxs)(LX.I, {
               onClick: () => {
-                (0, vJ.forceGlobalSignOut)()
+                (0, BX.forceGlobalSignOut)()
               },
               className: "AccountSettingsSignedInButton",
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "right-from-bracket"
-              }), iJ("auth:signOut")]
+              }), cX("auth:signOut")]
             })]
           })]
-        }), null !== FZ && (0, hJ.jsxs)("div", {
+        }), null !== LR && (0, dX.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, hJ.jsx)(OJ.m, {
-              tierId: FZ.tier
+            children: (0, dX.jsx)(KX.f, {
+              tierId: LR.tier
             })
-          }), (0, hJ.jsx)(PZ, {
-            showing: sJ
+          }), (0, dX.jsx)(oR, {
+            showing: aX
           })]
-        }), !sZ && gJ && (0, hJ.jsxs)("div", {
+        }), !aR && eX && (0, dX.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: (0, hJ.jsx)(OJ.m, {
-              tierId: oJ.id
+            children: (0, dX.jsx)(KX.f, {
+              tierId: rX.id
             })
-          }), null !== nZ && (0, hJ.jsx)(NJ, {
+          }), null !== nR && (0, dX.jsx)(YX, {
             className: "AccountSettingsSuperRankRetired SmallTextBold",
-            until: nZ
-          }), (0, hJ.jsxs)("div", {
+            until: nR
+          }), (0, dX.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [(0, hJ.jsxs)(FJ.o, {
+            children: [(0, dX.jsxs)(LX.n, {
               className: "AccountSettingsSuperRankProlong",
               onClick: () => {
-                (0, xZ.h)({
+                (0, iR.p)({
                   mode: "self",
                   source: "accountSettings",
                   openItem: "superRank"
                 })
               },
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "bolt"
-              }), iJ(null !== nZ ? "store:upgradeToHyperRank" : cZ.getKey)]
-            }), eZ]
-          }), (0, hJ.jsx)(EZ, {
-            ...qJ
+              }), cX(null !== nR ? "store:upgradeToHyperRank" : CR.getKey)]
+            }), fR]
+          }), (0, dX.jsx)(ZR, {
+            ...QX
           })]
-        }), sZ && (0, hJ.jsxs)("div", {
+        }), aR && (0, dX.jsxs)("div", {
           className: "SettingBox AccountSettingsSuperRank",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "AccountSettingsLabel AccountSettingsLabelSuperRank",
-            children: [(0, hJ.jsx)(OJ.m, {
-              tierId: oJ.id
-            }), iZ && (0, hJ.jsxs)("div", {
+            children: [(0, dX.jsx)(KX.f, {
+              tierId: rX.id
+            }), cR && (0, dX.jsxs)("div", {
               className: "AccountSettingsSuperRankTimeLeft",
-              children: ["(", iZ, ")"]
+              children: ["(", cR, ")"]
             })]
-          }), WZ && (0, hJ.jsx)(PZ, {
-            showing: sJ
-          }), gJ && ZZ && (0, hJ.jsxs)("div", {
+          }), AR && (0, dX.jsx)(oR, {
+            showing: aX
+          }), eX && RR && (0, dX.jsxs)("div", {
             className: "AccountSettingsSuperRankProlongContainer",
-            children: [!(0, YJ.Nc)(IJ.superRankInfo) && (0, hJ.jsxs)(FJ.o, {
+            children: [!(0, mX.Wc)(uX.superRankInfo) && (0, dX.jsxs)(LX.n, {
               className: "AccountSettingsSuperRankProlong",
-              loading: rJ,
+              loading: HX,
               onClick: () => {
-                fJ(JZ.id, null)
+                OX(XR.id, null)
               },
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "bolt"
-              }), iJ("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-                days: JZ.product.days,
-                price: JZ.price
+              }), cX("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+                days: XR.product.days,
+                price: XR.price
               })]
-            }), eZ]
-          }), mJ && (0, hJ.jsx)("div", {
+            }), fR]
+          }), sX && (0, dX.jsx)("div", {
             className: "AccountSettingsSuperRankProlongError SmallTextBold",
-            children: iJ(mJ.translationKey)
-          }), (0, hJ.jsx)(EZ, {
-            ...qJ
+            children: cX(sX.translationKey)
+          }), (0, dX.jsx)(ZR, {
+            ...QX
           })]
-        }), (0, hJ.jsx)(jZ, {
-          showing: sJ
-        }), pJ.featureFlags.useSocialFeatures && (0, hJ.jsx)(NZ, {
-          showing: sJ
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsx)(TR, {
+          showing: aX
+        }), bX.featureFlags.useSocialFeatures && (0, dX.jsx)(YR, {
+          showing: aX
+        }), (0, dX.jsxs)("div", {
           className: "SettingBoxGroup AccountSettingsDeleteAccountGroup",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "SettingBox AccountSettingsDeleteAccount SettingBoxWarning",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: iJ(DZ(vZ, zZ))
-            }), (0, aJ.isDiscordClient)() && (0, hJ.jsx)("div", {
+              children: cX(IR(BR, VR))
+            }), (0, pX.isDiscordClient)() && (0, dX.jsx)("div", {
               className: "AccountSettingsDeleteAccountButtonTitle",
-              children: iJ("auth:discordActivityKickWarning")
-            }), (0, hJ.jsx)(MZ, {
-              showing: sJ
+              children: cX("auth:discordActivityKickWarning")
+            }), (0, dX.jsx)(kR, {
+              showing: aX
             })]
-          }), (0, hJ.jsx)("div", {
+          }), (0, dX.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: iJ(vZ ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
+            children: cX(BR ? "auth:deleteGuestAccountWarning" : "auth:deleteAccountLossWarning")
           })]
         })]
       })
     }));
 
-    function DZ(JJ, ZJ) {
-      return JJ ? ZJ ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
+    function IR(XX, RX) {
+      return XX ? RX ? "auth:deleteGuestAccountButtonTitle" : "auth:deleteGuestAccountWarning" : "auth:deleteAccountButtonTitle"
     }
-    var BZ = cJ(35365),
-      rZ = cJ(4426),
-      mZ = cJ(1515),
-      fZ = cJ(2132),
-      XZ = cJ(10192),
-      UZ = cJ(35373);
+    var wR = CX(35380),
+      HR = CX(4354),
+      sR = CX(1573),
+      OR = CX(2188),
+      gR = CX(10075),
+      ER = CX(35385);
 
-    function TZ() {
+    function tR() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, fZ.g)("localPlayerAlive") ? (0, hJ.jsx)(XZ.e, {
+        t: XX
+      } = (0, AX.E)();
+      return (0, OR.h)("localPlayerAlive") ? (0, dX.jsx)(gR.e, {
         icon: "camera-alt",
-        title: JJ("screenshotMode:title"),
-        sub: JJ("screenshotMode:entrySub"),
-        onClick: UZ.f
+        title: XX("screenshotMode:title"),
+        sub: XX("screenshotMode:entrySub"),
+        onClick: ER.h
       }) : null
     }
-    var oZ = cJ(35385);
-    const Jc = (0, eJ.memo)((function(JJ) {
+    var rR = CX(35404);
+    const XC = (0, fX.memo)((function(XX) {
         let {
-          inGame: ZJ
-        } = JJ;
+          inGame: RX
+        } = XX;
         const {
-          t: cJ,
-          selectedLanguage: eJ
-        } = (0, WJ.y)(), {
-          clientEscMenuOptions: sJ,
-          showDebugOverlay: nJ,
-          isTouchScreen: PJ
-        } = (0, bJ.n)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), xJ = (0, tJ.h)("hideCoordinates");
-        let FJ = "settingsMenu:showCoordinates",
-          iJ = "settingsMenu:showChunkCoordinates";
+          t: CX,
+          selectedLanguage: fX
+        } = (0, AX.E)(), {
+          clientEscMenuOptions: aX,
+          showDebugOverlay: nX,
+          isTouchScreen: oX
+        } = (0, WX.n)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), iX = (0, NX.k)("hideCoordinates");
+        let LX = "settingsMenu:showCoordinates",
+          cX = "settingsMenu:showChunkCoordinates";
 
-        function SJ(JJ) {
-          const ZJ = new Intl.DisplayNames([JJ], {
+        function hX(XX) {
+          const RX = new Intl.DisplayNames([XX], {
             type: "language"
-          }).of(JJ);
-          return ZJ.charAt(0).toUpperCase() + ZJ.slice(1)
+          }).of(XX);
+          return RX.charAt(0).toUpperCase() + RX.slice(1)
         }
-        return xJ && (FJ = "settingsMenu:showCoordinatesHidden", iJ = "settingsMenu:showChunkCoordinatesHidden"), (0, hJ.jsxs)("div", {
+        return iX && (LX = "settingsMenu:showCoordinatesHidden", cX = "settingsMenu:showChunkCoordinatesHidden"), (0, dX.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [ZJ && pJ.featureFlags.canUseInviteLinks && (0, hJ.jsxs)("div", {
+          children: [RX && bX.featureFlags.canUseInviteLinks && (0, dX.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "SettingsMenuInviteHeader",
-              children: cJ("settingsMenu:inviteLink")
-            }), (0, hJ.jsx)(BZ.h, {})]
-          }), (0, hJ.jsxs)("div", {
+              children: CX("settingsMenu:inviteLink")
+            }), (0, dX.jsx)(wR.i, {})]
+          }), (0, dX.jsxs)("div", {
             className: "SettingBox",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "SliderText",
               style: {
                 marginBottom: "10px"
               },
-              children: cJ("settingsMenu:language")
-            }), (0, hJ.jsx)(rZ.d, {
-              options: Object.entries(WJ.h).map((JJ => {
-                let [ZJ, cJ] = JJ;
+              children: CX("settingsMenu:language")
+            }), (0, dX.jsx)(HR.d, {
+              options: Object.entries(AX.j).map((XX => {
+                let [RX, CX] = XX;
                 return {
-                  label: (0, hJ.jsxs)("div", {
+                  label: (0, dX.jsxs)("div", {
                     className: "SettingsMenuLanguageOption",
-                    children: [(0, hJ.jsx)("img", {
-                      src: cJ.flagImg,
+                    children: [(0, dX.jsx)("img", {
+                      src: CX.flagImg,
                       alt: "flag"
-                    }), (0, hJ.jsxs)("span", {
-                      children: [SJ(ZJ), " ", (0, hJ.jsxs)("span", {
+                    }), (0, dX.jsxs)("span", {
+                      children: [hX(RX), " ", (0, dX.jsxs)("span", {
                         className: "SettingsMenuLanguageOptionCode",
-                        children: ["(", ZJ, ")"]
+                        children: ["(", RX, ")"]
                       })]
                     })]
                   }),
-                  value: ZJ
+                  value: RX
                 }
               })),
-              value: eJ.code,
-              onChange: JJ => {
-                fJ.d.get().setCurrentLanguage(JJ.value)
+              value: fX.code,
+              onChange: XX => {
+                OX.d.get().setCurrentLanguage(XX.value)
               }
             })]
-          }), ZJ && PJ && (0, oZ.e)() && (0, hJ.jsx)(TZ, {}), !(0, pJ.isMobileApp)() && (0, mZ.h)() && pJ.featureFlags.useForceRotateForceFullscreenOverlay && (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:disableFullscreenMode"),
-            checked: sJ.disableFullscreen,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                disableFullscreen: JJ
+          }), RX && oX && (0, rR.c)() && (0, dX.jsx)(tR, {}), !(0, bX.isMobileApp)() && (0, sR.h)() && bX.featureFlags.useForceRotateForceFullscreenOverlay && (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:disableFullscreenMode"),
+            checked: aX.disableFullscreen,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                disableFullscreen: XX
               })
             }
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ(FJ),
-            checked: sJ.showCoordinates,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showCoordinates: JJ
+          }), (0, dX.jsx)(zX.e, {
+            label: CX(LX),
+            checked: aX.showCoordinates,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showCoordinates: XX
               })
             },
-            disabled: xJ
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ(iJ),
-            checked: sJ.showChunkCoordinates,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showChunkCoordinates: JJ
+            disabled: iX
+          }), (0, dX.jsx)(zX.e, {
+            label: CX(cX),
+            checked: aX.showChunkCoordinates,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showChunkCoordinates: XX
               })
             },
-            disabled: xJ
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showFps"),
-            checked: sJ.showFPS,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showFPS: JJ
+            disabled: iX
+          }), (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showFps"),
+            checked: aX.showFPS,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showFPS: XX
               })
             }
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:disableBunnyHopping"),
-            checked: sJ.disableBunnyHopping,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                disableBunnyHopping: JJ
+          }), (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:disableBunnyHopping"),
+            checked: aX.disableBunnyHopping,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                disableBunnyHopping: XX
               })
             }
-          }), (0, zZ.z)() && (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showChat"),
-            checked: sJ.showChat,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showChat: JJ
+          }), (0, VR.B)() && (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showChat"),
+            checked: aX.showChat,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showChat: XX
               })
             }
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showDebugOverlay"),
-            checked: nJ,
-            onClick: JJ => {
-              bJ.d.set({
-                showDebugOverlay: JJ
+          }), (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showDebugOverlay"),
+            checked: nX,
+            onClick: XX => {
+              WX.d.set({
+                showDebugOverlay: XX
               })
             }
-          }), pJ.featureFlags.useSocialFeatures && (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showFriendOnlineToasts"),
-            checked: sJ.showFriendOnlineToasts,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showFriendOnlineToasts: JJ
+          }), bX.featureFlags.useSocialFeatures && (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showFriendOnlineToasts"),
+            checked: aX.showFriendOnlineToasts,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showFriendOnlineToasts: XX
               })
             }
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showNewItemIndicator"),
-            checked: sJ.showNewItemIndicator,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showNewItemIndicator: JJ
+          }), (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showNewItemIndicator"),
+            checked: aX.showNewItemIndicator,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showNewItemIndicator: XX
               })
             }
-          }), (0, hJ.jsx)(AJ.b, {
-            label: cJ("settingsMenu:showTeamSymbols"),
-            checked: sJ.showTeamSymbols,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showTeamSymbols: JJ
+          }), (0, dX.jsx)(zX.e, {
+            label: CX("settingsMenu:showTeamSymbols"),
+            checked: aX.showTeamSymbols,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showTeamSymbols: XX
               })
             },
-            circleInfoText: cJ("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: CX("settingsMenu:showTeamSymbolsInfo")
           })]
         })
       })),
-      Zc = (0, eJ.memo)((function() {
+      RC = (0, fX.memo)((function() {
         const {
-          t: JJ
-        } = (0, WJ.y)(), {
-          soundVolume: ZJ,
-          musicVolume: cJ,
-          clientEscMenuOptions: eJ
-        } = (0, bJ.n)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
-        return (0, hJ.jsxs)("div", {
+          t: XX
+        } = (0, AX.E)(), {
+          soundVolume: RX,
+          musicVolume: CX,
+          clientEscMenuOptions: fX
+        } = (0, WX.n)(["soundVolume", "musicVolume", "clientEscMenuOptions"]);
+        return (0, dX.jsxs)("div", {
           className: "SettingsMenuRightInner",
-          children: [(0, hJ.jsx)(AJ.f, {
-            name: JJ("settingsMenu:musicVolume"),
+          children: [(0, dX.jsx)(zX.k, {
+            name: XX("settingsMenu:musicVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: cJ,
-            onChange: JJ => {
-              bJ.d.set({
-                musicVolume: Math.round(100 * JJ) / 100
+            initValue: CX,
+            onChange: XX => {
+              WX.d.set({
+                musicVolume: Math.round(100 * XX) / 100
               })
             },
-            format: JJ => JJ.toFixed(2)
-          }), (0, hJ.jsx)(AJ.f, {
-            name: JJ("settingsMenu:soundEffectsVolume"),
+            format: XX => XX.toFixed(2)
+          }), (0, dX.jsx)(zX.k, {
+            name: XX("settingsMenu:soundEffectsVolume"),
             min: 0,
             max: 1,
             step: .01,
-            initValue: ZJ,
-            onChange: JJ => {
-              bJ.d.set({
-                soundVolume: Math.round(100 * JJ) / 100
+            initValue: RX,
+            onChange: XX => {
+              WX.d.set({
+                soundVolume: Math.round(100 * XX) / 100
               })
             },
-            format: JJ => JJ.toFixed(2)
-          }), (0, hJ.jsx)(AJ.b, {
-            label: JJ("settingsMenu:showSoundDirections"),
-            checked: eJ.showSoundDirections,
-            onClick: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                showSoundDirections: JJ
+            format: XX => XX.toFixed(2)
+          }), (0, dX.jsx)(zX.e, {
+            label: XX("settingsMenu:showSoundDirections"),
+            checked: fX.showSoundDirections,
+            onClick: XX => {
+              WX.d.setClientEscMenuOptions({
+                showSoundDirections: XX
               })
             },
-            circleInfoText: JJ("settingsMenu:showSoundDirectionsInfo")
+            circleInfoText: XX("settingsMenu:showSoundDirectionsInfo")
           })]
         })
       }));
-    var cc = cJ(738),
-      ec = cJ(1532),
-      sc = cJ(3416),
-      nc = cJ(3409),
-      Wc = cJ(4824);
-    const Pc = {
+    var CC = CX(785),
+      fC = CX(1585),
+      aC = CX(3414),
+      nC = CX(3406),
+      AC = CX(4731);
+    const oC = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function xc() {
+    function iC() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), ZJ = (0, Wc.b)(), {
-        mobilePushNotificationsCanAsk: cJ
-      } = (0, bJ.n)(["mobilePushNotificationsCanAsk"]), [sJ, nJ] = (0, eJ.useState)(null), [PJ, xJ] = (0, eJ.useState)(!1), [iJ, SJ] = (0, eJ.useState)(null), [RJ, CJ] = (0, eJ.useState)(!1), tJ = (0, eJ.useCallback)((() => {
-        (0, sc.b)().then((JJ => {
-          ZJ.current && (nJ(JJ), xJ(!1))
-        })).catch((JJ => {
-          console.error("Failed to load push notification targets:", JJ), ZJ.current && xJ(!0)
+        t: XX
+      } = (0, AX.E)(), RX = (0, AC.b)(), {
+        mobilePushNotificationsCanAsk: CX
+      } = (0, WX.n)(["mobilePushNotificationsCanAsk"]), [aX, nX] = (0, fX.useState)(null), [oX, iX] = (0, fX.useState)(!1), [cX, hX] = (0, fX.useState)(null), [PX, GX] = (0, fX.useState)(!1), NX = (0, fX.useCallback)((() => {
+        (0, aC.b)().then((XX => {
+          RX.current && (nX(XX), iX(!1))
+        })).catch((XX => {
+          console.error("Failed to load push notification targets:", XX), RX.current && iX(!0)
         }))
-      }), [ZJ]), gJ = (0, eJ.useCallback)((() => {
-        (0, nc.d)().then((JJ => {
-          ZJ.current && SJ((() => JJ))
+      }), [RX]), eX = (0, fX.useCallback)((() => {
+        (0, nC.f)().then((XX => {
+          RX.current && hX((() => XX))
         }))
-      }), [ZJ]);
-      (0, eJ.useEffect)((() => {
-        tJ()
-      }), [tJ]), (0, eJ.useEffect)((() => {
-        gJ()
-      }), [gJ, cJ]), (0, ec.f)(sc.f, tJ);
-      const pJ = null === sJ ? [] : Object.keys(Pc).filter((JJ => sJ[JJ] > 0));
-      return (0, hJ.jsxs)("div", {
+      }), [RX]);
+      (0, fX.useEffect)((() => {
+        NX()
+      }), [NX]), (0, fX.useEffect)((() => {
+        eX()
+      }), [eX, CX]), (0, fC.c)(aC.f, NX);
+      const bX = null === aX ? [] : Object.keys(oC).filter((XX => aX[XX] > 0));
+      return (0, dX.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "SliderText",
-          children: JJ("notificationSettings:pushNotifications")
-        }), null === sJ && PJ && (0, hJ.jsx)("div", {
+          children: XX("notificationSettings:pushNotifications")
+        }), null === aX && oX && (0, dX.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: JJ("notificationSettings:pushTargetsLoadFailed")
-        }), null !== sJ && 0 === pJ.length && (0, hJ.jsx)("div", {
+          children: XX("notificationSettings:pushTargetsLoadFailed")
+        }), null !== aX && 0 === bX.length && (0, dX.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: JJ("notificationSettings:pushTargetsNone")
-        }), pJ.length > 0 && (0, hJ.jsx)("ul", {
+          children: XX("notificationSettings:pushTargetsNone")
+        }), bX.length > 0 && (0, dX.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: pJ.map((ZJ => {
-            var cJ;
-            return (0, hJ.jsx)("li", {
-              children: JJ(Pc[ZJ], {
-                count: null !== (cJ = null === sJ || void 0 === sJ ? void 0 : sJ[ZJ]) && void 0 !== cJ ? cJ : 0
+          children: bX.map((RX => {
+            var CX;
+            return (0, dX.jsx)("li", {
+              children: XX(oC[RX], {
+                count: null !== (CX = null === aX || void 0 === aX ? void 0 : aX[RX]) && void 0 !== CX ? CX : 0
               })
-            }, ZJ)
+            }, RX)
           }))
-        }), null !== iJ && (0, hJ.jsx)(FJ.e, {
+        }), null !== cX && (0, dX.jsx)(LX.d, {
           className: "PushNotificationSettingsButton",
-          loading: RJ,
+          loading: PX,
           onClick: () => {
-            CJ(!0), iJ().catch((JJ => {
-              console.error("Failed to turn on push notifications:", JJ)
+            GX(!0), cX().catch((XX => {
+              console.error("Failed to turn on push notifications:", XX)
             })).finally((() => {
-              ZJ.current && (CJ(!1), gJ())
+              RX.current && (GX(!1), eX())
             }))
           },
-          children: JJ("notificationSettings:pushTurnOn")
+          children: XX("notificationSettings:pushTurnOn")
         })]
       })
     }
-    var Fc = cJ(3675),
-      ic = cJ(3393),
-      hc = cJ(2013),
-      Sc = cJ(31);
-    async function Rc() {
-      return "dailyDropReminderAsked_" + (await vJ.userContextManager.getCurrentUserContext()).whamm
+    var LC = CX(3628),
+      cC = CX(3396),
+      dC = CX(2070),
+      hC = CX(34);
+    async function PC() {
+      return "dailyDropReminderAsked_" + (await BX.userContextManager.getCurrentUserContext()).whamm
     }
 
-    function Cc(JJ) {
-      return async function(JJ) {
-        if (JJ.remindersOn || (0, bJ.f)(bJ.d.get("gameState"))) return null;
-        const ZJ = await Rc();
-        if (null !== Sc.k.getItem(ZJ)) return null;
-        const [cJ, eJ] = await Promise.all([(0, nc.d)().catch((JJ => (console.error("Couldn't tell whether this device can take push notifications:", JJ), null))), tc()]);
-        if (null === cJ && !eJ) return null;
-        if (null !== cJ && ((0, ic.e)() || (0, nc.f)())) return null;
+    function GC(XX) {
+      return async function(XX) {
+        if (XX.remindersOn || (0, WX.f)(WX.d.get("gameState"))) return null;
+        const RX = await PC();
+        if (null !== hC.k.getItem(RX)) return null;
+        const [CX, fX] = await Promise.all([(0, nC.f)().catch((XX => (console.error("Couldn't tell whether this device can take push notifications:", XX), null))), NC()]);
+        if (null === CX && !fX) return null;
+        if (null !== CX && ((0, cC.e)() || (0, nC.j)())) return null;
         return {
-          askedKey: ZJ,
-          requester: cJ
+          askedKey: RX,
+          requester: CX
         }
-      }(JJ).catch((JJ => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", JJ), null)))
+      }(XX).catch((XX => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", XX), null)))
     }
 
-    function tc() {
-      return (0, sc.b)().then((JJ => JJ.app + JJ.browser + JJ.msnPlay > 0), (JJ => (console.error("Couldn't tell where push notifications reach this account:", JJ), !0)))
+    function NC() {
+      return (0, aC.b)().then((XX => XX.app + XX.browser + XX.msnPlay > 0), (XX => (console.error("Couldn't tell where push notifications reach this account:", XX), !0)))
     }
-    async function gc(JJ) {
-      const ZJ = (0, Fc.v)({
+    async function eC(XX) {
+      const RX = (0, LC.r)({
           remindersOn: !0
         }),
-        cJ = null === JJ ? Promise.resolve() : JJ(),
-        [eJ, sJ] = await Promise.allSettled([ZJ, cJ]);
-      "rejected" === eJ.status && console.error("Failed to turn on Lucky Skin Block reminders:", eJ.reason), "rejected" === sJ.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", sJ.reason), "rejected" !== eJ.status && "rejected" !== sJ.status || hc.e.showMessage({
+        CX = null === XX ? Promise.resolve() : XX(),
+        [fX, aX] = await Promise.allSettled([RX, CX]);
+      "rejected" === fX.status && console.error("Failed to turn on Lucky Skin Block reminders:", fX.reason), "rejected" === aX.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", aX.reason), "rejected" !== fX.status && "rejected" !== aX.status || dC.j.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
-    const pc = {
+    const bC = {
         toastAndTray: {
           label: "notificationSettings:friendRequestsAll",
           info: "notificationSettings:friendRequestsAllInfo"
@@ -1543,7 +1543,7 @@ export const modules = {
           info: "notificationSettings:friendRequestsOffInfo"
         }
       },
-      qc = {
+      QC = {
         remindersOn: {
           label: "dailyDrop:settingReminders",
           reportAs: "reminders"
@@ -1554,401 +1554,401 @@ export const modules = {
         }
       };
 
-    function jc(JJ) {
+    function TC(XX) {
       let {
-        setting: ZJ,
-        value: cJ
-      } = JJ;
+        setting: RX,
+        value: CX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)(), PJ = (0, Wc.b)(), [xJ, FJ] = (0, eJ.useState)(null), [iJ, SJ] = (0, eJ.useState)(!1), [RJ, CJ] = (0, eJ.useState)(null);
-      return (0, eJ.useEffect)((() => {
-        "remindersOn" === ZJ && (0, nc.d)().then((JJ => {
-          PJ.current && CJ((() => JJ))
-        }), (JJ => {
-          console.error("Couldn't tell whether this device can take push notifications:", JJ)
+        t: aX
+      } = (0, AX.E)(), oX = (0, AC.b)(), [iX, LX] = (0, fX.useState)(null), [cX, hX] = (0, fX.useState)(!1), [PX, GX] = (0, fX.useState)(null);
+      return (0, fX.useEffect)((() => {
+        "remindersOn" === RX && (0, nC.f)().then((XX => {
+          oX.current && GX((() => XX))
+        }), (XX => {
+          console.error("Couldn't tell whether this device can take push notifications:", XX)
         }))
-      }), [ZJ, PJ]), (0, hJ.jsx)(AJ.b, {
-        className: nJ()({
-          DailyDropSettingFailed: iJ
+      }), [RX, oX]), (0, dX.jsx)(zX.e, {
+        className: nX()({
+          DailyDropSettingFailed: cX
         }),
-        label: sJ(qc[ZJ].label),
-        checked: null !== xJ && void 0 !== xJ ? xJ : cJ,
-        note: iJ ? sJ("dailyDrop:settingFailed") : void 0,
-        onClick: JJ => {
-          null === xJ && (FJ(JJ), SJ(!1), JJ && null !== RJ && RJ().catch((JJ => {
-            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", JJ)
-          })), (0, Fc.t)("daily_drop.setting", `${qc[ZJ].reportAs}_${JJ?"on":"off"}`), "remindersOn" === ZJ && Rc().then((JJ => {
-            Sc.k.setItem(JJ, !0)
-          }), (JJ => {
-            console.error("Failed to keep the Lucky Skin Block reminders choice:", JJ)
-          })), (0, Fc.v)("hidden" === ZJ ? {
-            hidden: JJ
+        label: aX(QC[RX].label),
+        checked: null !== iX && void 0 !== iX ? iX : CX,
+        note: cX ? aX("dailyDrop:settingFailed") : void 0,
+        onClick: XX => {
+          null === iX && (LX(XX), hX(!1), XX && null !== PX && PX().catch((XX => {
+            console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", XX)
+          })), (0, LC.n)("daily_drop.setting", `${QC[RX].reportAs}_${XX?"on":"off"}`), "remindersOn" === RX && PC().then((XX => {
+            hC.k.setItem(XX, !0)
+          }), (XX => {
+            console.error("Failed to keep the Lucky Skin Block reminders choice:", XX)
+          })), (0, LC.r)("hidden" === RX ? {
+            hidden: XX
           } : {
-            remindersOn: JJ
-          }).catch((JJ => {
-            console.error(`Failed to save the Lucky Skin Block's ${ZJ} setting:`, JJ), PJ.current && SJ(!0)
+            remindersOn: XX
+          }).catch((XX => {
+            console.error(`Failed to save the Lucky Skin Block's ${RX} setting:`, XX), oX.current && hX(!0)
           })).finally((() => {
-            PJ.current && FJ(null)
+            oX.current && LX(null)
           })))
         }
       })
     }
-    const Ic = (0, eJ.memo)((function() {
+    const uC = (0, fX.memo)((function() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), {
-        clientEscMenuOptions: ZJ
-      } = (0, bJ.n)(["clientEscMenuOptions"]), {
-        userContext: cJ
-      } = (0, CJ.b)(), eJ = cJ.dailyDrop;
-      return (0, hJ.jsxs)("div", {
+        t: XX
+      } = (0, AX.E)(), {
+        clientEscMenuOptions: RX
+      } = (0, WX.n)(["clientEscMenuOptions"]), {
+        userContext: CX
+      } = (0, GX.e)(), fX = CX.dailyDrop;
+      return (0, dX.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [pJ.featureFlags.useSocialFeatures && (0, hJ.jsx)(AJ.c, {
-          label: JJ("notificationSettings:friendRequests"),
-          options: cc.e.map((ZJ => ({
-            value: ZJ,
-            label: JJ(pc[ZJ].label)
+        children: [bX.featureFlags.useSocialFeatures && (0, dX.jsx)(zX.i, {
+          label: XX("notificationSettings:friendRequests"),
+          options: CC.d.map((RX => ({
+            value: RX,
+            label: XX(bC[RX].label)
           }))),
-          value: ZJ.friendRequestNotifications,
-          onChange: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              friendRequestNotifications: JJ
+          value: RX.friendRequestNotifications,
+          onChange: XX => {
+            WX.d.setClientEscMenuOptions({
+              friendRequestNotifications: XX
             })
           },
-          circleInfoText: (0, hJ.jsx)("div", {
+          circleInfoText: (0, dX.jsx)("div", {
             className: "NotificationSettingLevelsInfo",
-            children: cc.e.map((ZJ => (0, hJ.jsxs)("div", {
-              children: [(0, hJ.jsx)("b", {
-                children: JJ(pc[ZJ].label)
-              }), ": ", JJ(pc[ZJ].info)]
-            }, ZJ)))
+            children: CC.d.map((RX => (0, dX.jsxs)("div", {
+              children: [(0, dX.jsx)("b", {
+                children: XX(bC[RX].label)
+              }), ": ", XX(bC[RX].info)]
+            }, RX)))
           })
-        }), null !== eJ && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)(jc, {
+        }), null !== fX && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)(TC, {
             setting: "remindersOn",
-            value: eJ.remindersOn
-          }), (0, hJ.jsx)(jc, {
+            value: fX.remindersOn
+          }), (0, dX.jsx)(TC, {
             setting: "hidden",
-            value: eJ.hidden
+            value: fX.hidden
           })]
-        }), (0, hJ.jsx)(xc, {})]
+        }), (0, dX.jsx)(iC, {})]
       })
     }));
-    var wc = cJ(5307),
-      Lc = cJ(186),
-      Ac = cJ(351),
-      bc = cJ(7729),
-      Ec = cJ(4775),
-      Hc = cJ(35394),
-      ac = cJ(640),
-      vc = cJ(18);
-    var zc = cJ(676),
-      Qc = cJ(5137);
-    const Vc = new Map([
+    var jC = CX(5205),
+      SC = CX(210),
+      zC = CX(369),
+      WC = CX(7642),
+      ZC = CX(4694),
+      JC = CX(35411),
+      pC = CX(685),
+      BC = CX(27);
+    var VC = CX(710),
+      MC = CX(5030);
+    const UC = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function Gc(JJ) {
-      return Vc.has(JJ) ? qJ.gameBridge.lookup("pw", null) : null
+    function FC(XX) {
+      return UC.has(XX) ? QX.gameBridge.lookup("pW", null) : null
     }
 
-    function kc(JJ) {
-      if (!(0, ac.G)(bJ.d.get("clientEscMenuOptions")[JJ])) return bJ.d.get("clientEscMenuOptions")[JJ];
-      const ZJ = Gc(JJ);
-      return null !== ZJ ? ZJ[Vc.get(JJ)] : Sc.k.getItem(JJ)
+    function xC(XX) {
+      if (!(0, pC.E)(WX.d.get("clientEscMenuOptions")[XX])) return WX.d.get("clientEscMenuOptions")[XX];
+      const RX = FC(XX);
+      return null !== RX ? RX[UC.get(XX)] : hC.k.getItem(XX)
     }
 
-    function dc(JJ, ZJ) {
-      if ("useTouchControls" === JJ) return void(0, Qc.e)(ZJ);
-      JJ in bJ.d.get("clientEscMenuOptions") && bJ.d.setClientEscMenuOptions({
-        [JJ]: ZJ
+    function yC(XX, RX) {
+      if ("useTouchControls" === XX) return void(0, MC.d)(RX);
+      XX in WX.d.get("clientEscMenuOptions") && WX.d.setClientEscMenuOptions({
+        [XX]: RX
       });
-      const cJ = Gc(JJ);
-      null !== cJ && qJ.gameBridge.send("setChunkAddDistance", {
-        ...cJ,
-        [Vc.get(JJ)]: ZJ
-      }), Sc.k.setItem(JJ, ZJ)
+      const CX = FC(XX);
+      null !== CX && QX.gameBridge.send("setChunkAddDistance", {
+        ...CX,
+        [UC.get(XX)]: RX
+      }), hC.k.setItem(XX, RX)
     }
-    var Mc = cJ(5213),
-      Yc = cJ(35397),
-      uc = cJ(35402),
-      Oc = cJ(5304),
-      Kc = cJ(35421);
+    var kC = CX(5102),
+      mC = CX(35414),
+      vC = CX(35421),
+      KC = CX(5196),
+      qC = CX(35444);
 
-    function lc(JJ) {
-      var ZJ, sJ, PJ, xJ;
+    function lC(XX) {
+      var RX, aX, oX, iX;
       let {
-        minChunkAddDist: FJ,
-        getValue: iJ,
-        onChange: SJ,
-        setApplySettingsCallback: RJ
-      } = JJ;
+        minChunkAddDist: LX,
+        getValue: cX,
+        onChange: hX,
+        setApplySettingsCallback: PX
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), {
-        clientEscMenuOptions: gJ
-      } = (0, bJ.n)(["clientEscMenuOptions", "showDistantNametags"]), qJ = (0, eJ.useRef)(iJ("showFog")), jJ = (0, eJ.useRef)(gJ.antiAliasing), IJ = (0, eJ.useRef)(gJ.useWebGpu), [wJ, LJ] = (0, eJ.useState)(null), [HJ, aJ] = (0, eJ.useState)(!1), [vJ, zJ] = (0, eJ.useState)((() => (0, Ec.g)(pJ.featureFlags.settings.canUseShaderPacks))), [QJ] = (0, eJ.useState)((() => bJ.d.isWebGpuDefaultOff())), [VJ] = (0, eJ.useState)(Ac.o), [GJ, kJ] = (0, eJ.useState)(!1);
-      (0, eJ.useEffect)((() => {
-        const JJ = () => {
-          kJ((0, uc.q)())
+        t: GX
+      } = (0, AX.E)(), {
+        clientEscMenuOptions: eX
+      } = (0, WX.n)(["clientEscMenuOptions", "showDistantNametags"]), QX = (0, fX.useRef)(cX("showFog")), TX = (0, fX.useRef)(eX.antiAliasing), uX = (0, fX.useRef)(eX.useWebGpu), [jX, SX] = (0, fX.useState)(null), [JX, pX] = (0, fX.useState)(!1), [BX, VX] = (0, fX.useState)((() => (0, ZC.h)(bX.featureFlags.settings.canUseShaderPacks))), [MX] = (0, fX.useState)((() => WX.d.isWebGpuDefaultOff())), [UX] = (0, fX.useState)(zC.h), [FX, xX] = (0, fX.useState)(!1);
+      (0, fX.useEffect)((() => {
+        const XX = () => {
+          xX((0, vC.s)())
         };
-        return JJ(), (0, uc.B)(JJ)
-      }), []), (0, ec.f)("appManagerUpdated|clientEscMenuOptions", (() => {
-        kJ((0, uc.q)())
+        return XX(), (0, vC.C)(XX)
+      }), []), (0, fC.c)("appManagerUpdated|clientEscMenuOptions", (() => {
+        xX((0, vC.s)())
       }));
-      const [dJ] = (0, eJ.useState)((() => !0 === Sc.k.getItem(QZ.nc))), [MJ] = (0, eJ.useState)((() => bJ.d.isWebGpuOnStored()));
-      (0, eJ.useEffect)((() => {
-        let JJ = !1;
-        return (0, pJ.hasUsableWebGpuAdapter)().then((async ZJ => {
-          const cJ = dJ || MJ,
-            eJ = !ZJ && zc.E && await (0, Kc.f)(cJ);
-          JJ || (LJ(ZJ || eJ), aJ(eJ))
-        })), (0, Ec.n)(pJ.featureFlags.settings.canUseShaderPacks) && (0, bc.f)().then((async ZJ => {
-          const eJ = null !== ZJ && await async function(JJ) {
+      const [yX] = (0, fX.useState)((() => !0 === hC.k.getItem(MR.tc))), [kX] = (0, fX.useState)((() => WX.d.isWebGpuOnStored()));
+      (0, fX.useEffect)((() => {
+        let XX = !1;
+        return (0, bX.hasUsableWebGpuAdapter)().then((async RX => {
+          const CX = yX || kX,
+            fX = !RX && VC.I && await (0, qC.i)(CX);
+          XX || (SX(RX || fX), pX(fX))
+        })), (0, ZC.n)(bX.featureFlags.settings.canUseShaderPacks) && (0, WC.f)().then((async RX => {
+          const fX = null !== RX && await async function(XX) {
             const [{
-              isShaderPackActive: ZJ
+              isShaderPackActive: RX
             }, {
-              loadPageShaderPackCompiler: eJ
-            }] = await Promise.all([cJ.e(160).then((() => cJ(7726))), Promise.all([cJ.e(91), cJ.e(157), cJ.e(159)]).then((() => cJ(7683)))]);
-            return ZJ(JJ, await eJ())
-          }(ZJ);
-          JJ || zJ(eJ)
+              loadPageShaderPackCompiler: fX
+            }] = await Promise.all([CX.e(160).then((() => CX(7633))), Promise.all([CX.e(91), CX.e(157), CX.e(159)]).then((() => CX(7582)))]);
+            return RX(XX, await fX())
+          }(RX);
+          XX || VX(fX)
         })), () => {
-          JJ = !0
+          XX = !0
         }
-      }), [dJ, MJ]);
-      const YJ = (!(vJ && !dJ) || !HJ) && wJ,
-        uJ = function(JJ, ZJ, cJ, eJ, sJ) {
-          return (0, Hc.e)(cJ, eJ) && !0 === ZJ ? {
+      }), [yX, kX]);
+      const mX = (!(BX && !yX) || !JX) && jX,
+        vX = function(XX, RX, CX, fX, aX) {
+          return (0, JC.c)(CX, fX) && !0 === RX ? {
             translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
             checked: !0,
             disabled: !0
           } : {
-            translationKey: !1 !== ZJ ? "settingsMenu:newWebGpu" : sJ ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-            checked: JJ && !1 !== ZJ,
-            disabled: !0 !== ZJ
+            translationKey: !1 !== RX ? "settingsMenu:newWebGpu" : aX ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+            checked: XX && !1 !== RX,
+            disabled: !0 !== RX
           }
-        }(gJ.useWebGpu, YJ, vJ, QJ, VJ),
-        OJ = (gJ.useWebGpu || (0, Hc.e)(vJ, QJ)) && vJ && !0 === YJ,
-        KJ = (0, tJ.h)("lightingOverride"),
-        lJ = !(0, ac.G)(KJ);
-      let NJ = "settingsMenu:enableLighting";
-      lJ && (NJ = KJ ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
-      const yJ = JJ => {
-          var ZJ, cJ, eJ;
-          const sJ = null !== (ZJ = JJ.showFog) && void 0 !== ZJ ? ZJ : iJ("showFog"),
-            nJ = null !== (cJ = JJ.antiAliasing) && void 0 !== cJ ? cJ : gJ.antiAliasing,
-            WJ = null !== (eJ = JJ.useWebGpu) && void 0 !== eJ ? eJ : gJ.useWebGpu,
-            PJ = !zc.E && sJ !== qJ.current || nJ !== jJ.current || WJ !== IJ.current;
-          RJ(PJ ? () => AJ.h : null)
+        }(eX.useWebGpu, mX, BX, MX, UX),
+        KX = (eX.useWebGpu || (0, JC.c)(BX, MX)) && BX && !0 === mX,
+        qX = (0, NX.k)("lightingOverride"),
+        lX = !(0, pC.E)(qX);
+      let YX = "settingsMenu:enableLighting";
+      lX && (YX = qX ? "settingsMenu:enableLightingForcedOn" : "settingsMenu:enableLightingForcedOff");
+      const DX = XX => {
+          var RX, CX, fX;
+          const aX = null !== (RX = XX.showFog) && void 0 !== RX ? RX : cX("showFog"),
+            nX = null !== (CX = XX.antiAliasing) && void 0 !== CX ? CX : eX.antiAliasing,
+            AX = null !== (fX = XX.useWebGpu) && void 0 !== fX ? fX : eX.useWebGpu,
+            oX = !VC.I && aX !== QX.current || nX !== TX.current || AX !== uX.current;
+          PX(oX ? () => zX.l : null)
         },
-        DJ = (0, tJ.h)("fogChunkDistanceOverride"),
-        BJ = (0, tJ.h)("fogBlockDistanceOverride"),
-        rJ = !(0, ac.G)(DJ) || !(0, ac.G)(BJ),
-        mJ = rJ ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
-        [fJ, XJ] = (0, wc.h)(FJ),
-        [UJ, TJ] = (0, Oc.h)(FJ),
-        oJ = CJ("settingsMenu:chunkLoadDistanceDeviceLimit"),
-        JZ = UJ < fJ,
-        ZZ = Math.min(null !== (ZJ = iJ("chunkHorizAddDist")) && void 0 !== ZJ ? ZJ : FJ[0], UJ),
-        cZ = !rJ && function(JJ, ZJ) {
-          return !0 === JJ.showFog && JJ.fogChunkDistance > ZJ
-        }(gJ, ZZ);
-      return (0, hJ.jsxs)("div", {
+        IX = (0, NX.k)("fogChunkDistanceOverride"),
+        wX = (0, NX.k)("fogBlockDistanceOverride"),
+        HX = !(0, pC.E)(IX) || !(0, pC.E)(wX),
+        sX = HX ? "settingsMenu:showFogForcedOn" : "settingsMenu:showFog",
+        [OX, gX] = (0, jC.g)(LX),
+        [EX, tX] = (0, KC.h)(LX),
+        rX = GX("settingsMenu:chunkLoadDistanceDeviceLimit"),
+        XR = EX < OX,
+        RR = Math.min(null !== (RX = cX("chunkHorizAddDist")) && void 0 !== RX ? RX : LX[0], EX),
+        CR = !HX && function(XX, RX) {
+          return !0 === XX.showFog && XX.fogChunkDistance > RX
+        }(eX, RR);
+      return (0, dX.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, hJ.jsx)(AJ.f, {
-          name: CJ("settingsMenu:horizontalChunkLoadDistance"),
-          min: FJ[0],
-          max: fJ,
-          selectableMax: UJ,
-          cappedNote: oJ,
+        children: [(0, dX.jsx)(zX.k, {
+          name: GX("settingsMenu:horizontalChunkLoadDistance"),
+          min: LX[0],
+          max: OX,
+          selectableMax: EX,
+          cappedNote: rX,
           step: 1,
-          initValue: ZZ,
-          onChange: JJ => {
-            !0 === iJ("showFog") && JJ < iJ("fogChunkDistance") && SJ("fogChunkDistance", JJ), SJ("chunkHorizAddDist", JJ), vc.j.ph("updatedChunkLoadDist")
+          initValue: RR,
+          onChange: XX => {
+            !0 === cX("showFog") && XX < cX("fogChunkDistance") && hX("fogChunkDistance", XX), hX("chunkHorizAddDist", XX), BC.j.ed("updatedChunkLoadDist")
           },
-          circleInfoText: CJ("settingsMenu:chunkLoadDistanceInfo")
-        }), (0, hJ.jsx)(AJ.f, {
-          name: CJ("settingsMenu:verticalChunkLoadDistance"),
-          min: FJ[1],
-          max: XJ,
-          selectableMax: TJ,
-          cappedNote: JZ ? void 0 : oJ,
+          circleInfoText: GX("settingsMenu:chunkLoadDistanceInfo")
+        }), (0, dX.jsx)(zX.k, {
+          name: GX("settingsMenu:verticalChunkLoadDistance"),
+          min: LX[1],
+          max: gX,
+          selectableMax: tX,
+          cappedNote: XR ? void 0 : rX,
           step: 1,
-          initValue: Math.min(null !== (sJ = iJ("chunkVertAddDist")) && void 0 !== sJ ? sJ : FJ[1], TJ),
-          onChange: JJ => {
-            SJ("chunkVertAddDist", JJ), vc.j.ph("updatedChunkLoadDist")
+          initValue: Math.min(null !== (aX = cX("chunkVertAddDist")) && void 0 !== aX ? aX : LX[1], tX),
+          onChange: XX => {
+            hX("chunkVertAddDist", XX), BC.j.ed("updatedChunkLoadDist")
           },
-          circleInfoText: CJ("settingsMenu:chunkLoadDistanceInfo"),
+          circleInfoText: GX("settingsMenu:chunkLoadDistanceInfo"),
           className: "VerticalChunkLoadSlider"
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:chunkFadeIn"),
-          checked: gJ.chunkFadeIn,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              chunkFadeIn: JJ
+        }), (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:chunkFadeIn"),
+          checked: eX.chunkFadeIn,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              chunkFadeIn: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:chunkFadeInInfo")
-        }), EJ.devTools.supports("chunkBorders") && (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:showChunkBorders"),
-          checked: gJ.showChunkBorders,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              showChunkBorders: JJ
+          circleInfoText: GX("settingsMenu:chunkFadeInInfo")
+        }), ZX.devTools.supports("chunkBorders") && (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:showChunkBorders"),
+          checked: eX.showChunkBorders,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              showChunkBorders: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:showChunkBordersInfo")
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ(NJ),
-          checked: gJ.enableLighting,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              enableLighting: JJ
+          circleInfoText: GX("settingsMenu:showChunkBordersInfo")
+        }), (0, dX.jsx)(zX.e, {
+          label: GX(YX),
+          checked: eX.enableLighting,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              enableLighting: XX
             })
           },
-          disabled: lJ
-        }), (0, hJ.jsxs)("div", {
+          disabled: lX
+        }), (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, hJ.jsx)(AJ.b, {
-            label: CJ(mJ),
-            checked: gJ.showFog,
-            onClick: JJ => {
-              yJ({
-                showFog: JJ
-              }), bJ.d.setClientEscMenuOptions({
-                showFog: JJ
+          children: [(0, dX.jsx)(zX.e, {
+            label: GX(sX),
+            checked: eX.showFog,
+            onClick: XX => {
+              DX({
+                showFog: XX
+              }), WX.d.setClientEscMenuOptions({
+                showFog: XX
               })
             },
-            disabled: rJ,
-            className: nJ()({
-              SettingBoxWarning: cZ
+            disabled: HX,
+            className: nX()({
+              SettingBoxWarning: CR
             })
-          }), (0, hJ.jsx)(AJ.f, {
-            name: CJ("settingsMenu:fogChunkDistance"),
-            min: FJ[0],
-            max: Lc.h.maxChunkHorizAddDistance,
+          }), (0, dX.jsx)(zX.k, {
+            name: GX("settingsMenu:fogChunkDistance"),
+            min: LX[0],
+            max: SC.d.maxChunkHorizAddDistance,
             step: 1,
-            initValue: null !== (PJ = gJ.fogChunkDistance) && void 0 !== PJ ? PJ : FJ[0],
-            onChange: JJ => {
-              bJ.d.setClientEscMenuOptions({
-                fogChunkDistance: JJ
-              }), vc.j.ph("fogChunkDistanceChanged", JJ)
+            initValue: null !== (oX = eX.fogChunkDistance) && void 0 !== oX ? oX : LX[0],
+            onChange: XX => {
+              WX.d.setClientEscMenuOptions({
+                fogChunkDistance: XX
+              }), BC.j.ed("fogChunkDistanceChanged", XX)
             },
-            circleInfoText: CJ("settingsMenu:fogChunkDistanceInfo"),
-            disabled: rJ || !1 === iJ("showFog"),
-            className: nJ()({
-              SettingBoxWarning: cZ
+            circleInfoText: GX("settingsMenu:fogChunkDistanceInfo"),
+            disabled: HX || !1 === cX("showFog"),
+            className: nX()({
+              SettingBoxWarning: CR
             })
-          }), cZ && (0, hJ.jsx)("div", {
+          }), CR && (0, dX.jsx)("div", {
             className: "SettingBox SettingsBoxWarning",
-            children: CJ("settingsMenu:fogChunkDistanceInfo")
+            children: GX("settingsMenu:fogChunkDistanceInfo")
           })]
-        }), !zc.E && (0, hJ.jsx)(AJ.b, {
-          label: CJ(OJ ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
-          checked: !OJ && gJ.disableTexAtlas,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              disableTexAtlas: JJ
+        }), !VC.I && (0, dX.jsx)(zX.e, {
+          label: GX(KX ? "settingsMenu:disableBlockTextureAtlasUnavailableWithShaderPack" : "settingsMenu:disableBlockTextureAtlas"),
+          checked: !KX && eX.disableTexAtlas,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              disableTexAtlas: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:disableBlockTextureAtlasInfo"),
-          disabled: OJ
-        }), (0, hJ.jsx)(AJ.f, {
-          name: CJ("settingsMenu:fieldOfView"),
+          circleInfoText: GX("settingsMenu:disableBlockTextureAtlasInfo"),
+          disabled: KX
+        }), (0, dX.jsx)(zX.k, {
+          name: GX("settingsMenu:fieldOfView"),
           min: 50,
           max: 160,
           step: 1,
-          initValue: gJ.cameraFOV,
-          onChange: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              cameraFOV: JJ
+          initValue: eX.cameraFOV,
+          onChange: XX => {
+            WX.d.setClientEscMenuOptions({
+              cameraFOV: XX
             })
           }
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:disableViewBobbing"),
-          checked: gJ.disableBobbing,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              disableBobbing: JJ
+        }), (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:disableViewBobbing"),
+          checked: eX.disableBobbing,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              disableBobbing: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:disableViewBobbingInfo")
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:antiAliasing"),
-          checked: gJ.antiAliasing,
-          onClick: JJ => {
-            yJ({
-              antiAliasing: JJ
-            }), (0, Mc.g)("antiAliasing"), bJ.d.setClientEscMenuOptions({
-              antiAliasing: JJ
+          circleInfoText: GX("settingsMenu:disableViewBobbingInfo")
+        }), (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:antiAliasing"),
+          checked: eX.antiAliasing,
+          onClick: XX => {
+            DX({
+              antiAliasing: XX
+            }), (0, kC.e)("antiAliasing"), WX.d.setClientEscMenuOptions({
+              antiAliasing: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:antiAliasingInfo")
-        }), (0, hJ.jsx)(AJ.f, {
-          name: CJ("settingsMenu:pixelScale"),
+          circleInfoText: GX("settingsMenu:antiAliasingInfo")
+        }), (0, dX.jsx)(zX.k, {
+          name: GX("settingsMenu:pixelScale"),
           min: 1,
           max: 8,
           step: 1,
-          initValue: null !== (xJ = gJ.pixelScale) && void 0 !== xJ ? xJ : 1,
-          onChange: JJ => {
-            (JJ !== bJ.d.get("clientEscMenuOptions").pixelScale || (0, uc.o)()) && (0, Mc.g)("pixelScale"), bJ.d.setClientEscMenuOptions({
-              pixelScale: JJ
+          initValue: null !== (iX = eX.pixelScale) && void 0 !== iX ? iX : 1,
+          onChange: XX => {
+            (XX !== WX.d.get("clientEscMenuOptions").pixelScale || (0, vC.p)()) && (0, kC.e)("pixelScale"), WX.d.setClientEscMenuOptions({
+              pixelScale: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:pixelScaleInfo"),
-          note: GJ ? CJ("settingsMenu:pixelScaleLowered") : void 0,
-          format: JJ => `${JJ}x`
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:pixelSmoothing"),
-          checked: gJ.pixelSmoothing,
-          onClick: JJ => {
-            bJ.d.setClientEscMenuOptions({
-              pixelSmoothing: JJ
+          circleInfoText: GX("settingsMenu:pixelScaleInfo"),
+          note: FX ? GX("settingsMenu:pixelScaleLowered") : void 0,
+          format: XX => `${XX}x`
+        }), (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:pixelSmoothing"),
+          checked: eX.pixelSmoothing,
+          onClick: XX => {
+            WX.d.setClientEscMenuOptions({
+              pixelSmoothing: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:pixelSmoothingInfo")
-        }), zc.E && (0, hJ.jsx)(AJ.b, {
-          label: CJ("settingsMenu:distantNametags"),
-          checked: (0, Yc.d)(),
-          onClick: JJ => {
-            bJ.d.set({
-              showDistantNametags: JJ
+          circleInfoText: GX("settingsMenu:pixelSmoothingInfo")
+        }), VC.I && (0, dX.jsx)(zX.e, {
+          label: GX("settingsMenu:distantNametags"),
+          checked: (0, mC.d)(),
+          onClick: XX => {
+            WX.d.set({
+              showDistantNametags: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:distantNametagsInfo")
-        }), (0, hJ.jsx)(AJ.b, {
-          label: CJ(uJ.translationKey),
-          checked: uJ.checked,
-          onClick: JJ => {
-            yJ({
-              useWebGpu: JJ
-            }), bJ.d.setClientEscMenuOptions({
-              useWebGpu: JJ
+          circleInfoText: GX("settingsMenu:distantNametagsInfo")
+        }), (0, dX.jsx)(zX.e, {
+          label: GX(vX.translationKey),
+          checked: vX.checked,
+          onClick: XX => {
+            DX({
+              useWebGpu: XX
+            }), WX.d.setClientEscMenuOptions({
+              useWebGpu: XX
             })
           },
-          circleInfoText: CJ("settingsMenu:newWebGpuInfo"),
-          disabled: uJ.disabled
+          circleInfoText: GX("settingsMenu:newWebGpuInfo"),
+          disabled: vX.disabled
         })]
       })
     }
-    var Nc = cJ(5209),
-      yc = cJ(10164),
-      Dc = cJ(35427),
-      Bc = cJ(10180),
-      rc = cJ(10232),
-      mc = cJ(35436);
-    const fc = {
+    var YC = CX(5100),
+      DC = CX(10047),
+      IC = CX(35451),
+      wC = CX(10057),
+      HC = CX(10121),
+      sC = CX(35454);
+    const OC = {
         color: 16777215,
         name: "white"
       },
-      Xc = {
+      gC = {
         color: 0,
         name: "black"
       },
-      Uc = [fc, {
+      EC = [OC, {
         color: 5046092,
         name: "green"
       }, {
@@ -1963,134 +1963,134 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, Xc],
-      Tc = [Xc, fc];
+      }, gC],
+      tC = [gC, OC];
 
-    function oc(JJ) {
-      return `${JJ} px`
+    function rC(XX) {
+      return `${XX} px`
     }
 
-    function Je(JJ) {
-      return `${JJ}%`
+    function Xf(XX) {
+      return `${XX}%`
     }
 
-    function Ze(JJ) {
+    function Rf(XX) {
       let {
-        settings: ZJ,
-        onChange: cJ
-      } = JJ;
+        settings: RX,
+        onChange: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)(), sJ = (JJ, eJ) => {
-        cJ((0, mc.v)(ZJ, JJ, eJ))
-      }, nJ = function(JJ, cJ) {
-        let eJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oc;
+        t: fX
+      } = (0, AX.E)(), aX = (XX, fX) => {
+        CX((0, sC.r)(RX, XX, fX))
+      }, nX = function(XX, CX) {
+        let fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rC;
         const {
-          min: nJ,
-          max: WJ,
-          step: PJ
-        } = mc.c[JJ];
-        return (0, hJ.jsx)(AJ.f, {
-          name: cJ,
-          min: nJ,
-          max: WJ,
-          step: PJ,
-          initValue: ZJ[JJ],
-          format: eJ,
-          onChange: ZJ => {
-            sJ(JJ, ZJ)
+          min: nX,
+          max: AX,
+          step: oX
+        } = sC.c[XX];
+        return (0, dX.jsx)(zX.k, {
+          name: CX,
+          min: nX,
+          max: AX,
+          step: oX,
+          initValue: RX[XX],
+          format: fX,
+          onChange: RX => {
+            aX(XX, RX)
           }
-        }, JJ)
-      }, PJ = (JJ, cJ, nJ) => (0, hJ.jsx)(rc.c, {
-        label: JJ,
-        value: (0, mc.l)(ZJ[cJ]),
-        swatches: nJ.map((JJ => {
+        }, XX)
+      }, oX = (XX, CX, nX) => (0, dX.jsx)(HC.d, {
+        label: XX,
+        value: (0, sC.l)(RX[CX]),
+        swatches: nX.map((XX => {
           let {
-            color: ZJ,
-            name: cJ
-          } = JJ;
+            color: RX,
+            name: CX
+          } = XX;
           return {
-            colour: (0, mc.l)(ZJ),
-            label: eJ(`crosshairSettings:color_${cJ}`)
+            colour: (0, sC.l)(RX),
+            label: fX(`crosshairSettings:color_${CX}`)
           }
         })),
-        customLabel: eJ("crosshairSettings:customColor"),
-        onChange: JJ => {
-          const ZJ = (0, mc.p)(JJ);
-          null !== ZJ && sJ(cJ, ZJ)
+        customLabel: fX("crosshairSettings:customColor"),
+        onChange: XX => {
+          const RX = (0, sC.p)(XX);
+          null !== RX && aX(CX, RX)
         }
-      }), xJ = ["lines", "dot", "circle"].filter((JJ => ZJ[JJ])), FJ = (JJ, cJ, eJ) => (0, hJ.jsx)(AJ.b, {
-        label: cJ,
-        checked: ZJ[JJ],
-        disabled: 1 === xJ.length && xJ[0] === JJ,
-        circleInfoText: eJ,
-        onClick: ZJ => {
-          sJ(JJ, ZJ)
+      }), iX = ["lines", "dot", "circle"].filter((XX => RX[XX])), LX = (XX, CX, fX) => (0, dX.jsx)(zX.e, {
+        label: CX,
+        checked: RX[XX],
+        disabled: 1 === iX.length && iX[0] === XX,
+        circleInfoText: fX,
+        onClick: RX => {
+          aX(XX, RX)
         }
-      }, JJ), iJ = "shapes" === ZJ.style;
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [(0, hJ.jsx)(AJ.c, {
-          label: eJ("crosshairSettings:style"),
+      }, XX), cX = "shapes" === RX.style;
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [(0, dX.jsx)(zX.i, {
+          label: fX("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: eJ("crosshairSettings:styleClassic")
+            label: fX("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: eJ("crosshairSettings:styleShapes")
+            label: fX("crosshairSettings:styleShapes")
           }],
-          value: ZJ.style,
-          onChange: JJ => {
-            sJ("style", JJ)
+          value: RX.style,
+          onChange: XX => {
+            aX("style", XX)
           }
-        }), PJ(eJ("crosshairSettings:color"), "color", Uc), nJ("opacity", eJ("crosshairSettings:opacity"), Je), !iJ && nJ("size", eJ("crosshairSettings:size"), Je), iJ && (0, hJ.jsxs)("div", {
+        }), oX(fX("crosshairSettings:color"), "color", EC), nX("opacity", fX("crosshairSettings:opacity"), Xf), !cX && nX("size", fX("crosshairSettings:size"), Xf), cX && (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FJ("lines", eJ("crosshairSettings:lines")), ZJ.lines && nJ("lineLength", eJ("crosshairSettings:lineLength")), ZJ.lines && nJ("lineThickness", eJ("crosshairSettings:lineThickness")), ZJ.lines && nJ("gap", eJ("crosshairSettings:gap")), ZJ.lines && FJ("tStyle", eJ("crosshairSettings:tStyle"))]
-        }), iJ && (0, hJ.jsxs)("div", {
+          children: [LX("lines", fX("crosshairSettings:lines")), RX.lines && nX("lineLength", fX("crosshairSettings:lineLength")), RX.lines && nX("lineThickness", fX("crosshairSettings:lineThickness")), RX.lines && nX("gap", fX("crosshairSettings:gap")), RX.lines && LX("tStyle", fX("crosshairSettings:tStyle"))]
+        }), cX && (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FJ("dot", eJ("crosshairSettings:dot")), ZJ.dot && nJ("dotSize", eJ("crosshairSettings:dotSize"))]
-        }), iJ && (0, hJ.jsxs)("div", {
+          children: [LX("dot", fX("crosshairSettings:dot")), RX.dot && nX("dotSize", fX("crosshairSettings:dotSize"))]
+        }), cX && (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [FJ("circle", eJ("crosshairSettings:circle")), ZJ.circle && nJ("circleRadius", eJ("crosshairSettings:circleRadius")), ZJ.circle && nJ("circleThickness", eJ("crosshairSettings:circleThickness"))]
-        }), (0, hJ.jsxs)("div", {
+          children: [LX("circle", fX("crosshairSettings:circle")), RX.circle && nX("circleRadius", fX("crosshairSettings:circleRadius")), RX.circle && nX("circleThickness", fX("crosshairSettings:circleThickness"))]
+        }), (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [nJ("outline", eJ("crosshairSettings:outline"), (JJ => JJ > 0 ? oc(JJ) : eJ("crosshairSettings:off"))), ZJ.outline > 0 && PJ(eJ("crosshairSettings:outlineColor"), "outlineColor", Tc)]
-        }), FJ("growOnClick", eJ("crosshairSettings:growOnClick")), iJ && FJ("forGuns", eJ("crosshairSettings:forGuns"), eJ("crosshairSettings:forGunsInfo"))]
+          children: [nX("outline", fX("crosshairSettings:outline"), (XX => XX > 0 ? rC(XX) : fX("crosshairSettings:off"))), RX.outline > 0 && oX(fX("crosshairSettings:outlineColor"), "outlineColor", tC)]
+        }), LX("growOnClick", fX("crosshairSettings:growOnClick")), cX && LX("forGuns", fX("crosshairSettings:forGuns"), fX("crosshairSettings:forGunsInfo"))]
       })
     }
-    var ce = cJ(56),
-      ee = cJ(1308),
-      se = cJ(13960),
-      ne = cJ(15107),
-      We = cJ(16617),
-      Pe = cJ(17137);
-    const xe = ["sky", "grass", "stone", "sand", "snow", "night"],
-      Fe = "4rem";
+    var Cf = CX(82),
+      ff = CX(1356),
+      af = CX(13880),
+      nf = CX(15040),
+      Af = CX(16578),
+      of = CX(17094);
+    const Lf = ["sky", "grass", "stone", "sand", "snow", "night"],
+      df = "4rem";
 
-    function ie(JJ) {
+    function hf(XX) {
       return {
-        backgroundImage: `url(${JJ})`,
-        backgroundSize: `${Fe} ${Fe}`,
+        backgroundImage: `url(${XX})`,
+        backgroundSize: `${df} ${df}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function he(JJ) {
+    function Pf(XX) {
       return {
         ...(() => {
-          switch (JJ) {
+          switch (XX) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return ie(se);
+              return hf(af);
             case "stone":
-              return ie(ne);
+              return hf(nf);
             case "sand":
-              return ie(We);
+              return hf(Af);
             case "snow":
-              return ie(Pe);
+              return hf(of);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -2101,21 +2101,21 @@ export const modules = {
       }
     }
 
-    function Se(JJ) {
+    function Gf(XX) {
       return Object.freeze({
-        ...mc.e,
+        ...sC.g,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...JJ
+        ...XX
       })
     }
-    const Re = [{
+    const Nf = [{
         id: "default",
-        settings: mc.e
+        settings: sC.g
       }, {
         id: "cross",
-        settings: Se({
+        settings: Gf({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -2124,7 +2124,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: Se({
+        settings: Gf({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -2135,13 +2135,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: Se({
+        settings: Gf({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: Se({
+        settings: Gf({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -2150,7 +2150,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: Se({
+        settings: Gf({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -2160,7 +2160,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: Se({
+        settings: Gf({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -2169,7 +2169,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: Se({
+        settings: Gf({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -2177,570 +2177,570 @@ export const modules = {
           outline: 1.5
         })
       }],
-      Ce = ["growOnClick", "forGuns"];
-    var te = cJ(35442);
+      ef = ["growOnClick", "forGuns"];
+    var bf = CX(35462);
 
-    function ge(JJ) {
+    function Qf(XX) {
       let {
-        label: ZJ,
-        selected: cJ,
-        onClick: eJ,
-        className: sJ,
-        style: WJ,
-        children: PJ
-      } = JJ;
-      return (0, hJ.jsx)("button", {
+        label: RX,
+        selected: CX,
+        onClick: fX,
+        className: aX,
+        style: AX,
+        children: oX
+      } = XX;
+      return (0, dX.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": cJ,
-        title: ZJ,
-        "aria-label": ZJ,
+        "aria-checked": CX,
+        title: RX,
+        "aria-label": RX,
         "data-pad-focusable": !0,
-        className: nJ()("CrosshairBackdropSwatch", sJ, {
-          Selected: cJ
+        className: nX()("CrosshairBackdropSwatch", aX, {
+          Selected: CX
         }),
-        style: WJ,
-        onClick: eJ,
-        children: PJ
+        style: AX,
+        onClick: fX,
+        children: oX
       })
     }
 
-    function pe(JJ) {
+    function Tf(XX) {
       let {
-        backdrop: ZJ,
-        onChange: cJ,
-        game: eJ
-      } = JJ;
+        backdrop: RX,
+        onChange: CX,
+        game: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: aX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": sJ("crosshairSettings:background"),
-        children: [eJ && (0, hJ.jsx)(ge, {
-          label: sJ("crosshairSettings:bg_game"),
-          selected: eJ.selected,
-          onClick: eJ.onSelect,
+        "aria-label": aX("crosshairSettings:background"),
+        children: [fX && (0, dX.jsx)(Qf, {
+          label: aX("crosshairSettings:bg_game"),
+          selected: fX.selected,
+          onClick: fX.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, hJ.jsx)(PJ.e, {
+          children: (0, dX.jsx)(oX.c, {
             name: "cube"
           })
-        }), xe.map((JJ => (0, hJ.jsx)(ge, {
-          label: sJ(`crosshairSettings:bg_${JJ}`),
-          selected: !(null !== eJ && void 0 !== eJ && eJ.selected) && JJ === ZJ,
-          style: he(JJ),
+        }), Lf.map((XX => (0, dX.jsx)(Qf, {
+          label: aX(`crosshairSettings:bg_${XX}`),
+          selected: !(null !== fX && void 0 !== fX && fX.selected) && XX === RX,
+          style: Pf(XX),
           onClick: () => {
-            cJ(JJ)
+            CX(XX)
           }
-        }, JJ)))]
+        }, XX)))]
       })
     }
 
-    function qe(JJ) {
+    function uf(XX) {
       let {
-        settings: ZJ,
-        touch: cJ,
-        backdrop: eJ,
-        onChange: sJ
-      } = JJ;
+        settings: RX,
+        touch: CX,
+        backdrop: fX,
+        onChange: aX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)(), xJ = function(JJ) {
-        var ZJ;
-        return null !== (ZJ = Re.find((ZJ => (0, mc.t)(ZJ.settings, JJ, Ce)))) && void 0 !== ZJ ? ZJ : null
-      }(ZJ);
-      return (0, hJ.jsx)("div", {
+        t: oX
+      } = (0, AX.E)(), iX = function(XX) {
+        var RX;
+        return null !== (RX = Nf.find((RX => (0, sC.q)(RX.settings, XX, ef)))) && void 0 !== RX ? RX : null
+      }(RX);
+      return (0, dX.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": PJ("crosshairSettings:presets"),
-        children: Re.map((JJ => {
-          const WJ = (null === xJ || void 0 === xJ ? void 0 : xJ.id) === JJ.id;
-          return (0, hJ.jsxs)("button", {
+        "aria-label": oX("crosshairSettings:presets"),
+        children: Nf.map((XX => {
+          const AX = (null === iX || void 0 === iX ? void 0 : iX.id) === XX.id;
+          return (0, dX.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": WJ,
+            "aria-checked": AX,
             "data-pad-focusable": !0,
-            className: nJ()("CrosshairPreset", {
-              Selected: WJ
+            className: nX()("CrosshairPreset", {
+              Selected: AX
             }),
             onClick: () => {
-              sJ(function(JJ, ZJ) {
+              aX(function(XX, RX) {
                 return {
-                  ...ZJ.settings,
-                  growOnClick: JJ.growOnClick,
-                  forGuns: JJ.forGuns
+                  ...RX.settings,
+                  growOnClick: XX.growOnClick,
+                  forGuns: XX.forGuns
                 }
-              }(ZJ, JJ))
+              }(RX, XX))
             },
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: he(eJ),
-              children: (0, hJ.jsx)(te.d, {
-                settings: JJ.settings,
-                touch: cJ,
+              style: Pf(fX),
+              children: (0, dX.jsx)(bf.b, {
+                settings: XX.settings,
+                touch: CX,
                 inPreview: !0
               })
-            }), (0, hJ.jsx)("div", {
+            }), (0, dX.jsx)("div", {
               className: "CrosshairPresetName",
-              children: PJ(`crosshairSettings:preset_${JJ.id}`)
+              children: oX(`crosshairSettings:preset_${XX.id}`)
             })]
-          }, JJ.id)
+          }, XX.id)
         }))
       })
     }
-    var je = cJ(1797);
+    var jf = CX(1854);
 
-    function Ie(JJ, ZJ) {
-      const [cJ, sJ] = (0, eJ.useState)(!1), nJ = () => {
-        sJ(!1)
-      }, [WJ, PJ] = (0, eJ.useState)(!1), xJ = (0, eJ.useRef)({
-        growOnClick: JJ.growOnClick,
-        forGuns: JJ.forGuns
+    function Sf(XX, RX) {
+      const [CX, aX] = (0, fX.useState)(!1), nX = () => {
+        aX(!1)
+      }, [AX, oX] = (0, fX.useState)(!1), iX = (0, fX.useRef)({
+        growOnClick: XX.growOnClick,
+        forGuns: XX.forGuns
       });
-      (0, eJ.useEffect)((() => {
-        const ZJ = xJ.current;
-        xJ.current = {
-          growOnClick: JJ.growOnClick,
-          forGuns: JJ.forGuns
-        }, (JJ.growOnClick && !ZJ.growOnClick || JJ.forGuns && !ZJ.forGuns) && PJ(!0)
-      }), [JJ.growOnClick, JJ.forGuns]), (0, eJ.useEffect)((() => {
-        if (!WJ) return;
-        const JJ = setTimeout((() => {
-          PJ(!1)
+      (0, fX.useEffect)((() => {
+        const RX = iX.current;
+        iX.current = {
+          growOnClick: XX.growOnClick,
+          forGuns: XX.forGuns
+        }, (XX.growOnClick && !RX.growOnClick || XX.forGuns && !RX.forGuns) && oX(!0)
+      }), [XX.growOnClick, XX.forGuns]), (0, fX.useEffect)((() => {
+        if (!AX) return;
+        const XX = setTimeout((() => {
+          oX(!1)
         }), 600);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [WJ]);
-      const FJ = cJ || WJ;
+      }), [AX]);
+      const LX = CX || AX;
       return {
         view: {
-          pressed: FJ,
-          spread: FJ && JJ.forGuns && !JJ.growOnClick ? 6 : 0
+          pressed: LX,
+          spread: LX && XX.forGuns && !XX.growOnClick ? 6 : 0
         },
         handlers: {
-          onPointerDown: JJ => {
-            !JJ.target.closest(ZJ) && (0, je.e)(JJ.currentTarget, JJ.pointerId) && sJ(!0)
+          onPointerDown: XX => {
+            !XX.target.closest(RX) && (0, jf.c)(XX.currentTarget, XX.pointerId) && aX(!0)
           },
-          onPointerUp: nJ,
-          onPointerCancel: nJ,
-          onLostPointerCapture: nJ
+          onPointerUp: nX,
+          onPointerCancel: nX,
+          onLostPointerCapture: nX
         }
       }
     }
 
-    function we(JJ) {
+    function zf(XX) {
       let {
-        settings: ZJ,
-        touch: cJ,
-        backdrop: eJ,
-        className: sJ,
-        children: WJ,
-        label: PJ
-      } = JJ;
-      const xJ = Ie(ZJ, ".CrosshairStageControls");
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("CrosshairStage", sJ),
-        style: he(eJ),
-        ...xJ.handlers,
-        children: [(0, hJ.jsx)("div", {
+        settings: RX,
+        touch: CX,
+        backdrop: fX,
+        className: aX,
+        children: AX,
+        label: oX
+      } = XX;
+      const iX = Sf(RX, ".CrosshairStageControls");
+      return (0, dX.jsxs)("div", {
+        className: nX()("CrosshairStage", aX),
+        style: Pf(fX),
+        ...iX.handlers,
+        children: [(0, dX.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": PJ,
-          children: (0, hJ.jsx)(te.d, {
-            settings: ZJ,
-            touch: cJ,
+          "aria-label": oX,
+          children: (0, dX.jsx)(bf.b, {
+            settings: RX,
+            touch: CX,
             inPreview: !0,
-            ...xJ.view
+            ...iX.view
           })
-        }), WJ]
+        }), AX]
       })
     }
-    const Le = "crosshairFullScreen";
+    const Wf = "crosshairFullScreen";
 
-    function Ae(JJ) {
+    function Zf(XX) {
       let {
-        settings: ZJ,
-        touch: cJ,
-        backdrop: sJ,
-        onBackdrop: xJ,
-        inGame: iJ,
-        onChange: SJ,
-        onClose: RJ
-      } = JJ;
+        settings: RX,
+        touch: CX,
+        backdrop: aX,
+        onBackdrop: iX,
+        inGame: cX,
+        onChange: hX,
+        onClose: PX
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), tJ = (0, eJ.useRef)(null);
-      (0, ee.r)("popup", tJ, RJ),
-      function(JJ) {
-        const ZJ = (0, eJ.useRef)(JJ);
-        ZJ.current = JJ, (0, eJ.useEffect)((() => {
+        t: GX
+      } = (0, AX.E)(), NX = (0, fX.useRef)(null);
+      (0, ff.q)("popup", NX, PX),
+      function(XX) {
+        const RX = (0, fX.useRef)(XX);
+        RX.current = XX, (0, fX.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [Le]: !0
+            [Wf]: !0
           }, "");
-          let JJ = !1;
-          const cJ = () => {
-            JJ = !0, ZJ.current()
+          let XX = !1;
+          const CX = () => {
+            XX = !0, RX.current()
           };
-          return window.addEventListener("popstate", cJ), () => {
-            var ZJ;
-            window.removeEventListener("popstate", cJ), !JJ && null !== (ZJ = window.history.state) && void 0 !== ZJ && ZJ[Le] && window.history.back()
+          return window.addEventListener("popstate", CX), () => {
+            var RX;
+            window.removeEventListener("popstate", CX), !XX && null !== (RX = window.history.state) && void 0 !== RX && RX[Wf] && window.history.back()
           }
         }), [])
-      }(RJ);
-      const gJ = (0, eJ.useRef)(RJ);
-      gJ.current = RJ, (0, eJ.useEffect)((() => {
-        function JJ(JJ) {
-          "Escape" === JJ.key && (JJ.stopPropagation(), gJ.current())
+      }(PX);
+      const eX = (0, fX.useRef)(PX);
+      eX.current = PX, (0, fX.useEffect)((() => {
+        function XX(XX) {
+          "Escape" === XX.key && (XX.stopPropagation(), eX.current())
         }
-        return window.addEventListener("keydown", JJ, !0), () => {
-          window.removeEventListener("keydown", JJ, !0)
+        return window.addEventListener("keydown", XX, !0), () => {
+          window.removeEventListener("keydown", XX, !0)
         }
       }), []);
-      const pJ = Ie(ZJ, ".CrosshairFullScreenPanel"),
-        [qJ, jJ] = (0, eJ.useState)(!0),
-        IJ = qJ && iJ;
-      (0, eJ.useEffect)((() => {
-        if (IJ) return bJ.d.set({
+      const bX = Sf(RX, ".CrosshairFullScreenPanel"),
+        [QX, TX] = (0, fX.useState)(!0),
+        uX = QX && cX;
+      (0, fX.useEffect)((() => {
+        if (uX) return WX.d.set({
           crosshairGameView: !0
         }), () => {
-          bJ.d.set({
+          WX.d.set({
             crosshairGameView: !1
           })
         }
-      }), [IJ]);
-      const [wJ, LJ] = (0, eJ.useState)(!0);
-      return (0, ce.createPortal)((0, hJ.jsxs)("div", {
-        ref: tJ,
+      }), [uX]);
+      const [jX, SX] = (0, fX.useState)(!0);
+      return (0, Cf.createPortal)((0, dX.jsxs)("div", {
+        ref: NX,
         className: "CrosshairFullScreen",
-        style: IJ ? void 0 : he(sJ),
-        ...pJ.handlers,
-        children: [(0, hJ.jsx)(te.d, {
-          settings: ZJ,
-          touch: cJ,
+        style: uX ? void 0 : Pf(aX),
+        ...bX.handlers,
+        children: [(0, dX.jsx)(bf.b, {
+          settings: RX,
+          touch: CX,
           inEditor: !0,
-          ...pJ.view
-        }), (0, hJ.jsxs)("div", {
-          className: nJ()("CrosshairFullScreenPanel", {
-            Collapsed: !wJ
+          ...bX.view
+        }), (0, dX.jsxs)("div", {
+          className: nX()("CrosshairFullScreenPanel", {
+            Collapsed: !jX
           }),
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, hJ.jsx)(pe, {
-              backdrop: sJ,
-              onChange: JJ => {
-                jJ(!1), xJ(JJ)
+            children: [(0, dX.jsx)(Tf, {
+              backdrop: aX,
+              onChange: XX => {
+                TX(!1), iX(XX)
               },
-              game: iJ ? {
-                selected: IJ,
+              game: cX ? {
+                selected: uX,
                 onSelect: () => {
-                  jJ(!0)
+                  TX(!0)
                 }
               } : void 0
-            }), (0, hJ.jsx)(FJ.X, {
+            }), (0, dX.jsx)(LX.R, {
               className: "CrosshairPanelToggle",
-              ariaLabel: CJ(wJ ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: GX(jX ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                LJ(!wJ)
+                SX(!jX)
               },
-              children: (0, hJ.jsx)(PJ.e, {
-                name: wJ ? "caret-up" : "pen"
+              children: (0, dX.jsx)(oX.c, {
+                name: jX ? "caret-up" : "pen"
               })
-            }), (0, hJ.jsx)(FJ.e, {
+            }), (0, dX.jsx)(LX.d, {
               className: "CrosshairFullScreenDone",
-              onClick: RJ,
+              onClick: PX,
               padDefaultFocus: !0,
-              children: CJ("crosshairSettings:done")
+              children: GX("crosshairSettings:done")
             })]
-          }), wJ && (0, hJ.jsxs)("div", {
+          }), jX && (0, dX.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, hJ.jsx)(qe, {
-              settings: ZJ,
-              touch: cJ,
-              backdrop: sJ,
-              onChange: SJ
-            }), (0, hJ.jsx)(Ze, {
-              settings: ZJ,
-              onChange: SJ
+            children: [(0, dX.jsx)(uf, {
+              settings: RX,
+              touch: CX,
+              backdrop: aX,
+              onChange: hX
+            }), (0, dX.jsx)(Rf, {
+              settings: RX,
+              onChange: hX
             })]
           })]
         })]
       }), document.body)
     }
-    var be = cJ(3849),
-      Ee = cJ(35446);
+    var Jf = CX(3764),
+      pf = CX(35474);
 
-    function He(JJ) {
+    function Bf(XX) {
       let {
-        settings: ZJ,
-        onChange: cJ
-      } = JJ;
+        settings: RX,
+        onChange: CX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)(), xJ = (0, Ee.i)(ZJ), [iJ, SJ] = (0, be.j)(), [RJ, CJ] = (0, eJ.useState)(!1), tJ = (0, eJ.useRef)(null), [gJ, pJ] = (0, be.j)(), [qJ, jJ] = (0, eJ.useState)(!1);
-      return (0, hJ.jsxs)("div", {
+        t: aX
+      } = (0, AX.E)(), iX = (0, pf.i)(RX), [cX, hX] = (0, Jf.g)(), [PX, GX] = (0, fX.useState)(!1), NX = (0, fX.useRef)(null), [eX, bX] = (0, Jf.g)(), [QX, TX] = (0, fX.useState)(!1);
+      return (0, dX.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, hJ.jsxs)(FJ.X, {
-            className: nJ()("CrosshairCopy", {
-              ActiveSecondaryButton: iJ
+          children: [(0, dX.jsxs)(LX.R, {
+            className: nX()("CrosshairCopy", {
+              ActiveSecondaryButton: cX
             }),
             onClick: () => {
-              (0, be.i)(xJ, {
+              (0, Jf.d)(iX, {
                 useShareSheet: !1,
-                onOutcome: JJ => {
-                  CJ("failed" === JJ), "copied" === JJ && SJ()
+                onOutcome: XX => {
+                  GX("failed" === XX), "copied" === XX && hX()
                 }
               })
             },
-            children: [(0, hJ.jsx)(PJ.e, {
-              name: iJ ? "check" : "copy"
-            }), " ", sJ(iJ ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, hJ.jsx)(wJ.d, {
+            children: [(0, dX.jsx)(oX.c, {
+              name: cX ? "check" : "copy"
+            }), " ", aX(cX ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, dX.jsx)(jX.c, {
             className: "CrosshairPaste",
-            domRef: tJ,
-            ariaLabel: sJ("crosshairSettings:paste"),
-            placeholderText: sJ("crosshairSettings:paste"),
-            onValueChange: JJ => {
-              const ZJ = (0, Ee.h)(JJ);
-              jJ(!ZJ && JJ.trim().length >= Ee.e), ZJ && (cJ(ZJ), tJ.current.value = "", pJ())
+            domRef: NX,
+            ariaLabel: aX("crosshairSettings:paste"),
+            placeholderText: aX("crosshairSettings:paste"),
+            onValueChange: XX => {
+              const RX = (0, pf.f)(XX);
+              TX(!RX && XX.trim().length >= pf.c), RX && (CX(RX), NX.current.value = "", bX())
             }
           })]
-        }), RJ && (0, hJ.jsx)("input", {
+        }), PX && (0, dX.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: xJ,
-          "aria-label": sJ("crosshairSettings:copy"),
-          onFocus: JJ => {
-            JJ.currentTarget.select()
+          value: iX,
+          "aria-label": aX("crosshairSettings:copy"),
+          onFocus: XX => {
+            XX.currentTarget.select()
           }
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           "aria-live": "polite",
-          children: [qJ && (0, hJ.jsx)("div", {
+          children: [QX && (0, dX.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: sJ("crosshairSettings:pasteInvalid")
-          }), gJ && !qJ && (0, hJ.jsx)("div", {
+            children: aX("crosshairSettings:pasteInvalid")
+          }), eX && !QX && (0, dX.jsx)("div", {
             className: "CrosshairShareNote",
-            children: sJ("crosshairSettings:applied")
+            children: aX("crosshairSettings:applied")
           })]
         })]
       })
     }
-    var ae = cJ(35454);
-    let ve = "sky";
+    var Vf = CX(35482);
+    let Mf = "sky";
 
-    function ze(JJ) {
+    function Uf(XX) {
       let {
-        showing: ZJ
-      } = JJ;
+        showing: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), {
-        isTouchScreen: sJ,
-        gameState: nJ,
-        clientEscMenuOptions: xJ
-      } = (0, bJ.n)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), iJ = (0, ae.g)(), [SJ, RJ] = (0, eJ.useState)(ve), CJ = JJ => {
-        ve = JJ, RJ(JJ)
-      }, [tJ, gJ] = (0, eJ.useState)(!1);
-      return (0, eJ.useEffect)((() => {
-        ZJ || gJ(!1)
-      }), [ZJ]), (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)(), {
+        isTouchScreen: aX,
+        gameState: nX,
+        clientEscMenuOptions: iX
+      } = (0, WX.n)(["isTouchScreen", "gameState", "clientEscMenuOptions"]), cX = (0, Vf.e)(), [hX, PX] = (0, fX.useState)(Mf), GX = XX => {
+        Mf = XX, PX(XX)
+      }, [NX, eX] = (0, fX.useState)(!1);
+      return (0, fX.useEffect)((() => {
+        RX || eX(!1)
+      }), [RX]), (0, dX.jsxs)("div", {
         className: "SettingsMenuRightInner CrosshairCategory",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "CrosshairPreviewSticky",
-          children: (0, hJ.jsx)(we, {
+          children: (0, dX.jsx)(zf, {
             className: "CrosshairPreviewStage",
-            settings: iJ,
-            touch: sJ,
-            backdrop: SJ,
-            label: cJ("crosshairSettings:preview"),
-            children: (0, hJ.jsxs)("div", {
+            settings: cX,
+            touch: aX,
+            backdrop: hX,
+            label: CX("crosshairSettings:preview"),
+            children: (0, dX.jsxs)("div", {
               className: "CrosshairPreviewBar CrosshairStageControls",
-              children: [(0, hJ.jsx)(pe, {
-                backdrop: SJ,
-                onChange: CJ
-              }), (0, hJ.jsxs)(FJ.X, {
+              children: [(0, dX.jsx)(Tf, {
+                backdrop: hX,
+                onChange: GX
+              }), (0, dX.jsxs)(LX.R, {
                 className: "CrosshairFullScreenButton",
                 onClick: () => {
-                  gJ(!0)
+                  eX(!0)
                 },
-                children: [(0, hJ.jsx)(PJ.e, {
+                children: [(0, dX.jsx)(oX.c, {
                   name: "expand"
-                }), " ", cJ("crosshairSettings:fullScreen")]
+                }), " ", CX("crosshairSettings:fullScreen")]
               })]
             })
           })
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "SettingBox",
-          children: (0, hJ.jsx)(qe, {
-            settings: iJ,
-            touch: sJ,
-            backdrop: SJ,
-            onChange: ae.c
+          children: (0, dX.jsx)(uf, {
+            settings: cX,
+            touch: aX,
+            backdrop: hX,
+            onChange: Vf.b
           })
-        }), (0, hJ.jsx)(He, {
-          settings: iJ,
-          onChange: ae.c
-        }), sJ && (0, hJ.jsx)(Bc.d, {
-          note: (0, Dc.h)(sJ, xJ.touchActionButtons) ? cJ("crosshairSettings:touchNote") : void 0
-        }), (0, hJ.jsx)(Ze, {
-          settings: iJ,
-          onChange: ae.c
-        }), tJ && (0, hJ.jsx)(Ae, {
-          settings: iJ,
-          touch: sJ,
-          backdrop: SJ,
-          onBackdrop: CJ,
-          inGame: "inGame" === nJ,
-          onChange: ae.c,
+        }), (0, dX.jsx)(Bf, {
+          settings: cX,
+          onChange: Vf.b
+        }), aX && (0, dX.jsx)(wC.e, {
+          note: (0, IC.g)(aX, iX.touchActionButtons) ? CX("crosshairSettings:touchNote") : void 0
+        }), (0, dX.jsx)(Rf, {
+          settings: cX,
+          onChange: Vf.b
+        }), NX && (0, dX.jsx)(Zf, {
+          settings: cX,
+          touch: aX,
+          backdrop: hX,
+          onBackdrop: GX,
+          inGame: "inGame" === nX,
+          onChange: Vf.b,
           onClose: () => {
-            gJ(!1)
+            eX(!1)
           }
         })]
       })
     }
-    var Qe = cJ(10173),
-      Ve = cJ(1482),
-      Ge = cJ(6001),
-      ke = cJ(35456),
-      de = cJ(5019),
-      Me = cJ(2143),
-      Ye = cJ(747);
-    const ue = (0, eJ.memo)((function() {
+    var Ff = CX(10053),
+      xf = CX(1547),
+      yf = CX(5867),
+      kf = CX(35484),
+      mf = CX(4904),
+      vf = CX(2204),
+      Kf = CX(792);
+    const qf = (0, fX.memo)((function() {
       const {
-        clientEscMenuOptions: JJ
-      } = (0, bJ.n)(["clientEscMenuOptions"]), {
-        recording: ZJ,
-        clipping: cJ,
-        hasClipBuffer: sJ
-      } = (0, fZ.g)("replayRecorder"), WJ = (0, fZ.d)("connectedGame", (JJ => JJ.replay)), PJ = (0, de.i)(), xJ = !1 === (0, tJ.h)("canRecordReplays");
-      (0, eJ.useEffect)((() => {
-        qJ.gameBridge.send("setRecorderPrefs", {
-          clipping: JJ.enableClipping,
-          clipSeconds: JJ.clipDurationSeconds
+        clientEscMenuOptions: XX
+      } = (0, WX.n)(["clientEscMenuOptions"]), {
+        recording: RX,
+        clipping: CX,
+        hasClipBuffer: aX
+      } = (0, OR.h)("replayRecorder"), AX = (0, OR.g)("connectedGame", (XX => XX.replay)), oX = (0, mf.i)(), iX = !1 === (0, NX.k)("canRecordReplays");
+      (0, fX.useEffect)((() => {
+        QX.gameBridge.send("setRecorderPrefs", {
+          clipping: XX.enableClipping,
+          clipSeconds: XX.clipDurationSeconds
         })
-      }), [JJ.enableClipping, JJ.clipDurationSeconds]);
-      const iJ = PJ || WJ,
-        SJ = !iJ && !xJ,
-        RJ = ZJ || SJ,
-        CJ = SJ,
-        gJ = CJ && cJ && !ZJ;
+      }), [XX.enableClipping, XX.clipDurationSeconds]);
+      const cX = oX || AX,
+        hX = !cX && !iX,
+        PX = RX || hX,
+        GX = hX,
+        eX = GX && CX && !RX;
 
-      function pJ() {
-        RJ && qJ.gameBridge.send("toggleRecording", null)
+      function bX() {
+        PX && QX.gameBridge.send("toggleRecording", null)
       }
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: ZJ ? (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsxs)(FJ.Q, {
+            children: RX ? (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsxs)(LX.I, {
                 className: "ReplayViewerCategoryButton",
-                onClick: pJ,
-                disabled: !RJ,
-                children: [(0, hJ.jsx)("span", {
+                onClick: bX,
+                disabled: !PX,
+                children: [(0, dX.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, hJ.jsx)(Me.b, {
+                }), (0, dX.jsx)(vf.b, {
                   noaAction: "recordGame"
                 })]
-              }), (0, hJ.jsx)(ke.d, {
+              }), (0, dX.jsx)(kf.d, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, hJ.jsxs)(FJ.e, {
+            }) : (0, dX.jsxs)(LX.d, {
               className: "ReplayViewerCategoryButton",
-              onClick: pJ,
-              disabled: !RJ,
-              children: [(0, hJ.jsx)("span", {
+              onClick: bX,
+              disabled: !PX,
+              children: [(0, dX.jsx)("span", {
                 children: "Start Recording"
-              }), (0, hJ.jsx)(Me.b, {
+              }), (0, dX.jsx)(vf.b, {
                 noaAction: "recordGame"
               })]
             })
-          }), xJ && (0, hJ.jsx)("div", {
+          }), iX && (0, dX.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), iJ && !ZJ && (0, hJ.jsx)("div", {
+          }), cX && !RX && (0, dX.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, hJ.jsx)(AJ.b, {
+          children: [(0, dX.jsx)(zX.e, {
             label: "Enable clipping",
-            checked: JJ.enableClipping,
-            disabled: !CJ,
-            onClick: function(JJ) {
-              CJ && bJ.d.setClientEscMenuOptions({
-                enableClipping: JJ
+            checked: XX.enableClipping,
+            disabled: !GX,
+            onClick: function(XX) {
+              GX && WX.d.setClientEscMenuOptions({
+                enableClipping: XX
               })
             },
-            className: nJ()({
-              SettingBoxDisabled: !CJ
+            className: nX()({
+              SettingBoxDisabled: !GX
             })
-          }), (0, hJ.jsx)(AJ.f, {
+          }), (0, dX.jsx)(zX.k, {
             name: "Clip duration (seconds)",
-            min: Ye.o,
-            max: Ye.k,
-            step: Ye.d,
-            initValue: JJ.clipDurationSeconds,
-            onChange: function(JJ) {
-              bJ.d.setClientEscMenuOptions({
-                clipDurationSeconds: JJ
+            min: Kf.k,
+            max: Kf.j,
+            step: Kf.c,
+            initValue: XX.clipDurationSeconds,
+            onChange: function(XX) {
+              WX.d.setClientEscMenuOptions({
+                clipDurationSeconds: XX
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !CJ || !JJ.enableClipping
+            disabled: !GX || !XX.enableClipping
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hJ.jsxs)(FJ.e, {
+          children: [(0, dX.jsxs)(LX.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              gJ && qJ.gameBridge.send("saveClip", null)
+              eX && QX.gameBridge.send("saveClip", null)
             },
-            disabled: !gJ,
-            children: [(0, hJ.jsx)("span", {
+            disabled: !eX,
+            children: [(0, dX.jsx)("span", {
               children: "Record clip"
-            }), (0, hJ.jsx)(Me.b, {
+            }), (0, dX.jsx)(vf.b, {
               noaAction: "recordClip"
             })]
-          }), JJ.enableClipping && !sJ && CJ && !ZJ && (0, hJ.jsx)("div", {
+          }), XX.enableClipping && !aX && GX && !RX && (0, dX.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), ZJ && (0, hJ.jsx)("div", {
+          }), RX && (0, dX.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hJ.jsxs)(FJ.e, {
+          children: [(0, dX.jsxs)(LX.d, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, de.f)(!0), bJ.d.set({
+              (0, mf.g)(!0), WX.d.set({
                 openEverythingMenuName: null
               })
             },
-            disabled: PJ,
-            children: [(0, hJ.jsx)("span", {
+            disabled: oX,
+            children: [(0, dX.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, hJ.jsx)(Me.b, {
+            }), (0, dX.jsx)(vf.b, {
               noaAction: "replayViewerOpen"
             })]
-          }), PJ && (0, hJ.jsx)("div", {
+          }), oX && (0, dX.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, hJ.jsx)("iframe", {
+          }), (0, dX.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -2751,8 +2751,8 @@ export const modules = {
         })]
       })
     }));
-    var Oe = cJ(2040);
-    const Ke = {
+    var lf = CX(2110);
+    const Yf = {
       account: {
         icon: "fa-solid fa-user",
         displayName: "homePage:account"
@@ -2774,11 +2774,11 @@ export const modules = {
         displayName: "settingsMenu:graphics"
       },
       controls: {
-        icon: () => (0, hJ.jsx)("svg", {
+        icon: () => (0, dX.jsx)("svg", {
           className: "svg-inline--fa",
           viewBox: "0 0 640 512",
           "aria-hidden": "true",
-          children: (0, hJ.jsx)("path", {
+          children: (0, dX.jsx)("path", {
             fill: "currentColor",
             d: "M256 20H384A36 36 0 0 1 420 56V208A36 36 0 0 1 384 244H256A36 36 0 0 1 220 208V56A36 36 0 0 1 256 20ZM262 166L378 166L320 90ZM36 268H164A36 36 0 0 1 200 304V456A36 36 0 0 1 164 492H36A36 36 0 0 1 0 456V304A36 36 0 0 1 36 268ZM134 438L134 322L58 380ZM256 268H384A36 36 0 0 1 420 304V456A36 36 0 0 1 384 492H256A36 36 0 0 1 220 456V304A36 36 0 0 1 256 268ZM378 346L262 346L320 422ZM476 268H604A36 36 0 0 1 640 304V456A36 36 0 0 1 604 492H476A36 36 0 0 1 440 456V304A36 36 0 0 1 476 268ZM506 322L506 438L582 380Z"
           })
@@ -2797,7 +2797,7 @@ export const modules = {
         icon: "fa-solid fa-folder-image",
         displayName: "settingsMenu:texturePack"
       },
-      QC: {
+      VG: {
         icon: "fa-solid fa-sparkle",
         displayName: "settingsMenu:shaderPack"
       },
@@ -2823,376 +2823,376 @@ export const modules = {
       }
     };
 
-    function le() {
-      return Promise.all([cJ.e(91), cJ.e(157), cJ.e(156), cJ.e(153)]).then((() => cJ(43041))).then((JJ => ({
-        default: JJ.ShaderPackCategory
-      })), (JJ => (console.error("Failed to load the shader pack settings", JJ), {
-        default: Ne
+    function Df() {
+      return Promise.all([CX.e(91), CX.e(157), CX.e(156), CX.e(153)]).then((() => CX(43077))).then((XX => ({
+        default: XX.ShaderPackCategory
+      })), (XX => (console.error("Failed to load the shader pack settings", XX), {
+        default: If
       })))
     }
 
-    function Ne() {
+    function If() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsx)("div", {
+        t: XX
+      } = (0, AX.E)();
+      return (0, dX.jsx)("div", {
         className: "SettingsMenuRightInner",
-        children: JJ("shaderPack:tabLoadFailed")
+        children: XX("shaderPack:tabLoadFailed")
       })
     }
-    var ye = cJ(1471),
-      De = cJ(171);
-    const Be = /party\s*voice/i;
-    let re = !1;
+    var wf = CX(1539),
+      Hf = CX(202);
+    const sf = /party\s*voice/i;
+    let Of = !1;
 
-    function me(JJ) {
-      return Object.keys(JJ).some((JJ => JJ.startsWith("__reactFiber$")))
+    function gf(XX) {
+      return Object.keys(XX).some((XX => XX.startsWith("__reactFiber$")))
     }
-    const fe = ".MenuSideBarBody, .MenuSideBarSection";
+    const Ef = ".MenuSideBarBody, .MenuSideBarSection";
 
-    function Xe(JJ) {
-      var ZJ;
-      return (null !== (ZJ = JJ.textContent) && void 0 !== ZJ ? ZJ : "").replace(/\s+/g, " ").trim()
+    function tf(XX) {
+      var RX;
+      return (null !== (RX = XX.textContent) && void 0 !== RX ? RX : "").replace(/\s+/g, " ").trim()
     }
 
-    function Ue(JJ) {
-      for (const ZJ of function(JJ) {
-          const ZJ = new Set;
-          for (const cJ of JJ.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) ZJ.add(cJ);
-          for (const cJ of [JJ, ...JJ.querySelectorAll(fe)])
-            for (const JJ of cJ.children) ZJ.add(JJ);
-          return [...ZJ]
-        }(JJ))
-        if (!me(ZJ) || !ZJ.matches(fe) && Be.test(Xe(ZJ))) return ZJ;
+    function rf(XX) {
+      for (const RX of function(XX) {
+          const RX = new Set;
+          for (const CX of XX.querySelectorAll(".MenuSideBarBodyTab, [data-pad-tab]")) RX.add(CX);
+          for (const CX of [XX, ...XX.querySelectorAll(Ef)])
+            for (const XX of CX.children) RX.add(XX);
+          return [...RX]
+        }(XX))
+        if (!gf(RX) || !RX.matches(Ef) && sf.test(tf(RX))) return RX;
       return null
     }
 
-    function Te(JJ) {
-      return JJ.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
+    function Xa(XX) {
+      return XX.replace(/[^A-Za-z0-9_.-]+/g, "_").replace(/^_+|_+$/g, "")
     }
-    const oe = new Set(["STYLE", "SCRIPT", "TITLE"]);
+    const Ra = new Set(["STYLE", "SCRIPT", "TITLE"]);
 
-    function Zs(JJ) {
-      const ZJ = document.createTreeWalker(JJ, NodeFilter.SHOW_TEXT, {
-        acceptNode: JJ => {
-          var ZJ, cJ;
-          return oe.has(null !== (ZJ = null === (cJ = JJ.parentElement) || void 0 === cJ ? void 0 : cJ.tagName.toUpperCase()) && void 0 !== ZJ ? ZJ : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    function Ca(XX) {
+      const RX = document.createTreeWalker(XX, NodeFilter.SHOW_TEXT, {
+        acceptNode: XX => {
+          var RX, CX;
+          return Ra.has(null !== (RX = null === (CX = XX.parentElement) || void 0 === CX ? void 0 : CX.tagName.toUpperCase()) && void 0 !== RX ? RX : "") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
         }
       });
-      for (let nJ = ZJ.nextNode(); null !== nJ; nJ = ZJ.nextNode()) {
-        var cJ;
-        const JJ = (null !== (cJ = nJ.textContent) && void 0 !== cJ ? cJ : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
-        if ("" !== JJ) {
-          var eJ, sJ;
-          return (null !== (eJ = null === (sJ = JJ.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === sJ ? void 0 : sJ[0]) && void 0 !== eJ ? eJ : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
+      for (let nX = RX.nextNode(); null !== nX; nX = RX.nextNode()) {
+        var CX;
+        const XX = (null !== (CX = nX.textContent) && void 0 !== CX ? CX : "").normalize("NFC").replace(/^[^\p{L}]+/u, "");
+        if ("" !== XX) {
+          var fX, aX;
+          return (null !== (fX = null === (aX = XX.match(/^[\p{L}\p{M}\s]*/u)) || void 0 === aX ? void 0 : aX[0]) && void 0 !== fX ? fX : "").split(/\s+/).filter(Boolean).slice(0, 2).join(" ")
         }
       }
       return ""
     }
 
-    function cs(JJ, ZJ) {
-      const cJ = Te(ZJ).slice(0, 40) || "blank";
-      return `${(Te(JJ.toLowerCase())||"none").slice(0,Math.max(23,De.U-1-cJ.length))}:${cJ}`.slice(0, De.U)
+    function fa(XX, RX) {
+      const CX = Xa(RX).slice(0, 40) || "blank";
+      return `${(Xa(XX.toLowerCase())||"none").slice(0,Math.max(23,Hf.cb-1-CX.length))}:${CX}`.slice(0, Hf.cb)
     }
-    const es = (0, eJ.lazy)((() => cJ.e(309).then((() => cJ(43025))).then((JJ => ({
-        default: JJ.BloxdInformation
+    const aa = (0, fX.lazy)((() => CX.e(309).then((() => CX(43061))).then((XX => ({
+        default: XX.BloxdInformation
       }))))),
-      ss = (0, eJ.lazy)(le);
+      na = (0, fX.lazy)(Df);
 
-    function ns(JJ) {
-      return JJ ? "general" : "account"
+    function Aa(XX) {
+      return XX ? "general" : "account"
     }
-    const Ws = new Map,
-      Ps = (0, eJ.memo)((function(JJ) {
+    const oa = new Map,
+      ia = (0, fX.memo)((function(XX) {
         let {
-          show: ZJ,
-          setBeforeResumeCallback: cJ
-        } = JJ;
-        (0, gJ.b)();
+          show: RX,
+          setBeforeResumeCallback: CX
+        } = XX;
+        (0, eX.b)();
         const {
-          gameState: sJ,
-          openSettingsCategory: nJ
-        } = (0, bJ.n)(["gameState", "openSettingsCategory"]), {
-          userContext: xJ
-        } = (0, CJ.b)(), {
-          t: iJ
-        } = (0, WJ.y)(), wJ = (0, RJ.e)(), LJ = (0, tJ.h)("minChunkAddDist"), AJ = "inGame" === sJ, [EJ, vJ] = (0, eJ.useState)(ns(AJ)), [zJ, QJ] = (0, eJ.useState)(null), [VJ, GJ] = (0, eJ.useState)([]), kJ = (0, eJ.useRef)(function() {
-          const JJ = new Date,
-            ZJ = 6 * (JJ.getMonth() + JJ.getDate()) % QZ.y.length;
-          return [...QZ.y, ...QZ.y].slice(ZJ, ZJ + 6)
-        }()), dJ = (0, eJ.useRef)(null), MJ = (0, eJ.useRef)(null), YJ = (0, ec.h)(Ve.h, (0, Ve.b)()), uJ = Object.keys(Ke).filter((JJ => {
-          switch (JJ) {
+          gameState: aX,
+          openSettingsCategory: nX
+        } = (0, WX.n)(["gameState", "openSettingsCategory"]), {
+          userContext: iX
+        } = (0, GX.e)(), {
+          t: cX
+        } = (0, AX.E)(), jX = (0, PX.b)(), SX = (0, NX.k)("minChunkAddDist"), zX = "inGame" === aX, [ZX, BX] = (0, fX.useState)(Aa(zX)), [VX, MX] = (0, fX.useState)(null), [UX, FX] = (0, fX.useState)([]), xX = (0, fX.useRef)(function() {
+          const XX = new Date,
+            RX = 6 * (XX.getMonth() + XX.getDate()) % MR.y.length;
+          return [...MR.y, ...MR.y].slice(RX, RX + 6)
+        }()), yX = (0, fX.useRef)(null), kX = (0, fX.useRef)(null), mX = (0, fC.d)(xf.i, (0, xf.d)()), vX = Object.keys(Yf).filter((XX => {
+          switch (XX) {
             case "replayViewer":
-              return AJ;
+              return zX;
             case "developerTools":
-              return xJ.playerHasRank("developer") || !1;
+              return iX.playerHasRank("developer") || !1;
             case "texturePack":
-              return pJ.featureFlags.settings.canChangeTexturePack;
-            case "QC":
-              return pJ.featureFlags.settings.canUseShaderPacks;
+              return bX.featureFlags.settings.canChangeTexturePack;
+            case "VG":
+              return bX.featureFlags.settings.canUseShaderPacks;
             case "notifications":
-              return pJ.featureFlags.useSocialFeatures || null !== xJ.dailyDrop;
+              return bX.featureFlags.useSocialFeatures || null !== iX.dailyDrop;
             case "alternativeDomains":
-              return "crazygames" !== aJ.siteUsed;
+              return "crazygames" !== pX.siteUsed;
             case "controller":
-              return pJ.featureFlags.useControllerSupport && (YJ || "controller" === EJ);
+              return bX.featureFlags.useControllerSupport && (mX || "controller" === ZX);
             default:
               return !0
           }
         }));
-        (0, ec.f)("toggleFullCoordinateOverlay", (() => {
-          const JJ = kc("showCoordinates") && kc("showChunkCoordinates") && kc("showFPS");
-          dc("showCoordinates", !JJ), dc("showChunkCoordinates", !JJ), dc("showFPS", !JJ), wJ()
-        })), (0, ec.f)("updatedChunkLoadDist", (() => {
-          wJ()
-        })), (0, eJ.useEffect)((() => {
-          if (QJ(null), null === bJ.d.get("openSettingsCategory")) {
-            const JJ = (0, ye.h)() ? Ws.get(AJ) : void 0;
-            vJ(JJ && uJ.includes(JJ) ? JJ : ns(AJ))
+        (0, fC.c)("toggleFullCoordinateOverlay", (() => {
+          const XX = xC("showCoordinates") && xC("showChunkCoordinates") && xC("showFPS");
+          yC("showCoordinates", !XX), yC("showChunkCoordinates", !XX), yC("showFPS", !XX), jX()
+        })), (0, fC.c)("updatedChunkLoadDist", (() => {
+          jX()
+        })), (0, fX.useEffect)((() => {
+          if (MX(null), null === WX.d.get("openSettingsCategory")) {
+            const XX = (0, wf.m)() ? oa.get(zX) : void 0;
+            BX(XX && vX.includes(XX) ? XX : Aa(zX))
           }
-        }), [ZJ]), (0, eJ.useEffect)((() => {
-          if (ZJ && MJ.current) return function(JJ) {
-            if (re) return () => {};
-            let ZJ = null,
-              cJ = null;
-            const eJ = () => {
-                var JJ;
-                null !== cJ && (clearTimeout(cJ), cJ = null), null === (JJ = ZJ) || void 0 === JJ || JJ.disconnect(), ZJ = null
+        }), [RX]), (0, fX.useEffect)((() => {
+          if (RX && kX.current) return function(XX) {
+            if (Of) return () => {};
+            let RX = null,
+              CX = null;
+            const fX = () => {
+                var XX;
+                null !== CX && (clearTimeout(CX), CX = null), null === (XX = RX) || void 0 === XX || XX.disconnect(), RX = null
               },
-              sJ = () => {
-                const ZJ = Ue(JJ);
-                null !== ZJ && (re = !0, eJ(), (0, gZ.reportAnalyticsClick)({
+              aX = () => {
+                const RX = rf(XX);
+                null !== RX && (Of = !0, fX(), (0, eR.reportAnalyticsClick)({
                   id: "settings.unknown_tab_seen",
-                  value: cs(window.location.hostname, Zs(ZJ))
+                  value: fa(window.location.hostname, Ca(RX))
                 }))
               };
-            return cJ = setTimeout((() => {
-              cJ = null, sJ(), re || (ZJ = new MutationObserver(sJ), ZJ.observe(JJ, {
+            return CX = setTimeout((() => {
+              CX = null, aX(), Of || (RX = new MutationObserver(aX), RX.observe(XX, {
                 childList: !0,
                 subtree: !0
               }))
-            }), 2e3), eJ
-          }(MJ.current)
-        }), [ZJ]), (0, eJ.useEffect)((() => {
-          null !== nJ && (vJ(nJ), Ws.set(AJ, nJ), bJ.d.set({
+            }), 2e3), fX
+          }(kX.current)
+        }), [RX]), (0, fX.useEffect)((() => {
+          null !== nX && (BX(nX), oa.set(zX, nX), WX.d.set({
             openSettingsCategory: null
           }))
-        }), [nJ, AJ]), (0, eJ.useLayoutEffect)((() => {
-          dJ.current && (dJ.current.scrollTop = 0)
-        }), [EJ, ZJ]), (0, eJ.useEffect)((() => {
-          "updateLog" === EJ && (0, IJ.c)().then(GJ)
-        }), [EJ]), (0, eJ.useEffect)((() => {
-          if ((0, ac.G)(LJ)) return;
-          const [JJ, ZJ] = (0, Nc.c)(), [cJ, eJ] = (0, wc.h)(LJ), sJ = (0, Oe.d)(LJ[0], JJ, cJ), nJ = (0, Oe.d)(LJ[1], ZJ, eJ);
-          qJ.gameBridge.send("setChunkAddDistance", {
-            horizontal: sJ,
-            vertical: nJ
+        }), [nX, zX]), (0, fX.useLayoutEffect)((() => {
+          yX.current && (yX.current.scrollTop = 0)
+        }), [ZX, RX]), (0, fX.useEffect)((() => {
+          "updateLog" === ZX && (0, uX.b)().then(FX)
+        }), [ZX]), (0, fX.useEffect)((() => {
+          if ((0, pC.E)(SX)) return;
+          const [XX, RX] = (0, YC.g)(), [CX, fX] = (0, jC.g)(SX), aX = (0, lf.g)(SX[0], XX, CX), nX = (0, lf.g)(SX[1], RX, fX);
+          QX.gameBridge.send("setChunkAddDistance", {
+            horizontal: aX,
+            vertical: nX
           })
-        }), [LJ]);
-        const OJ = (0, eJ.useCallback)((async () => {
-          zJ && (await zJ(), QJ(null))
-        }), [zJ]);
+        }), [SX]);
+        const KX = (0, fX.useCallback)((async () => {
+          VX && (await VX(), MX(null))
+        }), [VX]);
 
-        function KJ() {
-          bJ.d.set({
+        function qX() {
+          WX.d.set({
             openEverythingMenuName: null
           })
         }
-        return (0, eJ.useEffect)((() => {
-          cJ((() => OJ))
-        }), [OJ, cJ]), (0, hJ.jsxs)("div", {
+        return (0, fX.useEffect)((() => {
+          CX((() => KX))
+        }), [KX, CX]), (0, dX.jsxs)("div", {
           className: "SettingsMenu Menu",
-          style: ZJ ? {} : {
+          style: RX ? {} : {
             display: "none"
           },
-          children: [(0, hJ.jsx)("div", {
-            ref: MJ,
+          children: [(0, dX.jsx)("div", {
+            ref: kX,
             className: "MenuSideBar",
-            children: (0, hJ.jsx)("div", {
+            children: (0, dX.jsx)("div", {
               className: "MenuSideBarBody",
-              children: (0, hJ.jsx)(SJ, {
-                items: uJ.map((JJ => {
-                  const ZJ = Ke[JJ].icon;
+              children: (0, dX.jsx)(hX, {
+                items: vX.map((XX => {
+                  const RX = Yf[XX].icon;
                   return {
-                    id: JJ,
-                    faIcon: "string" === typeof ZJ ? ZJ : void 0,
-                    iconElement: "string" === typeof ZJ ? void 0 : (0, hJ.jsx)(ZJ, {}),
-                    title: iJ(Ke[JJ].displayName),
+                    id: XX,
+                    faIcon: "string" === typeof RX ? RX : void 0,
+                    iconElement: "string" === typeof RX ? void 0 : (0, dX.jsx)(RX, {}),
+                    title: cX(Yf[XX].displayName),
                     redDot: !1
                   }
                 })),
-                selectedItemId: EJ,
-                onClick: JJ => {
-                  !async function(JJ) {
-                    await OJ(), vJ(JJ), Ws.set(AJ, JJ)
-                  }(JJ)
+                selectedItemId: ZX,
+                onClick: XX => {
+                  !async function(XX) {
+                    await KX(), BX(XX), oa.set(zX, XX)
+                  }(XX)
                 }
               })
             })
-          }), (0, hJ.jsxs)("div", {
-            ref: dJ,
+          }), (0, dX.jsxs)("div", {
+            ref: yX,
             className: "MenuBody SettingsMenuRight",
-            children: ["account" === EJ && (0, hJ.jsx)(yZ, {
-              showing: ZJ,
-              inGame: AJ
-            }), "general" === EJ && (0, hJ.jsx)(Jc, {
-              inGame: AJ
-            }), "audio" === EJ && (0, hJ.jsx)(Zc, {}), "notifications" === EJ && (0, hJ.jsx)(Ic, {}), "graphics" === EJ && (0, hJ.jsx)(lc, {
-              minChunkAddDist: null !== LJ && void 0 !== LJ ? LJ : [2, 2],
-              getValue: kc,
-              onChange: dc,
-              setApplySettingsCallback: QJ
-            }), "controls" === EJ && (0, hJ.jsx)(yc.h, {}), "crosshair" === EJ && (0, hJ.jsx)(ze, {
-              showing: ZJ
-            }), "controller" === EJ && pJ.featureFlags.useControllerSupport && (0, hJ.jsx)(Qe.e, {}), pJ.featureFlags.settings.canChangeTexturePack && "texturePack" === EJ && (0, hJ.jsx)(Ge.c, {
-              setApplySettingsCallback: QJ
-            }), pJ.featureFlags.settings.canUseShaderPacks && "QC" === EJ && (0, hJ.jsx)(eJ.Suspense, {
+            children: ["account" === ZX && (0, dX.jsx)(DR, {
+              showing: RX,
+              inGame: zX
+            }), "general" === ZX && (0, dX.jsx)(XC, {
+              inGame: zX
+            }), "audio" === ZX && (0, dX.jsx)(RC, {}), "notifications" === ZX && (0, dX.jsx)(uC, {}), "graphics" === ZX && (0, dX.jsx)(lC, {
+              minChunkAddDist: null !== SX && void 0 !== SX ? SX : [2, 2],
+              getValue: xC,
+              onChange: yC,
+              setApplySettingsCallback: MX
+            }), "controls" === ZX && (0, dX.jsx)(DC.h, {}), "crosshair" === ZX && (0, dX.jsx)(Uf, {
+              showing: RX
+            }), "controller" === ZX && bX.featureFlags.useControllerSupport && (0, dX.jsx)(Ff.c, {}), bX.featureFlags.settings.canChangeTexturePack && "texturePack" === ZX && (0, dX.jsx)(yf.c, {
+              setApplySettingsCallback: MX
+            }), bX.featureFlags.settings.canUseShaderPacks && "VG" === ZX && (0, dX.jsx)(fX.Suspense, {
               fallback: null,
-              children: (0, hJ.jsx)(ss, {
-                setApplySettingsCallback: QJ
+              children: (0, dX.jsx)(na, {
+                setApplySettingsCallback: MX
               })
-            }), "updateLog" === EJ && (0, hJ.jsx)("div", {
+            }), "updateLog" === ZX && (0, dX.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, hJ.jsx)("div", {
+              children: (0, dX.jsx)("div", {
                 className: "UpdateLogsContainer",
-                children: VJ.map(((JJ, ZJ) => (0, hJ.jsx)(jJ.c, {
-                  updateLog: JJ,
-                  index: ZJ,
-                  close: KJ
-                }, ZJ)))
+                children: UX.map(((XX, RX) => (0, dX.jsx)(TX.c, {
+                  updateLog: XX,
+                  index: RX,
+                  close: qX
+                }, RX)))
               })
-            }), "information" === EJ && (0, hJ.jsx)("div", {
+            }), "information" === ZX && (0, dX.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, hJ.jsx)(eJ.Suspense, {
+              children: (0, dX.jsx)(fX.Suspense, {
                 fallback: null,
-                children: (0, hJ.jsx)(es, {})
+                children: (0, dX.jsx)(aa, {})
               })
-            }), "alternativeDomains" === EJ && (0, hJ.jsxs)("div", {
+            }), "alternativeDomains" === ZX && (0, dX.jsxs)("div", {
               className: "SettingsMenuRightInner",
-              children: [(0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)("div", {
                 className: "AlternativeDomainsTitle",
-                children: iJ("settingsMenu:unblockedDomainsDescription")
-              }), (0, hJ.jsx)("div", {
+                children: cX("settingsMenu:unblockedDomainsDescription")
+              }), (0, dX.jsx)("div", {
                 className: "AlternativeDomainsList",
-                children: kJ.current.map((JJ => (0, hJ.jsxs)(FJ.e, {
+                children: xX.current.map((XX => (0, dX.jsxs)(LX.d, {
                   onClick: () => {
-                    window.open(`https://${JJ}`)
+                    window.open(`https://${XX}`)
                   },
-                  children: [(0, hJ.jsx)(PJ.e, {
+                  children: [(0, dX.jsx)(oX.c, {
                     name: "arrow-up-right-from-square"
-                  }), " ", JJ]
-                }, JJ)))
+                  }), " ", XX]
+                }, XX)))
               })]
-            }), "replayViewer" === EJ && (0, hJ.jsx)(ue, {}), "developerTools" === EJ && (0, hJ.jsx)("div", {
+            }), "replayViewer" === ZX && (0, dX.jsx)(qf, {}), "developerTools" === ZX && (0, dX.jsx)("div", {
               className: "SettingsMenuRightInner",
-              children: (0, hJ.jsx)(HJ, {
-                setApplySettingsCallback: QJ
+              children: (0, dX.jsx)(JX, {
+                setApplySettingsCallback: MX
               })
-            }), null !== zJ && (0, hJ.jsx)("div", {
+            }), null !== VX && (0, dX.jsx)("div", {
               className: "SettingsMenuRightFooter",
-              children: (0, hJ.jsx)(FJ.e, {
+              children: (0, dX.jsx)(LX.d, {
                 className: "SettingsMenuRightFooterButton",
-                onClick: OJ,
-                children: iJ("general:apply")
+                onClick: KX,
+                children: cX("general:apply")
               })
             })]
           })]
         })
       }));
-    var xs = cJ(3791),
-      Fs = cJ(1666),
-      is = cJ(3311),
-      hs = cJ(5119);
-    const Ss = (0, eJ.lazy)((() => Promise.resolve().then((() => cJ(5479))).then((JJ => (JJ.needGameClientAfterPaint(), (0, xs.c)((JJ => JJ.loadCharacterCustomisationUI()), (JJ => JJ.CharacterCustomisationUI))))))),
-      Rs = "openCustomisationTab";
+    var La = CX(3719),
+      ca = CX(1727),
+      da = CX(3305),
+      ha = CX(5013);
+    const Pa = (0, fX.lazy)((() => Promise.resolve().then((() => CX(5358))).then((XX => (XX.needGameClientAfterPaint(), (0, La.b)((XX => XX.loadCharacterCustomisationUI()), (XX => XX.CharacterCustomisationUI))))))),
+      Ga = "openCustomisationTab";
 
-    function Cs(JJ) {
-      var ZJ, cJ, sJ;
+    function Na(XX) {
+      var RX, CX, aX;
       let {
-        show: nJ
-      } = JJ;
+        show: nX
+      } = XX;
       const {
-        userContext: WJ
-      } = (0, CJ.b)(), PJ = (0, yJ.usePurchasesAllowed)(), xJ = (0, eJ.useRef)(null);
-      var FJ, iJ;
-      WJ !== vJ.NULL_USER_CONTEXT && (null === (ZJ = xJ.current) || void 0 === ZJ ? void 0 : ZJ.whamm) !== WJ.whamm && (xJ.current = {
-        whamm: WJ.whamm,
-        mountKey: (null !== (FJ = null === (iJ = xJ.current) || void 0 === iJ ? void 0 : iJ.mountKey) && void 0 !== FJ ? FJ : -1) + 1
+        userContext: AX
+      } = (0, GX.e)(), oX = (0, DX.usePurchasesAllowed)(), iX = (0, fX.useRef)(null);
+      var LX, cX;
+      AX !== BX.NULL_USER_CONTEXT && (null === (RX = iX.current) || void 0 === RX ? void 0 : RX.whamm) !== AX.whamm && (iX.current = {
+        whamm: AX.whamm,
+        mountKey: (null !== (LX = null === (cX = iX.current) || void 0 === cX ? void 0 : cX.mountKey) && void 0 !== LX ? LX : -1) + 1
       });
-      const [RJ, tJ] = (0, eJ.useState)("characters");
-      if ((0, ec.f)(Rs, tJ), !nJ) return null;
-      const gJ = null !== (0, Fs.h)(Date.now()),
-        pJ = WJ.getOwnedCosmeticPacks(),
-        qJ = QZ.Sb.filter((JJ => "pet" === JJ || "aura" === JJ ? gJ || (0, is.r)(JJ).some((ZJ => ZJ !== `${JJ}_none` && (0, is.H)(JJ, ZJ, pJ))) : "cape" !== JJ && "nameColour" !== JJ || (0, uJ.e)(WJ.getPlayerRanks()) || PJ)).map((JJ => ({
-          id: JJ,
-          faIcon: QZ.E[JJ],
-          title: QZ.H[JJ],
+      const [PX, NX] = (0, fX.useState)("characters");
+      if ((0, fC.c)(Ga, NX), !nX) return null;
+      const eX = null !== (0, ca.g)(Date.now()),
+        bX = AX.getOwnedCosmeticPacks(),
+        QX = MR.Yb.filter((XX => "pet" === XX || "aura" === XX ? eX || (0, da.q)(XX).some((RX => RX !== `${XX}_none` && (0, da.G)(XX, RX, bX))) : "cape" !== XX && "nameColour" !== XX || (0, vX.e)(AX.getPlayerRanks()) || oX)).map((XX => ({
+          id: XX,
+          faIcon: MR.E[XX],
+          title: MR.F[XX],
           redDot: !1
         })));
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "Menu CharCustomisation",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "MenuSideBar",
-          children: (0, hJ.jsx)(SJ, {
-            items: qJ,
-            selectedItemId: RJ,
-            onClick: JJ => {
-              tJ(JJ)
+          children: (0, dX.jsx)(hX, {
+            items: QX,
+            selectedItemId: PX,
+            onClick: XX => {
+              NX(XX)
             }
           })
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "MenuBody",
-          children: (0, hJ.jsx)(eJ.Suspense, {
-            fallback: (0, hJ.jsx)("div", {
+          children: (0, dX.jsx)(fX.Suspense, {
+            fallback: (0, dX.jsx)("div", {
               className: "CharacterCustomisationLoading",
-              children: (0, hJ.jsx)(LJ.d, {})
+              children: (0, dX.jsx)(SX.c, {})
             }),
-            children: (0, hJ.jsx)(Ss, {
-              selectedTab: RJ,
-              noWebGlFallback: gs
-            }, null !== (cJ = null === (sJ = xJ.current) || void 0 === sJ ? void 0 : sJ.mountKey) && void 0 !== cJ ? cJ : 0)
+            children: (0, dX.jsx)(Pa, {
+              selectedTab: PX,
+              noWebGlFallback: ba
+            }, null !== (CX = null === (aX = iX.current) || void 0 === aX ? void 0 : aX.mountKey) && void 0 !== CX ? CX : 0)
           })
         })]
       })
     }
 
-    function ts() {
+    function ea() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsx)("div", {
+        t: XX
+      } = (0, AX.E)();
+      return (0, dX.jsx)("div", {
         className: "CharacterCustomisationNoWebGl SmallTextBold",
-        children: JJ((0, hs.e)((0, hs.d)()))
+        children: XX((0, ha.f)((0, ha.e)()))
       })
     }
-    const gs = (0, hJ.jsx)(ts, {});
-    var ps = cJ(1561),
-      qs = cJ(1564),
-      Is = cJ(35462),
-      ws = cJ(5337),
-      Ls = cJ(4745),
-      As = cJ(4813),
-      bs = cJ(10071),
-      Es = cJ(35465),
-      Hs = cJ(35476),
-      as = cJ(2072),
-      vs = cJ(2046),
-      zs = cJ(5787),
-      Qs = cJ(1294),
-      Vs = cJ(1247),
-      Gs = cJ(1792),
-      ks = cJ(10146),
-      ds = cJ(3490),
-      Ms = cJ(3496);
+    const ba = (0, dX.jsx)(ea, {});
+    var Qa = CX(1607),
+      Ta = CX(1616),
+      ua = CX(35490),
+      ja = CX(5233),
+      Sa = CX(4652),
+      za = CX(4724),
+      Wa = CX(9957),
+      Za = CX(35492),
+      Ja = CX(35499),
+      pa = CX(2124),
+      Ba = CX(2113),
+      Va = CX(5640),
+      Ma = CX(1344),
+      Ua = CX(1314),
+      Fa = CX(1851),
+      xa = CX(10039),
+      ya = CX(3470),
+      ka = CX(3472);
 
-    function Ys(JJ) {
-      return JJ ? Object.keys(JJ).sort(((ZJ, cJ) => {
-        var eJ, sJ, nJ, WJ;
-        const PJ = (null !== (eJ = null === (sJ = JJ[cJ]) || void 0 === sJ ? void 0 : sJ.sortPriority) && void 0 !== eJ ? eJ : 0) - (null !== (nJ = null === (WJ = JJ[ZJ]) || void 0 === WJ ? void 0 : WJ.sortPriority) && void 0 !== nJ ? nJ : 0);
-        return 0 !== PJ ? PJ : ZJ.localeCompare(cJ)
+    function ma(XX) {
+      return XX ? Object.keys(XX).sort(((RX, CX) => {
+        var fX, aX, nX, AX;
+        const oX = (null !== (fX = null === (aX = XX[CX]) || void 0 === aX ? void 0 : aX.sortPriority) && void 0 !== fX ? fX : 0) - (null !== (nX = null === (AX = XX[RX]) || void 0 === AX ? void 0 : AX.sortPriority) && void 0 !== nX ? nX : 0);
+        return 0 !== oX ? oX : RX.localeCompare(CX)
       })) : []
     }
-    const us = [{
+    const va = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -3206,241 +3206,241 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Os(JJ) {
+    function Ka(XX) {
       for (const {
-          threshold: ZJ,
-          suffix: cJ
+          threshold: RX,
+          suffix: CX
         }
-        of us)
-        if (JJ >= ZJ) {
-          const eJ = JJ / ZJ;
-          return eJ >= 100 ? `${Math.floor(eJ)}${cJ}` : eJ >= 10 ? `${eJ.toFixed(1).replace(/\.0$/,"")}${cJ}` : `${eJ.toFixed(2).replace(/\.?0+$/,"")}${cJ}`
-        } return String(JJ)
+        of va)
+        if (XX >= RX) {
+          const fX = XX / RX;
+          return fX >= 100 ? `${Math.floor(fX)}${CX}` : fX >= 10 ? `${fX.toFixed(1).replace(/\.0$/,"")}${CX}` : `${fX.toFixed(2).replace(/\.?0+$/,"")}${CX}`
+        } return String(XX)
     }
-    var Ks = cJ(4317);
-    const ls = {
+    var qa = CX(4226);
+    const la = {
         normal: "0.8em",
         big: "1em"
       },
-      Ns = (0, eJ.memo)((function(JJ) {
+      Ya = (0, fX.memo)((function(XX) {
         let {
-          item: ZJ,
-          amount: cJ = 0,
-          size: eJ = "normal",
-          tier: sJ = null
-        } = JJ;
-        return (0, hJ.jsx)("div", {
-          className: nJ()("SmpSlot", `SmpSlot-${eJ}`),
-          children: ZJ && (0, hJ.jsx)(as.b, {
-            itemName: ZJ,
-            amount: cJ > 1 ? cJ : 0,
-            amountFontSize: ls[eJ],
-            enchantmentTier: sJ
+          item: RX,
+          amount: CX = 0,
+          size: fX = "normal",
+          tier: aX = null
+        } = XX;
+        return (0, dX.jsx)("div", {
+          className: nX()("SmpSlot", `SmpSlot-${fX}`),
+          children: RX && (0, dX.jsx)(pa.b, {
+            itemName: RX,
+            amount: CX > 1 ? CX : 0,
+            amountFontSize: la[fX],
+            enchantmentTier: aX
           })
         })
       }));
 
-    function ys(JJ) {
+    function Da(XX) {
       let {
-        amount: ZJ,
-        exact: cJ = !1,
-        className: eJ
-      } = JJ;
-      return (0, hJ.jsxs)("span", {
-        className: nJ()("SmpGold", eJ),
-        children: [(0, hJ.jsx)("span", {
+        amount: RX,
+        exact: CX = !1,
+        className: fX
+      } = XX;
+      return (0, dX.jsxs)("span", {
+        className: nX()("SmpGold", fX),
+        children: [(0, dX.jsx)("span", {
           className: "SmpCoin",
-          children: (0, hJ.jsx)(as.b, {
+          children: (0, dX.jsx)(pa.b, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), cJ ? ZJ.toLocaleString("en-US") : Os(ZJ)]
+        }), CX ? RX.toLocaleString("en-US") : Ka(RX)]
       })
     }
 
-    function Ds(JJ) {
+    function Ia(XX) {
       let {
-        count: ZJ = 5,
-        grid: cJ = !1
-      } = JJ;
-      return (0, hJ.jsx)("div", {
-        className: cJ ? "SmpCardGrid" : "SmpList",
+        count: RX = 5,
+        grid: CX = !1
+      } = XX;
+      return (0, dX.jsx)("div", {
+        className: CX ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: ZJ
-        }, ((JJ, ZJ) => (0, hJ.jsxs)("div", {
-          className: nJ()(cJ ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, hJ.jsx)("div", {
-            className: nJ()("SmpSlot", cJ ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, hJ.jsxs)("div", {
+          length: RX
+        }, ((XX, RX) => (0, dX.jsxs)("div", {
+          className: nX()(CX ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, dX.jsx)("div", {
+            className: nX()("SmpSlot", CX ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, dX.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, hJ.jsx)("b", {}), (0, hJ.jsx)("small", {})]
-          }), (0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("b", {}), (0, dX.jsx)("small", {})]
+          }), (0, dX.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, ZJ)))
+        }, RX)))
       })
     }
 
-    function Bs(JJ) {
+    function wa(XX) {
       let {
-        title: ZJ,
-        children: cJ
-      } = JJ;
-      return (0, hJ.jsxs)("div", {
+        title: RX,
+        children: CX
+      } = XX;
+      return (0, dX.jsxs)("div", {
         className: "SmpEmpty",
-        children: [(0, hJ.jsx)("b", {
-          children: ZJ
-        }), cJ && (0, hJ.jsx)("small", {
-          children: cJ
+        children: [(0, dX.jsx)("b", {
+          children: RX
+        }), CX && (0, dX.jsx)("small", {
+          children: CX
         })]
       })
     }
 
-    function rs(JJ) {
+    function Ha(XX) {
       let {
-        entry: ZJ
-      } = JJ;
-      return (0, hJ.jsx)(Bs, {
-        title: (0, hJ.jsx)(vs.b, {
-          text: ZJ.item.customTitle
+        entry: RX
+      } = XX;
+      return (0, dX.jsx)(wa, {
+        title: (0, dX.jsx)(Ba.e, {
+          text: RX.item.customTitle
         }),
-        children: (0, hJ.jsx)(vs.b, {
-          text: ZJ.item.description
+        children: (0, dX.jsx)(Ba.e, {
+          text: RX.item.description
         })
       })
     }
 
-    function ms(JJ) {
-      return (0, hJ.jsx)(Ks.c, {
-        ...JJ,
-        className: nJ()("SmpChoice", JJ.className),
+    function sa(XX) {
+      return (0, dX.jsx)(qa.c, {
+        ...XX,
+        className: nX()("SmpChoice", XX.className),
         reselectable: !0
       })
     }
 
-    function fs() {
-      return (0, hJ.jsx)("span", {
+    function Oa() {
+      return (0, dX.jsx)("span", {
         className: "SmpLoader",
-        children: (0, hJ.jsx)(LJ.d, {})
+        children: (0, dX.jsx)(SX.c, {})
       })
     }
 
-    function Xs(JJ) {
+    function ga(XX) {
       let {
-        value: ZJ,
-        onChange: cJ,
-        min: sJ = 1,
-        max: nJ,
-        step: WJ = 1,
-        label: PJ
-      } = JJ;
-      const xJ = (0, eJ.useRef)(null),
-        FJ = (0, eJ.useRef)(ZJ);
-      FJ.current = ZJ;
-      const [iJ, SJ] = (0, eJ.useState)(null), RJ = JJ => Math.max(sJ, Math.min(nJ, Math.floor(JJ))), CJ = JJ => {
-        const ZJ = FJ.current,
-          eJ = "function" === typeof WJ ? WJ(ZJ, JJ) : WJ,
-          sJ = RJ(ZJ + eJ * JJ);
-        FJ.current = sJ, cJ(sJ)
+        value: RX,
+        onChange: CX,
+        min: aX = 1,
+        max: nX,
+        step: AX = 1,
+        label: oX
+      } = XX;
+      const iX = (0, fX.useRef)(null),
+        LX = (0, fX.useRef)(RX);
+      LX.current = RX;
+      const [cX, hX] = (0, fX.useState)(null), PX = XX => Math.max(aX, Math.min(nX, Math.floor(XX))), GX = XX => {
+        const RX = LX.current,
+          fX = "function" === typeof AX ? AX(RX, XX) : AX,
+          aX = PX(RX + fX * XX);
+        LX.current = aX, CX(aX)
       };
-      (0, eJ.useEffect)((() => {
-        if (null === iJ) return;
-        let JJ;
-        const ZJ = () => {
-            SJ(null)
+      (0, fX.useEffect)((() => {
+        if (null === cX) return;
+        let XX;
+        const RX = () => {
+            hX(null)
           },
-          cJ = setTimeout((() => {
-            JJ = setInterval((() => {
-              CJ(iJ);
-              const JJ = FJ.current;
-              (iJ > 0 ? JJ >= nJ : JJ <= sJ) && ZJ()
+          CX = setTimeout((() => {
+            XX = setInterval((() => {
+              GX(cX);
+              const XX = LX.current;
+              (cX > 0 ? XX >= nX : XX <= aX) && RX()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", ZJ), window.addEventListener("pointercancel", ZJ), window.addEventListener("blur", ZJ), () => {
-          clearTimeout(cJ), clearInterval(JJ), window.removeEventListener("pointerup", ZJ), window.removeEventListener("pointercancel", ZJ), window.removeEventListener("blur", ZJ)
+        return window.addEventListener("pointerup", RX), window.addEventListener("pointercancel", RX), window.addEventListener("blur", RX), () => {
+          clearTimeout(CX), clearInterval(XX), window.removeEventListener("pointerup", RX), window.removeEventListener("pointercancel", RX), window.removeEventListener("blur", RX)
         }
-      }), [iJ]), (0, eJ.useEffect)((() => {
-        const JJ = xJ.current;
-        JJ && document.activeElement !== JJ && JJ.value !== String(ZJ) && (JJ.value = String(ZJ))
-      }), [ZJ]), (0, eJ.useEffect)((() => {
-        const JJ = xJ.current;
-        if (!JJ) return;
-        const ZJ = () => {
-          JJ.value = String(FJ.current)
+      }), [cX]), (0, fX.useEffect)((() => {
+        const XX = iX.current;
+        XX && document.activeElement !== XX && XX.value !== String(RX) && (XX.value = String(RX))
+      }), [RX]), (0, fX.useEffect)((() => {
+        const XX = iX.current;
+        if (!XX) return;
+        const RX = () => {
+          XX.value = String(LX.current)
         };
-        return JJ.addEventListener("blur", ZJ), () => {
-          JJ.removeEventListener("blur", ZJ)
+        return XX.addEventListener("blur", RX), () => {
+          XX.removeEventListener("blur", RX)
         }
       }), []);
-      const tJ = JJ => (0, hJ.jsx)("button", {
+      const NX = XX => (0, dX.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${JJ>0?"More":"Less"} ${PJ}`,
-        disabled: JJ > 0 ? ZJ >= nJ : ZJ <= sJ,
-        onPointerDown: ZJ => {
-          0 === ZJ.button && (CJ(JJ), SJ(JJ))
+        "aria-label": `${XX>0?"More":"Less"} ${oX}`,
+        disabled: XX > 0 ? RX >= nX : RX <= aX,
+        onPointerDown: RX => {
+          0 === RX.button && (GX(XX), hX(XX))
         },
-        onKeyDown: ZJ => {
-          "Enter" !== ZJ.key && " " !== ZJ.key || CJ(JJ)
+        onKeyDown: RX => {
+          "Enter" !== RX.key && " " !== RX.key || GX(XX)
         },
-        onContextMenu: JJ => {
-          JJ.preventDefault()
+        onContextMenu: XX => {
+          XX.preventDefault()
         },
-        children: JJ > 0 ? "+" : "\u2212"
+        children: XX > 0 ? "+" : "\u2212"
       });
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "SmpStepper",
-        children: [tJ(-1), (0, hJ.jsx)(wJ.d, {
+        children: [NX(-1), (0, dX.jsx)(jX.c, {
           className: "SmpStepperInput",
-          domRef: xJ,
-          defaultValue: String(ZJ),
-          ariaLabel: PJ,
+          domRef: iX,
+          defaultValue: String(RX),
+          ariaLabel: oX,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: JJ => {
-            const ZJ = JJ.replace(/[^\d]/g, "");
-            xJ.current && ZJ !== JJ && (xJ.current.value = ZJ), "" !== ZJ && cJ(RJ(Number(ZJ)))
+          onValueChange: XX => {
+            const RX = XX.replace(/[^\d]/g, "");
+            iX.current && RX !== XX && (iX.current.value = RX), "" !== RX && CX(PX(Number(RX)))
           }
-        }), tJ(1)]
+        }), NX(1)]
       })
     }
 
-    function Us(JJ) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, JJ))) - 1))
+    function Ea(XX) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, XX))) - 1))
     }
-    var Ts = cJ(35483),
-      os = cJ(1266);
-    const Jn = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    os.s, YJ.Wc.length;
+    var ta = CX(35503),
+      ra = CX(1329);
+    const Xn = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    ra.y, mX.ed.length;
     new Map;
-    var Zn = cJ(4588);
+    var Rn = CX(4511);
 
-    function cn(JJ, ZJ) {
-      var cJ;
-      return ZJ && (null === (cJ = JJ[ZJ]) || void 0 === cJ ? void 0 : cJ.smp) || null
+    function Cn(XX, RX) {
+      var CX;
+      return RX && (null === (CX = XX[RX]) || void 0 === CX ? void 0 : CX.smp) || null
     }
 
-    function en(JJ, ZJ) {
-      const cJ = [];
-      for (const sJ of Ys(JJ)) {
-        var eJ;
-        const nJ = JJ[sJ];
-        (null === (eJ = nJ.smp) || void 0 === eJ ? void 0 : eJ.kind) === ZJ && cJ.push({
-          key: sJ,
-          item: nJ,
-          meta: nJ.smp
+    function fn(XX, RX) {
+      const CX = [];
+      for (const aX of ma(XX)) {
+        var fX;
+        const nX = XX[aX];
+        (null === (fX = nX.smp) || void 0 === fX ? void 0 : fX.kind) === RX && CX.push({
+          key: aX,
+          item: nX,
+          meta: nX.smp
         })
       }
-      return cJ
+      return CX
     }
 
-    function sn(JJ, ZJ) {
-      var cJ;
-      return null !== (cJ = en(JJ, ZJ)[0]) && void 0 !== cJ ? cJ : null
+    function an(XX, RX) {
+      var CX;
+      return null !== (CX = fn(XX, RX)[0]) && void 0 !== CX ? CX : null
     }
     const nn = "50% 0% 50% 0%",
-      Wn = [{
+      An = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -3454,746 +3454,746 @@ export const modules = {
         suffix: "s"
       }];
 
-    function Pn(JJ) {
-      const ZJ = JJ - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function Ln(XX) {
+      const RX = XX - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: cJ,
-          suffix: eJ
+          divisor: CX,
+          suffix: fX
         }
-        of Wn)
-        if (ZJ >= cJ) return `${Math.floor(ZJ/cJ)}${eJ}`;
+        of An)
+        if (RX >= CX) return `${Math.floor(RX/CX)}${fX}`;
       return "<1s"
     }
 
-    function xn(JJ) {
-      const ZJ = JJ.map(bs.h),
-        cJ = [];
-      return ZJ.forEach(((JJ, eJ) => {
-        const sJ = function(JJ) {
-            const ZJ = JJ.match(/\d+/);
-            return ZJ ? Number(ZJ[0]) : 0
-          }(JJ),
-          nJ = eJ === ZJ.length - 1;
-        (nJ || 1 === sJ || 10 === sJ || 100 === sJ) && cJ.push({
-          label: JJ,
-          quantity: sJ,
-          isAll: nJ
+    function cn(XX) {
+      const RX = XX.map(Wa.h),
+        CX = [];
+      return RX.forEach(((XX, fX) => {
+        const aX = function(XX) {
+            const RX = XX.match(/\d+/);
+            return RX ? Number(RX[0]) : 0
+          }(XX),
+          nX = fX === RX.length - 1;
+        (nX || 1 === aX || 10 === aX || 100 === aX) && CX.push({
+          label: XX,
+          quantity: aX,
+          isAll: nX
         })
-      })), cJ
+      })), CX
     }
-    let Fn = null;
+    let dn = null;
 
-    function hn(JJ, ZJ) {
-      const cJ = ZJ.trim().toLowerCase();
-      if (!cJ) return [];
-      const eJ = JJ => {
-          if (JJ === cJ) return 0;
-          if (JJ.startsWith(cJ)) return 1;
-          const ZJ = JJ.indexOf(cJ);
-          return -1 === ZJ ? -1 : 2 + ZJ
+    function hn(XX, RX) {
+      const CX = RX.trim().toLowerCase();
+      if (!CX) return [];
+      const fX = XX => {
+          if (XX === CX) return 0;
+          if (XX.startsWith(CX)) return 1;
+          const RX = XX.indexOf(CX);
+          return -1 === RX ? -1 : 2 + RX
         },
-        sJ = [];
-      for (const PJ of JJ) {
-        const JJ = [eJ(PJ.lowerLabel), eJ(PJ.lowerName)].filter((JJ => -1 !== JJ));
-        JJ.length && sJ.push({
-          item: PJ,
-          rank: Math.min(...JJ)
+        aX = [];
+      for (const oX of XX) {
+        const XX = [fX(oX.lowerLabel), fX(oX.lowerName)].filter((XX => -1 !== XX));
+        XX.length && aX.push({
+          item: oX,
+          rank: Math.min(...XX)
         })
       }
-      if (sJ.length > 0) return sJ.sort(((JJ, ZJ) => JJ.rank - ZJ.rank)).map((JJ => JJ.item));
-      const nJ = [...cJ],
-        WJ = JJ => {
-          let ZJ = 0;
-          for (const cJ of nJ) {
-            if (ZJ = JJ.indexOf(cJ, ZJ), -1 === ZJ) return !1;
-            ZJ++
+      if (aX.length > 0) return aX.sort(((XX, RX) => XX.rank - RX.rank)).map((XX => XX.item));
+      const nX = [...CX],
+        AX = XX => {
+          let RX = 0;
+          for (const CX of nX) {
+            if (RX = XX.indexOf(CX, RX), -1 === RX) return !1;
+            RX++
           }
           return !0
         };
-      return JJ.filter((JJ => WJ(JJ.lowerLabel) || WJ(JJ.lowerName)))
+      return XX.filter((XX => AX(XX.lowerLabel) || AX(XX.lowerName)))
     }
 
-    function Sn(JJ, ZJ) {
-      var cJ;
-      return null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ[ZJ]) && void 0 !== cJ ? cJ : ZJ
+    function Pn(XX, RX) {
+      var CX;
+      return null !== (CX = null === XX || void 0 === XX ? void 0 : XX[RX]) && void 0 !== CX ? CX : RX
     }
 
-    function Rn(JJ, ZJ) {
-      const cJ = JJ.userInput;
-      return void 0 !== ZJ && "dropdown" === (null === cJ || void 0 === cJ ? void 0 : cJ.type) && cJ.dropdownOptions.map(bs.h).includes(ZJ) ? ZJ : function(JJ) {
-        const ZJ = JJ.userInput;
-        if ("dropdown" !== (null === ZJ || void 0 === ZJ ? void 0 : ZJ.type) || 0 === ZJ.dropdownOptions.length) return null;
-        const cJ = ZJ.dropdownOptions.map(bs.h);
-        return ZJ.initialValue && cJ.includes(ZJ.initialValue) ? ZJ.initialValue : cJ[cJ.length - 1]
-      }(JJ)
+    function Gn(XX, RX) {
+      const CX = XX.userInput;
+      return void 0 !== RX && "dropdown" === (null === CX || void 0 === CX ? void 0 : CX.type) && CX.dropdownOptions.map(Wa.h).includes(RX) ? RX : function(XX) {
+        const RX = XX.userInput;
+        if ("dropdown" !== (null === RX || void 0 === RX ? void 0 : RX.type) || 0 === RX.dropdownOptions.length) return null;
+        const CX = RX.dropdownOptions.map(Wa.h);
+        return RX.initialValue && CX.includes(RX.initialValue) ? RX.initialValue : CX[CX.length - 1]
+      }(XX)
     }
 
-    function Cn(JJ) {
-      return void 0 === JJ ? "" : JSON.stringify(JJ)
+    function Nn(XX) {
+      return void 0 === XX ? "" : JSON.stringify(XX)
     }
-    const tn = (0, eJ.createContext)(null);
+    const en = (0, fX.createContext)(null);
 
-    function gn() {
-      return (0, eJ.useContext)(tn)
+    function bn() {
+      return (0, fX.useContext)(en)
     }
-    var pn = cJ(3874);
-    const qn = (0, eJ.memo)((function(JJ) {
+    var Qn = CX(3796);
+    const Tn = (0, fX.memo)((function(XX) {
         let {
-          name: ZJ,
-          label: cJ,
-          onPick: eJ
-        } = JJ;
-        return (0, hJ.jsxs)("button", {
+          name: RX,
+          label: CX,
+          onPick: fX
+        } = XX;
+        return (0, dX.jsxs)("button", {
           type: "button",
           className: "SmpCatalogueTile",
-          title: cJ,
+          title: CX,
           onClick: () => {
-            eJ(ZJ)
+            fX(RX)
           },
-          children: [(0, hJ.jsx)(Ns, {
-            item: ZJ,
+          children: [(0, dX.jsx)(Ya, {
+            item: RX,
             size: "big"
-          }), (0, hJ.jsx)("span", {
-            children: cJ
+          }), (0, dX.jsx)("span", {
+            children: CX
           })]
         })
       })),
-      jn = (0, eJ.memo)((function(JJ) {
+      un = (0, fX.memo)((function(XX) {
         let {
-          items: ZJ,
-          query: cJ,
-          onPick: sJ
-        } = JJ;
+          items: RX,
+          query: CX,
+          onPick: aX
+        } = XX;
         const {
-          t: nJ
-        } = (0, WJ.y)(), [PJ, xJ] = (0, eJ.useState)(new Set), FJ = (0, eJ.useMemo)((() => function(JJ) {
-          const ZJ = new Map;
-          for (const cJ of JJ) {
-            let JJ = ZJ.get(cJ.category);
-            JJ || (JJ = [], ZJ.set(cJ.category, JJ)), JJ.push(cJ)
+          t: nX
+        } = (0, AX.E)(), [oX, iX] = (0, fX.useState)(new Set), LX = (0, fX.useMemo)((() => function(XX) {
+          const RX = new Map;
+          for (const CX of XX) {
+            let XX = RX.get(CX.category);
+            XX || (XX = [], RX.set(CX.category, XX)), XX.push(CX)
           }
-          return [...Jn, "other"].filter((JJ => ZJ.has(JJ))).map((JJ => ({
-            category: JJ,
-            items: ZJ.get(JJ)
+          return [...Xn, "other"].filter((XX => RX.has(XX))).map((XX => ({
+            category: XX,
+            items: RX.get(XX)
           })))
-        }(ZJ)), [ZJ]), iJ = (0, eJ.useMemo)((() => hn(ZJ, cJ).slice(0, 60)), [ZJ, cJ]);
-        return cJ.trim() ? 0 === iJ.length ? (0, hJ.jsx)(Bs, {
-          title: nJ("smpShop:noItemsFound", {
-            query: cJ.trim()
+        }(RX)), [RX]), cX = (0, fX.useMemo)((() => hn(RX, CX).slice(0, 60)), [RX, CX]);
+        return CX.trim() ? 0 === cX.length ? (0, dX.jsx)(wa, {
+          title: nX("smpShop:noItemsFound", {
+            query: CX.trim()
           }),
-          children: nJ("smpShop:tryShorterName")
-        }) : (0, hJ.jsx)(pn.e, {
+          children: nX("smpShop:tryShorterName")
+        }) : (0, dX.jsx)(Qn.b, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
           rootMargin: nn,
-          observerUpdateDeps: [cJ],
-          children: iJ.map((JJ => (0, hJ.jsx)(qn, {
-            name: JJ.name,
-            label: JJ.label,
-            onPick: sJ
-          }, JJ.name)))
-        }) : (0, hJ.jsx)(hJ.Fragment, {
-          children: FJ.map((JJ => {
+          observerUpdateDeps: [CX],
+          children: cX.map((XX => (0, dX.jsx)(Tn, {
+            name: XX.name,
+            label: XX.label,
+            onPick: aX
+          }, XX.name)))
+        }) : (0, dX.jsx)(dX.Fragment, {
+          children: LX.map((XX => {
             let {
-              category: ZJ,
-              items: cJ
-            } = JJ;
-            const eJ = PJ.has(ZJ) || cJ.length <= 48,
-              WJ = eJ ? cJ : cJ.slice(0, 48);
-            return (0, hJ.jsxs)("section", {
+              category: RX,
+              items: CX
+            } = XX;
+            const fX = oX.has(RX) || CX.length <= 48,
+              AX = fX ? CX : CX.slice(0, 48);
+            return (0, dX.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, hJ.jsxs)("h4", {
-                children: [nJ("other" === ZJ ? "smpShop:otherItems" : `creativeInventory:${ZJ}`), !eJ && (0, hJ.jsx)("button", {
+              children: [(0, dX.jsxs)("h4", {
+                children: [nX("other" === RX ? "smpShop:otherItems" : `creativeInventory:${RX}`), !fX && (0, dX.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    xJ(new Set([...PJ, ZJ]))
+                    iX(new Set([...oX, RX]))
                   },
-                  children: nJ("smpShop:showAll", {
-                    count: cJ.length
+                  children: nX("smpShop:showAll", {
+                    count: CX.length
                   })
                 })]
-              }), (0, hJ.jsx)(pn.e, {
+              }), (0, dX.jsx)(Qn.b, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
                 rootMargin: nn,
-                observerUpdateDeps: [eJ],
-                children: WJ.map((JJ => (0, hJ.jsx)(qn, {
-                  name: JJ.name,
-                  label: JJ.label,
-                  onPick: sJ
-                }, JJ.name)))
+                observerUpdateDeps: [fX],
+                children: AX.map((XX => (0, dX.jsx)(Tn, {
+                  name: XX.name,
+                  label: XX.label,
+                  onPick: aX
+                }, XX.name)))
               })]
-            }, ZJ)
+            }, RX)
           }))
         })
       }));
 
-    function In(JJ, ZJ) {
+    function jn(XX, RX) {
       const {
-        searched: cJ,
-        shown: sJ,
-        searchFor: nJ,
-        loading: WJ
-      } = function(JJ, ZJ) {
-        var cJ;
-        const sJ = gn(),
-          [nJ, WJ] = (0, eJ.useState)(void 0),
-          PJ = (0, eJ.useRef)(void 0),
-          xJ = (0, eJ.useRef)(0),
-          FJ = (0, eJ.useRef)(void 0),
-          iJ = null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ.meta.item) && void 0 !== cJ ? cJ : null,
-          hJ = !!JJ && sJ.isPending(JJ.key);
-        (0, eJ.useEffect)((() => {
-          if (!JJ || hJ || !ZJ || void 0 === nJ || nJ === iJ) return;
-          const cJ = nJ === PJ.current && sJ.gaveUpAt(JJ.key) > xJ.current && FJ.current !== nJ;
-          (nJ !== PJ.current || cJ) && sJ.act(JJ.key, null !== nJ && void 0 !== nJ ? nJ : "*", cJ) && (cJ && (FJ.current = nJ), PJ.current = nJ, xJ.current = Date.now())
-        }), [JJ, hJ, ZJ, nJ, iJ, sJ]);
-        const SJ = (0, eJ.useCallback)((JJ => {
-            PJ.current = void 0, FJ.current = void 0, WJ(JJ)
+        searched: CX,
+        shown: aX,
+        searchFor: nX,
+        loading: AX
+      } = function(XX, RX) {
+        var CX;
+        const aX = bn(),
+          [nX, AX] = (0, fX.useState)(void 0),
+          oX = (0, fX.useRef)(void 0),
+          iX = (0, fX.useRef)(0),
+          LX = (0, fX.useRef)(void 0),
+          cX = null !== (CX = null === XX || void 0 === XX ? void 0 : XX.meta.item) && void 0 !== CX ? CX : null,
+          dX = !!XX && aX.isPending(XX.key);
+        (0, fX.useEffect)((() => {
+          if (!XX || dX || !RX || void 0 === nX || nX === cX) return;
+          const CX = nX === oX.current && aX.gaveUpAt(XX.key) > iX.current && LX.current !== nX;
+          (nX !== oX.current || CX) && aX.act(XX.key, null !== nX && void 0 !== nX ? nX : "*", CX) && (CX && (LX.current = nX), oX.current = nX, iX.current = Date.now())
+        }), [XX, dX, RX, nX, cX, aX]);
+        const hX = (0, fX.useCallback)((XX => {
+            oX.current = void 0, LX.current = void 0, AX(XX)
           }), []),
-          RJ = void 0 !== nJ && nJ !== iJ && (hJ || PJ.current !== nJ);
+          PX = void 0 !== nX && nX !== cX && (dX || oX.current !== nX);
         return {
-          searched: iJ,
-          shown: RJ ? nJ : iJ,
-          searchFor: SJ,
-          loading: RJ || hJ || null !== iJ && !ZJ
+          searched: cX,
+          shown: PX ? nX : cX,
+          searchFor: hX,
+          loading: PX || dX || null !== cX && !RX
         }
-      }(JJ, ZJ), PJ = (0, eJ.useMemo)((() => function() {
-        var JJ;
-        let ZJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          eJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const sJ = `${(0,Zn.h)()}\x1f${ZJ.join("\x1e")}\x1f${cJ.join("\x1e")}\x1f${JSON.stringify(eJ)}`;
-        if ((null === (JJ = Fn) || void 0 === JJ ? void 0 : JJ.key) === sJ) return Fn.items;
-        const nJ = new Set(cJ),
-          WJ = new Set,
-          PJ = [],
-          xJ = (JJ, ZJ) => {
-            var cJ;
-            if (!JJ || WJ.has(JJ) || nJ.has(JJ)) return;
-            WJ.add(JJ);
-            const sJ = null !== (cJ = eJ[JJ]) && void 0 !== cJ ? cJ : JJ;
-            PJ.push({
-              name: JJ,
-              label: sJ,
-              lowerLabel: sJ.toLowerCase(),
-              lowerName: JJ.toLowerCase(),
-              category: ZJ
+      }(XX, RX), oX = (0, fX.useMemo)((() => function() {
+        var XX;
+        let RX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const aX = `${(0,Rn.l)()}\x1f${RX.join("\x1e")}\x1f${CX.join("\x1e")}\x1f${JSON.stringify(fX)}`;
+        if ((null === (XX = dn) || void 0 === XX ? void 0 : XX.key) === aX) return dn.items;
+        const nX = new Set(CX),
+          AX = new Set,
+          oX = [],
+          iX = (XX, RX) => {
+            var CX;
+            if (!XX || AX.has(XX) || nX.has(XX)) return;
+            AX.add(XX);
+            const aX = null !== (CX = fX[XX]) && void 0 !== CX ? CX : XX;
+            oX.push({
+              name: XX,
+              label: aX,
+              lowerLabel: aX.toLowerCase(),
+              lowerName: XX.toLowerCase(),
+              category: RX
             })
           };
-        for (const iJ of (0, Ts.creativeItemIds)()) {
-          var FJ;
-          (0, Ts.itemIsDisabled)(iJ, !0, !0, !1) || (0, Ts.showOnlyInCreativeSearch)(iJ) || xJ((0, Zn.g)(iJ), null !== (FJ = (0, Ts.creativeCategoryOf)(iJ)) && void 0 !== FJ ? FJ : "other")
+        for (const cX of (0, ta.creativeItemIds)()) {
+          var LX;
+          (0, ta.itemIsDisabled)(cX, !0, !0, !1) || (0, ta.showOnlyInCreativeSearch)(cX) || iX((0, Rn.h)(cX), null !== (LX = (0, ta.creativeCategoryOf)(cX)) && void 0 !== LX ? LX : "other")
         }
-        for (const iJ of ZJ) xJ(iJ, "other");
-        return Fn = {
-          key: sJ,
-          items: PJ
-        }, PJ
-      }(null === JJ || void 0 === JJ ? void 0 : JJ.meta.extra, null === JJ || void 0 === JJ ? void 0 : JJ.meta.excluded, null === JJ || void 0 === JJ ? void 0 : JJ.meta.names)), [null === JJ || void 0 === JJ ? void 0 : JJ.meta.extra, null === JJ || void 0 === JJ ? void 0 : JJ.meta.excluded, null === JJ || void 0 === JJ ? void 0 : JJ.meta.names]), [xJ, FJ] = (0, eJ.useState)(""), [iJ, hJ] = (0, eJ.useState)(0), [SJ, RJ] = (0, eJ.useState)("recent"), CJ = (0, eJ.useCallback)((JJ => {
-        FJ(""), hJ((JJ => JJ + 1)), nJ(JJ)
-      }), [nJ]), tJ = "browse" === SJ || "" !== xJ.trim();
+        for (const cX of RX) iX(cX, "other");
+        return dn = {
+          key: aX,
+          items: oX
+        }, oX
+      }(null === XX || void 0 === XX ? void 0 : XX.meta.extra, null === XX || void 0 === XX ? void 0 : XX.meta.excluded, null === XX || void 0 === XX ? void 0 : XX.meta.names)), [null === XX || void 0 === XX ? void 0 : XX.meta.extra, null === XX || void 0 === XX ? void 0 : XX.meta.excluded, null === XX || void 0 === XX ? void 0 : XX.meta.names]), [iX, LX] = (0, fX.useState)(""), [cX, dX] = (0, fX.useState)(0), [hX, PX] = (0, fX.useState)("recent"), GX = (0, fX.useCallback)((XX => {
+        LX(""), dX((XX => XX + 1)), nX(XX)
+      }), [nX]), NX = "browse" === hX || "" !== iX.trim();
       return {
-        searched: cJ,
-        shown: sJ,
-        searchFor: nJ,
-        loading: WJ,
-        catalogue: PJ,
-        names: null === JJ || void 0 === JJ ? void 0 : JJ.meta.names,
-        query: xJ,
-        setQuery: FJ,
-        searchBoxKey: iJ,
-        pickItem: CJ,
-        setView: RJ,
-        browsing: tJ
+        searched: CX,
+        shown: aX,
+        searchFor: nX,
+        loading: AX,
+        catalogue: oX,
+        names: null === XX || void 0 === XX ? void 0 : XX.meta.names,
+        query: iX,
+        setQuery: LX,
+        searchBoxKey: cX,
+        pickItem: GX,
+        setView: PX,
+        browsing: NX
       }
     }
 
-    function wn(JJ) {
+    function Sn(XX) {
       let {
-        browser: ZJ,
-        children: cJ
-      } = JJ;
+        browser: RX,
+        children: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)(), sJ = gn();
-      return (0, hJ.jsxs)("div", {
+        t: fX
+      } = (0, AX.E)(), aX = bn();
+      return (0, dX.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "SmpSearch",
-          children: (0, hJ.jsx)(wJ.d, {
+          children: (0, dX.jsx)(jX.c, {
             className: "SmpSearchInput",
-            placeholderText: eJ("smpShop:searchPlaceholder"),
-            defaultValue: ZJ.query,
-            onValueChange: JJ => {
-              ZJ.setQuery(JJ), ZJ.searched && JJ.trim() && ZJ.searchFor(null)
+            placeholderText: fX("smpShop:searchPlaceholder"),
+            defaultValue: RX.query,
+            onValueChange: XX => {
+              RX.setQuery(XX), RX.searched && XX.trim() && RX.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const JJ = hn(ZJ.catalogue, ZJ.query)[0];
-              JJ ? ZJ.pickItem(JJ.name) : ZJ.query.trim() && sJ.notify(eJ("smpShop:noItemsFound", {
-                query: ZJ.query.trim()
+              const XX = hn(RX.catalogue, RX.query)[0];
+              XX ? RX.pickItem(XX.name) : RX.query.trim() && aX.notify(fX("smpShop:noItemsFound", {
+                query: RX.query.trim()
               }))
             }
-          }, ZJ.searchBoxKey)
-        }), cJ]
+          }, RX.searchBoxKey)
+        }), CX]
       })
     }
 
-    function Ln(JJ) {
+    function zn(XX) {
       let {
-        browser: ZJ,
-        recentLabel: cJ,
-        children: eJ
-      } = JJ;
+        browser: RX,
+        recentLabel: CX,
+        children: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: aX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, hJ.jsx)(ms, {
+        children: [(0, dX.jsx)(sa, {
           options: [{
             value: "recent",
-            label: cJ
+            label: CX
           }, {
             value: "browse",
-            label: sJ("smpShop:browseItems")
+            label: aX("smpShop:browseItems")
           }],
-          value: ZJ.browsing ? "browse" : "recent",
-          onChange: ZJ.setView,
-          ariaLabel: sJ("smpShop:show")
-        }), !ZJ.browsing && eJ]
+          value: RX.browsing ? "browse" : "recent",
+          onChange: RX.setView,
+          ariaLabel: aX("smpShop:show")
+        }), !RX.browsing && fX]
       })
     }
 
-    function An(JJ) {
+    function Wn(XX) {
       let {
-        item: ZJ,
-        names: cJ,
-        summary: eJ,
-        onBack: sJ,
-        children: nJ
-      } = JJ;
+        item: RX,
+        names: CX,
+        summary: fX,
+        onBack: aX,
+        children: nX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: oX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, hJ.jsx)(FJ.c, {
+        children: [(0, dX.jsx)(LX.b, {
           className: "SmpBackButton",
-          onClick: sJ,
-          children: PJ("general:back")
-        }), (0, hJ.jsx)(Ns, {
-          item: ZJ,
+          onClick: aX,
+          children: oX("general:back")
+        }), (0, dX.jsx)(Ya, {
+          item: RX,
           size: "big"
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, hJ.jsx)("b", {
-            children: Sn(cJ, ZJ)
-          }), eJ && (0, hJ.jsx)("small", {
-            children: eJ
+          children: [(0, dX.jsx)("b", {
+            children: Pn(CX, RX)
+          }), fX && (0, dX.jsx)("small", {
+            children: fX
           })]
-        }), nJ]
+        }), nX]
       })
     }
 
-    function bn(JJ) {
+    function Zn(XX) {
       let {
-        browser: ZJ,
-        className: cJ,
-        action: eJ,
-        above: sJ,
-        list: WJ,
-        summary: PJ,
-        recentLabel: xJ,
-        listControls: FJ,
-        onBack: iJ
-      } = JJ;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("SmpScreen", cJ),
-        children: [(0, hJ.jsx)(wn, {
-          browser: ZJ,
-          children: eJ
-        }), ZJ.shown && (0, hJ.jsx)(An, {
-          item: ZJ.shown,
-          names: ZJ.names,
-          summary: !ZJ.loading && PJ,
+        browser: RX,
+        className: CX,
+        action: fX,
+        above: aX,
+        list: AX,
+        summary: oX,
+        recentLabel: iX,
+        listControls: LX,
+        onBack: cX
+      } = XX;
+      return (0, dX.jsxs)("div", {
+        className: nX()("SmpScreen", CX),
+        children: [(0, dX.jsx)(Sn, {
+          browser: RX,
+          children: fX
+        }), RX.shown && (0, dX.jsx)(Wn, {
+          item: RX.shown,
+          names: RX.names,
+          summary: !RX.loading && oX,
           onBack: () => {
-            null === iJ || void 0 === iJ || iJ(), ZJ.searchFor(null)
+            null === cX || void 0 === cX || cX(), RX.searchFor(null)
           },
-          children: FJ
-        }), sJ, ZJ.shown ? WJ : (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)(Ln, {
-            browser: ZJ,
-            recentLabel: xJ,
-            children: FJ
-          }), ZJ.browsing ? (0, hJ.jsx)(jn, {
-            items: ZJ.catalogue,
-            query: ZJ.query,
-            onPick: ZJ.pickItem
-          }) : WJ]
+          children: LX
+        }), aX, RX.shown ? AX : (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)(zn, {
+            browser: RX,
+            recentLabel: iX,
+            children: LX
+          }), RX.browsing ? (0, dX.jsx)(un, {
+            items: RX.catalogue,
+            query: RX.query,
+            onPick: RX.pickItem
+          }) : AX]
         })]
       })
     }
 
-    function En(JJ, ZJ) {
-      const cJ = JJ.map((JJ => {
+    function Jn(XX, RX) {
+      const CX = XX.map((XX => {
         let {
-          meta: ZJ
-        } = JJ;
-        return ZJ.pricePerItem
+          meta: RX
+        } = XX;
+        return RX.pricePerItem
       }));
-      return "min" === ZJ ? Math.min(...cJ) : Math.max(...cJ)
+      return "min" === RX ? Math.min(...CX) : Math.max(...CX)
     }
-    var Hn = cJ(7652);
-    const an = (0, eJ.memo)((function(JJ) {
-      var ZJ;
+    var pn = CX(7558);
+    const Bn = (0, fX.memo)((function(XX) {
+      var RX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), eJ = null === JJ.seller, sJ = JJ.quantity * JJ.pricePerItem;
-      return (0, hJ.jsxs)("div", {
-        className: JJ.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, hJ.jsx)(Ns, {
-          item: JJ.item,
-          amount: JJ.quantity,
-          size: JJ.grid ? "big" : "normal",
-          tier: JJ.tier
-        }), (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)(), fX = null === XX.seller, aX = XX.quantity * XX.pricePerItem;
+      return (0, dX.jsxs)("div", {
+        className: XX.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, dX.jsx)(Ya, {
+          item: XX.item,
+          amount: XX.quantity,
+          size: XX.grid ? "big" : "normal",
+          tier: XX.tier
+        }), (0, dX.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, hJ.jsx)("b", {
-            children: (0, hJ.jsx)(vs.b, {
-              text: null !== (ZJ = JJ.title) && void 0 !== ZJ ? ZJ : `${JJ.quantity}x ${JJ.item}`
+          children: [(0, dX.jsx)("b", {
+            children: (0, dX.jsx)(Ba.e, {
+              text: null !== (RX = XX.title) && void 0 !== RX ? RX : `${XX.quantity}x ${XX.item}`
             })
-          }), (0, hJ.jsxs)("small", {
+          }), (0, dX.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, hJ.jsx)("span", {
-              children: eJ ? cJ("smpShop:you") : (0, hJ.jsx)(vs.b, {
+            children: [(0, dX.jsx)("span", {
+              children: fX ? CX("smpShop:you") : (0, dX.jsx)(Ba.e, {
                 text: [{
-                  entityName: JJ.seller
+                  entityName: XX.seller
                 }]
               })
-            }), (0, hJ.jsx)("span", {
-              children: cJ("smpShop:timeLeft", {
-                time: Pn(JJ.expiresAt)
+            }), (0, dX.jsx)("span", {
+              children: CX("smpShop:timeLeft", {
+                time: Ln(XX.expiresAt)
               })
             })]
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, hJ.jsx)(ys, {
-            amount: JJ.pricePerItem
-          }), (0, hJ.jsx)("small", {
-            children: cJ("smpShop:each")
+          children: [(0, dX.jsx)(Da, {
+            amount: XX.pricePerItem
+          }), (0, dX.jsx)("small", {
+            children: CX("smpShop:each")
           })]
-        }), (0, hJ.jsx)(FJ.e, {
+        }), (0, dX.jsx)(LX.d, {
           className: "SmpBuyButton",
-          disabled: eJ || !JJ.canAfford && !JJ.busy,
-          loading: JJ.busy,
+          disabled: fX || !XX.canAfford && !XX.busy,
+          loading: XX.busy,
           onClick: () => {
-            JJ.onBuy(JJ.itemKey)
+            XX.onBuy(XX.itemKey)
           },
-          children: eJ ? cJ("smpShop:yours") : (0, hJ.jsx)(ys, {
-            amount: sJ
+          children: fX ? CX("smpShop:yours") : (0, dX.jsx)(Da, {
+            amount: aX
           })
         })]
       })
     }));
 
-    function vn(JJ) {
+    function Vn(XX) {
       let {
-        view: ZJ,
-        onChange: cJ
-      } = JJ;
+        view: RX,
+        onChange: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsx)(Ks.c, {
+        t: fX
+      } = (0, AX.E)();
+      return (0, dX.jsx)(qa.c, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: eJ("smpShop:layout"),
+        ariaLabel: fX("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, hJ.jsx)(PJ.e, {
+          label: (0, dX.jsx)(oX.c, {
             name: "list"
           }),
-          ariaLabel: eJ("smpShop:listView")
+          ariaLabel: fX("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, hJ.jsx)(PJ.e, {
+          label: (0, dX.jsx)(oX.c, {
             name: "grid-2"
           }),
-          ariaLabel: eJ("smpShop:gridView")
+          ariaLabel: fX("smpShop:gridView")
         }],
-        value: ZJ,
-        onChange: cJ
+        value: RX,
+        onChange: CX
       })
     }
 
-    function zn(JJ) {
+    function Mn(XX) {
       let {
-        entries: ZJ,
-        view: cJ
-      } = JJ;
+        entries: RX,
+        view: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)(), sJ = gn(), nJ = "grid" === cJ;
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [!nJ && (0, hJ.jsxs)("div", {
+        t: fX
+      } = (0, AX.E)(), aX = bn(), nX = "grid" === CX;
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [!nX && (0, dX.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, hJ.jsx)("span", {}), (0, hJ.jsx)("span", {
-            children: eJ("smpShop:columnItem")
-          }), (0, hJ.jsx)("span", {
-            children: eJ("smpShop:columnPriceEach")
-          }), (0, hJ.jsx)("span", {
-            children: eJ("smpShop:columnTotal")
+          children: [(0, dX.jsx)("span", {}), (0, dX.jsx)("span", {
+            children: fX("smpShop:columnItem")
+          }), (0, dX.jsx)("span", {
+            children: fX("smpShop:columnPriceEach")
+          }), (0, dX.jsx)("span", {
+            children: fX("smpShop:columnTotal")
           })]
-        }), (0, hJ.jsx)(pn.e, {
-          lazyLoadedClassName: nJ ? "SmpCardGrid" : "SmpList",
+        }), (0, dX.jsx)(Qn.b, {
+          lazyLoadedClassName: nX ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
           rootMargin: nn,
-          observerUpdateDeps: [ZJ.length],
-          children: ZJ.map((JJ => {
-            var ZJ, cJ;
+          observerUpdateDeps: [RX.length],
+          children: RX.map((XX => {
+            var RX, CX;
             let {
-              key: eJ,
-              item: WJ,
-              meta: PJ
-            } = JJ;
-            const xJ = PJ.quantity * PJ.pricePerItem;
-            return (0, hJ.jsx)(an, {
-              itemKey: eJ,
-              item: PJ.item,
-              title: WJ.customTitle,
-              quantity: PJ.quantity,
-              pricePerItem: PJ.pricePerItem,
-              seller: PJ.seller,
-              expiresAt: PJ.expiresAt,
-              tier: null !== (ZJ = null === (cJ = WJ.enchant) || void 0 === cJ ? void 0 : cJ.tier) && void 0 !== ZJ ? ZJ : null,
-              busy: sJ.isPending(eJ) || null !== PJ.seller && !1 === WJ.canBuy,
-              canAfford: sJ.canAfford(WJ, xJ),
-              grid: nJ,
-              onBuy: sJ.act
-            }, eJ)
+              key: fX,
+              item: AX,
+              meta: oX
+            } = XX;
+            const iX = oX.quantity * oX.pricePerItem;
+            return (0, dX.jsx)(Bn, {
+              itemKey: fX,
+              item: oX.item,
+              title: AX.customTitle,
+              quantity: oX.quantity,
+              pricePerItem: oX.pricePerItem,
+              seller: oX.seller,
+              expiresAt: oX.expiresAt,
+              tier: null !== (RX = null === (CX = AX.enchant) || void 0 === CX ? void 0 : CX.tier) && void 0 !== RX ? RX : null,
+              busy: aX.isPending(fX) || null !== oX.seller && !1 === AX.canBuy,
+              canAfford: aX.canAfford(AX, iX),
+              grid: nX,
+              onBuy: aX.act
+            }, fX)
           }))
-        }, cJ)]
+        }, CX)]
       })
     }
-    const Qn = [1, 10, 100],
-      Vn = [1, 10, 100, 999];
+    const Un = [1, 10, 100],
+      Fn = [1, 10, 100, 999];
 
-    function Gn(JJ) {
-      var ZJ, cJ, sJ, xJ, iJ, SJ, RJ, CJ, tJ, gJ;
+    function xn(XX) {
+      var RX, CX, aX, iX, cX, hX, PX, GX, NX, eX;
       const {
-        t: pJ
-      } = (0, WJ.y)(), qJ = gn(), {
-        creator: jJ,
-        mode: IJ
-      } = JJ, [LJ, AJ] = (0, eJ.useState)(null !== (ZJ = null === jJ || void 0 === jJ ? void 0 : jJ.meta.item) && void 0 !== ZJ ? ZJ : null), [bJ, EJ] = (0, eJ.useState)(1), [HJ, aJ] = (0, eJ.useState)(0), [vJ, zJ] = (0, eJ.useState)(""), [QJ, VJ] = (0, eJ.useState)(0), GJ = (0, eJ.useRef)(LJ), kJ = (0, eJ.useRef)(!1), [dJ, MJ] = (0, eJ.useState)(!1), YJ = null !== (cJ = null === jJ || void 0 === jJ ? void 0 : jJ.meta.item) && void 0 !== cJ ? cJ : null, uJ = null !== (sJ = null === jJ || void 0 === jJ ? void 0 : jJ.meta.owned) && void 0 !== sJ ? sJ : 0;
-      (0, eJ.useEffect)((() => {
-        JJ.searching || null === YJ || YJ === GJ.current || (GJ.current = YJ, kJ.current = !1, AJ(YJ), aJ(0), EJ("list" === IJ ? Math.max(1, uJ) : 1))
-      }), [YJ, JJ.searching]);
-      const OJ = !!jJ && !!LJ && jJ.meta.item === LJ,
-        KJ = OJ ? jJ.meta.owned : null !== (xJ = null === (iJ = JJ.inventory) || void 0 === iJ || null === (SJ = iJ.find((JJ => JJ.item === LJ))) || void 0 === SJ ? void 0 : SJ.quantity) && void 0 !== xJ ? xJ : 0,
-        lJ = "list" === IJ ? Math.max(1, KJ) : 45954,
-        NJ = null !== (RJ = JJ.prices[0]) && void 0 !== RJ ? RJ : null,
-        yJ = JJ.prices.length ? Math.round(JJ.prices.reduce(((JJ, ZJ) => JJ + ZJ), 0) / JJ.prices.length) : null,
-        DJ = null === (CJ = JJ.inventory) || void 0 === CJ || null === (tJ = CJ.find((JJ => JJ.item === LJ))) || void 0 === tJ ? void 0 : tJ.sellPrice;
-      (0, eJ.useEffect)((() => {
-        var JJ;
-        OJ && (EJ((JJ => "list" === IJ ? Math.min(Math.max(1, JJ), Math.max(1, KJ)) : JJ)), kJ.current || aJ(null !== (JJ = null !== NJ && void 0 !== NJ ? NJ : yJ) && void 0 !== JJ ? JJ : Math.max(1, null !== DJ && void 0 !== DJ ? DJ : 1)))
-      }), [OJ, KJ, LJ, NJ, yJ]);
-      const BJ = JJ => {
-          kJ.current = !0, aJ(JJ)
+        t: bX
+      } = (0, AX.E)(), QX = bn(), {
+        creator: TX,
+        mode: uX
+      } = XX, [SX, zX] = (0, fX.useState)(null !== (RX = null === TX || void 0 === TX ? void 0 : TX.meta.item) && void 0 !== RX ? RX : null), [WX, ZX] = (0, fX.useState)(1), [JX, pX] = (0, fX.useState)(0), [BX, VX] = (0, fX.useState)(""), [MX, UX] = (0, fX.useState)(0), FX = (0, fX.useRef)(SX), xX = (0, fX.useRef)(!1), [yX, kX] = (0, fX.useState)(!1), mX = null !== (CX = null === TX || void 0 === TX ? void 0 : TX.meta.item) && void 0 !== CX ? CX : null, vX = null !== (aX = null === TX || void 0 === TX ? void 0 : TX.meta.owned) && void 0 !== aX ? aX : 0;
+      (0, fX.useEffect)((() => {
+        XX.searching || null === mX || mX === FX.current || (FX.current = mX, xX.current = !1, zX(mX), pX(0), ZX("list" === uX ? Math.max(1, vX) : 1))
+      }), [mX, XX.searching]);
+      const KX = !!TX && !!SX && TX.meta.item === SX,
+        qX = KX ? TX.meta.owned : null !== (iX = null === (cX = XX.inventory) || void 0 === cX || null === (hX = cX.find((XX => XX.item === SX))) || void 0 === hX ? void 0 : hX.quantity) && void 0 !== iX ? iX : 0,
+        lX = "list" === uX ? Math.max(1, qX) : 45954,
+        YX = null !== (PX = XX.prices[0]) && void 0 !== PX ? PX : null,
+        DX = XX.prices.length ? Math.round(XX.prices.reduce(((XX, RX) => XX + RX), 0) / XX.prices.length) : null,
+        IX = null === (GX = XX.inventory) || void 0 === GX || null === (NX = GX.find((XX => XX.item === SX))) || void 0 === NX ? void 0 : NX.sellPrice;
+      (0, fX.useEffect)((() => {
+        var XX;
+        KX && (ZX((XX => "list" === uX ? Math.min(Math.max(1, XX), Math.max(1, qX)) : XX)), xX.current || pX(null !== (XX = null !== YX && void 0 !== YX ? YX : DX) && void 0 !== XX ? XX : Math.max(1, null !== IX && void 0 !== IX ? IX : 1)))
+      }), [KX, qX, SX, YX, DX]);
+      const wX = XX => {
+          xX.current = !0, pX(XX)
         },
-        rJ = ZJ => {
-          var cJ, eJ, sJ;
-          GJ.current = ZJ, kJ.current = !1, MJ(!1), zJ(""), VJ((JJ => JJ + 1)), AJ(ZJ), aJ(0), EJ("list" === IJ && null !== (cJ = null === (eJ = JJ.inventory) || void 0 === eJ || null === (sJ = eJ.find((JJ => JJ.item === ZJ))) || void 0 === sJ ? void 0 : sJ.quantity) && void 0 !== cJ ? cJ : 1), (null === jJ || void 0 === jJ ? void 0 : jJ.meta.item) !== ZJ && JJ.onPickItem(ZJ)
+        HX = RX => {
+          var CX, fX, aX;
+          FX.current = RX, xX.current = !1, kX(!1), VX(""), UX((XX => XX + 1)), zX(RX), pX(0), ZX("list" === uX && null !== (CX = null === (fX = XX.inventory) || void 0 === fX || null === (aX = fX.find((XX => XX.item === RX))) || void 0 === aX ? void 0 : aX.quantity) && void 0 !== CX ? CX : 1), (null === TX || void 0 === TX ? void 0 : TX.meta.item) !== RX && XX.onPickItem(RX)
         },
-        mJ = bJ * HJ,
-        fJ = "list" === IJ && null !== jJ && void 0 !== jJ && jJ.meta.fee ? function(JJ, ZJ) {
-          const cJ = Math.max(0, ZJ - JJ.taxFreeAllowance);
-          return Math.ceil(Math.round(cJ * JJ.rate * 1e6) / 1e6)
-        }(jJ.meta.fee, mJ) : 0,
-        XJ = !!jJ && qJ.isPending(jJ.key),
-        UJ = OJ && !JJ.searching && bJ >= 1 && HJ >= 1 && ("order" === IJ || KJ >= bJ) && !XJ,
-        TJ = !!LJ && !OJ && !JJ.searching && bJ >= 1 && HJ >= 1,
-        oJ = () => {
-          UJ ? qJ.act(jJ.key, `${bJ}|${HJ}`) : TJ && (JJ.onPickItem(LJ), MJ(!0))
+        sX = WX * JX,
+        OX = "list" === uX && null !== TX && void 0 !== TX && TX.meta.fee ? function(XX, RX) {
+          const CX = Math.max(0, RX - XX.taxFreeAllowance);
+          return Math.ceil(Math.round(CX * XX.rate * 1e6) / 1e6)
+        }(TX.meta.fee, sX) : 0,
+        gX = !!TX && QX.isPending(TX.key),
+        EX = KX && !XX.searching && WX >= 1 && JX >= 1 && ("order" === uX || qX >= WX) && !gX,
+        tX = !!SX && !KX && !XX.searching && WX >= 1 && JX >= 1,
+        rX = () => {
+          EX ? QX.act(TX.key, `${WX}|${JX}`) : tX && (XX.onPickItem(SX), kX(!0))
         };
-      (0, eJ.useEffect)((() => {
-        dJ && OJ && !JJ.searching && (MJ(!1), oJ())
-      }), [dJ, OJ, JJ.searching]);
-      const JZ = !!LJ && !OJ && (JJ.searching || dJ),
-        ZZ = LJ ? Sn(JJ.names, LJ) : "",
-        cZ = (0, eJ.useMemo)((() => hn(JJ.catalogue, vJ).slice(0, 8)), [JJ.catalogue, vJ]),
-        eZ = ("list" === IJ ? Qn.filter((JJ => JJ < KJ)) : Vn).map((JJ => ({
-          value: JJ,
-          label: String(JJ)
+      (0, fX.useEffect)((() => {
+        yX && KX && !XX.searching && (kX(!1), rX())
+      }), [yX, KX, XX.searching]);
+      const XR = !!SX && !KX && (XX.searching || yX),
+        RR = SX ? Pn(XX.names, SX) : "",
+        CR = (0, fX.useMemo)((() => hn(XX.catalogue, BX).slice(0, 8)), [XX.catalogue, BX]),
+        fR = ("list" === uX ? Un.filter((XX => XX < qX)) : Fn).map((XX => ({
+          value: XX,
+          label: String(XX)
         })));
-      "list" === IJ && KJ > 0 && eZ.push({
-        value: KJ,
-        label: pJ("smpShop:all", {
-          count: KJ
+      "list" === uX && qX > 0 && fR.push({
+        value: qX,
+        label: bX("smpShop:all", {
+          count: qX
         })
       });
-      const sZ = [];
-      return null !== NJ && (NJ > 1 && sZ.push({
-        value: NJ - 1,
-        label: pJ("smpShop:undercut", {
-          price: Os(NJ - 1)
+      const aR = [];
+      return null !== YX && (YX > 1 && aR.push({
+        value: YX - 1,
+        label: bX("smpShop:undercut", {
+          price: Ka(YX - 1)
         })
-      }), sZ.push({
-        value: NJ,
-        label: pJ("smpShop:lowest", {
-          price: Os(NJ)
+      }), aR.push({
+        value: YX,
+        label: bX("smpShop:lowest", {
+          price: Ka(YX)
         })
-      })), null !== yJ && yJ !== NJ && sZ.push({
-        value: yJ,
-        label: pJ("smpShop:average", {
-          price: Os(yJ)
+      })), null !== DX && DX !== YX && aR.push({
+        value: DX,
+        label: bX("smpShop:average", {
+          price: Ka(DX)
         })
-      }), (0, hJ.jsxs)("div", {
+      }), (0, dX.jsxs)("div", {
         className: "SmpTradeForm",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, hJ.jsx)("b", {
-            children: pJ("list" === IJ ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, hJ.jsx)("button", {
+          children: [(0, dX.jsx)("b", {
+            children: bX("list" === uX ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, dX.jsx)("button", {
             type: "button",
             className: "SmpIconButton",
-            "aria-label": pJ("smpShop:close"),
-            onClick: JJ.onClose,
-            children: (0, hJ.jsx)(PJ.e, {
+            "aria-label": bX("smpShop:close"),
+            onClick: XX.onClose,
+            children: (0, dX.jsx)(oX.c, {
               name: "xmark"
             })
           })]
-        }), "list" === IJ && (0, hJ.jsx)("div", {
+        }), "list" === uX && (0, dX.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (gJ = JJ.inventory) && void 0 !== gJ && gJ.length ? JJ.inventory.map((JJ => {
+          children: null !== (eX = XX.inventory) && void 0 !== eX && eX.length ? XX.inventory.map((XX => {
             let {
-              item: ZJ,
-              quantity: cJ
-            } = JJ;
-            return (0, hJ.jsx)("button", {
+              item: RX,
+              quantity: CX
+            } = XX;
+            return (0, dX.jsx)("button", {
               type: "button",
-              title: ZJ,
-              className: nJ()("SmpPickerSlot", {
-                SmpPickerSlotOn: ZJ === LJ
+              title: RX,
+              className: nX()("SmpPickerSlot", {
+                SmpPickerSlotOn: RX === SX
               }),
               onClick: () => {
-                rJ(ZJ)
+                HX(RX)
               },
-              children: (0, hJ.jsx)(Ns, {
-                item: ZJ,
-                amount: cJ
+              children: (0, dX.jsx)(Ya, {
+                item: RX,
+                amount: CX
               })
-            }, ZJ)
-          })) : (0, hJ.jsx)("span", {
+            }, RX)
+          })) : (0, dX.jsx)("span", {
             className: "SmpMuted",
-            children: pJ("smpShop:nothingToList")
+            children: bX("smpShop:nothingToList")
           })
-        }), ("list" === IJ || !LJ) && (0, hJ.jsxs)("div", {
+        }), ("list" === uX || !SX) && (0, dX.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, hJ.jsx)(wJ.d, {
+          children: [(0, dX.jsx)(jX.c, {
             className: "SmpSearchInput",
-            placeholderText: pJ("list" === IJ ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: vJ,
-            onValueChange: zJ,
+            placeholderText: bX("list" === uX ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: BX,
+            onValueChange: VX,
             blurOnEnter: !0,
             onEnter: () => {
-              cZ[0] && rJ(cZ[0].name)
+              CR[0] && HX(CR[0].name)
             }
-          }, QJ), cZ.length > 0 && (0, hJ.jsx)("div", {
+          }, MX), CR.length > 0 && (0, dX.jsx)("div", {
             className: "SmpPicker",
-            children: cZ.map((JJ => {
+            children: CR.map((XX => {
               let {
-                name: ZJ
-              } = JJ;
-              return (0, hJ.jsx)("button", {
+                name: RX
+              } = XX;
+              return (0, dX.jsx)("button", {
                 type: "button",
-                title: ZJ,
-                className: nJ()("SmpPickerSlot", {
-                  SmpPickerSlotOn: ZJ === LJ
+                title: RX,
+                className: nX()("SmpPickerSlot", {
+                  SmpPickerSlotOn: RX === SX
                 }),
                 onClick: () => {
-                  rJ(ZJ)
+                  HX(RX)
                 },
-                children: (0, hJ.jsx)(Ns, {
-                  item: ZJ
+                children: (0, dX.jsx)(Ya, {
+                  item: RX
                 })
-              }, ZJ)
+              }, RX)
             }))
           })]
-        }), LJ && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsxs)("div", {
+        }), SX && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsxs)("div", {
             className: "SmpPickedName",
-            children: [ZZ, JZ && (0, hJ.jsx)(fs, {})]
-          }), (0, hJ.jsxs)("div", {
+            children: [RR, XR && (0, dX.jsx)(Oa, {})]
+          }), (0, dX.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, hJ.jsxs)("div", {
+            children: [(0, dX.jsxs)("div", {
               className: "SmpField",
-              children: [(0, hJ.jsxs)("span", {
-                children: [pJ("smpShop:quantity"), "list" === IJ && OJ && (0, hJ.jsx)("small", {
-                  children: pJ("smpShop:youHave", {
-                    count: KJ
+              children: [(0, dX.jsxs)("span", {
+                children: [bX("smpShop:quantity"), "list" === uX && KX && (0, dX.jsx)("small", {
+                  children: bX("smpShop:youHave", {
+                    count: qX
                   })
                 })]
-              }), (0, hJ.jsx)(Xs, {
-                value: bJ,
-                onChange: EJ,
-                max: lJ,
-                label: pJ("smpShop:quantity")
-              }), (0, hJ.jsx)(ms, {
-                options: eZ,
-                value: bJ,
-                onChange: EJ,
-                ariaLabel: pJ("smpShop:quantity")
+              }), (0, dX.jsx)(ga, {
+                value: WX,
+                onChange: ZX,
+                max: lX,
+                label: bX("smpShop:quantity")
+              }), (0, dX.jsx)(sa, {
+                options: fR,
+                value: WX,
+                onChange: ZX,
+                ariaLabel: bX("smpShop:quantity")
               })]
-            }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsxs)("div", {
               className: "SmpField",
-              children: [(0, hJ.jsx)("span", {
-                children: pJ("smpShop:pricePerItem")
-              }), (0, hJ.jsx)(Xs, {
-                value: Math.max(1, HJ),
-                onChange: BJ,
+              children: [(0, dX.jsx)("span", {
+                children: bX("smpShop:pricePerItem")
+              }), (0, dX.jsx)(ga, {
+                value: Math.max(1, JX),
+                onChange: wX,
                 max: 9999999,
-                step: Us,
-                label: pJ("smpShop:pricePerItem")
-              }), (0, hJ.jsx)(ms, {
-                options: sZ,
-                value: HJ,
-                onChange: BJ,
-                ariaLabel: pJ("smpShop:pricePerItem")
+                step: Ea,
+                label: bX("smpShop:pricePerItem")
+              }), (0, dX.jsx)(sa, {
+                options: aR,
+                value: JX,
+                onChange: wX,
+                ariaLabel: bX("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === IJ && (0, hJ.jsxs)("div", {
+          }), "list" === uX && (0, dX.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, hJ.jsxs)("span", {
-              children: [pJ("smpShop:youGet"), " ", (0, hJ.jsx)(ys, {
-                amount: Math.max(0, mJ - fJ),
+            children: [(0, dX.jsxs)("span", {
+              children: [bX("smpShop:youGet"), " ", (0, dX.jsx)(Da, {
+                amount: Math.max(0, sX - OX),
                 exact: !0
               })]
-            }), (0, hJ.jsx)("small", {
-              children: fJ > 0 ? pJ("smpShop:listingFee", {
-                fee: fJ.toLocaleString("en-US")
-              }) : pJ("smpShop:listingRules")
+            }), (0, dX.jsx)("small", {
+              children: OX > 0 ? bX("smpShop:listingFee", {
+                fee: OX.toLocaleString("en-US")
+              }) : bX("smpShop:listingRules")
             })]
-          }), (0, hJ.jsx)(FJ.u, {
+          }), (0, dX.jsx)(LX.r, {
             className: "SmpSubmit",
-            disabled: !UJ && !TJ && !XJ,
-            loading: XJ || JZ || OJ && JJ.searching,
-            onClick: oJ,
-            children: "list" === IJ ? pJ("smpShop:listButton", {
-              count: bJ,
-              item: ZZ
-            }) : (0, hJ.jsxs)(hJ.Fragment, {
-              children: [pJ("smpShop:orderButton", {
-                count: bJ,
-                item: ZZ
-              }), " ", HJ >= 1 && (0, hJ.jsx)(ys, {
-                amount: mJ
+            disabled: !EX && !tX && !gX,
+            loading: gX || XR || KX && XX.searching,
+            onClick: rX,
+            children: "list" === uX ? bX("smpShop:listButton", {
+              count: WX,
+              item: RR
+            }) : (0, dX.jsxs)(dX.Fragment, {
+              children: [bX("smpShop:orderButton", {
+                count: WX,
+                item: RR
+              }), " ", JX >= 1 && (0, dX.jsx)(Da, {
+                amount: sX
               })]
             })
           })]
@@ -4201,627 +4201,627 @@ export const modules = {
       })
     }
 
-    function kn() {
-      var JJ;
+    function yn() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, WJ.y)(), cJ = gn(), sJ = null === (JJ = cJ.shopInfo[cJ.categoryKey]) || void 0 === JJ ? void 0 : JJ.items, nJ = sn(sJ, "search"), PJ = sn(sJ, "creator"), xJ = en(sJ, "enchantedCreator"), iJ = en(sJ, "listing"), SJ = sn(sJ, "empty"), RJ = In(nJ, iJ.length > 0 || null !== SJ), {
-        searched: CJ,
-        shown: tJ,
-        loading: gJ
-      } = RJ, [pJ, qJ] = (0, eJ.useState)(!1), [jJ, IJ] = function() {
-        const [JJ, ZJ] = (0, Hn.d)("smpMarketView", "list");
-        return ["grid" === JJ ? "grid" : "list", ZJ]
-      }(), wJ = "grid" === jJ, LJ = (0, eJ.useMemo)((() => iJ.filter((JJ => {
+        t: RX
+      } = (0, AX.E)(), CX = bn(), aX = null === (XX = CX.shopInfo[CX.categoryKey]) || void 0 === XX ? void 0 : XX.items, nX = an(aX, "search"), oX = an(aX, "creator"), iX = fn(aX, "enchantedCreator"), cX = fn(aX, "listing"), hX = an(aX, "empty"), PX = jn(nX, cX.length > 0 || null !== hX), {
+        searched: GX,
+        shown: NX,
+        loading: eX
+      } = PX, [bX, QX] = (0, fX.useState)(!1), [TX, uX] = function() {
+        const [XX, RX] = (0, pn.b)("smpMarketView", "list");
+        return ["grid" === XX ? "grid" : "list", RX]
+      }(), jX = "grid" === TX, SX = (0, fX.useMemo)((() => cX.filter((XX => {
         let {
-          meta: ZJ
-        } = JJ;
-        return null !== ZJ.seller && ZJ.item === CJ
-      })).map((JJ => {
+          meta: RX
+        } = XX;
+        return null !== RX.seller && RX.item === GX
+      })).map((XX => {
         let {
-          meta: ZJ
-        } = JJ;
-        return ZJ.pricePerItem
-      })).sort(((JJ, ZJ) => JJ - ZJ))), [iJ, CJ]), AJ = (0, eJ.useMemo)((() => {
-        const JJ = new Set(RJ.catalogue.map((JJ => {
+          meta: RX
+        } = XX;
+        return RX.pricePerItem
+      })).sort(((XX, RX) => XX - RX))), [cX, GX]), zX = (0, fX.useMemo)((() => {
+        const XX = new Set(PX.catalogue.map((XX => {
           let {
-            name: ZJ
-          } = JJ;
-          return ZJ
+            name: RX
+          } = XX;
+          return RX
         })));
-        return function(JJ) {
-          for (const ZJ in JJ)
-            if ("sell" === JJ[ZJ].smp) return en(JJ[ZJ].items, "sell").filter((JJ => {
+        return function(XX) {
+          for (const RX in XX)
+            if ("sell" === XX[RX].smp) return fn(XX[RX].items, "sell").filter((XX => {
               let {
-                item: ZJ
-              } = JJ;
-              return !ZJ.enchant
-            })).map((JJ => {
+                item: RX
+              } = XX;
+              return !RX.enchant
+            })).map((XX => {
               let {
-                meta: ZJ
-              } = JJ;
+                meta: RX
+              } = XX;
               return {
-                item: ZJ.item,
-                quantity: ZJ.quantity,
-                sellPrice: ZJ.pricePerItem
+                item: RX.item,
+                quantity: RX.quantity,
+                sellPrice: RX.pricePerItem
               }
             }));
           return []
-        }(cJ.shopInfo).filter((ZJ => {
+        }(CX.shopInfo).filter((RX => {
           let {
-            item: cJ
-          } = ZJ;
-          return JJ.has(cJ)
+            item: CX
+          } = RX;
+          return XX.has(CX)
         }))
-      }), [cJ.shopInfo, RJ.catalogue]);
-      return (0, hJ.jsx)(bn, {
-        browser: RJ,
+      }), [CX.shopInfo, PX.catalogue]);
+      return (0, dX.jsx)(Zn, {
+        browser: PX,
         className: "SmpMarketTab",
-        recentLabel: ZJ("smpShop:recentlyListed"),
-        action: (0, hJ.jsx)(FJ.u, {
+        recentLabel: RX("smpShop:recentlyListed"),
+        action: (0, dX.jsx)(LX.r, {
           className: "SmpSellButton",
           onClick: () => {
-            qJ((JJ => !JJ))
+            QX((XX => !XX))
           },
-          children: ZJ("smpShop:sell")
+          children: RX("smpShop:sell")
         }),
-        above: pJ && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)(Gn, {
+        above: bX && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)(xn, {
             mode: "list",
-            creator: PJ,
-            inventory: AJ,
-            catalogue: RJ.catalogue,
-            names: RJ.names,
-            searching: gJ,
-            prices: LJ,
-            onPickItem: RJ.searchFor,
+            creator: oX,
+            inventory: zX,
+            catalogue: PX.catalogue,
+            names: PX.names,
+            searching: eX,
+            prices: SX,
+            onPickItem: PX.searchFor,
             onClose: () => {
-              qJ(!1)
+              QX(!1)
             }
-          }), xJ.length > 0 && (0, hJ.jsx)(dn, {
-            entries: xJ
+          }), iX.length > 0 && (0, dX.jsx)(kn, {
+            entries: iX
           })]
         }),
-        listControls: (0, hJ.jsx)(vn, {
-          view: jJ,
-          onChange: IJ
+        listControls: (0, dX.jsx)(Vn, {
+          view: TX,
+          onChange: uX
         }),
-        summary: tJ && (iJ.length > 0 ? ZJ(1 === iJ.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: iJ.length,
-          price: Os(En(iJ, "min"))
-        }) : ZJ("smpShop:noOneSelling", {
-          item: Sn(RJ.names, tJ)
+        summary: NX && (cX.length > 0 ? RX(1 === cX.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: cX.length,
+          price: Ka(Jn(cX, "min"))
+        }) : RX("smpShop:noOneSelling", {
+          item: Pn(PX.names, NX)
         })),
-        list: gJ ? (0, hJ.jsx)(Ds, {
-          grid: wJ
-        }) : iJ.length > 0 ? (0, hJ.jsx)(zn, {
-          entries: iJ,
-          view: jJ
-        }) : SJ ? (0, hJ.jsx)(rs, {
-          entry: SJ
-        }) : (0, hJ.jsx)(Ds, {
+        list: eX ? (0, dX.jsx)(Ia, {
+          grid: jX
+        }) : cX.length > 0 ? (0, dX.jsx)(Mn, {
+          entries: cX,
+          view: TX
+        }) : hX ? (0, dX.jsx)(Ha, {
+          entry: hX
+        }) : (0, dX.jsx)(Ia, {
           count: 3,
-          grid: wJ
+          grid: jX
         })
       })
     }
 
-    function dn(JJ) {
+    function kn(XX) {
       let {
-        entries: ZJ
-      } = JJ;
+        entries: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), sJ = gn(), [nJ, PJ] = (0, eJ.useState)({});
-      return (0, hJ.jsx)("div", {
+        t: CX
+      } = (0, AX.E)(), aX = bn(), [nX, oX] = (0, fX.useState)({});
+      return (0, dX.jsx)("div", {
         className: "SmpList",
-        children: ZJ.map((JJ => {
-          var ZJ, eJ, WJ;
+        children: RX.map((XX => {
+          var RX, fX, AX;
           let {
-            key: xJ,
-            item: iJ,
-            meta: SJ
-          } = JJ;
-          const RJ = null !== (ZJ = nJ[xJ]) && void 0 !== ZJ ? ZJ : 1;
-          return (0, hJ.jsxs)("div", {
+            key: iX,
+            item: cX,
+            meta: hX
+          } = XX;
+          const PX = null !== (RX = nX[iX]) && void 0 !== RX ? RX : 1;
+          return (0, dX.jsxs)("div", {
             className: "SmpRow",
-            children: [(0, hJ.jsx)(Ns, {
-              item: SJ.item,
-              amount: SJ.quantity,
-              tier: null !== (eJ = null === (WJ = iJ.enchant) || void 0 === WJ ? void 0 : WJ.tier) && void 0 !== eJ ? eJ : null
-            }), (0, hJ.jsxs)("div", {
+            children: [(0, dX.jsx)(Ya, {
+              item: hX.item,
+              amount: hX.quantity,
+              tier: null !== (fX = null === (AX = cX.enchant) || void 0 === AX ? void 0 : AX.tier) && void 0 !== fX ? fX : null
+            }), (0, dX.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, hJ.jsx)("b", {
-                children: (0, hJ.jsx)(vs.b, {
-                  text: iJ.customTitle
+              children: [(0, dX.jsx)("b", {
+                children: (0, dX.jsx)(Ba.e, {
+                  text: cX.customTitle
                 })
-              }), (0, hJ.jsx)("small", {
-                children: cJ("smpShop:enchantedListing")
+              }), (0, dX.jsx)("small", {
+                children: CX("smpShop:enchantedListing")
               })]
-            }), (0, hJ.jsx)(Xs, {
-              value: RJ,
-              onChange: JJ => {
-                PJ({
-                  ...nJ,
-                  [xJ]: JJ
+            }), (0, dX.jsx)(ga, {
+              value: PX,
+              onChange: XX => {
+                oX({
+                  ...nX,
+                  [iX]: XX
                 })
               },
               max: 9999999,
-              step: Us,
-              label: cJ("smpShop:pricePerItem")
-            }), (0, hJ.jsxs)(FJ.u, {
-              loading: sJ.isPending(xJ),
+              step: Ea,
+              label: CX("smpShop:pricePerItem")
+            }), (0, dX.jsxs)(LX.r, {
+              loading: aX.isPending(iX),
               onClick: () => {
-                sJ.act(xJ, String(RJ))
+                aX.act(iX, String(PX))
               },
-              children: [cJ("smpShop:list"), " ", (0, hJ.jsx)(ys, {
-                amount: RJ
+              children: [CX("smpShop:list"), " ", (0, dX.jsx)(Da, {
+                amount: PX
               })]
             })]
-          }, xJ)
+          }, iX)
         }))
       })
     }
-    const Mn = (0, eJ.memo)((function(JJ) {
+    const mn = (0, fX.memo)((function(XX) {
       let {
-        itemKey: ZJ,
-        item: cJ,
-        quantity: eJ,
-        pricePerItem: sJ,
-        tier: WJ,
-        selected: PJ,
-        onSelect: xJ
-      } = JJ;
-      return (0, hJ.jsxs)("button", {
+        itemKey: RX,
+        item: CX,
+        quantity: fX,
+        pricePerItem: aX,
+        tier: AX,
+        selected: oX,
+        onSelect: iX
+      } = XX;
+      return (0, dX.jsxs)("button", {
         type: "button",
-        className: nJ()("SmpInventorySlot", {
-          SmpInventorySlotOn: PJ
+        className: nX()("SmpInventorySlot", {
+          SmpInventorySlotOn: oX
         }),
-        title: cJ,
+        title: CX,
         onClick: () => {
-          xJ(ZJ)
+          iX(RX)
         },
-        children: [(0, hJ.jsx)(Ns, {
-          item: cJ,
-          amount: eJ,
-          tier: WJ
-        }), (0, hJ.jsx)(ys, {
-          amount: sJ
+        children: [(0, dX.jsx)(Ya, {
+          item: CX,
+          amount: fX,
+          tier: AX
+        }), (0, dX.jsx)(Da, {
+          amount: aX
         })]
       })
     }));
 
-    function Yn() {
-      var JJ;
+    function vn() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, WJ.y)(), cJ = gn(), sJ = null === (JJ = cJ.shopInfo[cJ.categoryKey]) || void 0 === JJ ? void 0 : JJ.items, PJ = en(sJ, "sell"), xJ = sn(sJ, "empty"), [FJ, iJ] = (0, eJ.useState)(null), [SJ, RJ] = (0, eJ.useState)({}), CJ = PJ.find((JJ => {
+        t: RX
+      } = (0, AX.E)(), CX = bn(), aX = null === (XX = CX.shopInfo[CX.categoryKey]) || void 0 === XX ? void 0 : XX.items, oX = fn(aX, "sell"), iX = an(aX, "empty"), [LX, cX] = (0, fX.useState)(null), [hX, PX] = (0, fX.useState)({}), GX = oX.find((XX => {
         let {
-          key: ZJ
-        } = JJ;
-        return ZJ === FJ
+          key: RX
+        } = XX;
+        return RX === LX
       }));
-      return 0 === PJ.length ? (0, hJ.jsx)("div", {
+      return 0 === oX.length ? (0, dX.jsx)("div", {
         className: "SmpScreen",
-        children: (0, hJ.jsx)(Bs, {
-          title: xJ ? (0, hJ.jsx)(vs.b, {
-            text: xJ.item.customTitle
-          }) : ZJ("smpShop:nothingToSell"),
-          children: xJ && (0, hJ.jsx)(vs.b, {
-            text: xJ.item.description
+        children: (0, dX.jsx)(wa, {
+          title: iX ? (0, dX.jsx)(Ba.e, {
+            text: iX.item.customTitle
+          }) : RX("smpShop:nothingToSell"),
+          children: iX && (0, dX.jsx)(Ba.e, {
+            text: iX.item.description
           })
         })
-      }) : (0, hJ.jsxs)("div", {
+      }) : (0, dX.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: PJ.map((JJ => {
-            var ZJ, cJ;
+          children: oX.map((XX => {
+            var RX, CX;
             let {
-              key: eJ,
-              item: sJ,
-              meta: nJ
-            } = JJ;
-            return (0, hJ.jsx)(Mn, {
-              itemKey: eJ,
-              item: nJ.item,
-              quantity: nJ.quantity,
-              pricePerItem: nJ.pricePerItem,
-              tier: null !== (ZJ = null === (cJ = sJ.enchant) || void 0 === cJ ? void 0 : cJ.tier) && void 0 !== ZJ ? ZJ : null,
-              selected: eJ === FJ,
-              onSelect: iJ
-            }, eJ)
+              key: fX,
+              item: aX,
+              meta: nX
+            } = XX;
+            return (0, dX.jsx)(mn, {
+              itemKey: fX,
+              item: nX.item,
+              quantity: nX.quantity,
+              pricePerItem: nX.pricePerItem,
+              tier: null !== (RX = null === (CX = aX.enchant) || void 0 === CX ? void 0 : CX.tier) && void 0 !== RX ? RX : null,
+              selected: fX === LX,
+              onSelect: cX
+            }, fX)
           }))
-        }), (0, hJ.jsx)("div", {
-          className: nJ()("SmpSellBar", {
-            SmpSellBarIdle: !CJ
+        }), (0, dX.jsx)("div", {
+          className: nX()("SmpSellBar", {
+            SmpSellBarIdle: !GX
           }),
-          children: CJ ? (0, hJ.jsx)(un, {
-            entry: CJ,
-            choice: Rn(CJ.item, SJ[CJ.key]),
-            onChoose: JJ => {
-              RJ({
-                ...SJ,
-                [CJ.key]: JJ
+          children: GX ? (0, dX.jsx)(Kn, {
+            entry: GX,
+            choice: Gn(GX.item, hX[GX.key]),
+            onChoose: XX => {
+              PX({
+                ...hX,
+                [GX.key]: XX
               })
             }
-          }) : (0, hJ.jsx)("span", {
+          }) : (0, dX.jsx)("span", {
             className: "SmpMuted",
-            children: ZJ("smpShop:tapToSell")
+            children: RX("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function un(JJ) {
-      var ZJ, cJ, eJ, sJ;
+    function Kn(XX) {
+      var RX, CX, fX, aX;
       let {
-        entry: nJ,
-        choice: PJ,
-        onChoose: xJ
-      } = JJ;
+        entry: nX,
+        choice: oX,
+        onChoose: iX
+      } = XX;
       const {
-        t: iJ
-      } = (0, WJ.y)(), SJ = gn(), {
-        key: RJ,
-        item: CJ,
-        meta: tJ
-      } = nJ, gJ = xn("dropdown" === (null === (ZJ = CJ.userInput) || void 0 === ZJ ? void 0 : ZJ.type) ? CJ.userInput.dropdownOptions : []), pJ = null === PJ ? 0 : -(0, bs.e)(CJ, PJ);
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [(0, hJ.jsx)(Ns, {
-          item: tJ.item,
-          amount: tJ.quantity,
-          tier: null !== (cJ = null === (eJ = CJ.enchant) || void 0 === eJ ? void 0 : eJ.tier) && void 0 !== cJ ? cJ : null
-        }), (0, hJ.jsxs)("div", {
+        t: cX
+      } = (0, AX.E)(), hX = bn(), {
+        key: PX,
+        item: GX,
+        meta: NX
+      } = nX, eX = cn("dropdown" === (null === (RX = GX.userInput) || void 0 === RX ? void 0 : RX.type) ? GX.userInput.dropdownOptions : []), bX = null === oX ? 0 : -(0, Wa.e)(GX, oX);
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [(0, dX.jsx)(Ya, {
+          item: NX.item,
+          amount: NX.quantity,
+          tier: null !== (CX = null === (fX = GX.enchant) || void 0 === fX ? void 0 : fX.tier) && void 0 !== CX ? CX : null
+        }), (0, dX.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, hJ.jsx)("b", {
-            children: (0, hJ.jsx)(vs.b, {
-              text: null !== (sJ = CJ.customTitle) && void 0 !== sJ ? sJ : tJ.item
+          children: [(0, dX.jsx)("b", {
+            children: (0, dX.jsx)(Ba.e, {
+              text: null !== (aX = GX.customTitle) && void 0 !== aX ? aX : NX.item
             })
-          }), (0, hJ.jsx)("small", {
-            children: iJ("smpShop:sellEach", {
-              count: tJ.quantity
+          }), (0, dX.jsx)("small", {
+            children: cX("smpShop:sellEach", {
+              count: NX.quantity
             })
           })]
-        }), (0, hJ.jsx)(ms, {
-          options: gJ.map((JJ => {
+        }), (0, dX.jsx)(sa, {
+          options: eX.map((XX => {
             let {
-              label: ZJ,
-              quantity: cJ,
-              isAll: eJ
-            } = JJ;
+              label: RX,
+              quantity: CX,
+              isAll: fX
+            } = XX;
             return {
-              value: ZJ,
-              label: eJ ? iJ("smpShop:all", {
-                count: cJ
-              }) : String(cJ)
+              value: RX,
+              label: fX ? cX("smpShop:all", {
+                count: CX
+              }) : String(CX)
             }
           })),
-          value: PJ,
-          onChange: xJ,
-          ariaLabel: iJ("smpShop:quantity")
-        }), (0, hJ.jsxs)(FJ.u, {
-          loading: SJ.isPending(RJ),
-          disabled: null === PJ,
+          value: oX,
+          onChange: iX,
+          ariaLabel: cX("smpShop:quantity")
+        }), (0, dX.jsxs)(LX.r, {
+          loading: hX.isPending(PX),
+          disabled: null === oX,
           onClick: () => {
-            SJ.act(RJ, PJ)
+            hX.act(PX, oX)
           },
-          children: [iJ("smpShop:sellButton"), " ", (0, hJ.jsx)(ys, {
-            amount: pJ
+          children: [cX("smpShop:sellButton"), " ", (0, dX.jsx)(Da, {
+            amount: bX
           })]
         })]
       })
     }
 
-    function On() {
-      var JJ;
+    function qn() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, WJ.y)(), cJ = gn(), eJ = null === (JJ = cJ.shopInfo[cJ.categoryKey]) || void 0 === JJ ? void 0 : JJ.items, sJ = en(eJ, "collect"), nJ = en(eJ, "myListing"), PJ = (JJ, ZJ) => cJ.isPending(JJ) || !1 === ZJ.canBuy;
-      return (0, hJ.jsxs)("div", {
+        t: RX
+      } = (0, AX.E)(), CX = bn(), fX = null === (XX = CX.shopInfo[CX.categoryKey]) || void 0 === XX ? void 0 : XX.items, aX = fn(fX, "collect"), nX = fn(fX, "myListing"), oX = (XX, RX) => CX.isPending(XX) || !1 === RX.canBuy;
+      return (0, dX.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, hJ.jsx)("h3", {
+        children: [(0, dX.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: ZJ("smpShop:readyToCollect")
-        }), sJ.length > 0 ? (0, hJ.jsx)("div", {
+          children: RX("smpShop:readyToCollect")
+        }), aX.length > 0 ? (0, dX.jsx)("div", {
           className: "SmpList",
-          children: sJ.map((JJ => {
-            var eJ, sJ;
+          children: aX.map((XX => {
+            var fX, aX;
             let {
-              key: nJ,
-              item: WJ,
-              meta: xJ
-            } = JJ;
-            return (0, hJ.jsxs)("div", {
+              key: nX,
+              item: AX,
+              meta: iX
+            } = XX;
+            return (0, dX.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, hJ.jsx)(Ns, {
-                item: "sold" === xJ.type ? "Gold Coin" : xJ.item,
-                amount: "sold" === xJ.type ? 0 : xJ.quantity,
-                tier: null !== (eJ = null === (sJ = WJ.enchant) || void 0 === sJ ? void 0 : sJ.tier) && void 0 !== eJ ? eJ : null
-              }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(Ya, {
+                item: "sold" === iX.type ? "Gold Coin" : iX.item,
+                amount: "sold" === iX.type ? 0 : iX.quantity,
+                tier: null !== (fX = null === (aX = AX.enchant) || void 0 === aX ? void 0 : aX.tier) && void 0 !== fX ? fX : null
+              }), (0, dX.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, hJ.jsx)("b", {
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: WJ.customTitle
+                children: [(0, dX.jsx)("b", {
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: AX.customTitle
                   })
-                }), (0, hJ.jsx)("small", {
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: WJ.description
+                }), (0, dX.jsx)("small", {
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: AX.description
                   })
                 })]
-              }), (0, hJ.jsx)(FJ.o, {
-                loading: PJ(nJ, WJ),
+              }), (0, dX.jsx)(LX.n, {
+                loading: oX(nX, AX),
                 onClick: () => {
-                  cJ.act(nJ)
+                  CX.act(nX)
                 },
-                children: ZJ("smpShop:collect")
+                children: RX("smpShop:collect")
               })]
-            }, nJ)
+            }, nX)
           }))
-        }) : (0, hJ.jsx)(Bs, {
-          title: ZJ("smpShop:nothingToCollect"),
-          children: ZJ("smpShop:nothingToCollectHint")
-        }), (0, hJ.jsx)("h3", {
+        }) : (0, dX.jsx)(wa, {
+          title: RX("smpShop:nothingToCollect"),
+          children: RX("smpShop:nothingToCollectHint")
+        }), (0, dX.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: ZJ("smpShop:activeListings", {
-            count: nJ.length
+          children: RX("smpShop:activeListings", {
+            count: nX.length
           })
-        }), nJ.length > 0 ? (0, hJ.jsx)("div", {
+        }), nX.length > 0 ? (0, dX.jsx)("div", {
           className: "SmpList",
-          children: nJ.map((JJ => {
-            var eJ, sJ;
+          children: nX.map((XX => {
+            var fX, aX;
             let {
-              key: nJ,
-              item: WJ,
-              meta: xJ
-            } = JJ;
-            return (0, hJ.jsxs)("div", {
+              key: nX,
+              item: AX,
+              meta: iX
+            } = XX;
+            return (0, dX.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, hJ.jsx)(Ns, {
-                item: xJ.item,
-                amount: xJ.quantity,
-                tier: null !== (eJ = null === (sJ = WJ.enchant) || void 0 === sJ ? void 0 : sJ.tier) && void 0 !== eJ ? eJ : null
-              }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(Ya, {
+                item: iX.item,
+                amount: iX.quantity,
+                tier: null !== (fX = null === (aX = AX.enchant) || void 0 === aX ? void 0 : aX.tier) && void 0 !== fX ? fX : null
+              }), (0, dX.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, hJ.jsx)("b", {
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: WJ.customTitle
+                children: [(0, dX.jsx)("b", {
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: AX.customTitle
                   })
-                }), (0, hJ.jsx)("small", {
-                  children: ZJ("smpShop:timeLeft", {
-                    time: Pn(xJ.expiresAt)
+                }), (0, dX.jsx)("small", {
+                  children: RX("smpShop:timeLeft", {
+                    time: Ln(iX.expiresAt)
                   })
                 })]
-              }), (0, hJ.jsxs)("div", {
+              }), (0, dX.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, hJ.jsx)(ys, {
-                  amount: xJ.pricePerItem
-                }), (0, hJ.jsx)("small", {
-                  children: ZJ("smpShop:each")
+                children: [(0, dX.jsx)(Da, {
+                  amount: iX.pricePerItem
+                }), (0, dX.jsx)("small", {
+                  children: RX("smpShop:each")
                 })]
-              }), (0, hJ.jsx)(FJ.Q, {
-                loading: PJ(nJ, WJ),
+              }), (0, dX.jsx)(LX.I, {
+                loading: oX(nX, AX),
                 onClick: () => {
-                  cJ.act(nJ)
+                  CX.act(nX)
                 },
-                children: ZJ("smpShop:cancel")
+                children: RX("smpShop:cancel")
               })]
-            }, nJ)
+            }, nX)
           }))
-        }) : (0, hJ.jsx)(Bs, {
-          title: ZJ("smpShop:noActiveListings"),
-          children: ZJ("smpShop:noActiveListingsHint")
+        }) : (0, dX.jsx)(wa, {
+          title: RX("smpShop:noActiveListings"),
+          children: RX("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function Kn(JJ) {
+    function Yn(XX) {
       let {
-        done: ZJ,
-        of: cJ
-      } = JJ;
-      return (0, hJ.jsx)("span", {
+        done: RX,
+        of: CX
+      } = XX;
+      return (0, dX.jsx)("span", {
         className: "SmpProgress",
-        children: (0, hJ.jsx)("i", {
+        children: (0, dX.jsx)("i", {
           style: {
-            width: `${Math.min(100,ZJ/Math.max(1,cJ)*100)}%`
+            width: `${Math.min(100,RX/Math.max(1,CX)*100)}%`
           }
         })
       })
     }
 
-    function Nn(JJ) {
-      var ZJ, cJ, eJ;
+    function Dn(XX) {
+      var RX, CX, fX;
       let {
-        entry: sJ,
-        choice: nJ,
-        onChoose: PJ
-      } = JJ;
+        entry: aX,
+        choice: nX,
+        onChoose: oX
+      } = XX;
       const {
-        t: xJ
-      } = (0, WJ.y)(), iJ = gn(), {
-        key: SJ,
-        item: RJ,
-        meta: CJ
-      } = sJ, tJ = "dropdown" === (null === (ZJ = RJ.userInput) || void 0 === ZJ ? void 0 : ZJ.type) ? RJ.userInput.dropdownOptions : [], gJ = !0 === CJ.processing, pJ = null !== CJ.creator && (CJ.owned > 0 || gJ), qJ = pJ && CJ.owned > 0 ? xn(tJ) : [], jJ = null === nJ ? 0 : null !== (cJ = null === (eJ = qJ.find((JJ => JJ.label === nJ))) || void 0 === eJ ? void 0 : eJ.quantity) && void 0 !== cJ ? cJ : 0;
-      return (0, hJ.jsxs)("div", {
+        t: iX
+      } = (0, AX.E)(), cX = bn(), {
+        key: hX,
+        item: PX,
+        meta: GX
+      } = aX, NX = "dropdown" === (null === (RX = PX.userInput) || void 0 === RX ? void 0 : RX.type) ? PX.userInput.dropdownOptions : [], eX = !0 === GX.processing, bX = null !== GX.creator && (GX.owned > 0 || eX), QX = bX && GX.owned > 0 ? cn(NX) : [], TX = null === nX ? 0 : null !== (CX = null === (fX = QX.find((XX => XX.label === nX))) || void 0 === fX ? void 0 : fX.quantity) && void 0 !== CX ? CX : 0;
+      return (0, dX.jsxs)("div", {
         className: "SmpRow SmpOrderRow",
-        children: [(0, hJ.jsx)(Ns, {
-          item: CJ.item
-        }), (0, hJ.jsxs)("div", {
+        children: [(0, dX.jsx)(Ya, {
+          item: GX.item
+        }), (0, dX.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, hJ.jsx)("b", {
-            children: (0, hJ.jsx)(vs.b, {
-              text: RJ.customTitle
+          children: [(0, dX.jsx)("b", {
+            children: (0, dX.jsx)(Ba.e, {
+              text: PX.customTitle
             })
-          }), (0, hJ.jsxs)("small", {
-            children: [(0, hJ.jsx)(ys, {
-              amount: CJ.pricePerItem
-            }), " ", xJ("smpShop:each"), " \xb7", " ", null === CJ.creator ? xJ("smpShop:you") : (0, hJ.jsx)(vs.b, {
+          }), (0, dX.jsxs)("small", {
+            children: [(0, dX.jsx)(Da, {
+              amount: GX.pricePerItem
+            }), " ", iX("smpShop:each"), " \xb7", " ", null === GX.creator ? iX("smpShop:you") : (0, dX.jsx)(Ba.e, {
               text: [{
-                entityName: CJ.creator
+                entityName: GX.creator
               }]
             })]
-          }), (0, hJ.jsx)(Kn, {
-            done: CJ.delivered,
-            of: CJ.wanted
+          }), (0, dX.jsx)(Yn, {
+            done: GX.delivered,
+            of: GX.wanted
           })]
-        }), pJ ? (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)(ms, {
-            options: qJ.map((JJ => {
+        }), bX ? (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)(sa, {
+            options: QX.map((XX => {
               let {
-                label: ZJ,
-                quantity: cJ,
-                isAll: eJ
-              } = JJ;
+                label: RX,
+                quantity: CX,
+                isAll: fX
+              } = XX;
               return {
-                value: ZJ,
-                label: eJ ? xJ("smpShop:max", {
-                  count: cJ
-                }) : String(cJ)
+                value: RX,
+                label: fX ? iX("smpShop:max", {
+                  count: CX
+                }) : String(CX)
               }
             })),
-            value: nJ,
-            onChange: PJ,
-            ariaLabel: xJ("smpShop:quantity")
-          }), (0, hJ.jsxs)(FJ.u, {
-            loading: iJ.isPending(SJ) || gJ,
-            disabled: null === nJ,
+            value: nX,
+            onChange: oX,
+            ariaLabel: iX("smpShop:quantity")
+          }), (0, dX.jsxs)(LX.r, {
+            loading: cX.isPending(hX) || eX,
+            disabled: null === nX,
             onClick: () => {
-              iJ.act(SJ, nJ)
+              cX.act(hX, nX)
             },
-            children: [xJ("smpShop:deliver"), " ", (0, hJ.jsx)(ys, {
-              amount: jJ * CJ.pricePerItem
+            children: [iX("smpShop:deliver"), " ", (0, dX.jsx)(Da, {
+              amount: TX * GX.pricePerItem
             })]
           })]
-        }) : (0, hJ.jsx)("span", {
+        }) : (0, dX.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === CJ.creator ? xJ("smpShop:yourOrder") : xJ("smpShop:youHave", {
+          children: null === GX.creator ? iX("smpShop:yourOrder") : iX("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function yn() {
-      var JJ;
+    function In() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, WJ.y)(), cJ = gn(), sJ = null === (JJ = cJ.shopInfo[cJ.categoryKey]) || void 0 === JJ ? void 0 : JJ.items, nJ = sn(sJ, "search"), PJ = sn(sJ, "creator"), xJ = en(sJ, "order"), iJ = sn(sJ, "empty"), SJ = In(nJ, xJ.length > 0 || null !== iJ), [RJ, CJ] = (0, eJ.useState)(!1), [tJ, gJ] = (0, eJ.useState)({});
-      return (0, hJ.jsx)(bn, {
-        browser: SJ,
-        recentLabel: ZJ("smpShop:recentOrders"),
-        action: (0, hJ.jsx)(FJ.u, {
+        t: RX
+      } = (0, AX.E)(), CX = bn(), aX = null === (XX = CX.shopInfo[CX.categoryKey]) || void 0 === XX ? void 0 : XX.items, nX = an(aX, "search"), oX = an(aX, "creator"), iX = fn(aX, "order"), cX = an(aX, "empty"), hX = jn(nX, iX.length > 0 || null !== cX), [PX, GX] = (0, fX.useState)(!1), [NX, eX] = (0, fX.useState)({});
+      return (0, dX.jsx)(Zn, {
+        browser: hX,
+        recentLabel: RX("smpShop:recentOrders"),
+        action: (0, dX.jsx)(LX.r, {
           onClick: () => {
-            CJ((JJ => !JJ))
+            GX((XX => !XX))
           },
-          children: ZJ("smpShop:createOrder")
+          children: RX("smpShop:createOrder")
         }),
-        above: RJ && (0, hJ.jsx)(Gn, {
+        above: PX && (0, dX.jsx)(xn, {
           mode: "order",
-          creator: PJ,
-          catalogue: SJ.catalogue,
-          names: SJ.names,
-          searching: SJ.loading,
+          creator: oX,
+          catalogue: hX.catalogue,
+          names: hX.names,
+          searching: hX.loading,
           prices: [],
-          onPickItem: SJ.searchFor,
+          onPickItem: hX.searchFor,
           onClose: () => {
-            CJ(!1)
+            GX(!1)
           }
         }),
         onBack: () => {
-          CJ(!1)
+          GX(!1)
         },
-        summary: xJ.length > 0 && ZJ(1 === xJ.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: xJ.length,
-          price: Os(En(xJ, "max"))
+        summary: iX.length > 0 && RX(1 === iX.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: iX.length,
+          price: Ka(Jn(iX, "max"))
         }),
-        list: SJ.loading ? (0, hJ.jsx)(Ds, {}) : xJ.length > 0 ? (0, hJ.jsx)(pn.e, {
+        list: hX.loading ? (0, dX.jsx)(Ia, {}) : iX.length > 0 ? (0, dX.jsx)(Qn.b, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
           rootMargin: nn,
-          observerUpdateDeps: [xJ.length],
-          children: xJ.map((JJ => (0, hJ.jsx)(Nn, {
-            entry: JJ,
-            choice: Rn(JJ.item, tJ[JJ.key]),
-            onChoose: ZJ => {
-              gJ({
-                ...tJ,
-                [JJ.key]: ZJ
+          observerUpdateDeps: [iX.length],
+          children: iX.map((XX => (0, dX.jsx)(Dn, {
+            entry: XX,
+            choice: Gn(XX.item, NX[XX.key]),
+            onChoose: RX => {
+              eX({
+                ...NX,
+                [XX.key]: RX
               })
             }
-          }, JJ.key)))
-        }) : iJ ? (0, hJ.jsx)(rs, {
-          entry: iJ
-        }) : (0, hJ.jsx)(Ds, {
+          }, XX.key)))
+        }) : cX ? (0, dX.jsx)(Ha, {
+          entry: cX
+        }) : (0, dX.jsx)(Ia, {
           count: 3
         })
       })
     }
 
-    function Dn() {
-      var JJ;
+    function wn() {
+      var XX;
       const {
-        t: ZJ
-      } = (0, WJ.y)(), cJ = gn(), eJ = en(null === (JJ = cJ.shopInfo[cJ.categoryKey]) || void 0 === JJ ? void 0 : JJ.items, "myOrder");
-      return 0 === eJ.length ? (0, hJ.jsx)("div", {
+        t: RX
+      } = (0, AX.E)(), CX = bn(), fX = fn(null === (XX = CX.shopInfo[CX.categoryKey]) || void 0 === XX ? void 0 : XX.items, "myOrder");
+      return 0 === fX.length ? (0, dX.jsx)("div", {
         className: "SmpScreen",
-        children: (0, hJ.jsx)(Bs, {
-          title: ZJ("smpShop:noOrders"),
-          children: ZJ("smpShop:noOrdersHint")
+        children: (0, dX.jsx)(wa, {
+          title: RX("smpShop:noOrders"),
+          children: RX("smpShop:noOrdersHint")
         })
-      }) : (0, hJ.jsx)("div", {
+      }) : (0, dX.jsx)("div", {
         className: "SmpScreen",
-        children: (0, hJ.jsx)("div", {
+        children: (0, dX.jsx)("div", {
           className: "SmpList",
-          children: eJ.map((JJ => {
+          children: fX.map((XX => {
             let {
-              key: eJ,
-              item: sJ,
-              meta: nJ
-            } = JJ;
-            const WJ = cJ.isPending(eJ) || !1 === sJ.canBuy;
-            return (0, hJ.jsxs)("div", {
+              key: fX,
+              item: aX,
+              meta: nX
+            } = XX;
+            const AX = CX.isPending(fX) || !1 === aX.canBuy;
+            return (0, dX.jsxs)("div", {
               className: "SmpRow",
-              children: [(0, hJ.jsx)(Ns, {
-                item: nJ.item,
-                amount: nJ.collectable
-              }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(Ya, {
+                item: nX.item,
+                amount: nX.collectable
+              }), (0, dX.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, hJ.jsx)("b", {
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: sJ.customTitle
+                children: [(0, dX.jsx)("b", {
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: aX.customTitle
                   })
-                }), (0, hJ.jsxs)("small", {
-                  children: [(0, hJ.jsx)(ys, {
-                    amount: nJ.pricePerItem
-                  }), " ", ZJ("smpShop:each"), nJ.collectable > 0 && ` \xb7 ${ZJ("smpShop:readyCount",{count:nJ.collectable})}`]
-                }), (0, hJ.jsx)(Kn, {
-                  done: nJ.delivered,
-                  of: nJ.wanted
+                }), (0, dX.jsxs)("small", {
+                  children: [(0, dX.jsx)(Da, {
+                    amount: nX.pricePerItem
+                  }), " ", RX("smpShop:each"), nX.collectable > 0 && ` \xb7 ${RX("smpShop:readyCount",{count:nX.collectable})}`]
+                }), (0, dX.jsx)(Yn, {
+                  done: nX.delivered,
+                  of: nX.wanted
                 })]
-              }), nJ.collectable > 0 ? (0, hJ.jsx)(FJ.o, {
-                loading: WJ,
+              }), nX.collectable > 0 ? (0, dX.jsx)(LX.n, {
+                loading: AX,
                 onClick: () => {
-                  cJ.act(eJ)
+                  CX.act(fX)
                 },
-                children: ZJ("smpShop:collectCount", {
-                  count: nJ.collectable
+                children: RX("smpShop:collectCount", {
+                  count: nX.collectable
                 })
-              }) : (0, hJ.jsx)(FJ.Q, {
-                loading: WJ,
+              }) : (0, dX.jsx)(LX.I, {
+                loading: AX,
                 onClick: () => {
-                  cJ.act(eJ)
+                  CX.act(fX)
                 },
-                children: ZJ("smpShop:cancel")
+                children: RX("smpShop:cancel")
               })]
-            }, eJ)
+            }, fX)
           }))
         })
       })
     }
-    const Bn = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      rn = {
+    const Hn = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      sn = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -4829,293 +4829,293 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function mn(JJ, ZJ) {
-      let cJ = !1;
-      const eJ = {};
-      for (const sJ in JJ) ZJ(sJ, JJ[sJ]) ? eJ[sJ] = JJ[sJ] : cJ = !0;
-      return cJ ? eJ : JJ
+    function On(XX, RX) {
+      let CX = !1;
+      const fX = {};
+      for (const aX in XX) RX(aX, XX[aX]) ? fX[aX] = XX[aX] : CX = !0;
+      return CX ? fX : XX
     }
 
-    function fn(JJ) {
-      var ZJ, cJ, sJ, xJ;
+    function gn(XX) {
+      var RX, CX, aX, iX;
       const {
-        show: FJ,
-        shopInfo: iJ,
-        selectedCategoryKey: SJ
-      } = JJ, {
-        t: RJ
-      } = (0, WJ.y)(), CJ = null !== SJ && void 0 !== SJ ? SJ : "", tJ = cn(iJ, CJ), gJ = null === (ZJ = iJ[CJ]) || void 0 === ZJ ? void 0 : ZJ.items, pJ = null !== tJ, [qJ, jJ] = (0, eJ.useState)({}), [IJ, wJ] = (0, eJ.useState)([]), [LJ, AJ] = (0, eJ.useState)(!1), [bJ, EJ] = (0, eJ.useState)(null), [, HJ] = (0, eJ.useState)(0), aJ = (0, eJ.useRef)(0), vJ = (0, eJ.useRef)({}), zJ = (0, eJ.useRef)({
-        items: gJ,
-        pending: qJ,
-        shopInfo: iJ,
-        active: pJ,
-        show: FJ,
-        canAfford: JJ.canAfford,
-        buy: JJ.buy
+        show: LX,
+        shopInfo: cX,
+        selectedCategoryKey: hX
+      } = XX, {
+        t: PX
+      } = (0, AX.E)(), GX = null !== hX && void 0 !== hX ? hX : "", NX = Cn(cX, GX), eX = null === (RX = cX[GX]) || void 0 === RX ? void 0 : RX.items, bX = null !== NX, [QX, TX] = (0, fX.useState)({}), [uX, jX] = (0, fX.useState)([]), [SX, zX] = (0, fX.useState)(!1), [WX, ZX] = (0, fX.useState)(null), [, JX] = (0, fX.useState)(0), pX = (0, fX.useRef)(0), BX = (0, fX.useRef)({}), VX = (0, fX.useRef)({
+        items: eX,
+        pending: QX,
+        shopInfo: cX,
+        active: bX,
+        show: LX,
+        canAfford: XX.canAfford,
+        buy: XX.buy
       });
-      zJ.current = {
-        items: gJ,
-        pending: qJ,
-        shopInfo: iJ,
-        active: pJ,
-        show: FJ,
-        canAfford: JJ.canAfford,
-        buy: JJ.buy
+      VX.current = {
+        items: eX,
+        pending: QX,
+        shopInfo: cX,
+        active: bX,
+        show: LX,
+        canAfford: XX.canAfford,
+        buy: XX.buy
       };
-      const QJ = (0, eJ.useCallback)((JJ => {
-        aJ.current++;
-        const ZJ = aJ.current;
-        wJ((cJ => [{
-          id: ZJ,
-          text: JJ
-        }, ...cJ].slice(0, 8))), EJ(ZJ)
+      const MX = (0, fX.useCallback)((XX => {
+        pX.current++;
+        const RX = pX.current;
+        jX((CX => [{
+          id: RX,
+          text: XX
+        }, ...CX].slice(0, 8))), ZX(RX)
       }), []);
-      (0, eJ.useEffect)((() => {
-        if (null === bJ) return;
-        const JJ = setTimeout((() => {
-          EJ(null)
+      (0, fX.useEffect)((() => {
+        if (null === WX) return;
+        const XX = setTimeout((() => {
+          ZX(null)
         }), 3e3);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [bJ]), (0, eJ.useEffect)((() => {
-        const ZJ = JJ.message;
-        if (!ZJ) return;
+      }), [WX]), (0, fX.useEffect)((() => {
+        const RX = XX.message;
+        if (!RX) return;
         const {
-          shopInfo: cJ,
-          active: eJ,
-          items: sJ
-        } = zJ.current, nJ = null !== ZJ.categoryKey ? null !== cn(cJ, ZJ.categoryKey) : eJ;
-        (nJ || eJ) && QJ(ZJ.text), nJ && jJ((JJ => mn(JJ, (JJ => {
-          var ZJ, cJ;
-          return !Bn.has(null === sJ || void 0 === sJ || null === (ZJ = sJ[JJ]) || void 0 === ZJ || null === (cJ = ZJ.smp) || void 0 === cJ ? void 0 : cJ.kind)
+          shopInfo: CX,
+          active: fX,
+          items: aX
+        } = VX.current, nX = null !== RX.categoryKey ? null !== Cn(CX, RX.categoryKey) : fX;
+        (nX || fX) && MX(RX.text), nX && TX((XX => On(XX, (XX => {
+          var RX, CX;
+          return !Hn.has(null === aX || void 0 === aX || null === (RX = aX[XX]) || void 0 === RX || null === (CX = RX.smp) || void 0 === CX ? void 0 : CX.kind)
         }))))
-      }), [JJ.message, QJ]), (0, eJ.useEffect)((() => {
-        jJ((JJ => mn(JJ, ((JJ, ZJ) => Cn(null === gJ || void 0 === gJ ? void 0 : gJ[JJ]) === ZJ.snapshot))))
-      }), [iJ, gJ]);
-      const VJ = Object.keys(qJ).length > 0;
-      (0, eJ.useEffect)((() => {
-        if (!VJ) return;
-        const JJ = setInterval((() => {
+      }), [XX.message, MX]), (0, fX.useEffect)((() => {
+        TX((XX => On(XX, ((XX, RX) => Nn(null === eX || void 0 === eX ? void 0 : eX[XX]) === RX.snapshot))))
+      }), [cX, eX]);
+      const UX = Object.keys(QX).length > 0;
+      (0, fX.useEffect)((() => {
+        if (!UX) return;
+        const XX = setInterval((() => {
           const {
-            pending: JJ,
-            items: ZJ,
-            show: cJ
-          } = zJ.current;
-          if (!cJ) return;
-          HJ((JJ => JJ + 1));
-          const eJ = Date.now(),
-            sJ = Object.keys(JJ).filter((cJ => eJ - JJ[cJ].at >= 12e3 && Cn(null === ZJ || void 0 === ZJ ? void 0 : ZJ[cJ]) === JJ[cJ].snapshot));
-          if (0 === sJ.length) return;
-          const nJ = sJ.some((cJ => {
-            var eJ, sJ;
-            return "search" !== (null === ZJ || void 0 === ZJ || null === (eJ = ZJ[cJ]) || void 0 === eJ || null === (sJ = eJ.smp) || void 0 === sJ ? void 0 : sJ.kind) || JJ[cJ].resend
+            pending: XX,
+            items: RX,
+            show: CX
+          } = VX.current;
+          if (!CX) return;
+          JX((XX => XX + 1));
+          const fX = Date.now(),
+            aX = Object.keys(XX).filter((CX => fX - XX[CX].at >= 12e3 && Nn(null === RX || void 0 === RX ? void 0 : RX[CX]) === XX[CX].snapshot));
+          if (0 === aX.length) return;
+          const nX = aX.some((CX => {
+            var fX, aX;
+            return "search" !== (null === RX || void 0 === RX || null === (fX = RX[CX]) || void 0 === fX || null === (aX = fX.smp) || void 0 === aX ? void 0 : aX.kind) || XX[CX].resend
           }));
-          for (const WJ of sJ) vJ.current[WJ] = eJ;
-          jJ((JJ => mn(JJ, (JJ => !sJ.includes(JJ))))), nJ && QJ(RJ("smpShop:noAnswer"))
+          for (const AX of aX) BX.current[AX] = fX;
+          TX((XX => On(XX, (XX => !aX.includes(XX))))), nX && MX(PX("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(JJ)
+          clearInterval(XX)
         }
-      }), [VJ]), (0, eJ.useEffect)((() => {
-        jJ({})
-      }), [CJ]), (0, eJ.useEffect)((() => {
-        FJ || AJ(!1)
-      }), [FJ]);
-      const GJ = (0, eJ.useCallback)((function(JJ, ZJ) {
-          let cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [UX]), (0, fX.useEffect)((() => {
+        TX({})
+      }), [GX]), (0, fX.useEffect)((() => {
+        LX || zX(!1)
+      }), [LX]);
+      const FX = (0, fX.useCallback)((function(XX, RX) {
+          let CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: eJ,
-            pending: sJ,
-            canAfford: nJ,
-            buy: WJ
-          } = zJ.current, PJ = null === eJ || void 0 === eJ ? void 0 : eJ[JJ];
-          if (!PJ || JJ in sJ || !1 === PJ.canBuy) return !1;
-          if (!nJ(PJ, (0, bs.e)(PJ, ZJ))) return !1;
-          WJ(JJ, PJ, ZJ);
-          const xJ = {
-            snapshot: Cn(PJ),
+            items: fX,
+            pending: aX,
+            canAfford: nX,
+            buy: AX
+          } = VX.current, oX = null === fX || void 0 === fX ? void 0 : fX[XX];
+          if (!oX || XX in aX || !1 === oX.canBuy) return !1;
+          if (!nX(oX, (0, Wa.e)(oX, RX))) return !1;
+          AX(XX, oX, RX);
+          const iX = {
+            snapshot: Nn(oX),
             at: Date.now(),
-            resend: cJ
+            resend: CX
           };
-          return zJ.current.pending = {
-            ...zJ.current.pending,
-            [JJ]: xJ
-          }, jJ((ZJ => ({
-            ...ZJ,
-            [JJ]: xJ
+          return VX.current.pending = {
+            ...VX.current.pending,
+            [XX]: iX
+          }, TX((RX => ({
+            ...RX,
+            [XX]: iX
           }))), !0
         }), []),
-        kJ = (0, eJ.useMemo)((() => ({
-          shopInfo: iJ,
-          categoryKey: CJ,
-          canAfford: JJ.canAfford,
-          isPending: JJ => JJ in qJ,
-          gaveUpAt: JJ => {
-            var ZJ;
-            return null !== (ZJ = vJ.current[JJ]) && void 0 !== ZJ ? ZJ : 0
+        xX = (0, fX.useMemo)((() => ({
+          shopInfo: cX,
+          categoryKey: GX,
+          canAfford: XX.canAfford,
+          isPending: XX => XX in QX,
+          gaveUpAt: XX => {
+            var RX;
+            return null !== (RX = BX.current[XX]) && void 0 !== RX ? RX : 0
           },
-          act: GJ,
-          notify: QJ
-        })), [iJ, CJ, JJ.canAfford, qJ, GJ, QJ]),
-        dJ = Math.min(...Object.values(qJ).map((JJ => JJ.at))),
-        MJ = VJ && Date.now() - dJ > 1500,
-        YJ = IJ.length > 1,
-        uJ = null !== (cJ = null === (sJ = iJ[CJ]) || void 0 === sJ ? void 0 : sJ.customTitle) && void 0 !== cJ ? cJ : CJ,
-        OJ = null === (xJ = iJ[CJ]) || void 0 === xJ ? void 0 : xJ.description;
-      let KJ = null;
-      return "market" === tJ ? KJ = (0, hJ.jsx)(kn, {}) : "sell" === tJ ? KJ = (0, hJ.jsx)(Yn, {}) : "collect" === tJ ? KJ = (0, hJ.jsx)(On, {}) : "orders" === tJ ? KJ = (0, hJ.jsx)(yn, {}) : "myOrders" === tJ && (KJ = (0, hJ.jsx)(Dn, {})), (0, hJ.jsx)(tn.Provider, {
-        value: kJ,
-        children: (0, hJ.jsx)("div", {
+          act: FX,
+          notify: MX
+        })), [cX, GX, XX.canAfford, QX, FX, MX]),
+        yX = Math.min(...Object.values(QX).map((XX => XX.at))),
+        kX = UX && Date.now() - yX > 1500,
+        mX = uX.length > 1,
+        vX = null !== (CX = null === (aX = cX[GX]) || void 0 === aX ? void 0 : aX.customTitle) && void 0 !== CX ? CX : GX,
+        KX = null === (iX = cX[GX]) || void 0 === iX ? void 0 : iX.description;
+      let qX = null;
+      return "market" === NX ? qX = (0, dX.jsx)(yn, {}) : "sell" === NX ? qX = (0, dX.jsx)(vn, {}) : "collect" === NX ? qX = (0, dX.jsx)(qn, {}) : "orders" === NX ? qX = (0, dX.jsx)(In, {}) : "myOrders" === NX && (qX = (0, dX.jsx)(wn, {})), (0, dX.jsx)(en.Provider, {
+        value: xX,
+        children: (0, dX.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !pJ,
-          children: (0, hJ.jsxs)("div", {
+          hidden: !bX,
+          children: (0, dX.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, hJ.jsx)("header", {
+            children: [(0, dX.jsx)("header", {
               className: "SmpHeader",
-              children: (0, hJ.jsxs)("div", {
+              children: (0, dX.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, hJ.jsxs)("h2", {
-                  children: [tJ && (0, hJ.jsx)(PJ.e, {
-                    name: rn[tJ]
-                  }), RJ(uJ)]
-                }), OJ && (0, hJ.jsx)("p", {
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: OJ
+                children: [(0, dX.jsxs)("h2", {
+                  children: [NX && (0, dX.jsx)(oX.c, {
+                    name: sn[NX]
+                  }), PX(vX)]
+                }), KX && (0, dX.jsx)("p", {
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: KX
                   })
                 })]
               })
-            }), (0, hJ.jsx)("main", {
+            }), (0, dX.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: FJ && KJ
-            }), (0, hJ.jsxs)("button", {
+              children: LX && qX
+            }), (0, dX.jsxs)("button", {
               type: "button",
-              className: nJ()("SmpStatus", {
-                SmpStatusWaiting: VJ,
-                SmpStatusFresh: !VJ && null !== bJ,
-                SmpStatusHasHistory: YJ
+              className: nX()("SmpStatus", {
+                SmpStatusWaiting: UX,
+                SmpStatusFresh: !UX && null !== WX,
+                SmpStatusHasHistory: mX
               }),
               "aria-live": "polite",
-              "aria-expanded": YJ ? LJ : void 0,
+              "aria-expanded": mX ? SX : void 0,
               onClick: () => {
-                YJ && AJ((JJ => !JJ))
+                mX && zX((XX => !XX))
               },
-              children: [VJ ? (0, hJ.jsxs)("span", {
+              children: [UX ? (0, dX.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, hJ.jsx)(fs, {}), RJ(MJ ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : IJ[0] ? (0, hJ.jsx)("span", {
+                children: [(0, dX.jsx)(Oa, {}), PX(kX ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : uX[0] ? (0, dX.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, hJ.jsx)(vs.b, {
-                  text: IJ[0].text
+                children: (0, dX.jsx)(Ba.e, {
+                  text: uX[0].text
                 })
-              }, IJ[0].id) : (0, hJ.jsx)("span", {
+              }, uX[0].id) : (0, dX.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: RJ("smpShop:ready")
-              }), YJ && (0, hJ.jsx)("small", {
-                children: RJ("smpShop:recentMessages", {
-                  count: IJ.length
+                children: PX("smpShop:ready")
+              }), mX && (0, dX.jsx)("small", {
+                children: PX("smpShop:recentMessages", {
+                  count: uX.length
                 })
               })]
-            }), LJ && YJ && (0, hJ.jsx)("div", {
+            }), SX && mX && (0, dX.jsx)("div", {
               className: "SmpStatusHistory",
-              children: IJ.map((JJ => (0, hJ.jsx)("div", {
-                children: (0, hJ.jsx)(vs.b, {
-                  text: JJ.text
+              children: uX.map((XX => (0, dX.jsx)("div", {
+                children: (0, dX.jsx)(Ba.e, {
+                  text: XX.text
                 })
-              }, JJ.id)))
+              }, XX.id)))
             })]
           })
         })
       })
     }
-    var Xn = cJ(2113),
-      Un = cJ(35485);
-    const Tn = "\x1floadout";
+    var En = CX(2165),
+      tn = CX(35507);
+    const rn = "\x1floadout";
 
-    function JW(JJ) {
-      const ZJ = [];
-      for (const cJ in JJ) {
-        const eJ = JJ[cJ].loadout;
-        eJ && ZJ.push({
-          categoryKey: cJ,
-          config: eJ
+    function XA(XX) {
+      const RX = [];
+      for (const CX in XX) {
+        const fX = XX[CX].loadout;
+        fX && RX.push({
+          categoryKey: CX,
+          config: fX
         })
       }
-      return ZJ.sort(((JJ, ZJ) => ZW(JJ.config) - ZW(ZJ.config)))
+      return RX.sort(((XX, RX) => RA(XX.config) - RA(RX.config)))
     }
 
-    function ZW(JJ) {
-      return "gun" === JJ.slot ? 0 : JJ.tier
+    function RA(XX) {
+      return "gun" === XX.slot ? 0 : XX.tier
     }
 
-    function cW(JJ) {
-      const ZJ = [];
-      for (const cJ of Ys(JJ)) JJ[cJ].loadout ? ZJ.includes(Tn) || ZJ.push(Tn) : ZJ.push(cJ);
-      return ZJ
+    function CA(XX) {
+      const RX = [];
+      for (const CX of ma(XX)) XX[CX].loadout ? RX.includes(rn) || RX.push(rn) : RX.push(CX);
+      return RX
     }
 
-    function eW(JJ, ZJ) {
-      const cJ = [];
-      for (const eJ in JJ) {
-        const sJ = JJ[eJ].loadout;
-        (null === sJ || void 0 === sJ ? void 0 : sJ.kind) === ZJ && cJ.push({
-          key: eJ,
-          item: JJ[eJ],
-          meta: sJ
+    function fA(XX, RX) {
+      const CX = [];
+      for (const fX in XX) {
+        const aX = XX[fX].loadout;
+        (null === aX || void 0 === aX ? void 0 : aX.kind) === RX && CX.push({
+          key: fX,
+          item: XX[fX],
+          meta: aX
         })
       }
-      return cJ.sort(((JJ, ZJ) => {
-        const cJ = nW(JJ.meta) - nW(ZJ.meta);
-        return 0 !== cJ ? cJ : JJ.meta.free !== ZJ.meta.free ? JJ.meta.free ? -1 : 1 : JJ.key.localeCompare(ZJ.key)
+      return CX.sort(((XX, RX) => {
+        const CX = nA(XX.meta) - nA(RX.meta);
+        return 0 !== CX ? CX : XX.meta.free !== RX.meta.free ? XX.meta.free ? -1 : 1 : XX.key.localeCompare(RX.key)
       }))
     }
-    const sW = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const aA = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function nW(JJ) {
-      return "gun" === JJ.kind ? sW.indexOf(JJ.gunClass) : 0
+    function nA(XX) {
+      return "gun" === XX.kind ? aA.indexOf(XX.gunClass) : 0
     }
-    const WW = ["damage", "fireRate", "accuracy"];
+    const AA = ["damage", "fireRate", "accuracy"];
 
-    function PW(JJ, ZJ) {
-      var cJ, eJ, sJ;
-      const nJ = Un.e[JJ];
-      if (!nJ) return null;
-      const WJ = {
-        ...nJ,
-        ...ZJ
+    function oA(XX, RX) {
+      var CX, fX, aX;
+      const nX = tn.e[XX];
+      if (!nX) return null;
+      const AX = {
+        ...nX,
+        ...RX
       };
       return {
-        damage: WJ.damage * (null !== (cJ = WJ.shotPelletCount) && void 0 !== cJ ? cJ : 1),
-        fireRate: xW(WJ.fireRate, null !== (eJ = WJ.burstCount) && void 0 !== eJ ? eJ : 1, null !== (sJ = WJ.burstDelay) && void 0 !== sJ ? sJ : 0),
-        accuracy: -(WJ.altInaccuracyStanding + WJ.altInaccuracyFromShot),
-        clipSize: WJ.clipSize
+        damage: AX.damage * (null !== (CX = AX.shotPelletCount) && void 0 !== CX ? CX : 1),
+        fireRate: iA(AX.fireRate, null !== (fX = AX.burstCount) && void 0 !== fX ? fX : 1, null !== (aX = AX.burstDelay) && void 0 !== aX ? aX : 0),
+        accuracy: -(AX.altInaccuracyStanding + AX.altInaccuracyFromShot),
+        clipSize: AX.clipSize
       }
     }
 
-    function xW(JJ, ZJ, cJ) {
-      return 6e4 * ZJ / (6e4 / JJ + (ZJ - 1) * cJ)
+    function iA(XX, RX, CX) {
+      return 6e4 * RX / (6e4 / XX + (RX - 1) * CX)
     }
 
-    function FW(JJ, ZJ, cJ, eJ) {
-      if ("accuracy" !== JJ) return cJ <= 0 ? 1 : ZJ / cJ;
-      const sJ = Math.sqrt(-eJ) - Math.sqrt(-cJ);
-      return sJ <= 0 ? 1 : 1 - (Math.sqrt(-ZJ) - Math.sqrt(-cJ)) / sJ * .94
+    function LA(XX, RX, CX, fX) {
+      if ("accuracy" !== XX) return CX <= 0 ? 1 : RX / CX;
+      const aX = Math.sqrt(-fX) - Math.sqrt(-CX);
+      return aX <= 0 ? 1 : 1 - (Math.sqrt(-RX) - Math.sqrt(-CX)) / aX * .94
     }
 
-    function iW(JJ) {
+    function cA(XX) {
       let {
-        iconName: ZJ
-      } = JJ;
-      return qJ.gameBridge.lookup("isItemName", ZJ) ? (0, hJ.jsx)(as.b, {
-        itemName: ZJ,
+        iconName: RX
+      } = XX;
+      return QX.gameBridge.lookup("isItemName", RX) ? (0, dX.jsx)(pa.b, {
+        itemName: RX,
         amount: 1
-      }) : (0, hJ.jsx)(PJ.e, {
-        name: ZJ,
+      }) : (0, dX.jsx)(oX.c, {
+        name: RX,
         className: "2x"
       })
     }
-    const hW = {
+    const dA = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -5127,251 +5127,251 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function SW(JJ) {
+    function hA(XX) {
       let {
-        entry: ZJ,
-        stats: cJ,
-        bars: eJ,
-        compared: sJ,
-        buy: xJ,
-        canAfford: FJ,
-        currency: iJ
-      } = JJ;
+        entry: RX,
+        stats: CX,
+        bars: fX,
+        compared: aX,
+        buy: iX,
+        canAfford: LX,
+        currency: cX
+      } = XX;
       const {
-        t: SJ
-      } = (0, WJ.y)(), {
-        meta: RJ
-      } = ZJ;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: RJ.equipped,
-          LoadoutCardLocked: !RJ.unlocked
+        t: hX
+      } = (0, AX.E)(), {
+        meta: PX
+      } = RX;
+      return (0, dX.jsxs)("div", {
+        className: nX()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: PX.equipped,
+          LoadoutCardLocked: !PX.unlocked
         }),
-        children: [!RJ.unlocked && (0, hJ.jsx)(PJ.e, {
+        children: [!PX.unlocked && (0, dX.jsx)(oX.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, hJ.jsx)(as.b, {
-            itemName: RJ.gun,
+          children: (0, dX.jsx)(pa.b, {
+            itemName: PX.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, hJ.jsx)("b", {
-            children: ZJ.key
-          }), (0, hJ.jsxs)("small", {
-            children: [SJ(hW[RJ.gunClass]), cJ && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [" \xb7 ", SJ("loadoutShop:rounds", {
-                count: cJ.clipSize
+          children: [(0, dX.jsx)("b", {
+            children: RX.key
+          }), (0, dX.jsxs)("small", {
+            children: [hX(dA[PX.gunClass]), CX && (0, dX.jsxs)(dX.Fragment, {
+              children: [" \xb7 ", hX("loadoutShop:rounds", {
+                count: CX.clipSize
               })]
             })]
           })]
-        }), cJ && eJ && (0, hJ.jsx)("div", {
+        }), CX && fX && (0, dX.jsx)("div", {
           className: "LoadoutStats",
-          children: WW.map((JJ => {
-            const ZJ = sJ ? function(JJ, ZJ) {
-              const cJ = Math.max(Math.abs(JJ), Math.abs(ZJ), 1);
-              return Math.abs(JJ - ZJ) / cJ < .05 ? null : JJ > ZJ ? "better" : "worse"
-            }(cJ[JJ], sJ[JJ]) : null;
-            return (0, hJ.jsxs)("div", {
+          children: AA.map((XX => {
+            const RX = aX ? function(XX, RX) {
+              const CX = Math.max(Math.abs(XX), Math.abs(RX), 1);
+              return Math.abs(XX - RX) / CX < .05 ? null : XX > RX ? "better" : "worse"
+            }(CX[XX], aX[XX]) : null;
+            return (0, dX.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, hJ.jsx)("span", {
-                children: SJ(`loadoutShop:${JJ}`)
-              }), (0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)("span", {
+                children: hX(`loadoutShop:${XX}`)
+              }), (0, dX.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, hJ.jsx)("i", {
-                  className: nJ()({
-                    LoadoutBarBetter: "better" === ZJ,
-                    LoadoutBarWorse: "worse" === ZJ
+                children: (0, dX.jsx)("i", {
+                  className: nX()({
+                    LoadoutBarBetter: "better" === RX,
+                    LoadoutBarWorse: "worse" === RX
                   }),
                   style: {
-                    width: 100 * eJ[JJ] + "%"
+                    width: 100 * fX[XX] + "%"
                   }
                 })
               })]
-            }, JJ)
+            }, XX)
           }))
-        }), (0, hJ.jsx)(CW, {
-          entry: ZJ,
-          buy: xJ,
-          canAfford: FJ,
-          currency: iJ
+        }), (0, dX.jsx)(GA, {
+          entry: RX,
+          buy: iX,
+          canAfford: LX,
+          currency: cX
         })]
       })
     }
 
-    function RW(JJ) {
+    function PA(XX) {
       let {
-        entry: ZJ,
-        buy: cJ,
-        canAfford: eJ,
-        currency: sJ
-      } = JJ;
+        entry: RX,
+        buy: CX,
+        canAfford: fX,
+        currency: aX
+      } = XX;
       const {
-        meta: WJ
-      } = ZJ;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: WJ.equipped,
-          LoadoutCardLocked: !WJ.unlocked
+        meta: AX
+      } = RX;
+      return (0, dX.jsxs)("div", {
+        className: nX()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: AX.equipped,
+          LoadoutCardLocked: !AX.unlocked
         }),
-        children: [!WJ.unlocked && (0, hJ.jsx)(PJ.e, {
+        children: [!AX.unlocked && (0, dX.jsx)(oX.c, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, hJ.jsx)(PJ.e, {
-            name: WJ.icon
+          children: (0, dX.jsx)(oX.c, {
+            name: AX.icon
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, hJ.jsx)("b", {
-            children: ZJ.key
-          }), (0, hJ.jsx)("small", {
-            children: WJ.description
+          children: [(0, dX.jsx)("b", {
+            children: RX.key
+          }), (0, dX.jsx)("small", {
+            children: AX.description
           })]
-        }), (0, hJ.jsx)(CW, {
-          entry: ZJ,
-          buy: cJ,
-          canAfford: eJ,
-          currency: sJ
+        }), (0, dX.jsx)(GA, {
+          entry: RX,
+          buy: CX,
+          canAfford: fX,
+          currency: aX
         })]
       })
     }
 
-    function CW(JJ) {
+    function GA(XX) {
       let {
-        entry: ZJ,
-        buy: cJ,
-        canAfford: eJ,
-        currency: sJ
-      } = JJ;
+        entry: RX,
+        buy: CX,
+        canAfford: fX,
+        currency: aX
+      } = XX;
       const {
-        t: xJ
-      } = (0, WJ.y)(), {
-        meta: iJ,
-        item: SJ
-      } = ZJ, RJ = () => {
-        cJ(ZJ.key, SJ)
+        t: iX
+      } = (0, AX.E)(), {
+        meta: cX,
+        item: hX
+      } = RX, PX = () => {
+        CX(RX.key, hX)
       };
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [iJ.equipped && (0, hJ.jsxs)("span", {
+        children: [cX.equipped && (0, dX.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, hJ.jsx)(PJ.e, {
+          children: [(0, dX.jsx)(oX.c, {
             name: "check"
-          }), xJ("loadoutShop:equipped")]
-        }), iJ.unlocked && !iJ.equipped && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)("span", {
+          }), iX("loadoutShop:equipped")]
+        }), cX.unlocked && !cX.equipped && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)("span", {
             className: "LoadoutCardState",
-            children: iJ.free ? xJ("loadoutShop:free") : xJ("loadoutShop:owned")
-          }), (0, hJ.jsx)(FJ.e, {
+            children: cX.free ? iX("loadoutShop:free") : iX("loadoutShop:owned")
+          }), (0, dX.jsx)(LX.d, {
             className: "LoadoutCardButton",
-            disabled: !eJ,
-            onClick: RJ,
-            children: xJ("loadoutShop:equip")
+            disabled: !fX,
+            onClick: PX,
+            children: iX("loadoutShop:equip")
           })]
-        }), !iJ.unlocked && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsxs)("span", {
-            className: nJ()("LoadoutPrice", {
-              LoadoutPriceShort: !eJ
+        }), !cX.unlocked && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsxs)("span", {
+            className: nX()("LoadoutPrice", {
+              LoadoutPriceShort: !fX
             }),
-            children: [sJ && (0, hJ.jsx)("span", {
+            children: [aX && (0, dX.jsx)("span", {
               className: "LoadoutPriceIcon",
               style: {
-                color: sJ.iconColour
+                color: aX.iconColour
               },
-              children: (0, hJ.jsx)(iW, {
-                iconName: sJ.icon
+              children: (0, dX.jsx)(cA, {
+                iconName: aX.icon
               })
-            }), SJ.cost]
-          }), (0, hJ.jsx)(FJ.o, {
+            }), hX.cost]
+          }), (0, dX.jsx)(LX.n, {
             className: "LoadoutCardButton",
-            disabled: !eJ,
-            onClick: RJ,
-            children: xJ("loadoutShop:unlock")
+            disabled: !fX,
+            onClick: PX,
+            children: iX("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function tW(JJ) {
+    function NA(XX) {
       let {
-        shopInfo: ZJ,
-        selectedCategoryKey: cJ,
-        selectCategory: sJ,
-        buy: nJ,
-        canAfford: PJ,
-        currencyAmounts: xJ
-      } = JJ;
+        shopInfo: RX,
+        selectedCategoryKey: CX,
+        selectCategory: aX,
+        buy: nX,
+        canAfford: oX,
+        currencyAmounts: iX
+      } = XX;
       const {
-        t: FJ
-      } = (0, WJ.y)(), iJ = JW(ZJ), {
-        loadout: SJ,
-        items: RJ
-      } = ZJ[cJ], CJ = JJ => PJ(JJ, (0, bs.e)(JJ, null)), tJ = {
-        buy: (JJ, ZJ) => {
-          CJ(ZJ) && nJ(JJ, ZJ)
+        t: LX
+      } = (0, AX.E)(), cX = XA(RX), {
+        loadout: hX,
+        items: PX
+      } = RX[CX], GX = XX => oX(XX, (0, Wa.e)(XX, null)), NX = {
+        buy: (XX, RX) => {
+          GX(RX) && nX(XX, RX)
         },
-        affordable: CJ,
-        currencyAmounts: xJ
+        affordable: GX,
+        currencyAmounts: iX
       };
-      return (0, hJ.jsx)("div", {
+      return (0, dX.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, hJ.jsxs)("div", {
+        children: (0, dX.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, hJ.jsxs)("header", {
+          children: [(0, dX.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, hJ.jsx)("h2", {
-              children: FJ("loadoutShop:title")
-            }), (0, hJ.jsx)("p", {
-              children: FJ("loadoutShop:subtitle")
+            children: [(0, dX.jsx)("h2", {
+              children: LX("loadoutShop:title")
+            }), (0, dX.jsx)("p", {
+              children: LX("loadoutShop:subtitle")
             })]
-          }), (0, hJ.jsx)("nav", {
+          }), (0, dX.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: iJ.map((JJ => {
-              var nJ, WJ;
+            children: cX.map((XX => {
+              var nX, AX;
               const {
-                config: PJ
-              } = JJ;
-              return (0, hJ.jsxs)(eJ.Fragment, {
-                children: ["perk" === PJ.slot && (0, hJ.jsx)(pW, {
-                  points: PJ.points,
-                  reached: (null !== (nJ = null === xJ || void 0 === xJ || null === (WJ = xJ[PJ.pointsCurrency]) || void 0 === WJ ? void 0 : WJ.amount) && void 0 !== nJ ? nJ : 0) >= PJ.points
-                }), (0, hJ.jsx)(qW, {
-                  slot: JJ,
-                  items: ZJ[JJ.categoryKey].items,
-                  selected: JJ.categoryKey === cJ,
+                config: oX
+              } = XX;
+              return (0, dX.jsxs)(fX.Fragment, {
+                children: ["perk" === oX.slot && (0, dX.jsx)(bA, {
+                  points: oX.points,
+                  reached: (null !== (nX = null === iX || void 0 === iX || null === (AX = iX[oX.pointsCurrency]) || void 0 === AX ? void 0 : AX.amount) && void 0 !== nX ? nX : 0) >= oX.points
+                }), (0, dX.jsx)(QA, {
+                  slot: XX,
+                  items: RX[XX.categoryKey].items,
+                  selected: XX.categoryKey === CX,
                   onClick: () => {
-                    sJ(JJ.categoryKey)
+                    aX(XX.categoryKey)
                   }
                 })]
-              }, JJ.categoryKey)
+              }, XX.categoryKey)
             }))
-          }), (0, hJ.jsxs)("main", {
+          }), (0, dX.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === SJ || void 0 === SJ ? void 0 : SJ.slot) && (0, hJ.jsx)(IW, {
-              items: RJ,
-              ...tJ
-            }), "perk" === (null === SJ || void 0 === SJ ? void 0 : SJ.slot) && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsx)("p", {
+            children: ["gun" === (null === hX || void 0 === hX ? void 0 : hX.slot) && (0, dX.jsx)(uA, {
+              items: PX,
+              ...NX
+            }), "perk" === (null === hX || void 0 === hX ? void 0 : hX.slot) && (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: FJ("loadoutShop:tierPicker", {
-                  tier: SJ.tier,
-                  points: SJ.points
+                children: LX("loadoutShop:tierPicker", {
+                  tier: hX.tier,
+                  points: hX.points
                 })
-              }), (0, hJ.jsx)("div", {
+              }), (0, dX.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: eW(RJ, "perk").map((JJ => (0, hJ.jsx)(RW, {
-                  entry: JJ,
-                  buy: tJ.buy,
-                  canAfford: CJ(JJ.item),
-                  currency: gW(xJ, JJ.item)
-                }, JJ.key)))
+                children: fA(PX, "perk").map((XX => (0, dX.jsx)(PA, {
+                  entry: XX,
+                  buy: NX.buy,
+                  canAfford: GX(XX.item),
+                  currency: eA(iX, XX.item)
+                }, XX.key)))
               })]
             })]
           })]
@@ -5379,815 +5379,815 @@ export const modules = {
       })
     }
 
-    function gW(JJ, ZJ) {
-      return ZJ.currency ? null === JJ || void 0 === JJ ? void 0 : JJ[ZJ.currency] : void 0
+    function eA(XX, RX) {
+      return RX.currency ? null === XX || void 0 === XX ? void 0 : XX[RX.currency] : void 0
     }
 
-    function pW(JJ) {
+    function bA(XX) {
       let {
-        points: ZJ,
-        reached: cJ
-      } = JJ;
+        points: RX,
+        reached: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("LoadoutStep", {
-          LoadoutStepReached: cJ
+        t: fX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
+        className: nX()("LoadoutStep", {
+          LoadoutStepReached: CX
         }),
-        title: eJ("loadoutShop:pointsTooltip", {
-          points: ZJ
+        title: fX("loadoutShop:pointsTooltip", {
+          points: RX
         }),
-        children: [(0, hJ.jsx)(PJ.e, {
+        children: [(0, dX.jsx)(oX.c, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, hJ.jsxs)("span", {
-          children: [cJ && (0, hJ.jsx)(PJ.e, {
+        }), (0, dX.jsxs)("span", {
+          children: [CX && (0, dX.jsx)(oX.c, {
             name: "check"
-          }), eJ("loadoutShop:points", {
-            points: ZJ
+          }), fX("loadoutShop:points", {
+            points: RX
           })]
         })]
       })
     }
 
-    function qW(JJ) {
+    function QA(XX) {
       let {
-        slot: ZJ,
-        items: cJ,
-        selected: eJ,
-        onClick: sJ
-      } = JJ;
+        slot: RX,
+        items: CX,
+        selected: fX,
+        onClick: aX
+      } = XX;
       const {
-        t: xJ
-      } = (0, WJ.y)(), {
-        config: FJ
-      } = ZJ, iJ = "gun" === FJ.slot ? jW(eW(cJ, "gun")) : jW(eW(cJ, "perk")), SJ = "gun" === FJ.slot ? xJ("loadoutShop:gun") : xJ("loadoutShop:tier", {
-        tier: FJ.tier
+        t: iX
+      } = (0, AX.E)(), {
+        config: LX
+      } = RX, cX = "gun" === LX.slot ? TA(fA(CX, "gun")) : TA(fA(CX, "perk")), hX = "gun" === LX.slot ? iX("loadoutShop:gun") : iX("loadoutShop:tier", {
+        tier: LX.tier
       });
-      return (0, hJ.jsxs)("button", {
+      return (0, dX.jsxs)("button", {
         type: "button",
-        className: nJ()("LoadoutSlot", {
-          LoadoutSlotSelected: eJ,
-          LoadoutSlotEmpty: !iJ
+        className: nX()("LoadoutSlot", {
+          LoadoutSlotSelected: fX,
+          LoadoutSlotEmpty: !cX
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": eJ ? "true" : void 0,
-        "aria-pressed": eJ,
-        onClick: sJ,
-        children: [(0, hJ.jsxs)("span", {
+        "data-pad-selected": fX ? "true" : void 0,
+        "aria-pressed": fX,
+        onClick: aX,
+        children: [(0, dX.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === iJ || void 0 === iJ ? void 0 : iJ.meta.kind) && (0, hJ.jsx)(as.b, {
-            itemName: iJ.meta.gun,
+          children: ["gun" === (null === cX || void 0 === cX ? void 0 : cX.meta.kind) && (0, dX.jsx)(pa.b, {
+            itemName: cX.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === iJ || void 0 === iJ ? void 0 : iJ.meta.kind) && (0, hJ.jsx)(PJ.e, {
-            name: iJ.meta.icon
-          }), !iJ && (0, hJ.jsx)(PJ.e, {
+          }), "perk" === (null === cX || void 0 === cX ? void 0 : cX.meta.kind) && (0, dX.jsx)(oX.c, {
+            name: cX.meta.icon
+          }), !cX && (0, dX.jsx)(oX.c, {
             name: "plus"
           })]
-        }), (0, hJ.jsxs)("span", {
+        }), (0, dX.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, hJ.jsx)("small", {
-            children: SJ
-          }), (0, hJ.jsx)("b", {
-            children: iJ ? iJ.key : xJ("gun" === FJ.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, dX.jsx)("small", {
+            children: hX
+          }), (0, dX.jsx)("b", {
+            children: cX ? cX.key : iX("gun" === LX.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function jW(JJ) {
-      var ZJ;
-      return null !== (ZJ = JJ.find((JJ => JJ.meta.equipped))) && void 0 !== ZJ ? ZJ : null
+    function TA(XX) {
+      var RX;
+      return null !== (RX = XX.find((XX => XX.meta.equipped))) && void 0 !== RX ? RX : null
     }
 
-    function IW(JJ) {
+    function uA(XX) {
       let {
-        items: ZJ,
-        buy: cJ,
-        affordable: eJ,
-        currencyAmounts: sJ
-      } = JJ;
+        items: RX,
+        buy: CX,
+        affordable: fX,
+        currencyAmounts: aX
+      } = XX;
       const {
-        t: nJ
-      } = (0, WJ.y)(), PJ = eW(ZJ, "gun"), xJ = jW(PJ), FJ = {};
+        t: nX
+      } = (0, AX.E)(), oX = fA(RX, "gun"), iX = TA(oX), LX = {};
       for (const {
-          meta: WJ
+          meta: AX
         }
-        of PJ) {
-        const JJ = Xn.b.get(`${WJ.gun}GunStats`),
-          ZJ = PW(WJ.gun, JJ);
-        ZJ && (FJ[WJ.gun] = ZJ)
+        of oX) {
+        const XX = En.d.get(`${AX.gun}GunStats`),
+          RX = oA(AX.gun, XX);
+        RX && (LX[AX.gun] = RX)
       }
-      const iJ = function(JJ) {
-          const ZJ = {},
-            cJ = {};
-          for (const sJ of WW) {
-            ZJ[sJ] = -1 / 0, cJ[sJ] = 1 / 0;
-            for (const eJ in JJ) ZJ[sJ] = Math.max(ZJ[sJ], JJ[eJ][sJ]), cJ[sJ] = Math.min(cJ[sJ], JJ[eJ][sJ])
+      const cX = function(XX) {
+          const RX = {},
+            CX = {};
+          for (const aX of AA) {
+            RX[aX] = -1 / 0, CX[aX] = 1 / 0;
+            for (const fX in XX) RX[aX] = Math.max(RX[aX], XX[fX][aX]), CX[aX] = Math.min(CX[aX], XX[fX][aX])
           }
-          const eJ = {};
-          for (const sJ in JJ) {
-            eJ[sJ] = {};
-            for (const nJ of WW) eJ[sJ][nJ] = Math.max(.06, FW(nJ, JJ[sJ][nJ], ZJ[nJ], cJ[nJ]))
+          const fX = {};
+          for (const aX in XX) {
+            fX[aX] = {};
+            for (const nX of AA) fX[aX][nX] = Math.max(.06, LA(nX, XX[aX][nX], RX[nX], CX[nX]))
           }
-          return eJ
-        }(FJ),
-        SJ = xJ ? FJ[xJ.meta.gun] : void 0,
-        [RJ, CJ] = nJ("loadoutShop:comparing", {
+          return fX
+        }(LX),
+        hX = iX ? LX[iX.meta.gun] : void 0,
+        [PX, GX] = nX("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [xJ && (0, hJ.jsxs)("p", {
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [iX && (0, dX.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [RJ, (0, hJ.jsx)("b", {
+          children: [PX, (0, dX.jsx)("b", {
             className: "LoadoutGold",
-            children: xJ.key
-          }), CJ]
-        }), (0, hJ.jsx)("div", {
+            children: iX.key
+          }), GX]
+        }), (0, dX.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: PJ.map((JJ => (0, hJ.jsx)(SW, {
-            entry: JJ,
-            stats: FJ[JJ.meta.gun],
-            bars: iJ[JJ.meta.gun],
-            compared: JJ.meta.equipped ? void 0 : SJ,
-            buy: cJ,
-            canAfford: eJ(JJ.item),
-            currency: gW(sJ, JJ.item)
-          }, JJ.key)))
+          children: oX.map((XX => (0, dX.jsx)(hA, {
+            entry: XX,
+            stats: LX[XX.meta.gun],
+            bars: cX[XX.meta.gun],
+            compared: XX.meta.equipped ? void 0 : hX,
+            buy: CX,
+            canAfford: fX(XX.item),
+            currency: eA(aX, XX.item)
+          }, XX.key)))
         })]
       })
     }
-    var wW = cJ(35497),
-      LW = cJ(35492);
+    var jA = CX(35523),
+      SA = CX(35515);
 
-    function AW(JJ) {
+    function zA(XX) {
       let {
-        currency: ZJ,
-        info: cJ,
-        smaller: sJ,
-        show: WJ
-      } = JJ;
-      const PJ = (0, eJ.useRef)(null);
-      (0, LW.g)(ZJ, PJ, WJ);
-      const xJ = (0, LW.i)(ZJ, cJ.amount);
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("ShopCurrencyDiv", {
-          SmallText: sJ
+        currency: RX,
+        info: CX,
+        smaller: aX,
+        show: AX
+      } = XX;
+      const oX = (0, fX.useRef)(null);
+      (0, SA.f)(RX, oX, AX);
+      const iX = (0, SA.h)(RX, CX.amount);
+      return (0, dX.jsxs)("div", {
+        className: nX()("ShopCurrencyDiv", {
+          SmallText: aX
         }),
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, hJ.jsx)("div", {
-            ref: PJ,
+          children: [(0, dX.jsx)("div", {
+            ref: oX,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: cJ.iconColour
+              color: CX.iconColour
             },
-            children: (0, hJ.jsx)(iW, {
-              iconName: cJ.icon
+            children: (0, dX.jsx)(cA, {
+              iconName: CX.icon
             })
-          }), "\xa0", (0, wW.e)(xJ, 6)]
-        }), void 0 !== cJ.subtext && cJ.subtext.length > 0 && (0, hJ.jsx)("div", {
+          }), "\xa0", (0, jA.c)(iX, 6)]
+        }), void 0 !== CX.subtext && CX.subtext.length > 0 && (0, dX.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, hJ.jsx)(vs.b, {
-            text: cJ.subtext
+          children: (0, dX.jsx)(Ba.e, {
+            text: CX.subtext
           })
         })]
       })
     }
-    class bW {
-      constructor(JJ) {
-        this.info = JJ
+    class WA {
+      constructor(XX) {
+        this.info = XX
       }
-      static fromShopInfo(JJ) {
-        const ZJ = {};
-        for (const cJ in JJ) {
-          const eJ = !0 === JJ[cJ].redDot && !0 !== JJ[cJ].forceRemoveRedDot;
-          ZJ[cJ] = {
-            redDot: eJ,
+      static fromShopInfo(XX) {
+        const RX = {};
+        for (const CX in XX) {
+          const fX = !0 === XX[CX].redDot && !0 !== XX[CX].forceRemoveRedDot;
+          RX[CX] = {
+            redDot: fX,
             items: {}
           };
-          for (const sJ in JJ[cJ].items) {
-            const eJ = JJ[cJ].items[sJ],
-              nJ = !0 === eJ.redDot && !0 !== eJ.forceRemoveRedDot;
-            ZJ[cJ].items[sJ] = {
-              redDot: nJ
+          for (const aX in XX[CX].items) {
+            const fX = XX[CX].items[aX],
+              nX = !0 === fX.redDot && !0 !== fX.forceRemoveRedDot;
+            RX[CX].items[aX] = {
+              redDot: nX
             }
           }
         }
-        return new bW(ZJ)
+        return new WA(RX)
       }
       anyCategoryHasRedDots() {
-        for (const JJ in this.info)
-          if (this.categoryHasRedDot(JJ)) return !0;
+        for (const XX in this.info)
+          if (this.categoryHasRedDot(XX)) return !0;
         return !1
       }
-      doesCategoryExist(JJ) {
-        return !(0, ac.G)(this.info[JJ])
+      doesCategoryExist(XX) {
+        return !(0, pC.E)(this.info[XX])
       }
-      categoryHasRedDot(JJ) {
-        return !0 === this.info[JJ].redDot
+      categoryHasRedDot(XX) {
+        return !0 === this.info[XX].redDot
       }
-      updateCategoryRedDot(JJ, ZJ) {
-        this.info[JJ].redDot = ZJ
+      updateCategoryRedDot(XX, RX) {
+        this.info[XX].redDot = RX
       }
-      doesItemExist(JJ, ZJ) {
-        return this.doesCategoryExist(JJ) && !(0, ac.G)(this.info[JJ].items[ZJ])
+      doesItemExist(XX, RX) {
+        return this.doesCategoryExist(XX) && !(0, pC.E)(this.info[XX].items[RX])
       }
-      itemHasRedDot(JJ, ZJ) {
-        return !0 === this.info[JJ].items[ZJ].redDot
+      itemHasRedDot(XX, RX) {
+        return !0 === this.info[XX].items[RX].redDot
       }
-      updateItemRedDot(JJ, ZJ, cJ) {
-        this.info[JJ].items[ZJ].redDot = cJ
+      updateItemRedDot(XX, RX, CX) {
+        this.info[XX].items[RX].redDot = CX
       }
       shallowCopy() {
-        return new bW(this.info)
+        return new WA(this.info)
       }
     }
 
-    function EW(JJ, ZJ) {
-      return `${JJ}\x1f${ZJ}`
+    function ZA(XX, RX) {
+      return `${XX}\x1f${RX}`
     }
 
-    function HW(JJ, ZJ, cJ) {
-      const eJ = bW.fromShopInfo(JJ);
-      for (const PJ in JJ) {
-        var sJ;
-        if (cJ.doesCategoryExist(PJ)) {
-          (null === (sJ = ZJ[PJ]) || void 0 === sJ ? void 0 : sJ.redDot) === JJ[PJ].redDot && eJ.updateCategoryRedDot(PJ, cJ.categoryHasRedDot(PJ));
-          for (const sJ in JJ[PJ].items) {
-            var nJ, WJ;
-            cJ.doesItemExist(PJ, sJ) && ((null === (nJ = ZJ[PJ]) || void 0 === nJ || null === (WJ = nJ.items[sJ]) || void 0 === WJ ? void 0 : WJ.redDot) === JJ[PJ].items[sJ].redDot && eJ.updateItemRedDot(PJ, sJ, cJ.itemHasRedDot(PJ, sJ)))
+    function JA(XX, RX, CX) {
+      const fX = WA.fromShopInfo(XX);
+      for (const oX in XX) {
+        var aX;
+        if (CX.doesCategoryExist(oX)) {
+          (null === (aX = RX[oX]) || void 0 === aX ? void 0 : aX.redDot) === XX[oX].redDot && fX.updateCategoryRedDot(oX, CX.categoryHasRedDot(oX));
+          for (const aX in XX[oX].items) {
+            var nX, AX;
+            CX.doesItemExist(oX, aX) && ((null === (nX = RX[oX]) || void 0 === nX || null === (AX = nX.items[aX]) || void 0 === AX ? void 0 : AX.redDot) === XX[oX].items[aX].redDot && fX.updateItemRedDot(oX, aX, CX.itemHasRedDot(oX, aX)))
           }
         }
       }
-      return eJ
+      return fX
     }
 
-    function aW(JJ, ZJ, cJ, eJ) {
-      if (null !== ZJ && !eJ) return ZJ;
-      if (null === cJ || !JJ[cJ]) {
-        const ZJ = Ys(JJ);
-        return ZJ.length > 0 ? ZJ[0] : null
+    function pA(XX, RX, CX, fX) {
+      if (null !== RX && !fX) return RX;
+      if (null === CX || !XX[CX]) {
+        const RX = ma(XX);
+        return RX.length > 0 ? RX[0] : null
       }
-      return cJ
+      return CX
     }
 
-    function vW(JJ, ZJ, cJ) {
-      if ((0, ac.G)(JJ) || 0 === Object.keys(JJ).length) return {
+    function BA(XX, RX, CX) {
+      if ((0, pC.E)(XX) || 0 === Object.keys(XX).length) return {
         shopInfo: {},
-        redDotInfo: bW.fromShopInfo({}),
+        redDotInfo: WA.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: eJ,
-        autoSelectCategory: sJ
-      } = function(JJ) {
-        const ZJ = aJ.siteUsedData[aJ.siteUsed].adConfig.showRewardedAds,
-          cJ = {};
-        let eJ = null;
-        for (const sJ in JJ) {
-          const nJ = JJ[sJ],
-            WJ = {};
-          let PJ = !1;
-          for (const JJ in nJ.items) {
-            const cJ = nJ.items[JJ];
-            (0, bs.m)(cJ, ZJ) && (WJ[JJ] = cJ, PJ = !0)
+        shopInfo: fX,
+        autoSelectCategory: aX
+      } = function(XX) {
+        const RX = pX.siteUsedData[pX.siteUsed].adConfig.showRewardedAds,
+          CX = {};
+        let fX = null;
+        for (const aX in XX) {
+          const nX = XX[aX],
+            AX = {};
+          let oX = !1;
+          for (const XX in nX.items) {
+            const CX = nX.items[XX];
+            (0, Wa.k)(CX, RX) && (AX[XX] = CX, oX = !0)
           }
-          PJ && (cJ[sJ] = {
-            ...nJ,
-            items: WJ
-          }, !0 === nJ.autoSelectCategory && (eJ = sJ))
+          oX && (CX[aX] = {
+            ...nX,
+            items: AX
+          }, !0 === nX.autoSelectCategory && (fX = aX))
         }
         return {
-          shopInfo: cJ,
-          autoSelectCategory: eJ
+          shopInfo: CX,
+          autoSelectCategory: fX
         }
-      }(JJ);
+      }(XX);
       return {
-        shopInfo: eJ,
-        redDotInfo: HW(eJ, ZJ.shopInfo, ZJ.redDotInfo),
-        selectedCategoryKey: aW(eJ, sJ, ZJ.selectedCategoryKey, cJ)
+        shopInfo: fX,
+        redDotInfo: JA(fX, RX.shopInfo, RX.redDotInfo),
+        selectedCategoryKey: pA(fX, aX, RX.selectedCategoryKey, CX)
       }
     }
 
-    function zW(JJ, ZJ, cJ, eJ, sJ) {
-      const nJ = {},
-        WJ = (JJ, ZJ, WJ, PJ) => {
-          var xJ, FJ;
-          const iJ = EW(JJ, ZJ),
-            hJ = null !== (xJ = cJ[iJ]) && void 0 !== xJ ? xJ : cJ[ZJ];
-          if (null !== (FJ = PJ.userInput) && void 0 !== FJ && FJ.type) switch (PJ.userInput.type) {
+    function VA(XX, RX, CX, fX, aX) {
+      const nX = {},
+        AX = (XX, RX, AX, oX) => {
+          var iX, LX;
+          const cX = ZA(XX, RX),
+            dX = null !== (iX = CX[cX]) && void 0 !== iX ? iX : CX[RX];
+          if (null !== (LX = oX.userInput) && void 0 !== LX && LX.type) switch (oX.userInput.type) {
             case "dropdown": {
-              var SJ;
-              const JJ = !hJ || !PJ.userInput.dropdownOptions.some((JJ => (0, bs.h)(JJ) === hJ)),
-                ZJ = PJ.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === WJ || void 0 === WJ || null === (SJ = WJ.userInput) || void 0 === SJ ? void 0 : SJ.type) || JSON.stringify(WJ.userInput.dropdownOptions) !== JSON.stringify(PJ.userInput.dropdownOptions)),
-                cJ = PJ.userInput,
-                eJ = !(0, ac.G)(cJ.initialValue) && cJ.dropdownOptions.some((JJ => (0, bs.h)(JJ) === cJ.initialValue));
-              var RJ;
-              if (JJ || ZJ)
-                if (eJ) nJ[iJ] = null !== (RJ = PJ.userInput.initialValue) && void 0 !== RJ ? RJ : null;
-                else PJ.userInput.dropdownOptions.length > 0 ? nJ[iJ] = (0, bs.h)(PJ.userInput.dropdownOptions[0]) : nJ[iJ] = null;
-              else nJ[iJ] = hJ;
+              var hX;
+              const XX = !dX || !oX.userInput.dropdownOptions.some((XX => (0, Wa.h)(XX) === dX)),
+                RX = oX.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === AX || void 0 === AX || null === (hX = AX.userInput) || void 0 === hX ? void 0 : hX.type) || JSON.stringify(AX.userInput.dropdownOptions) !== JSON.stringify(oX.userInput.dropdownOptions)),
+                CX = oX.userInput,
+                fX = !(0, pC.E)(CX.initialValue) && CX.dropdownOptions.some((XX => (0, Wa.h)(XX) === CX.initialValue));
+              var PX;
+              if (XX || RX)
+                if (fX) nX[cX] = null !== (PX = oX.userInput.initialValue) && void 0 !== PX ? PX : null;
+                else oX.userInput.dropdownOptions.length > 0 ? nX[cX] = (0, Wa.h)(oX.userInput.dropdownOptions[0]) : nX[cX] = null;
+              else nX[cX] = dX;
               return
             }
             case "text":
             case "number":
-              var CJ, tJ, gJ;
-              if ((null === WJ || void 0 === WJ ? void 0 : WJ.userInput) !== PJ.userInput) nJ[iJ] = null !== (CJ = null !== (tJ = PJ.userInput.initialValue) && void 0 !== tJ ? tJ : hJ) && void 0 !== CJ ? CJ : "";
-              else nJ[iJ] = null !== (gJ = null !== hJ && void 0 !== hJ ? hJ : PJ.userInput.initialValue) && void 0 !== gJ ? gJ : "";
+              var GX, NX, eX;
+              if ((null === AX || void 0 === AX ? void 0 : AX.userInput) !== oX.userInput) nX[cX] = null !== (GX = null !== (NX = oX.userInput.initialValue) && void 0 !== NX ? NX : dX) && void 0 !== GX ? GX : "";
+              else nX[cX] = null !== (eX = null !== dX && void 0 !== dX ? dX : oX.userInput.initialValue) && void 0 !== eX ? eX : "";
               return;
             case "color":
-              var pJ, qJ, jJ;
-              if ((null === WJ || void 0 === WJ ? void 0 : WJ.userInput) !== PJ.userInput) nJ[iJ] = null !== (pJ = null !== (qJ = PJ.userInput.initialValue) && void 0 !== qJ ? qJ : hJ) && void 0 !== pJ ? pJ : "#000000";
-              else nJ[iJ] = null !== (jJ = null !== hJ && void 0 !== hJ ? hJ : PJ.userInput.initialValue) && void 0 !== jJ ? jJ : "#000000";
+              var bX, QX, TX;
+              if ((null === AX || void 0 === AX ? void 0 : AX.userInput) !== oX.userInput) nX[cX] = null !== (bX = null !== (QX = oX.userInput.initialValue) && void 0 !== QX ? QX : dX) && void 0 !== bX ? bX : "#000000";
+              else nX[cX] = null !== (TX = null !== dX && void 0 !== dX ? dX : oX.userInput.initialValue) && void 0 !== TX ? TX : "#000000";
               return;
             case "player": {
-              const JJ = (0, bs.l)(eJ, sJ, PJ.userInput);
-              return void(hJ && JJ.includes(hJ) ? nJ[iJ] = hJ : nJ[iJ] = JJ.length > 0 ? JJ[0] : null)
+              const XX = (0, Wa.j)(fX, aX, oX.userInput);
+              return void(dX && XX.includes(dX) ? nX[cX] = dX : nX[cX] = XX.length > 0 ? XX[0] : null)
             }
           }
         };
-      for (const xJ in JJ)
-        for (const cJ in JJ[xJ].items) {
-          var PJ;
-          const eJ = JJ[xJ].items[cJ];
-          WJ(xJ, cJ, null === (PJ = ZJ[xJ]) || void 0 === PJ ? void 0 : PJ.items[cJ], eJ)
+      for (const iX in XX)
+        for (const CX in XX[iX].items) {
+          var oX;
+          const fX = XX[iX].items[CX];
+          AX(iX, CX, null === (oX = RX[iX]) || void 0 === oX ? void 0 : oX.items[CX], fX)
         }
-      return nJ
+      return nX
     }
 
-    function QW(JJ, ZJ) {
-      return !(0, ac.G)(ZJ) && !(0, ac.G)(JJ) && ZJ in JJ
+    function MA(XX, RX) {
+      return !(0, pC.E)(RX) && !(0, pC.E)(XX) && RX in XX
     }
-    const VW = (0, eJ.memo)((function(JJ) {
-      var ZJ, cJ;
+    const UA = (0, fX.memo)((function(XX) {
+      var RX, CX;
       let {
-        show: sJ
-      } = JJ;
-      const WJ = (0, fZ.d)("players", uW),
-        PJ = (0, fZ.d)("players", OW),
-        iJ = (0, ds.e)(),
-        [RJ, CJ] = (0, eJ.useState)({
+        show: aX
+      } = XX;
+      const AX = (0, OR.g)("players", vA),
+        oX = (0, OR.g)("players", KA),
+        cX = (0, ya.e)(),
+        [PX, GX] = (0, fX.useState)({
           shopInfo: {},
           userInputsPerItem: {},
-          redDotInfo: bW.fromShopInfo({}),
+          redDotInfo: WA.fromShopInfo({}),
           currencyAmounts: {},
           selectedCategoryKey: null,
           onBoughtInfo: null,
           awaitingPurchase: !1
         }),
-        gJ = (0, eJ.useRef)(""),
-        pJ = (0, eJ.useRef)(null),
-        jJ = (0, eJ.useRef)(null),
-        IJ = (0, eJ.useRef)(0),
-        wJ = (0, eJ.useRef)(void 0),
-        LJ = (0, eJ.useRef)(null),
-        AJ = (0, eJ.useRef)(RJ),
-        EJ = (0, eJ.useRef)(null),
-        HJ = RJ.redDotInfo.anyCategoryHasRedDots(),
-        [aJ, vJ] = (0, eJ.useState)(null),
-        zJ = (0, eJ.useRef)(!1);
-      let QJ = !1,
-        VJ = 0,
-        GJ = 0;
-      if (RJ.currencyAmounts) {
-        for (const JJ in RJ.currencyAmounts) {
-          var kJ;
-          const ZJ = RJ.currencyAmounts[JJ];
-          ZJ.hidden || (VJ++, (null === (kJ = ZJ.subtext) || void 0 === kJ ? void 0 : kJ.length) > 0 && GJ++)
+        eX = (0, fX.useRef)(""),
+        bX = (0, fX.useRef)(null),
+        TX = (0, fX.useRef)(null),
+        uX = (0, fX.useRef)(0),
+        jX = (0, fX.useRef)(void 0),
+        SX = (0, fX.useRef)(null),
+        zX = (0, fX.useRef)(PX),
+        ZX = (0, fX.useRef)(null),
+        JX = PX.redDotInfo.anyCategoryHasRedDots(),
+        [pX, BX] = (0, fX.useState)(null),
+        VX = (0, fX.useRef)(!1);
+      let MX = !1,
+        UX = 0,
+        FX = 0;
+      if (PX.currencyAmounts) {
+        for (const XX in PX.currencyAmounts) {
+          var xX;
+          const RX = PX.currencyAmounts[XX];
+          RX.hidden || (UX++, (null === (xX = RX.subtext) || void 0 === xX ? void 0 : xX.length) > 0 && FX++)
         }
-        QJ = VJ + GJ > 4
-      }(0, eJ.useEffect)((() => {
-        vc.j.ph("showShopIconRedDot", HJ, !0)
-      }), [HJ]), (0, eJ.useEffect)((() => {
-        qJ.gameBridge.send("setShopOpen", sJ), sJ || (clearTimeout(wJ.current), CJ((JJ => JJ.awaitingPurchase ? {
-          ...JJ,
+        MX = UX + FX > 4
+      }(0, fX.useEffect)((() => {
+        BC.j.ed("showShopIconRedDot", JX, !0)
+      }), [JX]), (0, fX.useEffect)((() => {
+        QX.gameBridge.send("setShopOpen", aX), aX || (clearTimeout(jX.current), GX((XX => XX.awaitingPurchase ? {
+          ...XX,
           awaitingPurchase: !1
-        } : JJ)))
-      }), [sJ]), (0, eJ.useEffect)((() => () => {
-        qJ.gameBridge.send("setShopOpen", !1), clearTimeout(wJ.current)
-      }), []), (0, eJ.useEffect)((() => {
-        AJ.current = RJ
-      }), [RJ]), (0, eJ.useEffect)((() => {
-        if (null === aJ) return;
-        return (0, Gs.b)("pointerdown", (JJ => {
-          const ZJ = JJ.target;
-          null !== ZJ && void 0 !== ZJ && ZJ.closest(".ShopItem") || vJ(null)
+        } : XX)))
+      }), [aX]), (0, fX.useEffect)((() => () => {
+        QX.gameBridge.send("setShopOpen", !1), clearTimeout(jX.current)
+      }), []), (0, fX.useEffect)((() => {
+        zX.current = PX
+      }), [PX]), (0, fX.useEffect)((() => {
+        if (null === pX) return;
+        return (0, Fa.c)("pointerdown", (XX => {
+          const RX = XX.target;
+          null !== RX && void 0 !== RX && RX.closest(".ShopItem") || BX(null)
         }))
-      }), [aJ]);
-      const dJ = JJ => {
-          CJ((ZJ => ({
-            ...ZJ,
-            ...JJ
+      }), [pX]);
+      const yX = XX => {
+          GX((RX => ({
+            ...RX,
+            ...XX
           })))
         },
-        MJ = JJ => {
-          var ZJ;
-          clearTimeout(null === (ZJ = RJ.onBoughtInfo) || void 0 === ZJ ? void 0 : ZJ.timeout);
-          const cJ = setTimeout((() => {
-            dJ({
+        kX = XX => {
+          var RX;
+          clearTimeout(null === (RX = PX.onBoughtInfo) || void 0 === RX ? void 0 : RX.timeout);
+          const CX = setTimeout((() => {
+            yX({
               onBoughtInfo: null
             })
           }), 3e3);
-          gJ.current = JJ, dJ({
+          eX.current = XX, yX({
             onBoughtInfo: {
-              text: JJ,
-              timeout: cJ,
-              categoryKey: pJ.current
+              text: XX,
+              timeout: CX,
+              categoryKey: bX.current
             }
           })
         },
-        uJ = JJ => {
-          const ZJ = vW(JJ, RJ, !0);
-          return 0 === Object.keys(ZJ.shopInfo).length && bJ.d.set({
+        vX = XX => {
+          const RX = BA(XX, PX, !0);
+          return 0 === Object.keys(RX.shopInfo).length && WX.d.set({
             openEverythingMenuName: null
           }), {
-            ...ZJ,
-            userInputsPerItem: zW(ZJ.shopInfo, RJ.shopInfo, RJ.userInputsPerItem, WJ, PJ)
+            ...RX,
+            userInputsPerItem: VA(RX.shopInfo, PX.shopInfo, PX.userInputsPerItem, AX, oX)
           }
         },
-        OJ = () => {
-          var JJ;
-          return null !== (JJ = EJ.current) && void 0 !== JJ ? JJ : RJ
+        KX = () => {
+          var XX;
+          return null !== (XX = ZX.current) && void 0 !== XX ? XX : PX
         },
-        KJ = JJ => {
-          const ZJ = OJ(),
-            cJ = vW(JJ, ZJ, !1);
-          EJ.current = cJ;
-          const eJ = cJ.redDotInfo.anyCategoryHasRedDots();
-          eJ !== ZJ.redDotInfo.anyCategoryHasRedDots() && vc.j.ph("showShopIconRedDot", eJ, !0)
+        qX = XX => {
+          const RX = KX(),
+            CX = BA(XX, RX, !1);
+          ZX.current = CX;
+          const fX = CX.redDotInfo.anyCategoryHasRedDots();
+          fX !== RX.redDotInfo.anyCategoryHasRedDots() && BC.j.ed("showShopIconRedDot", fX, !0)
         },
-        lJ = () => {
-          const JJ = EJ.current;
-          null !== JJ && (EJ.current = null, CJ((ZJ => {
-            const cJ = zW(JJ.shopInfo, ZJ.shopInfo, ZJ.userInputsPerItem, WJ, PJ);
+        lX = () => {
+          const XX = ZX.current;
+          null !== XX && (ZX.current = null, GX((RX => {
+            const CX = VA(XX.shopInfo, RX.shopInfo, RX.userInputsPerItem, AX, oX);
             return {
-              ...ZJ,
-              ...JJ,
-              userInputsPerItem: cJ
+              ...RX,
+              ...XX,
+              userInputsPerItem: CX
             }
           })))
         },
-        NJ = (JJ, ZJ, cJ) => {
-          const eJ = RJ.selectedCategoryKey,
-            sJ = EW(eJ, JJ),
-            nJ = null !== cJ && void 0 !== cJ ? cJ : RJ.userInputsPerItem[sJ],
-            WJ = {
-              categoryKey: eJ,
-              itemKey: JJ,
-              userInput: nJ
+        YX = (XX, RX, CX) => {
+          const fX = PX.selectedCategoryKey,
+            aX = ZA(fX, XX),
+            nX = null !== CX && void 0 !== CX ? CX : PX.userInputsPerItem[aX],
+            AX = {
+              categoryKey: fX,
+              itemKey: XX,
+              userInput: nX
             };
-          if (pJ.current = eJ, ZJ.isRewardedAd) {
-            if (Date.now() - IJ.current < 5e3) return;
-            (0, zZ.db)((() => {
-              var cJ, eJ, nJ;
+          if (bX.current = fX, RX.isRewardedAd) {
+            if (Date.now() - uX.current < 5e3) return;
+            (0, VR.ab)((() => {
+              var CX, fX, nX;
               console.log("bought rewarded ad");
-              const PJ = EJ.current,
-                xJ = (null !== PJ && void 0 !== PJ ? PJ : AJ.current).shopInfo,
-                FJ = WJ.categoryKey ? null === (cJ = xJ[WJ.categoryKey]) || void 0 === cJ ? void 0 : cJ.items[JJ] : null;
-              if (!FJ || !FJ.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (eJ = ZJ.userInput) || void 0 === eJ ? void 0 : eJ.type) === (null === FJ || void 0 === FJ || null === (nJ = FJ.userInput) || void 0 === nJ ? void 0 : nJ.type))) return void console.warn("Shop item input type changed, early out");
+              const oX = ZX.current,
+                iX = (null !== oX && void 0 !== oX ? oX : zX.current).shopInfo,
+                LX = AX.categoryKey ? null === (CX = iX[AX.categoryKey]) || void 0 === CX ? void 0 : CX.items[XX] : null;
+              if (!LX || !LX.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (fX = RX.userInput) || void 0 === fX ? void 0 : fX.type) === (null === LX || void 0 === LX || null === (nX = LX.userInput) || void 0 === nX ? void 0 : nX.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: iJ,
-                userInputsPerItem: hJ
-              } = AJ.current, SJ = BJ.current;
-              WJ.userInput = (null === PJ ? hJ : zW(PJ.shopInfo, iJ, hJ, SJ.playerIds, SJ.localPlayerId))[sJ], qJ.gameBridge.send("buyShopItem", WJ), ZJ.onBoughtMessage && MJ(ZJ.onBoughtMessage)
-            })), IJ.current = Date.now()
+                shopInfo: cX,
+                userInputsPerItem: dX
+              } = zX.current, hX = wX.current;
+              AX.userInput = (null === oX ? dX : VA(oX.shopInfo, cX, dX, hX.playerIds, hX.localPlayerId))[aX], QX.gameBridge.send("buyShopItem", AX), RX.onBoughtMessage && kX(RX.onBoughtMessage)
+            })), uX.current = Date.now()
           } else {
-            qJ.gameBridge.send("buyShopItem", WJ), dJ({
+            QX.gameBridge.send("buyShopItem", AX), yX({
               awaitingPurchase: !0
-            }), clearTimeout(wJ.current), wJ.current = setTimeout((() => {
-              LJ.current = null, dJ({
+            }), clearTimeout(jX.current), jX.current = setTimeout((() => {
+              SX.current = null, yX({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const JJ = (0, bs.e)(ZJ, nJ);
-            if (LJ.current = null, !isNaN(JJ) && QW(RJ.currencyAmounts, ZJ.currency)) {
-              0 !== JJ && (LJ.current = {
-                currency: ZJ.currency,
-                amountBefore: RJ.currencyAmounts[ZJ.currency].amount
+            const XX = (0, Wa.e)(RX, nX);
+            if (SX.current = null, !isNaN(XX) && MA(PX.currencyAmounts, RX.currency)) {
+              0 !== XX && (SX.current = {
+                currency: RX.currency,
+                amountBefore: PX.currencyAmounts[RX.currency].amount
               });
-              const cJ = {
-                ...RJ.currencyAmounts
+              const CX = {
+                ...PX.currencyAmounts
               };
-              cJ[ZJ.currency].amount -= JJ, dJ({
-                currencyAmounts: cJ
+              CX[RX.currency].amount -= XX, yX({
+                currencyAmounts: CX
               })
             }
-            ZJ.onBoughtMessage && MJ(ZJ.onBoughtMessage)
+            RX.onBoughtMessage && kX(RX.onBoughtMessage)
           }
         },
-        yJ = (JJ, ZJ) => {
-          if (null === ZJ || !JJ.shopInfo[ZJ]) return JJ;
-          let cJ = JJ.redDotInfo;
-          return cJ.categoryHasRedDot(ZJ) && (cJ.updateCategoryRedDot(ZJ, !1), cJ = cJ.shallowCopy()), {
-            ...JJ,
-            selectedCategoryKey: ZJ,
-            redDotInfo: cJ
+        DX = (XX, RX) => {
+          if (null === RX || !XX.shopInfo[RX]) return XX;
+          let CX = XX.redDotInfo;
+          return CX.categoryHasRedDot(RX) && (CX.updateCategoryRedDot(RX, !1), CX = CX.shallowCopy()), {
+            ...XX,
+            selectedCategoryKey: RX,
+            redDotInfo: CX
           }
         },
-        DJ = JJ => {
-          lJ(), CJ((ZJ => yJ(ZJ, JJ)))
+        IX = XX => {
+          lX(), GX((RX => DX(RX, XX)))
         };
-      (0, ec.f)(ks.h, (() => {
-        lJ(), CJ((JJ => {
-          const ZJ = (0, ks.l)(Ys(JJ.shopInfo), JJ.selectedCategoryKey, (ZJ => (0, ks.g)(JJ.shopInfo[ZJ].items)));
-          return ZJ === JJ.selectedCategoryKey ? JJ : yJ(JJ, ZJ)
+      (0, fC.c)(xa.i, (() => {
+        lX(), GX((XX => {
+          const RX = (0, xa.j)(ma(XX.shopInfo), XX.selectedCategoryKey, (RX => (0, xa.h)(XX.shopInfo[RX].items)));
+          return RX === XX.selectedCategoryKey ? XX : DX(XX, RX)
         }))
-      })), (0, ec.f)("showShopFromServer", (JJ => {
+      })), (0, fC.c)("showShopFromServer", (XX => {
         let {
-          toggle: ZJ,
-          aZ: cJ
-        } = JJ;
-        const eJ = 0 !== Object.keys(OJ().shopInfo).length;
-        cJ && DJ(cJ), !eJ || ZJ && sJ ? bJ.d.set({
+          toggle: RX,
+          VR: CX
+        } = XX;
+        const fX = 0 !== Object.keys(KX().shopInfo).length;
+        CX && IX(CX), !fX || RX && aX ? WX.d.set({
           openEverythingMenuName: null
-        }) : bJ.d.set({
-          openEverythingMenuName: QZ.o.SHOP
+        }) : WX.d.set({
+          openEverythingMenuName: MR.p.SHOP
         })
-      })), (0, ec.f)("closeShopOnDamaged", (() => {
-        sJ && bJ.d.set({
+      })), (0, fC.c)("closeShopOnDamaged", (() => {
+        aX && WX.d.set({
           openEverythingMenuName: null
         })
-      })), (0, ec.f)("overShopInfo", (JJ => {
-        MJ(JJ)
-      })), (0, tJ.d)("currencyAmounts", (JJ => {
-        var ZJ;
-        const cJ = LJ.current;
-        cJ && (null === JJ || void 0 === JJ || null === (ZJ = JJ[cJ.currency]) || void 0 === ZJ ? void 0 : ZJ.amount) === cJ.amountBefore ? dJ({
-          currencyAmounts: JJ
-        }) : (LJ.current = null, dJ({
-          currencyAmounts: JJ,
+      })), (0, fC.c)("overShopInfo", (XX => {
+        kX(XX)
+      })), (0, NX.h)("currencyAmounts", (XX => {
+        var RX;
+        const CX = SX.current;
+        CX && (null === XX || void 0 === XX || null === (RX = XX[CX.currency]) || void 0 === RX ? void 0 : RX.amount) === CX.amountBefore ? yX({
+          currencyAmounts: XX
+        }) : (SX.current = null, yX({
+          currencyAmounts: XX,
           awaitingPurchase: !1
         }))
-      })), (0, tJ.d)("shopInfo", (JJ => {
-        sJ ? dJ({
-          ...uJ(JJ),
+      })), (0, NX.h)("shopInfo", (XX => {
+        aX ? yX({
+          ...vX(XX),
           awaitingPurchase: !1
-        }) : KJ(JJ)
-      })), (0, eJ.useLayoutEffect)((() => {
-        sJ && lJ()
-      }), [sJ]);
-      const BJ = (0, eJ.useRef)({
-        playerIds: WJ,
-        localPlayerId: PJ
+        }) : qX(XX)
+      })), (0, fX.useLayoutEffect)((() => {
+        aX && lX()
+      }), [aX]);
+      const wX = (0, fX.useRef)({
+        playerIds: AX,
+        localPlayerId: oX
       });
-      (0, eJ.useEffect)((() => {
-        BJ.current.playerIds === WJ && BJ.current.localPlayerId === PJ || (BJ.current = {
-          playerIds: WJ,
-          localPlayerId: PJ
-        }, sJ ? CJ((JJ => {
-          const ZJ = uJ(JJ.shopInfo);
+      (0, fX.useEffect)((() => {
+        wX.current.playerIds === AX && wX.current.localPlayerId === oX || (wX.current = {
+          playerIds: AX,
+          localPlayerId: oX
+        }, aX ? GX((XX => {
+          const RX = vX(XX.shopInfo);
           return {
-            ...JJ,
-            ...ZJ
+            ...XX,
+            ...RX
           }
-        })) : KJ(OJ().shopInfo))
-      }), [WJ, PJ]);
-      const rJ = RJ.selectedCategoryKey,
-        mJ = (JJ, ZJ) => {
-          var cJ, eJ;
-          return (isNaN(ZJ) || (0, ac.G)(JJ.currency) || QW(RJ.currencyAmounts, JJ.currency) && ZJ <= RJ.currencyAmounts[JJ.currency].amount) && (null === (cJ = JJ.canBuy) || void 0 === cJ || cJ) && !(null !== (eJ = JJ.hidden) && void 0 !== eJ && eJ)
+        })) : qX(KX().shopInfo))
+      }), [AX, oX]);
+      const HX = PX.selectedCategoryKey,
+        sX = (XX, RX) => {
+          var CX, fX;
+          return (isNaN(RX) || (0, pC.E)(XX.currency) || MA(PX.currencyAmounts, XX.currency) && RX <= PX.currencyAmounts[XX.currency].amount) && (null === (CX = XX.canBuy) || void 0 === CX || CX) && !(null !== (fX = XX.hidden) && void 0 !== fX && fX)
         },
-        fJ = (JJ, ZJ) => {
-          var cJ, eJ, sJ;
-          const WJ = EW(rJ, JJ),
-            PJ = RJ.shopInfo[rJ].items[JJ],
-            iJ = RJ.userInputsPerItem[WJ],
-            SJ = (0, bs.e)(PJ, iJ),
-            CJ = mJ(PJ, SJ),
-            tJ = PJ.enchant,
-            gJ = tJ ? (0, YJ.Bb)(null !== (cJ = PJ.customTitle) && void 0 !== cJ ? cJ : JJ, {
-              colour: YJ.ub[tJ.tier]
-            }) : null !== (eJ = PJ.customTitle) && void 0 !== eJ ? eJ : JJ,
-            pJ = ZJ => {
-              const cJ = null !== ZJ && void 0 !== ZJ ? ZJ : iJ,
-                eJ = void 0 !== ZJ ? (0, bs.e)(PJ, ZJ) : SJ;
-              mJ(PJ, eJ) && null !== cJ && NJ(JJ, PJ, ZJ);
-              let sJ = RJ.redDotInfo;
-              sJ.itemHasRedDot(rJ, JJ) && (sJ.updateItemRedDot(rJ, JJ, !1), sJ = sJ.shallowCopy()), dJ({
-                redDotInfo: sJ
+        OX = (XX, RX) => {
+          var CX, fX, aX;
+          const AX = ZA(HX, XX),
+            oX = PX.shopInfo[HX].items[XX],
+            cX = PX.userInputsPerItem[AX],
+            hX = (0, Wa.e)(oX, cX),
+            GX = sX(oX, hX),
+            NX = oX.enchant,
+            eX = NX ? (0, mX.Kb)(null !== (CX = oX.customTitle) && void 0 !== CX ? CX : XX, {
+              colour: mX.Bb[NX.tier]
+            }) : null !== (fX = oX.customTitle) && void 0 !== fX ? fX : XX,
+            bX = RX => {
+              const CX = null !== RX && void 0 !== RX ? RX : cX,
+                fX = void 0 !== RX ? (0, Wa.e)(oX, RX) : hX;
+              sX(oX, fX) && null !== CX && YX(XX, oX, RX);
+              let aX = PX.redDotInfo;
+              aX.itemHasRedDot(HX, XX) && (aX.updateItemRedDot(HX, XX, !1), aX = aX.shallowCopy()), yX({
+                redDotInfo: aX
               })
             };
-          return (0, hJ.jsxs)("div", {
-            className: nJ()("ShopItem", {
-              ShopItemNoInput: !PJ.userInput,
-              ShopItemNoInputCanBuy: !PJ.userInput && CJ,
-              ShopItemNoInputSelected: PJ.isSelected,
-              ShopItemEnchant: !!tJ
+          return (0, dX.jsxs)("div", {
+            className: nX()("ShopItem", {
+              ShopItemNoInput: !oX.userInput,
+              ShopItemNoInputCanBuy: !oX.userInput && GX,
+              ShopItemNoInputSelected: oX.isSelected,
+              ShopItemEnchant: !!NX
             }),
-            "data-pad-focusable": !PJ.userInput || void 0,
-            "data-pad-unavailable": !PJ.userInput && !CJ || void 0,
-            "data-pad-repeat": null !== (sJ = (0, ks.b)(PJ)) && void 0 !== sJ ? sJ : void 0,
-            "data-pad-repeat-wait": RJ.awaitingPurchase || void 0,
+            "data-pad-focusable": !oX.userInput || void 0,
+            "data-pad-unavailable": !oX.userInput && !GX || void 0,
+            "data-pad-repeat": null !== (aX = (0, xa.b)(oX)) && void 0 !== aX ? aX : void 0,
+            "data-pad-repeat-wait": PX.awaitingPurchase || void 0,
             onClick: () => {
-              if (tJ && zJ.current) {
-                if (aJ !== WJ) return void vJ(WJ);
-                vJ(null)
+              if (NX && VX.current) {
+                if (pX !== AX) return void BX(AX);
+                BX(null)
               }
-              PJ.userInput || pJ()
+              oX.userInput || bX()
             },
-            onPointerDown: JJ => {
-              tJ && (zJ.current = (0, Hs.w)(JJ))
+            onPointerDown: XX => {
+              NX && (VX.current = (0, Ja.p)(XX))
             },
-            onPointerEnter: JJ => {
-              tJ && !(0, Hs.w)(JJ) && vJ(WJ)
+            onPointerEnter: XX => {
+              NX && !(0, Ja.p)(XX) && BX(AX)
             },
-            onPointerLeave: JJ => {
-              tJ && !(0, Hs.w)(JJ) && vJ((JJ => JJ === WJ ? null : JJ))
+            onPointerLeave: XX => {
+              NX && !(0, Ja.p)(XX) && BX((XX => XX === AX ? null : XX))
             },
             style: {
-              zIndex: Object.keys(RJ.shopInfo[rJ].items).length - ZJ
+              zIndex: Object.keys(PX.shopInfo[HX].items).length - RX
             },
-            children: [RJ.redDotInfo.itemHasRedDot(rJ, JJ) && (0, hJ.jsx)(xJ.b, {
+            children: [PX.redDotInfo.itemHasRedDot(HX, XX) && (0, dX.jsx)(iX.d, {
               top: "-6px",
               right: "-6px"
-            }), PJ.badge && (0, hJ.jsx)("div", {
+            }), oX.badge && (0, dX.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, hJ.jsx)("div", {
-                className: nJ()("ShopBadgeMain", PJ.badge.type),
-                children: (0, hJ.jsx)(vs.b, {
-                  text: PJ.badge.text
+              children: (0, dX.jsx)("div", {
+                className: nX()("ShopBadgeMain", oX.badge.type),
+                children: (0, dX.jsx)(Ba.e, {
+                  text: oX.badge.text
                 })
               })
-            }), (0, hJ.jsx)("div", {
+            }), (0, dX.jsx)("div", {
               className: "ShopItemLeft",
-              children: PJ.image && (0, hJ.jsx)(GW, {
-                item: PJ,
+              children: oX.image && (0, dX.jsx)(FA, {
+                item: oX,
                 minWidth: 5,
                 minHeight: 4.8
               })
-            }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, hJ.jsxs)("div", {
+              children: [(0, dX.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, hJ.jsx)("div", {
+                children: [(0, dX.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: gJ
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: eX
                   })
-                }), (0, hJ.jsx)("div", {
+                }), (0, dX.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, hJ.jsx)(vs.b, {
-                    text: PJ.description
+                  children: (0, dX.jsx)(Ba.e, {
+                    text: oX.description
                   })
                 })]
-              }), PJ.userInput && (0, hJ.jsxs)("div", {
+              }), oX.userInput && (0, dX.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: JJ => {
-                  JJ.stopPropagation()
+                onClick: XX => {
+                  XX.stopPropagation()
                 },
-                children: [(0, hJ.jsx)(MW, {
-                  item: PJ,
-                  currInput: iJ,
-                  updateInput: ZJ => {
-                    ((JJ, ZJ, cJ) => {
-                      const eJ = EW(JJ, ZJ),
-                        sJ = {
-                          ...RJ.userInputsPerItem
+                children: [(0, dX.jsx)(kA, {
+                  item: oX,
+                  currInput: cX,
+                  updateInput: RX => {
+                    ((XX, RX, CX) => {
+                      const fX = ZA(XX, RX),
+                        aX = {
+                          ...PX.userInputsPerItem
                         };
-                      sJ[eJ] = cJ, dJ({
-                        userInputsPerItem: sJ
+                      aX[fX] = CX, yX({
+                        userInputsPerItem: aX
                       })
-                    })(rJ, JJ, ZJ)
+                    })(HX, XX, RX)
                   },
-                  onSubmit: JJ => {
-                    pJ(JJ)
+                  onSubmit: XX => {
+                    bX(XX)
                   }
-                }), ("dropdown" !== PJ.userInput.type || !PJ.userInput.autoSubmit) && (0, hJ.jsx)(FJ.e, {
+                }), ("dropdown" !== oX.userInput.type || !oX.userInput.autoSubmit) && (0, dX.jsx)(LX.d, {
                   className: "ItemCostButton",
-                  disabled: !CJ && null !== iJ,
+                  disabled: !GX && null !== cX,
                   onClick: () => {
-                    pJ()
+                    bX()
                   },
-                  children: (0, hJ.jsx)(dW, {
-                    item: PJ,
-                    cost: SJ,
-                    currencyAmounts: RJ.currencyAmounts
+                  children: (0, dX.jsx)(yA, {
+                    item: oX,
+                    cost: hX,
+                    currencyAmounts: PX.currencyAmounts
                   })
                 })]
               })]
-            }), !PJ.userInput && (0, hJ.jsx)("div", {
+            }), !oX.userInput && (0, dX.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, hJ.jsx)(dW, {
-                item: PJ,
-                cost: SJ,
-                currencyAmounts: RJ.currencyAmounts
+              children: (0, dX.jsx)(yA, {
+                item: oX,
+                cost: hX,
+                currencyAmounts: PX.currencyAmounts
               })
-            }), tJ && aJ === WJ && (0, hJ.jsxs)("div", {
+            }), NX && pX === AX && (0, dX.jsxs)("div", {
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, hJ.jsx)(vs.b, {
-                text: gJ
-              }), (0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)(Ba.e, {
+                text: eX
+              }), (0, dX.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, hJ.jsx)(vs.b, {
-                  text: (0, Es.c)("", tJ.enchantments, tJ.enchantmentData)
+                children: (0, dX.jsx)(Ba.e, {
+                  text: (0, Za.c)("", NX.enchantments, NX.enchantmentData)
                 })
               })]
             })]
-          }, WJ)
+          }, AX)
         },
-        XJ = function(JJ) {
-          for (const ZJ in JJ)
-            if (JJ[ZJ].smp) return !0;
+        gX = function(XX) {
+          for (const RX in XX)
+            if (XX[RX].smp) return !0;
           return !1
-        }(RJ.shopInfo),
-        UJ = cn(RJ.shopInfo, rJ),
-        TJ = function(JJ, ZJ) {
-          var cJ;
-          return !!ZJ && !(null === (cJ = JJ[ZJ]) || void 0 === cJ || !cJ.loadout)
-        }(RJ.shopInfo, rJ),
-        oJ = (0, hJ.jsx)("div", {
-          className: nJ()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== RJ.onBoughtInfo
+        }(PX.shopInfo),
+        EX = Cn(PX.shopInfo, HX),
+        tX = function(XX, RX) {
+          var CX;
+          return !!RX && !(null === (CX = XX[RX]) || void 0 === CX || !CX.loadout)
+        }(PX.shopInfo, HX),
+        rX = (0, dX.jsx)("div", {
+          className: nX()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== PX.onBoughtInfo
           }),
-          children: (0, hJ.jsx)(vs.b, {
-            text: gJ.current
+          children: (0, dX.jsx)(Ba.e, {
+            text: eX.current
           })
         });
-      return (0, hJ.jsx)(Ls.c, {
+      return (0, dX.jsx)(Sa.d, {
         className: "Menu ShopBody",
-        show: sJ,
-        children: 0 !== Object.keys(RJ.shopInfo).length && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsxs)("div", {
+        show: aX,
+        children: 0 !== Object.keys(PX.shopInfo).length && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsxs)("div", {
             className: "MenuSideBar",
-            children: [(0, hJ.jsx)(SJ, {
-              items: cW(RJ.shopInfo).map((JJ => {
-                var ZJ;
-                return JJ === Tn ? {
-                  id: JJ,
+            children: [(0, dX.jsx)(hX, {
+              items: CA(PX.shopInfo).map((XX => {
+                var RX;
+                return XX === rn ? {
+                  id: XX,
                   title: "loadoutShop:title",
                   redDot: !1
                 } : {
-                  id: JJ,
-                  title: null !== (ZJ = RJ.shopInfo[JJ].customTitle) && void 0 !== ZJ ? ZJ : JJ,
-                  redDot: RJ.redDotInfo.categoryHasRedDot(JJ)
+                  id: XX,
+                  title: null !== (RX = PX.shopInfo[XX].customTitle) && void 0 !== RX ? RX : XX,
+                  redDot: PX.redDotInfo.categoryHasRedDot(XX)
                 }
               })),
-              link: iJ ? {
+              link: cX ? {
                 faIcon: "users-gear",
                 title: "lobbyManageEntry:manageLobby",
                 onClick: () => {
-                  (0, Ms.e)({
-                    page: (0, Ms.c)(),
+                  (0, ka.g)({
+                    page: (0, ka.e)(),
                     source: "shop"
                   })
                 }
               } : void 0,
-              selectedItemId: TJ ? Tn : rJ,
-              onClick: JJ => {
-                JJ !== Tn ? DJ(JJ) : TJ || DJ(JW(RJ.shopInfo)[0].categoryKey)
+              selectedItemId: tX ? rn : HX,
+              onClick: XX => {
+                XX !== rn ? IX(XX) : tX || IX(XA(PX.shopInfo)[0].categoryKey)
               },
-              padStartsOnTab: (0, ks.f)(rJ)
-            }), (0, hJ.jsx)("div", {
+              padStartsOnTab: (0, xa.d)(HX)
+            }), (0, dX.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: RJ.currencyAmounts && Object.keys(RJ.currencyAmounts).map((JJ => {
-                const ZJ = RJ.currencyAmounts[JJ];
-                return ZJ.hidden ? null : (0, hJ.jsx)(AW, {
-                  currency: JJ,
-                  info: ZJ,
-                  smaller: QJ,
-                  show: sJ
-                }, JJ)
+              children: PX.currencyAmounts && Object.keys(PX.currencyAmounts).map((XX => {
+                const RX = PX.currencyAmounts[XX];
+                return RX.hidden ? null : (0, dX.jsx)(zA, {
+                  currency: XX,
+                  info: RX,
+                  smaller: MX,
+                  show: aX
+                }, XX)
               }))
             })]
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [XJ && (0, hJ.jsx)(fn, {
-              show: sJ,
-              shopInfo: RJ.shopInfo,
-              selectedCategoryKey: rJ,
-              buy: (JJ, ZJ, cJ) => {
-                NJ(JJ, ZJ, cJ)
+            children: [gX && (0, dX.jsx)(gn, {
+              show: aX,
+              shopInfo: PX.shopInfo,
+              selectedCategoryKey: HX,
+              buy: (XX, RX, CX) => {
+                YX(XX, RX, CX)
               },
-              canAfford: mJ,
-              message: RJ.onBoughtInfo
-            }), TJ && sJ && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [oJ, (0, hJ.jsx)(tW, {
-                shopInfo: RJ.shopInfo,
-                selectedCategoryKey: rJ,
-                selectCategory: DJ,
-                buy: NJ,
-                canAfford: mJ,
-                currencyAmounts: RJ.currencyAmounts
+              canAfford: sX,
+              message: PX.onBoughtInfo
+            }), tX && aX && (0, dX.jsxs)(dX.Fragment, {
+              children: [rX, (0, dX.jsx)(NA, {
+                shopInfo: PX.shopInfo,
+                selectedCategoryKey: HX,
+                selectCategory: IX,
+                buy: YX,
+                canAfford: sX,
+                currencyAmounts: PX.currencyAmounts
               })]
-            }), null === UJ && !TJ && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [oJ, (0, hJ.jsx)("div", {
+            }), null === EX && !tX && (0, dX.jsxs)(dX.Fragment, {
+              children: [rX, (0, dX.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, hJ.jsxs)("div", {
+                children: (0, dX.jsxs)("div", {
                   className: "ShopItemsInner",
-                  children: [(null === (ZJ = RJ.shopInfo[rJ]) || void 0 === ZJ ? void 0 : ZJ.description) && (0, hJ.jsx)("div", {
+                  children: [(null === (RX = PX.shopInfo[HX]) || void 0 === RX ? void 0 : RX.description) && (0, dX.jsx)("div", {
                     className: "ShopCategoryDescription",
-                    children: (0, hJ.jsx)(vs.b, {
-                      text: RJ.shopInfo[rJ].description
+                    children: (0, dX.jsx)(Ba.e, {
+                      text: PX.shopInfo[HX].description
                     })
-                  }), sJ && (0, hJ.jsx)("div", {
+                  }), aX && (0, dX.jsx)("div", {
                     className: "ShopItems",
-                    ref: jJ,
+                    ref: TX,
                     "data-pad-initial-area": !0,
-                    children: Ys(null === (cJ = RJ.shopInfo[rJ]) || void 0 === cJ ? void 0 : cJ.items).map(((JJ, ZJ) => fJ(JJ, ZJ)))
+                    children: ma(null === (CX = PX.shopInfo[HX]) || void 0 === CX ? void 0 : CX.items).map(((XX, RX) => OX(XX, RX)))
                   })]
                 })
               })]
@@ -6197,681 +6197,681 @@ export const modules = {
       })
     }));
 
-    function GW(JJ) {
+    function FA(XX) {
       let {
-        item: ZJ,
-        minWidth: cJ,
-        minHeight: eJ
-      } = JJ;
+        item: RX,
+        minWidth: CX,
+        minHeight: fX
+      } = XX;
       const {
-        image: sJ,
-        schematicId: nJ,
-        imageColour: WJ
-      } = ZJ;
-      if (nJ) return (0, hJ.jsx)("div", {
+        image: aX,
+        schematicId: nX,
+        imageColour: AX
+      } = RX;
+      if (nX) return (0, dX.jsx)("div", {
         className: "ShopSchematic",
         style: {
-          width: `${cJ}rem`,
-          height: `${eJ}rem`
+          width: `${CX}rem`,
+          height: `${fX}rem`
         },
-        children: (0, hJ.jsx)(zs.d, {
+        children: (0, dX.jsx)(Va.e, {
           game: {
-            schematicId: nJ
+            schematicId: nX
           }
         })
       });
-      var xJ, FJ;
-      if ((0, as.f)(sJ)) return (0, hJ.jsx)("div", {
+      var iX, LX;
+      if ((0, pa.c)(aX)) return (0, dX.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${cJ}rem`,
+          minWidth: `${CX}rem`,
           height: "0",
-          minHeight: `${eJ}rem`
+          minHeight: `${fX}rem`
         },
-        children: (0, hJ.jsx)(as.b, {
-          itemName: sJ,
-          amount: null !== (xJ = ZJ.amount) && void 0 !== xJ ? xJ : 0,
-          amountFontSize: eJ / 4 + "rem",
-          enchantmentTier: null === (FJ = ZJ.enchant) || void 0 === FJ ? void 0 : FJ.tier
+        children: (0, dX.jsx)(pa.b, {
+          itemName: aX,
+          amount: null !== (iX = RX.amount) && void 0 !== iX ? iX : 0,
+          amountFontSize: fX / 4 + "rem",
+          enchantmentTier: null === (LX = RX.enchant) || void 0 === LX ? void 0 : LX.tier
         })
       });
-      const iJ = sJ.slice(-4);
-      return ".jpg" === iJ || ".png" === iJ ? (0, hJ.jsx)(kW, {
-        image: sJ,
-        minWidth: cJ
-      }) : (0, hJ.jsx)(PJ.e, {
-        name: sJ,
+      const cX = aX.slice(-4);
+      return ".jpg" === cX || ".png" === cX ? (0, dX.jsx)(xA, {
+        image: aX,
+        minWidth: CX
+      }) : (0, dX.jsx)(oX.c, {
+        name: aX,
         className: "SelectedItemImage",
         style: {
-          color: WJ
+          color: AX
         }
       })
     }
 
-    function kW(JJ) {
+    function xA(XX) {
       let {
-        image: ZJ,
-        minWidth: cJ
-      } = JJ;
+        image: RX,
+        minWidth: CX
+      } = XX;
       const {
-        gameNameWithVariation: eJ
-      } = (0, fZ.g)("connectedGame"), sJ = ZJ.endsWith(".jpg");
-      return (0, hJ.jsx)("img", {
-        className: nJ()({
-          ShopPixelImage: !sJ
+        gameNameWithVariation: fX
+      } = (0, OR.h)("connectedGame"), aX = RX.endsWith(".jpg");
+      return (0, dX.jsx)("img", {
+        className: nX()({
+          ShopPixelImage: !aX
         }),
         style: {
-          width: `${sJ?1.6*cJ:cJ}rem`,
+          width: `${aX?1.6*CX:CX}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,YJ.cc)(eJ)}/${ZJ}`,
-        alt: ZJ,
+        src: `/textures/games/${(0,mX.jc)(fX)}/${RX}`,
+        alt: RX,
         draggable: !1
       })
     }
 
-    function dW(JJ) {
+    function yA(XX) {
       let {
-        item: ZJ,
-        cost: cJ,
-        currencyAmounts: eJ
-      } = JJ;
-      const sJ = !isNaN(cJ) && 0 !== cJ && QW(eJ, ZJ.currency);
-      let nJ = null;
-      return ZJ.buyButtonText ? nJ = ZJ.buyButtonText : sJ ? (nJ = cJ, ZJ.sell && (nJ = -1 * cJ), nJ = nJ.toString()) : 0 === cJ ? nJ = "Free" : ZJ.isRewardedAd && (nJ = "Watch ad"), (0, ac.G)(nJ) || " " === nJ ? null : (0, hJ.jsxs)("div", {
+        item: RX,
+        cost: CX,
+        currencyAmounts: fX
+      } = XX;
+      const aX = !isNaN(CX) && 0 !== CX && MA(fX, RX.currency);
+      let nX = null;
+      return RX.buyButtonText ? nX = RX.buyButtonText : aX ? (nX = CX, RX.sell && (nX = -1 * CX), nX = nX.toString()) : 0 === CX ? nX = "Free" : RX.isRewardedAd && (nX = "Watch ad"), (0, pC.E)(nX) || " " === nX ? null : (0, dX.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [sJ && (0, hJ.jsx)("div", {
+        children: [aX && (0, dX.jsx)("div", {
           style: {
-            color: eJ[ZJ.currency].iconColour
+            color: fX[RX.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, hJ.jsx)(iW, {
-            iconName: eJ[ZJ.currency].icon
+          children: (0, dX.jsx)(cA, {
+            iconName: fX[RX.currency].icon
           })
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, hJ.jsx)(vs.b, {
-            text: nJ
+          children: (0, dX.jsx)(Ba.e, {
+            text: nX
           })
         })]
       })
     }
 
-    function MW(JJ) {
+    function kA(XX) {
       let {
-        item: ZJ,
-        currInput: cJ,
-        updateInput: sJ,
-        onSubmit: nJ
-      } = JJ;
+        item: RX,
+        currInput: CX,
+        updateInput: aX,
+        onSubmit: nX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)(), xJ = (0, eJ.useRef)(null);
-      if ((0, eJ.useEffect)((() => {
-          const JJ = xJ.current;
-          JJ && JJ.value !== cJ && document.activeElement !== JJ && (JJ.value = null !== cJ && void 0 !== cJ ? cJ : "")
-        }), [cJ]), !ZJ.userInput) return null;
-      let FJ = ZJ.userInput;
-      if (pJ.featureFlags.sanitizeShopInput && "text" === ZJ.userInput.type && (FJ = {
+        t: oX
+      } = (0, AX.E)(), iX = (0, fX.useRef)(null);
+      if ((0, fX.useEffect)((() => {
+          const XX = iX.current;
+          XX && XX.value !== CX && document.activeElement !== XX && (XX.value = null !== CX && void 0 !== CX ? CX : "")
+        }), [CX]), !RX.userInput) return null;
+      let LX = RX.userInput;
+      if (bX.featureFlags.sanitizeShopInput && "text" === RX.userInput.type && (LX = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === FJ.type || "number" === FJ.type) {
-        var iJ, SJ;
-        console.assert(void 0 !== cJ, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(ZJ)}`);
-        const JJ = "text" === FJ.type && FJ.wordCharsOnly;
-        return (0, hJ.jsx)("div", {
+        }), "text" === LX.type || "number" === LX.type) {
+        var cX, hX;
+        console.assert(void 0 !== CX, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(RX)}`);
+        const XX = "text" === LX.type && LX.wordCharsOnly;
+        return (0, dX.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, hJ.jsx)(wJ.d, {
+          children: (0, dX.jsx)(jX.c, {
             className: "ShopItemUserInputText",
-            placeholderText: PJ(FJ.placeholderText),
-            defaultValue: cJ,
-            domRef: xJ,
-            onValueChange: (ZJ, cJ) => {
-              !0 === JJ && (ZJ = (0, Vs.bb)(ZJ)), xJ.current.value = ZJ, sJ(ZJ)
+            placeholderText: oX(LX.placeholderText),
+            defaultValue: CX,
+            domRef: iX,
+            onValueChange: (RX, CX) => {
+              !0 === XX && (RX = (0, Ua.ab)(RX)), iX.current.value = RX, aX(RX)
             },
-            onEnter: nJ,
-            type: FJ.type
-          }, (null !== (iJ = FJ.initialValue) && void 0 !== iJ ? iJ : "") + (null !== (SJ = FJ.placeholderText) && void 0 !== SJ ? SJ : ""))
+            onEnter: nX,
+            type: LX.type
+          }, (null !== (cX = LX.initialValue) && void 0 !== cX ? cX : "") + (null !== (hX = LX.placeholderText) && void 0 !== hX ? hX : ""))
         })
       }
-      if ("dropdown" === FJ.type) {
-        console.assert(void 0 !== cJ, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(ZJ)}`);
-        const JJ = FJ.autoSubmit;
-        return (0, hJ.jsx)("div", {
+      if ("dropdown" === LX.type) {
+        console.assert(void 0 !== CX, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(RX)}`);
+        const XX = LX.autoSubmit;
+        return (0, dX.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, hJ.jsx)(rZ.d, {
-            options: FJ.dropdownOptions.map((JJ => (0, bs.h)(JJ))),
-            value: cJ,
-            onChange: ZJ => {
+          children: (0, dX.jsx)(HR.d, {
+            options: LX.dropdownOptions.map((XX => (0, Wa.h)(XX))),
+            value: CX,
+            onChange: RX => {
               let {
-                value: cJ
-              } = ZJ;
-              sJ(cJ), JJ && nJ(cJ)
+                value: CX
+              } = RX;
+              aX(CX), XX && nX(CX)
             }
           })
         })
       }
-      return "player" === FJ.type ? (0, hJ.jsx)(YW, {
-        userInput: FJ,
-        currInput: cJ,
-        updateInput: sJ
-      }) : "color" === FJ.type ? (0, hJ.jsx)("div", {
+      return "player" === LX.type ? (0, dX.jsx)(mA, {
+        userInput: LX,
+        currInput: CX,
+        updateInput: aX
+      }) : "color" === LX.type ? (0, dX.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, hJ.jsx)("input", {
+        children: (0, dX.jsx)("input", {
           type: "color",
-          value: cJ,
-          onChange: JJ => {
-            sJ(JJ.target.value)
+          value: CX,
+          onChange: XX => {
+            aX(XX.target.value)
           }
         })
       }) : null
     }
 
-    function YW(JJ) {
+    function mA(XX) {
       let {
-        userInput: ZJ,
-        currInput: cJ,
-        updateInput: eJ
-      } = JJ;
-      const sJ = (0, fZ.g)("players"),
-        nJ = (0, fZ.g)("hiddenPlayerNames"),
-        WJ = (0, bs.l)(sJ.ids, sJ.localId, ZJ);
-      return (0, hJ.jsx)("div", {
+        userInput: RX,
+        currInput: CX,
+        updateInput: fX
+      } = XX;
+      const aX = (0, OR.h)("players"),
+        nX = (0, OR.h)("hiddenPlayerNames"),
+        AX = (0, Wa.j)(aX.ids, aX.localId, RX);
+      return (0, dX.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, hJ.jsx)(rZ.d, {
-          options: WJ.map((JJ => {
+        children: (0, dX.jsx)(HR.d, {
+          options: AX.map((XX => {
             const {
-              name: ZJ
-            } = sJ.byId[JJ];
+              name: RX
+            } = aX.byId[XX];
             return {
-              value: JJ,
-              label: null === ZJ ? "" : (0, Qs.f)(ZJ, nJ)
+              value: XX,
+              label: null === RX ? "" : (0, Ma.e)(RX, nX)
             }
           })),
-          value: cJ,
-          onChange: JJ => {
+          value: CX,
+          onChange: XX => {
             let {
-              value: ZJ
-            } = JJ;
-            eJ(ZJ)
+              value: RX
+            } = XX;
+            fX(RX)
           }
         })
       })
     }
 
-    function uW(JJ) {
+    function vA(XX) {
       let {
-        ids: ZJ
-      } = JJ;
-      return ZJ
+        ids: RX
+      } = XX;
+      return RX
     }
 
-    function OW(JJ) {
+    function KA(XX) {
       let {
-        localId: ZJ
-      } = JJ;
-      return ZJ
+        localId: RX
+      } = XX;
+      return RX
     }
-    var KW = cJ(1748);
-    const lW = (0, cJ(1489).f)((JJ => JJ.PadLobbyShortcuts)),
-      NW = (0, eJ.lazy)((() => Promise.resolve().then((() => cJ(5479))).then((JJ => ({
-        default: JJ.Lobbyleaderboard
+    var qA = CX(1803);
+    const lA = (0, CX(1549).j)((XX => XX.PadLobbyShortcuts)),
+      YA = (0, fX.lazy)((() => Promise.resolve().then((() => CX(5358))).then((XX => ({
+        default: XX.Lobbyleaderboard
       }))))),
-      yW = (0, eJ.lazy)((() => cJ.e(254).then((() => cJ(43049))).then((JJ => ({
-        default: JJ.LobbyManageView
+      DA = (0, fX.lazy)((() => CX.e(254).then((() => CX(43085))).then((XX => ({
+        default: XX.LobbyManageView
       })))));
 
-    function DW(JJ) {
+    function IA(XX) {
       let {
-        show: ZJ
-      } = JJ;
-      return ZJ ? (0, hJ.jsx)(BW, {}) : null
+        show: RX
+      } = XX;
+      return RX ? (0, dX.jsx)(wA, {}) : null
     }
 
-    function BW() {
-      const JJ = (0, ds.e)();
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [(0, hJ.jsx)(lW, {}), (0, hJ.jsxs)(eJ.Suspense, {
-          fallback: (0, hJ.jsx)("div", {
+    function wA() {
+      const XX = (0, ya.e)();
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [(0, dX.jsx)(lA, {}), (0, dX.jsxs)(fX.Suspense, {
+          fallback: (0, dX.jsx)("div", {
             className: "CharacterCustomisationLoading",
-            children: (0, hJ.jsx)(LJ.d, {})
+            children: (0, dX.jsx)(SX.c, {})
           }),
-          children: [JJ && (0, hJ.jsx)(yW, {
-            leaderboard: (0, hJ.jsx)(NW, {})
-          }), !JJ && (0, hJ.jsx)(NW, {})]
+          children: [XX && (0, dX.jsx)(DA, {
+            leaderboard: (0, dX.jsx)(YA, {})
+          }), !XX && (0, dX.jsx)(YA, {})]
         })]
       })
     }
-    var rW = cJ(1656),
-      mW = cJ(3344),
-      fW = cJ(1880),
-      XW = cJ(4283),
-      UW = cJ(3856),
-      TW = cJ(1589),
-      oW = cJ(1545),
-      JP = cJ(4208),
-      ZP = cJ(4219),
-      cP = cJ(4361),
-      eP = cJ(3324);
-    const sP = "storeRecentGiftRecipients",
-      nP = new Map;
+    var HA = CX(1711),
+      sA = CX(3342),
+      OA = CX(1926),
+      gA = CX(4185),
+      EA = CX(3780),
+      tA = CX(1645),
+      rA = CX(1593),
+      Xo = CX(4131),
+      Ro = CX(4143),
+      Co = CX(4277),
+      fo = CX(3314);
+    const ao = "storeRecentGiftRecipients",
+      no = new Map;
 
-    function WP() {
+    function Ao() {
       try {
-        const JJ = Sc.k.getItem(sP);
-        return Array.isArray(JJ) ? JJ.filter((JJ => "string" === typeof(null === JJ || void 0 === JJ ? void 0 : JJ.name) && JJ.name.length > 0)).map((JJ => ({
-          name: JJ.name,
-          cosmetics: JJ.cosmetics && "object" === typeof JJ.cosmetics ? JJ.cosmetics : null
+        const XX = hC.k.getItem(ao);
+        return Array.isArray(XX) ? XX.filter((XX => "string" === typeof(null === XX || void 0 === XX ? void 0 : XX.name) && XX.name.length > 0)).map((XX => ({
+          name: XX.name,
+          cosmetics: XX.cosmetics && "object" === typeof XX.cosmetics ? XX.cosmetics : null
         }))) : []
       } catch {
         return []
       }
     }
 
-    function PP(JJ, ZJ) {
-      var cJ;
-      const [sJ, nJ] = (0, eJ.useState)(""), [WJ, PJ] = (0, eJ.useState)("search"), [xJ, FJ] = (0, eJ.useState)(null), [iJ, hJ] = (0, eJ.useState)(null), SJ = (0, eJ.useRef)(null), RJ = (0, eJ.useRef)(null);
-      (0, eJ.useEffect)((() => () => {
-        SJ.current && clearTimeout(SJ.current)
-      }), []), (0, eJ.useEffect)((() => {
-        ZJ || gJ()
-      }), [ZJ]);
-      const CJ = null !== (cJ = null === xJ || void 0 === xJ ? void 0 : xJ.name) && void 0 !== cJ ? cJ : null;
+    function oo(XX, RX) {
+      var CX;
+      const [aX, nX] = (0, fX.useState)(""), [AX, oX] = (0, fX.useState)("search"), [iX, LX] = (0, fX.useState)(null), [cX, dX] = (0, fX.useState)(null), hX = (0, fX.useRef)(null), PX = (0, fX.useRef)(null);
+      (0, fX.useEffect)((() => () => {
+        hX.current && clearTimeout(hX.current)
+      }), []), (0, fX.useEffect)((() => {
+        RX || eX()
+      }), [RX]);
+      const GX = null !== (CX = null === iX || void 0 === iX ? void 0 : iX.name) && void 0 !== CX ? CX : null;
 
-      function tJ() {
-        SJ.current && (clearTimeout(SJ.current), SJ.current = null)
+      function NX() {
+        hX.current && (clearTimeout(hX.current), hX.current = null)
       }
 
-      function gJ() {
-        tJ(), nJ(""), PJ("search"), FJ(null)
-      }(0, eJ.useEffect)((() => {
-        if (null === CJ || JJ === vJ.NULL_USER_CONTEXT) return;
-        const ZJ = CJ.toLowerCase();
-        if (ZJ === JJ.getPlayerName().toLowerCase()) return void hJ({
-          name: CJ,
+      function eX() {
+        NX(), nX(""), oX("search"), LX(null)
+      }(0, fX.useEffect)((() => {
+        if (null === GX || XX === BX.NULL_USER_CONTEXT) return;
+        const RX = GX.toLowerCase();
+        if (RX === XX.getPlayerName().toLowerCase()) return void dX({
+          name: GX,
           result: {
             giftRecipientFound: !1,
             giftRecipientError: "store:giftRecipientIsYou"
           }
         });
-        const cJ = nP.get(ZJ);
-        if (cJ) return void hJ({
-          name: CJ,
-          result: cJ
+        const CX = no.get(RX);
+        if (CX) return void dX({
+          name: GX,
+          result: CX
         });
-        let eJ = !1;
-        return async function(JJ, ZJ) {
+        let fX = !1;
+        return async function(XX, RX) {
           try {
-            const cJ = await (0, vJ.postJsonWithMetricsCookiesAndJsonResponse)(`${vZ.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
-              giftRecipientName: ZJ
+            const CX = await (0, BX.postJsonWithMetricsCookiesAndJsonResponse)(`${BR.clientSideServerUrls.indexUrl}/index/store/gift-recipient`, {
+              giftRecipientName: RX
             }, {
               retries: 1
-            }, JJ.getMetricsCookies());
-            if ("boolean" !== typeof(null === cJ || void 0 === cJ ? void 0 : cJ.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(cJ)}`);
-            return cJ
-          } catch (cJ) {
-            return console.error("Failed to look up gift recipient:", cJ), {
+            }, XX.getMetricsCookies());
+            if ("boolean" !== typeof(null === CX || void 0 === CX ? void 0 : CX.giftRecipientFound)) throw new Error(`Unexpected gift recipient lookup response: ${JSON.stringify(CX)}`);
+            return CX
+          } catch (CX) {
+            return console.error("Failed to look up gift recipient:", CX), {
               giftRecipientFound: !1,
               giftRecipientError: "store:giftRecipientLookupFailed"
             }
           }
-        }(JJ, CJ).catch((JJ => (console.error("Gift recipient lookup failed:", JJ), {
+        }(XX, GX).catch((XX => (console.error("Gift recipient lookup failed:", XX), {
           giftRecipientFound: !1,
           giftRecipientError: "store:giftRecipientLookupFailed"
-        }))).then((JJ => {
-          !0 !== JJ.giftRecipientFound && "store:giftRecipientLookupFailed" === JJ.giftRecipientError || nP.set(ZJ, JJ), eJ || hJ({
-            name: CJ,
-            result: JJ
+        }))).then((XX => {
+          !0 !== XX.giftRecipientFound && "store:giftRecipientLookupFailed" === XX.giftRecipientError || no.set(RX, XX), fX || dX({
+            name: GX,
+            result: XX
           })
         })), () => {
-          eJ = !0
+          fX = !0
         }
-      }), [CJ, JJ]);
-      const pJ = (0, eJ.useMemo)((() => {
-        const JJ = sJ.trim();
-        if (!JJ) return {
+      }), [GX, XX]);
+      const bX = (0, fX.useMemo)((() => {
+        const XX = aX.trim();
+        if (!XX) return {
           status: "none"
         };
-        if (!xJ || xJ.name !== JJ || (null === iJ || void 0 === iJ ? void 0 : iJ.name) !== xJ.name) return {
+        if (!iX || iX.name !== XX || (null === cX || void 0 === cX ? void 0 : cX.name) !== iX.name) return {
           status: "pending",
-          name: JJ
+          name: XX
         };
-        const ZJ = iJ.result;
-        return !1 === ZJ.giftRecipientFound ? {
+        const RX = cX.result;
+        return !1 === RX.giftRecipientFound ? {
           status: "error",
-          name: xJ.name,
-          error: ZJ.giftRecipientError
+          name: iX.name,
+          error: RX.giftRecipientError
         } : {
           status: "found",
-          name: ZJ.giftRecipientName,
-          ownedPacks: ZJ.giftRecipientOwnedPacks,
-          hasSuperRank: ZJ.giftRecipientHasSuperRank,
-          isSubscriber: ZJ.giftRecipientIsSubscriber
+          name: RX.giftRecipientName,
+          ownedPacks: RX.giftRecipientOwnedPacks,
+          hasSuperRank: RX.giftRecipientHasSuperRank,
+          isSubscriber: RX.giftRecipientIsSubscriber
         }
-      }), [sJ, xJ, iJ]);
-      (0, eJ.useEffect)((() => {
-        "found" === pJ.status && "typed" === (null === xJ || void 0 === xJ ? void 0 : xJ.source) && RJ.current !== pJ.name && (RJ.current = pJ.name, (0, gZ.reportAnalyticsClick)({
+      }), [aX, iX, cX]);
+      (0, fX.useEffect)((() => {
+        "found" === bX.status && "typed" === (null === iX || void 0 === iX ? void 0 : iX.source) && PX.current !== bX.name && (PX.current = bX.name, (0, eR.reportAnalyticsClick)({
           id: "store.gift_recipient",
           value: "typed"
         }))
-      }), [pJ, xJ]);
-      const qJ = (null === iJ || void 0 === iJ ? void 0 : iJ.name) === (null === xJ || void 0 === xJ ? void 0 : xJ.name) ? null === iJ || void 0 === iJ ? void 0 : iJ.result : null,
-        jJ = !0 === (null === qJ || void 0 === qJ ? void 0 : qJ.giftRecipientFound) ? qJ.giftRecipientCosmetics : null;
+      }), [bX, iX]);
+      const QX = (null === cX || void 0 === cX ? void 0 : cX.name) === (null === iX || void 0 === iX ? void 0 : iX.name) ? null === cX || void 0 === cX ? void 0 : cX.result : null,
+        TX = !0 === (null === QX || void 0 === QX ? void 0 : QX.giftRecipientFound) ? QX.giftRecipientCosmetics : null;
       return {
-        query: sJ,
-        via: WJ,
-        recipient: pJ,
-        recipientCosmetics: jJ,
-        type: function(JJ) {
-          nJ(JJ), PJ("search"), tJ();
-          const ZJ = JJ.trim();
-          ZJ ? SJ.current = setTimeout((() => {
-            FJ({
-              name: ZJ,
+        query: aX,
+        via: AX,
+        recipient: bX,
+        recipientCosmetics: TX,
+        type: function(XX) {
+          nX(XX), oX("search"), NX();
+          const RX = XX.trim();
+          RX ? hX.current = setTimeout((() => {
+            LX({
+              name: RX,
               source: "typed"
             })
-          }), 400) : FJ(null)
+          }), 400) : LX(null)
         },
-        choose: function(JJ, ZJ) {
-          tJ(), nJ(JJ), PJ("typed" === ZJ ? "search" : "prefilled" === ZJ ? "prefilled" : "suggestion"), FJ({
-            name: JJ,
-            source: ZJ
-          }), "typed" !== ZJ && "prefilled" !== ZJ && (0, gZ.reportAnalyticsClick)({
+        choose: function(XX, RX) {
+          NX(), nX(XX), oX("typed" === RX ? "search" : "prefilled" === RX ? "prefilled" : "suggestion"), LX({
+            name: XX,
+            source: RX
+          }), "typed" !== RX && "prefilled" !== RX && (0, eR.reportAnalyticsClick)({
             id: "store.gift_recipient",
-            value: ZJ
+            value: RX
           })
         },
-        clear: gJ,
-        recordGift: function(JJ, ZJ) {
-          ! function(JJ) {
-            nP.delete(JJ.toLowerCase())
-          }(JJ), hJ((cJ => {
-            if (!cJ || cJ.name.toLowerCase() !== JJ.toLowerCase() || !0 !== cJ.result.giftRecipientFound || "superRank" === ZJ) return cJ;
-            const eJ = cJ.result.giftRecipientOwnedPacks;
+        clear: eX,
+        recordGift: function(XX, RX) {
+          ! function(XX) {
+            no.delete(XX.toLowerCase())
+          }(XX), dX((CX => {
+            if (!CX || CX.name.toLowerCase() !== XX.toLowerCase() || !0 !== CX.result.giftRecipientFound || "superRank" === RX) return CX;
+            const fX = CX.result.giftRecipientOwnedPacks;
             return {
-              ...cJ,
+              ...CX,
               result: {
-                ...cJ.result,
-                giftRecipientOwnedPacks: eJ.includes(ZJ) ? eJ : [...eJ, ZJ]
+                ...CX.result,
+                giftRecipientOwnedPacks: fX.includes(RX) ? fX : [...fX, RX]
               }
             }
           }))
         }
       }
     }
-    var xP = cJ(3319),
-      FP = cJ(5495),
-      iP = cJ(259),
-      hP = cJ(4095);
-    const SP = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
-    var RP = cJ(3255),
-      CP = cJ(631),
-      tP = cJ(3380),
-      gP = cJ(3768);
+    var io = CX(3312),
+      Lo = CX(5373),
+      co = CX(266),
+      ho = CX(4030);
+    const Po = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var Go = CX(3248),
+      No = CX(663),
+      eo = CX(3374),
+      bo = CX(3702);
 
-    function pP(JJ) {
+    function Qo(XX) {
       let {
-        cosmetics: ZJ
-      } = JJ;
-      return (0, hJ.jsx)("span", {
+        cosmetics: RX
+      } = XX;
+      return (0, dX.jsx)("span", {
         className: "StoreRecipientAvatar",
-        children: (0, hJ.jsx)(tP.b, {
-          cosmetics: ZJ
+        children: (0, dX.jsx)(eo.c, {
+          cosmetics: RX
         })
       })
     }
 
-    function qP(JJ, ZJ) {
-      var cJ, eJ;
-      const sJ = null !== (cJ = JJ.friend) && void 0 !== cJ ? cJ : {
+    function To(XX, RX) {
+      var CX, fX;
+      const aX = null !== (CX = XX.friend) && void 0 !== CX ? CX : {
         isError: !1,
-        name: JJ.name,
+        name: XX.name,
         ranks: [],
-        cosmetics: null !== (eJ = JJ.cosmetics) && void 0 !== eJ ? eJ : {},
-        nameColour: CP.d,
+        cosmetics: null !== (fX = XX.cosmetics) && void 0 !== fX ? fX : {},
+        nameColour: No.b,
         location: {
           status: "noGamePlayed"
         }
       };
-      return ZJ ? {
-        ...sJ,
-        cosmetics: ZJ
-      } : sJ
+      return RX ? {
+        ...aX,
+        cosmetics: RX
+      } : aX
     }
 
-    function jP(JJ) {
+    function uo(XX) {
       let {
-        pending: ZJ
-      } = JJ;
-      return (0, hJ.jsx)("span", {
+        pending: RX
+      } = XX;
+      return (0, dX.jsx)("span", {
         className: "StoreRecipientLoader",
-        children: ZJ && (0, hJ.jsx)(LJ.d, {})
+        children: RX && (0, dX.jsx)(SX.c, {})
       })
     }
 
-    function IP(JJ) {
-      var ZJ;
+    function jo(XX) {
+      var RX;
       let {
-        selfName: cJ,
-        giftRecipient: sJ,
-        suggestionsVersion: xJ,
-        pulseSignal: iJ,
-        disabled: SJ
-      } = JJ;
+        selfName: CX,
+        giftRecipient: aX,
+        suggestionsVersion: iX,
+        pulseSignal: cX,
+        disabled: hX
+      } = XX;
       const {
-        t: RJ
-      } = (0, WJ.y)(), CJ = (0, mJ.l)(), tJ = (0, eJ.useRef)(null), gJ = (0, eJ.useRef)(null), {
-        query: qJ,
-        via: jJ,
-        recipient: IJ,
-        recipientCosmetics: LJ
-      } = sJ, AJ = (0, eP.n)(qJ), bJ = (0, eJ.useMemo)((() => {
-        const JJ = pJ.featureFlags.useSocialFeatures ? CJ.friends.filter((JJ => !JJ.isError)) : [];
-        return (0, eP.i)({
-          onlineFriends: (0, mJ.h)(JJ),
-          recentRecipients: WP(),
-          friends: JJ,
-          selfName: cJ,
+        t: PX
+      } = (0, AX.E)(), GX = (0, sX.k)(), NX = (0, fX.useRef)(null), eX = (0, fX.useRef)(null), {
+        query: QX,
+        via: TX,
+        recipient: uX,
+        recipientCosmetics: SX
+      } = aX, zX = (0, fo.l)(QX), WX = (0, fX.useMemo)((() => {
+        const XX = bX.featureFlags.useSocialFeatures ? GX.friends.filter((XX => !XX.isError)) : [];
+        return (0, fo.i)({
+          onlineFriends: (0, sX.g)(XX),
+          recentRecipients: Ao(),
+          friends: XX,
+          selfName: CX,
           max: 8
         })
-      }), [CJ.friends, cJ, xJ]), EJ = qJ.trim().toLowerCase(), HJ = "search" !== jJ && EJ ? bJ.find((JJ => JJ.name.toLowerCase() === EJ)) : void 0, aJ = HJ && "prefilled" === jJ ? [HJ, ...bJ.filter((JJ => JJ !== HJ))] : bJ, vJ = "" !== EJ && !HJ, zJ = vJ ? qJ : "", QJ = aJ.length > 0;
-      (0, eJ.useEffect)((() => {
-        tJ.current && tJ.current.value !== zJ && (tJ.current.value = zJ)
-      }), [zJ]), (0, eJ.useEffect)((() => {
-        tJ.current && (tJ.current.disabled = SJ)
-      }), [SJ, iJ]);
-      const VJ = (0, eJ.useRef)(0);
+      }), [GX.friends, CX, iX]), ZX = QX.trim().toLowerCase(), JX = "search" !== TX && ZX ? WX.find((XX => XX.name.toLowerCase() === ZX)) : void 0, pX = JX && "prefilled" === TX ? [JX, ...WX.filter((XX => XX !== JX))] : WX, BX = "" !== ZX && !JX, VX = BX ? QX : "", MX = pX.length > 0;
+      (0, fX.useEffect)((() => {
+        NX.current && NX.current.value !== VX && (NX.current.value = VX)
+      }), [VX]), (0, fX.useEffect)((() => {
+        NX.current && (NX.current.disabled = hX)
+      }), [hX, cX]);
+      const UX = (0, fX.useRef)(0);
 
-      function kJ() {
-        "self" !== AJ && (0, gZ.reportAnalyticsClick)({
+      function xX() {
+        "self" !== zX && (0, eR.reportAnalyticsClick)({
           id: "store.mode",
           value: "self"
-        }), sJ.clear()
+        }), aX.clear()
       }
 
-      function dJ(JJ) {
-        var ZJ, cJ;
-        if (SJ) return;
-        if (" " === JJ.key || "Enter" === JJ.key) return JJ.preventDefault(), void JJ.currentTarget.click();
-        const eJ = Array.from(null !== (ZJ = null === (cJ = gJ.current) || void 0 === cJ ? void 0 : cJ.querySelectorAll("[role=radio]")) && void 0 !== ZJ ? ZJ : []),
-          sJ = eJ.indexOf(JJ.currentTarget);
-        let nJ;
-        "ArrowRight" === JJ.key || "ArrowDown" === JJ.key ? nJ = eJ[(sJ + 1) % eJ.length] : "ArrowLeft" === JJ.key || "ArrowUp" === JJ.key ? nJ = eJ[(sJ - 1 + eJ.length) % eJ.length] : "Home" === JJ.key ? nJ = eJ[0] : "End" === JJ.key && (nJ = eJ[eJ.length - 1]), nJ && (JJ.preventDefault(), nJ.focus(), nJ.click())
-      }(0, eJ.useEffect)((() => {
-        var JJ;
-        iJ > VJ.current && !SJ && (VJ.current = iJ, null === (JJ = tJ.current) || void 0 === JJ || JJ.focus())
-      }), [iJ, SJ]);
-      const MJ = "self" === AJ,
-        YJ = null !== (ZJ = null === HJ || void 0 === HJ ? void 0 : HJ.name) && void 0 !== ZJ ? ZJ : null,
-        uJ = "error" === IJ.status ? IJ.error : null,
-        OJ = "store:giftRecipientLookupFailed" === uJ;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("StoreRecipientStrip", {
-          StoreRecipientStripDisabled: SJ,
-          StoreRecipientStripNoChips: !QJ
+      function yX(XX) {
+        var RX, CX;
+        if (hX) return;
+        if (" " === XX.key || "Enter" === XX.key) return XX.preventDefault(), void XX.currentTarget.click();
+        const fX = Array.from(null !== (RX = null === (CX = eX.current) || void 0 === CX ? void 0 : CX.querySelectorAll("[role=radio]")) && void 0 !== RX ? RX : []),
+          aX = fX.indexOf(XX.currentTarget);
+        let nX;
+        "ArrowRight" === XX.key || "ArrowDown" === XX.key ? nX = fX[(aX + 1) % fX.length] : "ArrowLeft" === XX.key || "ArrowUp" === XX.key ? nX = fX[(aX - 1 + fX.length) % fX.length] : "Home" === XX.key ? nX = fX[0] : "End" === XX.key && (nX = fX[fX.length - 1]), nX && (XX.preventDefault(), nX.focus(), nX.click())
+      }(0, fX.useEffect)((() => {
+        var XX;
+        cX > UX.current && !hX && (UX.current = cX, null === (XX = NX.current) || void 0 === XX || XX.focus())
+      }), [cX, hX]);
+      const kX = "self" === zX,
+        mX = null !== (RX = null === JX || void 0 === JX ? void 0 : JX.name) && void 0 !== RX ? RX : null,
+        vX = "error" === uX.status ? uX.error : null,
+        KX = "store:giftRecipientLookupFailed" === vX;
+      return (0, dX.jsxs)("div", {
+        className: nX()("StoreRecipientStrip", {
+          StoreRecipientStripDisabled: hX,
+          StoreRecipientStripNoChips: !MX
         }),
-        children: [(0, hJ.jsx)("span", {
+        children: [(0, dX.jsx)("span", {
           className: "StoreRecipientLabel",
           "aria-hidden": !0,
-          children: RJ("store:buyingFor")
-        }), (0, hJ.jsxs)("div", {
-          ref: gJ,
+          children: PX("store:buyingFor")
+        }), (0, dX.jsxs)("div", {
+          ref: eX,
           className: "StoreRecipientRadios",
           role: "radiogroup",
-          "aria-label": RJ("store:whoIsItFor"),
-          children: [(0, hJ.jsxs)("div", {
+          "aria-label": PX("store:whoIsItFor"),
+          children: [(0, dX.jsxs)("div", {
             role: "radio",
             "data-pad-focusable": !0,
-            "aria-checked": MJ,
-            tabIndex: SJ || !MJ && null !== YJ ? -1 : 0,
-            className: nJ()("StoreRecipientMe", {
-              StoreRecipientChecked: MJ
+            "aria-checked": kX,
+            tabIndex: hX || !kX && null !== mX ? -1 : 0,
+            className: nX()("StoreRecipientMe", {
+              StoreRecipientChecked: kX
             }),
             onClick: () => {
-              SJ || kJ()
+              hX || xX()
             },
-            onKeyDown: dJ,
-            children: [(0, hJ.jsx)(PJ.e, {
+            onKeyDown: yX,
+            children: [(0, dX.jsx)(oX.c, {
               name: "user"
-            }), " ", RJ("store:me")]
-          }), QJ && (0, hJ.jsx)("div", {
+            }), " ", PX("store:me")]
+          }), MX && (0, dX.jsx)("div", {
             className: "StoreRecipientChips",
-            children: aJ.map((JJ => {
-              const ZJ = JJ === HJ;
-              return (0, hJ.jsx)("div", {
+            children: pX.map((XX => {
+              const RX = XX === JX;
+              return (0, dX.jsx)("div", {
                 role: "radio",
                 "data-pad-focusable": !0,
-                "aria-checked": ZJ,
-                tabIndex: !SJ && ZJ ? 0 : -1,
-                title: JJ.name,
-                className: nJ()("StoreRecipientChip", {
-                  StoreRecipientChecked: ZJ
+                "aria-checked": RX,
+                tabIndex: !hX && RX ? 0 : -1,
+                title: XX.name,
+                className: nX()("StoreRecipientChip", {
+                  StoreRecipientChecked: RX
                 }),
                 onClick: () => {
-                  SJ || function(JJ) {
-                    "gift" !== AJ && (0, gZ.reportAnalyticsClick)({
+                  hX || function(XX) {
+                    "gift" !== zX && (0, eR.reportAnalyticsClick)({
                       id: "store.mode",
                       value: "gift"
-                    }), sJ.choose(JJ.name, JJ.kind)
-                  }(JJ)
+                    }), aX.choose(XX.name, XX.kind)
+                  }(XX)
                 },
-                onKeyDown: dJ,
-                children: (0, hJ.jsx)(gP.f, {
-                  playerSocialPreview: qP(JJ, ZJ ? LJ : null),
+                onKeyDown: yX,
+                children: (0, dX.jsx)(bo.h, {
+                  playerSocialPreview: To(XX, RX ? SX : null),
                   opensProfileCard: !1,
-                  isFriend: null !== JJ.friend,
+                  isFriend: null !== XX.friend,
                   hideFriendBadge: !0,
-                  showLocation: null !== JJ.friend,
-                  status: null === JJ.friend ? null : void 0,
-                  trailing: ZJ ? (0, hJ.jsx)(jP, {
-                    pending: "pending" === IJ.status
+                  showLocation: null !== XX.friend,
+                  status: null === XX.friend ? null : void 0,
+                  trailing: RX ? (0, dX.jsx)(uo, {
+                    pending: "pending" === uX.status
                   }) : void 0
                 })
-              }, JJ.name)
+              }, XX.name)
             }))
           })]
-        }), (0, hJ.jsxs)("div", {
-          className: nJ()("StoreRecipientSearch", {
-            StoreRecipientChecked: vJ,
-            StoreRecipientSearchPulse: iJ > 0 && !vJ,
-            StoreRecipientSearchError: null !== uJ && !OJ
+        }), (0, dX.jsxs)("div", {
+          className: nX()("StoreRecipientSearch", {
+            StoreRecipientChecked: BX,
+            StoreRecipientSearchPulse: cX > 0 && !BX,
+            StoreRecipientSearchError: null !== vX && !KX
           }),
           onClick: () => {
-            var JJ;
-            null === (JJ = tJ.current) || void 0 === JJ || JJ.focus()
+            var XX;
+            null === (XX = NX.current) || void 0 === XX || XX.focus()
           },
-          children: [vJ && "found" === IJ.status && LJ && (0, hJ.jsx)(pP, {
-            cosmetics: LJ
-          }), !(vJ && "found" === IJ.status && LJ) && (0, hJ.jsx)(PJ.e, {
+          children: [BX && "found" === uX.status && SX && (0, dX.jsx)(Qo, {
+            cosmetics: SX
+          }), !(BX && "found" === uX.status && SX) && (0, dX.jsx)(oX.c, {
             name: "magnifying-glass",
             className: "StoreRecipientSearchIcon"
-          }), (0, hJ.jsx)(wJ.d, {
+          }), (0, dX.jsx)(jX.c, {
             className: "StoreRecipientSearchInput",
-            domRef: tJ,
-            placeholderText: RJ("store:searchName"),
-            defaultValue: zJ,
-            maxLength: GJ.l,
-            onValueChange: function(JJ) {
-              "gift" !== AJ && JJ.trim() && (0, gZ.reportAnalyticsClick)({
+            domRef: NX,
+            placeholderText: PX("store:searchName"),
+            defaultValue: VX,
+            maxLength: FX.j,
+            onValueChange: function(XX) {
+              "gift" !== zX && XX.trim() && (0, eR.reportAnalyticsClick)({
                 id: "store.mode",
                 value: "gift"
-              }), sJ.type(JJ)
+              }), aX.type(XX)
             },
             onEnter: () => {
-              var JJ;
-              const ZJ = null === (JJ = tJ.current) || void 0 === JJ ? void 0 : JJ.value.trim();
-              ZJ && sJ.choose(ZJ, "typed")
+              var XX;
+              const RX = null === (XX = NX.current) || void 0 === XX ? void 0 : XX.value.trim();
+              RX && aX.choose(RX, "typed")
             },
             blurOnEnter: !0
-          }), vJ && (0, hJ.jsx)(jP, {
-            pending: "pending" === IJ.status
-          }), vJ && (0, hJ.jsx)("div", {
-            ...(0, FJ.cb)({
-              disabled: SJ
+          }), BX && (0, dX.jsx)(uo, {
+            pending: "pending" === uX.status
+          }), BX && (0, dX.jsx)("div", {
+            ...(0, LX.X)({
+              disabled: hX
             }),
-            "aria-label": RJ("store:clearRecipient"),
-            title: RJ("store:clearRecipient"),
+            "aria-label": PX("store:clearRecipient"),
+            title: PX("store:clearRecipient"),
             className: "StoreRecipientClear",
-            onClick: JJ => {
-              JJ.stopPropagation(), SJ || kJ()
+            onClick: XX => {
+              XX.stopPropagation(), hX || xX()
             },
-            children: (0, hJ.jsx)(PJ.e, {
+            children: (0, dX.jsx)(oX.c, {
               name: "xmark"
             })
           })]
-        }, iJ), uJ && (0, hJ.jsx)("div", {
-          className: nJ()("StoreRecipientPopover", {
-            StoreRecipientPopoverSoft: OJ
+        }, cX), vX && (0, dX.jsx)("div", {
+          className: nX()("StoreRecipientPopover", {
+            StoreRecipientPopoverSoft: KX
           }),
           role: "status",
-          children: RJ(uJ)
+          children: PX(vX)
         })]
       })
     }
-    var wP = cJ(3189),
-      LP = cJ(3425),
-      AP = cJ(3788),
-      bP = cJ(4871),
-      EP = cJ(3260),
-      HP = cJ(4402),
-      aP = cJ(4405),
-      vP = cJ(4367);
-    const zP = [CP.x.yellow, CP.x.green, CP.x.aqua, CP.x.blue, CP.x.purple, CP.x.red];
+    var So = CX(3185),
+      zo = CX(3424),
+      Wo = CX(3717),
+      Zo = CX(4780),
+      Jo = CX(3255),
+      po = CX(4314),
+      Bo = CX(4323),
+      Vo = CX(4286);
+    const Mo = [No.x.yellow, No.x.green, No.x.aqua, No.x.blue, No.x.purple, No.x.red];
 
-    function QP(JJ) {
-      return "needsRecipient" === JJ || "lookingUp" === JJ || "gift" === JJ || "recipientOwns" === JJ || "recipientSharesOwned" === JJ || "recipientSubscribed" === JJ
+    function Uo(XX) {
+      return "needsRecipient" === XX || "lookingUp" === XX || "gift" === XX || "recipientOwns" === XX || "recipientSharesOwned" === XX || "recipientSubscribed" === XX
     }
 
-    function VP(JJ) {
+    function Fo(XX) {
       const {
-        onKeyDown: ZJ,
-        ...cJ
-      } = (0, FJ.cb)();
+        onKeyDown: RX,
+        ...CX
+      } = (0, LX.X)();
       return {
-        ...cJ,
-        "aria-label": JJ,
-        onKeyDown: JJ => {
-          JJ.target === JJ.currentTarget && (null === ZJ || void 0 === ZJ || ZJ(JJ))
+        ...CX,
+        "aria-label": XX,
+        onKeyDown: XX => {
+          XX.target === XX.currentTarget && (null === RX || void 0 === RX || RX(XX))
         }
       }
     }
 
-    function GP(JJ) {
+    function xo(XX) {
       let {
-        text: ZJ
-      } = JJ;
-      return (0, hJ.jsx)("span", {
+        text: RX
+      } = XX;
+      return (0, dX.jsx)("span", {
         className: "StoreRainbowText",
-        children: Array.from(ZJ).map(((JJ, ZJ) => (0, hJ.jsx)("span", {
+        children: Array.from(RX).map(((XX, RX) => (0, dX.jsx)("span", {
           style: {
-            color: zP[ZJ % zP.length]
+            color: Mo[RX % Mo.length]
           },
-          children: JJ
-        }, ZJ)))
+          children: XX
+        }, RX)))
       })
     }
-    const kP = {
+    const yo = {
       recipientOwns: "store:alreadyOwns",
       sharesOwned: "store:sharesOwned",
       recipientSharesOwned: "store:recipientSharesOwned",
@@ -6879,81 +6879,81 @@ export const modules = {
       recipientSubscribed: "store:recipientSubscribed"
     };
 
-    function dP(JJ) {
+    function ko(XX) {
       let {
-        state: ZJ,
-        item: cJ,
-        price: eJ,
-        busy: sJ,
-        highlight: xJ = !1,
-        secondary: iJ = !1,
-        onAct: SJ,
-        onNeedRecipient: RJ,
-        onLogin: CJ
-      } = JJ;
+        state: RX,
+        item: CX,
+        price: fX,
+        busy: aX,
+        highlight: iX = !1,
+        secondary: cX = !1,
+        onAct: hX,
+        onNeedRecipient: PX,
+        onLogin: GX
+      } = XX;
       const {
-        t: tJ
-      } = (0, WJ.y)(), gJ = "superRank" === cJ ? (0, OJ.A)(Date.now()).product.days : null, pJ = "superRank" === cJ && "hyper" === (0, OJ.w)(Date.now()).look ? FJ.y : FJ.o, qJ = iJ ? FJ.i : pJ, jJ = JJ => null === gJ ? tJ(JJ ? "general:gift" : "general:buy") : tJ(JJ ? "store:giftDays" : "store:buyDays", {
-        days: gJ
-      }), IJ = (JJ, ZJ) => {
-        const cJ = (0, hJ.jsxs)(hJ.Fragment, {
-          children: [null === JJ && (0, hJ.jsx)("span", {
+        t: NX
+      } = (0, AX.E)(), eX = "superRank" === CX ? (0, KX.t)(Date.now()).product.days : null, bX = "superRank" === CX && "hyper" === (0, KX.p)(Date.now()).look ? LX.t : LX.n, QX = cX ? LX.h : bX, TX = XX => null === eX ? NX(XX ? "general:gift" : "general:buy") : NX(XX ? "store:giftDays" : "store:buyDays", {
+        days: eX
+      }), uX = (XX, RX) => {
+        const CX = (0, dX.jsxs)(dX.Fragment, {
+          children: [null === XX && (0, dX.jsx)("span", {
             className: "StoreCtaLabel StoreCtaLabelPending"
-          }), null !== JJ && (0, hJ.jsx)("span", {
+          }), null !== XX && (0, dX.jsx)("span", {
             className: "StoreCtaLabel",
-            title: JJ,
-            children: JJ
+            title: XX,
+            children: XX
           })]
         });
-        return null !== gJ ? (0, hJ.jsxs)(hJ.Fragment, {
-          children: [ZJ && (0, hJ.jsx)("span", {
+        return null !== eX ? (0, dX.jsxs)(dX.Fragment, {
+          children: [RX && (0, dX.jsx)("span", {
             className: "StoreCtaIcon",
-            children: ZJ
-          }), cJ, (0, hJ.jsxs)("span", {
+            children: RX
+          }), CX, (0, dX.jsxs)("span", {
             className: "StoreCtaPrice",
-            children: ["\xb7", (0, hJ.jsx)(LP.e, {
-              amount: eJ
+            children: ["\xb7", (0, dX.jsx)(zo.c, {
+              amount: fX
             })]
           })]
-        }) : (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsxs)("span", {
+        }) : (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsxs)("span", {
             className: "StoreCtaLead",
-            children: [cJ, "\xb7"]
-          }), (0, hJ.jsxs)("span", {
+            children: [CX, "\xb7"]
+          }), (0, dX.jsxs)("span", {
             className: "StoreCtaPrice",
-            children: [ZJ, (0, hJ.jsx)(LP.e, {
-              amount: eJ
+            children: [RX, (0, dX.jsx)(zo.c, {
+              amount: fX
             })]
           })]
         })
       };
-      let wJ;
-      switch (ZJ) {
+      let jX;
+      switch (RX) {
         case "pending":
-          wJ = (0, hJ.jsx)(pJ, {
+          jX = (0, dX.jsx)(bX, {
             className: "StoreCtaButton",
             disabled: !0,
-            children: IJ(null)
+            children: uX(null)
           });
           break;
         case "login":
-          wJ = (0, hJ.jsx)(qJ, {
+          jX = (0, dX.jsx)(QX, {
             className: "StoreCtaButton",
-            onClick: CJ,
-            children: IJ(jJ(!1))
+            onClick: GX,
+            children: uX(TX(!1))
           });
           break;
         case "owned":
-          wJ = (0, hJ.jsx)(FJ.i, {
+          jX = (0, dX.jsx)(LX.h, {
             className: "StoreCtaButton",
             onClick: () => {
-              (0, wP.b)("store")
+              (0, So.b)("store")
             },
-            children: (0, hJ.jsxs)("span", {
+            children: (0, dX.jsxs)("span", {
               className: "StoreCtaLabel",
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "shirt"
-              }), " ", tJ("store:equip")]
+              }), " ", NX("store:equip")]
             })
           });
           break;
@@ -6962,56 +6962,56 @@ export const modules = {
         case "recipientSharesOwned":
         case "subscribed":
         case "recipientSubscribed":
-          wJ = (0, hJ.jsx)(pJ, {
+          jX = (0, dX.jsx)(bX, {
             className: "StoreCtaButton",
             disabled: !0,
-            children: (0, hJ.jsx)("span", {
+            children: (0, dX.jsx)("span", {
               className: "StoreCtaLabel",
-              children: tJ(kP[ZJ])
+              children: NX(yo[RX])
             })
           });
           break;
         case "needsRecipient":
         case "lookingUp":
         case "gift":
-          wJ = (0, hJ.jsx)(pJ, {
+          jX = (0, dX.jsx)(bX, {
             className: "StoreCtaButton",
-            disabled: "needsRecipient" === ZJ || null === eJ,
-            loading: "lookingUp" === ZJ || sJ,
-            onClick: SJ,
+            disabled: "needsRecipient" === RX || null === fX,
+            loading: "lookingUp" === RX || aX,
+            onClick: hX,
             analyticsClick: {
               id: "store.gift",
-              value: cJ
+              value: CX
             },
-            children: IJ(jJ(!0), eP.d)
+            children: uX(TX(!0), fo.b)
           });
           break;
         case "buy":
         case "recharge":
-          wJ = (0, hJ.jsx)(qJ, {
+          jX = (0, dX.jsx)(QX, {
             className: "StoreCtaButton",
-            loading: sJ,
-            disabled: null === eJ,
-            onClick: SJ,
+            loading: aX,
+            disabled: null === fX,
+            onClick: hX,
             analyticsClick: {
               id: "store.buy",
-              value: cJ
+              value: CX
             },
-            children: IJ(jJ(!1))
+            children: uX(TX(!1))
           })
       }
-      return (0, hJ.jsx)("div", {
-        className: nJ()("StoreCta", {
-          StoreCtaHighlight: xJ,
-          StoreCtaLabelFirst: null !== gJ
+      return (0, dX.jsx)("div", {
+        className: nX()("StoreCta", {
+          StoreCtaHighlight: iX,
+          StoreCtaLabelFirst: null !== eX
         }),
-        onClick: JJ => {
-          JJ.stopPropagation(), "needsRecipient" === ZJ && RJ()
+        onClick: XX => {
+          XX.stopPropagation(), "needsRecipient" === RX && PX()
         },
-        children: wJ
+        children: jX
       })
     }
-    const MP = {
+    const mo = {
       common: "StorePackTileCommon",
       rare: "StorePackTileRare",
       epic: "StorePackTileEpic",
@@ -7019,474 +7019,474 @@ export const modules = {
       mythic: "StorePackTileMythic"
     };
 
-    function YP(JJ) {
-      var ZJ;
+    function vo(XX) {
+      var RX;
       let {
-        pack: cJ,
-        state: sJ,
-        busy: xJ,
-        onOpen: FJ,
-        onAct: iJ,
-        onNeedRecipient: SJ,
-        onLogin: RJ
-      } = JJ;
+        pack: CX,
+        state: aX,
+        busy: iX,
+        onOpen: LX,
+        onAct: cX,
+        onNeedRecipient: hX,
+        onLogin: PX
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), tJ = rW.d[cJ], gJ = JP.i[cJ], pJ = (0, RP.o)(cJ), qJ = (0, eJ.useRef)(null);
-      (0, HP.j)(cJ, qJ);
-      const jJ = QP(sJ),
-        IJ = null !== (ZJ = tJ.displayName) && void 0 !== ZJ ? ZJ : cJ,
-        wJ = (0, bP.e)((() => {
-          (0, AP.h)();
-          const JJ = (0, HP.e)(cJ);
-          void 0 !== JJ && (0, EP.f)((0, HP.d)(JJ))
+        t: GX
+      } = (0, AX.E)(), NX = HA.c[CX], eX = Xo.n[CX], bX = (0, Go.k)(CX), QX = (0, fX.useRef)(null);
+      (0, po.k)(CX, QX);
+      const TX = Uo(aX),
+        uX = null !== (RX = NX.displayName) && void 0 !== RX ? RX : CX,
+        jX = (0, Zo.e)((() => {
+          (0, Wo.f)();
+          const XX = (0, po.f)(CX);
+          void 0 !== XX && (0, Jo.i)((0, po.b)(XX))
         })),
-        [LJ] = (0, eJ.useState)(hP.h);
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("StoreTile StorePackTile", MP[tJ.tier], {
-          StorePackTileOwned: "owned" === sJ,
-          StorePackTileRecipientOwns: "recipientOwns" === sJ,
-          StoreTileGift: jJ
+        [SX] = (0, fX.useState)(ho.f);
+      return (0, dX.jsxs)("div", {
+        className: nX()("StoreTile StorePackTile", mo[NX.tier], {
+          StorePackTileOwned: "owned" === aX,
+          StorePackTileRecipientOwns: "recipientOwns" === aX,
+          StoreTileGift: TX
         }),
-        ...VP(IJ),
-        ref: qJ,
-        "data-store-item": cJ,
-        onClick: FJ,
-        onPointerMove: JJ => {
-          "mouse" !== JJ.pointerType || 0 === JJ.movementX && 0 === JJ.movementY || LJ || wJ.start()
+        ...Fo(uX),
+        ref: QX,
+        "data-store-item": CX,
+        onClick: LX,
+        onPointerMove: XX => {
+          "mouse" !== XX.pointerType || 0 === XX.movementX && 0 === XX.movementY || SX || jX.start()
         },
-        onPointerLeave: wJ.cancel,
-        children: [gJ && (0, hJ.jsx)(gJ, {
+        onPointerLeave: jX.cancel,
+        children: [eX && (0, dX.jsx)(eX, {
           simple: !0
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "StorePackCharacters",
-          children: pJ.map((JJ => (0, hJ.jsx)("div", {
+          children: bX.map((XX => (0, dX.jsx)("div", {
             className: "StorePackCharacter",
             style: {
-              backgroundImage: `url(${(0,RP.j)(JJ)})`
+              backgroundImage: `url(${(0,Go.g)(XX)})`
             }
-          }, JJ)))
-        }), (0, hJ.jsx)("div", {
+          }, XX)))
+        }), (0, dX.jsx)("div", {
           className: "StoreTileScrim"
-        }), jJ && (0, hJ.jsx)("div", {
+        }), TX && (0, dX.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, hJ.jsx)(vP.c, {
-          pack: cJ,
-          className: nJ()({
-            PackAnimatedBadgeBesideRibbon: jJ
+        }), (0, dX.jsx)(Vo.b, {
+          pack: CX,
+          className: nX()({
+            PackAnimatedBadgeBesideRibbon: TX
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "StoreTileContent",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "StoreTileTitle",
-            children: IJ
-          }), (0, hJ.jsxs)("div", {
+            children: uX
+          }), (0, dX.jsxs)("div", {
             className: "StoreTileMeta",
-            children: [(0, hJ.jsx)(aP.c, {
-              tier: tJ.tier
-            }), " \xb7 ", CJ("store:itemCount", {
-              count: (0, is.l)(cJ)
-            }), "owned" === sJ && (0, hJ.jsxs)("span", {
+            children: [(0, dX.jsx)(Bo.d, {
+              tier: NX.tier
+            }), " \xb7 ", GX("store:itemCount", {
+              count: (0, da.k)(CX)
+            }), "owned" === aX && (0, dX.jsxs)("span", {
               className: "StoreTileOwned",
-              children: [" \xb7 ", (0, hJ.jsx)(PJ.e, {
+              children: [" \xb7 ", (0, dX.jsx)(oX.c, {
                 name: "check"
-              }), " ", CJ("general:owned")]
+              }), " ", GX("general:owned")]
             })]
-          }), (0, hJ.jsx)(dP, {
-            state: sJ,
-            item: cJ,
-            price: (0, mW.f)(cJ),
-            busy: xJ,
-            onAct: iJ,
-            onNeedRecipient: SJ,
-            onLogin: RJ
+          }), (0, dX.jsx)(ko, {
+            state: aX,
+            item: CX,
+            price: (0, sA.f)(CX),
+            busy: iX,
+            onAct: cX,
+            onNeedRecipient: hX,
+            onLogin: PX
           })]
         })]
       })
     }
-    var uP = cJ(1664),
-      OP = cJ(4903),
-      KP = cJ(4422),
-      lP = cJ(5031),
-      NP = cJ(35499),
-      yP = cJ(4940);
-    const DP = {
-      cape: uJ.g.cape
+    var Ko = CX(1719),
+      qo = CX(4820),
+      Yo = CX(4341),
+      Do = CX(4918),
+      Io = CX(35525),
+      wo = CX(4841);
+    const Ho = {
+      cape: vX.g.cape
     };
 
-    function BP(JJ) {
-      var ZJ, cJ;
+    function so(XX) {
+      var RX, CX;
       let {
-        wearer: sJ,
-        active: PJ,
-        tryOn: xJ = DP,
-        framing: FJ = "store",
-        glow: iJ = !0,
-        turnable: SJ = !1,
-        className: RJ
-      } = JJ;
+        wearer: aX,
+        active: oX,
+        tryOn: iX = Ho,
+        framing: LX = "store",
+        glow: cX = !0,
+        turnable: hX = !1,
+        className: PX
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), tJ = (0, eJ.useRef)(null), [gJ] = (0, eJ.useState)(hP.h), pJ = function(JJ) {
-        const [ZJ, cJ] = (0, eJ.useState)(!1);
-        return (0, eJ.useEffect)((() => {
-          const ZJ = new IntersectionObserver((JJ => {
-            cJ(JJ[JJ.length - 1].isIntersecting)
+        t: GX
+      } = (0, AX.E)(), NX = (0, fX.useRef)(null), [eX] = (0, fX.useState)(ho.f), bX = function(XX) {
+        const [RX, CX] = (0, fX.useState)(!1);
+        return (0, fX.useEffect)((() => {
+          const RX = new IntersectionObserver((XX => {
+            CX(XX[XX.length - 1].isIntersecting)
           }));
-          return ZJ.observe(JJ.current), () => {
-            ZJ.disconnect()
+          return RX.observe(XX.current), () => {
+            RX.disconnect()
           }
-        }), [JJ]), ZJ
-      }(tJ), qJ = (0, yP.g)("storeRank"), jJ = null !== (ZJ = sJ.name) && void 0 !== ZJ ? ZJ : CJ(sJ.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), IJ = null !== (cJ = sJ.cosmetics) && void 0 !== cJ ? cJ : {}, wJ = `${jJ}|${JSON.stringify(IJ)}`, LJ = PJ && pJ && !gJ && !qJ, [AJ, bJ] = (0, eJ.useState)(null);
-      LJ || null === AJ || bJ(null);
-      const EJ = LJ && AJ === wJ;
-      return (0, hJ.jsxs)("div", {
-        ref: tJ,
-        className: nJ()("HyperRankStage", RJ, {
-          HyperRankStageDrawn: EJ
+        }), [XX]), RX
+      }(NX), QX = (0, wo.f)("storeRank"), TX = null !== (RX = aX.name) && void 0 !== RX ? RX : GX(aX.gift ? "store:hyperWearerFriend" : "store:hyperWearerYou"), uX = null !== (CX = aX.cosmetics) && void 0 !== CX ? CX : {}, jX = `${TX}|${JSON.stringify(uX)}`, SX = oX && bX && !eX && !QX, [zX, WX] = (0, fX.useState)(null);
+      SX || null === zX || WX(null);
+      const ZX = SX && zX === jX;
+      return (0, dX.jsxs)("div", {
+        ref: NX,
+        className: nX()("HyperRankStage", PX, {
+          HyperRankStageDrawn: ZX
         }),
-        children: [iJ && (0, hJ.jsx)("div", {
+        children: [cX && (0, dX.jsx)("div", {
           className: "HyperRankStageGlow"
-        }), (0, hJ.jsx)(OJ.e, {
+        }), (0, dX.jsx)(KX.c, {
           className: "HyperRankStageStandIn"
-        }), LJ && (0, hJ.jsx)(rP, {
-          name: jJ,
-          cosmetics: IJ,
-          tryOn: xJ,
-          framing: FJ,
-          turnable: SJ,
+        }), SX && (0, dX.jsx)(Oo, {
+          name: TX,
+          cosmetics: uX,
+          tryOn: iX,
+          framing: LX,
+          turnable: hX,
           onDrawn: () => {
-            bJ(wJ)
+            WX(jX)
           }
-        }, wJ), (0, hJ.jsx)("div", {
+        }, jX), (0, dX.jsx)("div", {
           className: "HyperRankStageFloor"
         })]
       })
     }
 
-    function rP(JJ) {
+    function Oo(XX) {
       let {
-        name: ZJ,
-        cosmetics: cJ,
-        tryOn: sJ,
-        framing: WJ,
-        turnable: PJ,
-        onDrawn: xJ
-      } = JJ;
-      const FJ = (0, eJ.useRef)(null),
-        iJ = (0, eJ.useRef)(0),
-        SJ = (0, eJ.useRef)(null),
-        RJ = (0, eJ.useMemo)((() => {
-          var JJ;
+        name: RX,
+        cosmetics: CX,
+        tryOn: aX,
+        framing: AX,
+        turnable: oX,
+        onDrawn: iX
+      } = XX;
+      const LX = (0, fX.useRef)(null),
+        cX = (0, fX.useRef)(0),
+        hX = (0, fX.useRef)(null),
+        PX = (0, fX.useMemo)((() => {
+          var XX;
           return {
-            name: ZJ,
-            ranks: [uJ.g.rank],
-            nameColour: null !== (JJ = cJ.nameColour) && void 0 !== JJ ? JJ : CP.d
+            name: RX,
+            ranks: [vX.g.rank],
+            nameColour: null !== (XX = CX.nameColour) && void 0 !== XX ? XX : No.b
           }
-        }), [ZJ, cJ.nameColour]),
-        CJ = JJ => {
-          var ZJ;
-          (null === (ZJ = SJ.current) || void 0 === ZJ ? void 0 : ZJ.pointerId) === JJ.pointerId && (SJ.current = null)
+        }), [RX, CX.nameColour]),
+        GX = XX => {
+          var RX;
+          (null === (RX = hX.current) || void 0 === RX ? void 0 : RX.pointerId) === XX.pointerId && (hX.current = null)
         },
-        tJ = PJ ? {
-          onPointerDown: JJ => {
-            0 === JJ.button && (SJ.current = {
-              pointerId: JJ.pointerId,
-              x: JJ.clientX
-            }, JJ.currentTarget.setPointerCapture(JJ.pointerId))
+        NX = oX ? {
+          onPointerDown: XX => {
+            0 === XX.button && (hX.current = {
+              pointerId: XX.pointerId,
+              x: XX.clientX
+            }, XX.currentTarget.setPointerCapture(XX.pointerId))
           },
-          onPointerMove: JJ => {
-            var ZJ;
-            const cJ = SJ.current;
-            (null === cJ || void 0 === cJ ? void 0 : cJ.pointerId) === JJ.pointerId && (iJ.current -= (JJ.clientX - cJ.x) * NP.b, cJ.x = JJ.clientX, null === (ZJ = FJ.current) || void 0 === ZJ || ZJ.turnCamera(iJ.current))
+          onPointerMove: XX => {
+            var RX;
+            const CX = hX.current;
+            (null === CX || void 0 === CX ? void 0 : CX.pointerId) === XX.pointerId && (cX.current -= (XX.clientX - CX.x) * Io.c, CX.x = XX.clientX, null === (RX = LX.current) || void 0 === RX || RX.turnCamera(cX.current))
           },
-          onPointerUp: CJ,
-          onPointerCancel: CJ
+          onPointerUp: GX,
+          onPointerCancel: GX
         } : {};
-      return (0, hJ.jsx)("div", {
-        className: nJ()("HyperRankStageLive", {
-          HyperRankStageTurnable: PJ
+      return (0, dX.jsx)("div", {
+        className: nX()("HyperRankStageLive", {
+          HyperRankStageTurnable: oX
         }),
-        ...tJ,
-        children: (0, hJ.jsx)(eJ.Suspense, {
+        ...NX,
+        children: (0, dX.jsx)(fX.Suspense, {
           fallback: null,
-          children: (0, hJ.jsx)(AP.d, {
-            ref: FJ,
+          children: (0, dX.jsx)(Wo.b, {
+            ref: LX,
             owner: "storeRank",
-            framing: WJ,
-            forcedCosmetics: sJ,
-            nametag: RJ,
+            framing: AX,
+            forcedCosmetics: aX,
+            nametag: PX,
             onReady: () => {
-              var JJ;
-              null === (JJ = FJ.current) || void 0 === JJ || JJ.setAllCosmetics(cJ)
+              var XX;
+              null === (XX = LX.current) || void 0 === XX || XX.setAllCosmetics(CX)
             },
-            onDrawn: xJ
+            onDrawn: iX
           })
         })
       })
     }
-    var mP = cJ(5033);
+    var go = CX(4924);
 
-    function fP(JJ) {
-      var ZJ;
-      return null !== (ZJ = (0, Fs.h)(JJ)) && void 0 !== ZJ ? ZJ : Fs.o[Fs.o.length - 1]
+    function Eo(XX) {
+      var RX;
+      return null !== (RX = (0, ca.g)(XX)) && void 0 !== RX ? RX : ca.k[ca.k.length - 1]
     }
 
-    function XP(JJ, ZJ) {
-      return JJ.tiers.flatMap((JJ => {
-        var cJ;
-        return null !== (cJ = JJ[ZJ]) && void 0 !== cJ ? cJ : []
+    function to(XX, RX) {
+      return XX.tiers.flatMap((XX => {
+        var CX;
+        return null !== (CX = XX[RX]) && void 0 !== CX ? CX : []
       }))
     }
 
-    function UP(JJ) {
-      const ZJ = XP(JJ, "hyper");
-      return ZJ.filter((JJ => "cosmetic" === JJ.kind && !(0, lP.w)(JJ, ZJ)))
+    function ro(XX) {
+      const RX = to(XX, "hyper");
+      return RX.filter((XX => "cosmetic" === XX.kind && !(0, Do.o)(XX, RX)))
     }
 
-    function TP(JJ, ZJ) {
-      const cJ = XP(JJ, ZJ).find((JJ => "xpBoost" === JJ.kind));
-      return "xpBoost" === (null === cJ || void 0 === cJ ? void 0 : cJ.kind) ? cJ : null
+    function Xi(XX, RX) {
+      const CX = to(XX, RX).find((XX => "xpBoost" === XX.kind));
+      return "xpBoost" === (null === CX || void 0 === CX ? void 0 : CX.kind) ? CX : null
     }
 
-    function oP(JJ) {
+    function Ri(XX) {
       return [{
         id: "colourfulNames",
         icon: "palette",
-        title: (0, hJ.jsx)(GP, {
-          text: JJ("store:colourfulNames")
+        title: (0, dX.jsx)(xo, {
+          text: XX("store:colourfulNames")
         }),
-        detail: JJ("store:perkColourfulNamesDetail")
+        detail: XX("store:perkColourfulNamesDetail")
       }, {
         id: "capes",
         icon: "shirt",
-        title: JJ("store:perkCapes"),
-        detail: JJ("store:perkCapesDetail")
+        title: XX("store:perkCapes"),
+        detail: XX("store:perkCapesDetail")
       }, {
         id: "nametag",
         icon: "user",
-        title: JJ("store:perkNametag", {
-          rank: JJ((0, OJ.r)(uJ.g.id).nameKey)
+        title: XX("store:perkNametag", {
+          rank: XX((0, KX.j)(vX.g.id).nameKey)
         }),
-        detail: JJ("store:perkNametagDetail")
+        detail: XX("store:perkNametagDetail")
       }, {
         id: "noAdverts",
         icon: "eye-slash",
-        title: JJ("store:perkNoAdverts"),
-        detail: JJ("store:perkNoAdvertsDetail")
+        title: XX("store:perkNoAdverts"),
+        detail: XX("store:perkNoAdvertsDetail")
       }, {
         id: "friends",
         icon: "user-group",
-        title: JJ("store:perkFriends", {
-          count: (0, CZ.e)([uJ.g.rank])
+        title: XX("store:perkFriends", {
+          count: (0, GR.c)([vX.g.rank])
         }),
-        detail: JJ("store:perkFriendsDetail", {
-          count: (0, CZ.e)([])
+        detail: XX("store:perkFriendsDetail", {
+          count: (0, GR.c)([])
         })
       }]
     }
 
-    function Jx() {
+    function Ci() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), ZJ = [{
+        t: XX
+      } = (0, AX.E)(), RX = [{
         id: "battlePass",
         icon: "crown",
-        title: JJ("store:perkBattlePassTrack")
-      }, ...oP(JJ)];
-      return (0, hJ.jsx)("ul", {
+        title: XX("store:perkBattlePassTrack")
+      }, ...Ri(XX)];
+      return (0, dX.jsx)("ul", {
         className: "HyperRankTilePerks",
-        children: ZJ.map((JJ => (0, hJ.jsxs)("li", {
-          children: [(0, hJ.jsx)("span", {
+        children: RX.map((XX => (0, dX.jsxs)("li", {
+          children: [(0, dX.jsx)("span", {
             className: "HyperRankPerkIcon",
-            children: (0, hJ.jsx)(PJ.e, {
-              name: JJ.icon
+            children: (0, dX.jsx)(oX.c, {
+              name: XX.icon
             })
-          }), JJ.title]
-        }, JJ.id)))
+          }), XX.title]
+        }, XX.id)))
       })
     }
 
-    function Zx() {
+    function fi() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: XX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "HyperRankPerkTiles",
-        children: [(0, hJ.jsx)(cx, {}), oP(JJ).map((JJ => (0, hJ.jsxs)("div", {
+        children: [(0, dX.jsx)(ai, {}), Ri(XX).map((XX => (0, dX.jsxs)("div", {
           className: "HyperRankPerkTile",
-          children: [(0, hJ.jsx)("span", {
+          children: [(0, dX.jsx)("span", {
             className: "HyperRankPerkIcon",
-            children: (0, hJ.jsx)(PJ.e, {
-              name: JJ.icon
+            children: (0, dX.jsx)(oX.c, {
+              name: XX.icon
             })
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "HyperRankPerkText",
-            children: [(0, hJ.jsx)("b", {
-              children: JJ.title
-            }), (0, hJ.jsx)("small", {
-              children: JJ.detail
+            children: [(0, dX.jsx)("b", {
+              children: XX.title
+            }), (0, dX.jsx)("small", {
+              children: XX.detail
             })]
           })]
-        }, JJ.id)))]
+        }, XX.id)))]
       })
     }
 
-    function cx() {
+    function ai() {
       const {
-        t: JJ,
-        selectedLanguage: ZJ
-      } = (0, WJ.y)(), cJ = fP(Date.now()), eJ = UP(cJ), sJ = function(JJ) {
-        return UP(JJ).filter((JJ => null !== (0, lP.s)(JJ) || null !== (0, lP.v)(JJ))).reverse()
-      }(cJ).slice(0, 4), nJ = TP(cJ, "hyper"), xJ = TP(cJ, "free"), FJ = (0, WJ.c)(ZJ.code, "store:battlePassTiersEnds", cJ.endsAtMs, {
+        t: XX,
+        selectedLanguage: RX
+      } = (0, AX.E)(), CX = Eo(Date.now()), fX = ro(CX), aX = function(XX) {
+        return ro(XX).filter((XX => null !== (0, Do.k)(XX) || null !== (0, Do.m)(XX))).reverse()
+      }(CX).slice(0, 4), nX = Xi(CX, "hyper"), iX = Xi(CX, "free"), LX = (0, AX.f)(RX.code, "store:battlePassTiersEnds", CX.endsAtMs, {
         month: "long",
         day: "numeric"
       });
-      return (0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
         className: "HyperRankPerkTile HyperRankBattlePassPerk",
-        children: [(0, hJ.jsx)("span", {
+        children: [(0, dX.jsx)("span", {
           className: "HyperRankPerkIcon",
-          children: (0, hJ.jsx)(PJ.e, {
+          children: (0, dX.jsx)(oX.c, {
             name: "crown"
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "HyperRankPerkText",
-          children: [(0, hJ.jsx)("b", {
-            children: JJ("store:battlePassSeason", {
-              season: cJ.seasonNumber
+          children: [(0, dX.jsx)("b", {
+            children: XX("store:battlePassSeason", {
+              season: CX.seasonNumber
             })
-          }), (0, hJ.jsx)("small", {
-            children: JJ("store:battlePassTiersEnds", {
-              tiers: cJ.tierCount,
-              date: FJ
+          }), (0, dX.jsx)("small", {
+            children: XX("store:battlePassTiersEnds", {
+              tiers: CX.tierCount,
+              date: LX
             })
           })]
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "HyperRankBattlePassRewards",
-          children: [(0, hJ.jsx)("span", {
+          children: [(0, dX.jsx)("span", {
             className: "HyperRankBattlePassCount",
-            children: 1 === eJ.length ? JJ("store:battlePassOneCosmetic") : JJ("store:battlePassCosmetics", {
-              count: eJ.length
+            children: 1 === fX.length ? XX("store:battlePassOneCosmetic") : XX("store:battlePassCosmetics", {
+              count: fX.length
             })
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "HyperRankBattlePassFeatured",
-            children: [sJ.map((ZJ => (0, hJ.jsx)("span", {
+            children: [aX.map((RX => (0, dX.jsx)("span", {
               className: "HyperRankBattlePassReward",
-              title: (0, lP.h)(ZJ, JJ),
-              children: (0, hJ.jsx)(mP.e, {
-                reward: ZJ
+              title: (0, Do.d)(RX, XX),
+              children: (0, dX.jsx)(go.b, {
+                reward: RX
               })
-            }, ZJ.id))), eJ.length > sJ.length && (0, hJ.jsx)("span", {
+            }, RX.id))), fX.length > aX.length && (0, dX.jsx)("span", {
               className: "HyperRankBattlePassReward HyperRankBattlePassMore",
-              children: JJ("store:battlePassMore", {
-                count: eJ.length - sJ.length
+              children: XX("store:battlePassMore", {
+                count: fX.length - aX.length
               })
             })]
           })]
-        }), (0, hJ.jsxs)("ul", {
+        }), (0, dX.jsxs)("ul", {
           className: "HyperRankBattlePassFacts",
-          children: [nJ && xJ && (0, hJ.jsxs)("li", {
-            children: [(0, hJ.jsx)(PJ.e, {
+          children: [nX && iX && (0, dX.jsxs)("li", {
+            children: [(0, dX.jsx)(oX.c, {
               name: "angles-up"
-            }), JJ("store:battlePassXp", {
-              multiplier: nJ.multiplier,
-              minutes: nJ.minutes,
-              freeMinutes: xJ.minutes
+            }), XX("store:battlePassXp", {
+              multiplier: nX.multiplier,
+              minutes: nX.minutes,
+              freeMinutes: iX.minutes
             })]
-          }), (0, hJ.jsxs)("li", {
-            children: [(0, hJ.jsx)(PJ.e, {
+          }), (0, dX.jsxs)("li", {
+            children: [(0, dX.jsx)(oX.c, {
               name: "lock-open"
-            }), JJ("store:battlePassUnlockAtOnce")]
+            }), XX("store:battlePassUnlockAtOnce")]
           })]
         })]
       })
     }
-    const ex = ["snowmanSet", "skis", "reindeerPet"];
+    const ni = ["snowmanSet", "skis", "reindeerPet"];
 
-    function sx() {
-      const JJ = fP(Date.now()),
-        ZJ = {};
-      let cJ = 0;
-      for (const sJ of JJ.tiers) {
-        const JJ = sJ.hyper;
-        var eJ;
-        if ("cosmetic" === (null === JJ || void 0 === JJ ? void 0 : JJ.kind) && ex.includes(JJ.id)) Object.assign(ZJ, null === (eJ = (0, lP.o)(JJ)) || void 0 === eJ ? void 0 : eJ.cosmetics), cJ++
+    function Ai() {
+      const XX = Eo(Date.now()),
+        RX = {};
+      let CX = 0;
+      for (const aX of XX.tiers) {
+        const XX = aX.hyper;
+        var fX;
+        if ("cosmetic" === (null === XX || void 0 === XX ? void 0 : XX.kind) && ni.includes(XX.id)) Object.assign(RX, null === (fX = (0, Do.i)(XX)) || void 0 === fX ? void 0 : fX.cosmetics), CX++
       }
-      return cJ < ex.length && console.warn(`Hyper Rank's page wears ${cJ} of its ${ex.length} rewards: ${JJ.seasonId} lacks the others`), {
-        ...ZJ,
-        cape: uJ.g.cape
+      return CX < ni.length && console.warn(`Hyper Rank's page wears ${CX} of its ${ni.length} rewards: ${XX.seasonId} lacks the others`), {
+        ...RX,
+        cape: vX.g.cape
       }
     }
 
-    function nx(JJ) {
+    function oi(XX) {
       let {
-        wearer: ZJ
-      } = JJ;
-      const cJ = (0, eJ.useMemo)(sx, []);
-      return (0, hJ.jsx)(BP, {
+        wearer: RX
+      } = XX;
+      const CX = (0, fX.useMemo)(Ai, []);
+      return (0, dX.jsx)(so, {
         className: "HyperRankShowcase",
-        wearer: ZJ,
+        wearer: RX,
         active: !0,
-        tryOn: cJ,
+        tryOn: CX,
         framing: "showcase",
         glow: !1,
         turnable: !0
       })
     }
-    const Wx = cJ.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    const ii = CX.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function Px() {
-      (0, EP.f)(Wx, {
+    function Li() {
+      (0, Jo.i)(ii, {
         lowPriority: !1
       })
     }
 
-    function xx() {
+    function ci() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), [ZJ, cJ] = (0, eJ.useState)("starting"), sJ = (0, eJ.useRef)(null), nJ = (0, Wc.b)(), xJ = (0, eJ.useRef)(null), iJ = (0, eJ.useCallback)((() => {
-        const JJ = sJ.current;
-        null !== JJ.error && JJ.load();
-        const ZJ = JJ.play();
-        xJ.current = ZJ, ZJ.catch((JJ => {
-          (0, OP.c)("Failed to play Super Rank video", JJ), nJ.current && xJ.current === ZJ && cJ("failed")
+        t: XX
+      } = (0, AX.E)(), [RX, CX] = (0, fX.useState)("starting"), aX = (0, fX.useRef)(null), nX = (0, AC.b)(), iX = (0, fX.useRef)(null), cX = (0, fX.useCallback)((() => {
+        const XX = aX.current;
+        null !== XX.error && XX.load();
+        const RX = XX.play();
+        iX.current = RX, RX.catch((XX => {
+          (0, qo.b)("Failed to play Super Rank video", XX), nX.current && iX.current === RX && CX("failed")
         }))
-      }), [nJ]);
-      return (0, eJ.useEffect)((() => {
-        const JJ = sJ.current;
-        let ZJ;
+      }), [nX]);
+      return (0, fX.useEffect)((() => {
+        const XX = aX.current;
+        let RX;
 
-        function cJ() {
-          clearTimeout(ZJ), ZJ = setTimeout(iJ, 3e3)
+        function CX() {
+          clearTimeout(RX), RX = setTimeout(cX, 3e3)
         }
-        return iJ(), JJ.addEventListener("ended", cJ), () => {
-          clearTimeout(ZJ), JJ.removeEventListener("ended", cJ)
+        return cX(), XX.addEventListener("ended", CX), () => {
+          clearTimeout(RX), XX.removeEventListener("ended", CX)
         }
-      }), [iJ]), (0, hJ.jsxs)("div", {
+      }), [cX]), (0, dX.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, hJ.jsx)("video", {
-          ref: sJ,
-          src: `${vZ.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: Wx,
+        children: [(0, dX.jsx)("video", {
+          ref: aX,
+          src: `${BR.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: ii,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === ZJ,
+          controls: "playing" === RX,
           onPlaying: () => {
-            cJ("playing")
+            CX("playing")
           },
           onError: () => {
-            cJ("failed")
+            CX("failed")
           }
-        }), ("failed" === ZJ || "loading" === ZJ) && (0, hJ.jsx)("div", {
+        }), ("failed" === RX || "loading" === RX) && (0, dX.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, hJ.jsx)(FJ.e, {
-            ariaLabel: JJ("general:play"),
-            loading: "loading" === ZJ,
+          children: (0, dX.jsx)(LX.d, {
+            ariaLabel: XX("general:play"),
+            loading: "loading" === RX,
             onClick: () => {
-              cJ("loading"), iJ()
+              CX("loading"), cX()
             },
             touchPressOn: "pointerup",
-            children: (0, hJ.jsx)(PJ.e, {
+            children: (0, dX.jsx)(oX.c, {
               name: "play"
             })
           })
@@ -7494,76 +7494,76 @@ export const modules = {
       })
     }
 
-    function Fx(JJ) {
+    function di(XX) {
       let {
-        tierId: ZJ,
-        wearer: cJ,
-        onBack: eJ,
-        cta: sJ,
-        recipient: PJ,
-        afterCta: xJ
-      } = JJ;
+        tierId: RX,
+        wearer: CX,
+        onBack: fX,
+        cta: aX,
+        recipient: oX,
+        afterCta: iX
+      } = XX;
       const {
-        t: iJ
-      } = (0, WJ.y)(), SJ = "hyper" === (0, OJ.r)(ZJ).look;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: SJ
+        t: cX
+      } = (0, AX.E)(), hX = "hyper" === (0, KX.j)(RX).look;
+      return (0, dX.jsxs)("div", {
+        className: nX()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: hX
         }),
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, hJ.jsx)(FJ.c, {
+          children: [(0, dX.jsx)(LX.b, {
             className: "StoreDetailBackButton",
-            onClick: eJ,
+            onClick: fX,
             padBack: !0,
-            children: iJ("general:back")
-          }), (0, hJ.jsx)("div", {
+            children: cX("general:back")
+          }), (0, dX.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, hJ.jsx)(OJ.m, {
-              tierId: ZJ
+            children: (0, dX.jsx)(KX.f, {
+              tierId: RX
             })
-          }), PJ]
-        }), (0, hJ.jsxs)("div", {
+          }), oX]
+        }), (0, dX.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [SJ && (0, hJ.jsx)(nx, {
-            wearer: cJ
-          }), !SJ && (0, hJ.jsx)(xx, {}), (0, hJ.jsxs)("div", {
+          children: [hX && (0, dX.jsx)(oi, {
+            wearer: CX
+          }), !hX && (0, dX.jsx)(ci, {}), (0, dX.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [SJ && (0, hJ.jsx)(Zx, {}), !SJ && (0, hJ.jsx)("div", {
+            children: [hX && (0, dX.jsx)(fi, {}), !hX && (0, dX.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, hJ.jsx)(KP.d, {
-                tierId: ZJ
+              children: (0, dX.jsx)(Yo.d, {
+                tierId: RX
               })
-            }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsxs)("div", {
               className: "StoreTileActions",
-              children: [sJ, xJ]
+              children: [aX, iX]
             })]
           })]
         })]
       })
     }
-    var ix = cJ(4302),
-      hx = cJ(3800);
+    var Pi = CX(4205),
+      Gi = CX(3727);
 
-    function Sx() {
+    function Ni() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsx)("div", {
+        t: XX
+      } = (0, AX.E)();
+      return (0, dX.jsx)("div", {
         className: "SmallTextBold",
-        children: JJ("payments:legalDocumentLoadFailed")
+        children: XX("payments:legalDocumentLoadFailed")
       })
     }
-    const Rx = (0, eJ.lazy)((() => (0, hx.e)(Promise.all([cJ.e(146), cJ.e(712)]).then((() => cJ(7597))), (JJ => JJ.default), Sx))),
-      Cx = (0, eJ.lazy)((() => (0, hx.e)(cJ.e(148).then((() => cJ(7608))), (JJ => JJ.default), Sx)));
+    const ei = (0, fX.lazy)((() => (0, Gi.b)(Promise.all([CX.e(146), CX.e(712)]).then((() => CX(7476))), (XX => XX.default), Ni))),
+      bi = (0, fX.lazy)((() => (0, Gi.b)(CX.e(148).then((() => CX(7501))), (XX => XX.default), Ni)));
 
-    function tx(JJ, ZJ) {
-      JJ.preventDefault(), sZ.NotificationProvider.showCustomPopup({
-        body: (0, hJ.jsx)("div", {
+    function Qi(XX, RX) {
+      XX.preventDefault(), aR.NotificationProvider.showCustomPopup({
+        body: (0, dX.jsx)("div", {
           className: "AppLegalDocument",
-          children: (0, hJ.jsx)(eJ.Suspense, {
-            fallback: (0, hJ.jsx)(LJ.d, {}),
-            children: (0, hJ.jsx)(ZJ, {})
+          children: (0, dX.jsx)(fX.Suspense, {
+            fallback: (0, dX.jsx)(SX.c, {}),
+            children: (0, dX.jsx)(RX, {})
           })
         }),
         middleScreenPopupClassName: "AppLegalDocumentPopup",
@@ -7571,137 +7571,137 @@ export const modules = {
       })
     }
 
-    function gx(JJ) {
+    function Ti(XX) {
       let {
-        price: ZJ,
-        perks: cJ
-      } = JJ;
+        price: RX,
+        perks: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: fX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "StoreSubscriptionTerms",
-        children: [cJ, (0, hJ.jsx)("div", {
+        children: [CX, (0, dX.jsx)("div", {
           className: "SmallTextLight",
-          children: eJ("payments:subscriptionRenewsMonthly", {
-            price: ZJ
+          children: fX("payments:subscriptionRenewsMonthly", {
+            price: RX
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "StoreSubscriptionTermsLinks SmallTextLight",
-          children: ["mobileIos" === aJ.siteUsed && (0, hJ.jsx)("a", {
+          children: ["mobileIos" === pX.siteUsed && (0, dX.jsx)("a", {
             href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
             target: "_blank",
             rel: "noreferrer",
-            children: eJ("payments:appleTermsOfUse")
-          }), "mobileIos" !== aJ.siteUsed && (0, hJ.jsx)("a", {
+            children: fX("payments:appleTermsOfUse")
+          }), "mobileIos" !== pX.siteUsed && (0, dX.jsx)("a", {
             href: "/terms-of-service",
-            onClick: JJ => {
-              tx(JJ, Cx)
+            onClick: XX => {
+              Qi(XX, bi)
             },
-            children: eJ("homePage:termsOfService")
-          }), (0, hJ.jsx)("a", {
+            children: fX("homePage:termsOfService")
+          }), (0, dX.jsx)("a", {
             href: "/privacy-policy",
-            onClick: JJ => {
-              tx(JJ, Rx)
+            onClick: XX => {
+              Qi(XX, ei)
             },
-            children: eJ("homePage:privacyPolicy")
+            children: fX("homePage:privacyPolicy")
           })]
         })]
       })
     }
-    var px = cJ(4383),
-      qx = cJ(4390),
-      jx = cJ(4261);
+    var ui = CX(4298),
+      ji = CX(4301),
+      Si = CX(4168);
 
-    function Ix(JJ) {
+    function zi(XX) {
       const {
-        userContext: ZJ
-      } = (0, CJ.b)(), {
-        purchaseUnderWay: cJ,
-        notice: sJ,
-        subscribe: nJ
-      } = (0, jx.b)(), [WJ, PJ] = (0, eJ.useState)(null), [xJ, FJ] = (0, eJ.useState)(0), iJ = (0, Wc.b)(), hJ = ZJ !== vJ.NULL_USER_CONTEXT, SJ = hJ && (ZJ.mayBuy() || (0, yJ.guestsMayBuy)()), RJ = null !== WJ && WJ.loadedFor === ZJ ? WJ.offer : null, tJ = null === sJ || void 0 === sJ ? void 0 : sJ.pendingIntentId, gJ = (0, eJ.useRef)(tJ);
+        userContext: RX
+      } = (0, GX.e)(), {
+        purchaseUnderWay: CX,
+        notice: aX,
+        subscribe: nX
+      } = (0, Si.c)(), [AX, oX] = (0, fX.useState)(null), [iX, LX] = (0, fX.useState)(0), cX = (0, AC.b)(), dX = RX !== BX.NULL_USER_CONTEXT, hX = dX && (RX.mayBuy() || (0, DX.guestsMayBuy)()), PX = null !== AX && AX.loadedFor === RX ? AX.offer : null, NX = null === aX || void 0 === aX ? void 0 : aX.pendingIntentId, eX = (0, fX.useRef)(NX);
 
-      function pJ() {
-        FJ((JJ => JJ + 1))
+      function bX() {
+        LX((XX => XX + 1))
       }
-      return (0, eJ.useEffect)((() => {
-        void 0 !== gJ.current && void 0 === tJ && pJ(), gJ.current = tJ
-      }), [tJ]), (0, eJ.useEffect)((() => {
-        if (!hJ) return;
-        let cJ = !1;
-        return async function(JJ, ZJ) {
+      return (0, fX.useEffect)((() => {
+        void 0 !== eX.current && void 0 === NX && bX(), eX.current = NX
+      }), [NX]), (0, fX.useEffect)((() => {
+        if (!dX) return;
+        let CX = !1;
+        return async function(XX, RX) {
           const {
-            offering: cJ
-          } = await (0, oJ.getBillingClient)().getOfferings(JJ), eJ = null === cJ || void 0 === cJ ? void 0 : cJ.packages.find(TJ.isPricedPackage);
-          return void 0 === eJ ? {
+            offering: CX
+          } = await (0, rX.getBillingClient)().getOfferings(XX), fX = null === CX || void 0 === CX ? void 0 : CX.packages.find(tX.isPricedPackage);
+          return void 0 === fX ? {
             kind: "unavailable"
-          } : ZJ ? {
+          } : RX ? {
             kind: "loaded",
-            pkg: eJ,
-            preview: await (0, qx.c)(eJ.productId)
+            pkg: fX,
+            preview: await (0, ji.e)(fX.productId)
           } : {
             kind: "loaded",
-            pkg: eJ,
+            pkg: fX,
             preview: {
               kind: "none"
             }
           }
-        }(JJ, SJ).catch((ZJ => (console.error(`Billing: loading the ${JJ} subscription or its preview failed:`, ZJ), {
+        }(XX, hX).catch((RX => (console.error(`Billing: loading the ${XX} subscription or its preview failed:`, RX), {
           kind: "loadFailed"
-        }))).then((JJ => {
-          cJ || PJ((cJ => "loadFailed" === JJ.kind && (null === cJ || void 0 === cJ ? void 0 : cJ.loadedFor) === ZJ ? cJ : {
-            loadedFor: ZJ,
-            offer: JJ
+        }))).then((XX => {
+          CX || oX((CX => "loadFailed" === XX.kind && (null === CX || void 0 === CX ? void 0 : CX.loadedFor) === RX ? CX : {
+            loadedFor: RX,
+            offer: XX
           }))
         })), () => {
-          cJ = !0
+          CX = !0
         }
-      }), [JJ, ZJ, hJ, SJ, xJ]), {
-        offer: RJ,
-        purchaseUnderWay: cJ,
-        notice: sJ,
-        pendingIntentId: tJ,
-        mountedRef: iJ,
-        checkOut: async function(JJ) {
-          const cJ = await nJ(JJ);
-          iJ.current && ("unknownPackage" === cJ.kind && PJ({
-            loadedFor: ZJ,
+      }), [XX, RX, dX, hX, iX]), {
+        offer: PX,
+        purchaseUnderWay: CX,
+        notice: aX,
+        pendingIntentId: NX,
+        mountedRef: cX,
+        checkOut: async function(XX) {
+          const CX = await nX(XX);
+          cX.current && ("unknownPackage" === CX.kind && oX({
+            loadedFor: RX,
             offer: {
               kind: "unavailable"
             }
-          }), pJ())
+          }), bX())
         }
       }
     }
 
-    function wx(JJ) {
+    function Wi(XX) {
       let {
-        onOfferedChange: ZJ
-      } = JJ;
-      return (0, yJ.usePurchasesAllowed)() && (0, yJ.subscriptionsSold)() ? (0, hJ.jsx)(Lx, {
-        onOfferedChange: ZJ
+        onOfferedChange: RX
+      } = XX;
+      return (0, DX.usePurchasesAllowed)() && (0, DX.subscriptionsSold)() ? (0, dX.jsx)(Zi, {
+        onOfferedChange: RX
       }) : null
     }
 
-    function Lx(JJ) {
+    function Zi(XX) {
       let {
-        onOfferedChange: ZJ
-      } = JJ;
+        onOfferedChange: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), {
-        offer: sJ,
-        purchaseUnderWay: nJ,
-        notice: PJ,
-        pendingIntentId: xJ,
-        mountedRef: iJ,
-        checkOut: SJ
-      } = Ix((0, OJ.r)(uJ.g.id).placementId), [RJ, CJ] = (0, eJ.useState)(!1), tJ = null === sJ || "loaded" === sJ.kind && "refused" !== sJ.preview.kind;
-      if ((0, eJ.useEffect)((() => {
-          ZJ(tJ)
-        }), [tJ]), null === sJ || "unavailable" === sJ.kind) return null;
-      if ("loadFailed" === sJ.kind) return (0, hJ.jsx)(ix.i, {
+        t: CX
+      } = (0, AX.E)(), {
+        offer: aX,
+        purchaseUnderWay: nX,
+        notice: oX,
+        pendingIntentId: iX,
+        mountedRef: cX,
+        checkOut: hX
+      } = zi((0, KX.j)(vX.g.id).placementId), [PX, GX] = (0, fX.useState)(!1), NX = null === aX || "loaded" === aX.kind && "refused" !== aX.preview.kind;
+      if ((0, fX.useEffect)((() => {
+          RX(NX)
+        }), [NX]), null === aX || "unavailable" === aX.kind) return null;
+      if ("loadFailed" === aX.kind) return (0, dX.jsx)(Pi.j, {
         notice: {
           kind: "error",
           key: "payments:subscriptionLoadFailed"
@@ -7709,595 +7709,595 @@ export const modules = {
         className: "StoreSubscribe SmallTextBold"
       });
       const {
-        pkg: gJ,
-        preview: qJ
-      } = sJ;
-      if ("refused" === qJ.kind) return (0, hJ.jsx)(ix.i, {
+        pkg: eX,
+        preview: QX
+      } = aX;
+      if ("refused" === QX.kind) return (0, dX.jsx)(Pi.j, {
         notice: {
           kind: "error",
           key: "payments:subscribeRefusedGemRank",
           values: {
-            date: new Date(qJ.until).toLocaleDateString()
+            date: new Date(QX.until).toLocaleDateString()
           }
         },
         className: "StoreSubscribe SmallTextBold"
       });
-      const jJ = (0, nZ.f)(gJ);
-      return (0, hJ.jsxs)("div", {
+      const TX = (0, nR.f)(eX);
+      return (0, dX.jsxs)("div", {
         className: "StoreSubscribe",
-        onClick: JJ => {
-          JJ.stopPropagation()
+        onClick: XX => {
+          XX.stopPropagation()
         },
-        children: [(0, hJ.jsx)(ix.i, {
-          notice: PJ,
+        children: [(0, dX.jsx)(Pi.j, {
+          notice: oX,
           className: "SmallTextBold"
-        }), (0, hJ.jsx)(ix.c, {
+        }), (0, dX.jsx)(Pi.c, {
           className: "SmallTextBold"
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "StoreCta",
-          children: (0, hJ.jsx)(FJ.y, {
+          children: (0, dX.jsx)(LX.t, {
             className: "StoreSubscribeButton",
             onClick: () => {
-              !async function(JJ, ZJ) {
-                if ("refund" === ZJ.kind) {
-                  CJ(!0);
-                  const JJ = await (0, px.b)(ZJ, null);
-                  if (!iJ.current) return;
-                  if (CJ(!1), !JJ) return
+              !async function(XX, RX) {
+                if ("refund" === RX.kind) {
+                  GX(!0);
+                  const XX = await (0, ui.d)(RX, null);
+                  if (!cX.current) return;
+                  if (GX(!1), !XX) return
                 }
-                await SJ(JJ)
-              }(gJ, qJ)
+                await hX(XX)
+              }(eX, QX)
             },
-            disabled: void 0 !== xJ,
-            loading: nJ || RJ,
+            disabled: void 0 !== iX,
+            loading: nX || PX,
             analyticsClick: {
               id: "store.buy",
               value: "subscription"
             },
-            children: (0, hJ.jsx)("span", {
+            children: (0, dX.jsx)("span", {
               className: "StoreCtaLabel",
-              children: cJ("payments:subscribeContinue", {
-                price: jJ
+              children: CX("payments:subscribeContinue", {
+                price: TX
               })
             })
           })
-        }), (0, pJ.isMobileApp)() && (0, hJ.jsx)(gx, {
-          price: jJ,
-          perks: (0, hJ.jsx)(Jx, {})
+        }), (0, bX.isMobileApp)() && (0, dX.jsx)(Ti, {
+          price: TX,
+          perks: (0, dX.jsx)(Ci, {})
         })]
       })
     }
 
-    function Ax() {
+    function Ji() {
       const {
-        t: JJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("ul", {
+        t: XX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, hJ.jsxs)("li", {
-          children: [(0, hJ.jsx)(PJ.e, {
+        children: [(0, dX.jsxs)("li", {
+          children: [(0, dX.jsx)(oX.c, {
             name: "check"
-          }), (0, hJ.jsx)(GP, {
-            text: JJ("store:colourfulNames")
+          }), (0, dX.jsx)(xo, {
+            text: XX("store:colourfulNames")
           })]
-        }), (0, hJ.jsxs)("li", {
-          children: [(0, hJ.jsx)(PJ.e, {
+        }), (0, dX.jsxs)("li", {
+          children: [(0, dX.jsx)(oX.c, {
             name: "check"
-          }), JJ("store:perkCapes")]
-        }), (0, hJ.jsxs)("li", {
-          children: [(0, hJ.jsx)(PJ.e, {
+          }), XX("store:perkCapes")]
+        }), (0, dX.jsxs)("li", {
+          children: [(0, dX.jsx)(oX.c, {
             name: "check"
-          }), JJ("store:perkNoAdverts")]
-        }), (0, hJ.jsxs)("li", {
-          children: [(0, hJ.jsx)(PJ.e, {
+          }), XX("store:perkNoAdverts")]
+        }), (0, dX.jsxs)("li", {
+          children: [(0, dX.jsx)(oX.c, {
             name: "check"
-          }), JJ("store:perkFriends", {
-            count: (0, CZ.e)(["super"])
+          }), XX("store:perkFriends", {
+            count: (0, GR.c)(["super"])
           })]
         })]
       })
     }
 
-    function bx(JJ, ZJ) {
-      return 1 === ZJ ? JJ("store:oneDayLeft") : JJ("store:daysLeft", {
-        days: ZJ
+    function Bi(XX, RX) {
+      return 1 === RX ? XX("store:oneDayLeft") : XX("store:daysLeft", {
+        days: RX
       })
     }
 
-    function Ex(JJ) {
+    function Vi(XX) {
       let {
-        daysLeft: ZJ,
-        totalDays: cJ,
-        urgent: eJ
-      } = JJ;
+        daysLeft: RX,
+        totalDays: CX,
+        urgent: fX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)(), PJ = cJ > 0 ? Math.min(1, Math.max(.03, ZJ / cJ)) : 1;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: eJ
+        t: aX
+      } = (0, AX.E)(), oX = CX > 0 ? Math.min(1, Math.max(.03, RX / CX)) : 1;
+      return (0, dX.jsxs)("div", {
+        className: nX()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: fX
         }),
-        children: [(0, hJ.jsx)("span", {
+        children: [(0, dX.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: bx(sJ, ZJ)
-        }), (0, hJ.jsx)("div", {
+          children: Bi(aX, RX)
+        }), (0, dX.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, hJ.jsx)("i", {
+          children: (0, dX.jsx)("i", {
             style: {
-              width: 100 * PJ + "%"
+              width: 100 * oX + "%"
             }
           })
         })]
       })
     }
 
-    function Hx(JJ) {
-      var ZJ;
+    function Mi(XX) {
+      var RX;
       let {
-        state: cJ,
-        urgent: sJ,
-        daysLeft: PJ,
-        totalDays: xJ,
-        recipientHasSuperRank: FJ,
-        busy: iJ,
-        highlight: SJ,
-        onOpen: RJ,
-        onAct: tJ,
-        onNeedRecipient: gJ,
-        onLogin: qJ,
-        wearer: jJ,
-        live: IJ,
-        onWake: wJ
-      } = JJ;
+        state: CX,
+        urgent: aX,
+        daysLeft: oX,
+        totalDays: iX,
+        recipientHasSuperRank: LX,
+        busy: cX,
+        highlight: hX,
+        onOpen: PX,
+        onAct: NX,
+        onNeedRecipient: eX,
+        onLogin: QX,
+        wearer: TX,
+        live: uX,
+        onWake: jX
+      } = XX;
       const {
-        t: LJ
-      } = (0, WJ.y)(), {
-        userContext: AJ
-      } = (0, CJ.b)(), bJ = Date.now(), EJ = (0, OJ.w)(bJ), HJ = "hyper" === EJ.look, aJ = HJ ? void 0 : Px, vJ = QP(cJ), zJ = (0, OJ.A)(bJ), {
-        days: QJ
-      } = zJ.product, VJ = LJ("store:recipientHasSuperRank", {
-        giftDays: QJ
-      }), GJ = null === (ZJ = SZ("subscribed" === cJ)) || void 0 === ZJ ? void 0 : ZJ.text, kJ = vJ ? null : (0, OJ.u)(AJ.superRankInfo, bJ), dJ = HJ && !vJ && "subscribed" !== cJ && "pending" !== cJ && (0, yJ.subscriptionsSold)() && !(0, pJ.isMobileApp)(), [MJ, YJ] = (0, eJ.useState)(!0);
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: vJ,
-          StoreSuperRankTileUrgent: "recharge" === cJ && sJ,
-          StoreSuperRankTileWithChip: FJ,
-          StoreSuperRankTileGiftReady: "gift" === cJ,
-          StoreHyperRankTile: HJ
+        t: SX
+      } = (0, AX.E)(), {
+        userContext: zX
+      } = (0, GX.e)(), WX = Date.now(), ZX = (0, KX.p)(WX), JX = "hyper" === ZX.look, pX = JX ? void 0 : Li, BX = Uo(CX), VX = (0, KX.t)(WX), {
+        days: MX
+      } = VX.product, UX = SX("store:recipientHasSuperRank", {
+        giftDays: MX
+      }), FX = null === (RX = hR("subscribed" === CX)) || void 0 === RX ? void 0 : RX.text, xX = BX ? null : (0, KX.m)(zX.superRankInfo, WX), yX = JX && !BX && "subscribed" !== CX && "pending" !== CX && (0, DX.subscriptionsSold)() && !(0, bX.isMobileApp)(), [kX, mX] = (0, fX.useState)(!0);
+      return (0, dX.jsxs)("div", {
+        className: nX()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: BX,
+          StoreSuperRankTileUrgent: "recharge" === CX && aX,
+          StoreSuperRankTileWithChip: LX,
+          StoreSuperRankTileGiftReady: "gift" === CX,
+          StoreHyperRankTile: JX
         }),
-        ...VP(LJ(EJ.nameKey)),
+        ...Fo(SX(ZX.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: aJ,
-        onFocus: aJ,
-        onPointerMove: JJ => {
-          !HJ || IJ || "mouse" !== JJ.pointerType || 0 === JJ.movementX && 0 === JJ.movementY || wJ()
+        onPointerEnter: pX,
+        onFocus: pX,
+        onPointerMove: XX => {
+          !JX || uX || "mouse" !== XX.pointerType || 0 === XX.movementX && 0 === XX.movementY || jX()
         },
-        onClick: RJ,
-        children: [HJ && (0, hJ.jsx)(BP, {
+        onClick: PX,
+        children: [JX && (0, dX.jsx)(so, {
           className: "StoreHyperRankTileStage",
-          wearer: jJ,
-          active: IJ
-        }), !HJ && (0, hJ.jsx)("div", {
+          wearer: TX,
+          active: uX
+        }), !JX && (0, dX.jsx)("div", {
           className: "StoreSuperRankArt",
           style: {
-            backgroundImage: `url(${EJ.artUrl})`
+            backgroundImage: `url(${ZX.artUrl})`
           }
-        }), vJ && (0, hJ.jsx)("div", {
+        }), BX && (0, dX.jsx)("div", {
           className: "StoreGiftRibbon"
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "StoreTileContent",
-          children: [FJ && (0, hJ.jsx)("span", {
+          children: [LX && (0, dX.jsx)("span", {
             className: "StoreChip StoreChipGift",
-            title: VJ,
-            children: VJ
-          }), (0, hJ.jsx)("div", {
+            title: UX,
+            children: UX
+          }), (0, dX.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, hJ.jsx)(OJ.m, {
-              tierId: (0, KJ.k)(bJ).id
+            children: (0, dX.jsx)(KX.f, {
+              tierId: (0, qX.g)(WX).id
             })
-          }), vJ && (0, hJ.jsx)("div", {
+          }), BX && (0, dX.jsx)("div", {
             className: "StoreTilePitch",
-            children: LJ("store:giftPitch", {
-              days: QJ
+            children: SX("store:giftPitch", {
+              days: MX
             })
-          }), HJ && ("buy" === cJ || "login" === cJ) && null === kJ && (0, hJ.jsx)("div", {
+          }), JX && ("buy" === CX || "login" === CX) && null === xX && (0, dX.jsx)("div", {
             className: "StoreTilePitch",
-            children: LJ("store:hyperHook")
-          }), "recharge" === cJ && (0, hJ.jsx)(Ex, {
-            daysLeft: PJ,
-            totalDays: xJ,
-            urgent: sJ
-          }), GJ && (0, hJ.jsx)("div", {
+            children: SX("store:hyperHook")
+          }), "recharge" === CX && (0, dX.jsx)(Vi, {
+            daysLeft: oX,
+            totalDays: iX,
+            urgent: aX
+          }), FX && (0, dX.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, hJ.jsx)("span", {
+            children: (0, dX.jsx)("span", {
               className: "StoreSuperRankDaysLeft",
-              children: GJ
+              children: FX
             })
-          }), null !== kJ && (0, hJ.jsx)("div", {
+          }), null !== xX && (0, dX.jsx)("div", {
             className: "StoreSuperRankMeterArea",
-            children: (0, hJ.jsx)(NJ, {
+            children: (0, dX.jsx)(YX, {
               className: "StoreSuperRankDaysLeft",
-              until: kJ
+              until: xX
             })
-          }), HJ && (0, hJ.jsx)(Jx, {}), !HJ && (0, hJ.jsx)(Ax, {}), (0, hJ.jsxs)("div", {
+          }), JX && (0, dX.jsx)(Ci, {}), !JX && (0, dX.jsx)(Ji, {}), (0, dX.jsxs)("div", {
             className: "StoreTileActions",
-            children: [dJ && (0, hJ.jsx)(wx, {
-              onOfferedChange: YJ
-            }), (0, uP.e)(zJ.product.tierId, bJ) && (0, hJ.jsx)(dP, {
-              state: cJ,
+            children: [yX && (0, dX.jsx)(Wi, {
+              onOfferedChange: mX
+            }), (0, Ko.g)(VX.product.tierId, WX) && (0, dX.jsx)(ko, {
+              state: CX,
               item: "superRank",
-              price: zJ.price,
-              busy: iJ,
-              highlight: SJ,
-              secondary: dJ && MJ,
-              onAct: tJ,
-              onNeedRecipient: gJ,
-              onLogin: qJ
-            }), "needsRecipient" === cJ && (0, hJ.jsx)("span", {
+              price: VX.price,
+              busy: cX,
+              highlight: hX,
+              secondary: yX && kX,
+              onAct: NX,
+              onNeedRecipient: eX,
+              onLogin: QX
+            }), "needsRecipient" === CX && (0, dX.jsx)("span", {
               className: "StoreTileNote StoreTileNoteGift",
-              children: LJ("store:pickRecipientFirst")
-            }), "recharge" === cJ && sJ && (0, hJ.jsx)("span", {
+              children: SX("store:pickRecipientFirst")
+            }), "recharge" === CX && aX && (0, dX.jsx)("span", {
               className: "StoreTileNote StoreSuperRankEnding",
-              children: 1 === PJ ? LJ("store:endsInOneDay") : LJ("store:endsInDays", {
-                days: PJ
+              children: 1 === oX ? SX("store:endsInOneDay") : SX("store:endsInDays", {
+                days: oX
               })
             })]
           })]
         })]
       })
     }
-    var ax = cJ(1648),
-      vx = cJ(1552),
-      zx = cJ(4893);
+    var Ui = CX(1704),
+      Fi = CX(1598),
+      xi = CX(4800);
 
-    function Qx() {
-      return (0, hJ.jsx)("span", {
+    function yi() {
+      return (0, dX.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
-    var Vx = cJ(1418),
-      Gx = cJ(1660),
-      kx = cJ(35509);
+    var ki = CX(1501),
+      mi = CX(1717),
+      vi = CX(35535);
 
-    function dx(JJ) {
+    function Ki(XX) {
       let {
-        character: ZJ,
-        drawn: cJ,
-        onDrawn: sJ
-      } = JJ;
-      const WJ = (0, eJ.useRef)(null),
-        PJ = (0, kx.e)(ZJ);
-      return (0, hJ.jsx)("div", {
-        className: nJ()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: cJ
+        character: RX,
+        drawn: CX,
+        onDrawn: aX
+      } = XX;
+      const AX = (0, fX.useRef)(null),
+        oX = (0, vi.e)(RX);
+      return (0, dX.jsx)("div", {
+        className: nX()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: CX
         }),
-        children: (0, hJ.jsx)(eJ.Suspense, {
+        children: (0, dX.jsx)(fX.Suspense, {
           fallback: null,
-          children: (0, hJ.jsx)(AP.d, {
-            ref: WJ,
+          children: (0, dX.jsx)(Wo.b, {
+            ref: AX,
             framing: "store",
-            turntableFromYaw: cJ ? PJ.yaw : null,
+            turntableFromYaw: CX ? oX.yaw : null,
             onReady: () => {
-              var JJ, cJ;
-              null === (JJ = WJ.current) || void 0 === JJ || JJ.setOrbit(PJ), null === (cJ = WJ.current) || void 0 === cJ || cJ.setAllCosmetics(Gx.d[ZJ].cosmetics)
+              var XX, CX;
+              null === (XX = AX.current) || void 0 === XX || XX.setOrbit(oX), null === (CX = AX.current) || void 0 === CX || CX.setAllCosmetics(mi.b[RX].cosmetics)
             },
-            onDrawn: sJ
+            onDrawn: aX
           })
         })
       })
     }
-    var Mx = cJ(4374);
-    const Yx = {
+    var qi = CX(4294);
+    const li = {
         common: "StoreCharacterCardCommon",
         rare: "StoreCharacterCardRare",
         epic: "StoreCharacterCardEpic",
         legendary: "StoreCharacterCardLegendary",
         mythic: "StoreCharacterCardMythic"
       },
-      ux = new Set(["wildSpirits"]);
+      Yi = new Set(["wildSpirits"]);
 
-    function Ox(JJ) {
-      var ZJ;
+    function Di(XX) {
+      var RX;
       let {
-        tile: cJ,
-        design: sJ,
-        canGoLive: xJ,
-        live: FJ,
-        busy: iJ,
-        highlight: SJ,
-        onLiveStart: RJ,
-        onLiveEnd: CJ,
-        onOpen: tJ,
-        onAct: gJ,
-        onNeedRecipient: pJ,
-        onLogin: qJ
-      } = JJ;
+        tile: CX,
+        design: aX,
+        canGoLive: iX,
+        live: LX,
+        busy: cX,
+        highlight: hX,
+        onLiveStart: PX,
+        onLiveEnd: GX,
+        onOpen: NX,
+        onAct: eX,
+        onNeedRecipient: bX,
+        onLogin: QX
+      } = XX;
       const {
-        t: jJ
-      } = (0, WJ.y)(), {
-        pack: IJ,
-        state: wJ
-      } = cJ, LJ = rW.d[IJ], AJ = (0, rW.e)(IJ), bJ = (0, RP.n)(IJ), EJ = JP.i[bJ], HJ = ux.has(bJ), {
-        tier: aJ
-      } = LJ, vJ = (0, Mx.f)(IJ), zJ = "legendary" === aJ || "mythic" === aJ, QJ = (0, eJ.useRef)(null);
-      (0, Vx.b)(QJ, "epic" === aJ || zJ || HJ);
-      const [GJ, kJ] = (0, eJ.useState)(!1);
-      return !FJ && GJ && kJ(!1), (0, hJ.jsxs)("div", {
-        ref: QJ,
-        className: nJ()("StoreCharacterCard", `StoreCharacterCard${sJ}`, Yx[aJ], {
-          StoreCharacterCardOwned: "owned" === wJ || "recipientOwns" === wJ,
-          StoreCharacterCardGift: QP(wJ),
-          StoreCharacterCardItem: void 0 === AJ
+        t: TX
+      } = (0, AX.E)(), {
+        pack: uX,
+        state: jX
+      } = CX, SX = HA.c[uX], zX = (0, HA.f)(uX), WX = (0, Go.h)(uX), ZX = Xo.n[WX], JX = Yi.has(WX), {
+        tier: pX
+      } = SX, BX = (0, qi.g)(uX), VX = "legendary" === pX || "mythic" === pX, MX = (0, fX.useRef)(null);
+      (0, ki.b)(MX, "epic" === pX || VX || JX);
+      const [FX, xX] = (0, fX.useState)(!1);
+      return !LX && FX && xX(!1), (0, dX.jsxs)("div", {
+        ref: MX,
+        className: nX()("StoreCharacterCard", `StoreCharacterCard${aX}`, li[pX], {
+          StoreCharacterCardOwned: "owned" === jX || "recipientOwns" === jX,
+          StoreCharacterCardGift: Uo(jX),
+          StoreCharacterCardItem: void 0 === zX
         }),
-        onPointerMove: JJ => {
-          "mouse" !== JJ.pointerType || 0 === JJ.movementX && 0 === JJ.movementY || !xJ || FJ || void 0 === AJ || RJ()
+        onPointerMove: XX => {
+          "mouse" !== XX.pointerType || 0 === XX.movementX && 0 === XX.movementY || !iX || LX || void 0 === zX || PX()
         },
-        onPointerLeave: CJ,
-        children: [(0, hJ.jsx)("div", {
+        onPointerLeave: GX,
+        children: [(0, dX.jsx)("div", {
           className: "StoreCharacterBackdrop",
-          children: EJ && (0, hJ.jsx)(EJ, {
+          children: ZX && (0, dX.jsx)(ZX, {
             simple: !0
           })
-        }), zJ && (0, hJ.jsx)("div", {
+        }), VX && (0, dX.jsx)("div", {
           className: "StoreCharacterRays"
-        }), (0, hJ.jsxs)(VJ.LinkPreserveSearch, {
+        }), (0, dX.jsxs)(UX.LinkPreserveSearch, {
           className: "StoreCharacterLink",
-          to: (0, ax.d)({
+          to: (0, Ui.d)({
             kind: "pack",
-            pack: IJ
+            pack: uX
           }, Date.now()),
-          "data-store-item": IJ,
-          onClick: JJ => {
-            (0, vx.c)(JJ) && (JJ.preventDefault(), tJ())
+          "data-store-item": uX,
+          onClick: XX => {
+            (0, Fi.c)(XX) && (XX.preventDefault(), NX())
           },
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "StoreCharacterStage",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "StoreCharacterHalo"
-            }), (0, hJ.jsx)("div", {
-              className: nJ()("StoreCharacterFigure", {
-                StoreCharacterFigureCovered: GJ
+            }), (0, dX.jsx)("div", {
+              className: nX()("StoreCharacterFigure", {
+                StoreCharacterFigureCovered: FX
               }),
               style: {
-                backgroundImage: `url(${(0,RP.v)(IJ)})`
+                backgroundImage: `url(${(0,Go.o)(uX)})`
               }
-            }), FJ && void 0 !== AJ && (0, hJ.jsx)(dx, {
-              character: AJ,
-              drawn: GJ,
+            }), LX && void 0 !== zX && (0, dX.jsx)(Ki, {
+              character: zX,
+              drawn: FX,
               onDrawn: () => {
-                kJ(!0)
+                xX(!0)
               }
             })]
-          }), (0, hJ.jsx)("div", {
+          }), (0, dX.jsx)("div", {
             className: "StoreCharacterName",
-            children: null !== (ZJ = LJ.displayName) && void 0 !== ZJ ? ZJ : IJ
-          }), (0, hJ.jsxs)("div", {
+            children: null !== (RX = SX.displayName) && void 0 !== RX ? RX : uX
+          }), (0, dX.jsxs)("div", {
             className: "StoreCharacterTierLine",
-            children: [(0, hJ.jsx)(aP.c, {
-              tier: aJ
-            }), vJ && (0, hJ.jsxs)("span", {
+            children: [(0, dX.jsx)(Bo.d, {
+              tier: pX
+            }), BX && (0, dX.jsxs)("span", {
               className: "StoreTierLabel StoreCharacterAnimated",
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "film"
-              }), jJ("packPerks:badgeAnimated")]
+              }), TX("packPerks:badgeAnimated")]
             })]
           })]
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "StoreCharacterScrim"
-        }), HJ && (0, hJ.jsx)("span", {
+        }), JX && (0, dX.jsx)("span", {
           className: "StoreCharacterNew",
-          children: (0, hJ.jsx)(Qx, {})
-        }), (0, hJ.jsx)(vP.c, {
-          pack: IJ,
+          children: (0, dX.jsx)(yi, {})
+        }), (0, dX.jsx)(Vo.b, {
+          pack: uX,
           iconOnly: !0,
-          className: nJ()({
-            PackAnimatedBadgeBelowOwned: "owned" === wJ
+          className: nX()({
+            PackAnimatedBadgeBelowOwned: "owned" === jX
           })
-        }), "owned" === wJ && (0, hJ.jsx)("span", {
+        }), "owned" === jX && (0, dX.jsx)("span", {
           className: "StoreCharacterOwned",
-          title: jJ("general:owned"),
-          "aria-label": jJ("general:owned"),
-          children: (0, hJ.jsx)(PJ.e, {
+          title: TX("general:owned"),
+          "aria-label": TX("general:owned"),
+          children: (0, dX.jsx)(oX.c, {
             name: "check"
           })
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "StoreCharacterPlate",
-          children: (0, hJ.jsx)(dP, {
-            state: wJ,
-            item: IJ,
-            price: (0, mW.f)(IJ),
-            busy: iJ,
-            highlight: SJ,
-            onAct: gJ,
-            onNeedRecipient: pJ,
-            onLogin: qJ
+          children: (0, dX.jsx)(ko, {
+            state: jX,
+            item: uX,
+            price: (0, sA.f)(uX),
+            busy: cX,
+            highlight: hX,
+            onAct: eX,
+            onNeedRecipient: bX,
+            onLogin: QX
           })
         })]
       })
     }
 
-    function Kx(JJ) {
+    function Ii(XX) {
       let {
-        tiles: ZJ,
-        busy: cJ,
-        highlightItem: sJ,
-        onOpen: nJ,
-        onAct: WJ,
-        onNeedRecipient: PJ,
-        onLogin: xJ,
-        livePack: FJ,
-        setLivePack: iJ
-      } = JJ;
-      const SJ = (0, zx.q)("storeCharacterCardFoil"),
-        RJ = (0, zx.q)("storeCharacterCardSpotlight"),
-        CJ = SJ ? "Foil" : RJ ? "Spotlight" : "Showcase",
-        [tJ] = (0, eJ.useState)(hP.h);
-      return (0, hJ.jsx)("div", {
+        tiles: RX,
+        busy: CX,
+        highlightItem: aX,
+        onOpen: nX,
+        onAct: AX,
+        onNeedRecipient: oX,
+        onLogin: iX,
+        livePack: LX,
+        setLivePack: cX
+      } = XX;
+      const hX = (0, xi.q)("storeCharacterCardFoil"),
+        PX = (0, xi.q)("storeCharacterCardSpotlight"),
+        GX = hX ? "Foil" : PX ? "Spotlight" : "Showcase",
+        [NX] = (0, fX.useState)(ho.f);
+      return (0, dX.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: ZJ.map((JJ => (0, hJ.jsx)(Ox, {
-          tile: JJ,
-          design: CJ,
-          canGoLive: !tJ,
-          live: FJ === JJ.pack,
-          busy: cJ,
-          highlight: sJ === JJ.pack,
+        children: RX.map((XX => (0, dX.jsx)(Di, {
+          tile: XX,
+          design: GX,
+          canGoLive: !NX,
+          live: LX === XX.pack,
+          busy: CX,
+          highlight: aX === XX.pack,
           onLiveStart: () => {
-            iJ(JJ.pack)
+            cX(XX.pack)
           },
           onLiveEnd: () => {
-            iJ((ZJ => ZJ === JJ.pack ? null : ZJ))
+            cX((RX => RX === XX.pack ? null : RX))
           },
           onOpen: () => {
-            nJ(JJ.pack)
+            nX(XX.pack)
           },
           onAct: () => {
-            WJ(JJ.pack)
+            AX(XX.pack)
           },
-          onNeedRecipient: PJ,
+          onNeedRecipient: oX,
           onLogin: () => {
-            xJ(JJ.pack)
+            iX(XX.pack)
           }
-        }, JJ.pack)))
+        }, XX.pack)))
       })
     }
-    var lx = cJ(35522);
+    var wi = CX(35550);
 
-    function Nx(JJ) {
+    function Hi(XX) {
       let {
-        title: ZJ
-      } = JJ;
-      return (0, hJ.jsx)("h2", {
+        title: RX
+      } = XX;
+      return (0, dX.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, hJ.jsx)("span", {
+        children: (0, dX.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: ZJ
+          children: RX
         })
       })
     }
 
-    function yx(JJ) {
+    function si(XX) {
       let {
-        mountAtOnce: ZJ,
-        children: cJ
-      } = JJ;
-      const sJ = (0, eJ.useRef)(null),
-        [nJ, WJ] = (0, eJ.useState)(ZJ),
-        PJ = (0, lx.c)();
-      return (0, eJ.useLayoutEffect)((() => {
-        const JJ = sJ.current;
-        JJ && JJ.getBoundingClientRect().top < JJ.parentElement.getBoundingClientRect().bottom && WJ(!0)
-      }), []), nJ || PJ ? (0, hJ.jsx)(hJ.Fragment, {
-        children: cJ
-      }) : (0, hJ.jsx)("div", {
-        ref: sJ
+        mountAtOnce: RX,
+        children: CX
+      } = XX;
+      const aX = (0, fX.useRef)(null),
+        [nX, AX] = (0, fX.useState)(RX),
+        oX = (0, wi.b)();
+      return (0, fX.useLayoutEffect)((() => {
+        const XX = aX.current;
+        XX && XX.getBoundingClientRect().top < XX.parentElement.getBoundingClientRect().bottom && AX(!0)
+      }), []), nX || oX ? (0, dX.jsx)(dX.Fragment, {
+        children: CX
+      }) : (0, dX.jsx)("div", {
+        ref: aX
       })
     }
 
-    function Dx(JJ) {
+    function Oi(XX) {
       let {
-        layout: ZJ,
-        mountAtOnce: cJ,
-        bundleGift: sJ,
-        superRankTotalDays: nJ,
-        busy: PJ,
-        highlightItem: xJ,
-        onOpen: FJ,
-        onAct: iJ,
-        onNeedRecipient: SJ,
-        onLogin: RJ,
-        dailyDropTile: CJ,
-        dealBanner: tJ,
-        rankWearer: gJ
-      } = JJ;
+        layout: RX,
+        mountAtOnce: CX,
+        bundleGift: aX,
+        superRankTotalDays: nX,
+        busy: oX,
+        highlightItem: iX,
+        onOpen: LX,
+        onAct: cX,
+        onNeedRecipient: hX,
+        onLogin: PX,
+        dailyDropTile: GX,
+        dealBanner: NX,
+        rankWearer: eX
+      } = XX;
       const {
-        t: pJ
-      } = (0, WJ.y)(), qJ = ZJ.packs.filter((JJ => void 0 === (0, rW.e)(JJ.pack) && !(0, rW.j)(JJ.pack))), jJ = ZJ.packs.filter((JJ => void 0 !== (0, rW.e)(JJ.pack))), IJ = ZJ.packs.filter((JJ => (0, rW.j)(JJ.pack))), [wJ, LJ] = (0, eJ.useState)(null), [AJ, EJ] = (0, eJ.useState)(!1), {
-        gameState: HJ
-      } = (0, bJ.n)(["gameState"]), aJ = null === wJ && (AJ || "inGame" === HJ);
-      return (0, hJ.jsxs)(hJ.Fragment, {
-        children: [(0, hJ.jsx)(nZ.e, {
+        t: bX
+      } = (0, AX.E)(), QX = RX.packs.filter((XX => void 0 === (0, HA.f)(XX.pack) && !(0, HA.m)(XX.pack))), TX = RX.packs.filter((XX => void 0 !== (0, HA.f)(XX.pack))), uX = RX.packs.filter((XX => (0, HA.m)(XX.pack))), [jX, SX] = (0, fX.useState)(null), [zX, ZX] = (0, fX.useState)(!1), {
+        gameState: JX
+      } = (0, WX.n)(["gameState"]), pX = null === jX && (zX || "inGame" === JX);
+      return (0, dX.jsxs)(dX.Fragment, {
+        children: [(0, dX.jsx)(nR.c, {
           className: "StoreSuperGems",
-          gift: sJ,
-          highlightSku: xJ,
-          leadingTile: CJ,
-          afterLeadingTile: tJ
-        }), null !== ZJ.superRank && (0, hJ.jsxs)(hJ.Fragment, {
-          children: [(0, hJ.jsx)(Nx, {
-            title: pJ("store:rank")
-          }), (0, hJ.jsx)(Hx, {
-            state: ZJ.superRank.state,
-            urgent: ZJ.superRank.urgent,
-            daysLeft: ZJ.superRankDaysLeft,
-            totalDays: nJ,
-            recipientHasSuperRank: ZJ.recipientHasSuperRank,
-            wearer: gJ,
-            live: aJ,
+          gift: aX,
+          highlightSku: iX,
+          leadingTile: GX,
+          afterLeadingTile: NX
+        }), null !== RX.superRank && (0, dX.jsxs)(dX.Fragment, {
+          children: [(0, dX.jsx)(Hi, {
+            title: bX("store:rank")
+          }), (0, dX.jsx)(Mi, {
+            state: RX.superRank.state,
+            urgent: RX.superRank.urgent,
+            daysLeft: RX.superRankDaysLeft,
+            totalDays: nX,
+            recipientHasSuperRank: RX.recipientHasSuperRank,
+            wearer: eX,
+            live: pX,
             onWake: () => {
-              EJ(!0)
+              ZX(!0)
             },
-            busy: PJ,
-            highlight: "superRank" === xJ,
+            busy: oX,
+            highlight: "superRank" === iX,
             onOpen: () => {
-              FJ("superRank")
+              LX("superRank")
             },
             onAct: () => {
-              iJ("superRank")
+              cX("superRank")
             },
-            onNeedRecipient: SJ,
+            onNeedRecipient: hX,
             onLogin: () => {
-              RJ("superRank")
+              PX("superRank")
             }
           })]
-        }), (0, hJ.jsxs)(yx, {
-          mountAtOnce: cJ,
-          children: [(0, hJ.jsx)(Nx, {
-            title: pJ("store:bundles")
-          }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsxs)(si, {
+          mountAtOnce: CX,
+          children: [(0, dX.jsx)(Hi, {
+            title: bX("store:bundles")
+          }), (0, dX.jsx)("div", {
             className: "StorePackGrid",
-            children: qJ.map((JJ => (0, hJ.jsx)(YP, {
-              pack: JJ.pack,
-              state: JJ.state,
-              busy: PJ,
+            children: QX.map((XX => (0, dX.jsx)(vo, {
+              pack: XX.pack,
+              state: XX.state,
+              busy: oX,
               onOpen: () => {
-                FJ(JJ.pack)
+                LX(XX.pack)
               },
               onAct: () => {
-                iJ(JJ.pack)
+                cX(XX.pack)
               },
-              onNeedRecipient: SJ,
+              onNeedRecipient: hX,
               onLogin: () => {
-                RJ(JJ.pack)
+                PX(XX.pack)
               }
-            }, JJ.pack)))
-          }), (0, hJ.jsxs)(yx, {
-            mountAtOnce: cJ,
-            children: [(0, hJ.jsx)(Nx, {
-              title: pJ("store:characters")
-            }), (0, hJ.jsx)(Kx, {
-              tiles: jJ,
-              busy: PJ,
-              highlightItem: xJ,
-              onOpen: FJ,
-              onAct: iJ,
-              onNeedRecipient: SJ,
-              onLogin: RJ,
-              livePack: wJ,
-              setLivePack: LJ
-            }), IJ.length > 0 && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsx)(Nx, {
-                title: pJ("store:premiumItems")
-              }), (0, hJ.jsx)(Kx, {
-                tiles: IJ,
-                busy: PJ,
-                highlightItem: xJ,
-                onOpen: FJ,
-                onAct: iJ,
-                onNeedRecipient: SJ,
-                onLogin: RJ,
-                livePack: wJ,
-                setLivePack: LJ
+            }, XX.pack)))
+          }), (0, dX.jsxs)(si, {
+            mountAtOnce: CX,
+            children: [(0, dX.jsx)(Hi, {
+              title: bX("store:characters")
+            }), (0, dX.jsx)(Ii, {
+              tiles: TX,
+              busy: oX,
+              highlightItem: iX,
+              onOpen: LX,
+              onAct: cX,
+              onNeedRecipient: hX,
+              onLogin: PX,
+              livePack: jX,
+              setLivePack: SX
+            }), uX.length > 0 && (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsx)(Hi, {
+                title: bX("store:premiumItems")
+              }), (0, dX.jsx)(Ii, {
+                tiles: uX,
+                busy: oX,
+                highlightItem: iX,
+                onOpen: LX,
+                onAct: cX,
+                onNeedRecipient: hX,
+                onLogin: PX,
+                livePack: jX,
+                setLivePack: SX
               })]
             })]
           })]
@@ -8305,471 +8305,471 @@ export const modules = {
       })
     }
 
-    function Bx(JJ) {
+    function gi(XX) {
       let {
-        giftName: ZJ,
-        onChooseRecipient: cJ
-      } = JJ;
+        giftName: RX,
+        onChooseRecipient: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return ZJ ? (0, hJ.jsxs)("span", {
+        t: fX
+      } = (0, AX.E)();
+      return RX ? (0, dX.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: eJ("store:giftFor", {
-          name: ZJ
+        title: fX("store:giftFor", {
+          name: RX
         }),
-        children: [eP.d, " ", eJ("store:giftFor", {
-          name: ZJ
+        children: [fo.b, " ", fX("store:giftFor", {
+          name: RX
         })]
-      }) : (0, hJ.jsxs)("div", {
-        ...(0, FJ.cb)(),
+      }) : (0, dX.jsxs)("div", {
+        ...(0, LX.X)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: cJ,
-        children: [eP.d, " ", eJ("store:chooseRecipient")]
+        onClick: CX,
+        children: [fo.b, " ", fX("store:chooseRecipient")]
       })
     }
 
-    function rx(JJ) {
-      return (0, KJ.c)(Date.now()) ? (0, hJ.jsx)(fx, {
-        ...JJ
-      }) : (0, hJ.jsx)(mx, {
-        ...JJ
+    function Ei(XX) {
+      return (0, qX.d)(Date.now()) ? (0, dX.jsx)(ri, {
+        ...XX
+      }) : (0, dX.jsx)(ti, {
+        ...XX
       })
     }
 
-    function mx(JJ) {
+    function ti(XX) {
       let {
-        state: ZJ,
-        wearer: cJ,
-        mode: eJ,
-        giftName: sJ,
-        busy: nJ,
-        highlight: PJ,
-        purchaseError: xJ,
-        onBack: FJ,
-        onChooseRecipient: iJ,
-        onAct: SJ,
-        onLogin: RJ
-      } = JJ;
+        state: RX,
+        wearer: CX,
+        mode: fX,
+        giftName: aX,
+        busy: nX,
+        highlight: oX,
+        purchaseError: iX,
+        onBack: LX,
+        onChooseRecipient: cX,
+        onAct: hX,
+        onLogin: PX
+      } = XX;
       const {
-        t: CJ
-      } = (0, WJ.y)(), tJ = SZ("gift" !== eJ);
-      return (0, hJ.jsx)(Fx, {
-        tierId: uJ.u.id,
-        wearer: cJ,
-        onBack: FJ,
-        recipient: "gift" === eJ && (0, hJ.jsx)(Bx, {
-          giftName: sJ,
-          onChooseRecipient: iJ
+        t: GX
+      } = (0, AX.E)(), NX = hR("gift" !== fX);
+      return (0, dX.jsx)(di, {
+        tierId: vX.r.id,
+        wearer: CX,
+        onBack: LX,
+        recipient: "gift" === fX && (0, dX.jsx)(gi, {
+          giftName: aX,
+          onChooseRecipient: cX
         }),
-        cta: (0, hJ.jsx)(dP, {
-          state: ZJ,
+        cta: (0, dX.jsx)(ko, {
+          state: RX,
           item: "superRank",
-          price: (0, OJ.A)(Date.now()).price,
-          busy: nJ,
-          highlight: PJ,
-          onAct: SJ,
-          onNeedRecipient: iJ,
-          onLogin: RJ
+          price: (0, KX.t)(Date.now()).price,
+          busy: nX,
+          highlight: oX,
+          onAct: hX,
+          onNeedRecipient: cX,
+          onLogin: PX
         }),
-        afterCta: (0, hJ.jsxs)(hJ.Fragment, {
-          children: [tJ && (0, hJ.jsx)("span", {
+        afterCta: (0, dX.jsxs)(dX.Fragment, {
+          children: [NX && (0, dX.jsx)("span", {
             className: "StoreTileNote",
-            children: tJ.text
-          }), (null === tJ || void 0 === tJ ? void 0 : tJ.manageUrl) && (0, hJ.jsx)("a", {
+            children: NX.text
+          }), (null === NX || void 0 === NX ? void 0 : NX.manageUrl) && (0, dX.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: tJ.manageUrl,
+            href: NX.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            children: CJ("payments:manageSubscription")
-          }), xJ && (0, hJ.jsx)("span", {
+            children: GX("payments:manageSubscription")
+          }), iX && (0, dX.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: CJ(xJ)
+            children: GX(iX)
           })]
         })
       })
     }
 
-    function fx(JJ) {
+    function ri(XX) {
       let {
-        state: ZJ,
-        daysLeft: cJ,
-        wearer: sJ,
-        mode: nJ,
-        giftName: PJ,
-        busy: xJ,
-        highlight: FJ,
-        purchaseError: iJ,
-        onBack: SJ,
-        onChooseRecipient: RJ,
-        onAct: tJ,
-        onLogin: gJ
-      } = JJ;
+        state: RX,
+        daysLeft: CX,
+        wearer: aX,
+        mode: nX,
+        giftName: oX,
+        busy: iX,
+        highlight: LX,
+        purchaseError: cX,
+        onBack: hX,
+        onChooseRecipient: PX,
+        onAct: NX,
+        onLogin: eX
+      } = XX;
       const {
-        t: pJ
-      } = (0, WJ.y)(), {
-        userContext: qJ
-      } = (0, CJ.b)(), jJ = Date.now(), IJ = "gift" !== nJ, wJ = IJ && "subscribed" === ZJ, LJ = IJ ? (0, OJ.u)(qJ.superRankInfo, jJ) : null, AJ = IJ && !wJ && "pending" !== ZJ && (0, yJ.subscriptionsSold)(), [bJ, EJ] = (0, eJ.useState)(!0);
-      return (0, hJ.jsx)(Fx, {
-        tierId: uJ.g.id,
-        wearer: sJ,
-        onBack: SJ,
-        recipient: !IJ && (0, hJ.jsx)(Bx, {
-          giftName: PJ,
-          onChooseRecipient: RJ
+        t: bX
+      } = (0, AX.E)(), {
+        userContext: QX
+      } = (0, GX.e)(), TX = Date.now(), uX = "gift" !== nX, jX = uX && "subscribed" === RX, SX = uX ? (0, KX.m)(QX.superRankInfo, TX) : null, zX = uX && !jX && "pending" !== RX && (0, DX.subscriptionsSold)(), [WX, ZX] = (0, fX.useState)(!0);
+      return (0, dX.jsx)(di, {
+        tierId: vX.g.id,
+        wearer: aX,
+        onBack: hX,
+        recipient: !uX && (0, dX.jsx)(gi, {
+          giftName: oX,
+          onChooseRecipient: PX
         }),
-        cta: (0, hJ.jsxs)(hJ.Fragment, {
-          children: [null !== LJ && (0, hJ.jsx)(NJ, {
+        cta: (0, dX.jsxs)(dX.Fragment, {
+          children: [null !== SX && (0, dX.jsx)(YX, {
             className: "StoreTileNote StoreDetailNote",
-            until: LJ
-          }), "recharge" === ZJ && cJ > 0 && (0, hJ.jsx)("span", {
+            until: SX
+          }), "recharge" === RX && CX > 0 && (0, dX.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: bx(pJ, cJ)
-          }), AJ && (0, hJ.jsx)(wx, {
-            onOfferedChange: EJ
-          }), IJ && (0, hJ.jsx)(PZ, {
+            children: Bi(bX, CX)
+          }), zX && (0, dX.jsx)(Wi, {
+            onOfferedChange: ZX
+          }), uX && (0, dX.jsx)(oR, {
             showing: !0
-          }), !wJ && (0, uP.e)(uJ.g.id, jJ) && (0, hJ.jsx)(dP, {
-            state: ZJ,
+          }), !jX && (0, Ko.g)(vX.g.id, TX) && (0, dX.jsx)(ko, {
+            state: RX,
             item: "superRank",
-            price: (0, OJ.A)(jJ).price,
-            busy: xJ,
-            highlight: FJ,
-            secondary: AJ && bJ,
-            onAct: tJ,
-            onNeedRecipient: RJ,
-            onLogin: gJ
+            price: (0, KX.t)(TX).price,
+            busy: iX,
+            highlight: LX,
+            secondary: zX && WX,
+            onAct: NX,
+            onNeedRecipient: PX,
+            onLogin: eX
           })]
         }),
-        afterCta: iJ && (0, hJ.jsx)("span", {
+        afterCta: cX && (0, dX.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: pJ(iJ)
+          children: bX(cX)
         })
       })
     }
 
-    function Xx() {}
+    function XL() {}
 
-    function Ux() {
-      return "true" !== new URLSearchParams(window.location.search).get("tempSubscription") ? null : (0, hJ.jsx)("div", {
+    function RL() {
+      return "true" !== new URLSearchParams(window.location.search).get("tempSubscription") ? null : (0, dX.jsx)("div", {
         className: "StoreTempSubscribe",
-        children: (0, hJ.jsx)(wx, {
-          onOfferedChange: Xx
+        children: (0, dX.jsx)(Wi, {
+          onOfferedChange: XL
         })
       })
     }
-    var Tx = cJ(3699);
+    var CL = CX(3645);
 
-    function ox(JJ) {
+    function fL(XX) {
       let {
-        state: ZJ,
-        view: cJ,
-        claiming: sJ,
-        onOpen: PJ
-      } = JJ;
+        state: RX,
+        view: CX,
+        claiming: aX,
+        onOpen: oX
+      } = XX;
       const {
-        t: iJ
-      } = (0, WJ.y)(), SJ = (0, eJ.useRef)(null), RJ = "ready" === cJ.kind;
-      return (0, Vx.b)(SJ, RJ), (0, hJ.jsxs)("div", {
-        ref: SJ,
-        className: nJ()("DailyDropTile", {
-          DailyDropTileReady: RJ
+        t: cX
+      } = (0, AX.E)(), hX = (0, fX.useRef)(null), PX = "ready" === CX.kind;
+      return (0, ki.b)(hX, PX), (0, dX.jsxs)("div", {
+        ref: hX,
+        className: nX()("DailyDropTile", {
+          DailyDropTileReady: PX
         }),
-        children: [RJ && (0, hJ.jsx)(xJ.b, {
+        children: [PX && (0, dX.jsx)(iX.d, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: iJ("dailyDrop:name")
-        }), (0, hJ.jsxs)("div", {
+          children: cX("dailyDrop:name")
+        }), (0, dX.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, hJ.jsx)(Tx.d, {
+          children: [(0, dX.jsx)(CL.e, {
             className: "DailyDropTileBlock"
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, hJ.jsx)("span", {
-              children: iJ("dailyDrop:basicItems")
-            }), " ", (0, hJ.jsx)("span", {
-              children: iJ("dailyDrop:collected", {
-                count: ZJ.collected.length,
-                total: ZJ.total
+            children: [(0, dX.jsx)("span", {
+              children: cX("dailyDrop:basicItems")
+            }), " ", (0, dX.jsx)("span", {
+              children: cX("dailyDrop:collected", {
+                count: RX.collected.length,
+                total: RX.total
               })
             })]
           })]
-        }), "ready" === cJ.kind && (0, hJ.jsx)(FJ.o, {
+        }), "ready" === CX.kind && (0, dX.jsx)(LX.n, {
           className: "DailyDropTileOpen",
-          onClick: PJ,
-          loading: sJ,
-          children: iJ("dailyDrop:open")
-        }), "waiting" === cJ.kind && (0, hJ.jsx)("div", {
+          onClick: oX,
+          loading: aX,
+          children: cX("dailyDrop:open")
+        }), "waiting" === CX.kind && (0, dX.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: iJ("dailyDrop:nextIn", {
-            count: cJ.hours
+          children: cX("dailyDrop:nextIn", {
+            count: CX.hours
           })
         })]
       })
     }
-    var JF = cJ(3198);
-    const ZF = Math.PI / 180;
+    var aL = CX(3191);
+    const nL = Math.PI / 180;
 
-    function cF(JJ) {
-      return JJ / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
+    function AL(XX) {
+      return XX / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 24) * 2 * Math.PI
     }
 
-    function eF(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const eJ = (JJ / (2 * Math.PI / cJ) % cJ + cJ) % cJ;
-      let sJ = null,
-        nJ = 1 / 0;
-      for (let WJ = 0; WJ < cJ; WJ++) {
-        if (!ZJ[WJ]) continue;
-        const JJ = Math.abs(WJ - eJ),
-          PJ = Math.min(JJ, cJ - JJ);
-        PJ < nJ && (sJ = WJ, nJ = PJ)
+    function oL(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const fX = (XX / (2 * Math.PI / CX) % CX + CX) % CX;
+      let aX = null,
+        nX = 1 / 0;
+      for (let AX = 0; AX < CX; AX++) {
+        if (!RX[AX]) continue;
+        const XX = Math.abs(AX - fX),
+          oX = Math.min(XX, CX - XX);
+        oX < nX && (aX = AX, nX = oX)
       }
-      return sJ
+      return aX
     }
 
-    function sF(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
-      const eJ = eF(JJ, ZJ, cJ);
-      if (null === eJ) return JJ;
-      const sJ = cF(eJ, cJ) - JJ;
-      return JJ + sJ - 2 * Math.PI * Math.round(sJ / (2 * Math.PI))
+    function iL(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24;
+      const fX = oL(XX, RX, CX);
+      if (null === fX) return XX;
+      const aX = AL(fX, CX) - XX;
+      return XX + aX - 2 * Math.PI * Math.round(aX / (2 * Math.PI))
     }
-    const nF = 32;
+    const LL = 32;
 
-    function WF(JJ) {
-      if (0 === JJ.width || 0 === JJ.height) return !0;
-      const ZJ = document.createElement("canvas");
-      ZJ.width = nF, ZJ.height = nF;
-      const cJ = ZJ.getContext("2d", {
+    function cL(XX) {
+      if (0 === XX.width || 0 === XX.height) return !0;
+      const RX = document.createElement("canvas");
+      RX.width = LL, RX.height = LL;
+      const CX = RX.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!cJ) return !0;
-      cJ.drawImage(JJ, 0, 0, nF, nF);
+      if (!CX) return !0;
+      CX.drawImage(XX, 0, 0, LL, LL);
       const {
-        data: eJ
-      } = cJ.getImageData(0, 0, nF, nF);
-      for (let sJ = 3; sJ < eJ.length; sJ += 4)
-        if (eJ[sJ] > 0) return !1;
+        data: fX
+      } = CX.getImageData(0, 0, LL, LL);
+      for (let aX = 3; aX < fX.length; aX += 4)
+        if (fX[aX] > 0) return !1;
       return !0
     }
 
-    function PF(JJ) {
-      JJ.width = 0, JJ.height = 0
+    function dL(XX) {
+      XX.width = 0, XX.height = 0
     }
 
-    function xF() {
+    function hL() {
       return "hidden" === document.visibilityState
     }
-    async function FF(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
+    async function PL(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => 1e3;
       for (;;) {
-        await (xF() ? new Promise((JJ => {
-          const ZJ = () => {
-            xF() || (document.removeEventListener("visibilitychange", ZJ), JJ())
+        await (hL() ? new Promise((XX => {
+          const RX = () => {
+            hL() || (document.removeEventListener("visibilitychange", RX), XX())
           };
-          document.addEventListener("visibilitychange", ZJ)
+          document.addEventListener("visibilitychange", RX)
         })) : Promise.resolve());
-        const cJ = Math.min(ZJ(), 1e3);
-        if (cJ <= 0) return null;
-        const eJ = await JJ.captureFrame(cJ);
-        if (null !== eJ || !xF()) return null !== eJ && WF(eJ) ? (PF(eJ), null) : eJ
+        const CX = Math.min(RX(), 1e3);
+        if (CX <= 0) return null;
+        const fX = await XX.captureFrame(CX);
+        if (null !== fX || !hL()) return null !== fX && cL(fX) ? (dL(fX), null) : fX
       }
     }
-    async function iF(JJ, ZJ) {
-      const cJ = performance.now();
-      let eJ = 0,
-        sJ = xF() ? cJ : null;
-      const nJ = () => {
-          xF() ? sJ ??= performance.now() : null !== sJ && (eJ += performance.now() - sJ, sJ = null)
+    async function GL(XX, RX) {
+      const CX = performance.now();
+      let fX = 0,
+        aX = hL() ? CX : null;
+      const nX = () => {
+          hL() ? aX ??= performance.now() : null !== aX && (fX += performance.now() - aX, aX = null)
         },
-        WJ = () => {
-          const JJ = performance.now();
-          return 3e3 - (JJ - cJ - eJ - (null === sJ ? 0 : JJ - sJ))
+        AX = () => {
+          const XX = performance.now();
+          return 3e3 - (XX - CX - fX - (null === aX ? 0 : XX - aX))
         };
-      document.addEventListener("visibilitychange", nJ);
+      document.addEventListener("visibilitychange", nX);
       try {
-        let cJ = await FF(JJ);
-        for (; null === cJ && ZJ() && WJ() > 0;) cJ = await FF(JJ, WJ);
-        return cJ
+        let CX = await PL(XX);
+        for (; null === CX && RX() && AX() > 0;) CX = await PL(XX, AX);
+        return CX
       } finally {
-        document.removeEventListener("visibilitychange", nJ)
+        document.removeEventListener("visibilitychange", nX)
       }
     }
 
-    function hF(JJ) {
+    function NL(XX) {
       let {
-        cosmetics: ZJ
-      } = JJ;
-      return (0, hJ.jsx)("div", {
+        cosmetics: RX
+      } = XX;
+      return (0, dX.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, hJ.jsx)(tP.b, {
-          cosmetics: ZJ
+        children: (0, dX.jsx)(eo.c, {
+          cosmetics: RX
         })
       })
     }
 
-    function SF(JJ) {
+    function eL(XX) {
       let {
-        worn: ZJ,
-        xs: cJ,
-        Fs: sJ,
-        prompting: xJ,
-        className: FJ
-      } = JJ;
+        worn: RX,
+        Aa: CX,
+        oa: aX,
+        prompting: iX,
+        className: LX
+      } = XX;
       const {
-        t: iJ
-      } = (0, WJ.y)(), SJ = (0, eJ.useRef)(null), [RJ, CJ] = (0, eJ.useState)(null), [tJ, gJ] = (0, eJ.useState)(!1), [pJ, qJ] = (0, eJ.useState)(!1), jJ = (0, eJ.useRef)([]), IJ = (0, eJ.useRef)(null), wJ = (0, eJ.useRef)(0), AJ = (0, eJ.useRef)(null), bJ = (0, eJ.useRef)(!0), EJ = (0, eJ.useCallback)((() => {
-        const JJ = IJ.current,
-          ZJ = jJ.current,
-          cJ = eF(wJ.current, ZJ),
-          eJ = null === cJ ? null : ZJ[cJ],
-          sJ = null === JJ || void 0 === JJ ? void 0 : JJ.getContext("2d");
-        JJ && eJ && sJ && (JJ.width === eJ.width && JJ.height === eJ.height || (JJ.width = eJ.width, JJ.height = eJ.height), sJ.clearRect(0, 0, JJ.width, JJ.height), sJ.drawImage(eJ, 0, 0))
+        t: cX
+      } = (0, AX.E)(), hX = (0, fX.useRef)(null), [PX, GX] = (0, fX.useState)(null), [NX, eX] = (0, fX.useState)(!1), [bX, QX] = (0, fX.useState)(!1), TX = (0, fX.useRef)([]), uX = (0, fX.useRef)(null), jX = (0, fX.useRef)(0), zX = (0, fX.useRef)(null), WX = (0, fX.useRef)(!0), ZX = (0, fX.useCallback)((() => {
+        const XX = uX.current,
+          RX = TX.current,
+          CX = oL(jX.current, RX),
+          fX = null === CX ? null : RX[CX],
+          aX = null === XX || void 0 === XX ? void 0 : XX.getContext("2d");
+        XX && fX && aX && (XX.width === fX.width && XX.height === fX.height || (XX.width = fX.width, XX.height = fX.height), aX.clearRect(0, 0, XX.width, XX.height), aX.drawImage(fX, 0, 0))
       }), []);
-      async function HJ(JJ, ZJ) {
-        const cJ = performance.now(),
-          eJ = () => SJ.current === JJ;
-        let sJ = 0;
-        for (const nJ of function() {
-            let JJ = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
-            const ZJ = [],
-              cJ = new Set;
-            for (let eJ = JJ / 2; eJ >= 1 && Number.isInteger(eJ); eJ /= 2)
-              for (let sJ = 0; sJ < JJ; sJ += eJ) cJ.has(sJ) || (cJ.add(sJ), ZJ.push(sJ));
-            for (let eJ = 0; eJ < JJ; eJ++) cJ.has(eJ) || ZJ.push(eJ);
-            return ZJ
+      async function JX(XX, RX) {
+        const CX = performance.now(),
+          fX = () => hX.current === XX;
+        let aX = 0;
+        for (const nX of function() {
+            let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24;
+            const RX = [],
+              CX = new Set;
+            for (let fX = XX / 2; fX >= 1 && Number.isInteger(fX); fX /= 2)
+              for (let aX = 0; aX < XX; aX += fX) CX.has(aX) || (CX.add(aX), RX.push(aX));
+            for (let fX = 0; fX < XX; fX++) CX.has(fX) || RX.push(fX);
+            return RX
           }()) {
-          if (!eJ()) break;
-          JJ.turnCamera(cF(nJ));
-          const cJ = 0 === nJ ? await iF(ZJ, eJ) : await FF(ZJ);
-          if (!eJ()) {
-            null !== cJ && PF(cJ);
+          if (!fX()) break;
+          XX.turnCamera(AL(nX));
+          const CX = 0 === nX ? await GL(RX, fX) : await PL(RX);
+          if (!fX()) {
+            null !== CX && dL(CX);
             break
           }
-          if (null !== cJ) jJ.current[nJ] = cJ, sJ++, 0 === nJ && CJ("stills");
-          else if (0 === nJ) break
+          if (null !== CX) TX.current[nX] = CX, aX++, 0 === nX && GX("stills");
+          else if (0 === nX) break
         }
-        sJ > 0 && console.info(`Lucky Skin Block's Before: ${sJ} stills in ${Math.round(performance.now()-cJ)} ms`)
+        aX > 0 && console.info(`Lucky Skin Block's Before: ${aX} stills in ${Math.round(performance.now()-CX)} ms`)
       }
 
-      function aJ(JJ) {
-        var ZJ, cJ;
-        (null === (ZJ = AJ.current) || void 0 === ZJ ? void 0 : ZJ.pointerId) === JJ.pointerId && (AJ.current = null, bJ.current || (wJ.current = sF(wJ.current, jJ.current), EJ(), null === (cJ = SJ.current) || void 0 === cJ || cJ.turnCamera(wJ.current)))
-      }(0, eJ.useEffect)((() => {
-        "stills" === RJ && EJ()
-      }), [RJ, EJ]), (0, eJ.useEffect)((() => () => {
-        for (const JJ of jJ.current) JJ && PF(JJ);
-        jJ.current = []
+      function pX(XX) {
+        var RX, CX;
+        (null === (RX = zX.current) || void 0 === RX ? void 0 : RX.pointerId) === XX.pointerId && (zX.current = null, WX.current || (jX.current = iL(jX.current, TX.current), ZX(), null === (CX = hX.current) || void 0 === CX || CX.turnCamera(jX.current)))
+      }(0, fX.useEffect)((() => {
+        "stills" === PX && ZX()
+      }), [PX, ZX]), (0, fX.useEffect)((() => () => {
+        for (const XX of TX.current) XX && dL(XX);
+        TX.current = []
       }), []);
-      const vJ = xJ && !pJ,
-        zJ = vJ ? {
-          onPointerDown: JJ => {
-            null === AJ.current && (JJ.currentTarget.setPointerCapture(JJ.pointerId), AJ.current = {
-              pointerId: JJ.pointerId,
-              startX: JJ.clientX,
-              startTurn: wJ.current
+      const BX = iX && !bX,
+        VX = BX ? {
+          onPointerDown: XX => {
+            null === zX.current && (XX.currentTarget.setPointerCapture(XX.pointerId), zX.current = {
+              pointerId: XX.pointerId,
+              startX: XX.clientX,
+              startTurn: jX.current
             })
           },
-          onPointerMove: JJ => {
-            const ZJ = AJ.current;
-            var cJ;
-            null !== ZJ && ZJ.pointerId === JJ.pointerId && (wJ.current = ZJ.startTurn - (JJ.clientX - ZJ.startX) * ZF, EJ(), bJ.current || null === (cJ = SJ.current) || void 0 === cJ || cJ.turnCamera(wJ.current))
+          onPointerMove: XX => {
+            const RX = zX.current;
+            var CX;
+            null !== RX && RX.pointerId === XX.pointerId && (jX.current = RX.startTurn - (XX.clientX - RX.startX) * nL, ZX(), WX.current || null === (CX = hX.current) || void 0 === CX || CX.turnCamera(jX.current))
           },
-          onPointerUp: aJ,
-          onPointerCancel: aJ
+          onPointerUp: pX,
+          onPointerCancel: pX
         } : {};
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: vJ
-        }, FJ),
-        children: [(0, hJ.jsxs)("div", {
+      return (0, dX.jsxs)("div", {
+        className: nX()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: BX
+        }, LX),
+        children: [(0, dX.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            ...zJ,
-            children: ["stills" === RJ && (0, hJ.jsx)("canvas", {
-              ref: IJ,
+            ...VX,
+            children: ["stills" === PX && (0, dX.jsx)("canvas", {
+              ref: uX,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === RJ && (0, hJ.jsx)(hF, {
-              cosmetics: ZJ
-            }), null === RJ && (0, hJ.jsx)(LJ.d, {})]
-          }), (0, hJ.jsx)("span", {
+            }), "head" === PX && (0, dX.jsx)(NL, {
+              cosmetics: RX
+            }), null === PX && (0, dX.jsx)(SX.c, {})]
+          }), (0, dX.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: iJ("dailyDrop:before")
+            children: cX("dailyDrop:before")
           })]
-        }), (0, hJ.jsx)(PJ.e, {
+        }), (0, dX.jsx)(oX.c, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "DailyDropRevealFigureArt",
-            children: [(0, hJ.jsx)("div", {
-              className: nJ()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: tJ
+            children: [(0, dX.jsx)("div", {
+              className: nX()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: NX
               }),
-              children: (0, hJ.jsx)(eJ.Suspense, {
+              children: (0, dX.jsx)(fX.Suspense, {
                 fallback: null,
-                children: (0, hJ.jsx)(AP.d, {
+                children: (0, dX.jsx)(Wo.b, {
                   onNoWebGl: () => {
-                    CJ("head"), qJ(!0)
+                    GX("head"), QX(!0)
                   },
-                  ref: SJ,
+                  ref: hX,
                   onReady: () => {
-                    var JJ, cJ;
-                    null === (JJ = SJ.current) || void 0 === JJ || JJ.resetCamera(), null === (cJ = SJ.current) || void 0 === cJ || cJ.setAllCosmetics(ZJ)
+                    var XX, CX;
+                    null === (XX = hX.current) || void 0 === XX || XX.resetCamera(), null === (CX = hX.current) || void 0 === CX || CX.setAllCosmetics(RX)
                   },
                   onDrawn: () => {
                     requestAnimationFrame((() => {
                       !async function() {
-                        const JJ = SJ.current;
-                        if (!JJ) return;
-                        const ZJ = JJ.getDevTools();
+                        const XX = hX.current;
+                        if (!XX) return;
+                        const RX = XX.getDevTools();
                         try {
-                          ZJ && await HJ(JJ, ZJ)
-                        } catch (nJ) {
-                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", nJ)
+                          RX && await JX(XX, RX)
+                        } catch (nX) {
+                          console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", nX)
                         } finally {
-                          bJ.current = !1
+                          WX.current = !1
                         }
-                        if (SJ.current !== JJ) return;
-                        jJ.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, Fc.t)("daily_drop.before_head", "no_front_still"), CJ("head")), null === AJ.current && (wJ.current = sF(wJ.current, jJ.current)), JJ.turnCamera(wJ.current), EJ(), JJ.updateCosmetic(cJ, sJ);
-                        const eJ = new Promise((JJ => {
-                          setTimeout(JJ, 1e4)
+                        if (hX.current !== XX) return;
+                        TX.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, LC.n)("daily_drop.before_head", "no_front_still"), GX("head")), null === zX.current && (jX.current = iL(jX.current, TX.current)), XX.turnCamera(jX.current), ZX(), XX.updateCosmetic(CX, aX);
+                        const fX = new Promise((XX => {
+                          setTimeout(XX, 1e4)
                         }));
-                        await Promise.race([JJ.ensureReadyForCapture(cJ), eJ]).catch((JJ => {
-                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", JJ)
-                        })), SJ.current === JJ && gJ(!0)
+                        await Promise.race([XX.ensureReadyForCapture(CX), fX]).catch((XX => {
+                          console.error("Failed to draw the Lucky Skin Block's piece on the character preview", XX)
+                        })), hX.current === XX && eX(!0)
                       }()
                     }))
                   }
                 })
               })
-            }), pJ && (os.I.includes(cJ) ? (0, hJ.jsx)(hF, {
+            }), bX && (ra.K.includes(CX) ? (0, dX.jsx)(NL, {
               cosmetics: {
-                ...ZJ,
-                [cJ]: sJ
+                ...RX,
+                [CX]: aX
               }
-            }) : (0, hJ.jsx)("img", {
+            }) : (0, dX.jsx)("img", {
               className: "DailyDropRevealAfterPiece",
-              src: `/textures/charSkins/previews/${(0,JF.k)(cJ,sJ).previewTex}.png`,
+              src: `/textures/charSkins/previews/${(0,aL.j)(CX,aX).previewTex}.png`,
               alt: "",
               draggable: !1
-            })), !tJ && !pJ && (0, hJ.jsx)(LJ.d, {}), (0, hJ.jsx)("div", {
+            })), !NX && !bX && (0, dX.jsx)(SX.c, {}), (0, dX.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...zJ
+              ...VX
             })]
-          }), (0, hJ.jsx)("span", {
+          }), (0, dX.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: iJ("dailyDrop:after")
+            children: cX("dailyDrop:after")
           })]
         })]
       })
     }
-    const RF = {
+    const bL = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -8777,211 +8777,211 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      CF = {
+      QL = {
         opening: 900,
         shrinking: 700
       };
 
-    function tF(JJ) {
+    function TL(XX) {
       let {
-        drop: ZJ,
-        onClose: cJ
-      } = JJ;
+        drop: RX,
+        onClose: CX
+      } = XX;
       const {
-        t: sJ
-      } = (0, WJ.y)(), {
-        userContext: xJ
-      } = (0, CJ.b)(), {
-        state: iJ,
-        view: SJ
-      } = (0, Fc.y)(), [RJ, tJ] = (0, eJ.useState)("closed"), [gJ] = (0, eJ.useState)((() => ({
-        ...xJ.getPlayerCosmetics()
-      }))), [pJ] = (0, eJ.useState)((() => (0, Fc.l)(ZJ, gJ))), [qJ, jJ] = (0, eJ.useState)(!1), [IJ, wJ] = (0, eJ.useState)(!1), [LJ] = (0, eJ.useState)((() => null === iJ ? Promise.resolve(null) : Cc(iJ))), [AJ, EJ] = (0, eJ.useState)(null), HJ = (0, Wc.b)(), {
-        gameState: aJ
-      } = (0, bJ.n)(["gameState"]);
-      async function vJ() {
-        const JJ = await LJ;
-        HJ.current && (null === JJ ? (cJ(), async function(JJ) {
-          let ZJ = null;
+        t: aX
+      } = (0, AX.E)(), {
+        userContext: iX
+      } = (0, GX.e)(), {
+        state: cX,
+        view: hX
+      } = (0, LC.v)(), [PX, NX] = (0, fX.useState)("closed"), [eX] = (0, fX.useState)((() => ({
+        ...iX.getPlayerCosmetics()
+      }))), [bX] = (0, fX.useState)((() => (0, LC.f)(RX, eX))), [QX, TX] = (0, fX.useState)(!1), [uX, jX] = (0, fX.useState)(!1), [SX] = (0, fX.useState)((() => null === cX ? Promise.resolve(null) : GC(cX))), [zX, ZX] = (0, fX.useState)(null), JX = (0, AC.b)(), {
+        gameState: pX
+      } = (0, WX.n)(["gameState"]);
+      async function BX() {
+        const XX = await SX;
+        JX.current && (null === XX ? (CX(), async function(XX) {
+          let RX = null;
           try {
-            const cJ = await Rc();
-            null === JJ || JJ.remindersOn || null !== Sc.k.getItem(cJ) || (ZJ = cJ)
-          } catch (eJ) {
-            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", eJ)
+            const CX = await PC();
+            null === XX || XX.remindersOn || null !== hC.k.getItem(CX) || (RX = CX)
+          } catch (fX) {
+            console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", fX)
           }
-          if (null === ZJ) return void await (0, ic.l)("dailyDrop");
-          const cJ = ZJ;
-          await (0, ic.l)("dailyDrop", {
+          if (null === RX) return void await (0, cC.l)("dailyDrop");
+          const CX = RX;
+          await (0, cC.l)("dailyDrop", {
             copy: {
               title: "mobilePushNotifications:optInTitle",
               subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
             },
             onAllow: () => {
-              Sc.k.setItem(cJ, !0), gc(null)
+              hC.k.setItem(CX, !0), eC(null)
             }
           })
-        }(iJ)) : ((0, ic.g)(), EJ(JJ), tJ("remind")))
+        }(cX)) : ((0, cC.h)(), ZX(XX), NX("remind")))
       }
 
-      function zJ(JJ) {
-        null !== AJ && function(JJ, ZJ) {
-          Sc.k.setItem(JJ.askedKey, !0), (0, nc.j)(), (0, Fc.t)("daily_drop.remind", ZJ ? "yes" : "no"), ZJ && gc(JJ.requester)
-        }(AJ, JJ), cJ()
-      }(0, eJ.useEffect)((() => {
-        (0, Fc.t)("daily_drop.reveal_step", RJ)
-      }), [RJ]), (0, eJ.useEffect)((() => {
-        const JJ = CF[RJ];
-        if (void 0 === JJ) return;
-        const ZJ = setTimeout((() => {
-          tJ(RF[RJ])
-        }), JJ);
+      function VX(XX) {
+        null !== zX && function(XX, RX) {
+          hC.k.setItem(XX.askedKey, !0), (0, nC.n)(), (0, LC.n)("daily_drop.remind", RX ? "yes" : "no"), RX && eC(XX.requester)
+        }(zX, XX), CX()
+      }(0, fX.useEffect)((() => {
+        (0, LC.n)("daily_drop.reveal_step", PX)
+      }), [PX]), (0, fX.useEffect)((() => {
+        const XX = QL[PX];
+        if (void 0 === XX) return;
+        const RX = setTimeout((() => {
+          NX(bL[PX])
+        }), XX);
         return () => {
-          clearTimeout(ZJ)
+          clearTimeout(RX)
         }
-      }), [RJ]);
-      const QJ = sJ(`dailyDrop:kind_${pJ.xs}`),
-        VJ = iJ && sJ("dailyDrop:collected", {
-          count: iJ.collected.length,
-          total: iJ.total
+      }), [PX]);
+      const MX = aX(`dailyDrop:kind_${bX.Aa}`),
+        UX = cX && aX("dailyDrop:collected", {
+          count: cX.collected.length,
+          total: cX.total
         }),
-        GJ = "revealed" === RJ || "shrinking" === RJ,
-        kJ = "equip" !== RJ && "remind" !== RJ;
-      return (0, hJ.jsx)(ws.e, {
+        FX = "revealed" === PX || "shrinking" === PX,
+        xX = "equip" !== PX && "remind" !== PX;
+      return (0, dX.jsx)(ja.b, {
         className: "DailyDropRevealScreen",
-        close: "remind" === RJ ? () => {
-          zJ(!1)
-        } : cJ,
+        close: "remind" === PX ? () => {
+          VX(!1)
+        } : CX,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, hJ.jsxs)("div", {
-          className: nJ()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === RJ,
-            DailyDropRevealShrinking: "shrinking" === RJ,
-            DailyDropRevealFiguresShown: "shrinking" === RJ || "equip" === RJ || "remind" === RJ
+        children: (0, dX.jsxs)("div", {
+          className: nX()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === PX,
+            DailyDropRevealShrinking: "shrinking" === PX,
+            DailyDropRevealFiguresShown: "shrinking" === PX || "equip" === PX || "remind" === PX
           }),
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, hJ.jsx)(SF, {
+            children: [(0, dX.jsx)(eL, {
               className: "DailyDropRevealStageFigures",
-              worn: gJ,
-              xs: pJ.xs,
-              Fs: pJ.Fs,
-              prompting: !kJ
-            }), ("closed" === RJ || "opening" === RJ) && (0, hJ.jsx)(Tx.d, {
+              worn: eX,
+              Aa: bX.Aa,
+              oa: bX.oa,
+              prompting: !xX
+            }), ("closed" === PX || "opening" === PX) && (0, dX.jsx)(CL.e, {
               className: "DailyDropRevealBlock",
-              open: "opening" === RJ
-            }), GJ && (0, hJ.jsx)("div", {
+              open: "opening" === PX
+            }), FX && (0, dX.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, hJ.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,JF.k)(pJ.xs,pJ.Fs).previewTex}.png`,
-                alt: QJ,
+              children: (0, dX.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,aL.j)(bX.Aa,bX.oa).previewTex}.png`,
+                alt: MX,
                 draggable: !1
               })
             })]
-          }), kJ && (0, hJ.jsxs)(hJ.Fragment, {
-            children: [(0, hJ.jsxs)("div", {
+          }), xX && (0, dX.jsxs)(dX.Fragment, {
+            children: [(0, dX.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, hJ.jsx)("div", {
+              children: [(0, dX.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: GJ ? QJ : sJ("dailyDrop:name")
-              }), "closed" === RJ && (0, hJ.jsx)("div", {
+                children: FX ? MX : aX("dailyDrop:name")
+              }), "closed" === PX && (0, dX.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: sJ("dailyDrop:tapToOpen")
-              }), "revealed" === RJ && (0, hJ.jsx)("div", {
+                children: aX("dailyDrop:tapToOpen")
+              }), "revealed" === PX && (0, dX.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: sJ("dailyDrop:tapToContinue")
+                children: aX("dailyDrop:tapToContinue")
               })]
-            }), (0, hJ.jsx)("button", {
+            }), (0, dX.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": sJ("closed" === RJ ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": aX("closed" === PX ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                tJ(RF[RJ])
+                NX(bL[PX])
               }
             })]
-          }), "equip" === RJ && (0, hJ.jsxs)("div", {
+          }), "equip" === PX && (0, dX.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: QJ
-            }), (0, hJ.jsx)("div", {
+              children: MX
+            }), (0, dX.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: sJ("dailyDrop:equipQuestion")
-            }), (0, hJ.jsxs)("div", {
+              children: aX("dailyDrop:equipQuestion")
+            }), (0, dX.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, hJ.jsx)(FJ.e, {
+              children: [(0, dX.jsx)(LX.d, {
                 className: "DailyDropRevealButton",
-                disabled: qJ,
+                disabled: QX,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, Fc.t)("daily_drop.not_now", ZJ), vJ()
+                  (0, LC.n)("daily_drop.not_now", RX), BX()
                 },
-                children: sJ("dailyDrop:notNow")
-              }), (0, hJ.jsx)(FJ.e, {
+                children: aX("dailyDrop:notNow")
+              }), (0, dX.jsx)(LX.d, {
                 className: "DailyDropRevealButton",
-                loading: qJ,
+                loading: QX,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, Fc.t)("daily_drop.equip", ZJ), jJ(!0), wJ(!1);
+                    (0, LC.n)("daily_drop.equip", RX), TX(!0), jX(!1);
                     try {
-                      await (0, Fc.h)(xJ, pJ.xs, pJ.Fs)
-                    } catch (JJ) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", JJ), jJ(!1), void wJ(!0)
+                      await (0, LC.d)(iX, bX.Aa, bX.oa)
+                    } catch (XX) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", XX), TX(!1), void jX(!0)
                     }
-                    await vJ()
+                    await BX()
                   }()
                 },
-                children: sJ("dailyDrop:equip")
+                children: aX("dailyDrop:equip")
               })]
-            }), IJ && (0, hJ.jsx)("div", {
+            }), uX && (0, dX.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: sJ("dailyDrop:equipFailed")
-            }), !(0, bJ.f)(aJ) && (0, hJ.jsxs)("button", {
+              children: aX("dailyDrop:equipFailed")
+            }), !(0, WX.f)(pX) && (0, dX.jsxs)("button", {
               type: "button",
               className: "DailyDropRevealCustomise",
-              disabled: qJ,
+              disabled: QX,
               onClick: () => {
-                var JJ;
-                (0, Fc.t)("daily_drop.customise", ZJ), JJ = pJ.xs, vc.j.ph(Rs, JJ), bJ.d.set({
-                  openEverythingMenuName: QZ.o.CUSTOMISATION
-                }), cJ()
+                var XX;
+                (0, LC.n)("daily_drop.customise", RX), XX = bX.Aa, BC.j.ed(Ga, XX), WX.d.set({
+                  openEverythingMenuName: MR.p.CUSTOMISATION
+                }), CX()
               },
-              children: [sJ("dailyDrop:customise"), " ", (0, hJ.jsx)(PJ.e, {
+              children: [aX("dailyDrop:customise"), " ", (0, dX.jsx)(oX.c, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), VJ && (0, hJ.jsxs)("div", {
+            }), UX && (0, dX.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [VJ, "waiting" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) && ` \xb7 ${sJ("dailyDrop:nextInInline",{count:SJ.hours})}`]
+              children: [UX, "waiting" === (null === hX || void 0 === hX ? void 0 : hX.kind) && ` \xb7 ${aX("dailyDrop:nextInInline",{count:hX.hours})}`]
             })]
-          }), "remind" === RJ && (0, hJ.jsxs)("div", {
+          }), "remind" === PX && (0, dX.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, hJ.jsx)("div", {
+            children: [(0, dX.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: sJ("dailyDrop:remindTitle")
-            }), (0, hJ.jsx)("div", {
+              children: aX("dailyDrop:remindTitle")
+            }), (0, dX.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: sJ("dailyDrop:remindSubtitle")
-            }), (0, hJ.jsxs)("div", {
+              children: aX("dailyDrop:remindSubtitle")
+            }), (0, dX.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, hJ.jsx)(FJ.e, {
+              children: [(0, dX.jsx)(LX.d, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  zJ(!1)
+                  VX(!1)
                 },
-                children: sJ("dailyDrop:remindNo")
-              }), (0, hJ.jsx)(FJ.o, {
+                children: aX("dailyDrop:remindNo")
+              }), (0, dX.jsx)(LX.n, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  zJ(!0)
+                  VX(!0)
                 },
-                children: sJ("dailyDrop:remindYes")
+                children: aX("dailyDrop:remindYes")
               })]
             })]
           })]
@@ -8989,803 +8989,803 @@ export const modules = {
       })
     }
 
-    function gF(JJ, ZJ) {
+    function uL(XX, RX) {
       const {
-        t: cJ
-      } = (0, WJ.y)(), sJ = function(JJ, ZJ) {
+        t: CX
+      } = (0, AX.E)(), aX = function(XX, RX) {
         const {
-          state: cJ,
-          view: sJ
-        } = (0, Fc.y)(), [nJ, WJ] = (0, eJ.useState)(!1), [PJ, xJ] = (0, eJ.useState)(!1), [FJ, iJ] = (0, eJ.useState)(null), hJ = (0, eJ.useRef)(null), SJ = (0, eJ.useRef)(!1), RJ = ZJ && "ready" === (null === sJ || void 0 === sJ ? void 0 : sJ.kind);
-        (0, eJ.useEffect)((() => {
-          JJ ? RJ && !SJ.current && (SJ.current = !0, (0, Fc.t)("daily_drop.shown", "tile")) : SJ.current = !1
-        }), [JJ, RJ]), (0, eJ.useEffect)((() => {
-          JJ || (pJ(), xJ(!1))
-        }), [JJ]);
-        const CJ = JJ && null === FJ && !(0, Fc.q)(sJ);
-        (0, eJ.useEffect)((() => {
-          CJ && bJ.d.set({
-            openEverythingMenuName: QZ.o.CUSTOMISATION
+          state: CX,
+          view: aX
+        } = (0, LC.v)(), [nX, AX] = (0, fX.useState)(!1), [oX, iX] = (0, fX.useState)(!1), [LX, cX] = (0, fX.useState)(null), dX = (0, fX.useRef)(null), hX = (0, fX.useRef)(!1), PX = RX && "ready" === (null === aX || void 0 === aX ? void 0 : aX.kind);
+        (0, fX.useEffect)((() => {
+          XX ? PX && !hX.current && (hX.current = !0, (0, LC.n)("daily_drop.shown", "tile")) : hX.current = !1
+        }), [XX, PX]), (0, fX.useEffect)((() => {
+          XX || (bX(), iX(!1))
+        }), [XX]);
+        const GX = XX && null === LX && !(0, LC.l)(aX);
+        (0, fX.useEffect)((() => {
+          GX && WX.d.set({
+            openEverythingMenuName: MR.p.CUSTOMISATION
           })
-        }), [CJ]);
-        const tJ = (0, eJ.useRef)(!1),
-          gJ = (0, eJ.useRef)(JJ);
+        }), [GX]);
+        const NX = (0, fX.useRef)(!1),
+          eX = (0, fX.useRef)(XX);
 
-        function pJ() {
-          null !== hJ.current && (hJ.current = null, iJ(null))
+        function bX() {
+          null !== dX.current && (dX.current = null, cX(null))
         }
-        return gJ.current = JJ, {
-          state: cJ,
-          view: sJ,
-          claiming: nJ,
-          claimFailed: PJ,
-          reveal: FJ,
+        return eX.current = XX, {
+          state: CX,
+          view: aX,
+          claiming: nX,
+          claimFailed: oX,
+          reveal: LX,
           open: async function() {
-            if (!tJ.current) {
-              tJ.current = !0, WJ(!0), xJ(!1);
+            if (!NX.current) {
+              NX.current = !0, AX(!0), iX(!1);
               try {
                 const {
-                  state: JJ,
-                  drop: ZJ
-                } = await (0, Fc.d)();
-                if (null === JJ || null === ZJ) return;
-                if (!gJ.current) return;
-                (0, Fc.t)("daily_drop.open", ZJ), hJ.current = {
-                  state: JJ,
-                  drop: ZJ
-                }, iJ(hJ.current)
-              } catch (JJ) {
-                console.error("Failed to claim the Lucky Skin Block", JJ), gJ.current && xJ(!0)
+                  state: XX,
+                  drop: RX
+                } = await (0, LC.b)();
+                if (null === XX || null === RX) return;
+                if (!eX.current) return;
+                (0, LC.n)("daily_drop.open", RX), dX.current = {
+                  state: XX,
+                  drop: RX
+                }, cX(dX.current)
+              } catch (XX) {
+                console.error("Failed to claim the Lucky Skin Block", XX), eX.current && iX(!0)
               } finally {
-                tJ.current = !1, WJ(!1)
+                NX.current = !1, AX(!1)
               }
             }
           },
-          closeReveal: pJ
+          closeReveal: bX
         }
-      }(JJ, ZJ);
+      }(XX, RX);
       return {
-        shown: (0, Fc.q)(sJ.view) || null !== sJ.reveal,
-        tile: sJ.state && sJ.view && (0, hJ.jsx)(ox, {
-          state: sJ.state,
-          view: sJ.view,
-          claiming: sJ.claiming,
-          onOpen: sJ.open
+        shown: (0, LC.l)(aX.view) || null !== aX.reveal,
+        tile: aX.state && aX.view && (0, dX.jsx)(fL, {
+          state: aX.state,
+          view: aX.view,
+          claiming: aX.claiming,
+          onOpen: aX.open
         }),
-        claimFailed: sJ.claimFailed && (0, hJ.jsx)("div", {
+        claimFailed: aX.claimFailed && (0, dX.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: cJ("dailyDrop:claimFailed")
+          children: CX("dailyDrop:claimFailed")
         }),
-        reveal: sJ.reveal && (0, hJ.jsx)(tF, {
-          drop: sJ.reveal.drop,
-          onClose: sJ.closeReveal
+        reveal: aX.reveal && (0, dX.jsx)(TL, {
+          drop: aX.reveal.drop,
+          onClose: aX.closeReveal
         })
       }
     }
 
-    function pF(JJ) {
+    function jL(XX) {
       let {
-        show: ZJ
-      } = JJ;
-      const cJ = gF(ZJ, ZJ);
-      return (0, xZ.w)(ZJ && cJ.shown, (0, xZ.x)(), (JJ => {
-        (0, Fc.t)("daily_drop.store_only_open", JJ)
-      })), ZJ && cJ.shown ? (0, hJ.jsxs)("div", {
+        show: RX
+      } = XX;
+      const CX = uL(RX, RX);
+      return (0, iR.C)(RX && CX.shown, (0, iR.F)(), (XX => {
+        (0, LC.n)("daily_drop.store_only_open", XX)
+      })), RX && CX.shown ? (0, dX.jsxs)("div", {
         className: "Store StoreDailyDropOnly",
-        children: [cJ.claimFailed, cJ.tile && (0, hJ.jsx)("div", {
+        children: [CX.claimFailed, CX.tile && (0, dX.jsx)("div", {
           className: "StoreDailyDropOnlyTile",
-          children: cJ.tile
-        }), cJ.reveal]
+          children: CX.tile
+        }), CX.reveal]
       }) : null
     }
-    var qF = cJ(3711),
-      jF = cJ(35525),
-      IF = cJ(35534);
+    var SL = CX(3663),
+      zL = CX(35556),
+      WL = CX(35567);
 
-    function wF(JJ) {
+    function ZL(XX) {
       let {
-        view: ZJ,
-        highlight: cJ,
-        scrollSignal: sJ,
-        onScrolledIntoView: nJ
-      } = JJ;
+        view: RX,
+        highlight: CX,
+        scrollSignal: aX,
+        onScrolledIntoView: nX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)(), {
-        purchaseUnderWay: xJ,
-        notice: FJ,
-        needsLogin: iJ,
-        buyPack: SJ
-      } = (0, IF.e)("banner");
-      (0, qF.P)(ZJ.arm, "banner");
-      const RJ = (0, eJ.useRef)(null);
-      return (0, eJ.useEffect)((() => {
-        var JJ;
-        sJ > 0 && (null === (JJ = RJ.current) || void 0 === JJ || JJ.scrollIntoView({
+        t: oX
+      } = (0, AX.E)(), {
+        purchaseUnderWay: iX,
+        notice: LX,
+        needsLogin: cX,
+        buyPack: hX
+      } = (0, WL.c)("banner");
+      (0, SL.T)(RX.arm, "banner");
+      const PX = (0, fX.useRef)(null);
+      return (0, fX.useEffect)((() => {
+        var XX;
+        aX > 0 && (null === (XX = PX.current) || void 0 === XX || XX.scrollIntoView({
           block: "nearest"
-        }), nJ())
-      }), [sJ]), (0, hJ.jsxs)("div", {
-        ref: RJ,
+        }), nX())
+      }), [aX]), (0, dX.jsxs)("div", {
+        ref: PX,
         className: "NewPlayerDealBanner",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, hJ.jsx)("div", {
+          children: [(0, dX.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: PJ("newPlayerDeal:title")
-          }), (0, hJ.jsx)(jF.b, {
-            endsAt: ZJ.endsAt
+            children: oX("newPlayerDeal:title")
+          }), (0, dX.jsx)(zL.b, {
+            endsAt: RX.endsAt
           })]
-        }), (0, hJ.jsx)(jF.f, {
-          view: ZJ,
-          needsLogin: iJ,
-          busy: xJ,
-          highlight: cJ,
-          onBuy: JJ => {
-            SJ(ZJ, JJ)
+        }), (0, dX.jsx)(zL.d, {
+          view: RX,
+          needsLogin: cX,
+          busy: iX,
+          highlight: CX,
+          onBuy: XX => {
+            hX(RX, XX)
           }
-        }), (0, hJ.jsx)(ix.i, {
-          notice: FJ,
+        }), (0, dX.jsx)(Pi.j, {
+          notice: LX,
           className: "SmallTextBold NewPlayerDealNotice"
         })]
       })
     }
-    cJ(35530);
-    var LF = cJ(3717);
+    CX(35559);
+    var JL = CX(3669);
 
-    function AF(JJ) {
+    function pL(XX) {
       let {
-        wallet: ZJ,
-        close: cJ
-      } = JJ;
+        wallet: RX,
+        close: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("div", {
+        t: fX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, hJ.jsx)("span", {
-            children: eJ("newPlayerDeal:giftable")
-          }), (0, hJ.jsx)(LP.e, {
-            amount: (0, UW.c)(ZJ)
-          }), (0, hJ.jsx)("span", {
-            children: eJ("newPlayerDeal:ungiftable")
-          }), (0, hJ.jsx)(LP.e, {
-            amount: ZJ.ungiftable
+          children: [(0, dX.jsx)("span", {
+            children: fX("newPlayerDeal:giftable")
+          }), (0, dX.jsx)(zo.c, {
+            amount: (0, EA.c)(RX)
+          }), (0, dX.jsx)("span", {
+            children: fX("newPlayerDeal:ungiftable")
+          }), (0, dX.jsx)(zo.c, {
+            amount: RX.ungiftable
           })]
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: eJ("newPlayerDeal:ungiftableWhy")
-        }), (0, hJ.jsx)(FJ.o, {
+          children: fX("newPlayerDeal:ungiftableWhy")
+        }), (0, dX.jsx)(LX.n, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: cJ,
-          children: eJ("general:ok")
+          onClick: CX,
+          children: fX("general:ok")
         })]
       })
     }
 
-    function bF(JJ) {
-      sZ.NotificationProvider.showCustomPopup({
-        body: ZJ => (0, hJ.jsx)(AF, {
-          wallet: JJ,
-          close: ZJ
+    function BL(XX) {
+      aR.NotificationProvider.showCustomPopup({
+        body: RX => (0, dX.jsx)(pL, {
+          wallet: XX,
+          close: RX
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    const EF = {
+    const VL = {
       kind: "board"
     };
-    let HF = !1;
+    let ML = !1;
 
-    function aF(JJ) {
-      return "found" === JJ.status || "error" === JJ.status && "store:giftRecipientLookupFailed" === JJ.error ? JJ.name : null
-    }(0, xZ.o)(TJ.prefetchBillingOfferings);
-    const vF = (0, eJ.memo)((function(JJ) {
-      var ZJ;
+    function UL(XX) {
+      return "found" === XX.status || "error" === XX.status && "store:giftRecipientLookupFailed" === XX.error ? XX.name : null
+    }(0, iR.w)(tX.prefetchBillingOfferings);
+    const FL = (0, fX.memo)((function(XX) {
+      var RX;
       let {
-        show: sJ
-      } = JJ;
+        show: aX
+      } = XX;
       const {
-        t: PJ
-      } = (0, WJ.y)(), {
-        userContext: xJ
-      } = (0, CJ.b)(), FJ = (0, yJ.usePurchasesAllowed)(), iJ = xJ !== vJ.NULL_USER_CONTEXT, SJ = PP(xJ, sJ), [RJ, tJ] = (0, gJ.b)(), {
-        page: pJ,
-        urlMode: qJ,
-        goTo: jJ
-      } = (0, xP.g)(), IJ = function(JJ) {
-        return "superRank" === JJ.kind ? "superRank" : "pack" === JJ.kind ? JJ.pack : null
-      }(pJ), {
-        openEverythingMenuName: wJ,
-        gameState: LJ
-      } = (0, bJ.n)(["openEverythingMenuName", "gameState"]), AJ = null !== wJ, EJ = "landingPage" === LJ;
-      ! function(JJ, ZJ) {
-        const [sJ] = (0, eJ.useState)(hP.h), [nJ, WJ] = (0, eJ.useState)(!1);
-        sJ && ZJ && !nJ && WJ(!0);
-        const PJ = (0, ye.s)(),
-          xJ = sJ && nJ && JJ && !PJ;
-        (0, eJ.useEffect)((() => {
-          if (!xJ) return;
-          let JJ = null,
-            ZJ = null,
-            eJ = null;
-          const sJ = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, oJ.getBillingClient)().purchaseUnderWay,
-            nJ = () => {
-              var cJ;
-              null === (cJ = eJ) || void 0 === cJ || cJ(), eJ = null, null !== JJ && (clearTimeout(JJ), JJ = null), null !== ZJ && (clearTimeout(ZJ), ZJ = null)
+        t: oX
+      } = (0, AX.E)(), {
+        userContext: iX
+      } = (0, GX.e)(), LX = (0, DX.usePurchasesAllowed)(), cX = iX !== BX.NULL_USER_CONTEXT, hX = oo(iX, aX), [PX, NX] = (0, eX.b)(), {
+        page: bX,
+        urlMode: QX,
+        goTo: TX
+      } = (0, io.i)(), uX = function(XX) {
+        return "superRank" === XX.kind ? "superRank" : "pack" === XX.kind ? XX.pack : null
+      }(bX), {
+        openEverythingMenuName: jX,
+        gameState: SX
+      } = (0, WX.n)(["openEverythingMenuName", "gameState"]), zX = null !== jX, ZX = "landingPage" === SX;
+      ! function(XX, RX) {
+        const [aX] = (0, fX.useState)(ho.f), [nX, AX] = (0, fX.useState)(!1);
+        aX && RX && !nX && AX(!0);
+        const oX = (0, wf.D)(),
+          iX = aX && nX && XX && !oX;
+        (0, fX.useEffect)((() => {
+          if (!iX) return;
+          let XX = null,
+            RX = null,
+            fX = null;
+          const aX = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, rX.getBillingClient)().purchaseUnderWay,
+            nX = () => {
+              var CX;
+              null === (CX = fX) || void 0 === CX || CX(), fX = null, null !== XX && (clearTimeout(XX), XX = null), null !== RX && (clearTimeout(RX), RX = null)
             },
-            WJ = () => {
-              (0, FP.n)(!1), (0, FP.k)(!1), nJ(), JJ = setTimeout((() => {
-                JJ = null, eJ = (0, iP.d)((() => {
-                  eJ = null, sJ() ? WJ() : ((0, FP.n)(!0), ZJ = setTimeout((() => {
-                    ZJ = null, eJ = (0, iP.d)((() => {
-                      eJ = null, sJ() ? WJ() : (0, FP.k)(!0)
+            AX = () => {
+              (0, Lo.s)(!1), (0, Lo.o)(!1), nX(), XX = setTimeout((() => {
+                XX = null, fX = (0, co.c)((() => {
+                  fX = null, aX() ? AX() : ((0, Lo.s)(!0), RX = setTimeout((() => {
+                    RX = null, fX = (0, co.c)((() => {
+                      fX = null, aX() ? AX() : (0, Lo.o)(!0)
                     }))
-                  }), 3e3), Promise.resolve().then((() => cJ(5479))).then((JJ => {
-                    JJ.startBackgroundGameSetup()
-                  }), (JJ => {
-                    console.warn("Background game setup: its chunk failed to load", JJ)
+                  }), 3e3), Promise.resolve().then((() => CX(5358))).then((XX => {
+                    XX.startBackgroundGameSetup()
+                  }), (XX => {
+                    console.warn("Background game setup: its chunk failed to load", XX)
                   })))
                 }))
               }), 2e3)
             };
-          for (const cJ of SP) window.addEventListener(cJ, WJ, {
+          for (const CX of Po) window.addEventListener(CX, AX, {
             capture: !0,
             passive: !0
           });
-          return WJ(), () => {
-            for (const JJ of SP) window.removeEventListener(JJ, WJ, {
+          return AX(), () => {
+            for (const XX of Po) window.removeEventListener(XX, AX, {
               capture: !0
             });
-            nJ(), (0, FP.n)(!1), (0, FP.k)(!1)
+            nX(), (0, Lo.s)(!1), (0, Lo.o)(!1)
           }
-        }), [xJ])
-      }(sJ && AJ && EJ, "pack" === pJ.kind), (0, eJ.useEffect)((() => {
-        AJ && (0, TJ.prefetchBillingOfferings)()
-      }), [AJ]), (0, eJ.useEffect)((() => {
-        AJ && !sJ && EJ && (0, RP.x)()
-      }), [AJ, sJ, EJ]);
-      const [HJ, aJ] = (0, eJ.useState)(0), [zJ, QJ] = (0, eJ.useState)(null), [VJ, GJ] = (0, eJ.useState)(null), [kJ, dJ] = (0, eJ.useState)(null), [MJ, YJ] = (0, eJ.useState)(null), [uJ, lJ] = (0, eJ.useState)(0), NJ = (0, eJ.useRef)(null), DJ = (0, eJ.useRef)(null), BJ = (0, eJ.useRef)(null), rJ = (0, eJ.useRef)(!1), mJ = (0, xZ.x)(), fJ = (0, eJ.useRef)(0);
+        }), [iX])
+      }(aX && zX && ZX, "pack" === bX.kind), (0, fX.useEffect)((() => {
+        zX && (0, tX.prefetchBillingOfferings)()
+      }), [zX]), (0, fX.useEffect)((() => {
+        zX && !aX && ZX && (0, Go.p)()
+      }), [zX, aX, ZX]);
+      const [JX, pX] = (0, fX.useState)(0), [VX, MX] = (0, fX.useState)(null), [UX, FX] = (0, fX.useState)(null), [xX, yX] = (0, fX.useState)(null), [kX, mX] = (0, fX.useState)(null), [vX, lX] = (0, fX.useState)(0), YX = (0, fX.useRef)(null), IX = (0, fX.useRef)(null), wX = (0, fX.useRef)(null), HX = (0, fX.useRef)(!1), sX = (0, iR.F)(), OX = (0, fX.useRef)(0);
 
-      function XJ() {
-        aJ((JJ => JJ + 1))
-      }(0, eJ.useEffect)((() => {
-        if (sJ) {
-          if (HF = !0, (0, xZ.g)(), mJ && mJ.seq !== fJ.current) {
-            var JJ;
-            fJ.current = mJ.seq, "loginResume" !== mJ.source && (0, xZ.t)();
-            const ZJ = (0, xZ.b)(mJ);
-            qJ || jJ(ZJ), YJ(null !== (JJ = mJ.highlight) && void 0 !== JJ ? JJ : null);
-            const cJ = "newPlayerDeal" === mJ.source || "loginResume" === mJ.source && void 0 !== mJ.highlight && (0, qF.i)(xJ).includes(mJ.highlight);
-            lJ((JJ => cJ ? JJ + 1 : 0)), GJ(null), "gift" === mJ.mode && mJ.giftRecipientName ? SJ.choose(mJ.giftRecipientName, "prefilled") : SJ.clear(), "gift" !== mJ.mode || mJ.giftRecipientName || XJ()
+      function gX() {
+        pX((XX => XX + 1))
+      }(0, fX.useEffect)((() => {
+        if (aX) {
+          if (ML = !0, (0, iR.m)(), sX && sX.seq !== OX.current) {
+            var XX;
+            OX.current = sX.seq, "loginResume" !== sX.source && (0, iR.A)();
+            const RX = (0, iR.e)(sX);
+            QX || TX(RX), mX(null !== (XX = sX.highlight) && void 0 !== XX ? XX : null);
+            const CX = "newPlayerDeal" === sX.source || "loginResume" === sX.source && void 0 !== sX.highlight && (0, SL.g)(iX).includes(sX.highlight);
+            lX((XX => CX ? XX + 1 : 0)), FX(null), "gift" === sX.mode && sX.giftRecipientName ? hX.choose(sX.giftRecipientName, "prefilled") : hX.clear(), "gift" !== sX.mode || sX.giftRecipientName || gX()
           }
-        } else lJ(0)
-      }), [sJ, mJ]), (0, xZ.w)(sJ, mJ, (JJ => {
-        (0, gZ.reportAnalyticsClick)({
+        } else lX(0)
+      }), [aX, sX]), (0, iR.C)(aX, sX, (XX => {
+        (0, eR.reportAnalyticsClick)({
           id: "store.open",
-          value: JJ
+          value: XX
         })
       }));
-      const UJ = (0, qF.L)(),
-        JZ = null !== MJ && null === UJ && null === (0, qF.j)((0, qF.e)(xJ)) && (0, qF.i)(xJ).includes(MJ);
-      (0, eJ.useEffect)((() => {
-        if (!MJ) return;
-        const JJ = setTimeout((() => {
-          YJ(null)
-        }), JZ ? 15e3 : 4e3);
+      const EX = (0, SL.P)(),
+        XR = null !== kX && null === EX && null === (0, SL.k)((0, SL.e)(iX)) && (0, SL.g)(iX).includes(kX);
+      (0, fX.useEffect)((() => {
+        if (!kX) return;
+        const XX = setTimeout((() => {
+          mX(null)
+        }), XR ? 15e3 : 4e3);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [MJ, JZ]), (0, eJ.useLayoutEffect)((() => {
-        const JJ = NJ.current;
-        if (!sJ || !JJ) return DJ.current = null, void(BJ.current = null);
-        var ZJ;
-        if (IJ) DJ.current = IJ, null === (ZJ = JJ.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === ZJ || ZJ.focus();
-        else if (DJ.current) {
-          const ZJ = BJ.current;
-          null !== ZJ && (JJ.scrollTop = ZJ);
-          const cJ = JJ.querySelector(`[data-store-item="${DJ.current}"]`);
-          if (cJ) {
-            const eJ = cJ.getBoundingClientRect(),
-              sJ = JJ.getBoundingClientRect();
-            cJ.focus({
-              preventScroll: null !== ZJ && eJ.bottom > sJ.top && eJ.top < sJ.bottom
+      }), [kX, XR]), (0, fX.useLayoutEffect)((() => {
+        const XX = YX.current;
+        if (!aX || !XX) return IX.current = null, void(wX.current = null);
+        var RX;
+        if (uX) IX.current = uX, null === (RX = XX.querySelector(".StoreDetailBackButton, .CosmeticShopDetailBackButton")) || void 0 === RX || RX.focus();
+        else if (IX.current) {
+          const RX = wX.current;
+          null !== RX && (XX.scrollTop = RX);
+          const CX = XX.querySelector(`[data-store-item="${IX.current}"]`);
+          if (CX) {
+            const fX = CX.getBoundingClientRect(),
+              aX = XX.getBoundingClientRect();
+            CX.focus({
+              preventScroll: null !== RX && fX.bottom > aX.top && fX.top < aX.bottom
             })
           }
-          DJ.current = null
+          IX.current = null
         }
-      }), [IJ, sJ]), (0, eJ.useEffect)((() => {
-        GJ(null)
-      }), [SJ.query]), (0, eJ.useEffect)((() => {
-        if (!kJ) return;
-        const JJ = setTimeout((() => {
-          dJ(null)
+      }), [uX, aX]), (0, fX.useEffect)((() => {
+        FX(null)
+      }), [hX.query]), (0, fX.useEffect)((() => {
+        if (!xX) return;
+        const XX = setTimeout((() => {
+          yX(null)
         }), 8e3);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [kJ]);
-      const ZZ = xJ.superRankInfo,
-        cZ = xJ.isLoggedIn() || (0, yJ.guestsMayBuy)(),
-        eZ = xJ.getOwnedCosmeticPacks(),
-        sZ = (0, eP.n)(SJ.query),
-        nZ = (0, eP.e)({
-          mode: sZ,
-          loggedIn: iJ ? cZ : null,
-          superRankInfo: ZZ,
-          soldTierId: (0, OJ.A)(Date.now()).product.tierId,
+      }), [xX]);
+      const RR = iX.superRankInfo,
+        CR = iX.isLoggedIn() || (0, DX.guestsMayBuy)(),
+        fR = iX.getOwnedCosmeticPacks(),
+        aR = (0, fo.l)(hX.query),
+        nR = (0, fo.e)({
+          mode: aR,
+          loggedIn: cX ? CR : null,
+          superRankInfo: RR,
+          soldTierId: (0, KX.t)(Date.now()).product.tierId,
           now: Date.now(),
-          ownedPacks: eZ,
-          packs: rW.p,
-          recipient: SJ.recipient
+          ownedPacks: fR,
+          packs: HA.s,
+          recipient: hX.recipient
         });
-      (0, eJ.useEffect)((() => {
-        if (!cZ || !sJ) return;
-        const JJ = (0, qF.i)(xJ),
-          ZJ = (0, xZ.t)((ZJ => !JJ.includes(ZJ.item))),
-          cJ = ZJ && (0, eP.k)(ZJ, rW.p);
-        ZJ && cJ && ((0, gZ.reportAnalyticsClick)({
+      (0, fX.useEffect)((() => {
+        if (!CR || !aX) return;
+        const XX = (0, SL.g)(iX),
+          RX = (0, iR.A)((RX => !XX.includes(RX.item))),
+          CX = RX && (0, fo.j)(RX, HA.s);
+        RX && CX && ((0, eR.reportAnalyticsClick)({
           id: "store.login_resume",
-          value: ZJ.item
-        }), (0, xZ.h)(cJ))
-      }), [cZ, sJ]);
-      const WZ = sJ && "gift" === sZ,
-        PZ = (0, eJ.useRef)(WZ);
-      PZ.current = WZ;
-      const FZ = "none" !== SJ.recipient.status,
-        iZ = (0, eJ.useRef)(!1);
-      (0, eJ.useEffect)((() => {
-        WZ ? FZ && !iZ.current && (iZ.current = !0, async function(JJ) {
-          var ZJ;
-          if ("gift" === (null === (ZJ = (0, LF.l)()) || void 0 === ZJ ? void 0 : ZJ.show)) return void bF(LF.d);
-          const cJ = await (0, UW.f)();
-          null !== cJ && cJ.ungiftable > 0 && JJ() && bF(cJ)
-        }((() => PZ.current))) : iZ.current = !1
-      }), [WZ, FZ]);
-      const hZ = (0, eP.p)({
-        superRankDaysLeft: nZ.superRankDaysLeft,
-        openedThisSession: HF || sJ,
-        seenNewItems: (0, xZ.f)()
+          value: RX.item
+        }), (0, iR.p)(CX))
+      }), [CR, aX]);
+      const AR = aX && "gift" === aR,
+        oR = (0, fX.useRef)(AR);
+      oR.current = AR;
+      const LR = "none" !== hX.recipient.status,
+        cR = (0, fX.useRef)(!1);
+      (0, fX.useEffect)((() => {
+        AR ? LR && !cR.current && (cR.current = !0, async function(XX) {
+          var RX;
+          if ("gift" === (null === (RX = (0, JL.h)()) || void 0 === RX ? void 0 : RX.show)) return void BL(JL.d);
+          const CX = await (0, EA.e)();
+          null !== CX && CX.ungiftable > 0 && XX() && BL(CX)
+        }((() => oR.current))) : cR.current = !1
+      }), [AR, LR]);
+      const dR = (0, fo.m)({
+        superRankDaysLeft: nR.superRankDaysLeft,
+        openedThisSession: ML || aX,
+        seenNewItems: (0, iR.j)()
       });
-      (0, eJ.useEffect)((() => {
-        (0, xZ.p)(hZ)
-      }), [hZ]);
-      const SZ = "self" === sZ,
-        RZ = gF(sJ, sJ && SZ && "board" === pJ.kind);
-      if (!sJ || !FJ) return null;
-      const CZ = tJ > RJ && RJ <= 700,
-        tZ = !CZ && tJ <= 420,
-        pZ = "gift" === sZ ? aF(SJ.recipient) : null,
-        qZ = null !== zJ,
-        jZ = "gift" === sZ ? {
-          name: pZ,
-          cosmetics: SJ.recipientCosmetics,
+      (0, fX.useEffect)((() => {
+        (0, iR.z)(dR)
+      }), [dR]);
+      const hR = "self" === aR,
+        PR = uL(aX, aX && hR && "board" === bX.kind);
+      if (!aX || !LX) return null;
+      const GR = NX > PX && PX <= 700,
+        NR = !GR && NX <= 420,
+        bR = "gift" === aR ? UL(hX.recipient) : null,
+        QR = null !== VX,
+        TR = "gift" === aR ? {
+          name: bR,
+          cosmetics: hX.recipientCosmetics,
           gift: !0
         } : {
-          name: iJ && xJ.getPlayerName() || null,
-          cosmetics: xJ.getPlayerCosmetics(),
+          name: cX && iX.getPlayerName() || null,
+          cosmetics: iX.getPlayerCosmetics(),
           gift: !1
         };
 
-      function IZ(JJ) {
-        (0, XW.d)(JJ, "gift" === sZ ? SJ.query.trim() : null)
+      function uR(XX) {
+        (0, gA.c)(XX, "gift" === aR ? hX.query.trim() : null)
       }
 
-      function wZ(JJ, ZJ) {
-        (0, gZ.reportAnalyticsClick)({
+      function jR(XX, RX) {
+        (0, eR.reportAnalyticsClick)({
           id: "store.purchase_done",
-          value: `${ZJ?"gift":"self"}:${JJ}`
-        }), ZJ && (SJ.recordGift(ZJ.name, JJ), LZ(ZJ))
+          value: `${RX?"gift":"self"}:${XX}`
+        }), RX && (hX.recordGift(RX.name, XX), SR(RX))
       }
 
-      function LZ(JJ) {
-        ! function(JJ) {
+      function SR(XX) {
+        ! function(XX) {
           try {
-            Sc.k.setItem(sP, (0, eP.y)(WP(), JJ))
+            hC.k.setItem(ao, (0, fo.u)(Ao(), XX))
           } catch {}
         }({
-          name: JJ.name,
-          cosmetics: JJ.cosmetics
-        }), jJ(EF), dJ((ZJ => {
-          var cJ;
+          name: XX.name,
+          cosmetics: XX.cosmetics
+        }), TX(VL), yX((RX => {
+          var CX;
           return {
-            name: JJ.name,
-            seq: (null !== (cJ = null === ZJ || void 0 === ZJ ? void 0 : ZJ.seq) && void 0 !== cJ ? cJ : 0) + 1
+            name: XX.name,
+            seq: (null !== (CX = null === RX || void 0 === RX ? void 0 : RX.seq) && void 0 !== CX ? CX : 0) + 1
           }
         }))
       }
-      async function AZ(JJ) {
-        var ZJ, cJ;
-        if (rJ.current) return;
-        if (!cZ) return void IZ(JJ);
-        GJ(null), YJ(null);
-        const eJ = "gift" === sZ ? {
-          name: aF(SJ.recipient),
-          cosmetics: SJ.recipientCosmetics
+      async function zR(XX) {
+        var RX, CX;
+        if (HX.current) return;
+        if (!CR) return void uR(XX);
+        FX(null), mX(null);
+        const fX = "gift" === aR ? {
+          name: UL(hX.recipient),
+          cosmetics: hX.recipientCosmetics
         } : null;
-        if (eJ && !eJ.name) return void XJ();
-        const sJ = "superRank" === JJ ? (0, OJ.A)(Date.now()).id : (0, mW.e)(JJ);
-        rJ.current = !0;
-        const nJ = await (0, ZP.d)(sJ, null !== (ZJ = null === eJ || void 0 === eJ ? void 0 : eJ.name) && void 0 !== ZJ ? ZJ : null);
-        if (rJ.current = !1, !nJ) return;
-        QJ(JJ);
-        const WJ = await UW.g.purchase(sJ, null !== (cJ = null === eJ || void 0 === eJ ? void 0 : eJ.name) && void 0 !== cJ ? cJ : null, nJ);
-        QJ(null), WJ ? GJ(WJ) : (wZ(JJ, eJ), eJ && (0, cP.c)(sJ, nJ, eJ.name), eJ || (await (0, TW.flushClientAnalyticsEvents)(), (0, fW.refreshWithoutConfirmation)("superRank" === JJ ? "/super-rank-welcome" : `/pack-welcome/${JJ}`)))
+        if (fX && !fX.name) return void gX();
+        const aX = "superRank" === XX ? (0, KX.t)(Date.now()).id : (0, sA.e)(XX);
+        HX.current = !0;
+        const nX = await (0, Ro.d)(aX, null !== (RX = null === fX || void 0 === fX ? void 0 : fX.name) && void 0 !== RX ? RX : null);
+        if (HX.current = !1, !nX) return;
+        MX(XX);
+        const AX = await EA.g.purchase(aX, null !== (CX = null === fX || void 0 === fX ? void 0 : fX.name) && void 0 !== CX ? CX : null, nX);
+        MX(null), AX ? FX(AX) : (jR(XX, fX), fX && (0, Co.e)(aX, nX, fX.name), fX || (await (0, tA.flushClientAnalyticsEvents)(), (0, OA.refreshWithoutConfirmation)("superRank" === XX ? "/super-rank-welcome" : `/pack-welcome/${XX}`)))
       }
-      const bZ = nJ()("Store", {
-        StoreGift: "gift" === sZ,
-        StorePortrait: CZ,
-        StoreCompact: tZ
+      const WR = nX()("Store", {
+        StoreGift: "gift" === aR,
+        StorePortrait: GR,
+        StoreCompact: NR
       });
-      if ("pack" === pJ.kind) {
-        const JJ = pJ.pack,
-          ZJ = nZ.packs.find((ZJ => ZJ.pack === JJ));
-        return (0, hJ.jsx)("div", {
-          ref: NJ,
+      if ("pack" === bX.kind) {
+        const XX = bX.pack,
+          RX = nR.packs.find((RX => RX.pack === XX));
+        return (0, dX.jsx)("div", {
+          ref: YX,
           className: "CosmeticShopContainer",
-          children: (0, hJ.jsx)(JP.e, {
-            pack: JJ,
+          children: (0, dX.jsx)(Xo.h, {
+            pack: XX,
             onBack: () => {
-              jJ(EF)
+              TX(VL)
             },
-            onPurchased: ZJ => {
-              wZ(JJ, ZJ ? {
-                name: ZJ,
+            onPurchased: RX => {
+              jR(XX, RX ? {
+                name: RX,
                 cosmetics: null
               } : null)
             },
-            giftCta: "gift" === sZ && pZ && ZJ && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsx)(dP, {
-                state: ZJ.state,
-                item: JJ,
-                price: (EZ = JJ, "superRank" === EZ ? (0, OJ.A)(Date.now()).price : (0, mW.f)(EZ)),
-                busy: qZ,
+            giftCta: "gift" === aR && bR && RX && (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsx)(ko, {
+                state: RX.state,
+                item: XX,
+                price: (ZR = XX, "superRank" === ZR ? (0, KX.t)(Date.now()).price : (0, sA.f)(ZR)),
+                busy: QR,
                 onAct: () => {
-                  AZ(JJ)
+                  zR(XX)
                 },
                 onNeedRecipient: () => {
-                  jJ(EF), XJ()
+                  TX(VL), gX()
                 },
                 onLogin: () => {
-                  IZ(JJ)
+                  uR(XX)
                 },
-                highlight: MJ === JJ
-              }), VJ && (0, hJ.jsx)("span", {
+                highlight: kX === XX
+              }), UX && (0, dX.jsx)("span", {
                 className: "CosmeticShopGiftError SmallTextBold",
-                children: PJ(VJ)
+                children: oX(UX)
               })]
             }),
-            ownedPacks: eZ,
-            startAsGift: "gift" === sZ,
-            initialGiftRecipient: "gift" === sZ ? null !== pZ && void 0 !== pZ ? pZ : SJ.query.trim() : "",
-            highlightCta: MJ === JJ
-          }, JJ)
+            ownedPacks: fR,
+            startAsGift: "gift" === aR,
+            initialGiftRecipient: "gift" === aR ? null !== bR && void 0 !== bR ? bR : hX.query.trim() : "",
+            highlightCta: kX === XX
+          }, XX)
         })
       }
-      var EZ;
-      return "superRank" === pJ.kind && null !== nZ.superRank ? (0, hJ.jsx)("div", {
-        ref: NJ,
-        className: nJ()(bZ, "StoreDetailView"),
-        children: (0, hJ.jsx)(rx, {
-          state: nZ.superRank.state,
-          daysLeft: nZ.superRankDaysLeft,
-          wearer: jZ,
-          mode: sZ,
-          giftName: pZ,
-          busy: qZ,
-          highlight: "superRank" === MJ,
-          purchaseError: VJ,
+      var ZR;
+      return "superRank" === bX.kind && null !== nR.superRank ? (0, dX.jsx)("div", {
+        ref: YX,
+        className: nX()(WR, "StoreDetailView"),
+        children: (0, dX.jsx)(Ei, {
+          state: nR.superRank.state,
+          daysLeft: nR.superRankDaysLeft,
+          wearer: TR,
+          mode: aR,
+          giftName: bR,
+          busy: QR,
+          highlight: "superRank" === kX,
+          purchaseError: UX,
           onBack: () => {
-            jJ(EF)
+            TX(VL)
           },
           onChooseRecipient: () => {
-            jJ(EF), XJ()
+            TX(VL), gX()
           },
           onAct: () => {
-            AZ("superRank")
+            zR("superRank")
           },
           onLogin: () => {
-            IZ("superRank")
+            uR("superRank")
           }
         })
-      }) : (0, hJ.jsxs)("div", {
-        ref: NJ,
-        className: bZ,
-        onScroll: JJ => {
-          BJ.current = JJ.currentTarget.scrollTop
+      }) : (0, dX.jsxs)("div", {
+        ref: YX,
+        className: WR,
+        onScroll: XX => {
+          wX.current = XX.currentTarget.scrollTop
         },
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "StoreTopRow",
-          children: (0, hJ.jsx)(IP, {
-            selfName: iJ ? xJ.getPlayerName() : "",
-            giftRecipient: SJ,
-            suggestionsVersion: null !== (ZJ = null === kJ || void 0 === kJ ? void 0 : kJ.seq) && void 0 !== ZJ ? ZJ : 0,
-            pulseSignal: HJ,
-            disabled: qZ || !iJ
+          children: (0, dX.jsx)(jo, {
+            selfName: cX ? iX.getPlayerName() : "",
+            giftRecipient: hX,
+            suggestionsVersion: null !== (RX = null === xX || void 0 === xX ? void 0 : xX.seq) && void 0 !== RX ? RX : 0,
+            pulseSignal: JX,
+            disabled: QR || !cX
           })
-        }), kJ && (0, hJ.jsxs)("div", {
+        }), xX && (0, dX.jsxs)("div", {
           className: "StoreNotice StoreNoticeGiftSent",
           onClick: () => {
-            dJ(null)
+            yX(null)
           },
-          children: [(0, hJ.jsx)(oW.e, {
-            showSignal: kJ.seq
-          }), eP.d, " ", PJ("store:giftSent", {
-            name: kJ.name
+          children: [(0, dX.jsx)(rA.d, {
+            showSignal: xX.seq
+          }), fo.b, " ", oX("store:giftSent", {
+            name: xX.name
           })]
-        }, kJ.seq), !kJ && VJ && (0, hJ.jsx)("div", {
+        }, xX.seq), !xX && UX && (0, dX.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: PJ(VJ)
-        }), SZ && RZ.claimFailed, (0, hJ.jsx)(Dx, {
-          layout: nZ,
-          mountAtOnce: null !== DJ.current,
-          bundleGift: "gift" === sZ ? {
-            recipientName: pZ,
-            lookingUp: "pending" === SJ.recipient.status,
-            busy: qZ,
-            onNeedRecipient: XJ,
-            onSent: JJ => {
-              (0, gZ.reportAnalyticsClick)({
+          children: oX(UX)
+        }), hR && PR.claimFailed, (0, dX.jsx)(Oi, {
+          layout: nR,
+          mountAtOnce: null !== IX.current,
+          bundleGift: "gift" === aR ? {
+            recipientName: bR,
+            lookingUp: "pending" === hX.recipient.status,
+            busy: QR,
+            onNeedRecipient: gX,
+            onSent: XX => {
+              (0, eR.reportAnalyticsClick)({
                 id: "store.purchase_done",
                 value: "gift:superGems"
-              }), LZ({
-                name: JJ,
-                cosmetics: SJ.recipientCosmetics
+              }), SR({
+                name: XX,
+                cosmetics: hX.recipientCosmetics
               })
             }
           } : null,
-          superRankTotalDays: (0, eP.r)(ZZ),
-          busy: qZ,
-          highlightItem: MJ,
-          onOpen: function(JJ) {
-            (0, gZ.reportAnalyticsClick)({
+          superRankTotalDays: (0, fo.q)(RR),
+          busy: QR,
+          highlightItem: kX,
+          onOpen: function(XX) {
+            (0, eR.reportAnalyticsClick)({
               id: "store.item_open",
-              value: JJ
-            }), jJ((0, xZ.e)(JJ))
+              value: XX
+            }), TX((0, iR.h)(XX))
           },
-          onAct: AZ,
-          onNeedRecipient: XJ,
-          onLogin: IZ,
-          dailyDropTile: SZ && RZ.tile,
-          rankWearer: jZ,
-          dealBanner: "self" === sZ && null !== UJ && (0, hJ.jsx)(wF, {
-            view: UJ,
-            highlight: MJ,
-            scrollSignal: uJ,
+          onAct: zR,
+          onNeedRecipient: gX,
+          onLogin: uR,
+          dailyDropTile: hR && PR.tile,
+          rankWearer: TR,
+          dealBanner: "self" === aR && null !== EX && (0, dX.jsx)(ZL, {
+            view: EX,
+            highlight: kX,
+            scrollSignal: vX,
             onScrolledIntoView: () => {
-              lJ(0)
+              lX(0)
             }
           })
-        }), "gift" !== sZ && !(0, KJ.c)(Date.now()) && (0, hJ.jsx)(Ux, {}), RZ.reveal]
+        }), "gift" !== aR && !(0, qX.d)(Date.now()) && (0, dX.jsx)(RL, {}), PR.reveal]
       })
     }));
-    var zF = cJ(3853),
-      QF = cJ(10139),
-      VF = cJ(9965),
-      GF = cJ(3934),
-      kF = cJ(3751),
-      dF = cJ(3812),
-      MF = cJ(3824),
-      YF = cJ(3829),
-      uF = cJ(3904),
-      OF = cJ(3887),
-      KF = cJ(3365),
-      lF = cJ(3434),
-      NF = cJ(3384),
-      yF = cJ(2202),
-      DF = cJ(3831),
-      BF = cJ(3440);
+    var xL = CX(3772),
+      yL = CX(10032),
+      kL = CX(9852),
+      mL = CX(3877),
+      vL = CX(3695),
+      KL = CX(3734),
+      qL = CX(3747),
+      lL = CX(3749),
+      YL = CX(3829),
+      DL = CX(3810),
+      IL = CX(3356),
+      wL = CX(3429),
+      HL = CX(3383),
+      sL = CX(2262),
+      OL = CX(3753),
+      gL = CX(3433);
 
-    function rF(JJ) {
+    function EL(XX) {
       let {
-        show: ZJ
-      } = JJ;
-      return ZJ ? (0, hJ.jsx)(mF, {}) : null
+        show: RX
+      } = XX;
+      return RX ? (0, dX.jsx)(tL, {}) : null
     }
 
-    function mF() {
+    function tL() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), {
-        followsLeader: ZJ
-      } = (0, kF.h)(), {
-        loading: cJ,
-        friends: sJ,
-        requests: xJ,
-        invites: iJ
-      } = (0, mJ.l)(), {
-        userContext: SJ
-      } = (0, CJ.b)(), [RJ, tJ] = (0, eJ.useState)(BF.j);
-      (0, eJ.useEffect)((() => {
-        (0, BF.b)()
+        t: XX
+      } = (0, AX.E)(), {
+        followsLeader: RX
+      } = (0, vL.i)(), {
+        loading: CX,
+        friends: aX,
+        requests: iX,
+        invites: cX
+      } = (0, sX.k)(), {
+        userContext: hX
+      } = (0, GX.e)(), [PX, NX] = (0, fX.useState)(gL.k);
+      (0, fX.useEffect)((() => {
+        (0, gL.d)()
       }), []);
-      const gJ = xJ.map((JJ => JJ.name)),
+      const eX = iX.map((XX => XX.name)),
         {
-          state: pJ,
-          recentRequesters: qJ
-        } = (0, OF.p)(),
-        jJ = new Map([...("loaded" === pJ.status ? pJ.recentPlayers : []).map((JJ => [JJ.preview.name, JJ])), ...qJ.map((JJ => [JJ.name, JJ]))]),
-        IJ = (0, eJ.useRef)(null),
-        [AJ, bJ] = (0, eJ.useState)(""),
-        [EJ, HJ] = (0, eJ.useState)("Enter"),
-        [aJ, vJ] = (0, eJ.useState)(null);
+          state: bX,
+          recentRequesters: QX
+        } = (0, DL.t)(),
+        TX = new Map([...("loaded" === bX.status ? bX.recentPlayers : []).map((XX => [XX.preview.name, XX])), ...QX.map((XX => [XX.name, XX]))]),
+        uX = (0, fX.useRef)(null),
+        [zX, WX] = (0, fX.useState)(""),
+        [ZX, JX] = (0, fX.useState)("Enter"),
+        [pX, BX] = (0, fX.useState)(null);
 
-      function zJ() {
-        AJ && (HJ("Loading"), (0, NF.i)(AJ, "social_menu").then((JJ => {
-          if (IJ.current) switch (JJ.kind) {
+      function VX() {
+        zX && (JX("Loading"), (0, HL.i)(zX, "social_menu").then((XX => {
+          if (uX.current) switch (XX.kind) {
             case "sent":
-              HJ("Success");
+              JX("Success");
               break;
             case "becameFriends":
-              HJ("BecameFriends");
+              JX("BecameFriends");
               break;
             case "failed":
-              vJ(JJ.message), HJ("Error")
+              BX(XX.message), JX("Error")
           }
         })))
       }
-      return (0, eJ.useEffect)((() => {
-        if ("Enter" === EJ || "Loading" === EJ) return;
-        const JJ = setTimeout((() => {
-          IJ.current.value = "", bJ(""), HJ("Enter")
-        }), "Success" === EJ ? 1e3 : 4e3);
+      return (0, fX.useEffect)((() => {
+        if ("Enter" === ZX || "Loading" === ZX) return;
+        const XX = setTimeout((() => {
+          uX.current.value = "", WX(""), JX("Enter")
+        }), "Success" === ZX ? 1e3 : 4e3);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [EJ]), (0, hJ.jsx)("div", {
+      }), [ZX]), (0, dX.jsx)("div", {
         className: "SocialMenu",
-        children: (0, hJ.jsxs)("div", {
+        children: (0, dX.jsxs)("div", {
           className: "SocialMenuInner",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, hJ.jsxs)("div", {
+            children: [(0, dX.jsxs)("div", {
               className: "SocialMenuBox SocialMenuAddFriend",
-              children: [(0, hJ.jsx)(YF.c, {
-                label: JJ("socialBar:addFriend")
-              }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(lL.c, {
+                label: XX("socialBar:addFriend")
+              }), (0, dX.jsxs)("div", {
                 className: "AddFriendBody",
-                children: [(0, hJ.jsxs)("div", {
-                  className: nJ()("AddFriendBodyOverlay", {
-                    [`AddFriendBodyOverlay${EJ}`]: !0
+                children: [(0, dX.jsxs)("div", {
+                  className: nX()("AddFriendBodyOverlay", {
+                    [`AddFriendBodyOverlay${ZX}`]: !0
                   }),
-                  children: ["Loading" === EJ && (0, hJ.jsx)(LJ.d, {}), "Success" === EJ && (0, hJ.jsx)(PJ.e, {
+                  children: ["Loading" === ZX && (0, dX.jsx)(SX.c, {}), "Success" === ZX && (0, dX.jsx)(oX.c, {
                     name: "check"
-                  }), "BecameFriends" === EJ && (0, hJ.jsx)(hJ.Fragment, {
-                    children: JJ("socialBar:nowFriends", {
-                      playerName: AJ
+                  }), "BecameFriends" === ZX && (0, dX.jsx)(dX.Fragment, {
+                    children: XX("socialBar:nowFriends", {
+                      playerName: zX
                     })
-                  }), "Error" === EJ && aJ && (0, hJ.jsx)(hJ.Fragment, {
-                    children: JJ(aJ.translationKey, aJ.params)
+                  }), "Error" === ZX && pX && (0, dX.jsx)(dX.Fragment, {
+                    children: XX(pX.translationKey, pX.params)
                   })]
-                }), (0, hJ.jsxs)("div", {
+                }), (0, dX.jsxs)("div", {
                   className: "PlayerSearch",
-                  children: [(0, hJ.jsx)(wJ.d, {
+                  children: [(0, dX.jsx)(jX.c, {
                     className: "PlayerSearchInput",
-                    placeholderText: JJ("socialBar:enterPlayerName"),
-                    domRef: IJ,
-                    onValueChange: JJ => {
-                      bJ((0, GJ.r)(JJ)), IJ.current.value = (0, GJ.r)(JJ)
+                    placeholderText: XX("socialBar:enterPlayerName"),
+                    domRef: uX,
+                    onValueChange: XX => {
+                      WX((0, FX.r)(XX)), uX.current.value = (0, FX.r)(XX)
                     },
                     onEnter: () => {
-                      AJ && (0, gZ.reportAnalyticsClick)({
+                      zX && (0, eR.reportAnalyticsClick)({
                         id: "social.add_friend",
                         value: "social_menu"
-                      }), zJ()
+                      }), VX()
                     }
-                  }), (0, hJ.jsxs)(FJ.e, {
+                  }), (0, dX.jsxs)(LX.d, {
                     className: "PlayerSearchInputButton SmallTextLight",
                     onClick: () => {
-                      zJ()
+                      VX()
                     },
                     analyticsClick: {
                       id: "social.add_friend",
                       value: "social_menu"
                     },
-                    children: [(0, hJ.jsx)(PJ.e, {
+                    children: [(0, dX.jsx)(oX.c, {
                       name: "user-plus"
-                    }), " ", JJ("socialBar:sendRequest")]
+                    }), " ", XX("socialBar:sendRequest")]
                   })]
                 })]
-              }), (0, hJ.jsx)(DF.b, {
+              }), (0, dX.jsx)(OL.e, {
                 surface: "social_menu",
                 prefetchOnMount: !0
               })]
-            }), iJ.length > 0 && (0, hJ.jsxs)("div", {
+            }), cX.length > 0 && (0, dX.jsxs)("div", {
               className: "SocialMenuBox SocialMenuInvites",
-              children: [(0, hJ.jsx)(YF.c, {
-                label: JJ("socialBar:invites"),
-                meta: iJ.length
-              }), iJ.map((ZJ => (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(lL.c, {
+                label: XX("socialBar:invites"),
+                meta: cX.length
+              }), cX.map((RX => (0, dX.jsxs)("div", {
                 className: "SocialMenuInvite",
-                children: [(0, hJ.jsx)("div", {
+                children: [(0, dX.jsx)("div", {
                   className: "SocialMenuInviteIcon",
-                  children: (0, hJ.jsx)(KF.d, {
-                    invite: ZJ
+                  children: (0, dX.jsx)(IL.e, {
+                    invite: RX
                   })
-                }), (0, hJ.jsx)("div", {
+                }), (0, dX.jsx)("div", {
                   className: "SocialMenuInviteText",
-                  children: (0, hJ.jsx)(KF.h, {
-                    invite: ZJ
+                  children: (0, dX.jsx)(IL.g, {
+                    invite: RX
                   })
-                }), (0, hJ.jsx)(FJ.o, {
+                }), (0, dX.jsx)(LX.n, {
                   className: "SocialMenuInviteJoin SmallTextLight",
                   onClick: () => {
-                    (0, lF.g)(ZJ)
+                    (0, wL.d)(RX)
                   },
                   analyticsClick: {
                     id: "social.accept_invite",
-                    value: `social_menu:${ZJ.destination.kind}`
+                    value: `social_menu:${RX.destination.kind}`
                   },
-                  children: JJ("general:join")
-                }), (0, hJ.jsx)(RZ.e, {
-                  tooltipInner: (0, hJ.jsx)(hJ.Fragment, {
-                    children: JJ("general:decline")
+                  children: XX("general:join")
+                }), (0, dX.jsx)(PR.e, {
+                  tooltipInner: (0, dX.jsx)(dX.Fragment, {
+                    children: XX("general:decline")
                   }),
                   delayShow: 0,
-                  children: (0, hJ.jsx)(FJ.i, {
+                  children: (0, dX.jsx)(LX.h, {
                     className: "SocialMenuInviteDecline",
-                    padDefaultFocus: "invite" === (null === RJ || void 0 === RJ ? void 0 : RJ.kind) && RJ.inviteId === ZJ.id,
+                    padDefaultFocus: "invite" === (null === PX || void 0 === PX ? void 0 : PX.kind) && PX.inviteId === RX.id,
                     onClick: () => {
-                      mJ.e.declineInvite(ZJ.id)
+                      sX.e.declineInvite(RX.id)
                     },
                     analyticsClick: {
                       id: "social.decline_invite",
-                      value: `social_menu:${ZJ.destination.kind}`
+                      value: `social_menu:${RX.destination.kind}`
                     },
-                    children: (0, hJ.jsx)(PJ.e, {
+                    children: (0, dX.jsx)(oX.c, {
                       name: "xmark"
                     })
                   })
                 })]
-              }, ZJ.id)))]
-            }), (0, hJ.jsxs)("div", {
-              className: nJ()("SocialMenuBox SocialMenuRequests", {
-                SocialMenuBoxEmpty: !cJ && 0 === xJ.length
+              }, RX.id)))]
+            }), (0, dX.jsxs)("div", {
+              className: nX()("SocialMenuBox SocialMenuRequests", {
+                SocialMenuBoxEmpty: !CX && 0 === iX.length
               }),
-              children: [(0, hJ.jsx)(YF.c, {
-                label: (0, hJ.jsxs)(hJ.Fragment, {
-                  children: [(0, hJ.jsx)(PJ.e, {
-                    name: yF.e
-                  }), " ", JJ("socialBar:requests")]
+              children: [(0, dX.jsx)(lL.c, {
+                label: (0, dX.jsxs)(dX.Fragment, {
+                  children: [(0, dX.jsx)(oX.c, {
+                    name: sL.d
+                  }), " ", XX("socialBar:requests")]
                 }),
-                meta: (0, hJ.jsxs)(hJ.Fragment, {
-                  children: [xJ.length, xJ.length === CZ.s && (0, hJ.jsx)("span", {
+                meta: (0, dX.jsxs)(dX.Fragment, {
+                  children: [iX.length, iX.length === GR.o && (0, dX.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: JJ("socialBar:limitReached")
+                    children: XX("socialBar:limitReached")
                   })]
                 })
-              }), cJ && (0, hJ.jsx)("div", {
+              }), CX && (0, dX.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, hJ.jsx)(LJ.d, {})
-              }), !cJ && 0 === xJ.length && (0, hJ.jsx)("div", {
+                children: (0, dX.jsx)(SX.c, {})
+              }), !CX && 0 === iX.length && (0, dX.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: JJ("socialBar:noFriendRequests")
-              }), !cJ && xJ.length > 0 && (0, hJ.jsx)("div", {
+                children: XX("socialBar:noFriendRequests")
+              }), !CX && iX.length > 0 && (0, dX.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, hJ.jsx)(pn.e, {
+                children: (0, dX.jsx)(Qn.b, {
                   lazyLoadedClassName: "SocialMenuRequestsLazy",
-                  observerUpdateDeps: [xJ],
-                  children: xJ.map(((ZJ, cJ) => {
-                    const eJ = jJ.get(ZJ.name);
-                    return (0, hJ.jsxs)(MF.d, {
-                      playerSocialPreview: ZJ,
-                      zIndex: xJ.length - cJ,
-                      padDefaultFocus: (0, BF.h)(RJ, ZJ.name, cJ),
-                      status: eJ && (0, hJ.jsx)(uF.d, {
-                        gameNameWithVariation: eJ.gameNameWithVariation,
-                        isPrivateLobby: eJ.isPrivateLobby
+                  observerUpdateDeps: [iX],
+                  children: iX.map(((RX, CX) => {
+                    const fX = TX.get(RX.name);
+                    return (0, dX.jsxs)(qL.g, {
+                      playerSocialPreview: RX,
+                      zIndex: iX.length - CX,
+                      padDefaultFocus: (0, gL.h)(PX, RX.name, CX),
+                      status: fX && (0, dX.jsx)(YL.b, {
+                        gameNameWithVariation: fX.gameNameWithVariation,
+                        isPrivateLobby: fX.isPrivateLobby
                       }),
-                      children: [(0, hJ.jsx)(RZ.e, {
-                        tooltipInner: (0, hJ.jsx)(hJ.Fragment, {
-                          children: JJ("general:accept")
+                      children: [(0, dX.jsx)(PR.e, {
+                        tooltipInner: (0, dX.jsx)(dX.Fragment, {
+                          children: XX("general:accept")
                         }),
                         delayShow: 0,
-                        children: (0, hJ.jsx)(FJ.e, {
+                        children: (0, dX.jsx)(LX.d, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            tJ((0, BF.f)(gJ, cJ)), (0, NF.e)(ZJ.name, !0, {
+                            NX((0, gL.e)(eX, CX)), (0, HL.h)(RX.name, !0, {
                               source: "social_menu",
                               announceFriend: !1
                             })
@@ -9794,19 +9794,19 @@ export const modules = {
                             id: "social.accept_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, hJ.jsx)(PJ.e, {
+                          children: (0, dX.jsx)(oX.c, {
                             name: "check"
                           })
                         })
-                      }), (0, hJ.jsx)(RZ.e, {
-                        tooltipInner: (0, hJ.jsx)(hJ.Fragment, {
-                          children: JJ("general:decline")
+                      }), (0, dX.jsx)(PR.e, {
+                        tooltipInner: (0, dX.jsx)(dX.Fragment, {
+                          children: XX("general:decline")
                         }),
                         delayShow: 0,
-                        children: (0, hJ.jsx)(FJ.i, {
+                        children: (0, dX.jsx)(LX.h, {
                           className: "FriendRequestButton",
                           onClick: () => {
-                            tJ((0, BF.f)(gJ, cJ)), (0, NF.e)(ZJ.name, !1, {
+                            NX((0, gL.e)(eX, CX)), (0, HL.h)(RX.name, !1, {
                               source: "social_menu"
                             })
                           },
@@ -9814,62 +9814,62 @@ export const modules = {
                             id: "social.decline_friend_request",
                             value: "social_menu"
                           },
-                          children: (0, hJ.jsx)(PJ.e, {
+                          children: (0, dX.jsx)(oX.c, {
                             name: "xmark"
                           })
                         })
                       })]
-                    }, `${ZJ.name}_${ZJ.isError}`)
+                    }, `${RX.name}_${RX.isError}`)
                   }))
                 })
               })]
-            }), (0, hJ.jsx)(uF.j, {})]
-          }), (0, hJ.jsxs)("div", {
+            }), (0, dX.jsx)(YL.h, {})]
+          }), (0, dX.jsxs)("div", {
             className: "SocialMenuColumn",
-            children: [(0, hJ.jsxs)("div", {
+            children: [(0, dX.jsxs)("div", {
               className: "SocialMenuBox SocialMenuParty",
-              children: [(0, hJ.jsx)(YF.c, {
-                label: JJ("socialBar:party")
-              }), (0, hJ.jsx)(dF.d, {})]
-            }), (0, hJ.jsxs)("div", {
+              children: [(0, dX.jsx)(lL.c, {
+                label: XX("socialBar:party")
+              }), (0, dX.jsx)(KL.c, {})]
+            }), (0, dX.jsxs)("div", {
               className: "SocialMenuBox SocialMenuFriends",
-              children: [(0, hJ.jsx)(YF.c, {
-                label: (0, hJ.jsxs)(hJ.Fragment, {
-                  children: [(0, hJ.jsx)(PJ.e, {
-                    name: yF.c
-                  }), " ", JJ("socialBar:friends")]
+              children: [(0, dX.jsx)(lL.c, {
+                label: (0, dX.jsxs)(dX.Fragment, {
+                  children: [(0, dX.jsx)(oX.c, {
+                    name: sL.c
+                  }), " ", XX("socialBar:friends")]
                 }),
-                meta: (0, hJ.jsxs)(hJ.Fragment, {
-                  children: [sJ.length, sJ.length >= (0, CZ.e)(SJ.getPlayerRanks()) && (0, hJ.jsx)("span", {
+                meta: (0, dX.jsxs)(dX.Fragment, {
+                  children: [aX.length, aX.length >= (0, GR.c)(hX.getPlayerRanks()) && (0, dX.jsx)("span", {
                     className: "SocialSectionTitleLimit",
-                    children: JJ("socialBar:limitReached")
+                    children: XX("socialBar:limitReached")
                   })]
                 })
-              }), cJ && (0, hJ.jsx)("div", {
+              }), CX && (0, dX.jsx)("div", {
                 className: "SocialMenuLoading",
-                children: (0, hJ.jsx)(LJ.d, {})
-              }), !cJ && 0 === sJ.length && (0, hJ.jsx)("div", {
+                children: (0, dX.jsx)(SX.c, {})
+              }), !CX && 0 === aX.length && (0, dX.jsx)("div", {
                 className: "SocialMenuEmpty",
-                children: JJ("socialBar:noFriends")
-              }), !cJ && sJ.length > 0 && (0, hJ.jsx)("div", {
+                children: XX("socialBar:noFriends")
+              }), !CX && aX.length > 0 && (0, dX.jsx)("div", {
                 className: "PlayerRows",
-                children: (0, hJ.jsx)(pn.e, {
+                children: (0, dX.jsx)(Qn.b, {
                   lazyLoadedClassName: "SocialMenuFriendsLazy",
-                  observerUpdateDeps: [sJ],
-                  children: sJ.map(((JJ, cJ) => (0, hJ.jsx)(MF.d, {
-                    playerSocialPreview: JJ,
+                  observerUpdateDeps: [aX],
+                  children: aX.map(((XX, CX) => (0, dX.jsx)(qL.g, {
+                    playerSocialPreview: XX,
                     isFriend: !0,
                     hideFriendBadge: !0,
-                    onFriendRemoved: JJ => {
-                      mJ.e.removeFriendFromState(JJ)
+                    onFriendRemoved: XX => {
+                      sX.e.removeFriendFromState(XX)
                     },
-                    zIndex: sJ.length - cJ,
-                    children: (0, hJ.jsx)(MF.c, {
-                      friend: JJ,
-                      followsLeader: ZJ,
+                    zIndex: aX.length - CX,
+                    children: (0, dX.jsx)(qL.e, {
+                      friend: XX,
+                      followsLeader: RX,
                       analyticsSurface: "social_menu"
                     })
-                  }, `${JJ.name}_${JJ.isError}`)))
+                  }, `${XX.name}_${XX.isError}`)))
                 })
               })]
             })]
@@ -9877,834 +9877,834 @@ export const modules = {
         })
       })
     }
-    var fF = cJ(3659),
-      XF = cJ(4953),
-      UF = cJ(1986),
-      TF = cJ(4946),
-      oF = cJ(4955);
+    var rL = CX(3615),
+      Xc = CX(4850),
+      Rc = CX(2051),
+      Cc = CX(4846),
+      fc = CX(4854);
 
-    function Ji(JJ) {
+    function ac(XX) {
       let {
-        count: ZJ,
-        claiming: cJ
-      } = JJ;
+        count: RX,
+        claiming: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return 0 === ZJ ? null : (0, hJ.jsx)(FJ.o, {
+        t: fX
+      } = (0, AX.E)();
+      return 0 === RX ? null : (0, dX.jsx)(LX.n, {
         className: "SeasonPassClaimAllButton",
-        loading: cJ,
+        loading: CX,
         onClick: () => {
-          XF.f.claimAll().catch((JJ => {
-            console.error("Failed to claim all season pass rewards", JJ)
+          Xc.h.claimAll().catch((XX => {
+            console.error("Failed to claim all season pass rewards", XX)
           }))
         },
-        children: eJ("seasonPass:claimAll", {
-          count: ZJ
+        children: fX("seasonPass:claimAll", {
+          count: RX
         })
       })
     }
 
-    function Zi(JJ) {
+    function nc(XX) {
       let {
-        view: ZJ,
-        claiming: cJ
-      } = JJ;
+        view: RX,
+        claiming: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)(), {
-        userContext: sJ
-      } = (0, CJ.b)(), {
-        config: nJ,
-        state: xJ,
-        tier: FJ,
-        xpIntoTier: iJ,
-        xpForNextTier: SJ
-      } = ZJ, RJ = Date.now(), tJ = (0, oF.j)(ZJ, RJ), gJ = FJ >= nJ.tierCount, pJ = tJ && !gJ && SJ > 0, qJ = SJ > 0 && !gJ ? Math.min(100, iJ / SJ * 100) : 100, jJ = xJ.xpToday >= nJ.maxXpPerDay, IJ = null !== ZJ.xpBoost && ZJ.xpBoost.endsAtMs > RJ && !jJ ? ZJ.xpBoost : null;
-      return (0, hJ.jsxs)("header", {
+        t: fX
+      } = (0, AX.E)(), {
+        userContext: aX
+      } = (0, GX.e)(), {
+        config: nX,
+        state: iX,
+        tier: LX,
+        xpIntoTier: cX,
+        xpForNextTier: hX
+      } = RX, PX = Date.now(), NX = (0, fc.i)(RX, PX), eX = LX >= nX.tierCount, bX = NX && !eX && hX > 0, QX = hX > 0 && !eX ? Math.min(100, cX / hX * 100) : 100, TX = iX.xpToday >= nX.maxXpPerDay, uX = null !== RX.xpBoost && RX.xpBoost.endsAtMs > PX && !TX ? RX.xpBoost : null;
+      return (0, dX.jsxs)("header", {
         className: "SeasonPassHeader",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "SeasonPassHeaderTitleBlock",
-          children: (0, hJ.jsx)("h1", {
+          children: (0, dX.jsx)("h1", {
             className: "SeasonPassHeaderTitle",
-            children: eJ("seasonPass:title", {
-              season: xJ.seasonNumber
+            children: fX("seasonPass:title", {
+              season: iX.seasonNumber
             })
           })
-        }), (0, hJ.jsxs)("div", {
+        }), (0, dX.jsxs)("div", {
           className: "SeasonPassHeaderProgress",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "SeasonPassHeaderProgressRow",
-            children: [(0, hJ.jsx)("span", {
+            children: [(0, dX.jsx)("span", {
               className: "SeasonPassHeaderTierBadge",
-              title: eJ("seasonPass:tier"),
-              "aria-label": `${eJ("seasonPass:tier")} ${FJ}`,
-              children: FJ
-            }), (0, hJ.jsxs)("div", {
+              title: fX("seasonPass:tier"),
+              "aria-label": `${fX("seasonPass:tier")} ${LX}`,
+              children: LX
+            }), (0, dX.jsxs)("div", {
               className: "SeasonPassHeaderBar",
               role: "progressbar",
               "aria-valuemin": 0,
               "aria-valuemax": 100,
-              "aria-valuenow": Math.round(qJ),
-              children: [(0, hJ.jsx)("div", {
+              "aria-valuenow": Math.round(QX),
+              children: [(0, dX.jsx)("div", {
                 className: "SeasonPassHeaderBarFill",
                 style: {
-                  width: `${qJ}%`
+                  width: `${QX}%`
                 }
-              }), (0, hJ.jsxs)("span", {
+              }), (0, dX.jsxs)("span", {
                 className: "SeasonPassHeaderBarText SmallTextBold",
-                children: [gJ && eJ("seasonPass:passComplete"), pJ && eJ("seasonPass:xpProgress", {
-                  xp: iJ,
-                  xpForNextTier: SJ
+                children: [eX && fX("seasonPass:passComplete"), bX && fX("seasonPass:xpProgress", {
+                  xp: cX,
+                  xpForNextTier: hX
                 })]
               })]
-            }), pJ && (0, hJ.jsxs)(hJ.Fragment, {
-              children: [(0, hJ.jsx)(PJ.e, {
+            }), bX && (0, dX.jsxs)(dX.Fragment, {
+              children: [(0, dX.jsx)(oX.c, {
                 className: "SeasonPassHeaderNextArrow",
                 name: "caret-right"
-              }), (0, hJ.jsx)("span", {
+              }), (0, dX.jsx)("span", {
                 className: "SeasonPassHeaderNextTier",
-                children: FJ + 1
+                children: LX + 1
               })]
             })]
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "SeasonPassHeaderFootnotes",
-            children: [(0, hJ.jsxs)("span", {
+            children: [(0, dX.jsxs)("span", {
               className: "SeasonPassHeaderTimeLeft",
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "hourglass"
-              }), " ", tJ ? eJ("seasonPass:endsIn", {
-                time: (0, TF.e)((ZJ.endsAtMs - RJ) / 6e4)
-              }) : (0, lP.b)(ZJ.claimEndsAtMs, eJ, RJ)]
-            }), tJ && !gJ && (0, hJ.jsx)("span", {
-              className: jJ ? "SeasonPassHeaderDailyCapped" : "SeasonPassHeaderDaily",
-              children: jJ ? eJ("seasonPass:dailyCapReached") : eJ("seasonPass:dailyXp", {
-                xp: xJ.xpToday,
-                cap: nJ.maxXpPerDay
+              }), " ", NX ? fX("seasonPass:endsIn", {
+                time: (0, Cc.b)((RX.endsAtMs - PX) / 6e4)
+              }) : (0, Do.b)(RX.claimEndsAtMs, fX, PX)]
+            }), NX && !eX && (0, dX.jsx)("span", {
+              className: TX ? "SeasonPassHeaderDailyCapped" : "SeasonPassHeaderDaily",
+              children: TX ? fX("seasonPass:dailyCapReached") : fX("seasonPass:dailyXp", {
+                xp: iX.xpToday,
+                cap: nX.maxXpPerDay
               })
-            }), tJ && !gJ && IJ && (0, hJ.jsxs)("span", {
+            }), NX && !eX && uX && (0, dX.jsxs)("span", {
               className: "SeasonPassHeaderBoost",
-              children: [(0, hJ.jsx)(PJ.e, {
+              children: [(0, dX.jsx)(oX.c, {
                 name: "angles-up"
-              }), " ", eJ("seasonPass:xpBoostActive", {
-                multiplier: IJ.multiplier,
-                time: (0, TF.e)(Math.ceil((IJ.endsAtMs - RJ) / 6e4))
+              }), " ", fX("seasonPass:xpBoostActive", {
+                multiplier: uX.multiplier,
+                time: (0, Cc.b)(Math.ceil((uX.endsAtMs - PX) / 6e4))
               })]
-            }), tJ && !gJ && !jJ && !IJ && (0, hJ.jsx)("span", {
+            }), NX && !eX && !TX && !uX && (0, dX.jsx)("span", {
               className: "SeasonPassHeaderHint",
-              children: eJ("seasonPass:playToEarn")
-            }), sJ.type === UF.c.ANONYMOUS && (0, hJ.jsx)("span", {
+              children: fX("seasonPass:playToEarn")
+            }), aX.type === Rc.e.ANONYMOUS && (0, dX.jsx)("span", {
               className: "SeasonPassHeaderGuest",
-              children: eJ("seasonPass:logInToKeep")
+              children: fX("seasonPass:logInToKeep")
             })]
           })]
-        }), (0, hJ.jsx)(Ji, {
-          count: ZJ.claimable.length,
-          claiming: cJ
+        }), (0, dX.jsx)(ac, {
+          count: RX.claimable.length,
+          claiming: CX
         })]
       })
     }
-    var ci = cJ(4392),
-      ei = cJ(4400);
+    var Ac = CX(4305),
+      oc = CX(4311);
 
-    function si(JJ) {
-      return null !== (0, lP.v)(JJ) || null !== (0, lP.o)(JJ)
+    function ic(XX) {
+      return null !== (0, Do.m)(XX) || null !== (0, Do.i)(XX)
     }
-    let ni = null;
+    let Lc = null;
 
-    function Wi() {
-      var JJ;
-      null === (JJ = ni) || void 0 === JJ || JJ.tearDownNotification()
+    function cc() {
+      var XX;
+      null === (XX = Lc) || void 0 === XX || XX.tearDownNotification()
     }
 
-    function Pi(JJ) {
+    function dc(XX) {
       let {
-        reward: ZJ
-      } = JJ;
+        reward: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)(), {
-        userContext: eJ
-      } = (0, CJ.b)(), sJ = (0, lP.v)(ZJ);
-      return (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)(), {
+        userContext: fX
+      } = (0, GX.e)(), aX = (0, Do.m)(RX);
+      return (0, dX.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, hJ.jsx)("div", {
+        children: [(0, dX.jsx)("div", {
           className: "PromptGenericPopupTitle SmallTextBold",
-          children: (0, lP.h)(ZJ, cJ)
-        }), null !== sJ && (0, hJ.jsx)("div", {
+          children: (0, Do.d)(RX, CX)
+        }), null !== aX && (0, dX.jsx)("div", {
           className: "SeasonPassRewardPreviewProfileEffect",
-          children: (0, hJ.jsx)(ci.d, {
-            profileEffect: sJ,
-            name: eJ.getPlayerName(),
-            cosmetics: eJ.getPlayerCosmetics()
+          children: (0, dX.jsx)(Ac.c, {
+            profileEffect: aX,
+            name: fX.getPlayerName(),
+            cosmetics: fX.getPlayerCosmetics()
           })
-        }), null === sJ && (0, hJ.jsx)(xi, {
-          reward: ZJ
+        }), null === aX && (0, dX.jsx)(hc, {
+          reward: RX
         })]
       })
     }
 
-    function xi(JJ) {
+    function hc(XX) {
       let {
-        reward: ZJ
-      } = JJ;
+        reward: RX
+      } = XX;
       const {
-        userContext: cJ
-      } = (0, CJ.b)(), sJ = (0, eJ.useRef)(null), {
-        previewEmote: nJ,
-        playEmote: WJ
-      } = (0, ei.d)(), PJ = (0, eJ.useMemo)((() => (0, lP.o)(ZJ)), [ZJ]), xJ = PJ.emote;
-      return (0, hJ.jsx)("div", {
+        userContext: CX
+      } = (0, GX.e)(), aX = (0, fX.useRef)(null), {
+        previewEmote: nX,
+        playEmote: AX
+      } = (0, oc.c)(), oX = (0, fX.useMemo)((() => (0, Do.i)(RX)), [RX]), iX = oX.emote;
+      return (0, dX.jsx)("div", {
         className: "SeasonPassRewardPreviewCharacter",
-        children: (0, hJ.jsx)(eJ.Suspense, {
-          fallback: (0, hJ.jsx)(LJ.d, {}),
-          children: (0, hJ.jsx)(AP.d, {
-            ref: sJ,
+        children: (0, dX.jsx)(fX.Suspense, {
+          fallback: (0, dX.jsx)(SX.c, {}),
+          children: (0, dX.jsx)(Wo.b, {
+            ref: aX,
             framing: "store",
-            forcedCosmetics: PJ.cosmetics,
-            LP: nJ.id,
-            emotePlaySeq: nJ.seq,
+            forcedCosmetics: oX.cosmetics,
+            Qo: nX.id,
+            emotePlaySeq: nX.seq,
             onReady: () => {
-              var JJ, ZJ;
-              null === (JJ = sJ.current) || void 0 === JJ || JJ.resetCamera(), null === (ZJ = sJ.current) || void 0 === ZJ || ZJ.setAllCosmetics(cJ.getPlayerCosmetics())
+              var XX, RX;
+              null === (XX = aX.current) || void 0 === XX || XX.resetCamera(), null === (RX = aX.current) || void 0 === RX || RX.setAllCosmetics(CX.getPlayerCosmetics())
             },
             onDrawn: () => {
-              null !== xJ && WJ(xJ)
+              null !== iX && AX(iX)
             }
           })
         })
       })
     }
 
-    function Fi(JJ) {
+    function Pc(XX) {
       let {
-        waitingCount: ZJ
-      } = JJ;
+        waitingCount: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, WJ.y)();
-      return (0, yJ.usePurchasesAllowed)() ? (0, hJ.jsxs)("div", {
+        t: CX
+      } = (0, AX.E)();
+      return (0, DX.usePurchasesAllowed)() ? (0, dX.jsxs)("div", {
         className: "SeasonPassHyperUpsell",
-        children: [ZJ > 0 && (0, hJ.jsx)("span", {
+        children: [RX > 0 && (0, dX.jsx)("span", {
           className: "SeasonPassHyperUpsellText",
-          children: 1 === ZJ ? cJ("seasonPass:hyperRewardWaiting") : cJ("seasonPass:hyperRewardsWaiting", {
-            count: ZJ
+          children: 1 === RX ? CX("seasonPass:hyperRewardWaiting") : CX("seasonPass:hyperRewardsWaiting", {
+            count: RX
           })
-        }), (0, hJ.jsxs)("span", {
+        }), (0, dX.jsxs)("span", {
           className: "SeasonPassHyperUpsellButtonWrapper",
-          children: [(0, hJ.jsxs)(FJ.y, {
+          children: [(0, dX.jsxs)(LX.t, {
             className: "SeasonPassHyperUpsellButton",
             onClick: () => {
-              (0, xZ.h)({
+              (0, iR.p)({
                 mode: "self",
                 source: "seasonPass",
                 openItem: "superRank"
               })
             },
-            children: [(0, hJ.jsx)(OJ.e, {}), " ", cJ("homePage:getHyperRank")]
-          }), ZJ > 0 && (0, hJ.jsx)("span", {
+            children: [(0, dX.jsx)(KX.c, {}), " ", CX("homePage:getHyperRank")]
+          }), RX > 0 && (0, dX.jsx)("span", {
             className: "SeasonPassHyperUpsellCount",
-            children: ZJ
+            children: RX
           })]
         })]
       }) : null
     }
-    var ii = cJ(35538);
+    var Gc = CX(35573);
 
-    function Si(JJ) {
+    function Nc(XX) {
       let {
-        stub: ZJ,
-        name: cJ
-      } = JJ;
+        stub: RX,
+        name: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, WJ.y)();
-      return (0, hJ.jsxs)("span", {
+        t: fX
+      } = (0, AX.E)();
+      return (0, dX.jsxs)("span", {
         className: "SeasonPassTrackLabelName",
-        children: [(0, hJ.jsx)("span", {
+        children: [(0, dX.jsx)("span", {
           className: "SeasonPassTicketStub",
-          children: ZJ
-        }), (0, hJ.jsxs)("span", {
+          children: RX
+        }), (0, dX.jsxs)("span", {
           className: "SeasonPassTicketBody",
-          children: [(0, hJ.jsx)("span", {
+          children: [(0, dX.jsx)("span", {
             className: "SeasonPassTicketPass",
-            children: eJ("seasonPass:trackTicketPass")
-          }), (0, hJ.jsx)("span", {
+            children: fX("seasonPass:trackTicketPass")
+          }), (0, dX.jsx)("span", {
             className: "SeasonPassTicketName",
-            children: cJ
+            children: CX
           })]
         })]
       })
     }
 
-    function Ri(JJ) {
-      var ZJ, cJ;
+    function ec(XX) {
+      var RX, CX;
       let {
-        view: sJ,
-        claimingKeys: nJ,
-        hyperWaitingCount: xJ,
-        onClaim: FJ
-      } = JJ;
+        view: aX,
+        claimingKeys: nX,
+        hyperWaitingCount: iX,
+        onClaim: LX
+      } = XX;
       const {
-        t: iJ
-      } = (0, WJ.y)(), SJ = (0, eJ.useRef)(null), {
-        config: RJ,
-        tier: CJ,
-        xpIntoTier: tJ,
-        xpForNextTier: gJ,
-        state: pJ
-      } = sJ, qJ = (0, oF.j)(sJ), jJ = (0, eJ.useRef)(!1), IJ = null !== (ZJ = null === (cJ = sJ.claimable[0]) || void 0 === cJ ? void 0 : cJ.tier) && void 0 !== ZJ ? ZJ : Math.min(CJ + 1, RJ.tierCount);
-      (0, eJ.useLayoutEffect)((() => {
-        if (jJ.current) return;
-        const JJ = SJ.current,
-          ZJ = JJ.querySelector(`[data-tier="${IJ}"]`).getBoundingClientRect(),
-          cJ = JJ.getBoundingClientRect();
-        JJ.scrollLeft += ZJ.left - cJ.left - .3 * JJ.clientWidth, JJ.scrollTop += ZJ.top - cJ.top - .3 * JJ.clientHeight
-      }), [IJ]), (0, eJ.useEffect)((() => {
-        const JJ = SJ.current;
+        t: cX
+      } = (0, AX.E)(), hX = (0, fX.useRef)(null), {
+        config: PX,
+        tier: GX,
+        xpIntoTier: NX,
+        xpForNextTier: eX,
+        state: bX
+      } = aX, QX = (0, fc.i)(aX), TX = (0, fX.useRef)(!1), uX = null !== (RX = null === (CX = aX.claimable[0]) || void 0 === CX ? void 0 : CX.tier) && void 0 !== RX ? RX : Math.min(GX + 1, PX.tierCount);
+      (0, fX.useLayoutEffect)((() => {
+        if (TX.current) return;
+        const XX = hX.current,
+          RX = XX.querySelector(`[data-tier="${uX}"]`).getBoundingClientRect(),
+          CX = XX.getBoundingClientRect();
+        XX.scrollLeft += RX.left - CX.left - .3 * XX.clientWidth, XX.scrollTop += RX.top - CX.top - .3 * XX.clientHeight
+      }), [uX]), (0, fX.useEffect)((() => {
+        const XX = hX.current;
 
-        function ZJ(ZJ) {
-          jJ.current = !0, Math.abs(ZJ.deltaY) <= Math.abs(ZJ.deltaX) || JJ.scrollWidth <= JJ.clientWidth || (ZJ.preventDefault(), JJ.scrollLeft += ZJ.deltaY)
+        function RX(RX) {
+          TX.current = !0, Math.abs(RX.deltaY) <= Math.abs(RX.deltaX) || XX.scrollWidth <= XX.clientWidth || (RX.preventDefault(), XX.scrollLeft += RX.deltaY)
         }
-        return JJ.addEventListener("wheel", ZJ, {
+        return XX.addEventListener("wheel", RX, {
           passive: !1
         }), () => {
-          JJ.removeEventListener("wheel", ZJ)
+          XX.removeEventListener("wheel", RX)
         }
       }), []);
-      const wJ = gJ > 0 ? tJ / gJ : 1;
-      return (0, hJ.jsxs)("div", {
+      const jX = eX > 0 ? NX / eX : 1;
+      return (0, dX.jsxs)("div", {
         className: "SeasonPassTrack",
-        children: [(0, hJ.jsxs)("div", {
+        children: [(0, dX.jsxs)("div", {
           className: "SeasonPassTrackLabels",
-          children: [(0, hJ.jsxs)("div", {
+          children: [(0, dX.jsxs)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelHyper",
-            children: [(0, hJ.jsx)(Si, {
-              stub: (0, hJ.jsx)(OJ.e, {}),
-              name: iJ("seasonPass:hyperTrack")
-            }), !pJ.hasHyperRank && (0, hJ.jsx)(Fi, {
-              waitingCount: xJ
+            children: [(0, dX.jsx)(Nc, {
+              stub: (0, dX.jsx)(KX.c, {}),
+              name: cX("seasonPass:hyperTrack")
+            }), !bX.hasHyperRank && (0, dX.jsx)(Pc, {
+              waitingCount: iX
             })]
-          }), (0, hJ.jsxs)("div", {
+          }), (0, dX.jsxs)("div", {
             className: "SeasonPassTrackLabel SeasonPassTrackLabelFree",
-            children: [(0, hJ.jsx)(Si, {
-              stub: (0, hJ.jsx)(PJ.e, {
+            children: [(0, dX.jsx)(Nc, {
+              stub: (0, dX.jsx)(oX.c, {
                 name: "star"
               }),
-              name: iJ("seasonPass:freeTrack")
-            }), (0, hJ.jsx)("span", {
+              name: cX("seasonPass:freeTrack")
+            }), (0, dX.jsx)("span", {
               className: "SeasonPassTrackLabelHint",
-              children: iJ("seasonPass:freeTrackHint")
+              children: cX("seasonPass:freeTrackHint")
             })]
           })]
-        }), (0, hJ.jsx)("div", {
+        }), (0, dX.jsx)("div", {
           className: "SeasonPassTrackScroller",
-          ref: SJ,
+          ref: hX,
           onPointerDown: () => {
-            jJ.current = !0
+            TX.current = !0
           },
-          children: (0, hJ.jsx)("div", {
+          children: (0, dX.jsx)("div", {
             className: "SeasonPassTrackRow",
-            children: RJ.tiers.map((JJ => {
-              const ZJ = JJ.tier,
-                cJ = function(JJ, ZJ, cJ) {
-                  if (JJ <= ZJ) return "reached";
-                  return cJ && JJ === ZJ + 1 ? "earning" : "locked"
-                }(ZJ, CJ, qJ),
-                eJ = "earning" === cJ;
-              return (0, hJ.jsx)(Ci, {
-                tierRewards: JJ,
-                nodeState: cJ,
-                progress: eJ ? wJ : 0,
-                freeState: sJ.tileState({
-                  tier: ZJ,
+            children: PX.tiers.map((XX => {
+              const RX = XX.tier,
+                CX = function(XX, RX, CX) {
+                  if (XX <= RX) return "reached";
+                  return CX && XX === RX + 1 ? "earning" : "locked"
+                }(RX, GX, QX),
+                fX = "earning" === CX;
+              return (0, dX.jsx)(bc, {
+                tierRewards: XX,
+                nodeState: CX,
+                progress: fX ? jX : 0,
+                freeState: aX.tileState({
+                  tier: RX,
                   track: "free"
                 }),
-                hyperState: sJ.tileState({
-                  tier: ZJ,
+                hyperState: aX.tileState({
+                  tier: RX,
                   track: "hyper"
                 }),
-                freeClaiming: nJ.has((0, oF.k)({
-                  tier: ZJ,
+                freeClaiming: nX.has((0, fc.l)({
+                  tier: RX,
                   track: "free"
                 })),
-                hyperClaiming: nJ.has((0, oF.k)({
-                  tier: ZJ,
+                hyperClaiming: nX.has((0, fc.l)({
+                  tier: RX,
                   track: "hyper"
                 })),
-                hasHyperRank: pJ.hasHyperRank,
-                onClaim: FJ
-              }, ZJ)
+                hasHyperRank: bX.hasHyperRank,
+                onClaim: LX
+              }, RX)
             }))
           })
         })]
       })
     }
-    const Ci = (0, eJ.memo)((function(JJ) {
+    const bc = (0, fX.memo)((function(XX) {
       let {
-        tierRewards: ZJ,
-        nodeState: cJ,
-        progress: eJ,
-        freeState: sJ,
-        hyperState: WJ,
-        freeClaiming: PJ,
-        hyperClaiming: xJ,
-        hasHyperRank: FJ,
-        onClaim: iJ
-      } = JJ;
+        tierRewards: RX,
+        nodeState: CX,
+        progress: fX,
+        freeState: aX,
+        hyperState: AX,
+        freeClaiming: oX,
+        hyperClaiming: iX,
+        hasHyperRank: LX,
+        onClaim: cX
+      } = XX;
       const {
-        tier: SJ
-      } = ZJ;
-      return (0, hJ.jsxs)("div", {
-        className: nJ()("SeasonPassTrackColumn", {
-          SeasonPassTrackColumnLocked: "reached" !== cJ
+        tier: hX
+      } = RX;
+      return (0, dX.jsxs)("div", {
+        className: nX()("SeasonPassTrackColumn", {
+          SeasonPassTrackColumnLocked: "reached" !== CX
         }),
-        "data-tier": SJ,
-        children: [(0, hJ.jsx)(ti, {
-          tier: SJ,
+        "data-tier": hX,
+        children: [(0, dX.jsx)(Qc, {
+          tier: hX,
           track: "hyper",
-          reward: ZJ.hyper,
-          tileState: WJ,
-          claiming: xJ,
-          padlock: !FJ && "claimed" !== WJ,
-          onClaim: iJ
-        }), (0, hJ.jsxs)("div", {
+          reward: RX.hyper,
+          tileState: AX,
+          claiming: iX,
+          padlock: !LX && "claimed" !== AX,
+          onClaim: cX
+        }), (0, dX.jsxs)("div", {
           className: "SeasonPassTrackRoad",
-          children: [(0, hJ.jsx)("span", {
-            className: nJ()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
-              SeasonPassTrackRoadFilled: "reached" === cJ
+          children: [(0, dX.jsx)("span", {
+            className: nX()("SeasonPassTrackRoadHalf SeasonPassTrackRoadLeft", {
+              SeasonPassTrackRoadFilled: "reached" === CX
             }),
-            children: "earning" === cJ && (0, hJ.jsx)("span", {
+            children: "earning" === CX && (0, dX.jsx)("span", {
               className: "SeasonPassTrackRoadProgress",
               style: {
-                "--seasonPassRoadProgress": 100 * eJ + "%"
+                "--seasonPassRoadProgress": 100 * fX + "%"
               }
             })
-          }), (0, hJ.jsx)("span", {
-            className: nJ()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
-              SeasonPassTrackRoadFilled: "reached" === cJ
+          }), (0, dX.jsx)("span", {
+            className: nX()("SeasonPassTrackRoadHalf SeasonPassTrackRoadRight", {
+              SeasonPassTrackRoadFilled: "reached" === CX
             })
-          }), (0, hJ.jsx)(ii.b, {
-            tier: SJ,
-            state: cJ,
-            progress: eJ
+          }), (0, dX.jsx)(Gc.c, {
+            tier: hX,
+            state: CX,
+            progress: fX
           })]
-        }), (0, hJ.jsx)(ti, {
-          tier: SJ,
+        }), (0, dX.jsx)(Qc, {
+          tier: hX,
           track: "free",
-          reward: ZJ.free,
-          tileState: sJ,
-          claiming: PJ,
+          reward: RX.free,
+          tileState: aX,
+          claiming: oX,
           padlock: !1,
-          onClaim: iJ
+          onClaim: cX
         })]
       })
     }));
 
-    function ti(JJ) {
+    function Qc(XX) {
       let {
-        tier: ZJ,
-        track: cJ,
-        reward: eJ,
-        tileState: sJ,
-        claiming: nJ,
-        padlock: WJ,
-        onClaim: PJ
-      } = JJ;
-      return eJ ? (0, hJ.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${cJ}`,
-        children: (0, hJ.jsx)(mP.g, {
-          reward: eJ,
-          tileState: sJ,
-          track: cJ,
+        tier: RX,
+        track: CX,
+        reward: fX,
+        tileState: aX,
+        claiming: nX,
+        padlock: AX,
+        onClaim: oX
+      } = XX;
+      return fX ? (0, dX.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${CX}`,
+        children: (0, dX.jsx)(go.d, {
+          reward: fX,
+          tileState: aX,
+          track: CX,
           size: "large",
           onClaim: () => {
-            PJ({
-              tier: ZJ,
-              track: cJ
+            oX({
+              tier: RX,
+              track: CX
             })
           },
-          claiming: nJ,
-          padlock: WJ,
-          onPreview: si(eJ) ? () => {
-            ! function(JJ) {
-              const ZJ = sZ.NotificationProvider.showCustomPopup({
-                body: (0, hJ.jsx)(Pi, {
-                  reward: JJ
+          claiming: nX,
+          padlock: AX,
+          onPreview: ic(fX) ? () => {
+            ! function(XX) {
+              const RX = aR.NotificationProvider.showCustomPopup({
+                body: (0, dX.jsx)(dc, {
+                  reward: XX
                 })
               });
-              ni = ZJ, ZJ.getResult().finally((() => {
-                ni === ZJ && (ni = null)
+              Lc = RX, RX.getResult().finally((() => {
+                Lc === RX && (Lc = null)
               }))
-            }(eJ)
+            }(fX)
           } : void 0
         })
-      }) : (0, hJ.jsx)("div", {
-        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${cJ}`
+      }) : (0, dX.jsx)("div", {
+        className: `SeasonPassTrackSlot SeasonPassTrackSlot-${CX}`
       })
     }
 
-    function gi(JJ) {
+    function Tc(XX) {
       let {
-        show: ZJ
-      } = JJ;
-      return ZJ ? (0, hJ.jsx)(qi, {}) : null
+        show: RX
+      } = XX;
+      return RX ? (0, dX.jsx)(uc, {}) : null
     }
 
-    function qi() {
+    function uc() {
       const {
-        t: JJ
-      } = (0, WJ.y)(), ZJ = (0, XF.i)();
-      return (0, eJ.useEffect)((() => Wi), []), (0, hJ.jsxs)("div", {
+        t: XX
+      } = (0, AX.E)(), RX = (0, Xc.i)();
+      return (0, fX.useEffect)((() => cc), []), (0, dX.jsxs)("div", {
         className: "SeasonPassScreen",
-        children: ["loading" === ZJ.status && (0, hJ.jsx)(LJ.d, {}), "error" === ZJ.status && (0, hJ.jsxs)("div", {
+        children: ["loading" === RX.status && (0, dX.jsx)(SX.c, {}), "error" === RX.status && (0, dX.jsxs)("div", {
           className: "SeasonPassScreenNotice",
-          children: [(0, hJ.jsx)("p", {
+          children: [(0, dX.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: JJ("seasonPass:errorLoad")
-          }), (0, hJ.jsx)(FJ.e, {
+            children: XX("seasonPass:errorLoad")
+          }), (0, dX.jsx)(LX.d, {
             className: "SeasonPassScreenRetry",
             onClick: () => {
-              XF.f.retry()
+              Xc.h.retry()
             },
-            children: JJ("seasonPass:retry")
+            children: XX("seasonPass:retry")
           })]
-        }), "noSeason" === ZJ.status && (0, hJ.jsx)("div", {
+        }), "noSeason" === RX.status && (0, dX.jsx)("div", {
           className: "SeasonPassScreenNotice",
-          children: (0, hJ.jsx)("p", {
+          children: (0, dX.jsx)("p", {
             className: "SeasonPassScreenMessage",
-            children: (0, lP.e)(JJ)
+            children: (0, Do.c)(XX)
           })
-        }), "loaded" === ZJ.status && (0, hJ.jsx)(ji, {
-          view: ZJ.view,
-          claimingKeys: ZJ.claimingKeys
+        }), "loaded" === RX.status && (0, dX.jsx)(jc, {
+          view: RX.view,
+          claimingKeys: RX.claimingKeys
         })]
       })
     }
 
-    function ji(JJ) {
+    function jc(XX) {
       let {
-        view: ZJ,
-        claimingKeys: cJ
-      } = JJ;
-      const eJ = ZJ.config.tiers.filter((JJ => "needsHyper" === ZJ.tileState({
-          tier: JJ.tier,
+        view: RX,
+        claimingKeys: CX
+      } = XX;
+      const fX = RX.config.tiers.filter((XX => "needsHyper" === RX.tileState({
+          tier: XX.tier,
           track: "hyper"
         }))).length,
-        sJ = cJ.size > 0;
-      return (0, hJ.jsxs)("div", {
+        aX = CX.size > 0;
+      return (0, dX.jsxs)("div", {
         className: "SeasonPassScreenLoaded",
-        children: [(0, hJ.jsx)(Zi, {
-          view: ZJ,
-          claiming: sJ
-        }), (0, hJ.jsx)(Ri, {
-          view: ZJ,
-          claimingKeys: cJ,
-          hyperWaitingCount: eJ,
-          onClaim: Ii
-        }), (0, hJ.jsxs)("div", {
+        children: [(0, dX.jsx)(nc, {
+          view: RX,
+          claiming: aX
+        }), (0, dX.jsx)(ec, {
+          view: RX,
+          claimingKeys: CX,
+          hyperWaitingCount: fX,
+          onClaim: Sc
+        }), (0, dX.jsxs)("div", {
           className: "SeasonPassScreenActions",
-          children: [(0, hJ.jsx)(Ji, {
-            count: ZJ.claimable.length,
-            claiming: sJ
-          }), !ZJ.state.hasHyperRank && (0, hJ.jsx)(Fi, {
-            waitingCount: eJ
+          children: [(0, dX.jsx)(ac, {
+            count: RX.claimable.length,
+            claiming: aX
+          }), !RX.state.hasHyperRank && (0, dX.jsx)(Pc, {
+            waitingCount: fX
           })]
         })]
       })
     }
 
-    function Ii(JJ) {
-      XF.f.claim(JJ).catch((JJ => {
-        console.error("Failed to claim season pass reward", JJ)
+    function Sc(XX) {
+      Xc.h.claim(XX).catch((XX => {
+        console.error("Failed to claim season pass reward", XX)
       }))
     }
-    var wi = cJ(5576);
-    var Li = cJ(4143);
-    const Ai = JJ => {
+    var zc = CX(5453);
+    var Wc = CX(4070);
+    const Zc = XX => {
         let {
-          action: ZJ,
-          padAction: cJ
-        } = JJ;
+          action: RX,
+          padAction: CX
+        } = XX;
         const {
-          isTouchScreen: eJ
-        } = (0, bJ.n)(["isTouchScreen"]), sJ = (0, ye.s)();
-        return eJ && !sJ ? null : (0, hJ.jsx)(Me.b, {
+          isTouchScreen: fX
+        } = (0, WX.n)(["isTouchScreen"]), aX = (0, wf.D)();
+        return fX && !aX ? null : (0, dX.jsx)(vf.b, {
           className: "EverythingMenuTabKey",
-          noaAction: ZJ,
+          noaAction: RX,
           padHidesKey: !0,
-          padMenuShortcut: cJ
+          padMenuShortcut: CX
         })
       },
-      bi = (0, eJ.memo)((function() {
+      Jc = (0, fX.memo)((function() {
         const {
-          t: JJ
-        } = (0, WJ.y)(), {
-          gameState: ZJ,
-          openEverythingMenuName: cJ,
-          crosshairGameView: sJ,
-          everythingMenuOverLoadingScreen: PJ
-        } = (0, bJ.n)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
-          userContext: xJ
-        } = (0, CJ.b)(), iJ = (0, Fs.h)(Date.now()), SJ = (0, yJ.usePurchasesAllowed)(), RJ = (0, xZ.B)(), {
-          view: tJ
-        } = (0, Fc.y)(), gJ = "dot" === RJ || null === RJ && "ready" === (null === tJ || void 0 === tJ ? void 0 : tJ.kind), qJ = (JJ, ZJ) => (0, hJ.jsx)(Ai, {
-          action: JJ,
-          padAction: ZJ
-        }), [jJ, IJ] = (0, eJ.useState)(null), wJ = (0, eJ.useRef)(null), LJ = (0, eJ.useRef)(null);
-        (0, eJ.useEffect)((() => {
-          var JJ;
-          const ZJ = null === (JJ = LJ.current) || void 0 === JJ ? void 0 : JJ.querySelector(".EverythingMenuTabActive");
-          null === ZJ || void 0 === ZJ || ZJ.scrollIntoView({
+          t: XX
+        } = (0, AX.E)(), {
+          gameState: RX,
+          openEverythingMenuName: CX,
+          crosshairGameView: aX,
+          everythingMenuOverLoadingScreen: oX
+        } = (0, WX.n)(["gameState", "openEverythingMenuName", "crosshairGameView", "everythingMenuOverLoadingScreen"]), {
+          userContext: iX
+        } = (0, GX.e)(), cX = (0, ca.g)(Date.now()), hX = (0, DX.usePurchasesAllowed)(), PX = (0, iR.H)(), {
+          view: NX
+        } = (0, LC.v)(), eX = "dot" === PX || null === PX && "ready" === (null === NX || void 0 === NX ? void 0 : NX.kind), QX = (XX, RX) => (0, dX.jsx)(Zc, {
+          action: XX,
+          padAction: RX
+        }), [TX, uX] = (0, fX.useState)(null), jX = (0, fX.useRef)(null), SX = (0, fX.useRef)(null);
+        (0, fX.useEffect)((() => {
+          var XX;
+          const RX = null === (XX = SX.current) || void 0 === XX ? void 0 : XX.querySelector(".EverythingMenuTabActive");
+          null === RX || void 0 === RX || RX.scrollIntoView({
             block: "nearest",
             inline: "nearest"
           })
-        }), [cJ]);
-        const AJ = {
-            ..."inGame" === ZJ ? {} : (0, FJ.cb)({
+        }), [CX]);
+        const zX = {
+            ..."inGame" === RX ? {} : (0, LX.X)({
               focusOnClick: !1
             }),
-            ...ps.e
+            ...Qa.g
           },
-          EJ = JJ => {
-            const ZJ = (0, qs.g)((ZJ => {
-              (0, FJ.ab)(ZJ.currentTarget), bJ.d.set({
-                openEverythingMenuName: JJ
+          ZX = XX => {
+            const RX = (0, Ta.i)((RX => {
+              (0, LX.V)(RX.currentTarget), WX.d.set({
+                openEverythingMenuName: XX
               })
             }), "pointerup");
             return {
-              ...AJ,
-              onPointerDown: JJ => {
-                AJ.onPointerDown(JJ), ZJ.onPointerDown(JJ)
+              ...zX,
+              onPointerDown: XX => {
+                zX.onPointerDown(XX), RX.onPointerDown(XX)
               },
-              onPointerUp: JJ => {
-                AJ.onPointerUp(JJ), ZJ.onPointerUp(JJ)
+              onPointerUp: XX => {
+                zX.onPointerUp(XX), RX.onPointerUp(XX)
               },
-              onClick: ZJ.onClick
+              onClick: RX.onClick
             }
           },
-          HJ = null !== cJ;
-        (0, eJ.useEffect)((() => {
-          cJ === QZ.o.CUSTOMISATION ? (0, gZ.reportAnalyticsClick)({
+          JX = null !== CX;
+        (0, fX.useEffect)((() => {
+          CX === MR.p.CUSTOMISATION ? (0, eR.reportAnalyticsClick)({
             id: "customise.open",
-            value: (0, wP.f)()
-          }) : null === cJ && bJ.d.get("everythingMenuOverLoadingScreen") && bJ.d.set({
+            value: (0, So.e)()
+          }) : null === CX && WX.d.get("everythingMenuOverLoadingScreen") && WX.d.set({
             everythingMenuOverLoadingScreen: !1
           })
-        }), [cJ]);
-        const vJ = cJ !== QZ.o.COSMETIC_SHOP && !sJ;
-        async function zJ() {
+        }), [CX]);
+        const BX = CX !== MR.p.COSMETIC_SHOP && !aX;
+        async function VX() {
           await async function() {
-            if (!jJ) return;
-            await jJ(), IJ(null)
-          }(), bJ.d.set({
+            if (!TX) return;
+            await TX(), uX(null)
+          }(), WX.d.set({
             openEverythingMenuName: null
           })
         }
-        const QJ = (0, eJ.useRef)(null),
-          VJ = (0, eJ.useCallback)((() => null !== QJ.current && (0, VF.g)(QJ.current)), []);
+        const MX = (0, fX.useRef)(null),
+          UX = (0, fX.useCallback)((() => null !== MX.current && (0, kL.f)(MX.current)), []);
 
-        function GJ() {
-          VJ() || zJ()
-        }(0, eJ.useEffect)((() => (0, KW.n)(VJ)), [VJ]);
-        const kJ = (0, eJ.useMemo)((() => "inGame" === ZJ ? {
-            text: JJ("settingsMenu:exitGame"),
+        function FX() {
+          UX() || VX()
+        }(0, fX.useEffect)((() => (0, qA.u)(UX)), [UX]);
+        const xX = (0, fX.useMemo)((() => "inGame" === RX ? {
+            text: XX("settingsMenu:exitGame"),
             onClick: () => {
-              (0, QF.d)()
+              (0, yL.c)()
             }
-          } : (0, aJ.isDiscordClient)() ? {
-            text: JJ("settingsMenu:exitGame"),
+          } : (0, pX.isDiscordClient)() ? {
+            text: XX("settingsMenu:exitGame"),
             onClick: () => {
-              zZ.l.discordActivity().then((JJ => {
-                JJ.exit("User exited the game")
+              VR.i.discordActivity().then((XX => {
+                XX.exit("User exited the game")
               }))
             }
-          } : null), [ZJ, JJ]),
-          dJ = HJ && !sJ,
-          MJ = "inGame" !== ZJ,
-          YJ = dJ && MJ;
-        (0, eJ.useLayoutEffect)((() => {
-          if (YJ) return bJ.d.set({
+          } : null), [RX, XX]),
+          yX = JX && !aX,
+          kX = "inGame" !== RX,
+          mX = yX && kX;
+        (0, fX.useLayoutEffect)((() => {
+          if (mX) return WX.d.set({
             menuCoversPage: !0
           }), () => {
-            bJ.d.set({
+            WX.d.set({
               menuCoversPage: !1
             })
           }
-        }), [YJ]);
-        const uJ = (0, eJ.useRef)(null);
-        ! function(JJ, ZJ) {
-          (0, eJ.useEffect)((() => {
-            var cJ;
-            const eJ = (0, wi.f)();
-            if (!ZJ || null === eJ || !(0, wi.e)({
-                site: aJ.siteUsed,
-                isMobileApp: (0, pJ.isMobileApp)(),
-                isTouchScreen: bJ.d.get("isTouchScreen")
+        }), [mX]);
+        const vX = (0, fX.useRef)(null);
+        ! function(XX, RX) {
+          (0, fX.useEffect)((() => {
+            var CX;
+            const fX = (0, zc.e)();
+            if (!RX || null === fX || !(0, zc.b)({
+                site: pX.siteUsed,
+                isMobileApp: (0, bX.isMobileApp)(),
+                isTouchScreen: WX.d.get("isTouchScreen")
               })) return;
-            const sJ = null === (cJ = JJ.current) || void 0 === cJ ? void 0 : cJ.querySelector(".EverythingMenuBackButton");
-            return sJ ? eJ(sJ) : void 0
-          }), [JJ, ZJ])
-        }(uJ, dJ && !(0, KW.j)(cJ) && "inGame" === ZJ);
-        const OJ = (0, hJ.jsx)("div", {
+            const aX = null === (CX = XX.current) || void 0 === CX ? void 0 : CX.querySelector(".EverythingMenuBackButton");
+            return aX ? fX(aX) : void 0
+          }), [XX, RX])
+        }(vX, yX && !(0, qA.k)(CX) && "inGame" === RX);
+        const KX = (0, dX.jsx)("div", {
           className: "EverythingMenuCloseButtonClickZone",
-          onClick: GJ,
-          children: (0, hJ.jsx)(FJ.m, {
+          onClick: FX,
+          children: (0, dX.jsx)(LX.j, {
             className: "EverythingMenuCloseButton"
           })
         });
-        return (0, hJ.jsx)(Is.e, {
-          showing: HJ,
+        return (0, dX.jsx)(ua.d, {
+          showing: JX,
           globallyUniqueKey: "EverythingMenu",
           alwaysMountChildren: !0,
-          keepsMovement: cJ === QZ.o.SHOP,
-          doGameplayStartStopOnShow: "inGame" === ZJ,
-          children: (0, hJ.jsx)(Ls.c, {
-            className: nJ()("EverythingMenuContainer", {
-              EverythingMenuOverLoadingScreen: PJ
+          keepsMovement: CX === MR.p.SHOP,
+          doGameplayStartStopOnShow: "inGame" === RX,
+          children: (0, dX.jsx)(Sa.d, {
+            className: nX()("EverythingMenuContainer", {
+              EverythingMenuOverLoadingScreen: oX
             }),
-            show: dJ,
-            children: (0, hJ.jsx)(ws.e, {
-              close: GJ,
+            show: yX,
+            children: (0, dX.jsx)(ja.b, {
+              close: FX,
               togglePointerLock: !1,
-              children: (0, hJ.jsxs)("div", {
+              children: (0, dX.jsxs)("div", {
                 className: "EverythingMenu",
-                ref: uJ,
-                children: [!(0, KW.j)(cJ) && (0, hJ.jsxs)("div", {
+                ref: vX,
+                children: [!(0, qA.k)(CX) && (0, dX.jsxs)("div", {
                   className: "EverythingMenuTabList",
-                  children: [(0, hJ.jsxs)("div", {
+                  children: [(0, dX.jsxs)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerStart",
-                    children: [kJ && (0, hJ.jsx)(FJ.c, {
+                    children: [xX && (0, dX.jsx)(LX.b, {
                       className: "EverythingMenuBackButton",
                       padDestructive: !0,
                       onClick: () => {
-                        kJ.onClick()
+                        xX.onClick()
                       },
-                      children: kJ.text
-                    }), HJ && SJ && (0, hJ.jsx)("div", {
-                      ...AJ,
+                      children: xX.text
+                    }), JX && hX && (0, dX.jsx)("div", {
+                      ...zX,
                       className: "EverythingMenuWallet",
-                      title: JJ("homePage:getPremiumCurrency"),
+                      title: XX("homePage:getPremiumCurrency"),
                       onClick: () => {
-                        (0, xZ.h)({
+                        (0, iR.p)({
                           mode: "self",
                           source: "menuWallet"
                         })
                       },
-                      children: (0, hJ.jsx)(zF.g, {})
+                      children: (0, dX.jsx)(xL.f, {})
                     })]
-                  }), (0, hJ.jsxs)("div", {
+                  }), (0, dX.jsxs)("div", {
                     className: "EverythingMenuTabListInner",
-                    ref: LJ,
+                    ref: SX,
                     "data-pad-tabs": "1",
-                    children: [(0, hJ.jsxs)("div", {
-                      ...EJ(QZ.o.SETTINGS),
+                    children: [(0, dX.jsxs)("div", {
+                      ...ZX(MR.p.SETTINGS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.SETTINGS ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab", {
-                        EverythingMenuTabActive: cJ === QZ.o.SETTINGS
+                      "data-pad-selected": CX === MR.p.SETTINGS ? "true" : void 0,
+                      className: nX()("EverythingMenuTab", {
+                        EverythingMenuTabActive: CX === MR.p.SETTINGS
                       }),
-                      children: [JJ("general:settings"), qJ("OpenSettings", "pause")]
-                    }), (0, hJ.jsxs)("div", {
-                      ...EJ(QZ.o.CUSTOMISATION),
+                      children: [XX("general:settings"), QX("OpenSettings", "pause")]
+                    }), (0, dX.jsxs)("div", {
+                      ...ZX(MR.p.CUSTOMISATION),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.CUSTOMISATION ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab", {
-                        EverythingMenuTabActive: cJ === QZ.o.CUSTOMISATION
+                      "data-pad-selected": CX === MR.p.CUSTOMISATION ? "true" : void 0,
+                      className: nX()("EverythingMenuTab", {
+                        EverythingMenuTabActive: CX === MR.p.CUSTOMISATION
                       }),
-                      children: [JJ("general:player"), qJ("OpenCharacterCustomization")]
-                    }), pJ.featureFlags.useSocialFeatures && (0, hJ.jsxs)("div", {
-                      ...EJ(QZ.o.SOCIAL),
+                      children: [XX("general:player"), QX("OpenCharacterCustomization")]
+                    }), bX.featureFlags.useSocialFeatures && (0, dX.jsxs)("div", {
+                      ...ZX(MR.p.SOCIAL),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.SOCIAL ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab", {
-                        EverythingMenuTabActive: cJ === QZ.o.SOCIAL
+                      "data-pad-selected": CX === MR.p.SOCIAL ? "true" : void 0,
+                      className: nX()("EverythingMenuTab", {
+                        EverythingMenuTabActive: CX === MR.p.SOCIAL
                       }),
-                      ...(0, gZ.getAnalyticsClickAttributes)({
+                      ...(0, eR.getAnalyticsClickAttributes)({
                         id: "social.open_menu",
                         value: "menu_tab"
-                      }, cJ === QZ.o.SOCIAL),
-                      children: [JJ("socialBar:social"), (0, hJ.jsx)(fF.c, {})]
-                    }), iJ && (0, hJ.jsx)("div", {
-                      ...EJ(QZ.o.SEASON_PASS),
+                      }, CX === MR.p.SOCIAL),
+                      children: [XX("socialBar:social"), (0, dX.jsx)(rL.b, {})]
+                    }), cX && (0, dX.jsx)("div", {
+                      ...ZX(MR.p.SEASON_PASS),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.SEASON_PASS ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab", {
-                        EverythingMenuTabActive: cJ === QZ.o.SEASON_PASS
+                      "data-pad-selected": CX === MR.p.SEASON_PASS ? "true" : void 0,
+                      className: nX()("EverythingMenuTab", {
+                        EverythingMenuTabActive: CX === MR.p.SEASON_PASS
                       }),
-                      children: JJ("seasonPass:title", {
-                        season: iJ.seasonNumber
+                      children: XX("seasonPass:title", {
+                        season: cX.seasonNumber
                       })
-                    }), (0, Fc.q)(tJ) && (0, hJ.jsxs)("div", {
-                      ...EJ(QZ.o.COSMETIC_SHOP),
+                    }), (0, LC.l)(NX) && (0, dX.jsxs)("div", {
+                      ...ZX(MR.p.COSMETIC_SHOP),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.COSMETIC_SHOP ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
-                        EverythingMenuTabActive: cJ === QZ.o.COSMETIC_SHOP
+                      "data-pad-selected": CX === MR.p.COSMETIC_SHOP ? "true" : void 0,
+                      className: nX()("EverythingMenuTab EverythingMenuTabCosmeticShop", {
+                        EverythingMenuTabActive: CX === MR.p.COSMETIC_SHOP
                       }),
-                      children: [(0, hJ.jsx)("span", {
+                      children: [(0, dX.jsx)("span", {
                         className: "EverythingMenuTabCosmeticShopText",
-                        children: JJ("store:title")
-                      }), "new" === RJ && (0, hJ.jsx)(Qx, {}), gJ && (0, hJ.jsx)("span", {
+                        children: XX("store:title")
+                      }), "new" === PX && (0, dX.jsx)(yi, {}), eX && (0, dX.jsx)("span", {
                         className: "EverythingMenuTabStoreBadge EverythingMenuTabStoreDot"
                       })]
-                    }), "inGame" === ZJ && (0, hJ.jsxs)("div", {
-                      ...EJ(QZ.o.LOBBY_LEADERBOARD),
+                    }), "inGame" === RX && (0, dX.jsxs)("div", {
+                      ...ZX(MR.p.LOBBY_LEADERBOARD),
                       "data-pad-tab": !0,
-                      "data-pad-selected": cJ === QZ.o.LOBBY_LEADERBOARD ? "true" : void 0,
-                      className: nJ()("EverythingMenuTab", {
-                        EverythingMenuTabActive: cJ === QZ.o.LOBBY_LEADERBOARD
+                      "data-pad-selected": CX === MR.p.LOBBY_LEADERBOARD ? "true" : void 0,
+                      className: nX()("EverythingMenuTab", {
+                        EverythingMenuTabActive: CX === MR.p.LOBBY_LEADERBOARD
                       }),
-                      children: [JJ("general:lobby"), qJ("OpenLobbyLeaderboard", "leaderboard")]
+                      children: [XX("general:lobby"), QX("OpenLobbyLeaderboard", "leaderboard")]
                     })]
-                  }), (0, hJ.jsx)("div", {
+                  }), (0, dX.jsx)("div", {
                     className: "EverythingMenuTabListButtonContainer EverythingMenuTabListButtonContainerEnd",
-                    children: OJ
+                    children: KX
                   })]
-                }), (0, KW.j)(cJ) && OJ, (0, hJ.jsxs)("div", {
-                  ref: QJ,
+                }), (0, qA.k)(CX) && KX, (0, dX.jsxs)("div", {
+                  ref: MX,
                   className: "EverythingMenuBody",
                   "data-pad-initial-area": !0,
                   style: {
-                    "--everythingMenuBodyBackgroundOpacity": MJ ? "1" : "0.85"
+                    "--everythingMenuBodyBackgroundOpacity": kX ? "1" : "0.85"
                   },
-                  children: [(0, hJ.jsx)(Ps, {
-                    show: cJ === QZ.o.SETTINGS,
-                    setBeforeResumeCallback: IJ
-                  }), (0, hJ.jsx)(Cs, {
-                    show: cJ === QZ.o.CUSTOMISATION
-                  }), (0, hJ.jsx)(eJ.Suspense, {
+                  children: [(0, dX.jsx)(ia, {
+                    show: CX === MR.p.SETTINGS,
+                    setBeforeResumeCallback: uX
+                  }), (0, dX.jsx)(Na, {
+                    show: CX === MR.p.CUSTOMISATION
+                  }), (0, dX.jsx)(fX.Suspense, {
                     fallback: null,
-                    children: (0, hJ.jsx)(VW, {
-                      show: cJ === QZ.o.SHOP
+                    children: (0, dX.jsx)(UA, {
+                      show: CX === MR.p.SHOP
                     })
-                  }), (0, hJ.jsx)(DW, {
-                    show: cJ === QZ.o.LOBBY_LEADERBOARD
-                  }), SJ && (0, hJ.jsx)(vF, {
-                    show: cJ === QZ.o.COSMETIC_SHOP
-                  }), !SJ && (0, hJ.jsx)(pF, {
-                    show: cJ === QZ.o.COSMETIC_SHOP
-                  }), (0, hJ.jsx)(rF, {
-                    show: cJ === QZ.o.SOCIAL
-                  }), (0, hJ.jsx)(gi, {
-                    show: cJ === QZ.o.SEASON_PASS
+                  }), (0, dX.jsx)(IA, {
+                    show: CX === MR.p.LOBBY_LEADERBOARD
+                  }), hX && (0, dX.jsx)(FL, {
+                    show: CX === MR.p.COSMETIC_SHOP
+                  }), !hX && (0, dX.jsx)(jL, {
+                    show: CX === MR.p.COSMETIC_SHOP
+                  }), (0, dX.jsx)(EL, {
+                    show: CX === MR.p.SOCIAL
+                  }), (0, dX.jsx)(Tc, {
+                    show: CX === MR.p.SEASON_PASS
                   })]
-                }), !(0, pJ.isMobileApp)() && (0, Li.f)() && (0, As.f)(xJ.getPlayerRanks()) && (0, hJ.jsx)(Ls.c, {
-                  ref: wJ,
+                }), !(0, bX.isMobileApp)() && (0, Wc.m)() && (0, za.g)(iX.getPlayerRanks()) && (0, dX.jsx)(Sa.d, {
+                  ref: jX,
                   className: "EverythingMenuBannerDiv",
-                  show: vJ,
+                  show: BX,
                   "data-pad-hint-bar-avoid": !0,
                   "data-pad-no-step-in": !0,
-                  children: (0, hJ.jsx)(GF.d, {
+                  children: (0, dX.jsx)(mL.d, {
                     info: {
                       adId: 2,
                       adType: "leaderboard",
                       adAlias: "banner_shop"
                     },
                     sizeInfo: {
-                      parentRef: wJ
+                      parentRef: jX
                     },
-                    showing: HJ && vJ,
+                    showing: JX && BX,
                     verticalAlign: "center",
                     horizontalAlign: "center",
                     noFillShowBloxdAdProbability: 1
@@ -10716,135 +10716,135 @@ export const modules = {
         })
       }))
   },
-  35465: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  35492: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX
     });
-    var eJ = cJ(378),
-      sJ = cJ(35470);
+    var fX = CX(395),
+      aX = CX(35495);
 
-    function nJ(JJ, ZJ, cJ) {
-      const nJ = Object.entries(ZJ).sort(((JJ, ZJ) => ZJ[1] - JJ[1])),
-        WJ = (0, eJ.Bb)(JJ);
-      WJ.push(JJ ? "\n\n" : "\n");
-      for (const [sJ, CJ] of nJ) {
-        var PJ, xJ, FJ;
-        const JJ = null !== (PJ = null === cJ || void 0 === cJ || null === (xJ = cJ[sJ]) || void 0 === xJ ? void 0 : xJ.icon) && void 0 !== PJ ? PJ : `${sJ} Enchantment`;
-        WJ.push({
-          icon: JJ,
+    function nX(XX, RX, CX) {
+      const nX = Object.entries(RX).sort(((XX, RX) => RX[1] - XX[1])),
+        AX = (0, fX.Kb)(XX);
+      AX.push(XX ? "\n\n" : "\n");
+      for (const [aX, GX] of nX) {
+        var oX, iX, LX;
+        const XX = null !== (oX = null === CX || void 0 === CX || null === (iX = CX[aX]) || void 0 === iX ? void 0 : iX.icon) && void 0 !== oX ? oX : `${aX} Enchantment`;
+        AX.push({
+          icon: XX,
           style: {
             fontSize: "1.5rem"
           }
-        }), WJ.push({
-          str: `${sJ} ${null!==(FJ=(0,eJ.S)(CJ))&&void 0!==FJ?FJ:CJ}\n`
+        }), AX.push({
+          str: `${aX} ${null!==(LX=(0,fX.bb)(GX))&&void 0!==LX?LX:GX}\n`
         })
       }
-      WJ.push({
+      AX.push({
         str: "\n"
       });
-      for (const [eJ, CJ] of nJ) {
-        var iJ, hJ, SJ, RJ;
-        const JJ = null !== (iJ = null === cJ || void 0 === cJ || null === (hJ = cJ[eJ]) || void 0 === hJ ? void 0 : hJ.icon) && void 0 !== iJ ? iJ : `${eJ} Enchantment`,
-          ZJ = null !== (SJ = null === cJ || void 0 === cJ || null === (RJ = cJ[eJ]) || void 0 === RJ ? void 0 : RJ.description) && void 0 !== SJ ? SJ : (0, sJ.l)(eJ);
-        WJ.push({
-          icon: JJ,
+      for (const [fX, GX] of nX) {
+        var cX, dX, hX, PX;
+        const XX = null !== (cX = null === CX || void 0 === CX || null === (dX = CX[fX]) || void 0 === dX ? void 0 : dX.icon) && void 0 !== cX ? cX : `${fX} Enchantment`,
+          RX = null !== (hX = null === CX || void 0 === CX || null === (PX = CX[fX]) || void 0 === PX ? void 0 : PX.description) && void 0 !== hX ? hX : (0, aX.i)(fX);
+        AX.push({
+          icon: XX,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), WJ.push({
-          str: ZJ,
+        }), AX.push({
+          str: RX,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), WJ.push({
+        }), AX.push({
           str: "\n"
         })
       }
-      return WJ
+      return AX
     }
   },
-  35476: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      B: () => hJ,
-      e: () => FJ,
-      h: () => qJ,
-      l: () => gJ,
-      m: () => xJ,
-      q: () => pJ,
-      u: () => iJ,
-      w: () => SJ,
-      x: () => tJ
+  35499: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => LX,
+      g: () => QX,
+      i: () => eX,
+      j: () => iX,
+      k: () => bX,
+      n: () => cX,
+      p: () => hX,
+      r: () => NX,
+      v: () => dX
     });
-    var eJ = cJ(365),
-      sJ = cJ(640),
-      nJ = cJ(378),
-      WJ = cJ(3016),
-      PJ = cJ(35465);
+    var fX = CX(381),
+      aX = CX(685),
+      nX = CX(395),
+      AX = CX(3036),
+      oX = CX(35492);
 
-    function xJ(JJ, ZJ) {
-      var cJ;
+    function iX(XX, RX) {
+      var CX;
       let {
-        player: eJ,
-        chestOrCreative: sJ
-      } = JJ;
-      var nJ;
-      return ZJ < eJ.length ? null !== (nJ = eJ[ZJ]) && void 0 !== nJ ? nJ : null : null !== (cJ = sJ[ZJ - eJ.length]) && void 0 !== cJ ? cJ : null
+        player: fX,
+        chestOrCreative: aX
+      } = XX;
+      var nX;
+      return RX < fX.length ? null !== (nX = fX[RX]) && void 0 !== nX ? nX : null : null !== (CX = aX[RX - fX.length]) && void 0 !== CX ? CX : null
     }
 
-    function FJ(JJ) {
-      var ZJ;
-      return null !== (ZJ = JJ.amount) && void 0 !== ZJ ? ZJ : 0
+    function LX(XX) {
+      var RX;
+      return null !== (RX = XX.amount) && void 0 !== RX ? RX : 0
     }
 
-    function iJ(JJ) {
-      return 0 === JJ.button || void 0 === JJ.button
+    function cX(XX) {
+      return 0 === XX.button || void 0 === XX.button
     }
 
-    function hJ(JJ) {
-      return !!JJ.shiftKey
+    function dX(XX) {
+      return !!XX.shiftKey
     }
 
-    function SJ(JJ) {
-      return "touches" in JJ || "touch" === JJ.pointerType || "pen" === JJ.pointerType
+    function hX(XX) {
+      return "touches" in XX || "touch" === XX.pointerType || "pen" === XX.pointerType
     }
-    const RJ = new Set,
-      CJ = 50;
+    const PX = new Set,
+      GX = 50;
 
-    function tJ(JJ, ZJ) {
-      var cJ;
-      const eJ = null === (cJ = JJ[ZJ]) || void 0 === cJ ? void 0 : cJ.displayName;
-      return (0, sJ.G)(eJ) ? "string" !== typeof ZJ ? "" : (!RJ.has(ZJ) && RJ.size < CJ && (RJ.add(ZJ), console.warn(`No item called "${ZJ}", so its hover shows the name as given`)), ZJ) : eJ
+    function NX(XX, RX) {
+      var CX;
+      const fX = null === (CX = XX[RX]) || void 0 === CX ? void 0 : CX.displayName;
+      return (0, aX.E)(fX) ? "string" !== typeof RX ? "" : (!PX.has(RX) && PX.size < GX && (PX.add(RX), console.warn(`No item called "${RX}", so its hover shows the name as given`)), RX) : fX
     }
 
-    function gJ(JJ, ZJ, cJ) {
-      var xJ, FJ, iJ, hJ, SJ, RJ, CJ, gJ, pJ, qJ, jJ, IJ, wJ, LJ;
-      const AJ = JJ.attributes,
-        bJ = null !== (xJ = null === (FJ = ZJ[JJ.name]) || void 0 === FJ ? void 0 : FJ.rootName) && void 0 !== xJ ? xJ : JJ.name,
-        EJ = null !== (iJ = null !== (hJ = AJ.customDisplayName) && void 0 !== hJ ? hJ : null === (SJ = ZJ[JJ.name]) || void 0 === SJ ? void 0 : SJ.displayName) && void 0 !== iJ ? iJ : tJ(ZJ, bJ);
-      let HJ = EJ;
-      const aJ = null === (RJ = AJ.customAttributes) || void 0 === RJ ? void 0 : RJ.enchantmentTier;
-      aJ && (HJ = (0, nJ.Bb)(EJ, {
-        colour: nJ.ub[aJ]
+    function eX(XX, RX, CX) {
+      var iX, LX, cX, dX, hX, PX, GX, eX, bX, QX, TX, uX, jX, SX;
+      const zX = XX.attributes,
+        WX = null !== (iX = null === (LX = RX[XX.name]) || void 0 === LX ? void 0 : LX.rootName) && void 0 !== iX ? iX : XX.name,
+        ZX = null !== (cX = null !== (dX = zX.customDisplayName) && void 0 !== dX ? dX : null === (hX = RX[XX.name]) || void 0 === hX ? void 0 : hX.displayName) && void 0 !== cX ? cX : NX(RX, WX);
+      let JX = ZX;
+      const pX = null === (PX = zX.customAttributes) || void 0 === PX ? void 0 : PX.enchantmentTier;
+      pX && (JX = (0, nX.Kb)(ZX, {
+        colour: nX.Bb[pX]
       }));
-      const vJ = null !== (CJ = null !== (gJ = null !== (pJ = function(JJ, ZJ) {
-        var cJ;
-        if (void 0 === JJ || null !== (cJ = ZJ.customAttributes) && void 0 !== cJ && cJ.author) return JJ;
-        const sJ = (0, eJ.ic)(JJ);
-        return sJ.every((JJ => "string" === typeof JJ)) ? JJ : sJ.map((JJ => "string" === typeof JJ ? JJ : {
-          icon: JJ.icon,
+      const BX = null !== (GX = null !== (eX = null !== (bX = function(XX, RX) {
+        var CX;
+        if (void 0 === XX || null !== (CX = RX.customAttributes) && void 0 !== CX && CX.author) return XX;
+        const aX = (0, fX.pc)(XX);
+        return aX.every((XX => "string" === typeof XX)) ? XX : aX.map((XX => "string" === typeof XX ? XX : {
+          icon: XX.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(AJ.customDescription, AJ)) && void 0 !== pJ ? pJ : null === (qJ = ZJ[JJ.name]) || void 0 === qJ ? void 0 : qJ.description) && void 0 !== gJ ? gJ : null === (jJ = ZJ[bJ]) || void 0 === jJ ? void 0 : jJ.description) && void 0 !== CJ ? CJ : "";
-      let zJ = vJ;
-      if (null !== (IJ = AJ.customAttributes) && void 0 !== IJ && IJ.enchantments) zJ = (0, PJ.c)(vJ, AJ.customAttributes.enchantments, AJ.customAttributes.enchantmentData);
-      else if (cJ[bJ]) zJ = (0, nJ.Bb)(vJ), zJ.push({
+      }(zX.customDescription, zX)) && void 0 !== bX ? bX : null === (QX = RX[XX.name]) || void 0 === QX ? void 0 : QX.description) && void 0 !== eX ? eX : null === (TX = RX[WX]) || void 0 === TX ? void 0 : TX.description) && void 0 !== GX ? GX : "";
+      let VX = BX;
+      if (null !== (uX = zX.customAttributes) && void 0 !== uX && uX.enchantments) VX = (0, oX.c)(BX, zX.customAttributes.enchantments, zX.customAttributes.enchantmentData);
+      else if (CX[WX]) VX = (0, nX.Kb)(BX), VX.push({
         str: "\n"
-      }), zJ.push({
+      }), VX.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -10852,700 +10852,700 @@ export const modules = {
           opacity: .4
         }
       });
-      else if (null !== (wJ = AJ.customAttributes) && void 0 !== wJ && wJ.mobSettings) {
-        var QJ, VJ;
-        const JJ = AJ.customAttributes.mobSettings;
-        var GJ, kJ;
-        if (zJ = [], (0, sJ.G)(AJ.customAttributes.health) || (zJ.push({
+      else if (null !== (jX = zX.customAttributes) && void 0 !== jX && jX.mobSettings) {
+        var MX, UX;
+        const XX = zX.customAttributes.mobSettings;
+        var FX, xX;
+        if (VX = [], (0, aX.E)(zX.customAttributes.health) || (VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
-          }), zJ.push({
-            str: AJ.customAttributes.health.toString()
-          }), (0, sJ.G)(JJ.maxHealth) || (zJ.push({
+          }), VX.push({
+            str: zX.customAttributes.health.toString()
+          }), (0, aX.E)(XX.maxHealth) || (VX.push({
             str: "/"
-          }), zJ.push({
-            str: JJ.maxHealth.toString()
-          }))), !(0, sJ.G)(JJ.attackDamage) && JJ.attackDamage > 0 && (zJ.push({
+          }), VX.push({
+            str: XX.maxHealth.toString()
+          }))), !(0, aX.E)(XX.attackDamage) && XX.attackDamage > 0 && (VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
-          }), zJ.push({
-            str: JJ.attackDamage.toString()
-          })), !(0, sJ.G)(JJ.secondaryAttackDamage) && JJ.secondaryAttackDamage > 0 && (zJ.push({
+          }), VX.push({
+            str: XX.attackDamage.toString()
+          })), !(0, aX.E)(XX.secondaryAttackDamage) && XX.secondaryAttackDamage > 0 && (VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
-          }), zJ.push({
-            str: JJ.secondaryAttackDamage.toString()
-          })), (0, sJ.G)(JJ.baseRunningSpeed) || (zJ.push({
+          }), VX.push({
+            str: XX.secondaryAttackDamage.toString()
+          })), (0, aX.E)(XX.baseRunningSpeed) || (VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
-          }), zJ.push({
-            str: JJ.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === JJ.metaInfo) zJ.push({
+          }), VX.push({
+            str: XX.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === XX.metaInfo) VX.push({
           str: "\n"
-        }), zJ.push({
+        }), VX.push({
           str: {
             translationKey: "general:has"
           }
-        }), zJ.push({
+        }), VX.push({
           str: " "
-        }), zJ.push({
-          icon: null !== (GJ = null === (kJ = JJ.tameInfo) || void 0 === kJ ? void 0 : kJ.saddleItemName) && void 0 !== GJ ? GJ : "Saddle",
+        }), VX.push({
+          icon: null !== (FX = null === (xX = XX.tameInfo) || void 0 === xX ? void 0 : xX.saddleItemName) && void 0 !== FX ? FX : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (zJ.push({
+        if (VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             str: "\n"
-          }), JJ.petInfo && null !== (QJ = JJ.tameInfo) && void 0 !== QJ && QJ.supportsFriendship) {
-          const ZJ = WJ.b.getIconsFromFriendshipPoints(JJ.petInfo.friendshipPoints);
-          for (const JJ of ZJ) zJ.push({
-            icon: JJ,
+          }), XX.petInfo && null !== (MX = XX.tameInfo) && void 0 !== MX && MX.supportsFriendship) {
+          const RX = AX.c.getIconsFromFriendshipPoints(XX.petInfo.friendshipPoints);
+          for (const XX of RX) VX.push({
+            icon: XX,
             style: {
               fontSize: "1.5em"
             }
           });
-          zJ.push({
+          VX.push({
             str: "\n"
           });
-          const cJ = WJ.b.getMobHungerLevel(JJ.petInfo.lastFedAt);
-          for (const JJ of WJ.b.hungerLevelIcons[cJ]) zJ.push({
-            icon: JJ,
+          const CX = AX.c.getMobHungerLevel(XX.petInfo.lastFedAt);
+          for (const XX of AX.c.hungerLevelIcons[CX]) VX.push({
+            icon: XX,
             style: {
               fontSize: "1.5em"
             }
           });
-          zJ.push({
+          VX.push({
             str: " "
-          }), zJ.push({
-            str: WJ.b.hungerLevelTranslations[cJ],
+          }), VX.push({
+            str: AX.c.hungerLevelTranslations[CX],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (JJ.tameInfo && null !== (VJ = JJ.tameInfo) && void 0 !== VJ && VJ.supportsFriendship) {
-          var dJ, MJ;
-          let ZJ = null !== (dJ = JJ.tameInfo.likedFoods) && void 0 !== dJ ? dJ : [];
-          zJ.push({
+        if (XX.tameInfo && null !== (UX = XX.tameInfo) && void 0 !== UX && UX.supportsFriendship) {
+          var yX, kX;
+          let RX = null !== (yX = XX.tameInfo.likedFoods) && void 0 !== yX ? yX : [];
+          VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: WJ.b.feedTextColours[WJ.b.MobFoodType.Superliked]
+              color: AX.c.feedTextColours[AX.c.MobFoodType.Superliked]
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
-          }), null !== (MJ = JJ.petInfo) && void 0 !== MJ && MJ.superlikedFoodKnown ? (zJ.push({
-            icon: JJ.petInfo.superlikedFood,
+          }), null !== (kX = XX.petInfo) && void 0 !== kX && kX.superlikedFoodKnown ? (VX.push({
+            icon: XX.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), ZJ = ZJ.filter((ZJ => ZJ !== JJ.petInfo.superlikedFood))) : zJ.push({
+          }), RX = RX.filter((RX => RX !== XX.petInfo.superlikedFood))) : VX.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), zJ.push({
+          }), VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: WJ.b.feedTextColours[WJ.b.MobFoodType.Liked]
+              color: AX.c.feedTextColours[AX.c.MobFoodType.Liked]
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
           });
-          for (const JJ of ZJ) zJ.push({
-            icon: JJ,
+          for (const XX of RX) VX.push({
+            icon: XX,
             style: {
               fontSize: "1.5em"
             }
           });
-          zJ.push({
+          VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: WJ.b.feedTextColours[WJ.b.MobFoodType.Neutral]
+              color: AX.c.feedTextColours[AX.c.MobFoodType.Neutral]
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
           });
-          for (const cJ of null !== (YJ = JJ.tameInfo.neutralFoods) && void 0 !== YJ ? YJ : []) {
-            var YJ;
-            zJ.push({
-              icon: cJ,
+          for (const CX of null !== (mX = XX.tameInfo.neutralFoods) && void 0 !== mX ? mX : []) {
+            var mX;
+            VX.push({
+              icon: CX,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          zJ.push({
+          VX.push({
             str: "\n"
-          }), zJ.push({
+          }), VX.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: WJ.b.feedTextColours[WJ.b.MobFoodType.Disliked]
+              color: AX.c.feedTextColours[AX.c.MobFoodType.Disliked]
             }
-          }), zJ.push({
+          }), VX.push({
             str: " "
           });
-          for (const cJ of null !== (uJ = JJ.tameInfo.dislikedFoods) && void 0 !== uJ ? uJ : []) {
-            var uJ;
-            zJ.push({
-              icon: cJ,
+          for (const CX of null !== (vX = XX.tameInfo.dislikedFoods) && void 0 !== vX ? vX : []) {
+            var vX;
+            VX.push({
+              icon: CX,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        zJ.length > 0 ? (zJ.shift(), zJ.unshift(...(0, nJ.Bb)(vJ))) : zJ = (0, nJ.Bb)(vJ)
+        VX.length > 0 ? (VX.shift(), VX.unshift(...(0, nX.Kb)(BX))) : VX = (0, nX.Kb)(BX)
       }
       return {
-        name: HJ,
-        desc: zJ,
-        fontStyle: null !== (LJ = AJ.customAttributes) && void 0 !== LJ && LJ.author ? "italic" : "normal"
+        name: JX,
+        desc: VX,
+        fontStyle: null !== (SX = zX.customAttributes) && void 0 !== SX && SX.author ? "italic" : "normal"
       }
     }
 
-    function pJ(JJ, ZJ, cJ, eJ) {
-      const sJ = xJ(JJ, cJ),
-        nJ = xJ(JJ, eJ);
-      if (!sJ) return !1;
-      const WJ = ZJ[sJ.name].armourReduction,
-        PJ = ZJ[nJ.name].armourReduction;
-      if (PJ === WJ) {
-        var FJ, iJ, hJ, SJ;
-        const JJ = null !== (FJ = null === (iJ = sJ.attributes.customAttributes) || void 0 === iJ ? void 0 : iJ.enchantmentTier) && void 0 !== FJ ? FJ : "Tier 0",
-          ZJ = null !== (hJ = null === (SJ = nJ.attributes.customAttributes) || void 0 === SJ ? void 0 : SJ.enchantmentTier) && void 0 !== hJ ? hJ : "Tier 0";
-        return parseInt(JJ.replace("Tier ", "")) >= parseInt(ZJ.replace("Tier ", ""))
+    function bX(XX, RX, CX, fX) {
+      const aX = iX(XX, CX),
+        nX = iX(XX, fX);
+      if (!aX) return !1;
+      const AX = RX[aX.name].armourReduction,
+        oX = RX[nX.name].armourReduction;
+      if (oX === AX) {
+        var LX, cX, dX, hX;
+        const XX = null !== (LX = null === (cX = aX.attributes.customAttributes) || void 0 === cX ? void 0 : cX.enchantmentTier) && void 0 !== LX ? LX : "Tier 0",
+          RX = null !== (dX = null === (hX = nX.attributes.customAttributes) || void 0 === hX ? void 0 : hX.enchantmentTier) && void 0 !== dX ? dX : "Tier 0";
+        return parseInt(XX.replace("Tier ", "")) >= parseInt(RX.replace("Tier ", ""))
       }
-      return WJ > PJ
+      return AX > oX
     }
 
-    function qJ(JJ) {
-      let ZJ;
-      if ("number" === typeof JJ) {
-        const cJ = document.querySelector(`[data-inven-idx="${JJ}"]`);
-        if (!cJ) return null;
-        ZJ = cJ.getBoundingClientRect()
-      } else ZJ = JJ.getBoundingClientRect();
+    function QX(XX) {
+      let RX;
+      if ("number" === typeof XX) {
+        const CX = document.querySelector(`[data-inven-idx="${XX}"]`);
+        if (!CX) return null;
+        RX = CX.getBoundingClientRect()
+      } else RX = XX.getBoundingClientRect();
       return {
-        x: ZJ.left + ZJ.width / 2,
-        y: ZJ.top + ZJ.height / 2
+        x: RX.left + RX.width / 2,
+        y: RX.top + RX.height / 2
       }
     }
   },
-  35365: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => gJ,
-      h: () => pJ,
-      k: () => qJ
+  35380: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => eX,
+      i: () => bX,
+      m: () => QX
     });
-    var eJ = cJ(45),
-      sJ = cJ(5122),
-      nJ = cJ(1201),
-      WJ = cJ(3849),
-      PJ = cJ(1536),
-      xJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(5018),
+      nX = CX(1275),
+      AX = CX(3764),
+      oX = CX(1590),
+      iX = CX(1373);
 
-    function FJ(JJ) {
+    function LX(XX) {
       let {
-        text: ZJ
-      } = JJ;
+        text: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, nJ.y)(), [eJ, FJ] = (0, WJ.j)();
-      return (0, xJ.jsxs)("div", {
+        t: CX
+      } = (0, nX.E)(), [fX, LX] = (0, AX.g)();
+      return (0, iX.jsxs)("div", {
         className: "CopyTextRow",
-        children: [(0, xJ.jsx)("div", {
+        children: [(0, iX.jsx)("div", {
           className: "CopyTextRowText",
-          children: ZJ
-        }), (0, xJ.jsx)(PJ.e, {
+          children: RX
+        }), (0, iX.jsx)(oX.d, {
           className: "CopyTextRowButton",
           onClick: () => {
-            (0, sJ.e)(ZJ).catch((JJ => {
-              console.error("Failed to copy text:", JJ)
-            })), FJ()
+            (0, aX.e)(RX).catch((XX => {
+              console.error("Failed to copy text:", XX)
+            })), LX()
           },
-          disabled: eJ,
-          children: cJ(eJ ? "general:copied" : "general:copy")
+          disabled: fX,
+          children: CX(fX ? "general:copied" : "general:copy")
         })]
       })
     }
-    var iJ = cJ(1377),
-      hJ = cJ(5337),
-      SJ = cJ(3368),
-      RJ = cJ(80),
-      CJ = cJ(2132),
-      tJ = cJ(1400);
+    var cX = CX(1445),
+      dX = CX(5233),
+      hX = CX(3362),
+      PX = CX(104),
+      GX = CX(2188),
+      NX = CX(1479);
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        show: ZJ,
-        onClose: cJ
-      } = JJ;
+        show: RX,
+        onClose: CX
+      } = XX;
       const {
-        requestedGameNameWithVariation: eJ,
-        lobbyName: sJ,
-        shownLobbyName: nJ
-      } = (0, CJ.g)("connectedGame"), WJ = (0, SJ.e)(eJ, sJ, !1);
-      return RJ.featureFlags.canUseInviteLinks && (0, xJ.jsx)(hJ.e, {
-        show: ZJ,
-        close: cJ,
+        requestedGameNameWithVariation: fX,
+        lobbyName: aX,
+        shownLobbyName: nX
+      } = (0, GX.h)("connectedGame"), AX = (0, hX.d)(fX, aX, !1);
+      return PX.featureFlags.canUseInviteLinks && (0, iX.jsx)(dX.b, {
+        show: RX,
+        close: CX,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, xJ.jsxs)("div", {
+        children: (0, iX.jsxs)("div", {
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, xJ.jsx)("div", {
+          children: [(0, iX.jsx)("div", {
             className: "InviteLinkBoxHeader SmallTextBold",
             children: "Invite Friends"
-          }), (0, xJ.jsxs)("div", {
+          }), (0, iX.jsxs)("div", {
             className: "InviteLinkBoxDescription SmallTextLight",
-            children: [(0, xJ.jsx)("div", {
+            children: [(0, iX.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: '"Join Lobby Name" Button Info'
-            }), "Game: ", null === WJ ? (0, xJ.jsx)(tJ.d, {}) : WJ, (0, xJ.jsx)("br", {}), "Lobby Name: ", nJ, (0, xJ.jsx)("br", {}), (0, xJ.jsx)("br", {}), (0, xJ.jsx)("br", {}), (0, xJ.jsx)("div", {
+            }), "Game: ", null === AX ? (0, iX.jsx)(NX.c, {}) : AX, (0, iX.jsx)("br", {}), "Lobby Name: ", nX, (0, iX.jsx)("br", {}), (0, iX.jsx)("br", {}), (0, iX.jsx)("br", {}), (0, iX.jsx)("div", {
               className: "InviteLinkBoxSubheader SmallTextBold",
               children: "Link"
             })]
-          }), (0, xJ.jsx)(pJ, {})]
+          }), (0, iX.jsx)(bX, {})]
         })
       })
     }
 
-    function pJ() {
-      var JJ;
-      const ZJ = null !== (JJ = qJ(RJ.featureFlags.canUseInviteLinks)) && void 0 !== JJ ? JJ : "Loading Link...";
-      return RJ.featureFlags.canUseInviteLinks && (0, xJ.jsx)(FJ, {
-        text: ZJ
+    function bX() {
+      var XX;
+      const RX = null !== (XX = QX(PX.featureFlags.canUseInviteLinks)) && void 0 !== XX ? XX : "Loading Link...";
+      return PX.featureFlags.canUseInviteLinks && (0, iX.jsx)(LX, {
+        text: RX
       })
     }
 
-    function qJ(JJ) {
-      const [ZJ, cJ] = (0, eJ.useState)(null);
-      return (0, eJ.useEffect)((() => {
-        if (!JJ) return;
-        let ZJ = !0;
-        return (0, iJ.A)().then((JJ => {
-          ZJ && cJ(JJ)
-        })).catch((JJ => {
-          console.error("Failed to get invite link:", JJ)
+    function QX(XX) {
+      const [RX, CX] = (0, fX.useState)(null);
+      return (0, fX.useEffect)((() => {
+        if (!XX) return;
+        let RX = !0;
+        return (0, cX.D)().then((XX => {
+          RX && CX(XX)
+        })).catch((XX => {
+          console.error("Failed to get invite link:", XX)
         })), () => {
-          ZJ = !1
+          RX = !1
         }
-      }), [JJ]), ZJ
+      }), [XX]), RX
     }
   },
-  35525: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => CJ,
-      f: () => gJ
+  35556: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => GX,
+      d: () => eX
     });
-    cJ(35530);
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(1201),
-      PJ = cJ(1536),
-      xJ = cJ(3732),
-      FJ = cJ(1409),
-      iJ = cJ(3425),
-      hJ = cJ(4294),
-      SJ = cJ(3255),
-      RJ = cJ(1317);
+    CX(35559);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(1275),
+      oX = CX(1590),
+      iX = CX(3681),
+      LX = CX(1482),
+      cX = CX(3424),
+      dX = CX(4200),
+      hX = CX(3248),
+      PX = CX(1373);
 
-    function CJ(JJ) {
+    function GX(XX) {
       let {
-        endsAt: ZJ,
-        className: cJ
-      } = JJ;
-      return (0, RJ.jsxs)("span", {
-        className: nJ()("NewPlayerDealClock", cJ),
-        children: [(0, RJ.jsx)(FJ.e, {
+        endsAt: RX,
+        className: CX
+      } = XX;
+      return (0, PX.jsxs)("span", {
+        className: nX()("NewPlayerDealClock", CX),
+        children: [(0, PX.jsx)(LX.c, {
           name: "hourglass"
-        }), (0, RJ.jsx)(xJ.c, {
-          toTime: ZJ
+        }), (0, PX.jsx)(iX.g, {
+          toTime: RX
         })]
       })
     }
 
-    function tJ(JJ) {
+    function NX(XX) {
       let {
-        offered: ZJ,
-        needsLogin: cJ,
-        busy: eJ,
-        highlight: sJ,
-        onBuy: xJ
-      } = JJ;
+        offered: RX,
+        needsLogin: CX,
+        busy: fX,
+        highlight: aX,
+        onBuy: iX
+      } = XX;
       const {
-        t: FJ
-      } = (0, WJ.y)(), {
-        pack: CJ
-      } = ZJ, tJ = (0, hJ.f)(ZJ.package);
-      return (0, RJ.jsxs)("div", {
-        className: nJ()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: sJ
+        t: LX
+      } = (0, AX.E)(), {
+        pack: GX
+      } = RX, NX = (0, dX.f)(RX.package);
+      return (0, PX.jsxs)("div", {
+        className: nX()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: aX
         }),
-        children: [(0, RJ.jsxs)("div", {
+        children: [(0, PX.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [(0, RJ.jsx)("img", {
-            src: SJ.e[ZJ.tier],
+          children: [(0, PX.jsx)("img", {
+            src: hX.d[RX.tier],
             alt: "",
             draggable: !1
-          }), (0, RJ.jsx)("span", {
+          }), (0, PX.jsx)("span", {
             className: "NewPlayerDealTag",
-            children: FJ("newPlayerDeal:tag")
+            children: LX("newPlayerDeal:tag")
           })]
-        }), (0, RJ.jsxs)("div", {
+        }), (0, PX.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, RJ.jsx)(iJ.e, {
+          children: [(0, PX.jsx)(cX.c, {
             className: "NewPlayerDealPackAmount",
-            amount: CJ.gems
-          }), (0, RJ.jsx)("span", {
+            amount: GX.gems
+          }), (0, PX.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: FJ("newPlayerDeal:split", {
-              usual: CJ.usualGems.toLocaleString(),
-              bonus: (CJ.gems - CJ.usualGems).toLocaleString()
+            children: LX("newPlayerDeal:split", {
+              usual: GX.usualGems.toLocaleString(),
+              bonus: (GX.gems - GX.usualGems).toLocaleString()
             })
           })]
-        }), (0, RJ.jsx)(PJ.o, {
+        }), (0, PX.jsx)(oX.n, {
           className: "NewPlayerDealBuy",
-          loading: eJ,
-          onClick: xJ,
-          ariaLabel: FJ("newPlayerDeal:buyLabel", {
-            amount: CJ.gems.toLocaleString(),
-            price: tJ
+          loading: fX,
+          onClick: iX,
+          ariaLabel: LX("newPlayerDeal:buyLabel", {
+            amount: GX.gems.toLocaleString(),
+            price: NX
           }),
-          children: FJ(cJ ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: tJ
+          children: LX(CX ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: NX
           })
         })]
       })
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        view: ZJ,
-        needsLogin: cJ,
-        busy: sJ,
-        highlight: PJ,
-        onBuy: xJ
-      } = JJ;
+        view: RX,
+        needsLogin: CX,
+        busy: aX,
+        highlight: oX,
+        onBuy: iX
+      } = XX;
       const {
-        t: FJ
-      } = (0, WJ.y)();
-      return (0, RJ.jsxs)("div", {
-        className: nJ()("NewPlayerDealPacks", ZJ.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [ZJ.packs.map(((JJ, ZJ) => (0, RJ.jsxs)(eJ.Fragment, {
-          children: [ZJ > 0 && (0, RJ.jsx)("div", {
+        t: LX
+      } = (0, AX.E)();
+      return (0, PX.jsxs)("div", {
+        className: nX()("NewPlayerDealPacks", RX.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [RX.packs.map(((XX, RX) => (0, PX.jsxs)(fX.Fragment, {
+          children: [RX > 0 && (0, PX.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, RJ.jsx)("i", {})
-          }), (0, RJ.jsx)(tJ, {
-            offered: JJ,
-            needsLogin: cJ,
-            busy: sJ,
-            highlight: PJ === JJ.pack.packageId,
+            children: (0, PX.jsx)("i", {})
+          }), (0, PX.jsx)(NX, {
+            offered: XX,
+            needsLogin: CX,
+            busy: aX,
+            highlight: oX === XX.pack.packageId,
             onBuy: () => {
-              xJ(JJ)
+              iX(XX)
             }
           })]
-        }, JJ.pack.packageId))), (0, RJ.jsx)("div", {
+        }, XX.pack.packageId))), (0, PX.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, RJ.jsx)("span", {
+          children: (0, PX.jsx)("span", {
             className: "NewPlayerDealLimit",
-            children: FJ("newPlayerDeal:limit")
+            children: LX("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  35534: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => EJ,
-      e: () => aJ
+  35567: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => ZX,
+      c: () => pX
     });
-    cJ(35530);
-    var eJ = cJ(4291),
-      sJ = cJ(1572),
-      nJ = cJ(3237),
-      WJ = cJ(4283),
-      PJ = cJ(4261),
-      xJ = cJ(4285),
-      FJ = cJ(4241),
-      iJ = cJ(1201),
-      hJ = cJ(1427),
-      SJ = cJ(1138),
-      RJ = cJ(1536),
-      CJ = cJ(1409),
-      tJ = cJ(3425),
-      gJ = cJ(3856),
-      pJ = cJ(3711),
-      qJ = cJ(3717),
-      jJ = cJ(3719),
-      IJ = cJ(1317);
-    const wJ = new xJ.d(FJ.getBillingClient, FJ.addPurchaseRecordListener);
-    let LJ = !1;
+    CX(35559);
+    var fX = CX(4191),
+      aX = CX(1619),
+      nX = CX(3228),
+      AX = CX(4185),
+      oX = CX(4168),
+      iX = CX(4188),
+      LX = CX(4153),
+      cX = CX(1275),
+      dX = CX(1503),
+      hX = CX(1213),
+      PX = CX(1590),
+      GX = CX(1482),
+      NX = CX(3424),
+      eX = CX(3780),
+      bX = CX(3663),
+      QX = CX(3669),
+      TX = CX(3671),
+      uX = CX(1373);
+    const jX = new iX.e(LX.getBillingClient, LX.addPurchaseRecordListener);
+    let SX = !1;
 
-    function AJ(JJ, ZJ) {
-      null !== JJ && (0, pJ.q)(JJ) || ((0, sJ.reportAnalyticsClick)({
+    function zX(XX, RX) {
+      null !== XX && (0, bX.u)(XX) || ((0, aX.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${ZJ.pack.packageId}`
-      }), null !== JJ && (0, pJ.w)(JJ), EJ(ZJ.pack.gems))
+        value: `self:${RX.pack.packageId}`
+      }), null !== XX && (0, bX.A)(XX), ZX(RX.pack.gems))
     }
 
-    function bJ(JJ, ZJ, cJ) {
-      const sJ = (0, pJ.e)(ZJ);
-      switch (JJ.kind) {
+    function WX(XX, RX, CX) {
+      const aX = (0, bX.e)(RX);
+      switch (XX.kind) {
         case "completed":
-          AJ(sJ, cJ);
+          zX(aX, CX);
           break;
         case "pending":
-          nJ = JJ.intentId, WJ = () => {
-            gJ.g.refresh(), AJ(sJ, cJ)
-          }, LJ || (LJ = !0, wJ.listen()), wJ.follow(nJ, WJ);
+          nX = XX.intentId, AX = () => {
+            eX.g.refresh(), zX(aX, CX)
+          }, SX || (SX = !0, jX.listen()), jX.follow(nX, AX);
           break;
         case "unknownPackage":
-          (0, pJ.J)(ZJ, null);
+          (0, bX.M)(RX, null);
           break;
         case "failed":
-          JJ.errorKey === eJ.d.newPlayerDealUnavailable && (0, pJ.J)(ZJ, null)
+          XX.errorKey === fX.b.newPlayerDealUnavailable && (0, bX.M)(RX, null)
       }
-      var nJ, WJ
+      var nX, AX
     }
 
-    function EJ(JJ) {
-      hJ.NotificationProvider.showCustomPopup({
-        body: ZJ => (0, IJ.jsx)(HJ, {
-          gems: JJ,
-          close: ZJ
+    function ZX(XX) {
+      dX.NotificationProvider.showCustomPopup({
+        body: RX => (0, uX.jsx)(JX, {
+          gems: XX,
+          close: RX
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function HJ(JJ) {
+    function JX(XX) {
       let {
-        gems: ZJ,
-        close: cJ
-      } = JJ;
+        gems: RX,
+        close: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, iJ.y)();
-      return (0, IJ.jsxs)("div", {
+        t: fX
+      } = (0, cX.E)();
+      return (0, uX.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, IJ.jsxs)("div", {
+        children: [(0, uX.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, IJ.jsx)(CJ.e, {
+          children: [(0, uX.jsx)(GX.c, {
             name: "circle-check"
-          }), (0, IJ.jsx)(tJ.e, {
-            amount: ZJ
-          }), (0, IJ.jsx)("span", {
-            children: eJ("newPlayerDeal:added")
+          }), (0, uX.jsx)(NX.c, {
+            amount: RX
+          }), (0, uX.jsx)("span", {
+            children: fX("newPlayerDeal:added")
           })]
-        }), (0, IJ.jsx)(RJ.o, {
+        }), (0, uX.jsx)(PX.n, {
           className: "NewPlayerDealAddedOk",
-          onClick: cJ,
-          children: eJ("general:ok")
+          onClick: CX,
+          children: fX("general:ok")
         })]
       })
     }
 
-    function aJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WJ.d;
+    function pX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AX.c;
       const {
-        userContext: cJ
-      } = (0, SJ.b)(), {
-        purchaseUnderWay: eJ,
-        notice: sJ,
-        buy: xJ
-      } = (0, PJ.b)(ZJ), FJ = (0, qJ.l)(), iJ = cJ.mayBuy() || (0, nJ.guestsMayBuy)(), hJ = null === FJ ? !iJ : FJ.guest && !cJ.isLoggedIn();
+        userContext: CX
+      } = (0, hX.e)(), {
+        purchaseUnderWay: fX,
+        notice: aX,
+        buy: iX
+      } = (0, oX.c)(RX), LX = (0, QX.h)(), cX = CX.mayBuy() || (0, nX.guestsMayBuy)(), dX = null === LX ? !cX : LX.guest && !CX.isLoggedIn();
       return {
-        purchaseUnderWay: eJ,
-        notice: sJ,
-        needsLogin: hJ,
-        buyPack: function(eJ, sJ) {
-          (0, pJ.C)("new_player_deal.buy", (0, jJ.b)(eJ.arm, JJ, sJ.pack.packageId)), null === FJ ? xJ(function(JJ) {
+        purchaseUnderWay: fX,
+        notice: aX,
+        needsLogin: dX,
+        buyPack: function(fX, aX) {
+          (0, bX.H)("new_player_deal.buy", (0, TX.c)(fX.arm, XX, aX.pack.packageId)), null === LX ? iX(function(XX) {
             return {
-              sku: JJ.pack.packageId,
-              tier: JJ.tier,
-              amount: JJ.pack.gems,
+              sku: XX.pack.packageId,
+              tier: XX.tier,
+              amount: XX.pack.gems,
               bonusPercent: 0,
-              package: JJ.package
+              package: XX.package
             }
-          }(sJ), null, {
+          }(aX), null, {
             followPending: !1
-          }).then((JJ => {
-            bJ(JJ, cJ, sJ)
-          })) : hJ ? ZJ(sJ.pack.packageId, null) : AJ((0, pJ.e)(cJ), sJ)
+          }).then((XX => {
+            WX(XX, CX, aX)
+          })) : dX ? RX(aX.pack.packageId, null) : zX((0, bX.e)(CX), aX)
         }
       }
     }
   },
-  35456: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => FJ
+  35484: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => LX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(2132),
-      PJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(2188),
+      oX = CX(1373);
 
-    function xJ(JJ) {
-      const ZJ = Math.floor(JJ / 3600),
-        cJ = Math.floor(JJ % 3600 / 60),
-        eJ = Math.floor(JJ % 60),
-        sJ = `${cJ.toString().padStart(2,"0")}:${eJ.toString().padStart(2,"0")}`;
-      return ZJ > 0 ? `${ZJ}:${sJ}` : sJ
+    function iX(XX) {
+      const RX = Math.floor(XX / 3600),
+        CX = Math.floor(XX % 3600 / 60),
+        fX = Math.floor(XX % 60),
+        aX = `${CX.toString().padStart(2,"0")}:${fX.toString().padStart(2,"0")}`;
+      return RX > 0 ? `${RX}:${aX}` : aX
     }
-    const FJ = (0, eJ.memo)((function(JJ) {
+    const LX = (0, fX.memo)((function(XX) {
       let {
-        className: ZJ
-      } = JJ;
+        className: RX
+      } = XX;
       const {
-        recording: cJ,
-        clipping: eJ,
-        seconds: sJ
-      } = (0, WJ.g)("replayRecorder");
-      return cJ || eJ ? (0, PJ.jsxs)("div", {
-        className: nJ()("RecordingIndicator", {
-          RecordingIndicatorClipping: !cJ
-        }, ZJ),
+        recording: CX,
+        clipping: fX,
+        seconds: aX
+      } = (0, AX.h)("replayRecorder");
+      return CX || fX ? (0, oX.jsxs)("div", {
+        className: nX()("RecordingIndicator", {
+          RecordingIndicatorClipping: !CX
+        }, RX),
         "data-camera-keeper": "",
-        children: [(0, PJ.jsx)("span", {
+        children: [(0, oX.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, PJ.jsx)("span", {
+        }), (0, oX.jsx)("span", {
           className: "RecordingIndicatorLabel",
-          children: cJ ? "REC" : "CLIP"
-        }), cJ && (0, PJ.jsx)("span", {
+          children: CX ? "REC" : "CLIP"
+        }), CX && (0, oX.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: xJ(sJ)
+          children: iX(aX)
         })]
       }) : null
     }))
   },
-  35538: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => xJ
+  35573: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => iX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(1317);
-    const WJ = 21,
-      PJ = 2 * Math.PI * WJ;
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(1373);
+    const AX = 21,
+      oX = 2 * Math.PI * AX;
 
-    function xJ(JJ) {
+    function iX(XX) {
       let {
-        tier: ZJ,
-        state: cJ,
-        progress: eJ,
-        size: xJ = "large"
-      } = JJ;
-      const FJ = sJ()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === xJ,
-        SeasonPassTierNodeLarge: "large" === xJ,
-        SeasonPassTierNodeReached: "reached" === cJ,
-        SeasonPassTierNodeEarning: "earning" === cJ
+        tier: RX,
+        state: CX,
+        progress: fX,
+        size: iX = "large"
+      } = XX;
+      const LX = aX()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === iX,
+        SeasonPassTierNodeLarge: "large" === iX,
+        SeasonPassTierNodeReached: "reached" === CX,
+        SeasonPassTierNodeEarning: "earning" === CX
       });
-      if ("earning" !== cJ || "large" === xJ) return (0, nJ.jsx)("span", {
-        className: FJ,
-        children: (0, nJ.jsx)("span", {
+      if ("earning" !== CX || "large" === iX) return (0, nX.jsx)("span", {
+        className: LX,
+        children: (0, nX.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ZJ
+          children: RX
         })
       });
-      const iJ = Math.max(0, Math.min(1, eJ));
-      return (0, nJ.jsxs)("span", {
-        className: FJ,
+      const cX = Math.max(0, Math.min(1, fX));
+      return (0, nX.jsxs)("span", {
+        className: LX,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * iJ),
-        children: [(0, nJ.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * cX),
+        children: [(0, nX.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, nJ.jsx)("circle", {
+          children: [(0, nX.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, nJ.jsx)("circle", {
+          }), (0, nX.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: WJ
-          }), (0, nJ.jsx)("circle", {
+            r: AX
+          }), (0, nX.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: WJ,
-            strokeDasharray: `${iJ*PJ} ${PJ}`,
+            r: AX,
+            strokeDasharray: `${cX*oX} ${oX}`,
             transform: "rotate(-90 28 28)"
-          }), (0, nJ.jsx)("circle", {
+          }), (0, nX.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, nJ.jsx)("span", {
+        }), (0, nX.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: ZJ
+          children: RX
         })]
       })
     }
   },
-  5760: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => gJ
+  5623: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => eX
     });
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(5451),
-      WJ = cJ(1201),
-      PJ = cJ(1409),
-      xJ = cJ(1536),
-      FJ = cJ(1591),
-      iJ = cJ(1427),
-      hJ = cJ(3629),
-      SJ = cJ(1317);
-    const RJ = {
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(5326),
+      AX = CX(1275),
+      oX = CX(1482),
+      iX = CX(1590),
+      LX = CX(1649),
+      cX = CX(1503),
+      dX = CX(3589),
+      hX = CX(1373);
+    const PX = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -11573,440 +11573,440 @@ export const modules = {
       }
     };
 
-    function CJ(JJ) {
+    function GX(XX) {
       let {
-        platform: ZJ
-      } = JJ;
-      const cJ = "youtube" === ZJ;
-      return (0, SJ.jsxs)("span", {
-        className: sJ()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: cJ
+        platform: RX
+      } = XX;
+      const CX = "youtube" === RX;
+      return (0, hX.jsxs)("span", {
+        className: aX()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: CX
         }),
-        children: [cJ && (0, SJ.jsx)(hJ.d, {
+        children: [CX && (0, hX.jsx)(dX.e, {
           variant: "white"
-        }), !cJ && (0, SJ.jsx)(PJ.e, {
-          name: RJ[ZJ].icon,
+        }), !CX && (0, hX.jsx)(oX.c, {
+          name: PX[RX].icon,
           kit: "brands"
         })]
       })
     }
 
-    function tJ(JJ) {
+    function NX(XX) {
       let {
-        platform: ZJ,
-        link: cJ,
-        editable: eJ,
-        userContext: sJ,
-        onLinksUpdated: hJ
-      } = JJ;
+        platform: RX,
+        link: CX,
+        editable: fX,
+        userContext: aX,
+        onLinksUpdated: dX
+      } = XX;
       const {
-        t: tJ
-      } = (0, WJ.y)(), gJ = RJ[ZJ];
-      if (!cJ && !eJ) return null;
+        t: NX
+      } = (0, AX.E)(), eX = PX[RX];
+      if (!CX && !fX) return null;
 
-      function pJ() {
-        var JJ;
-        if (!sJ || !hJ) return;
-        iJ.NotificationProvider.showInputPopup({
+      function bX() {
+        var XX;
+        if (!aX || !dX) return;
+        cX.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: gJ.name
+              platform: eX.name
             }
           },
-          prefixText: nJ.z[ZJ],
+          prefixText: nX.y[RX],
           placeholderText: "playBloxd",
-          initialValue: null !== (JJ = null === cJ || void 0 === cJ ? void 0 : cJ.handle) && void 0 !== JJ ? JJ : "",
+          initialValue: null !== (XX = null === CX || void 0 === CX ? void 0 : CX.handle) && void 0 !== XX ? XX : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: cJ ? "general:remove" : void 0
-        }).getResult().then((async JJ => {
-          if ("notificationTornDown" !== JJ && null !== JJ) try {
-            "submit" === JJ.type ? await FJ.b.setSocialLink(sJ, ZJ, JJ.value) : await FJ.b.clearSocialLink(sJ, ZJ), hJ()
-          } catch (cJ) {
-            console.error("Failed to update social link", cJ), iJ.NotificationProvider.showAlertPopup({
-              title: cJ.errorMessageForUser,
+          secondaryButtonText: CX ? "general:remove" : void 0
+        }).getResult().then((async XX => {
+          if ("notificationTornDown" !== XX && null !== XX) try {
+            "submit" === XX.type ? await LX.b.setSocialLink(aX, RX, XX.value) : await LX.b.clearSocialLink(aX, RX), dX()
+          } catch (CX) {
+            console.error("Failed to update social link", CX), cX.NotificationProvider.showAlertPopup({
+              title: CX.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (cJ) {
-        const JJ = `@${cJ.handle}`;
-        return (0, SJ.jsxs)("a", {
+      if (CX) {
+        const XX = `@${CX.handle}`;
+        return (0, hX.jsxs)("a", {
           className: "PlayerProfileSocialLink",
           style: {
-            background: gJ.color
+            background: eX.color
           },
-          href: cJ.profileUrl,
+          href: CX.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, SJ.jsxs)("div", {
+          children: [(0, hX.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, SJ.jsx)(CJ, {
-              platform: ZJ
-            }), (0, SJ.jsx)("span", {
+            children: [(0, hX.jsx)(GX, {
+              platform: RX
+            }), (0, hX.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, SJ.jsx)("span", {
+              children: (0, hX.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: JJ
+                children: XX
               })
             })]
-          }), eJ && (0, SJ.jsx)("button", {
+          }), fX && (0, hX.jsx)("button", {
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, xJ.cb)({
+            ...(0, iX.X)({
               stopPropagation: !0
             }),
-            onClick: JJ => {
-              JJ.stopPropagation(), JJ.preventDefault(), pJ()
+            onClick: XX => {
+              XX.stopPropagation(), XX.preventDefault(), bX()
             },
-            children: (0, SJ.jsx)(PJ.e, {
+            children: (0, hX.jsx)(oX.c, {
               name: "pen-to-square"
             })
-          }), !eJ && (0, SJ.jsx)("span", {
+          }), !fX && (0, hX.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, SJ.jsx)(PJ.e, {
+            children: (0, hX.jsx)(oX.c, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, SJ.jsxs)("button", {
+      return (0, hX.jsxs)("button", {
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          background: gJ.color
+          background: eX.color
         },
-        ...(0, xJ.cb)(),
+        ...(0, iX.X)(),
         onClick: () => {
-          pJ()
+          bX()
         },
-        children: [(0, SJ.jsx)(CJ, {
-          platform: ZJ
-        }), (0, SJ.jsxs)("span", {
+        children: [(0, hX.jsx)(GX, {
+          platform: RX
+        }), (0, hX.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, SJ.jsx)("span", {
+          children: [(0, hX.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: gJ.name
-          }), (0, SJ.jsx)("span", {
+            children: eX.name
+          }), (0, hX.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: tJ("homePage:profileSocialLinkAdd")
+            children: NX("homePage:profileSocialLinkAdd")
           })]
-        }), (0, SJ.jsx)("span", {
+        }), (0, hX.jsx)("span", {
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, SJ.jsx)(PJ.e, {
+          children: (0, hX.jsx)(oX.c, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        socialLinks: ZJ,
-        editable: cJ = !1,
-        userContext: eJ,
-        onLinksUpdated: sJ
-      } = JJ;
-      if (!cJ && 0 === ZJ.length) return null;
-      const WJ = new Map(ZJ.map((JJ => [JJ.platform, JJ]))),
-        PJ = cJ ? nJ.v : ZJ.map((JJ => JJ.platform));
-      return (0, SJ.jsx)("div", {
+        socialLinks: RX,
+        editable: CX = !1,
+        userContext: fX,
+        onLinksUpdated: aX
+      } = XX;
+      if (!CX && 0 === RX.length) return null;
+      const AX = new Map(RX.map((XX => [XX.platform, XX]))),
+        oX = CX ? nX.u : RX.map((XX => XX.platform));
+      return (0, hX.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, SJ.jsx)("div", {
+        children: (0, hX.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: PJ.map((JJ => (0, SJ.jsx)(tJ, {
-            platform: JJ,
-            link: WJ.get(JJ),
-            editable: cJ,
-            userContext: eJ,
-            onLinksUpdated: sJ
-          }, JJ)))
+          children: oX.map((XX => (0, hX.jsx)(NX, {
+            platform: XX,
+            link: AX.get(XX),
+            editable: CX,
+            userContext: fX,
+            onLinksUpdated: aX
+          }, XX)))
         })
       })
     }
   },
-  35462: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  35490: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(5345),
-      sJ = cJ(5353);
+    var fX = CX(5237),
+      aX = CX(5241);
 
-    function nJ(JJ) {
+    function nX(XX) {
       let {
-        children: ZJ,
-        showing: cJ,
-        globallyUniqueKey: nJ,
-        alwaysMountChildren: WJ = !1,
-        doGameplayStartStopOnShow: PJ = !0,
-        keepsMovement: xJ = !1
-      } = JJ;
-      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
+        children: RX,
+        showing: CX,
+        globallyUniqueKey: nX,
+        alwaysMountChildren: AX = !1,
+        doGameplayStartStopOnShow: oX = !0,
+        keepsMovement: iX = !1
+      } = XX;
+      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
     }
   },
-  35522: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  35550: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => nX
     });
-    var eJ = cJ(45),
-      sJ = cJ(4764);
+    var fX = CX(58),
+      aX = CX(4674);
 
-    function nJ() {
-      const [JJ, ZJ] = (0, eJ.useState)(!1);
-      return (0, eJ.useLayoutEffect)((() => {
-        let JJ = !0;
-        return (0, sJ.f)().then((() => {
-          JJ && ZJ(!0)
+    function nX() {
+      const [XX, RX] = (0, fX.useState)(!1);
+      return (0, fX.useLayoutEffect)((() => {
+        let XX = !0;
+        return (0, aX.d)().then((() => {
+          XX && RX(!0)
         })), () => {
-          JJ = !1
+          XX = !1
         }
-      }), []), JJ
+      }), []), XX
     }
   },
-  7652: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ
+  7558: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => nX
     });
-    var eJ = cJ(45),
-      sJ = cJ(31);
+    var fX = CX(58),
+      aX = CX(34);
 
-    function nJ(JJ, ZJ) {
-      var cJ;
-      const [nJ, WJ] = (0, eJ.useState)(null !== (cJ = sJ.k.getItem(JJ)) && void 0 !== cJ ? cJ : ZJ);
-      return [nJ, ZJ => {
-        sJ.k.setItem(JJ, ZJ), WJ(ZJ)
+    function nX(XX, RX) {
+      var CX;
+      const [nX, AX] = (0, fX.useState)(null !== (CX = aX.k.getItem(XX)) && void 0 !== CX ? CX : RX);
+      return [nX, RX => {
+        aX.k.setItem(XX, RX), AX(RX)
       }]
     }
   },
-  35442: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => tJ,
-      h: () => CJ
+  35462: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => NX,
+      c: () => GX
     });
-    cJ(35444);
-    var eJ = cJ(1116),
-      sJ = cJ.n(eJ),
-      nJ = cJ(45),
-      WJ = cJ(35436);
+    CX(35465);
+    var fX = CX(1189),
+      aX = CX.n(fX),
+      nX = CX(58),
+      AX = CX(35454);
 
-    function PJ(JJ, ZJ) {
-      return Math.max(1, Math.round(JJ * ZJ))
+    function oX(XX, RX) {
+      return Math.max(1, Math.round(XX * RX))
     }
 
-    function xJ(JJ, ZJ) {
-      const cJ = ZJ * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        eJ = function(JJ, ZJ) {
-          if (JJ.lines) return PJ(JJ.lineThickness, ZJ) % 2;
-          if (JJ.dot) return PJ(JJ.dotSize, ZJ) % 2;
-          return FJ(JJ, ZJ) % 2
-        }(JJ, ZJ),
-        sJ = iJ(JJ.lineThickness * cJ, eJ),
-        nJ = PJ(JJ.lineLength, cJ),
-        WJ = Math.round(JJ.gap * cJ),
-        xJ = JJ.outline > 0 ? PJ(JJ.outline, cJ) : 0,
-        SJ = [];
-      if (JJ.lines && (SJ.push({
-          x: sJ + WJ,
+    function iX(XX, RX) {
+      const CX = RX * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        fX = function(XX, RX) {
+          if (XX.lines) return oX(XX.lineThickness, RX) % 2;
+          if (XX.dot) return oX(XX.dotSize, RX) % 2;
+          return LX(XX, RX) % 2
+        }(XX, RX),
+        aX = cX(XX.lineThickness * CX, fX),
+        nX = oX(XX.lineLength, CX),
+        AX = Math.round(XX.gap * CX),
+        iX = XX.outline > 0 ? oX(XX.outline, CX) : 0,
+        hX = [];
+      if (XX.lines && (hX.push({
+          x: aX + AX,
           y: 0,
-          w: nJ,
-          h: sJ,
+          w: nX,
+          h: aX,
           arm: "right"
-        }), SJ.push({
-          x: -WJ - nJ,
+        }), hX.push({
+          x: -AX - nX,
           y: 0,
-          w: nJ,
-          h: sJ,
+          w: nX,
+          h: aX,
           arm: "left"
-        }), SJ.push({
+        }), hX.push({
           x: 0,
-          y: sJ + WJ,
-          w: sJ,
-          h: nJ,
+          y: aX + AX,
+          w: aX,
+          h: nX,
           arm: "down"
-        }), JJ.tStyle || SJ.push({
+        }), XX.tStyle || hX.push({
           x: 0,
-          y: -WJ - nJ,
-          w: sJ,
-          h: nJ,
+          y: -AX - nX,
+          w: aX,
+          h: nX,
           arm: "up"
-        }), 0 === WJ && SJ.push({
+        }), 0 === AX && hX.push({
           x: 0,
           y: 0,
-          w: sJ,
-          h: sJ
-        })), JJ.dot) {
-        const ZJ = iJ(JJ.dotSize * cJ, eJ),
-          nJ = JJ.lines && 0 === WJ && JJ.dotSize > JJ.lineThickness ? Math.max(ZJ, sJ + 2) : ZJ,
-          PJ = (sJ - nJ) / 2;
-        SJ.push({
-          x: PJ,
-          y: PJ,
-          w: nJ,
-          h: nJ
+          w: aX,
+          h: aX
+        })), XX.dot) {
+        const RX = cX(XX.dotSize * CX, fX),
+          nX = XX.lines && 0 === AX && XX.dotSize > XX.lineThickness ? Math.max(RX, aX + 2) : RX,
+          oX = (aX - nX) / 2;
+        hX.push({
+          x: oX,
+          y: oX,
+          w: nX,
+          h: nX
         })
       }
-      const RJ = SJ.map((JJ => ({
-        ...JJ,
-        x: JJ.x - xJ,
-        y: JJ.y - xJ,
-        w: JJ.w + 2 * xJ,
-        h: JJ.h + 2 * xJ
+      const PX = hX.map((XX => ({
+        ...XX,
+        x: XX.x - iX,
+        y: XX.y - iX,
+        w: XX.w + 2 * iX,
+        h: XX.h + 2 * iX
       })));
-      let CJ = null,
-        tJ = null;
-      if (JJ.circle) {
-        const ZJ = PJ(JJ.circleThickness, cJ),
-          nJ = function(JJ, ZJ) {
-            return JJ + (JJ % 2 === ZJ ? 0 : 1)
-          }(FJ(JJ, cJ), eJ),
-          WJ = (sJ - nJ) / 2;
-        CJ = hJ(WJ, nJ, ZJ), xJ > 0 && (tJ = hJ(WJ - xJ, nJ + 2 * xJ, ZJ + 2 * xJ))
+      let GX = null,
+        NX = null;
+      if (XX.circle) {
+        const RX = oX(XX.circleThickness, CX),
+          nX = function(XX, RX) {
+            return XX + (XX % 2 === RX ? 0 : 1)
+          }(LX(XX, CX), fX),
+          AX = (aX - nX) / 2;
+        GX = dX(AX, nX, RX), iX > 0 && (NX = dX(AX - iX, nX + 2 * iX, RX + 2 * iX))
       }
       return {
-        cell: sJ,
-        fills: SJ,
-        outlines: xJ > 0 ? RJ : [],
-        ring: CJ,
-        ringOutline: tJ
+        cell: aX,
+        fills: hX,
+        outlines: iX > 0 ? PX : [],
+        ring: GX,
+        ringOutline: NX
       }
     }
 
-    function FJ(JJ, ZJ) {
-      return Math.round(JJ.circleRadius * ZJ * 2 + PJ(JJ.circleThickness, ZJ))
+    function LX(XX, RX) {
+      return Math.round(XX.circleRadius * RX * 2 + oX(XX.circleThickness, RX))
     }
 
-    function iJ(JJ, ZJ) {
-      return Math.max(2 - ZJ, 2 * Math.round((JJ - ZJ) / 2) + ZJ)
+    function cX(XX, RX) {
+      return Math.max(2 - RX, 2 * Math.round((XX - RX) / 2) + RX)
     }
 
-    function hJ(JJ, ZJ, cJ) {
-      const eJ = 2 * cJ >= ZJ - 1;
+    function dX(XX, RX, CX) {
+      const fX = 2 * CX >= RX - 1;
       return {
-        x: JJ,
-        y: JJ,
-        size: ZJ,
-        border: Math.min(cJ, Math.floor(ZJ / 2)),
-        filled: eJ
+        x: XX,
+        y: XX,
+        size: RX,
+        border: Math.min(CX, Math.floor(RX / 2)),
+        filled: fX
       }
     }
-    var SJ = cJ(1317);
-    const RJ = 1.4;
+    var hX = CX(1373);
+    const PX = 1.4;
 
-    function CJ(JJ, ZJ) {
-      return JJ && ZJ ? `scale(${RJ})` : "scale(1)"
+    function GX(XX, RX) {
+      return XX && RX ? `scale(${PX})` : "scale(1)"
     }
 
-    function tJ(JJ) {
-      return "classic" === JJ.settings.style ? (0, SJ.jsx)(qJ, {
-        ...JJ
-      }) : (0, SJ.jsx)(EJ, {
-        ...JJ
+    function NX(XX) {
+      return "classic" === XX.settings.style ? (0, hX.jsx)(QX, {
+        ...XX
+      }) : (0, hX.jsx)(ZX, {
+        ...XX
       })
     }
-    const gJ = .125;
+    const eX = .125;
 
-    function pJ(JJ, ZJ) {
-      const cJ = {};
-      if (JJ.color !== WJ.e.color && (cJ.color = (0, WJ.l)(JJ.color)), JJ.opacity !== WJ.e.opacity && (cJ.opacity = JJ.opacity / 100), JJ.outline !== WJ.e.outline || JJ.outlineColor !== WJ.e.outlineColor) {
-        const ZJ = JJ.outline,
-          eJ = (0, WJ.l)(JJ.outlineColor);
-        cJ.textShadow = ZJ > 0 ? `-${ZJ}px 0 ${eJ}, 0 ${ZJ}px ${eJ}, ${ZJ}px 0 ${eJ}, 0 -${ZJ}px ${eJ}` : "none"
+    function bX(XX, RX) {
+      const CX = {};
+      if (XX.color !== AX.g.color && (CX.color = (0, AX.l)(XX.color)), XX.opacity !== AX.g.opacity && (CX.opacity = XX.opacity / 100), XX.outline !== AX.g.outline || XX.outlineColor !== AX.g.outlineColor) {
+        const RX = XX.outline,
+          fX = (0, AX.l)(XX.outlineColor);
+        CX.textShadow = RX > 0 ? `-${RX}px 0 ${fX}, 0 ${RX}px ${fX}, ${RX}px 0 ${fX}, 0 -${RX}px ${fX}` : "none"
       }
-      if (JJ.size !== WJ.e.size) {
-        const eJ = JJ.size / 100;
-        cJ.fontSize = ZJ ? `calc(max(1.3rem, 18px) * ${eJ})` : `calc(1.3rem * ${eJ})`, cJ.marginTop = `-${gJ}em`, cJ.transformOrigin = `50% calc(50% + ${gJ}em)`
+      if (XX.size !== AX.g.size) {
+        const fX = XX.size / 100;
+        CX.fontSize = RX ? `calc(max(1.3rem, 18px) * ${fX})` : `calc(1.3rem * ${fX})`, CX.marginTop = `-${eX}em`, CX.transformOrigin = `50% calc(50% + ${eX}em)`
       }
-      return cJ
+      return CX
     }
 
-    function qJ(JJ) {
+    function QX(XX) {
       let {
-        settings: ZJ,
-        touch: cJ,
-        inPreview: eJ,
-        inEditor: nJ,
-        pressed: WJ = !1,
-        pressRef: PJ
-      } = JJ;
-      return (0, SJ.jsx)("div", {
-        className: sJ()("Crosshair", {
-          Touch: cJ,
-          CrosshairInPreview: eJ,
-          CrosshairInEditor: nJ || eJ
+        settings: RX,
+        touch: CX,
+        inPreview: fX,
+        inEditor: nX,
+        pressed: AX = !1,
+        pressRef: oX
+      } = XX;
+      return (0, hX.jsx)("div", {
+        className: aX()("Crosshair", {
+          Touch: CX,
+          CrosshairInPreview: fX,
+          CrosshairInEditor: nX || fX
         }),
-        ref: PJ,
+        ref: oX,
         style: {
-          transform: CJ(WJ, ZJ.growOnClick),
-          ...pJ(ZJ, cJ)
+          transform: GX(AX, RX.growOnClick),
+          ...bX(RX, CX)
         },
         children: "+"
       })
     }
 
-    function jJ(JJ, ZJ) {
-      return JJ / ZJ + "px"
+    function TX(XX, RX) {
+      return XX / RX + "px"
     }
 
-    function IJ(JJ, ZJ, cJ, eJ) {
+    function uX(XX, RX, CX, fX) {
       return {
-        ...AJ(JJ, ZJ, cJ),
-        width: jJ(JJ.w, cJ),
-        height: jJ(JJ.h, cJ),
-        background: eJ
+        ...zX(XX, RX, CX),
+        width: TX(XX.w, CX),
+        height: TX(XX.h, CX),
+        background: fX
       }
     }
 
-    function wJ(JJ, ZJ, cJ) {
+    function jX(XX, RX, CX) {
       return {
-        left: jJ(JJ.x, ZJ),
-        top: jJ(JJ.y, ZJ),
-        width: jJ(JJ.size, ZJ),
-        height: jJ(JJ.size, ZJ),
-        borderWidth: jJ(JJ.border, ZJ),
-        borderColor: cJ,
-        background: JJ.filled ? cJ : void 0
+        left: TX(XX.x, RX),
+        top: TX(XX.y, RX),
+        width: TX(XX.size, RX),
+        height: TX(XX.size, RX),
+        borderWidth: TX(XX.border, RX),
+        borderColor: CX,
+        background: XX.filled ? CX : void 0
       }
     }
-    const LJ = {
+    const SX = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function AJ(JJ, ZJ, cJ) {
-      const [eJ, sJ] = JJ.arm ? LJ[JJ.arm] : [0, 0], nJ = Math.round(ZJ * cJ);
+    function zX(XX, RX, CX) {
+      const [fX, aX] = XX.arm ? SX[XX.arm] : [0, 0], nX = Math.round(RX * CX);
       return {
-        left: jJ(JJ.x + eJ * nJ, cJ),
-        top: jJ(JJ.y + sJ * nJ, cJ)
+        left: TX(XX.x + fX * nX, CX),
+        top: TX(XX.y + aX * nX, CX)
       }
     }
 
-    function bJ(JJ) {
-      return JJ.arm ? {
-        "data-arm": JJ.arm,
-        "data-x": JJ.x,
-        "data-y": JJ.y
+    function WX(XX) {
+      return XX.arm ? {
+        "data-arm": XX.arm,
+        "data-x": XX.x,
+        "data-y": XX.y
       } : {}
     }
 
-    function EJ(JJ) {
+    function ZX(XX) {
       let {
-        settings: ZJ,
-        inPreview: cJ,
-        inEditor: eJ,
-        pressed: PJ = !1,
-        spread: FJ,
-        spreadRef: iJ
-      } = JJ;
-      const hJ = (0, nJ.useRef)(null),
+        settings: RX,
+        inPreview: CX,
+        inEditor: fX,
+        pressed: oX = !1,
+        spread: LX,
+        spreadRef: cX
+      } = XX;
+      const dX = (0, nX.useRef)(null),
         {
-          box: CJ,
-          dpr: tJ
-        } = function(JJ) {
-          const [ZJ, cJ] = (0, nJ.useState)({
+          box: GX,
+          dpr: NX
+        } = function(XX) {
+          const [RX, CX] = (0, nX.useState)({
             box: {
               left: 0,
               top: 0,
@@ -12015,200 +12015,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, nJ.useLayoutEffect)((() => {
-            const ZJ = JJ.current;
-            if (!ZJ) return;
-            const eJ = () => {
-              const JJ = ZJ.getBoundingClientRect(),
-                eJ = window.devicePixelRatio || 1;
-              cJ((ZJ => ZJ.dpr === eJ && ZJ.box.left === JJ.left && ZJ.box.top === JJ.top && ZJ.box.width === JJ.width && ZJ.box.height === JJ.height ? ZJ : {
+          return (0, nX.useLayoutEffect)((() => {
+            const RX = XX.current;
+            if (!RX) return;
+            const fX = () => {
+              const XX = RX.getBoundingClientRect(),
+                fX = window.devicePixelRatio || 1;
+              CX((RX => RX.dpr === fX && RX.box.left === XX.left && RX.box.top === XX.top && RX.box.width === XX.width && RX.box.height === XX.height ? RX : {
                 box: {
-                  left: JJ.left,
-                  top: JJ.top,
-                  width: JJ.width,
-                  height: JJ.height
+                  left: XX.left,
+                  top: XX.top,
+                  width: XX.width,
+                  height: XX.height
                 },
-                dpr: eJ
+                dpr: fX
               }))
             };
-            eJ();
-            const sJ = new ResizeObserver(eJ);
-            return sJ.observe(ZJ), window.addEventListener("resize", eJ), window.addEventListener("scroll", eJ, !0), () => {
-              sJ.disconnect(), window.removeEventListener("resize", eJ), window.removeEventListener("scroll", eJ, !0)
+            fX();
+            const aX = new ResizeObserver(fX);
+            return aX.observe(RX), window.addEventListener("resize", fX), window.addEventListener("scroll", fX, !0), () => {
+              aX.disconnect(), window.removeEventListener("resize", fX), window.removeEventListener("scroll", fX, !0)
             }
-          }), [JJ]), ZJ
-        }(hJ),
-        gJ = (0, nJ.useRef)(tJ);
-      gJ.current = tJ;
-      const pJ = xJ(ZJ, tJ, PJ && ZJ.growOnClick ? RJ : 1),
-        qJ = function(JJ, ZJ, cJ) {
-          const eJ = Math.round((JJ.left + JJ.width / 2) * cJ - ZJ / 2),
-            sJ = Math.round((JJ.top + JJ.height / 2) * cJ - ZJ / 2);
+          }), [XX]), RX
+        }(dX),
+        eX = (0, nX.useRef)(NX);
+      eX.current = NX;
+      const bX = iX(RX, NX, oX && RX.growOnClick ? PX : 1),
+        QX = function(XX, RX, CX) {
+          const fX = Math.round((XX.left + XX.width / 2) * CX - RX / 2),
+            aX = Math.round((XX.top + XX.height / 2) * CX - RX / 2);
           return {
-            x: eJ / cJ - JJ.left,
-            y: sJ / cJ - JJ.top
+            x: fX / CX - XX.left,
+            y: aX / CX - XX.top
           }
-        }(CJ, pJ.cell, tJ),
-        jJ = (0, WJ.l)(ZJ.color),
-        LJ = (0, WJ.l)(ZJ.outlineColor),
-        EJ = (0, nJ.useRef)(0);
-      (0, nJ.useLayoutEffect)((() => {
-        if (iJ) return iJ.current = JJ => {
-          var ZJ;
-          EJ.current = JJ, null === (ZJ = hJ.current) || void 0 === ZJ || ZJ.querySelectorAll("[data-arm]").forEach((ZJ => {
-            Object.assign(ZJ.style, AJ(function(JJ) {
+        }(GX, bX.cell, NX),
+        TX = (0, AX.l)(RX.color),
+        SX = (0, AX.l)(RX.outlineColor),
+        ZX = (0, nX.useRef)(0);
+      (0, nX.useLayoutEffect)((() => {
+        if (cX) return cX.current = XX => {
+          var RX;
+          ZX.current = XX, null === (RX = dX.current) || void 0 === RX || RX.querySelectorAll("[data-arm]").forEach((RX => {
+            Object.assign(RX.style, zX(function(XX) {
               return {
-                x: Number(JJ.dataset.x),
-                y: Number(JJ.dataset.y),
-                arm: JJ.dataset.arm
+                x: Number(XX.dataset.x),
+                y: Number(XX.dataset.y),
+                arm: XX.dataset.arm
               }
-            }(ZJ), JJ, gJ.current))
+            }(RX), XX, eX.current))
           }))
         }, () => {
-          iJ.current = null
+          cX.current = null
         }
-      }), [iJ]);
-      const HJ = null !== FJ && void 0 !== FJ ? FJ : EJ.current;
-      return (0, SJ.jsx)("div", {
-        ref: hJ,
-        className: sJ()("CrosshairShapes", {
-          CrosshairInPreview: cJ,
-          CrosshairInEditor: eJ || cJ,
-          CrosshairSpreads: void 0 !== iJ
+      }), [cX]);
+      const JX = null !== LX && void 0 !== LX ? LX : ZX.current;
+      return (0, hX.jsx)("div", {
+        ref: dX,
+        className: aX()("CrosshairShapes", {
+          CrosshairInPreview: CX,
+          CrosshairInEditor: fX || CX,
+          CrosshairSpreads: void 0 !== cX
         }),
-        children: (0, SJ.jsx)("div", {
+        children: (0, hX.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: qJ.x,
-            top: qJ.y,
-            opacity: ZJ.opacity / 100
+            left: QX.x,
+            top: QX.y,
+            opacity: RX.opacity / 100
           },
-          children: (0, SJ.jsxs)("div", {
+          children: (0, hX.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [pJ.ringOutline && (0, SJ.jsx)("div", {
+            children: [bX.ringOutline && (0, hX.jsx)("div", {
               className: "CrosshairRing",
-              style: wJ(pJ.ringOutline, tJ, LJ)
-            }), pJ.outlines.map(((JJ, ZJ) => (0, SJ.jsx)("div", {
+              style: jX(bX.ringOutline, NX, SX)
+            }), bX.outlines.map(((XX, RX) => (0, hX.jsx)("div", {
               className: "CrosshairPart",
-              ...bJ(JJ),
-              style: IJ(JJ, HJ, tJ, LJ)
-            }, `o${ZJ}`))), pJ.ring && (0, SJ.jsx)("div", {
+              ...WX(XX),
+              style: uX(XX, JX, NX, SX)
+            }, `o${RX}`))), bX.ring && (0, hX.jsx)("div", {
               className: "CrosshairRing",
-              style: wJ(pJ.ring, tJ, jJ)
-            }), pJ.fills.map(((JJ, ZJ) => (0, SJ.jsx)("div", {
+              style: jX(bX.ring, NX, TX)
+            }), bX.fills.map(((XX, RX) => (0, hX.jsx)("div", {
               className: "CrosshairPart",
-              ...bJ(JJ),
-              style: IJ(JJ, HJ, tJ, jJ)
-            }, `f${ZJ}`)))]
+              ...WX(XX),
+              style: uX(XX, JX, NX, TX)
+            }, `f${RX}`)))]
           })
         })
       })
     }
   },
-  35446: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => iJ,
-      h: () => gJ,
-      i: () => tJ
+  35474: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => cX,
+      f: () => eX,
+      i: () => NX
     });
-    var eJ = cJ(35436);
-    const sJ = "XH1-",
-      nJ = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      WJ = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      PJ = ["color", "outlineColor"],
-      xJ = 1 + 3 * PJ.length + WJ.length + 1,
-      FJ = Math.ceil(8 * xJ / Math.log2(62)),
-      iJ = sJ.length + FJ;
+    var fX = CX(35454);
+    const aX = "XH1-",
+      nX = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      AX = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      oX = ["color", "outlineColor"],
+      iX = 1 + 3 * oX.length + AX.length + 1,
+      LX = Math.ceil(8 * iX / Math.log2(62)),
+      cX = aX.length + LX;
 
-    function hJ(JJ) {
-      let ZJ = 90;
-      for (const cJ of JJ) ZJ = 31 * ZJ + cJ & 255;
-      return ZJ
+    function dX(XX) {
+      let RX = 90;
+      for (const CX of XX) RX = 31 * RX + CX & 255;
+      return RX
     }
-    const SJ = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      RJ = BigInt(SJ.length);
+    const hX = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      PX = BigInt(hX.length);
 
-    function CJ(JJ, ZJ) {
-      let cJ = 0n;
-      for (const sJ of JJ) {
-        const JJ = SJ.indexOf(sJ);
-        if (JJ < 0) return null;
-        cJ = cJ * RJ + BigInt(JJ)
+    function GX(XX, RX) {
+      let CX = 0n;
+      for (const aX of XX) {
+        const XX = hX.indexOf(aX);
+        if (XX < 0) return null;
+        CX = CX * PX + BigInt(XX)
       }
-      if (cJ >> BigInt(8 * ZJ) !== 0n) return null;
-      const eJ = [];
-      for (let sJ = 0; sJ < ZJ; sJ++) eJ.unshift(Number(0xffn & cJ)), cJ >>= 8n;
-      return eJ
+      if (CX >> BigInt(8 * RX) !== 0n) return null;
+      const fX = [];
+      for (let aX = 0; aX < RX; aX++) fX.unshift(Number(0xffn & CX)), CX >>= 8n;
+      return fX
     }
 
-    function tJ(JJ) {
-      let ZJ = "shapes" === JJ.style ? 1 : 0;
-      nJ.forEach(((cJ, eJ) => {
-        JJ[cJ] && (ZJ |= 1 << eJ + 1)
+    function NX(XX) {
+      let RX = "shapes" === XX.style ? 1 : 0;
+      nX.forEach(((CX, fX) => {
+        XX[CX] && (RX |= 1 << fX + 1)
       }));
-      const cJ = [ZJ];
-      for (const sJ of PJ) {
-        const ZJ = (0, eJ.h)(sJ, JJ[sJ]);
-        cJ.push(ZJ >> 16 & 255, ZJ >> 8 & 255, 255 & ZJ)
+      const CX = [RX];
+      for (const aX of oX) {
+        const RX = (0, fX.j)(aX, XX[aX]);
+        CX.push(RX >> 16 & 255, RX >> 8 & 255, 255 & RX)
       }
-      for (const sJ of WJ) {
+      for (const aX of AX) {
         const {
-          min: ZJ,
-          step: nJ
-        } = eJ.c[sJ];
-        cJ.push(Math.round(((0, eJ.h)(sJ, JJ[sJ]) - ZJ) / nJ))
+          min: RX,
+          step: nX
+        } = fX.c[aX];
+        CX.push(Math.round(((0, fX.j)(aX, XX[aX]) - RX) / nX))
       }
-      return cJ.push(hJ(cJ)), sJ + function(JJ, ZJ) {
-        let cJ = 0n;
-        for (const sJ of JJ) cJ = cJ << 8n | BigInt(sJ);
-        let eJ = "";
-        for (let sJ = 0; sJ < ZJ; sJ++) eJ = SJ[Number(cJ % RJ)] + eJ, cJ /= RJ;
-        return eJ
-      }(cJ, FJ)
+      return CX.push(dX(CX)), aX + function(XX, RX) {
+        let CX = 0n;
+        for (const aX of XX) CX = CX << 8n | BigInt(aX);
+        let fX = "";
+        for (let aX = 0; aX < RX; aX++) fX = hX[Number(CX % PX)] + fX, CX /= PX;
+        return fX
+      }(CX, LX)
     }
 
-    function gJ(JJ) {
-      for (const ZJ of JJ.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${FJ}})`, "gi"))) {
-        const JJ = pJ(CJ(ZJ[1], xJ));
-        if (JJ) return JJ
+    function eX(XX) {
+      for (const RX of XX.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${LX}})`, "gi"))) {
+        const XX = bX(GX(RX[1], iX));
+        if (XX) return XX
       }
       return null
     }
 
-    function pJ(JJ) {
-      if (!JJ || JJ.length !== xJ || hJ(JJ.slice(0, -1)) !== JJ[JJ.length - 1]) return null;
-      const ZJ = JJ[0],
-        cJ = {
-          ...eJ.e,
-          style: 1 & ZJ ? "shapes" : "classic"
+    function bX(XX) {
+      if (!XX || XX.length !== iX || dX(XX.slice(0, -1)) !== XX[XX.length - 1]) return null;
+      const RX = XX[0],
+        CX = {
+          ...fX.g,
+          style: 1 & RX ? "shapes" : "classic"
         };
-      nJ.forEach(((JJ, eJ) => {
-        cJ[JJ] = 0 !== (ZJ & 1 << eJ + 1)
+      nX.forEach(((XX, fX) => {
+        CX[XX] = 0 !== (RX & 1 << fX + 1)
       }));
-      let sJ = 1;
-      for (const eJ of PJ) cJ[eJ] = JJ[sJ] << 16 | JJ[sJ + 1] << 8 | JJ[sJ + 2], sJ += 3;
-      for (const nJ of WJ) {
+      let aX = 1;
+      for (const fX of oX) CX[fX] = XX[aX] << 16 | XX[aX + 1] << 8 | XX[aX + 2], aX += 3;
+      for (const nX of AX) {
         const {
-          min: ZJ,
-          step: WJ
-        } = eJ.c[nJ];
-        cJ[nJ] = (0, eJ.h)(nJ, ZJ + JJ[sJ] * WJ), sJ++
+          min: RX,
+          step: AX
+        } = fX.c[nX];
+        CX[nX] = (0, fX.j)(nX, RX + XX[aX] * AX), aX++
       }
-      return cJ
+      return CX
     }
   },
-  35436: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => eJ,
-      e: () => sJ,
-      h: () => nJ,
-      l: () => FJ,
-      o: () => xJ,
-      p: () => iJ,
-      t: () => PJ,
-      v: () => WJ
+  35454: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX,
+      g: () => aX,
+      j: () => nX,
+      l: () => LX,
+      m: () => iX,
+      p: () => cX,
+      q: () => oX,
+      r: () => AX
     });
-    const eJ = {
+    const fX = {
         opacity: {
           min: 5,
           max: 100,
@@ -12265,7 +12265,7 @@ export const modules = {
           step: 1
         }
       },
-      sJ = Object.freeze({
+      aX = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -12286,415 +12286,415 @@ export const modules = {
         forGuns: !1
       });
 
-    function nJ(JJ, ZJ) {
-      var cJ;
+    function nX(XX, RX) {
+      var CX;
       const {
-        min: nJ,
-        max: WJ,
-        step: PJ
-      } = eJ[JJ];
-      if (!Number.isFinite(ZJ)) return sJ[JJ];
-      const xJ = (null !== (cJ = String(PJ).split(".")[1]) && void 0 !== cJ ? cJ : "").length,
-        FJ = Number((Math.round(ZJ / PJ) * PJ).toFixed(xJ));
-      return Math.min(WJ, Math.max(nJ, FJ))
+        min: nX,
+        max: AX,
+        step: oX
+      } = fX[XX];
+      if (!Number.isFinite(RX)) return aX[XX];
+      const iX = (null !== (CX = String(oX).split(".")[1]) && void 0 !== CX ? CX : "").length,
+        LX = Number((Math.round(RX / oX) * oX).toFixed(iX));
+      return Math.min(AX, Math.max(nX, LX))
     }
 
-    function WJ(JJ, ZJ, cJ) {
-      const eJ = "number" === typeof cJ ? nJ(ZJ, cJ) : cJ;
+    function AX(XX, RX, CX) {
+      const fX = "number" === typeof CX ? nX(RX, CX) : CX;
       return {
-        ...JJ,
-        [ZJ]: eJ
+        ...XX,
+        [RX]: fX
       }
     }
 
-    function PJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(sJ).every((eJ => cJ.includes(eJ) || JJ[eJ] === ZJ[eJ]))
+    function oX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(aX).every((fX => CX.includes(fX) || XX[fX] === RX[fX]))
     }
 
-    function xJ(JJ) {
-      return PJ(JJ, sJ)
+    function iX(XX) {
+      return oX(XX, aX)
     }
 
-    function FJ(JJ) {
-      return `#${JJ.toString(16).padStart(6,"0")}`
+    function LX(XX) {
+      return `#${XX.toString(16).padStart(6,"0")}`
     }
 
-    function iJ(JJ) {
-      const ZJ = /^#?([0-9a-f]{6})$/i.exec(JJ.trim());
-      return ZJ ? parseInt(ZJ[1], 16) : null
+    function cX(XX) {
+      const RX = /^#?([0-9a-f]{6})$/i.exec(XX.trim());
+      return RX ? parseInt(RX[1], 16) : null
     }
   },
-  35454: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => hJ,
-      g: () => SJ
+  35482: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => dX,
+      e: () => hX
     });
-    var eJ = cJ(45),
-      sJ = cJ(31),
-      nJ = cJ(35446),
-      WJ = cJ(35436);
-    const PJ = "crosshairCode";
-    let xJ = null;
-    const FJ = new Set;
+    var fX = CX(58),
+      aX = CX(34),
+      nX = CX(35474),
+      AX = CX(35454);
+    const oX = "crosshairCode";
+    let iX = null;
+    const LX = new Set;
 
-    function iJ() {
-      if (null === xJ) {
-        var JJ;
-        const ZJ = sJ.k.getItem(PJ);
-        xJ = null !== (JJ = "string" === typeof ZJ ? (0, nJ.h)(ZJ) : null) && void 0 !== JJ ? JJ : WJ.e
+    function cX() {
+      if (null === iX) {
+        var XX;
+        const RX = aX.k.getItem(oX);
+        iX = null !== (XX = "string" === typeof RX ? (0, nX.f)(RX) : null) && void 0 !== XX ? XX : AX.g
       }
-      return xJ
+      return iX
     }
 
-    function hJ(JJ) {
-      xJ = JJ, (0, WJ.o)(JJ) ? sJ.k.removeItem(PJ) : sJ.k.setItem(PJ, (0, nJ.i)(JJ));
-      for (const ZJ of FJ) ZJ()
+    function dX(XX) {
+      iX = XX, (0, AX.m)(XX) ? aX.k.removeItem(oX) : aX.k.setItem(oX, (0, nX.i)(XX));
+      for (const RX of LX) RX()
     }
 
-    function SJ() {
-      const [JJ, ZJ] = (0, eJ.useState)(iJ);
-      return (0, eJ.useEffect)((() => {
-        const JJ = () => {
-          ZJ(iJ())
+    function hX() {
+      const [XX, RX] = (0, fX.useState)(cX);
+      return (0, fX.useEffect)((() => {
+        const XX = () => {
+          RX(cX())
         };
-        return JJ(), cJ = JJ, FJ.add(cJ), () => {
-          FJ.delete(cJ)
+        return XX(), CX = XX, LX.add(CX), () => {
+          LX.delete(CX)
         };
-        var cJ
-      }), []), JJ
+        var CX
+      }), []), XX
     }
   },
-  35492: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => sJ,
-      g: () => WJ,
-      i: () => nJ
+  35515: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX,
+      f: () => AX,
+      h: () => nX
     });
-    var eJ = cJ(45);
-    const sJ = new class {
+    var fX = CX(58);
+    const aX = new class {
       constructor() {
         this.inFlight = new Map, this.landings = new Map, this.listeners = new Set
       }
-      getInFlight(JJ) {
-        var ZJ;
-        return null !== (ZJ = this.inFlight.get(JJ)) && void 0 !== ZJ ? ZJ : 0
+      getInFlight(XX) {
+        var RX;
+        return null !== (RX = this.inFlight.get(XX)) && void 0 !== RX ? RX : 0
       }
-      setInFlight(JJ, ZJ) {
-        this.getInFlight(JJ) !== ZJ && (this.inFlight.set(JJ, ZJ), this.notify())
+      setInFlight(XX, RX) {
+        this.getInFlight(XX) !== RX && (this.inFlight.set(XX, RX), this.notify())
       }
-      subscribe(JJ) {
-        return this.listeners.add(JJ), () => {
-          this.listeners.delete(JJ)
+      subscribe(XX) {
+        return this.listeners.add(XX), () => {
+          this.listeners.delete(XX)
         }
       }
-      getLanding(JJ) {
-        var ZJ, cJ;
-        return null !== (ZJ = null === (cJ = this.landings.get(JJ)) || void 0 === cJ ? void 0 : cJ.at(-1)) && void 0 !== ZJ ? ZJ : null
+      getLanding(XX) {
+        var RX, CX;
+        return null !== (RX = null === (CX = this.landings.get(XX)) || void 0 === CX ? void 0 : CX.at(-1)) && void 0 !== RX ? RX : null
       }
-      hasLanding(JJ, ZJ) {
-        var cJ, eJ;
-        return null !== (cJ = null === (eJ = this.landings.get(JJ)) || void 0 === eJ ? void 0 : eJ.includes(ZJ)) && void 0 !== cJ && cJ
+      hasLanding(XX, RX) {
+        var CX, fX;
+        return null !== (CX = null === (fX = this.landings.get(XX)) || void 0 === fX ? void 0 : fX.includes(RX)) && void 0 !== CX && CX
       }
-      addLanding(JJ, ZJ) {
-        var cJ;
-        const eJ = null !== (cJ = this.landings.get(JJ)) && void 0 !== cJ ? cJ : [];
-        return this.landings.set(JJ, [...eJ, ZJ]), this.notify(), () => {
-          this.landings.set(JJ, this.landings.get(JJ).filter((JJ => JJ !== ZJ))), this.notify()
+      addLanding(XX, RX) {
+        var CX;
+        const fX = null !== (CX = this.landings.get(XX)) && void 0 !== CX ? CX : [];
+        return this.landings.set(XX, [...fX, RX]), this.notify(), () => {
+          this.landings.set(XX, this.landings.get(XX).filter((XX => XX !== RX))), this.notify()
         }
       }
       notify() {
-        for (const JJ of this.listeners) JJ()
+        for (const XX of this.listeners) XX()
       }
     };
 
-    function nJ(JJ, ZJ) {
-      const [cJ, nJ] = (0, eJ.useState)((() => sJ.getInFlight(JJ)));
-      return (0, eJ.useLayoutEffect)((() => {
-        const ZJ = () => {
-          nJ(sJ.getInFlight(JJ))
+    function nX(XX, RX) {
+      const [CX, nX] = (0, fX.useState)((() => aX.getInFlight(XX)));
+      return (0, fX.useLayoutEffect)((() => {
+        const RX = () => {
+          nX(aX.getInFlight(XX))
         };
-        return ZJ(), sJ.subscribe(ZJ)
-      }), [JJ]), Math.max(0, ZJ - cJ)
+        return RX(), aX.subscribe(RX)
+      }), [XX]), Math.max(0, RX - CX)
     }
 
-    function WJ(JJ, ZJ) {
-      let cJ = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-      (0, eJ.useLayoutEffect)((() => {
-        if (cJ) return sJ.addLanding(JJ, ZJ.current)
-      }), [JJ, ZJ, cJ])
+    function AX(XX, RX) {
+      let CX = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+      (0, fX.useLayoutEffect)((() => {
+        if (CX) return aX.addLanding(XX, RX.current)
+      }), [XX, RX, CX])
     }
   },
-  35379: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => sJ,
-      d: () => eJ
+  35402: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      e: () => fX
     });
-    const eJ = "image/jpeg",
-      sJ = "jpg"
+    const fX = "image/jpeg",
+      aX = "jpg"
   },
-  35385: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => xJ,
-      i: () => FJ,
-      j: () => iJ
+  35404: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => iX,
+      f: () => LX,
+      h: () => cX
     });
-    var eJ = cJ(1813),
-      sJ = cJ(4517),
-      nJ = cJ(80),
-      WJ = cJ(1892),
-      PJ = cJ(35379);
+    var fX = CX(1864),
+      aX = CX(4433),
+      nX = CX(104),
+      AX = CX(1939),
+      oX = CX(35402);
 
-    function xJ() {
-      return !(0, nJ.isMobileApp)() || eJ.e.supports("photos")
+    function iX() {
+      return !(0, nX.isMobileApp)() || fX.e.supports("photos")
     }
-    async function FJ(JJ) {
-      var ZJ, cJ;
-      if ((0, nJ.isMobileApp)()) {
+    async function LX(XX) {
+      var RX, CX;
+      if ((0, nX.isMobileApp)()) {
         const {
-          saved: ZJ
-        } = await eJ.e.request("photos.save", {
-          data: await (0, sJ.f)(JJ),
-          mimeType: PJ.d
+          saved: RX
+        } = await fX.e.request("photos.save", {
+          data: await (0, aX.f)(XX),
+          mimeType: oX.e
         });
-        return ZJ ? "saved" : "denied"
+        return RX ? "saved" : "denied"
       }
-      return (0, nJ.isIOS)() && null !== (ZJ = (cJ = navigator).canShare) && void 0 !== ZJ && ZJ.call(cJ, {
-        files: [JJ]
-      }) ? iJ(JJ) : ((0, WJ.b)(JJ, JJ.name), "saved")
+      return (0, nX.isIOS)() && null !== (RX = (CX = navigator).canShare) && void 0 !== RX && RX.call(CX, {
+        files: [XX]
+      }) ? cX(XX) : ((0, AX.c)(XX, XX.name), "saved")
     }
-    async function iJ(JJ) {
+    async function cX(XX) {
       try {
         return await navigator.share({
-          files: [JJ]
+          files: [XX]
         }), "shared"
-      } catch (ZJ) {
-        if (ZJ instanceof DOMException && "AbortError" === ZJ.name) return "QJ";
-        if (ZJ instanceof DOMException && "NotAllowedError" === ZJ.name) return "needsTap";
-        throw ZJ
+      } catch (RX) {
+        if (RX instanceof DOMException && "AbortError" === RX.name) return "MX";
+        if (RX instanceof DOMException && "NotAllowedError" === RX.name) return "needsTap";
+        throw RX
       }
     }
   },
-  35373: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => CJ,
-      f: () => tJ,
-      i: () => gJ,
-      j: () => pJ
+  35385: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => GX,
+      h: () => NX,
+      k: () => eX,
+      o: () => bX
     });
-    var eJ = cJ(16),
-      sJ = cJ(35347),
-      nJ = cJ(1748),
-      WJ = cJ(35376);
-    const PJ = 64,
-      xJ = 8;
-    async function FJ(JJ) {
+    var fX = CX(23),
+      aX = CX(35369),
+      nX = CX(1803),
+      AX = CX(35394);
+    const oX = 64,
+      iX = 8;
+    async function LX(XX) {
       try {
-        const ZJ = await createImageBitmap(JJ, {
-          resizeWidth: PJ,
-          resizeHeight: PJ,
+        const RX = await createImageBitmap(XX, {
+          resizeWidth: oX,
+          resizeHeight: oX,
           resizeQuality: "high"
         });
         try {
-          const JJ = document.createElement("canvas");
-          JJ.width = PJ, JJ.height = PJ;
-          const cJ = JJ.getContext("2d", {
+          const XX = document.createElement("canvas");
+          XX.width = oX, XX.height = oX;
+          const CX = XX.getContext("2d", {
             willReadFrequently: !0
           });
-          return cJ.drawImage(ZJ, 0, 0, PJ, PJ),
-            function(JJ) {
-              for (let ZJ = 0; ZJ < JJ.length; ZJ += 4)
-                if (JJ[ZJ] > xJ || JJ[ZJ + 1] > xJ || JJ[ZJ + 2] > xJ) return !1;
+          return CX.drawImage(RX, 0, 0, oX, oX),
+            function(XX) {
+              for (let RX = 0; RX < XX.length; RX += 4)
+                if (XX[RX] > iX || XX[RX + 1] > iX || XX[RX + 2] > iX) return !1;
               return !0
-            }(cJ.getImageData(0, 0, PJ, PJ).data)
+            }(CX.getImageData(0, 0, oX, oX).data)
         } finally {
-          ZJ.close()
+          RX.close()
         }
-      } catch (ZJ) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ZJ), !1
+      } catch (RX) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", RX), !1
       }
     }
-    var iJ = cJ(35379);
-    const hJ = 8294400,
-      SJ = .92,
-      RJ = 3;
-    class CJ extends Error {
-      constructor(JJ) {
-        super(`The photo came out blank ${JJ} times`), this.name = "BlankPhotoError"
+    var cX = CX(35402);
+    const dX = 8294400,
+      hX = .92,
+      PX = 3;
+    class GX extends Error {
+      constructor(XX) {
+        super(`The photo came out blank ${XX} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function tJ() {
-      (0, nJ.f)(), eJ.d.set({
+    function NX() {
+      (0, nX.f)(), fX.d.set({
         screenshotMode: !0
       })
     }
 
-    function gJ() {
-      eJ.d.set({
+    function eX() {
+      fX.d.set({
         screenshotMode: !1
       })
     }
-    async function pJ() {
-      const JJ = performance.now(),
-        ZJ = await async function(JJ, ZJ) {
-          let cJ = 0;
-          for (; cJ < RJ;) {
-            let sJ;
+    async function bX() {
+      const XX = performance.now(),
+        RX = await async function(XX, RX) {
+          let CX = 0;
+          for (; CX < PX;) {
+            let aX;
             try {
-              sJ = await JJ()
-            } catch (eJ) {
-              if (0 === cJ) throw eJ;
+              aX = await XX()
+            } catch (fX) {
+              if (0 === CX) throw fX;
               return {
                 outcome: "failed",
-                error: eJ,
-                blanks: cJ
+                error: fX,
+                blanks: CX
               }
             }
-            if (!await ZJ(sJ)) return {
+            if (!await RX(aX)) return {
               outcome: "saved",
-              blob: sJ,
-              blanks: cJ
+              blob: aX,
+              blanks: CX
             };
-            cJ++
+            CX++
           }
           return {
             outcome: "refused",
-            blanks: cJ
+            blanks: CX
           }
         }((async () => {
           const {
-            width: JJ,
-            height: ZJ,
-            scale: cJ
-          } = function(JJ, ZJ, cJ) {
-            const eJ = Math.max(1, JJ),
-              sJ = Math.max(1, ZJ),
-              nJ = Math.min(Math.max(1, cJ), Math.sqrt(hJ / (eJ * sJ)));
+            width: XX,
+            height: RX,
+            scale: CX
+          } = function(XX, RX, CX) {
+            const fX = Math.max(1, XX),
+              aX = Math.max(1, RX),
+              nX = Math.min(Math.max(1, CX), Math.sqrt(dX / (fX * aX)));
             return {
-              width: Math.round(eJ * nJ),
-              height: Math.round(sJ * nJ),
-              scale: nJ
+              width: Math.round(fX * nX),
+              height: Math.round(aX * nX),
+              scale: nX
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await sJ.devTools.capturePhoto(JJ, ZJ, {
-            scale: cJ,
-            type: iJ.d,
-            quality: SJ
+          return (await aX.devTools.capturePhoto(XX, RX, {
+            scale: CX,
+            type: cX.e,
+            quality: hX
           })).blob
-        }), FJ);
-      if (ZJ.blanks > 0) {
-        const eJ = (0, WJ.d)();
-        cJ.e(310).then((() => cJ(43037))).then((cJ => {
+        }), LX);
+      if (RX.blanks > 0) {
+        const fX = (0, AX.c)();
+        CX.e(310).then((() => CX(43072))).then((CX => {
           let {
-            reportBlankPhoto: sJ
-          } = cJ;
-          sJ(ZJ.blanks, ZJ.outcome, JJ, eJ)
-        })).catch((JJ => {
-          console.warn("Screenshot mode: couldn't report a blank photo", JJ)
+            reportBlankPhoto: aX
+          } = CX;
+          aX(RX.blanks, RX.outcome, XX, fX)
+        })).catch((XX => {
+          console.warn("Screenshot mode: couldn't report a blank photo", XX)
         }))
       }
-      switch (ZJ.outcome) {
+      switch (RX.outcome) {
         case "saved":
-          return new File([ZJ.blob], function(JJ) {
-            const ZJ = JJ => String(JJ).padStart(2, "0"),
-              cJ = `${JJ.getFullYear()}${ZJ(JJ.getMonth()+1)}${ZJ(JJ.getDate())}`,
-              eJ = `${ZJ(JJ.getHours())}${ZJ(JJ.getMinutes())}${ZJ(JJ.getSeconds())}`;
-            return `bloxd-${cJ}-${eJ}.${iJ.c}`
+          return new File([RX.blob], function(XX) {
+            const RX = XX => String(XX).padStart(2, "0"),
+              CX = `${XX.getFullYear()}${RX(XX.getMonth()+1)}${RX(XX.getDate())}`,
+              fX = `${RX(XX.getHours())}${RX(XX.getMinutes())}${RX(XX.getSeconds())}`;
+            return `bloxd-${CX}-${fX}.${cX.c}`
           }(new Date), {
-            type: iJ.d
+            type: cX.e
           });
         case "refused":
-          throw new CJ(ZJ.blanks);
+          throw new GX(RX.blanks);
         case "failed":
-          throw ZJ.error
+          throw RX.error
       }
     }
   },
-  35427: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      h: () => sJ
+  35451: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      g: () => aX
     });
-    var eJ = cJ(16);
+    var fX = CX(23);
 
-    function sJ(JJ, ZJ) {
-      return JJ && !ZJ
+    function aX(XX, RX) {
+      return XX && !RX
     }
 
-    function nJ() {
-      return sJ(eJ.d.get("isTouchScreen"), eJ.d.get("clientEscMenuOptions").touchActionButtons)
+    function nX() {
+      return aX(fX.d.get("isTouchScreen"), fX.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  5576: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      f: () => nJ,
-      g: () => sJ
+  5453: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX,
+      e: () => nX,
+      i: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ() {
-      return eJ
+    function nX() {
+      return fX
     }
 
-    function WJ(JJ) {
-      return "bloxd" === JJ.site && !JJ.isMobileApp && !JJ.isTouchScreen
+    function AX(XX) {
+      return "bloxd" === XX.site && !XX.isMobileApp && !XX.isTouchScreen
     }
   },
-  35354: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => eJ
+  35372: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = new Set(["chunkBorders"])
+    const fX = new Set(["chunkBorders"])
   },
-  35347: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      ALL_DEV_TOOLS: () => WJ,
-      coreDevTools: () => FJ,
-      devTools: () => xJ
+  35369: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      ALL_DEV_TOOLS: () => AX,
+      coreDevTools: () => LX,
+      devTools: () => iX
     });
-    var eJ = cJ(676),
-      sJ = cJ(1332),
-      nJ = cJ(35354);
-    const WJ = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function PJ() {
+    var fX = CX(710),
+      aX = CX(1400),
+      nX = CX(35372);
+    const AX = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
+    async function oX() {
       const {
-        noaDevTools: JJ
-      } = await cJ.e(270).then((() => cJ(43033)));
-      return JJ
+        noaDevTools: XX
+      } = await CX.e(270).then((() => CX(43068)));
+      return XX
     }
-    const xJ = new class {
+    const iX = new class {
         constructor() {
-          this.loadHost = PJ, this.tools = WJ
+          this.loadHost = oX, this.tools = AX
         }
-        setHost(JJ) {
-          this.tools = null === JJ ? WJ : JJ.tools, this.loadHost = null === JJ ? PJ : async () => JJ
+        setHost(XX) {
+          this.tools = null === XX ? AX : XX.tools, this.loadHost = null === XX ? oX : async () => XX
         }
-        supports(JJ) {
-          return this.tools.has(JJ)
+        supports(XX) {
+          return this.tools.has(XX)
         }
-        async downloadScene(JJ, ZJ) {
-          const cJ = await this.loadHost();
-          await cJ.downloadScene(JJ, ZJ)
+        async downloadScene(XX, RX) {
+          const CX = await this.loadHost();
+          await CX.downloadScene(XX, RX)
         }
-        async setAmbientLightIntensity(JJ) {
-          const ZJ = await this.loadHost();
-          await ZJ.setAmbientLightIntensity(JJ)
+        async setAmbientLightIntensity(XX) {
+          const RX = await this.loadHost();
+          await RX.setAmbientLightIntensity(XX)
         }
-        async capturePhoto(JJ, ZJ, cJ) {
-          return (await this.loadHost()).capturePhoto(JJ, ZJ, cJ)
+        async capturePhoto(XX, RX, CX) {
+          return (await this.loadHost()).capturePhoto(XX, RX, CX)
         }
         async snapshotNextFrame() {
           return (await this.loadHost()).snapshotNextFrame()
         }
       },
-      FJ = {
-        tools: nJ.e,
+      LX = {
+        tools: nX.c,
         downloadScene: async () => {
           throw new Error("This client can't download the scene")
         },
@@ -12708,130 +12708,130 @@ export const modules = {
           throw new Error("No game is drawing yet")
         }
       };
-    eJ.E && xJ.setHost(FJ), (0, sJ.E)((() => {
-      xJ.setHost(FJ)
+    fX.I && iX.setHost(LX), (0, aX.D)((() => {
+      iX.setHost(LX)
     }))
   },
-  35516: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ,
-      d: () => sJ,
-      h: () => hJ
+  35543: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX,
+      c: () => aX,
+      f: () => dX
     });
-    var eJ = cJ(1660);
+    var fX = CX(1717);
 
-    function sJ(JJ) {
-      var ZJ;
+    function aX(XX) {
+      var RX;
       return {
-        ...PJ.store,
-        yaw: PJ.store.yaw + (null !== (ZJ = eJ.d[JJ].previewYaw) && void 0 !== ZJ ? ZJ : 0)
+        ...oX.store,
+        yaw: oX.store.yaw + (null !== (RX = fX.b[XX].previewYaw) && void 0 !== RX ? RX : 0)
       }
     }
-    const nJ = {
+    const nX = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      WJ = {
-        ...nJ,
+      AX = {
+        ...nX,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      PJ = {
-        player: nJ,
-        store: WJ,
+      oX = {
+        player: nX,
+        store: AX,
         showcase: {
-          ...WJ,
+          ...AX,
           target: [0, 1.9, 0]
         }
       };
 
-    function xJ(JJ, ZJ) {
-      JJ instanceof Promise ? JJ.then(ZJ).catch((JJ => {
-        console.error("Couldn't open the preview", JJ)
-      })) : ZJ(JJ)
+    function iX(XX, RX) {
+      XX instanceof Promise ? XX.then(RX).catch((XX => {
+        console.error("Couldn't open the preview", XX)
+      })) : RX(XX)
     }
-    class FJ {
-      constructor(JJ) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, xJ(JJ, (JJ => {
-          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height), null !== this.view && JJ.show(this.view))
+    class LX {
+      constructor(XX) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, iX(XX, (XX => {
+          this.closed ? XX.close() : (this.opened = XX, null !== this.size && XX.resize(this.size.width, this.size.height), null !== this.view && XX.show(this.view))
         }))
       }
-      show(JJ) {
-        var ZJ;
-        this.view = JJ, null === (ZJ = this.opened) || void 0 === ZJ || ZJ.show(JJ)
+      show(XX) {
+        var RX;
+        this.view = XX, null === (RX = this.opened) || void 0 === RX || RX.show(XX)
       }
-      resize(JJ, ZJ) {
-        var cJ;
+      resize(XX, RX) {
+        var CX;
         this.size = {
-          width: JJ,
-          height: ZJ
-        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
+          width: XX,
+          height: RX
+        }, null === (CX = this.opened) || void 0 === CX || CX.resize(XX, RX)
       }
       close() {
-        var JJ;
-        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
+        var XX;
+        this.closed = !0, null === (XX = this.opened) || void 0 === XX || XX.close(), this.opened = null
       }
     }
-    class iJ {
-      constructor(JJ) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(JJ).then((JJ => JJ.ready)), xJ(JJ, (JJ => {
-          this.closed ? JJ.close() : (this.opened = JJ, null !== this.size && JJ.resize(this.size.width, this.size.height))
+    class cX {
+      constructor(XX) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(XX).then((XX => XX.ready)), iX(XX, (XX => {
+          this.closed ? XX.close() : (this.opened = XX, null !== this.size && XX.resize(this.size.width, this.size.height))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var JJ, ZJ;
-        return null !== (JJ = null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.isReady()) && void 0 !== JJ && JJ
+        var XX, RX;
+        return null !== (XX = null === (RX = this.opened) || void 0 === RX ? void 0 : RX.isReady()) && void 0 !== XX && XX
       }
-      setCosmetic(JJ, ZJ) {
-        var cJ;
-        null === (cJ = this.opened) || void 0 === cJ || cJ.setCosmetic(JJ, ZJ)
+      setCosmetic(XX, RX) {
+        var CX;
+        null === (CX = this.opened) || void 0 === CX || CX.setCosmetic(XX, RX)
       }
-      setNametag(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setNametag(JJ)
+      setNametag(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.setNametag(XX)
       }
-      playEmote(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.playEmote(JJ)
+      playEmote(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.playEmote(XX)
       }
-      setOrbit(JJ) {
-        var ZJ;
-        null === (ZJ = this.opened) || void 0 === ZJ || ZJ.setOrbit(JJ)
+      setOrbit(XX) {
+        var RX;
+        null === (RX = this.opened) || void 0 === RX || RX.setOrbit(XX)
       }
       resetCamera() {
-        var JJ;
-        null === (JJ = this.opened) || void 0 === JJ || JJ.resetCamera()
+        var XX;
+        null === (XX = this.opened) || void 0 === XX || XX.resetCamera()
       }
-      async untilDrawn(JJ) {
-        var ZJ;
-        await this.ready, await (null === (ZJ = this.opened) || void 0 === ZJ ? void 0 : ZJ.untilDrawn(JJ))
+      async untilDrawn(XX) {
+        var RX;
+        await this.ready, await (null === (RX = this.opened) || void 0 === RX ? void 0 : RX.untilDrawn(XX))
       }
-      resize(JJ, ZJ) {
-        var cJ;
+      resize(XX, RX) {
+        var CX;
         this.size = {
-          width: JJ,
-          height: ZJ
-        }, null === (cJ = this.opened) || void 0 === cJ || cJ.resize(JJ, ZJ)
+          width: XX,
+          height: RX
+        }, null === (CX = this.opened) || void 0 === CX || CX.resize(XX, RX)
       }
       close() {
-        var JJ;
-        this.closed = !0, null === (JJ = this.opened) || void 0 === JJ || JJ.close(), this.opened = null
+        var XX;
+        this.closed = !0, null === (XX = this.opened) || void 0 === XX || XX.close(), this.opened = null
       }
     }
-    const hJ = new class {
+    const dX = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(JJ) {
-        this.host = JJ
+      setHost(XX) {
+        this.host = XX
       }
-      setDefaultHost(JJ) {
-        this.makeDefault = JJ
+      setDefaultHost(XX) {
+        this.makeDefault = XX
       }
       current() {
         if (null === this.host) {
@@ -12840,102 +12840,102 @@ export const modules = {
         }
         return this.host
       }
-      openMob(JJ) {
-        return new FJ(this.current().openMob(JJ))
+      openMob(XX) {
+        return new LX(this.current().openMob(XX))
       }
-      openPet(JJ) {
-        return new FJ(this.current().openPet(JJ))
+      openPet(XX) {
+        return new LX(this.current().openPet(XX))
       }
-      openMobLineup(JJ) {
-        return new FJ(this.current().openMobLineup(JJ))
+      openMobLineup(XX) {
+        return new LX(this.current().openMobLineup(XX))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(JJ, ZJ) {
-        return new iJ(this.current().openCharacter(JJ, ZJ))
+      openCharacter(XX, RX) {
+        return new cX(this.current().openCharacter(XX, RX))
       }
     }
   },
-  35509: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ.b,
-      e: () => eJ.d,
-      f: () => eJ.h
+  35535: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX.b,
+      e: () => fX.c,
+      g: () => fX.f
     });
-    var eJ = cJ(35516);
-    class sJ {
-      constructor(JJ) {
-        this.load = JJ, this.loaded = null, this.loading = null
+    var fX = CX(35543);
+    class aX {
+      constructor(XX) {
+        this.load = XX, this.loaded = null, this.loading = null
       }
-      run(JJ) {
-        return null !== this.loaded ? JJ(this.loaded) : (this.loading ??= this.load().then((JJ => (this.loaded = JJ, JJ)), (JJ => {
-          throw this.loading = null, JJ
-        })), this.loading.then(JJ))
+      run(XX) {
+        return null !== this.loaded ? XX(this.loaded) : (this.loading ??= this.load().then((XX => (this.loaded = XX, XX)), (XX => {
+          throw this.loading = null, XX
+        })), this.loading.then(XX))
       }
     }
-    class nJ {
+    class nX {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new sJ((() => Promise.all([cJ.e(85), cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(113), cJ.e(291), cJ.e(89), cJ.e(86), cJ.e(288), cJ.e(87), cJ.e(88), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(312), cJ.e(261), cJ.e(279), cJ.e(293), cJ.e(296), cJ.e(91), cJ.e(253), cJ.e(267), cJ.e(112), cJ.e(124), cJ.e(258), cJ.e(142), cJ.e(90), cJ.e(122), cJ.e(311)]).then((() => cJ(43051))))), this.characterScene = new sJ((() => Promise.all([cJ.e(85), cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(113), cJ.e(291), cJ.e(89), cJ.e(86), cJ.e(288), cJ.e(87), cJ.e(88), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(312), cJ.e(177), cJ.e(261), cJ.e(279), cJ.e(293), cJ.e(296), cJ.e(91), cJ.e(225), cJ.e(253), cJ.e(267), cJ.e(112), cJ.e(124), cJ.e(258), cJ.e(142), cJ.e(90), cJ.e(122), cJ.e(280), cJ.e(184)]).then((() => cJ(43166)))))
+        this.sharesCharacter = !0, this.mobScene = new aX((() => Promise.all([CX.e(85), CX.e(265), CX.e(264), CX.e(290), CX.e(113), CX.e(291), CX.e(89), CX.e(86), CX.e(288), CX.e(87), CX.e(88), CX.e(298), CX.e(292), CX.e(297), CX.e(295), CX.e(287), CX.e(312), CX.e(261), CX.e(279), CX.e(293), CX.e(296), CX.e(91), CX.e(253), CX.e(267), CX.e(112), CX.e(124), CX.e(258), CX.e(142), CX.e(90), CX.e(122), CX.e(311)]).then((() => CX(43093))))), this.characterScene = new aX((() => Promise.all([CX.e(85), CX.e(265), CX.e(264), CX.e(290), CX.e(113), CX.e(291), CX.e(89), CX.e(86), CX.e(288), CX.e(87), CX.e(88), CX.e(298), CX.e(292), CX.e(297), CX.e(295), CX.e(287), CX.e(312), CX.e(177), CX.e(261), CX.e(279), CX.e(293), CX.e(296), CX.e(91), CX.e(225), CX.e(253), CX.e(267), CX.e(112), CX.e(124), CX.e(258), CX.e(142), CX.e(90), CX.e(122), CX.e(280), CX.e(184)]).then((() => CX(43201)))))
       }
-      openMob(JJ) {
-        return this.mobScene.run((ZJ => ZJ.openMobPreview(JJ)))
+      openMob(XX) {
+        return this.mobScene.run((RX => RX.openMobPreview(XX)))
       }
-      openPet(JJ) {
-        return this.mobScene.run((ZJ => ZJ.openPetPreview(JJ)))
+      openPet(XX) {
+        return this.mobScene.run((RX => RX.openPetPreview(XX)))
       }
-      openMobLineup(JJ) {
-        return this.mobScene.run((ZJ => ZJ.openMobLineupPreview(JJ)))
+      openMobLineup(XX) {
+        return this.mobScene.run((RX => RX.openMobLineupPreview(XX)))
       }
-      openCharacter(JJ, ZJ) {
-        return this.characterScene.run((cJ => cJ.openCharacterPreview(JJ, ZJ)))
+      openCharacter(XX, RX) {
+        return this.characterScene.run((CX => CX.openCharacterPreview(XX, RX)))
       }
     }
-    eJ.h.setDefaultHost((() => new nJ))
+    fX.f.setDefaultHost((() => new nX))
   },
-  7729: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => nJ
+  7642: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX,
+      f: () => nX
     });
-    var eJ = cJ(31);
-    const sJ = "shaderPack";
-    async function nJ() {
-      var JJ;
-      let ZJ = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (JJ = await eJ.h.getItem(sJ, ZJ)) && void 0 !== JJ ? JJ : null
+    var fX = CX(34);
+    const aX = "shaderPack";
+    async function nX() {
+      var XX;
+      let RX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (XX = await fX.g.getItem(aX, RX)) && void 0 !== XX ? XX : null
     }
   },
-  35394: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ) {
-      return JJ && !ZJ
+  35411: (XX, RX, CX) => {
+    function fX(XX, RX) {
+      return XX && !RX
     }
-    cJ.d(ZJ, {
-      e: () => eJ
+    CX.d(RX, {
+      c: () => fX
     })
   },
-  35413: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  35438: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(1334);
+    var fX = CX(1406);
 
-    function sJ() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = screen.orientation) || void 0 === ZJ ? void 0 : ZJ.type) && void 0 !== JJ ? JJ : innerWidth > innerHeight ? "landscape" : "portrait"
+    function aX() {
+      var XX, RX;
+      return null !== (XX = null === (RX = screen.orientation) || void 0 === RX ? void 0 : RX.type) && void 0 !== XX ? XX : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const nJ = new class {
+    const nX = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && sJ() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && aX() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = sJ(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, eJ.ft)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = aX(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, fX.KN)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -12943,260 +12943,260 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const JJ of this.resizers) JJ()
+            for (const XX of this.resizers) XX()
           }
         }), 1e3)
       }
-      heldSizer(JJ) {
-        let ZJ = !1;
+      heldSizer(XX) {
+        let RX = !1;
         return () => {
-          if (ZJ && this.isHeld()) return null;
-          const cJ = JJ();
-          return ZJ ||= null !== cJ, cJ
+          if (RX && this.isHeld()) return null;
+          const CX = XX();
+          return RX ||= null !== CX, CX
         }
       }
-      onRelease(JJ) {
-        return this.resizers.add(JJ), () => {
-          this.resizers.delete(JJ)
+      onRelease(XX) {
+        return this.resizers.add(XX), () => {
+          this.resizers.delete(XX)
         }
       }
     }
   },
-  35363: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => qJ,
-      i: () => FJ,
-      l: () => tJ,
-      o: () => CJ
+  35377: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => QX,
+      f: () => LX,
+      i: () => NX,
+      k: () => GX
     });
-    var eJ = cJ(150),
-      sJ = cJ(1297),
-      nJ = cJ(1215),
-      WJ = cJ(1140),
-      PJ = cJ(1877);
-    const xJ = {
+    var fX = CX(177),
+      aX = CX(1348),
+      nX = CX(1288),
+      AX = CX(1216),
+      oX = CX(1921);
+    const iX = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function FJ(JJ) {
-      return xJ[JJ]
+    function LX(XX) {
+      return iX[XX]
     }
 
-    function iJ(JJ) {
-      return (0, PJ.c)(JJ) ? "outdated" : JJ instanceof eJ.b ? 429 === JJ.httpCode ? "busy" : "server" : "offline"
+    function cX(XX) {
+      return (0, oX.b)(XX) ? "outdated" : XX instanceof fX.e ? 429 === XX.httpCode ? "busy" : "server" : "offline"
     }
 
-    function hJ(JJ, ZJ, cJ) {
-      return (0, WJ.postJsonWithMetricsCookiesAndJsonResponse)(`${nJ.clientSideServerUrls.indexUrl}${ZJ}`, cJ, {
+    function dX(XX, RX, CX) {
+      return (0, AX.postJsonWithMetricsCookiesAndJsonResponse)(`${nX.clientSideServerUrls.indexUrl}${RX}`, CX, {
         retries: 3
-      }, JJ.getMetricsCookies()).catch((JJ => (console.error("Bad response from the server when trying to change name:", ZJ, JJ), {
+      }, XX.getMetricsCookies()).catch((XX => (console.error("Bad response from the server when trying to change name:", RX, XX), {
         outcome: "failed",
-        failure: iJ(JJ)
+        failure: cX(XX)
       })))
     }
 
-    function SJ(JJ) {
-      return "outcome" in JJ && "failed" === JJ.outcome
+    function hX(XX) {
+      return "outcome" in XX && "failed" === XX.outcome
     }
 
-    function RJ(JJ) {
-      return console.error("Error when trying to get with new name from DB", JJ), {
+    function PX(XX) {
+      return console.error("Error when trying to get with new name from DB", XX), {
         outcome: "refused",
-        message: JJ
+        message: XX
       }
     }
-    async function CJ(JJ) {
-      const ZJ = await hJ(JJ, "/index/name/random", {});
-      return SJ(ZJ) ? ZJ : "err" in ZJ ? RJ(ZJ.err) : (JJ.setPlayerName(ZJ.name), {
+    async function GX(XX) {
+      const RX = await dX(XX, "/index/name/random", {});
+      return hX(RX) ? RX : "err" in RX ? PX(RX.err) : (XX.setPlayerName(RX.name), {
         outcome: "changed",
-        name: ZJ.name
+        name: RX.name
       })
     }
-    async function tJ(JJ, ZJ) {
-      const cJ = await hJ(JJ, "/index/name/update", {
-        name: ZJ
+    async function NX(XX, RX) {
+      const CX = await dX(XX, "/index/name/update", {
+        name: RX
       });
-      return SJ(cJ) ? cJ : "err" in cJ ? RJ(cJ.err) : cJ.nameExists ? {
+      return hX(CX) ? CX : "err" in CX ? PX(CX.err) : CX.nameExists ? {
         outcome: "taken"
-      } : (JJ.setPlayerName(ZJ), {
+      } : (XX.setPlayerName(RX), {
         outcome: "changed",
-        name: ZJ
+        name: RX
       })
     }
 
-    function gJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const eJ = 1 === ZJ ? 1 : 10 ** (ZJ - 1),
-        nJ = String(eJ + Math.floor(cJ() * (10 ** ZJ - eJ)));
-      return `${JJ.slice(0,sJ.l-ZJ)}${nJ}`
+    function eX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const fX = 1 === RX ? 1 : 10 ** (RX - 1),
+        nX = String(fX + Math.floor(CX() * (10 ** RX - fX)));
+      return `${XX.slice(0,aX.j-RX)}${nX}`
     }
-    const pJ = [1, 2, 3, 4];
-    async function qJ(JJ, ZJ) {
-      const cJ = await tJ(JJ, ZJ);
-      if ("taken" !== cJ.outcome) return cJ;
-      for (const eJ of pJ) {
-        const cJ = gJ(ZJ, eJ),
-          sJ = await tJ(JJ, cJ);
-        if ("taken" !== sJ.outcome) return sJ
+    const bX = [1, 2, 3, 4];
+    async function QX(XX, RX) {
+      const CX = await NX(XX, RX);
+      if ("taken" !== CX.outcome) return CX;
+      for (const fX of bX) {
+        const CX = eX(RX, fX),
+          aX = await NX(XX, CX);
+        if ("taken" !== aX.outcome) return aX
       }
       return {
         outcome: "taken"
       }
     }
   },
-  35376: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ,
-      g: () => sJ
+  35394: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      d: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ() {
-      eJ = performance.now()
+    function aX() {
+      fX = performance.now()
     }
 
-    function nJ() {
-      return eJ
+    function nX() {
+      return fX
     }
   },
-  35397: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => PJ,
-      f: () => xJ
+  35414: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      e: () => iX
     });
-    var eJ = cJ(16);
-    const sJ = 24,
-      nJ = "farNametags",
-      WJ = 1e5;
+    var fX = CX(23);
+    const aX = 24,
+      nX = "farNametags",
+      AX = 1e5;
 
-    function PJ() {
-      var JJ;
-      return null === (JJ = eJ.d.get("showDistantNametags")) || void 0 === JJ || JJ
+    function oX() {
+      var XX;
+      return null === (XX = fX.d.get("showDistantNametags")) || void 0 === XX || XX
     }
 
-    function xJ() {
-      var JJ;
-      return null !== (JJ = function() {
-        const JJ = new URLSearchParams(window.location.search).get(nJ),
-          ZJ = null === JJ || "" === JJ ? NaN : Number(JJ);
-        return Number.isFinite(ZJ) && ZJ >= 0 ? Math.min(ZJ, WJ) : null
-      }()) && void 0 !== JJ ? JJ : PJ() ? 0 : sJ
+    function iX() {
+      var XX;
+      return null !== (XX = function() {
+        const XX = new URLSearchParams(window.location.search).get(nX),
+          RX = null === XX || "" === XX ? NaN : Number(XX);
+        return Number.isFinite(RX) && RX >= 0 ? Math.min(RX, AX) : null
+      }()) && void 0 !== XX ? XX : oX() ? 0 : aX
     }
   },
-  35499: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => eJ,
-      d: () => iJ
+  35525: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX,
+      d: () => cX
     });
-    const eJ = .01,
-      sJ = .08,
-      nJ = .01,
-      WJ = 5,
-      PJ = 100,
-      xJ = 40,
-      FJ = 800;
+    const fX = .01,
+      aX = .08,
+      nX = .01,
+      AX = 5,
+      oX = 100,
+      iX = 40,
+      LX = 800;
 
-    function iJ(JJ) {
+    function cX(XX) {
       const {
-        canvas: ZJ
-      } = JJ;
-      let cJ = null;
-      const iJ = JJ => {
-          var eJ;
-          cJ = {
-            pointer: JJ.pointerId,
-            x: JJ.clientX,
-            y: JJ.clientY
-          }, null === (eJ = ZJ.setPointerCapture) || void 0 === eJ || eJ.call(ZJ, JJ.pointerId)
+        canvas: RX
+      } = XX;
+      let CX = null;
+      const cX = XX => {
+          var fX;
+          CX = {
+            pointer: XX.pointerId,
+            x: XX.clientX,
+            y: XX.clientY
+          }, null === (fX = RX.setPointerCapture) || void 0 === fX || fX.call(RX, XX.pointerId)
         },
-        hJ = ZJ => {
-          var sJ;
-          const WJ = JJ.orbit;
-          if ((null === (sJ = cJ) || void 0 === sJ ? void 0 : sJ.pointer) !== ZJ.pointerId || null === WJ) return;
-          const PJ = ZJ.clientX - cJ.x,
-            xJ = ZJ.clientY - cJ.y;
-          cJ = {
-            ...cJ,
-            x: ZJ.clientX,
-            y: ZJ.clientY
-          }, JJ.setOrbit({
-            alpha: WJ.alpha - PJ * eJ,
-            beta: Math.min(Math.PI - nJ, Math.max(nJ, WJ.beta - xJ * eJ)),
-            radius: WJ.radius
+        dX = RX => {
+          var aX;
+          const AX = XX.orbit;
+          if ((null === (aX = CX) || void 0 === aX ? void 0 : aX.pointer) !== RX.pointerId || null === AX) return;
+          const oX = RX.clientX - CX.x,
+            iX = RX.clientY - CX.y;
+          CX = {
+            ...CX,
+            x: RX.clientX,
+            y: RX.clientY
+          }, XX.setOrbit({
+            alpha: AX.alpha - oX * fX,
+            beta: Math.min(Math.PI - nX, Math.max(nX, AX.beta - iX * fX)),
+            radius: AX.radius
           })
         },
-        SJ = JJ => {
-          var ZJ;
-          (null === (ZJ = cJ) || void 0 === ZJ ? void 0 : ZJ.pointer) === JJ.pointerId && (cJ = null)
+        hX = XX => {
+          var RX;
+          (null === (RX = CX) || void 0 === RX ? void 0 : RX.pointer) === XX.pointerId && (CX = null)
         },
-        RJ = ZJ => {
-          const cJ = JJ.orbit;
-          if (null === cJ) return;
-          ZJ.preventDefault();
-          const eJ = ZJ.deltaY * (ZJ.deltaMode === WheelEvent.DOM_DELTA_LINE ? xJ : ZJ.deltaMode === WheelEvent.DOM_DELTA_PAGE ? FJ : 1),
-            nJ = Math.min(PJ, Math.max(WJ, cJ.radius + eJ * sJ));
-          JJ.setOrbit({
-            ...cJ,
-            radius: nJ
+        PX = RX => {
+          const CX = XX.orbit;
+          if (null === CX) return;
+          RX.preventDefault();
+          const fX = RX.deltaY * (RX.deltaMode === WheelEvent.DOM_DELTA_LINE ? iX : RX.deltaMode === WheelEvent.DOM_DELTA_PAGE ? LX : 1),
+            nX = Math.min(oX, Math.max(AX, CX.radius + fX * aX));
+          XX.setOrbit({
+            ...CX,
+            radius: nX
           })
         };
-      return ZJ.style.touchAction = "none", ZJ.addEventListener("pointerdown", iJ), ZJ.addEventListener("pointermove", hJ), ZJ.addEventListener("pointerup", SJ), ZJ.addEventListener("pointercancel", SJ), ZJ.addEventListener("wheel", RJ, {
+      return RX.style.touchAction = "none", RX.addEventListener("pointerdown", cX), RX.addEventListener("pointermove", dX), RX.addEventListener("pointerup", hX), RX.addEventListener("pointercancel", hX), RX.addEventListener("wheel", PX, {
         passive: !1
       }), () => {
-        ZJ.removeEventListener("pointerdown", iJ), ZJ.removeEventListener("pointermove", hJ), ZJ.removeEventListener("pointerup", SJ), ZJ.removeEventListener("pointercancel", SJ), ZJ.removeEventListener("wheel", RJ)
+        RX.removeEventListener("pointerdown", cX), RX.removeEventListener("pointermove", dX), RX.removeEventListener("pointerup", hX), RX.removeEventListener("pointercancel", hX), RX.removeEventListener("wheel", PX)
       }
     }
   },
-  35421: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => FJ,
-      f: () => hJ,
-      h: () => iJ
+  35444: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => LX,
+      i: () => dX,
+      j: () => cX
     });
-    var eJ = cJ(280),
-      sJ = cJ(80),
-      nJ = cJ(110),
-      WJ = cJ(107),
-      PJ = cJ(667);
-    const xJ = new Set(["mali_bifrost"]);
+    var fX = CX(289),
+      aX = CX(104),
+      nX = CX(139),
+      AX = CX(136),
+      oX = CX(706);
+    const iX = new Set(["mali_bifrost"]);
 
-    function FJ() {
-      if (PJ.i) return;
-      const JJ = (0, sJ.pageOperatingSystem)();
-      if ("android" !== JJ && "windows" !== JJ || (0, PJ.e)("webgl_default")) return;
-      if ("windows" === JJ) return JJ => "qualcomm" === (0, sJ.normaliseGpuVendor)((0, WJ.c)(JJ).vendor);
-      const ZJ = (0, nJ.o)(),
-        cJ = null === ZJ ? (0, eJ.u)() : (0, eJ.k)(ZJ.vendor, ZJ.renderer);
-      return null !== cJ && xJ.has(cJ) ? JJ => (0, eJ.p)((0, WJ.c)(JJ).vendor, cJ) : void 0
+    function LX() {
+      if (oX.d) return;
+      const XX = (0, aX.pageOperatingSystem)();
+      if ("android" !== XX && "windows" !== XX || (0, oX.b)("webgl_default")) return;
+      if ("windows" === XX) return XX => "qualcomm" === (0, aX.normaliseGpuVendor)((0, AX.c)(XX).vendor);
+      const RX = (0, nX.r)(),
+        CX = null === RX ? (0, fX.k)() : (0, fX.d)(RX.vendor, RX.renderer);
+      return null !== CX && iX.has(CX) ? XX => (0, fX.h)((0, AX.c)(XX).vendor, CX) : void 0
     }
 
-    function iJ(JJ, ZJ) {
-      return JJ ? () => !0 : ZJ()
+    function cX(XX, RX) {
+      return XX ? () => !0 : RX()
     }
-    async function hJ(JJ) {
+    async function dX(XX) {
       try {
-        const ZJ = iJ(JJ, FJ),
-          cJ = navigator.gpu;
-        if (void 0 === ZJ || void 0 === cJ) return !1;
-        const eJ = await (0, WJ.q)(cJ, {
+        const RX = cX(XX, LX),
+          CX = navigator.gpu;
+        if (void 0 === RX || void 0 === CX) return !1;
+        const fX = await (0, AX.k)(CX, {
           seed: !1,
-          compatibility: ZJ
+          compatibility: RX
         });
-        return "string" !== typeof eJ && eJ.compatibility && !(0, WJ.i)(eJ.adapter)
-      } catch (ZJ) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", ZJ), !1
+        return "string" !== typeof fX && fX.compatibility && !(0, AX.g)(fX.adapter)
+      } catch (RX) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", RX), !1
       }
     }
   },
-  35497: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ,
-      g: () => WJ
+  35523: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      e: () => AX
     });
-    const eJ = [{
+    const fX = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -13378,79 +13378,79 @@ export const modules = {
       suffix: "K"
     }];
 
-    function sJ(JJ) {
-      let ZJ, cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof JJ) {
-        if (!Number.isFinite(JJ)) return "0";
-        if (Math.abs(JJ) < 100) {
-          const ZJ = JJ < 0 ? "-" : "",
-            cJ = Math.abs(JJ);
-          return cJ >= 10 ? `${ZJ}${cJ.toFixed(1).replace(/\.0$/,"")}` : `${ZJ}${cJ.toFixed(2).replace(/\.?0+$/,"")}`
+    function aX(XX) {
+      let RX, CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof XX) {
+        if (!Number.isFinite(XX)) return "0";
+        if (Math.abs(XX) < 100) {
+          const RX = XX < 0 ? "-" : "",
+            CX = Math.abs(XX);
+          return CX >= 10 ? `${RX}${CX.toFixed(1).replace(/\.0$/,"")}` : `${RX}${CX.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        ZJ = BigInt(Math.floor(JJ))
-      } else ZJ = JJ;
-      const sJ = ZJ < 0n ? -ZJ : ZJ,
-        nJ = ZJ < 0n ? "-" : "",
-        WJ = sJ.toString();
-      if (WJ.length <= cJ) return `${nJ}${WJ}`;
-      const PJ = 3 * Math.floor((WJ.length - 1) / 3);
-      if (PJ < 3) return `${nJ}${WJ}`;
-      if (PJ > 3 * eJ.length) {
-        const JJ = WJ[0],
-          ZJ = WJ.slice(1, 3).replace(/0+$/, "");
-        return `${nJ}${ZJ?`${JJ}.${ZJ}`:JJ}e${WJ.length-1}`
+        RX = BigInt(Math.floor(XX))
+      } else RX = XX;
+      const aX = RX < 0n ? -RX : RX,
+        nX = RX < 0n ? "-" : "",
+        AX = aX.toString();
+      if (AX.length <= CX) return `${nX}${AX}`;
+      const oX = 3 * Math.floor((AX.length - 1) / 3);
+      if (oX < 3) return `${nX}${AX}`;
+      if (oX > 3 * fX.length) {
+        const XX = AX[0],
+          RX = AX.slice(1, 3).replace(/0+$/, "");
+        return `${nX}${RX?`${XX}.${RX}`:XX}e${AX.length-1}`
       }
       const {
-        threshold: xJ,
-        suffix: FJ
-      } = eJ[eJ.length - PJ / 3], iJ = sJ / xJ, hJ = Number(1000n * (sJ % xJ) / xJ), SJ = Number(iJ) + hJ / 1e3;
-      let RJ;
-      return RJ = SJ >= 100 ? Math.floor(SJ).toString() : SJ >= 10 ? SJ.toFixed(1).replace(/\.0$/, "") : SJ.toFixed(2).replace(/\.?0+$/, ""), `${nJ}${RJ}${FJ}`
+        threshold: iX,
+        suffix: LX
+      } = fX[fX.length - oX / 3], cX = aX / iX, dX = Number(1000n * (aX % iX) / iX), hX = Number(cX) + dX / 1e3;
+      let PX;
+      return PX = hX >= 100 ? Math.floor(hX).toString() : hX >= 10 ? hX.toFixed(1).replace(/\.0$/, "") : hX.toFixed(2).replace(/\.?0+$/, ""), `${nX}${PX}${LX}`
     }
-    const nJ = eJ.map((JJ => {
+    const nX = fX.map((XX => {
       let {
-        threshold: ZJ,
-        suffix: cJ
-      } = JJ;
+        threshold: RX,
+        suffix: CX
+      } = XX;
       return {
-        threshold: Number(ZJ),
-        suffix: cJ
+        threshold: Number(RX),
+        suffix: CX
       }
-    })).filter((JJ => {
+    })).filter((XX => {
       let {
-        threshold: ZJ
-      } = JJ;
-      return Number.isFinite(ZJ)
+        threshold: RX
+      } = XX;
+      return Number.isFinite(RX)
     }));
 
-    function WJ(JJ) {
-      const ZJ = Math.abs(JJ),
-        cJ = JJ < 0 ? "-" : "";
+    function AX(XX) {
+      const RX = Math.abs(XX),
+        CX = XX < 0 ? "-" : "";
       for (const {
-          threshold: eJ,
-          suffix: sJ
+          threshold: fX,
+          suffix: aX
         }
-        of nJ)
-        if (ZJ >= eJ) {
-          const JJ = ZJ / eJ;
-          if (JJ >= 1e3) return `${cJ}${ZJ.toExponential(2).replace("e+","e")}`;
-          let nJ;
-          return nJ = JJ >= 100 ? Math.floor(JJ).toString() : JJ >= 10 ? JJ.toFixed(1).replace(/\.0$/, "") : JJ.toFixed(2).replace(/\.?0+$/, ""), `${cJ}${nJ}${sJ}`
-        } return `${cJ}${ZJ}`
+        of nX)
+        if (RX >= fX) {
+          const XX = RX / fX;
+          if (XX >= 1e3) return `${CX}${RX.toExponential(2).replace("e+","e")}`;
+          let nX;
+          return nX = XX >= 100 ? Math.floor(XX).toString() : XX >= 10 ? XX.toFixed(1).replace(/\.0$/, "") : XX.toFixed(2).replace(/\.?0+$/, ""), `${CX}${nX}${aX}`
+        } return `${CX}${RX}`
     }
   },
-  35470: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => iJ,
-      g: () => SJ,
-      i: () => hJ,
-      l: () => WJ,
-      p: () => FJ,
-      r: () => xJ
+  35495: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => cX,
+      g: () => hX,
+      h: () => dX,
+      i: () => AX,
+      j: () => LX,
+      m: () => iX
     });
-    var eJ = cJ(378);
-    const sJ = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
-      nJ = {
+    var fX = CX(395);
+    const aX = ["Wood Enchanting Table", "Stone Enchanting Table", "Iron Enchanting Table", "Gold Enchanting Table", "Diamond Enchanting Table"],
+      nX = {
         Damage: {
           translationKey: "enchantments:damageDescription"
         },
@@ -13525,13 +13525,13 @@ export const modules = {
         }
       };
 
-    function WJ(JJ) {
-      var ZJ;
-      return null !== (ZJ = nJ[JJ]) && void 0 !== ZJ ? ZJ : {
+    function AX(XX) {
+      var RX;
+      return null !== (RX = nX[XX]) && void 0 !== RX ? RX : {
         translationKey: ""
       }
     }
-    const PJ = {
+    const oX = {
       "Wood Enchanting Table": [{
         min: 1,
         max: 2
@@ -13584,77 +13584,77 @@ export const modules = {
       }]
     };
 
-    function xJ(JJ) {
-      return sJ.includes(JJ)
+    function iX(XX) {
+      return aX.includes(XX)
     }
 
-    function FJ(JJ) {
-      var ZJ;
-      return !0 === (null === JJ || void 0 === JJ || null === (ZJ = JJ.customAttributes) || void 0 === ZJ ? void 0 : ZJ.cannotEnchant)
+    function LX(XX) {
+      var RX;
+      return !0 === (null === XX || void 0 === XX || null === (RX = XX.customAttributes) || void 0 === RX ? void 0 : RX.cannotEnchant)
     }
 
-    function iJ(JJ, ZJ) {
+    function cX(XX, RX) {
       const {
-        max: cJ
-      } = PJ[JJ].at(-1);
-      return ZJ <= cJ
+        max: CX
+      } = oX[XX].at(-1);
+      return RX <= CX
     }
 
-    function hJ(JJ) {
-      const ZJ = Math.sin(JJ / 80),
-        cJ = JJ => {
-          if (JJ <= 0) return 0;
-          if (JJ > 1) return 1;
-          let ZJ = 0;
-          const cJ = [1, 7, 21, 35, 35, 21, 7, 1];
-          for (let eJ = 0; eJ < cJ.length; eJ++) {
-            ZJ += (eJ % 2 === 0 ? 1 : -1) * cJ[eJ] * Math.pow(JJ, 2 + eJ) / (2 + eJ)
+    function dX(XX) {
+      const RX = Math.sin(XX / 80),
+        CX = XX => {
+          if (XX <= 0) return 0;
+          if (XX > 1) return 1;
+          let RX = 0;
+          const CX = [1, 7, 21, 35, 35, 21, 7, 1];
+          for (let fX = 0; fX < CX.length; fX++) {
+            RX += (fX % 2 === 0 ? 1 : -1) * CX[fX] * Math.pow(XX, 2 + fX) / (2 + fX)
           }
-          return 72 * ZJ
+          return 72 * RX
         },
-        eJ = .3 - .78 * ZJ,
-        sJ = .5 - .78 * ZJ,
-        nJ = .6 - .7 * ZJ,
-        WJ = .8 - .6 * ZJ;
-      let PJ = cJ(eJ),
-        xJ = cJ(sJ) - PJ,
-        FJ = cJ(nJ) - xJ - PJ,
-        iJ = cJ(WJ) - FJ - xJ - PJ;
-      eJ < .041 && (xJ /= 1 - PJ, FJ /= 1 - PJ, iJ /= 1 - PJ, PJ = 0), sJ < .041 && (PJ /= 1 - xJ, FJ /= 1 - xJ, iJ /= 1 - xJ, xJ = 0), nJ < .041 && (PJ /= 1 - FJ, xJ /= 1 - FJ, iJ /= 1 - FJ, FJ = 0), WJ < .041 && (PJ /= 1 - iJ, xJ /= 1 - iJ, FJ /= 1 - iJ, iJ = 0);
+        fX = .3 - .78 * RX,
+        aX = .5 - .78 * RX,
+        nX = .6 - .7 * RX,
+        AX = .8 - .6 * RX;
+      let oX = CX(fX),
+        iX = CX(aX) - oX,
+        LX = CX(nX) - iX - oX,
+        cX = CX(AX) - LX - iX - oX;
+      fX < .041 && (iX /= 1 - oX, LX /= 1 - oX, cX /= 1 - oX, oX = 0), aX < .041 && (oX /= 1 - iX, LX /= 1 - iX, cX /= 1 - iX, iX = 0), nX < .041 && (oX /= 1 - LX, iX /= 1 - LX, cX /= 1 - LX, LX = 0), AX < .041 && (oX /= 1 - cX, iX /= 1 - cX, LX /= 1 - cX, cX = 0);
       return {
-        commonProb: PJ,
-        uncommonProb: xJ,
-        rareProb: FJ,
-        epicProb: iJ,
-        legendaryProb: 1 - (iJ + FJ + xJ + PJ)
+        commonProb: oX,
+        uncommonProb: iX,
+        rareProb: LX,
+        epicProb: cX,
+        legendaryProb: 1 - (cX + LX + iX + oX)
       }
     }
 
-    function SJ(JJ, ZJ) {
+    function hX(XX, RX) {
       const {
-        min: cJ,
-        max: sJ
-      } = PJ[JJ][ZJ], nJ = eJ.e.sampleUniformIntDistribution(cJ, sJ, "includeMax");
+        min: CX,
+        max: aX
+      } = oX[XX][RX], nX = fX.e.sampleUniformIntDistribution(CX, aX, "includeMax");
       return {
-        ...hJ(nJ),
-        level: nJ
+        ...dX(nX),
+        level: nX
       }
     }
   },
-  35444: () => {},
-  35530: () => {},
-  13960: JJ => {
-    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
+  35465: () => {},
+  35559: () => {},
+  13880: XX => {
+    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAaUlEQVR4AWyOQQ6AIAwECwGNr/HkYzz4Hy9+WEkq01BDDCRDy3ZbGo9rU2c/V+1Bj9JOeW7RokaTBO0zpDxJXmYJKXjdohlwOqbWi4YaJFIgcYEIaGAT+JvHCDNQ8El9ziQz/BdzE00vAAAA//+cTXaSAAAABklEQVQDAHI9N5g1NM74AAAAAElFTkSuQmCC"
   },
-  15107: JJ => {
-    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
+  15040: XX => {
+    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAGBJREFUGJVNjjEOxEAIA+dW22Rpk2+nSndPZFtMewU6FBdIjJHx536+ABARUl7XCbjvyV9mJqX7BtY6RkS0t9bRc0op5ZuaGTAqtPZCpfG+AqSs8FFlulh7s6j7rh9d9wclFjd0V4Z2HAAAAABJRU5ErkJggg=="
   },
-  16617: JJ => {
-    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
+  16578: XX => {
+    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAbUlEQVR4nESOSwqAMAxEow0pive/gIcTBBdSsZh+NG20DlnkM8MLhnXuzHSnAwBaI8LIV2RXOiIkaGfMKfXGyByZparbyQZpGNUV/KaHGrWowZKVgSx8Qr8vzdXgAkYFCIn9mZP7E8pQ1Q9fzAMAAP//PTNTFgAAAAZJREFUAwAk1D9dXrbJngAAAABJRU5ErkJggg=="
   },
-  17137: JJ => {
-    JJ.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
+  17094: XX => {
+    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAE1JREFUGJVNjsEOwDAIQp/GZv3/j+xx5zVbsh0wZFxEImCsc88RRwHsB5OaI8SA636hjwosNXSUWuRTphxp5iahHX+pozQs+Yt0rU1SPg0CIfgDMgomAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,18 +1,18 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  7810: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      AdMobSdkAdaptor: () => hJ
+  7721: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      AdMobSdkAdaptor: () => dX
     });
-    var eJ = cJ(1382),
-      sJ = cJ(16),
-      nJ = cJ(1813),
-      WJ = cJ(119),
-      PJ = cJ(4813),
-      xJ = cJ(378),
-      FJ = cJ(1871);
-    const iJ = {
+    var fX = CX(1451),
+      aX = CX(23),
+      nX = CX(1864),
+      AX = CX(148),
+      oX = CX(4724),
+      iX = CX(395),
+      LX = CX(1912);
+    const cX = {
       mobileAndroid: {
         banners: {
           leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
@@ -38,87 +38,87 @@ export const modules = {
         interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
     };
-    class hJ extends eJ.e {
-      constructor(JJ) {
-        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = iJ[JJ], nJ.e.on("ads.bannerStatus", (JJ => {
+    class dX extends fX.e {
+      constructor(XX) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.bannerFirstResponseSeen = new Set, this.fullScreenAdsInFlight = 0, this.adUnitIds = cX[XX], nX.e.on("ads.bannerStatus", (XX => {
           let {
-            placementId: ZJ,
-            shown: cJ,
-            error: eJ
-          } = JJ;
-          const sJ = !this.bannerFirstResponseSeen.has(ZJ);
-          this.bannerFirstResponseSeen.add(ZJ), sJ ? ((0, FJ.n)(cJ), cJ ? console.log(`AD ${ZJ}: AdMob banner loaded`) : console.warn(`AD ${ZJ}: AdMob banner failed to load: ${eJ}`)) : cJ || console.warn(`AD ${ZJ}: AdMob banner refresh failed: ${eJ}`)
+            placementId: RX,
+            shown: CX,
+            error: fX
+          } = XX;
+          const aX = !this.bannerFirstResponseSeen.has(RX);
+          this.bannerFirstResponseSeen.add(RX), aX ? ((0, LX.k)(CX), CX ? console.log(`AD ${RX}: AdMob banner loaded`) : console.warn(`AD ${RX}: AdMob banner failed to load: ${fX}`)) : CX || console.warn(`AD ${RX}: AdMob banner refresh failed: ${fX}`)
         }))
       }
       static async setup() {
-        const JJ = "mobileIos" === WJ.siteUsed ? "mobileIos" : "mobileAndroid";
-        return console.log(`AD: AdMobSDK initialised for ${JJ}`), new hJ(JJ)
+        const XX = "mobileIos" === AX.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${XX}`), new dX(XX)
       }
-      muteGameDuring(JJ) {
-        return this.fullScreenAdsInFlight++, sJ.d.set({
+      muteGameDuring(XX) {
+        return this.fullScreenAdsInFlight++, aX.d.set({
           soundOnFromAd: !1
-        }), JJ.finally((() => {
-          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && sJ.d.set({
+        }), XX.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && aX.d.set({
             soundOnFromAd: !0
           })
         }))
       }
-      playRewarded(JJ, ZJ) {
-        const cJ = this.adUnitIds.rewarded;
-        this.muteGameDuring(nJ.e.request("ads.showRewarded", {
-          placementId: cJ
-        })).then((cJ => {
+      playRewarded(XX, RX) {
+        const CX = this.adUnitIds.rewarded;
+        this.muteGameDuring(nX.e.request("ads.showRewarded", {
+          placementId: CX
+        })).then((CX => {
           let {
-            rewarded: eJ
-          } = cJ;
-          eJ ? JJ() : ZJ()
-        }), (JJ => {
-          console.warn(`AD ${cJ}: AdMob rewarded failed:`, JJ), ZJ()
+            rewarded: fX
+          } = CX;
+          fX ? XX() : RX()
+        }), (XX => {
+          console.warn(`AD ${CX}: AdMob rewarded failed:`, XX), RX()
         }))
       }
-      playVideoAd(JJ, ZJ) {
-        const cJ = this.adUnitIds.interstitial;
-        this.muteGameDuring(nJ.e.request("ads.showInterstitial", {
-          placementId: cJ
+      playVideoAd(XX, RX) {
+        const CX = this.adUnitIds.interstitial;
+        this.muteGameDuring(nX.e.request("ads.showInterstitial", {
+          placementId: CX
         })).then((() => {
-          JJ()
-        }), (ZJ => {
-          console.warn(`AD ${cJ}: AdMob interstitial failed:`, ZJ), JJ()
+          XX()
+        }), (RX => {
+          console.warn(`AD ${CX}: AdMob interstitial failed:`, RX), XX()
         }))
       }
-      renderBanner(JJ) {
-        const ZJ = (0, PJ.c)(JJ),
-          cJ = this.adUnitIds.banners[ZJ];
-        if (void 0 === cJ) return;
-        const eJ = document.getElementById(JJ.divId);
-        if (!eJ) return void console.warn(`AD ${ZJ}: AdMob renderBanner called but div ${JJ.divId} is not in DOM`);
-        const sJ = eJ.getBoundingClientRect(),
-          WJ = window.innerWidth,
-          iJ = window.innerHeight;
-        if (0 === WJ || 0 === iJ) return void console.warn(`AD ${ZJ}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
-        const hJ = {
-          x1: xJ.e.clamp(sJ.left / WJ * 100, 0, 100),
-          y1: xJ.e.clamp(sJ.top / iJ * 100, 0, 100),
-          x2: xJ.e.clamp(sJ.right / WJ * 100, 0, 100),
-          y2: xJ.e.clamp(sJ.bottom / iJ * 100, 0, 100)
+      renderBanner(XX) {
+        const RX = (0, oX.e)(XX),
+          CX = this.adUnitIds.banners[RX];
+        if (void 0 === CX) return;
+        const fX = document.getElementById(XX.divId);
+        if (!fX) return void console.warn(`AD ${RX}: AdMob renderBanner called but div ${XX.divId} is not in DOM`);
+        const aX = fX.getBoundingClientRect(),
+          AX = window.innerWidth,
+          cX = window.innerHeight;
+        if (0 === AX || 0 === cX) return void console.warn(`AD ${RX}: AdMob renderBanner skipped \u2014 viewport has zero dimension`);
+        const dX = {
+          x1: iX.e.clamp(aX.left / AX * 100, 0, 100),
+          y1: iX.e.clamp(aX.top / cX * 100, 0, 100),
+          x2: iX.e.clamp(aX.right / AX * 100, 0, 100),
+          y2: iX.e.clamp(aX.bottom / cX * 100, 0, 100)
         };
-        this.bannerPlacementByBloxdId.set(ZJ, cJ), console.log(`AD ${ZJ}: AdMob renderBanner placementId=${cJ} box=`, hJ), (0, FJ.k)("site_sdk"), nJ.e.emit("ads.showBanner", {
-          placementId: cJ,
-          ...hJ
+        this.bannerPlacementByBloxdId.set(RX, CX), console.log(`AD ${RX}: AdMob renderBanner placementId=${CX} box=`, dX), (0, LX.g)("site_sdk"), nX.e.emit("ads.showBanner", {
+          placementId: CX,
+          ...dX
         })
       }
-      clearBanner(JJ) {
-        const ZJ = (0, PJ.c)(JJ),
-          cJ = this.bannerPlacementByBloxdId.get(ZJ);
-        void 0 !== cJ && (this.bannerPlacementByBloxdId.delete(ZJ), this.bannerFirstResponseSeen.delete(cJ), console.log(`AD ${ZJ}: AdMob clearBanner placementId=${cJ}`), nJ.e.emit("ads.hideBanner", {
-          placementId: cJ
+      clearBanner(XX) {
+        const RX = (0, oX.e)(XX),
+          CX = this.bannerPlacementByBloxdId.get(RX);
+        void 0 !== CX && (this.bannerPlacementByBloxdId.delete(RX), this.bannerFirstResponseSeen.delete(CX), console.log(`AD ${RX}: AdMob clearBanner placementId=${CX}`), nX.e.emit("ads.hideBanner", {
+          placementId: CX
         }))
       }
-      canShowBloxdAd(JJ) {
+      canShowBloxdAd(XX) {
         return !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

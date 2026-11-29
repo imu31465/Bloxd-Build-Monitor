@@ -1,18 +1,18 @@
 export const id = 89;
 export const ids = [89];
 export const modules = {
-  38551: (JJ, ZJ, cJ) => {
-    if (cJ.d(ZJ, {
-        e: () => xJ,
-        g: () => sJ,
-        h: () => WJ,
-        i: () => nJ,
-        k: () => wJ,
-        o: () => pJ
-      }), 47 == cJ.j) var eJ = cJ(38556);
-    const sJ = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      nJ = ["Blade", "Guard", "Handle"],
-      WJ = {
+  38507: (XX, RX, CX) => {
+    if (CX.d(RX, {
+        e: () => iX,
+        i: () => aX,
+        m: () => AX,
+        o: () => nX,
+        r: () => jX,
+        s: () => bX
+      }), 47 == CX.j) var fX = CX(38513);
+    const aX = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      nX = ["Blade", "Guard", "Handle"],
+      AX = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      PJ = 4,
-      xJ = "Coal",
-      FJ = {
+      oX = 4,
+      iX = "Coal",
+      LX = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      iJ = 1.15,
-      hJ = 1.35,
-      SJ = .06,
-      RJ = {
+      cX = 1.15,
+      dX = 1.35,
+      hX = .06,
+      PX = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: JJ => `${bJ(.06*JJ)} less damage taken`
+          describe: XX => `${WX(.06*XX)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: JJ => `Mobs you slay drop ${Math.round(4*JJ)}+ extra coins`
+          describe: XX => `Mobs you slay drop ${Math.round(4*XX)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: JJ => `${bJ(.12*JJ)} chance to strike for +60% damage`
+          describe: XX => `${WX(.12*XX)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: JJ => `+${bJ(.2*JJ)} damage to bosses`
+          describe: XX => `+${WX(.2*XX)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: JJ => `${bJ(.15*JJ)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: XX => `${WX(.15*XX)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: JJ => `Heal ${bJ(.06*JJ)} of the damage you deal`
+          describe: XX => `Heal ${WX(.06*XX)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: JJ => `${bJ(.1*JJ)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: XX => `${WX(.1*XX)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      CJ = {
+      GX = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      tJ = 47 == cJ.j ? eJ.d : null,
-      gJ = "skyblock:forged:";
+      NX = 47 == CX.j ? fX.c : null,
+      eX = "skyblock:forged:";
 
-    function pJ(JJ, ZJ) {
-      return `${JJ} ${ZJ}`
+    function bX(XX, RX) {
+      return `${XX} ${RX}`
     }
-    sJ.flatMap((JJ => nJ.map((ZJ => pJ(JJ, ZJ)))));
+    aX.flatMap((XX => nX.map((RX => bX(XX, RX)))));
 
-    function qJ(JJ) {
+    function QX(XX) {
       let {
-        blade: ZJ,
-        guard: cJ,
-        handle: eJ
-      } = JJ;
-      return `${gJ}${ZJ.toLowerCase()}-${cJ.toLowerCase()}-${eJ.toLowerCase()}`
+        blade: RX,
+        guard: CX,
+        handle: fX
+      } = XX;
+      return `${eX}${RX.toLowerCase()}-${CX.toLowerCase()}-${fX.toLowerCase()}`
     }
 
-    function jJ(JJ) {
-      if (! function(JJ) {
-          return "string" === typeof JJ && JJ.startsWith(gJ)
-        }(JJ)) return null;
-      const ZJ = JJ.slice(gJ.length).split("-").map((JJ => sJ.find((ZJ => ZJ.toLowerCase() === JJ))));
-      return 3 !== ZJ.length || ZJ.includes(void 0) ? null : {
-        blade: ZJ[0],
-        guard: ZJ[1],
-        handle: ZJ[2]
+    function TX(XX) {
+      if (! function(XX) {
+          return "string" === typeof XX && XX.startsWith(eX)
+        }(XX)) return null;
+      const RX = XX.slice(eX.length).split("-").map((XX => aX.find((RX => RX.toLowerCase() === XX))));
+      return 3 !== RX.length || RX.includes(void 0) ? null : {
+        blade: RX[0],
+        guard: RX[1],
+        handle: RX[2]
       }
     }
-    const IJ = new Map;
+    const uX = new Map;
 
-    function wJ(JJ) {
-      var ZJ;
-      let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tJ;
-      const eJ = "string" === typeof JJ ? jJ(JJ) : JJ;
-      if (null === eJ) return null;
-      const sJ = qJ(eJ),
-        xJ = cJ === tJ ? IJ.get(sJ) : void 0;
-      if (void 0 !== xJ) return xJ;
-      const gJ = function(JJ, ZJ) {
-        var cJ, eJ, sJ, xJ, tJ, gJ, pJ, jJ, IJ;
+    function jX(XX) {
+      var RX;
+      let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NX;
+      const fX = "string" === typeof XX ? TX(XX) : XX;
+      if (null === fX) return null;
+      const aX = QX(fX),
+        iX = CX === NX ? uX.get(aX) : void 0;
+      if (void 0 !== iX) return iX;
+      const eX = function(XX, RX) {
+        var CX, fX, aX, iX, NX, eX, bX, TX, uX;
         const {
-          blade: wJ,
-          guard: HJ,
-          handle: aJ
-        } = JJ, vJ = WJ, zJ = wJ === HJ && HJ === aJ, QJ = AJ((1 + vJ[wJ].bladeDamage) * (zJ ? 1 + SJ : 1)), VJ = null !== (cJ = ZJ.damageMultiplier) && void 0 !== cJ ? cJ : QJ, GJ = null !== (eJ = ZJ.cooldownMultiplier) && void 0 !== eJ ? eJ : vJ[aJ].handleCooldown, kJ = null !== (sJ = ZJ.knockbackMultiplier) && void 0 !== sJ ? sJ : AJ(1 + vJ[aJ].handleKnockback), dJ = null !== (xJ = ZJ.reachBonus) && void 0 !== xJ ? xJ : vJ[aJ].handleReach, MJ = null !== (tJ = ZJ.damageReduction) && void 0 !== tJ ? tJ : vJ[HJ].guardReduction, YJ = null !== (gJ = ZJ.traits) && void 0 !== gJ ? gJ : function(JJ) {
-          const ZJ = {},
-            cJ = {};
-          for (const PJ of nJ) {
-            var eJ, sJ;
-            const nJ = WJ[LJ(JJ, PJ)].trait;
-            null !== nJ && (ZJ[nJ] = (null !== (eJ = ZJ[nJ]) && void 0 !== eJ ? eJ : 0) + FJ[PJ], cJ[nJ] = (null !== (sJ = cJ[nJ]) && void 0 !== sJ ? sJ : 0) + 1)
+          blade: jX,
+          guard: JX,
+          handle: pX
+        } = XX, BX = AX, VX = jX === JX && JX === pX, MX = zX((1 + BX[jX].bladeDamage) * (VX ? 1 + hX : 1)), UX = null !== (CX = RX.damageMultiplier) && void 0 !== CX ? CX : MX, FX = null !== (fX = RX.cooldownMultiplier) && void 0 !== fX ? fX : BX[pX].handleCooldown, xX = null !== (aX = RX.knockbackMultiplier) && void 0 !== aX ? aX : zX(1 + BX[pX].handleKnockback), yX = null !== (iX = RX.reachBonus) && void 0 !== iX ? iX : BX[pX].handleReach, kX = null !== (NX = RX.damageReduction) && void 0 !== NX ? NX : BX[JX].guardReduction, mX = null !== (eX = RX.traits) && void 0 !== eX ? eX : function(XX) {
+          const RX = {},
+            CX = {};
+          for (const oX of nX) {
+            var fX, aX;
+            const nX = AX[SX(XX, oX)].trait;
+            null !== nX && (RX[nX] = (null !== (fX = RX[nX]) && void 0 !== fX ? fX : 0) + LX[oX], CX[nX] = (null !== (aX = CX[nX]) && void 0 !== aX ? aX : 0) + 1)
           }
-          for (const nJ of Object.keys(ZJ)) {
-            const JJ = 3 === cJ[nJ] ? hJ : 2 === cJ[nJ] ? iJ : 1;
-            ZJ[nJ] = AJ(ZJ[nJ] * JJ)
+          for (const nX of Object.keys(RX)) {
+            const XX = 3 === CX[nX] ? dX : 2 === CX[nX] ? cX : 1;
+            RX[nX] = zX(RX[nX] * XX)
           }
-          return ZJ
-        }(JJ), uJ = null !== (pJ = ZJ.ability) && void 0 !== pJ ? pJ : null, OJ = void 0 !== ZJ.name, KJ = null !== (jJ = ZJ.name) && void 0 !== jJ ? jJ : zJ ? `Pure ${wJ} Sword` : `${vJ[HJ].epithet} ${wJ} Sword`, lJ = null !== (IJ = ZJ.lore) && void 0 !== IJ ? IJ : `Forged by the Forge Mother from a ${wJ.toLowerCase()} blade, ${HJ.toLowerCase()} guard and ${aJ.toLowerCase()} handle.`, NJ = function(JJ) {
+          return RX
+        }(XX), vX = null !== (bX = RX.ability) && void 0 !== bX ? bX : null, KX = void 0 !== RX.name, qX = null !== (TX = RX.name) && void 0 !== TX ? TX : VX ? `Pure ${jX} Sword` : `${BX[JX].epithet} ${jX} Sword`, lX = null !== (uX = RX.lore) && void 0 !== uX ? uX : `Forged by the Forge Mother from a ${jX.toLowerCase()} blade, ${JX.toLowerCase()} guard and ${pX.toLowerCase()} handle.`, YX = function(XX) {
           let {
-            blade: ZJ,
-            guard: cJ,
-            handle: eJ
-          } = JJ;
-          const sJ = WJ;
-          return PJ * (sJ[ZJ].value + sJ[cJ].value + sJ[eJ].value)
-        }(JJ), yJ = vJ[wJ].value + vJ[HJ].value + vJ[aJ].value, DJ = OJ ? "Tier 5" : yJ <= 4 ? "Tier 1" : yJ <= 8 ? "Tier 2" : yJ <= 14 ? "Tier 3" : yJ <= 22 ? "Tier 4" : "Tier 5", BJ = [];
-        1 !== VJ && BJ.push(`${EJ(VJ-1)} damage`);
-        1 !== GJ && BJ.push(`${bJ(1/GJ-1)} faster strikes`);
-        1 !== kJ && BJ.push(`${EJ(kJ-1)} knockback`);
-        dJ > 0 && BJ.push(`+${dJ} reach`);
-        MJ > 0 && BJ.push(`${bJ(MJ)} less damage taken while held`);
-        const rJ = [];
-        for (const nJ of Object.keys(YJ)) rJ.push(`${RJ[nJ].name}: ${RJ[nJ].describe(YJ[nJ])}`);
-        null !== uJ && rJ.push(`${CJ[uJ].name}: ${CJ[uJ].description}`);
-        return BJ.push(...rJ), {
-          id: qJ(JJ),
-          parts: JJ,
-          baseSword: vJ[wJ].baseSword,
-          displayName: KJ,
-          lore: lJ,
-          properties: BJ,
-          effects: rJ,
-          named: OJ,
-          damageMultiplier: VJ,
-          cooldownMultiplier: GJ,
-          knockbackMultiplier: kJ,
-          reachBonus: dJ,
-          damageReduction: MJ,
-          traits: YJ,
-          ability: uJ,
-          coalCost: NJ,
-          enchantmentTier: DJ,
-          powerMultiplier: AJ(VJ / GJ)
+            blade: RX,
+            guard: CX,
+            handle: fX
+          } = XX;
+          const aX = AX;
+          return oX * (aX[RX].value + aX[CX].value + aX[fX].value)
+        }(XX), DX = BX[jX].value + BX[JX].value + BX[pX].value, IX = KX ? "Tier 5" : DX <= 4 ? "Tier 1" : DX <= 8 ? "Tier 2" : DX <= 14 ? "Tier 3" : DX <= 22 ? "Tier 4" : "Tier 5", wX = [];
+        1 !== UX && wX.push(`${ZX(UX-1)} damage`);
+        1 !== FX && wX.push(`${WX(1/FX-1)} faster strikes`);
+        1 !== xX && wX.push(`${ZX(xX-1)} knockback`);
+        yX > 0 && wX.push(`+${yX} reach`);
+        kX > 0 && wX.push(`${WX(kX)} less damage taken while held`);
+        const HX = [];
+        for (const nX of Object.keys(mX)) HX.push(`${PX[nX].name}: ${PX[nX].describe(mX[nX])}`);
+        null !== vX && HX.push(`${GX[vX].name}: ${GX[vX].description}`);
+        return wX.push(...HX), {
+          id: QX(XX),
+          parts: XX,
+          baseSword: BX[jX].baseSword,
+          displayName: qX,
+          lore: lX,
+          properties: wX,
+          effects: HX,
+          named: KX,
+          damageMultiplier: UX,
+          cooldownMultiplier: FX,
+          knockbackMultiplier: xX,
+          reachBonus: yX,
+          damageReduction: kX,
+          traits: mX,
+          ability: vX,
+          coalCost: YX,
+          enchantmentTier: IX,
+          powerMultiplier: zX(UX / FX)
         }
-      }(eJ, null !== (ZJ = cJ[sJ]) && void 0 !== ZJ ? ZJ : {});
-      return cJ === tJ && IJ.set(sJ, gJ), gJ
+      }(fX, null !== (RX = CX[aX]) && void 0 !== RX ? RX : {});
+      return CX === NX && uX.set(aX, eX), eX
     }
 
-    function LJ(JJ, ZJ) {
-      return "Blade" === ZJ ? JJ.blade : "Guard" === ZJ ? JJ.guard : JJ.handle
+    function SX(XX, RX) {
+      return "Blade" === RX ? XX.blade : "Guard" === RX ? XX.guard : XX.handle
     }
 
-    function AJ(JJ) {
-      return Math.round(100 * JJ) / 100
+    function zX(XX) {
+      return Math.round(100 * XX) / 100
     }
 
-    function bJ(JJ) {
-      return `${Math.round(100*JJ)}%`
+    function WX(XX) {
+      return `${Math.round(100*XX)}%`
     }
 
-    function EJ(JJ) {
-      return `${JJ>=0?"+":""}${bJ(JJ)}`
+    function ZX(XX) {
+      return `${XX>=0?"+":""}${WX(XX)}`
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

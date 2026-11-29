@@ -1,271 +1,271 @@
 export const id = 5;
 export const ids = [5];
 export const modules = {
-  55259: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bloxd_wasm_anim_bg.20c63e02e24dc14d6223.wasm"
+  55031: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bloxd_wasm_anim_bg.43aa7eb4445e39fd72c1.wasm"
   },
-  55257: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      BloxdAnimWasmError: () => dJ,
-      compileAnimationPackInWasm: () => OJ
+  55029: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      BloxdAnimWasmError: () => yX,
+      compileAnimationPackInWasm: () => KX
     });
-    var eJ = {};
+    var fX = {};
 
-    function sJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      const WJ = qJ(JJ, aJ.z0FA),
-        PJ = vJ,
-        xJ = qJ(ZJ, aJ.z0FA),
-        FJ = vJ,
-        iJ = qJ(cJ, aJ.z0FA),
-        hJ = vJ,
-        SJ = qJ(eJ, aJ.z0FA),
-        CJ = vJ,
-        tJ = qJ(sJ, aJ.z0FA),
-        gJ = vJ;
-      var jJ = pJ(nJ) ? 0 : function(JJ, ZJ) {
-          const cJ = ZJ(1 * JJ.length, 1) >>> 0;
-          return RJ().set(JJ, cJ / 1), vJ = JJ.length, cJ
-        }(nJ, aJ.z0FA),
-        wJ = vJ;
-      const LJ = aJ.g2d2(WJ, PJ, xJ, FJ, iJ, hJ, SJ, CJ, tJ, gJ, jJ, wJ);
-      if (LJ[3]) throw IJ(LJ[2]);
-      var AJ, bJ, EJ = (AJ = LJ[0], bJ = LJ[1], AJ >>>= 0, RJ().subarray(AJ / 1, AJ / 1 + bJ)).slice();
-      return aJ.dqKq(LJ[0], 1 * LJ[1], 1), EJ
+    function aX(XX, RX, CX, fX, aX, nX) {
+      const AX = QX(XX, pX.ghN8),
+        oX = BX,
+        iX = QX(RX, pX.ghN8),
+        LX = BX,
+        cX = QX(CX, pX.ghN8),
+        dX = BX,
+        hX = QX(fX, pX.ghN8),
+        GX = BX,
+        NX = QX(aX, pX.ghN8),
+        eX = BX;
+      var TX = bX(nX) ? 0 : function(XX, RX) {
+          const CX = RX(1 * XX.length, 1) >>> 0;
+          return PX().set(XX, CX / 1), BX = XX.length, CX
+        }(nX, pX.ghN8),
+        jX = BX;
+      const SX = pX.egWP(AX, oX, iX, LX, cX, dX, hX, GX, NX, eX, TX, jX);
+      if (SX[3]) throw uX(SX[2]);
+      var zX, WX, ZX = (zX = SX[0], WX = SX[1], zX >>>= 0, PX().subarray(zX / 1, zX / 1 + WX)).slice();
+      return pX.G0eU(SX[0], 1 * SX[1], 1), ZX
     }
 
-    function nJ(JJ, ZJ) {
-      const cJ = jJ(JJ, aJ.z0FA, aJ.ILlb),
-        eJ = vJ,
-        sJ = aJ.NJm7(cJ, eJ, ZJ);
-      if (sJ[1]) throw IJ(sJ[0])
+    function nX(XX, RX) {
+      const CX = TX(XX, pX.ghN8, pX.mUhu),
+        fX = BX,
+        aX = pX.qBkX(CX, fX, RX);
+      if (aX[1]) throw uX(aX[0])
     }
 
-    function WJ() {
-      aJ.gyEB()
+    function AX() {
+      pX.NyuG()
     }
 
-    function PJ() {
+    function oX() {
       return {
         __proto__: null,
-        Ks2g: {
+        SkpK: {
           __proto__: null,
-          BNqn: function(JJ, ZJ) {
-            return xJ(Error(hJ(JJ, ZJ)))
+          uzV2: function(XX, RX) {
+            return iX(Error(dX(XX, RX)))
           },
-          UYMh: function(JJ, ZJ) {
-            const cJ = CJ(ZJ),
-              eJ = "string" === typeof cJ ? cJ : void 0;
-            var sJ = pJ(eJ) ? 0 : jJ(eJ, aJ.z0FA, aJ.ILlb),
-              nJ = vJ;
-            iJ().setInt32(JJ + 4, nJ, !0), iJ().setInt32(JJ + 0, sJ, !0)
+          y2TU: function(XX, RX) {
+            const CX = GX(RX),
+              fX = "string" === typeof CX ? CX : void 0;
+            var aX = bX(fX) ? 0 : TX(fX, pX.ghN8, pX.mUhu),
+              nX = BX;
+            cX().setInt32(XX + 4, nX, !0), cX().setInt32(XX + 0, aX, !0)
           },
-          lNaf: function(JJ, ZJ) {
-            throw new Error(hJ(JJ, ZJ))
+          Ckpr: function(XX, RX) {
+            throw new Error(dX(XX, RX))
           },
-          QVDw: function(JJ, ZJ) {
-            console.error(hJ(JJ, ZJ))
+          v4ij: function(XX, RX) {
+            console.error(dX(XX, RX))
           },
-          V2Eo: function(JJ) {
-            IJ(JJ)
+          iIFy: function(XX) {
+            uX(XX)
           }
         }
       }
     }
 
-    function xJ(JJ) {
-      gJ === tJ.length && tJ.push(tJ.length + 1);
-      const ZJ = gJ;
-      return gJ = tJ[ZJ], tJ[ZJ] = JJ, ZJ
+    function iX(XX) {
+      eX === NX.length && NX.push(NX.length + 1);
+      const RX = eX;
+      return eX = NX[RX], NX[RX] = XX, RX
     }
-    cJ.r(eJ), cJ.d(eJ, {
-      IPJ: () => sJ,
-      OF: () => nJ,
-      default: () => VJ,
-      initSync: () => QJ,
-      Th: () => WJ
+    CX.r(fX), CX.d(fX, {
+      ooX: () => aX,
+      SL: () => nX,
+      default: () => UX,
+      initSync: () => MX,
+      ac: () => AX
     });
-    let FJ = null;
+    let LX = null;
 
-    function iJ() {
-      return null !== FJ && FJ.buffer === aJ.memory.buffer || (FJ = new DataView(aJ.memory.buffer)), FJ
+    function cX() {
+      return null !== LX && LX.buffer === pX.memory.buffer || (LX = new DataView(pX.memory.buffer)), LX
     }
 
-    function hJ(JJ, ZJ) {
-      return function(JJ, ZJ) {
-        AJ += ZJ, AJ >= LJ && (wJ = new TextDecoder("utf-8", {
+    function dX(XX, RX) {
+      return function(XX, RX) {
+        zX += RX, zX >= SX && (jX = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), wJ.decode(), AJ = ZJ);
-        return wJ.decode(RJ().subarray(JJ, JJ + ZJ))
-      }(JJ >>> 0, ZJ)
+        }), jX.decode(), zX = RX);
+        return jX.decode(PX().subarray(XX, XX + RX))
+      }(XX >>> 0, RX)
     }
-    let SJ = null;
+    let hX = null;
 
-    function RJ() {
-      return null !== SJ && 0 !== SJ.byteLength || (SJ = new Uint8Array(aJ.memory.buffer)), SJ
-    }
-
-    function CJ(JJ) {
-      return tJ[JJ]
-    }
-    let tJ = new Array(1024).fill(void 0);
-    tJ.push(void 0, null, !0, !1);
-    let gJ = tJ.length;
-
-    function pJ(JJ) {
-      return void 0 === JJ || null === JJ
+    function PX() {
+      return null !== hX && 0 !== hX.byteLength || (hX = new Uint8Array(pX.memory.buffer)), hX
     }
 
-    function qJ(JJ, ZJ) {
-      const cJ = ZJ(4 * JJ.length, 4) >>> 0,
-        eJ = iJ();
-      for (let sJ = 0; sJ < JJ.length; sJ++) eJ.setUint32(cJ + 4 * sJ, xJ(JJ[sJ]), !0);
-      return vJ = JJ.length, cJ
+    function GX(XX) {
+      return NX[XX]
+    }
+    let NX = new Array(1024).fill(void 0);
+    NX.push(void 0, null, !0, !1);
+    let eX = NX.length;
+
+    function bX(XX) {
+      return void 0 === XX || null === XX
     }
 
-    function jJ(JJ, ZJ, cJ) {
-      if (void 0 === cJ) {
-        const cJ = bJ.encode(JJ),
-          eJ = ZJ(cJ.length, 1) >>> 0;
-        return RJ().subarray(eJ, eJ + cJ.length).set(cJ), vJ = cJ.length, eJ
+    function QX(XX, RX) {
+      const CX = RX(4 * XX.length, 4) >>> 0,
+        fX = cX();
+      for (let aX = 0; aX < XX.length; aX++) fX.setUint32(CX + 4 * aX, iX(XX[aX]), !0);
+      return BX = XX.length, CX
+    }
+
+    function TX(XX, RX, CX) {
+      if (void 0 === CX) {
+        const CX = WX.encode(XX),
+          fX = RX(CX.length, 1) >>> 0;
+        return PX().subarray(fX, fX + CX.length).set(CX), BX = CX.length, fX
       }
-      let eJ = JJ.length,
-        sJ = ZJ(eJ, 1) >>> 0;
-      const nJ = RJ();
-      let WJ = 0;
-      for (; WJ < eJ; WJ++) {
-        const ZJ = JJ.charCodeAt(WJ);
-        if (ZJ > 127) break;
-        nJ[sJ + WJ] = ZJ
+      let fX = XX.length,
+        aX = RX(fX, 1) >>> 0;
+      const nX = PX();
+      let AX = 0;
+      for (; AX < fX; AX++) {
+        const RX = XX.charCodeAt(AX);
+        if (RX > 127) break;
+        nX[aX + AX] = RX
       }
-      if (WJ !== eJ) {
-        0 !== WJ && (JJ = JJ.slice(WJ)), sJ = cJ(sJ, eJ, eJ = WJ + 3 * JJ.length, 1) >>> 0;
-        const ZJ = RJ().subarray(sJ + WJ, sJ + eJ);
-        WJ += bJ.encodeInto(JJ, ZJ).written, sJ = cJ(sJ, eJ, WJ, 1) >>> 0
+      if (AX !== fX) {
+        0 !== AX && (XX = XX.slice(AX)), aX = CX(aX, fX, fX = AX + 3 * XX.length, 1) >>> 0;
+        const RX = PX().subarray(aX + AX, aX + fX);
+        AX += WX.encodeInto(XX, RX).written, aX = CX(aX, fX, AX, 1) >>> 0
       }
-      return vJ = WJ, sJ
+      return BX = AX, aX
     }
 
-    function IJ(JJ) {
-      const ZJ = CJ(JJ);
-      return function(JJ) {
-        JJ < 1028 || (tJ[JJ] = gJ, gJ = JJ)
-      }(JJ), ZJ
+    function uX(XX) {
+      const RX = GX(XX);
+      return function(XX) {
+        XX < 1028 || (NX[XX] = eX, eX = XX)
+      }(XX), RX
     }
-    let wJ = new TextDecoder("utf-8", {
+    let jX = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    wJ.decode();
-    const LJ = 2146435072;
-    let AJ = 0;
-    const bJ = new TextEncoder;
-    "encodeInto" in bJ || (bJ.encodeInto = function(JJ, ZJ) {
-      const cJ = bJ.encode(JJ);
-      return ZJ.set(cJ), {
-        read: JJ.length,
-        written: cJ.length
+    jX.decode();
+    const SX = 2146435072;
+    let zX = 0;
+    const WX = new TextEncoder;
+    "encodeInto" in WX || (WX.encodeInto = function(XX, RX) {
+      const CX = WX.encode(XX);
+      return RX.set(CX), {
+        read: XX.length,
+        written: CX.length
       }
     });
-    let EJ, HJ, aJ, vJ = 0;
+    let ZX, JX, pX, BX = 0;
 
-    function zJ(JJ, ZJ) {
-      return HJ = JJ, aJ = JJ.exports, EJ = ZJ, FJ = null, SJ = null, aJ.Kgkd(), aJ
+    function VX(XX, RX) {
+      return JX = XX, pX = XX.exports, ZX = RX, LX = null, hX = null, pX.oX11(), pX
     }
 
-    function QJ(JJ) {
-      if (void 0 !== aJ) return aJ;
-      void 0 !== JJ && (Object.getPrototypeOf(JJ) === Object.prototype ? ({
-        module: JJ
-      } = JJ) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const ZJ = PJ();
-      JJ instanceof WebAssembly.Module || (JJ = new WebAssembly.Module(JJ));
-      return zJ(new WebAssembly.Instance(JJ, ZJ), JJ)
+    function MX(XX) {
+      if (void 0 !== pX) return pX;
+      void 0 !== XX && (Object.getPrototypeOf(XX) === Object.prototype ? ({
+        module: XX
+      } = XX) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const RX = oX();
+      XX instanceof WebAssembly.Module || (XX = new WebAssembly.Module(XX));
+      return VX(new WebAssembly.Instance(XX, RX), XX)
     }
-    async function VJ(JJ) {
-      if (void 0 !== aJ) return aJ;
-      void 0 !== JJ && (Object.getPrototypeOf(JJ) === Object.prototype ? ({
-        module_or_path: JJ
-      } = JJ) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const ZJ = PJ();
-      ("string" === typeof JJ || "function" === typeof Request && JJ instanceof Request || "function" === typeof URL && JJ instanceof URL) && (JJ = fetch(JJ));
+    async function UX(XX) {
+      if (void 0 !== pX) return pX;
+      void 0 !== XX && (Object.getPrototypeOf(XX) === Object.prototype ? ({
+        module_or_path: XX
+      } = XX) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const RX = oX();
+      ("string" === typeof XX || "function" === typeof Request && XX instanceof Request || "function" === typeof URL && XX instanceof URL) && (XX = fetch(XX));
       const {
-        instance: cJ,
-        module: eJ
-      } = await async function(JJ, ZJ) {
-        if ("function" === typeof Response && JJ instanceof Response) {
-          if (!JJ.ok) throw new Error(`failed to fetch Wasm: ${JJ.status} ${JJ.statusText} fetching '${JJ.url}'`);
+        instance: CX,
+        module: fX
+      } = await async function(XX, RX) {
+        if ("function" === typeof Response && XX instanceof Response) {
+          if (!XX.ok) throw new Error(`failed to fetch Wasm: ${XX.status} ${XX.statusText} fetching '${XX.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(JJ, ZJ)
-          } catch (cJ) {
-            if (! function(JJ) {
-                switch (JJ) {
+            return await WebAssembly.instantiateStreaming(XX, RX)
+          } catch (CX) {
+            if (! function(XX) {
+                switch (XX) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(JJ.type) || "application/wasm" === JJ.headers.get("Content-Type")) throw cJ;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", cJ)
+              }(XX.type) || "application/wasm" === XX.headers.get("Content-Type")) throw CX;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", CX)
           }
-          const eJ = await JJ.arrayBuffer();
-          return await WebAssembly.instantiate(eJ, ZJ)
+          const fX = await XX.arrayBuffer();
+          return await WebAssembly.instantiate(fX, RX)
         } {
-          const cJ = await WebAssembly.instantiate(JJ, ZJ);
-          return cJ instanceof WebAssembly.Instance ? {
-            instance: cJ,
-            module: JJ
-          } : cJ
+          const CX = await WebAssembly.instantiate(XX, RX);
+          return CX instanceof WebAssembly.Instance ? {
+            instance: CX,
+            module: XX
+          } : CX
         }
-      }(await JJ, ZJ);
-      return zJ(cJ, eJ)
+      }(await XX, RX);
+      return VX(CX, fX)
     }
-    var GJ = cJ(2414),
-      kJ = cJ(7686);
-    class dJ extends Error {
+    var FX = CX(2480),
+      xX = CX(7590);
+    class yX extends Error {
       stage;
-      constructor(JJ, ZJ) {
-        super((0, GJ.C)(JJ, ZJ), {
-          cause: ZJ
-        }), this.name = "BloxdAnimWasmError", this.stage = JJ
+      constructor(XX, RX) {
+        super((0, FX.F)(XX, RX), {
+          cause: RX
+        }), this.name = "BloxdAnimWasmError", this.stage = XX
       }
     }
-    let MJ = null,
-      YJ = null;
+    let kX = null,
+      mX = null;
 
-    function uJ() {
-      if (YJ) throw YJ
+    function vX() {
+      if (mX) throw mX
     }
-    async function OJ(JJ, ZJ, sJ) {
-      uJ();
-      const nJ = await (MJ ??= (async () => {
-        let JJ;
+    async function KX(XX, RX, aX) {
+      vX();
+      const nX = await (kX ??= (async () => {
+        let XX;
         try {
-          JJ = await (0, GJ.E)(new cJ.U(cJ(55259)), (0, kJ.c)("bloxd_wasm_anim"))
-        } catch (ZJ) {
-          throw new dJ((0, GJ.J)(ZJ), ZJ)
+          XX = await (0, FX.G)(new CX.U(CX(55031)), (0, xX.c)("bloxd_wasm_anim"))
+        } catch (RX) {
+          throw new yX((0, FX.J)(RX), RX)
         }
         try {
-          await VJ({
-            module_or_path: JJ
+          await UX({
+            module_or_path: XX
           })
-        } catch (ZJ) {
-          throw new dJ("instantiate", ZJ)
+        } catch (RX) {
+          throw new yX("instantiate", RX)
         }
-        return eJ
-      })(), MJ.catch((() => {
-        MJ = null
-      })), MJ);
-      uJ();
+        return fX
+      })(), kX.catch((() => {
+        kX = null
+      })), kX);
+      vX();
       try {
-        return nJ.IPJ(Object.entries(JJ).flat(), [...ZJ.mobTypes], [...ZJ.vehicleTypes], [...ZJ.mobAiStates], [...ZJ.playerPoses], "builtIns" in sJ ? sJ.builtIns : void 0)
-      } catch (WJ) {
-        const JJ = new dJ("call", WJ);
-        throw WJ instanceof WebAssembly.RuntimeError && (YJ = JJ), JJ
+        return nX.ooX(Object.entries(XX).flat(), [...RX.mobTypes], [...RX.vehicleTypes], [...RX.mobAiStates], [...RX.playerPoses], "builtIns" in aX ? aX.builtIns : void 0)
+      } catch (AX) {
+        const XX = new yX("call", AX);
+        throw AX instanceof WebAssembly.RuntimeError && (mX = XX), XX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

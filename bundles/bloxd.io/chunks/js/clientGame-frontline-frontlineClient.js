@@ -1,242 +1,242 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  38177: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => gJ,
-      g: () => pJ,
-      h: () => SJ,
-      i: () => hJ
+  38128: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => eX,
+      c: () => bX,
+      d: () => hX,
+      e: () => dX
     });
-    var eJ = cJ(35462),
-      sJ = cJ(3511),
-      nJ = cJ(3516),
-      WJ = cJ(10020),
-      PJ = cJ(1532),
-      xJ = cJ(45),
-      FJ = cJ(56),
-      iJ = cJ(1317);
+    var fX = CX(35490),
+      aX = CX(3483),
+      nX = CX(3490),
+      AX = CX(9891),
+      oX = CX(1585),
+      iX = CX(58),
+      LX = CX(82),
+      cX = CX(1373);
 
-    function hJ() {
-      var JJ;
-      return (0, PJ.h)(sJ.g, (0, sJ.z)()), (0, iJ.jsx)(iJ.Fragment, {
-        children: null === (JJ = (0, sJ.z)()) || void 0 === JJ ? void 0 : JJ.content
+    function dX() {
+      var XX;
+      return (0, oX.d)(aX.f, (0, aX.v)()), (0, cX.jsx)(cX.Fragment, {
+        children: null === (XX = (0, aX.v)()) || void 0 === XX ? void 0 : XX.content
       })
     }
 
-    function SJ(JJ) {
-      var ZJ;
+    function hX(XX) {
+      var RX;
       let {
-        show: cJ
-      } = JJ;
-      (0, PJ.h)(sJ.g, (0, sJ.z)());
-      const FJ = null === (ZJ = (0, sJ.z)()) || void 0 === ZJ ? void 0 : ZJ.menu;
-      return (0, xJ.useEffect)((() => {
-        var JJ;
-        cJ || (null === FJ || void 0 === FJ || null === (JJ = FJ.onClose) || void 0 === JJ || JJ.call(FJ), (0, nJ.p)())
-      }), [cJ, FJ]), (0, xJ.useEffect)((() => cJ ? (0, WJ.f)(nJ.x, nJ.h) : void 0), [cJ]), (0, iJ.jsx)(eJ.e, {
-        showing: cJ,
+        show: CX
+      } = XX;
+      (0, oX.d)(aX.f, (0, aX.v)());
+      const LX = null === (RX = (0, aX.v)()) || void 0 === RX ? void 0 : RX.menu;
+      return (0, iX.useEffect)((() => {
+        var XX;
+        CX || (null === LX || void 0 === LX || null === (XX = LX.onClose) || void 0 === XX || XX.call(LX), (0, nX.r)())
+      }), [CX, LX]), (0, iX.useEffect)((() => CX ? (0, AX.e)(nX.A, nX.f) : void 0), [CX]), (0, cX.jsx)(fX.d, {
+        showing: CX,
         globallyUniqueKey: "clientGameMenu",
-        children: null === FJ || void 0 === FJ ? void 0 : FJ.content
+        children: null === LX || void 0 === LX ? void 0 : LX.content
       })
     }
-    const RJ = new Map,
-      CJ = new Set;
+    const PX = new Map,
+      GX = new Set;
 
-    function tJ(JJ, ZJ) {
-      ZJ ? RJ.set(JJ, ZJ) : RJ.delete(JJ);
-      for (const cJ of CJ) cJ()
+    function NX(XX, RX) {
+      RX ? PX.set(XX, RX) : PX.delete(XX);
+      for (const CX of GX) CX()
     }
 
-    function gJ(JJ) {
+    function eX(XX) {
       let {
-        placement: ZJ = "bottom"
-      } = JJ;
-      const cJ = (0, xJ.useRef)(null);
-      return (0, xJ.useLayoutEffect)((() => {
-        const JJ = cJ.current;
-        return tJ(ZJ, JJ), () => {
-          RJ.get(ZJ) === JJ && tJ(ZJ, null)
+        placement: RX = "bottom"
+      } = XX;
+      const CX = (0, iX.useRef)(null);
+      return (0, iX.useLayoutEffect)((() => {
+        const XX = CX.current;
+        return NX(RX, XX), () => {
+          PX.get(RX) === XX && NX(RX, null)
         }
-      }), [ZJ]), (0, iJ.jsx)("div", {
-        ref: cJ,
-        id: `clientGameHud-${ZJ}`,
+      }), [RX]), (0, cX.jsx)("div", {
+        ref: CX,
+        id: `clientGameHud-${RX}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function pJ(JJ) {
+    function bX(XX) {
       let {
-        children: ZJ,
-        placement: cJ = "bottom"
-      } = JJ;
-      const [eJ, sJ] = (0, xJ.useState)((() => {
-        var JJ;
-        return null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null
+        children: RX,
+        placement: CX = "bottom"
+      } = XX;
+      const [fX, aX] = (0, iX.useState)((() => {
+        var XX;
+        return null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null
       }));
-      return (0, xJ.useEffect)((() => {
-        const JJ = () => {
-          var JJ;
-          sJ(null !== (JJ = RJ.get(cJ)) && void 0 !== JJ ? JJ : null)
+      return (0, iX.useEffect)((() => {
+        const XX = () => {
+          var XX;
+          aX(null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null)
         };
-        return CJ.add(JJ), JJ(), () => {
-          CJ.delete(JJ)
+        return GX.add(XX), XX(), () => {
+          GX.delete(XX)
         }
-      }), [cJ]), eJ ? (0, FJ.createPortal)(ZJ, eJ) : null
+      }), [CX]), fX ? (0, LX.createPortal)(RX, fX) : null
     }
   },
-  35462: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  35490: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(5345),
-      sJ = cJ(5353);
+    var fX = CX(5237),
+      aX = CX(5241);
 
-    function nJ(JJ) {
+    function nX(XX) {
       let {
-        children: ZJ,
-        showing: cJ,
-        globallyUniqueKey: nJ,
-        alwaysMountChildren: WJ = !1,
-        doGameplayStartStopOnShow: PJ = !0,
-        keepsMovement: xJ = !1
-      } = JJ;
-      return (0, sJ.c)(!0, cJ, nJ, xJ), (0, eJ.d)(PJ, cJ), cJ || WJ ? ZJ : null
+        children: RX,
+        showing: CX,
+        globallyUniqueKey: nX,
+        alwaysMountChildren: AX = !1,
+        doGameplayStartStopOnShow: oX = !0,
+        keepsMovement: iX = !1
+      } = XX;
+      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
     }
   },
-  38239: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ,
-      h: () => xJ,
-      i: () => FJ,
-      k: () => iJ,
-      o: () => CJ
+  38196: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX,
+      g: () => iX,
+      k: () => LX,
+      m: () => cX,
+      p: () => GX
     });
-    var eJ = cJ(45),
-      sJ = cJ(4417),
-      nJ = cJ(3608),
-      WJ = cJ(18);
-    const PJ = 8,
-      xJ = "InGameHeaderContainer",
-      FJ = "TopRightElements";
+    var fX = CX(58),
+      aX = CX(4334),
+      nX = CX(3570),
+      AX = CX(27);
+    const oX = 8,
+      iX = "InGameHeaderContainer",
+      LX = "TopRightElements";
 
-    function iJ(JJ) {
-      const [ZJ] = (0, sJ.b)(), [cJ, nJ] = (0, eJ.useState)(!1);
-      return (0, eJ.useLayoutEffect)((() => {
-        if (!JJ) return;
-        const ZJ = document.querySelector(`.${xJ}`),
-          cJ = document.querySelector(`.${FJ}`),
-          eJ = () => {
-            const eJ = JJ.getBoundingClientRect(),
-              sJ = ZJ ? ZJ.getBoundingClientRect().right : 0,
-              WJ = cJ ? cJ.getBoundingClientRect().left : window.innerWidth,
-              xJ = eJ.left < sJ + PJ,
-              FJ = eJ.right > WJ - PJ;
-            nJ(xJ || FJ)
+    function cX(XX) {
+      const [RX] = (0, aX.b)(), [CX, nX] = (0, fX.useState)(!1);
+      return (0, fX.useLayoutEffect)((() => {
+        if (!XX) return;
+        const RX = document.querySelector(`.${iX}`),
+          CX = document.querySelector(`.${LX}`),
+          fX = () => {
+            const fX = XX.getBoundingClientRect(),
+              aX = RX ? RX.getBoundingClientRect().right : 0,
+              AX = CX ? CX.getBoundingClientRect().left : window.innerWidth,
+              iX = fX.left < aX + oX,
+              LX = fX.right > AX - oX;
+            nX(iX || LX)
           };
-        eJ();
-        const sJ = new ResizeObserver(eJ);
-        return sJ.observe(JJ), ZJ && sJ.observe(ZJ), cJ && sJ.observe(cJ), () => {
-          sJ.disconnect()
+        fX();
+        const aX = new ResizeObserver(fX);
+        return aX.observe(XX), RX && aX.observe(RX), CX && aX.observe(CX), () => {
+          aX.disconnect()
         }
-      }), [JJ, ZJ]), cJ
+      }), [XX, RX]), CX
     }
-    const hJ = `.InGameUi .${xJ}`,
-      SJ = [hJ, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      RJ = 1e3;
+    const dX = `.InGameUi .${iX}`,
+      hX = [dX, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      PX = 1e3;
 
-    function CJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : JJ,
-        cJ = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [sJ, xJ] = (0, eJ.useState)(null);
-      return (0, eJ.useLayoutEffect)((() => {
-        if (!JJ) return;
-        const eJ = new ResizeObserver((() => {
-          FJ()
+    function GX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XX,
+        CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [aX, iX] = (0, fX.useState)(null);
+      return (0, fX.useLayoutEffect)((() => {
+        if (!XX) return;
+        const fX = new ResizeObserver((() => {
+          LX()
         }));
-        eJ.observe(JJ), ZJ && ZJ !== JJ && eJ.observe(ZJ);
-        let sJ = [];
+        fX.observe(XX), RX && RX !== XX && fX.observe(RX);
+        let aX = [];
 
-        function FJ() {
-          var nJ, WJ, FJ;
-          const iJ = JJ.getBoundingClientRect(),
-            RJ = function() {
-              const JJ = SJ.map((JJ => document.querySelector(JJ))).filter((JJ => null !== JJ));
-              for (const ZJ of JJ) sJ.includes(ZJ) || eJ.observe(ZJ);
-              for (const ZJ of sJ) JJ.includes(ZJ) || eJ.unobserve(ZJ);
-              return sJ = JJ, JJ
+        function LX() {
+          var nX, AX, LX;
+          const cX = XX.getBoundingClientRect(),
+            PX = function() {
+              const XX = hX.map((XX => document.querySelector(XX))).filter((XX => null !== XX));
+              for (const RX of XX) aX.includes(RX) || fX.observe(RX);
+              for (const RX of aX) XX.includes(RX) || fX.unobserve(RX);
+              return aX = XX, XX
             }(),
-            CJ = RJ.filter((JJ => {
-              const ZJ = JJ.getBoundingClientRect();
-              return ZJ.width > 0 && ZJ.height > 0 && iJ.left < ZJ.right + PJ && iJ.right > ZJ.left - PJ
+            GX = PX.filter((XX => {
+              const RX = XX.getBoundingClientRect();
+              return RX.width > 0 && RX.height > 0 && cX.left < RX.right + oX && cX.right > RX.left - oX
             }));
-          if (0 === CJ.length && !cJ) return void xJ(null);
-          const tJ = RJ.find((JJ => JJ.matches(hJ))),
-            gJ = Math.max(null !== (nJ = null === tJ || void 0 === tJ ? void 0 : tJ.getBoundingClientRect().bottom) && void 0 !== nJ ? nJ : 0, ...CJ.map((JJ => JJ.getBoundingClientRect().bottom))),
-            pJ = null !== (WJ = null === ZJ || void 0 === ZJ || null === (FJ = ZJ.offsetParent) || void 0 === FJ ? void 0 : FJ.getBoundingClientRect().top) && void 0 !== WJ ? WJ : 0;
-          xJ(Math.ceil(gJ + PJ / 2) - Math.round(pJ))
+          if (0 === GX.length && !CX) return void iX(null);
+          const NX = PX.find((XX => XX.matches(dX))),
+            eX = Math.max(null !== (nX = null === NX || void 0 === NX ? void 0 : NX.getBoundingClientRect().bottom) && void 0 !== nX ? nX : 0, ...GX.map((XX => XX.getBoundingClientRect().bottom))),
+            bX = null !== (AX = null === RX || void 0 === RX || null === (LX = RX.offsetParent) || void 0 === LX ? void 0 : LX.getBoundingClientRect().top) && void 0 !== AX ? AX : 0;
+          iX(Math.ceil(eX + oX / 2) - Math.round(bX))
         }
-        const iJ = setInterval(FJ, RJ);
-        FJ(), window.addEventListener("resize", FJ);
-        const CJ = (0, WJ.k)(nJ.f, FJ);
+        const cX = setInterval(LX, PX);
+        LX(), window.addEventListener("resize", LX);
+        const GX = (0, AX.m)(nX.f, LX);
         return () => {
-          eJ.disconnect(), clearInterval(iJ), window.removeEventListener("resize", FJ), CJ()
+          fX.disconnect(), clearInterval(cX), window.removeEventListener("resize", LX), GX()
         }
-      }), [JJ, ZJ, cJ]), sJ
+      }), [XX, RX, CX]), aX
     }
   },
-  38197: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => sJ,
-      h: () => nJ
+  38142: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => AX,
+      e: () => aX,
+      i: () => nX
     });
-    var eJ = cJ(45);
+    var fX = CX(58);
 
-    function sJ(JJ) {
-      return PJ(JJ, xJ)
+    function aX(XX) {
+      return oX(XX, iX)
     }
 
-    function nJ(JJ) {
-      return PJ(JJ, FJ)
+    function nX(XX) {
+      return oX(XX, LX)
     }
 
-    function WJ(JJ) {
-      return `${Math.floor(JJ/60)}:${String(JJ%60).padStart(2,"0")}`
+    function AX(XX) {
+      return `${Math.floor(XX/60)}:${String(XX%60).padStart(2,"0")}`
     }
 
-    function PJ(JJ, ZJ) {
-      const [, cJ] = (0, eJ.useState)(null);
-      return (0, eJ.useEffect)((() => {
-        if (0 === JJ) return;
-        const eJ = window.setInterval((() => {
-          const eJ = ZJ(JJ);
-          cJ((ZJ => (null === ZJ || void 0 === ZJ ? void 0 : ZJ.endsAt) === JJ && ZJ.value === eJ ? ZJ : {
-            endsAt: JJ,
-            value: eJ
+    function oX(XX, RX) {
+      const [, CX] = (0, fX.useState)(null);
+      return (0, fX.useEffect)((() => {
+        if (0 === XX) return;
+        const fX = window.setInterval((() => {
+          const fX = RX(XX);
+          CX((RX => (null === RX || void 0 === RX ? void 0 : RX.endsAt) === XX && RX.value === fX ? RX : {
+            endsAt: XX,
+            value: fX
           }))
         }), 250);
         return () => {
-          window.clearInterval(eJ)
+          window.clearInterval(fX)
         }
-      }), [JJ, ZJ]), ZJ(JJ)
+      }), [XX, RX]), RX(XX)
     }
 
-    function xJ(JJ) {
-      return (JJ - performance.now()) / 1e3
+    function iX(XX) {
+      return (XX - performance.now()) / 1e3
     }
 
-    function FJ(JJ) {
-      return Math.max(0, Math.ceil(xJ(JJ)))
+    function LX(XX) {
+      return Math.max(0, Math.ceil(iX(XX)))
     }
   },
-  38232: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ
+  38190: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX
     });
-    const eJ = [{
+    const fX = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -253,148 +253,148 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function sJ(JJ, ZJ, cJ) {
-      const sJ = Math.abs(JJ - ZJ),
-        nJ = Date.now() - cJ;
-      for (const WJ of eJ)
-        if (JJ < WJ.maxDist) return sJ >= WJ.hardUpdateDist || nJ > WJ.timeBetweenSoftChecks && sJ >= WJ.softUpdateDist;
+    function aX(XX, RX, CX) {
+      const aX = Math.abs(XX - RX),
+        nX = Date.now() - CX;
+      for (const AX of fX)
+        if (XX < AX.maxDist) return aX >= AX.hardUpdateDist || nX > AX.timeBetweenSoftChecks && aX >= AX.softUpdateDist;
       return !1
     }
   },
-  10020: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ,
-      f: () => sJ
+  9891: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX,
+      e: () => aX
     });
-    let eJ = null;
-    const sJ = function(JJ) {
-        const ZJ = {
-          cycle: JJ,
+    let fX = null;
+    const aX = function(XX) {
+        const RX = {
+          cycle: XX,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return eJ = ZJ, () => {
-          eJ === ZJ && (eJ = null)
+        return fX = RX, () => {
+          fX === RX && (fX = null)
         }
       },
-      nJ = () => {
-        var JJ;
-        return null !== (JJ = eJ) && void 0 !== JJ && JJ.canCycle() ? eJ.cycle : null
+      nX = () => {
+        var XX;
+        return null !== (XX = fX) && void 0 !== XX && XX.canCycle() ? fX.cycle : null
       }
   },
-  40054: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ) {
-      var eJ;
+  40080: (XX, RX, CX) => {
+    function fX(XX, RX, CX) {
+      var fX;
       const {
-        width: sJ,
-        height: nJ
-      } = cJ, WJ = null !== (eJ = JJ.text) && void 0 !== eJ ? eJ : JJ, PJ = (WJ.x / 100 - .5) * sJ, xJ = (WJ.y / 100 - .5) * nJ, FJ = sJ / 2 - ZJ.x;
-      if (null !== JJ.text && Math.abs(PJ) <= FJ && xJ >= ZJ.top - nJ / 2 && xJ <= nJ / 2 - ZJ.bottom) return {
-        x: WJ.x,
-        y: WJ.y
+        width: aX,
+        height: nX
+      } = CX, AX = null !== (fX = XX.text) && void 0 !== fX ? fX : XX, oX = (AX.x / 100 - .5) * aX, iX = (AX.y / 100 - .5) * nX, LX = aX / 2 - RX.x;
+      if (null !== XX.text && Math.abs(oX) <= LX && iX >= RX.top - nX / 2 && iX <= nX / 2 - RX.bottom) return {
+        x: AX.x,
+        y: AX.y
       };
-      const iJ = Math.min(0 === PJ ? 1 / 0 : FJ / Math.abs(PJ), xJ > 0 ? (nJ / 2 - ZJ.bottom) / xJ : xJ < 0 ? (ZJ.top - nJ / 2) / xJ : 1 / 0);
-      return !Number.isFinite(iJ) || iJ < 0 ? {
+      const cX = Math.min(0 === oX ? 1 / 0 : LX / Math.abs(oX), iX > 0 ? (nX / 2 - RX.bottom) / iX : iX < 0 ? (RX.top - nX / 2) / iX : 1 / 0);
+      return !Number.isFinite(cX) || cX < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + PJ * iJ / sJ * 100,
-        y: 50 + xJ * iJ / nJ * 100
+        x: 50 + oX * cX / aX * 100,
+        y: 50 + iX * cX / nX * 100
       }
     }
-    cJ.d(ZJ, {
-      d: () => eJ
+    CX.d(RX, {
+      b: () => fX
     })
   },
-  41104: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => sJ
+  41120: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => aX
     });
-    const eJ = 1e3;
+    const fX = 1e3;
 
-    function sJ(JJ, ZJ) {
-      const cJ = performance.now() + JJ;
-      return 0 !== ZJ && Math.abs(cJ - ZJ) < eJ ? ZJ : cJ
+    function aX(XX, RX) {
+      const CX = performance.now() + XX;
+      return 0 !== RX && Math.abs(CX - RX) < fX ? RX : CX
     }
   },
-  41109: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => xJ
+  41129: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => iX
     });
-    var eJ = cJ(38232),
-      sJ = cJ(1201),
-      nJ = cJ(1278),
-      WJ = cJ(39994),
-      PJ = cJ(40054);
-    class xJ {
-      constructor(JJ, ZJ) {
-        var cJ;
-        this.classes = JJ, this.distanceKey = ZJ, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var fX = CX(38190),
+      aX = CX(1275),
+      nX = CX(1335),
+      AX = CX(40023),
+      oX = CX(40080);
+    class iX {
+      constructor(XX, RX) {
+        var CX;
+        this.classes = XX, this.distanceKey = RX, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.KC = !1, this.mq = () => {
+        }, this.render = null, this.vG = !1, this.kS = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.mq), null === (cJ = window.visualViewport) || void 0 === cJ || cJ.addEventListener("resize", this.mq)
+        }, window.addEventListener("resize", this.kS), null === (CX = window.visualViewport) || void 0 === CX || CX.addEventListener("resize", this.kS)
       }
-      bindMarker(JJ) {
-        const ZJ = this.refs.get(JJ);
-        if (ZJ) return ZJ;
-        const cJ = ZJ => {
-          var eJ;
-          null === (eJ = this.markers.get(JJ)) || void 0 === eJ || eJ.stopObserving(), this.markers.delete(JJ), ZJ && !this.KC ? (this.markers.set(JJ, this.mount(ZJ)), this.refs.set(JJ, cJ)) : this.refs.delete(JJ)
+      bindMarker(XX) {
+        const RX = this.refs.get(XX);
+        if (RX) return RX;
+        const CX = RX => {
+          var fX;
+          null === (fX = this.markers.get(XX)) || void 0 === fX || fX.stopObserving(), this.markers.delete(XX), RX && !this.vG ? (this.markers.set(XX, this.mount(RX)), this.refs.set(XX, CX)) : this.refs.delete(XX)
         };
-        return this.refs.set(JJ, cJ), cJ
+        return this.refs.set(XX, CX), CX
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(JJ) {
-        this.render = JJ
+      setRender(XX) {
+        this.render = XX
       }
-      update(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = this.markers.get(JJ);
-        nJ && (nJ.target ??= [0, 0, 0], nJ.target[0] = ZJ, nJ.target[1] = cJ, nJ.target[2] = eJ, this.place(nJ), this.BZ(nJ, sJ && Math.hypot(ZJ - sJ[0], cJ - sJ[1], eJ - sJ[2])))
+      update(XX, RX, CX, fX, aX) {
+        const nX = this.markers.get(XX);
+        nX && (nX.target ??= [0, 0, 0], nX.target[0] = RX, nX.target[1] = CX, nX.target[2] = fX, this.place(nX), this.sR(nX, aX && Math.hypot(RX - aX[0], CX - aX[1], fX - aX[2])))
       }
       dispose() {
-        var JJ;
-        this.KC = !0, window.removeEventListener("resize", this.mq), null === (JJ = window.visualViewport) || void 0 === JJ || JJ.removeEventListener("resize", this.mq);
-        for (const ZJ of this.markers.values()) ZJ.stopObserving();
+        var XX;
+        this.vG = !0, window.removeEventListener("resize", this.kS), null === (XX = window.visualViewport) || void 0 === XX || XX.removeEventListener("resize", this.kS);
+        for (const RX of this.markers.values()) RX.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(JJ) {
+      place(XX) {
         const {
-          render: ZJ,
-          viewport: cJ
+          render: RX,
+          viewport: CX
         } = this;
-        if (!ZJ || !JJ.target) return;
-        const eJ = (50 - ZJ.screenBandPct.y) / 100 * cJ.height,
-          sJ = {
-            x: JJ.halfSize.width + 8,
-            top: JJ.halfSize.height + 8,
-            bottom: JJ.halfSize.height + JJ.labelsBelow + eJ
+        if (!RX || !XX.target) return;
+        const fX = (50 - RX.screenBandPct.y) / 100 * CX.height,
+          aX = {
+            x: XX.halfSize.width + 8,
+            top: XX.halfSize.height + 8,
+            bottom: XX.halfSize.height + XX.labelsBelow + fX
           },
-          nJ = ZJ.projectWorldPosToViewport(JJ.target),
-          xJ = null !== nJ && void 0 !== nJ ? nJ : ZJ.projectWorldPosToScreenPos(JJ.target),
-          FJ = (0, PJ.d)({
-            x: xJ.x,
-            y: xJ.y,
-            text: nJ
-          }, sJ, cJ);
-        (0, WJ.b)(JJ.root, Math.round(100 * FJ.x) / 100, Math.round(100 * FJ.y) / 100)
+          nX = RX.projectWorldPosToViewport(XX.target),
+          iX = null !== nX && void 0 !== nX ? nX : RX.projectWorldPosToScreenPos(XX.target),
+          LX = (0, oX.b)({
+            x: iX.x,
+            y: iX.y,
+            text: nX
+          }, aX, CX);
+        (0, AX.e)(XX.root, Math.round(100 * LX.x) / 100, Math.round(100 * LX.y) / 100)
       }
-      BZ(JJ, ZJ) {
-        if (null === ZJ) return void(null !== JJ.metres && (JJ.metres = null, JJ.distance.textContent = ""));
-        const cJ = Date.now();
-        (null === JJ.metres || (0, eJ.b)(ZJ, JJ.metres, JJ.metresShownAt)) && (JJ.metres = Math.round(ZJ), JJ.metresShownAt = cJ, JJ.distance.textContent = (0, sJ.t)(nJ.d.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(JJ.metres)
+      sR(XX, RX) {
+        if (null === RX) return void(null !== XX.metres && (XX.metres = null, XX.distance.textContent = ""));
+        const CX = Date.now();
+        (null === XX.metres || (0, fX.b)(RX, XX.metres, XX.metresShownAt)) && (XX.metres = Math.round(RX), XX.metresShownAt = CX, XX.distance.textContent = (0, aX.z)(nX.d.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(XX.metres)
         }))
       }
-      mount(JJ) {
-        const ZJ = {
-            root: JJ,
-            distance: JJ.querySelector(`.${this.classes.distance}`),
+      mount(XX) {
+        const RX = {
+            root: XX,
+            distance: XX.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -405,36 +405,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          cJ = JJ.querySelector(`.${this.classes.labels}`),
-          eJ = new ResizeObserver((() => {
-            ZJ.halfSize = {
-              width: Math.max(JJ.offsetWidth, cJ.offsetWidth) / 2,
-              height: JJ.offsetHeight / 2
-            }, ZJ.labelsBelow = cJ.offsetTop + cJ.offsetHeight - JJ.offsetHeight, this.place(ZJ)
+          CX = XX.querySelector(`.${this.classes.labels}`),
+          fX = new ResizeObserver((() => {
+            RX.halfSize = {
+              width: Math.max(XX.offsetWidth, CX.offsetWidth) / 2,
+              height: XX.offsetHeight / 2
+            }, RX.labelsBelow = CX.offsetTop + CX.offsetHeight - XX.offsetHeight, this.place(RX)
           }));
-        return eJ.observe(JJ, {
+        return fX.observe(XX, {
           box: "border-box"
-        }), eJ.observe(cJ, {
+        }), fX.observe(CX, {
           box: "border-box"
-        }), ZJ.stopObserving = () => {
-          eJ.disconnect()
-        }, ZJ
+        }), RX.stopObserving = () => {
+          fX.disconnect()
+        }, RX
       }
     }
   },
-  41093: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => FZ
+  41100: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => LR
     });
-    const eJ = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back"];
-    var sJ = cJ(45),
-      nJ = cJ(3511),
-      WJ = cJ(41096),
-      PJ = cJ(38521),
-      xJ = cJ(38205),
-      FJ = cJ(1880),
-      iJ = cJ(18);
-    const hJ = {
+    const fX = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back"];
+    var aX = CX(58),
+      nX = CX(3483),
+      AX = CX(41103),
+      oX = CX(38496),
+      iX = CX(38155),
+      LX = CX(1926),
+      cX = CX(27);
+    const dX = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -460,187 +460,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const SJ = 32;
+    const hX = 32;
 
-    function RJ(JJ, ZJ, cJ, eJ) {
+    function PX(XX, RX, CX, fX) {
       return {
         tag: "line",
         attrs: {
-          x1: JJ,
-          y1: ZJ,
-          x2: cJ,
-          y2: eJ,
+          x1: XX,
+          y1: RX,
+          x2: CX,
+          y2: fX,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function CJ(JJ) {
+    function GX(XX) {
       return {
         tag: "circle",
         attrs: {
-          cx: SJ,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SJ,
-          r: JJ,
+          cx: hX,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hX,
+          r: XX,
           class: "Fill"
         }
       }
     }
 
-    function tJ(JJ, ZJ) {
+    function NX(XX, RX) {
       return {
         tag: "path",
         attrs: {
-          d: JJ,
-          "stroke-width": ZJ
+          d: XX,
+          "stroke-width": RX
         }
       }
     }
 
-    function gJ(JJ, ZJ, cJ) {
+    function eX(XX, RX, CX) {
       return {
         tag: "circle",
         attrs: {
-          cx: SJ,
-          cy: SJ,
-          r: JJ,
-          "stroke-width": ZJ,
-          class: cJ
+          cx: hX,
+          cy: hX,
+          r: XX,
+          "stroke-width": RX,
+          class: CX
         }
       }
     }
 
-    function pJ(JJ, ZJ, cJ) {
+    function bX(XX, RX, CX) {
       return {
         tag: "text",
         attrs: {
-          x: JJ,
-          y: ZJ,
+          x: XX,
+          y: RX,
           class: "Fill Label"
         },
-        text: cJ
+        text: CX
       }
     }
-    const qJ = {
-      pistol: JJ => [RJ(SJ, SJ - JJ - 5, SJ, SJ - JJ), RJ(SJ - JJ - 5, SJ, SJ - JJ, SJ), RJ(SJ + JJ, SJ, SJ + JJ + 5, SJ), CJ(1.4)],
-      rifle: JJ => [RJ(SJ, SJ - JJ - 8, SJ, SJ - JJ), RJ(SJ, SJ + JJ, SJ, SJ + JJ + 8), RJ(SJ - JJ - 8, SJ, SJ - JJ, SJ), RJ(SJ + JJ, SJ, SJ + JJ + 8, SJ), CJ(1)],
-      smg: JJ => {
-        const ZJ = Math.PI / 2,
-          cJ = [];
-        for (let WJ = 0; WJ < 4; WJ++) cJ.push((sJ = WJ * ZJ + .35, nJ = (WJ + 1) * ZJ - .35, tJ(`M${SJ+(eJ=6+JJ)*Math.cos(sJ)} ${SJ+eJ*Math.sin(sJ)} A${eJ} ${eJ} 0 0 1 ${SJ+eJ*Math.cos(nJ)} ${SJ+eJ*Math.sin(nJ)}`, 2)));
-        var eJ, sJ, nJ;
-        return [...cJ, CJ(1.4)]
+    const QX = {
+      pistol: XX => [PX(hX, hX - XX - 5, hX, hX - XX), PX(hX - XX - 5, hX, hX - XX, hX), PX(hX + XX, hX, hX + XX + 5, hX), GX(1.4)],
+      rifle: XX => [PX(hX, hX - XX - 8, hX, hX - XX), PX(hX, hX + XX, hX, hX + XX + 8), PX(hX - XX - 8, hX, hX - XX, hX), PX(hX + XX, hX, hX + XX + 8, hX), GX(1)],
+      smg: XX => {
+        const RX = Math.PI / 2,
+          CX = [];
+        for (let AX = 0; AX < 4; AX++) CX.push((aX = AX * RX + .35, nX = (AX + 1) * RX - .35, NX(`M${hX+(fX=6+XX)*Math.cos(aX)} ${hX+fX*Math.sin(aX)} A${fX} ${fX} 0 0 1 ${hX+fX*Math.cos(nX)} ${hX+fX*Math.sin(nX)}`, 2)));
+        var fX, aX, nX;
+        return [...CX, GX(1.4)]
       },
-      shotgun: JJ => [gJ(JJ, 3, "Ring Outline"), gJ(JJ, 1.5, "Ring")],
-      marksman: JJ => [tJ(`M${26-JJ/2} ${39+JJ/2} L32 33 L${38+JJ/2} ${39+JJ/2}`, 2), RJ(14 - JJ, SJ, 24 - JJ, SJ, 1.5), RJ(40 + JJ, SJ, 50 + JJ, SJ, 1.5), RJ(14 - JJ, 30, 14 - JJ, 34, 1.5), RJ(50 + JJ, 30, 50 + JJ, 34, 1.5)],
-      machineGun: JJ => {
-        const ZJ = 10 + JJ,
-          cJ = [];
-        for (const [eJ, sJ] of [
+      shotgun: XX => [eX(XX, 3, "Ring Outline"), eX(XX, 1.5, "Ring")],
+      marksman: XX => [NX(`M${26-XX/2} ${39+XX/2} L32 33 L${38+XX/2} ${39+XX/2}`, 2), PX(14 - XX, hX, 24 - XX, hX, 1.5), PX(40 + XX, hX, 50 + XX, hX, 1.5), PX(14 - XX, 30, 14 - XX, 34, 1.5), PX(50 + XX, 30, 50 + XX, 34, 1.5)],
+      machineGun: XX => {
+        const RX = 10 + XX,
+          CX = [];
+        for (const [fX, aX] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) cJ.push(tJ(`M${SJ+eJ*ZJ} ${SJ+sJ*(ZJ-5)} L${SJ+eJ*ZJ} ${SJ+sJ*ZJ} L${SJ+eJ*(ZJ-5)} ${SJ+sJ*ZJ}`, 2));
-        return [...cJ, RJ(SJ, 28, SJ, 36, 1.5), RJ(28, SJ, 36, SJ, 1.5)]
+          ]) CX.push(NX(`M${hX+fX*RX} ${hX+aX*(RX-5)} L${hX+fX*RX} ${hX+aX*RX} L${hX+fX*(RX-5)} ${hX+aX*RX}`, 2));
+        return [...CX, PX(hX, 28, hX, 36, 1.5), PX(28, hX, 36, hX, 1.5)]
       },
-      launcher: () => [RJ(14, 30, 50, 30, 1.5), RJ(SJ, 24, SJ, 52, 1.5), RJ(28, 38, 36, 38, 1.5), RJ(29, 44, 35, 44, 1.5), RJ(30, 50, 34, 50, 1.5), pJ(38, 40, "100"), pJ(37, 46, "200"), CJ(1.4, 30)],
-      melee: () => [tJ("M32 26 L38 32 L32 38 L26 32 Z", 1.5), CJ(1.2)],
-      throwable: () => [CJ(1.6)]
+      launcher: () => [PX(14, 30, 50, 30, 1.5), PX(hX, 24, hX, 52, 1.5), PX(28, 38, 36, 38, 1.5), PX(29, 44, 35, 44, 1.5), PX(30, 50, 34, 50, 1.5), bX(38, 40, "100"), bX(37, 46, "200"), GX(1.4, 30)],
+      melee: () => [NX("M32 26 L38 32 L32 38 L26 32 Z", 1.5), GX(1.2)],
+      throwable: () => [GX(1.6)]
     };
 
-    function jJ(JJ) {
+    function TX(XX) {
       let {
-        tag: ZJ,
-        attrs: cJ,
-        text: eJ
-      } = JJ, sJ = `<${ZJ}`;
-      for (const [nJ, WJ] of Object.entries(cJ)) sJ += ` ${nJ}="${WJ}"`;
-      return void 0 === eJ ? `${sJ}/>` : `${sJ}>${eJ}</${ZJ}>`
+        tag: RX,
+        attrs: CX,
+        text: fX
+      } = XX, aX = `<${RX}`;
+      for (const [nX, AX] of Object.entries(CX)) aX += ` ${nX}="${AX}"`;
+      return void 0 === fX ? `${aX}/>` : `${aX}>${fX}</${RX}>`
     }
-    class IJ {
-      constructor(JJ, ZJ) {
-        this.api = JJ, this.localPlayerId = ZJ, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = JJ => {
-          this.element = JJ, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, JJ && !this.enabled && (JJ.style.display = "none")
+    class uX {
+      constructor(XX, RX) {
+        this.api = XX, this.localPlayerId = RX, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = XX => {
+          this.element = XX, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, XX && !this.enabled && (XX.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, FJ.getRemInPx)()))
-        }, this.tokens = [iJ.j.subscribe("aimingOverlay", (JJ => {
-          this.sniperOverlay = "sniper" === JJ
-        })), iJ.j.subscribe("mouseState", (JJ => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, LX.getRemInPx)()))
+        }, this.tokens = [cX.j.subscribe("aimingOverlay", (XX => {
+          this.sniperOverlay = "sniper" === XX
+        })), cX.j.subscribe("mouseState", (XX => {
           let {
-            isDown: ZJ
-          } = JJ;
-          this.mouseDown = ZJ
+            isDown: RX
+          } = XX;
+          this.mouseDown = RX
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      Xw(JJ) {
-        JJ !== this.enabled && (this.enabled = JJ, this.drawnVisible = null, JJ || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      OW(XX) {
+        XX !== this.enabled && (this.enabled = XX, this.drawnVisible = null, XX || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(JJ, ZJ) {
-        var cJ, eJ;
+      frame(XX, RX) {
+        var CX, fX;
         if (!this.enabled) return;
         const {
-          api: sJ
-        } = this, nJ = sJ.isAlive(this.localPlayerId) && null !== (cJ = null === (eJ = sJ.EcJ(this.localPlayerId)) || void 0 === eJ ? void 0 : eJ.name) && void 0 !== cJ ? cJ : null, WJ = (PJ = nJ) && hJ[PJ] || null;
-        var PJ;
-        if (this.setOwnsCrosshair(null !== WJ), !this.element) return;
-        const xJ = sJ.getHeldGunInaccuracy(),
-          FJ = null !== xJ,
-          iJ = null !== WJ && !this.sniperOverlay && sJ.isCrosshairShown();
-        if (iJ !== this.drawnVisible && (this.drawnVisible = iJ, this.element.style.display = iJ ? "block" : "none"), !iJ) return;
-        const SJ = FJ ? function(JJ) {
-            return "launcher" === JJ || "melee" === JJ || "throwable" === JJ ? "none" : "shotgun" === JJ ? "cone" : "offset"
-          }(WJ) : "none",
-          RJ = null !== xJ && void 0 !== xJ ? xJ : 0;
-        "cone" === SJ ? this.drawCone(WJ, this.coneRadiusVh(RJ, ZJ) * this.gapPerVh, JJ) : (this.coneDrawn = !1, this.draw(WJ, "none" === SJ ? 2 : this.offsetGap(RJ)));
-        const CJ = !FJ && this.mouseDown;
-        CJ !== this.drawnPressed && (this.drawnPressed = CJ, this.element.classList.toggle("Pressed", CJ))
+          api: aX
+        } = this, nX = aX.isAlive(this.localPlayerId) && null !== (CX = null === (fX = aX.ACX(this.localPlayerId)) || void 0 === fX ? void 0 : fX.name) && void 0 !== CX ? CX : null, AX = (oX = nX) && dX[oX] || null;
+        var oX;
+        if (this.setOwnsCrosshair(null !== AX), !this.element) return;
+        const iX = aX.getHeldGunInaccuracy(),
+          LX = null !== iX,
+          cX = null !== AX && !this.sniperOverlay && aX.isCrosshairShown();
+        if (cX !== this.drawnVisible && (this.drawnVisible = cX, this.element.style.display = cX ? "block" : "none"), !cX) return;
+        const hX = LX ? function(XX) {
+            return "launcher" === XX || "melee" === XX || "throwable" === XX ? "none" : "shotgun" === XX ? "cone" : "offset"
+          }(AX) : "none",
+          PX = null !== iX && void 0 !== iX ? iX : 0;
+        "cone" === hX ? this.drawCone(AX, this.coneRadiusVh(PX, RX) * this.gapPerVh, XX) : (this.coneDrawn = !1, this.draw(AX, "none" === hX ? 2 : this.offsetGap(PX)));
+        const GX = !LX && this.mouseDown;
+        GX !== this.drawnPressed && (this.drawnPressed = GX, this.element.classList.toggle("Pressed", GX))
       }
       dispose() {
-        for (const JJ of this.tokens) iJ.j.unsubscribe(JJ);
+        for (const XX of this.tokens) cX.j.unsubscribe(XX);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(JJ, ZJ) {
-        var cJ, eJ;
-        JJ !== this.drawnFamily ? (this.drawnFamily = JJ, this.drawnGap = ZJ, this.element.innerHTML = function(JJ, ZJ) {
-          return `<svg viewBox="0 0 64 64">${qJ[JJ](ZJ).map(jJ).join("")}</svg>`
-        }(JJ, ZJ), this.shapes = Array.from(null !== (cJ = null === (eJ = this.element.firstElementChild) || void 0 === eJ ? void 0 : eJ.children) && void 0 !== cJ ? cJ : [])) : ZJ !== this.drawnGap && (this.drawnGap = ZJ, function(JJ, ZJ, cJ) {
-          const eJ = qJ[ZJ](cJ);
-          for (let sJ = 0; sJ < eJ.length; sJ++)
-            for (const [ZJ, cJ] of Object.entries(eJ[sJ].attrs)) {
-              const eJ = String(cJ);
-              JJ[sJ].getAttribute(ZJ) !== eJ && JJ[sJ].setAttribute(ZJ, eJ)
+      draw(XX, RX) {
+        var CX, fX;
+        XX !== this.drawnFamily ? (this.drawnFamily = XX, this.drawnGap = RX, this.element.innerHTML = function(XX, RX) {
+          return `<svg viewBox="0 0 64 64">${QX[XX](RX).map(TX).join("")}</svg>`
+        }(XX, RX), this.shapes = Array.from(null !== (CX = null === (fX = this.element.firstElementChild) || void 0 === fX ? void 0 : fX.children) && void 0 !== CX ? CX : [])) : RX !== this.drawnGap && (this.drawnGap = RX, function(XX, RX, CX) {
+          const fX = QX[RX](CX);
+          for (let aX = 0; aX < fX.length; aX++)
+            for (const [RX, CX] of Object.entries(fX[aX].attrs)) {
+              const fX = String(CX);
+              XX[aX].getAttribute(RX) !== fX && XX[aX].setAttribute(RX, fX)
             }
-        }(this.shapes, JJ, ZJ))
+        }(this.shapes, XX, RX))
       }
-      drawCone(JJ, ZJ, cJ) {
-        JJ === this.drawnFamily && this.coneDrawn ? this.shownRadius += (ZJ - this.shownRadius) * (1 - Math.exp(-cJ / 80)) : this.shownRadius = ZJ, this.coneDrawn = !0, this.draw(JJ, Math.round(4 * this.shownRadius) / 4)
+      drawCone(XX, RX, CX) {
+        XX === this.drawnFamily && this.coneDrawn ? this.shownRadius += (RX - this.shownRadius) * (1 - Math.exp(-CX / 80)) : this.shownRadius = RX, this.coneDrawn = !0, this.draw(XX, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(JJ, ZJ) {
-        if (!(ZJ > 0)) return 1;
-        const cJ = JJ * PJ.f / 2;
-        return Math.max(50 * Math.tan(cJ) / ZJ, 1)
+      coneRadiusVh(XX, RX) {
+        if (!(RX > 0)) return 1;
+        const CX = XX * oX.k / 2;
+        return Math.max(50 * Math.tan(CX) / RX, 1)
       }
-      offsetGap(JJ) {
-        const ZJ = 2 + ((0, xJ.h)(JJ) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * ZJ) / 2)
+      offsetGap(XX) {
+        const RX = 2 + ((0, iX.d)(XX) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * RX) / 2)
       }
-      setOwnsCrosshair(JJ) {
-        JJ !== this.ownsCrosshair && (this.ownsCrosshair = JJ, document.body.classList.toggle("FrontlineCustomCrosshair", JJ))
+      setOwnsCrosshair(XX) {
+        XX !== this.ownsCrosshair && (this.ownsCrosshair = XX, document.body.classList.toggle("FrontlineCustomCrosshair", XX))
       }
     }
-    var wJ = cJ(1116),
-      LJ = cJ.n(wJ),
-      AJ = cJ(38177),
-      bJ = cJ(38239),
-      EJ = cJ(1201),
-      HJ = cJ(1532),
-      aJ = cJ(38197),
-      vJ = cJ(41101),
-      zJ = cJ(41104);
-    const QJ = "frontlineHudChanged",
-      VJ = "frontlineScoreboardChanged";
-    class GJ {
+    var jX = CX(1189),
+      SX = CX.n(jX),
+      zX = CX(38128),
+      WX = CX(38196),
+      ZX = CX(1275),
+      JX = CX(1585),
+      pX = CX(38142),
+      BX = CX(41111),
+      VX = CX(41120);
+    const MX = "frontlineHudChanged",
+      UX = "frontlineScoreboardChanged";
+    class FX {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -653,85 +653,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      yh(JJ) {
-        this.wire = JJ, iJ.j.ph(QJ, JJ, !0)
+      ld(XX) {
+        this.wire = XX, cX.j.ed(MX, XX, !0)
       }
-      receiveScoreboard(JJ) {
-        const ZJ = "scoreboard" === JJ[0] ? (0, zJ.e)(JJ[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(XX) {
+        const RX = "scoreboard" === XX[0] ? (0, VX.d)(XX[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: JJ,
-          endsAt: ZJ
-        }, iJ.j.ph(VJ, this.scoreboard, !0)
+          wire: XX,
+          endsAt: RX
+        }, cX.j.ed(UX, this.scoreboard, !0)
       }
     }
-    var kJ = cJ(1317);
-    const dJ = {
+    var xX = CX(1373);
+    const yX = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function MJ(JJ) {
+    function kX(XX) {
       let {
-        className: ZJ,
-        point: cJ
-      } = JJ;
-      const [eJ, sJ, nJ, WJ, PJ, xJ] = cJ;
-      return (0, kJ.jsxs)("div", {
-        className: LJ()(ZJ, `Owner-${sJ||"None"}`, `Leader-${WJ||"None"}`, {
-          Contested: PJ,
-          Here: xJ
+        className: RX,
+        point: CX
+      } = XX;
+      const [fX, aX, nX, AX, oX, iX] = CX;
+      return (0, xX.jsxs)("div", {
+        className: SX()(RX, `Owner-${aX||"None"}`, `Leader-${AX||"None"}`, {
+          Contested: oX,
+          Here: iX
         }),
-        children: [(0, kJ.jsx)("span", {
+        children: [(0, xX.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: eJ
-        }), (0, kJ.jsx)("i", {
+          children: fX
+        }), (0, xX.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${nJ}%`
+            width: `${nX}%`
           }
         })]
       })
     }
-    const YJ = (0, sJ.memo)((function(JJ) {
+    const mX = (0, aX.memo)((function(XX) {
         let {
-          points: ZJ,
-          markers: cJ
-        } = JJ;
+          points: RX,
+          markers: CX
+        } = XX;
         const {
-          t: eJ
-        } = (0, EJ.y)();
-        return ZJ ? (0, kJ.jsx)("div", {
+          t: fX
+        } = (0, ZX.E)();
+        return RX ? (0, xX.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: ZJ.map((JJ => {
-            const [ZJ, , , , , , , sJ] = JJ;
-            return (0, kJ.jsxs)("div", {
-              ref: cJ.points.bindMarker(ZJ),
+          children: RX.map((XX => {
+            const [RX, , , , , , , aX] = XX;
+            return (0, xX.jsxs)("div", {
+              ref: CX.points.bindMarker(RX),
               className: "FrontlinePointMarker",
-              children: [(0, kJ.jsx)(MJ, {
+              children: [(0, xX.jsx)(kX, {
                 className: "FrontlinePointMarkerTile",
-                point: JJ
-              }), (0, kJ.jsxs)("div", {
+                point: XX
+              }), (0, xX.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [sJ && (0, kJ.jsx)("span", {
-                  className: LJ()("FrontlinePointMarkerHomeTurf", `Team-${sJ}`),
-                  children: eJ("frontlineHud:homeTurf", {
-                    team: eJ(dJ[sJ])
+                children: [aX && (0, xX.jsx)("span", {
+                  className: SX()("FrontlinePointMarkerHomeTurf", `Team-${aX}`),
+                  children: fX("frontlineHud:homeTurf", {
+                    team: fX(yX[aX])
                   })
-                }), (0, kJ.jsx)("span", {
+                }), (0, xX.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, ZJ)
+            }, RX)
           }))
         }) : null
       })),
-      uJ = {
+      vX = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      OJ = {
+      KX = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -739,252 +739,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function KJ(JJ) {
+    function qX(XX) {
       let {
-        hud: ZJ,
-        crosshair: cJ,
-        damage: eJ,
-        markers: sJ
-      } = JJ;
-      const nJ = (0, HJ.h)(QJ, ZJ.getWire()),
-        WJ = (0, HJ.h)(VJ, ZJ.getScoreboard());
-      return (0, kJ.jsxs)(kJ.Fragment, {
-        children: [(0, kJ.jsx)(vJ.e, {
-          controller: eJ
-        }), (0, kJ.jsx)(YJ, {
-          points: "scoreboard" === WJ.wire[0] ? WJ.wire[6] : null,
-          markers: sJ
-        }), (0, kJ.jsx)(NJ, {
-          view: WJ
-        }), (0, kJ.jsx)("div", {
+        hud: RX,
+        crosshair: CX,
+        damage: fX,
+        markers: aX
+      } = XX;
+      const nX = (0, JX.d)(MX, RX.getWire()),
+        AX = (0, JX.d)(UX, RX.getScoreboard());
+      return (0, xX.jsxs)(xX.Fragment, {
+        children: [(0, xX.jsx)(BX.d, {
+          controller: fX
+        }), (0, xX.jsx)(mX, {
+          points: "scoreboard" === AX.wire[0] ? AX.wire[6] : null,
+          markers: aX
+        }), (0, xX.jsx)(YX, {
+          view: AX
+        }), (0, xX.jsx)("div", {
           className: "FrontlineReticle",
-          ref: cJ.bindElement
-        }), (0, kJ.jsx)(AJ.g, {
-          children: (0, kJ.jsx)(lJ, {
-            wire: nJ
+          ref: CX.bindElement
+        }), (0, xX.jsx)(zX.c, {
+          children: (0, xX.jsx)(lX, {
+            wire: nX
           })
         })]
       })
     }
-    const lJ = (0, sJ.memo)((function(JJ) {
+    const lX = (0, aX.memo)((function(XX) {
         let {
-          wire: ZJ
-        } = JJ;
+          wire: RX
+        } = XX;
         const {
-          t: cJ
-        } = (0, EJ.y)();
-        if ("capture" === ZJ[0]) {
-          const [, JJ, eJ, sJ, nJ, WJ, PJ] = ZJ, xJ = Math.round(sJ / 100 * 24);
-          return (0, kJ.jsxs)("div", {
-            className: LJ()("FrontlinePlate", `Status-${eJ}`, `Leader-${nJ||"None"}`),
-            children: [(0, kJ.jsx)(rJ, {}), (0, kJ.jsxs)("div", {
+          t: CX
+        } = (0, ZX.E)();
+        if ("capture" === RX[0]) {
+          const [, XX, fX, aX, nX, AX, oX] = RX, iX = Math.round(aX / 100 * 24);
+          return (0, xX.jsxs)("div", {
+            className: SX()("FrontlinePlate", `Status-${fX}`, `Leader-${nX||"None"}`),
+            children: [(0, xX.jsx)(HX, {}), (0, xX.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, kJ.jsx)("span", {
+              children: [(0, xX.jsx)("span", {
                 className: "FrontlineObjective",
-                children: JJ
-              }), (0, kJ.jsxs)("div", {
+                children: XX
+              }), (0, xX.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, kJ.jsx)("div", {
+                children: [(0, xX.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: cJ("frontlineHud:objective", {
-                    point: JJ,
-                    friendly: WJ,
-                    enemy: PJ
+                  children: CX("frontlineHud:objective", {
+                    point: XX,
+                    friendly: AX,
+                    enemy: oX
                   })
-                }), (0, kJ.jsx)("div", {
+                }), (0, xX.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: cJ(uJ[eJ])
+                  children: CX(vX[fX])
                 })]
-              }), (0, kJ.jsxs)("span", {
+              }), (0, xX.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(sJ).padStart(3, "0"), (0, kJ.jsx)("small", {
+                children: [String(aX).padStart(3, "0"), (0, xX.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, kJ.jsx)(DJ, {
+            }), (0, xX.jsx)(IX, {
               segments: 24,
-              lit: xJ
+              lit: iX
             })]
           })
         }
-        if ("alert" === ZJ[0]) {
-          const [, JJ, eJ, sJ] = ZJ;
-          return (0, kJ.jsxs)("div", {
-            className: LJ()("FrontlinePlate", "FrontlineAlert", `Tone-${sJ}`),
-            children: [(0, kJ.jsx)(rJ, {}), (0, kJ.jsx)("div", {
+        if ("alert" === RX[0]) {
+          const [, XX, fX, aX] = RX;
+          return (0, xX.jsxs)("div", {
+            className: SX()("FrontlinePlate", "FrontlineAlert", `Tone-${aX}`),
+            children: [(0, xX.jsx)(HX, {}), (0, xX.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: cJ(OJ[JJ])
-            }), (0, kJ.jsx)("div", {
+              children: CX(KX[XX])
+            }), (0, xX.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: eJ
+              children: fX
             })]
           })
         }
         return null
       })),
-      NJ = (0, sJ.memo)((function(JJ) {
+      YX = (0, aX.memo)((function(XX) {
         let {
-          view: ZJ
-        } = JJ;
+          view: RX
+        } = XX;
         const {
-          t: cJ
-        } = (0, EJ.y)(), eJ = (0, sJ.useRef)(null), nJ = function(JJ, ZJ) {
-          const [cJ, eJ] = (0, sJ.useState)(!1);
-          return (0, sJ.useLayoutEffect)((() => {
-            const ZJ = JJ.current;
-            if (!ZJ) return;
-            const cJ = document.querySelector(`.${bJ.h}`),
-              sJ = document.querySelector(`.${bJ.i}`),
-              nJ = () => {
-                var JJ;
-                const nJ = ZJ.querySelector(".FrontlineTeamTrack"),
-                  WJ = (0, FJ.getRemInPx)(),
-                  PJ = ZJ.getBoundingClientRect().width - 2 * (null !== (JJ = null === nJ || void 0 === nJ ? void 0 : nJ.getBoundingClientRect().width) && void 0 !== JJ ? JJ : 0),
-                  xJ = window.innerWidth / 2,
-                  iJ = cJ ? cJ.getBoundingClientRect().right : 0,
-                  hJ = sJ ? sJ.getBoundingClientRect().left : window.innerWidth,
-                  SJ = Math.min(xJ - iJ, hJ - xJ) - bJ.e - PJ / 2,
-                  RJ = SJ < 6 * WJ,
-                  CJ = RJ ? (window.innerWidth - PJ) / 2 - bJ.e : SJ;
-                ZJ.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(CJ,14*WJ)))}px`), eJ(RJ)
+          t: CX
+        } = (0, ZX.E)(), fX = (0, aX.useRef)(null), nX = function(XX, RX) {
+          const [CX, fX] = (0, aX.useState)(!1);
+          return (0, aX.useLayoutEffect)((() => {
+            const RX = XX.current;
+            if (!RX) return;
+            const CX = document.querySelector(`.${WX.g}`),
+              aX = document.querySelector(`.${WX.k}`),
+              nX = () => {
+                var XX;
+                const nX = RX.querySelector(".FrontlineTeamTrack"),
+                  AX = (0, LX.getRemInPx)(),
+                  oX = RX.getBoundingClientRect().width - 2 * (null !== (XX = null === nX || void 0 === nX ? void 0 : nX.getBoundingClientRect().width) && void 0 !== XX ? XX : 0),
+                  iX = window.innerWidth / 2,
+                  cX = CX ? CX.getBoundingClientRect().right : 0,
+                  dX = aX ? aX.getBoundingClientRect().left : window.innerWidth,
+                  hX = Math.min(iX - cX, dX - iX) - WX.d - oX / 2,
+                  PX = hX < 6 * AX,
+                  GX = PX ? (window.innerWidth - oX) / 2 - WX.d : hX;
+                RX.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(GX,14*AX)))}px`), fX(PX)
               };
-            nJ();
-            const WJ = new ResizeObserver(nJ);
-            for (const JJ of [ZJ, cJ, sJ]) JJ && WJ.observe(JJ);
-            return window.addEventListener("resize", nJ), () => {
-              WJ.disconnect(), window.removeEventListener("resize", nJ)
+            nX();
+            const AX = new ResizeObserver(nX);
+            for (const XX of [RX, CX, aX]) XX && AX.observe(XX);
+            return window.addEventListener("resize", nX), () => {
+              AX.disconnect(), window.removeEventListener("resize", nX)
             }
-          }), [JJ, ZJ]), cJ
-        }(eJ, "scoreboard" === ZJ.wire[0]);
-        if ("scoreboard" !== ZJ.wire[0]) return null;
-        const [, WJ, PJ, xJ, iJ, , hJ] = ZJ.wire, SJ = "Red" === WJ ? "Blue" : "Red";
-        return (0, kJ.jsxs)("div", {
-          className: LJ()("FrontlineScoreboardContainer", {
-            Below: nJ
+          }), [XX, RX]), CX
+        }(fX, "scoreboard" === RX.wire[0]);
+        if ("scoreboard" !== RX.wire[0]) return null;
+        const [, AX, oX, iX, cX, , dX] = RX.wire, hX = "Red" === AX ? "Blue" : "Red";
+        return (0, xX.jsxs)("div", {
+          className: SX()("FrontlineScoreboardContainer", {
+            Below: nX
           }),
-          children: [(0, kJ.jsxs)("div", {
-            ref: eJ,
+          children: [(0, xX.jsxs)("div", {
+            ref: fX,
             className: "FrontlineScoreboard",
-            children: [(0, kJ.jsx)(rJ, {}), (0, kJ.jsx)(yJ, {
-              team: WJ,
-              tickets: PJ,
-              goal: iJ,
+            children: [(0, xX.jsx)(HX, {}), (0, xX.jsx)(DX, {
+              team: AX,
+              tickets: oX,
+              goal: cX,
               side: "Friendly"
-            }), (0, kJ.jsx)("div", {
+            }), (0, xX.jsx)("div", {
               className: "FrontlinePoints",
-              children: hJ.map((JJ => (0, kJ.jsx)(MJ, {
+              children: dX.map((XX => (0, xX.jsx)(kX, {
                 className: "FrontlinePoint",
-                point: JJ
-              }, JJ[0])))
-            }), (0, kJ.jsx)(yJ, {
-              team: SJ,
-              tickets: xJ,
-              goal: iJ,
+                point: XX
+              }, XX[0])))
+            }), (0, xX.jsx)(DX, {
+              team: hX,
+              tickets: iX,
+              goal: cX,
               side: "Enemy"
             })]
-          }), (0, kJ.jsxs)("div", {
+          }), (0, xX.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, kJ.jsx)(BJ, {
-              endsAt: ZJ.endsAt
-            }), (0, kJ.jsx)("div", {
+            children: [(0, xX.jsx)(wX, {
+              endsAt: RX.endsAt
+            }), (0, xX.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: cJ("frontlineHud:ticketGoal", {
-                goal: iJ
+              children: CX("frontlineHud:ticketGoal", {
+                goal: cX
               })
             })]
           })]
         })
       }));
 
-    function yJ(JJ) {
+    function DX(XX) {
       let {
-        team: ZJ,
-        tickets: cJ,
-        goal: eJ,
-        side: sJ
-      } = JJ;
+        team: RX,
+        tickets: CX,
+        goal: fX,
+        side: aX
+      } = XX;
       const {
-        t: nJ
-      } = (0, EJ.y)(), WJ = String(cJ).padStart(3, "0"), PJ = WJ.search(/[1-9]/), xJ = -1 === PJ ? WJ : WJ.slice(0, PJ), FJ = Math.min(20, Math.floor(cJ / eJ * 20));
-      return (0, kJ.jsxs)("div", {
-        className: LJ()("FrontlineTeamScore", sJ, `Team-${ZJ}`),
-        children: [(0, kJ.jsxs)("div", {
+        t: nX
+      } = (0, ZX.E)(), AX = String(CX).padStart(3, "0"), oX = AX.search(/[1-9]/), iX = -1 === oX ? AX : AX.slice(0, oX), LX = Math.min(20, Math.floor(CX / fX * 20));
+      return (0, xX.jsxs)("div", {
+        className: SX()("FrontlineTeamScore", aX, `Team-${RX}`),
+        children: [(0, xX.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, kJ.jsx)("span", {
+          children: [(0, xX.jsx)("span", {
             className: "Lead",
-            children: xJ
-          }), -1 !== PJ && WJ.slice(PJ)]
-        }), (0, kJ.jsxs)("div", {
+            children: iX
+          }), -1 !== oX && AX.slice(oX)]
+        }), (0, xX.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, kJ.jsx)("div", {
+          children: [(0, xX.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: nJ(dJ[ZJ])
-          }), (0, kJ.jsx)(DJ, {
+            children: nX(yX[RX])
+          }), (0, xX.jsx)(IX, {
             segments: 20,
-            lit: FJ
+            lit: LX
           })]
         })]
       })
     }
 
-    function DJ(JJ) {
+    function IX(XX) {
       let {
-        segments: ZJ,
-        lit: cJ
-      } = JJ;
-      return (0, kJ.jsx)("div", {
+        segments: RX,
+        lit: CX
+      } = XX;
+      return (0, xX.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: ZJ
-        }, ((JJ, ZJ) => (0, kJ.jsx)("i", {
-          className: LJ()({
-            Lit: ZJ < cJ
+          length: RX
+        }, ((XX, RX) => (0, xX.jsx)("i", {
+          className: SX()({
+            Lit: RX < CX
           })
-        }, ZJ)))
+        }, RX)))
       })
     }
 
-    function BJ(JJ) {
+    function wX(XX) {
       let {
-        endsAt: ZJ
-      } = JJ;
-      const cJ = (0, aJ.h)(ZJ);
-      return (0, kJ.jsx)("div", {
-        className: LJ()("FrontlineClock", {
-          Urgent: cJ <= 60
+        endsAt: RX
+      } = XX;
+      const CX = (0, pX.i)(RX);
+      return (0, xX.jsx)("div", {
+        className: SX()("FrontlineClock", {
+          Urgent: CX <= 60
         }),
-        children: (0, aJ.c)(cJ)
+        children: (0, pX.c)(CX)
       })
     }
 
-    function rJ() {
-      return (0, kJ.jsxs)(kJ.Fragment, {
-        children: [(0, kJ.jsx)("i", {
+    function HX() {
+      return (0, xX.jsxs)(xX.Fragment, {
+        children: [(0, xX.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, kJ.jsx)("i", {
+        }), (0, xX.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var mJ = cJ(41109);
-    class fJ {
-      constructor(JJ) {
-        this.hud = JJ, this.points = new mJ.c({
+    var sX = CX(41129);
+    class OX {
+      constructor(XX) {
+        this.hud = XX, this.points = new sX.c({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(JJ, ZJ) {
-        this.points.setRender(JJ);
-        const cJ = this.hud.getScoreboard().wire;
-        if ("scoreboard" === cJ[0] && this.points.hasMarkers())
-          for (const [eJ, , , , , , sJ] of cJ[6]) sJ && this.points.update(eJ, sJ[0], sJ[1] + 2.5, sJ[2], ZJ)
+      frame(XX, RX) {
+        this.points.setRender(XX);
+        const CX = this.hud.getScoreboard().wire;
+        if ("scoreboard" === CX[0] && this.points.hasMarkers())
+          for (const [fX, , , , , , aX] of CX[6]) aX && this.points.update(fX, aX[0], aX[1] + 2.5, aX[2], RX)
       }
     }
-    var XJ = cJ(7514),
-      UJ = cJ(3800);
-    const TJ = "frontlineRoundEndChanged";
-    class oJ {
+    var gX = CX(7372),
+      EX = CX(3727);
+    const tX = "frontlineRoundEndChanged";
+    class rX {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -995,351 +995,351 @@ export const modules = {
       getView() {
         return this.view
       }
-      yh(JJ) {
-        const ZJ = "roundEnd" === JJ[0] ? performance.now() + JJ[5] : 0;
+      ld(XX) {
+        const RX = "roundEnd" === XX[0] ? performance.now() + XX[5] : 0;
         this.view = {
-          wire: JJ,
+          wire: XX,
           key: this.view.key + 1,
-          endsAt: ZJ
-        }, iJ.j.ph(TJ, this.view, !0)
+          endsAt: RX
+        }, cX.j.ed(tX, this.view, !0)
       }
     }
-    var JZ = cJ(3091);
-    const ZZ = (0, sJ.lazy)((() => (0, UJ.e)(Promise.all([cJ.e(267), cJ.e(229)]).then((() => cJ(54352))), (JJ => JJ.FrontlineMvpLineup)))),
-      cZ = [4800, 4e3, 3200],
-      eZ = [1, 0, 2],
-      sZ = {
+    var XR = CX(3087);
+    const RR = (0, aX.lazy)((() => (0, EX.b)(Promise.all([CX.e(267), CX.e(229)]).then((() => CX(54151))), (XX => XX.FrontlineMvpLineup)))),
+      CR = [4800, 4e3, 3200],
+      fR = [1, 0, 2],
+      aR = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      nZ = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      nR = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function WZ(JJ) {
+    function AR(XX) {
       let {
-        controller: ZJ
-      } = JJ;
-      const cJ = (0, HJ.h)(TJ, ZJ.getView()),
-        eJ = (0, aJ.e)(cJ.endsAt);
-      return "roundEnd" !== cJ.wire[0] || 1e3 * eJ < -2e3 ? null : (0, kJ.jsx)(PZ, {
-        wire: cJ.wire,
-        secondsLeft: Math.max(0, Math.ceil(eJ))
-      }, cJ.key)
+        controller: RX
+      } = XX;
+      const CX = (0, JX.d)(tX, RX.getView()),
+        fX = (0, pX.e)(CX.endsAt);
+      return "roundEnd" !== CX.wire[0] || 1e3 * fX < -2e3 ? null : (0, xX.jsx)(oR, {
+        wire: CX.wire,
+        secondsLeft: Math.max(0, Math.ceil(fX))
+      }, CX.key)
     }
-    const PZ = (0, sJ.memo)((function(JJ) {
+    const oR = (0, aX.memo)((function(XX) {
       let {
-        wire: ZJ,
-        secondsLeft: cJ
-      } = JJ;
+        wire: RX,
+        secondsLeft: CX
+      } = XX;
       const {
-        t: nJ
-      } = (0, EJ.y)();
-      (0, sJ.useEffect)((() => (0, JZ.f)()), []);
-      const [, WJ, PJ, xJ, FJ, , iJ, hJ] = ZJ, SJ = (0, sJ.useMemo)((() => eZ.filter((JJ => JJ < hJ.length))), [hJ]), RJ = (0, sJ.useMemo)((() => SJ.map((JJ => {
-        const [, , , , , ZJ, cJ] = hJ[JJ];
+        t: nX
+      } = (0, ZX.E)();
+      (0, aX.useEffect)((() => (0, XR.d)()), []);
+      const [, AX, oX, iX, LX, , cX, dX] = RX, hX = (0, aX.useMemo)((() => fR.filter((XX => XX < dX.length))), [dX]), PX = (0, aX.useMemo)((() => hX.map((XX => {
+        const [, , , , , RX, CX] = dX[XX];
         return {
-          cosmetics: eJ.map(((JJ, cJ) => [JJ, ZJ[cJ]])),
-          size: 0 === JJ ? 1.15 : .85,
+          cosmetics: fX.map(((XX, CX) => [XX, RX[CX]])),
+          size: 0 === XX ? 1.15 : .85,
           heldGun: {
-            name: cJ,
-            aimed: 0 === JJ
+            name: CX,
+            aimed: 0 === XX
           },
-          showAfterMs: cZ[JJ]
+          showAfterMs: CR[XX]
         }
-      }))), [hJ, SJ]);
-      return (0, kJ.jsxs)("div", {
-        className: LJ()("FrontlineRoundEnd", `Result-${WJ}`),
+      }))), [dX, hX]);
+      return (0, xX.jsxs)("div", {
+        className: SX()("FrontlineRoundEnd", `Result-${AX}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, kJ.jsx)("div", {
+        children: [(0, xX.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, kJ.jsxs)("div", {
+        }), (0, xX.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, kJ.jsxs)("div", {
+          children: [(0, xX.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, kJ.jsx)("i", {
+            children: [(0, xX.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, kJ.jsx)("i", {
+            }), (0, xX.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (CJ = nJ(sZ[WJ]), /\p{Script=Arabic}/u.test(CJ) ? [CJ] : (0, XJ.b)(CJ)).map(((JJ, ZJ) => (0, kJ.jsx)("span", {
+            }), (GX = nX(aR[AX]), /\p{Script=Arabic}/u.test(GX) ? [GX] : (0, gX.b)(GX)).map(((XX, RX) => (0, xX.jsx)("span", {
               style: {
-                "--letter": ZJ
+                "--letter": RX
               },
-              children: JJ
-            }, ZJ)))]
-          }), (0, kJ.jsxs)("div", {
+              children: XX
+            }, RX)))]
+          }), (0, xX.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [PJ && "victory" === WJ && (0, kJ.jsx)("span", {
+            children: [oX && "victory" === AX && (0, xX.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: nJ("frontlineRoundEnd:comeback")
-            }), (0, kJ.jsxs)("span", {
+              children: nX("frontlineRoundEnd:comeback")
+            }), (0, xX.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, kJ.jsx)("b", {
+              children: [(0, xX.jsx)("b", {
                 className: "Friendly",
-                children: xJ
-              }), " \u2013 ", (0, kJ.jsx)("b", {
+                children: iX
+              }), " \u2013 ", (0, xX.jsx)("b", {
                 className: "Enemy",
-                children: FJ
+                children: LX
               })]
             })]
           })]
-        }), SJ.length > 0 && (0, kJ.jsxs)("div", {
+        }), hX.length > 0 && (0, xX.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": SJ.length
+            "--columns": hX.length
           },
-          children: [(0, kJ.jsx)(sJ.Suspense, {
+          children: [(0, xX.jsx)(aX.Suspense, {
             fallback: null,
-            children: (0, kJ.jsx)(ZZ, {
+            children: (0, xX.jsx)(RR, {
               className: "FrontlineRoundEndLineup",
-              players: RJ
+              players: PX
             })
-          }), SJ.map((JJ => (0, kJ.jsx)(xZ, {
-            mvp: hJ[JJ],
-            place: JJ
-          }, JJ)))]
-        }), (0, kJ.jsx)("div", {
+          }), hX.map((XX => (0, xX.jsx)(iR, {
+            mvp: dX[XX],
+            place: XX
+          }, XX)))]
+        }), (0, xX.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: nJ("frontlineRoundEnd:nextFront", {
-            map: iJ,
-            seconds: String(cJ)
+          children: nX("frontlineRoundEnd:nextFront", {
+            map: cX,
+            seconds: String(CX)
           })
         })]
       });
-      var CJ
+      var GX
     }));
 
-    function xZ(JJ) {
+    function iR(XX) {
       let {
-        mvp: ZJ,
-        place: cJ
-      } = JJ;
+        mvp: RX,
+        place: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, EJ.y)(), [sJ, nJ, WJ, PJ, xJ] = ZJ, [FJ, iJ] = eJ(function(JJ, ZJ) {
-        return 1 === ZJ && "damage" !== JJ ? `frontlineRoundEnd:${JJ}One` : `frontlineRoundEnd:${JJ}`
-      }(WJ, PJ), {
+        t: fX
+      } = (0, ZX.E)(), [aX, nX, AX, oX, iX] = RX, [LX, cX] = fX(function(XX, RX) {
+        return 1 === RX && "damage" !== XX ? `frontlineRoundEnd:${XX}One` : `frontlineRoundEnd:${XX}`
+      }(AX, oX), {
         name: "\0",
-        count: PJ.toLocaleString()
+        count: oX.toLocaleString()
       }).split("\0");
-      return (0, kJ.jsxs)("div", {
-        className: LJ()("FrontlineMvpCard", `Place-${cJ+1}`, `Team-${nJ}`),
+      return (0, xX.jsxs)("div", {
+        className: SX()("FrontlineMvpCard", `Place-${CX+1}`, `Team-${nX}`),
         style: {
-          "--revealMs": `${cZ[cJ]}ms`
+          "--revealMs": `${CR[CX]}ms`
         },
-        children: [(0, kJ.jsx)("i", {
+        children: [(0, xX.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, kJ.jsx)("i", {
+        }), (0, xX.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, kJ.jsx)("div", {
+        }), (0, xX.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: eJ(nZ[cJ])
-        }), (0, kJ.jsxs)("div", {
+          children: fX(nR[CX])
+        }), (0, xX.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [FJ, (0, kJ.jsx)("span", {
+          children: [LX, (0, xX.jsx)("span", {
             className: "FrontlineMvpName",
-            children: sJ
-          }), iJ]
-        }), (0, kJ.jsx)("div", {
+            children: aX
+          }), cX]
+        }), (0, xX.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: xJ
+          children: iX
         })]
       })
     }
-    const FZ = function(JJ, ZJ, cJ, eJ) {
+    const LR = function(XX, RX, CX, fX) {
       let {
-        localPlayerId: PJ
-      } = eJ;
-      const xJ = new GJ,
-        FJ = new oJ;
-      let iJ = null,
-        hJ = null,
-        SJ = null,
-        RJ = null,
-        CJ = null,
-        tJ = [!1, !1];
-      const gJ = () => {
-        var JJ, ZJ;
-        const [cJ, eJ] = tJ;
-        null === (JJ = hJ) || void 0 === JJ || JJ.Xw(!cJ), null === (ZJ = SJ) || void 0 === ZJ || ZJ.Xw(!eJ)
+        localPlayerId: oX
+      } = fX;
+      const iX = new FX,
+        LX = new rX;
+      let cX = null,
+        dX = null,
+        hX = null,
+        PX = null,
+        GX = null,
+        NX = [!1, !1];
+      const eX = () => {
+        var XX, RX;
+        const [CX, fX] = NX;
+        null === (XX = dX) || void 0 === XX || XX.OW(!CX), null === (RX = hX) || void 0 === RX || RX.OW(!fX)
       };
       return {
-        onCreate: JJ => {
-          iJ = JJ, hJ = new IJ(JJ, PJ), SJ = new WJ.c(JJ, PJ), RJ = new fJ(xJ), gJ(), CJ = (0, nJ.P)((0, sJ.createElement)(sJ.Fragment, null, (0, sJ.createElement)(KJ, {
-            hud: xJ,
-            crosshair: hJ,
-            damage: SJ,
-            markers: RJ
-          }), (0, sJ.createElement)(WZ, {
-            controller: FJ
+        onCreate: XX => {
+          cX = XX, dX = new uX(XX, oX), hX = new AX.e(XX, oX), PX = new OX(iX), eX(), GX = (0, nX.J)((0, aX.createElement)(aX.Fragment, null, (0, aX.createElement)(qX, {
+            hud: iX,
+            crosshair: dX,
+            damage: hX,
+            markers: PX
+          }), (0, aX.createElement)(AR, {
+            controller: LX
           })))
         },
         onClose: () => {
-          var JJ, ZJ, cJ, eJ;
-          null === (JJ = CJ) || void 0 === JJ || JJ(), null === (ZJ = hJ) || void 0 === ZJ || ZJ.dispose(), hJ = null, null === (cJ = SJ) || void 0 === cJ || cJ.dispose(), SJ = null, null === (eJ = RJ) || void 0 === eJ || eJ.points.dispose(), RJ = null, iJ = null
+          var XX, RX, CX, fX;
+          null === (XX = GX) || void 0 === XX || XX(), null === (RX = dX) || void 0 === RX || RX.dispose(), dX = null, null === (CX = hX) || void 0 === CX || CX.dispose(), hX = null, null === (fX = PX) || void 0 === fX || fX.points.dispose(), PX = null, cX = null
         },
-        onAfterRender: (JJ, ZJ) => {
-          var cJ, eJ, sJ, nJ, WJ;
-          null === (cJ = hJ) || void 0 === cJ || cJ.frame(JJ, ZJ.tanHalfFovY), null === (eJ = SJ) || void 0 === eJ || eJ.frame(ZJ.cameraHeading), null === (sJ = RJ) || void 0 === sJ || sJ.frame(ZJ, null !== (nJ = null === (WJ = iJ) || void 0 === WJ ? void 0 : WJ.getPositionView(PJ)) && void 0 !== nJ ? nJ : null)
+        onAfterRender: (XX, RX) => {
+          var CX, fX, aX, nX, AX;
+          null === (CX = dX) || void 0 === CX || CX.frame(XX, RX.tanHalfFovY), null === (fX = hX) || void 0 === fX || fX.frame(RX.cameraHeading), null === (aX = PX) || void 0 === aX || aX.frame(RX, null !== (nX = null === (AX = cX) || void 0 === AX ? void 0 : AX.getPositionView(oX)) && void 0 !== nX ? nX : null)
         },
-        onReceivedMessageFromServer: (JJ, ZJ) => {
-          "frontlineHud" === JJ ? xJ.yh(ZJ) : "frontlineScoreboard" === JJ ? xJ.receiveScoreboard(ZJ) : "frontlineRoundEnd" === JJ ? FJ.yh(ZJ) : "frontlinePrefs" === JJ && (tJ = ZJ, gJ())
+        onReceivedMessageFromServer: (XX, RX) => {
+          "frontlineHud" === XX ? iX.ld(RX) : "frontlineScoreboard" === XX ? iX.receiveScoreboard(RX) : "frontlineRoundEnd" === XX ? LX.ld(RX) : "frontlinePrefs" === XX && (NX = RX, eX())
         }
       }
     }
   },
-  41101: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  41111: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1317);
-    const nJ = (0, eJ.memo)((function(JJ) {
+    var fX = CX(58),
+      aX = CX(1373);
+    const nX = (0, fX.memo)((function(XX) {
       let {
-        controller: ZJ
-      } = JJ;
-      return (0, sJ.jsxs)("div", {
+        controller: RX
+      } = XX;
+      return (0, aX.jsxs)("div", {
         className: "DamageFeedback",
-        ref: ZJ.bindElement,
-        children: [(0, sJ.jsx)("div", {
+        ref: RX.bindElement,
+        children: [(0, aX.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, sJ.jsx)("div", {
+          children: (0, aX.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, sJ.jsx)("div", {
+        }), (0, aX.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  41096: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ
+  41103: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => oX
     });
-    var eJ = cJ(18);
-    const sJ = "DamageFeedbackArcsShown",
-      nJ = .45,
-      WJ = .2;
-    class PJ {
-      constructor(JJ, ZJ) {
+    var fX = CX(27);
+    const aX = "DamageFeedbackArcsShown",
+      nX = .45,
+      AX = .2;
+    class oX {
+      constructor(XX, RX) {
         let {
-          arcs: cJ = !0,
-          edgeGlow: sJ = !0,
-          lowHealthShade: nJ = !0,
-          enabled: WJ = !0
+          arcs: CX = !0,
+          edgeGlow: aX = !0,
+          lowHealthShade: nX = !0,
+          enabled: AX = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = JJ, this.localPlayerId = ZJ, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = XX, this.localPlayerId = RX, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.Bs = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = JJ => {
-          var ZJ, cJ;
-          this.clearHits(), this.root = JJ, this.lowLayer = null !== (ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.querySelector(".DamageFeedbackLow")) && void 0 !== ZJ ? ZJ : null, this.arcLayer = null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ.querySelector(".DamageFeedbackArcs")) && void 0 !== cJ ? cJ : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.va = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = XX => {
+          var RX, CX;
+          this.clearHits(), this.root = XX, this.lowLayer = null !== (RX = null === XX || void 0 === XX ? void 0 : XX.querySelector(".DamageFeedbackLow")) && void 0 !== RX ? RX : null, this.arcLayer = null !== (CX = null === XX || void 0 === XX ? void 0 : XX.querySelector(".DamageFeedbackArcs")) && void 0 !== CX ? CX : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: cJ,
-          edgeGlow: sJ,
-          lowHealthShade: nJ
-        }, this.enabled = WJ, this.token = eJ.j.subscribe("damagedByOtherPlayer", (JJ => {
+          arcs: CX,
+          edgeGlow: aX,
+          lowHealthShade: nX
+        }, this.enabled = AX, this.token = fX.j.subscribe("damagedByOtherPlayer", (XX => {
           let {
-            direction: ZJ,
-            ys: cJ
-          } = JJ;
-          this.onHurt(ZJ, cJ)
+            direction: RX,
+            ka: CX
+          } = XX;
+          this.onHurt(RX, CX)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      Xw(JJ) {
-        JJ !== this.enabled && (this.enabled = JJ, this.showCustomDamage(), JJ || this.clearHits(), this.showRoot())
+      OW(XX) {
+        XX !== this.enabled && (this.enabled = XX, this.showCustomDamage(), XX || this.clearHits(), this.showRoot())
       }
-      frame(JJ) {
-        this.syncHealth(), this.cameraHeading = JJ;
-        for (const ZJ of this.arcs) this.drawArcAngle(ZJ)
+      frame(XX) {
+        this.syncHealth(), this.cameraHeading = XX;
+        for (const RX of this.arcs) this.drawArcAngle(RX)
       }
       dispose() {
-        eJ.j.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(sJ)
+        fX.j.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(aX)
       }
       showCustomDamage() {
-        document.body.classList.toggle(sJ, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(aX, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        const JJ = this.api.getClientOption(this.localPlayerId, "_health"),
-          ZJ = this.api.getClientOption(this.localPlayerId, "_shield"),
-          cJ = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
-        if (Object.is(JJ, this.readHealth) && Object.is(ZJ, this.readShield) && Object.is(cJ, this.readMaxHealth)) return;
-        if (this.readHealth = JJ, this.readShield = ZJ, this.readMaxHealth = cJ, null === JJ || void 0 === JJ || !cJ) return this.lastHealthPool = null, this.maxHealth = null, this.Bs = 1, this.dead = !1, void this.drawLow();
-        const eJ = JJ + (null !== ZJ && void 0 !== ZJ ? ZJ : 0);
-        if (null !== this.lastHealthPool && eJ < this.lastHealthPool) {
-          const JJ = performance.now(),
-            ZJ = (this.lastHealthPool - eJ) / cJ;
-          this.lastDrop = JJ - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + ZJ,
+        const XX = this.api.getClientOption(this.localPlayerId, "_health"),
+          RX = this.api.getClientOption(this.localPlayerId, "_shield"),
+          CX = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
+        if (Object.is(XX, this.readHealth) && Object.is(RX, this.readShield) && Object.is(CX, this.readMaxHealth)) return;
+        if (this.readHealth = XX, this.readShield = RX, this.readMaxHealth = CX, null === XX || void 0 === XX || !CX) return this.lastHealthPool = null, this.maxHealth = null, this.va = 1, this.dead = !1, void this.drawLow();
+        const fX = XX + (null !== RX && void 0 !== RX ? RX : 0);
+        if (null !== this.lastHealthPool && fX < this.lastHealthPool) {
+          const XX = performance.now(),
+            RX = (this.lastHealthPool - fX) / CX;
+          this.lastDrop = XX - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + RX,
             at: this.lastDrop.at
           } : {
-            frac: ZJ,
-            at: JJ
+            frac: RX,
+            at: XX
           }
         }
-        this.dead = JJ <= 0, this.dead && this.clearHits(), this.lastHealthPool = eJ, this.maxHealth = cJ, this.Bs = JJ > 0 ? JJ / cJ : 1, this.drawLow()
+        this.dead = XX <= 0, this.dead && this.clearHits(), this.lastHealthPool = fX, this.maxHealth = CX, this.va = XX > 0 ? XX / CX : 1, this.drawLow()
       }
-      onHurt(JJ, ZJ) {
+      onHurt(XX, RX) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const cJ = Math.min(1, this.takeDamageFrac(ZJ) / .3);
-        null !== JJ && this.parts.arcs && this.showArc(JJ, cJ), this.parts.edgeGlow && this.flashEdge(null === JJ ? null : JJ - this.cameraHeading, .4 + .6 * cJ)
+        const CX = Math.min(1, this.takeDamageFrac(RX) / .3);
+        null !== XX && this.parts.arcs && this.showArc(XX, CX), this.parts.edgeGlow && this.flashEdge(null === XX ? null : XX - this.cameraHeading, .4 + .6 * CX)
       }
-      takeDamageFrac(JJ) {
-        if (void 0 !== JJ && this.maxHealth) return JJ / this.maxHealth;
+      takeDamageFrac(XX) {
+        if (void 0 !== XX && this.maxHealth) return XX / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: ZJ
+          frac: RX
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, ZJ
+        }, RX
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const JJ = FJ((nJ - this.Bs) / .25),
-          ZJ = FJ((WJ - this.Bs) / .15000000000000002),
-          cJ = this.Bs < nJ;
-        this.lowLayer.classList.toggle("Active", cJ), this.lowLayer.classList.toggle("Critical", this.Bs < WJ), this.lowLayer.style.opacity = String(cJ ? .55 + .3 * JJ + .15 * ZJ : 0)
+        const XX = LX((nX - this.va) / .25),
+          RX = LX((AX - this.va) / .15000000000000002),
+          CX = this.va < nX;
+        this.lowLayer.classList.toggle("Active", CX), this.lowLayer.classList.toggle("Critical", this.va < AX), this.lowLayer.style.opacity = String(CX ? .55 + .3 * XX + .15 * RX : 0)
       }
-      showArc(JJ, ZJ) {
-        var cJ, eJ;
+      showArc(XX, RX) {
+        var CX, fX;
         if (!this.arcLayer) return;
-        let sJ = this.arcs.find((ZJ => xJ(ZJ.direction, JJ) < .6));
-        if (!sJ) {
-          const ZJ = document.createElement("div");
-          ZJ.className = "DamageFeedbackArc", ZJ.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(ZJ), sJ = {
-            element: ZJ,
-            direction: JJ,
+        let aX = this.arcs.find((RX => iX(RX.direction, XX) < .6));
+        if (!aX) {
+          const RX = document.createElement("div");
+          RX.className = "DamageFeedbackArc", RX.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(RX), aX = {
+            element: RX,
+            direction: XX,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(sJ)
+          }, this.arcs.push(aX)
         }
-        sJ.direction = JJ, this.drawArcAngle(sJ);
-        const nJ = sJ.fade ? Number(getComputedStyle(sJ.element).opacity) : 0;
-        null === (cJ = sJ.fade) || void 0 === cJ || cJ.cancel(), null === (eJ = sJ.pop) || void 0 === eJ || eJ.cancel(), sJ.element.style.opacity = "1";
-        const WJ = sJ.element.animate([{
-          opacity: nJ
+        aX.direction = XX, this.drawArcAngle(aX);
+        const nX = aX.fade ? Number(getComputedStyle(aX.element).opacity) : 0;
+        null === (CX = aX.fade) || void 0 === CX || CX.cancel(), null === (fX = aX.pop) || void 0 === fX || fX.cancel(), aX.element.style.opacity = "1";
+        const AX = aX.element.animate([{
+          opacity: nX
         }, {
           opacity: 1
         }], 144);
-        sJ.fade = WJ, sJ.pop = sJ.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * ZJ
+        aX.fade = AX, aX.pop = aX.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * RX
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const PJ = sJ;
-        WJ.onfinish = () => {
-          if (PJ.fade !== WJ) return;
-          const JJ = PJ.element.animate([{
+        const oX = aX;
+        AX.onfinish = () => {
+          if (oX.fade !== AX) return;
+          const XX = oX.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1349,168 +1349,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          JJ.startTime = WJ.startTime, PJ.fade = JJ, JJ.onfinish = () => {
-            PJ.fade === JJ && (PJ.element.remove(), iJ(this.arcs, PJ))
+          XX.startTime = AX.startTime, oX.fade = XX, XX.onfinish = () => {
+            oX.fade === XX && (oX.element.remove(), cX(this.arcs, oX))
           }
         }
       }
-      drawArcAngle(JJ) {
-        const ZJ = JJ.direction - this.cameraHeading;
-        (null === JJ.drawnAngle || Math.abs(ZJ - JJ.drawnAngle) > .005) && (JJ.drawnAngle = ZJ, JJ.element.style.rotate = `${ZJ}rad`)
+      drawArcAngle(XX) {
+        const RX = XX.direction - this.cameraHeading;
+        (null === XX.drawnAngle || Math.abs(RX - XX.drawnAngle) > .005) && (XX.drawnAngle = RX, XX.element.style.rotate = `${RX}rad`)
       }
-      flashEdge(JJ, ZJ) {
-        var cJ, eJ, sJ;
+      flashEdge(XX, RX) {
+        var CX, fX, aX;
         if (!this.root) return;
-        let nJ = this.flashes.find((ZJ => null === ZJ.angle || null === JJ ? ZJ.angle === JJ : xJ(ZJ.angle, JJ) < .5));
-        if (!nJ) {
-          const ZJ = document.createElement("div");
-          ZJ.className = "DamageFeedbackFlash";
-          const cJ = ZJ.appendChild(document.createElement("div"));
-          cJ.className = "DamageFeedbackFlashGlow", this.root.insertBefore(ZJ, this.arcLayer), nJ = {
-            element: ZJ,
-            glow: cJ,
-            angle: JJ,
+        let nX = this.flashes.find((RX => null === RX.angle || null === XX ? RX.angle === XX : iX(RX.angle, XX) < .5));
+        if (!nX) {
+          const RX = document.createElement("div");
+          RX.className = "DamageFeedbackFlash";
+          const CX = RX.appendChild(document.createElement("div"));
+          CX.className = "DamageFeedbackFlashGlow", this.root.insertBefore(RX, this.arcLayer), nX = {
+            element: RX,
+            glow: CX,
+            angle: XX,
             level: 0,
             animation: null
-          }, this.flashes.push(nJ)
+          }, this.flashes.push(nX)
         }
-        const WJ = null === (cJ = nJ.animation) || void 0 === cJ || null === (eJ = cJ.effect) || void 0 === eJ ? void 0 : eJ.getComputedTiming().progress,
-          PJ = null === WJ || void 0 === WJ ? 0 : nJ.level * (1 - WJ);
-        nJ.level = Math.min(1, Math.max(ZJ, PJ + .6 * ZJ)), nJ.angle = JJ;
+        const AX = null === (CX = nX.animation) || void 0 === CX || null === (fX = CX.effect) || void 0 === fX ? void 0 : fX.getComputedTiming().progress,
+          oX = null === AX || void 0 === AX ? 0 : nX.level * (1 - AX);
+        nX.level = Math.min(1, Math.max(RX, oX + .6 * RX)), nX.angle = XX;
         const {
-          x: FJ,
-          y: hJ,
-          rx: SJ,
-          ry: RJ
-        } = function(JJ, ZJ) {
-          const cJ = window.innerWidth,
-            eJ = window.innerHeight;
-          if (null === JJ) return {
-            x: cJ / 2,
-            y: eJ / 2,
+          x: LX,
+          y: dX,
+          rx: hX,
+          ry: PX
+        } = function(XX, RX) {
+          const CX = window.innerWidth,
+            fX = window.innerHeight;
+          if (null === XX) return {
+            x: CX / 2,
+            y: fX / 2,
             rx: 0,
             ry: 0
           };
-          const sJ = Math.sin(JJ),
-            nJ = -Math.cos(JJ),
-            WJ = cJ / 2 / Math.max(1e-6, Math.abs(sJ)),
-            PJ = eJ / 2 / Math.max(1e-6, Math.abs(nJ)),
-            xJ = Math.min(WJ, PJ),
-            FJ = Math.round(cJ / 2 + sJ * xJ),
-            iJ = Math.round(eJ / 2 + nJ * xJ),
-            hJ = eJ / 100 * (.85 + .25 * ZJ),
-            SJ = WJ <= PJ,
-            RJ = Math.round((SJ ? 30 : 74) * hJ),
-            CJ = Math.round((SJ ? 58 : 26) * hJ);
+          const aX = Math.sin(XX),
+            nX = -Math.cos(XX),
+            AX = CX / 2 / Math.max(1e-6, Math.abs(aX)),
+            oX = fX / 2 / Math.max(1e-6, Math.abs(nX)),
+            iX = Math.min(AX, oX),
+            LX = Math.round(CX / 2 + aX * iX),
+            cX = Math.round(fX / 2 + nX * iX),
+            dX = fX / 100 * (.85 + .25 * RX),
+            hX = AX <= oX,
+            PX = Math.round((hX ? 30 : 74) * dX),
+            GX = Math.round((hX ? 58 : 26) * dX);
           return {
-            x: FJ,
-            y: iJ,
-            rx: RJ,
-            ry: CJ
+            x: LX,
+            y: cX,
+            rx: PX,
+            ry: GX
           }
-        }(JJ, nJ.level), {
-          style: CJ
-        } = nJ.glow;
-        nJ.glow.classList.toggle("Everywhere", null === JJ), CJ.setProperty("--glowX", `${FJ}px`), CJ.setProperty("--glowY", `${hJ}px`), CJ.setProperty("--glowRx", `${SJ}px`), CJ.setProperty("--glowRy", `${RJ}px`), nJ.element.style.transformOrigin = `${FJ}px ${hJ}px`, null === (sJ = nJ.animation) || void 0 === sJ || sJ.cancel();
-        const tJ = nJ.element.animate([{
+        }(XX, nX.level), {
+          style: GX
+        } = nX.glow;
+        nX.glow.classList.toggle("Everywhere", null === XX), GX.setProperty("--glowX", `${LX}px`), GX.setProperty("--glowY", `${dX}px`), GX.setProperty("--glowRx", `${hX}px`), GX.setProperty("--glowRy", `${PX}px`), nX.element.style.transformOrigin = `${LX}px ${dX}px`, null === (aX = nX.animation) || void 0 === aX || aX.cancel();
+        const NX = nX.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: nJ.level,
+          opacity: nX.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * nJ.level,
+          opacity: .8 * nX.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * nJ.level
+          duration: 520 + 180 * nX.level
         });
-        nJ.animation = tJ;
-        const gJ = nJ;
-        tJ.onfinish = () => {
-          gJ.animation === tJ && (gJ.element.remove(), iJ(this.flashes, gJ))
+        nX.animation = NX;
+        const eX = nX;
+        NX.onfinish = () => {
+          eX.animation === NX && (eX.element.remove(), cX(this.flashes, eX))
         }
       }
       clearHits() {
-        for (const eJ of this.arcs) {
-          var JJ, ZJ;
-          null === (JJ = eJ.fade) || void 0 === JJ || JJ.cancel(), eJ.fade = null, null === (ZJ = eJ.pop) || void 0 === ZJ || ZJ.cancel(), eJ.element.remove()
+        for (const fX of this.arcs) {
+          var XX, RX;
+          null === (XX = fX.fade) || void 0 === XX || XX.cancel(), fX.fade = null, null === (RX = fX.pop) || void 0 === RX || RX.cancel(), fX.element.remove()
         }
         this.arcs.length = 0;
-        for (const eJ of this.flashes) {
-          var cJ;
-          null === (cJ = eJ.animation) || void 0 === cJ || cJ.cancel(), eJ.element.remove()
+        for (const fX of this.flashes) {
+          var CX;
+          null === (CX = fX.animation) || void 0 === CX || CX.cancel(), fX.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function xJ(JJ, ZJ) {
-      return Math.abs(Math.atan2(Math.sin(JJ - ZJ), Math.cos(JJ - ZJ)))
+    function iX(XX, RX) {
+      return Math.abs(Math.atan2(Math.sin(XX - RX), Math.cos(XX - RX)))
     }
 
-    function FJ(JJ) {
-      return Math.max(0, Math.min(1, JJ))
+    function LX(XX) {
+      return Math.max(0, Math.min(1, XX))
     }
 
-    function iJ(JJ, ZJ) {
-      const cJ = JJ.indexOf(ZJ); - 1 !== cJ && JJ.splice(cJ, 1)
+    function cX(XX, RX) {
+      const CX = XX.indexOf(RX); - 1 !== CX && XX.splice(CX, 1)
     }
   },
-  7514: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ
+  7372: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX
     });
-    const eJ = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const fX = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function sJ(JJ) {
-      return null === eJ ? Array.from(JJ) : Array.from(eJ.segment(JJ), (JJ => {
+    function aX(XX) {
+      return null === fX ? Array.from(XX) : Array.from(fX.segment(XX), (XX => {
         let {
-          segment: ZJ
-        } = JJ;
-        return ZJ
+          segment: RX
+        } = XX;
+        return RX
       }))
     }
   },
-  39994: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ,
-      d: () => nJ
+  40023: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => AX,
+      f: () => nX
     });
-    const eJ = new WeakMap;
+    const fX = new WeakMap;
 
-    function sJ(JJ) {
-      let ZJ = eJ.get(JJ);
-      return ZJ || (ZJ = {
-        hidden: JJ.hidden,
+    function aX(XX) {
+      let RX = fX.get(XX);
+      return RX || (RX = {
+        hidden: XX.hidden,
         x: NaN,
         y: NaN
-      }, eJ.set(JJ, ZJ)), ZJ
+      }, fX.set(XX, RX)), RX
     }
 
-    function nJ(JJ, ZJ) {
-      const cJ = sJ(JJ);
-      cJ.hidden !== ZJ && (cJ.hidden = ZJ, JJ.hidden = ZJ)
+    function nX(XX, RX) {
+      const CX = aX(XX);
+      CX.hidden !== RX && (CX.hidden = RX, XX.hidden = RX)
     }
 
-    function WJ(JJ, ZJ, cJ) {
-      const eJ = sJ(JJ);
-      eJ.x === ZJ && eJ.y === cJ || (eJ.x = ZJ, eJ.y = cJ, JJ.style.translate = `${ZJ}vw ${cJ}vh`)
+    function AX(XX, RX, CX) {
+      const fX = aX(XX);
+      fX.x === RX && fX.y === CX || (fX.x = RX, fX.y = CX, XX.style.translate = `${RX}vw ${CX}vh`)
     }
   },
-  38556: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ
+  38513: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => fX
     });
-    const eJ = {
+    const fX = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1672,4 +1672,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,209 +1,209 @@
 export const id = 276;
 export const ids = [276];
 export const modules = {
-  53863: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      PostMatchPodium: () => qJ
+  53706: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      PostMatchPodium: () => QX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1116),
-      nJ = cJ.n(sJ),
-      WJ = cJ(35509),
-      PJ = cJ(53870),
-      xJ = cJ(53876),
-      FJ = cJ(2132),
-      iJ = cJ(2046),
-      hJ = cJ(1201),
-      SJ = cJ(38180),
-      RJ = cJ(1317);
-    const CJ = [1, 0, 2],
-      tJ = [.26, .17, .1],
-      gJ = [.78, .7, .7];
+    var fX = CX(58),
+      aX = CX(1189),
+      nX = CX.n(aX),
+      AX = CX(35535),
+      oX = CX(53709),
+      iX = CX(53711),
+      LX = CX(2188),
+      cX = CX(2113),
+      dX = CX(1275),
+      hX = CX(38130),
+      PX = CX(1373);
+    const GX = [1, 0, 2],
+      NX = [.26, .17, .1],
+      eX = [.78, .7, .7];
 
-    function pJ(JJ) {
-      return WJ.f.openMobLineup(JJ)
+    function bX(XX) {
+      return AX.g.openMobLineup(XX)
     }
-    const qJ = (0, eJ.memo)((function(JJ) {
+    const QX = (0, fX.memo)((function(XX) {
       let {
-        view: ZJ
-      } = JJ;
-      const cJ = (0, FJ.g)("players"),
-        sJ = (0, eJ.useRef)(null),
-        nJ = CJ.filter((JJ => JJ < ZJ.podium.length)),
-        WJ = (0, eJ.useMemo)((() => nJ.map((JJ => {
-          const eJ = ZJ.podium[JJ];
+        view: RX
+      } = XX;
+      const CX = (0, LX.h)("players"),
+        aX = (0, fX.useRef)(null),
+        nX = GX.filter((XX => XX < RX.podium.length)),
+        AX = (0, fX.useMemo)((() => nX.map((XX => {
+          const fX = RX.podium[XX];
           return {
-            cosmetics: (0, SJ.t)(eJ, cJ.byId),
-            size: gJ[JJ],
-            WE: null,
-            animation: PJ.k,
-            lift: tJ[JJ]
+            cosmetics: (0, hX.k)(fX, CX.byId),
+            size: eX[XX],
+            iJ: null,
+            animation: oX.h,
+            lift: NX[XX]
           }
-        }))), [ZJ.Eh]),
-        iJ = (0, eJ.useMemo)((() => ({
-          figures: WJ,
-          shown: WJ.map((() => !0))
-        })), [WJ]);
-      return (0, xJ.e)(sJ, pJ, iJ), (0, RJ.jsxs)("div", {
+        }))), [RX.Wd]),
+        cX = (0, fX.useMemo)((() => ({
+          figures: AX,
+          shown: AX.map((() => !0))
+        })), [AX]);
+      return (0, iX.e)(aX, bX, cX), (0, PX.jsxs)("div", {
         className: "PostMatchPodium",
         style: {
-          "--columns": nJ.length
+          "--columns": nX.length
         },
-        children: [(0, RJ.jsx)("div", {
+        children: [(0, PX.jsx)("div", {
           className: "PostMatchPodiumFigures MobPreview",
-          ref: sJ
-        }), (0, RJ.jsx)("div", {
+          ref: aX
+        }), (0, PX.jsx)("div", {
           className: "PostMatchPodiumSteps",
-          children: nJ.map((JJ => (0, RJ.jsx)(jJ, {
-            view: ZJ,
-            row: ZJ.podium[JJ],
-            place: JJ
-          }, JJ)))
+          children: nX.map((XX => (0, PX.jsx)(TX, {
+            view: RX,
+            row: RX.podium[XX],
+            place: XX
+          }, XX)))
         })]
       })
     }));
 
-    function jJ(JJ) {
-      var ZJ;
+    function TX(XX) {
+      var RX;
       let {
-        view: cJ,
-        row: eJ,
-        place: sJ
-      } = JJ;
+        view: CX,
+        row: fX,
+        place: aX
+      } = XX;
       const {
-        t: WJ
-      } = (0, hJ.y)(), PJ = (0, SJ.l)(cJ, eJ);
-      return (0, RJ.jsx)("div", {
-        className: nJ()("PostMatchPodiumStep", `Place-${sJ+1}`, {
-          IsLocal: eJ.isLocal
+        t: AX
+      } = (0, dX.E)(), oX = (0, hX.h)(CX, fX);
+      return (0, PX.jsx)("div", {
+        className: nX()("PostMatchPodiumStep", `Place-${aX+1}`, {
+          IsLocal: fX.isLocal
         }),
         style: {
-          "--stepHeight": .151 + tJ[sJ],
-          "--teamColour": null !== (ZJ = eJ.colour) && void 0 !== ZJ ? ZJ : void 0
+          "--stepHeight": .151 + NX[aX],
+          "--teamColour": null !== (RX = fX.colour) && void 0 !== RX ? RX : void 0
         },
-        children: (0, RJ.jsxs)("div", {
+        children: (0, PX.jsxs)("div", {
           className: "PostMatchPodiumBlock",
-          children: [(0, RJ.jsx)("span", {
+          children: [(0, PX.jsx)("span", {
             className: "PostMatchPodiumPlace FullyFancyText",
-            children: sJ + 1
-          }), (0, RJ.jsx)("span", {
+            children: aX + 1
+          }), (0, PX.jsx)("span", {
             className: "PostMatchPodiumName SmallTextBold",
-            children: eJ.name
-          }), (eJ.isMvp || eJ.isSvp) && (0, RJ.jsx)("span", {
-            className: nJ()("PostMatchTag", eJ.isMvp ? "Tag-mvp" : "Tag-svp"),
-            children: WJ(eJ.isMvp ? "postMatch:mvp" : "postMatch:svp")
-          }), null !== PJ && (0, RJ.jsxs)("span", {
+            children: fX.name
+          }), (fX.isMvp || fX.isSvp) && (0, PX.jsx)("span", {
+            className: nX()("PostMatchTag", fX.isMvp ? "Tag-mvp" : "Tag-svp"),
+            children: AX(fX.isMvp ? "postMatch:mvp" : "postMatch:svp")
+          }), null !== oX && (0, PX.jsxs)("span", {
             className: "PostMatchPodiumStat SmallTextBold",
-            children: [(0, RJ.jsx)("b", {
-              children: PJ.value
-            }), " ", (0, RJ.jsx)(iJ.b, {
-              text: PJ.label
+            children: [(0, PX.jsx)("b", {
+              children: oX.value
+            }), " ", (0, PX.jsx)(cX.e, {
+              text: oX.label
             })]
           })]
         })
       })
     }
   },
-  53876: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ
+  53711: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX
     });
-    var eJ = cJ(45),
-      sJ = cJ(3940);
+    var fX = CX(58),
+      aX = CX(3886);
 
-    function nJ(JJ, ZJ, cJ) {
-      const nJ = (0, eJ.useRef)(null),
+    function nX(XX, RX, CX) {
+      const nX = (0, fX.useRef)(null),
         {
-          width: WJ,
-          height: PJ
-        } = (0, sJ.b)(JJ);
-      (0, eJ.useEffect)((() => {
-        const cJ = ZJ(JJ.current);
-        return nJ.current = cJ, () => {
-          cJ.close(), nJ.current = null
+          width: AX,
+          height: oX
+        } = (0, aX.c)(XX);
+      (0, fX.useEffect)((() => {
+        const CX = RX(XX.current);
+        return nX.current = CX, () => {
+          CX.close(), nX.current = null
         }
-      }), [JJ, ZJ]), (0, eJ.useEffect)((() => {
-        WJ <= 0 || PJ <= 0 || nJ.current.resize(WJ, PJ)
-      }), [WJ, PJ]), (0, eJ.useEffect)((() => {
-        nJ.current.show(cJ)
-      }), [cJ])
+      }), [XX, RX]), (0, fX.useEffect)((() => {
+        AX <= 0 || oX <= 0 || nX.current.resize(AX, oX)
+      }), [AX, oX]), (0, fX.useEffect)((() => {
+        nX.current.show(CX)
+      }), [CX])
     }
   },
-  53870: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => SJ,
-      i: () => hJ,
-      k: () => xJ
+  53709: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => hX,
+      g: () => dX,
+      h: () => iX
     });
-    var eJ = cJ(38655),
-      sJ = cJ(40206);
+    var fX = CX(38622),
+      aX = CX(40226);
 
-    function nJ(JJ, ZJ) {
-      let [cJ, eJ, sJ] = JJ;
-      return [0, .5, 1].map((JJ => ({
-        timeFraction: JJ,
+    function nX(XX, RX) {
+      let [CX, fX, aX] = XX;
+      return [0, .5, 1].map((XX => ({
+        timeFraction: XX,
         rotation: {
-          wc: "catmull-rom-spline",
-          point: [cJ, eJ, sJ + (.5 === JJ ? ZJ : 0)]
+          zC: "catmull-rom-spline",
+          point: [CX, fX, aX + (.5 === XX ? RX : 0)]
         }
       })))
     }
 
-    function WJ(JJ, ZJ, cJ) {
+    function AX(XX, RX, CX) {
       return {
-        tc: 3200,
+        QC: 3200,
         loop: !0,
-        qc: {
+        uC: {
           Root: {
-            timeline: [0, .5, 1].map((JJ => ({
-              timeFraction: JJ,
+            timeline: [0, .5, 1].map((XX => ({
+              timeFraction: XX,
               position: {
-                wc: "catmull-rom-spline",
-                point: [0, .5 === JJ ? .18 : 0, 0]
+                zC: "catmull-rom-spline",
+                point: [0, .5 === XX ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((JJ => ({
-              timeFraction: JJ,
+            timeline: [0, .25, .75, 1].map((XX => ({
+              timeFraction: XX,
               rotation: {
-                wc: "catmull-rom-spline",
-                point: [0, .25 === JJ ? .12 : .75 === JJ ? -.12 : 0, 0]
+                zC: "catmull-rom-spline",
+                point: [0, .25 === XX ? .12 : .75 === XX ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: nJ(JJ, cJ)
+            timeline: nX(XX, CX)
           },
           ArmRightMesh: {
-            timeline: nJ(ZJ, -cJ)
+            timeline: nX(RX, -CX)
           }
         }
       }
     }
-    const PJ = WJ([0, 0, 0], [0, 0, 0], .07),
-      xJ = (0, sJ.b)((0, eJ.i)(PJ), "mobIdle"),
-      FJ = WJ([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      iJ = WJ([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      hJ = (0, sJ.b)((0, eJ.i)(FJ), "gunReady"),
-      SJ = (0, sJ.b)((0, eJ.i)(iJ), "gunAimed")
+    const oX = AX([0, 0, 0], [0, 0, 0], .07),
+      iX = (0, aX.c)((0, fX.f)(oX), "mobIdle"),
+      LX = AX([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      cX = AX([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      dX = (0, aX.c)((0, fX.f)(LX), "gunReady"),
+      hX = (0, aX.c)((0, fX.f)(cX), "gunAimed")
   },
-  40206: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => nJ
+  40226: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => aX,
+      e: () => nX
     });
-    const eJ = new WeakMap;
+    const fX = new WeakMap;
 
-    function sJ(JJ, ZJ) {
-      return eJ.set(JJ, ZJ), JJ
+    function aX(XX, RX) {
+      return fX.set(XX, RX), XX
     }
 
-    function nJ(JJ) {
-      var ZJ;
-      return null !== (ZJ = eJ.get(JJ)) && void 0 !== ZJ ? ZJ : null
+    function nX(XX) {
+      var RX;
+      return null !== (RX = fX.get(XX)) && void 0 !== RX ? RX : null
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

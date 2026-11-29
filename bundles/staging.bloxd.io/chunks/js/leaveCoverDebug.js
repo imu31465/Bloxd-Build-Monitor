@@ -1,167 +1,167 @@
 export const id = 46;
 export const ids = [46];
 export const modules = {
-  5570: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      LEAVE_POINTER_MARGIN_PX: () => WJ,
-      RECHECK_MS: () => nJ,
-      iframeHost: () => iJ,
-      isNear: () => tJ,
-      leaveCoverLine: () => SJ,
-      overlaps: () => CJ,
-      resetLeaveCoverDebugForTest: () => qJ,
-      startLeaveCoverDebug: () => IJ,
-      startLeaveCoverProbe: () => jJ,
-      whereIs: () => hJ
+  5450: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      LEAVE_POINTER_MARGIN_PX: () => AX,
+      RECHECK_MS: () => nX,
+      iframeHost: () => cX,
+      isNear: () => NX,
+      leaveCoverLine: () => hX,
+      overlaps: () => GX,
+      resetLeaveCoverDebugForTest: () => QX,
+      startLeaveCoverDebug: () => uX,
+      startLeaveCoverProbe: () => TX,
+      whereIs: () => dX
     });
-    var eJ = cJ(5576),
-      sJ = cJ(4010);
-    const nJ = 2e3,
-      WJ = 32,
-      PJ = 80,
-      xJ = ".EverythingMenuBannerDiv";
+    var fX = CX(5453),
+      aX = CX(3947);
+    const nX = 2e3,
+      AX = 32,
+      oX = 80,
+      iX = ".EverythingMenuBannerDiv";
 
-    function FJ(JJ) {
-      const ZJ = JJ.trim().replace(/[\s=]+/g, ".").slice(0, PJ);
-      return "" === ZJ ? "-" : ZJ
+    function LX(XX) {
+      const RX = XX.trim().replace(/[\s=]+/g, ".").slice(0, oX);
+      return "" === RX ? "-" : RX
     }
 
-    function iJ(JJ, ZJ) {
-      const cJ = JJ.getAttribute("src");
-      if (null === cJ || "" === cJ.trim()) return "none";
+    function cX(XX, RX) {
+      const CX = XX.getAttribute("src");
+      if (null === CX || "" === CX.trim()) return "none";
       try {
-        const JJ = new URL(cJ, ZJ);
-        return "http:" === JJ.protocol || "https:" === JJ.protocol ? JJ.hostname : JJ.protocol.replace(":", "")
+        const XX = new URL(CX, RX);
+        return "http:" === XX.protocol || "https:" === XX.protocol ? XX.hostname : XX.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function hJ(JJ, ZJ) {
-      return null !== JJ.closest(xJ) ? "banner" : null !== ZJ && ZJ.contains(JJ) ? "app" : "body"
+    function dX(XX, RX) {
+      return null !== XX.closest(iX) ? "banner" : null !== RX && RX.contains(XX) ? "app" : "body"
     }
 
-    function SJ(JJ, ZJ, cJ, eJ) {
-      var sJ, nJ, WJ, PJ;
-      if (null === JJ || JJ === ZJ || ZJ.contains(JJ)) return null;
-      const xJ = null === (sJ = JJ.ownerDocument.defaultView) || void 0 === sJ ? void 0 : sJ.getComputedStyle(JJ),
-        SJ = JJ.getBoundingClientRect();
-      return `leave covered ${[["trigger",eJ],["where",hJ(JJ,cJ)],["tag",JJ.tagName.toLowerCase()],["id",FJ(JJ.id)],["class",FJ(null!==(nJ=JJ.getAttribute("class"))&&void 0!==nJ?nJ:"")],["z",FJ(null!==(WJ=null===xJ||void 0===xJ?void 0:xJ.zIndex)&&void 0!==WJ?WJ:"")],["position",FJ(null!==(PJ=null===xJ||void 0===xJ?void 0:xJ.position)&&void 0!==PJ?PJ:"")],["size",`${Math.round(SJ.width)}x${Math.round(SJ.height)}`],["iframe","IFRAME"===JJ.tagName?FJ(iJ(JJ,JJ.ownerDocument.baseURI)):"-"]].map((JJ=>{let[ZJ,cJ]=JJ;return`${ZJ}=${cJ}`})).join(" ")}`
+    function hX(XX, RX, CX, fX) {
+      var aX, nX, AX, oX;
+      if (null === XX || XX === RX || RX.contains(XX)) return null;
+      const iX = null === (aX = XX.ownerDocument.defaultView) || void 0 === aX ? void 0 : aX.getComputedStyle(XX),
+        hX = XX.getBoundingClientRect();
+      return `leave covered ${[["trigger",fX],["where",dX(XX,CX)],["tag",XX.tagName.toLowerCase()],["id",LX(XX.id)],["class",LX(null!==(nX=XX.getAttribute("class"))&&void 0!==nX?nX:"")],["z",LX(null!==(AX=null===iX||void 0===iX?void 0:iX.zIndex)&&void 0!==AX?AX:"")],["position",LX(null!==(oX=null===iX||void 0===iX?void 0:iX.position)&&void 0!==oX?oX:"")],["size",`${Math.round(hX.width)}x${Math.round(hX.height)}`],["iframe","IFRAME"===XX.tagName?LX(cX(XX,XX.ownerDocument.baseURI)):"-"]].map((XX=>{let[RX,CX]=XX;return`${RX}=${CX}`})).join(" ")}`
     }
 
-    function RJ(JJ) {
-      const ZJ = JJ.getBoundingClientRect();
-      return 0 === ZJ.width || 0 === ZJ.height ? null : {
-        x: ZJ.left + ZJ.width / 2,
-        y: ZJ.top + ZJ.height / 2
+    function PX(XX) {
+      const RX = XX.getBoundingClientRect();
+      return 0 === RX.width || 0 === RX.height ? null : {
+        x: RX.left + RX.width / 2,
+        y: RX.top + RX.height / 2
       }
     }
 
-    function CJ(JJ, ZJ) {
-      const cJ = JJ.getBoundingClientRect(),
-        eJ = ZJ.getBoundingClientRect();
-      return Math.max(cJ.left, eJ.left) < Math.min(cJ.right, eJ.right) && Math.max(cJ.top, eJ.top) < Math.min(cJ.bottom, eJ.bottom)
+    function GX(XX, RX) {
+      const CX = XX.getBoundingClientRect(),
+        fX = RX.getBoundingClientRect();
+      return Math.max(CX.left, fX.left) < Math.min(CX.right, fX.right) && Math.max(CX.top, fX.top) < Math.min(CX.bottom, fX.bottom)
     }
 
-    function tJ(JJ, ZJ, cJ, eJ) {
-      const sJ = JJ.getBoundingClientRect();
-      return ZJ >= sJ.left - eJ && ZJ <= sJ.right + eJ && cJ >= sJ.top - eJ && cJ <= sJ.bottom + eJ
+    function NX(XX, RX, CX, fX) {
+      const aX = XX.getBoundingClientRect();
+      return RX >= aX.left - fX && RX <= aX.right + fX && CX >= aX.top - fX && CX <= aX.bottom + fX
     }
 
-    function gJ(JJ) {
-      (0, sJ.l)("leavecover", JJ)
+    function eX(XX) {
+      (0, aX.n)("leavecover", XX)
     }
-    const pJ = new Set;
+    const bX = new Set;
 
-    function qJ() {
-      pJ.clear()
+    function QX() {
+      bX.clear()
     }
 
-    function jJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gJ;
-      const cJ = JJ.ownerDocument,
-        eJ = cJ.defaultView;
-      if (null === eJ) return () => {};
-      const sJ = (JJ, cJ) => {
-          null === JJ || pJ.has(cJ) || (pJ.add(cJ), ZJ(JJ))
+    function TX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eX;
+      const CX = XX.ownerDocument,
+        fX = CX.defaultView;
+      if (null === fX) return () => {};
+      const aX = (XX, CX) => {
+          null === XX || bX.has(CX) || (bX.add(CX), RX(XX))
         },
-        PJ = ZJ => {
-          const eJ = JJ.isConnected ? RJ(JJ) : null;
-          if (null === eJ) return;
-          const nJ = cJ.elementFromPoint(eJ.x, eJ.y);
-          if (null !== nJ) {
-            const eJ = cJ.getElementById("root");
-            sJ(SJ(nJ, JJ, eJ, ZJ), hJ(nJ, eJ))
+        oX = RX => {
+          const fX = XX.isConnected ? PX(XX) : null;
+          if (null === fX) return;
+          const nX = CX.elementFromPoint(fX.x, fX.y);
+          if (null !== nX) {
+            const fX = CX.getElementById("root");
+            aX(hX(nX, XX, fX, RX), dX(nX, fX))
           }
         };
-      let xJ = null;
-      const FJ = JJ => {
-        xJ = {
-          x: JJ.clientX,
-          y: JJ.clientY
+      let iX = null;
+      const LX = XX => {
+        iX = {
+          x: XX.clientX,
+          y: XX.clientY
         }
       };
-      let iJ = null;
-      const qJ = () => {
-          iJ = setTimeout((() => {
-            iJ = null;
-            const ZJ = cJ.activeElement;
-            if ("IFRAME" !== (null === ZJ || void 0 === ZJ ? void 0 : ZJ.tagName) || !JJ.isConnected) return;
-            const eJ = RJ(JJ),
-              nJ = null !== eJ && tJ(ZJ, eJ.x, eJ.y, 0),
-              PJ = xJ,
-              FJ = null !== PJ && tJ(JJ, PJ.x, PJ.y, WJ);
-            if (CJ(ZJ, JJ) && (nJ || FJ)) {
-              const eJ = cJ.getElementById("root");
-              sJ(SJ(ZJ, JJ, eJ, "blurIframe"), hJ(ZJ, eJ))
+      let cX = null;
+      const QX = () => {
+          cX = setTimeout((() => {
+            cX = null;
+            const RX = CX.activeElement;
+            if ("IFRAME" !== (null === RX || void 0 === RX ? void 0 : RX.tagName) || !XX.isConnected) return;
+            const fX = PX(XX),
+              nX = null !== fX && NX(RX, fX.x, fX.y, 0),
+              oX = iX,
+              LX = null !== oX && NX(XX, oX.x, oX.y, AX);
+            if (GX(RX, XX) && (nX || LX)) {
+              const fX = CX.getElementById("root");
+              aX(hX(RX, XX, fX, "blurIframe"), dX(RX, fX))
             }
           }), 0)
         },
-        jJ = eJ.requestAnimationFrame((() => {
-          PJ("open")
+        TX = fX.requestAnimationFrame((() => {
+          oX("open")
         })),
-        IJ = setTimeout((() => {
-          PJ("recheck")
-        }), nJ);
-      return eJ.addEventListener("pointermove", FJ, {
+        uX = setTimeout((() => {
+          oX("recheck")
+        }), nX);
+      return fX.addEventListener("pointermove", LX, {
         capture: !0,
         passive: !0
-      }), eJ.addEventListener("pointerdown", FJ, {
+      }), fX.addEventListener("pointerdown", LX, {
         capture: !0,
         passive: !0
-      }), eJ.addEventListener("blur", qJ), () => {
-        eJ.cancelAnimationFrame(jJ), clearTimeout(IJ), null !== iJ && clearTimeout(iJ), eJ.removeEventListener("pointermove", FJ, {
+      }), fX.addEventListener("blur", QX), () => {
+        fX.cancelAnimationFrame(TX), clearTimeout(uX), null !== cX && clearTimeout(cX), fX.removeEventListener("pointermove", LX, {
           capture: !0
-        }), eJ.removeEventListener("pointerdown", FJ, {
+        }), fX.removeEventListener("pointerdown", LX, {
           capture: !0
-        }), eJ.removeEventListener("blur", qJ)
+        }), fX.removeEventListener("blur", QX)
       }
     }
 
-    function IJ() {
-      (0, eJ.g)(jJ)
+    function uX() {
+      (0, fX.i)(TX)
     }
   },
-  5576: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      f: () => nJ,
-      g: () => sJ
+  5453: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX,
+      e: () => nX,
+      i: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ() {
-      return eJ
+    function nX() {
+      return fX
     }
 
-    function WJ(JJ) {
-      return "bloxd" === JJ.site && !JJ.isMobileApp && !JJ.isTouchScreen
+    function AX(XX) {
+      return "bloxd" === XX.site && !XX.isMobileApp && !XX.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

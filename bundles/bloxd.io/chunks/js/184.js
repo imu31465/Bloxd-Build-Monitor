@@ -1,507 +1,507 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  10124: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ,
-      h: () => FJ,
-      i: () => hJ,
-      k: () => iJ,
-      l: () => xJ,
-      n: () => RJ
+  10016: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX,
+      e: () => LX,
+      h: () => dX,
+      j: () => cX,
+      k: () => iX,
+      l: () => PX
     });
-    var eJ = cJ(18),
-      sJ = cJ(2178),
-      nJ = cJ(1489),
-      WJ = cJ(1471);
-    const PJ = JJ => {
-        var ZJ, cJ;
-        return (0, WJ.h)() && null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getGlyphForNoaAction(JJ)) && void 0 !== ZJ ? ZJ : null
+    var fX = CX(27),
+      aX = CX(2234),
+      nX = CX(1549),
+      AX = CX(1539);
+    const oX = XX => {
+        var RX, CX;
+        return (0, AX.m)() && null !== (RX = null === (CX = (0, nX.h)()) || void 0 === CX ? void 0 : CX.getGlyphForNoaAction(XX)) && void 0 !== RX ? RX : null
       },
-      xJ = "controllerGlyph:",
-      FJ = JJ => {
-        var ZJ, cJ;
-        return null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getPadGlyphIconName(JJ)) && void 0 !== ZJ ? ZJ : `${xJ}xbox/${JJ}`
+      iX = "controllerGlyph:",
+      LX = XX => {
+        var RX, CX;
+        return null !== (RX = null === (CX = (0, nX.h)()) || void 0 === CX ? void 0 : CX.getPadGlyphIconName(XX)) && void 0 !== RX ? RX : `${iX}xbox/${XX}`
       },
-      iJ = JJ => JJ.startsWith(xJ),
-      hJ = JJ => {
-        var ZJ, cJ;
-        return iJ(JJ) && null !== (ZJ = null === (cJ = (0, nJ.e)()) || void 0 === cJ ? void 0 : cJ.getPadGlyphIconUrl(JJ)) && void 0 !== ZJ ? ZJ : null
+      cX = XX => XX.startsWith(iX),
+      dX = XX => {
+        var RX, CX;
+        return cX(XX) && null !== (RX = null === (CX = (0, nX.h)()) || void 0 === CX ? void 0 : CX.getPadGlyphIconUrl(XX)) && void 0 !== RX ? RX : null
       },
-      SJ = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", WJ.d, sJ.f, sJ.d],
-      RJ = JJ => {
-        const ZJ = SJ.map((ZJ => eJ.j.subscribe(ZJ, JJ)));
+      hX = ["customBindingsChanged", "appManagerUpdated|isTouchScreen", AX.e, aX.d, aX.b],
+      PX = XX => {
+        const RX = hX.map((RX => fX.j.subscribe(RX, XX)));
         return () => {
-          for (const JJ of ZJ) eJ.j.unsubscribe(JJ)
+          for (const XX of RX) fX.j.unsubscribe(XX)
         }
       }
   },
-  43166: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      openCharacterPreview: () => jZ
+  43201: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      openCharacterPreview: () => TR
     });
-    var eJ = cJ(39591),
-      sJ = cJ(2396),
-      nJ = cJ(631),
-      WJ = cJ(38655),
-      PJ = cJ(3200),
-      xJ = cJ(38643),
-      FJ = cJ(41786),
-      iJ = cJ(42033),
-      hJ = cJ(43053),
-      SJ = cJ(38576),
-      RJ = cJ(42198),
-      CJ = cJ(38699),
-      tJ = cJ(42221),
-      gJ = cJ(43109),
-      pJ = cJ(38570),
-      qJ = cJ(43081),
-      jJ = cJ(43073),
-      IJ = cJ(38763),
-      wJ = cJ(40319),
-      LJ = cJ(40730),
-      AJ = cJ(40777),
-      bJ = cJ(40772),
-      EJ = cJ(40738),
-      HJ = cJ(4468),
-      aJ = cJ(39035);
-    const vJ = [0, 1, 0];
-    class zJ {
-      constructor(JJ) {
-        this.node = JJ, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const ZJ of JJ.getChildTransformNodes()) this.nodesByName.set(ZJ.name, ZJ), this.rests.set(ZJ.name, (0, aJ.f)(ZJ))
+    var fX = CX(39622),
+      aX = CX(2458),
+      nX = CX(663),
+      AX = CX(38622),
+      oX = CX(3194),
+      iX = CX(38608),
+      LX = CX(41789),
+      cX = CX(42057),
+      dX = CX(43101),
+      hX = CX(38542),
+      PX = CX(42212),
+      GX = CX(38657),
+      NX = CX(42231),
+      eX = CX(43158),
+      bX = CX(38533),
+      QX = CX(43125),
+      TX = CX(43121),
+      uX = CX(38717),
+      jX = CX(40342),
+      SX = CX(40760),
+      zX = CX(40795),
+      WX = CX(40789),
+      ZX = CX(40763),
+      JX = CX(4389),
+      pX = CX(39025);
+    const BX = [0, 1, 0];
+    class VX {
+      constructor(XX) {
+        this.node = XX, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const RX of XX.getChildTransformNodes()) this.nodesByName.set(RX.name, RX), this.rests.set(RX.name, (0, pX.k)(RX))
       }
-      play(JJ, ZJ) {
-        const cJ = this.clip(JJ);
-        cJ && (cJ.pose.pose(ZJ), (0, aJ.j)(cJ.pose, cJ.nodes))
+      play(XX, RX) {
+        const CX = this.clip(XX);
+        CX && (CX.pose.pose(RX), (0, pX.q)(CX.pose, CX.nodes))
       }
-      clip(JJ) {
-        let ZJ = this.clips.get(JJ);
-        if (void 0 === ZJ) {
-          const cJ = (0, aJ.h)(JJ, (JJ => {
-            var ZJ;
-            return null !== (ZJ = this.rests.get(JJ)) && void 0 !== ZJ ? ZJ : null
+      clip(XX) {
+        let RX = this.clips.get(XX);
+        if (void 0 === RX) {
+          const CX = (0, pX.l)(XX, (XX => {
+            var RX;
+            return null !== (RX = this.rests.get(XX)) && void 0 !== RX ? RX : null
           }));
-          ZJ = cJ && {
-            pose: cJ,
-            nodes: cJ.boneNames.map((JJ => this.nodesByName.get(JJ)))
-          }, this.clips.set(JJ, ZJ)
+          RX = CX && {
+            pose: CX,
+            nodes: CX.boneNames.map((XX => this.nodesByName.get(XX)))
+          }, this.clips.set(XX, RX)
         }
-        return ZJ
+        return RX
       }
     }
 
-    function QJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new SJ.Jt(JJ[0] * ZJ, JJ[1] * ZJ, JJ[2] * ZJ)
+    function MX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new hX.tG(XX[0] * RX, XX[1] * RX, XX[2] * RX)
     }
-    class VJ {
-      constructor(JJ, ZJ) {
-        this.hg = JJ, this.scale = ZJ, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class UX {
+      constructor(XX, RX) {
+        this.fe = XX, this.scale = RX, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(JJ) {
-        var ZJ;
-        this.petName = JJ, null === (ZJ = this.shownPet) || void 0 === ZJ || ZJ.node.Xw(!1), this.shownPet = null;
-        const cJ = (0, LJ.i)(JJ);
-        if (!cJ) return;
-        let eJ;
+      async setPet(XX) {
+        var RX;
+        this.petName = XX, null === (RX = this.shownPet) || void 0 === RX || RX.node.OW(!1), this.shownPet = null;
+        const CX = (0, SX.g)(XX);
+        if (!CX) return;
+        let fX;
         try {
-          eJ = await this.petNode(cJ.model)
+          fX = await this.petNode(CX.model)
         } catch {
           return
         }
-        this.petName === JJ && (eJ.node.Xw(!0), this.shownPet = eJ)
+        this.petName === XX && (fX.node.OW(!0), this.shownPet = fX)
       }
-      setAura(JJ) {
-        const ZJ = (0, LJ.f)(JJ);
-        return JJ === this.auraName && ZJ === this.auraTuning || (this.auraName = JJ, this.auraTuning = ZJ, this.auraDrawn = this.showAura(JJ, ZJ)), this.auraDrawn
+      setAura(XX) {
+        const RX = (0, SX.f)(XX);
+        return XX === this.auraName && RX === this.auraTuning || (this.auraName = XX, this.auraTuning = RX, this.auraDrawn = this.showAura(XX, RX)), this.auraDrawn
       }
-      async showAura(JJ, ZJ) {
-        var cJ, eJ, sJ;
-        const nJ = ++this.auraSeq;
-        if (null === (cJ = this.aura) || void 0 === cJ || cJ.dispose(!1), this.aura = null, !ZJ) return;
-        const WJ = await (0, wJ.d)().catch((ZJ => (console.error(`Couldn't load the preview's particles for ${JJ}:`, ZJ), null)));
-        if (!WJ || nJ !== this.auraSeq) return;
+      async showAura(XX, RX) {
+        var CX, fX, aX;
+        const nX = ++this.auraSeq;
+        if (null === (CX = this.aura) || void 0 === CX || CX.dispose(!1), this.aura = null, !RX) return;
+        const AX = await (0, jX.g)().catch((RX => (console.error(`Couldn't load the preview's particles for ${XX}:`, RX), null)));
+        if (!AX || nX !== this.auraSeq) return;
         const {
-          scale: PJ
+          scale: oX
         } = this, {
-          opts: xJ,
-          half: FJ
-        } = (0, bJ.c)(ZJ), iJ = WJ(this.hg, `aura|${JJ}`, xJ.tS), hJ = this.particleTexture(ZJ.particles.texture);
-        iJ.texture = hJ, (0, EJ.b)(iJ, {
-          ...xJ,
-          minSize: xJ.minSize * PJ,
-          maxSize: xJ.maxSize * PJ,
-          minEmitPower: xJ.minEmitPower * PJ,
-          maxEmitPower: xJ.maxEmitPower * PJ,
-          gravity: xJ.gravity && [xJ.gravity[0] * PJ, xJ.gravity[1] * PJ, xJ.gravity[2] * PJ]
-        }), iJ.emitRate = xJ.emitRate, iJ.createBoxEmitter(QJ(null !== (eJ = xJ.dir1) && void 0 !== eJ ? eJ : vJ), QJ(null !== (sJ = xJ.dir2) && void 0 !== sJ ? sJ : vJ), QJ(FJ, -PJ), QJ(FJ, PJ));
-        const [RJ, CJ, tJ] = ZJ.offset;
-        iJ.emitter = new SJ.Jt(RJ * PJ, (CJ - 1) * PJ, tJ * PJ), iJ.start(), this.aura = iJ;
-        const gJ = hJ.mirror;
-        gJ.isReady() || gJ.loadingError || await new Promise((ZJ => {
-          gJ.onLoadObservable.addOnce((() => {
-            ZJ()
-          })), gJ.getInternalTexture().onErrorObservable.addOnce((cJ => {
+          opts: iX,
+          half: LX
+        } = (0, WX.e)(RX), cX = AX(this.fe, `aura|${XX}`, iX.dh), dX = this.particleTexture(RX.particles.texture);
+        cX.texture = dX, (0, ZX.c)(cX, {
+          ...iX,
+          minSize: iX.minSize * oX,
+          maxSize: iX.maxSize * oX,
+          minEmitPower: iX.minEmitPower * oX,
+          maxEmitPower: iX.maxEmitPower * oX,
+          gravity: iX.gravity && [iX.gravity[0] * oX, iX.gravity[1] * oX, iX.gravity[2] * oX]
+        }), cX.emitRate = iX.emitRate, cX.createBoxEmitter(MX(null !== (fX = iX.dir1) && void 0 !== fX ? fX : BX), MX(null !== (aX = iX.dir2) && void 0 !== aX ? aX : BX), MX(LX, -oX), MX(LX, oX));
+        const [PX, GX, NX] = RX.offset;
+        cX.emitter = new hX.tG(PX * oX, (GX - 1) * oX, NX * oX), cX.start(), this.aura = cX;
+        const eX = dX.mirror;
+        eX.isReady() || eX.loadingError || await new Promise((RX => {
+          eX.onLoadObservable.addOnce((() => {
+            RX()
+          })), eX.getInternalTexture().onErrorObservable.addOnce((CX => {
             let {
-              message: eJ
-            } = cJ;
-            console.error(`Preview aura ${JJ}'s texture failed to load: ${eJ}`), ZJ()
+              message: fX
+            } = CX;
+            console.error(`Preview aura ${XX}'s texture failed to load: ${fX}`), RX()
           }))
         }))
       }
-      writePose(JJ) {
-        var ZJ;
+      writePose(XX) {
+        var RX;
         if (!this.shownPet) return;
-        const cJ = (0, LJ.i)(this.petName),
+        const CX = (0, SX.g)(this.petName),
           {
-            scale: eJ
+            scale: fX
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, cJ);
-        const [sJ, nJ, WJ] = cJ.followOffset, {
-          node: PJ
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, CX);
+        const [aX, nX, AX] = CX.followOffset, {
+          node: oX
         } = this.shownPet;
-        PJ.position.set(sJ * eJ, (nJ + (0, AJ.e)(cJ, JJ) - 1) * eJ, WJ * eJ), PJ.rotation.y = cJ.yawOffset, PJ.Nh.eJJ(cJ.scale * eJ), null !== (ZJ = cJ.clips) && void 0 !== ZJ && ZJ.fly && this.shownPet.play(cJ.clips.fly, JJ)
+        oX.position.set(aX * fX, (nX + (0, zX.e)(CX, XX) - 1) * fX, AX * fX), oX.rotation.y = CX.yawOffset, oX.qd.v_(CX.scale * fX), null !== (RX = CX.clips) && void 0 !== RX && RX.fly && this.shownPet.play(CX.clips.fly, XX)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(JJ, ZJ) {
-        var cJ, eJ, sJ;
+      writeIsolatedPose(XX, RX) {
+        var CX, fX, aX;
         const {
-          node: nJ
-        } = JJ;
-        nJ.position.eJJ(0), nJ.rotation.y = ZJ.yawOffset, nJ.Nh.eJJ(1);
-        const WJ = null !== (cJ = null === (eJ = ZJ.clips) || void 0 === eJ ? void 0 : eJ.perch) && void 0 !== cJ ? cJ : null === (sJ = ZJ.clips) || void 0 === sJ ? void 0 : sJ.fly;
-        WJ && JJ.play(WJ, 0);
+          node: nX
+        } = XX;
+        nX.position.v_(0), nX.rotation.y = RX.yawOffset, nX.qd.v_(1);
+        const AX = null !== (CX = null === (fX = RX.clips) || void 0 === fX ? void 0 : fX.perch) && void 0 !== CX ? CX : null === (aX = RX.clips) || void 0 === aX ? void 0 : aX.fly;
+        AX && XX.play(AX, 0);
         const {
-          min: PJ,
-          max: xJ
-        } = nJ.getHierarchyBoundingVectors(!0), FJ = 2 * this.scale / (xJ.y - PJ.y);
-        nJ.Nh.eJJ(FJ), nJ.position.set(-(PJ.x + xJ.x) / 2 * FJ, -(PJ.y + xJ.y) / 2 * FJ, -(PJ.z + xJ.z) / 2 * FJ)
+          min: oX,
+          max: iX
+        } = nX.getHierarchyBoundingVectors(!0), LX = 2 * this.scale / (iX.y - oX.y);
+        nX.qd.v_(LX), nX.position.set(-(oX.x + iX.x) / 2 * LX, -(oX.y + iX.y) / 2 * LX, -(oX.z + iX.z) / 2 * LX)
       }
-      petNode(JJ) {
-        let ZJ = this.petNodes.get(JJ);
-        return ZJ || (ZJ = (0, qJ.e)(this.hg, JJ, void 0, {
+      petNode(XX) {
+        let RX = this.petNodes.get(XX);
+        return RX || (RX = (0, QX.e)(this.fe, XX, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((ZJ => {
-          const cJ = new jJ.c(`pet|${JJ}`, this.hg);
-          cJ.Xw(!1);
-          for (const JJ of ZJ.rootNodes) JJ.parent = cJ, (0, qJ.h)(JJ, !0);
-          return new zJ(cJ)
-        }), (ZJ => {
-          throw this.petNodes.delete(JJ), console.error(`Failed to load preview pet ${JJ}:`, ZJ), ZJ
-        })), this.petNodes.set(JJ, ZJ)), ZJ
+        }).then((RX => {
+          const CX = new TX.b(`pet|${XX}`, this.fe);
+          CX.OW(!1);
+          for (const XX of RX.rootNodes) XX.parent = CX, (0, QX.l)(XX, !0);
+          return new VX(CX)
+        }), (RX => {
+          throw this.petNodes.delete(XX), console.error(`Failed to load preview pet ${XX}:`, RX), RX
+        })), this.petNodes.set(XX, RX)), RX
       }
-      particleTexture(JJ) {
-        let ZJ = this.particleTextures.get(JJ);
-        return ZJ || (ZJ = (0, IJ.s)(this.hg, (0, HJ.h)(JJ)), this.particleTextures.set(JJ, ZJ)), ZJ
+      particleTexture(XX) {
+        let RX = this.particleTextures.get(XX);
+        return RX || (RX = (0, uX.m)(this.fe, (0, JX.f)(XX)), this.particleTextures.set(XX, RX)), RX
       }
     }
-    var GJ = cJ(42366),
-      kJ = cJ(42377),
-      dJ = cJ(42397);
+    var FX = CX(42381),
+      xX = CX(42393),
+      yX = CX(42405);
 
-    function MJ(JJ) {
-      const ZJ = [],
-        cJ = [],
-        eJ = [],
-        sJ = [],
-        nJ = void 0 !== JJ.width ? JJ.width : void 0 !== JJ.size ? JJ.size : 1,
-        WJ = void 0 !== JJ.height ? JJ.height : void 0 !== JJ.size ? JJ.size : 1,
-        PJ = 0 === JJ.sideOrientation ? 0 : JJ.sideOrientation || kJ.b.DEFAULTSIDE,
-        xJ = nJ / 2,
-        FJ = WJ / 2;
-      cJ.push(-xJ, -FJ, 0), eJ.push(0, 0, -1), sJ.push(0, dJ.e ? 1 : 0), cJ.push(xJ, -FJ, 0), eJ.push(0, 0, -1), sJ.push(1, dJ.e ? 1 : 0), cJ.push(xJ, FJ, 0), eJ.push(0, 0, -1), sJ.push(1, dJ.e ? 0 : 1), cJ.push(-xJ, FJ, 0), eJ.push(0, 0, -1), sJ.push(0, dJ.e ? 0 : 1), ZJ.push(0), ZJ.push(1), ZJ.push(2), ZJ.push(0), ZJ.push(2), ZJ.push(3), kJ.b._ComputeSides(PJ, cJ, ZJ, eJ, sJ, JJ.frontUVs, JJ.backUVs);
-      const iJ = new kJ.b;
-      return iJ.indices = ZJ, iJ.positions = cJ, iJ.normals = eJ, iJ.uvs = sJ, iJ
+    function kX(XX) {
+      const RX = [],
+        CX = [],
+        fX = [],
+        aX = [],
+        nX = void 0 !== XX.width ? XX.width : void 0 !== XX.size ? XX.size : 1,
+        AX = void 0 !== XX.height ? XX.height : void 0 !== XX.size ? XX.size : 1,
+        oX = 0 === XX.sideOrientation ? 0 : XX.sideOrientation || xX.b.DEFAULTSIDE,
+        iX = nX / 2,
+        LX = AX / 2;
+      CX.push(-iX, -LX, 0), fX.push(0, 0, -1), aX.push(0, yX.b ? 1 : 0), CX.push(iX, -LX, 0), fX.push(0, 0, -1), aX.push(1, yX.b ? 1 : 0), CX.push(iX, LX, 0), fX.push(0, 0, -1), aX.push(1, yX.b ? 0 : 1), CX.push(-iX, LX, 0), fX.push(0, 0, -1), aX.push(0, yX.b ? 0 : 1), RX.push(0), RX.push(1), RX.push(2), RX.push(0), RX.push(2), RX.push(3), xX.b._ComputeSides(oX, CX, RX, fX, aX, XX.frontUVs, XX.backUVs);
+      const cX = new xX.b;
+      return cX.indices = RX, cX.positions = CX, cX.normals = fX, cX.uvs = aX, cX
     }
 
-    function YJ(JJ) {
-      let ZJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const eJ = new GJ.b(JJ, cJ);
-      ZJ.sideOrientation = GJ.b._GetDefaultSideOrientation(ZJ.sideOrientation), eJ._originalBuilderSideOrientation = ZJ.sideOrientation;
-      return MJ(ZJ).applyToMesh(eJ, ZJ.updatable), ZJ.sourcePlane && (eJ.translate(ZJ.sourcePlane.normal, -ZJ.sourcePlane.d), eJ.setDirection(ZJ.sourcePlane.normal.scale(-1))), eJ
+    function mX(XX) {
+      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const fX = new FX.e(XX, CX);
+      RX.sideOrientation = FX.e._GetDefaultSideOrientation(RX.sideOrientation), fX._originalBuilderSideOrientation = RX.sideOrientation;
+      return kX(RX).applyToMesh(fX, RX.updatable), RX.sourcePlane && (fX.translate(RX.sourcePlane.normal, -RX.sourcePlane.d), fX.setDirection(RX.sourcePlane.normal.scale(-1))), fX
     }
-    let uJ = !1;
-    uJ || (uJ = !0, kJ.b.CreatePlane = MJ, GJ.b.CreatePlane = (JJ, ZJ, cJ, eJ, sJ) => YJ(JJ, {
-      size: ZJ,
-      width: ZJ,
-      height: ZJ,
-      sideOrientation: sJ,
-      updatable: eJ
-    }, cJ));
-    var OJ = cJ(43158),
-      KJ = cJ(43146),
-      lJ = cJ(37665),
-      NJ = cJ(37679),
-      yJ = cJ(37758),
-      DJ = cJ(40449),
-      BJ = cJ(40462),
-      rJ = cJ(40454);
-    class mJ {
-      constructor(JJ, ZJ) {
-        this.scale = ZJ, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new OJ.d("previewNametag", this.canvas, JJ, !1, gJ.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0;
-        const cJ = new tJ.StandardMaterial("previewNametag", JJ);
-        cJ.diffuseTexture = this.texture, cJ.useAlphaFromDiffuseTexture = !0, cJ.emissiveColor = CJ.Color3.White(), cJ.disableLighting = !0, this.plane = YJ("previewNametag", {
+    let vX = !1;
+    vX || (vX = !0, xX.b.CreatePlane = kX, FX.e.CreatePlane = (XX, RX, CX, fX, aX) => mX(XX, {
+      size: RX,
+      width: RX,
+      height: RX,
+      sideOrientation: aX,
+      updatable: fX
+    }, CX));
+    var KX = CX(43194),
+      qX = CX(43186),
+      lX = CX(37634),
+      YX = CX(37655),
+      DX = CX(37726),
+      IX = CX(40459),
+      wX = CX(40479),
+      HX = CX(40465);
+    class sX {
+      constructor(XX, RX) {
+        this.scale = RX, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new KX.d("previewNametag", this.canvas, XX, !1, eX.d.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const CX = new NX.StandardMaterial("previewNametag", XX);
+        CX.diffuseTexture = this.texture, CX.useAlphaFromDiffuseTexture = !0, CX.emissiveColor = GX.Color3.White(), CX.disableLighting = !0, this.plane = mX("previewNametag", {
           size: 1
-        }, JJ), this.plane.material = cJ, this.plane.billboardMode = KJ.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = rJ.c, this.plane.Rg = !1, this.plane.Xw(!1)
+        }, XX), this.plane.material = CX, this.plane.billboardMode = qX.d.BILLBOARDMODE_ALL, this.plane.renderingGroupId = HX.d, this.plane.ne = !1, this.plane.OW(!1)
       }
-      set(JJ) {
-        var ZJ;
-        if (JJ !== this.shown) {
-          if (this.shown = JJ, null === (ZJ = this.stopRedrawing) || void 0 === ZJ || ZJ.call(this), this.stopRedrawing = null, null === JJ || void 0 === JJ || !JJ.name) return this.heightPx = 0, void this.plane.Xw(!1);
-          yJ.i.untilLoadedFor(JJ.name).then((() => {
-            this.shown === JJ && (this.draw(JJ), this.stopRedrawing = (0, yJ.f)((() => {
-              this.draw(JJ)
+      set(XX) {
+        var RX;
+        if (XX !== this.shown) {
+          if (this.shown = XX, null === (RX = this.stopRedrawing) || void 0 === RX || RX.call(this), this.stopRedrawing = null, null === XX || void 0 === XX || !XX.name) return this.heightPx = 0, void this.plane.OW(!1);
+          DX.m.untilLoadedFor(XX.name).then((() => {
+            this.shown === XX && (this.draw(XX), this.stopRedrawing = (0, DX.i)((() => {
+              this.draw(XX)
             })))
           }))
         }
       }
-      update(JJ) {
+      update(XX) {
         if (0 === this.heightPx) return;
-        const ZJ = -this.scale,
-          cJ = BJ.b * this.scale + ZJ,
-          eJ = JJ.position,
-          sJ = Math.hypot(eJ.x, eJ.y - cJ, eJ.z) / this.scale,
-          nJ = 2 * sJ * Math.tan(JJ.fov / 2) * JJ.TC().getAspectRatio(JJ),
-          WJ = Math.min((0, BJ.d)(sJ), .9 * nJ / (DJ.d.TEXT_PLANE_RATIO * this.widthPx)),
-          PJ = WJ * DJ.d.TEXT_PLANE_RATIO * this.heightPx;
-        this.plane.position.set(0, ZJ + (BJ.b + .5 * PJ - .05) * this.scale, 0);
-        const xJ = WJ * DJ.d.TEXT_PLANE_RATIO * this.scale;
-        this.plane.Nh.set(xJ * this.widthPx, xJ * this.heightPx, 1)
+        const RX = -this.scale,
+          CX = wX.d * this.scale + RX,
+          fX = XX.position,
+          aX = Math.hypot(fX.x, fX.y - CX, fX.z) / this.scale,
+          nX = 2 * aX * Math.tan(XX.fov / 2) * XX.gG().getAspectRatio(XX),
+          AX = Math.min((0, wX.g)(aX), .9 * nX / (IX.f.TEXT_PLANE_RATIO * this.widthPx)),
+          oX = AX * IX.f.TEXT_PLANE_RATIO * this.heightPx;
+        this.plane.position.set(0, RX + (wX.d + .5 * oX - .05) * this.scale, 0);
+        const iX = AX * IX.f.TEXT_PLANE_RATIO * this.scale;
+        this.plane.qd.set(iX * this.widthPx, iX * this.heightPx, 1)
       }
-      draw(JJ) {
-        const ZJ = (0, lJ.b)(this.canvas),
-          cJ = (0, NJ.c)({
-            name: JJ.name,
-            ranks: JJ.ranks,
-            colour: JJ.nameColour,
+      draw(XX) {
+        const RX = (0, lX.b)(this.canvas),
+          CX = (0, YX.c)({
+            name: XX.name,
+            ranks: XX.ranks,
+            colour: XX.nameColour,
             mesh: !0
-          }, ZJ, yJ.n);
-        if (null === cJ) return this.heightPx = 0, void this.plane.Xw(!1);
-        this.texture.scaleTo(Math.ceil(2 * cJ.width), Math.ceil(2 * cJ.height)), ZJ.scale(2, 2), cJ.draw(ZJ), this.texture.update(), this.widthPx = cJ.width, this.heightPx = cJ.height, this.plane.Xw(!0)
+          }, RX, DX.u);
+        if (null === CX) return this.heightPx = 0, void this.plane.OW(!1);
+        this.texture.scaleTo(Math.ceil(2 * CX.width), Math.ceil(2 * CX.height)), RX.scale(2, 2), CX.draw(RX), this.texture.update(), this.widthPx = CX.width, this.heightPx = CX.height, this.plane.OW(!0)
       }
     }
-    var fJ = cJ(38668),
-      XJ = (cJ(43084), cJ(42458), cJ(43089), cJ(35516)),
-      UJ = cJ(37647),
-      TJ = cJ(43174);
-    let oJ, JZ, ZZ, cZ, eZ, sZ, nZ, WZ, PZ, xZ, FZ, iZ;
-    const hZ = document.createElement("canvas");
-    async function SZ() {
-      await new Promise((JJ => {
+    var OX = CX(38629),
+      gX = (CX(43131), CX(42455), CX(43137), CX(35543)),
+      EX = CX(37626),
+      tX = CX(43209);
+    let rX, XR, RR, CR, fR, aR, nR, AR, oR, iR, LR, cR;
+    const dR = document.createElement("canvas");
+    async function hR() {
+      await new Promise((XX => {
         setTimeout((() => {
-          JJ()
+          XX()
         }), 100)
       }))
     }
-    hZ.classList.add("CharCustomisationPreviewCanvas");
-    const RZ = {};
+    dR.classList.add("CharCustomisationPreviewCanvas");
+    const PR = {};
 
-    function CZ(JJ, ZJ) {
-      if (!cZ) return;
-      const WJ = (0, sJ.e)();
-      if (WJ.oV(!1), eJ.b.Player.meshApi.updatePlayerCosmetic(WJ.Yk, nZ, JJ, ZJ, !0), "cape" === JJ)
-        if (ZJ === nJ.f) eZ.Xw(!1);
+    function GR(XX, RX) {
+      if (!CR) return;
+      const AX = (0, aX.f)();
+      if (AX.tV(!1), fX.c.Player.meshApi.updatePlayerCosmetic(AX.kF, nR, XX, RX, !0), "cape" === XX)
+        if (RX === nX.e) fR.OW(!1);
         else {
-          eZ.Xw(!0);
-          eZ.material.diffuseTexture = new gJ.d(cJ(40393)(`./cape_${ZJ}.png`), eZ.rM(), {
+          fR.OW(!0);
+          fR.material.diffuseTexture = new eX.d(CX(40413)(`./cape_${RX}.png`), fR.Bx(), {
             invertY: !1,
-            samplingMode: gJ.d.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: eX.d.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "pet" === JJ ? RZ.pet = xZ.setPet(ZJ) : "aura" === JJ ? RZ.aura = xZ.setAura(ZJ) : RZ[JJ] = PZ.update(JJ, ZJ)
+      "pet" === XX ? PR.pet = iR.setPet(RX) : "aura" === XX ? PR.aura = iR.setAura(RX) : PR[XX] = oR.update(XX, RX)
     }
 
-    function tZ(JJ, ZJ) {
-      const [cJ, eJ] = (0, UJ.d)(JJ, ZJ, window.devicePixelRatio);
-      oJ.setSize(Math.max(cJ, Math.floor(JJ)), Math.max(eJ, Math.floor(ZJ)))
+    function NR(XX, RX) {
+      const [CX, fX] = (0, EX.c)(XX, RX, window.devicePixelRatio);
+      rX.setSize(Math.max(CX, Math.floor(XX)), Math.max(fX, Math.floor(RX)))
     }
-    let gZ = 0;
-    class pZ {
-      constructor(JJ, ZJ) {
-        var cJ;
-        this.framing = ZJ, this.ready = iZ, this.dev = {
-          canvas: () => hZ,
-          captureFrame: JJ => (0, TJ.b)((() => this.closed ? null : hZ), (JJ => {
-            const ZJ = ZZ.onAfterRenderObservable.addOnce(JJ);
+    let eR = 0;
+    class bR {
+      constructor(XX, RX) {
+        var CX;
+        this.framing = RX, this.ready = cR, this.dev = {
+          canvas: () => dR,
+          captureFrame: XX => (0, tX.e)((() => this.closed ? null : dR), (XX => {
+            const RX = RR.onAfterRenderObservable.addOnce(XX);
             return () => {
-              ZZ.onAfterRenderObservable.remove(ZJ)
+              RR.onAfterRenderObservable.remove(RX)
             }
-          }), JJ),
-          isolateHead(JJ) {
-            const ZJ = sZ.getNodeNames(nZ);
-            for (let cJ = 0; cJ < ZJ.length; cJ++) "HeadMesh" !== ZJ[cJ] && "__root__" !== ZJ[cJ] && "TorsoNode" !== ZJ[cJ] && sZ.setNodeEnabled(nZ, cJ, !1);
-            if (JJ) {
-              const JJ = sZ.getNamedNode(nZ, "HeadMesh");
-              sZ.setNodeDisableColorWrite(nZ, JJ, !0, (JJ => {
-                const ZJ = new tJ.StandardMaterial(`${JJ.name}_depthOnly`, JJ.rM());
-                return ZJ.disableColorWrite = !0, ZJ
+          }), XX),
+          isolateHead(XX) {
+            const RX = aR.getNodeNames(nR);
+            for (let CX = 0; CX < RX.length; CX++) "HeadMesh" !== RX[CX] && "__root__" !== RX[CX] && "TorsoNode" !== RX[CX] && aR.setNodeEnabled(nR, CX, !1);
+            if (XX) {
+              const XX = aR.getNamedNode(nR, "HeadMesh");
+              aR.setNodeDisableColorWrite(nR, XX, !0, (XX => {
+                const RX = new NX.StandardMaterial(`${XX.name}_depthOnly`, XX.Bx());
+                return RX.disableColorWrite = !0, RX
               }))
             }
-            sZ.setPosition(nZ, 0, -12, 0), FZ.set(null), CZ("pet", "pet_none"), CZ("aura", "aura_none")
+            aR.setPosition(nR, 0, -12, 0), LR.set(null), GR("pet", "pet_none"), GR("aura", "aura_none")
           },
           isolatePet() {
-            const JJ = sZ.getNodeNames(nZ).length;
-            for (let ZJ = 0; ZJ < JJ; ZJ++) sZ.setNodeEnabled(nZ, ZJ, !1);
-            eZ.Xw(!1), CZ("aura", "aura_none"), FZ.set(null), xZ.isolatePet()
+            const XX = aR.getNodeNames(nR).length;
+            for (let RX = 0; RX < XX; RX++) aR.setNodeEnabled(nR, RX, !1);
+            fR.OW(!1), GR("aura", "aura_none"), LR.set(null), iR.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (cJ = FZ) || void 0 === cJ || cJ.set(null);
-        const eJ = JJ.getBoundingClientRect();
-        tZ(eJ.width, eJ.height), gZ++, oJ.stopRenderLoop(), oJ.runRenderLoop((() => {
-          var JJ, ZJ, cJ, eJ;
-          null === (JJ = WZ) || void 0 === JJ || JJ.render(oJ.getDeltaTime());
-          const sJ = performance.now() / 1e3;
-          null === (ZJ = PZ) || void 0 === ZJ || ZJ.writePoses(sJ), null === (cJ = xZ) || void 0 === cJ || cJ.writePose(sJ), null === (eJ = FZ) || void 0 === eJ || eJ.update(JZ), ZZ.render()
+        }, this.closed = !1, this.resetCamera(), null === (CX = LR) || void 0 === CX || CX.set(null);
+        const fX = XX.getBoundingClientRect();
+        NR(fX.width, fX.height), eR++, rX.stopRenderLoop(), rX.runRenderLoop((() => {
+          var XX, RX, CX, fX;
+          null === (XX = AR) || void 0 === XX || XX.render(rX.getDeltaTime());
+          const aX = performance.now() / 1e3;
+          null === (RX = oR) || void 0 === RX || RX.writePoses(aX), null === (CX = iR) || void 0 === CX || CX.writePose(aX), null === (fX = LR) || void 0 === fX || fX.update(XR), RR.render()
         }))
       }
       isReady() {
-        return !!cZ
+        return !!CR
       }
-      setCosmetic(JJ, ZJ) {
-        CZ(JJ, ZJ)
+      setCosmetic(XX, RX) {
+        GR(XX, RX)
       }
-      setNametag(JJ) {
-        var ZJ;
-        null === (ZJ = FZ) || void 0 === ZJ || ZJ.set(JJ)
+      setNametag(XX) {
+        var RX;
+        null === (RX = LR) || void 0 === RX || RX.set(XX)
       }
-      playEmote(JJ) {
-        if (!WZ) return;
-        if (!JJ) return void WZ.stopAnimation(xJ.c.Emote);
-        const ZJ = (0, WJ.i)((0, PJ.f)(JJ).animation);
-        WZ.startAnimation(ZJ, xJ.c.Emote, 0, PJ.d)
+      playEmote(XX) {
+        if (!AR) return;
+        if (!XX) return void AR.stopAnimation(iX.h.Emote);
+        const RX = (0, AX.f)((0, oX.h)(XX).animation);
+        AR.startAnimation(RX, iX.h.Emote, 0, oX.c)
       }
-      async untilDrawn(JJ) {
-        if (await SZ(), "cape" === JJ && eZ) {
-          const JJ = eZ.material,
-            ZJ = null === JJ || void 0 === JJ ? void 0 : JJ.diffuseTexture;
-          ZJ && !ZJ.isReady() && (await new Promise((JJ => {
-            ZJ.onLoadObservable.addOnce((() => {
-              JJ()
+      async untilDrawn(XX) {
+        if (await hR(), "cape" === XX && fR) {
+          const XX = fR.material,
+            RX = null === XX || void 0 === XX ? void 0 : XX.diffuseTexture;
+          RX && !RX.isReady() && (await new Promise((XX => {
+            RX.onLoadObservable.addOnce((() => {
+              XX()
             }))
-          })), await SZ())
+          })), await hR())
         }
-        RZ[JJ] && (await RZ[JJ], await SZ()), await ZZ.whenReadyAsync(), await new Promise((JJ => {
-          ZZ.onAfterRenderObservable.addOnce((() => {
-            JJ()
+        PR[XX] && (await PR[XX], await hR()), await RR.whenReadyAsync(), await new Promise((XX => {
+          RR.onAfterRenderObservable.addOnce((() => {
+            XX()
           }))
         }))
       }
-      setOrbit(JJ) {
-        qZ(JJ)
+      setOrbit(XX) {
+        QR(XX)
       }
       resetCamera() {
-        JZ.inertialAlphaOffset = 0, JZ.inertialBetaOffset = 0, JZ.inertialRadiusOffset = 0, qZ(XJ.b[this.framing])
+        XR.inertialAlphaOffset = 0, XR.inertialBetaOffset = 0, XR.inertialRadiusOffset = 0, QR(gX.b[this.framing])
       }
-      resize(JJ, ZJ) {
-        tZ(JJ, ZJ)
+      resize(XX, RX) {
+        NR(XX, RX)
       }
       close() {
-        var JJ;
-        this.closed || (this.closed = !0, gZ--, 0 === gZ && (oJ.stopRenderLoop(), null === (JJ = FZ) || void 0 === JJ || JJ.set(null)))
+        var XX;
+        this.closed || (this.closed = !0, eR--, 0 === eR && (rX.stopRenderLoop(), null === (XX = LR) || void 0 === XX || XX.set(null)))
       }
     }
 
-    function qZ(JJ) {
+    function QR(XX) {
       let {
-        yaw: ZJ,
-        pitch: cJ,
-        radius: eJ,
-        target: sJ
-      } = JJ;
-      JZ.alpha = ZJ, JZ.beta = cJ, eJ && (JZ.radius = eJ), sJ && JZ.target.set(sJ[0], sJ[1], sJ[2])
+        yaw: RX,
+        pitch: CX,
+        radius: fX,
+        target: aX
+      } = XX;
+      XR.alpha = RX, XR.beta = CX, fX && (XR.radius = fX), aX && XR.target.set(aX[0], aX[1], aX[2])
     }
 
-    function jZ(JJ, ZJ) {
-      return JJ.appendChild(hZ), oJ || function() {
-        oJ = new FJ.d(hZ, !0, {
+    function TR(XX, RX) {
+      return XX.appendChild(dR), rX || function() {
+        rX = new LX.c(dR, !0, {
           preserveDrawingBuffer: !0
         });
-        const JJ = (0, sJ.e)();
-        oJ.YeJ = JJ.Dh.engine.YeJ, ZZ = new iJ.c(oJ), ZZ.clearColor = new CJ.b(0, 0, 0, 0), ZZ.ambientColor = new CJ.Color3(1, 1, 1), JZ = new hJ.d("Cp", 0, 0, 1, SJ.Jt.Zero(), ZZ), JZ.attachControl(hZ, !0), JZ.panningSensibility = 0, iZ = (0, eJ.p)("Player", ZZ, !0).then((ZJ => {
-          cZ = ZJ.meshApi, eZ = ZJ.capeMesh, sZ = JJ.Dh.ZY;
-          const cJ = 8.33;
-          nZ = (0, eJ.j)("Player", cJ, !0, !0), sZ.setPosition(nZ, 0, -8.33, 0);
-          const sJ = sZ.getNamedNode(nZ, "BodyMesh");
-          sZ.attachTransformNode(eZ, nZ, sJ), sZ.set(nZ, "aOpacity", 1), sZ.LO(nZ, "aOpacity", 1), PZ = new qJ.b(ZZ, sZ, nZ), xZ = new VJ(ZZ, cJ), FZ = new mJ(ZZ, cJ), WZ = new pJ.AnimatorState, WZ.mS = JJ, WZ.thinInstMgr = sZ, WZ.FY = nZ, WZ.FeJ = sZ.weJ(nZ, 0), WZ.modelLifeformType = "Player", WZ.nodeNameAliases = (0, fJ.d)("Player").nodeNameAliases;
-          const nJ = eZ.TY().boundingBox;
-          eZ.position.y = ((24 - nJ.maximum.y + nJ.minimum.y) / 2 - 1 / 32) / cJ, eZ.position.z = -1 / cJ, eZ.rotationQuaternion = null;
-          const WJ = Math.PI / 18,
-            PJ = nJ.maximum.y / cJ;
-          eZ.rotation.x = WJ;
-          const xJ = Math.cos(WJ),
-            FJ = Math.sin(WJ);
-          eZ.position.y += PJ * (1 - xJ) + 0 * FJ, eZ.position.z -= PJ * FJ + 0 * (1 - xJ);
-          const iJ = new tJ.StandardMaterial("capeMaterial", eZ.rM());
-          eZ.material = iJ;
-          const hJ = new CJ.Color3(1, 1, 1);
-          iJ.diffuseColor = new CJ.Color3, iJ.specularColor = new CJ.Color3, iJ.emissiveColor = new CJ.Color3, iJ.ambientColor = new CJ.Color3, hJ.scaleToRef(.43, iJ.diffuseColor), hJ.scaleToRef(1.75, iJ.ambientColor), iJ.freeze();
-          const gJ = new RJ.b("light", new SJ.Jt(-.1, 1, -.3), ZZ);
-          gJ.diffuse = new CJ.Color3(1, 1, 1), gJ.specular = new CJ.Color3(1, 1, 1), gJ.groundColor = new CJ.Color3(.5, .5, .5)
+        const XX = (0, aX.f)();
+        rX.bfX = XX.Yd.engine.bfX, RR = new cX.c(rX), RR.clearColor = new GX.d(0, 0, 0, 0), RR.ambientColor = new GX.Color3(1, 1, 1), XR = new dX.c("ib", 0, 0, 1, hX.tG.Zero(), RR), XR.attachControl(dR, !0), XR.panningSensibility = 0, cR = (0, fX.u)("Player", RR, !0).then((RX => {
+          CR = RX.meshApi, fR = RX.capeMesh, aR = XX.Yd.Hx;
+          const CX = 8.33;
+          nR = (0, fX.m)("Player", CX, !0, !0), aR.setPosition(nR, 0, -8.33, 0);
+          const aX = aR.getNamedNode(nR, "BodyMesh");
+          aR.attachTransformNode(fR, nR, aX), aR.set(nR, "aOpacity", 1), aR.Vk(nR, "aOpacity", 1), oR = new QX.b(RR, aR, nR), iR = new UX(RR, CX), LR = new sX(RR, CX), AR = new bX.AnimatorState, AR.Hh = XX, AR.thinInstMgr = aR, AR.Ay = nR, AR.DCX = aR.CfX(nR, 0), AR.modelLifeformType = "Player", AR.nodeNameAliases = (0, OX.e)("Player").nodeNameAliases;
+          const nX = fR.Zk().boundingBox;
+          fR.position.y = ((24 - nX.maximum.y + nX.minimum.y) / 2 - 1 / 32) / CX, fR.position.z = -1 / CX, fR.rotationQuaternion = null;
+          const AX = Math.PI / 18,
+            oX = nX.maximum.y / CX;
+          fR.rotation.x = AX;
+          const iX = Math.cos(AX),
+            LX = Math.sin(AX);
+          fR.position.y += oX * (1 - iX) + 0 * LX, fR.position.z -= oX * LX + 0 * (1 - iX);
+          const cX = new NX.StandardMaterial("capeMaterial", fR.Bx());
+          fR.material = cX;
+          const dX = new GX.Color3(1, 1, 1);
+          cX.diffuseColor = new GX.Color3, cX.specularColor = new GX.Color3, cX.emissiveColor = new GX.Color3, cX.ambientColor = new GX.Color3, dX.scaleToRef(.43, cX.diffuseColor), dX.scaleToRef(1.75, cX.ambientColor), cX.freeze();
+          const eX = new PX.e("light", new hX.tG(-.1, 1, -.3), RR);
+          eX.diffuse = new GX.Color3(1, 1, 1), eX.specular = new GX.Color3(1, 1, 1), eX.groundColor = new GX.Color3(.5, .5, .5)
         }))
-      }(), new pZ(JJ, ZJ)
+      }(), new bR(XX, RX)
     }
   },
-  37775: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => PJ,
-      i: () => WJ
+  37735: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => oX,
+      h: () => AX
     });
-    var eJ = cJ(4593);
-    let sJ = null,
-      nJ = null;
+    var fX = CX(4515);
+    let aX = null,
+      nX = null;
 
-    function WJ() {
-      return nJ ??= cJ.e(242).then((() => cJ(37633))).then((JJ => {
+    function AX() {
+      return nX ??= CX.e(242).then((() => CX(37612))).then((XX => {
         let {
-          ITEM_SPRITES: ZJ,
-          ITEM_SPRITES_WITHOUT_FILE: cJ,
-          ITEM_FILES_WITHOUT_SPRITE: nJ
-        } = JJ;
-        sJ = function(JJ, ZJ, cJ) {
-          const sJ = new Set,
-            nJ = (0, eJ.r)(ZJ);
-          let WJ = 0;
-          for (const [eJ, PJ] of JJ.entries()) eJ === nJ[WJ] ? WJ++ : sJ.add(PJ);
-          if ("" !== cJ)
-            for (const PJ of cJ.split(eJ.n)) sJ.add(PJ);
-          return sJ
-        }(ZJ.split(eJ.n), cJ, nJ)
-      }), (JJ => {
-        throw nJ = null, JJ
-      })), nJ
+          ITEM_SPRITES: RX,
+          ITEM_SPRITES_WITHOUT_FILE: CX,
+          ITEM_FILES_WITHOUT_SPRITE: nX
+        } = XX;
+        aX = function(XX, RX, CX) {
+          const aX = new Set,
+            nX = (0, fX.C)(RX);
+          let AX = 0;
+          for (const [fX, oX] of XX.entries()) fX === nX[AX] ? AX++ : aX.add(oX);
+          if ("" !== CX)
+            for (const oX of CX.split(fX.x)) aX.add(oX);
+          return aX
+        }(RX.split(fX.x), CX, nX)
+      }), (XX => {
+        throw nX = null, XX
+      })), nX
     }
 
-    function PJ(JJ) {
-      var ZJ, cJ;
-      return null !== (ZJ = null === (cJ = sJ) || void 0 === cJ ? void 0 : cJ.has(JJ)) && void 0 !== ZJ && ZJ
+    function oX(XX) {
+      var RX, CX;
+      return null !== (RX = null === (CX = aX) || void 0 === CX ? void 0 : CX.has(XX)) && void 0 !== RX && RX
     }
   },
-  35413: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => nJ
+  35438: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => nX
     });
-    var eJ = cJ(1334);
+    var fX = CX(1406);
 
-    function sJ() {
-      var JJ, ZJ;
-      return null !== (JJ = null === (ZJ = screen.orientation) || void 0 === ZJ ? void 0 : ZJ.type) && void 0 !== JJ ? JJ : innerWidth > innerHeight ? "landscape" : "portrait"
+    function aX() {
+      var XX, RX;
+      return null !== (XX = null === (RX = screen.orientation) || void 0 === RX ? void 0 : RX.type) && void 0 !== XX ? XX : innerWidth > innerHeight ? "landscape" : "portrait"
     }
-    const nJ = new class {
+    const nX = new class {
       constructor() {
         this.holding = !1, this.heldOrientation = "", this.releaseTimer = void 0, this.longHoldTimer = void 0, this.resizers = new Set, this.releaseWhenShown = () => {
           document.hidden || (document.removeEventListener("visibilitychange", this.releaseWhenShown), this.release())
         }
       }
       isHeld() {
-        return this.holding && sJ() !== this.heldOrientation && (this.holding = !1), this.holding
+        return this.holding && aX() !== this.heldOrientation && (this.holding = !1), this.holding
       }
       hold() {
-        this.heldOrientation = sJ(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
-          this.holding && (0, eJ.ft)(new Error("Game view size held for 60 s"))
+        this.heldOrientation = aX(), this.holding = !0, clearTimeout(this.releaseTimer), document.removeEventListener("visibilitychange", this.releaseWhenShown), clearTimeout(this.longHoldTimer), this.longHoldTimer = setTimeout((() => {
+          this.holding && (0, fX.KN)(new Error("Game view size held for 60 s"))
         }), 6e4)
       }
       release() {
@@ -509,131 +509,131 @@ export const modules = {
           if (document.hidden) document.addEventListener("visibilitychange", this.releaseWhenShown);
           else {
             this.holding = !1;
-            for (const JJ of this.resizers) JJ()
+            for (const XX of this.resizers) XX()
           }
         }), 1e3)
       }
-      heldSizer(JJ) {
-        let ZJ = !1;
+      heldSizer(XX) {
+        let RX = !1;
         return () => {
-          if (ZJ && this.isHeld()) return null;
-          const cJ = JJ();
-          return ZJ ||= null !== cJ, cJ
+          if (RX && this.isHeld()) return null;
+          const CX = XX();
+          return RX ||= null !== CX, CX
         }
       }
-      onRelease(JJ) {
-        return this.resizers.add(JJ), () => {
-          this.resizers.delete(JJ)
+      onRelease(XX) {
+        return this.resizers.add(XX), () => {
+          this.resizers.delete(XX)
         }
       }
     }
   },
-  37665: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(JJ, ZJ).getContext("2d", cJ);
-      const eJ = document.createElement("canvas");
-      return eJ.width = JJ, eJ.height = ZJ, eJ.getContext("2d", cJ)
+  37634: (XX, RX, CX) => {
+    function fX(XX, RX, CX) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(XX, RX).getContext("2d", CX);
+      const fX = document.createElement("canvas");
+      return fX.width = XX, fX.height = RX, fX.getContext("2d", CX)
     }
 
-    function sJ(JJ, ZJ) {
-      return JJ.getContext("2d", ZJ)
+    function aX(XX, RX) {
+      return XX.getContext("2d", RX)
     }
-    cJ.d(ZJ, {
-      b: () => sJ,
-      c: () => eJ
+    CX.d(RX, {
+      b: () => aX,
+      f: () => fX
     })
   },
-  43174: (JJ, ZJ, cJ) => {
-    function eJ(JJ, ZJ, cJ) {
-      return new Promise((eJ => {
-        const sJ = setTimeout((() => {
-            nJ(), eJ(null)
-          }), cJ),
-          nJ = ZJ((() => {
-            clearTimeout(sJ);
-            const ZJ = JJ();
-            eJ(null === ZJ ? null : function(JJ) {
-              if (0 === JJ.width || 0 === JJ.height) return null;
-              const ZJ = document.createElement("canvas");
-              ZJ.width = JJ.width, ZJ.height = JJ.height;
-              const cJ = ZJ.getContext("2d");
-              return cJ ? (cJ.drawImage(JJ, 0, 0), ZJ) : null
-            }(ZJ))
+  43209: (XX, RX, CX) => {
+    function fX(XX, RX, CX) {
+      return new Promise((fX => {
+        const aX = setTimeout((() => {
+            nX(), fX(null)
+          }), CX),
+          nX = RX((() => {
+            clearTimeout(aX);
+            const RX = XX();
+            fX(null === RX ? null : function(XX) {
+              if (0 === XX.width || 0 === XX.height) return null;
+              const RX = document.createElement("canvas");
+              RX.width = XX.width, RX.height = XX.height;
+              const CX = RX.getContext("2d");
+              return CX ? (CX.drawImage(XX, 0, 0), RX) : null
+            }(RX))
           }))
       }))
     }
-    cJ.d(ZJ, {
-      b: () => eJ
+    CX.d(RX, {
+      e: () => fX
     })
   },
-  37647: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => nJ
+  37626: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => nX
     });
-    const eJ = 4e5,
-      sJ = 2;
+    const fX = 4e5,
+      aX = 2;
 
-    function nJ(JJ, ZJ, cJ) {
-      let [nJ, WJ] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [JJ, ZJ], PJ = Math.min(Number.isFinite(cJ) && cJ > 0 ? cJ : 1, sJ);
-      const xJ = Math.max(0, nJ, JJ) * Math.max(0, WJ, ZJ) * PJ * PJ;
-      return xJ > eJ && (PJ *= Math.sqrt(eJ / xJ)), [Math.max(1, Math.floor(Math.max(0, JJ) * PJ)), Math.max(1, Math.floor(Math.max(0, ZJ) * PJ))]
+    function nX(XX, RX, CX) {
+      let [nX, AX] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [XX, RX], oX = Math.min(Number.isFinite(CX) && CX > 0 ? CX : 1, aX);
+      const iX = Math.max(0, nX, XX) * Math.max(0, AX, RX) * oX * oX;
+      return iX > fX && (oX *= Math.sqrt(fX / iX)), [Math.max(1, Math.floor(Math.max(0, XX) * oX)), Math.max(1, Math.floor(Math.max(0, RX) * oX))]
     }
   },
-  37688: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => LJ,
-      d: () => aJ,
-      g: () => vJ,
-      j: () => zJ
+  37663: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => SX,
+      e: () => pX,
+      g: () => BX,
+      h: () => VX
     });
-    var eJ = cJ(37694),
-      sJ = cJ(8030),
-      nJ = cJ(8106),
-      WJ = cJ(37698),
-      PJ = cJ(37700),
-      xJ = cJ(37705),
-      FJ = cJ(8440),
-      iJ = cJ(8570),
-      hJ = cJ(37714),
-      SJ = cJ(8789),
-      RJ = cJ(7870),
-      CJ = cJ(9051),
-      tJ = cJ(37722),
-      gJ = cJ(37725),
-      pJ = cJ(9084),
-      qJ = cJ(37732),
-      jJ = cJ(37741),
-      IJ = cJ(378);
-    const wJ = {
-        redTeam: nJ.h,
-        blueTeam: gJ.g,
-        greenTeam: jJ.g,
-        yellowTeam: pJ.f,
-        cyanTeam: xJ.e,
-        whiteTeam: RJ.faPlus,
-        pinkTeam: iJ.g,
-        grayTeam: hJ.d,
-        blackTeam: tJ.e,
-        orangeTeam: qJ.f,
-        lilacTeam: WJ.e,
-        purpleTeam: SJ.f,
-        magentaTeam: PJ.g,
-        brownTeam: eJ.f,
-        limeTeam: sJ.faBolt,
-        lightGrayTeam: FJ.e,
-        lightBlueTeam: CJ.f
+    var fX = CX(37668),
+      aX = CX(7899),
+      nX = CX(7970),
+      AX = CX(37673),
+      oX = CX(37680),
+      iX = CX(37689),
+      LX = CX(8306),
+      cX = CX(8439),
+      dX = CX(37694),
+      hX = CX(8649),
+      PX = CX(7770),
+      GX = CX(8924),
+      NX = CX(37698),
+      eX = CX(37705),
+      bX = CX(8942),
+      QX = CX(37711),
+      TX = CX(37714),
+      uX = CX(395);
+    const jX = {
+        redTeam: nX.e,
+        blueTeam: eX.h,
+        greenTeam: TX.g,
+        yellowTeam: bX.c,
+        cyanTeam: iX.d,
+        whiteTeam: PX.faPlus,
+        pinkTeam: cX.d,
+        grayTeam: dX.e,
+        blackTeam: NX.e,
+        orangeTeam: QX.e,
+        lilacTeam: AX.e,
+        purpleTeam: hX.h,
+        magentaTeam: oX.c,
+        brownTeam: fX.g,
+        limeTeam: aX.faBolt,
+        lightGrayTeam: LX.e,
+        lightBlueTeam: GX.g
       },
-      LJ = Object.fromEntries(Object.values(wJ).map((JJ => [AJ(JJ), JJ])));
+      SX = Object.fromEntries(Object.values(jX).map((XX => [zX(XX), XX])));
 
-    function AJ(JJ) {
-      return `team-${JJ.iconName}`
+    function zX(XX) {
+      return `team-${XX.iconName}`
     }
-    const bJ = new Map;
-    for (const [QJ, VJ] of Object.entries(wJ)) {
-      const JJ = AJ(VJ),
-        ZJ = IJ.L[QJ];
-      ZJ && bJ.set(ZJ.toLowerCase(), {
-        icon: JJ,
+    const WX = new Map;
+    for (const [MX, UX] of Object.entries(jX)) {
+      const XX = zX(UX),
+        RX = uX.T[MX];
+      RX && WX.set(RX.toLowerCase(), {
+        icon: XX,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -643,94 +643,94 @@ export const modules = {
         visible: !0
       })
     }
-    let EJ = !1;
-    const HJ = new Set;
+    let ZX = !1;
+    const JX = new Set;
 
-    function aJ(JJ) {
-      if (JJ !== EJ) {
-        EJ = JJ;
-        for (const JJ of HJ) JJ()
+    function pX(XX) {
+      if (XX !== ZX) {
+        ZX = XX;
+        for (const XX of JX) XX()
       }
     }
 
-    function vJ(JJ) {
-      var ZJ;
-      return "string" === typeof JJ && EJ && null !== (ZJ = bJ.get(JJ.toLowerCase())) && void 0 !== ZJ ? ZJ : null
+    function BX(XX) {
+      var RX;
+      return "string" === typeof XX && ZX && null !== (RX = WX.get(XX.toLowerCase())) && void 0 !== RX ? RX : null
     }
 
-    function zJ(JJ) {
-      return HJ.add(JJ), () => {
-        HJ.delete(JJ)
+    function VX(XX) {
+      return JX.add(XX), () => {
+        JX.delete(XX)
       }
     }
   },
-  37761: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => iJ,
-      e: () => xJ,
-      i: () => PJ,
-      l: () => FJ
+  37730: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => cX,
+      g: () => iX,
+      h: () => oX,
+      l: () => LX
     });
-    var eJ = cJ(2094);
-    let sJ = null,
-      nJ = 0;
-    const WJ = new Set;
+    var fX = CX(2150);
+    let aX = null,
+      nX = 0;
+    const AX = new Set;
 
-    function PJ() {
-      return sJ
+    function oX() {
+      return aX
     }
 
-    function xJ() {
-      return nJ
+    function iX() {
+      return nX
     }
 
-    function FJ(JJ) {
-      sJ = JJ, nJ++, (0, eJ.d)();
-      for (const ZJ of WJ) ZJ()
+    function LX(XX) {
+      aX = XX, nX++, (0, fX.e)();
+      for (const RX of AX) RX()
     }
 
-    function iJ(JJ) {
-      WJ.add(JJ)
+    function cX(XX) {
+      AX.add(XX)
     }
   },
-  37768: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => WJ,
-      g: () => PJ
+  37732: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX,
+      e: () => oX
     });
-    var eJ = cJ(37775);
-    let sJ = null,
-      nJ = null;
+    var fX = CX(37735);
+    let aX = null,
+      nX = null;
 
-    function WJ() {
-      return sJ ??= cJ.e(74).then((() => cJ(43176))).catch((JJ => {
-        throw sJ = null, JJ
-      })), sJ
+    function AX() {
+      return aX ??= CX.e(74).then((() => CX(43215))).catch((XX => {
+        throw aX = null, XX
+      })), aX
     }
 
-    function PJ() {
-      return nJ ??= Promise.all([WJ(), (0, eJ.i)()]).then((JJ => {
-        let [ZJ] = JJ;
-        return ZJ
-      }), (JJ => {
-        throw nJ = null, JJ
-      })), nJ
+    function oX() {
+      return nX ??= Promise.all([AX(), (0, fX.h)()]).then((XX => {
+        let [RX] = XX;
+        return RX
+      }), (XX => {
+        throw nX = null, XX
+      })), nX
     }
   },
-  37679: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => LJ
+  37655: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => SX
     });
-    var eJ = cJ(5274),
-      sJ = cJ(1297),
-      nJ = cJ(631),
-      WJ = cJ(2202),
-      PJ = cJ(37688),
-      xJ = cJ(37675);
-    const FJ = 10,
-      iJ = 3,
-      hJ = 3,
-      SJ = [{
+    var fX = CX(5161),
+      aX = CX(1348),
+      nX = CX(663),
+      AX = CX(2262),
+      oX = CX(37663),
+      iX = CX(37649);
+    const LX = 10,
+      cX = 3,
+      dX = 3,
+      hX = [{
         healthFraction: .25,
         colour: "#ff0000"
       }, {
@@ -740,10 +740,10 @@ export const modules = {
         healthFraction: 1,
         colour: "#00ff00"
       }],
-      RJ = 64,
-      CJ = 69,
-      tJ = {
-        icon: WJ.c,
+      PX = 64,
+      GX = 69,
+      NX = {
+        icon: AX.c,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -753,187 +753,187 @@ export const modules = {
         visible: !0
       };
 
-    function gJ(JJ) {
-      return "object" !== typeof JJ || null === JJ || Array.isArray(JJ) ? void 0 : JJ
+    function eX(XX) {
+      return "object" !== typeof XX || null === XX || Array.isArray(XX) ? void 0 : XX
     }
-    const pJ = new Set(eJ.c);
+    const bX = new Set(fX.e);
 
-    function qJ(JJ, ZJ) {
-      return "string" === typeof JJ ? (0, xJ.s)(JJ, ZJ) : ZJ
-    }
-
-    function jJ(JJ) {
-      return qJ(JJ.width, iJ)
+    function QX(XX, RX) {
+      return "string" === typeof XX ? (0, iX.r)(XX, RX) : RX
     }
 
-    function IJ(JJ, ZJ) {
-      var cJ;
-      const eJ = null !== (cJ = JJ.applyTo) && void 0 !== cJ ? cJ : "both";
-      return "both" === eJ || eJ === ZJ
+    function TX(XX) {
+      return QX(XX.width, cX)
     }
 
-    function wJ(JJ) {
-      const ZJ = jJ(JJ);
-      return "glow" === JJ.style ? ZJ * hJ : Math.ceil(ZJ / 2) + 1
+    function uX(XX, RX) {
+      var CX;
+      const fX = null !== (CX = XX.applyTo) && void 0 !== CX ? CX : "both";
+      return "both" === fX || fX === RX
     }
 
-    function LJ(JJ, ZJ, cJ) {
-      var eJ, WJ;
-      const iJ = null !== (eJ = gJ(JJ.info)) && void 0 !== eJ ? eJ : {},
-        LJ = "string" === typeof JJ.name ? JJ.name : "",
-        AJ = iJ.subtitle;
-      if (Array.isArray(iJ.content) && 0 === iJ.content.length && !(Array.isArray(AJ) && AJ.length > 0)) return null;
-      const bJ = "number" === typeof JJ.hideNameSeed ? JJ.hideNameSeed : null,
-        EJ = "" === LJ || !0 === JJ.mesh ? LJ : (0, sJ.e)(LJ, !cJ.canSeeRealPlayerNames, bJ);
-      if (!EJ && !iJ.content) return null;
-      const HJ = "string" === typeof JJ.colour ? JJ.colour : "default",
-        aJ = Object.hasOwn(nJ.x, HJ) ? nJ.x[HJ] : void 0,
-        vJ = iJ.content ? (0, xJ.h)(iJ.content, xJ.e.DEFAULT_FONT_SIZE, cJ, aJ) : [{
+    function jX(XX) {
+      const RX = TX(XX);
+      return "glow" === XX.style ? RX * dX : Math.ceil(RX / 2) + 1
+    }
+
+    function SX(XX, RX, CX) {
+      var fX, AX;
+      const cX = null !== (fX = eX(XX.info)) && void 0 !== fX ? fX : {},
+        SX = "string" === typeof XX.name ? XX.name : "",
+        zX = cX.subtitle;
+      if (Array.isArray(cX.content) && 0 === cX.content.length && !(Array.isArray(zX) && zX.length > 0)) return null;
+      const WX = "number" === typeof XX.hideNameSeed ? XX.hideNameSeed : null,
+        ZX = "" === SX || !0 === XX.mesh ? SX : (0, aX.d)(SX, !CX.canSeeRealPlayerNames, WX);
+      if (!ZX && !cX.content) return null;
+      const JX = "string" === typeof XX.colour ? XX.colour : "default",
+        pX = Object.hasOwn(nX.x, JX) ? nX.x[JX] : void 0,
+        BX = cX.content ? (0, iX.j)(cX.content, iX.e.DEFAULT_FONT_SIZE, CX, pX) : [{
           kind: "text",
-          text: EJ,
-          size: xJ.e.DEFAULT_FONT_SIZE,
-          colour: aJ
+          text: ZX,
+          size: iX.e.DEFAULT_FONT_SIZE,
+          colour: pX
         }],
-        zJ = [],
-        QJ = "boolean" === typeof JJ.player ? JJ.player : Array.isArray(JJ.ranks),
-        VJ = QJ ? (0, PJ.g)(iJ.backgroundColor) : null;
-      VJ && zJ.push({
+        VX = [],
+        MX = "boolean" === typeof XX.player ? XX.player : Array.isArray(XX.ranks),
+        UX = MX ? (0, oX.g)(cX.backgroundColor) : null;
+      UX && VX.push({
         kind: "rank",
-        rank: VJ
+        rank: UX
       });
-      for (const sJ of Array.isArray(JJ.ranks) ? JJ.ranks : []) {
-        const JJ = (0, xJ.u)(sJ);
-        null !== JJ && void 0 !== JJ && JJ.nameTag && JJ.visible && zJ.push({
+      for (const aX of Array.isArray(XX.ranks) ? XX.ranks : []) {
+        const XX = (0, iX.t)(aX);
+        null !== XX && void 0 !== XX && XX.nameTag && XX.visible && VX.push({
           kind: "rank",
-          rank: JJ
+          rank: XX
         })
       }
-      zJ.push(...vJ), QJ && "" !== LJ && cJ.isFriend(LJ) && zJ.push({
+      VX.push(...BX), MX && "" !== SX && CX.isFriend(SX) && VX.push({
         kind: "rank",
-        rank: tJ
-      }), "number" === typeof JJ.NW && zJ.push({
+        rank: NX
+      }), "number" === typeof XX.FA && VX.push({
         kind: "text",
-        text: ` ${JJ.NW}m`,
-        size: xJ.e.DEFAULT_FONT_SIZE,
+        text: ` ${XX.FA}m`,
+        size: iX.e.DEFAULT_FONT_SIZE,
         colour: "#cef3ff"
       });
-      const GJ = AJ ? (0, xJ.h)(AJ, xJ.e.DEFAULT_SUBTITLE_FONT_SIZE, cJ) : null,
-        kJ = "string" === typeof iJ.backgroundColor ? iJ.backgroundColor : "#22283b",
-        dJ = "string" === typeof iJ.subtitleBackgroundColor ? iJ.subtitleBackgroundColor : "#1a1e2d",
-        MJ = gJ(iJ.healthbar),
-        YJ = gJ(iJ.border),
-        uJ = Array.isArray(JJ.effects) ? JJ.effects.filter((JJ => "string" === typeof JJ && pJ.has(JJ))) : [],
-        OJ = "number" === typeof JJ.health ? Math.max(0, Math.min(1, JJ.health)) : null,
-        KJ = (0, xJ.f)(zJ, ZJ, cJ),
-        lJ = (0, xJ.f)(null !== GJ && void 0 !== GJ ? GJ : [], ZJ, cJ),
-        NJ = {
-          width: xJ.e.EFFECT_ICON_SIZE * uJ.length,
-          height: uJ.length > 0 ? xJ.e.EFFECT_ICON_SIZE : 0
+      const FX = zX ? (0, iX.j)(zX, iX.e.DEFAULT_SUBTITLE_FONT_SIZE, CX) : null,
+        xX = "string" === typeof cX.backgroundColor ? cX.backgroundColor : "#22283b",
+        yX = "string" === typeof cX.subtitleBackgroundColor ? cX.subtitleBackgroundColor : "#1a1e2d",
+        kX = eX(cX.healthbar),
+        mX = eX(cX.border),
+        vX = Array.isArray(XX.effects) ? XX.effects.filter((XX => "string" === typeof XX && bX.has(XX))) : [],
+        KX = "number" === typeof XX.health ? Math.max(0, Math.min(1, XX.health)) : null,
+        qX = (0, iX.h)(VX, RX, CX),
+        lX = (0, iX.h)(null !== FX && void 0 !== FX ? FX : [], RX, CX),
+        YX = {
+          width: iX.e.EFFECT_ICON_SIZE * vX.length,
+          height: vX.length > 0 ? iX.e.EFFECT_ICON_SIZE : 0
         },
-        yJ = YJ && IJ(YJ, "nametag") ? wJ(YJ) : 0,
-        DJ = qJ(null === MJ || void 0 === MJ ? void 0 : MJ.height, FJ),
-        BJ = YJ && IJ(YJ, "healthbar") ? wJ(YJ) : 0,
-        rJ = "never" === (null !== (WJ = null === MJ || void 0 === MJ ? void 0 : MJ.display) && void 0 !== WJ ? WJ : "onDamage") ? 0 : DJ + BJ,
-        mJ = Math.max(NJ.height, yJ),
-        fJ = Math.max(xJ.e.VERTICAL_PADDING, rJ, yJ);
-      let XJ = Math.max(KJ.width, lJ.width, NJ.width);
-      if (YJ) {
-        const JJ = wJ(YJ) + xJ.e.HORIZONTAL_PADDING / 2;
-        XJ = Math.max(XJ, Math.max(KJ.width, lJ.width) + xJ.e.HORIZONTAL_PADDING + 2 * JJ)
+        DX = mX && uX(mX, "nametag") ? jX(mX) : 0,
+        IX = QX(null === kX || void 0 === kX ? void 0 : kX.height, LX),
+        wX = mX && uX(mX, "healthbar") ? jX(mX) : 0,
+        HX = "never" === (null !== (AX = null === kX || void 0 === kX ? void 0 : kX.display) && void 0 !== AX ? AX : "onDamage") ? 0 : IX + wX,
+        sX = Math.max(YX.height, DX),
+        OX = Math.max(iX.e.VERTICAL_PADDING, HX, DX);
+      let gX = Math.max(qX.width, lX.width, YX.width);
+      if (mX) {
+        const XX = jX(mX) + iX.e.HORIZONTAL_PADDING / 2;
+        gX = Math.max(gX, Math.max(qX.width, lX.width) + iX.e.HORIZONTAL_PADDING + 2 * XX)
       }
-      const UJ = KJ.height + lJ.height + mJ + fJ,
-        TJ = KJ.width + xJ.e.HORIZONTAL_PADDING,
-        oJ = lJ.width + xJ.e.HORIZONTAL_PADDING,
-        JZ = Math.max(TJ, oJ),
-        ZZ = (XJ - JZ) / 2,
-        cZ = Math.max(NJ.height, yJ);
+      const EX = qX.height + lX.height + sX + OX,
+        tX = qX.width + iX.e.HORIZONTAL_PADDING,
+        rX = lX.width + iX.e.HORIZONTAL_PADDING,
+        XR = Math.max(tX, rX),
+        RR = (gX - XR) / 2,
+        CR = Math.max(YX.height, DX);
       return {
-        width: XJ,
-        height: UJ,
-        draw: JJ => {
-          const ZJ = [];
-          if (JJ.fillStyle = kJ, JJ.fillRect(ZZ, cZ, JZ, KJ.height), (0, xJ.o)(zJ, (XJ - TJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, cZ, KJ.height, JJ, cJ, ZJ), GJ) {
-            const eJ = cZ + KJ.height;
-            JJ.fillStyle = dJ, JJ.fillRect(ZZ, eJ, JZ, lJ.height), (0, xJ.o)(GJ, (XJ - oJ) / 2 + xJ.e.HORIZONTAL_PADDING / 2, eJ, lJ.height, JJ, cJ, ZJ)
+        width: gX,
+        height: EX,
+        draw: XX => {
+          const RX = [];
+          if (XX.fillStyle = xX, XX.fillRect(RR, CR, XR, qX.height), (0, iX.q)(VX, (gX - tX) / 2 + iX.e.HORIZONTAL_PADDING / 2, CR, qX.height, XX, CX, RX), FX) {
+            const fX = CR + qX.height;
+            XX.fillStyle = yX, XX.fillRect(RR, fX, XR, lX.height), (0, iX.q)(FX, (gX - rX) / 2 + iX.e.HORIZONTAL_PADDING / 2, fX, lX.height, XX, CX, RX)
           }
-          let eJ = null;
-          if (null !== OJ) {
-            const ZJ = UJ - DJ - BJ;
-            null !== MJ && void 0 !== MJ && MJ.backgroundColour && (JJ.fillStyle = MJ.backgroundColour, JJ.fillRect(ZZ, ZJ, JZ, DJ)), JJ.fillStyle = function(JJ, ZJ) {
-              const cJ = null === JJ || void 0 === JJ ? void 0 : JJ.foregroundColour;
-              if ("string" === typeof cJ) return cJ;
-              const eJ = [...Array.isArray(cJ) && cJ.length > 0 ? cJ : SJ].sort(((JJ, ZJ) => JJ.healthFraction - ZJ.healthFraction)),
-                sJ = eJ.find((JJ => ZJ <= JJ.healthFraction));
-              return (null !== sJ && void 0 !== sJ ? sJ : eJ[eJ.length - 1]).colour
-            }(MJ, OJ), JJ.fillRect(ZZ, ZJ, Math.round(JZ * OJ), DJ), eJ = {
-              x: ZZ,
-              y: ZJ,
-              width: JZ,
-              height: DJ
+          let fX = null;
+          if (null !== KX) {
+            const RX = EX - IX - wX;
+            null !== kX && void 0 !== kX && kX.backgroundColour && (XX.fillStyle = kX.backgroundColour, XX.fillRect(RR, RX, XR, IX)), XX.fillStyle = function(XX, RX) {
+              const CX = null === XX || void 0 === XX ? void 0 : XX.foregroundColour;
+              if ("string" === typeof CX) return CX;
+              const fX = [...Array.isArray(CX) && CX.length > 0 ? CX : hX].sort(((XX, RX) => XX.healthFraction - RX.healthFraction)),
+                aX = fX.find((XX => RX <= XX.healthFraction));
+              return (null !== aX && void 0 !== aX ? aX : fX[fX.length - 1]).colour
+            }(kX, KX), XX.fillRect(RR, RX, Math.round(XR * KX), IX), fX = {
+              x: RR,
+              y: RX,
+              width: XR,
+              height: IX
             }
           }
-          if (YJ) {
-            const ZJ = [];
-            IJ(YJ, "nametag") && ZJ.push({
-              x: ZZ,
-              y: cZ,
-              width: JZ,
-              height: KJ.height + (GJ ? lJ.height : 0)
-            }), eJ && IJ(YJ, "healthbar") && ZJ.push(eJ), ZJ.length > 0 && function(JJ, ZJ, cJ) {
-              const eJ = jJ(ZJ),
-                sJ = eJ / 2,
-                nJ = JJ => JJ.width > 0 && JJ.height > 0,
-                WJ = cJ.map((JJ => ({
-                  x: JJ.x + sJ,
-                  y: JJ.y + sJ,
-                  width: JJ.width - eJ,
-                  height: JJ.height - eJ
-                }))).filter(nJ);
-              if (0 === WJ.length) return;
-              const PJ = ZJ => {
-                const cJ = ZJ.filter(nJ);
-                if (0 !== cJ.length) {
-                  JJ.beginPath();
-                  for (const ZJ of cJ) JJ.rect(ZJ.x, ZJ.y, ZJ.width, ZJ.height);
-                  JJ.stroke()
+          if (mX) {
+            const RX = [];
+            uX(mX, "nametag") && RX.push({
+              x: RR,
+              y: CR,
+              width: XR,
+              height: qX.height + (FX ? lX.height : 0)
+            }), fX && uX(mX, "healthbar") && RX.push(fX), RX.length > 0 && function(XX, RX, CX) {
+              const fX = TX(RX),
+                aX = fX / 2,
+                nX = XX => XX.width > 0 && XX.height > 0,
+                AX = CX.map((XX => ({
+                  x: XX.x + aX,
+                  y: XX.y + aX,
+                  width: XX.width - fX,
+                  height: XX.height - fX
+                }))).filter(nX);
+              if (0 === AX.length) return;
+              const oX = RX => {
+                const CX = RX.filter(nX);
+                if (0 !== CX.length) {
+                  XX.beginPath();
+                  for (const RX of CX) XX.rect(RX.x, RX.y, RX.width, RX.height);
+                  XX.stroke()
                 }
               };
-              if (JJ.save(), JJ.strokeStyle = ZJ.colour, JJ.lineWidth = eJ, JJ.lineJoin = "round", "glow" === ZJ.style) JJ.shadowColor = ZJ.colour, JJ.shadowBlur = eJ * hJ, PJ(WJ), PJ(WJ);
-              else if ("double" === ZJ.style) {
-                PJ(WJ);
-                const JJ = eJ + 2;
-                PJ(WJ.map((ZJ => ({
-                  x: ZJ.x + JJ,
-                  y: ZJ.y + JJ,
-                  width: ZJ.width - 2 * JJ,
-                  height: ZJ.height - 2 * JJ
+              if (XX.save(), XX.strokeStyle = RX.colour, XX.lineWidth = fX, XX.lineJoin = "round", "glow" === RX.style) XX.shadowColor = RX.colour, XX.shadowBlur = fX * dX, oX(AX), oX(AX);
+              else if ("double" === RX.style) {
+                oX(AX);
+                const XX = fX + 2;
+                oX(AX.map((RX => ({
+                  x: RX.x + XX,
+                  y: RX.y + XX,
+                  width: RX.width - 2 * XX,
+                  height: RX.height - 2 * XX
                 }))))
-              } else PJ(WJ);
-              JJ.restore()
-            }(JJ, YJ, ZJ)
-          }(0, xJ.i)(ZJ, JJ);
-          for (let sJ = 0; sJ < uJ.length; sJ++) {
-            const ZJ = cJ.effectImage(uJ[sJ]);
-            ZJ && (JJ.imageSmoothingEnabled = !1, JJ.drawImage(ZJ, 5 + CJ * sJ, 5, RJ, RJ))
+              } else oX(AX);
+              XX.restore()
+            }(XX, mX, RX)
+          }(0, iX.l)(RX, XX);
+          for (let aX = 0; aX < vX.length; aX++) {
+            const RX = CX.effectImage(vX[aX]);
+            RX && (XX.imageSmoothingEnabled = !1, XX.drawImage(RX, 5 + GX * aX, 5, PX, PX))
           }
         }
       }
     }
   },
-  37675: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => nJ,
-      f: () => qJ,
-      h: () => RJ,
-      i: () => wJ,
-      m: () => IJ,
-      o: () => jJ,
-      s: () => FJ,
-      u: () => hJ
+  37649: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => nX,
+      h: () => QX,
+      j: () => PX,
+      l: () => jX,
+      n: () => uX,
+      q: () => TX,
+      r: () => LX,
+      t: () => dX
     });
-    var eJ = cJ(631),
-      sJ = cJ(365);
-    const nJ = {
+    var fX = CX(663),
+      aX = CX(381);
+    const nX = {
         DEFAULT_FONT_SIZE: 47,
         DEFAULT_SUBTITLE_FONT_SIZE: 30,
         HORIZONTAL_PADDING: 30,
@@ -942,496 +942,496 @@ export const modules = {
         LINE_SPACING: 8,
         EFFECT_ICON_SIZE: 70
       },
-      WJ = 41;
+      AX = 41;
 
-    function PJ(JJ) {
-      return `bolder ${JJ}px 'Jetbrains Mono'`
+    function oX(XX) {
+      return `bolder ${XX}px 'Jetbrains Mono'`
     }
 
-    function xJ(JJ) {
-      return "object" === typeof JJ && null !== JJ
+    function iX(XX) {
+      return "object" === typeof XX && null !== XX
     }
 
-    function FJ(JJ, ZJ) {
-      const cJ = "number" === typeof JJ ? JJ : "string" === typeof JJ ? Number(JJ.replace("px", "")) : NaN;
-      return Number.isFinite(cJ) && cJ > 0 ? cJ : ZJ
+    function LX(XX, RX) {
+      const CX = "number" === typeof XX ? XX : "string" === typeof XX ? Number(XX.replace("px", "")) : NaN;
+      return Number.isFinite(CX) && CX > 0 ? CX : RX
     }
 
-    function iJ(JJ) {
-      return xJ(JJ) ? JJ : void 0
+    function cX(XX) {
+      return iX(XX) ? XX : void 0
     }
 
-    function hJ(JJ) {
-      const ZJ = "number" === typeof JJ ? eJ.z[JJ] : JJ;
-      return "string" === typeof ZJ && Object.hasOwn(eJ.l, ZJ) ? eJ.l[ZJ] : void 0
+    function dX(XX) {
+      const RX = "number" === typeof XX ? fX.A[XX] : XX;
+      return "string" === typeof RX && Object.hasOwn(fX.l, RX) ? fX.l[RX] : void 0
     }
 
-    function SJ(JJ, ZJ) {
-      return "string" === typeof JJ ? JJ : xJ(JJ) ? "string" === typeof JJ.translationKey ? ZJ.translate(JJ.translationKey, JJ.params).map((JJ => "string" === typeof JJ ? JJ : JJ.icon)).join("") : "string" === typeof JJ.entityName ? ZJ.shownPlayerName(JJ.entityName) : "" : void 0 === JJ || null === JJ ? "" : String(JJ)
+    function hX(XX, RX) {
+      return "string" === typeof XX ? XX : iX(XX) ? "string" === typeof XX.translationKey ? RX.translate(XX.translationKey, XX.params).map((XX => "string" === typeof XX ? XX : XX.icon)).join("") : "string" === typeof XX.entityName ? RX.shownPlayerName(XX.entityName) : "" : void 0 === XX || null === XX ? "" : String(XX)
     }
 
-    function RJ(JJ, ZJ, cJ, eJ) {
-      if (!Array.isArray(JJ)) return [];
-      const WJ = [];
-      for (const CJ of JJ) {
-        var PJ, hJ;
-        if (xJ(CJ) && "chatTag" in CJ) {
-          WJ.push({
+    function PX(XX, RX, CX, fX) {
+      if (!Array.isArray(XX)) return [];
+      const AX = [];
+      for (const GX of XX) {
+        var oX, dX;
+        if (iX(GX) && "chatTag" in GX) {
+          AX.push({
             kind: "rank",
-            rank: CJ
+            rank: GX
           });
           continue
         }
-        if (xJ(CJ) && "icon" in CJ && !("mainRGB" in CJ)) {
-          var RJ;
-          WJ.push({
+        if (iX(GX) && "icon" in GX && !("mainRGB" in GX)) {
+          var PX;
+          AX.push({
             kind: "icon",
-            icon: String(CJ.icon),
-            size: FJ(null === (RJ = iJ(CJ.style)) || void 0 === RJ ? void 0 : RJ.fontSize, nJ.DEFAULT_FONT_SIZE)
+            icon: String(GX.icon),
+            size: LX(null === (PX = cX(GX.style)) || void 0 === PX ? void 0 : PX.fontSize, nX.DEFAULT_FONT_SIZE)
           });
           continue
         }
-        if (xJ(CJ) && (0, sJ.xb)(CJ)) {
-          WJ.push({
+        if (iX(GX) && (0, aX.Fb)(GX)) {
+          AX.push({
             kind: "text",
             text: "",
-            size: ZJ,
-            colour: eJ
+            size: RX,
+            colour: fX
           });
           continue
         }
-        let JJ, tJ;
-        xJ(CJ) && (0, sJ.vb)(CJ) ? (JJ = cJ.keyBindingText(String(CJ.action)), tJ = iJ(CJ.style)) : xJ(CJ) && "str" in CJ ? (JJ = CJ.str, tJ = iJ(CJ.style)) : JJ = CJ;
-        const gJ = FJ(null === (PJ = tJ) || void 0 === PJ ? void 0 : PJ.fontSize, ZJ),
-          pJ = null !== (hJ = (0, sJ.$b)(tJ)) && void 0 !== hJ ? hJ : eJ;
-        if (xJ(JJ) && "string" === typeof JJ.translationKey) {
-          const ZJ = cJ.translate(JJ.translationKey, JJ.params);
-          if (ZJ.some((JJ => "string" !== typeof JJ))) {
-            for (const JJ of ZJ) WJ.push("string" === typeof JJ ? {
+        let XX, NX;
+        iX(GX) && (0, aX.Bb)(GX) ? (XX = CX.keyBindingText(String(GX.action)), NX = cX(GX.style)) : iX(GX) && "str" in GX ? (XX = GX.str, NX = cX(GX.style)) : XX = GX;
+        const eX = LX(null === (oX = NX) || void 0 === oX ? void 0 : oX.fontSize, RX),
+          bX = null !== (dX = (0, aX.hc)(NX)) && void 0 !== dX ? dX : fX;
+        if (iX(XX) && "string" === typeof XX.translationKey) {
+          const RX = CX.translate(XX.translationKey, XX.params);
+          if (RX.some((XX => "string" !== typeof XX))) {
+            for (const XX of RX) AX.push("string" === typeof XX ? {
               kind: "text",
-              text: JJ,
-              size: gJ,
-              colour: pJ
+              text: XX,
+              size: eX,
+              colour: bX
             } : {
               kind: "icon",
-              icon: JJ.icon,
-              size: gJ
+              icon: XX.icon,
+              size: eX
             });
             continue
           }
         }
-        WJ.push({
+        AX.push({
           kind: "text",
-          text: SJ(JJ, cJ),
-          size: gJ,
-          colour: pJ
+          text: hX(XX, CX),
+          size: eX,
+          colour: bX
         })
       }
-      return WJ
+      return AX
     }
 
-    function CJ(JJ) {
-      return void 0 !== JJ && "rank" !== JJ.kind
+    function GX(XX) {
+      return void 0 !== XX && "rank" !== XX.kind
     }
 
-    function tJ(JJ, ZJ) {
-      const cJ = CJ(JJ),
-        eJ = CJ(ZJ);
-      return void 0 === JJ && !eJ || !cJ && void 0 === ZJ ? 0 : cJ !== eJ ? .5 * nJ.HORIZONTAL_PADDING : 0
+    function NX(XX, RX) {
+      const CX = GX(XX),
+        fX = GX(RX);
+      return void 0 === XX && !fX || !CX && void 0 === RX ? 0 : CX !== fX ? .5 * nX.HORIZONTAL_PADDING : 0
     }
 
-    function gJ(JJ) {
-      return "rank" === JJ.kind ? nJ.DEFAULT_FONT_SIZE : JJ.size
+    function eX(XX) {
+      return "rank" === XX.kind ? nX.DEFAULT_FONT_SIZE : XX.size
     }
 
-    function pJ(JJ, ZJ, cJ) {
-      return "icon" === JJ.kind ? JJ.size : "rank" === JJ.kind ? function(JJ, ZJ) {
-        const cJ = ZJ.rankIcon(JJ.rank.icon);
-        return cJ ? WJ * (cJ.width / cJ.height) : WJ
-      }(JJ, cJ) + nJ.HORIZONTAL_PADDING : (cJ.glyphsShown(JJ.text), ZJ.font = PJ(JJ.size), ZJ.measureText(JJ.text).width)
+    function bX(XX, RX, CX) {
+      return "icon" === XX.kind ? XX.size : "rank" === XX.kind ? function(XX, RX) {
+        const CX = RX.rankIcon(XX.rank.icon);
+        return CX ? AX * (CX.width / CX.height) : AX
+      }(XX, CX) + nX.HORIZONTAL_PADDING : (CX.glyphsShown(XX.text), RX.font = oX(XX.size), RX.measureText(XX.text).width)
     }
 
-    function qJ(JJ, ZJ, cJ) {
-      if (0 === JJ.length) return {
+    function QX(XX, RX, CX) {
+      if (0 === XX.length) return {
         width: 0,
         height: 0,
         sizes: []
       };
-      let eJ = 0;
-      for (const nJ of JJ) eJ = Math.max(eJ, gJ(nJ));
-      const sJ = [];
-      let WJ = tJ(void 0, JJ[0]);
-      for (let nJ = 0; nJ < JJ.length; nJ++) {
-        const eJ = WJ;
-        WJ += pJ(JJ[nJ], ZJ, cJ), WJ += tJ(JJ[nJ], JJ[nJ + 1]), sJ.push({
-          x: eJ,
-          width: WJ - eJ
+      let fX = 0;
+      for (const nX of XX) fX = Math.max(fX, eX(nX));
+      const aX = [];
+      let AX = NX(void 0, XX[0]);
+      for (let nX = 0; nX < XX.length; nX++) {
+        const fX = AX;
+        AX += bX(XX[nX], RX, CX), AX += NX(XX[nX], XX[nX + 1]), aX.push({
+          x: fX,
+          width: AX - fX
         })
       }
       return {
-        width: WJ,
-        height: eJ + nJ.VERTICAL_PADDING,
-        sizes: sJ
+        width: AX,
+        height: fX + nX.VERTICAL_PADDING,
+        sizes: aX
       }
     }
 
-    function jJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-      ZJ += tJ(void 0, JJ[0]);
-      for (let PJ = 0; PJ < JJ.length; PJ++) {
-        const xJ = IJ(JJ[PJ], ZJ, cJ, eJ, sJ, nJ, WJ);
-        ZJ += 0 === xJ ? 0 : xJ + tJ(JJ[PJ], JJ[PJ + 1])
+    function TX(XX, RX, CX, fX, aX, nX, AX) {
+      RX += NX(void 0, XX[0]);
+      for (let oX = 0; oX < XX.length; oX++) {
+        const iX = uX(XX[oX], RX, CX, fX, aX, nX, AX);
+        RX += 0 === iX ? 0 : iX + NX(XX[oX], XX[oX + 1])
       }
     }
 
-    function IJ(JJ, ZJ, cJ, eJ, sJ, xJ, FJ, iJ) {
-      var hJ;
-      if ("icon" === JJ.kind) {
-        const eJ = xJ.iconImage(JJ.icon);
-        return eJ && FJ.push({
-          image: eJ,
-          x: ZJ,
-          y: cJ + nJ.VERTICAL_PADDING / 2,
-          size: JJ.size
-        }), JJ.size
+    function uX(XX, RX, CX, fX, aX, iX, LX, cX) {
+      var dX;
+      if ("icon" === XX.kind) {
+        const fX = iX.iconImage(XX.icon);
+        return fX && LX.push({
+          image: fX,
+          x: RX,
+          y: CX + nX.VERTICAL_PADDING / 2,
+          size: XX.size
+        }), XX.size
       }
-      if ("rank" === JJ.kind) {
-        const PJ = null !== iJ && void 0 !== iJ ? iJ : pJ(JJ, sJ, xJ);
-        return function(JJ, ZJ, cJ, eJ, sJ, PJ, xJ) {
-          var FJ, iJ;
+      if ("rank" === XX.kind) {
+        const oX = null !== cX && void 0 !== cX ? cX : bX(XX, aX, iX);
+        return function(XX, RX, CX, fX, aX, oX, iX) {
+          var LX, cX;
           const {
-            rank: hJ
-          } = JJ;
-          PJ.fillStyle = hJ.mainRGB, PJ.fillRect(ZJ, cJ, eJ, sJ);
-          const SJ = xJ.rankIcon(hJ.icon);
-          if (!SJ) return;
-          const RJ = WJ / SJ.height,
-            CJ = ZJ + (eJ - SJ.width * RJ) / 2,
-            tJ = cJ + (sJ - WJ) / 2,
-            gJ = new Path2D(SJ.path),
-            pJ = nJ.TEXT_SHADOW_WIDTH,
-            qJ = (null === (FJ = hJ.nameTag) || void 0 === FJ ? void 0 : FJ.iconShadowRGB) || "black";
-          for (const nJ of [-1, 1])
-            for (const JJ of [-1, 1]) LJ(PJ, gJ, CJ + pJ * nJ, tJ + pJ * JJ, RJ, qJ);
-          LJ(PJ, gJ, CJ, tJ, RJ, (null === (iJ = hJ.nameTag) || void 0 === iJ ? void 0 : iJ.iconRGB) || "white")
-        }(JJ, ZJ, cJ, PJ, eJ, sJ, xJ), PJ
+            rank: dX
+          } = XX;
+          oX.fillStyle = dX.mainRGB, oX.fillRect(RX, CX, fX, aX);
+          const hX = iX.rankIcon(dX.icon);
+          if (!hX) return;
+          const PX = AX / hX.height,
+            GX = RX + (fX - hX.width * PX) / 2,
+            NX = CX + (aX - AX) / 2,
+            eX = new Path2D(hX.path),
+            bX = nX.TEXT_SHADOW_WIDTH,
+            QX = (null === (LX = dX.nameTag) || void 0 === LX ? void 0 : LX.iconShadowRGB) || "black";
+          for (const nX of [-1, 1])
+            for (const XX of [-1, 1]) SX(oX, eX, GX + bX * nX, NX + bX * XX, PX, QX);
+          SX(oX, eX, GX, NX, PX, (null === (cX = dX.nameTag) || void 0 === cX ? void 0 : cX.iconRGB) || "white")
+        }(XX, RX, CX, oX, fX, aX, iX), oX
       }
-      if (0 === JJ.text.length) return 0;
-      const SJ = PJ(JJ.size);
-      sJ.font = SJ;
-      const RJ = null !== iJ && void 0 !== iJ ? iJ : sJ.measureText(JJ.text).width;
-      return function(JJ, ZJ, cJ, eJ, sJ, WJ) {
-        const PJ = nJ.TEXT_SHADOW_WIDTH;
-        WJ.font = eJ, WJ.fillStyle = "black";
-        for (const nJ of [-1, 1])
-          for (const eJ of [-1, 1]) WJ.fillText(JJ, ZJ + PJ * nJ, cJ + PJ * eJ);
-        WJ.fillStyle = sJ, WJ.fillText(JJ, ZJ, cJ)
-      }(JJ.text, ZJ, cJ + eJ - nJ.VERTICAL_PADDING + 5, SJ, null !== (hJ = JJ.colour) && void 0 !== hJ ? hJ : "white", sJ), RJ
+      if (0 === XX.text.length) return 0;
+      const hX = oX(XX.size);
+      aX.font = hX;
+      const PX = null !== cX && void 0 !== cX ? cX : aX.measureText(XX.text).width;
+      return function(XX, RX, CX, fX, aX, AX) {
+        const oX = nX.TEXT_SHADOW_WIDTH;
+        AX.font = fX, AX.fillStyle = "black";
+        for (const nX of [-1, 1])
+          for (const fX of [-1, 1]) AX.fillText(XX, RX + oX * nX, CX + oX * fX);
+        AX.fillStyle = aX, AX.fillText(XX, RX, CX)
+      }(XX.text, RX, CX + fX - nX.VERTICAL_PADDING + 5, hX, null !== (dX = XX.colour) && void 0 !== dX ? dX : "white", aX), PX
     }
 
-    function wJ(JJ, ZJ) {
+    function jX(XX, RX) {
       for (const {
-          image: cJ,
-          x: eJ,
-          y: sJ,
-          size: nJ
+          image: CX,
+          x: fX,
+          y: aX,
+          size: nX
         }
-        of JJ) ZJ.imageSmoothingEnabled = !1, ZJ.drawImage(cJ, eJ, sJ, nJ, nJ)
+        of XX) RX.imageSmoothingEnabled = !1, RX.drawImage(CX, fX, aX, nX, nX)
     }
 
-    function LJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      JJ.save(), JJ.translate(cJ, eJ), JJ.scale(sJ, sJ), JJ.fillStyle = nJ, JJ.fill(ZJ), JJ.restore()
+    function SX(XX, RX, CX, fX, aX, nX) {
+      XX.save(), XX.translate(CX, fX), XX.scale(aX, aX), XX.fillStyle = nX, XX.fill(RX), XX.restore()
     }
   },
-  37758: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => fJ,
-      e: () => ZZ,
-      f: () => yJ,
-      i: () => BJ,
-      j: () => rJ,
-      m: () => mJ,
-      n: () => sZ,
-      q: () => DJ,
-      s: () => lJ
+  37726: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => OX,
+      f: () => RR,
+      i: () => DX,
+      m: () => wX,
+      o: () => HX,
+      r: () => sX,
+      u: () => aR,
+      x: () => IX,
+      y: () => lX
     });
-    var eJ = cJ(5274),
-      sJ = cJ(5298),
-      nJ = cJ(35483),
-      WJ = cJ(4588),
-      PJ = cJ(4582),
-      xJ = cJ(1416),
-      FJ = cJ(37665),
-      iJ = cJ(80),
-      hJ = cJ(1294),
-      SJ = cJ(37688),
-      RJ = cJ(37761),
-      CJ = cJ(37768),
-      tJ = cJ(9455),
-      gJ = cJ(8886),
-      pJ = cJ(9061),
-      qJ = cJ(9191),
-      jJ = cJ(9330),
-      IJ = cJ(9342);
-    const wJ = {
-      youtube: tJ.h,
-      "person-military-pointing": gJ.e,
-      sparkle: pJ.f,
-      user: qJ.g,
-      wrench: jJ.f,
-      zap: IJ.f,
-      ...SJ.c
+    var fX = CX(5161),
+      aX = CX(5188),
+      nX = CX(35503),
+      AX = CX(4511),
+      oX = CX(4504),
+      iX = CX(1496),
+      LX = CX(37634),
+      cX = CX(104),
+      dX = CX(1344),
+      hX = CX(37663),
+      PX = CX(37730),
+      GX = CX(37732),
+      NX = CX(9338),
+      eX = CX(8752),
+      bX = CX(8931),
+      QX = CX(9050),
+      TX = CX(9204),
+      uX = CX(9216);
+    const jX = {
+      youtube: NX.g,
+      "person-military-pointing": eX.d,
+      sparkle: bX.e,
+      user: QX.h,
+      wrench: TX.d,
+      zap: uX.c,
+      ...hX.b
     };
 
-    function LJ(JJ) {
-      const [ZJ, cJ, , , eJ] = JJ.icon;
+    function SX(XX) {
+      const [RX, CX, , , fX] = XX.icon;
       return {
-        width: ZJ,
-        height: cJ,
-        path: "string" === typeof eJ ? eJ : eJ.join(" ")
+        width: RX,
+        height: CX,
+        path: "string" === typeof fX ? fX : fX.join(" ")
       }
     }
-    const AJ = new Map(Object.entries(wJ).map((JJ => {
-      let [ZJ, cJ] = JJ;
-      return [ZJ, LJ(cJ)]
+    const zX = new Map(Object.entries(jX).map((XX => {
+      let [RX, CX] = XX;
+      return [RX, SX(CX)]
     })));
-    let bJ = !1;
-    const EJ = new Set;
-    var HJ = cJ(37780);
-    const aJ = "Jetbrains Mono",
-      vJ = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      zJ = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    let WX = !1;
+    const ZX = new Set;
+    var JX = CX(37743);
+    const pX = "Jetbrains Mono",
+      BX = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
+      VX = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
 
-    function QJ(JJ) {
-      return JJ.split(",").map((JJ => {
-        const [ZJ, cJ = ZJ] = JJ.slice(2).split("-");
-        return [parseInt(ZJ, 16), parseInt(cJ, 16)]
+    function MX(XX) {
+      return XX.split(",").map((XX => {
+        const [RX, CX = RX] = XX.slice(2).split("-");
+        return [parseInt(RX, 16), parseInt(CX, 16)]
       }))
     }
-    const VJ = {
-        latin: QJ(vJ),
-        rest: QJ(zJ)
+    const UX = {
+        latin: MX(BX),
+        rest: MX(VX)
       },
-      GJ = new RegExp(`[${VJ.rest.map((JJ=>{let[ZJ,cJ]=JJ;return`\\u{${ZJ.toString(16)}}-\\u{${cJ.toString(16)}}`})).join("")}]`, "u");
+      FX = new RegExp(`[${UX.rest.map((XX=>{let[RX,CX]=XX;return`\\u{${RX.toString(16)}}-\\u{${CX.toString(16)}}`})).join("")}]`, "u");
 
-    function kJ(JJ) {
-      return ZJ => {
-        console.warn(`[bloxd-wasm-client] the text font's ${JJ} file did not load`, ZJ)
+    function xX(XX) {
+      return RX => {
+        console.warn(`[bloxd-wasm-client] the text font's ${XX} file did not load`, RX)
       }
     }
-    const dJ = 397,
-      MJ = 1,
-      YJ = {
-        translate: JJ => [JJ],
-        keyBindingText: JJ => JJ,
+    const yX = 397,
+      kX = 1,
+      mX = {
+        translate: XX => [XX],
+        keyBindingText: XX => XX,
         isFriend: () => !1,
         hiddenNames: {},
         loadsFontRest: !1
       };
-    let uJ = null,
-      OJ = 0,
-      KJ = "none";
+    let vX = null,
+      KX = 0,
+      qX = "none";
 
-    function lJ() {
-      return OJ
+    function lX() {
+      return KX
     }
-    const NJ = new Set;
+    const YX = new Set;
 
-    function yJ(JJ) {
-      return NJ.add(JJ), () => {
-        NJ.delete(JJ)
+    function DX(XX) {
+      return YX.add(XX), () => {
+        YX.delete(XX)
       }
     }
 
-    function DJ() {
-      OJ++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? KJ = "all" : "none" === KJ && (KJ = "notBoards");
-      for (const JJ of NJ) JJ()
-    }(0, SJ.j)((() => {
-      DJ(!1)
-    })), (0, xJ.u)((() => {
+    function IX() {
+      KX++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? qX = "all" : "none" === qX && (qX = "notBoards");
+      for (const XX of YX) XX()
+    }(0, hX.h)((() => {
+      IX(!1)
+    })), (0, iX.q)((() => {
       (function() {
-        const JJ = bJ;
-        return bJ = !1, JJ
-      })() && DJ(!1)
+        const XX = WX;
+        return WX = !1, XX
+      })() && IX(!1)
     }));
-    const BJ = new class {
-      constructor(JJ) {
-        this.loaded = JJ, this.latin = null, this.rest = null, this.restWanted = !1
+    const wX = new class {
+      constructor(XX) {
+        this.loaded = XX, this.latin = null, this.rest = null, this.restWanted = !1
       }
       load() {
         if (null === this.latin) {
-          this.latin = new FontFace(aJ, `url(${(0,HJ.c)()}) format("woff2")`, {
-            unicodeRange: vJ
-          }).load().then((JJ => {
-            document.fonts.add(JJ), this.loaded()
-          }), kJ("Latin"));
-          const JJ = new FontFace(aJ, `url(${(0,HJ.e)()}) format("woff2")`, {
-            unicodeRange: zJ,
+          this.latin = new FontFace(pX, `url(${(0,JX.g)()}) format("woff2")`, {
+            unicodeRange: BX
+          }).load().then((XX => {
+            document.fonts.add(XX), this.loaded()
+          }), xX("Latin"));
+          const XX = new FontFace(pX, `url(${(0,JX.h)()}) format("woff2")`, {
+            unicodeRange: VX,
             display: "swap"
           });
-          document.fonts.add(JJ), JJ.loaded.then((() => {
+          document.fonts.add(XX), XX.loaded.then((() => {
             this.loaded()
-          }), kJ("rest")), this.rest = JJ, this.restWanted && JJ.load()
+          }), xX("rest")), this.rest = XX, this.restWanted && XX.load()
         }
         return this.latin
       }
       loadRest() {
-        var JJ;
-        this.restWanted || (this.restWanted = !0, null === (JJ = this.rest) || void 0 === JJ || JJ.load())
+        var XX;
+        this.restWanted || (this.restWanted = !0, null === (XX = this.rest) || void 0 === XX || XX.load())
       }
-      async untilLoadedFor(JJ) {
-        await this.load(), this.loadFor(JJ), await document.fonts.load(`16px '${aJ}'`, JJ).catch((ZJ => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", JJ, ZJ)
+      async untilLoadedFor(XX) {
+        await this.load(), this.loadFor(XX), await document.fonts.load(`16px '${pX}'`, XX).catch((RX => {
+          console.warn("[bloxd-wasm-client] the text font did not load for", XX, RX)
         }))
       }
-      loadFor(JJ) {
-        !this.restWanted && GJ.test(JJ) && this.loadRest()
+      loadFor(XX) {
+        !this.restWanted && FX.test(XX) && this.loadRest()
       }
-    }(DJ);
+    }(IX);
 
-    function rJ(JJ) {
-      Object.assign(YJ, JJ), YJ.loadsFontRest && BJ.loadRest(), DJ(!1)
+    function HX(XX) {
+      Object.assign(mX, XX), mX.loadsFontRest && wX.loadRest(), IX(!1)
     }
 
-    function mJ(JJ) {
-      JJ !== uJ && (uJ = JJ, DJ())
+    function sX(XX) {
+      XX !== vX && (vX = XX, IX())
     }
 
-    function fJ(JJ) {
-      if ("none" === KJ || null === JJ) return;
-      JJ(dJ, "all" === KJ ? 0 : MJ, new Uint8Array(0)) && (KJ = "none")
+    function OX(XX) {
+      if ("none" === qX || null === XX) return;
+      XX(yX, "all" === qX ? 0 : kX, new Uint8Array(0)) && (qX = "none")
     }
-    const XJ = new Map,
-      UJ = new Map;
+    const gX = new Map,
+      EX = new Map;
 
-    function TJ(JJ, ZJ, cJ) {
-      var eJ;
-      const sJ = cJ ? `${JJ}#${cJ.join(",")}` : JJ,
-        nJ = XJ.get(sJ);
-      if (nJ) return nJ.image;
-      const WJ = {
-        image: null !== (eJ = UJ.get(sJ)) && void 0 !== eJ ? eJ : null
+    function tX(XX, RX, CX) {
+      var fX;
+      const aX = CX ? `${XX}#${CX.join(",")}` : XX,
+        nX = gX.get(aX);
+      if (nX) return nX.image;
+      const AX = {
+        image: null !== (fX = EX.get(aX)) && void 0 !== fX ? fX : null
       };
-      return XJ.set(sJ, WJ), ZJ().then((async JJ => {
-        if (null === JJ) return null;
-        const ZJ = new Image;
-        ZJ.crossOrigin = "anonymous", ZJ.src = JJ, await ZJ.decode();
-        const eJ = await createImageBitmap(ZJ);
-        if (!cJ) return eJ;
+      return gX.set(aX, AX), RX().then((async XX => {
+        if (null === XX) return null;
+        const RX = new Image;
+        RX.crossOrigin = "anonymous", RX.src = XX, await RX.decode();
+        const fX = await createImageBitmap(RX);
+        if (!CX) return fX;
         try {
-          return function(JJ, ZJ) {
-            let [cJ, eJ, sJ] = ZJ;
-            const nJ = (0, FJ.c)(JJ.width, JJ.height),
+          return function(XX, RX) {
+            let [CX, fX, aX] = RX;
+            const nX = (0, LX.f)(XX.width, XX.height),
               {
-                canvas: WJ
-              } = nJ;
-            return nJ.drawImage(JJ, 0, 0), nJ.globalCompositeOperation = "multiply", nJ.fillStyle = `rgb(${cJ}, ${eJ}, ${sJ})`, nJ.fillRect(0, 0, WJ.width, WJ.height), nJ.globalCompositeOperation = "destination-in", nJ.drawImage(JJ, 0, 0), WJ
-          }(eJ, cJ)
+                canvas: AX
+              } = nX;
+            return nX.drawImage(XX, 0, 0), nX.globalCompositeOperation = "multiply", nX.fillStyle = `rgb(${CX}, ${fX}, ${aX})`, nX.fillRect(0, 0, AX.width, AX.height), nX.globalCompositeOperation = "destination-in", nX.drawImage(XX, 0, 0), AX
+          }(fX, CX)
         } finally {
-          eJ.close()
+          fX.close()
         }
-      })).then((JJ => {
-        XJ.get(sJ) === WJ && UJ.delete(sJ), JJ !== WJ.image && (WJ.image = JJ, DJ(!1))
-      }), (ZJ => {
-        console.warn(`[bloxd-wasm-client] text icon ${JJ} did not load`, ZJ), XJ.get(sJ) === WJ && (XJ.delete(sJ), UJ.delete(sJ), null !== WJ.image && DJ(!1))
-      })), WJ.image
-    }(0, RJ.c)((() => {
-      UJ.clear();
-      for (const [JJ, {
-          image: ZJ
-        }] of XJ) null !== ZJ && UJ.set(JJ, ZJ);
-      XJ.clear(), DJ(!1)
+      })).then((XX => {
+        gX.get(aX) === AX && EX.delete(aX), XX !== AX.image && (AX.image = XX, IX(!1))
+      }), (RX => {
+        console.warn(`[bloxd-wasm-client] text icon ${XX} did not load`, RX), gX.get(aX) === AX && (gX.delete(aX), EX.delete(aX), null !== AX.image && IX(!1))
+      })), AX.image
+    }(0, PX.e)((() => {
+      EX.clear();
+      for (const [XX, {
+          image: RX
+        }] of gX) null !== RX && EX.set(XX, RX);
+      gX.clear(), IX(!1)
     }));
-    const oJ = new Set(eJ.c),
-      JZ = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
+    const rX = new Set(fX.e),
+      XR = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
 
-    function ZZ() {
-      (0, CJ.g)().catch((() => {}))
+    function RR() {
+      (0, GX.e)().catch((() => {}))
     }
 
-    function cZ(JJ) {
-      return oJ.has(JJ) ? TJ(`icon:${JJ}`, (async () => {
-        var ZJ, cJ;
-        return null !== (ZJ = null === (cJ = (0, RJ.i)()) || void 0 === cJ ? void 0 : cJ.textureUrl(JJ)) && void 0 !== ZJ ? ZJ : (await (0, CJ.e)()).ingameIconUrl(JJ)
+    function CR(XX) {
+      return rX.has(XX) ? tX(`icon:${XX}`, (async () => {
+        var RX, CX;
+        return null !== (RX = null === (CX = (0, PX.h)()) || void 0 === CX ? void 0 : CX.textureUrl(XX)) && void 0 !== RX ? RX : (await (0, GX.b)()).ingameIconUrl(XX)
       })) : null
     }
-    let eZ = "unasked";
-    const sZ = {
+    let fR = "unasked";
+    const aR = {
       get canSeeRealPlayerNames() {
-        return iJ.featureFlags.canSeeRealPlayerNames
+        return cX.featureFlags.canSeeRealPlayerNames
       },
       get canSeePlayerWrittenText() {
-        return iJ.featureFlags.canSeePlayerWrittenText
+        return cX.featureFlags.canSeePlayerWrittenText
       },
       get localPlayerDbId() {
-        return uJ
+        return vX
       },
-      shownPlayerName: JJ => (0, hJ.f)(JJ, YJ.hiddenNames),
-      translate: (JJ, ZJ) => {
-        const cJ = "object" === typeof ZJ && null !== ZJ ? ZJ : void 0;
-        return YJ.translate(JJ, (0, hJ.h)(cJ, YJ.hiddenNames))
+      shownPlayerName: XX => (0, dX.e)(XX, mX.hiddenNames),
+      translate: (XX, RX) => {
+        const CX = "object" === typeof RX && null !== RX ? RX : void 0;
+        return mX.translate(XX, (0, dX.h)(CX, mX.hiddenNames))
       },
-      keyBindingText: JJ => YJ.keyBindingText(JJ),
-      isFriend: JJ => YJ.isFriend(JJ, YJ.hiddenNames),
-      iconImage: function(JJ) {
-        if (oJ.has(JJ)) return cZ(JJ);
-        if ("unasked" === eZ && (eZ = "loading", (0, PJ.e)().then((() => {
-            eZ = "in", DJ(!1)
-          }), (JJ => {
-            eZ = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", JJ)
-          }))), "in" !== eZ) return null;
-        const ZJ = (0, WJ.d)(JJ),
-          cJ = void 0 === ZJ ? void 0 : (0, nJ.itemTypeNameOf)(ZJ);
-        if ("Gun" === cJ) return null;
-        const eJ = (0, PJ.d)(JJ),
-          xJ = void 0 !== cJ && JZ.has(cJ);
-        if (xJ && void 0 === eJ) return null;
-        const FJ = void 0 !== ZJ && "GrayscaleArmour" === (0, nJ.itemTypeOf)(ZJ) || Object.hasOwn(sJ.c, JJ),
-          iJ = null !== eJ && void 0 !== eJ ? eJ : JJ;
-        return TJ(xJ ? `block:${iJ}` : `item:${iJ}`, (async () => {
-          var JJ, ZJ;
-          const cJ = (0, RJ.i)(),
-            eJ = await (0, CJ.g)();
-          return null !== (JJ = null !== (ZJ = null === cJ || void 0 === cJ ? void 0 : cJ.textureUrl(iJ)) && void 0 !== ZJ ? ZJ : eJ.itemSpriteUrl(iJ)) && void 0 !== JJ ? JJ : xJ ? null : eJ.notFoundUrl()
-        }), FJ ? (0, sJ.d)(JJ) : void 0)
+      keyBindingText: XX => mX.keyBindingText(XX),
+      isFriend: XX => mX.isFriend(XX, mX.hiddenNames),
+      iconImage: function(XX) {
+        if (rX.has(XX)) return CR(XX);
+        if ("unasked" === fR && (fR = "loading", (0, oX.h)().then((() => {
+            fR = "in", IX(!1)
+          }), (XX => {
+            fR = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", XX)
+          }))), "in" !== fR) return null;
+        const RX = (0, AX.e)(XX),
+          CX = void 0 === RX ? void 0 : (0, nX.itemTypeNameOf)(RX);
+        if ("Gun" === CX) return null;
+        const fX = (0, oX.d)(XX),
+          iX = void 0 !== CX && XR.has(CX);
+        if (iX && void 0 === fX) return null;
+        const LX = void 0 !== RX && "GrayscaleArmour" === (0, nX.itemTypeOf)(RX) || Object.hasOwn(aX.d, XX),
+          cX = null !== fX && void 0 !== fX ? fX : XX;
+        return tX(iX ? `block:${cX}` : `item:${cX}`, (async () => {
+          var XX, RX;
+          const CX = (0, PX.h)(),
+            fX = await (0, GX.e)();
+          return null !== (XX = null !== (RX = null === CX || void 0 === CX ? void 0 : CX.textureUrl(cX)) && void 0 !== RX ? RX : fX.itemSpriteUrl(cX)) && void 0 !== XX ? XX : iX ? null : fX.notFoundUrl()
+        }), LX ? (0, aX.f)(XX) : void 0)
       },
-      effectImage: cZ,
-      rankIcon: function(JJ) {
-        const ZJ = AJ.get(JJ);
-        if (ZJ) return ZJ;
-        const cJ = (0, xJ.e)(JJ, (0, xJ.k)(JJ));
-        if (!cJ) return (0, xJ.h)("brands") && (0, xJ.h)("solid") ? EJ.has(JJ) || (EJ.add(JJ), console.warn(`[bloxd-wasm-client] unknown rank icon "${JJ}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : bJ = !0, null;
-        const eJ = LJ(cJ);
-        return AJ.set(JJ, eJ), eJ
+      effectImage: CR,
+      rankIcon: function(XX) {
+        const RX = zX.get(XX);
+        if (RX) return RX;
+        const CX = (0, iX.f)(XX, (0, iX.k)(XX));
+        if (!CX) return (0, iX.g)("brands") && (0, iX.g)("solid") ? ZX.has(XX) || (ZX.add(XX), console.warn(`[bloxd-wasm-client] unknown rank icon "${XX}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : WX = !0, null;
+        const fX = SX(CX);
+        return zX.set(XX, fX), fX
       },
-      glyphsShown: JJ => {
-        BJ.loadFor(JJ)
+      glyphsShown: XX => {
+        wX.loadFor(XX)
       }
     }
   },
-  37780: (JJ, ZJ, cJ) => {
-    function eJ() {
-      return cJ(37786)
+  37743: (XX, RX, CX) => {
+    function fX() {
+      return CX(37745)
     }
 
-    function sJ() {
-      return cJ(37790)
+    function aX() {
+      return CX(37754)
     }
 
-    function nJ(JJ) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(JJ)
+    function nX(XX) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(XX)
     }
-    cJ.d(ZJ, {
-      b: () => nJ,
-      c: () => eJ,
-      e: () => sJ
+    CX.d(RX, {
+      c: () => nX,
+      g: () => fX,
+      h: () => aX
     })
   },
-  37786: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  37745: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  37790: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  37754: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

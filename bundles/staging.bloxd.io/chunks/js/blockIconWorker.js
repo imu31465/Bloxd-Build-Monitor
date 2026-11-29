@@ -1,329 +1,329 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var JJ = __webpack_require__.u,
-        ZJ = __webpack_require__.e,
-        cJ = {},
-        eJ = {};
-      __webpack_require__.u = function(ZJ) {
-        return JJ(ZJ) + (cJ.hasOwnProperty(ZJ) ? "?" + cJ[ZJ] : "")
-      }, __webpack_require__.e = function(sJ) {
-        return ZJ(sJ).catch((function(ZJ) {
-          var nJ = eJ.hasOwnProperty(sJ) ? eJ[sJ] : 4;
-          if (nJ < 1) {
-            var WJ = JJ(sJ);
-            if (ZJ.message = "Loading chunk " + sJ + " failed after 4 retries.\n(" + WJ + ")", ZJ.request = WJ, cJ[sJ] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete eJ[sJ]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === ZJ.code) {
-              var PJ = __webpack_require__.miniCssF(sJ);
-              ZJ.message = ZJ.message.replace("Loading chunk", "Loading CSS chunk").replace(WJ, PJ), ZJ.request = PJ
+      var XX = __webpack_require__.u,
+        RX = __webpack_require__.e,
+        CX = {},
+        fX = {};
+      __webpack_require__.u = function(RX) {
+        return XX(RX) + (CX.hasOwnProperty(RX) ? "?" + CX[RX] : "")
+      }, __webpack_require__.e = function(aX) {
+        return RX(aX).catch((function(RX) {
+          var nX = fX.hasOwnProperty(aX) ? fX[aX] : 4;
+          if (nX < 1) {
+            var AX = XX(aX);
+            if (RX.message = "Loading chunk " + aX + " failed after 4 retries.\n(" + AX + ")", RX.request = AX, CX[aX] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete fX[aX]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === RX.code) {
+              var oX = __webpack_require__.miniCssF(aX);
+              RX.message = RX.message.replace("Loading chunk", "Loading CSS chunk").replace(AX, oX), RX.request = oX
             }
-            throw ZJ
+            throw RX
           }
-          return new Promise((function(JJ) {
-            var ZJ = 4 - nJ + 1;
+          return new Promise((function(XX) {
+            var RX = 4 - nX + 1;
             setTimeout((function() {
-              var ZJ = "cache-bust=" + Date.now();
-              cJ[sJ] = ZJ, eJ[sJ] = nJ - 1, JJ(__webpack_require__.e(sJ))
-            }), function(JJ) {
-              return 500 * Math.pow(2, JJ)
-            }(ZJ))
+              var RX = "cache-bust=" + Date.now();
+              CX[aX] = RX, fX[aX] = nX - 1, XX(__webpack_require__.e(aX))
+            }), function(XX) {
+              return 500 * Math.pow(2, XX)
+            }(RX))
           }))
         }))
       }
     }
   })();
-  const JJ = Math.SQRT1_2,
-    ZJ = Math.SQRT1_2 / 2,
-    cJ = Math.sqrt(3) / 2,
-    eJ = 2 * JJ,
-    sJ = 2 * ZJ + cJ;
+  const XX = Math.SQRT1_2,
+    RX = Math.SQRT1_2 / 2,
+    CX = Math.sqrt(3) / 2,
+    fX = 2 * XX,
+    aX = 2 * RX + CX;
 
-  function nJ(ZJ, cJ) {
-    const eJ = cJ > 0 ? cJ + 1 : 0,
-      nJ = .6 * ZJ - cJ / JJ;
-    return Math.max(0, Math.min(nJ, (ZJ - 2 * eJ) / sJ))
+  function nX(RX, CX) {
+    const fX = CX > 0 ? CX + 1 : 0,
+      nX = .6 * RX - CX / XX;
+    return Math.max(0, Math.min(nX, (RX - 2 * fX) / aX))
   }
-  const WJ = [15, 15, 15],
-    PJ = {
+  const AX = [15, 15, 15],
+    oX = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function xJ(JJ, ZJ, cJ, WJ) {
+  function iX(XX, RX, CX, AX) {
     const {
-      vertices: PJ,
-      uvs: xJ,
-      indices: FJ,
-      shades: iJ
-    } = JJ, SJ = function(JJ, ZJ) {
-      const cJ = nJ(JJ, ZJ),
-        WJ = eJ * cJ,
-        PJ = sJ * cJ;
+      vertices: oX,
+      uvs: iX,
+      indices: LX,
+      shades: cX
+    } = XX, hX = function(XX, RX) {
+      const CX = nX(XX, RX),
+        AX = fX * CX,
+        oX = aX * CX;
       return {
-        left: (JJ - WJ) / 2,
-        top: (JJ - PJ) / 2,
-        width: WJ,
-        height: PJ
+        left: (XX - AX) / 2,
+        top: (XX - oX) / 2,
+        width: AX,
+        height: oX
       }
-    }(cJ, WJ), RJ = new Float32Array(PJ.length);
-    for (let eJ = 0; eJ < PJ.length; eJ += 3) RJ[eJ] = SJ.left + PJ[eJ] * SJ.width, RJ[eJ + 1] = SJ.top + PJ[eJ + 1] * SJ.height, RJ[eJ + 2] = PJ[eJ + 2];
-    const CJ = new Float32Array(cJ * cJ).fill(-1 / 0),
-      tJ = new Uint8ClampedArray(cJ * cJ * 4),
-      gJ = 255 * JJ.alphaCutoff;
-    for (let eJ = 0; eJ < FJ.length; eJ += 3) {
-      const [JJ, sJ, nJ] = [FJ[eJ], FJ[eJ + 1], FJ[eJ + 2]], [WJ, PJ, hJ] = [3 * JJ, 3 * sJ, 3 * nJ], [SJ, pJ, qJ, jJ, IJ, wJ] = [RJ[WJ], RJ[WJ + 1], RJ[PJ], RJ[PJ + 1], RJ[hJ], RJ[hJ + 1]], LJ = (qJ - SJ) * (wJ - pJ) - (IJ - SJ) * (jJ - pJ);
-      if (Math.abs(LJ) < 1e-9) continue;
-      const AJ = iJ[eJ / 3],
-        [bJ, EJ, HJ, aJ, vJ, zJ] = [xJ[2 * JJ], xJ[2 * JJ + 1], xJ[2 * sJ], xJ[2 * sJ + 1], xJ[2 * nJ], xJ[2 * nJ + 1]],
-        QJ = Math.max(0, Math.floor(Math.min(SJ, qJ, IJ))),
-        VJ = Math.min(cJ - 1, Math.ceil(Math.max(SJ, qJ, IJ))),
-        GJ = Math.max(0, Math.floor(Math.min(pJ, jJ, wJ))),
-        kJ = Math.min(cJ - 1, Math.ceil(Math.max(pJ, jJ, wJ)));
-      for (let eJ = GJ; eJ <= kJ; eJ++)
-        for (let JJ = QJ; JJ <= VJ; JJ++) {
-          const [sJ, nJ] = [JJ + .5, eJ + .5], xJ = ((sJ - SJ) * (wJ - pJ) - (IJ - SJ) * (nJ - pJ)) / LJ, FJ = ((qJ - SJ) * (nJ - pJ) - (sJ - SJ) * (jJ - pJ)) / LJ, iJ = 1 - xJ - FJ;
-          if (iJ < 0 || xJ < 0 || FJ < 0) continue;
-          const QJ = iJ * RJ[WJ + 2] + xJ * RJ[PJ + 2] + FJ * RJ[hJ + 2],
-            VJ = eJ * cJ + JJ;
-          if (QJ <= CJ[VJ]) continue;
-          const GJ = Math.max(0, Math.min(ZJ.width - 1, Math.floor((iJ * bJ + xJ * HJ + FJ * vJ) * ZJ.width))),
-            kJ = 4 * (Math.max(0, Math.min(ZJ.height - 1, Math.floor((iJ * EJ + xJ * aJ + FJ * zJ) * ZJ.height))) * ZJ.width + GJ);
-          ZJ.pixels[kJ + 3] < gJ || (CJ[VJ] = QJ, tJ[4 * VJ] = ZJ.pixels[kJ] * AJ, tJ[4 * VJ + 1] = ZJ.pixels[kJ + 1] * AJ, tJ[4 * VJ + 2] = ZJ.pixels[kJ + 2] * AJ, tJ[4 * VJ + 3] = 255)
+    }(CX, AX), PX = new Float32Array(oX.length);
+    for (let fX = 0; fX < oX.length; fX += 3) PX[fX] = hX.left + oX[fX] * hX.width, PX[fX + 1] = hX.top + oX[fX + 1] * hX.height, PX[fX + 2] = oX[fX + 2];
+    const GX = new Float32Array(CX * CX).fill(-1 / 0),
+      NX = new Uint8ClampedArray(CX * CX * 4),
+      eX = 255 * XX.alphaCutoff;
+    for (let fX = 0; fX < LX.length; fX += 3) {
+      const [XX, aX, nX] = [LX[fX], LX[fX + 1], LX[fX + 2]], [AX, oX, dX] = [3 * XX, 3 * aX, 3 * nX], [hX, bX, QX, TX, uX, jX] = [PX[AX], PX[AX + 1], PX[oX], PX[oX + 1], PX[dX], PX[dX + 1]], SX = (QX - hX) * (jX - bX) - (uX - hX) * (TX - bX);
+      if (Math.abs(SX) < 1e-9) continue;
+      const zX = cX[fX / 3],
+        [WX, ZX, JX, pX, BX, VX] = [iX[2 * XX], iX[2 * XX + 1], iX[2 * aX], iX[2 * aX + 1], iX[2 * nX], iX[2 * nX + 1]],
+        MX = Math.max(0, Math.floor(Math.min(hX, QX, uX))),
+        UX = Math.min(CX - 1, Math.ceil(Math.max(hX, QX, uX))),
+        FX = Math.max(0, Math.floor(Math.min(bX, TX, jX))),
+        xX = Math.min(CX - 1, Math.ceil(Math.max(bX, TX, jX)));
+      for (let fX = FX; fX <= xX; fX++)
+        for (let XX = MX; XX <= UX; XX++) {
+          const [aX, nX] = [XX + .5, fX + .5], iX = ((aX - hX) * (jX - bX) - (uX - hX) * (nX - bX)) / SX, LX = ((QX - hX) * (nX - bX) - (aX - hX) * (TX - bX)) / SX, cX = 1 - iX - LX;
+          if (cX < 0 || iX < 0 || LX < 0) continue;
+          const MX = cX * PX[AX + 2] + iX * PX[oX + 2] + LX * PX[dX + 2],
+            UX = fX * CX + XX;
+          if (MX <= GX[UX]) continue;
+          const FX = Math.max(0, Math.min(RX.width - 1, Math.floor((cX * WX + iX * JX + LX * BX) * RX.width))),
+            xX = 4 * (Math.max(0, Math.min(RX.height - 1, Math.floor((cX * ZX + iX * pX + LX * VX) * RX.height))) * RX.width + FX);
+          RX.pixels[xX + 3] < eX || (GX[UX] = MX, NX[4 * UX] = RX.pixels[xX] * zX, NX[4 * UX + 1] = RX.pixels[xX + 1] * zX, NX[4 * UX + 2] = RX.pixels[xX + 2] * zX, NX[4 * UX + 3] = 255)
         }
     }
-    return hJ(tJ, cJ, WJ), tJ
+    return dX(NX, CX, AX), NX
   }
-  let FJ = NaN,
-    iJ = new Int32Array(0);
+  let LX = NaN,
+    cX = new Int32Array(0);
 
-  function hJ(JJ, ZJ, cJ) {
-    let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ZJ => 0 !== JJ[4 * ZJ + 3];
-    const sJ = new Uint8Array(ZJ * ZJ);
-    for (let WJ = 0; WJ < ZJ * ZJ; WJ++) sJ[WJ] = eJ(WJ) ? 1 : 0;
-    const nJ = (JJ, cJ) => JJ >= 0 && cJ >= 0 && JJ < ZJ && cJ < ZJ && 0 === sJ[cJ * ZJ + JJ],
-      PJ = new Float32Array(ZJ * ZJ).fill(1 / 0),
-      xJ = function(JJ) {
-        if (JJ !== FJ) {
-          const ZJ = Math.ceil(JJ + 1),
-            cJ = [];
-          for (let eJ = -ZJ; eJ <= ZJ; eJ++)
-            for (let sJ = -ZJ; sJ <= ZJ; sJ++) {
-              const ZJ = sJ * sJ + eJ * eJ;
-              ZJ > 0 && ZJ < (JJ + 1) ** 2 && cJ.push(sJ, eJ, ZJ)
+  function dX(XX, RX, CX) {
+    let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : RX => 0 !== XX[4 * RX + 3];
+    const aX = new Uint8Array(RX * RX);
+    for (let AX = 0; AX < RX * RX; AX++) aX[AX] = fX(AX) ? 1 : 0;
+    const nX = (XX, CX) => XX >= 0 && CX >= 0 && XX < RX && CX < RX && 0 === aX[CX * RX + XX],
+      oX = new Float32Array(RX * RX).fill(1 / 0),
+      iX = function(XX) {
+        if (XX !== LX) {
+          const RX = Math.ceil(XX + 1),
+            CX = [];
+          for (let fX = -RX; fX <= RX; fX++)
+            for (let aX = -RX; aX <= RX; aX++) {
+              const RX = aX * aX + fX * fX;
+              RX > 0 && RX < (XX + 1) ** 2 && CX.push(aX, fX, RX)
             }
-          FJ = JJ, iJ = Int32Array.from(cJ)
+          LX = XX, cX = Int32Array.from(CX)
         }
-        return iJ
-      }(cJ);
-    for (let WJ = 0; WJ < ZJ; WJ++)
-      for (let JJ = 0; JJ < ZJ; JJ++) {
-        if (1 === sJ[WJ * ZJ + JJ] && (nJ(JJ - 1, WJ) || nJ(JJ + 1, WJ) || nJ(JJ, WJ - 1) || nJ(JJ, WJ + 1)))
-          for (let cJ = 0; cJ < xJ.length; cJ += 3) {
-            const eJ = JJ + xJ[cJ],
-              sJ = WJ + xJ[cJ + 1];
-            if (eJ >= 0 && sJ >= 0 && eJ < ZJ && sJ < ZJ) {
-              const JJ = sJ * ZJ + eJ;
-              PJ[JJ] = Math.min(PJ[JJ], xJ[cJ + 2])
+        return cX
+      }(CX);
+    for (let AX = 0; AX < RX; AX++)
+      for (let XX = 0; XX < RX; XX++) {
+        if (1 === aX[AX * RX + XX] && (nX(XX - 1, AX) || nX(XX + 1, AX) || nX(XX, AX - 1) || nX(XX, AX + 1)))
+          for (let CX = 0; CX < iX.length; CX += 3) {
+            const fX = XX + iX[CX],
+              aX = AX + iX[CX + 1];
+            if (fX >= 0 && aX >= 0 && fX < RX && aX < RX) {
+              const XX = aX * RX + fX;
+              oX[XX] = Math.min(oX[XX], iX[CX + 2])
             }
           }
       }
-    for (let FJ = 0; FJ < ZJ * ZJ; FJ++) 1 !== sJ[FJ] && PJ[FJ] !== 1 / 0 && (JJ.set(WJ, 4 * FJ), JJ[4 * FJ + 3] = Math.round(255 * Math.min(1, cJ + 1 - Math.sqrt(PJ[FJ]))))
+    for (let LX = 0; LX < RX * RX; LX++) 1 !== aX[LX] && oX[LX] !== 1 / 0 && (XX.set(AX, 4 * LX), XX[4 * LX + 3] = Math.round(255 * Math.min(1, CX + 1 - Math.sqrt(oX[LX]))))
   }
-  const SJ = {
+  const hX = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    RJ = {
+    PX = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    CJ = {
+    GX = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const tJ = 1e-6;
+  const NX = 1e-6;
 
-  function gJ(JJ, ZJ, cJ, eJ) {
+  function eX(XX, RX, CX, fX) {
     let {
-      origin: sJ,
-      across: nJ,
-      down: WJ,
-      texture: PJ,
-      rect: [xJ, FJ, iJ, hJ],
-      shade: SJ
-    } = eJ;
-    const RJ = nJ.x * WJ.y - nJ.y * WJ.x;
-    if (Math.abs(RJ) < 1e-9) return;
-    const CJ = [sJ.x, sJ.x + nJ.x, sJ.x + WJ.x, sJ.x + nJ.x + WJ.x],
-      gJ = [sJ.y, sJ.y + nJ.y, sJ.y + WJ.y, sJ.y + nJ.y + WJ.y],
-      pJ = Math.max(0, Math.floor(Math.min(...CJ))),
-      qJ = Math.min(cJ - 1, Math.ceil(Math.max(...CJ))),
-      jJ = Math.max(0, Math.floor(Math.min(...gJ))),
-      IJ = Math.min(cJ - 1, Math.ceil(Math.max(...gJ)));
-    for (let wJ = jJ; wJ <= IJ; wJ++)
-      for (let eJ = pJ; eJ <= qJ; eJ++) {
-        const CJ = eJ + .5 - sJ.x,
-          gJ = wJ + .5 - sJ.y,
-          pJ = (CJ * WJ.y - gJ * WJ.x) / RJ,
-          qJ = (nJ.x * gJ - nJ.y * CJ) / RJ;
-        if (pJ < -tJ || pJ > 1 + tJ || qJ < -tJ || qJ > 1 + tJ) continue;
-        const jJ = wJ * cJ + eJ;
-        ZJ[jJ] = 1;
-        const IJ = xJ + Math.min(Math.max(pJ, 0), 1) * (iJ - xJ),
-          LJ = FJ + Math.min(Math.max(qJ, 0), 1) * (hJ - FJ),
-          AJ = Math.min(PJ.width - 1, Math.floor(IJ * PJ.width)),
-          bJ = 4 * (Math.min(PJ.height - 1, Math.floor(LJ * PJ.height)) * PJ.width + AJ),
-          EJ = PJ.pixels[bJ + 3] / 255;
-        if (0 === EJ) continue;
-        const HJ = 4 * jJ,
-          aJ = JJ[HJ + 3] / 255 * (1 - EJ),
-          vJ = EJ + aJ;
-        for (let ZJ = 0; ZJ < 3; ZJ++) JJ[HJ + ZJ] = (PJ.pixels[bJ + ZJ] * SJ * EJ + JJ[HJ + ZJ] * aJ) / vJ;
-        JJ[HJ + 3] = 255 * vJ
+      origin: aX,
+      across: nX,
+      down: AX,
+      texture: oX,
+      rect: [iX, LX, cX, dX],
+      shade: hX
+    } = fX;
+    const PX = nX.x * AX.y - nX.y * AX.x;
+    if (Math.abs(PX) < 1e-9) return;
+    const GX = [aX.x, aX.x + nX.x, aX.x + AX.x, aX.x + nX.x + AX.x],
+      eX = [aX.y, aX.y + nX.y, aX.y + AX.y, aX.y + nX.y + AX.y],
+      bX = Math.max(0, Math.floor(Math.min(...GX))),
+      QX = Math.min(CX - 1, Math.ceil(Math.max(...GX))),
+      TX = Math.max(0, Math.floor(Math.min(...eX))),
+      uX = Math.min(CX - 1, Math.ceil(Math.max(...eX)));
+    for (let jX = TX; jX <= uX; jX++)
+      for (let fX = bX; fX <= QX; fX++) {
+        const GX = fX + .5 - aX.x,
+          eX = jX + .5 - aX.y,
+          bX = (GX * AX.y - eX * AX.x) / PX,
+          QX = (nX.x * eX - nX.y * GX) / PX;
+        if (bX < -NX || bX > 1 + NX || QX < -NX || QX > 1 + NX) continue;
+        const TX = jX * CX + fX;
+        RX[TX] = 1;
+        const uX = iX + Math.min(Math.max(bX, 0), 1) * (cX - iX),
+          SX = LX + Math.min(Math.max(QX, 0), 1) * (dX - LX),
+          zX = Math.min(oX.width - 1, Math.floor(uX * oX.width)),
+          WX = 4 * (Math.min(oX.height - 1, Math.floor(SX * oX.height)) * oX.width + zX),
+          ZX = oX.pixels[WX + 3] / 255;
+        if (0 === ZX) continue;
+        const JX = 4 * TX,
+          pX = XX[JX + 3] / 255 * (1 - ZX),
+          BX = ZX + pX;
+        for (let RX = 0; RX < 3; RX++) XX[JX + RX] = (oX.pixels[WX + RX] * hX * ZX + XX[JX + RX] * pX) / BX;
+        XX[JX + 3] = 255 * BX
       }
   }
 
-  function pJ(JJ, ZJ, cJ) {
-    const eJ = JJ.get(ZJ);
-    if (void 0 === eJ) throw new Error(`no ${cJ} was sent for ${ZJ.slice(0,100)}`);
-    return eJ
+  function bX(XX, RX, CX) {
+    const fX = XX.get(RX);
+    if (void 0 === fX) throw new Error(`no ${CX} was sent for ${RX.slice(0,100)}`);
+    return fX
   }
-  const qJ = {
-      pixelsOf(JJ) {
-        const ZJ = new OffscreenCanvas(JJ.width, JJ.height),
-          cJ = ZJ.getContext("2d");
-        if (!cJ) throw new Error("no 2D context");
-        return cJ.drawImage(JJ, 0, 0), JJ.close(), {
-          width: ZJ.width,
-          height: ZJ.height,
-          pixels: cJ.getImageData(0, 0, ZJ.width, ZJ.height).data
+  const QX = {
+      pixelsOf(XX) {
+        const RX = new OffscreenCanvas(XX.width, XX.height),
+          CX = RX.getContext("2d");
+        if (!CX) throw new Error("no 2D context");
+        return CX.drawImage(XX, 0, 0), XX.close(), {
+          width: RX.width,
+          height: RX.height,
+          pixels: CX.getImageData(0, 0, RX.width, RX.height).data
         }
       },
-      async encode(JJ, ZJ) {
-        const cJ = new OffscreenCanvas(ZJ, ZJ),
-          eJ = cJ.getContext("2d");
-        if (!eJ) throw new Error("no 2D context");
-        eJ.putImageData(new ImageData(JJ, ZJ, ZJ), 0, 0);
-        const sJ = await cJ.convertToBlob();
-        return new Promise(((JJ, ZJ) => {
-          const cJ = new FileReader;
-          cJ.onload = () => {
-            JJ(cJ.result)
-          }, cJ.onerror = () => {
-            var JJ;
-            ZJ(null !== (JJ = cJ.error) && void 0 !== JJ ? JJ : new Error("the icon did not encode"))
-          }, cJ.readAsDataURL(sJ)
+      async encode(XX, RX) {
+        const CX = new OffscreenCanvas(RX, RX),
+          fX = CX.getContext("2d");
+        if (!fX) throw new Error("no 2D context");
+        fX.putImageData(new ImageData(XX, RX, RX), 0, 0);
+        const aX = await CX.convertToBlob();
+        return new Promise(((XX, RX) => {
+          const CX = new FileReader;
+          CX.onload = () => {
+            XX(CX.result)
+          }, CX.onerror = () => {
+            var XX;
+            RX(null !== (XX = CX.error) && void 0 !== XX ? XX : new Error("the icon did not encode"))
+          }, CX.readAsDataURL(aX)
         }))
       }
     },
-    jJ = globalThis.WorkerGlobalScope;
-  void 0 !== jJ && globalThis instanceof jJ && function(eJ, sJ) {
-    const WJ = new Map,
-      FJ = new Map,
-      iJ = (JJ, ZJ, cJ) => {
+    TX = globalThis.WorkerGlobalScope;
+  void 0 !== TX && globalThis instanceof TX && function(fX, aX) {
+    const AX = new Map,
+      LX = new Map,
+      cX = (XX, RX, CX) => {
         (async () => {
           try {
-            eJ.postMessage({
+            fX.postMessage({
               type: "drawn",
-              id: JJ,
-              url: await sJ.encode(cJ(), ZJ)
+              id: XX,
+              url: await aX.encode(CX(), RX)
             })
-          } catch (nJ) {
-            eJ.postMessage({
+          } catch (nX) {
+            fX.postMessage({
               type: "failed",
-              message: String(nJ)
+              message: String(nX)
             })
           }
         })()
       };
-    eJ.onmessage = eJ => {
+    fX.onmessage = fX => {
       let {
-        data: tJ
-      } = eJ;
-      if ("texture" === tJ.type) WJ.set(tJ.url, sJ.pixelsOf(tJ.bitmap));
-      else if ("model" === tJ.type) FJ.set(tJ.name, {
-        geometry: tJ.geometry,
-        texture: sJ.pixelsOf(tJ.bitmap)
+        data: NX
+      } = fX;
+      if ("texture" === NX.type) AX.set(NX.url, aX.pixelsOf(NX.bitmap));
+      else if ("model" === NX.type) LX.set(NX.name, {
+        geometry: NX.geometry,
+        texture: aX.pixelsOf(NX.bitmap)
       });
-      else if ("draw" === tJ.type) {
+      else if ("draw" === NX.type) {
         const {
-          id: eJ,
-          top: sJ,
-          left: xJ,
-          right: FJ,
-          itemType: qJ,
-          size: jJ,
-          outlineWidth: IJ
-        } = tJ;
-        iJ(eJ, jJ, (() => function(eJ, sJ, WJ, xJ) {
-          const FJ = nJ(WJ, xJ),
-            iJ = FJ * JJ,
-            SJ = FJ * ZJ,
-            RJ = FJ * cJ,
-            CJ = Math.max(...sJ.boxes.map((JJ => JJ[4]))),
-            tJ = WJ / 2,
-            pJ = SJ + (WJ - SJ - SJ - CJ * RJ) / 2,
-            qJ = (JJ, ZJ, cJ) => ({
-              x: tJ + (JJ - cJ) * iJ,
-              y: pJ - SJ + (JJ + cJ) * SJ + (CJ - ZJ) * RJ
+          id: fX,
+          top: aX,
+          left: iX,
+          right: LX,
+          itemType: QX,
+          size: TX,
+          outlineWidth: uX
+        } = NX;
+        cX(fX, TX, (() => function(fX, aX, AX, iX) {
+          const LX = nX(AX, iX),
+            cX = LX * XX,
+            hX = LX * RX,
+            PX = LX * CX,
+            GX = Math.max(...aX.boxes.map((XX => XX[4]))),
+            NX = AX / 2,
+            bX = hX + (AX - hX - hX - GX * PX) / 2,
+            QX = (XX, RX, CX) => ({
+              x: NX + (XX - CX) * cX,
+              y: bX - hX + (XX + CX) * hX + (GX - RX) * PX
             }),
-            jJ = (JJ, ZJ, cJ, eJ, nJ, WJ) => ({
-              origin: JJ,
+            TX = (XX, RX, CX, fX, nX, AX) => ({
+              origin: XX,
               across: {
-                x: ZJ.x - JJ.x,
-                y: ZJ.y - JJ.y
+                x: RX.x - XX.x,
+                y: RX.y - XX.y
               },
               down: {
-                x: cJ.x - JJ.x,
-                y: cJ.y - JJ.y
+                x: CX.x - XX.x,
+                y: CX.y - XX.y
               },
-              texture: eJ,
-              rect: sJ.cropFaces ? nJ : [0, 0, 1, 1],
-              shade: WJ
+              texture: fX,
+              rect: aX.cropFaces ? nX : [0, 0, 1, 1],
+              shade: AX
             }),
-            IJ = new Uint8ClampedArray(WJ * WJ * 4),
-            wJ = new Uint8Array(WJ * WJ),
-            LJ = PJ;
-          for (const [JJ, ZJ, cJ, nJ, PJ, hJ] of sJ.boxes) {
-            const sJ = jJ(qJ(nJ, PJ, hJ), qJ(nJ, PJ, cJ), qJ(nJ, ZJ, hJ), eJ.right, [1 - hJ, 1 - PJ, 1 - cJ, 1 - ZJ], LJ.right),
-              xJ = jJ(qJ(JJ, PJ, hJ), qJ(nJ, PJ, hJ), qJ(JJ, ZJ, hJ), eJ.left, [JJ, 1 - PJ, nJ, 1 - ZJ], LJ.left),
-              FJ = jJ(qJ(JJ, PJ, cJ), qJ(nJ, PJ, cJ), qJ(JJ, PJ, hJ), eJ.top, [JJ, cJ, nJ, hJ], LJ.top);
-            for (const JJ of [sJ, xJ, FJ]) gJ(IJ, wJ, WJ, JJ)
+            uX = new Uint8ClampedArray(AX * AX * 4),
+            jX = new Uint8Array(AX * AX),
+            SX = oX;
+          for (const [XX, RX, CX, nX, oX, dX] of aX.boxes) {
+            const aX = TX(QX(nX, oX, dX), QX(nX, oX, CX), QX(nX, RX, dX), fX.right, [1 - dX, 1 - oX, 1 - CX, 1 - RX], SX.right),
+              iX = TX(QX(XX, oX, dX), QX(nX, oX, dX), QX(XX, RX, dX), fX.left, [XX, 1 - oX, nX, 1 - RX], SX.left),
+              LX = TX(QX(XX, oX, CX), QX(nX, oX, CX), QX(XX, oX, dX), fX.top, [XX, CX, nX, dX], SX.top);
+            for (const XX of [aX, iX, LX]) eX(uX, jX, AX, XX)
           }
-          return hJ(IJ, WJ, xJ, (JJ => 1 === wJ[JJ])), IJ
+          return dX(uX, AX, iX, (XX => 1 === jX[XX])), uX
         }({
-          top: pJ(WJ, sJ, "texture"),
-          left: pJ(WJ, xJ, "texture"),
-          right: pJ(WJ, FJ, "texture")
-        }, function(JJ) {
-          return "SlabBlock" === JJ ? RJ : "StairsBlock" === JJ ? CJ : SJ
-        }(qJ), jJ, IJ)))
+          top: bX(AX, aX, "texture"),
+          left: bX(AX, iX, "texture"),
+          right: bX(AX, LX, "texture")
+        }, function(XX) {
+          return "SlabBlock" === XX ? PX : "StairsBlock" === XX ? GX : hX
+        }(QX), TX, uX)))
       } else {
         const {
-          id: JJ,
-          name: ZJ,
-          size: cJ,
-          outlineWidth: eJ
-        } = tJ;
-        iJ(JJ, cJ, (() => {
+          id: XX,
+          name: RX,
+          size: CX,
+          outlineWidth: fX
+        } = NX;
+        cX(XX, CX, (() => {
           const {
-            geometry: JJ,
-            texture: sJ
-          } = pJ(FJ, ZJ, "model");
-          return xJ(JJ, sJ, cJ, eJ)
+            geometry: XX,
+            texture: aX
+          } = bX(LX, RX, "model");
+          return iX(XX, aX, CX, fX)
         }))
       }
-    }, eJ.postMessage({
+    }, fX.postMessage({
       type: "started"
     })
-  }(globalThis, qJ)
+  }(globalThis, QX)
 })();

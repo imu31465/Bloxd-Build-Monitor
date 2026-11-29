@@ -1,600 +1,600 @@
 export const id = 270;
 export const ids = [270];
 export const modules = {
-  43033: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      noaDevTools: () => hJ
+  43068: (XX, RX, CX) => {
+    CX.d(RX, {
+      noaDevTools: () => dX
     });
-    var eJ = cJ(38970),
-      sJ = cJ(38953),
-      nJ = cJ(2396),
-      WJ = cJ(1880),
-      PJ = cJ(42956);
+    var fX = CX(38937),
+      aX = CX(38922),
+      nX = CX(2458),
+      AX = CX(1926),
+      oX = CX(42995);
 
-    function xJ(JJ) {
+    function iX(XX) {
       const {
-        Dh: ZJ
-      } = JJ, cJ = ZJ.engine, eJ = {
-        width: cJ.getRenderWidth(),
-        height: cJ.getRenderHeight()
+        Yd: RX
+      } = XX, CX = RX.engine, fX = {
+        width: CX.getRenderWidth(),
+        height: CX.getRenderHeight()
       };
       return {
-        canvas: cJ.getRenderingCanvas(),
-        maxTextureSize: cJ.getCaps().maxTextureSize,
-        Oh: () => !JJ.Bh,
-        resize: (JJ, ZJ) => {
-          cJ.setSize(JJ, ZJ)
+        canvas: CX.getRenderingCanvas(),
+        maxTextureSize: CX.getCaps().maxTextureSize,
+        vd: () => !XX.Dd,
+        resize: (XX, RX) => {
+          CX.setSize(XX, RX)
         },
         restoreSize: () => {
-          cJ.setSize(eJ.width, eJ.height), ZJ.resize()
+          CX.setSize(fX.width, fX.height), RX.resize()
         },
-        onFrameDrawn: cJ => {
-          const eJ = () => {
-            ZJ.yE && cJ()
+        onFrameDrawn: CX => {
+          const fX = () => {
+            RX.MJ && CX()
           };
-          return JJ.on("afterRender", eJ), () => {
-            JJ.off("afterRender", eJ)
+          return XX.on("afterRender", fX), () => {
+            XX.off("afterRender", fX)
           }
         }
       }
     }
-    var FJ = cJ(35347);
+    var LX = CX(35369);
 
-    function iJ(JJ, ZJ) {
+    function cX(XX, RX) {
       let {
-        width: FJ,
-        height: iJ,
-        colouring: hJ
-      } = ZJ;
-      const SJ = "normals" === hJ,
-        RJ = "depth" === hJ;
-      return new Promise((ZJ => {
+        width: LX,
+        height: cX,
+        colouring: dX
+      } = RX;
+      const hX = "normals" === dX,
+        PX = "depth" === dX;
+      return new Promise((RX => {
         try {
-          const CJ = (0, nJ.e)();
-          if (CJ.Dh.Lt) return "screenshot" !== JJ || null !== hJ ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void ZJ()) : void(0, PJ.d)(xJ(CJ), FJ, iJ).finally(ZJ);
-          const tJ = CJ.Dh.engine,
-            gJ = CJ.Dh.rM(),
-            pJ = FJ,
-            qJ = iJ;
-          Promise.all([Promise.all([cJ.e(290), cJ.e(291), cJ.e(266)]).then((() => cJ(64874))), Promise.all([cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(291), cJ.e(288), cJ.e(292), cJ.e(295), cJ.e(630), cJ.e(272)]).then((() => cJ(64876))), Promise.all([cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(291), cJ.e(288), cJ.e(298), cJ.e(292), cJ.e(300), cJ.e(274)]).then((() => cJ(64883))), cJ.e(671).then((() => cJ(64892))), Promise.all([cJ.e(264), cJ.e(260)]).then((() => cJ(38576))), cJ.e(289).then((() => cJ(64896))), cJ.e(269).then((() => cJ(64901)))]).then((nJ => {
+          const GX = (0, nX.f)();
+          if (GX.Yd.eN) return "screenshot" !== XX || null !== dX ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void RX()) : void(0, oX.h)(iX(GX), LX, cX).finally(RX);
+          const NX = GX.Yd.engine,
+            eX = GX.Yd.Bx(),
+            bX = LX,
+            QX = cX;
+          Promise.all([Promise.all([CX.e(290), CX.e(291), CX.e(266)]).then((() => CX(64765))), Promise.all([CX.e(265), CX.e(264), CX.e(290), CX.e(291), CX.e(288), CX.e(292), CX.e(295), CX.e(630), CX.e(272)]).then((() => CX(64774))), Promise.all([CX.e(265), CX.e(264), CX.e(290), CX.e(291), CX.e(288), CX.e(298), CX.e(292), CX.e(300), CX.e(274)]).then((() => CX(64780))), CX.e(671).then((() => CX(64786))), Promise.all([CX.e(264), CX.e(260)]).then((() => CX(38542))), CX.e(289).then((() => CX(64789))), CX.e(269).then((() => CX(64798)))]).then((nX => {
             const {
-              CreateScreenshotUsingRenderTarget: PJ
-            } = nJ[1], {
-              ShaderMaterial: xJ
-            } = nJ[2], {
-              ShaderLanguage: FJ
-            } = nJ[3], {
-              Jt: iJ
-            } = nJ[4], {
-              registerDevtoolsShader: hJ
-            } = nJ[6], CJ = FJ.GLSL, jJ = new Map, IJ = gJ.meshes.filter((JJ => JJ.material));
-            let wJ = !1,
-              LJ = null;
+              CreateScreenshotUsingRenderTarget: oX
+            } = nX[1], {
+              ShaderMaterial: iX
+            } = nX[2], {
+              ShaderLanguage: LX
+            } = nX[3], {
+              tG: cX
+            } = nX[4], {
+              registerDevtoolsShader: dX
+            } = nX[6], GX = LX.GLSL, TX = new Map, uX = eX.meshes.filter((XX => XX.material));
+            let jX = !1,
+              SX = null;
 
-            function AJ() {
-              var JJ;
-              wJ && (wJ = !1, (0, eJ.e)(gJ.meshes, !1)), null === (JJ = LJ) || void 0 === JJ || JJ(), LJ = null, IJ.forEach((JJ => {
-                const ZJ = jJ.get(JJ);
-                ZJ && (JJ.material = ZJ)
+            function zX() {
+              var XX;
+              jX && (jX = !1, (0, fX.c)(eX.meshes, !1)), null === (XX = SX) || void 0 === XX || XX(), SX = null, uX.forEach((XX => {
+                const RX = TX.get(XX);
+                RX && (XX.material = RX)
               }))
             }
-            if (SJ) {
-              const JJ = [],
-                ZJ = [];
-              IJ.forEach((cJ => {
-                const eJ = cJ.name.toLowerCase(),
-                  sJ = cJ.TY().boundingBox.center,
-                  nJ = gJ.activeCamera.position.subtract(sJ).length();
-                eJ.includes("sky") || eJ.includes("background") || eJ.includes("environment") || nJ > 1e3 ? ZJ.push(cJ) : JJ.push(cJ)
-              })), hJ("devtoolsNormal", CJ);
-              const cJ = new xJ("normalMaterial", gJ, "devtoolsNormal", {
+            if (hX) {
+              const XX = [],
+                RX = [];
+              uX.forEach((CX => {
+                const fX = CX.name.toLowerCase(),
+                  aX = CX.Zk().boundingBox.center,
+                  nX = eX.activeCamera.position.subtract(aX).length();
+                fX.includes("sky") || fX.includes("background") || fX.includes("environment") || nX > 1e3 ? RX.push(CX) : XX.push(CX)
+              })), dX("devtoolsNormal", GX);
+              const CX = new iX("normalMaterial", eX, "devtoolsNormal", {
                 attributes: ["position", "normal"],
                 uniforms: ["worldViewProjection", "world"],
-                shaderLanguage: CJ
+                shaderLanguage: GX
               });
-              hJ("devtoolsWhite", CJ);
-              const eJ = new xJ("whiteMaterial", gJ, "devtoolsWhite", {
+              dX("devtoolsWhite", GX);
+              const fX = new iX("whiteMaterial", eX, "devtoolsWhite", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection"],
-                shaderLanguage: CJ
+                shaderLanguage: GX
               });
-              JJ.forEach((JJ => {
-                jJ.set(JJ, JJ.material), JJ.material = cJ
-              })), ZJ.forEach((JJ => {
-                jJ.set(JJ, JJ.material), JJ.material = eJ
+              XX.forEach((XX => {
+                TX.set(XX, XX.material), XX.material = CX
+              })), RX.forEach((XX => {
+                TX.set(XX, XX.material), XX.material = fX
               }))
-            } else if (RJ) {
-              hJ("devtoolsDepth", CJ);
-              const JJ = gJ.activeCamera.position;
-              let ZJ = 0,
-                cJ = 1 / 0;
-              IJ.forEach((eJ => {
-                const sJ = eJ.name.toLowerCase();
-                if (sJ.includes("sky") || sJ.includes("background") || sJ.includes("environment")) return;
-                const nJ = eJ.TY().boundingBox.center,
-                  WJ = iJ.TransformCoordinates(nJ, eJ.getWorldMatrix()),
-                  PJ = JJ.subtract(WJ).length();
-                PJ > 1e3 || (ZJ = Math.max(ZJ, PJ), cJ = Math.min(cJ, PJ))
+            } else if (PX) {
+              dX("devtoolsDepth", GX);
+              const XX = eX.activeCamera.position;
+              let RX = 0,
+                CX = 1 / 0;
+              uX.forEach((fX => {
+                const aX = fX.name.toLowerCase();
+                if (aX.includes("sky") || aX.includes("background") || aX.includes("environment")) return;
+                const nX = fX.Zk().boundingBox.center,
+                  AX = cX.TransformCoordinates(nX, fX.getWorldMatrix()),
+                  oX = XX.subtract(AX).length();
+                oX > 1e3 || (RX = Math.max(RX, oX), CX = Math.min(CX, oX))
               }));
-              const eJ = ZJ - cJ;
-              ZJ += .1 * eJ, cJ = Math.max(0, cJ - .1 * eJ), console.log(`Depth range: min=${cJ.toFixed(2)}, max=${ZJ.toFixed(2)}, range=${eJ.toFixed(2)}`), eJ < 1 && (ZJ = cJ + 10);
-              const sJ = new xJ("depthMaterial", gJ, "devtoolsDepth", {
+              const fX = RX - CX;
+              RX += .1 * fX, CX = Math.max(0, CX - .1 * fX), console.log(`Depth range: min=${CX.toFixed(2)}, max=${RX.toFixed(2)}, range=${fX.toFixed(2)}`), fX < 1 && (RX = CX + 10);
+              const aX = new iX("depthMaterial", eX, "devtoolsDepth", {
                 attributes: ["position"],
                 uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
-                shaderLanguage: CJ
+                shaderLanguage: GX
               });
-              sJ.setVector3("cameraPosition", JJ), sJ.setFloat("maxDepth", ZJ), sJ.setFloat("minDepth", cJ), IJ.forEach((JJ => {
-                jJ.set(JJ, JJ.material), JJ.material = sJ
+              aX.setVector3("cameraPosition", XX), aX.setFloat("maxDepth", RX), aX.setFloat("minDepth", CX), uX.forEach((XX => {
+                TX.set(XX, XX.material), XX.material = aX
               }))
             }
-            if ((0, eJ.e)(gJ.meshes, !0), wJ = !0, "glb" === JJ && (LJ = (0, sJ.e)(gJ.meshes)), "screenshot" === JJ) {
-              let JJ = `bloxd-screenshot-${pJ}x${qJ}-${Date.now()}.png`;
-              SJ ? JJ = `bloxd-screenshot-normals-${pJ}x${qJ}-${Date.now()}.png` : RJ && (JJ = `bloxd-screenshot-depth-${pJ}x${qJ}-${Date.now()}.png`), PJ(tJ, gJ.activeCamera, {
-                width: pJ,
-                height: qJ
-              }, (function(cJ) {
-                AJ(), fetch(cJ).then((function(JJ) {
-                  return JJ.blob()
-                })).then((function(cJ) {
-                  (0, WJ.downloadBlob)(cJ, JJ), ZJ()
-                })).catch((function(JJ) {
-                  console.error("Error processing screenshot:", JJ), ZJ()
+            if ((0, fX.c)(eX.meshes, !0), jX = !0, "glb" === XX && (SX = (0, aX.c)(eX.meshes)), "screenshot" === XX) {
+              let XX = `bloxd-screenshot-${bX}x${QX}-${Date.now()}.png`;
+              hX ? XX = `bloxd-screenshot-normals-${bX}x${QX}-${Date.now()}.png` : PX && (XX = `bloxd-screenshot-depth-${bX}x${QX}-${Date.now()}.png`), oX(NX, eX.activeCamera, {
+                width: bX,
+                height: QX
+              }, (function(CX) {
+                zX(), fetch(CX).then((function(XX) {
+                  return XX.blob()
+                })).then((function(CX) {
+                  (0, AX.downloadBlob)(CX, XX), RX()
+                })).catch((function(XX) {
+                  console.error("Error processing screenshot:", XX), RX()
                 }))
               }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
-                console.error("Screenshot timed out"), AJ(), ZJ()
+                console.error("Screenshot timed out"), zX(), RX()
               }))
             } else {
-              let JJ = "hg";
-              SJ ? JJ = "scene-normals" : RJ && (JJ = "scene-depth"), SJ || RJ ? setTimeout((() => {
+              let XX = "fe";
+              hX ? XX = "scene-normals" : PX && (XX = "scene-depth"), hX || PX ? setTimeout((() => {
                 (async function() {
                   const {
-                    StandardMaterial: JJ
-                  } = await Promise.all([cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(291), cJ.e(288), cJ.e(298), cJ.e(297), cJ.e(273)]).then((() => cJ(42221))), {
-                    Color3: ZJ
-                  } = await Promise.all([cJ.e(265), cJ.e(268)]).then((() => cJ(38699))), eJ = [], sJ = [];
-                  if (IJ.forEach((JJ => {
-                      const ZJ = JJ.name.toLowerCase(),
-                        cJ = JJ.TY().boundingBox.center,
-                        nJ = gJ.activeCamera.position.subtract(cJ).length();
-                      ZJ.includes("sky") || ZJ.includes("background") || ZJ.includes("environment") || nJ > 1e3 ? sJ.push(JJ) : eJ.push(JJ)
-                    })), SJ) eJ.forEach(((cJ, eJ) => {
-                    const sJ = cJ.getVerticesData("normal");
-                    if (sJ) {
-                      const nJ = [];
-                      for (let JJ = 0; JJ < sJ.length; JJ += 3) {
-                        const ZJ = Math.abs(sJ[JJ]),
-                          cJ = Math.abs(sJ[JJ + 1]),
-                          eJ = Math.abs(sJ[JJ + 2]);
-                        nJ.push(ZJ, cJ, eJ, 1)
+                    StandardMaterial: XX
+                  } = await Promise.all([CX.e(265), CX.e(264), CX.e(290), CX.e(291), CX.e(288), CX.e(298), CX.e(297), CX.e(273)]).then((() => CX(42231))), {
+                    Color3: RX
+                  } = await Promise.all([CX.e(265), CX.e(268)]).then((() => CX(38657))), fX = [], aX = [];
+                  if (uX.forEach((XX => {
+                      const RX = XX.name.toLowerCase(),
+                        CX = XX.Zk().boundingBox.center,
+                        nX = eX.activeCamera.position.subtract(CX).length();
+                      RX.includes("sky") || RX.includes("background") || RX.includes("environment") || nX > 1e3 ? aX.push(XX) : fX.push(XX)
+                    })), hX) fX.forEach(((CX, fX) => {
+                    const aX = CX.getVerticesData("normal");
+                    if (aX) {
+                      const nX = [];
+                      for (let XX = 0; XX < aX.length; XX += 3) {
+                        const RX = Math.abs(aX[XX]),
+                          CX = Math.abs(aX[XX + 1]),
+                          fX = Math.abs(aX[XX + 2]);
+                        nX.push(RX, CX, fX, 1)
                       }
-                      cJ.setVerticesData("color", nJ);
-                      const WJ = new JJ(`vertexColorMat_${eJ}`, gJ);
-                      WJ.disableLighting = !0, WJ.emissiveColor = new ZJ(1, 1, 1), WJ.specularColor = new ZJ(0, 0, 0), cJ.material = WJ
+                      CX.setVerticesData("color", nX);
+                      const AX = new XX(`vertexColorMat_${fX}`, eX);
+                      AX.disableLighting = !0, AX.emissiveColor = new RX(1, 1, 1), AX.specularColor = new RX(0, 0, 0), CX.material = AX
                     }
-                  })), sJ.forEach(((cJ, eJ) => {
-                    const sJ = cJ.getVerticesData("position");
-                    if (sJ) {
-                      const nJ = [],
-                        WJ = sJ.length / 3;
-                      for (let JJ = 0; JJ < WJ; JJ++) nJ.push(1, 1, 1, 1);
-                      cJ.setVerticesData("color", nJ);
-                      const PJ = new JJ(`whiteMat_${eJ}`, gJ);
-                      PJ.disableLighting = !0, PJ.emissiveColor = new ZJ(1, 1, 1), PJ.specularColor = new ZJ(0, 0, 0), cJ.material = PJ
+                  })), aX.forEach(((CX, fX) => {
+                    const aX = CX.getVerticesData("position");
+                    if (aX) {
+                      const nX = [],
+                        AX = aX.length / 3;
+                      for (let XX = 0; XX < AX; XX++) nX.push(1, 1, 1, 1);
+                      CX.setVerticesData("color", nX);
+                      const oX = new XX(`whiteMat_${fX}`, eX);
+                      oX.disableLighting = !0, oX.emissiveColor = new RX(1, 1, 1), oX.specularColor = new RX(0, 0, 0), CX.material = oX
                     }
                   }));
-                  else if (RJ) {
-                    const cJ = gJ.activeCamera.position;
-                    let sJ = 0,
-                      nJ = 1 / 0;
-                    eJ.forEach((JJ => {
-                      const ZJ = JJ.TY().boundingBox.center,
-                        eJ = iJ.TransformCoordinates(ZJ, JJ.getWorldMatrix()),
-                        WJ = cJ.subtract(eJ).length();
-                      sJ = Math.max(sJ, WJ), nJ = Math.min(nJ, WJ)
+                  else if (PX) {
+                    const CX = eX.activeCamera.position;
+                    let aX = 0,
+                      nX = 1 / 0;
+                    fX.forEach((XX => {
+                      const RX = XX.Zk().boundingBox.center,
+                        fX = cX.TransformCoordinates(RX, XX.getWorldMatrix()),
+                        AX = CX.subtract(fX).length();
+                      aX = Math.max(aX, AX), nX = Math.min(nX, AX)
                     }));
-                    const WJ = sJ - nJ;
-                    sJ += .1 * WJ, nJ = Math.max(0, nJ - .1 * WJ), WJ < 1 && (sJ = nJ + 10), IJ.forEach(((eJ, WJ) => {
-                      const PJ = eJ.name.toLowerCase(),
-                        xJ = eJ.TY().boundingBox.center,
-                        FJ = iJ.TransformCoordinates(xJ, eJ.getWorldMatrix()),
-                        hJ = cJ.subtract(FJ).length();
-                      if (!(PJ.includes("sky") || PJ.includes("background") || PJ.includes("environment") || hJ > 1e3)) {
-                        const cJ = 1 - Math.min(Math.max((hJ - nJ) / (sJ - nJ), 0), 1),
-                          PJ = new JJ(`depthMat_${WJ}`, gJ);
-                        PJ.diffuseColor = new ZJ(cJ, cJ, cJ), PJ.specularColor = new ZJ(0, 0, 0), eJ.material = PJ
+                    const AX = aX - nX;
+                    aX += .1 * AX, nX = Math.max(0, nX - .1 * AX), AX < 1 && (aX = nX + 10), uX.forEach(((fX, AX) => {
+                      const oX = fX.name.toLowerCase(),
+                        iX = fX.Zk().boundingBox.center,
+                        LX = cX.TransformCoordinates(iX, fX.getWorldMatrix()),
+                        dX = CX.subtract(LX).length();
+                      if (!(oX.includes("sky") || oX.includes("background") || oX.includes("environment") || dX > 1e3)) {
+                        const CX = 1 - Math.min(Math.max((dX - nX) / (aX - nX), 0), 1),
+                          oX = new XX(`depthMat_${AX}`, eX);
+                        oX.diffuseColor = new RX(CX, CX, CX), oX.specularColor = new RX(0, 0, 0), fX.material = oX
                       }
                     }))
                   }
-                })().then((() => Promise.all([cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(291), cJ.e(288), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(300), cJ.e(312), cJ.e(630), cJ.e(279), cJ.e(299), cJ.e(263)]).then((() => cJ(64907))))).then((ZJ => ZJ.GLTF2Export.GLBAsync(gJ, JJ))).then((JJ => {
-                  AJ(), JJ.downloadFiles(), ZJ()
-                })).catch((JJ => {
-                  console.error("Error exporting GLB:", JJ), AJ(), ZJ()
+                })().then((() => Promise.all([CX.e(265), CX.e(264), CX.e(290), CX.e(291), CX.e(288), CX.e(298), CX.e(292), CX.e(297), CX.e(295), CX.e(287), CX.e(300), CX.e(312), CX.e(630), CX.e(279), CX.e(299), CX.e(263)]).then((() => CX(64803))))).then((RX => RX.GLTF2Export.GLBAsync(eX, XX))).then((XX => {
+                  zX(), XX.downloadFiles(), RX()
+                })).catch((XX => {
+                  console.error("Error exporting GLB:", XX), zX(), RX()
                 }))
-              }), 100) : Promise.all([cJ.e(265), cJ.e(264), cJ.e(290), cJ.e(291), cJ.e(288), cJ.e(298), cJ.e(292), cJ.e(297), cJ.e(295), cJ.e(287), cJ.e(300), cJ.e(312), cJ.e(630), cJ.e(279), cJ.e(299), cJ.e(263)]).then((() => cJ(64907))).then((cJ => {
-                cJ.GLTF2Export.GLBAsync(gJ, JJ).then((JJ => {
-                  AJ(), JJ.downloadFiles(), ZJ()
-                })).catch((JJ => {
-                  console.error("Error exporting GLB:", JJ), AJ(), ZJ()
+              }), 100) : Promise.all([CX.e(265), CX.e(264), CX.e(290), CX.e(291), CX.e(288), CX.e(298), CX.e(292), CX.e(297), CX.e(295), CX.e(287), CX.e(300), CX.e(312), CX.e(630), CX.e(279), CX.e(299), CX.e(263)]).then((() => CX(64803))).then((CX => {
+                CX.GLTF2Export.GLBAsync(eX, XX).then((XX => {
+                  zX(), XX.downloadFiles(), RX()
+                })).catch((XX => {
+                  console.error("Error exporting GLB:", XX), zX(), RX()
                 }))
-              })).catch((JJ => {
-                console.error("Error importing serializers:", JJ), AJ(), ZJ()
+              })).catch((XX => {
+                console.error("Error importing serializers:", XX), zX(), RX()
               }))
             }
-          })).catch((JJ => {
-            console.error("Error downloading the scene:", JJ), ZJ()
+          })).catch((XX => {
+            console.error("Error downloading the scene:", XX), RX()
           }))
-        } catch (CJ) {
-          console.error("Error taking screenshot:", CJ), ZJ()
+        } catch (GX) {
+          console.error("Error taking screenshot:", GX), RX()
         }
       }))
     }
-    const hJ = new class {
+    const dX = new class {
       constructor() {
-        this.tools = FJ.ALL_DEV_TOOLS
+        this.tools = LX.ALL_DEV_TOOLS
       }
-      downloadScene(JJ, ZJ) {
-        return iJ(JJ, ZJ)
+      downloadScene(XX, RX) {
+        return cX(XX, RX)
       }
-      async setAmbientLightIntensity(JJ) {
+      async setAmbientLightIntensity(XX) {
         const {
-          Color3: ZJ
-        } = await Promise.all([cJ.e(265), cJ.e(268)]).then((() => cJ(38699)));
-        (0, nJ.e)().Dh.rM().ambientColor = ZJ.FromArray([JJ, JJ, JJ])
+          Color3: RX
+        } = await Promise.all([CX.e(265), CX.e(268)]).then((() => CX(38657)));
+        (0, nX.f)().Yd.Bx().ambientColor = RX.FromArray([XX, XX, XX])
       }
-      capturePhoto(JJ, ZJ, cJ) {
-        return function(JJ, ZJ, cJ, eJ) {
-          return (0, PJ.c)(xJ(JJ), ZJ, cJ, eJ)
-        }((0, nJ.e)(), JJ, ZJ, cJ)
+      capturePhoto(XX, RX, CX) {
+        return function(XX, RX, CX, fX) {
+          return (0, oX.e)(iX(XX), RX, CX, fX)
+        }((0, nX.f)(), XX, RX, CX)
       }
       snapshotNextFrame() {
-        return (0, PJ.e)(xJ((0, nJ.e)()))
+        return (0, oX.k)(iX((0, nX.f)()))
       }
     }
   },
-  42956: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      d: () => FJ,
-      e: () => xJ
+  42995: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => oX,
+      h: () => LX,
+      k: () => iX
     });
-    var eJ = cJ(1892);
-    const sJ = 33177600,
-      nJ = 3e4;
-    let WJ = !1;
+    var fX = CX(1939);
+    const aX = 33177600,
+      nX = 3e4;
+    let AX = !1;
 
-    function PJ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    function oX(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       const {
-        scale: PJ = 1,
-        type: xJ = "image/png",
-        quality: FJ
-      } = eJ;
-      return JJ.Oh() ? WJ ? Promise.reject(new Error("A screenshot is already being taken")) : (WJ = !0, new Promise(((eJ, iJ) => {
-        let hJ, SJ = 2,
-          RJ = null;
-        const CJ = () => {
-          var ZJ;
-          WJ = !1, null === (ZJ = RJ) || void 0 === ZJ || ZJ(), clearTimeout(hJ);
+        scale: oX = 1,
+        type: iX = "image/png",
+        quality: LX
+      } = fX;
+      return XX.vd() ? AX ? Promise.reject(new Error("A screenshot is already being taken")) : (AX = !0, new Promise(((fX, cX) => {
+        let dX, hX = 2,
+          PX = null;
+        const GX = () => {
+          var RX;
+          AX = !1, null === (RX = PX) || void 0 === RX || RX(), clearTimeout(dX);
           try {
-            JJ.restoreSize()
-          } catch (cJ) {
-            console.error("A screenshot couldn't size the canvas back", cJ)
+            XX.restoreSize()
+          } catch (CX) {
+            console.error("A screenshot couldn't size the canvas back", CX)
           }
         };
-        hJ = setTimeout((() => {
-          CJ(), iJ(new Error("No frame was drawn to capture"))
-        }), nJ);
+        dX = setTimeout((() => {
+          GX(), cX(new Error("No frame was drawn to capture"))
+        }), nX);
         try {
-          const eJ = function(JJ, ZJ, cJ) {
-            const eJ = Math.max(1, JJ),
-              nJ = Math.max(1, ZJ),
-              WJ = Math.min(1, cJ / Math.max(eJ, nJ), Math.sqrt(sJ / (eJ * nJ)));
+          const fX = function(XX, RX, CX) {
+            const fX = Math.max(1, XX),
+              nX = Math.max(1, RX),
+              AX = Math.min(1, CX / Math.max(fX, nX), Math.sqrt(aX / (fX * nX)));
             return {
-              width: Math.max(1, Math.floor(eJ * WJ)),
-              height: Math.max(1, Math.floor(nJ * WJ))
+              width: Math.max(1, Math.floor(fX * AX)),
+              height: Math.max(1, Math.floor(nX * AX))
             }
-          }(ZJ, cJ, JJ.maxTextureSize);
-          JJ.resize(eJ.width, eJ.height, PJ * eJ.width / Math.max(1, ZJ))
-        } catch (tJ) {
-          return CJ(), void iJ(tJ)
+          }(RX, CX, XX.maxTextureSize);
+          XX.resize(fX.width, fX.height, oX * fX.width / Math.max(1, RX))
+        } catch (NX) {
+          return GX(), void cX(NX)
         }
-        RJ = JJ.onFrameDrawn((() => {
-          if (SJ--, SJ > 0) return;
+        PX = XX.onFrameDrawn((() => {
+          if (hX--, hX > 0) return;
           const {
-            canvas: ZJ
-          } = JJ, cJ = {
-            width: ZJ.width,
-            height: ZJ.height
+            canvas: RX
+          } = XX, CX = {
+            width: RX.width,
+            height: RX.height
           };
           try {
-            ZJ.toBlob((JJ => {
-              JJ ? eJ({
-                blob: JJ,
-                ...cJ
-              }) : iJ(new Error("The canvas gave no image"))
-            }), xJ, FJ)
-          } catch (tJ) {
-            iJ(tJ)
+            RX.toBlob((XX => {
+              XX ? fX({
+                blob: XX,
+                ...CX
+              }) : cX(new Error("The canvas gave no image"))
+            }), iX, LX)
+          } catch (NX) {
+            cX(NX)
           } finally {
-            CJ()
+            GX()
           }
         }))
       }))) : Promise.reject(new Error("Screenshots need a game to be running"))
     }
 
-    function xJ(JJ) {
-      return JJ.Oh() ? new Promise(((ZJ, cJ) => {
-        let eJ;
-        const sJ = JJ.onFrameDrawn((() => {
-          sJ(), clearTimeout(eJ), createImageBitmap(JJ.canvas).then(ZJ, cJ)
+    function iX(XX) {
+      return XX.vd() ? new Promise(((RX, CX) => {
+        let fX;
+        const aX = XX.onFrameDrawn((() => {
+          aX(), clearTimeout(fX), createImageBitmap(XX.canvas).then(RX, CX)
         }));
-        eJ = setTimeout((() => {
-          sJ(), cJ(new Error("No frame was drawn to take"))
-        }), nJ)
+        fX = setTimeout((() => {
+          aX(), CX(new Error("No frame was drawn to take"))
+        }), nX)
       })) : Promise.reject(new Error("No game is drawing"))
     }
-    async function FJ(JJ, ZJ, cJ) {
+    async function LX(XX, RX, CX) {
       try {
-        const sJ = await PJ(JJ, ZJ, cJ);
-        (0, eJ.b)(sJ.blob, `bloxd-screenshot-${sJ.width}x${sJ.height}-${Date.now()}.png`)
-      } catch (sJ) {
-        console.error("Error taking screenshot:", sJ)
+        const aX = await oX(XX, RX, CX);
+        (0, fX.c)(aX.blob, `bloxd-screenshot-${aX.width}x${aX.height}-${Date.now()}.png`)
+      } catch (aX) {
+        console.error("Error taking screenshot:", aX)
       }
     }
   },
-  38970: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => FJ,
-      e: () => PJ,
-      g: () => WJ
+  38937: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => LX,
+      c: () => oX,
+      e: () => AX
     });
-    var eJ = cJ(38961),
-      sJ = cJ(38972);
-    let nJ = 0;
+    var fX = CX(38930),
+      aX = CX(38941);
+    let nX = 0;
 
-    function WJ(JJ, ZJ) {
-      const cJ = JJ;
-      cJ._noaFaceGroups = null !== ZJ && void 0 !== ZJ ? ZJ : null, cJ._noaFaceEpoch = -1, cJ._noaFaceMask = -1, cJ._noaFaceCount = -1, cJ._noaFaceMaterial = null;
-      const eJ = JJ.TE;
-      eJ && 1 === eJ.length && (eJ[0].indexStart = 0, eJ[0].indexCount = JJ.getTotalIndices())
+    function AX(XX, RX) {
+      const CX = XX;
+      CX._noaFaceGroups = null !== RX && void 0 !== RX ? RX : null, CX._noaFaceEpoch = -1, CX._noaFaceMask = -1, CX._noaFaceCount = -1, CX._noaFaceMaterial = null;
+      const fX = XX.yJ;
+      fX && 1 === fX.length && (fX[0].indexStart = 0, fX[0].indexCount = XX.getTotalIndices())
     }
 
-    function PJ(JJ, ZJ) {
-      if (ZJ) {
-        nJ++;
-        for (const ZJ of JJ) {
-          const JJ = ZJ._noaFaceGroups;
-          JJ && WJ(ZJ, JJ)
+    function oX(XX, RX) {
+      if (RX) {
+        nX++;
+        for (const RX of XX) {
+          const XX = RX._noaFaceGroups;
+          XX && AX(RX, XX)
         }
-      } else nJ = Math.max(0, nJ - 1)
+      } else nX = Math.max(0, nX - 1)
     }
 
-    function xJ(JJ, ZJ, cJ) {
-      let sJ = -1,
-        nJ = 0;
-      for (let WJ = 0; WJ < eJ.f; WJ++) {
-        const cJ = JJ[WJ],
-          PJ = JJ[WJ + 1];
-        PJ > cJ && ZJ & 1 << eJ.d[WJ] && (sJ < 0 && (sJ = cJ), nJ = PJ)
+    function iX(XX, RX, CX) {
+      let aX = -1,
+        nX = 0;
+      for (let AX = 0; AX < fX.h; AX++) {
+        const CX = XX[AX],
+          oX = XX[AX + 1];
+        oX > CX && RX & 1 << fX.d[AX] && (aX < 0 && (aX = CX), nX = oX)
       }
-      return sJ < 0 ? (cJ[0] = 0, cJ[1] = 0, 0) : (cJ[0] = sJ, cJ[1] = nJ - sJ, nJ - sJ)
+      return aX < 0 ? (CX[0] = 0, CX[1] = 0, 0) : (CX[0] = aX, CX[1] = nX - aX, nX - aX)
     }
-    class FJ {
-      constructor(JJ, ZJ) {
-        this.kh = JJ, this.engine = ZJ, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
+    class LX {
+      constructor(XX, RX) {
+        this.Ud = XX, this.engine = RX, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      apply(JJ, ZJ) {
-        if (!ZJ) return;
-        const cJ = ZJ.getProjectionMatrix().m,
-          WJ = 0 === nJ && 0 === cJ[15],
-          PJ = ZJ.globalPosition,
+      apply(XX, RX) {
+        if (!RX) return;
+        const CX = RX.getProjectionMatrix().m,
+          AX = 0 === nX && 0 === CX[15],
+          oX = RX.globalPosition,
           {
-            engine: FJ
+            engine: LX
           } = this,
-          iJ = WJ ? (0, sJ.d)(cJ, FJ.getRenderWidth(), FJ.getRenderHeight()) : 0;
-        PJ.x === this.eyeX && PJ.y === this.eyeY && PJ.z === this.eyeZ && iJ === this.focalPx && WJ === this.culling || (this.epoch++, this.eyeX = PJ.x, this.eyeY = PJ.y, this.eyeZ = PJ.z, this.focalPx = iJ, this.culling = WJ);
+          cX = AX ? (0, aX.b)(CX, LX.getRenderWidth(), LX.getRenderHeight()) : 0;
+        oX.x === this.eyeX && oX.y === this.eyeY && oX.z === this.eyeZ && cX === this.focalPx && AX === this.culling || (this.epoch++, this.eyeX = oX.x, this.eyeY = oX.y, this.eyeZ = oX.z, this.focalPx = cX, this.culling = AX);
         const {
-          epoch: hJ,
-          range: SJ
-        } = this, RJ = this.kh / 2, CJ = RJ * Math.sqrt(3), tJ = JJ.data, gJ = JJ.length;
-        let pJ = 0;
-        for (let nJ = 0; nJ < gJ; nJ++) {
-          const JJ = tJ[nJ],
-            ZJ = JJ._noaFaceGroups;
-          if (ZJ && (JJ._noaFaceEpoch !== hJ || JJ._noaFaceMaterial !== JJ.material)) {
-            JJ._noaFaceEpoch = hJ, JJ._noaFaceMaterial = JJ.material;
-            const cJ = JJ.TE,
-              nJ = cJ && 1 === cJ.length ? cJ[0] : null;
-            let FJ = -1;
-            if (WJ && nJ && (0, eJ.o)(JJ.material)) {
-              const cJ = JJ.position,
-                eJ = PJ.x - cJ.x,
-                nJ = PJ.y - cJ.y,
-                WJ = PJ.z - cJ.z,
-                xJ = eJ - RJ,
-                hJ = nJ - RJ,
-                SJ = WJ - RJ,
-                tJ = Math.sqrt(xJ * xJ + hJ * hJ + SJ * SJ) + CJ;
-              FJ = (0, sJ.m)(ZJ, eJ, nJ, WJ, (0, sJ.h)(tJ, iJ))
+          epoch: dX,
+          range: hX
+        } = this, PX = this.Ud / 2, GX = PX * Math.sqrt(3), NX = XX.data, eX = XX.length;
+        let bX = 0;
+        for (let nX = 0; nX < eX; nX++) {
+          const XX = NX[nX],
+            RX = XX._noaFaceGroups;
+          if (RX && (XX._noaFaceEpoch !== dX || XX._noaFaceMaterial !== XX.material)) {
+            XX._noaFaceEpoch = dX, XX._noaFaceMaterial = XX.material;
+            const CX = XX.yJ,
+              nX = CX && 1 === CX.length ? CX[0] : null;
+            let LX = -1;
+            if (AX && nX && (0, fX.v)(XX.material)) {
+              const CX = XX.position,
+                fX = oX.x - CX.x,
+                nX = oX.y - CX.y,
+                AX = oX.z - CX.z,
+                iX = fX - PX,
+                dX = nX - PX,
+                hX = AX - PX,
+                NX = Math.sqrt(iX * iX + dX * dX + hX * hX) + GX;
+              LX = (0, aX.k)(RX, fX, nX, AX, (0, aX.f)(NX, cX))
             }
-            if (nJ && FJ !== JJ._noaFaceMask) {
-              JJ._noaFaceMask = FJ;
-              let cJ = 0,
-                sJ = ZJ[eJ.f]; - 1 !== FJ && (sJ = xJ(ZJ, FJ, SJ), cJ = SJ[0]), JJ._noaFaceCount = sJ, nJ.indexStart = 6 * cJ, nJ.indexCount = 6 * sJ, nJ.setBoundingInfo(JJ.TY())
+            if (nX && LX !== XX._noaFaceMask) {
+              XX._noaFaceMask = LX;
+              let CX = 0,
+                aX = RX[fX.h]; - 1 !== LX && (aX = iX(RX, LX, hX), CX = hX[0]), XX._noaFaceCount = aX, nX.indexStart = 6 * CX, nX.indexCount = 6 * aX, nX.setBoundingInfo(XX.Zk())
             }
           }
-          ZJ && 0 === JJ._noaFaceCount || (tJ[pJ++] = JJ)
+          RX && 0 === XX._noaFaceCount || (NX[bX++] = XX)
         }
-        JJ.length = pJ
+        XX.length = bX
       }
     }
   },
-  38953: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => xJ,
-      g: () => PJ
+  38922: (XX, RX, CX) => {
+    CX.d(RX, {
+      c: () => iX,
+      d: () => oX
     });
-    const eJ = new WeakSet;
-    let sJ = 0;
-    const nJ = new Set;
+    const fX = new WeakSet;
+    let aX = 0;
+    const nX = new Set;
 
-    function WJ(JJ, ZJ) {
-      JJ._data = ZJ
+    function AX(XX, RX) {
+      XX._data = RX
     }
 
-    function PJ(JJ) {
-      var ZJ, cJ;
-      (null !== (ZJ = null === (cJ = JJ.getBuffer()) || void 0 === cJ ? void 0 : cJ.tS) && void 0 !== ZJ ? ZJ : 0) > 0 && (eJ.add(JJ), 0 === sJ ? WJ(JJ, null) : nJ.add(JJ))
+    function oX(XX) {
+      var RX, CX;
+      (null !== (RX = null === (CX = XX.getBuffer()) || void 0 === CX ? void 0 : CX.dh) && void 0 !== RX ? RX : 0) > 0 && (fX.add(XX), 0 === aX ? AX(XX, null) : nX.add(XX))
     }
 
-    function xJ(JJ) {
-      sJ++;
-      for (const cJ of function(JJ) {
-          const ZJ = new Set;
-          for (const sJ of JJ) {
-            const JJ = sJ.geometry;
-            for (const sJ of Object.values(null !== (cJ = null === JJ || void 0 === JJ ? void 0 : JJ.getVertexBuffers()) && void 0 !== cJ ? cJ : {})) {
-              var cJ;
-              const JJ = sJ.getWrapperBuffer();
-              eJ.has(JJ) && ZJ.add(JJ)
+    function iX(XX) {
+      aX++;
+      for (const CX of function(XX) {
+          const RX = new Set;
+          for (const aX of XX) {
+            const XX = aX.geometry;
+            for (const aX of Object.values(null !== (CX = null === XX || void 0 === XX ? void 0 : XX.getVertexBuffers()) && void 0 !== CX ? CX : {})) {
+              var CX;
+              const XX = aX.getWrapperBuffer();
+              fX.has(XX) && RX.add(XX)
             }
           }
-          return ZJ
-        }(JJ)) cJ.getData() || FJ(cJ), nJ.add(cJ);
-      let ZJ = !0;
+          return RX
+        }(XX)) CX.getData() || LX(CX), nX.add(CX);
+      let RX = !0;
       return () => {
-        if (ZJ && (ZJ = !1, sJ--, 0 === sJ)) {
-          for (const JJ of nJ) WJ(JJ, null);
-          nJ.clear()
+        if (RX && (RX = !1, aX--, 0 === aX)) {
+          for (const XX of nX) AX(XX, null);
+          nX.clear()
         }
       }
     }
 
-    function FJ(JJ) {
-      const ZJ = JJ.getBuffer();
-      if (!ZJ || !(ZJ.tS > 0)) return;
-      const cJ = JJ._engine,
-        eJ = new Uint8Array(ZJ.tS);
-      cJ.bindArrayBuffer(ZJ), cJ._gl.getBufferSubData(cJ._gl.ARRAY_BUFFER, 0, eJ), cJ._resetVertexBufferBinding(), WJ(JJ, eJ)
+    function LX(XX) {
+      const RX = XX.getBuffer();
+      if (!RX || !(RX.dh > 0)) return;
+      const CX = XX._engine,
+        fX = new Uint8Array(RX.dh);
+      CX.bindArrayBuffer(RX), CX._gl.getBufferSubData(CX._gl.ARRAY_BUFFER, 0, fX), CX._resetVertexBufferBinding(), AX(XX, fX)
     }
   },
-  38961: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => WJ,
-      f: () => nJ,
-      g: () => xJ,
-      j: () => eJ,
-      l: () => PJ,
-      n: () => sJ,
-      o: () => FJ
+  38930: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => AX,
+      h: () => nX,
+      i: () => iX,
+      m: () => fX,
+      q: () => oX,
+      s: () => aX,
+      v: () => LX
     });
-    const eJ = 6,
-      sJ = [0, 2, 4, 1, 3, 5, 0, 2],
-      nJ = 6,
-      WJ = [1, 0, 3, 2, 5, 4];
-    for (let iJ = nJ; iJ < sJ.length; iJ++)
-      if (sJ[iJ] !== sJ[iJ - nJ]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
-    const PJ = sJ.length + 1,
-      xJ = (() => {
-        const JJ = [];
-        for (let ZJ = 0; ZJ < nJ; ZJ++) JJ[sJ[ZJ]] = ZJ;
-        return JJ
+    const fX = 6,
+      aX = [0, 2, 4, 1, 3, 5, 0, 2],
+      nX = 6,
+      AX = [1, 0, 3, 2, 5, 4];
+    for (let cX = nX; cX < aX.length; cX++)
+      if (aX[cX] !== aX[cX - nX]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const oX = aX.length + 1,
+      iX = (() => {
+        const XX = [];
+        for (let RX = 0; RX < nX; RX++) XX[aX[RX]] = RX;
+        return XX
       })();
 
-    function FJ(JJ) {
-      return !!JJ && JJ.backFaceCulling && (0 === JJ.transparencyMode || 1 === JJ.transparencyMode)
+    function LX(XX) {
+      return !!XX && XX.backFaceCulling && (0 === XX.transparencyMode || 1 === XX.transparencyMode)
     }
   },
-  38972: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => PJ,
-      h: () => xJ,
-      j: () => iJ,
-      m: () => FJ,
-      o: () => CJ
+  38941: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX,
+      f: () => iX,
+      h: () => cX,
+      k: () => LX,
+      o: () => GX
     });
-    var eJ = cJ(38961);
-    const sJ = 1 / 16,
-      nJ = 1 / 64,
-      WJ = 2048;
-    eJ.j;
+    var fX = CX(38930);
+    const aX = 1 / 16,
+      nX = 1 / 64,
+      AX = 2048;
+    fX.m;
 
-    function PJ(JJ, ZJ, cJ) {
-      return Math.min(Math.abs(JJ[0] * ZJ), Math.abs(JJ[5] * cJ)) / 2
+    function oX(XX, RX, CX) {
+      return Math.min(Math.abs(XX[0] * RX), Math.abs(XX[5] * CX)) / 2
     }
 
-    function xJ(JJ, ZJ) {
-      return sJ + nJ * JJ * JJ / ZJ
+    function iX(XX, RX) {
+      return aX + nX * XX * XX / RX
     }
 
-    function FJ(JJ, ZJ, cJ, sJ, nJ) {
-      const WJ = eJ.l;
-      return iJ(JJ[WJ], JJ[WJ + 1], JJ[WJ + 2], JJ[WJ + 3], JJ[WJ + 4], JJ[WJ + 5], ZJ, cJ, sJ, nJ)
+    function LX(XX, RX, CX, aX, nX) {
+      const AX = fX.q;
+      return cX(XX[AX], XX[AX + 1], XX[AX + 2], XX[AX + 3], XX[AX + 4], XX[AX + 5], RX, CX, aX, nX)
     }
 
-    function iJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ, FJ) {
-      return (WJ <= JJ - FJ ? 0 : 1) | (WJ >= ZJ + FJ ? 0 : 2) | (PJ <= cJ - FJ ? 0 : 4) | (PJ >= eJ + FJ ? 0 : 8) | (xJ <= sJ - FJ ? 0 : 16) | (xJ >= nJ + FJ ? 0 : 32)
+    function cX(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX) {
+      return (AX <= XX - LX ? 0 : 1) | (AX >= RX + LX ? 0 : 2) | (oX <= CX - LX ? 0 : 4) | (oX >= fX + LX ? 0 : 8) | (iX <= aX - LX ? 0 : 16) | (iX >= nX + LX ? 0 : 32)
     }
-    const hJ = (() => {
-        const JJ = [];
-        for (let ZJ = 0; ZJ < eJ.n.length; ZJ++) {
-          let cJ = 0;
-          for (let sJ = ZJ + 1; sJ <= eJ.n.length; sJ++) {
-            const nJ = 1 << eJ.n[sJ - 1];
-            if (cJ & nJ) break;
-            cJ |= nJ, JJ.push({
-              start: ZJ,
-              end: sJ,
-              ZJ: cJ
+    const dX = (() => {
+        const XX = [];
+        for (let RX = 0; RX < fX.s.length; RX++) {
+          let CX = 0;
+          for (let aX = RX + 1; aX <= fX.s.length; aX++) {
+            const nX = 1 << fX.s[aX - 1];
+            if (CX & nX) break;
+            CX |= nX, XX.push({
+              start: RX,
+              end: aX,
+              RX: CX
             })
           }
         }
-        return JJ
+        return XX
       })(),
-      SJ = [];
+      hX = [];
 
-    function RJ(JJ, ZJ) {
-      const cJ = eJ.g[ZJ];
-      return JJ[cJ + 1] - JJ[cJ]
+    function PX(XX, RX) {
+      const CX = fX.i[RX];
+      return XX[CX + 1] - XX[CX]
     }
 
-    function CJ(JJ, ZJ, cJ) {
-      let sJ = 0;
-      for (let WJ = 0; WJ < eJ.j; WJ++) RJ(JJ, WJ) > 0 && (sJ |= 1 << WJ);
-      if (0 === (ZJ &= sJ)) return 0;
-      if (ZJ === sJ) return cJ[0] = 0, cJ[1] = JJ[eJ.f], 1;
-      let nJ = null,
-        PJ = 1 / 0;
-      for (const FJ of function(JJ) {
-          let ZJ = SJ[JJ];
-          if (ZJ) return ZJ;
-          const cJ = new Map,
-            eJ = (JJ, ZJ) => {
-              const eJ = 4 * JJ + ZJ.length / 2;
-              cJ.has(eJ) || cJ.set(eJ, {
-                ZJ: JJ,
-                windows: ZJ
+    function GX(XX, RX, CX) {
+      let aX = 0;
+      for (let AX = 0; AX < fX.m; AX++) PX(XX, AX) > 0 && (aX |= 1 << AX);
+      if (0 === (RX &= aX)) return 0;
+      if (RX === aX) return CX[0] = 0, CX[1] = XX[fX.h], 1;
+      let nX = null,
+        oX = 1 / 0;
+      for (const LX of function(XX) {
+          let RX = hX[XX];
+          if (RX) return RX;
+          const CX = new Map,
+            fX = (XX, RX) => {
+              const fX = 4 * XX + RX.length / 2;
+              CX.has(fX) || CX.set(fX, {
+                RX: XX,
+                windows: RX
               })
             };
-          for (const nJ of hJ)
-            if ((nJ.ZJ & JJ) === JJ && eJ(nJ.ZJ, [nJ.start, nJ.end]), 0 !== (nJ.ZJ & JJ))
-              for (const ZJ of hJ) ZJ.start < nJ.end || 0 !== (nJ.ZJ & ZJ.ZJ) || 0 === (ZJ.ZJ & JJ) || ((nJ.ZJ | ZJ.ZJ) & JJ) !== JJ || eJ(nJ.ZJ | ZJ.ZJ, [nJ.start, nJ.end, ZJ.start, ZJ.end]);
-          const sJ = [...cJ.values()];
-          return ZJ = sJ.filter((JJ => !sJ.some((ZJ => ZJ !== JJ && (ZJ.ZJ & JJ.ZJ) === ZJ.ZJ && ZJ.windows.length <= JJ.windows.length)))), SJ[JJ] = ZJ, ZJ
-        }(ZJ)) {
-        let cJ = (FJ.windows.length / 2 - 1) * WJ;
-        const xJ = FJ.ZJ & ~ZJ & sJ;
-        for (let ZJ = 0; ZJ < eJ.j; ZJ++) xJ & 1 << ZJ && (cJ += RJ(JJ, ZJ));
-        cJ < PJ && (nJ = FJ, PJ = cJ)
+          for (const nX of dX)
+            if ((nX.RX & XX) === XX && fX(nX.RX, [nX.start, nX.end]), 0 !== (nX.RX & XX))
+              for (const RX of dX) RX.start < nX.end || 0 !== (nX.RX & RX.RX) || 0 === (RX.RX & XX) || ((nX.RX | RX.RX) & XX) !== XX || fX(nX.RX | RX.RX, [nX.start, nX.end, RX.start, RX.end]);
+          const aX = [...CX.values()];
+          return RX = aX.filter((XX => !aX.some((RX => RX !== XX && (RX.RX & XX.RX) === RX.RX && RX.windows.length <= XX.windows.length)))), hX[XX] = RX, RX
+        }(RX)) {
+        let CX = (LX.windows.length / 2 - 1) * AX;
+        const iX = LX.RX & ~RX & aX;
+        for (let RX = 0; RX < fX.m; RX++) iX & 1 << RX && (CX += PX(XX, RX));
+        CX < oX && (nX = LX, oX = CX)
       }
-      const xJ = nJ.windows;
-      for (let eJ = 0; eJ < xJ.length; eJ += 2) {
-        const ZJ = JJ[xJ[eJ]];
-        cJ[eJ] = ZJ, cJ[eJ + 1] = JJ[xJ[eJ + 1]] - ZJ
+      const iX = nX.windows;
+      for (let fX = 0; fX < iX.length; fX += 2) {
+        const RX = XX[iX[fX]];
+        CX[fX] = RX, CX[fX + 1] = XX[iX[fX + 1]] - RX
       }
-      return xJ.length / 2
+      return iX.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

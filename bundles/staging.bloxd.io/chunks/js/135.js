@@ -1,530 +1,530 @@
 export const id = 135;
 export const ids = [135];
 export const modules = {
-  6048: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => iJ,
-      e: () => FJ
+  5935: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => cX,
+      i: () => LX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1536),
-      nJ = cJ(1201),
-      WJ = cJ(80),
-      PJ = cJ(4438),
-      xJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(1590),
+      nX = CX(1275),
+      AX = CX(104),
+      oX = CX(4366),
+      iX = CX(1373);
 
-    function FJ() {
-      return !(0, WJ.isMobile)()
+    function LX() {
+      return !(0, AX.isMobile)()
     }
 
-    function iJ(JJ) {
+    function cX(XX) {
       let {
-        disabled: ZJ,
-        openFolderPicker: cJ,
-        onFiles: WJ
-      } = JJ;
+        disabled: RX,
+        openFolderPicker: CX,
+        onFiles: AX
+      } = XX;
       const {
-        t: iJ
-      } = (0, nJ.y)(), hJ = (0, eJ.useRef)(null);
-      return (0, xJ.jsxs)("div", {
+        t: cX
+      } = (0, nX.E)(), dX = (0, fX.useRef)(null);
+      return (0, iX.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, xJ.jsx)("input", {
-          ref: hJ,
+        children: [(0, iX.jsx)("input", {
+          ref: dX,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(JJ) {
-            const ZJ = Array.from(JJ.target.files);
-            JJ.target.value = "", WJ(ZJ)
+          onChange: function(XX) {
+            const RX = Array.from(XX.target.files);
+            XX.target.value = "", AX(RX)
           }
-        }), FJ() && (0, xJ.jsx)(sJ.e, {
-          disabled: ZJ,
-          onClick: cJ,
-          children: iJ("general:chooseFolder")
-        }), (0, xJ.jsx)(sJ.e, {
-          disabled: ZJ,
+        }), LX() && (0, iX.jsx)(aX.d, {
+          disabled: RX,
+          onClick: CX,
+          children: cX("general:chooseFolder")
+        }), (0, iX.jsx)(aX.d, {
+          disabled: RX,
           onClick: () => {
-            (0, PJ.f)(hJ.current)
+            (0, oX.g)(dX.current)
           },
-          children: iJ("general:chooseZip")
+          children: cX("general:chooseZip")
         })]
       })
     }
   },
-  6036: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      e: () => WJ,
-      g: () => nJ
+  5915: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => oX,
+      f: () => AX,
+      g: () => nX
     });
-    var eJ = cJ(6039);
-    const sJ = [JJ => JJ.strict ? "strict" : "nonStrict", JJ => JJ.program];
+    var fX = CX(5922);
+    const aX = [XX => XX.strict ? "strict" : "nonStrict", XX => XX.program];
 
-    function nJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const eJ = {};
-      for (const sJ in cJ) eJ[sJ] = `\0${sJ}\0`;
-      return JJ(ZJ, eJ).replace(/\0(\w+)\0/g, ((JJ, ZJ) => cJ[ZJ]))
+    function nX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const fX = {};
+      for (const aX in CX) fX[aX] = `\0${aX}\0`;
+      return XX(RX, fX).replace(/\0(\w+)\0/g, ((XX, RX) => CX[RX]))
     }
 
-    function WJ(JJ) {
-      return null === JJ.file ? null : JJ.line > 0 ? `${JJ.file}:${JJ.line}` : JJ.file
+    function AX(XX) {
+      return null === XX.file ? null : XX.line > 0 ? `${XX.file}:${XX.line}` : XX.file
     }
 
-    function PJ(JJ) {
-      const ZJ = new Map(JJ.map((JJ => [xJ(JJ).join("."), JJ])));
-      if (0 === ZJ.size) return [];
-      const cJ = iJ([...ZJ.values()]);
-      return 0 === cJ[0].length ? [] : cJ
+    function oX(XX) {
+      const RX = new Map(XX.map((XX => [iX(XX).join("."), XX])));
+      if (0 === RX.size) return [];
+      const CX = cX([...RX.values()]);
+      return 0 === CX[0].length ? [] : CX
     }
 
-    function xJ(JJ) {
-      return sJ.map((ZJ => ZJ(JJ)))
+    function iX(XX) {
+      return aX.map((RX => RX(XX)))
     }
-    const FJ = sJ.map((JJ => new Set(eJ.e.map(JJ)).size));
+    const LX = aX.map((XX => new Set(fX.d.map(XX)).size));
 
-    function iJ(JJ) {
-      const ZJ = sJ.map((ZJ => new Set(JJ.map(ZJ)))),
-        cJ = ZJ.reduce(((JJ, ZJ) => JJ * ZJ.size), 1),
-        eJ = ZJ.every(((JJ, ZJ) => 1 === JJ.size || JJ.size === FJ[ZJ]));
-      if (cJ === JJ.length && eJ) return [sJ.filter(((JJ, cJ) => 1 === ZJ[cJ].size)).map((ZJ => ZJ(JJ[0])))];
-      let nJ = null;
-      for (let WJ = 0; WJ < sJ.length; WJ++) {
-        if (1 === ZJ[WJ].size) continue;
-        const cJ = hJ(JJ, sJ[WJ]).flatMap(iJ);
-        (null === nJ || cJ.length < nJ.length) && (nJ = cJ)
+    function cX(XX) {
+      const RX = aX.map((RX => new Set(XX.map(RX)))),
+        CX = RX.reduce(((XX, RX) => XX * RX.size), 1),
+        fX = RX.every(((XX, RX) => 1 === XX.size || XX.size === LX[RX]));
+      if (CX === XX.length && fX) return [aX.filter(((XX, CX) => 1 === RX[CX].size)).map((RX => RX(XX[0])))];
+      let nX = null;
+      for (let AX = 0; AX < aX.length; AX++) {
+        if (1 === RX[AX].size) continue;
+        const CX = dX(XX, aX[AX]).flatMap(cX);
+        (null === nX || CX.length < nX.length) && (nX = CX)
       }
-      return nJ
+      return nX
     }
 
-    function hJ(JJ, ZJ) {
-      const cJ = new Map;
-      for (const sJ of JJ) {
-        var eJ;
-        const JJ = ZJ(sJ);
-        cJ.set(JJ, [...null !== (eJ = cJ.get(JJ)) && void 0 !== eJ ? eJ : [], sJ])
+    function dX(XX, RX) {
+      const CX = new Map;
+      for (const aX of XX) {
+        var fX;
+        const XX = RX(aX);
+        CX.set(XX, [...null !== (fX = CX.get(XX)) && void 0 !== fX ? fX : [], aX])
       }
-      return [...cJ.values()]
+      return [...CX.values()]
     }
   },
-  7668: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      ShaderPackPublishForm: () => jJ
+  7566: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      ShaderPackPublishForm: () => TX
     });
-    var eJ = cJ(45),
-      sJ = cJ(7638),
-      nJ = cJ(194),
-      WJ = cJ(6045),
-      PJ = cJ(1409),
-      xJ = cJ(1536),
-      FJ = cJ(1803),
-      iJ = cJ(1138),
-      hJ = cJ(7674),
-      SJ = cJ(7678),
-      RJ = cJ(1591),
-      CJ = cJ(1201),
-      tJ = cJ(7683),
-      gJ = cJ(7717),
-      pJ = cJ(7630),
-      qJ = cJ(1317);
+    var fX = CX(58),
+      aX = CX(7536),
+      nX = CX(216),
+      AX = CX(5929),
+      oX = CX(1482),
+      iX = CX(1590),
+      LX = CX(1860),
+      cX = CX(1213),
+      dX = CX(7571),
+      hX = CX(7580),
+      PX = CX(1649),
+      GX = CX(1275),
+      NX = CX(7582),
+      eX = CX(7625),
+      bX = CX(7529),
+      QX = CX(1373);
 
-    function jJ(JJ) {
-      var ZJ, cJ, hJ;
+    function TX(XX) {
+      var RX, CX, dX;
       let {
-        existing: jJ,
-        onPublished: wJ
-      } = JJ;
+        existing: TX,
+        onPublished: jX
+      } = XX;
       const {
-        t: AJ
-      } = (0, CJ.y)(), {
-        userContext: bJ,
-        isUserContextUpdating: EJ
-      } = (0, iJ.b)(), [HJ, aJ] = (0, eJ.useState)(null), [vJ, zJ] = (0, eJ.useState)(0), [QJ, VJ] = (0, eJ.useState)(null !== (ZJ = null === jJ || void 0 === jJ ? void 0 : jJ.name) && void 0 !== ZJ ? ZJ : ""), GJ = (0, eJ.useRef)(QJ), kJ = (0, eJ.useRef)(""), dJ = JJ => {
-        GJ.current = JJ, VJ(JJ)
-      }, [MJ, YJ] = (0, eJ.useState)(null !== (cJ = null === jJ || void 0 === jJ ? void 0 : jJ.description) && void 0 !== cJ ? cJ : ""), uJ = (0, eJ.useRef)(MJ), OJ = (0, eJ.useRef)(""), KJ = JJ => {
-        uJ.current = JJ, YJ(JJ)
-      }, [lJ, NJ] = (0, eJ.useState)(!1), {
-        loading: yJ,
-        error: DJ,
-        setError: BJ,
-        onFiles: rJ
-      } = (0, SJ.f)((async JJ => {
-        const ZJ = await (0, tJ.loadPageShaderPackCompiler)();
-        if (!ZJ) return void BJ(AJ("shaderPack:compilerUnavailable"));
-        const cJ = await (0, gJ.g)(ZJ, JJ.files);
-        if (aJ({
-            pack: JJ,
-            validation: cJ,
-            sourceBytes: (0, WJ.t)(JJ.files)
-          }), !jJ) {
-          var eJ;
-          if ("" !== GJ.current.trim() && GJ.current !== kJ.current || (kJ.current = (0, sJ.N)(JJ.manifest.name.trim(), sJ.z), dJ(kJ.current)), "" === uJ.current.trim() || uJ.current === OJ.current) OJ.current = (0, sJ.N)((null !== (eJ = JJ.manifest.description) && void 0 !== eJ ? eJ : "").trim(), sJ.p), KJ(OJ.current);
-          zJ((JJ => JJ + 1))
+        t: zX
+      } = (0, GX.E)(), {
+        userContext: WX,
+        isUserContextUpdating: ZX
+      } = (0, cX.e)(), [JX, pX] = (0, fX.useState)(null), [BX, VX] = (0, fX.useState)(0), [MX, UX] = (0, fX.useState)(null !== (RX = null === TX || void 0 === TX ? void 0 : TX.name) && void 0 !== RX ? RX : ""), FX = (0, fX.useRef)(MX), xX = (0, fX.useRef)(""), yX = XX => {
+        FX.current = XX, UX(XX)
+      }, [kX, mX] = (0, fX.useState)(null !== (CX = null === TX || void 0 === TX ? void 0 : TX.description) && void 0 !== CX ? CX : ""), vX = (0, fX.useRef)(kX), KX = (0, fX.useRef)(""), qX = XX => {
+        vX.current = XX, mX(XX)
+      }, [lX, YX] = (0, fX.useState)(!1), {
+        loading: DX,
+        error: IX,
+        setError: wX,
+        onFiles: HX
+      } = (0, hX.g)((async XX => {
+        const RX = await (0, NX.loadPageShaderPackCompiler)();
+        if (!RX) return void wX(zX("shaderPack:compilerUnavailable"));
+        const CX = await (0, eX.f)(RX, XX.files);
+        if (pX({
+            pack: XX,
+            validation: CX,
+            sourceBytes: (0, AX.B)(XX.files)
+          }), !TX) {
+          var fX;
+          if ("" !== FX.current.trim() && FX.current !== xX.current || (xX.current = (0, aX.T)(XX.manifest.name.trim(), aX.D), yX(xX.current)), "" === vX.current.trim() || vX.current === KX.current) KX.current = (0, aX.T)((null !== (fX = XX.manifest.description) && void 0 !== fX ? fX : "").trim(), aX.t), qX(KX.current);
+          VX((XX => XX + 1))
         }
-      })), mJ = !EJ && !bJ.isLoggedIn() && !nJ.b.offlineMode, fJ = QJ.trim(), XJ = fJ.length < sJ.C, UJ = null !== HJ && !1 !== (null === (hJ = HJ.validation) || void 0 === hJ ? void 0 : hJ.ok) && !yJ && !XJ && !mJ && !EJ;
-      return (0, qJ.jsxs)("div", {
+      })), sX = !ZX && !WX.isLoggedIn() && !nX.b.offlineMode, OX = MX.trim(), gX = OX.length < aX.H, EX = null !== JX && !1 !== (null === (dX = JX.validation) || void 0 === dX ? void 0 : dX.ok) && !DX && !gX && !sX && !ZX;
+      return (0, QX.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, qJ.jsx)("p", {
+        children: [(0, QX.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: jJ ? AJ("shaderPackListing:uploadIntro", {
-            minutes: String(sJ.G / 6e4)
-          }) : AJ("shaderPackListing:publishIntro")
-        }), (0, qJ.jsx)(LJ, {}), mJ && (0, qJ.jsx)("div", {
+          children: TX ? zX("shaderPackListing:uploadIntro", {
+            minutes: String(aX.J / 6e4)
+          }) : zX("shaderPackListing:publishIntro")
+        }), (0, QX.jsx)(SX, {}), sX && (0, QX.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: AJ("shaderPackListing:publishNeedsLogin")
-        }), (0, qJ.jsx)(SJ.b, {
-          busy: yJ,
-          disabled: yJ || lJ,
-          onFiles: JJ => {
-            aJ(null), rJ(JJ)
+          children: zX("shaderPackListing:publishNeedsLogin")
+        }), (0, QX.jsx)(hX.c, {
+          busy: DX,
+          disabled: DX || lX,
+          onFiles: XX => {
+            pX(null), HX(XX)
           }
-        }), HJ && (0, qJ.jsxs)("div", {
+        }), JX && (0, QX.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, qJ.jsx)("div", {
+          children: [(0, QX.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: HJ.pack.manifest.name
-          }), (0, qJ.jsxs)("div", {
+            children: JX.pack.manifest.name
+          }), (0, QX.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [AJ("shaderPackListing:sizeValue", {
-              kilobytes: String((0, pJ.S)(HJ.sourceBytes))
-            }), " \xb7", " ", AJ("shaderPackListing:filesValue", {
-              files: String(HJ.pack.files.length)
+            children: [zX("shaderPackListing:sizeValue", {
+              kilobytes: String((0, bX.I)(JX.sourceBytes))
+            }), " \xb7", " ", zX("shaderPackListing:filesValue", {
+              files: String(JX.pack.files.length)
             })]
-          }), (0, qJ.jsx)(IJ, {
-            picked: HJ
+          }), (0, QX.jsx)(uX, {
+            picked: JX
           })]
-        }), !jJ && (0, qJ.jsxs)(qJ.Fragment, {
-          children: [(0, qJ.jsxs)("label", {
+        }), !TX && (0, QX.jsxs)(QX.Fragment, {
+          children: [(0, QX.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, qJ.jsx)("span", {
-              children: AJ("general:name")
-            }), (0, qJ.jsx)(FJ.d, {
+            children: [(0, QX.jsx)("span", {
+              children: zX("general:name")
+            }), (0, QX.jsx)(LX.c, {
               className: "ShaderPackPublishInput",
-              defaultValue: QJ,
-              maxLength: sJ.z,
-              onValueChange: dJ
-            }, vJ), HJ && XJ && (0, qJ.jsx)("span", {
+              defaultValue: MX,
+              maxLength: aX.D,
+              onValueChange: yX
+            }, BX), JX && gX && (0, QX.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: AJ("shaderPackListing:nameTooShort", {
-                min: String(sJ.C)
+              children: zX("shaderPackListing:nameTooShort", {
+                min: String(aX.H)
               })
             })]
-          }), (0, qJ.jsxs)("label", {
+          }), (0, QX.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, qJ.jsx)("span", {
-              children: AJ("general:description")
-            }), (0, qJ.jsx)(FJ.d, {
+            children: [(0, QX.jsx)("span", {
+              children: zX("general:description")
+            }), (0, QX.jsx)(LX.c, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: MJ,
-              maxLength: sJ.p,
-              onValueChange: KJ,
+              defaultValue: kX,
+              maxLength: aX.t,
+              onValueChange: qX,
               useTextarea: !0
-            }, vJ)]
+            }, BX)]
           })]
-        }), DJ && (0, qJ.jsx)("div", {
+        }), IX && (0, QX.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: DJ
-        }), (0, qJ.jsxs)(xJ.o, {
+          children: IX
+        }), (0, QX.jsxs)(iX.n, {
           className: "ShaderPackPublishButton",
-          disabled: !UJ,
-          loading: lJ,
+          disabled: !EX,
+          loading: lX,
           onClick: () => {
             !async function() {
-              var JJ;
-              if (!HJ) return;
+              var XX;
+              if (!JX) return;
               const {
-                name: ZJ,
-                description: cJ
-              } = null !== jJ && void 0 !== jJ ? jJ : {
-                name: fJ,
-                description: MJ.trim()
-              }, eJ = {
-                packId: null !== (JJ = null === jJ || void 0 === jJ ? void 0 : jJ.packId) && void 0 !== JJ ? JJ : null,
-                name: ZJ,
-                description: cJ,
-                apiVersion: HJ.pack.manifest.apiVersion,
-                files: (0, WJ.r)(HJ.pack.files),
-                keepCircleShadows: !0 === HJ.pack.manifest.keepCircleShadows
+                name: RX,
+                description: CX
+              } = null !== TX && void 0 !== TX ? TX : {
+                name: OX,
+                description: kX.trim()
+              }, fX = {
+                packId: null !== (XX = null === TX || void 0 === TX ? void 0 : TX.packId) && void 0 !== XX ? XX : null,
+                name: RX,
+                description: CX,
+                apiVersion: JX.pack.manifest.apiVersion,
+                files: (0, AX.y)(JX.pack.files),
+                keepCircleShadows: !0 === JX.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(eJ)).byteLength > 1024 * sJ.K) BJ(AJ("shaderPackListing:publishTooBig", {
-                kilobytes: String(sJ.K)
+              if ((new TextEncoder).encode(JSON.stringify(fX)).byteLength > 1024 * aX.R) wX(zX("shaderPackListing:publishTooBig", {
+                kilobytes: String(aX.R)
               }));
               else {
-                NJ(!0), BJ(null);
+                YX(!0), wX(null);
                 try {
-                  wJ(await RJ.b.publishShaderPack(bJ, eJ))
-                } catch (nJ) {
-                  console.error("Failed to publish the shader pack", nJ), BJ((0, pJ.A)(nJ, AJ, "shaderPackListing:publishFailed"))
+                  jX(await PX.b.publishShaderPack(WX, fX))
+                } catch (nX) {
+                  console.error("Failed to publish the shader pack", nX), wX((0, bX.q)(nX, zX, "shaderPackListing:publishFailed"))
                 } finally {
-                  NJ(!1)
+                  YX(!1)
                 }
               }
             }()
           },
-          children: [(0, qJ.jsx)(PJ.e, {
+          children: [(0, QX.jsx)(oX.c, {
             name: "upload"
-          }), " ", AJ(jJ ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", zX(TX ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function IJ(JJ) {
+    function uX(XX) {
       let {
-        picked: ZJ
-      } = JJ;
+        picked: RX
+      } = XX;
       const {
-        t: cJ
-      } = (0, CJ.y)(), {
-        validation: eJ
-      } = ZJ;
-      return null === eJ ? (0, qJ.jsx)("div", {
+        t: CX
+      } = (0, GX.E)(), {
+        validation: fX
+      } = RX;
+      return null === fX ? (0, QX.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: cJ("shaderPackListing:publishUnchecked")
-      }) : eJ.ok ? (0, qJ.jsxs)(qJ.Fragment, {
-        children: [(0, qJ.jsxs)("div", {
+        children: CX("shaderPackListing:publishUnchecked")
+      }) : fX.ok ? (0, QX.jsxs)(QX.Fragment, {
+        children: [(0, QX.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, qJ.jsx)(PJ.e, {
+          children: [(0, QX.jsx)(oX.c, {
             name: "circle-check"
-          }), " ", cJ("shaderPackListing:publishReady")]
-        }), eJ.offInStrict.length > 0 && (0, qJ.jsxs)(qJ.Fragment, {
-          children: [(0, qJ.jsxs)("div", {
+          }), " ", CX("shaderPackListing:publishReady")]
+        }), fX.offInStrict.length > 0 && (0, QX.jsxs)(QX.Fragment, {
+          children: [(0, QX.jsxs)("div", {
             className: "ShaderPackPublishNote Warning",
-            children: [(0, qJ.jsx)(PJ.e, {
+            children: [(0, QX.jsx)(oX.c, {
               name: "triangle-exclamation"
-            }), " ", cJ("shaderPack:offInStrict")]
-          }), (0, qJ.jsx)(hJ.d, {
-            diagnostics: eJ.offInStrict,
-            t: cJ
+            }), " ", CX("shaderPack:offInStrict")]
+          }), (0, QX.jsx)(dX.c, {
+            diagnostics: fX.offInStrict,
+            t: CX
           })]
         })]
-      }) : (0, qJ.jsxs)(qJ.Fragment, {
-        children: [(0, qJ.jsxs)("div", {
+      }) : (0, QX.jsxs)(QX.Fragment, {
+        children: [(0, QX.jsxs)("div", {
           className: "ShaderPackPublishNote Error",
-          children: [(0, qJ.jsx)(PJ.e, {
+          children: [(0, QX.jsx)(oX.c, {
             name: "triangle-exclamation"
-          }), " ", cJ("shaderPackListing:publishHasErrors")]
-        }), (0, qJ.jsx)(hJ.d, {
-          diagnostics: eJ.errors,
-          more: eJ.moreErrors,
-          t: cJ
+          }), " ", CX("shaderPackListing:publishHasErrors")]
+        }), (0, QX.jsx)(dX.c, {
+          diagnostics: fX.errors,
+          more: fX.moreErrors,
+          t: CX
         })]
       })
     }
-    const wJ = "\0";
+    const jX = "\0";
 
-    function LJ() {
+    function SX() {
       const {
-        t: JJ
-      } = (0, CJ.y)(), [ZJ, cJ] = JJ("shaderPackListing:bloxdhubHelp", {
-        site: wJ
-      }).split(wJ);
-      return (0, qJ.jsxs)("p", {
+        t: XX
+      } = (0, GX.E)(), [RX, CX] = XX("shaderPackListing:bloxdhubHelp", {
+        site: jX
+      }).split(jX);
+      return (0, QX.jsxs)("p", {
         className: "ShaderPackPublishIntro",
-        children: [ZJ, (0, qJ.jsx)("a", {
+        children: [RX, (0, QX.jsx)("a", {
           className: "ShaderPackPublishLink",
-          href: sJ.h,
+          href: aX.k,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: sJ.c
-        }), cJ]
+          children: aX.d
+        }), CX]
       })
     }
   },
-  6039: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      d: () => eJ.j,
-      e: () => sJ,
-      g: () => eJ.n
+  5922: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => fX.g,
+      d: () => aX,
+      e: () => fX.n
     });
-    var eJ = cJ(6045);
-    const sJ = [!1, !0].flatMap((JJ => ["terrain", "liquid", "model"].map((ZJ => ({
-      strict: JJ,
-      program: ZJ
+    var fX = CX(5929);
+    const aX = [!1, !0].flatMap((XX => ["terrain", "liquid", "model"].map((RX => ({
+      strict: XX,
+      program: RX
     })))))
   },
-  6045: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      g: () => WJ,
-      j: () => eJ,
-      k: () => tJ,
-      l: () => hJ,
-      n: () => sJ,
-      o: () => nJ,
-      q: () => FJ,
-      r: () => iJ,
-      t: () => SJ
+  5929: (XX, RX, CX) => {
+    CX.d(RX, {
+      B: () => hX,
+      d: () => oX,
+      e: () => AX,
+      g: () => fX,
+      i: () => NX,
+      j: () => dX,
+      n: () => aX,
+      q: () => nX,
+      u: () => LX,
+      y: () => cX
     });
-    const eJ = 5;
+    const fX = 5;
 
-    function sJ(JJ) {
-      return JJ === eJ
+    function aX(XX) {
+      return XX === fX
     }
 
-    function nJ(JJ) {
-      return [...JJ.features]
+    function nX(XX) {
+      return [...XX.features]
     }
-    const WJ = 262144,
-      PJ = 256,
-      xJ = 256;
+    const AX = 262144,
+      oX = 256,
+      iX = 256;
 
-    function FJ(JJ) {
-      if ("object" !== typeof JJ || null === JJ || Array.isArray(JJ)) return "The pack has no files.";
-      const ZJ = [];
-      for (const [cJ, eJ] of Object.entries(JJ)) {
-        if ("string" !== typeof eJ) return `${cJ} isn't text.`;
-        ZJ.push({
-          path: cJ,
-          source: eJ
+    function LX(XX) {
+      if ("object" !== typeof XX || null === XX || Array.isArray(XX)) return "The pack has no files.";
+      const RX = [];
+      for (const [CX, fX] of Object.entries(XX)) {
+        if ("string" !== typeof fX) return `${CX} isn't text.`;
+        RX.push({
+          path: CX,
+          source: fX
         })
       }
-      return ZJ.sort(((JJ, ZJ) => hJ(JJ.path, ZJ.path))),
-        function(JJ) {
-          if (0 === JJ.length) return "The pack has no .wgsl files.";
-          if (JJ.length > PJ) return `The pack has more than ${PJ} .wgsl files.`;
-          const ZJ = new Set;
+      return RX.sort(((XX, RX) => dX(XX.path, RX.path))),
+        function(XX) {
+          if (0 === XX.length) return "The pack has no .wgsl files.";
+          if (XX.length > oX) return `The pack has more than ${oX} .wgsl files.`;
+          const RX = new Set;
           for (const {
-              path: cJ
+              path: CX
             }
-            of JJ) {
-            const JJ = RJ(cJ);
-            if (null !== JJ) return JJ;
-            if (ZJ.has(cJ)) return `The pack has two files at ${cJ}.`;
-            ZJ.add(cJ)
+            of XX) {
+            const XX = PX(CX);
+            if (null !== XX) return XX;
+            if (RX.has(CX)) return `The pack has two files at ${CX}.`;
+            RX.add(CX)
           }
-          return SJ(JJ) > WJ ? `The pack's .wgsl files are over ${WJ/1024} KB in total.` : null
-        }(ZJ) ?? ZJ
+          return hX(XX) > AX ? `The pack's .wgsl files are over ${AX/1024} KB in total.` : null
+        }(RX) ?? RX
     }
 
-    function iJ(JJ) {
-      const ZJ = {};
-      for (const cJ of JJ) ZJ[cJ.path] = cJ.source;
-      return ZJ
+    function cX(XX) {
+      const RX = {};
+      for (const CX of XX) RX[CX.path] = CX.source;
+      return RX
     }
 
-    function hJ(JJ, ZJ) {
-      return JJ < ZJ ? -1 : JJ > ZJ ? 1 : 0
+    function dX(XX, RX) {
+      return XX < RX ? -1 : XX > RX ? 1 : 0
     }
 
-    function SJ(JJ) {
-      const ZJ = new TextEncoder;
-      let cJ = 0;
+    function hX(XX) {
+      const RX = new TextEncoder;
+      let CX = 0;
       for (const {
-          source: eJ
+          source: fX
         }
-        of JJ) cJ += ZJ.encode(eJ).byteLength;
-      return cJ
+        of XX) CX += RX.encode(fX).byteLength;
+      return CX
     }
 
-    function RJ(JJ) {
-      if (!JJ.toLowerCase().endsWith(".wgsl")) return `${JJ} isn't a .wgsl file.`;
-      if (JJ.length > xJ) return `A file path is over ${xJ} characters.`;
-      if (JJ.includes("\\") || /[\u0000-\u001f]/.test(JJ)) return `${JJ} isn't a valid file path.`;
-      return JJ.split("/").some((JJ => "" === JJ || "." === JJ || ".." === JJ)) ? `${JJ} isn't a valid file path.` : null
+    function PX(XX) {
+      if (!XX.toLowerCase().endsWith(".wgsl")) return `${XX} isn't a .wgsl file.`;
+      if (XX.length > iX) return `A file path is over ${iX} characters.`;
+      if (XX.includes("\\") || /[\u0000-\u001f]/.test(XX)) return `${XX} isn't a valid file path.`;
+      return XX.split("/").some((XX => "" === XX || "." === XX || ".." === XX)) ? `${XX} isn't a valid file path.` : null
     }
-    const CJ = /^(.*)\[rot\[([1-4])$/;
+    const GX = /^(.*)\[rot\[([1-4])$/;
 
-    function tJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const eJ = new Map;
-      ZJ.forEach(((JJ, ZJ) => {
+    function NX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const fX = new Map;
+      RX.forEach(((XX, RX) => {
         let {
-          numAnimStates: cJ,
-          animStartIdx: sJ
-        } = JJ;
-        for (let nJ = 1; nJ < cJ; nJ++) eJ.set(sJ + nJ - 1, ZJ)
+          numAnimStates: CX,
+          animStartIdx: aX
+        } = XX;
+        for (let nX = 1; nX < CX; nX++) fX.set(aX + nX - 1, RX)
       }));
-      const sJ = Object.entries(JJ),
-        nJ = new Map;
-      for (const [tJ, gJ] of sJ) {
-        const JJ = CJ.exec(tJ);
-        "1" === JJ?.[2] && nJ.set(JJ[1], gJ + 1)
+      const aX = Object.entries(XX),
+        nX = new Map;
+      for (const [NX, eX] of aX) {
+        const XX = GX.exec(NX);
+        "1" === XX?.[2] && nX.set(XX[1], eX + 1)
       }
-      const WJ = JJ => {
-          const ZJ = CJ.exec(JJ);
-          return ZJ && nJ.has(ZJ[1]) ? {
-            root: ZJ[1],
-            rotation: Number(ZJ[2]) - 1
+      const AX = XX => {
+          const RX = GX.exec(XX);
+          return RX && nX.has(RX[1]) ? {
+            root: RX[1],
+            rotation: Number(RX[2]) - 1
           } : null
         },
-        PJ = new Set(sJ.map((JJ => {
-          let [ZJ] = JJ;
-          return WJ(ZJ)?.root ?? ZJ
+        oX = new Set(aX.map((XX => {
+          let [RX] = XX;
+          return AX(RX)?.root ?? RX
         }))),
-        xJ = (JJ, cJ) => {
-          const eJ = JJ.replace(/_?0$/, "");
-          return (ZJ[cJ]?.numAnimStates ?? 0) > 1 && !PJ.has(eJ) ? eJ : JJ
+        iX = (XX, CX) => {
+          const fX = XX.replace(/_?0$/, "");
+          return (RX[CX]?.numAnimStates ?? 0) > 1 && !oX.has(fX) ? fX : XX
         },
-        FJ = new Map;
-      for (const [CJ, tJ] of sJ) FJ.set(tJ, xJ(WJ(CJ)?.root ?? CJ, tJ));
-      const iJ = sJ.reduce(((JJ, ZJ) => {
-          let [, cJ] = ZJ;
-          return Math.max(JJ, cJ + 1)
+        LX = new Map;
+      for (const [GX, NX] of aX) LX.set(NX, iX(AX(GX)?.root ?? GX, NX));
+      const cX = aX.reduce(((XX, RX) => {
+          let [, CX] = RX;
+          return Math.max(XX, CX + 1)
         }), 0),
-        hJ = Array.from({
-          length: iJ
-        }, ((JJ, ZJ) => ({
-          id: ZJ + 1,
+        dX = Array.from({
+          length: cX
+        }, ((XX, RX) => ({
+          id: RX + 1,
           rotation: 0
         }))),
-        SJ = new Map,
-        RJ = new Map;
-      for (const [CJ, tJ] of sJ) {
-        const JJ = WJ(CJ),
-          ZJ = eJ.get(tJ);
-        if (void 0 !== ZJ) {
-          const cJ = FJ.get(ZJ);
-          RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+        hX = new Map,
+        PX = new Map;
+      for (const [GX, NX] of aX) {
+        const XX = AX(GX),
+          RX = fX.get(NX);
+        if (void 0 !== RX) {
+          const CX = LX.get(RX);
+          PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "frame"
-          }), JJ && !RJ.has(JJ.root) && RJ.set(JJ.root, {
-            name: JJ.root,
-            texture: cJ,
+          }), XX && !PX.has(XX.root) && PX.set(XX.root, {
+            name: XX.root,
+            texture: CX,
             kind: "frame"
           });
           continue
         }
-        const cJ = FJ.get(tJ),
-          sJ = JJ?.root ?? CJ;
-        if (cJ !== sJ && RJ.set(sJ, {
-            name: sJ,
-            texture: cJ,
+        const CX = LX.get(NX),
+          aX = XX?.root ?? GX;
+        if (CX !== aX && PX.set(aX, {
+            name: aX,
+            texture: CX,
             kind: "frame"
-          }), JJ) {
-          const ZJ = nJ.get(JJ.root);
-          hJ[tJ] = {
-            id: ZJ,
-            rotation: JJ.rotation
-          }, SJ.set(cJ, ZJ), RJ.set(CJ, {
-            name: CJ,
-            texture: cJ,
+          }), XX) {
+          const RX = nX.get(XX.root);
+          dX[NX] = {
+            id: RX,
+            rotation: XX.rotation
+          }, hX.set(CX, RX), PX.set(GX, {
+            name: GX,
+            texture: CX,
             kind: "rotation"
           })
-        } else SJ.set(cJ, tJ + 1)
+        } else hX.set(CX, NX + 1)
       }
-      for (const CJ of SJ.keys()) RJ.delete(CJ);
-      for (const [CJ, tJ] of cJ) {
-        const JJ = SJ.get(tJ);
-        void 0 === JJ || SJ.has(CJ) || (SJ.set(CJ, JJ), RJ.delete(CJ))
+      for (const GX of hX.keys()) PX.delete(GX);
+      for (const [GX, NX] of CX) {
+        const XX = hX.get(NX);
+        void 0 === XX || hX.has(GX) || (hX.set(GX, XX), PX.delete(GX))
       }
       return {
-        named: [...SJ].sort(((JJ, ZJ) => {
-          let [cJ] = JJ, [eJ] = ZJ;
-          return cJ < eJ ? -1 : cJ > eJ ? 1 : 0
-        })).map((JJ => {
-          let [ZJ, cJ] = JJ;
+        named: [...hX].sort(((XX, RX) => {
+          let [CX] = XX, [fX] = RX;
+          return CX < fX ? -1 : CX > fX ? 1 : 0
+        })).map((XX => {
+          let [RX, CX] = XX;
           return {
-            name: ZJ,
-            id: cJ
+            name: RX,
+            id: CX
           }
         })),
-        aliases: [...RJ.values()],
-        layers: hJ
+        aliases: [...PX.values()],
+        layers: dX
       }
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

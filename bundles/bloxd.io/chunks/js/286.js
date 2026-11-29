@@ -1,52 +1,52 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  41782: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => mJ
+  41781: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => sX
     });
-    cJ(7528);
-    var eJ = cJ(45),
-      sJ = cJ(41786),
-      nJ = cJ(42033),
-      WJ = cJ(42150),
-      PJ = cJ(42198),
-      xJ = cJ(42221),
-      FJ = cJ(38699),
-      iJ = cJ(38576),
-      hJ = cJ(42362),
-      SJ = cJ(42424),
-      RJ = (cJ(42458), cJ(1247)),
-      CJ = cJ(186),
-      tJ = cJ(1201),
-      gJ = cJ(16),
-      pJ = cJ(3940),
-      qJ = cJ(1536),
-      jJ = cJ(1409),
-      IJ = cJ(7521),
-      wJ = cJ(7532),
-      LJ = cJ(5239),
-      AJ = cJ(1317);
-    const bJ = 1.2,
-      EJ = .2,
-      HJ = .0066 * Math.PI / 180,
-      aJ = new Set(["Escape", "KeyG"]),
-      vJ = {
+    CX(7393);
+    var fX = CX(58),
+      aX = CX(41789),
+      nX = CX(42057),
+      AX = CX(42170),
+      oX = CX(42212),
+      iX = CX(42231),
+      LX = CX(38657),
+      cX = CX(38542),
+      dX = CX(42375),
+      hX = CX(42433),
+      PX = (CX(42455), CX(1314)),
+      GX = CX(210),
+      NX = CX(1275),
+      eX = CX(23),
+      bX = CX(3886),
+      QX = CX(1590),
+      TX = CX(1482),
+      uX = CX(7388),
+      jX = CX(7395),
+      SX = CX(5132),
+      zX = CX(1373);
+    const WX = 1.2,
+      ZX = .2,
+      JX = .0066 * Math.PI / 180,
+      pX = new Set(["Escape", "KeyG"]),
+      BX = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      zJ = "ArrowUp",
-      QJ = new Set([...Object.keys(vJ), zJ, "ArrowDown"]),
-      VJ = 32,
-      GJ = 1,
-      kJ = 10,
-      dJ = "F4",
-      MJ = "Period",
-      YJ = Math.PI / 2 - .001,
-      uJ = Math.PI / 6,
-      OJ = Math.PI / 6,
-      KJ = 1.08,
-      lJ = [{
+      VX = "ArrowUp",
+      MX = new Set([...Object.keys(BX), VX, "ArrowDown"]),
+      UX = 32,
+      FX = 1,
+      xX = 10,
+      yX = "F4",
+      kX = "Period",
+      mX = Math.PI / 2 - .001,
+      vX = Math.PI / 6,
+      KX = Math.PI / 6,
+      qX = 1.08,
+      lX = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,387 +59,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      NJ = 24,
-      yJ = 7,
-      DJ = 4,
-      BJ = .01,
-      rJ = 4;
+      YX = 24,
+      DX = 7,
+      IX = 4,
+      wX = .01,
+      HX = 4;
 
-    function mJ(JJ) {
+    function sX(XX) {
       let {
-        heatmap: ZJ,
-        scale: cJ,
-        fullyOpaqueFrom: GJ,
-        bounds: uJ,
-        fitBounds: OJ,
-        schematic: KJ,
-        controls: lJ,
-        onStepTime: NJ,
-        onShowAllTime: yJ,
-        onTogglePlaying: DJ,
-        getReadout: rJ = null
-      } = JJ;
+        heatmap: RX,
+        scale: CX,
+        fullyOpaqueFrom: FX,
+        bounds: vX,
+        fitBounds: KX,
+        schematic: qX,
+        controls: lX,
+        onStepTime: YX,
+        onShowAllTime: DX,
+        onTogglePlaying: IX,
+        getReadout: HX = null
+      } = XX;
       const {
-        t: mJ
-      } = (0, tJ.y)(), {
-        clientEscMenuOptions: nZ
-      } = (0, gJ.n)(["clientEscMenuOptions"]), xZ = (0, eJ.useRef)(null), FZ = (0, eJ.useRef)(null), iZ = (0, eJ.useRef)(null), hZ = (0, pJ.b)(xZ), [SZ, RZ] = (0, eJ.useState)(!1), [CZ, tZ] = (0, eJ.useState)(!1), [gZ, pZ] = (0, eJ.useState)(!0), qZ = (0, eJ.useRef)(!1), [jZ, IZ] = (0, eJ.useState)(!1), wZ = CZ || !gZ && jZ, [LZ, AZ] = (0, eJ.useState)(!1), [bZ, EZ] = (0, eJ.useState)(!0), [HZ, aZ] = (0, eJ.useState)(null), vZ = uJ.min, [zZ, QZ] = (0, eJ.useState)(vZ);
-      zZ[0] === vZ[0] && zZ[1] === vZ[1] && zZ[2] === vZ[2] || (QZ(vZ), null !== HZ && aZ({
-        ...HZ,
-        position: WZ(HZ.position, WZ(zZ, PZ(vZ, -1)))
+        t: sX
+      } = (0, NX.E)(), {
+        clientEscMenuOptions: nR
+      } = (0, eX.n)(["clientEscMenuOptions"]), iR = (0, fX.useRef)(null), LR = (0, fX.useRef)(null), cR = (0, fX.useRef)(null), dR = (0, bX.c)(iR), [hR, PR] = (0, fX.useState)(!1), [GR, NR] = (0, fX.useState)(!1), [eR, bR] = (0, fX.useState)(!0), QR = (0, fX.useRef)(!1), [TR, uR] = (0, fX.useState)(!1), jR = GR || !eR && TR, [SR, zR] = (0, fX.useState)(!1), [WR, ZR] = (0, fX.useState)(!0), [JR, pR] = (0, fX.useState)(null), BR = vX.min, [VR, MR] = (0, fX.useState)(BR);
+      VR[0] === BR[0] && VR[1] === BR[1] && VR[2] === BR[2] || (MR(BR), null !== JR && pR({
+        ...JR,
+        position: AR(JR.position, AR(VR, oR(BR, -1)))
       }));
-      const VZ = (0, eJ.useMemo)((() => function(JJ) {
-          return [JJ.max[0] - JJ.min[0] + 1, JJ.max[1] - JJ.min[1] + 1, JJ.max[2] - JJ.min[2] + 1]
-        }(uJ)), [uJ]),
-        GZ = (0, eJ.useMemo)((() => function(JJ, ZJ) {
-          const cJ = [],
-            eJ = [];
-          for (const [sJ, nJ] of Object.entries(JJ.frequencies)) {
-            const JJ = Number(sJ);
-            for (const [sJ, WJ] of Object.entries(nJ)) {
-              const nJ = Number(sJ);
-              for (const [sJ, PJ] of Object.entries(WJ)) PJ <= 0 || (cJ.push(JJ - ZJ[0], nJ - ZJ[1], Number(sJ) - ZJ[2]), eJ.push(PJ))
+      const UR = (0, fX.useMemo)((() => function(XX) {
+          return [XX.max[0] - XX.min[0] + 1, XX.max[1] - XX.min[1] + 1, XX.max[2] - XX.min[2] + 1]
+        }(vX)), [vX]),
+        FR = (0, fX.useMemo)((() => function(XX, RX) {
+          const CX = [],
+            fX = [];
+          for (const [aX, nX] of Object.entries(XX.frequencies)) {
+            const XX = Number(aX);
+            for (const [aX, AX] of Object.entries(nX)) {
+              const nX = Number(aX);
+              for (const [aX, oX] of Object.entries(AX)) oX <= 0 || (CX.push(XX - RX[0], nX - RX[1], Number(aX) - RX[2]), fX.push(oX))
             }
           }
           return {
-            positions: Int32Array.from(cJ),
-            values: Float64Array.from(eJ),
-            count: eJ.length
+            positions: Int32Array.from(CX),
+            values: Float64Array.from(fX),
+            count: fX.length
           }
-        }(ZJ, vZ)), [ZJ, vZ]),
-        kZ = bJ * nZ.cameraFOV / 100,
-        dZ = hZ.height > 0 ? hZ.width / hZ.height : 1,
-        MZ = (0, eJ.useMemo)((() => function(JJ, ZJ) {
+        }(RX, BR)), [RX, BR]),
+        xR = WX * nR.cameraFOV / 100,
+        yR = dR.height > 0 ? dR.width / dR.height : 1,
+        kR = (0, fX.useMemo)((() => function(XX, RX) {
           return {
-            min: [JJ.min[0] - ZJ[0], JJ.min[1] - ZJ[1], JJ.min[2] - ZJ[2]],
-            max: [JJ.max[0] - ZJ[0] + 1, JJ.max[1] - ZJ[1] + 1, JJ.max[2] - ZJ[2] + 1]
+            min: [XX.min[0] - RX[0], XX.min[1] - RX[1], XX.min[2] - RX[2]],
+            max: [XX.max[0] - RX[0] + 1, XX.max[1] - RX[1] + 1, XX.max[2] - RX[2] + 1]
           }
-        }(OJ, vZ)), [OJ, vZ]),
-        YZ = cZ(MZ, dZ, kZ),
-        uZ = null !== HZ && void 0 !== HZ ? HZ : YZ,
-        OZ = (0, eJ.useRef)({
-          fittedView: YZ,
-          fieldOfView: kZ,
-          mouseSensitivity: nZ.mouseSensitivity,
-          canLock: gZ
+        }(KX, BR)), [KX, BR]),
+        mR = CR(kR, yR, xR),
+        vR = null !== JR && void 0 !== JR ? JR : mR,
+        KR = (0, fX.useRef)({
+          fittedView: mR,
+          fieldOfView: xR,
+          mouseSensitivity: nR.mouseSensitivity,
+          canLock: eR
         });
-      OZ.current = {
-        fittedView: YZ,
-        fieldOfView: kZ,
-        mouseSensitivity: nZ.mouseSensitivity,
-        canLock: gZ
+      KR.current = {
+        fittedView: mR,
+        fieldOfView: xR,
+        mouseSensitivity: nR.mouseSensitivity,
+        canLock: eR
       };
-      const KZ = (0, eJ.useMemo)((() => {
-          if (!wZ) return null;
-          const JJ = (JJ, cJ, eJ) => {
-              var sJ, nJ, WJ;
-              return null !== (sJ = null === (nJ = ZJ.frequencies[JJ + vZ[0]]) || void 0 === nJ || null === (WJ = nJ[cJ + vZ[1]]) || void 0 === WJ ? void 0 : WJ[eJ + vZ[2]]) && void 0 !== sJ ? sJ : 0
+      const qR = (0, fX.useMemo)((() => {
+          if (!jR) return null;
+          const XX = (XX, CX, fX) => {
+              var aX, nX, AX;
+              return null !== (aX = null === (nX = RX.frequencies[XX + BR[0]]) || void 0 === nX || null === (AX = nX[CX + BR[1]]) || void 0 === AX ? void 0 : AX[fX + BR[2]]) && void 0 !== aX ? aX : 0
             },
-            eJ = function(JJ, ZJ, cJ, eJ) {
-              let sJ = 0,
-                nJ = 1 / 0;
-              for (const hJ of [0, 1, 2]) {
-                if (0 === ZJ[hJ]) {
-                  if (JJ[hJ] < 0 || JJ[hJ] > cJ[hJ]) return null;
+            fX = function(XX, RX, CX, fX) {
+              let aX = 0,
+                nX = 1 / 0;
+              for (const dX of [0, 1, 2]) {
+                if (0 === RX[dX]) {
+                  if (XX[dX] < 0 || XX[dX] > CX[dX]) return null;
                   continue
                 }
-                const eJ = (0 - JJ[hJ]) / ZJ[hJ],
-                  WJ = (cJ[hJ] - JJ[hJ]) / ZJ[hJ];
-                sJ = Math.max(sJ, Math.min(eJ, WJ)), nJ = Math.min(nJ, Math.max(eJ, WJ))
+                const fX = (0 - XX[dX]) / RX[dX],
+                  AX = (CX[dX] - XX[dX]) / RX[dX];
+                aX = Math.max(aX, Math.min(fX, AX)), nX = Math.min(nX, Math.max(fX, AX))
               }
-              if (sJ > nJ) return null;
-              const WJ = [0, 1, 2].map((eJ => Math.min(cJ[eJ] - 1, Math.max(0, Math.floor(JJ[eJ] + ZJ[eJ] * sJ))))),
-                PJ = [0, 1, 2].map((JJ => Math.sign(ZJ[JJ]))),
-                xJ = [0, 1, 2].map((cJ => {
-                  if (0 === PJ[cJ]) return 1 / 0;
-                  return ((PJ[cJ] > 0 ? WJ[cJ] + 1 : WJ[cJ]) - JJ[cJ]) / ZJ[cJ]
+              if (aX > nX) return null;
+              const AX = [0, 1, 2].map((fX => Math.min(CX[fX] - 1, Math.max(0, Math.floor(XX[fX] + RX[fX] * aX))))),
+                oX = [0, 1, 2].map((XX => Math.sign(RX[XX]))),
+                iX = [0, 1, 2].map((CX => {
+                  if (0 === oX[CX]) return 1 / 0;
+                  return ((oX[CX] > 0 ? AX[CX] + 1 : AX[CX]) - XX[CX]) / RX[CX]
                 })),
-                FJ = [0, 1, 2].map((JJ => 0 === PJ[JJ] ? 1 / 0 : Math.abs(1 / ZJ[JJ])));
-              let iJ = null;
+                LX = [0, 1, 2].map((XX => 0 === oX[XX] ? 1 / 0 : Math.abs(1 / RX[XX])));
+              let cX = null;
               for (;;) {
-                const JJ = eJ(WJ[0], WJ[1], WJ[2]);
-                if (JJ >= 1) return WJ;
-                JJ > 0 && (iJ = [WJ[0], WJ[1], WJ[2]]);
-                const ZJ = xJ[0] < xJ[1] ? xJ[0] < xJ[2] ? 0 : 2 : xJ[1] < xJ[2] ? 1 : 2;
-                if (xJ[ZJ] > nJ) return iJ;
-                if (WJ[ZJ] += PJ[ZJ], xJ[ZJ] += FJ[ZJ], WJ[ZJ] < 0 || WJ[ZJ] >= cJ[ZJ]) return iJ
+                const XX = fX(AX[0], AX[1], AX[2]);
+                if (XX >= 1) return AX;
+                XX > 0 && (cX = [AX[0], AX[1], AX[2]]);
+                const RX = iX[0] < iX[1] ? iX[0] < iX[2] ? 0 : 2 : iX[1] < iX[2] ? 1 : 2;
+                if (iX[RX] > nX) return cX;
+                if (AX[RX] += oX[RX], iX[RX] += LX[RX], AX[RX] < 0 || AX[RX] >= CX[RX]) return cX
               }
-            }(uZ.position, JZ(uZ), VZ, ((ZJ, eJ, sJ) => (0, IJ.v)(JJ(ZJ, eJ, sJ), cJ, GJ)));
-          return null === eJ ? null : {
-            x: eJ[0] + vZ[0],
-            y: eJ[1] + vZ[1],
-            z: eJ[2] + vZ[2],
-            value: JJ(eJ[0], eJ[1], eJ[2])
+            }(vR.position, XR(vR), UR, ((RX, fX, aX) => (0, uX.z)(XX(RX, fX, aX), CX, FX)));
+          return null === fX ? null : {
+            x: fX[0] + BR[0],
+            y: fX[1] + BR[1],
+            z: fX[2] + BR[2],
+            value: XX(fX[0], fX[1], fX[2])
           }
-        }), [wZ, ZJ, vZ, uZ, VZ, cJ, GJ]),
+        }), [jR, RX, BR, vR, UR, CX, FX]),
         {
-          keyHandlers: lZ
-        } = (0, wJ.h)({
-          isEnabled: wZ,
-          claimedKeyCodes: QJ,
-          cR: JJ => {
-            aZ((ZJ => function(JJ, ZJ) {
-              const cJ = [Math.sin(JJ.heading), 0, Math.cos(JJ.heading)],
-                eJ = WZ(WZ(PZ(cJ, ZJ.forward), PZ(ZZ(JJ.heading), ZJ.right)), [0, ZJ.up, 0]);
+          keyHandlers: lR
+        } = (0, jX.i)({
+          isEnabled: jR,
+          claimedKeyCodes: MX,
+          RP: XX => {
+            pR((RX => function(XX, RX) {
+              const CX = [Math.sin(XX.heading), 0, Math.cos(XX.heading)],
+                fX = AR(AR(oR(CX, RX.forward), oR(RR(XX.heading), RX.right)), [0, RX.up, 0]);
               return {
-                ...JJ,
-                position: WZ(JJ.position, eJ)
+                ...XX,
+                position: AR(XX.position, fX)
               }
-            }(null !== ZJ && void 0 !== ZJ ? ZJ : OZ.current.fittedView, JJ)))
+            }(null !== RX && void 0 !== RX ? RX : KR.current.fittedView, XX)))
           },
-          onZoomChange: AZ
+          onZoomChange: zR
         });
-      (0, eJ.useEffect)((() => {
-        const JJ = FZ.current;
-        if (!JJ) return;
-        let ZJ;
+      (0, fX.useEffect)((() => {
+        const XX = LR.current;
+        if (!XX) return;
+        let RX;
         try {
-          ZJ = function(JJ, ZJ) {
-            const cJ = new sJ.d(JJ, !0, {
+          RX = function(XX, RX) {
+            const CX = new aX.c(XX, !0, {
                 stencil: !1
               }, !0),
-              eJ = new nJ.c(cJ),
-              [RJ, CJ, tJ] = IJ.N;
-            eJ.clearColor = new FJ.b(RJ / 255, CJ / 255, tJ / 255, 1);
-            const gJ = new WJ.d("Heatmap3DCamera", iJ.Jt.Zero(), eJ);
-            gJ.fov = ZJ, gJ.minZ = .05;
-            const pJ = new PJ.b("Heatmap3DLight", new iJ.Jt(.4, 1, -.6), eJ);
-            pJ.diffuse = FJ.Color3.White(), pJ.groundColor = FJ.Color3.Black(), pJ.specular = FJ.Color3.Black();
-            const qJ = new xJ.StandardMaterial("Heatmap3DCellMaterial", eJ);
-            qJ.diffuseColor = new FJ.Color3(.4, .4, .4), qJ.emissiveColor = new FJ.Color3(.62, .62, .62), qJ.specularColor = FJ.Color3.Black();
-            const jJ = (0, hJ.c)("Heatmap3DCells", {
+              fX = new nX.c(CX),
+              [PX, GX, NX] = uX._;
+            fX.clearColor = new LX.d(PX / 255, GX / 255, NX / 255, 1);
+            const eX = new AX.d("Heatmap3DCamera", cX.tG.Zero(), fX);
+            eX.fov = RX, eX.minZ = .05;
+            const bX = new oX.e("Heatmap3DLight", new cX.tG(.4, 1, -.6), fX);
+            bX.diffuse = LX.Color3.White(), bX.groundColor = LX.Color3.Black(), bX.specular = LX.Color3.Black();
+            const QX = new iX.StandardMaterial("Heatmap3DCellMaterial", fX);
+            QX.diffuseColor = new LX.Color3(.4, .4, .4), QX.emissiveColor = new LX.Color3(.62, .62, .62), QX.specularColor = LX.Color3.Black();
+            const TX = (0, dX.d)("Heatmap3DCells", {
               size: 1
-            }, eJ);
-            jJ.material = qJ, jJ.Rg = !1, jJ.oC = !0, jJ.isVisible = !1;
-            const wJ = (0, hJ.c)("Heatmap3DTranslucentCells", {
+            }, fX);
+            TX.material = QX, TX.ne = !1, TX.EG = !0, TX.isVisible = !1;
+            const jX = (0, dX.d)("Heatmap3DTranslucentCells", {
               size: 1
-            }, eJ);
-            wJ.material = qJ, wJ.hasVertexAlpha = !0, wJ.Rg = !1, wJ.oC = !0, wJ.isVisible = !1;
-            const LJ = new xJ.StandardMaterial("Heatmap3DSchematicMaterial", eJ);
-            LJ.diffuseColor = new FJ.Color3(.6, .6, .6), LJ.emissiveColor = new FJ.Color3(.4, .4, .4), LJ.specularColor = FJ.Color3.Black();
-            const AJ = (0, hJ.c)("Heatmap3DSchematicBlocks", {
+            }, fX);
+            jX.material = QX, jX.hasVertexAlpha = !0, jX.ne = !1, jX.EG = !0, jX.isVisible = !1;
+            const SX = new iX.StandardMaterial("Heatmap3DSchematicMaterial", fX);
+            SX.diffuseColor = new LX.Color3(.6, .6, .6), SX.emissiveColor = new LX.Color3(.4, .4, .4), SX.specularColor = LX.Color3.Black();
+            const zX = (0, dX.d)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, eJ);
-            AJ.material = LJ, AJ.Rg = !1, AJ.oC = !0, AJ.isVisible = !1;
-            const bJ = (0, SJ.c)("Heatmap3DTarget", {
-              lines: oJ([-.52, -.52, -.52], [.52, .52, .52])
-            }, eJ);
-            return bJ.color = new FJ.Color3(.06, .14, .23), bJ.renderingGroupId = 1, bJ.Rg = !1, bJ.isVisible = !1, {
-              engine: cJ,
-              hg: eJ,
-              camera: gJ,
-              cells: jJ,
-              translucentCells: wJ,
+            }, fX);
+            zX.material = SX, zX.ne = !1, zX.EG = !0, zX.isVisible = !1;
+            const WX = (0, hX.d)("Heatmap3DTarget", {
+              lines: rX([-.52, -.52, -.52], [.52, .52, .52])
+            }, fX);
+            return WX.color = new LX.Color3(.06, .14, .23), WX.renderingGroupId = 1, WX.ne = !1, WX.isVisible = !1, {
+              engine: CX,
+              fe: fX,
+              camera: eX,
+              cells: TX,
+              translucentCells: jX,
               translucent: {
-                vg: new Float32Array(0),
+                Te: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: AJ,
-              targetOutline: bJ,
+              schematicBlocks: zX,
+              targetOutline: WX,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: ZJ,
+              targetFieldOfView: RX,
               needsRender: !0
             }
-          }(JJ, OZ.current.fieldOfView)
-        } catch (cJ) {
-          return console.error("Failed to start the 3D heatmap", cJ), void RZ(!0)
+          }(XX, KR.current.fieldOfView)
+        } catch (CX) {
+          return console.error("Failed to start the 3D heatmap", CX), void PR(!0)
         }
-        return iZ.current = ZJ, ZJ.engine.runRenderLoop((() => {
-          const JJ = ZJ.camera;
-          JJ.fov !== ZJ.targetFieldOfView && (JJ.fov += (ZJ.targetFieldOfView - JJ.fov) * (JJ.fov > ZJ.targetFieldOfView ? .3 : .2), Math.abs(ZJ.targetFieldOfView - JJ.fov) < 5e-4 && (JJ.fov = ZJ.targetFieldOfView), ZJ.needsRender = !0), ZJ.needsRender && (ZJ.hg.render(), ZJ.needsRender = !ZJ.hg.isReady() || !ZJ.engine.areAllEffectsReady())
+        return cR.current = RX, RX.engine.runRenderLoop((() => {
+          const XX = RX.camera;
+          XX.fov !== RX.targetFieldOfView && (XX.fov += (RX.targetFieldOfView - XX.fov) * (XX.fov > RX.targetFieldOfView ? .3 : .2), Math.abs(RX.targetFieldOfView - XX.fov) < 5e-4 && (XX.fov = RX.targetFieldOfView), RX.needsRender = !0), RX.needsRender && (RX.fe.render(), RX.needsRender = !RX.fe.isReady() || !RX.engine.areAllEffectsReady())
         })), () => {
-          iZ.current = null, ZJ.engine.dispose()
+          cR.current = null, RX.engine.dispose()
         }
-      }), []), (0, eJ.useEffect)((() => {
-        const JJ = FZ.current;
-        if (!JJ) return;
-        const ZJ = () => {
-            qZ.current = !1, tZ(document.pointerLockElement === JJ)
+      }), []), (0, fX.useEffect)((() => {
+        const XX = LR.current;
+        if (!XX) return;
+        const RX = () => {
+            QR.current = !1, NR(document.pointerLockElement === XX)
           },
-          cJ = () => {
-            qZ.current && (qZ.current = !1, pZ(!1))
+          CX = () => {
+            QR.current && (QR.current = !1, bR(!1))
           },
-          eJ = ZJ => {
-            const cJ = !OZ.current.canLock && document.activeElement === JJ && 0 !== (1 & ZJ.buttons);
-            if (document.pointerLockElement !== JJ && !cJ) return;
-            const eJ = OZ.current.mouseSensitivity * HJ;
-            aZ((JJ => function(JJ, ZJ, cJ) {
-              const eJ = 2 * Math.PI;
+          fX = RX => {
+            const CX = !KR.current.canLock && document.activeElement === XX && 0 !== (1 & RX.buttons);
+            if (document.pointerLockElement !== XX && !CX) return;
+            const fX = KR.current.mouseSensitivity * JX;
+            pR((XX => function(XX, RX, CX) {
+              const fX = 2 * Math.PI;
               return {
-                ...JJ,
-                heading: ((JJ.heading + ZJ) % eJ + eJ) % eJ,
-                pitch: Math.max(-YJ, Math.min(YJ, JJ.pitch + cJ))
+                ...XX,
+                heading: ((XX.heading + RX) % fX + fX) % fX,
+                pitch: Math.max(-mX, Math.min(mX, XX.pitch + CX))
               }
-            }(null !== JJ && void 0 !== JJ ? JJ : OZ.current.fittedView, ZJ.movementX * eJ, ZJ.movementY * eJ)))
+            }(null !== XX && void 0 !== XX ? XX : KR.current.fittedView, RX.movementX * fX, RX.movementY * fX)))
           };
-        return document.addEventListener("pointerlockchange", ZJ), document.addEventListener("pointerlockerror", cJ), document.addEventListener("pointermove", eJ), () => {
-          document.removeEventListener("pointerlockchange", ZJ), document.removeEventListener("pointerlockerror", cJ), document.removeEventListener("pointermove", eJ), document.pointerLockElement === JJ && (0, LJ.e)()
+        return document.addEventListener("pointerlockchange", RX), document.addEventListener("pointerlockerror", CX), document.addEventListener("pointermove", fX), () => {
+          document.removeEventListener("pointerlockchange", RX), document.removeEventListener("pointerlockerror", CX), document.removeEventListener("pointermove", fX), document.pointerLockElement === XX && (0, SX.d)()
         }
-      }), []), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && 0 !== hZ.width && 0 !== hZ.height && (JJ.engine.resize(), JJ.needsRender = !0)
-      }), [hZ.width, hZ.height]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && (JJ.targetFieldOfView = kZ * (LZ ? EJ : 1))
-      }), [kZ, LZ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && function(JJ, ZJ, cJ, eJ) {
-          const sJ = [],
-            nJ = [],
-            WJ = [],
-            PJ = [];
-          for (let xJ = 0; xJ < ZJ.count; xJ++) {
-            const JJ = ZJ.values[xJ],
-              FJ = (0, IJ.v)(JJ, cJ, eJ);
-            if (FJ <= 0) continue;
-            const [iJ, hJ, SJ] = (0, IJ.o)((0, IJ.G)(JJ, cJ)), RJ = FJ >= 1;
-            (RJ ? sJ : WJ).push(ZJ.positions[3 * xJ] + .5, ZJ.positions[3 * xJ + 1] + .5, ZJ.positions[3 * xJ + 2] + .5), (RJ ? nJ : PJ).push(iJ / 255, hJ / 255, SJ / 255, FJ)
+      }), []), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && 0 !== dR.width && 0 !== dR.height && (XX.engine.resize(), XX.needsRender = !0)
+      }), [dR.width, dR.height]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && (XX.targetFieldOfView = xR * (SR ? ZX : 1))
+      }), [xR, SR]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && function(XX, RX, CX, fX) {
+          const aX = [],
+            nX = [],
+            AX = [],
+            oX = [];
+          for (let iX = 0; iX < RX.count; iX++) {
+            const XX = RX.values[iX],
+              LX = (0, uX.z)(XX, CX, fX);
+            if (LX <= 0) continue;
+            const [cX, dX, hX] = (0, uX.q)((0, uX.O)(XX, CX)), PX = LX >= 1;
+            (PX ? aX : AX).push(RX.positions[3 * iX] + .5, RX.positions[3 * iX + 1] + .5, RX.positions[3 * iX + 2] + .5), (PX ? nX : oX).push(cX / 255, dX / 255, hX / 255, LX)
           }
-          UJ(JJ.cells, Float32Array.from(sJ), Float32Array.from(nJ), nJ.length / 4), JJ.translucent = {
-            vg: Float32Array.from(WJ),
-            colours: Float32Array.from(PJ),
-            count: PJ.length / 4
-          }, JJ.translucentSortedFrom = null, TJ(JJ), JJ.needsRender = !0
-        }(JJ, GZ, cJ, GJ)
-      }), [GZ, cJ, GJ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && function(JJ, ZJ) {
-          JJ.chunkGridOrigin = ZJ, JJ.chunkGridCentre = null, XJ(JJ)
-        }(JJ, uJ.min)
-      }), [uJ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && function(JJ, ZJ, cJ) {
-          const eJ = [],
-            sJ = [];
-          if (null !== ZJ) {
+          EX(XX.cells, Float32Array.from(aX), Float32Array.from(nX), nX.length / 4), XX.translucent = {
+            Te: Float32Array.from(AX),
+            colours: Float32Array.from(oX),
+            count: oX.length / 4
+          }, XX.translucentSortedFrom = null, tX(XX), XX.needsRender = !0
+        }(XX, FR, CX, FX)
+      }), [FR, CX, FX]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && function(XX, RX) {
+          XX.chunkGridOrigin = RX, XX.chunkGridCentre = null, gX(XX)
+        }(XX, vX.min)
+      }), [vX]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && function(XX, RX, CX) {
+          const fX = [],
+            aX = [];
+          if (null !== RX) {
             const {
-              positions: JJ,
-              colours: nJ,
-              count: WJ
-            } = ZJ.surface;
-            for (let ZJ = 0; ZJ < WJ; ZJ++) {
-              const WJ = [JJ[3 * ZJ], JJ[3 * ZJ + 1], JJ[3 * ZJ + 2]];
-              [0, 1, 2].every((JJ => WJ[JJ] >= cJ.min[JJ] - VJ && WJ[JJ] <= cJ.max[JJ] + VJ)) && (eJ.push(WJ[0] - cJ.min[0] + .5, WJ[1] - cJ.min[1] + .5, WJ[2] - cJ.min[2] + .5), sJ.push(nJ[3 * ZJ] / 255, nJ[3 * ZJ + 1] / 255, nJ[3 * ZJ + 2] / 255, 1))
+              positions: XX,
+              colours: nX,
+              count: AX
+            } = RX.surface;
+            for (let RX = 0; RX < AX; RX++) {
+              const AX = [XX[3 * RX], XX[3 * RX + 1], XX[3 * RX + 2]];
+              [0, 1, 2].every((XX => AX[XX] >= CX.min[XX] - UX && AX[XX] <= CX.max[XX] + UX)) && (fX.push(AX[0] - CX.min[0] + .5, AX[1] - CX.min[1] + .5, AX[2] - CX.min[2] + .5), aX.push(nX[3 * RX] / 255, nX[3 * RX + 1] / 255, nX[3 * RX + 2] / 255, 1))
             }
           }
-          UJ(JJ.schematicBlocks, Float32Array.from(eJ), Float32Array.from(sJ), sJ.length / 4), JJ.needsRender = !0
-        }(JJ, KJ, uJ)
-      }), [KJ, uJ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && null !== JJ.chunkGrid && (JJ.chunkGrid.isVisible = bZ, JJ.needsRender = !0)
-      }), [bZ, uJ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && function(JJ, ZJ, cJ) {
+          EX(XX.schematicBlocks, Float32Array.from(fX), Float32Array.from(aX), aX.length / 4), XX.needsRender = !0
+        }(XX, qX, vX)
+      }), [qX, vX]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && null !== XX.chunkGrid && (XX.chunkGrid.isVisible = WR, XX.needsRender = !0)
+      }), [WR, vX]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && function(XX, RX, CX) {
           const {
-            camera: eJ
-          } = JJ;
-          eJ.position.set(ZJ.position[0], ZJ.position[1], ZJ.position[2]), eJ.rotation.set(ZJ.pitch, ZJ.heading, 0);
-          const sJ = (kJ + 1) * CJ.h.kh * Math.sqrt(3);
-          eJ.maxZ = Math.max(sJ, Math.hypot(...WZ(ZJ.position, PZ(sZ({
+            camera: fX
+          } = XX;
+          fX.position.set(RX.position[0], RX.position[1], RX.position[2]), fX.rotation.set(RX.pitch, RX.heading, 0);
+          const aX = (xX + 1) * GX.d.Ud * Math.sqrt(3);
+          fX.maxZ = Math.max(aX, Math.hypot(...AR(RX.position, oR(aR({
             min: [0, 0, 0],
-            max: cJ
-          }), -1))) + 2 * Math.hypot(...cJ)), XJ(JJ), TJ(JJ), JJ.needsRender = !0
-        }(JJ, uZ, VZ)
-      }), [uZ, VZ]), (0, eJ.useEffect)((() => {
-        const JJ = iZ.current;
-        null !== JJ && (JJ.targetOutline.isVisible = null !== KZ, null !== KZ && JJ.targetOutline.position.set(KZ.x - vZ[0] + .5, KZ.y - vZ[1] + .5, KZ.z - vZ[2] + .5), JJ.needsRender = !0)
-      }), [KZ, vZ]);
-      return (0, AJ.jsxs)("div", {
+            max: CX
+          }), -1))) + 2 * Math.hypot(...CX)), gX(XX), tX(XX), XX.needsRender = !0
+        }(XX, vR, UR)
+      }), [vR, UR]), (0, fX.useEffect)((() => {
+        const XX = cR.current;
+        null !== XX && (XX.targetOutline.isVisible = null !== qR, null !== qR && XX.targetOutline.position.set(qR.x - BR[0] + .5, qR.y - BR[1] + .5, qR.z - BR[2] + .5), XX.needsRender = !0)
+      }), [qR, BR]);
+      return (0, zX.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: xZ,
-        children: [(0, AJ.jsx)("canvas", {
+        ref: iR,
+        children: [(0, zX.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: FZ,
+          ref: LR,
           style: {
-            width: `${hZ.width}px`,
-            height: `${hZ.height}px`
+            width: `${dR.width}px`,
+            height: `${dR.height}px`
           },
           tabIndex: 0,
-          "aria-label": mJ("3D heatmap"),
+          "aria-label": sX("3D heatmap"),
           onClick: () => {
-            const JJ = FZ.current;
-            if (null === JJ) return;
-            if (JJ.focus({
+            const XX = LR.current;
+            if (null === XX) return;
+            if (XX.focus({
                 preventScroll: !0
-              }), CZ || !gZ) return;
-            const ZJ = JJ.requestPointerLock();
-            ZJ instanceof Promise ? ZJ.catch((JJ => {
-              JJ instanceof DOMException && ("WrongDocumentError" === JJ.name || "NotSupportedError" === JJ.name) && pZ(!1)
-            })) : qZ.current = !0
+              }), GR || !eR) return;
+            const RX = XX.requestPointerLock();
+            RX instanceof Promise ? RX.catch((XX => {
+              XX instanceof DOMException && ("WrongDocumentError" === XX.name || "NotSupportedError" === XX.name) && bR(!1)
+            })) : QR.current = !0
           },
-          ...lZ,
-          onKeyDown: JJ => {
-            if (wZ && aJ.has(JJ.code)) return JJ.preventDefault(), void(() => {
-              const JJ = FZ.current;
-              null !== JJ && document.pointerLockElement === JJ ? (0, LJ.e)() : null === JJ || void 0 === JJ || JJ.blur()
+          ...lR,
+          onKeyDown: XX => {
+            if (jR && pX.has(XX.code)) return XX.preventDefault(), void(() => {
+              const XX = LR.current;
+              null !== XX && document.pointerLockElement === XX ? (0, SX.d)() : null === XX || void 0 === XX || XX.blur()
             })();
-            const ZJ = vJ[JJ.code];
-            return wZ && void 0 !== ZJ ? (JJ.preventDefault(), void NJ(ZJ)) : wZ && (0, wJ.e)("replayPlayPause", JJ.code) && !(0, wJ.e)("Zoom", JJ.code) ? (JJ.preventDefault(), void(JJ.repeat || DJ())) : wZ && JJ.code === zJ ? (JJ.preventDefault(), void yJ()) : wZ && JJ.code === MJ ? (JJ.preventDefault(), void aZ(null)) : wZ && JJ.code === dJ ? (JJ.preventDefault(), void EZ((JJ => !JJ))) : void lZ.onKeyDown(JJ)
+            const RX = BX[XX.code];
+            return jR && void 0 !== RX ? (XX.preventDefault(), void YX(RX)) : jR && (0, jX.e)("replayPlayPause", XX.code) && !(0, jX.e)("Zoom", XX.code) ? (XX.preventDefault(), void(XX.repeat || IX())) : jR && XX.code === VX ? (XX.preventDefault(), void DX()) : jR && XX.code === kX ? (XX.preventDefault(), void pR(null)) : jR && XX.code === yX ? (XX.preventDefault(), void ZR((XX => !XX))) : void lR.onKeyDown(XX)
           },
           onFocus: () => {
-            IZ(!0)
+            uR(!0)
           },
           onBlur: () => {
-            IZ(!1), lZ.onBlur()
+            uR(!1), lR.onBlur()
           }
-        }), SZ && (0, AJ.jsx)("div", {
+        }), hR && (0, zX.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: mJ("3D view isn't available in this browser.")
-        }), wZ && (0, AJ.jsx)("div", {
+          children: sX("3D view isn't available in this browser.")
+        }), jR && (0, zX.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, AJ.jsx)("div", {
+        }), (0, zX.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: uZ.position.map(((JJ, ZJ) => (JJ + vZ[ZJ]).toFixed(2))).join(" ")
-        }), bZ && (0, AJ.jsx)(fJ, {
-          heading: uZ.heading,
-          pitch: uZ.pitch,
-          onViewFrom: JJ => {
-            const ZJ = PZ(JJ, -1),
-              cJ = 0 === ZJ[1] ? {
-                heading: Math.atan2(ZJ[0], ZJ[2]),
+          children: vR.position.map(((XX, RX) => (XX + BR[RX]).toFixed(2))).join(" ")
+        }), WR && (0, zX.jsx)(OX, {
+          heading: vR.heading,
+          pitch: vR.pitch,
+          onViewFrom: XX => {
+            const RX = oR(XX, -1),
+              CX = 0 === RX[1] ? {
+                heading: Math.atan2(RX[0], RX[2]),
                 pitch: 0
               } : {
-                heading: uZ.heading,
-                pitch: ZJ[1] < 0 ? YJ : -YJ
+                heading: vR.heading,
+                pitch: RX[1] < 0 ? mX : -mX
               };
-            aZ(cZ(MZ, dZ, kZ, cJ))
+            pR(CR(kR, yR, xR, CX))
           },
-          onTurn: (JJ, ZJ) => {
-            aZ((cJ => function(JJ, ZJ, cJ, eJ) {
-              return eZ(JJ, ZJ, {
-                heading: JJ.heading + cJ * BJ,
-                pitch: Math.max(-YJ, Math.min(YJ, JJ.pitch + eJ * BJ))
+          onTurn: (XX, RX) => {
+            pR((CX => function(XX, RX, CX, fX) {
+              return fR(XX, RX, {
+                heading: XX.heading + CX * wX,
+                pitch: Math.max(-mX, Math.min(mX, XX.pitch + fX * wX))
               })
-            }(null !== cJ && void 0 !== cJ ? cJ : OZ.current.fittedView, sZ(MZ), JJ, ZJ)))
+            }(null !== CX && void 0 !== CX ? CX : KR.current.fittedView, aR(kR), XX, RX)))
           },
           onFlip: () => {
-            aZ((JJ => function(JJ, ZJ) {
-              return eZ(JJ, ZJ, {
-                heading: JJ.heading + Math.PI,
-                pitch: -JJ.pitch
+            pR((XX => function(XX, RX) {
+              return fR(XX, RX, {
+                heading: XX.heading + Math.PI,
+                pitch: -XX.pitch
               })
-            }(null !== JJ && void 0 !== JJ ? JJ : OZ.current.fittedView, sZ(MZ))))
+            }(null !== XX && void 0 !== XX ? XX : KR.current.fittedView, aR(kR))))
           }
-        }), null !== KZ && (0, AJ.jsx)("div", {
+        }), null !== qR && (0, zX.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === rJ ? mJ("studio:heatmapBlockReadout", {
-            x: KZ.x,
-            y: KZ.y,
-            z: KZ.z,
-            count: (0, RJ.N)(KZ.value)
-          }) : rJ(KZ.x, KZ.y, KZ.z, KZ.value)
-        }), (0, AJ.jsxs)("div", {
+          children: null === HX ? sX("studio:heatmapBlockReadout", {
+            x: qR.x,
+            y: qR.y,
+            z: qR.z,
+            count: (0, PX.H)(qR.value)
+          }) : HX(qR.x, qR.y, qR.z, qR.value)
+        }), (0, zX.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [lJ, (0, AJ.jsx)(qJ.X, {
-            active: null === HZ,
+          children: [lX, (0, zX.jsx)(QX.R, {
+            active: null === JR,
             onClick: () => {
-              aZ(null)
+              pR(null)
             },
-            children: (0, AJ.jsx)(jJ.e, {
+            children: (0, zX.jsx)(TX.c, {
               name: "eye"
             })
           })]
@@ -447,255 +447,255 @@ export const modules = {
       })
     }
 
-    function fJ(JJ) {
+    function OX(XX) {
       let {
-        heading: ZJ,
-        pitch: cJ,
-        onViewFrom: sJ,
-        onTurn: nJ,
-        onFlip: WJ
-      } = JJ;
+        heading: RX,
+        pitch: CX,
+        onViewFrom: aX,
+        onTurn: nX,
+        onFlip: AX
+      } = XX;
       const {
-        t: PJ
-      } = (0, tJ.y)(), xJ = (0, eJ.useRef)(null), FJ = JZ({
-        heading: ZJ,
-        pitch: cJ
-      }), iJ = ZZ(ZJ), hJ = FZ(FJ, iJ), SJ = NJ + yJ + 2, RJ = lJ.flatMap((JJ => [1, -1].map((ZJ => {
-        const cJ = PZ(JJ.direction, ZJ);
+        t: oX
+      } = (0, NX.E)(), iX = (0, fX.useRef)(null), LX = XR({
+        heading: RX,
+        pitch: CX
+      }), cX = RR(RX), dX = LR(LX, cX), hX = YX + DX + 2, PX = lX.flatMap((XX => [1, -1].map((RX => {
+        const CX = oR(XX.direction, RX);
         return {
-          ...JJ,
-          sign: ZJ,
-          direction: cJ,
-          endX: SJ + xZ(cJ, iJ) * NJ,
-          endY: SJ - xZ(cJ, hJ) * NJ,
-          depth: xZ(cJ, FJ)
+          ...XX,
+          sign: RX,
+          direction: CX,
+          endX: hX + iR(CX, cX) * YX,
+          endY: hX - iR(CX, dX) * YX,
+          depth: iR(CX, LX)
         }
-      })))).sort(((JJ, ZJ) => ZJ.depth - JJ.depth));
-      return (0, AJ.jsxs)("svg", {
+      })))).sort(((XX, RX) => RX.depth - XX.depth));
+      return (0, zX.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * SJ,
-        height: 2 * SJ,
+        width: 2 * hX,
+        height: 2 * hX,
         "aria-hidden": !0,
-        onPointerDown: JJ => {
-          var ZJ, cJ;
-          JJ.currentTarget.setPointerCapture(JJ.pointerId);
-          const eJ = JJ.target,
-            sJ = eJ.getAttribute("data-end");
-          xJ.current = {
-            pointerId: JJ.pointerId,
-            x: JJ.clientX,
-            y: JJ.clientY,
+        onPointerDown: XX => {
+          var RX, CX;
+          XX.currentTarget.setPointerCapture(XX.pointerId);
+          const fX = XX.target,
+            aX = fX.getAttribute("data-end");
+          iX.current = {
+            pointerId: XX.pointerId,
+            x: XX.clientX,
+            y: XX.clientY,
             travel: 0,
-            side: null === sJ ? null : null !== (ZJ = null === (cJ = RJ[Number(sJ)]) || void 0 === cJ ? void 0 : cJ.direction) && void 0 !== ZJ ? ZJ : null,
-            isOnMiddle: eJ.hasAttribute("data-middle")
+            side: null === aX ? null : null !== (RX = null === (CX = PX[Number(aX)]) || void 0 === CX ? void 0 : CX.direction) && void 0 !== RX ? RX : null,
+            isOnMiddle: fX.hasAttribute("data-middle")
           }
         },
-        onPointerMove: JJ => {
-          const ZJ = xJ.current;
-          if (null === ZJ || ZJ.pointerId !== JJ.pointerId) return;
-          const cJ = JJ.clientX - ZJ.x,
-            eJ = JJ.clientY - ZJ.y;
-          ZJ.x = JJ.clientX, ZJ.y = JJ.clientY, ZJ.travel += Math.abs(cJ) + Math.abs(eJ), ZJ.travel >= rJ && nJ(cJ, eJ)
+        onPointerMove: XX => {
+          const RX = iX.current;
+          if (null === RX || RX.pointerId !== XX.pointerId) return;
+          const CX = XX.clientX - RX.x,
+            fX = XX.clientY - RX.y;
+          RX.x = XX.clientX, RX.y = XX.clientY, RX.travel += Math.abs(CX) + Math.abs(fX), RX.travel >= HX && nX(CX, fX)
         },
-        onPointerUp: JJ => {
-          const ZJ = xJ.current;
-          xJ.current = null, null === ZJ || ZJ.pointerId !== JJ.pointerId || ZJ.travel >= rJ || (null !== ZJ.side ? sJ(ZJ.side) : ZJ.isOnMiddle && WJ())
+        onPointerUp: XX => {
+          const RX = iX.current;
+          iX.current = null, null === RX || RX.pointerId !== XX.pointerId || RX.travel >= HX || (null !== RX.side ? aX(RX.side) : RX.isOnMiddle && AX())
         },
         onPointerCancel: () => {
-          xJ.current = null
+          iX.current = null
         },
-        children: [RJ.map(((JJ, ZJ) => {
-          const cJ = JJ.sign > 0;
-          return (0, AJ.jsxs)("g", {
-            children: [(0, AJ.jsx)("line", {
-              x1: SJ,
-              y1: SJ,
-              x2: JJ.endX,
-              y2: JJ.endY,
-              stroke: JJ.colour,
-              strokeOpacity: cJ ? 1 : .5,
+        children: [PX.map(((XX, RX) => {
+          const CX = XX.sign > 0;
+          return (0, zX.jsxs)("g", {
+            children: [(0, zX.jsx)("line", {
+              x1: hX,
+              y1: hX,
+              x2: XX.endX,
+              y2: XX.endY,
+              stroke: XX.colour,
+              strokeOpacity: CX ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, AJ.jsx)("circle", {
+            }), (0, zX.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": ZJ,
-              cx: JJ.endX,
-              cy: JJ.endY,
-              r: cJ ? yJ : yJ - 1,
-              fill: JJ.colour,
-              fillOpacity: cJ ? 1 : .3,
-              stroke: JJ.colour,
-              strokeWidth: cJ ? 0 : 1.5,
-              children: (0, AJ.jsx)("title", {
-                children: `${PJ("View from")} ${cJ?"+":"\u2212"}${JJ.name}`
+              "data-end": RX,
+              cx: XX.endX,
+              cy: XX.endY,
+              r: CX ? DX : DX - 1,
+              fill: XX.colour,
+              fillOpacity: CX ? 1 : .3,
+              stroke: XX.colour,
+              strokeWidth: CX ? 0 : 1.5,
+              children: (0, zX.jsx)("title", {
+                children: `${oX("View from")} ${CX?"+":"\u2212"}${XX.name}`
               })
-            }), cJ && (0, AJ.jsx)("text", {
+            }), CX && (0, zX.jsx)("text", {
               pointerEvents: "none",
-              x: JJ.endX,
-              y: JJ.endY,
+              x: XX.endX,
+              y: XX.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: JJ.name
+              children: XX.name
             })]
-          }, `${cJ?"+":"-"}${JJ.name}`)
-        })), (0, AJ.jsx)("circle", {
+          }, `${CX?"+":"-"}${XX.name}`)
+        })), (0, zX.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: SJ,
-          cy: SJ,
-          r: DJ,
+          cx: hX,
+          cy: hX,
+          r: IX,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, AJ.jsx)("title", {
-            children: PJ("View from the opposite side")
+          children: (0, zX.jsx)("title", {
+            children: oX("View from the opposite side")
           })
         })]
       })
     }
 
-    function XJ(JJ) {
-      var ZJ, cJ, eJ;
+    function gX(XX) {
+      var RX, CX, fX;
       const {
-        chunkGridOrigin: sJ,
-        camera: nJ
-      } = JJ;
-      if (null === sJ) return;
-      const WJ = [nJ.position.x, nJ.position.y, nJ.position.z],
-        PJ = [0, 2].map((JJ => Math.floor((WJ[JJ] + sJ[JJ]) / CJ.h.kh))),
-        xJ = JJ.chunkGridCentre;
-      if (null !== xJ && xJ.every(((JJ, ZJ) => JJ === PJ[ZJ]))) return;
-      const hJ = null === (ZJ = null === (cJ = JJ.chunkGrid) || void 0 === cJ ? void 0 : cJ.isVisible) || void 0 === ZJ || ZJ;
-      null === (eJ = JJ.chunkGrid) || void 0 === eJ || eJ.dispose();
-      const [RJ, tJ] = [0, 2].map(((JJ, ZJ) => {
-        const cJ = [];
-        for (let eJ = PJ[ZJ] - kJ; eJ <= PJ[ZJ] + kJ + 1; eJ++) cJ.push(eJ * CJ.h.kh - sJ[JJ]);
-        return cJ
-      })), gJ = -sJ[1], pJ = [];
-      for (const FJ of tJ) pJ.push([new iJ.Jt(RJ[0], gJ, FJ), new iJ.Jt(RJ[RJ.length - 1], gJ, FJ)]);
-      for (const FJ of RJ) pJ.push([new iJ.Jt(FJ, gJ, tJ[0]), new iJ.Jt(FJ, gJ, tJ[tJ.length - 1])]);
-      const qJ = (0, SJ.c)("Heatmap3DChunkGrid", {
-        lines: pJ
-      }, JJ.hg);
-      qJ.color = new FJ.Color3(.45, .6, .78), qJ.Rg = !1, qJ.isVisible = hJ, JJ.chunkGrid = qJ, JJ.chunkGridCentre = PJ, JJ.needsRender = !0
+        chunkGridOrigin: aX,
+        camera: nX
+      } = XX;
+      if (null === aX) return;
+      const AX = [nX.position.x, nX.position.y, nX.position.z],
+        oX = [0, 2].map((XX => Math.floor((AX[XX] + aX[XX]) / GX.d.Ud))),
+        iX = XX.chunkGridCentre;
+      if (null !== iX && iX.every(((XX, RX) => XX === oX[RX]))) return;
+      const dX = null === (RX = null === (CX = XX.chunkGrid) || void 0 === CX ? void 0 : CX.isVisible) || void 0 === RX || RX;
+      null === (fX = XX.chunkGrid) || void 0 === fX || fX.dispose();
+      const [PX, NX] = [0, 2].map(((XX, RX) => {
+        const CX = [];
+        for (let fX = oX[RX] - xX; fX <= oX[RX] + xX + 1; fX++) CX.push(fX * GX.d.Ud - aX[XX]);
+        return CX
+      })), eX = -aX[1], bX = [];
+      for (const LX of NX) bX.push([new cX.tG(PX[0], eX, LX), new cX.tG(PX[PX.length - 1], eX, LX)]);
+      for (const LX of PX) bX.push([new cX.tG(LX, eX, NX[0]), new cX.tG(LX, eX, NX[NX.length - 1])]);
+      const QX = (0, hX.d)("Heatmap3DChunkGrid", {
+        lines: bX
+      }, XX.fe);
+      QX.color = new LX.Color3(.45, .6, .78), QX.ne = !1, QX.isVisible = dX, XX.chunkGrid = QX, XX.chunkGridCentre = oX, XX.needsRender = !0
     }
 
-    function UJ(JJ, ZJ, cJ, eJ) {
-      JJ.EJJ("matrix", function(JJ, ZJ) {
-        const cJ = new Float32Array(16 * ZJ);
-        for (let eJ = 0; eJ < ZJ; eJ++) {
-          const ZJ = 16 * eJ;
-          cJ[ZJ] = 1, cJ[ZJ + 5] = 1, cJ[ZJ + 10] = 1, cJ[ZJ + 12] = JJ[3 * eJ], cJ[ZJ + 13] = JJ[3 * eJ + 1], cJ[ZJ + 14] = JJ[3 * eJ + 2], cJ[ZJ + 15] = 1
+    function EX(XX, RX, CX, fX) {
+      XX.fXX("matrix", function(XX, RX) {
+        const CX = new Float32Array(16 * RX);
+        for (let fX = 0; fX < RX; fX++) {
+          const RX = 16 * fX;
+          CX[RX] = 1, CX[RX + 5] = 1, CX[RX + 10] = 1, CX[RX + 12] = XX[3 * fX], CX[RX + 13] = XX[3 * fX + 1], CX[RX + 14] = XX[3 * fX + 2], CX[RX + 15] = 1
         }
-        return cJ
-      }(ZJ, eJ), 16, !0), JJ.EJJ("color", cJ, 4, !0), JJ.isVisible = eJ > 0
+        return CX
+      }(RX, fX), 16, !0), XX.fXX("color", CX, 4, !0), XX.isVisible = fX > 0
     }
 
-    function TJ(JJ) {
+    function tX(XX) {
       const {
-        camera: ZJ,
-        translucent: cJ
-      } = JJ, eJ = [ZJ.position.x, ZJ.position.y, ZJ.position.z], sJ = JJ.translucentSortedFrom;
-      if (null !== sJ && Math.hypot(eJ[0] - sJ[0], eJ[1] - sJ[1], eJ[2] - sJ[2]) < GJ) return;
-      JJ.translucentSortedFrom = eJ;
-      const nJ = new Float64Array(cJ.count),
-        WJ = new Uint32Array(cJ.count);
-      for (let FJ = 0; FJ < cJ.count; FJ++) {
-        const JJ = cJ.vg[3 * FJ] - eJ[0],
-          ZJ = cJ.vg[3 * FJ + 1] - eJ[1],
-          sJ = cJ.vg[3 * FJ + 2] - eJ[2];
-        nJ[FJ] = JJ * JJ + ZJ * ZJ + sJ * sJ, WJ[FJ] = FJ
+        camera: RX,
+        translucent: CX
+      } = XX, fX = [RX.position.x, RX.position.y, RX.position.z], aX = XX.translucentSortedFrom;
+      if (null !== aX && Math.hypot(fX[0] - aX[0], fX[1] - aX[1], fX[2] - aX[2]) < FX) return;
+      XX.translucentSortedFrom = fX;
+      const nX = new Float64Array(CX.count),
+        AX = new Uint32Array(CX.count);
+      for (let LX = 0; LX < CX.count; LX++) {
+        const XX = CX.Te[3 * LX] - fX[0],
+          RX = CX.Te[3 * LX + 1] - fX[1],
+          aX = CX.Te[3 * LX + 2] - fX[2];
+        nX[LX] = XX * XX + RX * RX + aX * aX, AX[LX] = LX
       }
-      WJ.sort(((JJ, ZJ) => nJ[ZJ] - nJ[JJ]));
-      const PJ = new Float32Array(3 * cJ.count),
-        xJ = new Float32Array(4 * cJ.count);
-      WJ.forEach(((JJ, ZJ) => {
-        PJ.set(cJ.vg.subarray(3 * JJ, 3 * JJ + 3), 3 * ZJ), xJ.set(cJ.colours.subarray(4 * JJ, 4 * JJ + 4), 4 * ZJ)
-      })), UJ(JJ.translucentCells, PJ, xJ, cJ.count), JJ.needsRender = !0
+      AX.sort(((XX, RX) => nX[RX] - nX[XX]));
+      const oX = new Float32Array(3 * CX.count),
+        iX = new Float32Array(4 * CX.count);
+      AX.forEach(((XX, RX) => {
+        oX.set(CX.Te.subarray(3 * XX, 3 * XX + 3), 3 * RX), iX.set(CX.colours.subarray(4 * XX, 4 * XX + 4), 4 * RX)
+      })), EX(XX.translucentCells, oX, iX, CX.count), XX.needsRender = !0
     }
 
-    function oJ(JJ, ZJ) {
-      const cJ = (cJ, eJ, sJ) => new iJ.Jt(0 === cJ ? JJ[0] : ZJ[0], 0 === eJ ? JJ[1] : ZJ[1], 0 === sJ ? JJ[2] : ZJ[2]),
-        eJ = [];
-      for (const sJ of [0, 1])
-        for (const JJ of [0, 1]) eJ.push([cJ(0, sJ, JJ), cJ(1, sJ, JJ)], [cJ(sJ, 0, JJ), cJ(sJ, 1, JJ)], [cJ(sJ, JJ, 0), cJ(sJ, JJ, 1)]);
-      return eJ
+    function rX(XX, RX) {
+      const CX = (CX, fX, aX) => new cX.tG(0 === CX ? XX[0] : RX[0], 0 === fX ? XX[1] : RX[1], 0 === aX ? XX[2] : RX[2]),
+        fX = [];
+      for (const aX of [0, 1])
+        for (const XX of [0, 1]) fX.push([CX(0, aX, XX), CX(1, aX, XX)], [CX(aX, 0, XX), CX(aX, 1, XX)], [CX(aX, XX, 0), CX(aX, XX, 1)]);
+      return fX
     }
 
-    function JZ(JJ) {
-      return [Math.sin(JJ.heading) * Math.cos(JJ.pitch), -Math.sin(JJ.pitch), Math.cos(JJ.heading) * Math.cos(JJ.pitch)]
+    function XR(XX) {
+      return [Math.sin(XX.heading) * Math.cos(XX.pitch), -Math.sin(XX.pitch), Math.cos(XX.heading) * Math.cos(XX.pitch)]
     }
 
-    function ZZ(JJ) {
-      return [Math.cos(JJ), 0, -Math.sin(JJ)]
+    function RR(XX) {
+      return [Math.cos(XX), 0, -Math.sin(XX)]
     }
 
-    function cZ(JJ, ZJ, cJ) {
-      let eJ = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: uJ,
-        pitch: OJ
+    function CR(XX, RX, CX) {
+      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: vX,
+        pitch: KX
       };
-      const sJ = [JJ.max[0] - JJ.min[0], JJ.max[1] - JJ.min[1], JJ.max[2] - JJ.min[2]],
-        nJ = JZ(eJ),
-        WJ = ZZ(eJ.heading),
-        PJ = FZ(nJ, WJ),
-        xJ = Math.tan(cJ / 2),
-        FJ = xJ * ZJ;
-      let iJ = 1;
-      for (const hJ of [-sJ[0] / 2, sJ[0] / 2])
-        for (const JJ of [-sJ[1] / 2, sJ[1] / 2])
-          for (const ZJ of [-sJ[2] / 2, sJ[2] / 2]) {
-            const cJ = [hJ, JJ, ZJ],
-              eJ = xZ(cJ, nJ);
-            iJ = Math.max(iJ, Math.abs(xZ(cJ, WJ)) / FJ - eJ, Math.abs(xZ(cJ, PJ)) / xJ - eJ)
+      const aX = [XX.max[0] - XX.min[0], XX.max[1] - XX.min[1], XX.max[2] - XX.min[2]],
+        nX = XR(fX),
+        AX = RR(fX.heading),
+        oX = LR(nX, AX),
+        iX = Math.tan(CX / 2),
+        LX = iX * RX;
+      let cX = 1;
+      for (const dX of [-aX[0] / 2, aX[0] / 2])
+        for (const XX of [-aX[1] / 2, aX[1] / 2])
+          for (const RX of [-aX[2] / 2, aX[2] / 2]) {
+            const CX = [dX, XX, RX],
+              fX = iR(CX, nX);
+            cX = Math.max(cX, Math.abs(iR(CX, AX)) / LX - fX, Math.abs(iR(CX, oX)) / iX - fX)
           }
       return {
-        position: WZ([JJ.min[0] + sJ[0] / 2, JJ.min[1] + sJ[1] / 2, JJ.min[2] + sJ[2] / 2], PZ(nJ, -iJ * KJ)),
-        heading: eJ.heading,
-        pitch: eJ.pitch
+        position: AR([XX.min[0] + aX[0] / 2, XX.min[1] + aX[1] / 2, XX.min[2] + aX[2] / 2], oR(nX, -cX * qX)),
+        heading: fX.heading,
+        pitch: fX.pitch
       }
     }
 
-    function eZ(JJ, ZJ, cJ) {
-      const eJ = nZ(JJ),
-        sJ = nZ(cJ),
-        nJ = WZ(JJ.position, PZ(ZJ, -1)),
-        WJ = [0, 1, 2].reduce(((JJ, ZJ) => WZ(JJ, PZ(sJ[ZJ], xZ(nJ, eJ[ZJ])))), [0, 0, 0]);
+    function fR(XX, RX, CX) {
+      const fX = nR(XX),
+        aX = nR(CX),
+        nX = AR(XX.position, oR(RX, -1)),
+        AX = [0, 1, 2].reduce(((XX, RX) => AR(XX, oR(aX[RX], iR(nX, fX[RX])))), [0, 0, 0]);
       return {
-        position: WZ(ZJ, WJ),
-        heading: cJ.heading,
-        pitch: cJ.pitch
+        position: AR(RX, AX),
+        heading: CX.heading,
+        pitch: CX.pitch
       }
     }
 
-    function sZ(JJ) {
-      return PZ(WZ(JJ.min, JJ.max), .5)
+    function aR(XX) {
+      return oR(AR(XX.min, XX.max), .5)
     }
 
-    function nZ(JJ) {
-      const ZJ = JZ(JJ),
-        cJ = ZZ(JJ.heading);
-      return [ZJ, cJ, FZ(ZJ, cJ)]
+    function nR(XX) {
+      const RX = XR(XX),
+        CX = RR(XX.heading);
+      return [RX, CX, LR(RX, CX)]
     }
 
-    function WZ(JJ, ZJ) {
-      return [JJ[0] + ZJ[0], JJ[1] + ZJ[1], JJ[2] + ZJ[2]]
+    function AR(XX, RX) {
+      return [XX[0] + RX[0], XX[1] + RX[1], XX[2] + RX[2]]
     }
 
-    function PZ(JJ, ZJ) {
-      return [JJ[0] * ZJ, JJ[1] * ZJ, JJ[2] * ZJ]
+    function oR(XX, RX) {
+      return [XX[0] * RX, XX[1] * RX, XX[2] * RX]
     }
 
-    function xZ(JJ, ZJ) {
-      return JJ[0] * ZJ[0] + JJ[1] * ZJ[1] + JJ[2] * ZJ[2]
+    function iR(XX, RX) {
+      return XX[0] * RX[0] + XX[1] * RX[1] + XX[2] * RX[2]
     }
 
-    function FZ(JJ, ZJ) {
-      return [JJ[1] * ZJ[2] - JJ[2] * ZJ[1], JJ[2] * ZJ[0] - JJ[0] * ZJ[2], JJ[0] * ZJ[1] - JJ[1] * ZJ[0]]
+    function LR(XX, RX) {
+      return [XX[1] * RX[2] - XX[2] * RX[1], XX[2] * RX[0] - XX[0] * RX[2], XX[0] * RX[1] - XX[1] * RX[0]]
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,22 +1,22 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  37750: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => PJ
+  37717: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => oX
     });
-    var eJ = cJ(1247);
+    var fX = CX(1314);
 
-    function sJ(JJ) {
-      const ZJ = /(\d*\.?\d+)px/.exec(JJ);
-      return ZJ ? Number(ZJ[1]) : null
+    function aX(XX) {
+      const RX = /(\d*\.?\d+)px/.exec(XX);
+      return RX ? Number(RX[1]) : null
     }
 
-    function nJ(JJ) {
-      return JJ.split(/[\s,]+/).pop()
+    function nX(XX) {
+      return XX.split(/[\s,]+/).pop()
     }
-    let WJ = !1;
-    const PJ = {
+    let AX = !1;
+    const oX = {
       debug: !1,
       align: "center",
       vAlign: "middle",
@@ -27,380 +27,380 @@ export const modules = {
       font: "Arial",
       lineHeight: null,
       justify: !1,
-      drawText: function(JJ, ZJ, eJ, PJ, xJ, FJ) {
-        if (xJ <= 0 || FJ <= 0 || this.fontSize <= 0) return {
+      drawText: function(XX, RX, fX, oX, iX, LX) {
+        if (iX <= 0 || LX <= 0 || this.fontSize <= 0) return {
           height: 0
         };
         const {
-          fontStyle: iJ,
-          fontVariant: hJ,
-          fontWeight: SJ,
-          fontSize: RJ,
-          font: CJ
-        } = this, tJ = [iJ, hJ, SJ, `${RJ}px`, CJ].filter(Boolean).join(" "), gJ = [
-          [SJ, `${RJ}px`, nJ(CJ)].filter(Boolean).join(" "), `${RJ}px sans-serif`
-        ], pJ = JJ.font, qJ = function(JJ, ZJ, cJ) {
-          for (const eJ of ZJ) {
-            JJ.font = eJ;
-            const ZJ = sJ(JJ.font),
-              WJ = nJ(eJ);
-            if (null !== ZJ && Math.abs(ZJ - cJ) <= .5 && JJ.font.toLowerCase().includes(WJ.toLowerCase())) return eJ
+          fontStyle: cX,
+          fontVariant: dX,
+          fontWeight: hX,
+          fontSize: PX,
+          font: GX
+        } = this, NX = [cX, dX, hX, `${PX}px`, GX].filter(Boolean).join(" "), eX = [
+          [hX, `${PX}px`, nX(GX)].filter(Boolean).join(" "), `${PX}px sans-serif`
+        ], bX = XX.font, QX = function(XX, RX, CX) {
+          for (const fX of RX) {
+            XX.font = fX;
+            const RX = aX(XX.font),
+              AX = nX(fX);
+            if (null !== RX && Math.abs(RX - CX) <= .5 && XX.font.toLowerCase().includes(AX.toLowerCase())) return fX
           }
           return null
-        }(JJ, [tJ, ...gJ], RJ);
-        qJ !== tJ && function(JJ, ZJ, eJ) {
-          WJ || (WJ = !0, Promise.resolve().then((() => cJ(1334))).then((cJ => {
+        }(XX, [NX, ...eX], PX);
+        QX !== NX && function(XX, RX, fX) {
+          AX || (AX = !0, Promise.resolve().then((() => CX(1406))).then((CX => {
             let {
-              ft: sJ
-            } = cJ;
-            sJ(new Error("A canvas didn't take canvasTxt's font"), {
-              font: JJ,
-              Ih: ZJ,
-              drawnWith: null !== eJ && void 0 !== eJ ? eJ : "the kept font, scaled"
+              KN: aX
+            } = CX;
+            aX(new Error("A canvas didn't take canvasTxt's font"), {
+              font: XX,
+              Td: RX,
+              drawnWith: null !== fX && void 0 !== fX ? fX : "the kept font, scaled"
             })
           })).catch((() => {})))
-        }(tJ, pJ, qJ);
-        const jJ = sJ(JJ.font);
-        if (null === qJ && null !== jJ && jJ > 0) {
-          const cJ = RJ / jJ;
-          JJ.save();
+        }(NX, bX, QX);
+        const TX = aX(XX.font);
+        if (null === QX && null !== TX && TX > 0) {
+          const CX = PX / TX;
+          XX.save();
           try {
-            return JJ.scale(cJ, cJ), {
-              height: this.drawLines(JJ, ZJ, eJ / cJ, PJ / cJ, xJ / cJ, FJ / cJ, jJ).height * cJ
+            return XX.scale(CX, CX), {
+              height: this.drawLines(XX, RX, fX / CX, oX / CX, iX / CX, LX / CX, TX).height * CX
             }
           } finally {
-            JJ.restore()
+            XX.restore()
           }
         }
-        return this.drawLines(JJ, ZJ, eJ, PJ, xJ, FJ, RJ)
+        return this.drawLines(XX, RX, fX, oX, iX, LX, PX)
       },
-      drawLines: function(JJ, ZJ, cJ, sJ, nJ, WJ, PJ) {
-        const xJ = cJ + nJ,
-          FJ = sJ + WJ;
-        let iJ, hJ = sJ + WJ / 2 + PJ / 2;
-        "right" === this.align ? (iJ = xJ, JJ.textAlign = "right") : "left" === this.align ? (iJ = cJ, JJ.textAlign = "left") : (iJ = cJ + nJ / 2, JJ.textAlign = "center");
-        for (const eJ of ZJ) {
-          JJ.measureText(eJ).width >= nJ && (ZJ = ZJ.replace(eJ, ""))
+      drawLines: function(XX, RX, CX, aX, nX, AX, oX) {
+        const iX = CX + nX,
+          LX = aX + AX;
+        let cX, dX = aX + AX / 2 + oX / 2;
+        "right" === this.align ? (cX = iX, XX.textAlign = "right") : "left" === this.align ? (cX = CX, XX.textAlign = "left") : (cX = CX + nX / 2, XX.textAlign = "center");
+        for (const fX of RX) {
+          XX.measureText(fX).width >= nX && (RX = RX.replace(fX, ""))
         }
-        ZJ = (0, eJ.O)(ZJ);
-        const SJ = [],
-          RJ = ZJ.split("\n"),
-          CJ = this.justify ? JJ.measureText("\u200a").width : 0;
-        RJ.forEach((ZJ => {
-          let cJ = JJ.measureText(ZJ).width;
-          if (cJ <= nJ) SJ.push(ZJ);
+        RX = (0, fX.L)(RX);
+        const hX = [],
+          PX = RX.split("\n"),
+          GX = this.justify ? XX.measureText("\u200a").width : 0;
+        PX.forEach((RX => {
+          let CX = XX.measureText(RX).width;
+          if (CX <= nX) hX.push(RX);
           else {
-            let eJ = ZJ;
-            const sJ = nJ;
-            let WJ, PJ, xJ;
-            for (cJ = JJ.measureText(eJ).width; cJ > sJ;) {
-              for (WJ = 0, PJ = 0, xJ = ""; PJ < sJ;) WJ++, xJ = eJ.substr(0, WJ), PJ = JJ.measureText(xJ).width;
-              WJ--, xJ = xJ.substr(0, WJ);
-              const ZJ = WJ;
-              if (" " !== eJ.substr(WJ, 1)) {
+            let fX = RX;
+            const aX = nX;
+            let AX, oX, iX;
+            for (CX = XX.measureText(fX).width; CX > aX;) {
+              for (AX = 0, oX = 0, iX = ""; oX < aX;) AX++, iX = fX.substr(0, AX), oX = XX.measureText(iX).width;
+              AX--, iX = iX.substr(0, AX);
+              const RX = AX;
+              if (" " !== fX.substr(AX, 1)) {
                 for (;
-                  " " !== eJ.substr(WJ, 1) && 0 !== WJ;) WJ--;
-                0 === WJ && (WJ = ZJ), xJ = eJ.substr(0, WJ)
+                  " " !== fX.substr(AX, 1) && 0 !== AX;) AX--;
+                0 === AX && (AX = RX), iX = fX.substr(0, AX)
               }
-              xJ = this.justify ? this.justifyLine(JJ, xJ, CJ, "\u200a", nJ) : xJ, eJ = eJ.substr(WJ), cJ = JJ.measureText(eJ).width, SJ.push(xJ)
+              iX = this.justify ? this.justifyLine(XX, iX, GX, "\u200a", nX) : iX, fX = fX.substr(AX), CX = XX.measureText(fX).width, hX.push(iX)
             }
-            cJ > 0 && SJ.push(eJ)
+            CX > 0 && hX.push(fX)
           }
         }));
-        const tJ = this.lineHeight ? this.lineHeight : this.getTextHeight(JJ, ZJ),
-          gJ = tJ * (SJ.length - 1),
-          pJ = gJ / 2;
-        let qJ = sJ;
-        "top" === this.vAlign ? hJ = sJ + PJ : "bottom" === this.vAlign ? (hJ = FJ - gJ, qJ = FJ) : (qJ = sJ + WJ / 2, hJ -= pJ), SJ.forEach((ZJ => {
-          ZJ = ZJ.trim(), JJ.fillText(ZJ, iJ, hJ), hJ += tJ
-        })), this.debug && (JJ.lineWidth = 3, JJ.strokeStyle = "#00909e", JJ.strokeRect(cJ, sJ, nJ, WJ), JJ.lineWidth = 2, JJ.strokeStyle = "#f6d743", JJ.beginPath(), JJ.moveTo(iJ, sJ), JJ.lineTo(iJ, FJ), JJ.stroke(), JJ.strokeStyle = "#ff6363", JJ.beginPath(), JJ.moveTo(cJ, qJ), JJ.lineTo(xJ, qJ), JJ.stroke());
+        const NX = this.lineHeight ? this.lineHeight : this.getTextHeight(XX, RX),
+          eX = NX * (hX.length - 1),
+          bX = eX / 2;
+        let QX = aX;
+        "top" === this.vAlign ? dX = aX + oX : "bottom" === this.vAlign ? (dX = LX - eX, QX = LX) : (QX = aX + AX / 2, dX -= bX), hX.forEach((RX => {
+          RX = RX.trim(), XX.fillText(RX, cX, dX), dX += NX
+        })), this.debug && (XX.lineWidth = 3, XX.strokeStyle = "#00909e", XX.strokeRect(CX, aX, nX, AX), XX.lineWidth = 2, XX.strokeStyle = "#f6d743", XX.beginPath(), XX.moveTo(cX, aX), XX.lineTo(cX, LX), XX.stroke(), XX.strokeStyle = "#ff6363", XX.beginPath(), XX.moveTo(CX, QX), XX.lineTo(iX, QX), XX.stroke());
         return {
-          height: gJ + tJ
+          height: eX + NX
         }
       },
-      getTextHeight: function(JJ, ZJ) {
-        const cJ = JJ.textBaseline;
-        JJ.textBaseline = "bottom";
+      getTextHeight: function(XX, RX) {
+        const CX = XX.textBaseline;
+        XX.textBaseline = "bottom";
         const {
-          actualBoundingBoxAscent: eJ
-        } = JJ.measureText(ZJ);
-        return JJ.textBaseline = cJ, eJ
+          actualBoundingBoxAscent: fX
+        } = XX.measureText(RX);
+        return XX.textBaseline = CX, fX
       },
-      justifyLine: function(JJ, ZJ, cJ, eJ, sJ) {
-        const nJ = ZJ.trim(),
-          WJ = JJ.measureText(nJ).width,
-          PJ = nJ.split(/\s+/).length - 1,
-          xJ = Math.floor((sJ - WJ) / cJ);
-        if (PJ <= 0 || xJ <= 0) return nJ;
-        const FJ = Math.floor(xJ / PJ);
-        let iJ = xJ - PJ * FJ,
-          hJ = [];
-        for (let SJ = 0; SJ < FJ; SJ++) hJ.push(eJ);
-        hJ = hJ.join("");
-        return nJ.replace(/\s+/g, (JJ => {
-          const ZJ = iJ > 0 ? hJ + eJ : hJ;
-          return iJ--, JJ + ZJ
+      justifyLine: function(XX, RX, CX, fX, aX) {
+        const nX = RX.trim(),
+          AX = XX.measureText(nX).width,
+          oX = nX.split(/\s+/).length - 1,
+          iX = Math.floor((aX - AX) / CX);
+        if (oX <= 0 || iX <= 0) return nX;
+        const LX = Math.floor(iX / oX);
+        let cX = iX - oX * LX,
+          dX = [];
+        for (let hX = 0; hX < LX; hX++) dX.push(fX);
+        dX = dX.join("");
+        return nX.replace(/\s+/g, (XX => {
+          const RX = cX > 0 ? dX + fX : dX;
+          return cX--, XX + RX
         }))
       }
     }
   },
-  37756: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => tJ,
-      d: () => CJ,
-      g: () => SJ,
-      i: () => iJ,
-      k: () => hJ
+  37721: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => NX,
+      f: () => GX,
+      g: () => hX,
+      i: () => cX,
+      k: () => dX
     });
-    var eJ = cJ(3034),
-      sJ = cJ(378);
-    const nJ = 1024,
-      WJ = 1536,
-      PJ = 2 * eJ.l + 1,
-      xJ = new Intl.NumberFormat("en", {
+    var fX = CX(3047),
+      aX = CX(395);
+    const nX = 1024,
+      AX = 1536,
+      oX = 2 * fX.m + 1,
+      iX = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      FJ = 1.5;
+      LX = 1.5;
 
-    function iJ(JJ, ZJ, cJ) {
-      if ("string" !== typeof JJ) return ZJ;
+    function cX(XX, RX, CX) {
+      if ("string" !== typeof XX) return RX;
       try {
-        const cJ = JSON.parse(JJ);
-        return cJ && "object" === typeof cJ ? cJ : ZJ
-      } catch (eJ) {
-        return void 0 !== cJ && console.error(`Couldn't parse ${cJ}`, eJ), ZJ
+        const CX = JSON.parse(XX);
+        return CX && "object" === typeof CX ? CX : RX
+      } catch (fX) {
+        return void 0 !== CX && console.error(`Couldn't parse ${CX}`, fX), RX
       }
     }
 
-    function hJ(JJ) {
-      return iJ(JJ, null, "a leaderboard's rows")
+    function dX(XX) {
+      return cX(XX, null, "a leaderboard's rows")
     }
 
-    function SJ(JJ, ZJ) {
-      var cJ, eJ;
-      return null !== ZJ && void 0 !== ZJ ? ZJ : {
-        status: null !== (cJ = JJ.status) && void 0 !== cJ ? cJ : "loading",
-        entries: null !== (eJ = JJ.entries) && void 0 !== eJ ? eJ : []
+    function hX(XX, RX) {
+      var CX, fX;
+      return null !== RX && void 0 !== RX ? RX : {
+        status: null !== (CX = XX.status) && void 0 !== CX ? CX : "loading",
+        entries: null !== (fX = XX.entries) && void 0 !== fX ? fX : []
       }
     }
 
-    function RJ(JJ, ZJ) {
-      return "number" === typeof JJ && Number.isFinite(JJ) && JJ > 0 ? JJ : ZJ
+    function PX(XX, RX) {
+      return "number" === typeof XX && Number.isFinite(XX) && XX > 0 ? XX : RX
     }
 
-    function CJ(JJ, ZJ) {
-      const cJ = RJ(JJ.size, 1);
-      let eJ = RJ(JJ.width, RJ(2.5 * cJ, 2.5)),
-        sJ = RJ(JJ.height, RJ(3.75 * cJ, 3.75));
-      Number.isFinite(nJ * sJ / eJ) && Number.isFinite(WJ * eJ / sJ) || (eJ = 2.5, sJ = 3.75);
-      const PJ = sJ / eJ,
-        xJ = Math.max(1, Math.min(nJ, ZJ / PJ));
+    function GX(XX, RX) {
+      const CX = PX(XX.size, 1);
+      let fX = PX(XX.width, PX(2.5 * CX, 2.5)),
+        aX = PX(XX.height, PX(3.75 * CX, 3.75));
+      Number.isFinite(nX * aX / fX) && Number.isFinite(AX * fX / aX) || (fX = 2.5, aX = 3.75);
+      const oX = aX / fX,
+        iX = Math.max(1, Math.min(nX, RX / oX));
       return {
-        width: eJ,
-        height: sJ,
-        layoutWidth: Math.max(nJ, WJ / PJ),
-        layoutHeight: Math.max(WJ, nJ * PJ),
-        pixelWidth: Math.round(xJ),
-        pixelHeight: Math.round(Math.max(1, Math.min(ZJ, xJ * PJ)))
+        width: fX,
+        height: aX,
+        layoutWidth: Math.max(nX, AX / oX),
+        layoutHeight: Math.max(AX, nX * oX),
+        pixelWidth: Math.round(iX),
+        pixelHeight: Math.round(Math.max(1, Math.min(RX, iX * oX)))
       }
     }
 
-    function tJ(JJ, ZJ, cJ, WJ, iJ, hJ) {
-      JJ.setTransform(1, 0, 0, 1, 0, 0), JJ.fillStyle = sJ.L.defaultNameTagBackground, JJ.fillRect(0, 0, ZJ, cJ), JJ.scale(ZJ / WJ.layoutWidth, cJ / WJ.layoutHeight), JJ.translate((WJ.layoutWidth - nJ) / 2, 0),
-        function(JJ, ZJ, cJ, nJ) {
-          var WJ, iJ, hJ, SJ;
+    function NX(XX, RX, CX, AX, cX, dX) {
+      XX.setTransform(1, 0, 0, 1, 0, 0), XX.fillStyle = aX.T.defaultNameTagBackground, XX.fillRect(0, 0, RX, CX), XX.scale(RX / AX.layoutWidth, CX / AX.layoutHeight), XX.translate((AX.layoutWidth - nX) / 2, 0),
+        function(XX, RX, CX, nX) {
+          var AX, cX, dX, hX;
           const {
-            top: RJ,
-            around: CJ,
-            showPlayerText: tJ,
-            localPlayerDbId: qJ
-          } = cJ, {
-            whiteUiText: jJ,
-            grayUiText: IJ,
-            yellowUiText: wJ
-          } = sJ.L;
-          JJ.textBaseline = "middle";
-          const LJ = function(ZJ, cJ, eJ, sJ, nJ, WJ) {
-              let PJ = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              JJ.font = `bold ${sJ}px 'Jetbrains Mono', monospace`, JJ.fillStyle = nJ, JJ.textAlign = PJ;
-              let xJ = ZJ.replace(/[\r\n\t]/g, " ");
-              if (JJ.measureText(xJ).width > WJ) {
-                for (; xJ.length > 0 && JJ.measureText(`${xJ}\u2026`).width > WJ;) xJ = xJ.slice(0, -1);
-                xJ += "\u2026"
+            top: PX,
+            around: GX,
+            showPlayerText: NX,
+            localPlayerDbId: QX
+          } = CX, {
+            whiteUiText: TX,
+            grayUiText: uX,
+            yellowUiText: jX
+          } = aX.T;
+          XX.textBaseline = "middle";
+          const SX = function(RX, CX, fX, aX, nX, AX) {
+              let oX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              XX.font = `bold ${aX}px 'Jetbrains Mono', monospace`, XX.fillStyle = nX, XX.textAlign = oX;
+              let iX = RX.replace(/[\r\n\t]/g, " ");
+              if (XX.measureText(iX).width > AX) {
+                for (; iX.length > 0 && XX.measureText(`${iX}\u2026`).width > AX;) iX = iX.slice(0, -1);
+                iX += "\u2026"
               }
-              JJ.fillText(xJ, cJ, eJ)
+              XX.fillText(iX, CX, fX)
             },
-            AJ = ZJ => {
-              JJ.fillStyle = jJ, JJ.globalAlpha = .15, JJ.fillRect(24, ZJ, 976, 2), JJ.globalAlpha = 1
+            zX = RX => {
+              XX.fillStyle = TX, XX.globalAlpha = .15, XX.fillRect(24, RX, 976, 2), XX.globalAlpha = 1
             },
-            bJ = null === qJ ? null : (0, sJ.Gc)(qJ),
-            EJ = JJ => null !== bJ && JJ.playerHash === bJ,
-            HJ = gJ(RJ.entries, eJ.p),
-            aJ = "ready" === RJ.status && HJ.length > 0,
-            vJ = null === CJ ? [] : gJ(CJ.entries, PJ),
-            zJ = HJ.some(EJ),
-            QJ = null === CJ ? null : function(JJ) {
-              const ZJ = JJ;
-              if (!ZJ || !Number.isFinite(ZJ.rank) || !Number.isFinite(ZJ.tied) || !Number.isFinite(ZJ.total)) return null;
-              return ZJ
-            }(CJ.standing),
-            VJ = vJ.find(EJ),
-            GJ = HJ.find(EJ),
-            kJ = null === QJ || void 0 === VJ ? null : {
-              value: VJ.value,
-              rank: QJ.rank
+            WX = null === QX ? null : (0, aX.Hc)(QX),
+            ZX = XX => null !== WX && XX.playerHash === WX,
+            JX = eX(PX.entries, fX.o),
+            pX = "ready" === PX.status && JX.length > 0,
+            BX = null === GX ? [] : eX(GX.entries, oX),
+            VX = JX.some(ZX),
+            MX = null === GX ? null : function(XX) {
+              const RX = XX;
+              if (!RX || !Number.isFinite(RX.rank) || !Number.isFinite(RX.tied) || !Number.isFinite(RX.total)) return null;
+              return RX
+            }(GX.standing),
+            UX = BX.find(ZX),
+            FX = JX.find(ZX),
+            xX = null === MX || void 0 === UX ? null : {
+              value: UX.value,
+              rank: MX.rank
             },
-            dJ = pJ(HJ, void 0 === GJ || GJ.value === (null === kJ || void 0 === kJ ? void 0 : kJ.value) ? kJ : null),
-            MJ = pJ(vJ, kJ),
-            YJ = (JJ, ZJ) => {
-              const cJ = JJ.findIndex(EJ);
-              return cJ >= 0 ? ZJ[cJ] : null
+            yX = bX(JX, void 0 === FX || FX.value === (null === xX || void 0 === xX ? void 0 : xX.value) ? xX : null),
+            kX = bX(BX, xX),
+            mX = (XX, RX) => {
+              const CX = XX.findIndex(ZX);
+              return CX >= 0 ? RX[CX] : null
             },
-            uJ = null !== (WJ = null !== (iJ = null === QJ || void 0 === QJ ? void 0 : QJ.rank) && void 0 !== iJ ? iJ : YJ(vJ, MJ)) && void 0 !== WJ ? WJ : YJ(HJ, dJ);
-          JJ.font = "bold 34px 'Jetbrains Mono', monospace";
-          const OJ = [...aJ ? dJ : [], ...zJ ? [] : MJ],
-            KJ = Math.min(280, Math.max(0, ...OJ.map((ZJ => JJ.measureText(xJ.format(ZJ)).width)))),
-            lJ = KJ <= 80,
-            NJ = lJ ? 80 : 32 + KJ,
-            yJ = lJ ? 148 : NJ + 28,
-            DJ = 660 - yJ;
-          LJ(`TOP ${eJ.p}  /  ALL TIME`, 24, 52, 28, IJ, 976), LJ(tJ ? String(null !== (hJ = ZJ.title) && void 0 !== hJ ? hJ : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, jJ, 976), LJ("RANK", 32, 174, 28, IJ, yJ - 40), LJ("PLAYER", yJ, 174, 28, IJ, DJ), LJ(tJ ? String(null !== (SJ = ZJ.scoreLabel) && void 0 !== SJ ? SJ : "Score").slice(0, 24) : "Score", 992, 174, 28, IJ, 304, "right"), AJ(202);
-          const BJ = (nJ - 232) / (eJ.p + FJ + PJ),
-            rJ = 208 + eJ.p * BJ,
-            mJ = rJ + FJ * BJ,
-            fJ = (ZJ, cJ, eJ, sJ) => {
-              const nJ = EJ(ZJ);
-              JJ.fillStyle = nJ ? wJ : jJ, JJ.globalAlpha = nJ ? .15 : sJ ? .035 : 0, JJ.fillRect(24, eJ - BJ / 2 + 1, 976, BJ - 2), JJ.globalAlpha = 1;
-              const WJ = nJ ? wJ : jJ;
-              LJ(xJ.format(cJ), NJ, eJ, 34, WJ, lJ ? 80 : KJ, lJ ? "center" : "right"), LJ(tJ ? String(ZJ.name).slice(0, 64) : "Player", yJ, eJ, 34, WJ, DJ);
-              const PJ = xJ.format(ZJ.value);
-              LJ(JJ.measureText(PJ).width > 304 ? ZJ.value.toExponential(6) : PJ, 992, eJ, 34, WJ, 304, "right")
+            vX = null !== (AX = null !== (cX = null === MX || void 0 === MX ? void 0 : MX.rank) && void 0 !== cX ? cX : mX(BX, kX)) && void 0 !== AX ? AX : mX(JX, yX);
+          XX.font = "bold 34px 'Jetbrains Mono', monospace";
+          const KX = [...pX ? yX : [], ...VX ? [] : kX],
+            qX = Math.min(280, Math.max(0, ...KX.map((RX => XX.measureText(iX.format(RX)).width)))),
+            lX = qX <= 80,
+            YX = lX ? 80 : 32 + qX,
+            DX = lX ? 148 : YX + 28,
+            IX = 660 - DX;
+          SX(`TOP ${fX.o}  /  ALL TIME`, 24, 52, 28, uX, 976), SX(NX ? String(null !== (dX = RX.title) && void 0 !== dX ? dX : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, TX, 976), SX("RANK", 32, 174, 28, uX, DX - 40), SX("PLAYER", DX, 174, 28, uX, IX), SX(NX ? String(null !== (hX = RX.scoreLabel) && void 0 !== hX ? hX : "Score").slice(0, 24) : "Score", 992, 174, 28, uX, 304, "right"), zX(202);
+          const wX = (nX - 232) / (fX.o + LX + oX),
+            HX = 208 + fX.o * wX,
+            sX = HX + LX * wX,
+            OX = (RX, CX, fX, aX) => {
+              const nX = ZX(RX);
+              XX.fillStyle = nX ? jX : TX, XX.globalAlpha = nX ? .15 : aX ? .035 : 0, XX.fillRect(24, fX - wX / 2 + 1, 976, wX - 2), XX.globalAlpha = 1;
+              const AX = nX ? jX : TX;
+              SX(iX.format(CX), YX, fX, 34, AX, lX ? 80 : qX, lX ? "center" : "right"), SX(NX ? String(RX.name).slice(0, 64) : "Player", DX, fX, 34, AX, IX);
+              const oX = iX.format(RX.value);
+              SX(XX.measureText(oX).width > 304 ? RX.value.toExponential(6) : oX, 992, fX, 34, AX, 304, "right")
             };
-          if (aJ)
-            for (const [eJ, sJ] of HJ.entries()) fJ(sJ, dJ[eJ], 208 + (eJ + .5) * BJ, eJ % 2 === 0);
+          if (pX)
+            for (const [fX, aX] of JX.entries()) OX(aX, yX[fX], 208 + (fX + .5) * wX, fX % 2 === 0);
           else {
-            const JJ = "error" === RJ.status,
-              ZJ = JJ ? "Couldn't load leaderboard" : "ready" === RJ.status ? "No scores yet" : "Loading leaderboard\u2026",
-              cJ = JJ ? "Trying again shortly" : "ready" === RJ.status ? "Be the first on the board!" : "Fetching the top players",
-              eJ = (208 + rJ) / 2;
-            LJ(ZJ, 512, eJ - 28, 40, JJ ? sJ.L.redUiText : jJ, 960, "center"), LJ(cJ, 512, eJ + 27, 30, IJ, 960, "center")
+            const XX = "error" === PX.status,
+              RX = XX ? "Couldn't load leaderboard" : "ready" === PX.status ? "No scores yet" : "Loading leaderboard\u2026",
+              CX = XX ? "Trying again shortly" : "ready" === PX.status ? "Be the first on the board!" : "Fetching the top players",
+              fX = (208 + HX) / 2;
+            SX(RX, 512, fX - 28, 40, XX ? aX.T.redUiText : TX, 960, "center"), SX(CX, 512, fX + 27, 30, uX, 960, "center")
           }
-          const XJ = rJ + FJ * BJ / 2;
-          if (null === uJ) AJ(XJ);
+          const gX = HX + LX * wX / 2;
+          if (null === vX) zX(gX);
           else {
-            const ZJ = null === QJ ? 0 : QJ.tied - 1,
-              cJ = `YOUR RANK #${xJ.format(uJ)}${null===QJ?"":` of ${xJ.format(QJ.total)}`}`;
-            JJ.font = "bold 36px 'Jetbrains Mono', monospace";
-            const eJ = Math.max(20, Math.min(36, Math.floor(34560 / JJ.measureText(cJ).width)));
-            LJ(cJ, 512, XJ - (ZJ > 0 ? 15 : 0), eJ, wJ, 960, "center"), ZJ > 0 && LJ(`Tied with ${xJ.format(ZJ)} other${1===ZJ?"":"s"}`, 512, XJ + 24, 24, IJ, 960, "center")
+            const RX = null === MX ? 0 : MX.tied - 1,
+              CX = `YOUR RANK #${iX.format(vX)}${null===MX?"":` of ${iX.format(MX.total)}`}`;
+            XX.font = "bold 36px 'Jetbrains Mono', monospace";
+            const fX = Math.max(20, Math.min(36, Math.floor(34560 / XX.measureText(CX).width)));
+            SX(CX, 512, gX - (RX > 0 ? 15 : 0), fX, jX, 960, "center"), RX > 0 && SX(`Tied with ${iX.format(RX)} other${1===RX?"":"s"}`, 512, gX + 24, 24, uX, 960, "center")
           }
-          if (null === CJ) return;
-          const UJ = mJ + PJ * BJ / 2;
-          if (zJ) LJ(`You're in the top ${eJ.p}!`, 512, UJ, 40, wJ, 960, "center");
-          else if (0 === vJ.length) LJ("You're not on this board yet", 512, UJ, 34, IJ, 960, "center");
+          if (null === GX) return;
+          const EX = sX + oX * wX / 2;
+          if (VX) SX(`You're in the top ${fX.o}!`, 512, EX, 40, jX, 960, "center");
+          else if (0 === BX.length) SX("You're not on this board yet", 512, EX, 34, uX, 960, "center");
           else
-            for (const [eJ, sJ] of vJ.entries()) fJ(sJ, MJ[eJ], mJ + (eJ + .5) * BJ, eJ % 2 === 0)
-        }(JJ, iJ, hJ, WJ.layoutHeight)
+            for (const [fX, aX] of BX.entries()) OX(aX, kX[fX], sX + (fX + .5) * wX, fX % 2 === 0)
+        }(XX, cX, dX, AX.layoutHeight)
     }
 
-    function gJ(JJ, ZJ) {
-      return Array.isArray(JJ) ? JJ.slice(0, ZJ).filter((JJ => JJ && Number.isFinite(JJ.rank) && Number.isFinite(JJ.value))) : []
+    function eX(XX, RX) {
+      return Array.isArray(XX) ? XX.slice(0, RX).filter((XX => XX && Number.isFinite(XX.rank) && Number.isFinite(XX.value))) : []
     }
 
-    function pJ(JJ, ZJ) {
-      const cJ = [];
-      let eJ = !1;
-      return JJ.forEach(((sJ, nJ) => {
-        if (null !== ZJ && sJ.value === ZJ.value) return void cJ.push(ZJ.rank);
-        const WJ = nJ > 0 && sJ.value === JJ[nJ - 1].value;
-        WJ || (eJ = 0 === nJ && 1 !== sJ.rank), cJ.push(WJ && !eJ ? cJ[nJ - 1] : sJ.rank)
-      })), cJ
+    function bX(XX, RX) {
+      const CX = [];
+      let fX = !1;
+      return XX.forEach(((aX, nX) => {
+        if (null !== RX && aX.value === RX.value) return void CX.push(RX.rank);
+        const AX = nX > 0 && aX.value === XX[nX - 1].value;
+        AX || (fX = 0 === nX && 1 !== aX.rank), CX.push(AX && !fX ? CX[nX - 1] : aX.rank)
+      })), CX
     }
   },
-  37672: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => sJ,
-      e: () => nJ
+  37642: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => aX,
+      h: () => nX
     });
-    const eJ = 32;
+    const fX = 32;
 
-    function sJ(JJ) {
-      return Array.from(JJ).length
+    function aX(XX) {
+      return Array.from(XX).length
     }
 
-    function nJ(JJ) {
-      const ZJ = [""];
-      let cJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        sJ = "";
-      const nJ = () => {
-        ZJ.push(""), cJ = 0, sJ = ""
+    function nX(XX) {
+      const RX = [""];
+      let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        aX = "";
+      const nX = () => {
+        RX.push(""), CX = 0, aX = ""
       };
-      for (const WJ of JJ.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
-        if (/^\r?\n$/.test(WJ)) nJ();
-        else if (/^\s+$/.test(WJ)) sJ += WJ;
-      else if (WJ.length > 0) {
-        const JJ = Array.from(WJ);
-        cJ > 0 && cJ + sJ.length + JJ.length > eJ && nJ(), ZJ[ZJ.length - 1] += sJ, cJ += sJ.length, sJ = "";
-        for (const sJ of JJ) cJ >= eJ && nJ(), ZJ[ZJ.length - 1] += sJ, cJ++
+      for (const AX of XX.replace(/\\n/g, "\n").split(/(\r?\n|[^\S\r\n]+)/))
+        if (/^\r?\n$/.test(AX)) nX();
+        else if (/^\s+$/.test(AX)) aX += AX;
+      else if (AX.length > 0) {
+        const XX = Array.from(AX);
+        CX > 0 && CX + aX.length + XX.length > fX && nX(), RX[RX.length - 1] += aX, CX += aX.length, aX = "";
+        for (const aX of XX) CX >= fX && nX(), RX[RX.length - 1] += aX, CX++
       }
-      return ZJ[ZJ.length - 1] += sJ, ZJ
+      return RX[RX.length - 1] += aX, RX
     }
   },
-  37688: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => LJ,
-      d: () => aJ,
-      g: () => vJ,
-      j: () => zJ
+  37663: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => SX,
+      e: () => pX,
+      g: () => BX,
+      h: () => VX
     });
-    var eJ = cJ(37694),
-      sJ = cJ(8030),
-      nJ = cJ(8106),
-      WJ = cJ(37698),
-      PJ = cJ(37700),
-      xJ = cJ(37705),
-      FJ = cJ(8440),
-      iJ = cJ(8570),
-      hJ = cJ(37714),
-      SJ = cJ(8789),
-      RJ = cJ(7870),
-      CJ = cJ(9051),
-      tJ = cJ(37722),
-      gJ = cJ(37725),
-      pJ = cJ(9084),
-      qJ = cJ(37732),
-      jJ = cJ(37741),
-      IJ = cJ(378);
-    const wJ = {
-        redTeam: nJ.h,
-        blueTeam: gJ.g,
-        greenTeam: jJ.g,
-        yellowTeam: pJ.f,
-        cyanTeam: xJ.e,
-        whiteTeam: RJ.faPlus,
-        pinkTeam: iJ.g,
-        grayTeam: hJ.d,
-        blackTeam: tJ.e,
-        orangeTeam: qJ.f,
-        lilacTeam: WJ.e,
-        purpleTeam: SJ.f,
-        magentaTeam: PJ.g,
-        brownTeam: eJ.f,
-        limeTeam: sJ.faBolt,
-        lightGrayTeam: FJ.e,
-        lightBlueTeam: CJ.f
+    var fX = CX(37668),
+      aX = CX(7899),
+      nX = CX(7970),
+      AX = CX(37673),
+      oX = CX(37680),
+      iX = CX(37689),
+      LX = CX(8306),
+      cX = CX(8439),
+      dX = CX(37694),
+      hX = CX(8649),
+      PX = CX(7770),
+      GX = CX(8924),
+      NX = CX(37698),
+      eX = CX(37705),
+      bX = CX(8942),
+      QX = CX(37711),
+      TX = CX(37714),
+      uX = CX(395);
+    const jX = {
+        redTeam: nX.e,
+        blueTeam: eX.h,
+        greenTeam: TX.g,
+        yellowTeam: bX.c,
+        cyanTeam: iX.d,
+        whiteTeam: PX.faPlus,
+        pinkTeam: cX.d,
+        grayTeam: dX.e,
+        blackTeam: NX.e,
+        orangeTeam: QX.e,
+        lilacTeam: AX.e,
+        purpleTeam: hX.h,
+        magentaTeam: oX.c,
+        brownTeam: fX.g,
+        limeTeam: aX.faBolt,
+        lightGrayTeam: LX.e,
+        lightBlueTeam: GX.g
       },
-      LJ = Object.fromEntries(Object.values(wJ).map((JJ => [AJ(JJ), JJ])));
+      SX = Object.fromEntries(Object.values(jX).map((XX => [zX(XX), XX])));
 
-    function AJ(JJ) {
-      return `team-${JJ.iconName}`
+    function zX(XX) {
+      return `team-${XX.iconName}`
     }
-    const bJ = new Map;
-    for (const [QJ, VJ] of Object.entries(wJ)) {
-      const JJ = AJ(VJ),
-        ZJ = IJ.L[QJ];
-      ZJ && bJ.set(ZJ.toLowerCase(), {
-        icon: JJ,
+    const WX = new Map;
+    for (const [MX, UX] of Object.entries(jX)) {
+      const XX = zX(UX),
+        RX = uX.T[MX];
+      RX && WX.set(RX.toLowerCase(), {
+        icon: XX,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -410,46 +410,46 @@ export const modules = {
         visible: !0
       })
     }
-    let EJ = !1;
-    const HJ = new Set;
+    let ZX = !1;
+    const JX = new Set;
 
-    function aJ(JJ) {
-      if (JJ !== EJ) {
-        EJ = JJ;
-        for (const JJ of HJ) JJ()
+    function pX(XX) {
+      if (XX !== ZX) {
+        ZX = XX;
+        for (const XX of JX) XX()
       }
     }
 
-    function vJ(JJ) {
-      var ZJ;
-      return "string" === typeof JJ && EJ && null !== (ZJ = bJ.get(JJ.toLowerCase())) && void 0 !== ZJ ? ZJ : null
+    function BX(XX) {
+      var RX;
+      return "string" === typeof XX && ZX && null !== (RX = WX.get(XX.toLowerCase())) && void 0 !== RX ? RX : null
     }
 
-    function zJ(JJ) {
-      return HJ.add(JJ), () => {
-        HJ.delete(JJ)
+    function VX(XX) {
+      return JX.add(XX), () => {
+        JX.delete(XX)
       }
     }
   },
-  37753: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      C: () => gJ,
-      D: () => pJ,
-      H: () => jJ,
-      b: () => sJ,
-      c: () => RJ,
-      e: () => WJ,
-      i: () => CJ,
-      j: () => qJ,
-      m: () => SJ,
-      o: () => IJ,
-      r: () => nJ,
-      v: () => iJ,
-      w: () => hJ,
-      z: () => tJ
+  37719: (XX, RX, CX) => {
+    CX.d(RX, {
+      D: () => eX,
+      G: () => bX,
+      K: () => TX,
+      b: () => aX,
+      c: () => PX,
+      f: () => AX,
+      h: () => GX,
+      l: () => QX,
+      o: () => hX,
+      q: () => uX,
+      s: () => nX,
+      v: () => cX,
+      y: () => dX,
+      z: () => NX
     });
-    var eJ = cJ(2040);
-    const sJ = [{
+    var fX = CX(2110);
+    const aX = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -466,68 +466,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function nJ(JJ) {
-      return (0, eJ.s)(JJ.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function nX(XX) {
+      return (0, fX.w)(XX.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function WJ(JJ, ZJ) {
+    function AX(XX, RX) {
       const {
-        numLines: cJ,
-        charsPerLine: eJ
-      } = sJ[ZJ];
-      return wJ(JJ, cJ, eJ, !1)
+        numLines: CX,
+        charsPerLine: fX
+      } = aX[RX];
+      return jX(XX, CX, fX, !1)
     }
-    const PJ = 7 / 8,
-      xJ = .25,
-      FJ = 8;
+    const oX = 7 / 8,
+      iX = .25,
+      LX = 8;
 
-    function iJ(JJ, ZJ) {
+    function cX(XX, RX) {
       return {
-        width: Math.min(JJ, FJ) - 2 * xJ,
-        height: Math.min(ZJ, FJ) - 2 * xJ
+        width: Math.min(XX, LX) - 2 * iX,
+        height: Math.min(RX, LX) - 2 * iX
       }
     }
 
-    function hJ(JJ, ZJ, cJ) {
-      const eJ = iJ(JJ, ZJ),
+    function dX(XX, RX, CX) {
+      const fX = cX(XX, RX),
         {
-          numLines: nJ,
-          charsPerLine: WJ
-        } = sJ[cJ];
+          numLines: nX,
+          charsPerLine: AX
+        } = aX[CX];
       return {
-        numLines: Math.max(1, Math.floor(nJ / PJ * eJ.height)),
-        charsPerLine: Math.max(1, Math.floor(WJ * eJ.width))
+        numLines: Math.max(1, Math.floor(nX / oX * fX.height)),
+        charsPerLine: Math.max(1, Math.floor(AX * fX.width))
       }
     }
 
-    function SJ(JJ, ZJ, cJ, eJ) {
+    function hX(XX, RX, CX, fX) {
       const {
-        numLines: sJ,
-        charsPerLine: nJ
-      } = hJ(cJ, eJ, ZJ);
-      return wJ(JJ, sJ, nJ, !1)
+        numLines: aX,
+        charsPerLine: nX
+      } = dX(CX, fX, RX);
+      return jX(XX, aX, nX, !1)
     }
-    const RJ = 32e3;
+    const PX = 32e3;
 
-    function CJ(JJ) {
-      return JJ.slice(0, RJ)
+    function GX(XX) {
+      return XX.slice(0, PX)
     }
-    const tJ = 512e3,
-      gJ = 64,
-      pJ = tJ;
+    const NX = 512e3,
+      eX = 64,
+      bX = NX;
 
-    function qJ(JJ, ZJ) {
-      const cJ = Math.max(0, pJ - ZJ),
-        eJ = Math.min(tJ, cJ);
-      return JJ.slice(0, eJ)
+    function QX(XX, RX) {
+      const CX = Math.max(0, bX - RX),
+        fX = Math.min(NX, CX);
+      return XX.slice(0, fX)
     }
-    const jJ = {
+    const TX = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      Mi: {
+      yc: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -539,25 +539,25 @@ export const modules = {
       }
     };
 
-    function IJ(JJ, ZJ) {
+    function uX(XX, RX) {
       const {
-        numLines: cJ,
-        charsPerLine: eJ
-      } = jJ[ZJ];
-      return wJ(JJ, cJ, eJ, !1)
+        numLines: CX,
+        charsPerLine: fX
+      } = TX[RX];
+      return jX(XX, CX, fX, !1)
     }
 
-    function wJ(JJ, ZJ, cJ, eJ, sJ) {
-      (sJ || eJ) && (JJ = JJ.slice(0, null !== sJ && void 0 !== sJ ? sJ : ZJ * cJ));
-      const nJ = JJ.split("\n");
-      if (nJ.length > ZJ && nJ.splice(ZJ, nJ.length - ZJ), !eJ)
-        for (let WJ = 0; WJ < nJ.length; WJ++) {
-          const JJ = nJ[WJ];
-          JJ.length > cJ && (nJ[WJ] = JJ.substring(0, cJ), nJ.length < ZJ && nJ.splice(WJ + 1, 0, JJ.substring(cJ)))
+    function jX(XX, RX, CX, fX, aX) {
+      (aX || fX) && (XX = XX.slice(0, null !== aX && void 0 !== aX ? aX : RX * CX));
+      const nX = XX.split("\n");
+      if (nX.length > RX && nX.splice(RX, nX.length - RX), !fX)
+        for (let AX = 0; AX < nX.length; AX++) {
+          const XX = nX[AX];
+          XX.length > CX && (nX[AX] = XX.substring(0, CX), nX.length < RX && nX.splice(AX + 1, 0, XX.substring(CX)))
         }
-      return nJ.join("\n")
+      return nX.join("\n")
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

@@ -1,6965 +1,6965 @@
 export const id = 45;
 export const ids = [45];
 export const modules = {
-  55326: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      particleItemSprite: () => FJ,
-      particleItemUrl: () => iJ
+  55102: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      particleItemSprite: () => LX,
+      particleItemUrl: () => cX
     });
-    const eJ = ["67", "67_projectile_base", "67_projectile_boosted", "AK-47", "AWP", "Block-19", "DMR", "Deagle", "Double-barreled", "FMR", "GPMG", "M16", "M1911", "MP40", "Mini Izu", "Minigun", "SKAR", "Striker-12", "TAR-21", "VSR", "abyss_carp", "acorn", "acorn_jelly", "active_radar", "advanced_coupler", "aether_minnow", "allium", "alpha_moon_strongfish", "amethite", "amethite_axe", "amethite_boomerang", "amethite_boots", "amethite_bow", "amethite_bow_charging_2", "amethite_bow_charging_3", "amethite_bow_charging_4", "amethite_chestplate", "amethite_club", "amethite_crossbow", "amethite_crossbow_charged", "amethite_crossbow_charging_2", "amethite_crossbow_charging_3", "amethite_crossbow_charging_4", "amethite_dagger", "amethite_fragment", "amethite_gauntlets", "amethite_helmet", "amethite_hoe", "amethite_leggings", "amethite_mace", "amethite_pickaxe", "amethite_shovel", "amethite_spear", "amethite_sword", "amethite_whip", "ammo", "apple", "arc_caster", "armored_car", "armoured_searobin", "arrow", "artisan_axe", "artisan_bench", "artisan_shears", "ash_lionfish", "aspen_door", "aspen_fence", "aspen_fence_gate", "aspen_item_pedestal", "aspen_sapling", "aspen_trapdoor", "astral_blade", "astral_boots", "astral_bow", "astral_bow_charging_2", "astral_bow_charging_3", "astral_bow_charging_4", "astral_chestplate", "astral_club", "astral_crossbow", "astral_crossbow_charged", "astral_crossbow_charging_2", "astral_crossbow_charging_3", "astral_crossbow_charging_4", "astral_dagger", "astral_gauntlets", "astral_guard", "astral_handle", "astral_helmet", "astral_leggings", "astral_mace", "astral_shard", "astral_spear", "astral_staff", "astral_sword", "astral_whip", "aura_xp_arrow", "aura_xp_fragment", "aura_xp_orb", "aura_xp_potion", "auto_miner", "autominer_lunite", "autumn_fern", "azure_bluet", "baked_potato", "ball", "bamboo_catfish", "banana", "banana_seeds", "bandolier", "banner_black", "banner_blue", "banner_brown", "banner_cyan", "banner_draugr", "banner_gray", "banner_green", "banner_light_blue", "banner_light_gray", "banner_lime", "banner_magenta", "banner_orange", "banner_pink", "banner_purple", "banner_rainbow", "banner_red", "banner_skull", "banner_white", "banner_yellow", "barefrost_toothfish", "barnaclejaw", "basalt_pipefish", "bear_spawn_orb", "bear_spawner_block_icon", "beef_stew", "beetroot", "beetroot_seeds", "bin", "biomass", "black_balloon", "black_bed", "black_directional_arrow", "black_heavy_paintball_gun", "black_ice_rod", "black_kart", "black_paint_bow", "black_paint_bow_charging_2", "black_paint_bow_charging_3", "black_paint_bow_charging_4", "black_paintball", "black_paintball_gun", "black_popup_tower", "black_strongbed", "blackfin_icefish", "blackfire_fuel_cell", "blackwater_bream", "blackwater_leviathan", "blinding_pebble", "blue_balloon", "blue_bed", "blue_directional_arrow", "blue_heavy_paintball_gun", "blue_kart", "blue_orchid", "blue_paint_bow", "blue_paint_bow_charging_2", "blue_paint_bow_charging_3", "blue_paint_bow_charging_4", "blue_paintball", "blue_paintball_gun", "blue_popup_tower", "blue_strongbed", "blueberry_bush_stage0", "blueberry_bush_stage1", "blueberry_bush_stage2", "board", "bombfish", "bone", "bone_antlers_icon", "bone_meal", "boned_sturgeon", "book", "boomerang_fish", "boulder_bass", "bouncy_bomb", "bowl", "bowl_of_cranberries_1", "bowl_of_cranberries_2", "bowl_of_cranberries_3", "bowl_of_cranberries_4", "bowl_of_rice", "brain_rot_arrow", "brain_rot_potion", "bread", "brimstone_spikefish", "brood_sac", "brown_balloon", "brown_bed", "brown_directional_arrow", "brown_heavy_paintball_gun", "brown_kart", "brown_mushroom", "brown_paint_bow", "brown_paint_bow_charging_2", "brown_paint_bow_charging_3", "brown_paint_bow_charging_4", "brown_paintball", "brown_paintball_gun", "brown_popup_tower", "brown_strongbed", "bucket", "bull_shark", "camel_painting", "camel_spawn_orb", "camel_spawner_block_icon", "carbon_rod", "carpet_black_icon", "carpet_blue_icon", "carpet_brown_icon", "carpet_cyan_icon", "carpet_gray_icon", "carpet_green_icon", "carpet_light_blue_icon", "carpet_light_gray_icon", "carpet_lime_icon", "carpet_magenta_icon", "carpet_orange_icon", "carpet_pink_icon", "carpet_purple_icon", "carpet_red_icon", "carpet_white_icon", "carpet_yellow_icon", "carrot", "carrot_seeds", "catnip", "caught_bear_default", "caught_camel_brown", "caught_camel_default", "caught_cave_golem_default", "caught_cave_golem_iron", "caught_cow_cream", "caught_cow_default", "caught_crone_default", "caught_deer_default", "caught_diamond_goofy_golem_bare", "caught_diamond_goofy_golem_default", "caught_diamond_goofy_golem_flaking", "caught_diamond_goofy_golem_patchy", "caught_diamond_goofy_golem_shedding", "caught_diamond_goofy_golem_stone", "caught_diamond_guardian_default", "caught_draugr_huntress_default", "caught_draugr_knight_default", "caught_draugr_reaver_default", "caught_draugr_skeleton_default", "caught_draugr_warper_default", "caught_draugr_zombie_default", "caught_draugr_zombie_longHairChestplate", "caught_draugr_zombie_longHairClothed", "caught_draugr_zombie_shortHairClothed", "caught_fish", "caught_frost_golem_default", "caught_frost_skeleton_default", "caught_frost_wraith_default", "caught_frost_zombie_default", "caught_frost_zombie_longHairChestplate", "caught_frost_zombie_shortHairClothed", "caught_gold_goofy_golem_bare", "caught_gold_goofy_golem_default", "caught_gold_goofy_golem_flaking", "caught_gold_goofy_golem_patchy", "caught_gold_goofy_golem_shedding", "caught_gold_goofy_golem_stone", "caught_gold_guardian_default", "caught_gold_watermelon_stag_default", "caught_gorilla_default", "caught_horse_black", "caught_horse_brown", "caught_horse_cream", "caught_horse_default", "caught_iron_goofy_golem_bare", "caught_iron_goofy_golem_default", "caught_iron_goofy_golem_flaking", "caught_iron_goofy_golem_patchy", "caught_iron_goofy_golem_shedding", "caught_iron_goofy_golem_stone", "caught_iron_guardian_default", "caught_magma_golem_default", "caught_moonstone_goofy_golem_bare", "caught_moonstone_goofy_golem_default", "caught_moonstone_goofy_golem_flaking", "caught_moonstone_goofy_golem_patchy", "caught_moonstone_goofy_golem_shedding", "caught_moonstone_goofy_golem_stone", "caught_moonstone_guardian_default", "caught_pig_default", "caught_sheep_default", "caught_slime_default", "caught_spirit_bear_default", "caught_spirit_golem_default", "caught_spirit_gorilla_default", "caught_spirit_stag_default", "caught_spirit_wolf_default", "caught_stag_default", "caught_stalker_crimson", "caught_stalker_default", "caught_stalker_frost", "caught_stalker_void", "caught_tiki_terror_default", "caught_tiki_terror_titan", "caught_tiki_terror_tormentor", "caught_tiki_terror_tyrant", "caught_wildcat_black", "caught_wildcat_calico", "caught_wildcat_default", "caught_wildcat_grey", "caught_wildcat_leopard", "caught_wildcat_siamese", "caught_wildcat_tabby", "caught_wolf_brown", "caught_wolf_default", "caught_wolf_grey", "caught_wolf_spectral", "caught_wolf_white", "cauliflower_plant_stage0", "cauliflower_plant_stage1", "cauliflower_plant_stage2", "cave_golem_spawn_orb", "cave_golem_spawner_block_icon", "cedar_door", "cedar_fence", "cedar_fence_gate", "cedar_item_pedestal", "cedar_sapling", "cedar_trapdoor", "channel_sawfish", "chaos_potion", "charcoal", "cheese", "cherry", "cherry_door", "cherry_fence", "cherry_fence_gate", "cherry_item_pedestal", "cherry_sapling", "cherry_trapdoor", "chicken", "chili_pepper", "chili_pepper_seeds", "choir_bell", "chunk_map", "cinder_leviathan", "clock_gold_early_day", "clock_gold_early_night", "clock_gold_late_day", "clock_gold_late_night", "clock_gold_midday", "clock_gold_midnight", "clock_gold_sunrise", "clock_gold_sunset", "clock_wood_early_day", "clock_wood_early_night", "clock_wood_late_day", "clock_wood_late_night", "clock_wood_midday", "clock_wood_midnight", "clock_wood_sunrise", "clock_wood_sunset", "coal", "coastal_mullet", "cobweb", "coconut", "coelacanth", "coffee_plant_stage0", "coffee_plant_stage1", "coffee_plant_stage2", "coleslaw", "comet_beacon", "comet_core", "comet_shard", "compass", "compass_dir_10", "compass_dir_11", "compass_dir_12", "compass_dir_2", "compass_dir_3", "compass_dir_4", "compass_dir_5", "compass_dir_6", "compass_dir_7", "compass_dir_8", "compass_dir_9", "containment_plate", "cooked_mutton", "cooked_porkchop", "cooked_venison", "copper_bar", "copper_grit", "copper_wire", "core_tier_2", "core_tier_3", "core_tier_4", "core_tier_5", "corn", "corn_seeds", "cornbread", "cornflower", "cotton", "cotton_seeds", "cow_painting", "cow_spawn_orb", "cow_spawner_block_icon", "cows_milk", "cracked_coconut", "cranberries", "crone_spawn_orb", "crone_spawner_block_icon", "crowned_flame_angelfish", "crystal", "crystalized_wheatfish", "cursed_rod", "cursemetal_boots", "cursemetal_chestplate", "cursemetal_gauntlets", "cursemetal_helmet", "cursemetal_leggings", "cyan_balloon", "cyan_bed", "cyan_directional_arrow", "cyan_heavy_paintball_gun", "cyan_kart", "cyan_paint_bow", "cyan_paint_bow_charging_2", "cyan_paint_bow_charging_3", "cyan_paint_bow_charging_4", "cyan_paintball", "cyan_paintball_gun", "cyan_popup_tower", "cyan_strongbed", "dandelion", "dangling_rope", "dangling_vine", "darter", "darter_shadow", "date_pudding", "dates", "dead_bush", "deep_sea_rod", "deepbite_drill_tip", "deepwater_lanternfish", "deer_painting", "deer_spawn_orb", "deer_spawner_block_icon", "defense_arrow", "defense_potion", "deposit_seed_coal", "deposit_seed_copper", "deposit_seed_gold", "deposit_seed_iron", "deposit_seed_stone", "deposit_seed_uranium", "deposit_seed_voltite", "diamond", "diamond_axe", "diamond_blade", "diamond_boomerang", "diamond_boots", "diamond_bow", "diamond_bow_charging_2", "diamond_bow_charging_3", "diamond_bow_charging_4", "diamond_chestplate", "diamond_club", "diamond_crossbow", "diamond_crossbow_charged", "diamond_crossbow_charging_2", "diamond_crossbow_charging_3", "diamond_crossbow_charging_4", "diamond_dagger", "diamond_enchanting_table", "diamond_fragment", "diamond_gauntlets", "diamond_goofy_golem_spawn_orb", "diamond_goofy_golem_spawner_block_icon", "diamond_guard", "diamond_guardian_spawn_orb", "diamond_guardian_spawner_block_icon", "diamond_handle", "diamond_helmet", "diamond_hoe", "diamond_key", "diamond_leggings", "diamond_mace", "diamond_pickaxe", "diamond_shovel", "diamond_spear", "diamond_sword", "diamond_trophy", "diamond_whip", "doom_crest", "doom_rivet", "double_jump_arrow", "double_jump_potion", "draugr_huntress_spawn_orb", "draugr_huntress_spawner_block_icon", "draugr_knight_spawn_orb", "draugr_knight_spawner_block_icon", "draugr_reaver_spawn_orb", "draugr_reaver_spawner_block_icon", "draugr_rod", "draugr_skeleton_spawn_orb", "draugr_skeleton_spawner_block_icon", "draugr_warper_spawn_orb", "draugr_warper_spawner_block_icon", "draugr_zombie_spawn_orb", "draugr_zombie_spawner_block_icon", "driftice_capelin", "driftwood_catfish", "dusk_moss", "eagle_ray", "egg", "eldertide_leviathan", "electric_eel", "ellie_fish", "ember_chub", "embermark_wrasse", "empty_bottle", "empty_fuel_cell", "empty_spawner_block_icon", "eviota_vader", "explosive_paint_black", "explosive_paint_blue", "explosive_paint_brown", "explosive_paint_cyan", "explosive_paint_gray", "explosive_paint_green", "explosive_paint_light_blue", "explosive_paint_light_gray", "explosive_paint_lime", "explosive_paint_magenta", "explosive_paint_orange", "explosive_paint_pink", "explosive_paint_purple", "explosive_paint_quick_black", "explosive_paint_quick_blue", "explosive_paint_quick_brown", "explosive_paint_quick_cyan", "explosive_paint_quick_gray", "explosive_paint_quick_green", "explosive_paint_quick_light_blue", "explosive_paint_quick_light_gray", "explosive_paint_quick_lime", "explosive_paint_quick_magenta", "explosive_paint_quick_orange", "explosive_paint_quick_pink", "explosive_paint_quick_purple", "explosive_paint_quick_red", "explosive_paint_quick_white", "explosive_paint_quick_yellow", "explosive_paint_red", "explosive_paint_seeking_black", "explosive_paint_seeking_blue", "explosive_paint_seeking_brown", "explosive_paint_seeking_cyan", "explosive_paint_seeking_gray", "explosive_paint_seeking_green", "explosive_paint_seeking_light_blue", "explosive_paint_seeking_light_gray", "explosive_paint_seeking_lime", "explosive_paint_seeking_magenta", "explosive_paint_seeking_orange", "explosive_paint_seeking_pink", "explosive_paint_seeking_purple", "explosive_paint_seeking_red", "explosive_paint_seeking_white", "explosive_paint_seeking_yellow", "explosive_paint_sticky_black", "explosive_paint_sticky_blue", "explosive_paint_sticky_brown", "explosive_paint_sticky_cyan", "explosive_paint_sticky_gray", "explosive_paint_sticky_green", "explosive_paint_sticky_light_blue", "explosive_paint_sticky_light_gray", "explosive_paint_sticky_lime", "explosive_paint_sticky_magenta", "explosive_paint_sticky_orange", "explosive_paint_sticky_pink", "explosive_paint_sticky_purple", "explosive_paint_sticky_red", "explosive_paint_sticky_white", "explosive_paint_sticky_yellow", "explosive_paint_white", "explosive_paint_yellow", "extractor_pipe", "fallen_pine_cone", "fatBrownMushroom", "fatRedMushroom", "fertiliser", "filter_pipe", "fireball", "firecracker", "firecracker_black", "firecracker_blue", "firecracker_brown", "firecracker_cyan", "firecracker_gray", "firecracker_green", "firecracker_light_blue", "firecracker_light_gray", "firecracker_lime", "firecracker_magenta", "firecracker_orange", "firecracker_pebble", "firecracker_pebble_black", "firecracker_pebble_blue", "firecracker_pebble_brown", "firecracker_pebble_cyan", "firecracker_pebble_gray", "firecracker_pebble_green", "firecracker_pebble_light_blue", "firecracker_pebble_light_gray", "firecracker_pebble_lime", "firecracker_pebble_magenta", "firecracker_pebble_orange", "firecracker_pebble_pink", "firecracker_pebble_purple", "firecracker_pebble_rainbow", "firecracker_pebble_red", "firecracker_pebble_white", "firecracker_pebble_yellow", "firecracker_pink", "firecracker_purple", "firecracker_rainbow", "firecracker_red", "firecracker_white", "firecracker_yellow", "fish_fillet", "fish_n_chips", "flashlight", "floor_creator", "fluid_pipe", "flywheel", "focus_lens", "football", "frag_grenade", "fried_rice", "frost_golem_spawn_orb", "frost_golem_spawner_block_icon", "frost_herring", "frost_rod", "frost_shard", "frost_skeleton_spawn_orb", "frost_skeleton_spawner_block_icon", "frost_wolf_eel", "frost_wraith_spawn_orb", "frost_wraith_spawner_block_icon", "frost_zombie_spawn_orb", "frost_zombie_spawner_block_icon", "frostpaint_notie", "frozen_grenadier", "fur", "fur_chestplate", "furnace", "geo_boots", "geo_bow", "geo_bow_charging_2", "geo_bow_charging_3", "geo_bow_charging_4", "geo_chestplate", "geo_club", "geo_crossbow", "geo_crossbow_charged", "geo_crossbow_charging_2", "geo_crossbow_charging_3", "geo_crossbow_charging_4", "geo_dagger", "geo_gauntlets", "geo_helmet", "geo_leggings", "geo_mace", "geo_shard", "geo_spear", "geo_staff", "geo_sword", "geo_whip", "giant_grouper", "giant_moray", "giant_stingray", "giant_trevally", "glacial_lanternfish", "glacial_silverfish", "glistering_melon_slice", "glistering_watermelon_slice", "glow_dust", "glowing_mushroom", "glowing_soup", "gold_antlers_icon", "gold_blade", "gold_boomerang", "gold_bow", "gold_bow_charging_2", "gold_bow_charging_3", "gold_bow_charging_4", "gold_carrot", "gold_club", "gold_coin", "gold_crop", "gold_crossbow", "gold_crossbow_charged", "gold_crossbow_charging_2", "gold_crossbow_charging_3", "gold_crossbow_charging_4", "gold_dagger", "gold_enchanting_table", "gold_fragment", "gold_goofy_golem_spawn_orb", "gold_goofy_golem_spawner_block_icon", "gold_grit", "gold_guard", "gold_guardian_spawn_orb", "gold_guardian_spawner_block_icon", "gold_handle", "gold_ingot", "gold_key", "gold_mace", "gold_plate", "gold_spear", "gold_trophy", "gold_watermelon_stag_spawn_orb", "gold_watermelon_stag_spawner_block_icon", "gold_whip", "golden_axe", "golden_boots", "golden_chestplate", "golden_gauntlets", "golden_helmet", "golden_hoe", "golden_leggings", "golden_lucky_clover", "golden_mahseer", "golden_pickaxe", "golden_shovel", "golden_sword", "goldheart_engine", "golem_eye", "golem_pickaxe", "gorilla_spawn_orb", "gorilla_spawner_block_icon", "graphite", "grass_snapper", "gray_balloon", "gray_bed", "gray_heavy_paintball_gun", "gray_kart", "gray_paint_bow", "gray_paint_bow_charging_2", "gray_paint_bow_charging_3", "gray_paint_bow_charging_4", "gray_paintball", "gray_paintball_gun", "gray_popup_tower", "gray_strongbed", "green_balloon", "green_bed", "green_directional_arrow", "green_heavy_paintball_gun", "green_kart", "green_paint_bow", "green_paint_bow_charging_2", "green_paint_bow_charging_3", "green_paint_bow_charging_4", "green_paintball", "green_paintball_gun", "green_popup_tower", "green_strongbed", "greenfin_loach", "grenade_launcher", "grey_directional_arrow", "hang_glider", "hang_glider_diamond", "hang_glider_gold", "hang_glider_iron", "haste_arrow", "haste_potion", "hatchetfish", "heal_arrow", "heal_potion", "heat_exchanger", "heat_resistance_arrow", "heat_resistance_potion", "heatwarp_flounder", "homing_beacon", "horse_painting", "horse_spawn_orb", "horse_spawner_block_icon", "hovercraft", "ice_bridge", "ice_spined_notothenia", "iceball", "iceshelf_skate", "icy_sculpin", "inactive_radar", "instant_damage_arrow", "instant_damage_potion", "invisibility_arrow", "invisibility_potion", "iron_axe", "iron_blade", "iron_boomerang", "iron_boots", "iron_bow", "iron_bow_charging_2", "iron_bow_charging_3", "iron_bow_charging_4", "iron_chestplate", "iron_club", "iron_crossbow", "iron_crossbow_charged", "iron_crossbow_charging_2", "iron_crossbow_charging_3", "iron_crossbow_charging_4", "iron_dagger", "iron_enchanting_table", "iron_fragment", "iron_gauntlets", "iron_goofy_golem_spawn_orb", "iron_goofy_golem_spawner_block_icon", "iron_grit", "iron_guard", "iron_guardian_spawn_orb", "iron_guardian_spawner_block_icon", "iron_hammer", "iron_handle", "iron_helmet", "iron_hoe", "iron_ingot", "iron_key", "iron_ladder", "iron_leggings", "iron_mace", "iron_pickaxe", "iron_plate", "iron_shovel", "iron_spear", "iron_sword", "iron_trophy", "iron_whip", "jetpack", "job_application", "john_beef", "jump_arrow", "jump_pad", "jump_pad_strong", "jump_pad_super", "jump_pad_weak", "jump_potion", "jungle_door", "jungle_fence", "jungle_fence_gate", "jungle_item_pedestal", "jungle_rod", "jungle_sapling", "jungle_spinefish", "jungle_tall_grass_bottom", "jungle_tall_grass_top", "jungle_trapdoor", "kingly_amethite_boots", "kingly_amethite_chestplate", "kingly_amethite_gauntlets", "kingly_amethite_helmet", "kingly_amethite_leggings", "kingly_diamond_boots", "kingly_diamond_chestplate", "kingly_diamond_gauntlets", "kingly_diamond_helmet", "kingly_diamond_leggings", "knight_heart", "knight_sword", "knockback_arrow", "knockback_potion", "ladder_aspen", "ladder_cedar", "ladder_cherry", "ladder_jungle", "ladder_mango", "ladder_maple", "ladder_palm", "ladder_pear", "ladder_pine", "ladder_plum", "ladder_spectral", "landing_pad", "lantern", "lava_bucket", "lavaflow_trout", "lavawake_slopefish", "leaf_bed", "leather", "lettuce", "lettuce_plant_stage0", "lettuce_plant_stage1", "lettuce_plant_stage2", "light_blue_balloon", "light_blue_bed", "light_blue_car", "light_blue_directional_arrow", "light_blue_heavy_paintball_gun", "light_blue_kart", "light_blue_paint_bow", "light_blue_paint_bow_charging_2", "light_blue_paint_bow_charging_3", "light_blue_paint_bow_charging_4", "light_blue_paintball", "light_blue_paintball_gun", "light_blue_popup_tower", "light_blue_strongbed", "light_gray_balloon", "light_gray_bed", "light_gray_heavy_paintball_gun", "light_gray_kart", "light_gray_paint_bow", "light_gray_paint_bow_charging_2", "light_gray_paint_bow_charging_3", "light_gray_paint_bow_charging_4", "light_gray_paintball", "light_gray_paintball_gun", "light_gray_popup_tower", "light_gray_strongbed", "light_grey_directional_arrow", "lily_of_the_valley", "lily_pad", "lime_balloon", "lime_bed", "lime_directional_arrow", "lime_heavy_paintball_gun", "lime_kart", "lime_paint_bow", "lime_paint_bow_charging_2", "lime_paint_bow_charging_3", "lime_paint_bow_charging_4", "lime_paintball", "lime_paintball_gun", "lime_popup_tower", "lime_strongbed", "logic_board", "lucky_armour_upgrade", "lucky_bomb", "lucky_clover", "lucky_rod", "lucky_sword_upgrade", "lucky_tools_upgrade", "lunite", "machine_hull", "machine_parts", "magenta_balloon", "magenta_bed", "magenta_directional_arrow", "magenta_heavy_paintball_gun", "magenta_kart", "magenta_paint_bow", "magenta_paint_bow_charging_2", "magenta_paint_bow_charging_3", "magenta_paint_bow_charging_4", "magenta_paintball", "magenta_paintball_gun", "magenta_popup_tower", "magenta_strongbed", "magma_golem_spawn_orb", "magma_golem_spawner_block_icon", "magma_sardinella", "magma_trout", "magmasteel", "magmasteel_axe", "magmasteel_blade", "magmasteel_boomerang", "magmasteel_boots", "magmasteel_bow", "magmasteel_bow_charging_2", "magmasteel_bow_charging_3", "magmasteel_bow_charging_4", "magmasteel_chestplate", "magmasteel_club", "magmasteel_crossbow", "magmasteel_crossbow_charged", "magmasteel_crossbow_charging_2", "magmasteel_crossbow_charging_3", "magmasteel_crossbow_charging_4", "magmasteel_dagger", "magmasteel_fragment", "magmasteel_gauntlets", "magmasteel_guard", "magmasteel_handle", "magmasteel_helmet", "magmasteel_hoe", "magmasteel_leggings", "magmasteel_mace", "magmasteel_pickaxe", "magmasteel_shovel", "magmasteel_spear", "magmasteel_sword", "magmasteel_whip", "magmaward_fuel", "mangler_catfish", "mango", "mango_door", "mango_fence", "mango_fence_gate", "mango_item_pedestal", "mango_sapling", "mango_trapdoor", "mangrove_herring", "maple_door", "maple_fence", "maple_fence_gate", "maple_planks_bridge", "maple_sapling", "maple_trapdoor", "marbled_moray_cod", "master_rod", "meaty_bone", "medkit", "melon_seeds", "melon_slice", "merger_pipe", "messy_stone_bridge", "military_boots", "military_chestplate", "military_gauntlets", "military_helmet", "military_leggings", "milk_arrow", "milk_potion", "mining_grenade", "mining_helmet", "mining_yield_arrow", "mining_yield_potion", "mireback_carp", "mob_cage", "mob_cage_filled", "mob_catcher", "molten_cog", "molten_lotella_cod", "molten_magma_rod", "moonfish", "moonlit_boomerang_fish", "moonstone", "moonstone_axe", "moonstone_blade", "moonstone_boomerang", "moonstone_club", "moonstone_dagger", "moonstone_dust", "moonstone_fragment", "moonstone_goofy_golem_spawn_orb", "moonstone_goofy_golem_spawner_block_icon", "moonstone_guard", "moonstone_guardian_spawn_orb", "moonstone_guardian_spawner_block_icon", "moonstone_handle", "moonstone_mace", "moonstone_orb", "moonstone_pickaxe", "moonstone_pupfish", "moonstone_remote", "moonstone_remote_explosive", "moonstone_spear", "moonstone_sword", "moonstone_trophy", "moonstone_whip", "mossback_arapaima", "motor", "mudbelly_tilapia", "mudline_perch", "murk_stingray", "murkborne_ray", "mushroom_soup", "mythic_rod", "name_tag", "needlefish", "net", "night_vision_soup", "nomai_moray", "northern_wolffish", "noticeboard", "noticeboard_standing", "noticeboard_standing_bottom", "noticeboard_standing_bottom_left", "noticeboard_standing_bottom_right", "noticeboard_standing_left", "noticeboard_standing_leg", "noticeboard_standing_right", "noticeboard_standing_top", "noticeboard_standing_top_left", "noticeboard_standing_top_right", "noticeboard_wall", "noticeboard_wall_bottom", "noticeboard_wall_bottom_left", "noticeboard_wall_bottom_right", "noticeboard_wall_left", "noticeboard_wall_right", "noticeboard_wall_top", "noticeboard_wall_top_left", "noticeboard_wall_top_right", "nova_blade", "nova_boots", "nova_chestplate", "nova_gauntlets", "nova_helmet", "nova_jetpack", "nova_leggings", "nova_matter", "nova_multitool", "nova_trophy", "nova_upgrade", "nova_wrench", "oak_boat", "oarfish", "oats", "obsidian_boat", "obsidian_rod", "off_roader", "omelette", "onion", "orange_balloon", "orange_bed", "orange_directional_arrow", "orange_heavy_paintball_gun", "orange_kart", "orange_paint_bow", "orange_paint_bow_charging_2", "orange_paint_bow_charging_3", "orange_paint_bow_charging_4", "orange_paintball", "orange_paintball_gun", "orange_popup_tower", "orange_strongbed", "orange_tulip", "ore_lens", "oxeye_daisy", "paleice_rockcod", "palm_door", "palm_fence", "palm_fence_gate", "palm_item_pedestal", "palm_sapling", "palm_trapdoor", "parsnip_plant_stage0", "parsnip_plant_stage1", "parsnip_plant_stage2", "pear", "pear_door", "pear_fence", "pear_fence_gate", "pear_item_pedestal", "pear_sapling", "pear_trapdoor", "pearlescent_moonfish", "pebble", "permafrost_halibut", "pig_painting", "pig_spawn_orb", "pig_spawner_block_icon", "pine_door", "pine_fence", "pine_fence_gate", "pine_fern", "pine_grass", "pine_item_pedestal", "pine_sapling", "pine_trapdoor", "pink_balloon", "pink_bed", "pink_directional_arrow", "pink_heavy_paintball_gun", "pink_kart", "pink_paint_bow", "pink_paint_bow_charging_2", "pink_paint_bow_charging_3", "pink_paint_bow_charging_4", "pink_paintball", "pink_paintball_gun", "pink_popup_tower", "pink_strongbed", "pink_tulip", "pipe", "pithead", "plum", "plum_door", "plum_fence", "plum_fence_gate", "plum_item_pedestal", "plum_sapling", "plum_trapdoor", "plutonium_pellet", "pocket_terminal", "poison", "poison_arrow", "polarflash_electron", "poop", "poppy", "porridge", "potato_seeds", "potion_table", "power_coupler", "pull_charm", "pumpkin_pie", "pumpkin_seeds", "purple_balloon", "purple_bed", "purple_directional_arrow", "purple_heavy_paintball_gun", "purple_kart", "purple_paint_bow", "purple_paint_bow_charging_2", "purple_paint_bow_charging_3", "purple_paint_bow_charging_4", "purple_paintball", "purple_paintball_gun", "purple_popup_tower", "purple_strongbed", "pyroclast_eel", "pyroscale_grouper", "radiant_spark", "rainbow_guppy", "raw_beef", "raw_copper", "raw_gold", "raw_iron", "raw_mutton", "raw_porkchop", "raw_potato", "raw_uranium", "raw_venison", "raw_voltite", "reactor_blueprint", "recall_beacon", "red_balloon", "red_bed", "red_cabbage", "red_cabbage_stage0", "red_cabbage_stage1", "red_cabbage_stage2", "red_directional_arrow", "red_heavy_paintball_gun", "red_kart", "red_mushroom", "red_paint_bow", "red_paint_bow_charging_2", "red_paint_bow_charging_3", "red_paint_bow_charging_4", "red_paintball", "red_paintball_gun", "red_popup_tower", "red_pyreside", "red_snapper", "red_strongbed", "red_tulip", "reedglass_minnow", "reef_sardine", "regen_arrow", "regen_potion", "reinforced_ball", "reinforced_pebble", "relay_coil", "rice", "rimesnouted_lancetfish", "roast_dinner", "rocket", "root_flounder", "root_perch", "rotslab_eel", "rotten_brain", "rotten_flesh", "rpg", "rubellite", "rubellite_axe", "rubellite_boomerang", "rubellite_boots", "rubellite_bow", "rubellite_bow_charging_2", "rubellite_bow_charging_3", "rubellite_bow_charging_4", "rubellite_chestplate", "rubellite_club", "rubellite_crossbow", "rubellite_crossbow_charged", "rubellite_crossbow_charging_2", "rubellite_crossbow_charging_3", "rubellite_crossbow_charging_4", "rubellite_dagger", "rubellite_fragment", "rubellite_gauntlets", "rubellite_helmet", "rubellite_hoe", "rubellite_leggings", "rubellite_mace", "rubellite_pickaxe", "rubellite_shovel", "rubellite_spear", "rubellite_sword", "rubellite_whip", "rust_scad", "rusty_rod", "saddle", "salad", "salvaging_table", "sandbelly_piranha", "sanguine_blade", "sanguine_boots", "sanguine_bow", "sanguine_bow_charging_2", "sanguine_bow_charging_3", "sanguine_bow_charging_4", "sanguine_chestplate", "sanguine_club", "sanguine_crossbow", "sanguine_crossbow_charged", "sanguine_crossbow_charging_2", "sanguine_crossbow_charging_3", "sanguine_crossbow_charging_4", "sanguine_dagger", "sanguine_gauntlets", "sanguine_guard", "sanguine_handle", "sanguine_helmet", "sanguine_leggings", "sanguine_mace", "sanguine_shard", "sanguine_spear", "sanguine_staff", "sanguine_sword", "sanguine_whip", "scorched_sunfish", "scored_dace", "seahorse", "serpentite", "serpentite_axe", "serpentite_boomerang", "serpentite_boots", "serpentite_bow", "serpentite_bow_charging_2", "serpentite_bow_charging_3", "serpentite_bow_charging_4", "serpentite_chestplate", "serpentite_club", "serpentite_crossbow", "serpentite_crossbow_charged", "serpentite_crossbow_charging_2", "serpentite_crossbow_charging_3", "serpentite_crossbow_charging_4", "serpentite_dagger", "serpentite_fragment", "serpentite_gauntlets", "serpentite_helmet", "serpentite_hoe", "serpentite_leggings", "serpentite_mace", "serpentite_pickaxe", "serpentite_shovel", "serpentite_spear", "serpentite_sword", "serpentite_whip", "shadeback_ray", "shadow_rose", "shears", "sheep_painting", "sheep_spawn_orb", "sheep_spawner_block_icon", "sheeps_milk", "shield_arrow", "shield_potion", "showcase", "siege_core", "silver_dragonfish", "sky_pack", "slime_spawn_orb", "slime_spawner_block_icon", "slime_trail", "slowness_arrow", "slowness_potion", "small_cactus", "small_pod_black_icon", "small_pod_blue_icon", "small_pod_brown_icon", "small_pod_cyan_icon", "small_pod_gray_icon", "small_pod_green_icon", "small_pod_light_blue_icon", "small_pod_light_gray_icon", "small_pod_lime_icon", "small_pod_magenta_icon", "small_pod_orange_icon", "small_pod_pink_icon", "small_pod_purple_icon", "small_pod_red_icon", "small_pod_white_icon", "small_pod_yellow_icon", "smoke_grenade", "snakehead", "snow_haddock", "snowball", "snowdash", "solar_panel", "spectral_boots", "spectral_bow", "spectral_bow_charging_2", "spectral_bow_charging_3", "spectral_bow_charging_4", "spectral_chestplate", "spectral_club", "spectral_crossbow", "spectral_crossbow_charged", "spectral_crossbow_charging_2", "spectral_crossbow_charging_3", "spectral_crossbow_charging_4", "spectral_dagger", "spectral_door", "spectral_fence", "spectral_fence_gate", "spectral_gauntlets", "spectral_grass", "spectral_helmet", "spectral_item_pedestal", "spectral_leggings", "spectral_mace", "spectral_sapling", "spectral_shard", "spectral_spear", "spectral_staff", "spectral_sword", "spectral_trapdoor", "spectral_whip", "speed_arrow", "speed_potion", "speed_rod", "speedboat", "spent_pellet", "spiked_boots", "spikes_diamond", "spikes_gold", "spikes_iron", "spikes_kill", "spikes_stone", "spikes_wood", "spined_stickleback", "spirit_bear_spawn_orb", "spirit_bear_spawner_block_icon", "spirit_golem_spawn_orb", "spirit_golem_spawner_block_icon", "spirit_gorilla_spawn_orb", "spirit_gorilla_spawner_block_icon", "spirit_saddle", "spirit_stag_spawn_orb", "spirit_stag_spawner_block_icon", "spirit_wolf_spawn_orb", "spirit_wolf_spawner_block_icon", "splash_aura_xp_potion", "splash_brain_rot_potion", "splash_defense_potion", "splash_double_jump_potion", "splash_haste_potion", "splash_heal_potion", "splash_heat_resistance_potion", "splash_instant_damage_potion", "splash_invisibility_potion", "splash_jump_potion", "splash_knockback_potion", "splash_milk_potion", "splash_mining_yield_potion", "splash_poison", "splash_regen_potion", "splash_shield_potion", "splash_slowness_potion", "splash_speed_potion", "splash_strength_potion", "splash_weakness_potion", "splash_x_ray_vision_potion", "splitter_pipe", "stag_spawn_orb", "stag_spawner_block_icon", "stalker_spawn_orb", "stalker_spawner_block_icon", "star_alloy", "starbore_drill", "steak", "steel_bar", "stick", "still_lava_bucket", "still_water_bucket", "stone_axe", "stone_blade", "stone_boomerang", "stone_bow", "stone_bow_charging_2", "stone_bow_charging_3", "stone_bow_charging_4", "stone_club", "stone_crossbow", "stone_crossbow_charged", "stone_crossbow_charging_2", "stone_crossbow_charging_3", "stone_crossbow_charging_4", "stone_dagger", "stone_enchanting_table", "stone_grouper", "stone_guard", "stone_handle", "stone_hoe", "stone_key", "stone_mace", "stone_pickaxe", "stone_shovel", "stone_spear", "stone_sword", "stone_trophy", "stone_whip", "strawberry_bush_stage0", "strawberry_bush_stage1", "strawberry_bush_stage2", "strength_arrow", "strength_potion", "strongfish_green", "strongfish_moon", "strongfish_red", "stuffed_pepper", "sturdy_rod", "sugar_cane_plant_stage0", "sugar_cane_plant_stage1", "sugar_cane_plant_stage2", "sugar_cane_plant_stage2_top", "sumpback_carp", "sunset_minnow", "super_rpg", "sushi", "swap_orb", "tall_grass_bottom", "tall_grass_top", "tallgrass", "tangle_resistant_rod", "tarpon", "teleport_heart", "teleportation_potion", "threadfin_bream", "tiki_terror_spawn_orb", "tiki_terror_spawner_block_icon", "timed_spike_bomb", "timed_spike_bomb_charging_2", "timed_spike_bomb_charging_3", "timed_spike_bomb_charging_4", "tomato", "tomato_plant_stage0", "tomato_plant_stage1", "tomato_plant_stage2", "tomato_plant_stage2_top", "torch", "torch_black", "torch_blue", "torch_brown", "torch_cyan", "torch_gray", "torch_green", "torch_light_blue", "torch_light_gray", "torch_lime", "torch_magenta", "torch_orange", "torch_pink", "torch_purple", "torch_red", "torch_white", "torch_yellow", "toxin_ball", "tri_pointed_needlefish", "truffle", "truffle_oil", "unlucky_bomb", "updraft", "uranium_grit", "uranium_pellet", "veg_soup", "vein_breaker", "vending_machine", "vine_coloured", "void_net", "volcanic_catfish", "volcanic_semperi", "voltite_cell", "voltite_dust", "voltplate_boots", "voltplate_chestplate", "voltplate_gauntlets", "voltplate_helmet", "voltplate_leggings", "water_bottle", "water_bucket", "watermelon_seeds", "watermelon_slice", "weakness_arrow", "weakness_potion", "wheat", "wheat_seeds", "wheatfish", "wheel", "white_balloon", "white_bed", "white_directional_arrow", "white_heavy_paintball_gun", "white_kart", "white_paint_bow", "white_paint_bow_charging_2", "white_paint_bow_charging_3", "white_paint_bow_charging_4", "white_paintball", "white_paintball_gun", "white_popup_tower", "white_strongbed", "white_tulip", "wildcat_painting", "wildcat_spawn_orb", "wildcat_spawner_block_icon", "wire", "wolf_painting", "wolf_spawn_orb", "wolf_spawner_block_icon", "wood_blade", "wood_boomerang", "wood_boots", "wood_bow", "wood_bow_charging_2", "wood_bow_charging_3", "wood_bow_charging_4", "wood_chestplate", "wood_club", "wood_crossbow", "wood_crossbow_charged", "wood_crossbow_charging_2", "wood_crossbow_charging_3", "wood_crossbow_charging_4", "wood_dagger", "wood_enchanting_table", "wood_gauntlets", "wood_guard", "wood_handle", "wood_helmet", "wood_leggings", "wood_mace", "wood_spear", "wood_trophy", "wood_whip", "wooden_axe", "wooden_hoe", "wooden_key", "wooden_pickaxe", "wooden_shovel", "wooden_sword", "workbench", "worldbuilder_wand", "wrench", "x_ray_vision_arrow", "x_ray_vision_potion", "yellow_balloon", "yellow_bed", "yellow_directional_arrow", "yellow_heavy_paintball_gun", "yellow_kart", "yellow_paint_bow", "yellow_paint_bow_charging_2", "yellow_paint_bow_charging_3", "yellow_paint_bow_charging_4", "yellow_paintball", "yellow_paintball_gun", "yellow_popup_tower", "yellow_strongbed", "yoghurt_pot"],
-      sJ = [149, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 8, 8, 8, 1, 1, 1, 1, 1, 13, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 17, 65, 6, 8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 42, 1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 259, 1, 1, 1, 1, 7, 8, 8, 8, 16, 1, 1, 1, 1, 1, 6, 6, 15, 24, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 37, 7, 3, 1, 1, 5, 1, 123, 8, 8, 8, 9, 1, 1, 1, 4, 1, 1, 1, 1, 1, 2, 33, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 7, 109, 1, 1, 1, 1, 1, 1, 1, 1, 1, 8, 3, 6, 8, 8, 8, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 8, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 226, 1, 1, 1, 1, 1, 1, 1, 8, 1, 1, 6, 8, 8, 8, 9, 1, 1, 1, 3, 6, 1, 1, 1, 8, 1, 19, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 7, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1, 11, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 21, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 18, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 17, 1, 1, 1, 1, 24, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 18, 20, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 13, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 1, 1, 1, 20, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3629, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 6, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 265, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 153, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 11, 1, 1, 1, 32, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 28, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
-      nJ = [1381, 1538, 439, 1200, 1257, 1184, 1617, 1137, 1139, 163, 406, 26, 103, 930, 1364, 663, 663, 663, 663, 1656, 1656, 1656, 1656, 1012, 1012, 1017, 69, 1016, 862, 1192, 1169, 333, 886, 886, 886, 886, 1583, 1583, 1583, 1583, 838, 838, 838, 838, 62, 1601, 1600, 439, 1200, 1257, 1184, 1617, 1137, 1139, 163, 406, 26, 103, 930, 1364, 1605, 1605, 1605, 1605, 1605, 1605, 1605, 1605, 1125, 1125, 1125, 1125, 1125, 1125, 1125, 1125, 956, 956, 956, 956, 956, 956, 956, 956, 904, 904, 904, 904, 904, 904, 904, 904, 1662, 1662, 1662, 1662, 1662, 1662, 1662, 1662, 933, 933, 933, 933, 933, 933, 933, 933, 1172, 1172, 1172, 1172, 1172, 1172, 1172, 1172, 752, 752, 752, 752, 752, 752, 752, 752, 918, 918, 918, 918, 918, 918, 918, 918, 427, 427, 427, 427, 427, 427, 427, 427, 1209, 1209, 1209, 1209, 1209, 1209, 1209, 1209, 159, 159, 159, 159, 159, 159, 159, 159, 197, 197, 197, 197, 197, 197, 197, 197, 764, 764, 764, 764, 764, 764, 764, 764, 1238, 1238, 1238, 1238, 1238, 1238, 1238, 1238, 140, 140, 140, 140, 140, 140, 140, 140, 1145, 1163, 1163, 1188, 1188, 329, 329, 65, 65, 857, 857, 1141, 1141, 1170, 1193, 334, 70, 866, 1146, 1583, 1583, 1583, 1583, 1381, 1151, 1151, 1156, 1155, 175, 175, 175, 175, 1080, 370, 1596, 1207, 1022, 1203, 1203, 1203, 1203, 889, 889, 889, 889, 890, 890, 890, 890, 882, 882, 882, 882, 881, 881, 881, 881, 884, 884, 884, 884, 887, 887, 887, 887, 888, 888, 888, 888, 216, 217, 218, 219, 220, 223, 221, 222, 224, 225, 226, 227, 228, 229, 230, 231, 1265, 414, 1246, 201, 408, 1536, 1537, 340, 340, 345, 344, 883, 883, 883, 883, 1444, 1443, 1441, 1440, 1439, 1442, 404, 558, 557, 556, 555, 554, 553, 552, 551, 550, 549, 548, 547, 546, 545, 544, 543, 575, 574, 573, 572, 571, 570, 569, 568, 567, 566, 565, 564, 563, 562, 561, 560, 591, 590, 589, 588, 587, 586, 585, 584, 583, 582, 581, 580, 579, 578, 577, 576, 1616, 1616, 1616, 1616, 1616, 1616, 1616, 1616, 1136, 1136, 1136, 1136, 1136, 1136, 1136, 1136, 967, 967, 967, 967, 967, 967, 967, 967, 916, 916, 916, 916, 916, 916, 916, 916, 1673, 1673, 1673, 1673, 1673, 1673, 1673, 1673, 944, 944, 944, 944, 944, 944, 944, 944, 1183, 1183, 1183, 1183, 1183, 1183, 1183, 1183, 762, 762, 762, 762, 762, 762, 762, 762, 928, 928, 928, 928, 928, 928, 928, 928, 438, 438, 438, 438, 438, 438, 438, 438, 1220, 1220, 1220, 1220, 1220, 1220, 1220, 1220, 171, 171, 171, 171, 171, 171, 171, 171, 209, 209, 209, 209, 209, 209, 209, 209, 775, 775, 775, 775, 775, 775, 775, 775, 1256, 1256, 1256, 1256, 1256, 1256, 1256, 1256, 152, 152, 152, 152, 152, 152, 152, 152, 1546, 1546, 596, 597, 348, 348, 1162, 411, 1368, 328, 515, 511, 528, 648, 658, 653, 506, 1421, 1417, 1417, 1431, 1426, 891, 891, 891, 891, 1640, 1640, 1640, 1640, 1504, 1504, 1504, 1504, 823, 823, 823, 823, 714, 714, 714, 714, 479, 479, 479, 479, 1167, 1166, 595, 1624, 133, 452, 1480, 178, 178, 178, 178, 697, 697, 697, 697, 730, 1306, 1306, 1306, 1306, 897, 897, 897, 897, 897, 897, 897, 897, 864, 865, 234, 1005, 1005, 1010, 1009, 885, 885, 885, 885, 108, 440, 441, 748, 1620, 504, 969, 795, 1551, 1552, 1553, 1554, 233, 233, 233, 1202, 1202, 1202, 1517, 1518, 1519, 1527, 1528, 1529, 1530, 900, 901, 902, 373, 374, 375, 324, 325, 326, 1147, 1148, 1149, 172, 173, 174, 1240, 1241, 1242, 136, 136, 136, 102, 233, 1202, 136, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 1449, 1456, 1447, 1454, 1451, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 513, 23, 23, 23, 23, 802, 802, 802, 802, 23, 23, 23, 23, 728, 728, 728, 728, 1391, 1391, 1391, 1389, 1389, 1389, 1395, 1395, 1395, 656, 508, 1396, 1396, 1396, 1392, 1392, 1392, 1388, 1388, 1388, 1397, 1397, 1397, 1390, 1390, 1390, 1393, 1393, 1393, 1386, 1386, 1386, 1385, 1385, 1385, 1394, 1394, 1394, 1383, 1383, 1383, 1384, 1384, 1384, 1387, 1387, 1387, 1382, 1382, 1382, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 1648, 1648, 1648, 1648, 1515, 1515, 1515, 1515, 846, 846, 846, 846, 497, 497, 497, 497, 1068, 1068, 1068, 1068, 1606, 1606, 1606, 1606, 1126, 1126, 1126, 1126, 957, 957, 957, 957, 906, 906, 906, 906, 1663, 1663, 1663, 1663, 934, 934, 934, 934, 1173, 1173, 1173, 1173, 778, 778, 778, 778, 929, 929, 929, 929, 428, 428, 428, 428, 1210, 1210, 1210, 1210, 160, 160, 160, 160, 198, 198, 198, 198, 765, 765, 765, 765, 1243, 1243, 1243, 1243, 141, 141, 141, 141, 137, 1582, 1582, 1582, 1582, 849, 850, 0, 1603, 1555, 1555, 1555, 1555, 1555, 1555, 1571, 1571, 1571, 1571, 1571, 1571, 1570, 1570, 1570, 1570, 1570, 1570, 1569, 1569, 1569, 1569, 1569, 1569, 1568, 1568, 1568, 1568, 1568, 1568, 1567, 1567, 1567, 1567, 1567, 1567, 1566, 1566, 1566, 1566, 1566, 1566, 1565, 1565, 1565, 1565, 1565, 1565, 1564, 1564, 1564, 1564, 1564, 1564, 1563, 1563, 1563, 1563, 1563, 1563, 1562, 1562, 1562, 1562, 1562, 1562, 1561, 1561, 1561, 1561, 1561, 1561, 1560, 1560, 1560, 1560, 1560, 1560, 1559, 1559, 1559, 1559, 1559, 1559, 1558, 1558, 1558, 1558, 1558, 1558, 1557, 1557, 1557, 1557, 1557, 1557, 1556, 1556, 1556, 1556, 1556, 1556, 892, 855, 852, 853, 854, 644, 695, 695, 695, 695, 695, 695, 418, 418, 418, 418, 418, 418, 1378, 1378, 1378, 1378, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 100, 100, 100, 100, 1268, 1268, 1268, 1268, 1268, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 1478, 1403, 1403, 1403, 1403, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 599, 599, 599, 599, 599, 599, 1024, 1024, 1024, 1024, 1024, 1024, 1482, 101, 101, 101, 101, 416, 1377, 1378, 1378, 1378, 1378, 831, 721, 486, 1058, 446, 893, 893, 893, 893, 893, 931, 931, 931, 931, 214, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 1085, 1085, 1085, 1085, 1092, 1092, 1092, 1092, 1086, 1086, 1086, 1086, 1089, 1089, 1089, 1089, 1091, 1091, 1091, 1091, 1093, 1093, 1093, 1093, 1094, 1094, 1094, 1094, 1087, 1087, 1087, 1087, 1088, 1088, 1088, 1088, 1090, 1090, 1090, 1090, 1095, 1095, 1095, 1095, 1101, 1101, 1101, 1101, 1096, 1096, 1096, 1096, 1099, 1099, 1099, 1099, 1100, 1100, 1100, 1100, 1102, 1102, 1102, 1102, 1103, 1103, 1103, 1103, 1097, 1097, 1097, 1097, 1098, 1098, 1098, 1098, 1545, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 827, 717, 483, 1055, 1372, 1168, 1191, 332, 68, 860, 1144, 1154, 343, 1423, 1008, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 1113, 1113, 1113, 1113, 1653, 1511, 841, 741, 493, 1062, 746, 1650, 1490, 807, 732, 463, 1047, 61, 1654, 1512, 843, 742, 494, 1655, 1514, 845, 743, 496, 878, 1651, 1508, 835, 737, 489, 639, 1034, 1644, 834, 736, 488, 1632, 815, 734, 471, 662, 1645, 839, 738, 491, 1627, 810, 733, 466, 1438, 1641, 825, 735, 481, 1029, 1027, 1028, 1030, 1026, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1365, 63, 1487, 368, 1228, 836, 824, 1227, 723, 715, 462, 480, 1046, 952, 1053, 185, 186, 187, 188, 189, 1076, 696, 1081, 407, 707, 210, 1595, 894, 1116, 1116, 1119, 1119, 1436, 1436, 779, 779, 782, 782, 781, 781, 780, 780, 796, 796, 1665, 1608, 1245, 1212, 1175, 1128, 959, 936, 920, 908, 767, 754, 430, 200, 162, 144, 1665, 1608, 1245, 1212, 1175, 1128, 959, 936, 920, 908, 767, 754, 430, 200, 162, 144, 1121, 1121, 1121, 1121, 1121, 1121, 58, 1121, 1121, 1121, 1121, 58, 905, 905, 1401, 1401, 1158, 1263, 60, 105, 1262, 645, 1033, 1398, 1061, 600, 184, 1274, 1274, 1533, 777, 799, 1, 2, 1158, 1628, 1629, 1630, 1631, 1493, 1494, 1495, 1496, 811, 812, 813, 814, 700, 701, 702, 703, 467, 468, 469, 470, 1634, 1636, 1637, 1638, 1498, 1500, 1501, 1502, 817, 819, 820, 821, 708, 710, 711, 712, 473, 475, 476, 477, 1635, 1499, 818, 709, 474, 60, 380, 384, 385, 386, 387, 388, 389, 390, 391, 381, 382, 383, 350, 193, 190, 56, 1187, 371, 413, 1150, 339, 107, 1597, 693, 1023, 692, 1206, 403, 405, 347, 1004, 232, 704, 1231, 104, 135, 1230, 394, 1225, 1485, 1229, 393, 1233, 395, 1273, 1272, 177, 179, 898, 1304, 1452, 661, 745, 877, 1541, 651, 1041, 349, 1373, 642, 1223, 195, 109, 1078, 181, 526, 1594, 1380, 1380, 1473, 1473, 1379, 1196, 1196, 1470, 1470, 1197, 1599, 1599, 1476, 1476, 1598, 804, 804, 1464, 1464, 803, 1032, 1468, 1031, 1434, 1434, 1474, 1474, 1433, 454, 454, 1459, 1459, 453, 1521, 1521, 1475, 1475, 1520, 806, 1465, 805, 856, 856, 1466, 1466, 851, 880, 1467, 1467, 879, 1261, 1261, 1471, 1471, 1260, 787, 787, 1462, 1462, 786, 784, 784, 1461, 1461, 783, 1371, 1371, 1472, 1472, 1370, 502, 1460, 501, 790, 1463, 789, 1660, 1477, 1659, 1036, 1036, 1469, 1469, 1035, 192, 1458, 191, 336, 1542, 55, 3, 3, 11, 11, 13, 13, 18, 18, 12, 12, 12, 12, 8, 8, 4, 4, 7, 7, 17, 17, 19, 19, 6, 6, 15, 15, 9, 9, 16, 16, 5, 5, 14, 14, 10, 10, 706, 1577, 1402, 640, 1065, 1064, 797, 1015, 1025, 1661, 1604, 1237, 1208, 1171, 1124, 955, 932, 917, 903, 763, 751, 426, 196, 158, 139, 1661, 1604, 1237, 1208, 1171, 1124, 955, 932, 917, 903, 763, 751, 426, 196, 158, 139, 1672, 1615, 1253, 1219, 1182, 1135, 966, 943, 927, 915, 774, 761, 437, 208, 170, 151, 1671, 1614, 1252, 1218, 1181, 1134, 965, 942, 926, 914, 773, 760, 436, 207, 169, 150, 1670, 1613, 1251, 1217, 1180, 1133, 964, 941, 925, 913, 772, 759, 435, 206, 168, 149, 1664, 1607, 1244, 1211, 1174, 1127, 958, 935, 919, 907, 766, 753, 429, 199, 161, 142, 593, 592, 559, 542, 541, 540, 539, 538, 537, 536, 535, 534, 533, 532, 531, 530, 591, 590, 589, 588, 587, 586, 585, 584, 583, 582, 581, 580, 579, 578, 577, 576, 575, 574, 573, 572, 571, 570, 569, 568, 567, 566, 565, 564, 563, 562, 561, 560, 558, 557, 556, 555, 554, 553, 552, 551, 550, 549, 548, 547, 546, 545, 544, 543, 1666, 1667, 1668, 1669, 1609, 1610, 1611, 1612, 1247, 1248, 1249, 1250, 1213, 1214, 1215, 1216, 1176, 1177, 1178, 1179, 1129, 1130, 1131, 1132, 960, 961, 962, 963, 937, 938, 939, 940, 921, 922, 923, 924, 909, 910, 911, 912, 768, 769, 770, 771, 755, 756, 757, 758, 431, 432, 433, 434, 202, 203, 204, 205, 164, 165, 166, 167, 145, 146, 147, 148, 1161, 410, 1367, 794, 213, 826, 716, 482, 1054, 451, 1376, 1623, 1619, 1448, 1455, 1446, 1453, 1450, 132, 1479, 729, 747, 327, 514, 510, 647, 657, 652, 505, 503, 968, 512, 655, 507, 1481, 415, 830, 720, 485, 1057, 1544, 1040, 295, 241, 240, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 279, 276, 277, 278, 237, 236, 281, 282, 283, 284, 280, 285, 268, 269, 270, 271, 267, 272, 245, 246, 247, 248, 244, 249, 289, 290, 291, 292, 288, 293, 243, 297, 320, 323, 319, 321, 322, 314, 318, 315, 312, 313, 317, 316, 299, 302, 298, 301, 300, 235, 303, 274, 275, 238, 239, 238, 256, 257, 258, 259, 256, 256, 256, 256, 256, 256, 256, 254, 261, 264, 265, 266, 262, 252, 251, 251, 287, 255, 263, 263, 263, 263, 253, 305, 304, 306, 307, 242, 286, 273, 250, 294, 308, 309, 310, 311, 1546, 1547, 1548, 1549, 1572, 97, 98, 99, 99, 1457, 1457, 96, 601, 633, 636, 635, 634, 632, 631, 612, 611, 610, 609, 608, 607, 606, 605, 604, 603, 602, 613, 627, 630, 629, 628, 626, 625, 624, 623, 622, 621, 620, 619, 618, 617, 616, 615, 614, 1657, 1524, 1522, 1523, 1602, 1044, 176, 182, 1269, 20, 183, 130, 419, 442, 443, 522, 750, 863, 1003, 1070, 1307, 1363, 1072, 1037, 1271, 25, 1075, 521, 1117, 27, 106, 155, 156, 180, 211, 335, 369, 372, 517, 519, 686, 687, 688, 740, 776, 1011, 1045, 1063, 1073, 1074, 1079, 1082, 1157, 1224, 1255, 1258, 1259, 1270, 1302, 1335, 1399, 1445, 1505, 1531, 1532, 1540, 1543, 1573, 523, 59, 64, 129, 153, 131, 194, 351, 417, 449, 516, 524, 525, 529, 649, 654, 659, 660, 689, 690, 691, 791, 785, 798, 800, 801, 895, 896, 970, 971, 1018, 1042, 1083, 1140, 1159, 1186, 1198, 1221, 1222, 1254, 1266, 1333, 1334, 1374, 1400, 1585, 1586, 1303, 949, 1526, 861, 509, 420, 1539, 1435, 215, 447, 1019, 1120, 1043, 650, 143, 1077, 21, 22, 412, 338, 260, 637, 1020, 157, 1369, 1674, 1574, 1575, 1118, 1201, 445, 444, 1199, 598, 1021, 1647, 1513, 844, 727, 495, 1066, 1639, 1503, 822, 713, 478, 1051, 1626, 1492, 809, 699, 465, 1049, 1633, 1497, 816, 705, 472, 1050, 1646, 1510, 840, 725, 492, 1060, 1649, 1516, 847, 731, 498, 1069, 134, 346, 376, 520, 638, 646, 899, 1122, 1123, 1239, 1267, 1305, 1525, 1534, 1550, 1580, 181, 181, 181, 181, 181, 364, 365, 363, 366, 360, 362, 367, 361, 356, 357, 355, 358, 352, 354, 359, 353, 950, 946, 951, 948, 1584, 947, 1576, 1535, 739, 1274, 1274, 1274, 1274, 1274, 1489, 1488, 28, 44, 50, 29, 51, 53, 47, 46, 36, 48, 31, 45, 32, 33, 34, 35, 38, 40, 41, 42, 39, 52, 43, 30, 37, 49, 54, 972, 989, 997, 973, 998, 1e3, 994, 993, 981, 995, 976, 990, 977, 978, 979, 980, 983, 985, 986, 987, 984, 999, 988, 975, 982, 996, 1001, 1275, 1291, 1297, 1276, 1298, 1300, 1294, 1293, 1283, 1295, 1278, 1292, 1279, 1280, 1281, 1282, 1285, 1287, 1288, 1289, 1286, 1299, 1290, 1277, 1284, 1296, 1301, 1336, 1352, 1358, 1337, 1359, 1361, 1355, 1354, 1344, 1356, 1339, 1353, 1340, 1341, 1342, 1343, 1346, 1348, 1349, 1350, 1347, 1360, 1351, 1338, 1345, 1357, 1362, 424, 422, 423, 425, 421, 870, 868, 869, 871, 867, 875, 873, 874, 876, 872, 1328, 1331, 1310, 1311, 1312, 1313, 1316, 1318, 1319, 1320, 1317, 1329, 1321, 1315, 1327, 1332, 1330, 1325, 1314, 1322, 1326, 1309, 1427, 1430, 1405, 1406, 1407, 1408, 1411, 1413, 1414, 1415, 1412, 1428, 1416, 1410, 1425, 1432, 1429, 1422, 1409, 1420, 1424, 1404, 681, 684, 665, 666, 667, 668, 671, 673, 674, 675, 672, 682, 676, 670, 680, 685, 683, 678, 669, 677, 679, 664, 91, 94, 73, 74, 75, 76, 79, 81, 82, 83, 80, 92, 84, 78, 90, 95, 93, 88, 77, 85, 89, 72, 1652, 1509, 837, 724, 490, 1297, 744, 448, 527, 154, 500, 499, 1226, 396, 828, 718, 397, 337, 1236, 832, 842, 398, 1071, 954, 1264, 456, 457, 461, 455, 458, 459, 1486, 726, 945, 953, 1234, 1204, 1138, 792, 1205, 1581, 1588, 1587, 1375, 518, 1483, 1052, 379, 378, 1484, 399, 400, 401, 402, 402, 402, 402, 402, 402, 57, 1592, 1590, 1591, 1593, 1589, 1625, 1642, 1643, 1491, 1506, 1507, 808, 829, 833, 698, 719, 722, 464, 484, 487, 1048, 1056, 1059, 974, 991, 992, 1308, 1323, 1324, 71, 86, 87, 1067, 1002, 1232, 1578, 1579, 1194, 1437, 694, 138, 749, 392, 788, 643, 1111, 460, 1235, 1658, 24, 1114, 402, 402, 402, 402, 402, 848, 1109, 1108, 1106, 1107, 1110, 1105, 1104, 1038, 1039, 1039, 1039, 1039, 1039, 1112, 1195, 377, 1115],
-      WJ = 10114,
-      PJ = [0];
-    let xJ = null;
+    const fX = ["67", "67_projectile_base", "67_projectile_boosted", "AK-47", "AWP", "Block-19", "DMR", "Deagle", "Double-barreled", "FMR", "GPMG", "M16", "M1911", "MP40", "Mini Izu", "Minigun", "SKAR", "Striker-12", "TAR-21", "VSR", "abyss_carp", "acorn", "acorn_jelly", "active_radar", "advanced_coupler", "aether_minnow", "allium", "alpha_moon_strongfish", "amethite", "amethite_axe", "amethite_boomerang", "amethite_boots", "amethite_bow", "amethite_bow_charging_2", "amethite_bow_charging_3", "amethite_bow_charging_4", "amethite_chestplate", "amethite_club", "amethite_crossbow", "amethite_crossbow_charged", "amethite_crossbow_charging_2", "amethite_crossbow_charging_3", "amethite_crossbow_charging_4", "amethite_dagger", "amethite_fragment", "amethite_gauntlets", "amethite_helmet", "amethite_hoe", "amethite_leggings", "amethite_mace", "amethite_pickaxe", "amethite_shovel", "amethite_spear", "amethite_sword", "amethite_whip", "ammo", "apple", "arc_caster", "armored_car", "armoured_searobin", "arrow", "artisan_axe", "artisan_bench", "artisan_shears", "ash_lionfish", "aspen_door", "aspen_fence", "aspen_fence_gate", "aspen_item_pedestal", "aspen_sapling", "aspen_trapdoor", "astral_blade", "astral_boots", "astral_bow", "astral_bow_charging_2", "astral_bow_charging_3", "astral_bow_charging_4", "astral_chestplate", "astral_club", "astral_crossbow", "astral_crossbow_charged", "astral_crossbow_charging_2", "astral_crossbow_charging_3", "astral_crossbow_charging_4", "astral_dagger", "astral_gauntlets", "astral_guard", "astral_handle", "astral_helmet", "astral_leggings", "astral_mace", "astral_shard", "astral_spear", "astral_staff", "astral_sword", "astral_whip", "aura_xp_arrow", "aura_xp_fragment", "aura_xp_orb", "aura_xp_potion", "auto_miner", "autominer_lunite", "autumn_fern", "azure_bluet", "baked_potato", "ball", "bamboo_catfish", "banana", "banana_seeds", "bandolier", "banner_black", "banner_blue", "banner_brown", "banner_cyan", "banner_draugr", "banner_gray", "banner_green", "banner_light_blue", "banner_light_gray", "banner_lime", "banner_magenta", "banner_orange", "banner_pink", "banner_purple", "banner_rainbow", "banner_red", "banner_skull", "banner_white", "banner_yellow", "barefrost_toothfish", "barnaclejaw", "basalt_pipefish", "bear_spawn_orb", "bear_spawner_block_icon", "beef_stew", "beetroot", "beetroot_seeds", "bin", "biomass", "black_balloon", "black_bed", "black_directional_arrow", "black_heavy_paintball_gun", "black_ice_rod", "black_kart", "black_paint_bow", "black_paint_bow_charging_2", "black_paint_bow_charging_3", "black_paint_bow_charging_4", "black_paintball", "black_paintball_gun", "black_popup_tower", "black_strongbed", "blackfin_icefish", "blackfire_fuel_cell", "blackwater_bream", "blackwater_leviathan", "blinding_pebble", "blue_balloon", "blue_bed", "blue_directional_arrow", "blue_heavy_paintball_gun", "blue_kart", "blue_orchid", "blue_paint_bow", "blue_paint_bow_charging_2", "blue_paint_bow_charging_3", "blue_paint_bow_charging_4", "blue_paintball", "blue_paintball_gun", "blue_popup_tower", "blue_strongbed", "blueberry_bush_stage0", "blueberry_bush_stage1", "blueberry_bush_stage2", "board", "bombfish", "bone", "bone_antlers_icon", "bone_meal", "boned_sturgeon", "book", "boomerang_fish", "boulder_bass", "bouncy_bomb", "bowl", "bowl_of_cranberries_1", "bowl_of_cranberries_2", "bowl_of_cranberries_3", "bowl_of_cranberries_4", "bowl_of_rice", "brain_rot_arrow", "brain_rot_potion", "bread", "brimstone_spikefish", "brood_sac", "brown_balloon", "brown_bed", "brown_directional_arrow", "brown_heavy_paintball_gun", "brown_kart", "brown_mushroom", "brown_paint_bow", "brown_paint_bow_charging_2", "brown_paint_bow_charging_3", "brown_paint_bow_charging_4", "brown_paintball", "brown_paintball_gun", "brown_popup_tower", "brown_strongbed", "bucket", "bull_shark", "camel_painting", "camel_spawn_orb", "camel_spawner_block_icon", "carbon_rod", "carpet_black_icon", "carpet_blue_icon", "carpet_brown_icon", "carpet_cyan_icon", "carpet_gray_icon", "carpet_green_icon", "carpet_light_blue_icon", "carpet_light_gray_icon", "carpet_lime_icon", "carpet_magenta_icon", "carpet_orange_icon", "carpet_pink_icon", "carpet_purple_icon", "carpet_red_icon", "carpet_white_icon", "carpet_yellow_icon", "carrot", "carrot_seeds", "catnip", "caught_bear_default", "caught_camel_brown", "caught_camel_default", "caught_cave_golem_default", "caught_cave_golem_iron", "caught_cow_cream", "caught_cow_default", "caught_crone_default", "caught_deer_default", "caught_diamond_goofy_golem_bare", "caught_diamond_goofy_golem_default", "caught_diamond_goofy_golem_flaking", "caught_diamond_goofy_golem_patchy", "caught_diamond_goofy_golem_shedding", "caught_diamond_goofy_golem_stone", "caught_diamond_guardian_default", "caught_draugr_huntress_default", "caught_draugr_knight_default", "caught_draugr_reaver_default", "caught_draugr_skeleton_default", "caught_draugr_warper_default", "caught_draugr_zombie_default", "caught_draugr_zombie_longHairChestplate", "caught_draugr_zombie_longHairClothed", "caught_draugr_zombie_shortHairClothed", "caught_fish", "caught_frost_golem_default", "caught_frost_skeleton_default", "caught_frost_wraith_default", "caught_frost_zombie_default", "caught_frost_zombie_longHairChestplate", "caught_frost_zombie_shortHairClothed", "caught_gold_goofy_golem_bare", "caught_gold_goofy_golem_default", "caught_gold_goofy_golem_flaking", "caught_gold_goofy_golem_patchy", "caught_gold_goofy_golem_shedding", "caught_gold_goofy_golem_stone", "caught_gold_guardian_default", "caught_gold_watermelon_stag_default", "caught_gorilla_default", "caught_horse_black", "caught_horse_brown", "caught_horse_cream", "caught_horse_default", "caught_iron_goofy_golem_bare", "caught_iron_goofy_golem_default", "caught_iron_goofy_golem_flaking", "caught_iron_goofy_golem_patchy", "caught_iron_goofy_golem_shedding", "caught_iron_goofy_golem_stone", "caught_iron_guardian_default", "caught_magma_golem_default", "caught_moonstone_goofy_golem_bare", "caught_moonstone_goofy_golem_default", "caught_moonstone_goofy_golem_flaking", "caught_moonstone_goofy_golem_patchy", "caught_moonstone_goofy_golem_shedding", "caught_moonstone_goofy_golem_stone", "caught_moonstone_guardian_default", "caught_pig_default", "caught_sheep_default", "caught_slime_default", "caught_spirit_bear_default", "caught_spirit_golem_default", "caught_spirit_gorilla_default", "caught_spirit_stag_default", "caught_spirit_wolf_default", "caught_stag_default", "caught_stalker_crimson", "caught_stalker_default", "caught_stalker_frost", "caught_stalker_void", "caught_tiki_terror_default", "caught_tiki_terror_titan", "caught_tiki_terror_tormentor", "caught_tiki_terror_tyrant", "caught_wildcat_black", "caught_wildcat_calico", "caught_wildcat_default", "caught_wildcat_grey", "caught_wildcat_leopard", "caught_wildcat_siamese", "caught_wildcat_tabby", "caught_wolf_brown", "caught_wolf_default", "caught_wolf_grey", "caught_wolf_spectral", "caught_wolf_white", "cauliflower_plant_stage0", "cauliflower_plant_stage1", "cauliflower_plant_stage2", "cave_golem_spawn_orb", "cave_golem_spawner_block_icon", "cedar_door", "cedar_fence", "cedar_fence_gate", "cedar_item_pedestal", "cedar_sapling", "cedar_trapdoor", "channel_sawfish", "chaos_potion", "charcoal", "cheese", "cherry", "cherry_door", "cherry_fence", "cherry_fence_gate", "cherry_item_pedestal", "cherry_sapling", "cherry_trapdoor", "chicken", "chili_pepper", "chili_pepper_seeds", "choir_bell", "chunk_map", "cinder_leviathan", "clock_gold_early_day", "clock_gold_early_night", "clock_gold_late_day", "clock_gold_late_night", "clock_gold_midday", "clock_gold_midnight", "clock_gold_sunrise", "clock_gold_sunset", "clock_wood_early_day", "clock_wood_early_night", "clock_wood_late_day", "clock_wood_late_night", "clock_wood_midday", "clock_wood_midnight", "clock_wood_sunrise", "clock_wood_sunset", "coal", "coastal_mullet", "cobweb", "coconut", "coelacanth", "coffee_plant_stage0", "coffee_plant_stage1", "coffee_plant_stage2", "coleslaw", "comet_beacon", "comet_core", "comet_shard", "compass", "compass_dir_10", "compass_dir_11", "compass_dir_12", "compass_dir_2", "compass_dir_3", "compass_dir_4", "compass_dir_5", "compass_dir_6", "compass_dir_7", "compass_dir_8", "compass_dir_9", "containment_plate", "cooked_mutton", "cooked_porkchop", "cooked_venison", "copper_bar", "copper_grit", "copper_wire", "core_tier_2", "core_tier_3", "core_tier_4", "core_tier_5", "corn", "corn_seeds", "cornbread", "cornflower", "cotton", "cotton_seeds", "cow_painting", "cow_spawn_orb", "cow_spawner_block_icon", "cows_milk", "cracked_coconut", "cranberries", "crone_spawn_orb", "crone_spawner_block_icon", "crowned_flame_angelfish", "crystal", "crystalized_wheatfish", "cursed_rod", "cursemetal_boots", "cursemetal_chestplate", "cursemetal_gauntlets", "cursemetal_helmet", "cursemetal_leggings", "cyan_balloon", "cyan_bed", "cyan_directional_arrow", "cyan_heavy_paintball_gun", "cyan_kart", "cyan_paint_bow", "cyan_paint_bow_charging_2", "cyan_paint_bow_charging_3", "cyan_paint_bow_charging_4", "cyan_paintball", "cyan_paintball_gun", "cyan_popup_tower", "cyan_strongbed", "dandelion", "dangling_rope", "dangling_vine", "darter", "darter_shadow", "date_pudding", "dates", "dead_bush", "deep_sea_rod", "deepbite_drill_tip", "deepwater_lanternfish", "deer_painting", "deer_spawn_orb", "deer_spawner_block_icon", "defense_arrow", "defense_potion", "deposit_seed_coal", "deposit_seed_copper", "deposit_seed_gold", "deposit_seed_iron", "deposit_seed_stone", "deposit_seed_uranium", "deposit_seed_voltite", "diamond", "diamond_axe", "diamond_blade", "diamond_boomerang", "diamond_boots", "diamond_bow", "diamond_bow_charging_2", "diamond_bow_charging_3", "diamond_bow_charging_4", "diamond_chestplate", "diamond_club", "diamond_crossbow", "diamond_crossbow_charged", "diamond_crossbow_charging_2", "diamond_crossbow_charging_3", "diamond_crossbow_charging_4", "diamond_dagger", "diamond_enchanting_table", "diamond_fragment", "diamond_gauntlets", "diamond_goofy_golem_spawn_orb", "diamond_goofy_golem_spawner_block_icon", "diamond_guard", "diamond_guardian_spawn_orb", "diamond_guardian_spawner_block_icon", "diamond_handle", "diamond_helmet", "diamond_hoe", "diamond_key", "diamond_leggings", "diamond_mace", "diamond_pickaxe", "diamond_shovel", "diamond_spear", "diamond_sword", "diamond_trophy", "diamond_whip", "doom_crest", "doom_rivet", "double_jump_arrow", "double_jump_potion", "draugr_huntress_spawn_orb", "draugr_huntress_spawner_block_icon", "draugr_knight_spawn_orb", "draugr_knight_spawner_block_icon", "draugr_reaver_spawn_orb", "draugr_reaver_spawner_block_icon", "draugr_rod", "draugr_skeleton_spawn_orb", "draugr_skeleton_spawner_block_icon", "draugr_warper_spawn_orb", "draugr_warper_spawner_block_icon", "draugr_zombie_spawn_orb", "draugr_zombie_spawner_block_icon", "driftice_capelin", "driftwood_catfish", "dusk_moss", "eagle_ray", "egg", "eldertide_leviathan", "electric_eel", "ellie_fish", "ember_chub", "embermark_wrasse", "empty_bottle", "empty_fuel_cell", "empty_spawner_block_icon", "eviota_vader", "explosive_paint_black", "explosive_paint_blue", "explosive_paint_brown", "explosive_paint_cyan", "explosive_paint_gray", "explosive_paint_green", "explosive_paint_light_blue", "explosive_paint_light_gray", "explosive_paint_lime", "explosive_paint_magenta", "explosive_paint_orange", "explosive_paint_pink", "explosive_paint_purple", "explosive_paint_quick_black", "explosive_paint_quick_blue", "explosive_paint_quick_brown", "explosive_paint_quick_cyan", "explosive_paint_quick_gray", "explosive_paint_quick_green", "explosive_paint_quick_light_blue", "explosive_paint_quick_light_gray", "explosive_paint_quick_lime", "explosive_paint_quick_magenta", "explosive_paint_quick_orange", "explosive_paint_quick_pink", "explosive_paint_quick_purple", "explosive_paint_quick_red", "explosive_paint_quick_white", "explosive_paint_quick_yellow", "explosive_paint_red", "explosive_paint_seeking_black", "explosive_paint_seeking_blue", "explosive_paint_seeking_brown", "explosive_paint_seeking_cyan", "explosive_paint_seeking_gray", "explosive_paint_seeking_green", "explosive_paint_seeking_light_blue", "explosive_paint_seeking_light_gray", "explosive_paint_seeking_lime", "explosive_paint_seeking_magenta", "explosive_paint_seeking_orange", "explosive_paint_seeking_pink", "explosive_paint_seeking_purple", "explosive_paint_seeking_red", "explosive_paint_seeking_white", "explosive_paint_seeking_yellow", "explosive_paint_sticky_black", "explosive_paint_sticky_blue", "explosive_paint_sticky_brown", "explosive_paint_sticky_cyan", "explosive_paint_sticky_gray", "explosive_paint_sticky_green", "explosive_paint_sticky_light_blue", "explosive_paint_sticky_light_gray", "explosive_paint_sticky_lime", "explosive_paint_sticky_magenta", "explosive_paint_sticky_orange", "explosive_paint_sticky_pink", "explosive_paint_sticky_purple", "explosive_paint_sticky_red", "explosive_paint_sticky_white", "explosive_paint_sticky_yellow", "explosive_paint_white", "explosive_paint_yellow", "extractor_pipe", "fallen_pine_cone", "fatBrownMushroom", "fatRedMushroom", "fertiliser", "filter_pipe", "fireball", "firecracker", "firecracker_black", "firecracker_blue", "firecracker_brown", "firecracker_cyan", "firecracker_gray", "firecracker_green", "firecracker_light_blue", "firecracker_light_gray", "firecracker_lime", "firecracker_magenta", "firecracker_orange", "firecracker_pebble", "firecracker_pebble_black", "firecracker_pebble_blue", "firecracker_pebble_brown", "firecracker_pebble_cyan", "firecracker_pebble_gray", "firecracker_pebble_green", "firecracker_pebble_light_blue", "firecracker_pebble_light_gray", "firecracker_pebble_lime", "firecracker_pebble_magenta", "firecracker_pebble_orange", "firecracker_pebble_pink", "firecracker_pebble_purple", "firecracker_pebble_rainbow", "firecracker_pebble_red", "firecracker_pebble_white", "firecracker_pebble_yellow", "firecracker_pink", "firecracker_purple", "firecracker_rainbow", "firecracker_red", "firecracker_white", "firecracker_yellow", "fish_fillet", "fish_n_chips", "flashlight", "floor_creator", "fluid_pipe", "flywheel", "focus_lens", "football", "frag_grenade", "fried_rice", "frost_golem_spawn_orb", "frost_golem_spawner_block_icon", "frost_herring", "frost_rod", "frost_shard", "frost_skeleton_spawn_orb", "frost_skeleton_spawner_block_icon", "frost_wolf_eel", "frost_wraith_spawn_orb", "frost_wraith_spawner_block_icon", "frost_zombie_spawn_orb", "frost_zombie_spawner_block_icon", "frostpaint_notie", "frozen_grenadier", "fur", "fur_chestplate", "furnace", "geo_boots", "geo_bow", "geo_bow_charging_2", "geo_bow_charging_3", "geo_bow_charging_4", "geo_chestplate", "geo_club", "geo_crossbow", "geo_crossbow_charged", "geo_crossbow_charging_2", "geo_crossbow_charging_3", "geo_crossbow_charging_4", "geo_dagger", "geo_gauntlets", "geo_helmet", "geo_leggings", "geo_mace", "geo_shard", "geo_spear", "geo_staff", "geo_sword", "geo_whip", "giant_grouper", "giant_moray", "giant_stingray", "giant_trevally", "glacial_lanternfish", "glacial_silverfish", "glistering_melon_slice", "glistering_watermelon_slice", "glow_dust", "glowing_mushroom", "glowing_soup", "gold_antlers_icon", "gold_blade", "gold_boomerang", "gold_bow", "gold_bow_charging_2", "gold_bow_charging_3", "gold_bow_charging_4", "gold_carrot", "gold_club", "gold_coin", "gold_crop", "gold_crossbow", "gold_crossbow_charged", "gold_crossbow_charging_2", "gold_crossbow_charging_3", "gold_crossbow_charging_4", "gold_dagger", "gold_enchanting_table", "gold_fragment", "gold_goofy_golem_spawn_orb", "gold_goofy_golem_spawner_block_icon", "gold_grit", "gold_guard", "gold_guardian_spawn_orb", "gold_guardian_spawner_block_icon", "gold_handle", "gold_ingot", "gold_key", "gold_mace", "gold_plate", "gold_spear", "gold_trophy", "gold_watermelon_stag_spawn_orb", "gold_watermelon_stag_spawner_block_icon", "gold_whip", "golden_axe", "golden_boots", "golden_chestplate", "golden_gauntlets", "golden_helmet", "golden_hoe", "golden_leggings", "golden_lucky_clover", "golden_mahseer", "golden_pickaxe", "golden_shovel", "golden_sword", "goldheart_engine", "golem_eye", "golem_pickaxe", "gorilla_spawn_orb", "gorilla_spawner_block_icon", "graphite", "grass_snapper", "gray_balloon", "gray_bed", "gray_heavy_paintball_gun", "gray_kart", "gray_paint_bow", "gray_paint_bow_charging_2", "gray_paint_bow_charging_3", "gray_paint_bow_charging_4", "gray_paintball", "gray_paintball_gun", "gray_popup_tower", "gray_strongbed", "green_balloon", "green_bed", "green_directional_arrow", "green_heavy_paintball_gun", "green_kart", "green_paint_bow", "green_paint_bow_charging_2", "green_paint_bow_charging_3", "green_paint_bow_charging_4", "green_paintball", "green_paintball_gun", "green_popup_tower", "green_strongbed", "greenfin_loach", "grenade_launcher", "grey_directional_arrow", "hang_glider", "hang_glider_diamond", "hang_glider_gold", "hang_glider_iron", "haste_arrow", "haste_potion", "hatchetfish", "heal_arrow", "heal_potion", "heat_exchanger", "heat_resistance_arrow", "heat_resistance_potion", "heatwarp_flounder", "homing_beacon", "horse_painting", "horse_spawn_orb", "horse_spawner_block_icon", "hovercraft", "ice_bridge", "ice_spined_notothenia", "iceball", "iceshelf_skate", "icy_sculpin", "inactive_radar", "instant_damage_arrow", "instant_damage_potion", "invisibility_arrow", "invisibility_potion", "iron_axe", "iron_blade", "iron_boomerang", "iron_boots", "iron_bow", "iron_bow_charging_2", "iron_bow_charging_3", "iron_bow_charging_4", "iron_chestplate", "iron_club", "iron_crossbow", "iron_crossbow_charged", "iron_crossbow_charging_2", "iron_crossbow_charging_3", "iron_crossbow_charging_4", "iron_dagger", "iron_enchanting_table", "iron_fragment", "iron_gauntlets", "iron_goofy_golem_spawn_orb", "iron_goofy_golem_spawner_block_icon", "iron_grit", "iron_guard", "iron_guardian_spawn_orb", "iron_guardian_spawner_block_icon", "iron_hammer", "iron_handle", "iron_helmet", "iron_hoe", "iron_ingot", "iron_key", "iron_ladder", "iron_leggings", "iron_mace", "iron_pickaxe", "iron_plate", "iron_shovel", "iron_spear", "iron_sword", "iron_trophy", "iron_whip", "jetpack", "job_application", "john_beef", "jump_arrow", "jump_pad", "jump_pad_strong", "jump_pad_super", "jump_pad_weak", "jump_potion", "jungle_door", "jungle_fence", "jungle_fence_gate", "jungle_item_pedestal", "jungle_rod", "jungle_sapling", "jungle_spinefish", "jungle_tall_grass_bottom", "jungle_tall_grass_top", "jungle_trapdoor", "kingly_amethite_boots", "kingly_amethite_chestplate", "kingly_amethite_gauntlets", "kingly_amethite_helmet", "kingly_amethite_leggings", "kingly_diamond_boots", "kingly_diamond_chestplate", "kingly_diamond_gauntlets", "kingly_diamond_helmet", "kingly_diamond_leggings", "knight_heart", "knight_sword", "knockback_arrow", "knockback_potion", "ladder_aspen", "ladder_cedar", "ladder_cherry", "ladder_jungle", "ladder_mango", "ladder_maple", "ladder_palm", "ladder_pear", "ladder_pine", "ladder_plum", "ladder_spectral", "landing_pad", "lantern", "lava_bucket", "lavaflow_trout", "lavawake_slopefish", "leaf_bed", "leather", "lettuce", "lettuce_plant_stage0", "lettuce_plant_stage1", "lettuce_plant_stage2", "light_blue_balloon", "light_blue_bed", "light_blue_car", "light_blue_directional_arrow", "light_blue_heavy_paintball_gun", "light_blue_kart", "light_blue_paint_bow", "light_blue_paint_bow_charging_2", "light_blue_paint_bow_charging_3", "light_blue_paint_bow_charging_4", "light_blue_paintball", "light_blue_paintball_gun", "light_blue_popup_tower", "light_blue_strongbed", "light_gray_balloon", "light_gray_bed", "light_gray_heavy_paintball_gun", "light_gray_kart", "light_gray_paint_bow", "light_gray_paint_bow_charging_2", "light_gray_paint_bow_charging_3", "light_gray_paint_bow_charging_4", "light_gray_paintball", "light_gray_paintball_gun", "light_gray_popup_tower", "light_gray_strongbed", "light_grey_directional_arrow", "lily_of_the_valley", "lily_pad", "lime_balloon", "lime_bed", "lime_directional_arrow", "lime_heavy_paintball_gun", "lime_kart", "lime_paint_bow", "lime_paint_bow_charging_2", "lime_paint_bow_charging_3", "lime_paint_bow_charging_4", "lime_paintball", "lime_paintball_gun", "lime_popup_tower", "lime_strongbed", "logic_board", "lucky_armour_upgrade", "lucky_bomb", "lucky_clover", "lucky_rod", "lucky_sword_upgrade", "lucky_tools_upgrade", "lunite", "machine_hull", "machine_parts", "magenta_balloon", "magenta_bed", "magenta_directional_arrow", "magenta_heavy_paintball_gun", "magenta_kart", "magenta_paint_bow", "magenta_paint_bow_charging_2", "magenta_paint_bow_charging_3", "magenta_paint_bow_charging_4", "magenta_paintball", "magenta_paintball_gun", "magenta_popup_tower", "magenta_strongbed", "magma_golem_spawn_orb", "magma_golem_spawner_block_icon", "magma_sardinella", "magma_trout", "magmasteel", "magmasteel_axe", "magmasteel_blade", "magmasteel_boomerang", "magmasteel_boots", "magmasteel_bow", "magmasteel_bow_charging_2", "magmasteel_bow_charging_3", "magmasteel_bow_charging_4", "magmasteel_chestplate", "magmasteel_club", "magmasteel_crossbow", "magmasteel_crossbow_charged", "magmasteel_crossbow_charging_2", "magmasteel_crossbow_charging_3", "magmasteel_crossbow_charging_4", "magmasteel_dagger", "magmasteel_fragment", "magmasteel_gauntlets", "magmasteel_guard", "magmasteel_handle", "magmasteel_helmet", "magmasteel_hoe", "magmasteel_leggings", "magmasteel_mace", "magmasteel_pickaxe", "magmasteel_shovel", "magmasteel_spear", "magmasteel_sword", "magmasteel_whip", "magmaward_fuel", "mangler_catfish", "mango", "mango_door", "mango_fence", "mango_fence_gate", "mango_item_pedestal", "mango_sapling", "mango_trapdoor", "mangrove_herring", "maple_door", "maple_fence", "maple_fence_gate", "maple_planks_bridge", "maple_sapling", "maple_trapdoor", "marbled_moray_cod", "master_rod", "meaty_bone", "medkit", "melon_seeds", "melon_slice", "merger_pipe", "messy_stone_bridge", "military_boots", "military_chestplate", "military_gauntlets", "military_helmet", "military_leggings", "milk_arrow", "milk_potion", "mining_grenade", "mining_helmet", "mining_yield_arrow", "mining_yield_potion", "mireback_carp", "mob_cage", "mob_cage_filled", "mob_catcher", "molten_cog", "molten_lotella_cod", "molten_magma_rod", "moonfish", "moonlit_boomerang_fish", "moonstone", "moonstone_axe", "moonstone_blade", "moonstone_boomerang", "moonstone_club", "moonstone_dagger", "moonstone_dust", "moonstone_fragment", "moonstone_goofy_golem_spawn_orb", "moonstone_goofy_golem_spawner_block_icon", "moonstone_guard", "moonstone_guardian_spawn_orb", "moonstone_guardian_spawner_block_icon", "moonstone_handle", "moonstone_mace", "moonstone_orb", "moonstone_pickaxe", "moonstone_pupfish", "moonstone_remote", "moonstone_remote_explosive", "moonstone_spear", "moonstone_sword", "moonstone_trophy", "moonstone_whip", "mossback_arapaima", "motor", "mudbelly_tilapia", "mudline_perch", "murk_stingray", "murkborne_ray", "mushroom_soup", "mythic_rod", "name_tag", "needlefish", "net", "night_vision_soup", "nomai_moray", "northern_wolffish", "noticeboard", "noticeboard_standing", "noticeboard_standing_bottom", "noticeboard_standing_bottom_left", "noticeboard_standing_bottom_right", "noticeboard_standing_left", "noticeboard_standing_leg", "noticeboard_standing_right", "noticeboard_standing_top", "noticeboard_standing_top_left", "noticeboard_standing_top_right", "noticeboard_wall", "noticeboard_wall_bottom", "noticeboard_wall_bottom_left", "noticeboard_wall_bottom_right", "noticeboard_wall_left", "noticeboard_wall_right", "noticeboard_wall_top", "noticeboard_wall_top_left", "noticeboard_wall_top_right", "nova_blade", "nova_boots", "nova_chestplate", "nova_gauntlets", "nova_helmet", "nova_jetpack", "nova_leggings", "nova_matter", "nova_multitool", "nova_trophy", "nova_upgrade", "nova_wrench", "oak_boat", "oarfish", "oats", "obsidian_boat", "obsidian_rod", "off_roader", "omelette", "onion", "orange_balloon", "orange_bed", "orange_directional_arrow", "orange_heavy_paintball_gun", "orange_kart", "orange_paint_bow", "orange_paint_bow_charging_2", "orange_paint_bow_charging_3", "orange_paint_bow_charging_4", "orange_paintball", "orange_paintball_gun", "orange_popup_tower", "orange_strongbed", "orange_tulip", "ore_lens", "oxeye_daisy", "paleice_rockcod", "palm_door", "palm_fence", "palm_fence_gate", "palm_item_pedestal", "palm_sapling", "palm_trapdoor", "parsnip_plant_stage0", "parsnip_plant_stage1", "parsnip_plant_stage2", "pear", "pear_door", "pear_fence", "pear_fence_gate", "pear_item_pedestal", "pear_sapling", "pear_trapdoor", "pearlescent_moonfish", "pebble", "permafrost_halibut", "pig_painting", "pig_spawn_orb", "pig_spawner_block_icon", "pine_door", "pine_fence", "pine_fence_gate", "pine_fern", "pine_grass", "pine_item_pedestal", "pine_sapling", "pine_trapdoor", "pink_balloon", "pink_bed", "pink_directional_arrow", "pink_heavy_paintball_gun", "pink_kart", "pink_paint_bow", "pink_paint_bow_charging_2", "pink_paint_bow_charging_3", "pink_paint_bow_charging_4", "pink_paintball", "pink_paintball_gun", "pink_popup_tower", "pink_strongbed", "pink_tulip", "pipe", "pithead", "plum", "plum_door", "plum_fence", "plum_fence_gate", "plum_item_pedestal", "plum_sapling", "plum_trapdoor", "plutonium_pellet", "pocket_terminal", "poison", "poison_arrow", "polarflash_electron", "poop", "poppy", "porridge", "potato_seeds", "potion_table", "power_coupler", "pull_charm", "pumpkin_pie", "pumpkin_seeds", "purple_balloon", "purple_bed", "purple_directional_arrow", "purple_heavy_paintball_gun", "purple_kart", "purple_paint_bow", "purple_paint_bow_charging_2", "purple_paint_bow_charging_3", "purple_paint_bow_charging_4", "purple_paintball", "purple_paintball_gun", "purple_popup_tower", "purple_strongbed", "pyroclast_eel", "pyroscale_grouper", "radiant_spark", "rainbow_guppy", "raw_beef", "raw_copper", "raw_gold", "raw_iron", "raw_mutton", "raw_porkchop", "raw_potato", "raw_uranium", "raw_venison", "raw_voltite", "reactor_blueprint", "recall_beacon", "red_balloon", "red_bed", "red_cabbage", "red_cabbage_stage0", "red_cabbage_stage1", "red_cabbage_stage2", "red_directional_arrow", "red_heavy_paintball_gun", "red_kart", "red_mushroom", "red_paint_bow", "red_paint_bow_charging_2", "red_paint_bow_charging_3", "red_paint_bow_charging_4", "red_paintball", "red_paintball_gun", "red_popup_tower", "red_pyreside", "red_snapper", "red_strongbed", "red_tulip", "reedglass_minnow", "reef_sardine", "regen_arrow", "regen_potion", "reinforced_ball", "reinforced_pebble", "relay_coil", "rice", "rimesnouted_lancetfish", "roast_dinner", "rocket", "root_flounder", "root_perch", "rotslab_eel", "rotten_brain", "rotten_flesh", "rpg", "rubellite", "rubellite_axe", "rubellite_boomerang", "rubellite_boots", "rubellite_bow", "rubellite_bow_charging_2", "rubellite_bow_charging_3", "rubellite_bow_charging_4", "rubellite_chestplate", "rubellite_club", "rubellite_crossbow", "rubellite_crossbow_charged", "rubellite_crossbow_charging_2", "rubellite_crossbow_charging_3", "rubellite_crossbow_charging_4", "rubellite_dagger", "rubellite_fragment", "rubellite_gauntlets", "rubellite_helmet", "rubellite_hoe", "rubellite_leggings", "rubellite_mace", "rubellite_pickaxe", "rubellite_shovel", "rubellite_spear", "rubellite_sword", "rubellite_whip", "rust_scad", "rusty_rod", "saddle", "salad", "salvaging_table", "sandbelly_piranha", "sanguine_blade", "sanguine_boots", "sanguine_bow", "sanguine_bow_charging_2", "sanguine_bow_charging_3", "sanguine_bow_charging_4", "sanguine_chestplate", "sanguine_club", "sanguine_crossbow", "sanguine_crossbow_charged", "sanguine_crossbow_charging_2", "sanguine_crossbow_charging_3", "sanguine_crossbow_charging_4", "sanguine_dagger", "sanguine_gauntlets", "sanguine_guard", "sanguine_handle", "sanguine_helmet", "sanguine_leggings", "sanguine_mace", "sanguine_shard", "sanguine_spear", "sanguine_staff", "sanguine_sword", "sanguine_whip", "scorched_sunfish", "scored_dace", "seahorse", "serpentite", "serpentite_axe", "serpentite_boomerang", "serpentite_boots", "serpentite_bow", "serpentite_bow_charging_2", "serpentite_bow_charging_3", "serpentite_bow_charging_4", "serpentite_chestplate", "serpentite_club", "serpentite_crossbow", "serpentite_crossbow_charged", "serpentite_crossbow_charging_2", "serpentite_crossbow_charging_3", "serpentite_crossbow_charging_4", "serpentite_dagger", "serpentite_fragment", "serpentite_gauntlets", "serpentite_helmet", "serpentite_hoe", "serpentite_leggings", "serpentite_mace", "serpentite_pickaxe", "serpentite_shovel", "serpentite_spear", "serpentite_sword", "serpentite_whip", "shadeback_ray", "shadow_rose", "shears", "sheep_painting", "sheep_spawn_orb", "sheep_spawner_block_icon", "sheeps_milk", "shield_arrow", "shield_potion", "showcase", "siege_core", "silver_dragonfish", "sky_pack", "slime_spawn_orb", "slime_spawner_block_icon", "slime_trail", "slowness_arrow", "slowness_potion", "small_cactus", "small_pod_black_icon", "small_pod_blue_icon", "small_pod_brown_icon", "small_pod_cyan_icon", "small_pod_gray_icon", "small_pod_green_icon", "small_pod_light_blue_icon", "small_pod_light_gray_icon", "small_pod_lime_icon", "small_pod_magenta_icon", "small_pod_orange_icon", "small_pod_pink_icon", "small_pod_purple_icon", "small_pod_red_icon", "small_pod_white_icon", "small_pod_yellow_icon", "smoke_grenade", "snakehead", "snow_haddock", "snowball", "snowdash", "solar_panel", "spectral_boots", "spectral_bow", "spectral_bow_charging_2", "spectral_bow_charging_3", "spectral_bow_charging_4", "spectral_chestplate", "spectral_club", "spectral_crossbow", "spectral_crossbow_charged", "spectral_crossbow_charging_2", "spectral_crossbow_charging_3", "spectral_crossbow_charging_4", "spectral_dagger", "spectral_door", "spectral_fence", "spectral_fence_gate", "spectral_gauntlets", "spectral_grass", "spectral_helmet", "spectral_item_pedestal", "spectral_leggings", "spectral_mace", "spectral_sapling", "spectral_shard", "spectral_spear", "spectral_staff", "spectral_sword", "spectral_trapdoor", "spectral_whip", "speed_arrow", "speed_potion", "speed_rod", "speedboat", "spent_pellet", "spiked_boots", "spikes_diamond", "spikes_gold", "spikes_iron", "spikes_kill", "spikes_stone", "spikes_wood", "spined_stickleback", "spirit_bear_spawn_orb", "spirit_bear_spawner_block_icon", "spirit_golem_spawn_orb", "spirit_golem_spawner_block_icon", "spirit_gorilla_spawn_orb", "spirit_gorilla_spawner_block_icon", "spirit_saddle", "spirit_stag_spawn_orb", "spirit_stag_spawner_block_icon", "spirit_wolf_spawn_orb", "spirit_wolf_spawner_block_icon", "splash_aura_xp_potion", "splash_brain_rot_potion", "splash_defense_potion", "splash_double_jump_potion", "splash_haste_potion", "splash_heal_potion", "splash_heat_resistance_potion", "splash_instant_damage_potion", "splash_invisibility_potion", "splash_jump_potion", "splash_knockback_potion", "splash_milk_potion", "splash_mining_yield_potion", "splash_poison", "splash_regen_potion", "splash_shield_potion", "splash_slowness_potion", "splash_speed_potion", "splash_strength_potion", "splash_weakness_potion", "splash_x_ray_vision_potion", "splitter_pipe", "stag_spawn_orb", "stag_spawner_block_icon", "stalker_spawn_orb", "stalker_spawner_block_icon", "star_alloy", "starbore_drill", "steak", "steel_bar", "stick", "still_lava_bucket", "still_water_bucket", "stone_axe", "stone_blade", "stone_boomerang", "stone_bow", "stone_bow_charging_2", "stone_bow_charging_3", "stone_bow_charging_4", "stone_club", "stone_crossbow", "stone_crossbow_charged", "stone_crossbow_charging_2", "stone_crossbow_charging_3", "stone_crossbow_charging_4", "stone_dagger", "stone_enchanting_table", "stone_grouper", "stone_guard", "stone_handle", "stone_hoe", "stone_key", "stone_mace", "stone_pickaxe", "stone_shovel", "stone_spear", "stone_sword", "stone_trophy", "stone_whip", "strawberry_bush_stage0", "strawberry_bush_stage1", "strawberry_bush_stage2", "strength_arrow", "strength_potion", "strongfish_green", "strongfish_moon", "strongfish_red", "stuffed_pepper", "sturdy_rod", "sugar_cane_plant_stage0", "sugar_cane_plant_stage1", "sugar_cane_plant_stage2", "sugar_cane_plant_stage2_top", "sumpback_carp", "sunset_minnow", "super_rpg", "sushi", "swap_orb", "tall_grass_bottom", "tall_grass_top", "tallgrass", "tangle_resistant_rod", "tarpon", "teleport_heart", "teleportation_potion", "threadfin_bream", "tiki_terror_spawn_orb", "tiki_terror_spawner_block_icon", "timed_spike_bomb", "timed_spike_bomb_charging_2", "timed_spike_bomb_charging_3", "timed_spike_bomb_charging_4", "tomato", "tomato_plant_stage0", "tomato_plant_stage1", "tomato_plant_stage2", "tomato_plant_stage2_top", "torch", "torch_black", "torch_blue", "torch_brown", "torch_cyan", "torch_gray", "torch_green", "torch_light_blue", "torch_light_gray", "torch_lime", "torch_magenta", "torch_orange", "torch_pink", "torch_purple", "torch_red", "torch_white", "torch_yellow", "toxin_ball", "tri_pointed_needlefish", "truffle", "truffle_oil", "unlucky_bomb", "updraft", "uranium_grit", "uranium_pellet", "veg_soup", "vein_breaker", "vending_machine", "vine_coloured", "void_net", "volcanic_catfish", "volcanic_semperi", "voltite_cell", "voltite_dust", "voltplate_boots", "voltplate_chestplate", "voltplate_gauntlets", "voltplate_helmet", "voltplate_leggings", "water_bottle", "water_bucket", "watermelon_seeds", "watermelon_slice", "weakness_arrow", "weakness_potion", "wheat", "wheat_seeds", "wheatfish", "wheel", "white_balloon", "white_bed", "white_directional_arrow", "white_heavy_paintball_gun", "white_kart", "white_paint_bow", "white_paint_bow_charging_2", "white_paint_bow_charging_3", "white_paint_bow_charging_4", "white_paintball", "white_paintball_gun", "white_popup_tower", "white_strongbed", "white_tulip", "wildcat_painting", "wildcat_spawn_orb", "wildcat_spawner_block_icon", "wire", "wolf_painting", "wolf_spawn_orb", "wolf_spawner_block_icon", "wood_blade", "wood_boomerang", "wood_boots", "wood_bow", "wood_bow_charging_2", "wood_bow_charging_3", "wood_bow_charging_4", "wood_chestplate", "wood_club", "wood_crossbow", "wood_crossbow_charged", "wood_crossbow_charging_2", "wood_crossbow_charging_3", "wood_crossbow_charging_4", "wood_dagger", "wood_enchanting_table", "wood_gauntlets", "wood_guard", "wood_handle", "wood_helmet", "wood_leggings", "wood_mace", "wood_spear", "wood_trophy", "wood_whip", "wooden_axe", "wooden_hoe", "wooden_key", "wooden_pickaxe", "wooden_shovel", "wooden_sword", "workbench", "worldbuilder_wand", "wrench", "x_ray_vision_arrow", "x_ray_vision_potion", "yellow_balloon", "yellow_bed", "yellow_directional_arrow", "yellow_heavy_paintball_gun", "yellow_kart", "yellow_paint_bow", "yellow_paint_bow_charging_2", "yellow_paint_bow_charging_3", "yellow_paint_bow_charging_4", "yellow_paintball", "yellow_paintball_gun", "yellow_popup_tower", "yellow_strongbed", "yoghurt_pot"],
+      aX = [149, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 8, 8, 8, 1, 1, 1, 1, 1, 13, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 17, 65, 6, 8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 42, 1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 259, 1, 1, 1, 1, 7, 8, 8, 8, 16, 1, 1, 1, 1, 1, 6, 6, 15, 24, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 37, 7, 3, 1, 1, 5, 1, 123, 8, 8, 8, 9, 1, 1, 1, 4, 1, 1, 1, 1, 1, 2, 33, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 7, 109, 1, 1, 1, 1, 1, 1, 1, 1, 1, 8, 3, 6, 8, 8, 8, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 8, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 226, 1, 1, 1, 1, 1, 1, 1, 8, 1, 1, 6, 8, 8, 8, 9, 1, 1, 1, 3, 6, 1, 1, 1, 8, 1, 19, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 7, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 9, 1, 1, 1, 9, 1, 1, 1, 11, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 21, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 2, 1, 1, 1, 18, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 17, 1, 1, 1, 1, 24, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 18, 20, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 13, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 1, 1, 1, 20, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 8, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3629, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 6, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 265, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 153, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 11, 1, 1, 1, 32, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 28, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+      nX = [1381, 1538, 439, 1200, 1257, 1184, 1617, 1137, 1139, 163, 406, 26, 103, 930, 1364, 663, 663, 663, 663, 1656, 1656, 1656, 1656, 1012, 1012, 1017, 69, 1016, 862, 1192, 1169, 333, 886, 886, 886, 886, 1583, 1583, 1583, 1583, 838, 838, 838, 838, 62, 1601, 1600, 439, 1200, 1257, 1184, 1617, 1137, 1139, 163, 406, 26, 103, 930, 1364, 1605, 1605, 1605, 1605, 1605, 1605, 1605, 1605, 1125, 1125, 1125, 1125, 1125, 1125, 1125, 1125, 956, 956, 956, 956, 956, 956, 956, 956, 904, 904, 904, 904, 904, 904, 904, 904, 1662, 1662, 1662, 1662, 1662, 1662, 1662, 1662, 933, 933, 933, 933, 933, 933, 933, 933, 1172, 1172, 1172, 1172, 1172, 1172, 1172, 1172, 752, 752, 752, 752, 752, 752, 752, 752, 918, 918, 918, 918, 918, 918, 918, 918, 427, 427, 427, 427, 427, 427, 427, 427, 1209, 1209, 1209, 1209, 1209, 1209, 1209, 1209, 159, 159, 159, 159, 159, 159, 159, 159, 197, 197, 197, 197, 197, 197, 197, 197, 764, 764, 764, 764, 764, 764, 764, 764, 1238, 1238, 1238, 1238, 1238, 1238, 1238, 1238, 140, 140, 140, 140, 140, 140, 140, 140, 1145, 1163, 1163, 1188, 1188, 329, 329, 65, 65, 857, 857, 1141, 1141, 1170, 1193, 334, 70, 866, 1146, 1583, 1583, 1583, 1583, 1381, 1151, 1151, 1156, 1155, 175, 175, 175, 175, 1080, 370, 1596, 1207, 1022, 1203, 1203, 1203, 1203, 889, 889, 889, 889, 890, 890, 890, 890, 882, 882, 882, 882, 881, 881, 881, 881, 884, 884, 884, 884, 887, 887, 887, 887, 888, 888, 888, 888, 216, 217, 218, 219, 220, 223, 221, 222, 224, 225, 226, 227, 228, 229, 230, 231, 1265, 414, 1246, 201, 408, 1536, 1537, 340, 340, 345, 344, 883, 883, 883, 883, 1444, 1443, 1441, 1440, 1439, 1442, 404, 558, 557, 556, 555, 554, 553, 552, 551, 550, 549, 548, 547, 546, 545, 544, 543, 575, 574, 573, 572, 571, 570, 569, 568, 567, 566, 565, 564, 563, 562, 561, 560, 591, 590, 589, 588, 587, 586, 585, 584, 583, 582, 581, 580, 579, 578, 577, 576, 1616, 1616, 1616, 1616, 1616, 1616, 1616, 1616, 1136, 1136, 1136, 1136, 1136, 1136, 1136, 1136, 967, 967, 967, 967, 967, 967, 967, 967, 916, 916, 916, 916, 916, 916, 916, 916, 1673, 1673, 1673, 1673, 1673, 1673, 1673, 1673, 944, 944, 944, 944, 944, 944, 944, 944, 1183, 1183, 1183, 1183, 1183, 1183, 1183, 1183, 762, 762, 762, 762, 762, 762, 762, 762, 928, 928, 928, 928, 928, 928, 928, 928, 438, 438, 438, 438, 438, 438, 438, 438, 1220, 1220, 1220, 1220, 1220, 1220, 1220, 1220, 171, 171, 171, 171, 171, 171, 171, 171, 209, 209, 209, 209, 209, 209, 209, 209, 775, 775, 775, 775, 775, 775, 775, 775, 1256, 1256, 1256, 1256, 1256, 1256, 1256, 1256, 152, 152, 152, 152, 152, 152, 152, 152, 1546, 1546, 596, 597, 348, 348, 1162, 411, 1368, 328, 515, 511, 528, 648, 658, 653, 506, 1421, 1417, 1417, 1431, 1426, 891, 891, 891, 891, 1640, 1640, 1640, 1640, 1504, 1504, 1504, 1504, 823, 823, 823, 823, 714, 714, 714, 714, 479, 479, 479, 479, 1167, 1166, 595, 1624, 133, 452, 1480, 178, 178, 178, 178, 697, 697, 697, 697, 730, 1306, 1306, 1306, 1306, 897, 897, 897, 897, 897, 897, 897, 897, 864, 865, 234, 1005, 1005, 1010, 1009, 885, 885, 885, 885, 108, 440, 441, 748, 1620, 504, 969, 795, 1551, 1552, 1553, 1554, 233, 233, 233, 1202, 1202, 1202, 1517, 1518, 1519, 1527, 1528, 1529, 1530, 900, 901, 902, 373, 374, 375, 324, 325, 326, 1147, 1148, 1149, 172, 173, 174, 1240, 1241, 1242, 136, 136, 136, 102, 233, 1202, 136, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 127, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 121, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 120, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 117, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 119, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 122, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 115, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 118, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 113, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 123, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 111, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 112, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 116, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 110, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 114, 1449, 1456, 1447, 1454, 1451, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 1366, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 409, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 1160, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 793, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 1622, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 1618, 513, 23, 23, 23, 23, 802, 802, 802, 802, 23, 23, 23, 23, 728, 728, 728, 728, 1391, 1391, 1391, 1389, 1389, 1389, 1395, 1395, 1395, 656, 508, 1396, 1396, 1396, 1392, 1392, 1392, 1388, 1388, 1388, 1397, 1397, 1397, 1390, 1390, 1390, 1393, 1393, 1393, 1386, 1386, 1386, 1385, 1385, 1385, 1394, 1394, 1394, 1383, 1383, 1383, 1384, 1384, 1384, 1387, 1387, 1387, 1382, 1382, 1382, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 126, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 124, 1648, 1648, 1648, 1648, 1515, 1515, 1515, 1515, 846, 846, 846, 846, 497, 497, 497, 497, 1068, 1068, 1068, 1068, 1606, 1606, 1606, 1606, 1126, 1126, 1126, 1126, 957, 957, 957, 957, 906, 906, 906, 906, 1663, 1663, 1663, 1663, 934, 934, 934, 934, 1173, 1173, 1173, 1173, 778, 778, 778, 778, 929, 929, 929, 929, 428, 428, 428, 428, 1210, 1210, 1210, 1210, 160, 160, 160, 160, 198, 198, 198, 198, 765, 765, 765, 765, 1243, 1243, 1243, 1243, 141, 141, 141, 141, 137, 1582, 1582, 1582, 1582, 849, 850, 0, 1603, 1555, 1555, 1555, 1555, 1555, 1555, 1571, 1571, 1571, 1571, 1571, 1571, 1570, 1570, 1570, 1570, 1570, 1570, 1569, 1569, 1569, 1569, 1569, 1569, 1568, 1568, 1568, 1568, 1568, 1568, 1567, 1567, 1567, 1567, 1567, 1567, 1566, 1566, 1566, 1566, 1566, 1566, 1565, 1565, 1565, 1565, 1565, 1565, 1564, 1564, 1564, 1564, 1564, 1564, 1563, 1563, 1563, 1563, 1563, 1563, 1562, 1562, 1562, 1562, 1562, 1562, 1561, 1561, 1561, 1561, 1561, 1561, 1560, 1560, 1560, 1560, 1560, 1560, 1559, 1559, 1559, 1559, 1559, 1559, 1558, 1558, 1558, 1558, 1558, 1558, 1557, 1557, 1557, 1557, 1557, 1557, 1556, 1556, 1556, 1556, 1556, 1556, 892, 855, 852, 853, 854, 644, 695, 695, 695, 695, 695, 695, 418, 418, 418, 418, 418, 418, 1378, 1378, 1378, 1378, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 1185, 100, 100, 100, 100, 1268, 1268, 1268, 1268, 1268, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 594, 1478, 1403, 1403, 1403, 1403, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 1621, 599, 599, 599, 599, 599, 599, 1024, 1024, 1024, 1024, 1024, 1024, 1482, 101, 101, 101, 101, 416, 1377, 1378, 1378, 1378, 1378, 831, 721, 486, 1058, 446, 893, 893, 893, 893, 893, 931, 931, 931, 931, 214, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 212, 1085, 1085, 1085, 1085, 1092, 1092, 1092, 1092, 1086, 1086, 1086, 1086, 1089, 1089, 1089, 1089, 1091, 1091, 1091, 1091, 1093, 1093, 1093, 1093, 1094, 1094, 1094, 1094, 1087, 1087, 1087, 1087, 1088, 1088, 1088, 1088, 1090, 1090, 1090, 1090, 1095, 1095, 1095, 1095, 1101, 1101, 1101, 1101, 1096, 1096, 1096, 1096, 1099, 1099, 1099, 1099, 1100, 1100, 1100, 1100, 1102, 1102, 1102, 1102, 1103, 1103, 1103, 1103, 1097, 1097, 1097, 1097, 1098, 1098, 1098, 1098, 1545, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1013, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1164, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 1189, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 330, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 66, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 858, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1142, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 1152, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 341, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1418, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1006, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1084, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1014, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1165, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 1190, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 331, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 67, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 859, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1143, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 1153, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 342, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1419, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 1007, 827, 717, 483, 1055, 1372, 1168, 1191, 332, 68, 860, 1144, 1154, 343, 1423, 1008, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 641, 1113, 1113, 1113, 1113, 1653, 1511, 841, 741, 493, 1062, 746, 1650, 1490, 807, 732, 463, 1047, 61, 1654, 1512, 843, 742, 494, 1655, 1514, 845, 743, 496, 878, 1651, 1508, 835, 737, 489, 639, 1034, 1644, 834, 736, 488, 1632, 815, 734, 471, 662, 1645, 839, 738, 491, 1627, 810, 733, 466, 1438, 1641, 825, 735, 481, 1029, 1027, 1028, 1030, 1026, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1644, 1632, 1645, 1627, 1641, 1365, 63, 1487, 368, 1228, 836, 824, 1227, 723, 715, 462, 480, 1046, 952, 1053, 185, 186, 187, 188, 189, 1076, 696, 1081, 407, 707, 210, 1595, 894, 1116, 1116, 1119, 1119, 1436, 1436, 779, 779, 782, 782, 781, 781, 780, 780, 796, 796, 1665, 1608, 1245, 1212, 1175, 1128, 959, 936, 920, 908, 767, 754, 430, 200, 162, 144, 1665, 1608, 1245, 1212, 1175, 1128, 959, 936, 920, 908, 767, 754, 430, 200, 162, 144, 1121, 1121, 1121, 1121, 1121, 1121, 58, 1121, 1121, 1121, 1121, 58, 905, 905, 1401, 1401, 1158, 1263, 60, 105, 1262, 645, 1033, 1398, 1061, 600, 184, 1274, 1274, 1533, 777, 799, 1, 2, 1158, 1628, 1629, 1630, 1631, 1493, 1494, 1495, 1496, 811, 812, 813, 814, 700, 701, 702, 703, 467, 468, 469, 470, 1634, 1636, 1637, 1638, 1498, 1500, 1501, 1502, 817, 819, 820, 821, 708, 710, 711, 712, 473, 475, 476, 477, 1635, 1499, 818, 709, 474, 60, 380, 384, 385, 386, 387, 388, 389, 390, 391, 381, 382, 383, 350, 193, 190, 56, 1187, 371, 413, 1150, 339, 107, 1597, 693, 1023, 692, 1206, 403, 405, 347, 1004, 232, 704, 1231, 104, 135, 1230, 394, 1225, 1485, 1229, 393, 1233, 395, 1273, 1272, 177, 179, 898, 1304, 1452, 661, 745, 877, 1541, 651, 1041, 349, 1373, 642, 1223, 195, 109, 1078, 181, 526, 1594, 1380, 1380, 1473, 1473, 1379, 1196, 1196, 1470, 1470, 1197, 1599, 1599, 1476, 1476, 1598, 804, 804, 1464, 1464, 803, 1032, 1468, 1031, 1434, 1434, 1474, 1474, 1433, 454, 454, 1459, 1459, 453, 1521, 1521, 1475, 1475, 1520, 806, 1465, 805, 856, 856, 1466, 1466, 851, 880, 1467, 1467, 879, 1261, 1261, 1471, 1471, 1260, 787, 787, 1462, 1462, 786, 784, 784, 1461, 1461, 783, 1371, 1371, 1472, 1472, 1370, 502, 1460, 501, 790, 1463, 789, 1660, 1477, 1659, 1036, 1036, 1469, 1469, 1035, 192, 1458, 191, 336, 1542, 55, 3, 3, 11, 11, 13, 13, 18, 18, 12, 12, 12, 12, 8, 8, 4, 4, 7, 7, 17, 17, 19, 19, 6, 6, 15, 15, 9, 9, 16, 16, 5, 5, 14, 14, 10, 10, 706, 1577, 1402, 640, 1065, 1064, 797, 1015, 1025, 1661, 1604, 1237, 1208, 1171, 1124, 955, 932, 917, 903, 763, 751, 426, 196, 158, 139, 1661, 1604, 1237, 1208, 1171, 1124, 955, 932, 917, 903, 763, 751, 426, 196, 158, 139, 1672, 1615, 1253, 1219, 1182, 1135, 966, 943, 927, 915, 774, 761, 437, 208, 170, 151, 1671, 1614, 1252, 1218, 1181, 1134, 965, 942, 926, 914, 773, 760, 436, 207, 169, 150, 1670, 1613, 1251, 1217, 1180, 1133, 964, 941, 925, 913, 772, 759, 435, 206, 168, 149, 1664, 1607, 1244, 1211, 1174, 1127, 958, 935, 919, 907, 766, 753, 429, 199, 161, 142, 593, 592, 559, 542, 541, 540, 539, 538, 537, 536, 535, 534, 533, 532, 531, 530, 591, 590, 589, 588, 587, 586, 585, 584, 583, 582, 581, 580, 579, 578, 577, 576, 575, 574, 573, 572, 571, 570, 569, 568, 567, 566, 565, 564, 563, 562, 561, 560, 558, 557, 556, 555, 554, 553, 552, 551, 550, 549, 548, 547, 546, 545, 544, 543, 1666, 1667, 1668, 1669, 1609, 1610, 1611, 1612, 1247, 1248, 1249, 1250, 1213, 1214, 1215, 1216, 1176, 1177, 1178, 1179, 1129, 1130, 1131, 1132, 960, 961, 962, 963, 937, 938, 939, 940, 921, 922, 923, 924, 909, 910, 911, 912, 768, 769, 770, 771, 755, 756, 757, 758, 431, 432, 433, 434, 202, 203, 204, 205, 164, 165, 166, 167, 145, 146, 147, 148, 1161, 410, 1367, 794, 213, 826, 716, 482, 1054, 451, 1376, 1623, 1619, 1448, 1455, 1446, 1453, 1450, 132, 1479, 729, 747, 327, 514, 510, 647, 657, 652, 505, 503, 968, 512, 655, 507, 1481, 415, 830, 720, 485, 1057, 1544, 1040, 295, 241, 240, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 296, 279, 276, 277, 278, 237, 236, 281, 282, 283, 284, 280, 285, 268, 269, 270, 271, 267, 272, 245, 246, 247, 248, 244, 249, 289, 290, 291, 292, 288, 293, 243, 297, 320, 323, 319, 321, 322, 314, 318, 315, 312, 313, 317, 316, 299, 302, 298, 301, 300, 235, 303, 274, 275, 238, 239, 238, 256, 257, 258, 259, 256, 256, 256, 256, 256, 256, 256, 254, 261, 264, 265, 266, 262, 252, 251, 251, 287, 255, 263, 263, 263, 263, 253, 305, 304, 306, 307, 242, 286, 273, 250, 294, 308, 309, 310, 311, 1546, 1547, 1548, 1549, 1572, 97, 98, 99, 99, 1457, 1457, 96, 601, 633, 636, 635, 634, 632, 631, 612, 611, 610, 609, 608, 607, 606, 605, 604, 603, 602, 613, 627, 630, 629, 628, 626, 625, 624, 623, 622, 621, 620, 619, 618, 617, 616, 615, 614, 1657, 1524, 1522, 1523, 1602, 1044, 176, 182, 1269, 20, 183, 130, 419, 442, 443, 522, 750, 863, 1003, 1070, 1307, 1363, 1072, 1037, 1271, 25, 1075, 521, 1117, 27, 106, 155, 156, 180, 211, 335, 369, 372, 517, 519, 686, 687, 688, 740, 776, 1011, 1045, 1063, 1073, 1074, 1079, 1082, 1157, 1224, 1255, 1258, 1259, 1270, 1302, 1335, 1399, 1445, 1505, 1531, 1532, 1540, 1543, 1573, 523, 59, 64, 129, 153, 131, 194, 351, 417, 449, 516, 524, 525, 529, 649, 654, 659, 660, 689, 690, 691, 791, 785, 798, 800, 801, 895, 896, 970, 971, 1018, 1042, 1083, 1140, 1159, 1186, 1198, 1221, 1222, 1254, 1266, 1333, 1334, 1374, 1400, 1585, 1586, 1303, 949, 1526, 861, 509, 420, 1539, 1435, 215, 447, 1019, 1120, 1043, 650, 143, 1077, 21, 22, 412, 338, 260, 637, 1020, 157, 1369, 1674, 1574, 1575, 1118, 1201, 445, 444, 1199, 598, 1021, 1647, 1513, 844, 727, 495, 1066, 1639, 1503, 822, 713, 478, 1051, 1626, 1492, 809, 699, 465, 1049, 1633, 1497, 816, 705, 472, 1050, 1646, 1510, 840, 725, 492, 1060, 1649, 1516, 847, 731, 498, 1069, 134, 346, 376, 520, 638, 646, 899, 1122, 1123, 1239, 1267, 1305, 1525, 1534, 1550, 1580, 181, 181, 181, 181, 181, 364, 365, 363, 366, 360, 362, 367, 361, 356, 357, 355, 358, 352, 354, 359, 353, 950, 946, 951, 948, 1584, 947, 1576, 1535, 739, 1274, 1274, 1274, 1274, 1274, 1489, 1488, 28, 44, 50, 29, 51, 53, 47, 46, 36, 48, 31, 45, 32, 33, 34, 35, 38, 40, 41, 42, 39, 52, 43, 30, 37, 49, 54, 972, 989, 997, 973, 998, 1e3, 994, 993, 981, 995, 976, 990, 977, 978, 979, 980, 983, 985, 986, 987, 984, 999, 988, 975, 982, 996, 1001, 1275, 1291, 1297, 1276, 1298, 1300, 1294, 1293, 1283, 1295, 1278, 1292, 1279, 1280, 1281, 1282, 1285, 1287, 1288, 1289, 1286, 1299, 1290, 1277, 1284, 1296, 1301, 1336, 1352, 1358, 1337, 1359, 1361, 1355, 1354, 1344, 1356, 1339, 1353, 1340, 1341, 1342, 1343, 1346, 1348, 1349, 1350, 1347, 1360, 1351, 1338, 1345, 1357, 1362, 424, 422, 423, 425, 421, 870, 868, 869, 871, 867, 875, 873, 874, 876, 872, 1328, 1331, 1310, 1311, 1312, 1313, 1316, 1318, 1319, 1320, 1317, 1329, 1321, 1315, 1327, 1332, 1330, 1325, 1314, 1322, 1326, 1309, 1427, 1430, 1405, 1406, 1407, 1408, 1411, 1413, 1414, 1415, 1412, 1428, 1416, 1410, 1425, 1432, 1429, 1422, 1409, 1420, 1424, 1404, 681, 684, 665, 666, 667, 668, 671, 673, 674, 675, 672, 682, 676, 670, 680, 685, 683, 678, 669, 677, 679, 664, 91, 94, 73, 74, 75, 76, 79, 81, 82, 83, 80, 92, 84, 78, 90, 95, 93, 88, 77, 85, 89, 72, 1652, 1509, 837, 724, 490, 1297, 744, 448, 527, 154, 500, 499, 1226, 396, 828, 718, 397, 337, 1236, 832, 842, 398, 1071, 954, 1264, 456, 457, 461, 455, 458, 459, 1486, 726, 945, 953, 1234, 1204, 1138, 792, 1205, 1581, 1588, 1587, 1375, 518, 1483, 1052, 379, 378, 1484, 399, 400, 401, 402, 402, 402, 402, 402, 402, 57, 1592, 1590, 1591, 1593, 1589, 1625, 1642, 1643, 1491, 1506, 1507, 808, 829, 833, 698, 719, 722, 464, 484, 487, 1048, 1056, 1059, 974, 991, 992, 1308, 1323, 1324, 71, 86, 87, 1067, 1002, 1232, 1578, 1579, 1194, 1437, 694, 138, 749, 392, 788, 643, 1111, 460, 1235, 1658, 24, 1114, 402, 402, 402, 402, 402, 848, 1109, 1108, 1106, 1107, 1110, 1105, 1104, 1038, 1039, 1039, 1039, 1039, 1039, 1112, 1195, 377, 1115],
+      AX = 10114,
+      oX = [0];
+    let iX = null;
 
-    function FJ(JJ) {
-      var ZJ;
-      if (!Number.isInteger(JJ) || JJ <= 0 || JJ >= WJ || PJ.includes(JJ)) return null;
-      if (null === xJ) {
-        xJ = new Map;
-        let JJ = 0;
-        for (let ZJ = 0; ZJ < sJ.length; ZJ++) JJ += sJ[ZJ], xJ.set(JJ, eJ[nJ[ZJ]])
+    function LX(XX) {
+      var RX;
+      if (!Number.isInteger(XX) || XX <= 0 || XX >= AX || oX.includes(XX)) return null;
+      if (null === iX) {
+        iX = new Map;
+        let XX = 0;
+        for (let RX = 0; RX < aX.length; RX++) XX += aX[RX], iX.set(XX, fX[nX[RX]])
       }
-      return null !== (ZJ = xJ.get(JJ)) && void 0 !== ZJ ? ZJ : ""
+      return null !== (RX = iX.get(XX)) && void 0 !== RX ? RX : ""
     }
 
-    function iJ(JJ) {
-      const ZJ = FJ(JJ);
-      return null === ZJ ? null : "" === ZJ ? cJ(53796) : cJ(55334)(`./${ZJ}.png`)
+    function cX(XX) {
+      const RX = LX(XX);
+      return null === RX ? null : "" === RX ? CX(53627) : CX(55106)(`./${RX}.png`)
     }
   },
-  55334: (JJ, ZJ, cJ) => {
-    var eJ = {
-      "./67.png": 55343,
-      "./67_projectile_base.png": 55349,
-      "./67_projectile_boosted.png": 55355,
-      "./AK-47.png": 55362,
-      "./AWP.png": 55364,
-      "./Block-19.png": 55372,
-      "./DMR.png": 55378,
-      "./Deagle.png": 55383,
-      "./Double-barreled.png": 55388,
-      "./FMR.png": 55396,
-      "./GPMG.png": 55399,
-      "./M16.png": 55401,
-      "./M1911.png": 55403,
-      "./MP40.png": 55409,
-      "./Mini Izu.png": 55417,
-      "./Minigun.png": 55423,
-      "./SKAR.png": 55430,
-      "./Striker-12.png": 55436,
-      "./TAR-21.png": 55441,
-      "./VSR.png": 55445,
-      "./abyss_carp.png": 55449,
-      "./acorn.png": 55455,
-      "./acorn_jelly.png": 55459,
-      "./active_radar.png": 55468,
-      "./advanced_coupler.png": 55471,
-      "./aether_minnow.png": 55473,
-      "./allium.png": 55475,
-      "./alpha_moon_strongfish.png": 55482,
-      "./amethite.png": 55484,
-      "./amethite_armour_2.png": 55486,
-      "./amethite_axe.png": 55491,
-      "./amethite_boomerang.png": 55500,
-      "./amethite_boots.png": 55504,
-      "./amethite_bow.png": 55511,
-      "./amethite_bow_charging_2.png": 55520,
-      "./amethite_bow_charging_3.png": 55524,
-      "./amethite_bow_charging_4.png": 55530,
-      "./amethite_chestplate.png": 55538,
-      "./amethite_club.png": 55541,
-      "./amethite_crossbow.png": 55545,
-      "./amethite_crossbow_charged.png": 55550,
-      "./amethite_crossbow_charging_2.png": 55552,
-      "./amethite_crossbow_charging_3.png": 55559,
-      "./amethite_crossbow_charging_4.png": 55568,
-      "./amethite_dagger.png": 55575,
-      "./amethite_fragment.png": 55584,
-      "./amethite_gauntlets.png": 55587,
-      "./amethite_helmet.png": 55596,
-      "./amethite_hoe.png": 55600,
-      "./amethite_leggings.png": 55605,
-      "./amethite_mace.png": 55609,
-      "./amethite_pickaxe.png": 55613,
-      "./amethite_shovel.png": 55619,
-      "./amethite_spear.png": 55623,
-      "./amethite_sword.png": 55629,
-      "./amethite_whip.png": 55638,
-      "./ammo.png": 55644,
-      "./apple.png": 55647,
-      "./arc_caster.png": 55655,
-      "./armored_car.png": 55664,
-      "./armoured_searobin.png": 55667,
-      "./arrow.png": 55670,
-      "./artisan_axe.png": 55678,
-      "./artisan_bench.png": 55686,
-      "./artisan_shears.png": 55694,
-      "./ash_lionfish.png": 55696,
-      "./aspen_door.png": 55700,
-      "./aspen_fence.png": 55703,
-      "./aspen_fence_gate.png": 55709,
-      "./aspen_item_pedestal.png": 55714,
-      "./aspen_sapling.png": 55723,
-      "./aspen_trapdoor.png": 55730,
-      "./astral_armour_2.png": 55737,
-      "./astral_blade.png": 55744,
-      "./astral_boots.png": 55747,
-      "./astral_bow.png": 55755,
-      "./astral_bow_charging_2.png": 55762,
-      "./astral_bow_charging_3.png": 55769,
-      "./astral_bow_charging_4.png": 55774,
-      "./astral_chestplate.png": 55779,
-      "./astral_club.png": 55786,
-      "./astral_crossbow.png": 55793,
-      "./astral_crossbow_charged.png": 55798,
-      "./astral_crossbow_charging_2.png": 55807,
-      "./astral_crossbow_charging_3.png": 55813,
-      "./astral_crossbow_charging_4.png": 55818,
-      "./astral_dagger.png": 55821,
-      "./astral_gauntlets.png": 55825,
-      "./astral_guard.png": 55832,
-      "./astral_handle.png": 55841,
-      "./astral_helmet.png": 55847,
-      "./astral_leggings.png": 55850,
-      "./astral_mace.png": 55857,
-      "./astral_shard.png": 55866,
-      "./astral_spear.png": 55873,
-      "./astral_staff.png": 55881,
-      "./astral_sword.png": 55884,
-      "./astral_whip.png": 55890,
-      "./aura_xp_arrow.png": 55892,
-      "./aura_xp_fragment.png": 55897,
-      "./aura_xp_orb.png": 55901,
-      "./aura_xp_potion.png": 55910,
-      "./auto_miner.png": 55914,
-      "./autominer_lunite.png": 55922,
-      "./autumn_fern.png": 55930,
-      "./azure_bluet.png": 55939,
-      "./baked_potato.png": 55946,
-      "./ball.png": 55950,
-      "./bamboo_catfish.png": 55955,
-      "./banana.png": 55963,
-      "./banana_seeds.png": 55971,
-      "./bandolier.png": 55976,
-      "./banner_black.png": 55984,
-      "./banner_blue.png": 55986,
-      "./banner_brown.png": 55991,
-      "./banner_cyan.png": 55999,
-      "./banner_draugr.png": 56007,
-      "./banner_gray.png": 56009,
-      "./banner_green.png": 56013,
-      "./banner_light_blue.png": 56015,
-      "./banner_light_gray.png": 56024,
-      "./banner_lime.png": 56026,
-      "./banner_magenta.png": 56028,
-      "./banner_orange.png": 56037,
-      "./banner_pink.png": 56040,
-      "./banner_purple.png": 56048,
-      "./banner_rainbow.png": 56050,
-      "./banner_red.png": 56055,
-      "./banner_skull.png": 56058,
-      "./banner_white.png": 56062,
-      "./banner_yellow.png": 56068,
-      "./barefrost_toothfish.png": 56076,
-      "./barnaclejaw.png": 56080,
-      "./basalt_pipefish.png": 56088,
-      "./bear_spawn_orb.png": 56093,
-      "./bear_spawner_block_icon.png": 56097,
-      "./beef_stew.png": 56099,
-      "./beetroot.png": 56107,
-      "./beetroot_plant_stage0.png": 56110,
-      "./beetroot_plant_stage1.png": 56116,
-      "./beetroot_plant_stage2.png": 56119,
-      "./beetroot_seeds.png": 56125,
-      "./berry_bush_stage0.png": 56130,
-      "./bin.png": 56132,
-      "./biomass.png": 56134,
-      "./black_balloon.png": 56141,
-      "./black_bed.png": 56146,
-      "./black_directional_arrow.png": 56150,
-      "./black_heavy_paintball_gun.png": 56152,
-      "./black_ice_rod.png": 56156,
-      "./black_kart.png": 56162,
-      "./black_paint_bow.png": 56170,
-      "./black_paint_bow_charging_2.png": 56174,
-      "./black_paint_bow_charging_3.png": 56180,
-      "./black_paint_bow_charging_4.png": 56185,
-      "./black_paintball.png": 56193,
-      "./black_paintball_gun.png": 56195,
-      "./black_popup_tower.png": 56199,
-      "./black_strongbed.png": 56206,
-      "./blackfin_icefish.png": 56215,
-      "./blackfire_fuel_cell.png": 56223,
-      "./blackwater_bream.png": 56225,
-      "./blackwater_leviathan.png": 56231,
-      "./blinding_pebble.png": 56237,
-      "./blue_balloon.png": 56244,
-      "./blue_bed.png": 56251,
-      "./blue_directional_arrow.png": 56258,
-      "./blue_heavy_paintball_gun.png": 56267,
-      "./blue_kart.png": 56272,
-      "./blue_orchid.png": 56274,
-      "./blue_paint_bow.png": 56282,
-      "./blue_paint_bow_charging_2.png": 56289,
-      "./blue_paint_bow_charging_3.png": 56297,
-      "./blue_paint_bow_charging_4.png": 56304,
-      "./blue_paintball.png": 56311,
-      "./blue_paintball_gun.png": 56317,
-      "./blue_popup_tower.png": 56323,
-      "./blue_strongbed.png": 56329,
-      "./blueberry_bush_stage0.png": 56337,
-      "./blueberry_bush_stage1.png": 56345,
-      "./blueberry_bush_stage2.png": 56353,
-      "./board.png": 56361,
-      "./bombfish.png": 56364,
-      "./bone.png": 56369,
-      "./bone_antlers_icon.png": 56371,
-      "./bone_meal.png": 56379,
-      "./boned_sturgeon.png": 56387,
-      "./book.png": 56396,
-      "./book_page.png": 56401,
-      "./boomerang_fish.png": 56404,
-      "./boulder_bass.png": 56409,
-      "./bouncy_bomb.png": 56413,
-      "./bowl.png": 56421,
-      "./bowl_of_cranberries_1.png": 56426,
-      "./bowl_of_cranberries_2.png": 56434,
-      "./bowl_of_cranberries_3.png": 56436,
-      "./bowl_of_cranberries_4.png": 56441,
-      "./bowl_of_rice.png": 56443,
-      "./brain_rot_arrow.png": 56452,
-      "./brain_rot_potion.png": 56454,
-      "./bread.png": 56456,
-      "./brimstone_spikefish.png": 56461,
-      "./brood_sac.png": 56467,
-      "./brown_balloon.png": 56473,
-      "./brown_bed.png": 56481,
-      "./brown_directional_arrow.png": 56484,
-      "./brown_heavy_paintball_gun.png": 56487,
-      "./brown_kart.png": 56495,
-      "./brown_mushroom.png": 56497,
-      "./brown_paint_bow.png": 56505,
-      "./brown_paint_bow_charging_2.png": 56513,
-      "./brown_paint_bow_charging_3.png": 56521,
-      "./brown_paint_bow_charging_4.png": 56523,
-      "./brown_paintball.png": 56525,
-      "./brown_paintball_gun.png": 56534,
-      "./brown_popup_tower.png": 56539,
-      "./brown_strongbed.png": 56548,
-      "./bucket.png": 56555,
-      "./bull_shark.png": 56560,
-      "./camel_painting.png": 56568,
-      "./camel_painting_option2.png": 56576,
-      "./camel_spawn_orb.png": 56578,
-      "./camel_spawner_block_icon.png": 56580,
-      "./carbon_rod.png": 56588,
-      "./carpet_black_icon.png": 56591,
-      "./carpet_blue_icon.png": 56596,
-      "./carpet_brown_icon.png": 56598,
-      "./carpet_cyan_icon.png": 56605,
-      "./carpet_gray_icon.png": 56609,
-      "./carpet_green_icon.png": 56618,
-      "./carpet_light_blue_icon.png": 56624,
-      "./carpet_light_gray_icon.png": 56630,
-      "./carpet_lime_icon.png": 56635,
-      "./carpet_magenta_icon.png": 56638,
-      "./carpet_orange_icon.png": 56647,
-      "./carpet_pink_icon.png": 56650,
-      "./carpet_purple_icon.png": 56656,
-      "./carpet_red_icon.png": 56663,
-      "./carpet_white_icon.png": 56672,
-      "./carpet_yellow_icon.png": 56674,
-      "./carrot.png": 56680,
-      "./carrot_plant_stage0.png": 56688,
-      "./carrot_plant_stage1.png": 56692,
-      "./carrot_plant_stage2.png": 56695,
-      "./carrot_seeds.png": 56699,
-      "./catnip.png": 56708,
-      "./caught_bear_default.png": 56713,
-      "./caught_camel_brown.png": 56715,
-      "./caught_camel_default.png": 56721,
-      "./caught_cave_golem_default.png": 56725,
-      "./caught_cave_golem_iron.png": 56730,
-      "./caught_cow_cream.png": 56736,
-      "./caught_cow_default.png": 56740,
-      "./caught_crone_default.png": 56745,
-      "./caught_deer_default.png": 56754,
-      "./caught_diamond_goofy_golem_bare.png": 56763,
-      "./caught_diamond_goofy_golem_default.png": 56771,
-      "./caught_diamond_goofy_golem_flaking.png": 56776,
-      "./caught_diamond_goofy_golem_patchy.png": 56780,
-      "./caught_diamond_goofy_golem_shedding.png": 56787,
-      "./caught_diamond_goofy_golem_stone.png": 56791,
-      "./caught_diamond_guardian_default.png": 56798,
-      "./caught_draugr_huntress_default.png": 56802,
-      "./caught_draugr_knight_default.png": 56811,
-      "./caught_draugr_reaver_default.png": 56815,
-      "./caught_draugr_skeleton_default.png": 56823,
-      "./caught_draugr_warper_default.png": 56830,
-      "./caught_draugr_zombie_default.png": 56834,
-      "./caught_draugr_zombie_longHairChestplate.png": 56842,
-      "./caught_draugr_zombie_longHairClothed.png": 56844,
-      "./caught_draugr_zombie_shortHairClothed.png": 56848,
-      "./caught_fish.png": 56857,
-      "./caught_frost_golem_default.png": 56861,
-      "./caught_frost_skeleton_default.png": 56867,
-      "./caught_frost_wraith_default.png": 56876,
-      "./caught_frost_zombie_default.png": 56878,
-      "./caught_frost_zombie_longHairChestplate.png": 56884,
-      "./caught_frost_zombie_shortHairClothed.png": 56887,
-      "./caught_gold_goofy_golem_bare.png": 56894,
-      "./caught_gold_goofy_golem_default.png": 56898,
-      "./caught_gold_goofy_golem_flaking.png": 56901,
-      "./caught_gold_goofy_golem_patchy.png": 56907,
-      "./caught_gold_goofy_golem_shedding.png": 56913,
-      "./caught_gold_goofy_golem_stone.png": 56918,
-      "./caught_gold_guardian_default.png": 56926,
-      "./caught_gold_watermelon_stag_default.png": 56933,
-      "./caught_gorilla_default.png": 56942,
-      "./caught_horse_black.png": 56947,
-      "./caught_horse_brown.png": 56953,
-      "./caught_horse_cream.png": 56958,
-      "./caught_horse_default.png": 56967,
-      "./caught_iron_goofy_golem_bare.png": 56975,
-      "./caught_iron_goofy_golem_default.png": 56983,
-      "./caught_iron_goofy_golem_flaking.png": 56992,
-      "./caught_iron_goofy_golem_patchy.png": 56997,
-      "./caught_iron_goofy_golem_shedding.png": 57002,
-      "./caught_iron_goofy_golem_stone.png": 57006,
-      "./caught_iron_guardian_default.png": 57014,
-      "./caught_magma_golem_default.png": 57018,
-      "./caught_moonstone_goofy_golem_bare.png": 57021,
-      "./caught_moonstone_goofy_golem_default.png": 57025,
-      "./caught_moonstone_goofy_golem_flaking.png": 57034,
-      "./caught_moonstone_goofy_golem_patchy.png": 57042,
-      "./caught_moonstone_goofy_golem_shedding.png": 57046,
-      "./caught_moonstone_goofy_golem_stone.png": 57052,
-      "./caught_moonstone_guardian_default.png": 57060,
-      "./caught_pig_default.png": 57063,
-      "./caught_sheep_default.png": 57065,
-      "./caught_slime_default.png": 57071,
-      "./caught_spirit_bear_default.png": 57076,
-      "./caught_spirit_golem_default.png": 57081,
-      "./caught_spirit_gorilla_default.png": 57087,
-      "./caught_spirit_stag_default.png": 57096,
-      "./caught_spirit_wolf_default.png": 57100,
-      "./caught_stag_default.png": 57108,
-      "./caught_stalker_crimson.png": 57111,
-      "./caught_stalker_default.png": 57114,
-      "./caught_stalker_frost.png": 57121,
-      "./caught_stalker_void.png": 57124,
-      "./caught_tiki_terror_default.png": 57132,
-      "./caught_tiki_terror_titan.png": 57139,
-      "./caught_tiki_terror_tormentor.png": 57145,
-      "./caught_tiki_terror_tyrant.png": 57150,
-      "./caught_wildcat_black.png": 57157,
-      "./caught_wildcat_calico.png": 57161,
-      "./caught_wildcat_default.png": 57169,
-      "./caught_wildcat_grey.png": 57172,
-      "./caught_wildcat_leopard.png": 57179,
-      "./caught_wildcat_siamese.png": 57183,
-      "./caught_wildcat_tabby.png": 57188,
-      "./caught_wolf_brown.png": 57191,
-      "./caught_wolf_default.png": 57196,
-      "./caught_wolf_grey.png": 57200,
-      "./caught_wolf_spectral.png": 57205,
-      "./caught_wolf_white.png": 57214,
-      "./cauliflower_plant_stage0.png": 57223,
-      "./cauliflower_plant_stage1.png": 57230,
-      "./cauliflower_plant_stage2.png": 57239,
-      "./cave_golem_spawn_orb.png": 57248,
-      "./cave_golem_spawner_block_icon.png": 57254,
-      "./cedar_door.png": 57257,
-      "./cedar_fence.png": 57262,
-      "./cedar_fence_gate.png": 57268,
-      "./cedar_item_pedestal.png": 57275,
-      "./cedar_sapling.png": 57278,
-      "./cedar_trapdoor.png": 57283,
-      "./channel_sawfish.png": 57292,
-      "./chaos_potion.png": 57299,
-      "./charcoal.png": 57303,
-      "./cheese.png": 57312,
-      "./cherry.png": 57319,
-      "./cherry_door.png": 57326,
-      "./cherry_fence.png": 57330,
-      "./cherry_fence_gate.png": 57335,
-      "./cherry_item_pedestal.png": 57341,
-      "./cherry_sapling.png": 57344,
-      "./cherry_trapdoor.png": 57353,
-      "./chicken.png": 57358,
-      "./chili_pepper.png": 57363,
-      "./chili_pepper_seeds.png": 57371,
-      "./choir_bell.png": 57377,
-      "./chunk_map.png": 57386,
-      "./cinder_leviathan.png": 57389,
-      "./clock_gold_early_day.png": 57398,
-      "./clock_gold_early_night.png": 57400,
-      "./clock_gold_late_day.png": 57407,
-      "./clock_gold_late_night.png": 57414,
-      "./clock_gold_midday.png": 57422,
-      "./clock_gold_midnight.png": 57427,
-      "./clock_gold_sunrise.png": 57435,
-      "./clock_gold_sunset.png": 57442,
-      "./clock_wood_early_day.png": 57450,
-      "./clock_wood_early_night.png": 57457,
-      "./clock_wood_late_day.png": 57465,
-      "./clock_wood_late_night.png": 57473,
-      "./clock_wood_midday.png": 57476,
-      "./clock_wood_midnight.png": 57481,
-      "./clock_wood_sunrise.png": 57488,
-      "./clock_wood_sunset.png": 57497,
-      "./coal.png": 57506,
-      "./coastal_mullet.png": 57509,
-      "./cobweb.png": 57516,
-      "./coconut.png": 57518,
-      "./coelacanth.png": 57524,
-      "./coffee_plant_stage0.png": 57528,
-      "./coffee_plant_stage1.png": 57534,
-      "./coffee_plant_stage2.png": 57543,
-      "./coleslaw.png": 57545,
-      "./comet_beacon.png": 57547,
-      "./comet_core.png": 57556,
-      "./comet_shard.png": 57563,
-      "./compass.png": 57568,
-      "./compass_dir_10.png": 57571,
-      "./compass_dir_11.png": 57578,
-      "./compass_dir_12.png": 57583,
-      "./compass_dir_2.png": 57587,
-      "./compass_dir_3.png": 57595,
-      "./compass_dir_4.png": 57603,
-      "./compass_dir_5.png": 57612,
-      "./compass_dir_6.png": 57617,
-      "./compass_dir_7.png": 57621,
-      "./compass_dir_8.png": 57625,
-      "./compass_dir_9.png": 57634,
-      "./containment_plate.png": 57637,
-      "./cooked_mutton.png": 57640,
-      "./cooked_porkchop.png": 57648,
-      "./cooked_venison.png": 57654,
-      "./copper_bar.png": 57656,
-      "./copper_grit.png": 57663,
-      "./copper_wire.png": 57669,
-      "./core_tier_2.png": 57674,
-      "./core_tier_3.png": 57683,
-      "./core_tier_4.png": 57690,
-      "./core_tier_5.png": 57693,
-      "./corn.png": 57698,
-      "./corn_seeds.png": 57705,
-      "./cornbread.png": 57710,
-      "./cornflower.png": 57712,
-      "./cotton.png": 57717,
-      "./cotton_seeds.png": 57723,
-      "./cow_painting.png": 57731,
-      "./cow_spawn_orb.png": 57736,
-      "./cow_spawner_block_icon.png": 57739,
-      "./cows_milk.png": 57748,
-      "./cracked_coconut.png": 57755,
-      "./cranberries.png": 57757,
-      "./crimson_trapdoor.png": 57763,
-      "./crone_spawn_orb.png": 57771,
-      "./crone_spawner_block_icon.png": 57779,
-      "./crowned_flame_angelfish.png": 57787,
-      "./crystal.png": 57793,
-      "./crystalized_wheatfish.png": 57799,
-      "./cursed_rod.png": 57803,
-      "./cursemetal_armour_2.png": 57807,
-      "./cursemetal_boots.png": 57814,
-      "./cursemetal_chestplate.png": 57817,
-      "./cursemetal_gauntlets.png": 57825,
-      "./cursemetal_helmet.png": 57829,
-      "./cursemetal_leggings.png": 57835,
-      "./cyan_balloon.png": 57839,
-      "./cyan_bed.png": 57848,
-      "./cyan_directional_arrow.png": 57857,
-      "./cyan_heavy_paintball_gun.png": 57864,
-      "./cyan_kart.png": 57873,
-      "./cyan_paint_bow.png": 57878,
-      "./cyan_paint_bow_charging_2.png": 57880,
-      "./cyan_paint_bow_charging_3.png": 57888,
-      "./cyan_paint_bow_charging_4.png": 57895,
-      "./cyan_paintball.png": 57903,
-      "./cyan_paintball_gun.png": 57906,
-      "./cyan_popup_tower.png": 57910,
-      "./cyan_strongbed.png": 57915,
-      "./dandelion.png": 57918,
-      "./dangling_rope.png": 57922,
-      "./dangling_vine.png": 57926,
-      "./darter.png": 57933,
-      "./darter_shadow.png": 57936,
-      "./date_pudding.png": 57943,
-      "./date_pudding_option2.png": 57949,
-      "./dates.png": 57954,
-      "./dates_option2.png": 57961,
-      "./dead_bush.png": 57969,
-      "./deep_sea_rod.png": 57973,
-      "./deepbite_drill_tip.png": 57981,
-      "./deepwater_lanternfish.png": 57987,
-      "./deer_painting.png": 57996,
-      "./deer_spawn_orb.png": 58003,
-      "./deer_spawner_block_icon.png": 58009,
-      "./defense_arrow.png": 58011,
-      "./defense_potion.png": 58014,
-      "./deposit_seed_coal.png": 58018,
-      "./deposit_seed_copper.png": 58027,
-      "./deposit_seed_gold.png": 58031,
-      "./deposit_seed_iron.png": 58037,
-      "./deposit_seed_stone.png": 58044,
-      "./deposit_seed_uranium.png": 58052,
-      "./deposit_seed_voltite.png": 58054,
-      "./diamond.png": 58057,
-      "./diamond_armour_2.png": 58065,
-      "./diamond_axe.png": 58071,
-      "./diamond_blade.png": 58075,
-      "./diamond_boomerang.png": 58077,
-      "./diamond_boots.png": 58085,
-      "./diamond_bow.png": 58092,
-      "./diamond_bow_charging_2.png": 58095,
-      "./diamond_bow_charging_3.png": 58099,
-      "./diamond_bow_charging_4.png": 58101,
-      "./diamond_chestplate.png": 58104,
-      "./diamond_club.png": 58110,
-      "./diamond_crossbow.png": 58112,
-      "./diamond_crossbow_charged.png": 58118,
-      "./diamond_crossbow_charging_2.png": 58124,
-      "./diamond_crossbow_charging_3.png": 58128,
-      "./diamond_crossbow_charging_4.png": 58134,
-      "./diamond_dagger.png": 58137,
-      "./diamond_enchanting_table.png": 58142,
-      "./diamond_fragment.png": 58150,
-      "./diamond_gauntlets.png": 58152,
-      "./diamond_goofy_golem_spawn_orb.png": 58161,
-      "./diamond_goofy_golem_spawner_block_icon.png": 58163,
-      "./diamond_guard.png": 58171,
-      "./diamond_guardian_spawn_orb.png": 58174,
-      "./diamond_guardian_spawner_block_icon.png": 58182,
-      "./diamond_handle.png": 58189,
-      "./diamond_helmet.png": 58191,
-      "./diamond_hoe.png": 58195,
-      "./diamond_key.png": 58198,
-      "./diamond_leggings.png": 58200,
-      "./diamond_mace.png": 58207,
-      "./diamond_pickaxe.png": 58210,
-      "./diamond_shovel.png": 58214,
-      "./diamond_spear.png": 58219,
-      "./diamond_sword.png": 58224,
-      "./diamond_trophy.png": 58229,
-      "./diamond_whip.png": 58232,
-      "./doom_crest.png": 58237,
-      "./doom_rivet.png": 58239,
-      "./double_jump_arrow.png": 58246,
-      "./double_jump_potion.png": 58248,
-      "./draugr_huntress_spawn_orb.png": 58253,
-      "./draugr_huntress_spawner_block_icon.png": 58256,
-      "./draugr_knight_spawn_orb.png": 58260,
-      "./draugr_knight_spawner_block_icon.png": 58269,
-      "./draugr_reaver_spawn_orb.png": 58271,
-      "./draugr_reaver_spawner_block_icon.png": 58273,
-      "./draugr_rod.png": 58279,
-      "./draugr_skeleton_spawn_orb.png": 58285,
-      "./draugr_skeleton_spawner_block_icon.png": 58287,
-      "./draugr_warper_spawn_orb.png": 58295,
-      "./draugr_warper_spawner_block_icon.png": 58297,
-      "./draugr_zombie_spawn_orb.png": 58300,
-      "./draugr_zombie_spawner_block_icon.png": 58306,
-      "./driftice_capelin.png": 58311,
-      "./driftwood_catfish.png": 58314,
-      "./dusk_moss.png": 58323,
-      "./eagle_ray.png": 58330,
-      "./egg.png": 58332,
-      "./eldertide_leviathan.png": 58337,
-      "./electric_eel.png": 58344,
-      "./ellie_fish.png": 58349,
-      "./ember_chub.png": 58354,
-      "./embermark_wrasse.png": 58358,
-      "./empty_armor_slot_boots.png": 58365,
-      "./empty_armor_slot_chestplate.png": 58371,
-      "./empty_armor_slot_gauntlets.png": 58374,
-      "./empty_armor_slot_helmet.png": 58382,
-      "./empty_armor_slot_leggings.png": 58391,
-      "./empty_bottle.png": 58395,
-      "./empty_fuel_cell.png": 58402,
-      "./empty_spawner_block_icon.png": 58411,
-      "./eviota_vader.png": 58415,
-      "./explosive_paint_black.png": 58420,
-      "./explosive_paint_blue.png": 58423,
-      "./explosive_paint_brown.png": 58426,
-      "./explosive_paint_cyan.png": 58429,
-      "./explosive_paint_gray.png": 58433,
-      "./explosive_paint_green.png": 58436,
-      "./explosive_paint_light_blue.png": 58442,
-      "./explosive_paint_light_gray.png": 58447,
-      "./explosive_paint_lime.png": 58449,
-      "./explosive_paint_magenta.png": 58456,
-      "./explosive_paint_orange.png": 58465,
-      "./explosive_paint_pink.png": 58472,
-      "./explosive_paint_purple.png": 58478,
-      "./explosive_paint_quick_black.png": 58483,
-      "./explosive_paint_quick_blue.png": 58492,
-      "./explosive_paint_quick_brown.png": 58495,
-      "./explosive_paint_quick_cyan.png": 58504,
-      "./explosive_paint_quick_gray.png": 58507,
-      "./explosive_paint_quick_green.png": 58509,
-      "./explosive_paint_quick_light_blue.png": 58515,
-      "./explosive_paint_quick_light_gray.png": 58523,
-      "./explosive_paint_quick_lime.png": 58529,
-      "./explosive_paint_quick_magenta.png": 58532,
-      "./explosive_paint_quick_orange.png": 58539,
-      "./explosive_paint_quick_pink.png": 58541,
-      "./explosive_paint_quick_purple.png": 58545,
-      "./explosive_paint_quick_red.png": 58548,
-      "./explosive_paint_quick_white.png": 58551,
-      "./explosive_paint_quick_yellow.png": 58560,
-      "./explosive_paint_red.png": 58565,
-      "./explosive_paint_seeking_black.png": 58574,
-      "./explosive_paint_seeking_blue.png": 58583,
-      "./explosive_paint_seeking_brown.png": 58587,
-      "./explosive_paint_seeking_cyan.png": 58592,
-      "./explosive_paint_seeking_gray.png": 58594,
-      "./explosive_paint_seeking_green.png": 58600,
-      "./explosive_paint_seeking_light_blue.png": 58604,
-      "./explosive_paint_seeking_light_gray.png": 58606,
-      "./explosive_paint_seeking_lime.png": 58612,
-      "./explosive_paint_seeking_magenta.png": 58620,
-      "./explosive_paint_seeking_orange.png": 58627,
-      "./explosive_paint_seeking_pink.png": 58634,
-      "./explosive_paint_seeking_purple.png": 58640,
-      "./explosive_paint_seeking_red.png": 58645,
-      "./explosive_paint_seeking_white.png": 58651,
-      "./explosive_paint_seeking_yellow.png": 58658,
-      "./explosive_paint_sticky_black.png": 58660,
-      "./explosive_paint_sticky_blue.png": 58669,
-      "./explosive_paint_sticky_brown.png": 58678,
-      "./explosive_paint_sticky_cyan.png": 58680,
-      "./explosive_paint_sticky_gray.png": 58689,
-      "./explosive_paint_sticky_green.png": 58691,
-      "./explosive_paint_sticky_light_blue.png": 58693,
-      "./explosive_paint_sticky_light_gray.png": 58696,
-      "./explosive_paint_sticky_lime.png": 58702,
-      "./explosive_paint_sticky_magenta.png": 58706,
-      "./explosive_paint_sticky_orange.png": 58709,
-      "./explosive_paint_sticky_pink.png": 58713,
-      "./explosive_paint_sticky_purple.png": 58715,
-      "./explosive_paint_sticky_red.png": 58723,
-      "./explosive_paint_sticky_white.png": 58727,
-      "./explosive_paint_sticky_yellow.png": 58729,
-      "./explosive_paint_white.png": 58738,
-      "./explosive_paint_yellow.png": 58747,
-      "./extractor_pipe.png": 58750,
-      "./fallen_pine_cone.png": 58759,
-      "./fatBrownMushroom.png": 58763,
-      "./fatRedMushroom.png": 58767,
-      "./fertiliser.png": 58776,
-      "./filter_pipe.png": 58784,
-      "./fireball.png": 58787,
-      "./firecracker.png": 58792,
-      "./firecracker_black.png": 58799,
-      "./firecracker_blue.png": 58806,
-      "./firecracker_brown.png": 58809,
-      "./firecracker_cyan.png": 58818,
-      "./firecracker_gray.png": 58827,
-      "./firecracker_green.png": 58832,
-      "./firecracker_light_blue.png": 58840,
-      "./firecracker_light_gray.png": 58846,
-      "./firecracker_lime.png": 58848,
-      "./firecracker_magenta.png": 58851,
-      "./firecracker_orange.png": 58856,
-      "./firecracker_pebble.png": 58858,
-      "./firecracker_pebble_black.png": 58862,
-      "./firecracker_pebble_blue.png": 58869,
-      "./firecracker_pebble_brown.png": 58876,
-      "./firecracker_pebble_cyan.png": 58885,
-      "./firecracker_pebble_gray.png": 58888,
-      "./firecracker_pebble_green.png": 58894,
-      "./firecracker_pebble_light_blue.png": 58900,
-      "./firecracker_pebble_light_gray.png": 58907,
-      "./firecracker_pebble_lime.png": 58911,
-      "./firecracker_pebble_magenta.png": 58914,
-      "./firecracker_pebble_orange.png": 58921,
-      "./firecracker_pebble_pink.png": 58926,
-      "./firecracker_pebble_purple.png": 58931,
-      "./firecracker_pebble_rainbow.png": 58935,
-      "./firecracker_pebble_red.png": 58943,
-      "./firecracker_pebble_white.png": 58948,
-      "./firecracker_pebble_yellow.png": 58953,
-      "./firecracker_pink.png": 58957,
-      "./firecracker_purple.png": 58962,
-      "./firecracker_rainbow.png": 58965,
-      "./firecracker_red.png": 58972,
-      "./firecracker_white.png": 58978,
-      "./firecracker_yellow.png": 58982,
-      "./fish_fillet.png": 58986,
-      "./fish_n_chips.png": 58989,
-      "./flashlight.png": 58998,
-      "./floor_creator.png": 59001,
-      "./fluid_pipe.png": 59005,
-      "./flywheel.png": 59007,
-      "./focus_lens.png": 59015,
-      "./football.png": 59020,
-      "./frag_grenade.png": 59023,
-      "./fried_rice.png": 59026,
-      "./frost_golem_spawn_orb.png": 59032,
-      "./frost_golem_spawner_block_icon.png": 59035,
-      "./frost_herring.png": 59040,
-      "./frost_rod.png": 59046,
-      "./frost_shard.png": 59055,
-      "./frost_skeleton_spawn_orb.png": 59062,
-      "./frost_skeleton_spawner_block_icon.png": 59065,
-      "./frost_wolf_eel.png": 59067,
-      "./frost_wraith_spawn_orb.png": 59075,
-      "./frost_wraith_spawner_block_icon.png": 59079,
-      "./frost_zombie_spawn_orb.png": 59088,
-      "./frost_zombie_spawner_block_icon.png": 59093,
-      "./frostpaint_notie.png": 59095,
-      "./frozen_grenadier.png": 59097,
-      "./fur.png": 59104,
-      "./fur_armour_2.png": 59107,
-      "./fur_chestplate.png": 59115,
-      "./furnace.png": 59120,
-      "./geo_armour_2.png": 59126,
-      "./geo_boots.png": 59134,
-      "./geo_bow.png": 59140,
-      "./geo_bow_charging_2.png": 59145,
-      "./geo_bow_charging_3.png": 59149,
-      "./geo_bow_charging_4.png": 59154,
-      "./geo_chestplate.png": 59162,
-      "./geo_club.png": 59167,
-      "./geo_crossbow.png": 59176,
-      "./geo_crossbow_charged.png": 59183,
-      "./geo_crossbow_charging_2.png": 59185,
-      "./geo_crossbow_charging_3.png": 59193,
-      "./geo_crossbow_charging_4.png": 59199,
-      "./geo_dagger.png": 59202,
-      "./geo_gauntlets.png": 59208,
-      "./geo_helmet.png": 59210,
-      "./geo_leggings.png": 59213,
-      "./geo_mace.png": 59219,
-      "./geo_shard.png": 59226,
-      "./geo_spear.png": 59230,
-      "./geo_staff.png": 59235,
-      "./geo_sword.png": 59238,
-      "./geo_whip.png": 59243,
-      "./giant_grouper.png": 59249,
-      "./giant_moray.png": 59254,
-      "./giant_stingray.png": 59260,
-      "./giant_trevally.png": 59266,
-      "./glacial_lanternfish.png": 59269,
-      "./glacial_silverfish.png": 59273,
-      "./glistering_melon_slice.png": 59276,
-      "./glistering_watermelon_slice.png": 59281,
-      "./glow_dust.png": 59290,
-      "./glowing_mushroom.png": 59296,
-      "./glowing_soup.png": 59298,
-      "./gold_antlers_icon.png": 59302,
-      "./gold_armour_2.png": 59308,
-      "./gold_blade.png": 59313,
-      "./gold_boomerang.png": 59321,
-      "./gold_bow.png": 59327,
-      "./gold_bow_charging_2.png": 59329,
-      "./gold_bow_charging_3.png": 59334,
-      "./gold_bow_charging_4.png": 59340,
-      "./gold_carrot.png": 59346,
-      "./gold_club.png": 59350,
-      "./gold_coin.png": 59359,
-      "./gold_crop.png": 59367,
-      "./gold_crossbow.png": 59373,
-      "./gold_crossbow_charged.png": 59377,
-      "./gold_crossbow_charging_2.png": 59380,
-      "./gold_crossbow_charging_3.png": 59387,
-      "./gold_crossbow_charging_4.png": 59395,
-      "./gold_dagger.png": 59397,
-      "./gold_enchanting_table.png": 59406,
-      "./gold_fragment.png": 59409,
-      "./gold_goofy_golem_spawn_orb.png": 59411,
-      "./gold_goofy_golem_spawner_block_icon.png": 59420,
-      "./gold_grit.png": 59423,
-      "./gold_guard.png": 59430,
-      "./gold_guardian_spawn_orb.png": 59439,
-      "./gold_guardian_spawner_block_icon.png": 59442,
-      "./gold_handle.png": 59447,
-      "./gold_ingot.png": 59451,
-      "./gold_key.png": 59455,
-      "./gold_mace.png": 59462,
-      "./gold_plate.png": 59467,
-      "./gold_spear.png": 59472,
-      "./gold_trophy.png": 59477,
-      "./gold_watermelon_stag_spawn_orb.png": 59486,
-      "./gold_watermelon_stag_spawner_block_icon.png": 59495,
-      "./gold_whip.png": 59502,
-      "./golden_axe.png": 59510,
-      "./golden_boots.png": 59518,
-      "./golden_chestplate.png": 59527,
-      "./golden_gauntlets.png": 59535,
-      "./golden_helmet.png": 59539,
-      "./golden_hoe.png": 59541,
-      "./golden_leggings.png": 59544,
-      "./golden_lucky_clover.png": 59551,
-      "./golden_mahseer.png": 59558,
-      "./golden_pickaxe.png": 59561,
-      "./golden_shovel.png": 59566,
-      "./golden_sword.png": 59574,
-      "./goldheart_engine.png": 59580,
-      "./golem_eye.png": 59582,
-      "./golem_pickaxe.png": 59587,
-      "./gorilla_spawn_orb.png": 59590,
-      "./gorilla_spawner_block_icon.png": 59595,
-      "./graphite.png": 59604,
-      "./grass_snapper.png": 59610,
-      "./gray_balloon.png": 59613,
-      "./gray_bed.png": 59615,
-      "./gray_heavy_paintball_gun.png": 59618,
-      "./gray_kart.png": 59622,
-      "./gray_paint_bow.png": 59629,
-      "./gray_paint_bow_charging_2.png": 59634,
-      "./gray_paint_bow_charging_3.png": 59638,
-      "./gray_paint_bow_charging_4.png": 59643,
-      "./gray_paintball.png": 59651,
-      "./gray_paintball_gun.png": 59654,
-      "./gray_popup_tower.png": 59656,
-      "./gray_strongbed.png": 59658,
-      "./green_balloon.png": 59664,
-      "./green_bed.png": 59673,
-      "./green_directional_arrow.png": 59682,
-      "./green_heavy_paintball_gun.png": 59686,
-      "./green_kart.png": 59690,
-      "./green_paint_bow.png": 59697,
-      "./green_paint_bow_charging_2.png": 59700,
-      "./green_paint_bow_charging_3.png": 59707,
-      "./green_paint_bow_charging_4.png": 59711,
-      "./green_paintball.png": 59713,
-      "./green_paintball_gun.png": 59720,
-      "./green_popup_tower.png": 59723,
-      "./green_strongbed.png": 59727,
-      "./greenfin_loach.png": 59733,
-      "./grenade_launcher.png": 59735,
-      "./grey_directional_arrow.png": 59741,
-      "./hang_glider.png": 59750,
-      "./hang_glider_diamond.png": 59756,
-      "./hang_glider_gold.png": 59762,
-      "./hang_glider_iron.png": 59769,
-      "./haste_arrow.png": 59778,
-      "./haste_potion.png": 59781,
-      "./hatchetfish.png": 59784,
-      "./heal_arrow.png": 59791,
-      "./heal_potion.png": 59797,
-      "./heat_exchanger.png": 59804,
-      "./heat_resistance_arrow.png": 59807,
-      "./heat_resistance_potion.png": 59809,
-      "./heatwarp_flounder.png": 59814,
-      "./homing_beacon.png": 59816,
-      "./horse_painting.png": 59818,
-      "./horse_spawn_orb.png": 59826,
-      "./horse_spawner_block_icon.png": 59829,
-      "./hovercraft.png": 59837,
-      "./ice_bridge.png": 59842,
-      "./ice_spined_notothenia.png": 59845,
-      "./iceball.png": 59852,
-      "./iceshelf_skate.png": 59861,
-      "./icy_sculpin.png": 59869,
-      "./inactive_radar.png": 59878,
-      "./instant_damage_arrow.png": 59884,
-      "./instant_damage_potion.png": 59889,
-      "./invisibility_arrow.png": 59894,
-      "./invisibility_potion.png": 59896,
-      "./iron_armour_2.png": 59898,
-      "./iron_axe.png": 59904,
-      "./iron_blade.png": 59907,
-      "./iron_boomerang.png": 59914,
-      "./iron_boots.png": 59919,
-      "./iron_bow.png": 59927,
-      "./iron_bow_charging_2.png": 59929,
-      "./iron_bow_charging_3.png": 59935,
-      "./iron_bow_charging_4.png": 59937,
-      "./iron_chestplate.png": 59943,
-      "./iron_club.png": 59952,
-      "./iron_crossbow.png": 59957,
-      "./iron_crossbow_charged.png": 59962,
-      "./iron_crossbow_charging_2.png": 59968,
-      "./iron_crossbow_charging_3.png": 59975,
-      "./iron_crossbow_charging_4.png": 59978,
-      "./iron_dagger.png": 59981,
-      "./iron_enchanting_table.png": 59986,
-      "./iron_fragment.png": 59988,
-      "./iron_gauntlets.png": 59994,
-      "./iron_goofy_golem_spawn_orb.png": 59998,
-      "./iron_goofy_golem_spawner_block_icon.png": 60003,
-      "./iron_grit.png": 60007,
-      "./iron_guard.png": 60012,
-      "./iron_guardian_spawn_orb.png": 60016,
-      "./iron_guardian_spawner_block_icon.png": 60022,
-      "./iron_hammer.png": 60029,
-      "./iron_handle.png": 60032,
-      "./iron_helmet.png": 60041,
-      "./iron_hoe.png": 60047,
-      "./iron_ingot.png": 60051,
-      "./iron_key.png": 60057,
-      "./iron_ladder.png": 60064,
-      "./iron_leggings.png": 60069,
-      "./iron_mace.png": 60075,
-      "./iron_pickaxe.png": 60077,
-      "./iron_plate.png": 60079,
-      "./iron_shovel.png": 60081,
-      "./iron_spear.png": 60084,
-      "./iron_sword.png": 60092,
-      "./iron_trapdoor.png": 60100,
-      "./iron_trophy.png": 60107,
-      "./iron_whip.png": 60109,
-      "./jet_armour_2.png": 60111,
-      "./jetpack.png": 60116,
-      "./job_application.png": 60118,
-      "./john_beef.png": 60126,
-      "./jump_arrow.png": 60133,
-      "./jump_pad.png": 60136,
-      "./jump_pad_strong.png": 60143,
-      "./jump_pad_super.png": 60151,
-      "./jump_pad_weak.png": 60156,
-      "./jump_potion.png": 60163,
-      "./jungle_door.png": 60169,
-      "./jungle_fence.png": 60173,
-      "./jungle_fence_gate.png": 60180,
-      "./jungle_item_pedestal.png": 60189,
-      "./jungle_rod.png": 60193,
-      "./jungle_sapling.png": 60195,
-      "./jungle_spinefish.png": 60203,
-      "./jungle_tall_grass_bottom.png": 60208,
-      "./jungle_tall_grass_top.png": 60213,
-      "./jungle_trapdoor.png": 60222,
-      "./kingly_amethite_armour_2.png": 60227,
-      "./kingly_amethite_boots.png": 60236,
-      "./kingly_amethite_chestplate.png": 60245,
-      "./kingly_amethite_gauntlets.png": 60247,
-      "./kingly_amethite_helmet.png": 60256,
-      "./kingly_amethite_leggings.png": 60265,
-      "./kingly_diamond_armour_2.png": 60271,
-      "./kingly_diamond_boots.png": 60273,
-      "./kingly_diamond_chestplate.png": 60281,
-      "./kingly_diamond_gauntlets.png": 60283,
-      "./kingly_diamond_helmet.png": 60286,
-      "./kingly_diamond_leggings.png": 60294,
-      "./knight_heart.png": 60302,
-      "./knight_sword.png": 60304,
-      "./knockback_arrow.png": 60306,
-      "./knockback_potion.png": 60312,
-      "./ladder_aspen.png": 60314,
-      "./ladder_cedar.png": 60319,
-      "./ladder_cherry.png": 60328,
-      "./ladder_jungle.png": 60333,
-      "./ladder_mango.png": 60340,
-      "./ladder_maple.png": 60343,
-      "./ladder_palm.png": 60352,
-      "./ladder_pear.png": 60361,
-      "./ladder_pine.png": 60365,
-      "./ladder_plum.png": 60367,
-      "./ladder_spectral.png": 60372,
-      "./landing_pad.png": 60378,
-      "./lantern.png": 60386,
-      "./lava_bucket.png": 60390,
-      "./lavaflow_trout.png": 60393,
-      "./lavawake_slopefish.png": 60401,
-      "./leaf_bed.png": 60403,
-      "./leather.png": 60409,
-      "./lettuce.png": 60414,
-      "./lettuce_plant_stage0.png": 60423,
-      "./lettuce_plant_stage1.png": 60429,
-      "./lettuce_plant_stage2.png": 60432,
-      "./light_blue_balloon.png": 60440,
-      "./light_blue_bed.png": 60443,
-      "./light_blue_car.png": 60447,
-      "./light_blue_directional_arrow.png": 60453,
-      "./light_blue_heavy_paintball_gun.png": 60461,
-      "./light_blue_kart.png": 60463,
-      "./light_blue_paint_bow.png": 60469,
-      "./light_blue_paint_bow_charging_2.png": 60478,
-      "./light_blue_paint_bow_charging_3.png": 60482,
-      "./light_blue_paint_bow_charging_4.png": 60491,
-      "./light_blue_paintball.png": 60494,
-      "./light_blue_paintball_gun.png": 60503,
-      "./light_blue_popup_tower.png": 60511,
-      "./light_blue_strongbed.png": 60518,
-      "./light_gray_balloon.png": 60524,
-      "./light_gray_bed.png": 60527,
-      "./light_gray_heavy_paintball_gun.png": 60532,
-      "./light_gray_kart.png": 60539,
-      "./light_gray_paint_bow.png": 60544,
-      "./light_gray_paint_bow_charging_2.png": 60551,
-      "./light_gray_paint_bow_charging_3.png": 60558,
-      "./light_gray_paint_bow_charging_4.png": 60562,
-      "./light_gray_paintball.png": 60564,
-      "./light_gray_paintball_gun.png": 60567,
-      "./light_gray_popup_tower.png": 60573,
-      "./light_gray_strongbed.png": 60579,
-      "./light_grey_directional_arrow.png": 60586,
-      "./lily_of_the_valley.png": 60588,
-      "./lily_pad.png": 60595,
-      "./lime_balloon.png": 60600,
-      "./lime_bed.png": 60604,
-      "./lime_directional_arrow.png": 60606,
-      "./lime_heavy_paintball_gun.png": 60610,
-      "./lime_kart.png": 60612,
-      "./lime_paint_bow.png": 60616,
-      "./lime_paint_bow_charging_2.png": 60618,
-      "./lime_paint_bow_charging_3.png": 60623,
-      "./lime_paint_bow_charging_4.png": 60626,
-      "./lime_paintball.png": 60630,
-      "./lime_paintball_gun.png": 60633,
-      "./lime_popup_tower.png": 60642,
-      "./lime_strongbed.png": 60649,
-      "./logic_board.png": 60653,
-      "./lucky_armour_upgrade.png": 60657,
-      "./lucky_bomb.png": 60660,
-      "./lucky_clover.png": 60665,
-      "./lucky_rod.png": 60669,
-      "./lucky_sword_upgrade.png": 60678,
-      "./lucky_tools_upgrade.png": 60683,
-      "./lunite.png": 60689,
-      "./machine_hull.png": 60692,
-      "./machine_parts.png": 60699,
-      "./magenta_balloon.png": 60703,
-      "./magenta_bed.png": 60712,
-      "./magenta_directional_arrow.png": 60716,
-      "./magenta_heavy_paintball_gun.png": 60722,
-      "./magenta_kart.png": 60725,
-      "./magenta_paint_bow.png": 60731,
-      "./magenta_paint_bow_charging_2.png": 60735,
-      "./magenta_paint_bow_charging_3.png": 60743,
-      "./magenta_paint_bow_charging_4.png": 60752,
-      "./magenta_paintball.png": 60760,
-      "./magenta_paintball_gun.png": 60768,
-      "./magenta_popup_tower.png": 60770,
-      "./magenta_strongbed.png": 60773,
-      "./magma_golem_spawn_orb.png": 60778,
-      "./magma_golem_spawner_block_icon.png": 60784,
-      "./magma_sardinella.png": 60793,
-      "./magma_trout.png": 60802,
-      "./magmasteel.png": 60807,
-      "./magmasteel_armour_2.png": 60811,
-      "./magmasteel_axe.png": 60819,
-      "./magmasteel_blade.png": 60821,
-      "./magmasteel_boomerang.png": 60830,
-      "./magmasteel_boots.png": 60836,
-      "./magmasteel_bow.png": 60838,
-      "./magmasteel_bow_charging_2.png": 60843,
-      "./magmasteel_bow_charging_3.png": 60849,
-      "./magmasteel_bow_charging_4.png": 60855,
-      "./magmasteel_chestplate.png": 60857,
-      "./magmasteel_club.png": 60863,
-      "./magmasteel_crossbow.png": 60866,
-      "./magmasteel_crossbow_charged.png": 60871,
-      "./magmasteel_crossbow_charging_2.png": 60880,
-      "./magmasteel_crossbow_charging_3.png": 60887,
-      "./magmasteel_crossbow_charging_4.png": 60889,
-      "./magmasteel_dagger.png": 60892,
-      "./magmasteel_fragment.png": 60898,
-      "./magmasteel_gauntlets.png": 60904,
-      "./magmasteel_guard.png": 60910,
-      "./magmasteel_handle.png": 60914,
-      "./magmasteel_helmet.png": 60920,
-      "./magmasteel_hoe.png": 60926,
-      "./magmasteel_leggings.png": 60929,
-      "./magmasteel_mace.png": 60935,
-      "./magmasteel_pickaxe.png": 60943,
-      "./magmasteel_shovel.png": 60948,
-      "./magmasteel_spear.png": 60950,
-      "./magmasteel_sword.png": 60953,
-      "./magmasteel_whip.png": 60960,
-      "./magmaward_fuel.png": 60964,
-      "./mangler_catfish.png": 60971,
-      "./mango.png": 60980,
-      "./mango_door.png": 60989,
-      "./mango_fence.png": 60998,
-      "./mango_fence_gate.png": 61003,
-      "./mango_item_pedestal.png": 61009,
-      "./mango_sapling.png": 61016,
-      "./mango_trapdoor.png": 61020,
-      "./mangrove_herring.png": 61025,
-      "./maple_door.png": 61029,
-      "./maple_fence.png": 61031,
-      "./maple_fence_gate.png": 61034,
-      "./maple_planks_bridge.png": 61039,
-      "./maple_sapling.png": 61043,
-      "./maple_trapdoor.png": 61051,
-      "./marbled_moray_cod.png": 61058,
-      "./master_rod.png": 61065,
-      "./meaty_bone.png": 61073,
-      "./medkit.png": 61075,
-      "./melon_seeds.png": 61080,
-      "./melon_slice.png": 61083,
-      "./merger_pipe.png": 61091,
-      "./messy_stone_bridge.png": 61094,
-      "./military_armour_2.png": 61101,
-      "./military_boots.png": 61105,
-      "./military_chestplate.png": 61109,
-      "./military_gauntlets.png": 61114,
-      "./military_helmet.png": 61116,
-      "./military_leggings.png": 61119,
-      "./milk_arrow.png": 61127,
-      "./milk_potion.png": 61136,
-      "./mining_grenade.png": 61143,
-      "./mining_helmet.png": 61149,
-      "./mining_yield_arrow.png": 61158,
-      "./mining_yield_potion.png": 61161,
-      "./mireback_carp.png": 61165,
-      "./mob_cage.png": 61173,
-      "./mob_cage_filled.png": 61178,
-      "./mob_capsule.png": 61184,
-      "./mob_capsule_filled.png": 61189,
-      "./mob_catcher.png": 61194,
-      "./molten_cog.png": 61201,
-      "./molten_lotella_cod.png": 61205,
-      "./molten_magma_rod.png": 61210,
-      "./moonfish.png": 61214,
-      "./moonlit_boomerang_fish.png": 61218,
-      "./moonstone.png": 61223,
-      "./moonstone_axe.png": 61230,
-      "./moonstone_blade.png": 61238,
-      "./moonstone_boomerang.png": 61247,
-      "./moonstone_club.png": 61256,
-      "./moonstone_dagger.png": 61259,
-      "./moonstone_dust.png": 61265,
-      "./moonstone_fragment.png": 61268,
-      "./moonstone_goofy_golem_spawn_orb.png": 61275,
-      "./moonstone_goofy_golem_spawner_block_icon.png": 61281,
-      "./moonstone_guard.png": 61288,
-      "./moonstone_guardian_spawn_orb.png": 61296,
-      "./moonstone_guardian_spawner_block_icon.png": 61305,
-      "./moonstone_handle.png": 61311,
-      "./moonstone_mace.png": 61314,
-      "./moonstone_orb.png": 61319,
-      "./moonstone_pickaxe.png": 61327,
-      "./moonstone_pupfish.png": 61335,
-      "./moonstone_remote.png": 61342,
-      "./moonstone_remote_explosive.png": 61344,
-      "./moonstone_spear.png": 61347,
-      "./moonstone_sword.png": 61355,
-      "./moonstone_trophy.png": 61362,
-      "./moonstone_whip.png": 61364,
-      "./mossback_arapaima.png": 61370,
-      "./motor.png": 61373,
-      "./mudbelly_tilapia.png": 61379,
-      "./mudline_perch.png": 61385,
-      "./murk_stingray.png": 61394,
-      "./murkborne_ray.png": 61401,
-      "./mushroom_soup.png": 61410,
-      "./mythic_rod.png": 61419,
-      "./name_tag.png": 61426,
-      "./needlefish.png": 61429,
-      "./net.png": 61434,
-      "./netherite_hoe.png": 61436,
-      "./night_vision_soup.png": 61441,
-      "./nomai_moray.png": 61446,
-      "./northern_wolffish.png": 61452,
-      "./noticeboard.png": 61458,
-      "./noticeboard_standing.png": 61467,
-      "./noticeboard_standing_bottom.png": 61473,
-      "./noticeboard_standing_bottom_left.png": 61478,
-      "./noticeboard_standing_bottom_right.png": 61481,
-      "./noticeboard_standing_left.png": 61490,
-      "./noticeboard_standing_leg.png": 61492,
-      "./noticeboard_standing_right.png": 61498,
-      "./noticeboard_standing_top.png": 61505,
-      "./noticeboard_standing_top_left.png": 61514,
-      "./noticeboard_standing_top_right.png": 61523,
-      "./noticeboard_wall.png": 61527,
-      "./noticeboard_wall_bottom.png": 61535,
-      "./noticeboard_wall_bottom_left.png": 61544,
-      "./noticeboard_wall_bottom_right.png": 61548,
-      "./noticeboard_wall_left.png": 61556,
-      "./noticeboard_wall_right.png": 61561,
-      "./noticeboard_wall_top.png": 61570,
-      "./noticeboard_wall_top_left.png": 61574,
-      "./noticeboard_wall_top_right.png": 61577,
-      "./nova_armour_2.png": 61581,
-      "./nova_blade.png": 61589,
-      "./nova_boots.png": 61591,
-      "./nova_chestplate.png": 61598,
-      "./nova_gauntlets.png": 61600,
-      "./nova_helmet.png": 61606,
-      "./nova_jet_armour_2.png": 61614,
-      "./nova_jetpack.png": 61617,
-      "./nova_leggings.png": 61621,
-      "./nova_matter.png": 61623,
-      "./nova_multitool.png": 61627,
-      "./nova_trophy.png": 61635,
-      "./nova_upgrade.png": 61638,
-      "./nova_wrench.png": 61643,
-      "./oak_boat.png": 61647,
-      "./oarfish.png": 61654,
-      "./oats.png": 61661,
-      "./obsidian_boat.png": 61663,
-      "./obsidian_rod.png": 61669,
-      "./off_roader.png": 61678,
-      "./omelette.png": 61680,
-      "./onion.png": 61685,
-      "./orange_balloon.png": 61688,
-      "./orange_bed.png": 61696,
-      "./orange_directional_arrow.png": 61699,
-      "./orange_heavy_paintball_gun.png": 61702,
-      "./orange_kart.png": 61709,
-      "./orange_paint_bow.png": 61712,
-      "./orange_paint_bow_charging_2.png": 61719,
-      "./orange_paint_bow_charging_3.png": 61723,
-      "./orange_paint_bow_charging_4.png": 61729,
-      "./orange_paintball.png": 61736,
-      "./orange_paintball_gun.png": 61738,
-      "./orange_popup_tower.png": 61745,
-      "./orange_strongbed.png": 61747,
-      "./orange_tulip.png": 61752,
-      "./ore_lens.png": 61756,
-      "./oxeye_daisy.png": 61763,
-      "./paleice_rockcod.png": 61766,
-      "./palm_door.png": 61772,
-      "./palm_fence.png": 61774,
-      "./palm_fence_gate.png": 61783,
-      "./palm_item_pedestal.png": 61789,
-      "./palm_sapling.png": 61794,
-      "./palm_trapdoor.png": 61799,
-      "./parsnip_plant_stage0.png": 61808,
-      "./parsnip_plant_stage1.png": 61811,
-      "./parsnip_plant_stage2.png": 61816,
-      "./pear.png": 61818,
-      "./pear_door.png": 61821,
-      "./pear_fence.png": 61829,
-      "./pear_fence_gate.png": 61838,
-      "./pear_item_pedestal.png": 61841,
-      "./pear_sapling.png": 61850,
-      "./pear_trapdoor.png": 61857,
-      "./pearlescent_moonfish.png": 61860,
-      "./pebble.png": 61867,
-      "./permafrost_halibut.png": 61869,
-      "./pig_painting.png": 61874,
-      "./pig_spawn_orb.png": 61881,
-      "./pig_spawner_block_icon.png": 61887,
-      "./pine_door.png": 61893,
-      "./pine_fence.png": 61900,
-      "./pine_fence_gate.png": 61908,
-      "./pine_fern.png": 61914,
-      "./pine_grass.png": 61917,
-      "./pine_item_pedestal.png": 61919,
-      "./pine_sapling.png": 61924,
-      "./pine_trapdoor.png": 61929,
-      "./pink_balloon.png": 61937,
-      "./pink_bed.png": 61939,
-      "./pink_directional_arrow.png": 61941,
-      "./pink_heavy_paintball_gun.png": 61948,
-      "./pink_kart.png": 61957,
-      "./pink_paint_bow.png": 61961,
-      "./pink_paint_bow_charging_2.png": 61968,
-      "./pink_paint_bow_charging_3.png": 61974,
-      "./pink_paint_bow_charging_4.png": 61983,
-      "./pink_paintball.png": 61989,
-      "./pink_paintball_gun.png": 61993,
-      "./pink_popup_tower.png": 62002,
-      "./pink_strongbed.png": 62006,
-      "./pink_tulip.png": 62008,
-      "./pipe.png": 62010,
-      "./pithead.png": 62014,
-      "./placeholder.png": 62021,
-      "./plum.png": 62027,
-      "./plum_door.png": 62031,
-      "./plum_fence.png": 62036,
-      "./plum_fence_gate.png": 62042,
-      "./plum_item_pedestal.png": 62049,
-      "./plum_sapling.png": 62052,
-      "./plum_trapdoor.png": 62058,
-      "./plutonium_pellet.png": 62065,
-      "./pocket_terminal.png": 62068,
-      "./poison.png": 62075,
-      "./poison_arrow.png": 62078,
-      "./polarflash_electron.png": 62081,
-      "./poop.png": 62089,
-      "./poppy.png": 62098,
-      "./porridge.png": 62103,
-      "./potato_plant_stage0.png": 62107,
-      "./potato_plant_stage1.png": 62113,
-      "./potato_plant_stage2.png": 62116,
-      "./potato_seeds.png": 62124,
-      "./potion.png": 62129,
-      "./potion_table.png": 62138,
-      "./power_coupler.png": 62142,
-      "./pull_charm.png": 62145,
-      "./pumpkin_pie.png": 62152,
-      "./pumpkin_seeds.png": 62161,
-      "./purple_balloon.png": 62170,
-      "./purple_bed.png": 62176,
-      "./purple_directional_arrow.png": 62182,
-      "./purple_heavy_paintball_gun.png": 62189,
-      "./purple_kart.png": 62196,
-      "./purple_paint_bow.png": 62202,
-      "./purple_paint_bow_charging_2.png": 62209,
-      "./purple_paint_bow_charging_3.png": 62215,
-      "./purple_paint_bow_charging_4.png": 62219,
-      "./purple_paintball.png": 62225,
-      "./purple_paintball_gun.png": 62232,
-      "./purple_popup_tower.png": 62240,
-      "./purple_strongbed.png": 62247,
-      "./pyroclast_eel.png": 62256,
-      "./pyroscale_grouper.png": 62262,
-      "./radiant_spark.png": 62270,
-      "./rainbow_guppy.png": 62279,
-      "./raw_beef.png": 62281,
-      "./raw_copper.png": 62285,
-      "./raw_gold.png": 62287,
-      "./raw_iron.png": 62291,
-      "./raw_mutton.png": 62293,
-      "./raw_porkchop.png": 62296,
-      "./raw_potato.png": 62302,
-      "./raw_uranium.png": 62306,
-      "./raw_venison.png": 62312,
-      "./raw_voltite.png": 62316,
-      "./reactor_blueprint.png": 62320,
-      "./recall_beacon.png": 62326,
-      "./red_balloon.png": 62328,
-      "./red_bed.png": 62333,
-      "./red_cabbage.png": 62340,
-      "./red_cabbage_stage0.png": 62345,
-      "./red_cabbage_stage1.png": 62349,
-      "./red_cabbage_stage2.png": 62356,
-      "./red_directional_arrow.png": 62364,
-      "./red_heavy_paintball_gun.png": 62371,
-      "./red_kart.png": 62378,
-      "./red_mushroom.png": 62383,
-      "./red_paint_bow.png": 62392,
-      "./red_paint_bow_charging_2.png": 62400,
-      "./red_paint_bow_charging_3.png": 62409,
-      "./red_paint_bow_charging_4.png": 62415,
-      "./red_paintball.png": 62423,
-      "./red_paintball_gun.png": 62428,
-      "./red_popup_tower.png": 62436,
-      "./red_pyreside.png": 62440,
-      "./red_snapper.png": 62447,
-      "./red_strongbed.png": 62455,
-      "./red_tulip.png": 62462,
-      "./reedglass_minnow.png": 62468,
-      "./reef_sardine.png": 62475,
-      "./regen_arrow.png": 62480,
-      "./regen_potion.png": 62486,
-      "./reinforced_ball.png": 62491,
-      "./reinforced_pebble.png": 62495,
-      "./relay_coil.png": 62501,
-      "./rice.png": 62507,
-      "./rice_seeds.png": 62512,
-      "./rimesnouted_lancetfish.png": 62520,
-      "./roast_dinner.png": 62524,
-      "./rocket.png": 62529,
-      "./root_flounder.png": 62538,
-      "./root_perch.png": 62547,
-      "./rotslab_eel.png": 62553,
-      "./rotten_brain.png": 62556,
-      "./rotten_flesh.png": 62563,
-      "./rpg.png": 62568,
-      "./rubellite.png": 62574,
-      "./rubellite_armour_2.png": 62581,
-      "./rubellite_axe.png": 62590,
-      "./rubellite_boomerang.png": 62592,
-      "./rubellite_boots.png": 62596,
-      "./rubellite_bow.png": 62604,
-      "./rubellite_bow_charging_2.png": 62609,
-      "./rubellite_bow_charging_3.png": 62617,
-      "./rubellite_bow_charging_4.png": 62622,
-      "./rubellite_chestplate.png": 62629,
-      "./rubellite_club.png": 62638,
-      "./rubellite_crossbow.png": 62645,
-      "./rubellite_crossbow_charged.png": 62647,
-      "./rubellite_crossbow_charging_2.png": 62651,
-      "./rubellite_crossbow_charging_3.png": 62659,
-      "./rubellite_crossbow_charging_4.png": 62667,
-      "./rubellite_dagger.png": 62672,
-      "./rubellite_fragment.png": 62677,
-      "./rubellite_gauntlets.png": 62686,
-      "./rubellite_helmet.png": 62688,
-      "./rubellite_hoe.png": 62696,
-      "./rubellite_leggings.png": 62704,
-      "./rubellite_mace.png": 62706,
-      "./rubellite_pickaxe.png": 62710,
-      "./rubellite_shovel.png": 62719,
-      "./rubellite_spear.png": 62728,
-      "./rubellite_sword.png": 62730,
-      "./rubellite_whip.png": 62732,
-      "./rust_scad.png": 62741,
-      "./rusty_rod.png": 62743,
-      "./saddle.png": 62746,
-      "./salad.png": 62749,
-      "./salvaging_table.png": 62758,
-      "./sandbelly_piranha.png": 62767,
-      "./sanguine_armour_2.png": 62772,
-      "./sanguine_blade.png": 62774,
-      "./sanguine_boots.png": 62779,
-      "./sanguine_bow.png": 62786,
-      "./sanguine_bow_charging_2.png": 62795,
-      "./sanguine_bow_charging_3.png": 62801,
-      "./sanguine_bow_charging_4.png": 62809,
-      "./sanguine_chestplate.png": 62818,
-      "./sanguine_club.png": 62826,
-      "./sanguine_crossbow.png": 62831,
-      "./sanguine_crossbow_charged.png": 62839,
-      "./sanguine_crossbow_charging_2.png": 62843,
-      "./sanguine_crossbow_charging_3.png": 62848,
-      "./sanguine_crossbow_charging_4.png": 62857,
-      "./sanguine_dagger.png": 62864,
-      "./sanguine_gauntlets.png": 62867,
-      "./sanguine_guard.png": 62869,
-      "./sanguine_handle.png": 62875,
-      "./sanguine_helmet.png": 62882,
-      "./sanguine_leggings.png": 62888,
-      "./sanguine_mace.png": 62891,
-      "./sanguine_shard.png": 62900,
-      "./sanguine_spear.png": 62908,
-      "./sanguine_staff.png": 62911,
-      "./sanguine_sword.png": 62913,
-      "./sanguine_whip.png": 62916,
-      "./scorched_sunfish.png": 62924,
-      "./scored_dace.png": 62932,
-      "./seahorse.png": 62940,
-      "./serpentite.png": 62942,
-      "./serpentite_armour_2.png": 62950,
-      "./serpentite_axe.png": 62957,
-      "./serpentite_boomerang.png": 62962,
-      "./serpentite_boots.png": 62969,
-      "./serpentite_bow.png": 62974,
-      "./serpentite_bow_charging_2.png": 62978,
-      "./serpentite_bow_charging_3.png": 62983,
-      "./serpentite_bow_charging_4.png": 62990,
-      "./serpentite_chestplate.png": 62993,
-      "./serpentite_club.png": 62997,
-      "./serpentite_crossbow.png": 63002,
-      "./serpentite_crossbow_charged.png": 63010,
-      "./serpentite_crossbow_charging_2.png": 63017,
-      "./serpentite_crossbow_charging_3.png": 63025,
-      "./serpentite_crossbow_charging_4.png": 63031,
-      "./serpentite_dagger.png": 63034,
-      "./serpentite_fragment.png": 63043,
-      "./serpentite_gauntlets.png": 63052,
-      "./serpentite_helmet.png": 63054,
-      "./serpentite_hoe.png": 63056,
-      "./serpentite_leggings.png": 63061,
-      "./serpentite_mace.png": 63070,
-      "./serpentite_pickaxe.png": 63076,
-      "./serpentite_shovel.png": 63079,
-      "./serpentite_spear.png": 63084,
-      "./serpentite_sword.png": 63090,
-      "./serpentite_whip.png": 63095,
-      "./shadeback_ray.png": 63100,
-      "./shadow_rose.png": 63105,
-      "./shears.png": 63107,
-      "./sheep_painting.png": 63110,
-      "./sheep_spawn_orb.png": 63116,
-      "./sheep_spawner_block_icon.png": 63121,
-      "./sheeps_milk.png": 63126,
-      "./shield_arrow.png": 63130,
-      "./shield_potion.png": 63135,
-      "./showcase.png": 63137,
-      "./siege_core.png": 63146,
-      "./silver_dragonfish.png": 63152,
-      "./sky_pack.png": 63161,
-      "./slime_spawn_orb.png": 63166,
-      "./slime_spawner_block_icon.png": 63173,
-      "./slime_trail.png": 63178,
-      "./slowness_arrow.png": 63181,
-      "./slowness_potion.png": 63184,
-      "./small_cactus.png": 63189,
-      "./small_pod_black_icon.png": 63197,
-      "./small_pod_blue_icon.png": 63204,
-      "./small_pod_brown_icon.png": 63207,
-      "./small_pod_cyan_icon.png": 63216,
-      "./small_pod_gray_icon.png": 63223,
-      "./small_pod_green_icon.png": 63228,
-      "./small_pod_light_blue_icon.png": 63235,
-      "./small_pod_light_gray_icon.png": 63244,
-      "./small_pod_lime_icon.png": 63246,
-      "./small_pod_magenta_icon.png": 63253,
-      "./small_pod_orange_icon.png": 63261,
-      "./small_pod_pink_icon.png": 63267,
-      "./small_pod_purple_icon.png": 63269,
-      "./small_pod_red_icon.png": 63271,
-      "./small_pod_white_icon.png": 63277,
-      "./small_pod_yellow_icon.png": 63283,
-      "./smoke_grenade.png": 63291,
-      "./snakehead.png": 63298,
-      "./snow_haddock.png": 63302,
-      "./snowball.png": 63309,
-      "./snowdash.png": 63311,
-      "./solar_panel.png": 63318,
-      "./spectral_armour_2.png": 63323,
-      "./spectral_boots.png": 63325,
-      "./spectral_bow.png": 63327,
-      "./spectral_bow_charging_2.png": 63335,
-      "./spectral_bow_charging_3.png": 63339,
-      "./spectral_bow_charging_4.png": 63344,
-      "./spectral_chestplate.png": 63350,
-      "./spectral_club.png": 63353,
-      "./spectral_crossbow.png": 63356,
-      "./spectral_crossbow_charged.png": 63363,
-      "./spectral_crossbow_charging_2.png": 63371,
-      "./spectral_crossbow_charging_3.png": 63373,
-      "./spectral_crossbow_charging_4.png": 63378,
-      "./spectral_dagger.png": 63386,
-      "./spectral_door.png": 63392,
-      "./spectral_fence.png": 63396,
-      "./spectral_fence_gate.png": 63405,
-      "./spectral_gauntlets.png": 63407,
-      "./spectral_grass.png": 63409,
-      "./spectral_helmet.png": 63412,
-      "./spectral_item_pedestal.png": 63420,
-      "./spectral_leggings.png": 63429,
-      "./spectral_mace.png": 63432,
-      "./spectral_sapling.png": 63435,
-      "./spectral_shard.png": 63438,
-      "./spectral_spear.png": 63447,
-      "./spectral_staff.png": 63449,
-      "./spectral_sword.png": 63453,
-      "./spectral_trapdoor.png": 63459,
-      "./spectral_whip.png": 63468,
-      "./speed_arrow.png": 63473,
-      "./speed_potion.png": 63478,
-      "./speed_rod.png": 63483,
-      "./speedboat.png": 63491,
-      "./spent_pellet.png": 63500,
-      "./spiked_boots.png": 63506,
-      "./spikes_diamond.png": 63510,
-      "./spikes_gold.png": 63516,
-      "./spikes_iron.png": 63522,
-      "./spikes_kill.png": 63531,
-      "./spikes_stone.png": 63537,
-      "./spikes_wood.png": 63544,
-      "./spined_stickleback.png": 63551,
-      "./spirit_bear_spawn_orb.png": 63553,
-      "./spirit_bear_spawner_block_icon.png": 63555,
-      "./spirit_golem_spawn_orb.png": 63558,
-      "./spirit_golem_spawner_block_icon.png": 63564,
-      "./spirit_gorilla_spawn_orb.png": 63566,
-      "./spirit_gorilla_spawner_block_icon.png": 63572,
-      "./spirit_saddle.png": 63577,
-      "./spirit_stag_spawn_orb.png": 63585,
-      "./spirit_stag_spawner_block_icon.png": 63587,
-      "./spirit_wolf_spawn_orb.png": 63595,
-      "./spirit_wolf_spawner_block_icon.png": 63601,
-      "./splash_aura_xp_potion.png": 63604,
-      "./splash_brain_rot_potion.png": 63609,
-      "./splash_defense_potion.png": 63616,
-      "./splash_double_jump_potion.png": 63625,
-      "./splash_haste_potion.png": 63630,
-      "./splash_heal_potion.png": 63636,
-      "./splash_heat_resistance_potion.png": 63640,
-      "./splash_instant_damage_potion.png": 63649,
-      "./splash_invisibility_potion.png": 63652,
-      "./splash_jump_potion.png": 63657,
-      "./splash_knockback_potion.png": 63663,
-      "./splash_milk_potion.png": 63669,
-      "./splash_mining_yield_potion.png": 63675,
-      "./splash_poison.png": 63684,
-      "./splash_regen_potion.png": 63691,
-      "./splash_shield_potion.png": 63700,
-      "./splash_slowness_potion.png": 63707,
-      "./splash_speed_potion.png": 63715,
-      "./splash_strength_potion.png": 63724,
-      "./splash_weakness_potion.png": 63727,
-      "./splash_x_ray_vision_potion.png": 63736,
-      "./splitter_pipe.png": 63740,
-      "./stag_spawn_orb.png": 63742,
-      "./stag_spawner_block_icon.png": 63747,
-      "./stalker_spawn_orb.png": 63754,
-      "./stalker_spawner_block_icon.png": 63763,
-      "./star_alloy.png": 63769,
-      "./starbore_drill.png": 63777,
-      "./steak.png": 63779,
-      "./steel_bar.png": 63786,
-      "./stick.png": 63793,
-      "./still_lava_bucket.png": 63797,
-      "./still_water_bucket.png": 63805,
-      "./stone_axe.png": 63810,
-      "./stone_blade.png": 63813,
-      "./stone_boomerang.png": 63822,
-      "./stone_bow.png": 63829,
-      "./stone_bow_charging_2.png": 63837,
-      "./stone_bow_charging_3.png": 63839,
-      "./stone_bow_charging_4.png": 63844,
-      "./stone_club.png": 63849,
-      "./stone_crossbow.png": 63855,
-      "./stone_crossbow_charged.png": 63859,
-      "./stone_crossbow_charging_2.png": 63861,
-      "./stone_crossbow_charging_3.png": 63865,
-      "./stone_crossbow_charging_4.png": 63868,
-      "./stone_dagger.png": 63876,
-      "./stone_enchanting_table.png": 63884,
-      "./stone_grouper.png": 63887,
-      "./stone_guard.png": 63891,
-      "./stone_handle.png": 63898,
-      "./stone_hoe.png": 63903,
-      "./stone_key.png": 63912,
-      "./stone_mace.png": 63919,
-      "./stone_pickaxe.png": 63927,
-      "./stone_shovel.png": 63933,
-      "./stone_spear.png": 63936,
-      "./stone_sword.png": 63944,
-      "./stone_trophy.png": 63952,
-      "./stone_whip.png": 63957,
-      "./strawberry_bush_stage0.png": 63963,
-      "./strawberry_bush_stage1.png": 63969,
-      "./strawberry_bush_stage2.png": 63978,
-      "./strength_arrow.png": 63985,
-      "./strength_potion.png": 63989,
-      "./string.png": 63992,
-      "./strongfish_green.png": 63995,
-      "./strongfish_moon.png": 63997,
-      "./strongfish_red.png": 64001,
-      "./stuffed_pepper.png": 64007,
-      "./sturdy_rod.png": 64010,
-      "./sugar_cane_plant_stage0.png": 64015,
-      "./sugar_cane_plant_stage1.png": 64022,
-      "./sugar_cane_plant_stage2.png": 64024,
-      "./sugar_cane_plant_stage2_top.png": 64030,
-      "./sumpback_carp.png": 64039,
-      "./sunset_minnow.png": 64041,
-      "./super_rpg.png": 64048,
-      "./sushi.png": 64050,
-      "./swap_orb.png": 64056,
-      "./tall_grass_bottom.png": 64061,
-      "./tall_grass_top.png": 64069,
-      "./tallgrass.png": 64073,
-      "./tangle_resistant_rod.png": 64078,
-      "./tarpon.png": 64081,
-      "./teleport_heart.png": 64083,
-      "./teleportation_potion.png": 64089,
-      "./threadfin_bream.png": 64093,
-      "./tiki_terror_spawn_orb.png": 64095,
-      "./tiki_terror_spawner_block_icon.png": 64101,
-      "./timed_spike_bomb.png": 64105,
-      "./timed_spike_bomb_charging_2.png": 64112,
-      "./timed_spike_bomb_charging_3.png": 64121,
-      "./timed_spike_bomb_charging_4.png": 64129,
-      "./tomato.png": 64134,
-      "./tomato_plant_stage0.png": 64142,
-      "./tomato_plant_stage1.png": 64144,
-      "./tomato_plant_stage2.png": 64146,
-      "./tomato_plant_stage2_top.png": 64152,
-      "./torch.png": 64160,
-      "./torch_black.png": 64168,
-      "./torch_blue.png": 64175,
-      "./torch_brown.png": 64182,
-      "./torch_cyan.png": 64190,
-      "./torch_gray.png": 64196,
-      "./torch_green.png": 64200,
-      "./torch_light_blue.png": 64209,
-      "./torch_light_gray.png": 64216,
-      "./torch_lime.png": 64222,
-      "./torch_magenta.png": 64229,
-      "./torch_orange.png": 64232,
-      "./torch_pink.png": 64234,
-      "./torch_purple.png": 64242,
-      "./torch_red.png": 64247,
-      "./torch_white.png": 64251,
-      "./torch_yellow.png": 64254,
-      "./toxin_ball.png": 64258,
-      "./tri_pointed_needlefish.png": 64266,
-      "./truffle.png": 64274,
-      "./truffle_oil.png": 64278,
-      "./unlucky_bomb.png": 64280,
-      "./updraft.png": 64287,
-      "./uranium_grit.png": 64291,
-      "./uranium_pellet.png": 64294,
-      "./veg_soup.png": 64301,
-      "./vein_breaker.png": 64309,
-      "./vending_machine.png": 64311,
-      "./vine.png": 64316,
-      "./vine_coloured.png": 64323,
-      "./void_net.png": 64328,
-      "./volcanic_catfish.png": 64332,
-      "./volcanic_semperi.png": 64338,
-      "./voltite_cell.png": 64340,
-      "./voltite_dust.png": 64346,
-      "./voltplate_armour_2.png": 64350,
-      "./voltplate_boots.png": 64354,
-      "./voltplate_chestplate.png": 64358,
-      "./voltplate_gauntlets.png": 64365,
-      "./voltplate_helmet.png": 64369,
-      "./voltplate_leggings.png": 64374,
-      "./warped_trapdoor.png": 64380,
-      "./water_bottle.png": 64382,
-      "./water_bucket.png": 64388,
-      "./watermelon_seeds.png": 64390,
-      "./watermelon_slice.png": 64396,
-      "./weakness_arrow.png": 64400,
-      "./weakness_potion.png": 64407,
-      "./wheat.png": 64409,
-      "./wheat_seeds.png": 64414,
-      "./wheatfish.png": 64417,
-      "./wheel.png": 64422,
-      "./white_balloon.png": 64426,
-      "./white_bed.png": 64429,
-      "./white_directional_arrow.png": 64438,
-      "./white_heavy_paintball_gun.png": 64443,
-      "./white_kart.png": 64447,
-      "./white_paint_bow.png": 64456,
-      "./white_paint_bow_charging_2.png": 64460,
-      "./white_paint_bow_charging_3.png": 64462,
-      "./white_paint_bow_charging_4.png": 64464,
-      "./white_paintball.png": 64469,
-      "./white_paintball_gun.png": 64473,
-      "./white_popup_tower.png": 64482,
-      "./white_strongbed.png": 64487,
-      "./white_tulip.png": 64492,
-      "./wildcat_painting.png": 64494,
-      "./wildcat_spawn_orb.png": 64503,
-      "./wildcat_spawner_block_icon.png": 64511,
-      "./wire.png": 64514,
-      "./wireless_terminal.png": 64516,
-      "./wolf_painting.png": 64525,
-      "./wolf_spawn_orb.png": 64533,
-      "./wolf_spawner_block_icon.png": 64537,
-      "./wood_armour_2.png": 64541,
-      "./wood_blade.png": 64549,
-      "./wood_boomerang.png": 64558,
-      "./wood_boots.png": 64567,
-      "./wood_bow.png": 64575,
-      "./wood_bow_charging_2.png": 64581,
-      "./wood_bow_charging_3.png": 64585,
-      "./wood_bow_charging_4.png": 64593,
-      "./wood_chestplate.png": 64599,
-      "./wood_club.png": 64605,
-      "./wood_crossbow.png": 64608,
-      "./wood_crossbow_charged.png": 64614,
-      "./wood_crossbow_charging_2.png": 64619,
-      "./wood_crossbow_charging_3.png": 64624,
-      "./wood_crossbow_charging_4.png": 64631,
-      "./wood_dagger.png": 64638,
-      "./wood_enchanting_table.png": 64647,
-      "./wood_gauntlets.png": 64653,
-      "./wood_guard.png": 64660,
-      "./wood_handle.png": 64669,
-      "./wood_helmet.png": 64674,
-      "./wood_leggings.png": 64682,
-      "./wood_mace.png": 64687,
-      "./wood_spear.png": 64693,
-      "./wood_trophy.png": 64697,
-      "./wood_whip.png": 64699,
-      "./wooden_axe.png": 64702,
-      "./wooden_hoe.png": 64711,
-      "./wooden_key.png": 64718,
-      "./wooden_pickaxe.png": 64726,
-      "./wooden_shovel.png": 64730,
-      "./wooden_sword.png": 64733,
-      "./workbench.png": 64741,
-      "./worldbuilder_wand.png": 64744,
-      "./wrench.png": 64749,
-      "./x_ray_vision_arrow.png": 64754,
-      "./x_ray_vision_potion.png": 64761,
-      "./yellow_balloon.png": 64767,
-      "./yellow_bed.png": 64776,
-      "./yellow_directional_arrow.png": 64783,
-      "./yellow_heavy_paintball_gun.png": 64788,
-      "./yellow_kart.png": 64797,
-      "./yellow_paint_bow.png": 64805,
-      "./yellow_paint_bow_charging_2.png": 64814,
-      "./yellow_paint_bow_charging_3.png": 64816,
-      "./yellow_paint_bow_charging_4.png": 64825,
-      "./yellow_paintball.png": 64830,
-      "./yellow_paintball_gun.png": 64832,
-      "./yellow_popup_tower.png": 64836,
-      "./yellow_strongbed.png": 64841,
-      "./yoghurt_pot.png": 64849
+  55106: (XX, RX, CX) => {
+    var fX = {
+      "./67.png": 55112,
+      "./67_projectile_base.png": 55119,
+      "./67_projectile_boosted.png": 55126,
+      "./AK-47.png": 55135,
+      "./AWP.png": 55138,
+      "./Block-19.png": 55143,
+      "./DMR.png": 55145,
+      "./Deagle.png": 55149,
+      "./Double-barreled.png": 55152,
+      "./FMR.png": 55160,
+      "./GPMG.png": 55165,
+      "./M16.png": 55169,
+      "./M1911.png": 55177,
+      "./MP40.png": 55182,
+      "./Mini Izu.png": 55190,
+      "./Minigun.png": 55192,
+      "./SKAR.png": 55200,
+      "./Striker-12.png": 55202,
+      "./TAR-21.png": 55206,
+      "./VSR.png": 55214,
+      "./abyss_carp.png": 55223,
+      "./acorn.png": 55227,
+      "./acorn_jelly.png": 55230,
+      "./active_radar.png": 55238,
+      "./advanced_coupler.png": 55242,
+      "./aether_minnow.png": 55251,
+      "./allium.png": 55257,
+      "./alpha_moon_strongfish.png": 55264,
+      "./amethite.png": 55270,
+      "./amethite_armour_2.png": 55279,
+      "./amethite_axe.png": 55283,
+      "./amethite_boomerang.png": 55285,
+      "./amethite_boots.png": 55290,
+      "./amethite_bow.png": 55296,
+      "./amethite_bow_charging_2.png": 55305,
+      "./amethite_bow_charging_3.png": 55312,
+      "./amethite_bow_charging_4.png": 55318,
+      "./amethite_chestplate.png": 55324,
+      "./amethite_club.png": 55327,
+      "./amethite_crossbow.png": 55335,
+      "./amethite_crossbow_charged.png": 55343,
+      "./amethite_crossbow_charging_2.png": 55348,
+      "./amethite_crossbow_charging_3.png": 55356,
+      "./amethite_crossbow_charging_4.png": 55359,
+      "./amethite_dagger.png": 55365,
+      "./amethite_fragment.png": 55367,
+      "./amethite_gauntlets.png": 55369,
+      "./amethite_helmet.png": 55372,
+      "./amethite_hoe.png": 55375,
+      "./amethite_leggings.png": 55379,
+      "./amethite_mace.png": 55388,
+      "./amethite_pickaxe.png": 55395,
+      "./amethite_shovel.png": 55397,
+      "./amethite_spear.png": 55400,
+      "./amethite_sword.png": 55404,
+      "./amethite_whip.png": 55409,
+      "./ammo.png": 55412,
+      "./apple.png": 55420,
+      "./arc_caster.png": 55423,
+      "./armored_car.png": 55431,
+      "./armoured_searobin.png": 55434,
+      "./arrow.png": 55436,
+      "./artisan_axe.png": 55443,
+      "./artisan_bench.png": 55450,
+      "./artisan_shears.png": 55454,
+      "./ash_lionfish.png": 55462,
+      "./aspen_door.png": 55471,
+      "./aspen_fence.png": 55479,
+      "./aspen_fence_gate.png": 55487,
+      "./aspen_item_pedestal.png": 55496,
+      "./aspen_sapling.png": 55502,
+      "./aspen_trapdoor.png": 55508,
+      "./astral_armour_2.png": 55511,
+      "./astral_blade.png": 55517,
+      "./astral_boots.png": 55520,
+      "./astral_bow.png": 55525,
+      "./astral_bow_charging_2.png": 55534,
+      "./astral_bow_charging_3.png": 55538,
+      "./astral_bow_charging_4.png": 55543,
+      "./astral_chestplate.png": 55548,
+      "./astral_club.png": 55553,
+      "./astral_crossbow.png": 55555,
+      "./astral_crossbow_charged.png": 55563,
+      "./astral_crossbow_charging_2.png": 55572,
+      "./astral_crossbow_charging_3.png": 55579,
+      "./astral_crossbow_charging_4.png": 55586,
+      "./astral_dagger.png": 55593,
+      "./astral_gauntlets.png": 55600,
+      "./astral_guard.png": 55607,
+      "./astral_handle.png": 55614,
+      "./astral_helmet.png": 55621,
+      "./astral_leggings.png": 55625,
+      "./astral_mace.png": 55629,
+      "./astral_shard.png": 55634,
+      "./astral_spear.png": 55639,
+      "./astral_staff.png": 55643,
+      "./astral_sword.png": 55649,
+      "./astral_whip.png": 55655,
+      "./aura_xp_arrow.png": 55664,
+      "./aura_xp_fragment.png": 55667,
+      "./aura_xp_orb.png": 55672,
+      "./aura_xp_potion.png": 55678,
+      "./auto_miner.png": 55681,
+      "./autominer_lunite.png": 55687,
+      "./autumn_fern.png": 55696,
+      "./azure_bluet.png": 55705,
+      "./baked_potato.png": 55710,
+      "./ball.png": 55715,
+      "./bamboo_catfish.png": 55718,
+      "./banana.png": 55720,
+      "./banana_seeds.png": 55727,
+      "./bandolier.png": 55731,
+      "./banner_black.png": 55738,
+      "./banner_blue.png": 55747,
+      "./banner_brown.png": 55755,
+      "./banner_cyan.png": 55763,
+      "./banner_draugr.png": 55771,
+      "./banner_gray.png": 55778,
+      "./banner_green.png": 55780,
+      "./banner_light_blue.png": 55783,
+      "./banner_light_gray.png": 55792,
+      "./banner_lime.png": 55799,
+      "./banner_magenta.png": 55808,
+      "./banner_orange.png": 55810,
+      "./banner_pink.png": 55813,
+      "./banner_purple.png": 55819,
+      "./banner_rainbow.png": 55826,
+      "./banner_red.png": 55828,
+      "./banner_skull.png": 55837,
+      "./banner_white.png": 55843,
+      "./banner_yellow.png": 55845,
+      "./barefrost_toothfish.png": 55847,
+      "./barnaclejaw.png": 55851,
+      "./basalt_pipefish.png": 55859,
+      "./bear_spawn_orb.png": 55867,
+      "./bear_spawner_block_icon.png": 55875,
+      "./beef_stew.png": 55880,
+      "./beetroot.png": 55889,
+      "./beetroot_plant_stage0.png": 55893,
+      "./beetroot_plant_stage1.png": 55899,
+      "./beetroot_plant_stage2.png": 55907,
+      "./beetroot_seeds.png": 55913,
+      "./berry_bush_stage0.png": 55919,
+      "./bin.png": 55921,
+      "./biomass.png": 55925,
+      "./black_balloon.png": 55929,
+      "./black_bed.png": 55935,
+      "./black_directional_arrow.png": 55941,
+      "./black_heavy_paintball_gun.png": 55947,
+      "./black_ice_rod.png": 55956,
+      "./black_kart.png": 55965,
+      "./black_paint_bow.png": 55968,
+      "./black_paint_bow_charging_2.png": 55977,
+      "./black_paint_bow_charging_3.png": 55981,
+      "./black_paint_bow_charging_4.png": 55983,
+      "./black_paintball.png": 55988,
+      "./black_paintball_gun.png": 55997,
+      "./black_popup_tower.png": 56002,
+      "./black_strongbed.png": 56004,
+      "./blackfin_icefish.png": 56007,
+      "./blackfire_fuel_cell.png": 56016,
+      "./blackwater_bream.png": 56021,
+      "./blackwater_leviathan.png": 56029,
+      "./blinding_pebble.png": 56033,
+      "./blue_balloon.png": 56041,
+      "./blue_bed.png": 56050,
+      "./blue_directional_arrow.png": 56056,
+      "./blue_heavy_paintball_gun.png": 56064,
+      "./blue_kart.png": 56068,
+      "./blue_orchid.png": 56072,
+      "./blue_paint_bow.png": 56079,
+      "./blue_paint_bow_charging_2.png": 56087,
+      "./blue_paint_bow_charging_3.png": 56090,
+      "./blue_paint_bow_charging_4.png": 56098,
+      "./blue_paintball.png": 56107,
+      "./blue_paintball_gun.png": 56113,
+      "./blue_popup_tower.png": 56120,
+      "./blue_strongbed.png": 56122,
+      "./blueberry_bush_stage0.png": 56126,
+      "./blueberry_bush_stage1.png": 56128,
+      "./blueberry_bush_stage2.png": 56131,
+      "./board.png": 56140,
+      "./bombfish.png": 56146,
+      "./bone.png": 56151,
+      "./bone_antlers_icon.png": 56153,
+      "./bone_meal.png": 56159,
+      "./boned_sturgeon.png": 56165,
+      "./book.png": 56169,
+      "./book_page.png": 56177,
+      "./boomerang_fish.png": 56186,
+      "./boulder_bass.png": 56188,
+      "./bouncy_bomb.png": 56195,
+      "./bowl.png": 56202,
+      "./bowl_of_cranberries_1.png": 56204,
+      "./bowl_of_cranberries_2.png": 56213,
+      "./bowl_of_cranberries_3.png": 56216,
+      "./bowl_of_cranberries_4.png": 56223,
+      "./bowl_of_rice.png": 56232,
+      "./brain_rot_arrow.png": 56235,
+      "./brain_rot_potion.png": 56244,
+      "./bread.png": 56250,
+      "./brimstone_spikefish.png": 56253,
+      "./brood_sac.png": 56255,
+      "./brown_balloon.png": 56263,
+      "./brown_bed.png": 56272,
+      "./brown_directional_arrow.png": 56274,
+      "./brown_heavy_paintball_gun.png": 56278,
+      "./brown_kart.png": 56287,
+      "./brown_mushroom.png": 56290,
+      "./brown_paint_bow.png": 56293,
+      "./brown_paint_bow_charging_2.png": 56295,
+      "./brown_paint_bow_charging_3.png": 56298,
+      "./brown_paint_bow_charging_4.png": 56300,
+      "./brown_paintball.png": 56308,
+      "./brown_paintball_gun.png": 56314,
+      "./brown_popup_tower.png": 56319,
+      "./brown_strongbed.png": 56326,
+      "./bucket.png": 56331,
+      "./bull_shark.png": 56334,
+      "./camel_painting.png": 56342,
+      "./camel_painting_option2.png": 56351,
+      "./camel_spawn_orb.png": 56357,
+      "./camel_spawner_block_icon.png": 56359,
+      "./carbon_rod.png": 56367,
+      "./carpet_black_icon.png": 56369,
+      "./carpet_blue_icon.png": 56373,
+      "./carpet_brown_icon.png": 56375,
+      "./carpet_cyan_icon.png": 56381,
+      "./carpet_gray_icon.png": 56387,
+      "./carpet_green_icon.png": 56393,
+      "./carpet_light_blue_icon.png": 56400,
+      "./carpet_light_gray_icon.png": 56406,
+      "./carpet_lime_icon.png": 56409,
+      "./carpet_magenta_icon.png": 56415,
+      "./carpet_orange_icon.png": 56421,
+      "./carpet_pink_icon.png": 56423,
+      "./carpet_purple_icon.png": 56429,
+      "./carpet_red_icon.png": 56437,
+      "./carpet_white_icon.png": 56441,
+      "./carpet_yellow_icon.png": 56448,
+      "./carrot.png": 56455,
+      "./carrot_plant_stage0.png": 56461,
+      "./carrot_plant_stage1.png": 56466,
+      "./carrot_plant_stage2.png": 56473,
+      "./carrot_seeds.png": 56476,
+      "./catnip.png": 56478,
+      "./caught_bear_default.png": 56487,
+      "./caught_camel_brown.png": 56492,
+      "./caught_camel_default.png": 56495,
+      "./caught_cave_golem_default.png": 56504,
+      "./caught_cave_golem_iron.png": 56509,
+      "./caught_cow_cream.png": 56514,
+      "./caught_cow_default.png": 56523,
+      "./caught_crone_default.png": 56528,
+      "./caught_deer_default.png": 56533,
+      "./caught_diamond_goofy_golem_bare.png": 56540,
+      "./caught_diamond_goofy_golem_default.png": 56544,
+      "./caught_diamond_goofy_golem_flaking.png": 56551,
+      "./caught_diamond_goofy_golem_patchy.png": 56560,
+      "./caught_diamond_goofy_golem_shedding.png": 56567,
+      "./caught_diamond_goofy_golem_stone.png": 56574,
+      "./caught_diamond_guardian_default.png": 56578,
+      "./caught_draugr_huntress_default.png": 56585,
+      "./caught_draugr_knight_default.png": 56593,
+      "./caught_draugr_reaver_default.png": 56598,
+      "./caught_draugr_skeleton_default.png": 56602,
+      "./caught_draugr_warper_default.png": 56610,
+      "./caught_draugr_zombie_default.png": 56614,
+      "./caught_draugr_zombie_longHairChestplate.png": 56616,
+      "./caught_draugr_zombie_longHairClothed.png": 56618,
+      "./caught_draugr_zombie_shortHairClothed.png": 56620,
+      "./caught_fish.png": 56628,
+      "./caught_frost_golem_default.png": 56631,
+      "./caught_frost_skeleton_default.png": 56633,
+      "./caught_frost_wraith_default.png": 56636,
+      "./caught_frost_zombie_default.png": 56644,
+      "./caught_frost_zombie_longHairChestplate.png": 56647,
+      "./caught_frost_zombie_shortHairClothed.png": 56656,
+      "./caught_gold_goofy_golem_bare.png": 56662,
+      "./caught_gold_goofy_golem_default.png": 56664,
+      "./caught_gold_goofy_golem_flaking.png": 56670,
+      "./caught_gold_goofy_golem_patchy.png": 56679,
+      "./caught_gold_goofy_golem_shedding.png": 56685,
+      "./caught_gold_goofy_golem_stone.png": 56691,
+      "./caught_gold_guardian_default.png": 56696,
+      "./caught_gold_watermelon_stag_default.png": 56698,
+      "./caught_gorilla_default.png": 56702,
+      "./caught_horse_black.png": 56709,
+      "./caught_horse_brown.png": 56718,
+      "./caught_horse_cream.png": 56726,
+      "./caught_horse_default.png": 56732,
+      "./caught_iron_goofy_golem_bare.png": 56740,
+      "./caught_iron_goofy_golem_default.png": 56746,
+      "./caught_iron_goofy_golem_flaking.png": 56752,
+      "./caught_iron_goofy_golem_patchy.png": 56757,
+      "./caught_iron_goofy_golem_shedding.png": 56762,
+      "./caught_iron_goofy_golem_stone.png": 56771,
+      "./caught_iron_guardian_default.png": 56777,
+      "./caught_magma_golem_default.png": 56780,
+      "./caught_moonstone_goofy_golem_bare.png": 56786,
+      "./caught_moonstone_goofy_golem_default.png": 56790,
+      "./caught_moonstone_goofy_golem_flaking.png": 56797,
+      "./caught_moonstone_goofy_golem_patchy.png": 56804,
+      "./caught_moonstone_goofy_golem_shedding.png": 56807,
+      "./caught_moonstone_goofy_golem_stone.png": 56815,
+      "./caught_moonstone_guardian_default.png": 56822,
+      "./caught_pig_default.png": 56824,
+      "./caught_sheep_default.png": 56829,
+      "./caught_slime_default.png": 56837,
+      "./caught_spirit_bear_default.png": 56846,
+      "./caught_spirit_golem_default.png": 56850,
+      "./caught_spirit_gorilla_default.png": 56852,
+      "./caught_spirit_stag_default.png": 56861,
+      "./caught_spirit_wolf_default.png": 56870,
+      "./caught_stag_default.png": 56874,
+      "./caught_stalker_crimson.png": 56876,
+      "./caught_stalker_default.png": 56881,
+      "./caught_stalker_frost.png": 56887,
+      "./caught_stalker_void.png": 56894,
+      "./caught_tiki_terror_default.png": 56900,
+      "./caught_tiki_terror_titan.png": 56904,
+      "./caught_tiki_terror_tormentor.png": 56906,
+      "./caught_tiki_terror_tyrant.png": 56909,
+      "./caught_wildcat_black.png": 56915,
+      "./caught_wildcat_calico.png": 56922,
+      "./caught_wildcat_default.png": 56927,
+      "./caught_wildcat_grey.png": 56929,
+      "./caught_wildcat_leopard.png": 56936,
+      "./caught_wildcat_siamese.png": 56942,
+      "./caught_wildcat_tabby.png": 56944,
+      "./caught_wolf_brown.png": 56953,
+      "./caught_wolf_default.png": 56955,
+      "./caught_wolf_grey.png": 56964,
+      "./caught_wolf_spectral.png": 56967,
+      "./caught_wolf_white.png": 56976,
+      "./cauliflower_plant_stage0.png": 56981,
+      "./cauliflower_plant_stage1.png": 56983,
+      "./cauliflower_plant_stage2.png": 56987,
+      "./cave_golem_spawn_orb.png": 56995,
+      "./cave_golem_spawner_block_icon.png": 57002,
+      "./cedar_door.png": 57011,
+      "./cedar_fence.png": 57018,
+      "./cedar_fence_gate.png": 57027,
+      "./cedar_item_pedestal.png": 57036,
+      "./cedar_sapling.png": 57038,
+      "./cedar_trapdoor.png": 57047,
+      "./channel_sawfish.png": 57056,
+      "./chaos_potion.png": 57064,
+      "./charcoal.png": 57071,
+      "./cheese.png": 57080,
+      "./cherry.png": 57082,
+      "./cherry_door.png": 57089,
+      "./cherry_fence.png": 57096,
+      "./cherry_fence_gate.png": 57102,
+      "./cherry_item_pedestal.png": 57105,
+      "./cherry_sapling.png": 57111,
+      "./cherry_trapdoor.png": 57118,
+      "./chicken.png": 57125,
+      "./chili_pepper.png": 57131,
+      "./chili_pepper_seeds.png": 57140,
+      "./choir_bell.png": 57148,
+      "./chunk_map.png": 57154,
+      "./cinder_leviathan.png": 57156,
+      "./clock_gold_early_day.png": 57164,
+      "./clock_gold_early_night.png": 57172,
+      "./clock_gold_late_day.png": 57174,
+      "./clock_gold_late_night.png": 57178,
+      "./clock_gold_midday.png": 57183,
+      "./clock_gold_midnight.png": 57189,
+      "./clock_gold_sunrise.png": 57194,
+      "./clock_gold_sunset.png": 57203,
+      "./clock_wood_early_day.png": 57207,
+      "./clock_wood_early_night.png": 57215,
+      "./clock_wood_late_day.png": 57221,
+      "./clock_wood_late_night.png": 57229,
+      "./clock_wood_midday.png": 57232,
+      "./clock_wood_midnight.png": 57236,
+      "./clock_wood_sunrise.png": 57242,
+      "./clock_wood_sunset.png": 57248,
+      "./coal.png": 57251,
+      "./coastal_mullet.png": 57257,
+      "./cobweb.png": 57260,
+      "./coconut.png": 57265,
+      "./coelacanth.png": 57270,
+      "./coffee_plant_stage0.png": 57279,
+      "./coffee_plant_stage1.png": 57286,
+      "./coffee_plant_stage2.png": 57289,
+      "./coleslaw.png": 57298,
+      "./comet_beacon.png": 57302,
+      "./comet_core.png": 57305,
+      "./comet_shard.png": 57314,
+      "./compass.png": 57316,
+      "./compass_dir_10.png": 57318,
+      "./compass_dir_11.png": 57323,
+      "./compass_dir_12.png": 57331,
+      "./compass_dir_2.png": 57337,
+      "./compass_dir_3.png": 57340,
+      "./compass_dir_4.png": 57345,
+      "./compass_dir_5.png": 57350,
+      "./compass_dir_6.png": 57359,
+      "./compass_dir_7.png": 57363,
+      "./compass_dir_8.png": 57367,
+      "./compass_dir_9.png": 57369,
+      "./containment_plate.png": 57378,
+      "./cooked_mutton.png": 57384,
+      "./cooked_porkchop.png": 57392,
+      "./cooked_venison.png": 57396,
+      "./copper_bar.png": 57399,
+      "./copper_grit.png": 57407,
+      "./copper_wire.png": 57410,
+      "./core_tier_2.png": 57412,
+      "./core_tier_3.png": 57417,
+      "./core_tier_4.png": 57424,
+      "./core_tier_5.png": 57429,
+      "./corn.png": 57436,
+      "./corn_seeds.png": 57438,
+      "./cornbread.png": 57445,
+      "./cornflower.png": 57452,
+      "./cotton.png": 57454,
+      "./cotton_seeds.png": 57460,
+      "./cow_painting.png": 57463,
+      "./cow_spawn_orb.png": 57472,
+      "./cow_spawner_block_icon.png": 57481,
+      "./cows_milk.png": 57484,
+      "./cracked_coconut.png": 57490,
+      "./cranberries.png": 57493,
+      "./crimson_trapdoor.png": 57502,
+      "./crone_spawn_orb.png": 57510,
+      "./crone_spawner_block_icon.png": 57514,
+      "./crowned_flame_angelfish.png": 57520,
+      "./crystal.png": 57529,
+      "./crystalized_wheatfish.png": 57538,
+      "./cursed_rod.png": 57546,
+      "./cursemetal_armour_2.png": 57555,
+      "./cursemetal_boots.png": 57558,
+      "./cursemetal_chestplate.png": 57567,
+      "./cursemetal_gauntlets.png": 57575,
+      "./cursemetal_helmet.png": 57578,
+      "./cursemetal_leggings.png": 57581,
+      "./cyan_balloon.png": 57589,
+      "./cyan_bed.png": 57591,
+      "./cyan_directional_arrow.png": 57593,
+      "./cyan_heavy_paintball_gun.png": 57600,
+      "./cyan_kart.png": 57606,
+      "./cyan_paint_bow.png": 57611,
+      "./cyan_paint_bow_charging_2.png": 57615,
+      "./cyan_paint_bow_charging_3.png": 57619,
+      "./cyan_paint_bow_charging_4.png": 57625,
+      "./cyan_paintball.png": 57632,
+      "./cyan_paintball_gun.png": 57636,
+      "./cyan_popup_tower.png": 57644,
+      "./cyan_strongbed.png": 57648,
+      "./dandelion.png": 57651,
+      "./dangling_rope.png": 57657,
+      "./dangling_vine.png": 57666,
+      "./darter.png": 57670,
+      "./darter_shadow.png": 57673,
+      "./date_pudding.png": 57682,
+      "./date_pudding_option2.png": 57685,
+      "./dates.png": 57687,
+      "./dates_option2.png": 57693,
+      "./dead_bush.png": 57702,
+      "./deep_sea_rod.png": 57705,
+      "./deepbite_drill_tip.png": 57713,
+      "./deepwater_lanternfish.png": 57718,
+      "./deer_painting.png": 57722,
+      "./deer_spawn_orb.png": 57726,
+      "./deer_spawner_block_icon.png": 57732,
+      "./defense_arrow.png": 57734,
+      "./defense_potion.png": 57738,
+      "./deposit_seed_coal.png": 57742,
+      "./deposit_seed_copper.png": 57751,
+      "./deposit_seed_gold.png": 57753,
+      "./deposit_seed_iron.png": 57755,
+      "./deposit_seed_stone.png": 57764,
+      "./deposit_seed_uranium.png": 57773,
+      "./deposit_seed_voltite.png": 57782,
+      "./diamond.png": 57787,
+      "./diamond_armour_2.png": 57792,
+      "./diamond_axe.png": 57799,
+      "./diamond_blade.png": 57805,
+      "./diamond_boomerang.png": 57812,
+      "./diamond_boots.png": 57817,
+      "./diamond_bow.png": 57825,
+      "./diamond_bow_charging_2.png": 57834,
+      "./diamond_bow_charging_3.png": 57837,
+      "./diamond_bow_charging_4.png": 57845,
+      "./diamond_chestplate.png": 57851,
+      "./diamond_club.png": 57859,
+      "./diamond_crossbow.png": 57861,
+      "./diamond_crossbow_charged.png": 57870,
+      "./diamond_crossbow_charging_2.png": 57874,
+      "./diamond_crossbow_charging_3.png": 57878,
+      "./diamond_crossbow_charging_4.png": 57885,
+      "./diamond_dagger.png": 57890,
+      "./diamond_enchanting_table.png": 57893,
+      "./diamond_fragment.png": 57900,
+      "./diamond_gauntlets.png": 57906,
+      "./diamond_goofy_golem_spawn_orb.png": 57908,
+      "./diamond_goofy_golem_spawner_block_icon.png": 57913,
+      "./diamond_guard.png": 57918,
+      "./diamond_guardian_spawn_orb.png": 57921,
+      "./diamond_guardian_spawner_block_icon.png": 57926,
+      "./diamond_handle.png": 57929,
+      "./diamond_helmet.png": 57936,
+      "./diamond_hoe.png": 57945,
+      "./diamond_key.png": 57953,
+      "./diamond_leggings.png": 57956,
+      "./diamond_mace.png": 57962,
+      "./diamond_pickaxe.png": 57970,
+      "./diamond_shovel.png": 57977,
+      "./diamond_spear.png": 57986,
+      "./diamond_sword.png": 57988,
+      "./diamond_trophy.png": 57993,
+      "./diamond_whip.png": 57999,
+      "./doom_crest.png": 58007,
+      "./doom_rivet.png": 58013,
+      "./double_jump_arrow.png": 58019,
+      "./double_jump_potion.png": 58028,
+      "./draugr_huntress_spawn_orb.png": 58035,
+      "./draugr_huntress_spawner_block_icon.png": 58038,
+      "./draugr_knight_spawn_orb.png": 58046,
+      "./draugr_knight_spawner_block_icon.png": 58053,
+      "./draugr_reaver_spawn_orb.png": 58055,
+      "./draugr_reaver_spawner_block_icon.png": 58060,
+      "./draugr_rod.png": 58066,
+      "./draugr_skeleton_spawn_orb.png": 58070,
+      "./draugr_skeleton_spawner_block_icon.png": 58079,
+      "./draugr_warper_spawn_orb.png": 58082,
+      "./draugr_warper_spawner_block_icon.png": 58089,
+      "./draugr_zombie_spawn_orb.png": 58093,
+      "./draugr_zombie_spawner_block_icon.png": 58100,
+      "./driftice_capelin.png": 58108,
+      "./driftwood_catfish.png": 58115,
+      "./dusk_moss.png": 58121,
+      "./eagle_ray.png": 58125,
+      "./egg.png": 58131,
+      "./eldertide_leviathan.png": 58134,
+      "./electric_eel.png": 58140,
+      "./ellie_fish.png": 58146,
+      "./ember_chub.png": 58148,
+      "./embermark_wrasse.png": 58154,
+      "./empty_armor_slot_boots.png": 58159,
+      "./empty_armor_slot_chestplate.png": 58167,
+      "./empty_armor_slot_gauntlets.png": 58169,
+      "./empty_armor_slot_helmet.png": 58176,
+      "./empty_armor_slot_leggings.png": 58181,
+      "./empty_bottle.png": 58185,
+      "./empty_fuel_cell.png": 58194,
+      "./empty_spawner_block_icon.png": 58201,
+      "./eviota_vader.png": 58209,
+      "./explosive_paint_black.png": 58217,
+      "./explosive_paint_blue.png": 58222,
+      "./explosive_paint_brown.png": 58229,
+      "./explosive_paint_cyan.png": 58237,
+      "./explosive_paint_gray.png": 58246,
+      "./explosive_paint_green.png": 58250,
+      "./explosive_paint_light_blue.png": 58257,
+      "./explosive_paint_light_gray.png": 58264,
+      "./explosive_paint_lime.png": 58273,
+      "./explosive_paint_magenta.png": 58277,
+      "./explosive_paint_orange.png": 58285,
+      "./explosive_paint_pink.png": 58294,
+      "./explosive_paint_purple.png": 58296,
+      "./explosive_paint_quick_black.png": 58302,
+      "./explosive_paint_quick_blue.png": 58304,
+      "./explosive_paint_quick_brown.png": 58306,
+      "./explosive_paint_quick_cyan.png": 58313,
+      "./explosive_paint_quick_gray.png": 58319,
+      "./explosive_paint_quick_green.png": 58324,
+      "./explosive_paint_quick_light_blue.png": 58326,
+      "./explosive_paint_quick_light_gray.png": 58331,
+      "./explosive_paint_quick_lime.png": 58336,
+      "./explosive_paint_quick_magenta.png": 58344,
+      "./explosive_paint_quick_orange.png": 58346,
+      "./explosive_paint_quick_pink.png": 58351,
+      "./explosive_paint_quick_purple.png": 58358,
+      "./explosive_paint_quick_red.png": 58360,
+      "./explosive_paint_quick_white.png": 58362,
+      "./explosive_paint_quick_yellow.png": 58369,
+      "./explosive_paint_red.png": 58372,
+      "./explosive_paint_seeking_black.png": 58375,
+      "./explosive_paint_seeking_blue.png": 58379,
+      "./explosive_paint_seeking_brown.png": 58383,
+      "./explosive_paint_seeking_cyan.png": 58390,
+      "./explosive_paint_seeking_gray.png": 58392,
+      "./explosive_paint_seeking_green.png": 58397,
+      "./explosive_paint_seeking_light_blue.png": 58401,
+      "./explosive_paint_seeking_light_gray.png": 58409,
+      "./explosive_paint_seeking_lime.png": 58413,
+      "./explosive_paint_seeking_magenta.png": 58420,
+      "./explosive_paint_seeking_orange.png": 58424,
+      "./explosive_paint_seeking_pink.png": 58429,
+      "./explosive_paint_seeking_purple.png": 58434,
+      "./explosive_paint_seeking_red.png": 58437,
+      "./explosive_paint_seeking_white.png": 58445,
+      "./explosive_paint_seeking_yellow.png": 58447,
+      "./explosive_paint_sticky_black.png": 58454,
+      "./explosive_paint_sticky_blue.png": 58460,
+      "./explosive_paint_sticky_brown.png": 58462,
+      "./explosive_paint_sticky_cyan.png": 58468,
+      "./explosive_paint_sticky_gray.png": 58475,
+      "./explosive_paint_sticky_green.png": 58478,
+      "./explosive_paint_sticky_light_blue.png": 58487,
+      "./explosive_paint_sticky_light_gray.png": 58492,
+      "./explosive_paint_sticky_lime.png": 58495,
+      "./explosive_paint_sticky_magenta.png": 58499,
+      "./explosive_paint_sticky_orange.png": 58503,
+      "./explosive_paint_sticky_pink.png": 58508,
+      "./explosive_paint_sticky_purple.png": 58514,
+      "./explosive_paint_sticky_red.png": 58521,
+      "./explosive_paint_sticky_white.png": 58524,
+      "./explosive_paint_sticky_yellow.png": 58526,
+      "./explosive_paint_white.png": 58533,
+      "./explosive_paint_yellow.png": 58539,
+      "./extractor_pipe.png": 58547,
+      "./fallen_pine_cone.png": 58551,
+      "./fatBrownMushroom.png": 58554,
+      "./fatRedMushroom.png": 58558,
+      "./fertiliser.png": 58561,
+      "./filter_pipe.png": 58567,
+      "./fireball.png": 58576,
+      "./firecracker.png": 58579,
+      "./firecracker_black.png": 58582,
+      "./firecracker_blue.png": 58584,
+      "./firecracker_brown.png": 58589,
+      "./firecracker_cyan.png": 58598,
+      "./firecracker_gray.png": 58605,
+      "./firecracker_green.png": 58610,
+      "./firecracker_light_blue.png": 58613,
+      "./firecracker_light_gray.png": 58616,
+      "./firecracker_lime.png": 58618,
+      "./firecracker_magenta.png": 58626,
+      "./firecracker_orange.png": 58634,
+      "./firecracker_pebble.png": 58643,
+      "./firecracker_pebble_black.png": 58647,
+      "./firecracker_pebble_blue.png": 58649,
+      "./firecracker_pebble_brown.png": 58655,
+      "./firecracker_pebble_cyan.png": 58657,
+      "./firecracker_pebble_gray.png": 58659,
+      "./firecracker_pebble_green.png": 58666,
+      "./firecracker_pebble_light_blue.png": 58669,
+      "./firecracker_pebble_light_gray.png": 58674,
+      "./firecracker_pebble_lime.png": 58677,
+      "./firecracker_pebble_magenta.png": 58685,
+      "./firecracker_pebble_orange.png": 58694,
+      "./firecracker_pebble_pink.png": 58699,
+      "./firecracker_pebble_purple.png": 58704,
+      "./firecracker_pebble_rainbow.png": 58709,
+      "./firecracker_pebble_red.png": 58712,
+      "./firecracker_pebble_white.png": 58714,
+      "./firecracker_pebble_yellow.png": 58723,
+      "./firecracker_pink.png": 58732,
+      "./firecracker_purple.png": 58740,
+      "./firecracker_rainbow.png": 58742,
+      "./firecracker_red.png": 58749,
+      "./firecracker_white.png": 58758,
+      "./firecracker_yellow.png": 58764,
+      "./fish_fillet.png": 58771,
+      "./fish_n_chips.png": 58777,
+      "./flashlight.png": 58779,
+      "./floor_creator.png": 58788,
+      "./fluid_pipe.png": 58792,
+      "./flywheel.png": 58797,
+      "./focus_lens.png": 58804,
+      "./football.png": 58813,
+      "./frag_grenade.png": 58822,
+      "./fried_rice.png": 58830,
+      "./frost_golem_spawn_orb.png": 58833,
+      "./frost_golem_spawner_block_icon.png": 58841,
+      "./frost_herring.png": 58849,
+      "./frost_rod.png": 58858,
+      "./frost_shard.png": 58863,
+      "./frost_skeleton_spawn_orb.png": 58868,
+      "./frost_skeleton_spawner_block_icon.png": 58877,
+      "./frost_wolf_eel.png": 58886,
+      "./frost_wraith_spawn_orb.png": 58890,
+      "./frost_wraith_spawner_block_icon.png": 58899,
+      "./frost_zombie_spawn_orb.png": 58901,
+      "./frost_zombie_spawner_block_icon.png": 58906,
+      "./frostpaint_notie.png": 58909,
+      "./frozen_grenadier.png": 58918,
+      "./fur.png": 58924,
+      "./fur_armour_2.png": 58933,
+      "./fur_chestplate.png": 58941,
+      "./furnace.png": 58948,
+      "./geo_armour_2.png": 58951,
+      "./geo_boots.png": 58959,
+      "./geo_bow.png": 58966,
+      "./geo_bow_charging_2.png": 58971,
+      "./geo_bow_charging_3.png": 58974,
+      "./geo_bow_charging_4.png": 58976,
+      "./geo_chestplate.png": 58978,
+      "./geo_club.png": 58985,
+      "./geo_crossbow.png": 58987,
+      "./geo_crossbow_charged.png": 58996,
+      "./geo_crossbow_charging_2.png": 59002,
+      "./geo_crossbow_charging_3.png": 59004,
+      "./geo_crossbow_charging_4.png": 59009,
+      "./geo_dagger.png": 59015,
+      "./geo_gauntlets.png": 59020,
+      "./geo_helmet.png": 59025,
+      "./geo_leggings.png": 59028,
+      "./geo_mace.png": 59032,
+      "./geo_shard.png": 59039,
+      "./geo_spear.png": 59041,
+      "./geo_staff.png": 59044,
+      "./geo_sword.png": 59046,
+      "./geo_whip.png": 59050,
+      "./giant_grouper.png": 59053,
+      "./giant_moray.png": 59060,
+      "./giant_stingray.png": 59065,
+      "./giant_trevally.png": 59069,
+      "./glacial_lanternfish.png": 59071,
+      "./glacial_silverfish.png": 59078,
+      "./glistering_melon_slice.png": 59081,
+      "./glistering_watermelon_slice.png": 59085,
+      "./glow_dust.png": 59093,
+      "./glowing_mushroom.png": 59098,
+      "./glowing_soup.png": 59107,
+      "./gold_antlers_icon.png": 59109,
+      "./gold_armour_2.png": 59114,
+      "./gold_blade.png": 59118,
+      "./gold_boomerang.png": 59120,
+      "./gold_bow.png": 59128,
+      "./gold_bow_charging_2.png": 59133,
+      "./gold_bow_charging_3.png": 59141,
+      "./gold_bow_charging_4.png": 59143,
+      "./gold_carrot.png": 59150,
+      "./gold_club.png": 59155,
+      "./gold_coin.png": 59159,
+      "./gold_crop.png": 59161,
+      "./gold_crossbow.png": 59163,
+      "./gold_crossbow_charged.png": 59168,
+      "./gold_crossbow_charging_2.png": 59173,
+      "./gold_crossbow_charging_3.png": 59182,
+      "./gold_crossbow_charging_4.png": 59190,
+      "./gold_dagger.png": 59196,
+      "./gold_enchanting_table.png": 59203,
+      "./gold_fragment.png": 59208,
+      "./gold_goofy_golem_spawn_orb.png": 59212,
+      "./gold_goofy_golem_spawner_block_icon.png": 59219,
+      "./gold_grit.png": 59223,
+      "./gold_guard.png": 59231,
+      "./gold_guardian_spawn_orb.png": 59240,
+      "./gold_guardian_spawner_block_icon.png": 59243,
+      "./gold_handle.png": 59248,
+      "./gold_ingot.png": 59252,
+      "./gold_key.png": 59255,
+      "./gold_mace.png": 59263,
+      "./gold_plate.png": 59272,
+      "./gold_spear.png": 59276,
+      "./gold_trophy.png": 59284,
+      "./gold_watermelon_stag_spawn_orb.png": 59286,
+      "./gold_watermelon_stag_spawner_block_icon.png": 59295,
+      "./gold_whip.png": 59300,
+      "./golden_axe.png": 59307,
+      "./golden_boots.png": 59312,
+      "./golden_chestplate.png": 59317,
+      "./golden_gauntlets.png": 59324,
+      "./golden_helmet.png": 59332,
+      "./golden_hoe.png": 59338,
+      "./golden_leggings.png": 59346,
+      "./golden_lucky_clover.png": 59352,
+      "./golden_mahseer.png": 59358,
+      "./golden_pickaxe.png": 59363,
+      "./golden_shovel.png": 59369,
+      "./golden_sword.png": 59376,
+      "./goldheart_engine.png": 59379,
+      "./golem_eye.png": 59388,
+      "./golem_pickaxe.png": 59392,
+      "./gorilla_spawn_orb.png": 59397,
+      "./gorilla_spawner_block_icon.png": 59399,
+      "./graphite.png": 59404,
+      "./grass_snapper.png": 59410,
+      "./gray_balloon.png": 59417,
+      "./gray_bed.png": 59420,
+      "./gray_heavy_paintball_gun.png": 59428,
+      "./gray_kart.png": 59434,
+      "./gray_paint_bow.png": 59437,
+      "./gray_paint_bow_charging_2.png": 59442,
+      "./gray_paint_bow_charging_3.png": 59450,
+      "./gray_paint_bow_charging_4.png": 59454,
+      "./gray_paintball.png": 59460,
+      "./gray_paintball_gun.png": 59464,
+      "./gray_popup_tower.png": 59473,
+      "./gray_strongbed.png": 59477,
+      "./green_balloon.png": 59486,
+      "./green_bed.png": 59494,
+      "./green_directional_arrow.png": 59503,
+      "./green_heavy_paintball_gun.png": 59508,
+      "./green_kart.png": 59515,
+      "./green_paint_bow.png": 59522,
+      "./green_paint_bow_charging_2.png": 59527,
+      "./green_paint_bow_charging_3.png": 59531,
+      "./green_paint_bow_charging_4.png": 59537,
+      "./green_paintball.png": 59543,
+      "./green_paintball_gun.png": 59549,
+      "./green_popup_tower.png": 59552,
+      "./green_strongbed.png": 59555,
+      "./greenfin_loach.png": 59563,
+      "./grenade_launcher.png": 59572,
+      "./grey_directional_arrow.png": 59575,
+      "./hang_glider.png": 59581,
+      "./hang_glider_diamond.png": 59589,
+      "./hang_glider_gold.png": 59597,
+      "./hang_glider_iron.png": 59599,
+      "./haste_arrow.png": 59604,
+      "./haste_potion.png": 59613,
+      "./hatchetfish.png": 59621,
+      "./heal_arrow.png": 59627,
+      "./heal_potion.png": 59633,
+      "./heat_exchanger.png": 59642,
+      "./heat_resistance_arrow.png": 59649,
+      "./heat_resistance_potion.png": 59655,
+      "./heatwarp_flounder.png": 59661,
+      "./homing_beacon.png": 59669,
+      "./horse_painting.png": 59674,
+      "./horse_spawn_orb.png": 59681,
+      "./horse_spawner_block_icon.png": 59685,
+      "./hovercraft.png": 59694,
+      "./ice_bridge.png": 59701,
+      "./ice_spined_notothenia.png": 59705,
+      "./iceball.png": 59714,
+      "./iceshelf_skate.png": 59722,
+      "./icy_sculpin.png": 59727,
+      "./inactive_radar.png": 59735,
+      "./instant_damage_arrow.png": 59740,
+      "./instant_damage_potion.png": 59743,
+      "./invisibility_arrow.png": 59746,
+      "./invisibility_potion.png": 59752,
+      "./iron_armour_2.png": 59758,
+      "./iron_axe.png": 59767,
+      "./iron_blade.png": 59770,
+      "./iron_boomerang.png": 59774,
+      "./iron_boots.png": 59782,
+      "./iron_bow.png": 59788,
+      "./iron_bow_charging_2.png": 59793,
+      "./iron_bow_charging_3.png": 59796,
+      "./iron_bow_charging_4.png": 59798,
+      "./iron_chestplate.png": 59804,
+      "./iron_club.png": 59808,
+      "./iron_crossbow.png": 59811,
+      "./iron_crossbow_charged.png": 59816,
+      "./iron_crossbow_charging_2.png": 59825,
+      "./iron_crossbow_charging_3.png": 59829,
+      "./iron_crossbow_charging_4.png": 59835,
+      "./iron_dagger.png": 59838,
+      "./iron_enchanting_table.png": 59840,
+      "./iron_fragment.png": 59849,
+      "./iron_gauntlets.png": 59856,
+      "./iron_goofy_golem_spawn_orb.png": 59863,
+      "./iron_goofy_golem_spawner_block_icon.png": 59865,
+      "./iron_grit.png": 59869,
+      "./iron_guard.png": 59873,
+      "./iron_guardian_spawn_orb.png": 59881,
+      "./iron_guardian_spawner_block_icon.png": 59886,
+      "./iron_hammer.png": 59888,
+      "./iron_handle.png": 59896,
+      "./iron_helmet.png": 59905,
+      "./iron_hoe.png": 59910,
+      "./iron_ingot.png": 59915,
+      "./iron_key.png": 59924,
+      "./iron_ladder.png": 59932,
+      "./iron_leggings.png": 59941,
+      "./iron_mace.png": 59948,
+      "./iron_pickaxe.png": 59956,
+      "./iron_plate.png": 59961,
+      "./iron_shovel.png": 59964,
+      "./iron_spear.png": 59969,
+      "./iron_sword.png": 59973,
+      "./iron_trapdoor.png": 59977,
+      "./iron_trophy.png": 59984,
+      "./iron_whip.png": 59988,
+      "./jet_armour_2.png": 59993,
+      "./jetpack.png": 59997,
+      "./job_application.png": 60005,
+      "./john_beef.png": 60008,
+      "./jump_arrow.png": 60016,
+      "./jump_pad.png": 60022,
+      "./jump_pad_strong.png": 60025,
+      "./jump_pad_super.png": 60029,
+      "./jump_pad_weak.png": 60033,
+      "./jump_potion.png": 60035,
+      "./jungle_door.png": 60039,
+      "./jungle_fence.png": 60042,
+      "./jungle_fence_gate.png": 60045,
+      "./jungle_item_pedestal.png": 60051,
+      "./jungle_rod.png": 60059,
+      "./jungle_sapling.png": 60062,
+      "./jungle_spinefish.png": 60071,
+      "./jungle_tall_grass_bottom.png": 60080,
+      "./jungle_tall_grass_top.png": 60083,
+      "./jungle_trapdoor.png": 60091,
+      "./kingly_amethite_armour_2.png": 60096,
+      "./kingly_amethite_boots.png": 60099,
+      "./kingly_amethite_chestplate.png": 60108,
+      "./kingly_amethite_gauntlets.png": 60112,
+      "./kingly_amethite_helmet.png": 60114,
+      "./kingly_amethite_leggings.png": 60119,
+      "./kingly_diamond_armour_2.png": 60122,
+      "./kingly_diamond_boots.png": 60129,
+      "./kingly_diamond_chestplate.png": 60131,
+      "./kingly_diamond_gauntlets.png": 60140,
+      "./kingly_diamond_helmet.png": 60146,
+      "./kingly_diamond_leggings.png": 60153,
+      "./knight_heart.png": 60159,
+      "./knight_sword.png": 60163,
+      "./knockback_arrow.png": 60168,
+      "./knockback_potion.png": 60171,
+      "./ladder_aspen.png": 60174,
+      "./ladder_cedar.png": 60182,
+      "./ladder_cherry.png": 60185,
+      "./ladder_jungle.png": 60190,
+      "./ladder_mango.png": 60197,
+      "./ladder_maple.png": 60205,
+      "./ladder_palm.png": 60211,
+      "./ladder_pear.png": 60219,
+      "./ladder_pine.png": 60223,
+      "./ladder_plum.png": 60230,
+      "./ladder_spectral.png": 60236,
+      "./landing_pad.png": 60245,
+      "./lantern.png": 60251,
+      "./lava_bucket.png": 60255,
+      "./lavaflow_trout.png": 60263,
+      "./lavawake_slopefish.png": 60266,
+      "./leaf_bed.png": 60272,
+      "./leather.png": 60281,
+      "./lettuce.png": 60290,
+      "./lettuce_plant_stage0.png": 60294,
+      "./lettuce_plant_stage1.png": 60298,
+      "./lettuce_plant_stage2.png": 60302,
+      "./light_blue_balloon.png": 60305,
+      "./light_blue_bed.png": 60310,
+      "./light_blue_car.png": 60319,
+      "./light_blue_directional_arrow.png": 60321,
+      "./light_blue_heavy_paintball_gun.png": 60326,
+      "./light_blue_kart.png": 60330,
+      "./light_blue_paint_bow.png": 60339,
+      "./light_blue_paint_bow_charging_2.png": 60343,
+      "./light_blue_paint_bow_charging_3.png": 60350,
+      "./light_blue_paint_bow_charging_4.png": 60357,
+      "./light_blue_paintball.png": 60362,
+      "./light_blue_paintball_gun.png": 60369,
+      "./light_blue_popup_tower.png": 60373,
+      "./light_blue_strongbed.png": 60382,
+      "./light_gray_balloon.png": 60385,
+      "./light_gray_bed.png": 60388,
+      "./light_gray_heavy_paintball_gun.png": 60397,
+      "./light_gray_kart.png": 60402,
+      "./light_gray_paint_bow.png": 60407,
+      "./light_gray_paint_bow_charging_2.png": 60411,
+      "./light_gray_paint_bow_charging_3.png": 60414,
+      "./light_gray_paint_bow_charging_4.png": 60418,
+      "./light_gray_paintball.png": 60427,
+      "./light_gray_paintball_gun.png": 60430,
+      "./light_gray_popup_tower.png": 60435,
+      "./light_gray_strongbed.png": 60442,
+      "./light_grey_directional_arrow.png": 60448,
+      "./lily_of_the_valley.png": 60454,
+      "./lily_pad.png": 60463,
+      "./lime_balloon.png": 60467,
+      "./lime_bed.png": 60470,
+      "./lime_directional_arrow.png": 60473,
+      "./lime_heavy_paintball_gun.png": 60480,
+      "./lime_kart.png": 60489,
+      "./lime_paint_bow.png": 60491,
+      "./lime_paint_bow_charging_2.png": 60499,
+      "./lime_paint_bow_charging_3.png": 60501,
+      "./lime_paint_bow_charging_4.png": 60510,
+      "./lime_paintball.png": 60514,
+      "./lime_paintball_gun.png": 60519,
+      "./lime_popup_tower.png": 60525,
+      "./lime_strongbed.png": 60534,
+      "./logic_board.png": 60541,
+      "./lucky_armour_upgrade.png": 60544,
+      "./lucky_bomb.png": 60553,
+      "./lucky_clover.png": 60559,
+      "./lucky_rod.png": 60568,
+      "./lucky_sword_upgrade.png": 60575,
+      "./lucky_tools_upgrade.png": 60579,
+      "./lunite.png": 60585,
+      "./machine_hull.png": 60589,
+      "./machine_parts.png": 60597,
+      "./magenta_balloon.png": 60605,
+      "./magenta_bed.png": 60613,
+      "./magenta_directional_arrow.png": 60615,
+      "./magenta_heavy_paintball_gun.png": 60624,
+      "./magenta_kart.png": 60627,
+      "./magenta_paint_bow.png": 60635,
+      "./magenta_paint_bow_charging_2.png": 60640,
+      "./magenta_paint_bow_charging_3.png": 60646,
+      "./magenta_paint_bow_charging_4.png": 60648,
+      "./magenta_paintball.png": 60655,
+      "./magenta_paintball_gun.png": 60664,
+      "./magenta_popup_tower.png": 60666,
+      "./magenta_strongbed.png": 60670,
+      "./magma_golem_spawn_orb.png": 60675,
+      "./magma_golem_spawner_block_icon.png": 60684,
+      "./magma_sardinella.png": 60687,
+      "./magma_trout.png": 60693,
+      "./magmasteel.png": 60699,
+      "./magmasteel_armour_2.png": 60707,
+      "./magmasteel_axe.png": 60712,
+      "./magmasteel_blade.png": 60714,
+      "./magmasteel_boomerang.png": 60719,
+      "./magmasteel_boots.png": 60726,
+      "./magmasteel_bow.png": 60734,
+      "./magmasteel_bow_charging_2.png": 60741,
+      "./magmasteel_bow_charging_3.png": 60749,
+      "./magmasteel_bow_charging_4.png": 60754,
+      "./magmasteel_chestplate.png": 60759,
+      "./magmasteel_club.png": 60762,
+      "./magmasteel_crossbow.png": 60770,
+      "./magmasteel_crossbow_charged.png": 60779,
+      "./magmasteel_crossbow_charging_2.png": 60785,
+      "./magmasteel_crossbow_charging_3.png": 60788,
+      "./magmasteel_crossbow_charging_4.png": 60795,
+      "./magmasteel_dagger.png": 60799,
+      "./magmasteel_fragment.png": 60804,
+      "./magmasteel_gauntlets.png": 60807,
+      "./magmasteel_guard.png": 60811,
+      "./magmasteel_handle.png": 60817,
+      "./magmasteel_helmet.png": 60823,
+      "./magmasteel_hoe.png": 60828,
+      "./magmasteel_leggings.png": 60833,
+      "./magmasteel_mace.png": 60839,
+      "./magmasteel_pickaxe.png": 60843,
+      "./magmasteel_shovel.png": 60850,
+      "./magmasteel_spear.png": 60854,
+      "./magmasteel_sword.png": 60857,
+      "./magmasteel_whip.png": 60862,
+      "./magmaward_fuel.png": 60868,
+      "./mangler_catfish.png": 60875,
+      "./mango.png": 60884,
+      "./mango_door.png": 60893,
+      "./mango_fence.png": 60901,
+      "./mango_fence_gate.png": 60906,
+      "./mango_item_pedestal.png": 60912,
+      "./mango_sapling.png": 60920,
+      "./mango_trapdoor.png": 60922,
+      "./mangrove_herring.png": 60927,
+      "./maple_door.png": 60935,
+      "./maple_fence.png": 60941,
+      "./maple_fence_gate.png": 60949,
+      "./maple_planks_bridge.png": 60953,
+      "./maple_sapling.png": 60959,
+      "./maple_trapdoor.png": 60968,
+      "./marbled_moray_cod.png": 60974,
+      "./master_rod.png": 60976,
+      "./meaty_bone.png": 60979,
+      "./medkit.png": 60983,
+      "./melon_seeds.png": 60986,
+      "./melon_slice.png": 60992,
+      "./merger_pipe.png": 60998,
+      "./messy_stone_bridge.png": 61004,
+      "./military_armour_2.png": 61006,
+      "./military_boots.png": 61014,
+      "./military_chestplate.png": 61017,
+      "./military_gauntlets.png": 61020,
+      "./military_helmet.png": 61022,
+      "./military_leggings.png": 61027,
+      "./milk_arrow.png": 61032,
+      "./milk_potion.png": 61036,
+      "./mining_grenade.png": 61043,
+      "./mining_helmet.png": 61049,
+      "./mining_yield_arrow.png": 61052,
+      "./mining_yield_potion.png": 61059,
+      "./mireback_carp.png": 61062,
+      "./mob_cage.png": 61071,
+      "./mob_cage_filled.png": 61080,
+      "./mob_capsule.png": 61088,
+      "./mob_capsule_filled.png": 61094,
+      "./mob_catcher.png": 61101,
+      "./molten_cog.png": 61105,
+      "./molten_lotella_cod.png": 61109,
+      "./molten_magma_rod.png": 61112,
+      "./moonfish.png": 61119,
+      "./moonlit_boomerang_fish.png": 61124,
+      "./moonstone.png": 61131,
+      "./moonstone_axe.png": 61138,
+      "./moonstone_blade.png": 61146,
+      "./moonstone_boomerang.png": 61149,
+      "./moonstone_club.png": 61152,
+      "./moonstone_dagger.png": 61157,
+      "./moonstone_dust.png": 61162,
+      "./moonstone_fragment.png": 61170,
+      "./moonstone_goofy_golem_spawn_orb.png": 61179,
+      "./moonstone_goofy_golem_spawner_block_icon.png": 61188,
+      "./moonstone_guard.png": 61192,
+      "./moonstone_guardian_spawn_orb.png": 61197,
+      "./moonstone_guardian_spawner_block_icon.png": 61202,
+      "./moonstone_handle.png": 61204,
+      "./moonstone_mace.png": 61206,
+      "./moonstone_orb.png": 61215,
+      "./moonstone_pickaxe.png": 61220,
+      "./moonstone_pupfish.png": 61226,
+      "./moonstone_remote.png": 61228,
+      "./moonstone_remote_explosive.png": 61232,
+      "./moonstone_spear.png": 61241,
+      "./moonstone_sword.png": 61250,
+      "./moonstone_trophy.png": 61257,
+      "./moonstone_whip.png": 61265,
+      "./mossback_arapaima.png": 61269,
+      "./motor.png": 61272,
+      "./mudbelly_tilapia.png": 61275,
+      "./mudline_perch.png": 61283,
+      "./murk_stingray.png": 61288,
+      "./murkborne_ray.png": 61290,
+      "./mushroom_soup.png": 61293,
+      "./mythic_rod.png": 61299,
+      "./name_tag.png": 61305,
+      "./needlefish.png": 61314,
+      "./net.png": 61323,
+      "./netherite_hoe.png": 61326,
+      "./night_vision_soup.png": 61329,
+      "./nomai_moray.png": 61331,
+      "./northern_wolffish.png": 61340,
+      "./noticeboard.png": 61345,
+      "./noticeboard_standing.png": 61347,
+      "./noticeboard_standing_bottom.png": 61356,
+      "./noticeboard_standing_bottom_left.png": 61359,
+      "./noticeboard_standing_bottom_right.png": 61365,
+      "./noticeboard_standing_left.png": 61372,
+      "./noticeboard_standing_leg.png": 61377,
+      "./noticeboard_standing_right.png": 61382,
+      "./noticeboard_standing_top.png": 61385,
+      "./noticeboard_standing_top_left.png": 61390,
+      "./noticeboard_standing_top_right.png": 61394,
+      "./noticeboard_wall.png": 61397,
+      "./noticeboard_wall_bottom.png": 61400,
+      "./noticeboard_wall_bottom_left.png": 61406,
+      "./noticeboard_wall_bottom_right.png": 61410,
+      "./noticeboard_wall_left.png": 61412,
+      "./noticeboard_wall_right.png": 61418,
+      "./noticeboard_wall_top.png": 61426,
+      "./noticeboard_wall_top_left.png": 61435,
+      "./noticeboard_wall_top_right.png": 61444,
+      "./nova_armour_2.png": 61449,
+      "./nova_blade.png": 61457,
+      "./nova_boots.png": 61461,
+      "./nova_chestplate.png": 61465,
+      "./nova_gauntlets.png": 61471,
+      "./nova_helmet.png": 61473,
+      "./nova_jet_armour_2.png": 61480,
+      "./nova_jetpack.png": 61488,
+      "./nova_leggings.png": 61491,
+      "./nova_matter.png": 61498,
+      "./nova_multitool.png": 61500,
+      "./nova_trophy.png": 61504,
+      "./nova_upgrade.png": 61512,
+      "./nova_wrench.png": 61518,
+      "./oak_boat.png": 61520,
+      "./oarfish.png": 61528,
+      "./oats.png": 61532,
+      "./obsidian_boat.png": 61539,
+      "./obsidian_rod.png": 61548,
+      "./off_roader.png": 61556,
+      "./omelette.png": 61561,
+      "./onion.png": 61563,
+      "./orange_balloon.png": 61571,
+      "./orange_bed.png": 61579,
+      "./orange_directional_arrow.png": 61584,
+      "./orange_heavy_paintball_gun.png": 61591,
+      "./orange_kart.png": 61598,
+      "./orange_paint_bow.png": 61607,
+      "./orange_paint_bow_charging_2.png": 61610,
+      "./orange_paint_bow_charging_3.png": 61613,
+      "./orange_paint_bow_charging_4.png": 61621,
+      "./orange_paintball.png": 61624,
+      "./orange_paintball_gun.png": 61630,
+      "./orange_popup_tower.png": 61633,
+      "./orange_strongbed.png": 61638,
+      "./orange_tulip.png": 61643,
+      "./ore_lens.png": 61647,
+      "./oxeye_daisy.png": 61652,
+      "./paleice_rockcod.png": 61658,
+      "./palm_door.png": 61667,
+      "./palm_fence.png": 61676,
+      "./palm_fence_gate.png": 61680,
+      "./palm_item_pedestal.png": 61685,
+      "./palm_sapling.png": 61690,
+      "./palm_trapdoor.png": 61699,
+      "./parsnip_plant_stage0.png": 61706,
+      "./parsnip_plant_stage1.png": 61714,
+      "./parsnip_plant_stage2.png": 61718,
+      "./pear.png": 61725,
+      "./pear_door.png": 61728,
+      "./pear_fence.png": 61735,
+      "./pear_fence_gate.png": 61737,
+      "./pear_item_pedestal.png": 61740,
+      "./pear_sapling.png": 61743,
+      "./pear_trapdoor.png": 61748,
+      "./pearlescent_moonfish.png": 61753,
+      "./pebble.png": 61756,
+      "./permafrost_halibut.png": 61762,
+      "./pig_painting.png": 61770,
+      "./pig_spawn_orb.png": 61776,
+      "./pig_spawner_block_icon.png": 61784,
+      "./pine_door.png": 61787,
+      "./pine_fence.png": 61796,
+      "./pine_fence_gate.png": 61803,
+      "./pine_fern.png": 61806,
+      "./pine_grass.png": 61811,
+      "./pine_item_pedestal.png": 61818,
+      "./pine_sapling.png": 61821,
+      "./pine_trapdoor.png": 61825,
+      "./pink_balloon.png": 61831,
+      "./pink_bed.png": 61834,
+      "./pink_directional_arrow.png": 61841,
+      "./pink_heavy_paintball_gun.png": 61846,
+      "./pink_kart.png": 61848,
+      "./pink_paint_bow.png": 61851,
+      "./pink_paint_bow_charging_2.png": 61860,
+      "./pink_paint_bow_charging_3.png": 61868,
+      "./pink_paint_bow_charging_4.png": 61871,
+      "./pink_paintball.png": 61878,
+      "./pink_paintball_gun.png": 61887,
+      "./pink_popup_tower.png": 61891,
+      "./pink_strongbed.png": 61899,
+      "./pink_tulip.png": 61906,
+      "./pipe.png": 61914,
+      "./pithead.png": 61920,
+      "./placeholder.png": 61923,
+      "./plum.png": 61931,
+      "./plum_door.png": 61936,
+      "./plum_fence.png": 61938,
+      "./plum_fence_gate.png": 61945,
+      "./plum_item_pedestal.png": 61947,
+      "./plum_sapling.png": 61950,
+      "./plum_trapdoor.png": 61952,
+      "./plutonium_pellet.png": 61956,
+      "./pocket_terminal.png": 61964,
+      "./poison.png": 61967,
+      "./poison_arrow.png": 61972,
+      "./polarflash_electron.png": 61974,
+      "./poop.png": 61979,
+      "./poppy.png": 61982,
+      "./porridge.png": 61989,
+      "./potato_plant_stage0.png": 61992,
+      "./potato_plant_stage1.png": 61995,
+      "./potato_plant_stage2.png": 62002,
+      "./potato_seeds.png": 62004,
+      "./potion.png": 62008,
+      "./potion_table.png": 62011,
+      "./power_coupler.png": 62014,
+      "./pull_charm.png": 62022,
+      "./pumpkin_pie.png": 62027,
+      "./pumpkin_seeds.png": 62031,
+      "./purple_balloon.png": 62034,
+      "./purple_bed.png": 62040,
+      "./purple_directional_arrow.png": 62047,
+      "./purple_heavy_paintball_gun.png": 62056,
+      "./purple_kart.png": 62063,
+      "./purple_paint_bow.png": 62071,
+      "./purple_paint_bow_charging_2.png": 62073,
+      "./purple_paint_bow_charging_3.png": 62075,
+      "./purple_paint_bow_charging_4.png": 62084,
+      "./purple_paintball.png": 62088,
+      "./purple_paintball_gun.png": 62092,
+      "./purple_popup_tower.png": 62097,
+      "./purple_strongbed.png": 62106,
+      "./pyroclast_eel.png": 62109,
+      "./pyroscale_grouper.png": 62116,
+      "./radiant_spark.png": 62118,
+      "./rainbow_guppy.png": 62127,
+      "./raw_beef.png": 62135,
+      "./raw_copper.png": 62140,
+      "./raw_gold.png": 62142,
+      "./raw_iron.png": 62151,
+      "./raw_mutton.png": 62154,
+      "./raw_porkchop.png": 62163,
+      "./raw_potato.png": 62170,
+      "./raw_uranium.png": 62173,
+      "./raw_venison.png": 62175,
+      "./raw_voltite.png": 62182,
+      "./reactor_blueprint.png": 62188,
+      "./recall_beacon.png": 62196,
+      "./red_balloon.png": 62202,
+      "./red_bed.png": 62207,
+      "./red_cabbage.png": 62212,
+      "./red_cabbage_stage0.png": 62219,
+      "./red_cabbage_stage1.png": 62225,
+      "./red_cabbage_stage2.png": 62229,
+      "./red_directional_arrow.png": 62231,
+      "./red_heavy_paintball_gun.png": 62235,
+      "./red_kart.png": 62240,
+      "./red_mushroom.png": 62243,
+      "./red_paint_bow.png": 62252,
+      "./red_paint_bow_charging_2.png": 62256,
+      "./red_paint_bow_charging_3.png": 62264,
+      "./red_paint_bow_charging_4.png": 62266,
+      "./red_paintball.png": 62269,
+      "./red_paintball_gun.png": 62272,
+      "./red_popup_tower.png": 62276,
+      "./red_pyreside.png": 62279,
+      "./red_snapper.png": 62284,
+      "./red_strongbed.png": 62291,
+      "./red_tulip.png": 62296,
+      "./reedglass_minnow.png": 62299,
+      "./reef_sardine.png": 62301,
+      "./regen_arrow.png": 62303,
+      "./regen_potion.png": 62307,
+      "./reinforced_ball.png": 62309,
+      "./reinforced_pebble.png": 62313,
+      "./relay_coil.png": 62316,
+      "./rice.png": 62324,
+      "./rice_seeds.png": 62329,
+      "./rimesnouted_lancetfish.png": 62332,
+      "./roast_dinner.png": 62341,
+      "./rocket.png": 62347,
+      "./root_flounder.png": 62353,
+      "./root_perch.png": 62357,
+      "./rotslab_eel.png": 62363,
+      "./rotten_brain.png": 62372,
+      "./rotten_flesh.png": 62375,
+      "./rpg.png": 62383,
+      "./rubellite.png": 62391,
+      "./rubellite_armour_2.png": 62398,
+      "./rubellite_axe.png": 62406,
+      "./rubellite_boomerang.png": 62414,
+      "./rubellite_boots.png": 62420,
+      "./rubellite_bow.png": 62429,
+      "./rubellite_bow_charging_2.png": 62432,
+      "./rubellite_bow_charging_3.png": 62441,
+      "./rubellite_bow_charging_4.png": 62447,
+      "./rubellite_chestplate.png": 62454,
+      "./rubellite_club.png": 62461,
+      "./rubellite_crossbow.png": 62469,
+      "./rubellite_crossbow_charged.png": 62477,
+      "./rubellite_crossbow_charging_2.png": 62486,
+      "./rubellite_crossbow_charging_3.png": 62493,
+      "./rubellite_crossbow_charging_4.png": 62499,
+      "./rubellite_dagger.png": 62506,
+      "./rubellite_fragment.png": 62508,
+      "./rubellite_gauntlets.png": 62510,
+      "./rubellite_helmet.png": 62515,
+      "./rubellite_hoe.png": 62520,
+      "./rubellite_leggings.png": 62528,
+      "./rubellite_mace.png": 62531,
+      "./rubellite_pickaxe.png": 62534,
+      "./rubellite_shovel.png": 62538,
+      "./rubellite_spear.png": 62544,
+      "./rubellite_sword.png": 62546,
+      "./rubellite_whip.png": 62548,
+      "./rust_scad.png": 62557,
+      "./rusty_rod.png": 62565,
+      "./saddle.png": 62573,
+      "./salad.png": 62578,
+      "./salvaging_table.png": 62585,
+      "./sandbelly_piranha.png": 62592,
+      "./sanguine_armour_2.png": 62598,
+      "./sanguine_blade.png": 62604,
+      "./sanguine_boots.png": 62608,
+      "./sanguine_bow.png": 62614,
+      "./sanguine_bow_charging_2.png": 62622,
+      "./sanguine_bow_charging_3.png": 62624,
+      "./sanguine_bow_charging_4.png": 62629,
+      "./sanguine_chestplate.png": 62637,
+      "./sanguine_club.png": 62640,
+      "./sanguine_crossbow.png": 62644,
+      "./sanguine_crossbow_charged.png": 62647,
+      "./sanguine_crossbow_charging_2.png": 62652,
+      "./sanguine_crossbow_charging_3.png": 62654,
+      "./sanguine_crossbow_charging_4.png": 62658,
+      "./sanguine_dagger.png": 62667,
+      "./sanguine_gauntlets.png": 62670,
+      "./sanguine_guard.png": 62679,
+      "./sanguine_handle.png": 62685,
+      "./sanguine_helmet.png": 62688,
+      "./sanguine_leggings.png": 62697,
+      "./sanguine_mace.png": 62701,
+      "./sanguine_shard.png": 62705,
+      "./sanguine_spear.png": 62712,
+      "./sanguine_staff.png": 62719,
+      "./sanguine_sword.png": 62725,
+      "./sanguine_whip.png": 62727,
+      "./scorched_sunfish.png": 62731,
+      "./scored_dace.png": 62735,
+      "./seahorse.png": 62741,
+      "./serpentite.png": 62746,
+      "./serpentite_armour_2.png": 62752,
+      "./serpentite_axe.png": 62761,
+      "./serpentite_boomerang.png": 62769,
+      "./serpentite_boots.png": 62777,
+      "./serpentite_bow.png": 62781,
+      "./serpentite_bow_charging_2.png": 62789,
+      "./serpentite_bow_charging_3.png": 62798,
+      "./serpentite_bow_charging_4.png": 62800,
+      "./serpentite_chestplate.png": 62803,
+      "./serpentite_club.png": 62812,
+      "./serpentite_crossbow.png": 62820,
+      "./serpentite_crossbow_charged.png": 62826,
+      "./serpentite_crossbow_charging_2.png": 62835,
+      "./serpentite_crossbow_charging_3.png": 62838,
+      "./serpentite_crossbow_charging_4.png": 62845,
+      "./serpentite_dagger.png": 62853,
+      "./serpentite_fragment.png": 62858,
+      "./serpentite_gauntlets.png": 62867,
+      "./serpentite_helmet.png": 62870,
+      "./serpentite_hoe.png": 62879,
+      "./serpentite_leggings.png": 62886,
+      "./serpentite_mace.png": 62895,
+      "./serpentite_pickaxe.png": 62902,
+      "./serpentite_shovel.png": 62911,
+      "./serpentite_spear.png": 62920,
+      "./serpentite_sword.png": 62924,
+      "./serpentite_whip.png": 62932,
+      "./shadeback_ray.png": 62936,
+      "./shadow_rose.png": 62944,
+      "./shears.png": 62946,
+      "./sheep_painting.png": 62953,
+      "./sheep_spawn_orb.png": 62957,
+      "./sheep_spawner_block_icon.png": 62961,
+      "./sheeps_milk.png": 62964,
+      "./shield_arrow.png": 62968,
+      "./shield_potion.png": 62972,
+      "./showcase.png": 62975,
+      "./siege_core.png": 62978,
+      "./silver_dragonfish.png": 62981,
+      "./sky_pack.png": 62985,
+      "./slime_spawn_orb.png": 62988,
+      "./slime_spawner_block_icon.png": 62993,
+      "./slime_trail.png": 62995,
+      "./slowness_arrow.png": 63004,
+      "./slowness_potion.png": 63011,
+      "./small_cactus.png": 63014,
+      "./small_pod_black_icon.png": 63016,
+      "./small_pod_blue_icon.png": 63022,
+      "./small_pod_brown_icon.png": 63024,
+      "./small_pod_cyan_icon.png": 63026,
+      "./small_pod_gray_icon.png": 63033,
+      "./small_pod_green_icon.png": 63037,
+      "./small_pod_light_blue_icon.png": 63045,
+      "./small_pod_light_gray_icon.png": 63051,
+      "./small_pod_lime_icon.png": 63054,
+      "./small_pod_magenta_icon.png": 63060,
+      "./small_pod_orange_icon.png": 63066,
+      "./small_pod_pink_icon.png": 63073,
+      "./small_pod_purple_icon.png": 63078,
+      "./small_pod_red_icon.png": 63086,
+      "./small_pod_white_icon.png": 63095,
+      "./small_pod_yellow_icon.png": 63102,
+      "./smoke_grenade.png": 63106,
+      "./snakehead.png": 63112,
+      "./snow_haddock.png": 63121,
+      "./snowball.png": 63126,
+      "./snowdash.png": 63135,
+      "./solar_panel.png": 63138,
+      "./spectral_armour_2.png": 63146,
+      "./spectral_boots.png": 63149,
+      "./spectral_bow.png": 63155,
+      "./spectral_bow_charging_2.png": 63157,
+      "./spectral_bow_charging_3.png": 63166,
+      "./spectral_bow_charging_4.png": 63170,
+      "./spectral_chestplate.png": 63178,
+      "./spectral_club.png": 63181,
+      "./spectral_crossbow.png": 63189,
+      "./spectral_crossbow_charged.png": 63198,
+      "./spectral_crossbow_charging_2.png": 63202,
+      "./spectral_crossbow_charging_3.png": 63209,
+      "./spectral_crossbow_charging_4.png": 63215,
+      "./spectral_dagger.png": 63223,
+      "./spectral_door.png": 63230,
+      "./spectral_fence.png": 63234,
+      "./spectral_fence_gate.png": 63243,
+      "./spectral_gauntlets.png": 63250,
+      "./spectral_grass.png": 63258,
+      "./spectral_helmet.png": 63263,
+      "./spectral_item_pedestal.png": 63270,
+      "./spectral_leggings.png": 63275,
+      "./spectral_mace.png": 63282,
+      "./spectral_sapling.png": 63289,
+      "./spectral_shard.png": 63293,
+      "./spectral_spear.png": 63300,
+      "./spectral_staff.png": 63302,
+      "./spectral_sword.png": 63308,
+      "./spectral_trapdoor.png": 63315,
+      "./spectral_whip.png": 63320,
+      "./speed_arrow.png": 63329,
+      "./speed_potion.png": 63335,
+      "./speed_rod.png": 63341,
+      "./speedboat.png": 63347,
+      "./spent_pellet.png": 63356,
+      "./spiked_boots.png": 63360,
+      "./spikes_diamond.png": 63368,
+      "./spikes_gold.png": 63376,
+      "./spikes_iron.png": 63384,
+      "./spikes_kill.png": 63386,
+      "./spikes_stone.png": 63392,
+      "./spikes_wood.png": 63401,
+      "./spined_stickleback.png": 63407,
+      "./spirit_bear_spawn_orb.png": 63412,
+      "./spirit_bear_spawner_block_icon.png": 63418,
+      "./spirit_golem_spawn_orb.png": 63424,
+      "./spirit_golem_spawner_block_icon.png": 63429,
+      "./spirit_gorilla_spawn_orb.png": 63434,
+      "./spirit_gorilla_spawner_block_icon.png": 63438,
+      "./spirit_saddle.png": 63440,
+      "./spirit_stag_spawn_orb.png": 63446,
+      "./spirit_stag_spawner_block_icon.png": 63454,
+      "./spirit_wolf_spawn_orb.png": 63458,
+      "./spirit_wolf_spawner_block_icon.png": 63464,
+      "./splash_aura_xp_potion.png": 63470,
+      "./splash_brain_rot_potion.png": 63477,
+      "./splash_defense_potion.png": 63480,
+      "./splash_double_jump_potion.png": 63488,
+      "./splash_haste_potion.png": 63497,
+      "./splash_heal_potion.png": 63503,
+      "./splash_heat_resistance_potion.png": 63506,
+      "./splash_instant_damage_potion.png": 63512,
+      "./splash_invisibility_potion.png": 63519,
+      "./splash_jump_potion.png": 63528,
+      "./splash_knockback_potion.png": 63533,
+      "./splash_milk_potion.png": 63536,
+      "./splash_mining_yield_potion.png": 63541,
+      "./splash_poison.png": 63549,
+      "./splash_regen_potion.png": 63558,
+      "./splash_shield_potion.png": 63567,
+      "./splash_slowness_potion.png": 63570,
+      "./splash_speed_potion.png": 63579,
+      "./splash_strength_potion.png": 63583,
+      "./splash_weakness_potion.png": 63588,
+      "./splash_x_ray_vision_potion.png": 63596,
+      "./splitter_pipe.png": 63605,
+      "./stag_spawn_orb.png": 63608,
+      "./stag_spawner_block_icon.png": 63611,
+      "./stalker_spawn_orb.png": 63617,
+      "./stalker_spawner_block_icon.png": 63623,
+      "./star_alloy.png": 63627,
+      "./starbore_drill.png": 63634,
+      "./steak.png": 63643,
+      "./steel_bar.png": 63646,
+      "./stick.png": 63652,
+      "./still_lava_bucket.png": 63661,
+      "./still_water_bucket.png": 63667,
+      "./stone_axe.png": 63671,
+      "./stone_blade.png": 63679,
+      "./stone_boomerang.png": 63684,
+      "./stone_bow.png": 63690,
+      "./stone_bow_charging_2.png": 63699,
+      "./stone_bow_charging_3.png": 63702,
+      "./stone_bow_charging_4.png": 63704,
+      "./stone_club.png": 63712,
+      "./stone_crossbow.png": 63714,
+      "./stone_crossbow_charged.png": 63723,
+      "./stone_crossbow_charging_2.png": 63727,
+      "./stone_crossbow_charging_3.png": 63734,
+      "./stone_crossbow_charging_4.png": 63739,
+      "./stone_dagger.png": 63748,
+      "./stone_enchanting_table.png": 63752,
+      "./stone_grouper.png": 63755,
+      "./stone_guard.png": 63759,
+      "./stone_handle.png": 63768,
+      "./stone_hoe.png": 63772,
+      "./stone_key.png": 63778,
+      "./stone_mace.png": 63783,
+      "./stone_pickaxe.png": 63792,
+      "./stone_shovel.png": 63801,
+      "./stone_spear.png": 63805,
+      "./stone_sword.png": 63812,
+      "./stone_trophy.png": 63819,
+      "./stone_whip.png": 63821,
+      "./strawberry_bush_stage0.png": 63827,
+      "./strawberry_bush_stage1.png": 63833,
+      "./strawberry_bush_stage2.png": 63837,
+      "./strength_arrow.png": 63840,
+      "./strength_potion.png": 63848,
+      "./string.png": 63853,
+      "./strongfish_green.png": 63855,
+      "./strongfish_moon.png": 63861,
+      "./strongfish_red.png": 63867,
+      "./stuffed_pepper.png": 63871,
+      "./sturdy_rod.png": 63873,
+      "./sugar_cane_plant_stage0.png": 63875,
+      "./sugar_cane_plant_stage1.png": 63879,
+      "./sugar_cane_plant_stage2.png": 63884,
+      "./sugar_cane_plant_stage2_top.png": 63891,
+      "./sumpback_carp.png": 63897,
+      "./sunset_minnow.png": 63904,
+      "./super_rpg.png": 63907,
+      "./sushi.png": 63914,
+      "./swap_orb.png": 63921,
+      "./tall_grass_bottom.png": 63925,
+      "./tall_grass_top.png": 63928,
+      "./tallgrass.png": 63933,
+      "./tangle_resistant_rod.png": 63940,
+      "./tarpon.png": 63946,
+      "./teleport_heart.png": 63953,
+      "./teleportation_potion.png": 63957,
+      "./threadfin_bream.png": 63963,
+      "./tiki_terror_spawn_orb.png": 63970,
+      "./tiki_terror_spawner_block_icon.png": 63972,
+      "./timed_spike_bomb.png": 63981,
+      "./timed_spike_bomb_charging_2.png": 63990,
+      "./timed_spike_bomb_charging_3.png": 63994,
+      "./timed_spike_bomb_charging_4.png": 64e3,
+      "./tomato.png": 64005,
+      "./tomato_plant_stage0.png": 64011,
+      "./tomato_plant_stage1.png": 64014,
+      "./tomato_plant_stage2.png": 64022,
+      "./tomato_plant_stage2_top.png": 64028,
+      "./torch.png": 64033,
+      "./torch_black.png": 64041,
+      "./torch_blue.png": 64047,
+      "./torch_brown.png": 64055,
+      "./torch_cyan.png": 64062,
+      "./torch_gray.png": 64071,
+      "./torch_green.png": 64079,
+      "./torch_light_blue.png": 64084,
+      "./torch_light_gray.png": 64092,
+      "./torch_lime.png": 64100,
+      "./torch_magenta.png": 64103,
+      "./torch_orange.png": 64108,
+      "./torch_pink.png": 64114,
+      "./torch_purple.png": 64123,
+      "./torch_red.png": 64125,
+      "./torch_white.png": 64133,
+      "./torch_yellow.png": 64137,
+      "./toxin_ball.png": 64142,
+      "./tri_pointed_needlefish.png": 64144,
+      "./truffle.png": 64149,
+      "./truffle_oil.png": 64155,
+      "./unlucky_bomb.png": 64162,
+      "./updraft.png": 64164,
+      "./uranium_grit.png": 64166,
+      "./uranium_pellet.png": 64170,
+      "./veg_soup.png": 64175,
+      "./vein_breaker.png": 64184,
+      "./vending_machine.png": 64186,
+      "./vine.png": 64188,
+      "./vine_coloured.png": 64193,
+      "./void_net.png": 64201,
+      "./volcanic_catfish.png": 64210,
+      "./volcanic_semperi.png": 64216,
+      "./voltite_cell.png": 64225,
+      "./voltite_dust.png": 64227,
+      "./voltplate_armour_2.png": 64231,
+      "./voltplate_boots.png": 64238,
+      "./voltplate_chestplate.png": 64245,
+      "./voltplate_gauntlets.png": 64252,
+      "./voltplate_helmet.png": 64260,
+      "./voltplate_leggings.png": 64266,
+      "./warped_trapdoor.png": 64273,
+      "./water_bottle.png": 64280,
+      "./water_bucket.png": 64288,
+      "./watermelon_seeds.png": 64292,
+      "./watermelon_slice.png": 64294,
+      "./weakness_arrow.png": 64300,
+      "./weakness_potion.png": 64306,
+      "./wheat.png": 64315,
+      "./wheat_seeds.png": 64320,
+      "./wheatfish.png": 64324,
+      "./wheel.png": 64333,
+      "./white_balloon.png": 64335,
+      "./white_bed.png": 64343,
+      "./white_directional_arrow.png": 64345,
+      "./white_heavy_paintball_gun.png": 64350,
+      "./white_kart.png": 64355,
+      "./white_paint_bow.png": 64361,
+      "./white_paint_bow_charging_2.png": 64365,
+      "./white_paint_bow_charging_3.png": 64374,
+      "./white_paint_bow_charging_4.png": 64379,
+      "./white_paintball.png": 64381,
+      "./white_paintball_gun.png": 64385,
+      "./white_popup_tower.png": 64392,
+      "./white_strongbed.png": 64397,
+      "./white_tulip.png": 64402,
+      "./wildcat_painting.png": 64411,
+      "./wildcat_spawn_orb.png": 64419,
+      "./wildcat_spawner_block_icon.png": 64428,
+      "./wire.png": 64433,
+      "./wireless_terminal.png": 64438,
+      "./wolf_painting.png": 64441,
+      "./wolf_spawn_orb.png": 64447,
+      "./wolf_spawner_block_icon.png": 64456,
+      "./wood_armour_2.png": 64462,
+      "./wood_blade.png": 64471,
+      "./wood_boomerang.png": 64476,
+      "./wood_boots.png": 64485,
+      "./wood_bow.png": 64489,
+      "./wood_bow_charging_2.png": 64493,
+      "./wood_bow_charging_3.png": 64499,
+      "./wood_bow_charging_4.png": 64506,
+      "./wood_chestplate.png": 64513,
+      "./wood_club.png": 64521,
+      "./wood_crossbow.png": 64529,
+      "./wood_crossbow_charged.png": 64533,
+      "./wood_crossbow_charging_2.png": 64541,
+      "./wood_crossbow_charging_3.png": 64545,
+      "./wood_crossbow_charging_4.png": 64549,
+      "./wood_dagger.png": 64551,
+      "./wood_enchanting_table.png": 64560,
+      "./wood_gauntlets.png": 64566,
+      "./wood_guard.png": 64571,
+      "./wood_handle.png": 64577,
+      "./wood_helmet.png": 64579,
+      "./wood_leggings.png": 64585,
+      "./wood_mace.png": 64588,
+      "./wood_spear.png": 64596,
+      "./wood_trophy.png": 64604,
+      "./wood_whip.png": 64608,
+      "./wooden_axe.png": 64611,
+      "./wooden_hoe.png": 64614,
+      "./wooden_key.png": 64616,
+      "./wooden_pickaxe.png": 64624,
+      "./wooden_shovel.png": 64630,
+      "./wooden_sword.png": 64634,
+      "./workbench.png": 64639,
+      "./worldbuilder_wand.png": 64646,
+      "./wrench.png": 64654,
+      "./x_ray_vision_arrow.png": 64660,
+      "./x_ray_vision_potion.png": 64663,
+      "./yellow_balloon.png": 64670,
+      "./yellow_bed.png": 64674,
+      "./yellow_directional_arrow.png": 64678,
+      "./yellow_heavy_paintball_gun.png": 64686,
+      "./yellow_kart.png": 64690,
+      "./yellow_paint_bow.png": 64693,
+      "./yellow_paint_bow_charging_2.png": 64700,
+      "./yellow_paint_bow_charging_3.png": 64709,
+      "./yellow_paint_bow_charging_4.png": 64713,
+      "./yellow_paintball.png": 64721,
+      "./yellow_paintball_gun.png": 64725,
+      "./yellow_popup_tower.png": 64731,
+      "./yellow_strongbed.png": 64733,
+      "./yoghurt_pot.png": 64741
     };
 
-    function sJ(JJ) {
-      var ZJ = nJ(JJ);
-      return cJ(ZJ)
+    function aX(XX) {
+      var RX = nX(XX);
+      return CX(RX)
     }
 
-    function nJ(JJ) {
-      if (!cJ.o(eJ, JJ)) {
-        var ZJ = new Error("Cannot find module '" + JJ + "'");
-        throw ZJ.code = "MODULE_NOT_FOUND", ZJ
+    function nX(XX) {
+      if (!CX.o(fX, XX)) {
+        var RX = new Error("Cannot find module '" + XX + "'");
+        throw RX.code = "MODULE_NOT_FOUND", RX
       }
-      return eJ[JJ]
+      return fX[XX]
     }
-    sJ.keys = function() {
-      return Object.keys(eJ)
-    }, sJ.resolve = nJ, JJ.exports = sJ, sJ.id = 55334
+    aX.keys = function() {
+      return Object.keys(fX)
+    }, aX.resolve = nX, XX.exports = aX, aX.id = 55106
   },
-  55343: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/67.62839e273a0fc3a86f63.png"
+  55112: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/67.62839e273a0fc3a86f63.png"
   },
-  55349: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/67_projectile_base.201c2d8b5b2d32289d80.png"
+  55119: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/67_projectile_base.201c2d8b5b2d32289d80.png"
   },
-  55355: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/67_projectile_boosted.7d8fc377ab3a4a287960.png"
+  55126: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/67_projectile_boosted.7d8fc377ab3a4a287960.png"
   },
-  55362: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/AK-47.27c9881e31ad3fd0f09d.png"
+  55135: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/AK-47.27c9881e31ad3fd0f09d.png"
   },
-  55364: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/AWP.65002f3eed059eb5130c.png"
+  55138: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/AWP.65002f3eed059eb5130c.png"
   },
-  55372: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Block-19.fcde956ee0399391254f.png"
+  55143: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Block-19.fcde956ee0399391254f.png"
   },
-  55378: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/DMR.bfbde1e9ec566324b991.png"
+  55145: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/DMR.bfbde1e9ec566324b991.png"
   },
-  55383: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Deagle.60693f793892e8d23eac.png"
+  55149: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Deagle.60693f793892e8d23eac.png"
   },
-  55388: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Double-barreled.332ea55ee72062150d29.png"
+  55152: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Double-barreled.332ea55ee72062150d29.png"
   },
-  55396: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/FMR.bce4346f08189d4ad111.png"
+  55160: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/FMR.bce4346f08189d4ad111.png"
   },
-  55399: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/GPMG.b8a1a52019ec26729056.png"
+  55165: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/GPMG.b8a1a52019ec26729056.png"
   },
-  55401: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/M16.24940f6ab1842ad4d034.png"
+  55169: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/M16.24940f6ab1842ad4d034.png"
   },
-  55403: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/M1911.c41cb2ee638283dd565b.png"
+  55177: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/M1911.c41cb2ee638283dd565b.png"
   },
-  55409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/MP40.725f6455c4675b73c26d.png"
+  55182: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/MP40.725f6455c4675b73c26d.png"
   },
-  55417: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Mini Izu.c4e3cf1c83bce9e7a9ad.png"
+  55190: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Mini Izu.c4e3cf1c83bce9e7a9ad.png"
   },
-  55423: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Minigun.41f9b10fa7e75d845aec.png"
+  55192: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Minigun.41f9b10fa7e75d845aec.png"
   },
-  55430: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/SKAR.005f47e9d4ecd4815dbd.png"
+  55200: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/SKAR.005f47e9d4ecd4815dbd.png"
   },
-  55436: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/Striker-12.0eb1fde4042128062403.png"
+  55202: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/Striker-12.0eb1fde4042128062403.png"
   },
-  55441: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/TAR-21.0632ac49a8c6f03795e0.png"
+  55206: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/TAR-21.0632ac49a8c6f03795e0.png"
   },
-  55445: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/VSR.e8cbb051f9152883d2f4.png"
+  55214: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/VSR.e8cbb051f9152883d2f4.png"
   },
-  55449: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/abyss_carp.b93187dd5d21e3640f7e.png"
+  55223: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/abyss_carp.b93187dd5d21e3640f7e.png"
   },
-  55455: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/acorn.bbb456e3efe32d4adde8.png"
+  55227: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/acorn.bbb456e3efe32d4adde8.png"
   },
-  55459: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/acorn_jelly.a2ca9a5203b330f01a84.png"
+  55230: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/acorn_jelly.a2ca9a5203b330f01a84.png"
   },
-  55468: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/active_radar.0a1766a59f22f388d74b.png"
+  55238: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/active_radar.0a1766a59f22f388d74b.png"
   },
-  55471: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/advanced_coupler.981ccdef5f708c7c93e0.png"
+  55242: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/advanced_coupler.981ccdef5f708c7c93e0.png"
   },
-  55473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aether_minnow.caaea0fe967c6db076fe.png"
+  55251: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aether_minnow.caaea0fe967c6db076fe.png"
   },
-  55475: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/allium.f1d3e796bfcb373fe1b5.png"
+  55257: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/allium.f1d3e796bfcb373fe1b5.png"
   },
-  55482: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/alpha_moon_strongfish.e83593b8707295ec4e48.png"
+  55264: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/alpha_moon_strongfish.e83593b8707295ec4e48.png"
   },
-  55484: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite.5ba52600581a348691d6.png"
+  55270: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite.5ba52600581a348691d6.png"
   },
-  55486: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_armour_2.0e47cecc1db6ef176712.png"
+  55279: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_armour_2.0e47cecc1db6ef176712.png"
   },
-  55491: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_axe.e773e62f59f49e35de61.png"
+  55283: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_axe.e773e62f59f49e35de61.png"
   },
-  55500: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_boomerang.6f95686d5d0e668679f7.png"
+  55285: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_boomerang.6f95686d5d0e668679f7.png"
   },
-  55504: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_boots.6256b0e068aef38cfd3f.png"
+  55290: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_boots.6256b0e068aef38cfd3f.png"
   },
-  55511: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_bow.50ec0b8fe85dbd9816a1.png"
+  55296: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_bow.50ec0b8fe85dbd9816a1.png"
   },
-  55520: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_bow_charging_2.adc653dd96a39cb7c6c7.png"
+  55305: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_bow_charging_2.adc653dd96a39cb7c6c7.png"
   },
-  55524: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_bow_charging_3.71358b7d3bbea9cc466d.png"
+  55312: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_bow_charging_3.71358b7d3bbea9cc466d.png"
   },
-  55530: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_bow_charging_4.a9ad5d71a3924af76897.png"
+  55318: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_bow_charging_4.a9ad5d71a3924af76897.png"
   },
-  55538: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_chestplate.2d5738ca23dc7ebe4347.png"
+  55324: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_chestplate.2d5738ca23dc7ebe4347.png"
   },
-  55541: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_club.5c4728c817114ae61eab.png"
+  55327: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_club.5c4728c817114ae61eab.png"
   },
-  55545: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_crossbow.0e6d464e31fed81da7cc.png"
+  55335: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_crossbow.0e6d464e31fed81da7cc.png"
   },
-  55550: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_crossbow_charged.a8c5b6fbd25aa3682832.png"
+  55343: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_crossbow_charged.a8c5b6fbd25aa3682832.png"
   },
-  55552: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_crossbow_charging_2.ccc6fd26665c29cbf9ad.png"
+  55348: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_crossbow_charging_2.ccc6fd26665c29cbf9ad.png"
   },
-  55559: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_crossbow_charging_3.ee77d352da5ae801fe41.png"
+  55356: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_crossbow_charging_3.ee77d352da5ae801fe41.png"
   },
-  55568: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_crossbow_charging_4.bd08f255a9cb37588555.png"
+  55359: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_crossbow_charging_4.bd08f255a9cb37588555.png"
   },
-  55575: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_dagger.9dfe00c4de3c44592666.png"
+  55365: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_dagger.9dfe00c4de3c44592666.png"
   },
-  55584: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_fragment.5c003d9405ba7cb45634.png"
+  55367: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_fragment.5c003d9405ba7cb45634.png"
   },
-  55587: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_gauntlets.3aee3a846a2e8118b4f9.png"
+  55369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_gauntlets.3aee3a846a2e8118b4f9.png"
   },
-  55596: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_helmet.a2635a1640dc3cb60cb9.png"
+  55372: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_helmet.a2635a1640dc3cb60cb9.png"
   },
-  55600: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_hoe.27d751e64b5b641dd03a.png"
+  55375: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_hoe.27d751e64b5b641dd03a.png"
   },
-  55605: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_leggings.3d53e6b70de9e088c6c7.png"
+  55379: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_leggings.3d53e6b70de9e088c6c7.png"
   },
-  55609: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_mace.0f047161964042489f89.png"
+  55388: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_mace.0f047161964042489f89.png"
   },
-  55613: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_pickaxe.deb7543dcd9347cddeb6.png"
+  55395: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_pickaxe.deb7543dcd9347cddeb6.png"
   },
-  55619: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_shovel.5f470ae08098506d6a64.png"
+  55397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_shovel.5f470ae08098506d6a64.png"
   },
-  55623: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_spear.98b74ed27d3917a3a0d3.png"
+  55400: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_spear.98b74ed27d3917a3a0d3.png"
   },
-  55629: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_sword.cc105503e5fbbeea43f8.png"
+  55404: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_sword.cc105503e5fbbeea43f8.png"
   },
-  55638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/amethite_whip.6984edbba207d7a282df.png"
+  55409: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/amethite_whip.6984edbba207d7a282df.png"
   },
-  55644: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ammo.c6a8c60a869398c11bca.png"
+  55412: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ammo.c6a8c60a869398c11bca.png"
   },
-  55647: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/apple.9363f9bedbe4d68a277a.png"
+  55420: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/apple.9363f9bedbe4d68a277a.png"
   },
-  55655: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/arc_caster.e98c099c46e9014fc87c.png"
+  55423: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/arc_caster.e98c099c46e9014fc87c.png"
   },
-  55664: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/armored_car.c3844bb5d461435b8c09.png"
+  55431: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/armored_car.c3844bb5d461435b8c09.png"
   },
-  55667: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/armoured_searobin.c1e264ea51c91fc9715c.png"
+  55434: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/armoured_searobin.c1e264ea51c91fc9715c.png"
   },
-  55670: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/arrow.ffce0168131507e37783.png"
+  55436: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/arrow.ffce0168131507e37783.png"
   },
-  55678: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/artisan_axe.54541da820b877a0b45a.png"
+  55443: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/artisan_axe.54541da820b877a0b45a.png"
   },
-  55686: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/artisan_bench.ac22bfdb3ea2760277c5.png"
+  55450: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/artisan_bench.ac22bfdb3ea2760277c5.png"
   },
-  55694: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/artisan_shears.81679bb498e80a380d5c.png"
+  55454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/artisan_shears.81679bb498e80a380d5c.png"
   },
-  55696: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ash_lionfish.fa9d5497f5cd3b4881be.png"
+  55462: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ash_lionfish.fa9d5497f5cd3b4881be.png"
   },
-  55700: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_door.2fb487c2b53ddc652b14.png"
+  55471: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_door.2fb487c2b53ddc652b14.png"
   },
-  55703: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_fence.b511700d79750ff47250.png"
+  55479: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_fence.b511700d79750ff47250.png"
   },
-  55709: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_fence_gate.46078b329955bea14e38.png"
+  55487: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_fence_gate.46078b329955bea14e38.png"
   },
-  55714: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_item_pedestal.0222ae82b12f0a89b7ab.png"
+  55496: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_item_pedestal.0222ae82b12f0a89b7ab.png"
   },
-  55723: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_sapling.906f0c9e09a403e3a2e2.png"
+  55502: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_sapling.906f0c9e09a403e3a2e2.png"
   },
-  55730: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aspen_trapdoor.6d80b430f1ea4900ac7e.png"
+  55508: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aspen_trapdoor.6d80b430f1ea4900ac7e.png"
   },
-  55737: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_armour_2.2a9ba71797b4fecc7117.png"
+  55511: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_armour_2.2a9ba71797b4fecc7117.png"
   },
-  55744: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_blade.b3a6b07e16ffd0c542d3.png"
+  55517: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_blade.b3a6b07e16ffd0c542d3.png"
   },
-  55747: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_boots.dcee00449f739124e024.png"
+  55520: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_boots.dcee00449f739124e024.png"
   },
-  55755: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_bow.c00df3b6fe51442fbb5c.png"
+  55525: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_bow.c00df3b6fe51442fbb5c.png"
   },
-  55762: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_bow_charging_2.3bbdf7947e080555484e.png"
+  55534: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_bow_charging_2.3bbdf7947e080555484e.png"
   },
-  55769: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_bow_charging_3.20aea1a7e3ed266aa59b.png"
+  55538: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_bow_charging_3.20aea1a7e3ed266aa59b.png"
   },
-  55774: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_bow_charging_4.6f70b2179c751ab59410.png"
+  55543: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_bow_charging_4.6f70b2179c751ab59410.png"
   },
-  55779: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_chestplate.1fce9b027e87d3b74434.png"
+  55548: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_chestplate.1fce9b027e87d3b74434.png"
   },
-  55786: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_club.bb5410ece49bd44acc7f.png"
+  55553: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_club.bb5410ece49bd44acc7f.png"
   },
-  55793: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_crossbow.894ad757435c81442631.png"
+  55555: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_crossbow.894ad757435c81442631.png"
   },
-  55798: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_crossbow_charged.d30c175e14df0bcba40f.png"
+  55563: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_crossbow_charged.d30c175e14df0bcba40f.png"
   },
-  55807: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_crossbow_charging_2.bcee533172cd10ba0cf8.png"
+  55572: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_crossbow_charging_2.bcee533172cd10ba0cf8.png"
   },
-  55813: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_crossbow_charging_3.2b649dea9ea2a1461ee7.png"
+  55579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_crossbow_charging_3.2b649dea9ea2a1461ee7.png"
   },
-  55818: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_crossbow_charging_4.727678ef4ed3ca7b9006.png"
+  55586: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_crossbow_charging_4.727678ef4ed3ca7b9006.png"
   },
-  55821: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_dagger.b15299bc6b27f0bcf0f7.png"
+  55593: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_dagger.b15299bc6b27f0bcf0f7.png"
   },
-  55825: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_gauntlets.5dfc1f1d3789fb009dfa.png"
+  55600: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_gauntlets.5dfc1f1d3789fb009dfa.png"
   },
-  55832: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_guard.9bfd31213dc957c5c06f.png"
+  55607: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_guard.9bfd31213dc957c5c06f.png"
   },
-  55841: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_handle.b5aee0598a7042b3b405.png"
+  55614: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_handle.b5aee0598a7042b3b405.png"
   },
-  55847: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_helmet.84145fa970c33c85a659.png"
+  55621: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_helmet.84145fa970c33c85a659.png"
   },
-  55850: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_leggings.e0a5e2c4a54f4edf52a8.png"
+  55625: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_leggings.e0a5e2c4a54f4edf52a8.png"
   },
-  55857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_mace.d8e231e41151f97a8488.png"
+  55629: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_mace.d8e231e41151f97a8488.png"
   },
-  55866: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_shard.a44d59c7ec4302ac7068.png"
+  55634: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_shard.a44d59c7ec4302ac7068.png"
   },
-  55873: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_spear.a407f6d9247f5fafd613.png"
+  55639: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_spear.a407f6d9247f5fafd613.png"
   },
-  55881: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_staff.c40c1d9c05ae0460503a.png"
+  55643: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_staff.c40c1d9c05ae0460503a.png"
   },
-  55884: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_sword.e20dbd57eb90f5d46cb7.png"
+  55649: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_sword.e20dbd57eb90f5d46cb7.png"
   },
-  55890: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/astral_whip.9f4462abda9ac2c75eca.png"
+  55655: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/astral_whip.9f4462abda9ac2c75eca.png"
   },
-  55892: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aura_xp_arrow.be64018a038a2f8d313f.png"
+  55664: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aura_xp_arrow.be64018a038a2f8d313f.png"
   },
-  55897: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aura_xp_fragment.28ddaee308f28f2031eb.png"
+  55667: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aura_xp_fragment.28ddaee308f28f2031eb.png"
   },
-  55901: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aura_xp_orb.bd1466398b39720c7e72.png"
+  55672: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aura_xp_orb.bd1466398b39720c7e72.png"
   },
-  55910: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/aura_xp_potion.11186bace88936c68f99.png"
+  55678: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/aura_xp_potion.11186bace88936c68f99.png"
   },
-  55914: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/auto_miner.4d25d823dfe7fb90e517.png"
+  55681: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/auto_miner.4d25d823dfe7fb90e517.png"
   },
-  55922: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/autominer_lunite.ceef5ac4dee892f9e0a8.png"
+  55687: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/autominer_lunite.ceef5ac4dee892f9e0a8.png"
   },
-  55930: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/autumn_fern.7add7b408d40f9b1198a.png"
+  55696: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/autumn_fern.7add7b408d40f9b1198a.png"
   },
-  55939: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/azure_bluet.3bb3fd07608ff837c974.png"
+  55705: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/azure_bluet.3bb3fd07608ff837c974.png"
   },
-  55946: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/baked_potato.3db7976b06657923183b.png"
+  55710: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/baked_potato.3db7976b06657923183b.png"
   },
-  55950: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ball.02fa601ffed71f1e133a.png"
+  55715: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ball.02fa601ffed71f1e133a.png"
   },
-  55955: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bamboo_catfish.13139b1c89c37f2ffc7f.png"
+  55718: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bamboo_catfish.13139b1c89c37f2ffc7f.png"
   },
-  55963: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banana.88b2d1063a1c204bc99e.png"
+  55720: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banana.88b2d1063a1c204bc99e.png"
   },
-  55971: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banana_seeds.06511961eb9bb212622f.png"
+  55727: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banana_seeds.06511961eb9bb212622f.png"
   },
-  55976: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bandolier.72d57075f80a38ea53de.png"
+  55731: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bandolier.72d57075f80a38ea53de.png"
   },
-  55984: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_black.818736adadb49a716c11.png"
+  55738: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_black.818736adadb49a716c11.png"
   },
-  55986: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_blue.38c28dcca835541e6ab2.png"
+  55747: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_blue.38c28dcca835541e6ab2.png"
   },
-  55991: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_brown.3e62a10b43f0b5e5dd30.png"
+  55755: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_brown.3e62a10b43f0b5e5dd30.png"
   },
-  55999: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_cyan.b04dcb2c2cd4c987f023.png"
+  55763: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_cyan.b04dcb2c2cd4c987f023.png"
   },
-  56007: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_draugr.8fac0cc71ba6aaa3cdda.png"
+  55771: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_draugr.8fac0cc71ba6aaa3cdda.png"
   },
-  56009: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_gray.fea3fbe6b5f41dcb5390.png"
+  55778: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_gray.fea3fbe6b5f41dcb5390.png"
   },
-  56013: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_green.266be2fd89314d38e05a.png"
+  55780: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_green.266be2fd89314d38e05a.png"
   },
-  56015: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_light_blue.d7e8a246cd46a21a298c.png"
+  55783: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_light_blue.d7e8a246cd46a21a298c.png"
   },
-  56024: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_light_gray.6b03fcb4b6678989eaef.png"
+  55792: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_light_gray.6b03fcb4b6678989eaef.png"
   },
-  56026: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_lime.06850d7bf46b45280bcd.png"
+  55799: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_lime.06850d7bf46b45280bcd.png"
   },
-  56028: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_magenta.6ac6c30cbae08d482d6a.png"
+  55808: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_magenta.6ac6c30cbae08d482d6a.png"
   },
-  56037: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_orange.d2ae112e8836a9164737.png"
+  55810: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_orange.d2ae112e8836a9164737.png"
   },
-  56040: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_pink.e75e1acc1fccb1119678.png"
+  55813: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_pink.e75e1acc1fccb1119678.png"
   },
-  56048: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_purple.28d638b24a91a932b9ad.png"
+  55819: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_purple.28d638b24a91a932b9ad.png"
   },
-  56050: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_rainbow.9141c85ae0bbfe4bb701.png"
+  55826: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_rainbow.9141c85ae0bbfe4bb701.png"
   },
-  56055: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_red.3d9555b637b92c978255.png"
+  55828: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_red.3d9555b637b92c978255.png"
   },
-  56058: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_skull.fc3206fb887990bd5c40.png"
+  55837: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_skull.fc3206fb887990bd5c40.png"
   },
-  56062: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_white.e21475c344b64a0d5c05.png"
+  55843: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_white.e21475c344b64a0d5c05.png"
   },
-  56068: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/banner_yellow.7a03d4cc88250ac5a6a0.png"
+  55845: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/banner_yellow.7a03d4cc88250ac5a6a0.png"
   },
-  56076: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/barefrost_toothfish.a28fded949da1a2bf965.png"
+  55847: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/barefrost_toothfish.a28fded949da1a2bf965.png"
   },
-  56080: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/barnaclejaw.c9fc7818e54ea5200344.png"
+  55851: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/barnaclejaw.c9fc7818e54ea5200344.png"
   },
-  56088: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/basalt_pipefish.de323018a2b9465205b7.png"
+  55859: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/basalt_pipefish.de323018a2b9465205b7.png"
   },
-  56093: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bear_spawn_orb.ca7415cdacb8c04ec67c.png"
+  55867: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bear_spawn_orb.ca7415cdacb8c04ec67c.png"
   },
-  56097: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bear_spawner_block_icon.04c7f2cfb80d2a296d03.png"
+  55875: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bear_spawner_block_icon.04c7f2cfb80d2a296d03.png"
   },
-  56099: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beef_stew.e1fc01d28b4ab20c0a2b.png"
+  55880: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beef_stew.e1fc01d28b4ab20c0a2b.png"
   },
-  56107: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beetroot.e34f7ff6f89b872252fa.png"
+  55889: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beetroot.e34f7ff6f89b872252fa.png"
   },
-  56110: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beetroot_plant_stage0.09f896ff24f3d5065580.png"
+  55893: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beetroot_plant_stage0.09f896ff24f3d5065580.png"
   },
-  56116: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beetroot_plant_stage1.996e6c6a559e3d4aa3d4.png"
+  55899: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beetroot_plant_stage1.996e6c6a559e3d4aa3d4.png"
   },
-  56119: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beetroot_plant_stage2.a3310b2faba622839bdc.png"
+  55907: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beetroot_plant_stage2.a3310b2faba622839bdc.png"
   },
-  56125: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/beetroot_seeds.2c1c76d24d41a032f382.png"
+  55913: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/beetroot_seeds.2c1c76d24d41a032f382.png"
   },
-  56130: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/berry_bush_stage0.09ac0a367c3abb28554e.png"
+  55919: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/berry_bush_stage0.09ac0a367c3abb28554e.png"
   },
-  56132: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bin.c268d2ca3458c5517287.png"
+  55921: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bin.c268d2ca3458c5517287.png"
   },
-  56134: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/biomass.c9c8ad48e8735528b26e.png"
+  55925: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/biomass.c9c8ad48e8735528b26e.png"
   },
-  56141: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_balloon.603c364c5460c1e96a5c.png"
+  55929: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_balloon.603c364c5460c1e96a5c.png"
   },
-  56146: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_bed.14b22f160304fdbc01e1.png"
+  55935: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_bed.14b22f160304fdbc01e1.png"
   },
-  56150: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_directional_arrow.fa00ad9034d2d6087c04.png"
+  55941: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_directional_arrow.fa00ad9034d2d6087c04.png"
   },
-  56152: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_heavy_paintball_gun.7be1c13ecd2f73e782e8.png"
+  55947: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_heavy_paintball_gun.7be1c13ecd2f73e782e8.png"
   },
-  56156: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_ice_rod.1dcb8aaba5cd5e036f6e.png"
+  55956: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_ice_rod.1dcb8aaba5cd5e036f6e.png"
   },
-  56162: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_kart.2303d7b70af3d9d8fb0c.png"
+  55965: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_kart.2303d7b70af3d9d8fb0c.png"
   },
-  56170: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paint_bow.fe91e1981c4e207c414e.png"
+  55968: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paint_bow.fe91e1981c4e207c414e.png"
   },
-  56174: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paint_bow_charging_2.a0533066f0a43a6e0f44.png"
+  55977: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paint_bow_charging_2.a0533066f0a43a6e0f44.png"
   },
-  56180: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paint_bow_charging_3.2d69e787feed862ac0f1.png"
+  55981: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paint_bow_charging_3.2d69e787feed862ac0f1.png"
   },
-  56185: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paint_bow_charging_4.ed212034f7c399645656.png"
+  55983: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paint_bow_charging_4.ed212034f7c399645656.png"
   },
-  56193: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paintball.bc1576091e419e16a1b3.png"
+  55988: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paintball.bc1576091e419e16a1b3.png"
   },
-  56195: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_paintball_gun.72c5ceae04b2af4c55ad.png"
+  55997: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_paintball_gun.72c5ceae04b2af4c55ad.png"
   },
-  56199: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_popup_tower.aafc41652c7c550a434a.png"
+  56002: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_popup_tower.aafc41652c7c550a434a.png"
   },
-  56206: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/black_strongbed.78efd458d8efd5fe99cb.png"
+  56004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/black_strongbed.78efd458d8efd5fe99cb.png"
   },
-  56215: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blackfin_icefish.010f00a4348e54818e2f.png"
+  56007: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blackfin_icefish.010f00a4348e54818e2f.png"
   },
-  56223: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blackfire_fuel_cell.c063f8056e27bf1ff31e.png"
+  56016: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blackfire_fuel_cell.c063f8056e27bf1ff31e.png"
   },
-  56225: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blackwater_bream.064e3d8505fe7ec73cfc.png"
+  56021: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blackwater_bream.064e3d8505fe7ec73cfc.png"
   },
-  56231: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blackwater_leviathan.dc4090ffaebd4321da3d.png"
+  56029: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blackwater_leviathan.dc4090ffaebd4321da3d.png"
   },
-  56237: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blinding_pebble.86cee57c917eca70fcba.png"
+  56033: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blinding_pebble.86cee57c917eca70fcba.png"
   },
-  56244: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_balloon.d8f548006f80841d7a96.png"
+  56041: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_balloon.d8f548006f80841d7a96.png"
   },
-  56251: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_bed.f91f7c33731ed3502084.png"
+  56050: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_bed.f91f7c33731ed3502084.png"
   },
-  56258: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_directional_arrow.80a3b7eca966fabdec22.png"
+  56056: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_directional_arrow.80a3b7eca966fabdec22.png"
   },
-  56267: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_heavy_paintball_gun.ea1de70de71617008269.png"
+  56064: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_heavy_paintball_gun.ea1de70de71617008269.png"
   },
-  56272: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_kart.3064fe5a140a28822205.png"
+  56068: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_kart.3064fe5a140a28822205.png"
   },
-  56274: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_orchid.e4d9386ac9e9c6724c49.png"
+  56072: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_orchid.e4d9386ac9e9c6724c49.png"
   },
-  56282: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paint_bow.d9862158e571f13664a2.png"
+  56079: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paint_bow.d9862158e571f13664a2.png"
   },
-  56289: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paint_bow_charging_2.6d1ee0288a0e80440a5b.png"
+  56087: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paint_bow_charging_2.6d1ee0288a0e80440a5b.png"
   },
-  56297: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paint_bow_charging_3.322fb113164909cd05cf.png"
+  56090: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paint_bow_charging_3.322fb113164909cd05cf.png"
   },
-  56304: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paint_bow_charging_4.5905bf9f777c4f594e55.png"
+  56098: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paint_bow_charging_4.5905bf9f777c4f594e55.png"
   },
-  56311: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paintball.07504e83e22ca56eb895.png"
+  56107: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paintball.07504e83e22ca56eb895.png"
   },
-  56317: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_paintball_gun.8b74d5ce562f09014f05.png"
+  56113: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_paintball_gun.8b74d5ce562f09014f05.png"
   },
-  56323: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_popup_tower.642404e070e47250b940.png"
+  56120: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_popup_tower.642404e070e47250b940.png"
   },
-  56329: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blue_strongbed.213054597a1afbb1accf.png"
+  56122: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blue_strongbed.213054597a1afbb1accf.png"
   },
-  56337: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blueberry_bush_stage0.6150ed5821dd05c068b5.png"
+  56126: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blueberry_bush_stage0.6150ed5821dd05c068b5.png"
   },
-  56345: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blueberry_bush_stage1.ea38cb6de20731d224ac.png"
+  56128: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blueberry_bush_stage1.ea38cb6de20731d224ac.png"
   },
-  56353: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/blueberry_bush_stage2.bede54c3a1fb91a0288f.png"
+  56131: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/blueberry_bush_stage2.bede54c3a1fb91a0288f.png"
   },
-  56361: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/board.f4935d5547ca3446ad51.png"
+  56140: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/board.f4935d5547ca3446ad51.png"
   },
-  56364: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bombfish.438c2fcc6d8f17e09398.png"
+  56146: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bombfish.438c2fcc6d8f17e09398.png"
   },
-  56369: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bone.ee5a2122e18829dc5666.png"
+  56151: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bone.ee5a2122e18829dc5666.png"
   },
-  56371: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bone_antlers_icon.dfa9b50ae58cc3e57d24.png"
+  56153: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bone_antlers_icon.dfa9b50ae58cc3e57d24.png"
   },
-  56379: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bone_meal.ca6a158893d10fb84d6e.png"
+  56159: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bone_meal.ca6a158893d10fb84d6e.png"
   },
-  56387: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/boned_sturgeon.50a9ec756b418f9a2c69.png"
+  56165: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/boned_sturgeon.50a9ec756b418f9a2c69.png"
   },
-  56396: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/book.317587fcbc685d4aa5f8.png"
+  56169: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/book.317587fcbc685d4aa5f8.png"
   },
-  56401: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/book_page.a29b16356371d81962cd.png"
+  56177: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/book_page.a29b16356371d81962cd.png"
   },
-  56404: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/boomerang_fish.d3704541002f413da54a.png"
+  56186: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/boomerang_fish.d3704541002f413da54a.png"
   },
-  56409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/boulder_bass.0464e6ce79fe1f1240d5.png"
+  56188: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/boulder_bass.0464e6ce79fe1f1240d5.png"
   },
-  56413: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bouncy_bomb.9e385954b719a85635a2.png"
+  56195: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bouncy_bomb.9e385954b719a85635a2.png"
   },
-  56421: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl.ea4011a9cc3f34f5364f.png"
+  56202: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl.ea4011a9cc3f34f5364f.png"
   },
-  56426: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl_of_cranberries_1.4ff23dc0e40685088f3f.png"
+  56204: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl_of_cranberries_1.4ff23dc0e40685088f3f.png"
   },
-  56434: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl_of_cranberries_2.3f4bc103abad5713547b.png"
+  56213: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl_of_cranberries_2.3f4bc103abad5713547b.png"
   },
-  56436: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl_of_cranberries_3.c1a8f1e993c65039aeeb.png"
+  56216: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl_of_cranberries_3.c1a8f1e993c65039aeeb.png"
   },
-  56441: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl_of_cranberries_4.a6202fe218d5acf10bd2.png"
+  56223: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl_of_cranberries_4.a6202fe218d5acf10bd2.png"
   },
-  56443: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bowl_of_rice.bb5f428344889383b231.png"
+  56232: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bowl_of_rice.bb5f428344889383b231.png"
   },
-  56452: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brain_rot_arrow.1628bae8638d17427a62.png"
+  56235: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brain_rot_arrow.1628bae8638d17427a62.png"
   },
-  56454: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brain_rot_potion.1a2c534c963b40800d7d.png"
+  56244: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brain_rot_potion.1a2c534c963b40800d7d.png"
   },
-  56456: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bread.9a0fb2b1c46547fee601.png"
+  56250: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bread.9a0fb2b1c46547fee601.png"
   },
-  56461: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brimstone_spikefish.1db7dfee46ba7b43d573.png"
+  56253: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brimstone_spikefish.1db7dfee46ba7b43d573.png"
   },
-  56467: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brood_sac.2837cd701889971abd63.png"
+  56255: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brood_sac.2837cd701889971abd63.png"
   },
-  56473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_balloon.256345da8b71a8b44002.png"
+  56263: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_balloon.256345da8b71a8b44002.png"
   },
-  56481: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_bed.ccc7ee5617906042c0b8.png"
+  56272: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_bed.ccc7ee5617906042c0b8.png"
   },
-  56484: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_directional_arrow.e0f9108e1112e7ca1edc.png"
+  56274: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_directional_arrow.e0f9108e1112e7ca1edc.png"
   },
-  56487: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_heavy_paintball_gun.78c9faac8ccc06c79ad0.png"
+  56278: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_heavy_paintball_gun.78c9faac8ccc06c79ad0.png"
   },
-  56495: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_kart.82586c127f42091e8bd9.png"
+  56287: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_kart.82586c127f42091e8bd9.png"
   },
-  56497: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_mushroom.6a75c1838db883657f2b.png"
+  56290: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_mushroom.6a75c1838db883657f2b.png"
   },
-  56505: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paint_bow.a55f3183f34d5134ddaf.png"
+  56293: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paint_bow.a55f3183f34d5134ddaf.png"
   },
-  56513: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paint_bow_charging_2.fd85515f3f5d16f42f4d.png"
+  56295: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paint_bow_charging_2.fd85515f3f5d16f42f4d.png"
   },
-  56521: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paint_bow_charging_3.629e0f69fca45879c833.png"
+  56298: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paint_bow_charging_3.629e0f69fca45879c833.png"
   },
-  56523: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paint_bow_charging_4.6be32859dd6a7f58f675.png"
+  56300: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paint_bow_charging_4.6be32859dd6a7f58f675.png"
   },
-  56525: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paintball.7caf4e11a0e5658b3822.png"
+  56308: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paintball.7caf4e11a0e5658b3822.png"
   },
-  56534: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_paintball_gun.81e78ca9c820c766abd2.png"
+  56314: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_paintball_gun.81e78ca9c820c766abd2.png"
   },
-  56539: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_popup_tower.cca4c7872df79b836623.png"
+  56319: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_popup_tower.cca4c7872df79b836623.png"
   },
-  56548: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/brown_strongbed.70729035d13fdfbece33.png"
+  56326: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/brown_strongbed.70729035d13fdfbece33.png"
   },
-  56555: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bucket.0df9f85c6608fd771ec4.png"
+  56331: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bucket.0df9f85c6608fd771ec4.png"
   },
-  56560: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/bull_shark.92b01036742e721ea522.png"
+  56334: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/bull_shark.92b01036742e721ea522.png"
   },
-  56568: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/camel_painting.5fc6c7b08c26a46e95d0.png"
+  56342: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/camel_painting.5fc6c7b08c26a46e95d0.png"
   },
-  56576: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/camel_painting_option2.2cc002b7efffd6a68d0a.png"
+  56351: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/camel_painting_option2.2cc002b7efffd6a68d0a.png"
   },
-  56578: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/camel_spawn_orb.af60c0fa82ad098244f6.png"
+  56357: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/camel_spawn_orb.af60c0fa82ad098244f6.png"
   },
-  56580: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/camel_spawner_block_icon.287231fb8ae88d955652.png"
+  56359: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/camel_spawner_block_icon.287231fb8ae88d955652.png"
   },
-  56588: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carbon_rod.f1d23b202a47ab0ae6b2.png"
+  56367: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carbon_rod.f1d23b202a47ab0ae6b2.png"
   },
-  56591: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_black_icon.76a2d6717222a976716c.png"
+  56369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_black_icon.76a2d6717222a976716c.png"
   },
-  56596: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_blue_icon.4b985d34a7c5a7702c69.png"
+  56373: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_blue_icon.4b985d34a7c5a7702c69.png"
   },
-  56598: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_brown_icon.2eb97b249c721245202a.png"
+  56375: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_brown_icon.2eb97b249c721245202a.png"
   },
-  56605: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_cyan_icon.0db0f68e53995eb03ad8.png"
+  56381: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_cyan_icon.0db0f68e53995eb03ad8.png"
   },
-  56609: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_gray_icon.54a16302e4a6d6c790f5.png"
+  56387: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_gray_icon.54a16302e4a6d6c790f5.png"
   },
-  56618: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_green_icon.0b3ea6144ece75ecf67f.png"
+  56393: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_green_icon.0b3ea6144ece75ecf67f.png"
   },
-  56624: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_light_blue_icon.081af431cc38bfddaf70.png"
+  56400: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_light_blue_icon.081af431cc38bfddaf70.png"
   },
-  56630: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_light_gray_icon.1e445cc8c769d686cd60.png"
+  56406: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_light_gray_icon.1e445cc8c769d686cd60.png"
   },
-  56635: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_lime_icon.896b27adf960c7555566.png"
+  56409: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_lime_icon.896b27adf960c7555566.png"
   },
-  56638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_magenta_icon.1a0aff2c3660ab151845.png"
+  56415: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_magenta_icon.1a0aff2c3660ab151845.png"
   },
-  56647: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_orange_icon.264bfe7704261eae6b02.png"
+  56421: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_orange_icon.264bfe7704261eae6b02.png"
   },
-  56650: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_pink_icon.3276e7a1fbcda6820535.png"
+  56423: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_pink_icon.3276e7a1fbcda6820535.png"
   },
-  56656: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_purple_icon.3c670887b037b798e460.png"
+  56429: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_purple_icon.3c670887b037b798e460.png"
   },
-  56663: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_red_icon.f1dd48c2608ced9e1de8.png"
+  56437: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_red_icon.f1dd48c2608ced9e1de8.png"
   },
-  56672: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_white_icon.173554c3d1cd298f6611.png"
+  56441: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_white_icon.173554c3d1cd298f6611.png"
   },
-  56674: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carpet_yellow_icon.ebfe28101b348f541877.png"
+  56448: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carpet_yellow_icon.ebfe28101b348f541877.png"
   },
-  56680: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carrot.fa66c90e9c0d1a12b3c7.png"
+  56455: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carrot.fa66c90e9c0d1a12b3c7.png"
   },
-  56688: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carrot_plant_stage0.13596177c858020a51a5.png"
+  56461: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carrot_plant_stage0.13596177c858020a51a5.png"
   },
-  56692: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carrot_plant_stage1.a7adbf6dee05cd8a8bf7.png"
+  56466: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carrot_plant_stage1.a7adbf6dee05cd8a8bf7.png"
   },
-  56695: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carrot_plant_stage2.21b7a50f9c580224a27a.png"
+  56473: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carrot_plant_stage2.21b7a50f9c580224a27a.png"
   },
-  56699: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/carrot_seeds.d8955bbf153b784d66e4.png"
+  56476: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/carrot_seeds.d8955bbf153b784d66e4.png"
   },
-  56708: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/catnip.2d59e5f426014213097b.png"
+  56478: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/catnip.2d59e5f426014213097b.png"
   },
-  56713: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_bear_default.7cd9e5865dc24803f4f1.png"
+  56487: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_bear_default.7cd9e5865dc24803f4f1.png"
   },
-  56715: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_camel_brown.27f2925f12017897d800.png"
+  56492: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_camel_brown.27f2925f12017897d800.png"
   },
-  56721: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_camel_default.71725cf6c8dc5da170cc.png"
+  56495: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_camel_default.71725cf6c8dc5da170cc.png"
   },
-  56725: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_cave_golem_default.b8c07b00054864aae2bc.png"
+  56504: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_cave_golem_default.b8c07b00054864aae2bc.png"
   },
-  56730: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_cave_golem_iron.d9563c3f00d914b62f73.png"
+  56509: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_cave_golem_iron.d9563c3f00d914b62f73.png"
   },
-  56736: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_cow_cream.d6a82bd05f3c5672ee54.png"
+  56514: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_cow_cream.d6a82bd05f3c5672ee54.png"
   },
-  56740: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_cow_default.cf9d15ce8f47d0a4cd6d.png"
+  56523: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_cow_default.cf9d15ce8f47d0a4cd6d.png"
   },
-  56745: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_crone_default.862527d61919e678ee27.png"
+  56528: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_crone_default.862527d61919e678ee27.png"
   },
-  56754: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_deer_default.57784121d7605845877e.png"
+  56533: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_deer_default.57784121d7605845877e.png"
   },
-  56763: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_bare.588841c762e9917b6c59.png"
+  56540: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_bare.588841c762e9917b6c59.png"
   },
-  56771: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_default.1473ae1337c22be87ab4.png"
+  56544: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_default.1473ae1337c22be87ab4.png"
   },
-  56776: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_flaking.ad9c1bf0e474c391385f.png"
+  56551: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_flaking.ad9c1bf0e474c391385f.png"
   },
-  56780: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_patchy.90df9849e6756c33d26c.png"
+  56560: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_patchy.90df9849e6756c33d26c.png"
   },
-  56787: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_shedding.c6f4e3d5b70ef5721b57.png"
+  56567: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_shedding.c6f4e3d5b70ef5721b57.png"
   },
-  56791: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_goofy_golem_stone.578638c4a09501610d84.png"
+  56574: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_goofy_golem_stone.578638c4a09501610d84.png"
   },
-  56798: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_diamond_guardian_default.4e515722dcd15b21a102.png"
+  56578: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_diamond_guardian_default.4e515722dcd15b21a102.png"
   },
-  56802: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_huntress_default.6ff709a5cb84dc5894c3.png"
+  56585: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_huntress_default.6ff709a5cb84dc5894c3.png"
   },
-  56811: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_knight_default.91882beda4f1c1eb42b1.png"
+  56593: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_knight_default.91882beda4f1c1eb42b1.png"
   },
-  56815: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_reaver_default.8075d0fccddbfd6df1d4.png"
+  56598: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_reaver_default.8075d0fccddbfd6df1d4.png"
   },
-  56823: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_skeleton_default.82e96429aaa7de48bbcc.png"
+  56602: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_skeleton_default.82e96429aaa7de48bbcc.png"
   },
-  56830: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_warper_default.ce427782c0043462d0e1.png"
+  56610: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_warper_default.ce427782c0043462d0e1.png"
   },
-  56834: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_zombie_default.fc100ccd0531ac29f871.png"
+  56614: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_zombie_default.fc100ccd0531ac29f871.png"
   },
-  56842: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_zombie_longHairChestplate.fc100ccd0531ac29f871.png"
+  56616: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_zombie_longHairChestplate.fc100ccd0531ac29f871.png"
   },
-  56844: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_zombie_longHairClothed.fc100ccd0531ac29f871.png"
+  56618: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_zombie_longHairClothed.fc100ccd0531ac29f871.png"
   },
-  56848: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_draugr_zombie_shortHairClothed.fc100ccd0531ac29f871.png"
+  56620: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_draugr_zombie_shortHairClothed.fc100ccd0531ac29f871.png"
   },
-  56857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_fish.aa3fe0d0b44719dcf6f4.png"
+  56628: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_fish.aa3fe0d0b44719dcf6f4.png"
   },
-  56861: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_golem_default.c5ddbae8320f52b159a2.png"
+  56631: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_golem_default.c5ddbae8320f52b159a2.png"
   },
-  56867: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_skeleton_default.103216093f03b40fb7e1.png"
+  56633: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_skeleton_default.103216093f03b40fb7e1.png"
   },
-  56876: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_wraith_default.5d6552766aeae247c158.png"
+  56636: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_wraith_default.5d6552766aeae247c158.png"
   },
-  56878: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_zombie_default.882fa10bf6bd4422cbd1.png"
+  56644: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_zombie_default.882fa10bf6bd4422cbd1.png"
   },
-  56884: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_zombie_longHairChestplate.882fa10bf6bd4422cbd1.png"
+  56647: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_zombie_longHairChestplate.882fa10bf6bd4422cbd1.png"
   },
-  56887: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_frost_zombie_shortHairClothed.882fa10bf6bd4422cbd1.png"
+  56656: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_frost_zombie_shortHairClothed.882fa10bf6bd4422cbd1.png"
   },
-  56894: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_bare.877ec21bd07e2944ccd8.png"
+  56662: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_bare.877ec21bd07e2944ccd8.png"
   },
-  56898: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_default.15c228200e05224c3961.png"
+  56664: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_default.15c228200e05224c3961.png"
   },
-  56901: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_flaking.95a4f90c181d9eb77cd7.png"
+  56670: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_flaking.95a4f90c181d9eb77cd7.png"
   },
-  56907: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_patchy.58b4a55034e847c364ce.png"
+  56679: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_patchy.58b4a55034e847c364ce.png"
   },
-  56913: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_shedding.54e673d6d37b38cd0613.png"
+  56685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_shedding.54e673d6d37b38cd0613.png"
   },
-  56918: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_goofy_golem_stone.0d3bd967ccc720cdae54.png"
+  56691: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_goofy_golem_stone.0d3bd967ccc720cdae54.png"
   },
-  56926: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_guardian_default.7e97ff6d0d1b3c3a7ced.png"
+  56696: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_guardian_default.7e97ff6d0d1b3c3a7ced.png"
   },
-  56933: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gold_watermelon_stag_default.ec2b879474503302bd7a.png"
+  56698: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gold_watermelon_stag_default.ec2b879474503302bd7a.png"
   },
-  56942: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_gorilla_default.0cdc320b9da45b584081.png"
+  56702: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_gorilla_default.0cdc320b9da45b584081.png"
   },
-  56947: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_horse_black.30ca221cce746d520a88.png"
+  56709: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_horse_black.30ca221cce746d520a88.png"
   },
-  56953: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_horse_brown.ad636c90fdcf0e983332.png"
+  56718: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_horse_brown.ad636c90fdcf0e983332.png"
   },
-  56958: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_horse_cream.536e6eaff4b951502bb7.png"
+  56726: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_horse_cream.536e6eaff4b951502bb7.png"
   },
-  56967: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_horse_default.97896ee7e8d97427dad0.png"
+  56732: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_horse_default.97896ee7e8d97427dad0.png"
   },
-  56975: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_bare.494610873c3541e785a3.png"
+  56740: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_bare.494610873c3541e785a3.png"
   },
-  56983: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_default.51ad0ae51e12f7b16bbc.png"
+  56746: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_default.51ad0ae51e12f7b16bbc.png"
   },
-  56992: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_flaking.073f85b11bd4557ae68d.png"
+  56752: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_flaking.073f85b11bd4557ae68d.png"
   },
-  56997: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_patchy.9f1439c895bbbf72324f.png"
+  56757: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_patchy.9f1439c895bbbf72324f.png"
   },
-  57002: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_shedding.1ab318997bcafb2107a1.png"
+  56762: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_shedding.1ab318997bcafb2107a1.png"
   },
-  57006: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_goofy_golem_stone.a6e1504ce874b86c9db1.png"
+  56771: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_goofy_golem_stone.a6e1504ce874b86c9db1.png"
   },
-  57014: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_iron_guardian_default.65832274551538f7c629.png"
+  56777: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_iron_guardian_default.65832274551538f7c629.png"
   },
-  57018: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_magma_golem_default.200b41acfb20d945184f.png"
+  56780: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_magma_golem_default.200b41acfb20d945184f.png"
   },
-  57021: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_bare.7335851b36038c58411c.png"
+  56786: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_bare.7335851b36038c58411c.png"
   },
-  57025: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_default.e6fcbcad74b806abdfe2.png"
+  56790: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_default.e6fcbcad74b806abdfe2.png"
   },
-  57034: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_flaking.8b3c876e3a92b25c0dea.png"
+  56797: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_flaking.8b3c876e3a92b25c0dea.png"
   },
-  57042: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_patchy.4113ff805f84beb27d2f.png"
+  56804: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_patchy.4113ff805f84beb27d2f.png"
   },
-  57046: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_shedding.64a0e616d85ed5185740.png"
+  56807: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_shedding.64a0e616d85ed5185740.png"
   },
-  57052: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_goofy_golem_stone.dca29930f6e6c73185de.png"
+  56815: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_goofy_golem_stone.dca29930f6e6c73185de.png"
   },
-  57060: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_moonstone_guardian_default.291bae7f43162a501ca6.png"
+  56822: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_moonstone_guardian_default.291bae7f43162a501ca6.png"
   },
-  57063: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_pig_default.9e9b030b8792f12e9633.png"
+  56824: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_pig_default.9e9b030b8792f12e9633.png"
   },
-  57065: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_sheep_default.9f80ffb7d463ec139236.png"
+  56829: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_sheep_default.9f80ffb7d463ec139236.png"
   },
-  57071: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_slime_default.77e9887c5e21220e28cd.png"
+  56837: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_slime_default.77e9887c5e21220e28cd.png"
   },
-  57076: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_spirit_bear_default.d854331b94a6a6c3281f.png"
+  56846: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_spirit_bear_default.d854331b94a6a6c3281f.png"
   },
-  57081: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_spirit_golem_default.a7e276541877e31f8e17.png"
+  56850: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_spirit_golem_default.a7e276541877e31f8e17.png"
   },
-  57087: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_spirit_gorilla_default.fca5c1b28d1ad8b683b5.png"
+  56852: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_spirit_gorilla_default.fca5c1b28d1ad8b683b5.png"
   },
-  57096: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_spirit_stag_default.1fd5c9d04bdafdb0ff54.png"
+  56861: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_spirit_stag_default.1fd5c9d04bdafdb0ff54.png"
   },
-  57100: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_spirit_wolf_default.f9f2caec5d4e468d3112.png"
+  56870: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_spirit_wolf_default.f9f2caec5d4e468d3112.png"
   },
-  57108: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_stag_default.8c7cda940e35197b9cea.png"
+  56874: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_stag_default.8c7cda940e35197b9cea.png"
   },
-  57111: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_stalker_crimson.071dec94ef36c65d36ca.png"
+  56876: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_stalker_crimson.071dec94ef36c65d36ca.png"
   },
-  57114: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_stalker_default.a4ac2a47d4f0d6a8b5a2.png"
+  56881: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_stalker_default.a4ac2a47d4f0d6a8b5a2.png"
   },
-  57121: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_stalker_frost.5e84a692fae58a50035e.png"
+  56887: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_stalker_frost.5e84a692fae58a50035e.png"
   },
-  57124: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_stalker_void.72f556e513e28072c64e.png"
+  56894: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_stalker_void.72f556e513e28072c64e.png"
   },
-  57132: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_tiki_terror_default.862527d61919e678ee27.png"
+  56900: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_tiki_terror_default.862527d61919e678ee27.png"
   },
-  57139: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_tiki_terror_titan.862527d61919e678ee27.png"
+  56904: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_tiki_terror_titan.862527d61919e678ee27.png"
   },
-  57145: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_tiki_terror_tormentor.862527d61919e678ee27.png"
+  56906: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_tiki_terror_tormentor.862527d61919e678ee27.png"
   },
-  57150: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_tiki_terror_tyrant.862527d61919e678ee27.png"
+  56909: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_tiki_terror_tyrant.862527d61919e678ee27.png"
   },
-  57157: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_black.01838f614bf27e210483.png"
+  56915: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_black.01838f614bf27e210483.png"
   },
-  57161: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_calico.3ba28fb8b5e8d5fa8b76.png"
+  56922: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_calico.3ba28fb8b5e8d5fa8b76.png"
   },
-  57169: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_default.05074f71cec26dd3ae17.png"
+  56927: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_default.05074f71cec26dd3ae17.png"
   },
-  57172: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_grey.f7d90e3d0b69277cbde7.png"
+  56929: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_grey.f7d90e3d0b69277cbde7.png"
   },
-  57179: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_leopard.d09a8162295442d6d8bc.png"
+  56936: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_leopard.d09a8162295442d6d8bc.png"
   },
-  57183: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_siamese.ee5413d01b7e289bc7be.png"
+  56942: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_siamese.ee5413d01b7e289bc7be.png"
   },
-  57188: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wildcat_tabby.7de69275e1906078b734.png"
+  56944: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wildcat_tabby.7de69275e1906078b734.png"
   },
-  57191: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wolf_brown.3fef755ff307eb61ad9f.png"
+  56953: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wolf_brown.3fef755ff307eb61ad9f.png"
   },
-  57196: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wolf_default.e3071c1a209d428882c3.png"
+  56955: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wolf_default.e3071c1a209d428882c3.png"
   },
-  57200: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wolf_grey.7cb90e2ccd6c17352bba.png"
+  56964: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wolf_grey.7cb90e2ccd6c17352bba.png"
   },
-  57205: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wolf_spectral.067f5b63729d25d6e538.png"
+  56967: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wolf_spectral.067f5b63729d25d6e538.png"
   },
-  57214: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/caught_wolf_white.0a3041c0fee99b16643e.png"
+  56976: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/caught_wolf_white.0a3041c0fee99b16643e.png"
   },
-  57223: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cauliflower_plant_stage0.ffed00c4ff1533deba0f.png"
+  56981: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cauliflower_plant_stage0.ffed00c4ff1533deba0f.png"
   },
-  57230: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cauliflower_plant_stage1.2297288767251660edfa.png"
+  56983: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cauliflower_plant_stage1.2297288767251660edfa.png"
   },
-  57239: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cauliflower_plant_stage2.9a6c9707ad0519b6c516.png"
+  56987: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cauliflower_plant_stage2.9a6c9707ad0519b6c516.png"
   },
-  57248: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cave_golem_spawn_orb.0c3b341d078b94b50313.png"
+  56995: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cave_golem_spawn_orb.0c3b341d078b94b50313.png"
   },
-  57254: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cave_golem_spawner_block_icon.5ae4b5b580ab9cee378d.png"
+  57002: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cave_golem_spawner_block_icon.5ae4b5b580ab9cee378d.png"
   },
-  57257: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_door.c9d27dd706d489a39d85.png"
+  57011: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_door.c9d27dd706d489a39d85.png"
   },
-  57262: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_fence.c82fc72fc48c88a1cb34.png"
+  57018: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_fence.c82fc72fc48c88a1cb34.png"
   },
-  57268: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_fence_gate.d12dcf7c6cb493de91f4.png"
+  57027: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_fence_gate.d12dcf7c6cb493de91f4.png"
   },
-  57275: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_item_pedestal.a835aa4a01c6ea6052bb.png"
+  57036: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_item_pedestal.a835aa4a01c6ea6052bb.png"
   },
-  57278: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_sapling.71dd6d4a7ffa3ec070f8.png"
+  57038: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_sapling.71dd6d4a7ffa3ec070f8.png"
   },
-  57283: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cedar_trapdoor.bb0f95d5338a77882d21.png"
+  57047: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cedar_trapdoor.bb0f95d5338a77882d21.png"
   },
-  57292: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/channel_sawfish.a8e0dd1dd141aed1c9b4.png"
+  57056: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/channel_sawfish.a8e0dd1dd141aed1c9b4.png"
   },
-  57299: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/chaos_potion.03b9d85ef9e9d285666f.png"
+  57064: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/chaos_potion.03b9d85ef9e9d285666f.png"
   },
-  57303: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/charcoal.139fd6d1139f587a4112.png"
+  57071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/charcoal.139fd6d1139f587a4112.png"
   },
-  57312: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cheese.79269f85998ceba7a7ec.png"
+  57080: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cheese.79269f85998ceba7a7ec.png"
   },
-  57319: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry.61b056e2fc389ea5ccaa.png"
+  57082: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry.61b056e2fc389ea5ccaa.png"
   },
-  57326: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_door.c81f1b4fc12cc3d211ba.png"
+  57089: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_door.c81f1b4fc12cc3d211ba.png"
   },
-  57330: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_fence.f428df69a95a86188a4c.png"
+  57096: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_fence.f428df69a95a86188a4c.png"
   },
-  57335: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_fence_gate.09bfa9ba6f1e2aa50167.png"
+  57102: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_fence_gate.09bfa9ba6f1e2aa50167.png"
   },
-  57341: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_item_pedestal.f325aa5dbc99bfd17e7e.png"
+  57105: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_item_pedestal.f325aa5dbc99bfd17e7e.png"
   },
-  57344: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_sapling.ccb9b6e610a91d4fb6dc.png"
+  57111: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_sapling.ccb9b6e610a91d4fb6dc.png"
   },
-  57353: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cherry_trapdoor.77fc7017605673015c70.png"
+  57118: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cherry_trapdoor.77fc7017605673015c70.png"
   },
-  57358: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/chicken.d3553ab994d0cae5cb1a.png"
+  57125: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/chicken.d3553ab994d0cae5cb1a.png"
   },
-  57363: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/chili_pepper.d5a361360ab6e38c5101.png"
+  57131: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/chili_pepper.d5a361360ab6e38c5101.png"
   },
-  57371: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/chili_pepper_seeds.3fcbfd7b28c8b1a4b428.png"
+  57140: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/chili_pepper_seeds.3fcbfd7b28c8b1a4b428.png"
   },
-  57377: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/choir_bell.f92095c4a6cafbaac1a4.png"
+  57148: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/choir_bell.f92095c4a6cafbaac1a4.png"
   },
-  57386: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/chunk_map.16e69aa5c056d42fddd9.png"
+  57154: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/chunk_map.16e69aa5c056d42fddd9.png"
   },
-  57389: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cinder_leviathan.a1ec4aaa114de0593fed.png"
+  57156: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cinder_leviathan.a1ec4aaa114de0593fed.png"
   },
-  57398: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_early_day.f30b772e51b119142798.png"
+  57164: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_early_day.f30b772e51b119142798.png"
   },
-  57400: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_early_night.9d6f5af632e09c972280.png"
+  57172: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_early_night.9d6f5af632e09c972280.png"
   },
-  57407: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_late_day.f203db044b4f32f3b580.png"
+  57174: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_late_day.f203db044b4f32f3b580.png"
   },
-  57414: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_late_night.875570d629374006bfcc.png"
+  57178: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_late_night.875570d629374006bfcc.png"
   },
-  57422: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_midday.b8f7ab111515f7884c1f.png"
+  57183: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_midday.b8f7ab111515f7884c1f.png"
   },
-  57427: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_midnight.b18bf9fe64c20351ed93.png"
+  57189: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_midnight.b18bf9fe64c20351ed93.png"
   },
-  57435: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_sunrise.64c2bdddfa0b77b9f5fc.png"
+  57194: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_sunrise.64c2bdddfa0b77b9f5fc.png"
   },
-  57442: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_gold_sunset.024fff1def831e5b0c45.png"
+  57203: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_gold_sunset.024fff1def831e5b0c45.png"
   },
-  57450: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_early_day.1c9010dcb93d0c5f2031.png"
+  57207: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_early_day.1c9010dcb93d0c5f2031.png"
   },
-  57457: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_early_night.b4fbb93004c0553d79eb.png"
+  57215: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_early_night.b4fbb93004c0553d79eb.png"
   },
-  57465: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_late_day.b8a8b6a5c32ca78a8c5e.png"
+  57221: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_late_day.b8a8b6a5c32ca78a8c5e.png"
   },
-  57473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_late_night.19946400a81f6fb44309.png"
+  57229: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_late_night.19946400a81f6fb44309.png"
   },
-  57476: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_midday.7675291f5172284962ec.png"
+  57232: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_midday.7675291f5172284962ec.png"
   },
-  57481: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_midnight.a3a8430237b0300636da.png"
+  57236: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_midnight.a3a8430237b0300636da.png"
   },
-  57488: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_sunrise.c1c265bc86f56f3abc43.png"
+  57242: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_sunrise.c1c265bc86f56f3abc43.png"
   },
-  57497: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/clock_wood_sunset.bdffb51c25f9c531f114.png"
+  57248: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/clock_wood_sunset.bdffb51c25f9c531f114.png"
   },
-  57506: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coal.21d1759e918ec09aa62a.png"
+  57251: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coal.21d1759e918ec09aa62a.png"
   },
-  57509: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coastal_mullet.701eeed95ece82410f0f.png"
+  57257: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coastal_mullet.701eeed95ece82410f0f.png"
   },
-  57516: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cobweb.9e0d381641ba6a1f1d53.png"
+  57260: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cobweb.9e0d381641ba6a1f1d53.png"
   },
-  57518: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coconut.43d66e9345918fc2c8c5.png"
+  57265: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coconut.43d66e9345918fc2c8c5.png"
   },
-  57524: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coelacanth.9d9256590d7ec6ba09d1.png"
+  57270: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coelacanth.9d9256590d7ec6ba09d1.png"
   },
-  57528: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coffee_plant_stage0.7290920f2d912fde0bed.png"
+  57279: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coffee_plant_stage0.7290920f2d912fde0bed.png"
   },
-  57534: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coffee_plant_stage1.9380477ec9217fde3744.png"
+  57286: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coffee_plant_stage1.9380477ec9217fde3744.png"
   },
-  57543: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coffee_plant_stage2.7c8f282e573a965e4177.png"
+  57289: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coffee_plant_stage2.7c8f282e573a965e4177.png"
   },
-  57545: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/coleslaw.7a72cb0bebbfa33ccbc6.png"
+  57298: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/coleslaw.7a72cb0bebbfa33ccbc6.png"
   },
-  57547: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/comet_beacon.3632437003762d5cb98b.png"
+  57302: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/comet_beacon.3632437003762d5cb98b.png"
   },
-  57556: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/comet_core.53ef16c6dfaae8c087be.png"
+  57305: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/comet_core.53ef16c6dfaae8c087be.png"
   },
-  57563: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/comet_shard.f41581bc24976237aee2.png"
+  57314: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/comet_shard.f41581bc24976237aee2.png"
   },
-  57568: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass.15dd6421a603d8b0f8a0.png"
+  57316: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass.15dd6421a603d8b0f8a0.png"
   },
-  57571: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_10.c0657eda38f7664625aa.png"
+  57318: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_10.c0657eda38f7664625aa.png"
   },
-  57578: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_11.d307ede41fc4057823d2.png"
+  57323: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_11.d307ede41fc4057823d2.png"
   },
-  57583: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_12.d723bd09e6ec34c57893.png"
+  57331: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_12.d723bd09e6ec34c57893.png"
   },
-  57587: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_2.c6dc2134b1e001c98acc.png"
+  57337: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_2.c6dc2134b1e001c98acc.png"
   },
-  57595: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_3.0339f6933bcae905f15b.png"
+  57340: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_3.0339f6933bcae905f15b.png"
   },
-  57603: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_4.9b929de88e8696188a3c.png"
+  57345: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_4.9b929de88e8696188a3c.png"
   },
-  57612: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_5.a813d7071ea6934ee32b.png"
+  57350: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_5.a813d7071ea6934ee32b.png"
   },
-  57617: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_6.56f4ac855759b6b3b3c8.png"
+  57359: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_6.56f4ac855759b6b3b3c8.png"
   },
-  57621: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_7.2c330963d36c81aa6f1c.png"
+  57363: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_7.2c330963d36c81aa6f1c.png"
   },
-  57625: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_8.f87513f2d071965080c2.png"
+  57367: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_8.f87513f2d071965080c2.png"
   },
-  57634: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/compass_dir_9.57209fca8382770b7477.png"
+  57369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/compass_dir_9.57209fca8382770b7477.png"
   },
-  57637: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/containment_plate.75df1be2b228621f1f34.png"
+  57378: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/containment_plate.75df1be2b228621f1f34.png"
   },
-  57640: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cooked_mutton.eb2bc777a569c7424533.png"
+  57384: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cooked_mutton.eb2bc777a569c7424533.png"
   },
-  57648: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cooked_porkchop.352fa3aec1a92ab48900.png"
+  57392: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cooked_porkchop.352fa3aec1a92ab48900.png"
   },
-  57654: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cooked_venison.23b474963d09f1aca910.png"
+  57396: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cooked_venison.23b474963d09f1aca910.png"
   },
-  57656: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/copper_bar.219e7e275a7f98f631bc.png"
+  57399: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/copper_bar.219e7e275a7f98f631bc.png"
   },
-  57663: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/copper_grit.2cbdbb67458dc7ea648c.png"
+  57407: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/copper_grit.2cbdbb67458dc7ea648c.png"
   },
-  57669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/copper_wire.719b4670842b569d6a47.png"
+  57410: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/copper_wire.719b4670842b569d6a47.png"
   },
-  57674: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/core_tier_2.f80c4727c8878ab249b1.png"
+  57412: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/core_tier_2.f80c4727c8878ab249b1.png"
   },
-  57683: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/core_tier_3.2e11c8073f0371d6d4a5.png"
+  57417: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/core_tier_3.2e11c8073f0371d6d4a5.png"
   },
-  57690: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/core_tier_4.faaa36e8452f0f92f43f.png"
+  57424: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/core_tier_4.faaa36e8452f0f92f43f.png"
   },
-  57693: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/core_tier_5.67e7021bb3eae0676a0a.png"
+  57429: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/core_tier_5.67e7021bb3eae0676a0a.png"
   },
-  57698: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/corn.4b4efdaff081fdb6b3aa.png"
+  57436: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/corn.4b4efdaff081fdb6b3aa.png"
   },
-  57705: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/corn_seeds.41214aa863b3d0203ef7.png"
+  57438: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/corn_seeds.41214aa863b3d0203ef7.png"
   },
-  57710: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cornbread.17792c739a6f0c900897.png"
+  57445: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cornbread.17792c739a6f0c900897.png"
   },
-  57712: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cornflower.5dffa4efb19990928255.png"
+  57452: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cornflower.5dffa4efb19990928255.png"
   },
-  57717: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cotton.5761ba78dc8ddafb482c.png"
+  57454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cotton.5761ba78dc8ddafb482c.png"
   },
-  57723: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cotton_seeds.62f77cfe073d7b102fd8.png"
+  57460: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cotton_seeds.62f77cfe073d7b102fd8.png"
   },
-  57731: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cow_painting.b91f71cd3feb5c8e124b.png"
+  57463: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cow_painting.b91f71cd3feb5c8e124b.png"
   },
-  57736: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cow_spawn_orb.745970909fcc3fce36ab.png"
+  57472: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cow_spawn_orb.745970909fcc3fce36ab.png"
   },
-  57739: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cow_spawner_block_icon.0fd2772216b9f89cb12a.png"
+  57481: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cow_spawner_block_icon.0fd2772216b9f89cb12a.png"
   },
-  57748: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cows_milk.2605e0091dc3ed1dce5e.png"
+  57484: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cows_milk.2605e0091dc3ed1dce5e.png"
   },
-  57755: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cracked_coconut.0bebf2f9722cd3a88ec7.png"
+  57490: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cracked_coconut.0bebf2f9722cd3a88ec7.png"
   },
-  57757: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cranberries.e85fa023d5dba0070b67.png"
+  57493: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cranberries.e85fa023d5dba0070b67.png"
   },
-  57763: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crimson_trapdoor.b74415b0fdb626b96182.png"
+  57502: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crimson_trapdoor.b74415b0fdb626b96182.png"
   },
-  57771: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crone_spawn_orb.d3aea312527843c14f86.png"
+  57510: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crone_spawn_orb.d3aea312527843c14f86.png"
   },
-  57779: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crone_spawner_block_icon.400df784d38b77ac0de8.png"
+  57514: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crone_spawner_block_icon.400df784d38b77ac0de8.png"
   },
-  57787: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crowned_flame_angelfish.9c18849d8e90919879fe.png"
+  57520: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crowned_flame_angelfish.9c18849d8e90919879fe.png"
   },
-  57793: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crystal.ac2a6aa379c7ce8f2e0e.png"
+  57529: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crystal.ac2a6aa379c7ce8f2e0e.png"
   },
-  57799: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/crystalized_wheatfish.2d17537cecbcdaf48789.png"
+  57538: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/crystalized_wheatfish.2d17537cecbcdaf48789.png"
   },
-  57803: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursed_rod.09b64e3ffae62b3cfee1.png"
+  57546: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursed_rod.09b64e3ffae62b3cfee1.png"
   },
-  57807: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_armour_2.bd71382a6ea0688f18a2.png"
+  57555: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_armour_2.bd71382a6ea0688f18a2.png"
   },
-  57814: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_boots.95de4c8477eb0797b99c.png"
+  57558: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_boots.95de4c8477eb0797b99c.png"
   },
-  57817: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_chestplate.4ce00be4be7a3b96b252.png"
+  57567: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_chestplate.4ce00be4be7a3b96b252.png"
   },
-  57825: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_gauntlets.66879e2fe982f564a50a.png"
+  57575: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_gauntlets.66879e2fe982f564a50a.png"
   },
-  57829: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_helmet.bd0135d814c1629f3bed.png"
+  57578: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_helmet.bd0135d814c1629f3bed.png"
   },
-  57835: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cursemetal_leggings.019b95c35db17e3a59ed.png"
+  57581: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cursemetal_leggings.019b95c35db17e3a59ed.png"
   },
-  57839: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_balloon.67547c00f2bc2d3be22d.png"
+  57589: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_balloon.67547c00f2bc2d3be22d.png"
   },
-  57848: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_bed.b586ba5a6fc324316d1a.png"
+  57591: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_bed.b586ba5a6fc324316d1a.png"
   },
-  57857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_directional_arrow.52f0a2044a86671d96c8.png"
+  57593: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_directional_arrow.52f0a2044a86671d96c8.png"
   },
-  57864: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_heavy_paintball_gun.f342bafff52a58c943e2.png"
+  57600: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_heavy_paintball_gun.f342bafff52a58c943e2.png"
   },
-  57873: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_kart.931532faa4eca95b8465.png"
+  57606: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_kart.931532faa4eca95b8465.png"
   },
-  57878: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paint_bow.7a57fc9dc4334e3e0d77.png"
+  57611: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paint_bow.7a57fc9dc4334e3e0d77.png"
   },
-  57880: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paint_bow_charging_2.ea6a34de5da2fef7aa22.png"
+  57615: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paint_bow_charging_2.ea6a34de5da2fef7aa22.png"
   },
-  57888: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paint_bow_charging_3.a984355e4a198d991861.png"
+  57619: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paint_bow_charging_3.a984355e4a198d991861.png"
   },
-  57895: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paint_bow_charging_4.4cbf068ad19879fa8d74.png"
+  57625: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paint_bow_charging_4.4cbf068ad19879fa8d74.png"
   },
-  57903: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paintball.4b1dc564dc08b7af6a16.png"
+  57632: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paintball.4b1dc564dc08b7af6a16.png"
   },
-  57906: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_paintball_gun.79cbfc23705e9cd82c10.png"
+  57636: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_paintball_gun.79cbfc23705e9cd82c10.png"
   },
-  57910: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_popup_tower.7a3624e39235ce4dfb38.png"
+  57644: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_popup_tower.7a3624e39235ce4dfb38.png"
   },
-  57915: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/cyan_strongbed.3d08fe8f235867b12db1.png"
+  57648: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/cyan_strongbed.3d08fe8f235867b12db1.png"
   },
-  57918: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dandelion.1f8c4b42cb75491d1dbf.png"
+  57651: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dandelion.1f8c4b42cb75491d1dbf.png"
   },
-  57922: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dangling_rope.2b27641448e521483717.png"
+  57657: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dangling_rope.2b27641448e521483717.png"
   },
-  57926: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dangling_vine.f08e2a28f962e60cfae9.png"
+  57666: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dangling_vine.f08e2a28f962e60cfae9.png"
   },
-  57933: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/darter.2bfce12c688cc9948900.png"
+  57670: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/darter.2bfce12c688cc9948900.png"
   },
-  57936: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/darter_shadow.765db8d48ff09a87c241.png"
+  57673: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/darter_shadow.765db8d48ff09a87c241.png"
   },
-  57943: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/date_pudding.b9f579a1edeed6b3ed56.png"
+  57682: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/date_pudding.b9f579a1edeed6b3ed56.png"
   },
-  57949: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/date_pudding_option2.8343c6e61d56790a2bdf.png"
+  57685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/date_pudding_option2.8343c6e61d56790a2bdf.png"
   },
-  57954: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dates.da25e849d596ef458a0f.png"
+  57687: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dates.da25e849d596ef458a0f.png"
   },
-  57961: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dates_option2.de8e35602c4b4866cb87.png"
+  57693: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dates_option2.de8e35602c4b4866cb87.png"
   },
-  57969: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dead_bush.1ba169f3ecbdd9546b12.png"
+  57702: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dead_bush.1ba169f3ecbdd9546b12.png"
   },
-  57973: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deep_sea_rod.4c1f837b0dabb783f400.png"
+  57705: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deep_sea_rod.4c1f837b0dabb783f400.png"
   },
-  57981: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deepbite_drill_tip.0615cb967b9e836a04f7.png"
+  57713: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deepbite_drill_tip.0615cb967b9e836a04f7.png"
   },
-  57987: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deepwater_lanternfish.948e4a7634b17d8f5fd9.png"
+  57718: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deepwater_lanternfish.948e4a7634b17d8f5fd9.png"
   },
-  57996: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deer_painting.255a0b317f4ec6453c88.png"
+  57722: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deer_painting.255a0b317f4ec6453c88.png"
   },
-  58003: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deer_spawn_orb.664093a15d6de0843e38.png"
+  57726: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deer_spawn_orb.664093a15d6de0843e38.png"
   },
-  58009: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deer_spawner_block_icon.0bb788c2e3863ee54eb3.png"
+  57732: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deer_spawner_block_icon.0bb788c2e3863ee54eb3.png"
   },
-  58011: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/defense_arrow.8a3081467fd2af5d7660.png"
+  57734: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/defense_arrow.8a3081467fd2af5d7660.png"
   },
-  58014: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/defense_potion.5dc66ffce163c3b4ab2e.png"
+  57738: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/defense_potion.5dc66ffce163c3b4ab2e.png"
   },
-  58018: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_coal.03f5c182c25bc72452a6.png"
+  57742: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_coal.03f5c182c25bc72452a6.png"
   },
-  58027: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_copper.cfebabbdcf63c7f29a66.png"
+  57751: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_copper.cfebabbdcf63c7f29a66.png"
   },
-  58031: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_gold.7115a03cc67ab9228a9a.png"
+  57753: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_gold.7115a03cc67ab9228a9a.png"
   },
-  58037: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_iron.322761bff40028718f1e.png"
+  57755: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_iron.322761bff40028718f1e.png"
   },
-  58044: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_stone.63aa928c795bcb281671.png"
+  57764: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_stone.63aa928c795bcb281671.png"
   },
-  58052: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_uranium.f9f086975d0fd309ba4f.png"
+  57773: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_uranium.f9f086975d0fd309ba4f.png"
   },
-  58054: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/deposit_seed_voltite.b934d6e66f4d3c25fae1.png"
+  57782: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/deposit_seed_voltite.b934d6e66f4d3c25fae1.png"
   },
-  58057: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond.e73337b4e54cf84018b6.png"
+  57787: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond.e73337b4e54cf84018b6.png"
   },
-  58065: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_armour_2.20d63d007ec61bd30d6f.png"
+  57792: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_armour_2.20d63d007ec61bd30d6f.png"
   },
-  58071: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_axe.787e32dea15c7649dcaf.png"
+  57799: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_axe.787e32dea15c7649dcaf.png"
   },
-  58075: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_blade.29c6596c25352097390d.png"
+  57805: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_blade.29c6596c25352097390d.png"
   },
-  58077: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_boomerang.5d6ff3034ad1ee000ace.png"
+  57812: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_boomerang.5d6ff3034ad1ee000ace.png"
   },
-  58085: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_boots.26bb55e1c9cd7de5bcfd.png"
+  57817: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_boots.26bb55e1c9cd7de5bcfd.png"
   },
-  58092: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_bow.7f815aa7f7c907501d3a.png"
+  57825: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_bow.7f815aa7f7c907501d3a.png"
   },
-  58095: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_bow_charging_2.6a3c92f3a7a597e80ae2.png"
+  57834: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_bow_charging_2.6a3c92f3a7a597e80ae2.png"
   },
-  58099: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_bow_charging_3.dac6a3531dca169d5fd0.png"
+  57837: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_bow_charging_3.dac6a3531dca169d5fd0.png"
   },
-  58101: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_bow_charging_4.fa85bfb48d2236ef98fd.png"
+  57845: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_bow_charging_4.fa85bfb48d2236ef98fd.png"
   },
-  58104: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_chestplate.25af4a27446f360ce602.png"
+  57851: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_chestplate.25af4a27446f360ce602.png"
   },
-  58110: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_club.d0db1247eb184f29caec.png"
+  57859: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_club.d0db1247eb184f29caec.png"
   },
-  58112: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_crossbow.87ecfd746ebf2050ad39.png"
+  57861: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_crossbow.87ecfd746ebf2050ad39.png"
   },
-  58118: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_crossbow_charged.6035ac683676799af18f.png"
+  57870: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_crossbow_charged.6035ac683676799af18f.png"
   },
-  58124: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_crossbow_charging_2.059bebea65c4fa3add63.png"
+  57874: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_crossbow_charging_2.059bebea65c4fa3add63.png"
   },
-  58128: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_crossbow_charging_3.55ac0933b2832f6f20af.png"
+  57878: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_crossbow_charging_3.55ac0933b2832f6f20af.png"
   },
-  58134: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_crossbow_charging_4.854f39e4a96039483870.png"
+  57885: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_crossbow_charging_4.854f39e4a96039483870.png"
   },
-  58137: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_dagger.75659ab2c27642ecf4cb.png"
+  57890: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_dagger.75659ab2c27642ecf4cb.png"
   },
-  58142: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_enchanting_table.0e20709ec4860a19afaa.png"
+  57893: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_enchanting_table.0e20709ec4860a19afaa.png"
   },
-  58150: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_fragment.e5586e9e2e38ca70d904.png"
+  57900: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_fragment.e5586e9e2e38ca70d904.png"
   },
-  58152: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_gauntlets.9f18d4534942d835ed59.png"
+  57906: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_gauntlets.9f18d4534942d835ed59.png"
   },
-  58161: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_goofy_golem_spawn_orb.5c9fd77750871ddd7b7e.png"
+  57908: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_goofy_golem_spawn_orb.5c9fd77750871ddd7b7e.png"
   },
-  58163: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_goofy_golem_spawner_block_icon.5234a0ee41ed437b814a.png"
+  57913: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_goofy_golem_spawner_block_icon.5234a0ee41ed437b814a.png"
   },
-  58171: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_guard.ccd32e76e592f8e6bcf0.png"
+  57918: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_guard.ccd32e76e592f8e6bcf0.png"
   },
-  58174: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_guardian_spawn_orb.8aefb9da3b7a173f271b.png"
+  57921: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_guardian_spawn_orb.8aefb9da3b7a173f271b.png"
   },
-  58182: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_guardian_spawner_block_icon.2292564eda1acc3a4ff2.png"
+  57926: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_guardian_spawner_block_icon.2292564eda1acc3a4ff2.png"
   },
-  58189: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_handle.4ac655851050031f6705.png"
+  57929: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_handle.4ac655851050031f6705.png"
   },
-  58191: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_helmet.a53e283761a93a12897c.png"
+  57936: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_helmet.a53e283761a93a12897c.png"
   },
-  58195: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_hoe.4d7eabb6652e934c8793.png"
+  57945: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_hoe.4d7eabb6652e934c8793.png"
   },
-  58198: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_key.fdfdc2cd71e1addbb18b.png"
+  57953: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_key.fdfdc2cd71e1addbb18b.png"
   },
-  58200: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_leggings.464b586972e7362e9ca5.png"
+  57956: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_leggings.464b586972e7362e9ca5.png"
   },
-  58207: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_mace.740395f1cb4e4627897c.png"
+  57962: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_mace.740395f1cb4e4627897c.png"
   },
-  58210: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_pickaxe.75ffc1f84c05b9290798.png"
+  57970: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_pickaxe.75ffc1f84c05b9290798.png"
   },
-  58214: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_shovel.f8c3d5b299accea9dcc5.png"
+  57977: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_shovel.f8c3d5b299accea9dcc5.png"
   },
-  58219: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_spear.aa713ca908a28e846c36.png"
+  57986: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_spear.aa713ca908a28e846c36.png"
   },
-  58224: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_sword.45d7d3bf6d095e4e9695.png"
+  57988: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_sword.45d7d3bf6d095e4e9695.png"
   },
-  58229: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_trophy.8fe902fb1c9a3a9dc773.png"
+  57993: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_trophy.8fe902fb1c9a3a9dc773.png"
   },
-  58232: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/diamond_whip.7a3f642ee7a75ff8ca10.png"
+  57999: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/diamond_whip.7a3f642ee7a75ff8ca10.png"
   },
-  58237: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/doom_crest.983579ab5f1169a500d1.png"
+  58007: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/doom_crest.983579ab5f1169a500d1.png"
   },
-  58239: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/doom_rivet.5c1508b72d46de522879.png"
+  58013: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/doom_rivet.5c1508b72d46de522879.png"
   },
-  58246: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/double_jump_arrow.76b44b06049bd14e2aac.png"
+  58019: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/double_jump_arrow.76b44b06049bd14e2aac.png"
   },
-  58248: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/double_jump_potion.e736d8c38f75c4d34117.png"
+  58028: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/double_jump_potion.e736d8c38f75c4d34117.png"
   },
-  58253: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_huntress_spawn_orb.84bd50948399502d7b94.png"
+  58035: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_huntress_spawn_orb.84bd50948399502d7b94.png"
   },
-  58256: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_huntress_spawner_block_icon.70577217f220e088d46e.png"
+  58038: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_huntress_spawner_block_icon.70577217f220e088d46e.png"
   },
-  58260: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_knight_spawn_orb.7f4048b89bc326d20411.png"
+  58046: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_knight_spawn_orb.7f4048b89bc326d20411.png"
   },
-  58269: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_knight_spawner_block_icon.3d10203eb008e7041e79.png"
+  58053: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_knight_spawner_block_icon.3d10203eb008e7041e79.png"
   },
-  58271: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_reaver_spawn_orb.90a72f3055b9aa8fb9b2.png"
+  58055: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_reaver_spawn_orb.90a72f3055b9aa8fb9b2.png"
   },
-  58273: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_reaver_spawner_block_icon.2eb80b9bc7f256056e34.png"
+  58060: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_reaver_spawner_block_icon.2eb80b9bc7f256056e34.png"
   },
-  58279: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_rod.7620dcdf08941482031d.png"
+  58066: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_rod.7620dcdf08941482031d.png"
   },
-  58285: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_skeleton_spawn_orb.cd116730f75c2f754087.png"
+  58070: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_skeleton_spawn_orb.cd116730f75c2f754087.png"
   },
-  58287: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_skeleton_spawner_block_icon.6e4fdfd1890402d1ef74.png"
+  58079: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_skeleton_spawner_block_icon.6e4fdfd1890402d1ef74.png"
   },
-  58295: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_warper_spawn_orb.fea637bb48a501d2e670.png"
+  58082: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_warper_spawn_orb.fea637bb48a501d2e670.png"
   },
-  58297: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_warper_spawner_block_icon.59d743b1aec7670d88e0.png"
+  58089: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_warper_spawner_block_icon.59d743b1aec7670d88e0.png"
   },
-  58300: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_zombie_spawn_orb.d780a1b546098bf28b32.png"
+  58093: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_zombie_spawn_orb.d780a1b546098bf28b32.png"
   },
-  58306: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/draugr_zombie_spawner_block_icon.625ff671f050fd5c218a.png"
+  58100: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/draugr_zombie_spawner_block_icon.625ff671f050fd5c218a.png"
   },
-  58311: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/driftice_capelin.c65ca5d40b6a9f5e8484.png"
+  58108: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/driftice_capelin.c65ca5d40b6a9f5e8484.png"
   },
-  58314: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/driftwood_catfish.f2534b81e743c8ac3a7c.png"
+  58115: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/driftwood_catfish.f2534b81e743c8ac3a7c.png"
   },
-  58323: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/dusk_moss.6be595a1ea0a9a721fe4.png"
+  58121: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/dusk_moss.6be595a1ea0a9a721fe4.png"
   },
-  58330: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/eagle_ray.69c6cfd4a6e1184483cb.png"
+  58125: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/eagle_ray.69c6cfd4a6e1184483cb.png"
   },
-  58332: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/egg.6adcb39c775a1671b15e.png"
+  58131: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/egg.6adcb39c775a1671b15e.png"
   },
-  58337: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/eldertide_leviathan.cc0288d48361b25239a3.png"
+  58134: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/eldertide_leviathan.cc0288d48361b25239a3.png"
   },
-  58344: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/electric_eel.0d3a88d8a9d23744b100.png"
+  58140: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/electric_eel.0d3a88d8a9d23744b100.png"
   },
-  58349: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ellie_fish.a21528de50b484e057c0.png"
+  58146: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ellie_fish.a21528de50b484e057c0.png"
   },
-  58354: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ember_chub.3b4bf3d1ba16a82599ab.png"
+  58148: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ember_chub.3b4bf3d1ba16a82599ab.png"
   },
-  58358: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/embermark_wrasse.6c94b717540c538a7077.png"
+  58154: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/embermark_wrasse.6c94b717540c538a7077.png"
   },
-  58365: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_armor_slot_boots.94765e97fa7403ba9317.png"
+  58159: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_armor_slot_boots.94765e97fa7403ba9317.png"
   },
-  58371: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_armor_slot_chestplate.f0d796410317d676b6d4.png"
+  58167: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_armor_slot_chestplate.f0d796410317d676b6d4.png"
   },
-  58374: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_armor_slot_gauntlets.3671194be050df2d7a56.png"
+  58169: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_armor_slot_gauntlets.3671194be050df2d7a56.png"
   },
-  58382: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_armor_slot_helmet.a8b63df4e5bfd221ea03.png"
+  58176: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_armor_slot_helmet.a8b63df4e5bfd221ea03.png"
   },
-  58391: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_armor_slot_leggings.39c07edcb32577b80553.png"
+  58181: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_armor_slot_leggings.39c07edcb32577b80553.png"
   },
-  58395: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_bottle.60d13380b891a8da150a.png"
+  58185: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_bottle.60d13380b891a8da150a.png"
   },
-  58402: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_fuel_cell.cbf3b4c875571e9d288b.png"
+  58194: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_fuel_cell.cbf3b4c875571e9d288b.png"
   },
-  58411: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/empty_spawner_block_icon.8402ec2f09aebfeca8d8.png"
+  58201: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/empty_spawner_block_icon.8402ec2f09aebfeca8d8.png"
   },
-  58415: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/eviota_vader.7a2141029be901fec9e4.png"
+  58209: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/eviota_vader.7a2141029be901fec9e4.png"
   },
-  58420: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_black.912e6d81a87868f245f9.png"
+  58217: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_black.912e6d81a87868f245f9.png"
   },
-  58423: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_blue.2c7190a02ad28ed4b19e.png"
+  58222: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_blue.2c7190a02ad28ed4b19e.png"
   },
-  58426: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_brown.422415f544e32592911f.png"
+  58229: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_brown.422415f544e32592911f.png"
   },
-  58429: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_cyan.be11fb27505ce090f8c6.png"
+  58237: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_cyan.be11fb27505ce090f8c6.png"
   },
-  58433: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_gray.ac1da684580383039aa1.png"
+  58246: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_gray.ac1da684580383039aa1.png"
   },
-  58436: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_green.eec8958fba764425abbd.png"
+  58250: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_green.eec8958fba764425abbd.png"
   },
-  58442: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_light_blue.fffa1b2ee122a6900eab.png"
+  58257: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_light_blue.fffa1b2ee122a6900eab.png"
   },
-  58447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_light_gray.612d7eafd696996a5d24.png"
+  58264: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_light_gray.612d7eafd696996a5d24.png"
   },
-  58449: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_lime.bd072f7c7575625e9dd9.png"
+  58273: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_lime.bd072f7c7575625e9dd9.png"
   },
-  58456: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_magenta.4390d94c5865e3533e9a.png"
+  58277: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_magenta.4390d94c5865e3533e9a.png"
   },
-  58465: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_orange.a4dd41395dd5126d7fad.png"
+  58285: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_orange.a4dd41395dd5126d7fad.png"
   },
-  58472: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_pink.89db3ee953ab4dccae12.png"
+  58294: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_pink.89db3ee953ab4dccae12.png"
   },
-  58478: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_purple.c1bd423c0104e43333e0.png"
+  58296: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_purple.c1bd423c0104e43333e0.png"
   },
-  58483: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_black.5b3a6ba7ef407c3504b1.png"
+  58302: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_black.5b3a6ba7ef407c3504b1.png"
   },
-  58492: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_blue.502b8a6b57f5dc820876.png"
+  58304: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_blue.502b8a6b57f5dc820876.png"
   },
-  58495: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_brown.9a69a97c6e30af812b64.png"
+  58306: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_brown.9a69a97c6e30af812b64.png"
   },
-  58504: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_cyan.b63b0555f6a3257eafbe.png"
+  58313: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_cyan.b63b0555f6a3257eafbe.png"
   },
-  58507: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_gray.3189a1faae6d3d45de7b.png"
+  58319: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_gray.3189a1faae6d3d45de7b.png"
   },
-  58509: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_green.5a22282969112e0cf7f7.png"
+  58324: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_green.5a22282969112e0cf7f7.png"
   },
-  58515: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_light_blue.45971c96e953bae20abf.png"
+  58326: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_light_blue.45971c96e953bae20abf.png"
   },
-  58523: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_light_gray.5b99a33520068f843ab8.png"
+  58331: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_light_gray.5b99a33520068f843ab8.png"
   },
-  58529: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_lime.f6021acf4f6313f2ab7b.png"
+  58336: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_lime.f6021acf4f6313f2ab7b.png"
   },
-  58532: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_magenta.782a0728eeb2b27dfe3e.png"
+  58344: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_magenta.782a0728eeb2b27dfe3e.png"
   },
-  58539: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_orange.8238befa261e4fcd0abc.png"
+  58346: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_orange.8238befa261e4fcd0abc.png"
   },
-  58541: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_pink.3f2efab23915e8305cc9.png"
+  58351: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_pink.3f2efab23915e8305cc9.png"
   },
-  58545: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_purple.84a77c94924762ba122b.png"
+  58358: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_purple.84a77c94924762ba122b.png"
   },
-  58548: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_red.26451cf829cd16d502b2.png"
+  58360: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_red.26451cf829cd16d502b2.png"
   },
-  58551: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_white.9a655810b2e7047a28f9.png"
+  58362: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_white.9a655810b2e7047a28f9.png"
   },
-  58560: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_quick_yellow.5a3e8a7d3ca9daa74e8b.png"
+  58369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_quick_yellow.5a3e8a7d3ca9daa74e8b.png"
   },
-  58565: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_red.ab8438329998a1d97ece.png"
+  58372: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_red.ab8438329998a1d97ece.png"
   },
-  58574: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_black.b9f34f54fc0982e49b41.png"
+  58375: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_black.b9f34f54fc0982e49b41.png"
   },
-  58583: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_blue.8fd7b15e9213a9ca58c8.png"
+  58379: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_blue.8fd7b15e9213a9ca58c8.png"
   },
-  58587: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_brown.c2ec168e1ad64edd34ba.png"
+  58383: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_brown.c2ec168e1ad64edd34ba.png"
   },
-  58592: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_cyan.f88343cccf7d83651ce0.png"
+  58390: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_cyan.f88343cccf7d83651ce0.png"
   },
-  58594: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_gray.fab835334915c84a0395.png"
+  58392: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_gray.fab835334915c84a0395.png"
   },
-  58600: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_green.7ad28012e230dea98c83.png"
+  58397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_green.7ad28012e230dea98c83.png"
   },
-  58604: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_light_blue.d7aa74654dab5eb3857c.png"
+  58401: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_light_blue.d7aa74654dab5eb3857c.png"
   },
-  58606: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_light_gray.707461339a62bed0389f.png"
+  58409: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_light_gray.707461339a62bed0389f.png"
   },
-  58612: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_lime.b2cf561bcb430df71482.png"
+  58413: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_lime.b2cf561bcb430df71482.png"
   },
-  58620: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_magenta.e6e734544f0ca35dccaf.png"
+  58420: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_magenta.e6e734544f0ca35dccaf.png"
   },
-  58627: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_orange.1848c2f77c99d6fdac6a.png"
+  58424: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_orange.1848c2f77c99d6fdac6a.png"
   },
-  58634: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_pink.cc48686d030bf453d54d.png"
+  58429: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_pink.cc48686d030bf453d54d.png"
   },
-  58640: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_purple.0a6ce226d31d5b67c715.png"
+  58434: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_purple.0a6ce226d31d5b67c715.png"
   },
-  58645: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_red.6e081aacd19ee2d644dd.png"
+  58437: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_red.6e081aacd19ee2d644dd.png"
   },
-  58651: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_white.ae0018b5ac04ed197b54.png"
+  58445: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_white.ae0018b5ac04ed197b54.png"
   },
-  58658: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_seeking_yellow.33c2f648cae04701b1e5.png"
+  58447: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_seeking_yellow.33c2f648cae04701b1e5.png"
   },
-  58660: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_black.5c3f057f5cf1469d443f.png"
+  58454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_black.5c3f057f5cf1469d443f.png"
   },
-  58669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_blue.3d0fa6917ae1faf304bc.png"
+  58460: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_blue.3d0fa6917ae1faf304bc.png"
   },
-  58678: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_brown.d1be411d23f22a1f7cac.png"
+  58462: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_brown.d1be411d23f22a1f7cac.png"
   },
-  58680: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_cyan.09fb43e95aa01db56584.png"
+  58468: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_cyan.09fb43e95aa01db56584.png"
   },
-  58689: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_gray.933dfda778b8cf9b728a.png"
+  58475: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_gray.933dfda778b8cf9b728a.png"
   },
-  58691: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_green.3adb8f27f4ae0efa9947.png"
+  58478: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_green.3adb8f27f4ae0efa9947.png"
   },
-  58693: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_light_blue.3d7a690bccda93f9445c.png"
+  58487: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_light_blue.3d7a690bccda93f9445c.png"
   },
-  58696: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_light_gray.f25ad3dea4fe61d8937d.png"
+  58492: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_light_gray.f25ad3dea4fe61d8937d.png"
   },
-  58702: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_lime.e738d7a6ece8518c27f2.png"
+  58495: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_lime.e738d7a6ece8518c27f2.png"
   },
-  58706: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_magenta.1c03fbca534cf765f9be.png"
+  58499: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_magenta.1c03fbca534cf765f9be.png"
   },
-  58709: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_orange.e50544d9c91a16e1116e.png"
+  58503: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_orange.e50544d9c91a16e1116e.png"
   },
-  58713: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_pink.52581a74eb2982093249.png"
+  58508: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_pink.52581a74eb2982093249.png"
   },
-  58715: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_purple.1af02f23492c3b2c1faa.png"
+  58514: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_purple.1af02f23492c3b2c1faa.png"
   },
-  58723: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_red.faf5ad5019293440e4e0.png"
+  58521: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_red.faf5ad5019293440e4e0.png"
   },
-  58727: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_white.9223d6bfb0d0e78d4f93.png"
+  58524: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_white.9223d6bfb0d0e78d4f93.png"
   },
-  58729: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_sticky_yellow.54bb2bcd26020cad184a.png"
+  58526: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_sticky_yellow.54bb2bcd26020cad184a.png"
   },
-  58738: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_white.ab5c5a4a4d5f9974349f.png"
+  58533: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_white.ab5c5a4a4d5f9974349f.png"
   },
-  58747: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/explosive_paint_yellow.428d995580bd3a6c4bc5.png"
+  58539: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/explosive_paint_yellow.428d995580bd3a6c4bc5.png"
   },
-  58750: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/extractor_pipe.05c89d2d08d260b3e2e8.png"
+  58547: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/extractor_pipe.05c89d2d08d260b3e2e8.png"
   },
-  58759: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fallen_pine_cone.666ae278dfece2f5f54f.png"
+  58551: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fallen_pine_cone.666ae278dfece2f5f54f.png"
   },
-  58763: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fatBrownMushroom.281d22d7e91d0947958a.png"
+  58554: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fatBrownMushroom.281d22d7e91d0947958a.png"
   },
-  58767: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fatRedMushroom.39154e594818b97d8a0f.png"
+  58558: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fatRedMushroom.39154e594818b97d8a0f.png"
   },
-  58776: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fertiliser.a1ddb423b9e11103b406.png"
+  58561: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fertiliser.a1ddb423b9e11103b406.png"
   },
-  58784: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/filter_pipe.b6acf36ba7b3448cbb06.png"
+  58567: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/filter_pipe.b6acf36ba7b3448cbb06.png"
   },
-  58787: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fireball.3b6035050c958c23869d.png"
+  58576: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fireball.3b6035050c958c23869d.png"
   },
-  58792: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker.253d8004ee134d6bf66d.png"
+  58579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker.253d8004ee134d6bf66d.png"
   },
-  58799: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_black.655d4cc535eb021e24c9.png"
+  58582: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_black.655d4cc535eb021e24c9.png"
   },
-  58806: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_blue.1e571e58e90f9c385469.png"
+  58584: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_blue.1e571e58e90f9c385469.png"
   },
-  58809: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_brown.77f7541a6e1965600d1e.png"
+  58589: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_brown.77f7541a6e1965600d1e.png"
   },
-  58818: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_cyan.46acf67e8ad53eb5c536.png"
+  58598: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_cyan.46acf67e8ad53eb5c536.png"
   },
-  58827: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_gray.29f2aec49ac1f59630bd.png"
+  58605: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_gray.29f2aec49ac1f59630bd.png"
   },
-  58832: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_green.bb8eccc1eb97f9cd9766.png"
+  58610: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_green.bb8eccc1eb97f9cd9766.png"
   },
-  58840: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_light_blue.48067cb510d9c26f682c.png"
+  58613: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_light_blue.48067cb510d9c26f682c.png"
   },
-  58846: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_light_gray.44dd193328d7e361ea79.png"
+  58616: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_light_gray.44dd193328d7e361ea79.png"
   },
-  58848: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_lime.6d8f3ab0e6989eb075f1.png"
+  58618: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_lime.6d8f3ab0e6989eb075f1.png"
   },
-  58851: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_magenta.d6c035afd0cbd51a8f07.png"
+  58626: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_magenta.d6c035afd0cbd51a8f07.png"
   },
-  58856: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_orange.fd2cfb9d237faa8231b3.png"
+  58634: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_orange.fd2cfb9d237faa8231b3.png"
   },
-  58858: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble.cb4ed164636feee142e5.png"
+  58643: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble.cb4ed164636feee142e5.png"
   },
-  58862: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_black.e77f2d92788459369bf2.png"
+  58647: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_black.e77f2d92788459369bf2.png"
   },
-  58869: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_blue.1d65cc9607163bdb91f8.png"
+  58649: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_blue.1d65cc9607163bdb91f8.png"
   },
-  58876: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_brown.6e3f466ef691ebd1a990.png"
+  58655: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_brown.6e3f466ef691ebd1a990.png"
   },
-  58885: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_cyan.d9462e46678dba2426d3.png"
+  58657: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_cyan.d9462e46678dba2426d3.png"
   },
-  58888: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_gray.31c595d7a0ae03fceb32.png"
+  58659: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_gray.31c595d7a0ae03fceb32.png"
   },
-  58894: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_green.fae7b82bb446d2404f4d.png"
+  58666: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_green.fae7b82bb446d2404f4d.png"
   },
-  58900: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_light_blue.578999176b5a0060d8a1.png"
+  58669: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_light_blue.578999176b5a0060d8a1.png"
   },
-  58907: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_light_gray.89cdc89209bd68b834c3.png"
+  58674: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_light_gray.89cdc89209bd68b834c3.png"
   },
-  58911: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_lime.864c03e81b8a7e9cee94.png"
+  58677: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_lime.864c03e81b8a7e9cee94.png"
   },
-  58914: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_magenta.faad6d1407444490cee9.png"
+  58685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_magenta.faad6d1407444490cee9.png"
   },
-  58921: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_orange.b25a7b20e1e67ceaef61.png"
+  58694: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_orange.b25a7b20e1e67ceaef61.png"
   },
-  58926: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_pink.53841fdad87448478593.png"
+  58699: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_pink.53841fdad87448478593.png"
   },
-  58931: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_purple.92a08b0d426084778d2c.png"
+  58704: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_purple.92a08b0d426084778d2c.png"
   },
-  58935: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_rainbow.8357037105df3461eff7.png"
+  58709: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_rainbow.8357037105df3461eff7.png"
   },
-  58943: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_red.dc4ae7f9b6fd370d63dc.png"
+  58712: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_red.dc4ae7f9b6fd370d63dc.png"
   },
-  58948: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_white.4753f6e312fe91ce7e72.png"
+  58714: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_white.4753f6e312fe91ce7e72.png"
   },
-  58953: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pebble_yellow.285cbcbe1dfe1d3fd1fa.png"
+  58723: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pebble_yellow.285cbcbe1dfe1d3fd1fa.png"
   },
-  58957: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_pink.b574429357d8eddfff8f.png"
+  58732: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_pink.b574429357d8eddfff8f.png"
   },
-  58962: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_purple.947b665a4729ca83cfd8.png"
+  58740: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_purple.947b665a4729ca83cfd8.png"
   },
-  58965: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_rainbow.f868cc7e9ccba040e2f1.png"
+  58742: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_rainbow.f868cc7e9ccba040e2f1.png"
   },
-  58972: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_red.167966a4686d351ddd28.png"
+  58749: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_red.167966a4686d351ddd28.png"
   },
-  58978: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_white.ba4ebac9adfb7f520abf.png"
+  58758: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_white.ba4ebac9adfb7f520abf.png"
   },
-  58982: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/firecracker_yellow.b2343e68d19e70657b35.png"
+  58764: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/firecracker_yellow.b2343e68d19e70657b35.png"
   },
-  58986: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fish_fillet.94d5e950ca1813be98a7.png"
+  58771: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fish_fillet.94d5e950ca1813be98a7.png"
   },
-  58989: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fish_n_chips.0d7c719a38e23e4cb491.png"
+  58777: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fish_n_chips.0d7c719a38e23e4cb491.png"
   },
-  58998: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/flashlight.dc7c6ba1fe3c8c4436b7.png"
+  58779: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/flashlight.dc7c6ba1fe3c8c4436b7.png"
   },
-  59001: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/floor_creator.ad4dc4564247bf2e00f5.png"
+  58788: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/floor_creator.ad4dc4564247bf2e00f5.png"
   },
-  59005: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fluid_pipe.cf581709cd662b607ea4.png"
+  58792: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fluid_pipe.cf581709cd662b607ea4.png"
   },
-  59007: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/flywheel.259b6638b6441015ad19.png"
+  58797: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/flywheel.259b6638b6441015ad19.png"
   },
-  59015: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/focus_lens.bf9864160e9c3b473866.png"
+  58804: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/focus_lens.bf9864160e9c3b473866.png"
   },
-  59020: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/football.69ee5a6daf878df19b3c.png"
+  58813: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/football.69ee5a6daf878df19b3c.png"
   },
-  59023: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frag_grenade.3de84cc59403e12fb33f.png"
+  58822: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frag_grenade.3de84cc59403e12fb33f.png"
   },
-  59026: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fried_rice.5a9c0d5523e6d61b2c21.png"
+  58830: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fried_rice.5a9c0d5523e6d61b2c21.png"
   },
-  59032: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_golem_spawn_orb.dff6698920069ecd09cd.png"
+  58833: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_golem_spawn_orb.dff6698920069ecd09cd.png"
   },
-  59035: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_golem_spawner_block_icon.47b693bd9d24de64d564.png"
+  58841: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_golem_spawner_block_icon.47b693bd9d24de64d564.png"
   },
-  59040: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_herring.38a0d02c595eed606420.png"
+  58849: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_herring.38a0d02c595eed606420.png"
   },
-  59046: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_rod.7e34e86252996a38a134.png"
+  58858: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_rod.7e34e86252996a38a134.png"
   },
-  59055: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_shard.c810968659fe974e6407.png"
+  58863: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_shard.c810968659fe974e6407.png"
   },
-  59062: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_skeleton_spawn_orb.bbd48929e3e2f54f16ec.png"
+  58868: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_skeleton_spawn_orb.bbd48929e3e2f54f16ec.png"
   },
-  59065: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_skeleton_spawner_block_icon.575324e72014ad43bc62.png"
+  58877: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_skeleton_spawner_block_icon.575324e72014ad43bc62.png"
   },
-  59067: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_wolf_eel.6e99cfa6a9d05df0a65d.png"
+  58886: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_wolf_eel.6e99cfa6a9d05df0a65d.png"
   },
-  59075: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_wraith_spawn_orb.1f10db474a7cd4f8aa5f.png"
+  58890: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_wraith_spawn_orb.1f10db474a7cd4f8aa5f.png"
   },
-  59079: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_wraith_spawner_block_icon.4440869b480c6215a6bc.png"
+  58899: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_wraith_spawner_block_icon.4440869b480c6215a6bc.png"
   },
-  59088: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_zombie_spawn_orb.29cf50c325675dfe17c2.png"
+  58901: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_zombie_spawn_orb.29cf50c325675dfe17c2.png"
   },
-  59093: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frost_zombie_spawner_block_icon.ce5854a66caaa0480d68.png"
+  58906: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frost_zombie_spawner_block_icon.ce5854a66caaa0480d68.png"
   },
-  59095: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frostpaint_notie.91f009f07284239c50fb.png"
+  58909: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frostpaint_notie.91f009f07284239c50fb.png"
   },
-  59097: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/frozen_grenadier.a5bd65db6949cc0cc27c.png"
+  58918: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/frozen_grenadier.a5bd65db6949cc0cc27c.png"
   },
-  59104: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fur.6304bfb008e0d8cf9821.png"
+  58924: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fur.6304bfb008e0d8cf9821.png"
   },
-  59107: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fur_armour_2.813a7f0f15ac853a1f58.png"
+  58933: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fur_armour_2.813a7f0f15ac853a1f58.png"
   },
-  59115: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/fur_chestplate.f69c01e54d239978101e.png"
+  58941: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/fur_chestplate.f69c01e54d239978101e.png"
   },
-  59120: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/furnace.8ea51ed78f5e8258674d.png"
+  58948: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/furnace.8ea51ed78f5e8258674d.png"
   },
-  59126: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_armour_2.9c93ec1d0b9b608f21d7.png"
+  58951: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_armour_2.9c93ec1d0b9b608f21d7.png"
   },
-  59134: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_boots.bf0b678b4956ccc6c3d2.png"
+  58959: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_boots.bf0b678b4956ccc6c3d2.png"
   },
-  59140: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_bow.bcec4ce669c70f3f83ca.png"
+  58966: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_bow.bcec4ce669c70f3f83ca.png"
   },
-  59145: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_bow_charging_2.39f1d3e9129bdc457fcd.png"
+  58971: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_bow_charging_2.39f1d3e9129bdc457fcd.png"
   },
-  59149: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_bow_charging_3.3d1984ee99884ef98105.png"
+  58974: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_bow_charging_3.3d1984ee99884ef98105.png"
   },
-  59154: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_bow_charging_4.f31426919d27dbf5a22a.png"
+  58976: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_bow_charging_4.f31426919d27dbf5a22a.png"
   },
-  59162: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_chestplate.8c3e2fbf6cb6910d0b56.png"
+  58978: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_chestplate.8c3e2fbf6cb6910d0b56.png"
   },
-  59167: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_club.89a708340b5e3f8a72ab.png"
+  58985: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_club.89a708340b5e3f8a72ab.png"
   },
-  59176: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_crossbow.d85c14c2b0538690507a.png"
+  58987: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_crossbow.d85c14c2b0538690507a.png"
   },
-  59183: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_crossbow_charged.76874d911ab6e7c345a0.png"
+  58996: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_crossbow_charged.76874d911ab6e7c345a0.png"
   },
-  59185: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_crossbow_charging_2.58e2233206a5fb8d8e56.png"
+  59002: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_crossbow_charging_2.58e2233206a5fb8d8e56.png"
   },
-  59193: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_crossbow_charging_3.5ea34d87edf3ab8d50c2.png"
+  59004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_crossbow_charging_3.5ea34d87edf3ab8d50c2.png"
   },
-  59199: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_crossbow_charging_4.7af53b11c47cac8782d7.png"
+  59009: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_crossbow_charging_4.7af53b11c47cac8782d7.png"
   },
-  59202: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_dagger.d5f96a590f21a251d5b1.png"
+  59015: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_dagger.d5f96a590f21a251d5b1.png"
   },
-  59208: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_gauntlets.b3aec2ab7372ac420753.png"
+  59020: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_gauntlets.b3aec2ab7372ac420753.png"
   },
-  59210: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_helmet.5486c60d43950e68c502.png"
+  59025: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_helmet.5486c60d43950e68c502.png"
   },
-  59213: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_leggings.2dcc1f10ceac3e02cc26.png"
+  59028: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_leggings.2dcc1f10ceac3e02cc26.png"
   },
-  59219: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_mace.62295aef712861a1b202.png"
+  59032: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_mace.62295aef712861a1b202.png"
   },
-  59226: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_shard.5139da722a7873cc1a3b.png"
+  59039: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_shard.5139da722a7873cc1a3b.png"
   },
-  59230: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_spear.9c4f29a2b4bf888b8d73.png"
+  59041: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_spear.9c4f29a2b4bf888b8d73.png"
   },
-  59235: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_staff.e61bde587dfc4d3dce20.png"
+  59044: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_staff.e61bde587dfc4d3dce20.png"
   },
-  59238: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_sword.c2c9f8154b8fb84dc9d2.png"
+  59046: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_sword.c2c9f8154b8fb84dc9d2.png"
   },
-  59243: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/geo_whip.67df39909bf6f7928d87.png"
+  59050: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/geo_whip.67df39909bf6f7928d87.png"
   },
-  59249: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/giant_grouper.02cc528d0db1856e3fad.png"
+  59053: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/giant_grouper.02cc528d0db1856e3fad.png"
   },
-  59254: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/giant_moray.d858dca476c0a1bed745.png"
+  59060: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/giant_moray.d858dca476c0a1bed745.png"
   },
-  59260: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/giant_stingray.a342cadf9e8273e31f0d.png"
+  59065: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/giant_stingray.a342cadf9e8273e31f0d.png"
   },
-  59266: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/giant_trevally.ede37b7634002c6bd9fe.png"
+  59069: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/giant_trevally.ede37b7634002c6bd9fe.png"
   },
-  59269: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glacial_lanternfish.9d0e74d1b58fb399e56b.png"
+  59071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glacial_lanternfish.9d0e74d1b58fb399e56b.png"
   },
-  59273: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glacial_silverfish.7deec4bba0fbd31d3abf.png"
+  59078: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glacial_silverfish.7deec4bba0fbd31d3abf.png"
   },
-  59276: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glistering_melon_slice.dc26cd45fc6ada650f26.png"
+  59081: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glistering_melon_slice.dc26cd45fc6ada650f26.png"
   },
-  59281: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glistering_watermelon_slice.643444daa098b72b5748.png"
+  59085: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glistering_watermelon_slice.643444daa098b72b5748.png"
   },
-  59290: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glow_dust.595402d881245cdc9ec0.png"
+  59093: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glow_dust.595402d881245cdc9ec0.png"
   },
-  59296: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glowing_mushroom.34a44ca31b1bbf5019fb.png"
+  59098: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glowing_mushroom.34a44ca31b1bbf5019fb.png"
   },
-  59298: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/glowing_soup.de17760d90b5f95a3ace.png"
+  59107: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/glowing_soup.de17760d90b5f95a3ace.png"
   },
-  59302: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_antlers_icon.624eb7e3aef001a6d462.png"
+  59109: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_antlers_icon.624eb7e3aef001a6d462.png"
   },
-  59308: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_armour_2.e8d2389b34fec09beaba.png"
+  59114: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_armour_2.e8d2389b34fec09beaba.png"
   },
-  59313: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_blade.a33bb67bdf31facf4e87.png"
+  59118: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_blade.a33bb67bdf31facf4e87.png"
   },
-  59321: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_boomerang.641999831065cb38b395.png"
+  59120: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_boomerang.641999831065cb38b395.png"
   },
-  59327: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_bow.20b8105b6255b01fd4ea.png"
+  59128: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_bow.20b8105b6255b01fd4ea.png"
   },
-  59329: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_bow_charging_2.8e2e09dc8b404ba0df13.png"
+  59133: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_bow_charging_2.8e2e09dc8b404ba0df13.png"
   },
-  59334: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_bow_charging_3.bc47a4ecf42686970bbe.png"
+  59141: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_bow_charging_3.bc47a4ecf42686970bbe.png"
   },
-  59340: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_bow_charging_4.de4108dda3e539f209cf.png"
+  59143: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_bow_charging_4.de4108dda3e539f209cf.png"
   },
-  59346: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_carrot.c74fb316c908a2e98f20.png"
+  59150: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_carrot.c74fb316c908a2e98f20.png"
   },
-  59350: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_club.164ffb4f4ca8619be8c7.png"
+  59155: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_club.164ffb4f4ca8619be8c7.png"
   },
-  59359: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_coin.a67a5a6a4272d032c79f.png"
+  59159: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_coin.a67a5a6a4272d032c79f.png"
   },
-  59367: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crop.6335c7a8523d9c8d3e85.png"
+  59161: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crop.6335c7a8523d9c8d3e85.png"
   },
-  59373: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crossbow.e548226d711b51805ef0.png"
+  59163: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crossbow.e548226d711b51805ef0.png"
   },
-  59377: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crossbow_charged.525abf5501a120b91d9f.png"
+  59168: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crossbow_charged.525abf5501a120b91d9f.png"
   },
-  59380: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crossbow_charging_2.8ab94e532334e728619d.png"
+  59173: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crossbow_charging_2.8ab94e532334e728619d.png"
   },
-  59387: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crossbow_charging_3.2e935758cfa3ab242854.png"
+  59182: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crossbow_charging_3.2e935758cfa3ab242854.png"
   },
-  59395: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_crossbow_charging_4.8375422f73ba338c4f19.png"
+  59190: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_crossbow_charging_4.8375422f73ba338c4f19.png"
   },
-  59397: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_dagger.4c94cc29b086cc309ffe.png"
+  59196: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_dagger.4c94cc29b086cc309ffe.png"
   },
-  59406: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_enchanting_table.0354573f8ae0fbb52279.png"
+  59203: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_enchanting_table.0354573f8ae0fbb52279.png"
   },
-  59409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_fragment.7b426bc22b591fd1f12e.png"
+  59208: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_fragment.7b426bc22b591fd1f12e.png"
   },
-  59411: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_goofy_golem_spawn_orb.d72bd547abe0d8d40868.png"
+  59212: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_goofy_golem_spawn_orb.d72bd547abe0d8d40868.png"
   },
-  59420: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_goofy_golem_spawner_block_icon.de4bb4144a65b8137698.png"
+  59219: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_goofy_golem_spawner_block_icon.de4bb4144a65b8137698.png"
   },
-  59423: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_grit.ce29d8ce47507cec283b.png"
+  59223: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_grit.ce29d8ce47507cec283b.png"
   },
-  59430: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_guard.498396f8916dc66b3178.png"
+  59231: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_guard.498396f8916dc66b3178.png"
   },
-  59439: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_guardian_spawn_orb.54f262a0a09b2c58d7c0.png"
+  59240: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_guardian_spawn_orb.54f262a0a09b2c58d7c0.png"
   },
-  59442: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_guardian_spawner_block_icon.506288b5f28a8803d0c0.png"
+  59243: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_guardian_spawner_block_icon.506288b5f28a8803d0c0.png"
   },
-  59447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_handle.6cf3eba1cca1587cbc63.png"
+  59248: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_handle.6cf3eba1cca1587cbc63.png"
   },
-  59451: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_ingot.08a36fa535df2833ce80.png"
+  59252: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_ingot.08a36fa535df2833ce80.png"
   },
-  59455: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_key.95dcf3e607892d882482.png"
+  59255: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_key.95dcf3e607892d882482.png"
   },
-  59462: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_mace.adb395c00aee5c2b6905.png"
+  59263: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_mace.adb395c00aee5c2b6905.png"
   },
-  59467: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_plate.37b0cb1efaec22e11ee5.png"
+  59272: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_plate.37b0cb1efaec22e11ee5.png"
   },
-  59472: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_spear.0654b3a9072f721397bb.png"
+  59276: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_spear.0654b3a9072f721397bb.png"
   },
-  59477: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_trophy.195577ec317f7f54cddf.png"
+  59284: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_trophy.195577ec317f7f54cddf.png"
   },
-  59486: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_watermelon_stag_spawn_orb.1d8640cb76da848cb802.png"
+  59286: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_watermelon_stag_spawn_orb.1d8640cb76da848cb802.png"
   },
-  59495: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_watermelon_stag_spawner_block_icon.071e672c2c872443dc9a.png"
+  59295: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_watermelon_stag_spawner_block_icon.071e672c2c872443dc9a.png"
   },
-  59502: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gold_whip.3c1faea415a67589a2dc.png"
+  59300: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gold_whip.3c1faea415a67589a2dc.png"
   },
-  59510: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_axe.523dc2420d96cde5a63f.png"
+  59307: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_axe.523dc2420d96cde5a63f.png"
   },
-  59518: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_boots.f83a8ffde87be6fe5e02.png"
+  59312: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_boots.f83a8ffde87be6fe5e02.png"
   },
-  59527: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_chestplate.5a73ad833f735bf24e79.png"
+  59317: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_chestplate.5a73ad833f735bf24e79.png"
   },
-  59535: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_gauntlets.1e7c221612536d41530a.png"
+  59324: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_gauntlets.1e7c221612536d41530a.png"
   },
-  59539: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_helmet.d36d0c38d82acd87953f.png"
+  59332: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_helmet.d36d0c38d82acd87953f.png"
   },
-  59541: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_hoe.e7db2e1b5ea7b75e4206.png"
+  59338: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_hoe.e7db2e1b5ea7b75e4206.png"
   },
-  59544: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_leggings.087fe19537c264fb7bd5.png"
+  59346: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_leggings.087fe19537c264fb7bd5.png"
   },
-  59551: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_lucky_clover.6ac24f5f1931c20a296d.png"
+  59352: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_lucky_clover.6ac24f5f1931c20a296d.png"
   },
-  59558: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_mahseer.2e6db0a3c3f0141a6fa5.png"
+  59358: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_mahseer.2e6db0a3c3f0141a6fa5.png"
   },
-  59561: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_pickaxe.205c848b0798acf1b67b.png"
+  59363: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_pickaxe.205c848b0798acf1b67b.png"
   },
-  59566: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_shovel.f131a37dcffeeab67202.png"
+  59369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_shovel.f131a37dcffeeab67202.png"
   },
-  59574: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golden_sword.afe1c8c5f02fe3e6412c.png"
+  59376: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golden_sword.afe1c8c5f02fe3e6412c.png"
   },
-  59580: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/goldheart_engine.ca85f54803cc9ccac62f.png"
+  59379: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/goldheart_engine.ca85f54803cc9ccac62f.png"
   },
-  59582: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golem_eye.02d43fabf45732bcc90e.png"
+  59388: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golem_eye.02d43fabf45732bcc90e.png"
   },
-  59587: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/golem_pickaxe.0aab521ba8408f2bac5a.png"
+  59392: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/golem_pickaxe.0aab521ba8408f2bac5a.png"
   },
-  59590: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gorilla_spawn_orb.56ea585f179b4a63e29c.png"
+  59397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gorilla_spawn_orb.56ea585f179b4a63e29c.png"
   },
-  59595: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gorilla_spawner_block_icon.8e8e2a3b0f6e5e029295.png"
+  59399: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gorilla_spawner_block_icon.8e8e2a3b0f6e5e029295.png"
   },
-  59604: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/graphite.69e09ea1d780a3171bef.png"
+  59404: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/graphite.69e09ea1d780a3171bef.png"
   },
-  59610: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/grass_snapper.9280453320a3e537389c.png"
+  59410: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/grass_snapper.9280453320a3e537389c.png"
   },
-  59613: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_balloon.270d46c319f932af86bd.png"
+  59417: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_balloon.270d46c319f932af86bd.png"
   },
-  59615: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_bed.a55bb245518e2754fbba.png"
+  59420: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_bed.a55bb245518e2754fbba.png"
   },
-  59618: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_heavy_paintball_gun.658a69b886095e721f61.png"
+  59428: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_heavy_paintball_gun.658a69b886095e721f61.png"
   },
-  59622: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_kart.dc32689d25a3bdd051ac.png"
+  59434: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_kart.dc32689d25a3bdd051ac.png"
   },
-  59629: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paint_bow.a17e51abf6f5aee6645c.png"
+  59437: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paint_bow.a17e51abf6f5aee6645c.png"
   },
-  59634: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paint_bow_charging_2.172396e0d0f5a80e8165.png"
+  59442: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paint_bow_charging_2.172396e0d0f5a80e8165.png"
   },
-  59638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paint_bow_charging_3.fe6d17e614d06fdc8e9e.png"
+  59450: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paint_bow_charging_3.fe6d17e614d06fdc8e9e.png"
   },
-  59643: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paint_bow_charging_4.81eb88a9d4008957d52d.png"
+  59454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paint_bow_charging_4.81eb88a9d4008957d52d.png"
   },
-  59651: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paintball.3fd4eb357ac8ba00d4b1.png"
+  59460: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paintball.3fd4eb357ac8ba00d4b1.png"
   },
-  59654: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_paintball_gun.ddddf8bf498a02b3c46d.png"
+  59464: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_paintball_gun.ddddf8bf498a02b3c46d.png"
   },
-  59656: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_popup_tower.25d01f7f04d3508869e2.png"
+  59473: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_popup_tower.25d01f7f04d3508869e2.png"
   },
-  59658: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/gray_strongbed.ff56fcf9a62da2580fb4.png"
+  59477: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/gray_strongbed.ff56fcf9a62da2580fb4.png"
   },
-  59664: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_balloon.19b0c54af28b695ba18c.png"
+  59486: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_balloon.19b0c54af28b695ba18c.png"
   },
-  59673: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_bed.f4ea34e50aa5ad6d883a.png"
+  59494: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_bed.f4ea34e50aa5ad6d883a.png"
   },
-  59682: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_directional_arrow.545cbea0d10f3cb50d8d.png"
+  59503: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_directional_arrow.545cbea0d10f3cb50d8d.png"
   },
-  59686: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_heavy_paintball_gun.66983bc62117d24646cd.png"
+  59508: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_heavy_paintball_gun.66983bc62117d24646cd.png"
   },
-  59690: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_kart.d099fdf6b3ffcbf317b9.png"
+  59515: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_kart.d099fdf6b3ffcbf317b9.png"
   },
-  59697: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paint_bow.354cd0b191b5fb84bc23.png"
+  59522: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paint_bow.354cd0b191b5fb84bc23.png"
   },
-  59700: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paint_bow_charging_2.d3fcf8e7666e51e4e693.png"
+  59527: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paint_bow_charging_2.d3fcf8e7666e51e4e693.png"
   },
-  59707: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paint_bow_charging_3.884f9b4d92aec0dbde1a.png"
+  59531: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paint_bow_charging_3.884f9b4d92aec0dbde1a.png"
   },
-  59711: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paint_bow_charging_4.6c69eb4c0c36fb313fee.png"
+  59537: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paint_bow_charging_4.6c69eb4c0c36fb313fee.png"
   },
-  59713: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paintball.b709e5da9114c5262671.png"
+  59543: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paintball.b709e5da9114c5262671.png"
   },
-  59720: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_paintball_gun.a522362cd16f0bae19a7.png"
+  59549: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_paintball_gun.a522362cd16f0bae19a7.png"
   },
-  59723: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_popup_tower.2d40a87413c81293d54c.png"
+  59552: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_popup_tower.2d40a87413c81293d54c.png"
   },
-  59727: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/green_strongbed.3383086a778fcae9686b.png"
+  59555: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/green_strongbed.3383086a778fcae9686b.png"
   },
-  59733: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/greenfin_loach.9a00e23efa5087f106bb.png"
+  59563: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/greenfin_loach.9a00e23efa5087f106bb.png"
   },
-  59735: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/grenade_launcher.c408b3b0d888da20e16a.png"
+  59572: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/grenade_launcher.c408b3b0d888da20e16a.png"
   },
-  59741: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/grey_directional_arrow.ab2af50b0fd42ed9f4cf.png"
+  59575: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/grey_directional_arrow.ab2af50b0fd42ed9f4cf.png"
   },
-  59750: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hang_glider.4fd01858ea61b5229451.png"
+  59581: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hang_glider.4fd01858ea61b5229451.png"
   },
-  59756: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hang_glider_diamond.0055143378e2c87e1138.png"
+  59589: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hang_glider_diamond.0055143378e2c87e1138.png"
   },
-  59762: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hang_glider_gold.37f99ef293ad11d21cdb.png"
+  59597: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hang_glider_gold.37f99ef293ad11d21cdb.png"
   },
-  59769: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hang_glider_iron.2cdfe6e5bddd6f9f61ab.png"
+  59599: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hang_glider_iron.2cdfe6e5bddd6f9f61ab.png"
   },
-  59778: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/haste_arrow.43cd5bf7b49ab4c8f9b0.png"
+  59604: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/haste_arrow.43cd5bf7b49ab4c8f9b0.png"
   },
-  59781: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/haste_potion.b784a6cab2ee3b980a13.png"
+  59613: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/haste_potion.b784a6cab2ee3b980a13.png"
   },
-  59784: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hatchetfish.d59b3997f7f7a0e1bded.png"
+  59621: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hatchetfish.d59b3997f7f7a0e1bded.png"
   },
-  59791: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heal_arrow.5a44b4efcc27d04c269c.png"
+  59627: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heal_arrow.5a44b4efcc27d04c269c.png"
   },
-  59797: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heal_potion.3c141c1219041a61a4d7.png"
+  59633: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heal_potion.3c141c1219041a61a4d7.png"
   },
-  59804: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heat_exchanger.32d905b637167f55ca89.png"
+  59642: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heat_exchanger.32d905b637167f55ca89.png"
   },
-  59807: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heat_resistance_arrow.79cae89da9cb25bc6ee0.png"
+  59649: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heat_resistance_arrow.79cae89da9cb25bc6ee0.png"
   },
-  59809: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heat_resistance_potion.fb878277980e03baf90f.png"
+  59655: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heat_resistance_potion.fb878277980e03baf90f.png"
   },
-  59814: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/heatwarp_flounder.80e6fd335a7a5b12ff21.png"
+  59661: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/heatwarp_flounder.80e6fd335a7a5b12ff21.png"
   },
-  59816: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/homing_beacon.6120a23fe1d9521a174f.png"
+  59669: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/homing_beacon.6120a23fe1d9521a174f.png"
   },
-  59818: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/horse_painting.12933c48f81fbea89684.png"
+  59674: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/horse_painting.12933c48f81fbea89684.png"
   },
-  59826: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/horse_spawn_orb.e0c42d71bad1d7d461e2.png"
+  59681: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/horse_spawn_orb.e0c42d71bad1d7d461e2.png"
   },
-  59829: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/horse_spawner_block_icon.b60d892fcaa92a40ee08.png"
+  59685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/horse_spawner_block_icon.b60d892fcaa92a40ee08.png"
   },
-  59837: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/hovercraft.9fb6126c3375d02305ca.png"
+  59694: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/hovercraft.9fb6126c3375d02305ca.png"
   },
-  59842: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ice_bridge.1d8ade8d494f9bdb8d5f.png"
+  59701: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ice_bridge.1d8ade8d494f9bdb8d5f.png"
   },
-  59845: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ice_spined_notothenia.b3baf1619c849a3c0247.png"
+  59705: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ice_spined_notothenia.b3baf1619c849a3c0247.png"
   },
-  59852: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iceball.38a67d0de1a1a06e94b4.png"
+  59714: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iceball.38a67d0de1a1a06e94b4.png"
   },
-  59861: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iceshelf_skate.06688d9df6854ada2477.png"
+  59722: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iceshelf_skate.06688d9df6854ada2477.png"
   },
-  59869: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/icy_sculpin.be5b0990f4da0deed2f6.png"
+  59727: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/icy_sculpin.be5b0990f4da0deed2f6.png"
   },
-  59878: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/inactive_radar.a718e3514070abdd8d3f.png"
+  59735: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/inactive_radar.a718e3514070abdd8d3f.png"
   },
-  59884: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/instant_damage_arrow.b05e176717c7114cc05a.png"
+  59740: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/instant_damage_arrow.b05e176717c7114cc05a.png"
   },
-  59889: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/instant_damage_potion.5139be36850dda61d6b5.png"
+  59743: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/instant_damage_potion.5139be36850dda61d6b5.png"
   },
-  59894: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/invisibility_arrow.9b71a0bb4b5656a9e4f7.png"
+  59746: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/invisibility_arrow.9b71a0bb4b5656a9e4f7.png"
   },
-  59896: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/invisibility_potion.c79f95ef7f995122a9f3.png"
+  59752: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/invisibility_potion.c79f95ef7f995122a9f3.png"
   },
-  59898: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_armour_2.386e9a7036c2188fdd31.png"
+  59758: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_armour_2.386e9a7036c2188fdd31.png"
   },
-  59904: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_axe.91d5e73a1c93518dfaf3.png"
+  59767: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_axe.91d5e73a1c93518dfaf3.png"
   },
-  59907: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_blade.281f3c6b0b57622ce78f.png"
+  59770: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_blade.281f3c6b0b57622ce78f.png"
   },
-  59914: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_boomerang.498f3cf239cc6364c56e.png"
+  59774: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_boomerang.498f3cf239cc6364c56e.png"
   },
-  59919: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_boots.bcd7ddf296bf6c069456.png"
+  59782: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_boots.bcd7ddf296bf6c069456.png"
   },
-  59927: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_bow.ebcf7bc0b5cbaab8334d.png"
+  59788: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_bow.ebcf7bc0b5cbaab8334d.png"
   },
-  59929: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_bow_charging_2.f7fce6d0d8a8760e76da.png"
+  59793: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_bow_charging_2.f7fce6d0d8a8760e76da.png"
   },
-  59935: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_bow_charging_3.b19177f6d044c4b03706.png"
+  59796: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_bow_charging_3.b19177f6d044c4b03706.png"
   },
-  59937: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_bow_charging_4.4b03a08e0c6958f88522.png"
+  59798: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_bow_charging_4.4b03a08e0c6958f88522.png"
   },
-  59943: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_chestplate.9bbd2c2850fe40d70664.png"
+  59804: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_chestplate.9bbd2c2850fe40d70664.png"
   },
-  59952: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_club.aa5aaff10c7c7e83d7de.png"
+  59808: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_club.aa5aaff10c7c7e83d7de.png"
   },
-  59957: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_crossbow.676332ed0aed3a790f84.png"
+  59811: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_crossbow.676332ed0aed3a790f84.png"
   },
-  59962: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_crossbow_charged.c3c73a209f7d0a852704.png"
+  59816: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_crossbow_charged.c3c73a209f7d0a852704.png"
   },
-  59968: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_crossbow_charging_2.558062e33cea7abcad5c.png"
+  59825: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_crossbow_charging_2.558062e33cea7abcad5c.png"
   },
-  59975: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_crossbow_charging_3.609d546a2dc97e46def2.png"
+  59829: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_crossbow_charging_3.609d546a2dc97e46def2.png"
   },
-  59978: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_crossbow_charging_4.cc70edaa9fe657dd3909.png"
+  59835: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_crossbow_charging_4.cc70edaa9fe657dd3909.png"
   },
-  59981: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_dagger.ca42b04fd7721a17ae77.png"
+  59838: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_dagger.ca42b04fd7721a17ae77.png"
   },
-  59986: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_enchanting_table.e2191cf201485d25706e.png"
+  59840: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_enchanting_table.e2191cf201485d25706e.png"
   },
-  59988: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_fragment.c1099fa23fa34366fb3e.png"
+  59849: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_fragment.c1099fa23fa34366fb3e.png"
   },
-  59994: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_gauntlets.6fcd04c00a08f55f52cb.png"
+  59856: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_gauntlets.6fcd04c00a08f55f52cb.png"
   },
-  59998: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_goofy_golem_spawn_orb.10a73378b5dd56343342.png"
+  59863: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_goofy_golem_spawn_orb.10a73378b5dd56343342.png"
   },
-  60003: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_goofy_golem_spawner_block_icon.1b0761ce1c0c1a826b51.png"
+  59865: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_goofy_golem_spawner_block_icon.1b0761ce1c0c1a826b51.png"
   },
-  60007: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_grit.06d496910837cddf3b58.png"
+  59869: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_grit.06d496910837cddf3b58.png"
   },
-  60012: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_guard.eecc85c91fbd40b4f0ba.png"
+  59873: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_guard.eecc85c91fbd40b4f0ba.png"
   },
-  60016: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_guardian_spawn_orb.6312b84b2b1d9a200b19.png"
+  59881: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_guardian_spawn_orb.6312b84b2b1d9a200b19.png"
   },
-  60022: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_guardian_spawner_block_icon.54dd0e0c9aab910158d3.png"
+  59886: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_guardian_spawner_block_icon.54dd0e0c9aab910158d3.png"
   },
-  60029: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_hammer.4ee405b0933086fa0657.png"
+  59888: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_hammer.4ee405b0933086fa0657.png"
   },
-  60032: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_handle.5f7bffaa2f1524b45137.png"
+  59896: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_handle.5f7bffaa2f1524b45137.png"
   },
-  60041: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_helmet.d20b095304597a0621cd.png"
+  59905: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_helmet.d20b095304597a0621cd.png"
   },
-  60047: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_hoe.f1865d7925eebc921cb0.png"
+  59910: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_hoe.f1865d7925eebc921cb0.png"
   },
-  60051: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_ingot.630b7daba5648316bb0d.png"
+  59915: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_ingot.630b7daba5648316bb0d.png"
   },
-  60057: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_key.dde9847834df32736175.png"
+  59924: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_key.dde9847834df32736175.png"
   },
-  60064: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_ladder.12d2cc588d8fadd15e49.png"
+  59932: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_ladder.12d2cc588d8fadd15e49.png"
   },
-  60069: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_leggings.2f0a90de5590970169e4.png"
+  59941: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_leggings.2f0a90de5590970169e4.png"
   },
-  60075: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_mace.2f2570baa5917de542d4.png"
+  59948: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_mace.2f2570baa5917de542d4.png"
   },
-  60077: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_pickaxe.6d5a1c814208e26e926e.png"
+  59956: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_pickaxe.6d5a1c814208e26e926e.png"
   },
-  60079: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_plate.51baaebb9b07e77f8410.png"
+  59961: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_plate.51baaebb9b07e77f8410.png"
   },
-  60081: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_shovel.7e0c723ceff900b4b0e4.png"
+  59964: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_shovel.7e0c723ceff900b4b0e4.png"
   },
-  60084: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_spear.25e9bad65f997ca14f26.png"
+  59969: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_spear.25e9bad65f997ca14f26.png"
   },
-  60092: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_sword.41d755e470a1b0648b41.png"
+  59973: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_sword.41d755e470a1b0648b41.png"
   },
-  60100: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_trapdoor.72dc4bd162dd8ec15509.png"
+  59977: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_trapdoor.72dc4bd162dd8ec15509.png"
   },
-  60107: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_trophy.685c637c5aa2764e11d5.png"
+  59984: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_trophy.685c637c5aa2764e11d5.png"
   },
-  60109: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/iron_whip.a0e726851881718239d1.png"
+  59988: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/iron_whip.a0e726851881718239d1.png"
   },
-  60111: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jet_armour_2.58cb19e1cb5a89a9077b.png"
+  59993: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jet_armour_2.58cb19e1cb5a89a9077b.png"
   },
-  60116: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jetpack.156c22b6c5f7d1c63904.png"
+  59997: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jetpack.156c22b6c5f7d1c63904.png"
   },
-  60118: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/job_application.3f8a5ff40e11d633909d.png"
+  60005: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/job_application.3f8a5ff40e11d633909d.png"
   },
-  60126: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/john_beef.a15cea2e74b93228302f.png"
+  60008: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/john_beef.a15cea2e74b93228302f.png"
   },
-  60133: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_arrow.0ec7515251d7e1be23a9.png"
+  60016: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_arrow.0ec7515251d7e1be23a9.png"
   },
-  60136: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_pad.02a22bc934db5c074d03.png"
+  60022: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_pad.02a22bc934db5c074d03.png"
   },
-  60143: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_pad_strong.cfd302db48451003dbb5.png"
+  60025: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_pad_strong.cfd302db48451003dbb5.png"
   },
-  60151: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_pad_super.390eb7fa67a132a25f90.png"
+  60029: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_pad_super.390eb7fa67a132a25f90.png"
   },
-  60156: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_pad_weak.c5b9f8e81baaf0f74820.png"
+  60033: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_pad_weak.c5b9f8e81baaf0f74820.png"
   },
-  60163: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jump_potion.70a540c780a2c3632a26.png"
+  60035: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jump_potion.70a540c780a2c3632a26.png"
   },
-  60169: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_door.8eb6ccf53f9e63648785.png"
+  60039: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_door.8eb6ccf53f9e63648785.png"
   },
-  60173: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_fence.090916fe628e9113cade.png"
+  60042: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_fence.090916fe628e9113cade.png"
   },
-  60180: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_fence_gate.2aa8ff4ebc49f1f6cd1f.png"
+  60045: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_fence_gate.2aa8ff4ebc49f1f6cd1f.png"
   },
-  60189: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_item_pedestal.743f105046f57a93fd4b.png"
+  60051: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_item_pedestal.743f105046f57a93fd4b.png"
   },
-  60193: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_rod.0b97a88bc65d1d003984.png"
+  60059: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_rod.0b97a88bc65d1d003984.png"
   },
-  60195: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_sapling.c7586f4d446df0918462.png"
+  60062: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_sapling.c7586f4d446df0918462.png"
   },
-  60203: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_spinefish.ba80e3fe61ba65b2de99.png"
+  60071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_spinefish.ba80e3fe61ba65b2de99.png"
   },
-  60208: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_tall_grass_bottom.e1f103c983be99d8673f.png"
+  60080: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_tall_grass_bottom.e1f103c983be99d8673f.png"
   },
-  60213: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_tall_grass_top.73290a2f6ccf0a351750.png"
+  60083: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_tall_grass_top.73290a2f6ccf0a351750.png"
   },
-  60222: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/jungle_trapdoor.b36634024a418df731ee.png"
+  60091: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/jungle_trapdoor.b36634024a418df731ee.png"
   },
-  60227: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_armour_2.66c634d7f5dcaccd7bc8.png"
+  60096: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_armour_2.66c634d7f5dcaccd7bc8.png"
   },
-  60236: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_boots.53e329b03805e7537212.png"
+  60099: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_boots.53e329b03805e7537212.png"
   },
-  60245: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_chestplate.9b9a9e786af0c1e93c75.png"
+  60108: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_chestplate.9b9a9e786af0c1e93c75.png"
   },
-  60247: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_gauntlets.1eb3f699abebe4da4f5d.png"
+  60112: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_gauntlets.1eb3f699abebe4da4f5d.png"
   },
-  60256: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_helmet.4bc0034ce1c66994ef87.png"
+  60114: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_helmet.4bc0034ce1c66994ef87.png"
   },
-  60265: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_amethite_leggings.94fc1c2db86c45071b8c.png"
+  60119: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_amethite_leggings.94fc1c2db86c45071b8c.png"
   },
-  60271: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_armour_2.bc0c2e8fc5503f5659e7.png"
+  60122: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_armour_2.bc0c2e8fc5503f5659e7.png"
   },
-  60273: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_boots.794fc1b172dfc8b298a6.png"
+  60129: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_boots.794fc1b172dfc8b298a6.png"
   },
-  60281: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_chestplate.849bdecc73b143016f39.png"
+  60131: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_chestplate.849bdecc73b143016f39.png"
   },
-  60283: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_gauntlets.5be6b93bf41f5f55e54f.png"
+  60140: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_gauntlets.5be6b93bf41f5f55e54f.png"
   },
-  60286: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_helmet.c8f839f4ed8a52a3febc.png"
+  60146: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_helmet.c8f839f4ed8a52a3febc.png"
   },
-  60294: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/kingly_diamond_leggings.7b8506ded79fda69dc64.png"
+  60153: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/kingly_diamond_leggings.7b8506ded79fda69dc64.png"
   },
-  60302: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/knight_heart.8164f3912d464c340968.png"
+  60159: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/knight_heart.8164f3912d464c340968.png"
   },
-  60304: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/knight_sword.4fd4bad52de067c60324.png"
+  60163: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/knight_sword.4fd4bad52de067c60324.png"
   },
-  60306: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/knockback_arrow.4dd746ea60e152f8eb0f.png"
+  60168: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/knockback_arrow.4dd746ea60e152f8eb0f.png"
   },
-  60312: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/knockback_potion.3e7024c2c0459f824c65.png"
+  60171: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/knockback_potion.3e7024c2c0459f824c65.png"
   },
-  60314: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_aspen.5dfe80eb3f210716f54a.png"
+  60174: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_aspen.5dfe80eb3f210716f54a.png"
   },
-  60319: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_cedar.205a2dbc31ca9736d612.png"
+  60182: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_cedar.205a2dbc31ca9736d612.png"
   },
-  60328: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_cherry.11edd5731559faf214f2.png"
+  60185: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_cherry.11edd5731559faf214f2.png"
   },
-  60333: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_jungle.89783a0d1d64f75825e3.png"
+  60190: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_jungle.89783a0d1d64f75825e3.png"
   },
-  60340: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_mango.dbd11028af6c332d0204.png"
+  60197: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_mango.dbd11028af6c332d0204.png"
   },
-  60343: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_maple.d09779afc3f29eea1689.png"
+  60205: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_maple.d09779afc3f29eea1689.png"
   },
-  60352: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_palm.08119819af5787aad08d.png"
+  60211: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_palm.08119819af5787aad08d.png"
   },
-  60361: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_pear.29344c0cfba12cefe63e.png"
+  60219: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_pear.29344c0cfba12cefe63e.png"
   },
-  60365: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_pine.10627c0e2201b3a6bf44.png"
+  60223: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_pine.10627c0e2201b3a6bf44.png"
   },
-  60367: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_plum.49e32d0ac8d378d55cfb.png"
+  60230: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_plum.49e32d0ac8d378d55cfb.png"
   },
-  60372: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ladder_spectral.c007d573ac06831b054d.png"
+  60236: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ladder_spectral.c007d573ac06831b054d.png"
   },
-  60378: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/landing_pad.5810368314003d0e9257.png"
+  60245: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/landing_pad.5810368314003d0e9257.png"
   },
-  60386: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lantern.8638af99ad9f04c64756.png"
+  60251: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lantern.8638af99ad9f04c64756.png"
   },
-  60390: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lava_bucket.7a5605f75811656fded1.png"
+  60255: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lava_bucket.7a5605f75811656fded1.png"
   },
-  60393: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lavaflow_trout.b6fbfee56293f9a7c255.png"
+  60263: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lavaflow_trout.b6fbfee56293f9a7c255.png"
   },
-  60401: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lavawake_slopefish.feb01482bf39280aba0f.png"
+  60266: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lavawake_slopefish.feb01482bf39280aba0f.png"
   },
-  60403: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/leaf_bed.14bfa7704ef32de533fd.png"
+  60272: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/leaf_bed.14bfa7704ef32de533fd.png"
   },
-  60409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/leather.ed898817ca00919b6769.png"
+  60281: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/leather.ed898817ca00919b6769.png"
   },
-  60414: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lettuce.07a335ceaa07f9954549.png"
+  60290: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lettuce.07a335ceaa07f9954549.png"
   },
-  60423: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lettuce_plant_stage0.8909e0dc09b2a9b48ec5.png"
+  60294: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lettuce_plant_stage0.8909e0dc09b2a9b48ec5.png"
   },
-  60429: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lettuce_plant_stage1.4d9fb770d2e35c533a5a.png"
+  60298: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lettuce_plant_stage1.4d9fb770d2e35c533a5a.png"
   },
-  60432: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lettuce_plant_stage2.31f7c8bd95f1757e5b16.png"
+  60302: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lettuce_plant_stage2.31f7c8bd95f1757e5b16.png"
   },
-  60440: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_balloon.9f13be37f081168e3136.png"
+  60305: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_balloon.9f13be37f081168e3136.png"
   },
-  60443: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_bed.f65f12155417736e6856.png"
+  60310: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_bed.f65f12155417736e6856.png"
   },
-  60447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_car.43b65e81792eb9f552b8.png"
+  60319: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_car.43b65e81792eb9f552b8.png"
   },
-  60453: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_directional_arrow.682edd663f85ef50eacc.png"
+  60321: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_directional_arrow.682edd663f85ef50eacc.png"
   },
-  60461: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_heavy_paintball_gun.877ff361e8cd84efc9a7.png"
+  60326: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_heavy_paintball_gun.877ff361e8cd84efc9a7.png"
   },
-  60463: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_kart.e04e3e7c5b5c85b5c712.png"
+  60330: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_kart.e04e3e7c5b5c85b5c712.png"
   },
-  60469: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paint_bow.c18086e08ee3579cddb5.png"
+  60339: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paint_bow.c18086e08ee3579cddb5.png"
   },
-  60478: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paint_bow_charging_2.de1540c6f0bb73f1d712.png"
+  60343: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paint_bow_charging_2.de1540c6f0bb73f1d712.png"
   },
-  60482: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paint_bow_charging_3.9ef06f0ad2f89b7df3d0.png"
+  60350: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paint_bow_charging_3.9ef06f0ad2f89b7df3d0.png"
   },
-  60491: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paint_bow_charging_4.0e538b1e6be17484f5e2.png"
+  60357: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paint_bow_charging_4.0e538b1e6be17484f5e2.png"
   },
-  60494: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paintball.793ccbdd04b1c17b5dbf.png"
+  60362: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paintball.793ccbdd04b1c17b5dbf.png"
   },
-  60503: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_paintball_gun.de5fa1443ac5556fbc9c.png"
+  60369: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_paintball_gun.de5fa1443ac5556fbc9c.png"
   },
-  60511: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_popup_tower.80c81f17d01c0ecd2b4d.png"
+  60373: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_popup_tower.80c81f17d01c0ecd2b4d.png"
   },
-  60518: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_blue_strongbed.dc232314b4c8cbbb9bfd.png"
+  60382: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_blue_strongbed.dc232314b4c8cbbb9bfd.png"
   },
-  60524: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_balloon.b05c29348af869601dba.png"
+  60385: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_balloon.b05c29348af869601dba.png"
   },
-  60527: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_bed.98b2ce9f61c6324dbd94.png"
+  60388: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_bed.98b2ce9f61c6324dbd94.png"
   },
-  60532: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_heavy_paintball_gun.7928b581fd5bd077cf2c.png"
+  60397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_heavy_paintball_gun.7928b581fd5bd077cf2c.png"
   },
-  60539: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_kart.c49009ae6f5305d7a317.png"
+  60402: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_kart.c49009ae6f5305d7a317.png"
   },
-  60544: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paint_bow.9de97576367f9d4635b9.png"
+  60407: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paint_bow.9de97576367f9d4635b9.png"
   },
-  60551: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paint_bow_charging_2.bf279fe9191db3af8455.png"
+  60411: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paint_bow_charging_2.bf279fe9191db3af8455.png"
   },
-  60558: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paint_bow_charging_3.f931ec2cc443178078d9.png"
+  60414: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paint_bow_charging_3.f931ec2cc443178078d9.png"
   },
-  60562: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paint_bow_charging_4.c83196f13bb521b47fea.png"
+  60418: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paint_bow_charging_4.c83196f13bb521b47fea.png"
   },
-  60564: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paintball.3617ab8223b6d056b98d.png"
+  60427: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paintball.3617ab8223b6d056b98d.png"
   },
-  60567: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_paintball_gun.bdd954043e9f864ec613.png"
+  60430: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_paintball_gun.bdd954043e9f864ec613.png"
   },
-  60573: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_popup_tower.741c0cfd983aa0bba037.png"
+  60435: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_popup_tower.741c0cfd983aa0bba037.png"
   },
-  60579: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_gray_strongbed.d466a9a8d62b5129366f.png"
+  60442: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_gray_strongbed.d466a9a8d62b5129366f.png"
   },
-  60586: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/light_grey_directional_arrow.734c712203f99a9f7e5b.png"
+  60448: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/light_grey_directional_arrow.734c712203f99a9f7e5b.png"
   },
-  60588: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lily_of_the_valley.5252d9ae741dc8dc75a3.png"
+  60454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lily_of_the_valley.5252d9ae741dc8dc75a3.png"
   },
-  60595: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lily_pad.d0d36bdfe34d3284626b.png"
+  60463: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lily_pad.d0d36bdfe34d3284626b.png"
   },
-  60600: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_balloon.c6f4edbc2ee82530095f.png"
+  60467: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_balloon.c6f4edbc2ee82530095f.png"
   },
-  60604: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_bed.5aa88b18a9372d675ff0.png"
+  60470: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_bed.5aa88b18a9372d675ff0.png"
   },
-  60606: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_directional_arrow.0d0810868beda66629fe.png"
+  60473: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_directional_arrow.0d0810868beda66629fe.png"
   },
-  60610: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_heavy_paintball_gun.80e5208b5f6628bb91a4.png"
+  60480: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_heavy_paintball_gun.80e5208b5f6628bb91a4.png"
   },
-  60612: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_kart.90fdae630d0f23a1b16b.png"
+  60489: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_kart.90fdae630d0f23a1b16b.png"
   },
-  60616: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paint_bow.4576131f28a4d525d53f.png"
+  60491: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paint_bow.4576131f28a4d525d53f.png"
   },
-  60618: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paint_bow_charging_2.032923356de0eebddcbd.png"
+  60499: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paint_bow_charging_2.032923356de0eebddcbd.png"
   },
-  60623: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paint_bow_charging_3.b2e531c02fc61af67fc3.png"
+  60501: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paint_bow_charging_3.b2e531c02fc61af67fc3.png"
   },
-  60626: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paint_bow_charging_4.cea81c6a599e4fc8df0b.png"
+  60510: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paint_bow_charging_4.cea81c6a599e4fc8df0b.png"
   },
-  60630: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paintball.3a6ab0974b4319880ee9.png"
+  60514: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paintball.3a6ab0974b4319880ee9.png"
   },
-  60633: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_paintball_gun.40df22df9d1f6dc977c1.png"
+  60519: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_paintball_gun.40df22df9d1f6dc977c1.png"
   },
-  60642: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_popup_tower.c18858c639abab727a27.png"
+  60525: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_popup_tower.c18858c639abab727a27.png"
   },
-  60649: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lime_strongbed.f0372d1fdf01ebd2f4ae.png"
+  60534: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lime_strongbed.f0372d1fdf01ebd2f4ae.png"
   },
-  60653: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/logic_board.d48ec2c1e152aee59ddd.png"
+  60541: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/logic_board.d48ec2c1e152aee59ddd.png"
   },
-  60657: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_armour_upgrade.068700f127a44f55e84e.png"
+  60544: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_armour_upgrade.068700f127a44f55e84e.png"
   },
-  60660: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_bomb.2f9d17437a1fdfc6fd73.png"
+  60553: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_bomb.2f9d17437a1fdfc6fd73.png"
   },
-  60665: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_clover.e3a612e7f48924937ea8.png"
+  60559: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_clover.e3a612e7f48924937ea8.png"
   },
-  60669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_rod.0df93e6188b469d82e79.png"
+  60568: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_rod.0df93e6188b469d82e79.png"
   },
-  60678: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_sword_upgrade.a698ce3c94898b05e6f7.png"
+  60575: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_sword_upgrade.a698ce3c94898b05e6f7.png"
   },
-  60683: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lucky_tools_upgrade.64164e25f13d3ee4ca80.png"
+  60579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lucky_tools_upgrade.64164e25f13d3ee4ca80.png"
   },
-  60689: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/lunite.9786c7374506d9d4fcef.png"
+  60585: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/lunite.9786c7374506d9d4fcef.png"
   },
-  60692: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/machine_hull.1a0c615268519b6a913c.png"
+  60589: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/machine_hull.1a0c615268519b6a913c.png"
   },
-  60699: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/machine_parts.b4ffa197bdf88277ab73.png"
+  60597: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/machine_parts.b4ffa197bdf88277ab73.png"
   },
-  60703: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_balloon.ce91517e9f2739cf6bd9.png"
+  60605: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_balloon.ce91517e9f2739cf6bd9.png"
   },
-  60712: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_bed.c79b2441b65b30bea1d6.png"
+  60613: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_bed.c79b2441b65b30bea1d6.png"
   },
-  60716: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_directional_arrow.0226f9a507afbb9091fb.png"
+  60615: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_directional_arrow.0226f9a507afbb9091fb.png"
   },
-  60722: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_heavy_paintball_gun.0918a09e06bb4f538605.png"
+  60624: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_heavy_paintball_gun.0918a09e06bb4f538605.png"
   },
-  60725: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_kart.826e42e6f42abe05d9a9.png"
+  60627: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_kart.826e42e6f42abe05d9a9.png"
   },
-  60731: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paint_bow.46c859154656f35f975f.png"
+  60635: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paint_bow.46c859154656f35f975f.png"
   },
-  60735: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paint_bow_charging_2.f990de9b954a94ca135f.png"
+  60640: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paint_bow_charging_2.f990de9b954a94ca135f.png"
   },
-  60743: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paint_bow_charging_3.8b7056f03b553efe2a7c.png"
+  60646: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paint_bow_charging_3.8b7056f03b553efe2a7c.png"
   },
-  60752: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paint_bow_charging_4.2df6757593ace57b535e.png"
+  60648: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paint_bow_charging_4.2df6757593ace57b535e.png"
   },
-  60760: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paintball.920bd5e79d203206d8c9.png"
+  60655: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paintball.920bd5e79d203206d8c9.png"
   },
-  60768: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_paintball_gun.22e7c870ee78ca60786d.png"
+  60664: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_paintball_gun.22e7c870ee78ca60786d.png"
   },
-  60770: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_popup_tower.258716c673511b064c6d.png"
+  60666: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_popup_tower.258716c673511b064c6d.png"
   },
-  60773: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magenta_strongbed.b56357f6c6b09ff30deb.png"
+  60670: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magenta_strongbed.b56357f6c6b09ff30deb.png"
   },
-  60778: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma_golem_spawn_orb.d0f596bb822673d2909d.png"
+  60675: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma_golem_spawn_orb.d0f596bb822673d2909d.png"
   },
-  60784: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma_golem_spawner_block_icon.bac7b48ecaaeb6712dc5.png"
+  60684: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma_golem_spawner_block_icon.bac7b48ecaaeb6712dc5.png"
   },
-  60793: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma_sardinella.0a271978131ea23f7bc6.png"
+  60687: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma_sardinella.0a271978131ea23f7bc6.png"
   },
-  60802: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magma_trout.265c8e3519a82dd6b17d.png"
+  60693: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magma_trout.265c8e3519a82dd6b17d.png"
   },
-  60807: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel.317a15e333bf9914f4a4.png"
+  60699: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel.317a15e333bf9914f4a4.png"
   },
-  60811: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_armour_2.9035cc09ac106f77cc96.png"
+  60707: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_armour_2.9035cc09ac106f77cc96.png"
   },
-  60819: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_axe.2c72da9788561ae992c5.png"
+  60712: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_axe.2c72da9788561ae992c5.png"
   },
-  60821: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_blade.19dc3d18f342d22f4fa7.png"
+  60714: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_blade.19dc3d18f342d22f4fa7.png"
   },
-  60830: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_boomerang.6ab199a0351704f6d8f2.png"
+  60719: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_boomerang.6ab199a0351704f6d8f2.png"
   },
-  60836: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_boots.435e6e3d721c1f7e28e0.png"
+  60726: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_boots.435e6e3d721c1f7e28e0.png"
   },
-  60838: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_bow.26305bf21bcbdff4dda8.png"
+  60734: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_bow.26305bf21bcbdff4dda8.png"
   },
-  60843: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_bow_charging_2.ce2bc50ff519e3397e17.png"
+  60741: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_bow_charging_2.ce2bc50ff519e3397e17.png"
   },
-  60849: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_bow_charging_3.c99513acc9e0dc1d15ea.png"
+  60749: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_bow_charging_3.c99513acc9e0dc1d15ea.png"
   },
-  60855: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_bow_charging_4.dbac1f42f01f48ebcd9f.png"
+  60754: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_bow_charging_4.dbac1f42f01f48ebcd9f.png"
   },
-  60857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_chestplate.bef4ffb6fd34c5d86a7a.png"
+  60759: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_chestplate.bef4ffb6fd34c5d86a7a.png"
   },
-  60863: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_club.13957d615370f98ce4f7.png"
+  60762: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_club.13957d615370f98ce4f7.png"
   },
-  60866: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_crossbow.52fbe06b5bbf1d3cdd8f.png"
+  60770: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_crossbow.52fbe06b5bbf1d3cdd8f.png"
   },
-  60871: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_crossbow_charged.c008b9c4ba8d2605b85c.png"
+  60779: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_crossbow_charged.c008b9c4ba8d2605b85c.png"
   },
-  60880: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_crossbow_charging_2.db0fb6ac91992ffbb08b.png"
+  60785: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_crossbow_charging_2.db0fb6ac91992ffbb08b.png"
   },
-  60887: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_crossbow_charging_3.6d53748fe43048a41ecc.png"
+  60788: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_crossbow_charging_3.6d53748fe43048a41ecc.png"
   },
-  60889: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_crossbow_charging_4.c58d502709596729af7b.png"
+  60795: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_crossbow_charging_4.c58d502709596729af7b.png"
   },
-  60892: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_dagger.40a3ce58a1a8baec5262.png"
+  60799: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_dagger.40a3ce58a1a8baec5262.png"
   },
-  60898: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_fragment.8085df3ed967ce6c8041.png"
+  60804: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_fragment.8085df3ed967ce6c8041.png"
   },
-  60904: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_gauntlets.95b2a9e3b573688efa09.png"
+  60807: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_gauntlets.95b2a9e3b573688efa09.png"
   },
-  60910: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_guard.841609ffb45cfd8de0dc.png"
+  60811: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_guard.841609ffb45cfd8de0dc.png"
   },
-  60914: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_handle.84050f0dbc310d21620d.png"
+  60817: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_handle.84050f0dbc310d21620d.png"
   },
-  60920: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_helmet.adffd7a0ce7a1add8b2e.png"
+  60823: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_helmet.adffd7a0ce7a1add8b2e.png"
   },
-  60926: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_hoe.370f274cc5e0a986d087.png"
+  60828: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_hoe.370f274cc5e0a986d087.png"
   },
-  60929: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_leggings.546f08e81088cd7b42fb.png"
+  60833: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_leggings.546f08e81088cd7b42fb.png"
   },
-  60935: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_mace.08184454186de4b99ab4.png"
+  60839: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_mace.08184454186de4b99ab4.png"
   },
-  60943: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_pickaxe.cdabc2bc751df15eff9f.png"
+  60843: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_pickaxe.cdabc2bc751df15eff9f.png"
   },
-  60948: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_shovel.2adfa734696c6862ed1a.png"
+  60850: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_shovel.2adfa734696c6862ed1a.png"
   },
-  60950: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_spear.2cb480f9328c7a3b1621.png"
+  60854: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_spear.2cb480f9328c7a3b1621.png"
   },
-  60953: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_sword.edcf29994b3526c7f713.png"
+  60857: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_sword.edcf29994b3526c7f713.png"
   },
-  60960: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmasteel_whip.c2f8db8e74da36be3882.png"
+  60862: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmasteel_whip.c2f8db8e74da36be3882.png"
   },
-  60964: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/magmaward_fuel.d3d133d7babf70fdbe3d.png"
+  60868: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/magmaward_fuel.d3d133d7babf70fdbe3d.png"
   },
-  60971: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mangler_catfish.07311abadc6ad6f7b579.png"
+  60875: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mangler_catfish.07311abadc6ad6f7b579.png"
   },
-  60980: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango.3cee1dbc3b6263832f66.png"
+  60884: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango.3cee1dbc3b6263832f66.png"
   },
-  60989: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_door.9cc36d2b23a708d058c4.png"
+  60893: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_door.9cc36d2b23a708d058c4.png"
   },
-  60998: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_fence.73c0b324251e1aa8a1cc.png"
+  60901: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_fence.73c0b324251e1aa8a1cc.png"
   },
-  61003: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_fence_gate.557aa1c1839617ccd592.png"
+  60906: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_fence_gate.557aa1c1839617ccd592.png"
   },
-  61009: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_item_pedestal.3e3861ef96db2bcaf1f2.png"
+  60912: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_item_pedestal.3e3861ef96db2bcaf1f2.png"
   },
-  61016: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_sapling.a836ce41bd0641a70a34.png"
+  60920: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_sapling.a836ce41bd0641a70a34.png"
   },
-  61020: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mango_trapdoor.79d65be7c4cd0fa0dd50.png"
+  60922: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mango_trapdoor.79d65be7c4cd0fa0dd50.png"
   },
-  61025: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mangrove_herring.c5b7717317ef37c2598b.png"
+  60927: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mangrove_herring.c5b7717317ef37c2598b.png"
   },
-  61029: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_door.9bf53afd57178f4f3508.png"
+  60935: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_door.9bf53afd57178f4f3508.png"
   },
-  61031: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_fence.439e7c2ab5f08a88ab03.png"
+  60941: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_fence.439e7c2ab5f08a88ab03.png"
   },
-  61034: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_fence_gate.542d0978befc20075121.png"
+  60949: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_fence_gate.542d0978befc20075121.png"
   },
-  61039: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_planks_bridge.37bff8ffdbc437bdb26d.png"
+  60953: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_planks_bridge.37bff8ffdbc437bdb26d.png"
   },
-  61043: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_sapling.a458078d59cdff34be51.png"
+  60959: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_sapling.a458078d59cdff34be51.png"
   },
-  61051: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/maple_trapdoor.7574633dcfd9d0918925.png"
+  60968: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/maple_trapdoor.7574633dcfd9d0918925.png"
   },
-  61058: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/marbled_moray_cod.fe26a4263661883fa2c0.png"
+  60974: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/marbled_moray_cod.fe26a4263661883fa2c0.png"
   },
-  61065: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/master_rod.2c98abc19ee54cd885bb.png"
+  60976: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/master_rod.2c98abc19ee54cd885bb.png"
   },
-  61073: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/meaty_bone.17e91c9c2074b2388482.png"
+  60979: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/meaty_bone.17e91c9c2074b2388482.png"
   },
-  61075: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/medkit.7ca0708ea06db0f7e272.png"
+  60983: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/medkit.7ca0708ea06db0f7e272.png"
   },
-  61080: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/melon_seeds.51629833033112778929.png"
+  60986: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/melon_seeds.51629833033112778929.png"
   },
-  61083: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/melon_slice.c2d096876e380e6ce746.png"
+  60992: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/melon_slice.c2d096876e380e6ce746.png"
   },
-  61091: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/merger_pipe.b9c3b5f866fbeaa370e5.png"
+  60998: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/merger_pipe.b9c3b5f866fbeaa370e5.png"
   },
-  61094: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/messy_stone_bridge.aa0661a3021594ac2230.png"
+  61004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/messy_stone_bridge.aa0661a3021594ac2230.png"
   },
-  61101: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_armour_2.1910115f4dc8c0fb4066.png"
+  61006: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_armour_2.1910115f4dc8c0fb4066.png"
   },
-  61105: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_boots.0ed34c9c6f1c9623bf7f.png"
+  61014: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_boots.0ed34c9c6f1c9623bf7f.png"
   },
-  61109: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_chestplate.602f984125d90397defa.png"
+  61017: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_chestplate.602f984125d90397defa.png"
   },
-  61114: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_gauntlets.95080aa86c803ea1172e.png"
+  61020: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_gauntlets.95080aa86c803ea1172e.png"
   },
-  61116: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_helmet.b49163199cb684b64b55.png"
+  61022: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_helmet.b49163199cb684b64b55.png"
   },
-  61119: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/military_leggings.5bdb6cc77c3ce8a9dc6c.png"
+  61027: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/military_leggings.5bdb6cc77c3ce8a9dc6c.png"
   },
-  61127: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/milk_arrow.8a1cc030ef9e6956af6d.png"
+  61032: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/milk_arrow.8a1cc030ef9e6956af6d.png"
   },
-  61136: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/milk_potion.2772e3a429a914c1ecfa.png"
+  61036: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/milk_potion.2772e3a429a914c1ecfa.png"
   },
-  61143: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mining_grenade.77eb7a023d82672e747f.png"
+  61043: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mining_grenade.77eb7a023d82672e747f.png"
   },
-  61149: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mining_helmet.a9dd1e2469c4778d40d2.png"
+  61049: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mining_helmet.a9dd1e2469c4778d40d2.png"
   },
-  61158: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mining_yield_arrow.f13c464d78428ad7ef9d.png"
+  61052: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mining_yield_arrow.f13c464d78428ad7ef9d.png"
   },
-  61161: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mining_yield_potion.a4c6e247c0efbfd54517.png"
+  61059: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mining_yield_potion.a4c6e247c0efbfd54517.png"
   },
-  61165: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mireback_carp.d286cf77cbdc02b128ff.png"
+  61062: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mireback_carp.d286cf77cbdc02b128ff.png"
   },
-  61173: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mob_cage.d89e6c03044e1699536a.png"
+  61071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mob_cage.d89e6c03044e1699536a.png"
   },
-  61178: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mob_cage_filled.851b53905f2fad9c7568.png"
+  61080: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mob_cage_filled.851b53905f2fad9c7568.png"
   },
-  61184: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mob_capsule.0e43f0c427ae21b04a45.png"
+  61088: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mob_capsule.0e43f0c427ae21b04a45.png"
   },
-  61189: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mob_capsule_filled.a86991bd71a4d0b50cc8.png"
+  61094: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mob_capsule_filled.a86991bd71a4d0b50cc8.png"
   },
-  61194: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mob_catcher.8755eff46c366e066aa2.png"
+  61101: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mob_catcher.8755eff46c366e066aa2.png"
   },
-  61201: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/molten_cog.e8d1818a1d5971857b23.png"
+  61105: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/molten_cog.e8d1818a1d5971857b23.png"
   },
-  61205: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/molten_lotella_cod.6545717570a3cf7529c5.png"
+  61109: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/molten_lotella_cod.6545717570a3cf7529c5.png"
   },
-  61210: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/molten_magma_rod.110843ea867f6d50e9a4.png"
+  61112: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/molten_magma_rod.110843ea867f6d50e9a4.png"
   },
-  61214: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonfish.09e71b06433f9c93b10e.png"
+  61119: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonfish.09e71b06433f9c93b10e.png"
   },
-  61218: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonlit_boomerang_fish.793e53e9186e336b4d1d.png"
+  61124: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonlit_boomerang_fish.793e53e9186e336b4d1d.png"
   },
-  61223: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone.53034e43ee1bdd5e6646.png"
+  61131: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone.53034e43ee1bdd5e6646.png"
   },
-  61230: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_axe.c940eea3190bb3e135ef.png"
+  61138: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_axe.c940eea3190bb3e135ef.png"
   },
-  61238: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_blade.0ca9c14de61728a64add.png"
+  61146: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_blade.0ca9c14de61728a64add.png"
   },
-  61247: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_boomerang.7b940f9577a824893a4a.png"
+  61149: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_boomerang.7b940f9577a824893a4a.png"
   },
-  61256: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_club.e13ccc5c3fb04d9054a7.png"
+  61152: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_club.e13ccc5c3fb04d9054a7.png"
   },
-  61259: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_dagger.384327d0f5840d91a4b0.png"
+  61157: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_dagger.384327d0f5840d91a4b0.png"
   },
-  61265: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_dust.1bb5e91ff17e296a9c87.png"
+  61162: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_dust.1bb5e91ff17e296a9c87.png"
   },
-  61268: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_fragment.98b9a171d520ab3f88ab.png"
+  61170: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_fragment.98b9a171d520ab3f88ab.png"
   },
-  61275: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_goofy_golem_spawn_orb.3f2b872552467a445e83.png"
+  61179: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_goofy_golem_spawn_orb.3f2b872552467a445e83.png"
   },
-  61281: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_goofy_golem_spawner_block_icon.d06f4a30ed26ef3ec6d7.png"
+  61188: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_goofy_golem_spawner_block_icon.d06f4a30ed26ef3ec6d7.png"
   },
-  61288: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_guard.894395d1a99464e27211.png"
+  61192: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_guard.894395d1a99464e27211.png"
   },
-  61296: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_guardian_spawn_orb.0904d5ba999e783a528c.png"
+  61197: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_guardian_spawn_orb.0904d5ba999e783a528c.png"
   },
-  61305: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_guardian_spawner_block_icon.43ee3c73c6473be6cf8d.png"
+  61202: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_guardian_spawner_block_icon.43ee3c73c6473be6cf8d.png"
   },
-  61311: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_handle.9819b8a9d727356bd8b1.png"
+  61204: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_handle.9819b8a9d727356bd8b1.png"
   },
-  61314: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_mace.7cfd7bc7eba616c84b50.png"
+  61206: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_mace.7cfd7bc7eba616c84b50.png"
   },
-  61319: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_orb.7d625ad288e4092b5e21.png"
+  61215: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_orb.7d625ad288e4092b5e21.png"
   },
-  61327: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_pickaxe.15d466da78db2f58a668.png"
+  61220: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_pickaxe.15d466da78db2f58a668.png"
   },
-  61335: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_pupfish.ef24f3a92c2a09e85d20.png"
+  61226: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_pupfish.ef24f3a92c2a09e85d20.png"
   },
-  61342: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_remote.226d30203895b8c14dd1.png"
+  61228: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_remote.226d30203895b8c14dd1.png"
   },
-  61344: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_remote_explosive.07b532b0faca595bed52.png"
+  61232: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_remote_explosive.07b532b0faca595bed52.png"
   },
-  61347: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_spear.9f325cdcb51486a4d224.png"
+  61241: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_spear.9f325cdcb51486a4d224.png"
   },
-  61355: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_sword.15f4fc0e1a31f82d45b9.png"
+  61250: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_sword.15f4fc0e1a31f82d45b9.png"
   },
-  61362: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_trophy.7bd12258d830ecc4d28f.png"
+  61257: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_trophy.7bd12258d830ecc4d28f.png"
   },
-  61364: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/moonstone_whip.ae0392d883fed5af7502.png"
+  61265: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/moonstone_whip.ae0392d883fed5af7502.png"
   },
-  61370: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mossback_arapaima.98ee59345075f34df56b.png"
+  61269: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mossback_arapaima.98ee59345075f34df56b.png"
   },
-  61373: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/motor.7ae0b21856024d2d713f.png"
+  61272: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/motor.7ae0b21856024d2d713f.png"
   },
-  61379: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mudbelly_tilapia.0922bff9026e0a989ea3.png"
+  61275: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mudbelly_tilapia.0922bff9026e0a989ea3.png"
   },
-  61385: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mudline_perch.2f8c097dadfa53c786db.png"
+  61283: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mudline_perch.2f8c097dadfa53c786db.png"
   },
-  61394: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/murk_stingray.857814a6de63742f305d.png"
+  61288: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/murk_stingray.857814a6de63742f305d.png"
   },
-  61401: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/murkborne_ray.d9b1566742c5af0a867f.png"
+  61290: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/murkborne_ray.d9b1566742c5af0a867f.png"
   },
-  61410: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mushroom_soup.5aeee1e2a1f607343f77.png"
+  61293: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mushroom_soup.5aeee1e2a1f607343f77.png"
   },
-  61419: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/mythic_rod.675af9b28b9b0e3f0e79.png"
+  61299: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/mythic_rod.675af9b28b9b0e3f0e79.png"
   },
-  61426: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/name_tag.122967d8e95cca77ca89.png"
+  61305: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/name_tag.122967d8e95cca77ca89.png"
   },
-  61429: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/needlefish.5c66b23a5782e3625911.png"
+  61314: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/needlefish.5c66b23a5782e3625911.png"
   },
-  61434: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/net.d475635049459ae3f79f.png"
+  61323: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/net.d475635049459ae3f79f.png"
   },
-  61436: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/netherite_hoe.60f0121a3f8f045ce76d.png"
+  61326: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/netherite_hoe.60f0121a3f8f045ce76d.png"
   },
-  61441: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/night_vision_soup.0854474fa4ffd52e5274.png"
+  61329: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/night_vision_soup.0854474fa4ffd52e5274.png"
   },
-  61446: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nomai_moray.9d5cf729df945d003b17.png"
+  61331: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nomai_moray.9d5cf729df945d003b17.png"
   },
-  61452: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/northern_wolffish.7436105ed52af7a25335.png"
+  61340: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/northern_wolffish.7436105ed52af7a25335.png"
   },
-  61458: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard.ef4c76d6b8cc4e7c0d3a.png"
+  61345: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard.ef4c76d6b8cc4e7c0d3a.png"
   },
-  61467: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing.562a8fe6a034a1a63fcb.png"
+  61347: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing.562a8fe6a034a1a63fcb.png"
   },
-  61473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_bottom.10da96bd20e85d7ee15f.png"
+  61356: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_bottom.10da96bd20e85d7ee15f.png"
   },
-  61478: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_bottom_left.df09343429ce0e0f6f42.png"
+  61359: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_bottom_left.df09343429ce0e0f6f42.png"
   },
-  61481: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_bottom_right.df09343429ce0e0f6f42.png"
+  61365: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_bottom_right.df09343429ce0e0f6f42.png"
   },
-  61490: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_left.7d0d03805de895cdb3da.png"
+  61372: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_left.7d0d03805de895cdb3da.png"
   },
-  61492: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_leg.c58f733f9d0a56bd4c3e.png"
+  61377: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_leg.c58f733f9d0a56bd4c3e.png"
   },
-  61498: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_right.7d0d03805de895cdb3da.png"
+  61382: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_right.7d0d03805de895cdb3da.png"
   },
-  61505: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_top.940ddbdcc38372806e31.png"
+  61385: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_top.940ddbdcc38372806e31.png"
   },
-  61514: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_top_left.06bbf922e40737b837a4.png"
+  61390: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_top_left.06bbf922e40737b837a4.png"
   },
-  61523: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_standing_top_right.06bbf922e40737b837a4.png"
+  61394: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_standing_top_right.06bbf922e40737b837a4.png"
   },
-  61527: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall.562a8fe6a034a1a63fcb.png"
+  61397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall.562a8fe6a034a1a63fcb.png"
   },
-  61535: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_bottom.10da96bd20e85d7ee15f.png"
+  61400: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_bottom.10da96bd20e85d7ee15f.png"
   },
-  61544: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_bottom_left.df09343429ce0e0f6f42.png"
+  61406: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_bottom_left.df09343429ce0e0f6f42.png"
   },
-  61548: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_bottom_right.df09343429ce0e0f6f42.png"
+  61410: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_bottom_right.df09343429ce0e0f6f42.png"
   },
-  61556: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_left.7d0d03805de895cdb3da.png"
+  61412: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_left.7d0d03805de895cdb3da.png"
   },
-  61561: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_right.7d0d03805de895cdb3da.png"
+  61418: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_right.7d0d03805de895cdb3da.png"
   },
-  61570: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_top.940ddbdcc38372806e31.png"
+  61426: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_top.940ddbdcc38372806e31.png"
   },
-  61574: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_top_left.06bbf922e40737b837a4.png"
+  61435: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_top_left.06bbf922e40737b837a4.png"
   },
-  61577: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/noticeboard_wall_top_right.06bbf922e40737b837a4.png"
+  61444: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/noticeboard_wall_top_right.06bbf922e40737b837a4.png"
   },
-  61581: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_armour_2.95308fcd32a39abdc055.png"
+  61449: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_armour_2.95308fcd32a39abdc055.png"
   },
-  61589: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_blade.d507da7d50dff321becc.png"
+  61457: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_blade.d507da7d50dff321becc.png"
   },
-  61591: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_boots.e5be5dbb705fe7bdd0da.png"
+  61461: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_boots.e5be5dbb705fe7bdd0da.png"
   },
-  61598: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_chestplate.1bd896fbf4ec720f7db3.png"
+  61465: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_chestplate.1bd896fbf4ec720f7db3.png"
   },
-  61600: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_gauntlets.b00ab10809fa7b737c4e.png"
+  61471: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_gauntlets.b00ab10809fa7b737c4e.png"
   },
-  61606: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_helmet.ad04e169a2db5c28c1be.png"
+  61473: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_helmet.ad04e169a2db5c28c1be.png"
   },
-  61614: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_jet_armour_2.03c5ce5972d2562b9717.png"
+  61480: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_jet_armour_2.03c5ce5972d2562b9717.png"
   },
-  61617: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_jetpack.9c0373b28831d1b5672f.png"
+  61488: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_jetpack.9c0373b28831d1b5672f.png"
   },
-  61621: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_leggings.43b820baaa823dbd20c0.png"
+  61491: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_leggings.43b820baaa823dbd20c0.png"
   },
-  61623: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_matter.338519c1b6b62f1d2c7b.png"
+  61498: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_matter.338519c1b6b62f1d2c7b.png"
   },
-  61627: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_multitool.70a9dbd623ed2e671b41.png"
+  61500: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_multitool.70a9dbd623ed2e671b41.png"
   },
-  61635: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_trophy.49abcd0abffebf4f1cea.png"
+  61504: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_trophy.49abcd0abffebf4f1cea.png"
   },
-  61638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_upgrade.ccc65b9340a3d124be67.png"
+  61512: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_upgrade.ccc65b9340a3d124be67.png"
   },
-  61643: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/nova_wrench.2e406257332cdf48e0da.png"
+  61518: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/nova_wrench.2e406257332cdf48e0da.png"
   },
-  61647: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/oak_boat.239280fa7d4f9d416cc1.png"
+  61520: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/oak_boat.239280fa7d4f9d416cc1.png"
   },
-  61654: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/oarfish.c0fe1df093abd7884a3e.png"
+  61528: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/oarfish.c0fe1df093abd7884a3e.png"
   },
-  61661: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/oats.f5f4f62233fdbc35e1ce.png"
+  61532: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/oats.f5f4f62233fdbc35e1ce.png"
   },
-  61663: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/obsidian_boat.1eaf502e4a8bd95edb7c.png"
+  61539: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/obsidian_boat.1eaf502e4a8bd95edb7c.png"
   },
-  61669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/obsidian_rod.587eb112eeefd452454c.png"
+  61548: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/obsidian_rod.587eb112eeefd452454c.png"
   },
-  61678: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/off_roader.f340569ecc42485d86b9.png"
+  61556: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/off_roader.f340569ecc42485d86b9.png"
   },
-  61680: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/omelette.7a1343ef487642cf0d44.png"
+  61561: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/omelette.7a1343ef487642cf0d44.png"
   },
-  61685: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/onion.623ce9f5a7d0a9d1c501.png"
+  61563: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/onion.623ce9f5a7d0a9d1c501.png"
   },
-  61688: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_balloon.fc11812ae0a7d7e19dc9.png"
+  61571: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_balloon.fc11812ae0a7d7e19dc9.png"
   },
-  61696: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_bed.db8f0660212364cf27ba.png"
+  61579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_bed.db8f0660212364cf27ba.png"
   },
-  61699: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_directional_arrow.152d06a7d863ef407deb.png"
+  61584: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_directional_arrow.152d06a7d863ef407deb.png"
   },
-  61702: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_heavy_paintball_gun.161e9e423e70b2bad5d4.png"
+  61591: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_heavy_paintball_gun.161e9e423e70b2bad5d4.png"
   },
-  61709: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_kart.fbf82acd81be7b80179b.png"
+  61598: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_kart.fbf82acd81be7b80179b.png"
   },
-  61712: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paint_bow.4a297eece9b95cc641e1.png"
+  61607: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paint_bow.4a297eece9b95cc641e1.png"
   },
-  61719: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paint_bow_charging_2.8c75e65a7b210c00c2e2.png"
+  61610: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paint_bow_charging_2.8c75e65a7b210c00c2e2.png"
   },
-  61723: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paint_bow_charging_3.96402d9798c0d9efe0f6.png"
+  61613: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paint_bow_charging_3.96402d9798c0d9efe0f6.png"
   },
-  61729: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paint_bow_charging_4.47eaa50c1ba66ac1bcee.png"
+  61621: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paint_bow_charging_4.47eaa50c1ba66ac1bcee.png"
   },
-  61736: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paintball.138fa23d300b63604b6b.png"
+  61624: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paintball.138fa23d300b63604b6b.png"
   },
-  61738: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_paintball_gun.ccc5b4c1485d17250f93.png"
+  61630: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_paintball_gun.ccc5b4c1485d17250f93.png"
   },
-  61745: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_popup_tower.fb9873a5070a58f68975.png"
+  61633: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_popup_tower.fb9873a5070a58f68975.png"
   },
-  61747: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_strongbed.9a6f106303cb17a9af3a.png"
+  61638: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_strongbed.9a6f106303cb17a9af3a.png"
   },
-  61752: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/orange_tulip.e718114316934958b914.png"
+  61643: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/orange_tulip.e718114316934958b914.png"
   },
-  61756: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/ore_lens.ad50f62f3d772160c543.png"
+  61647: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/ore_lens.ad50f62f3d772160c543.png"
   },
-  61763: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/oxeye_daisy.ad1246a1daa7482659c3.png"
+  61652: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/oxeye_daisy.ad1246a1daa7482659c3.png"
   },
-  61766: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/paleice_rockcod.61db920b4fbe6caf9a64.png"
+  61658: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/paleice_rockcod.61db920b4fbe6caf9a64.png"
   },
-  61772: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_door.69f2cfc9e030e1d5dfb5.png"
+  61667: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_door.69f2cfc9e030e1d5dfb5.png"
   },
-  61774: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_fence.cb911e3dd33ed847de86.png"
+  61676: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_fence.cb911e3dd33ed847de86.png"
   },
-  61783: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_fence_gate.27c561e2beaf0a3c89d4.png"
+  61680: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_fence_gate.27c561e2beaf0a3c89d4.png"
   },
-  61789: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_item_pedestal.41521f4421eb2bc28092.png"
+  61685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_item_pedestal.41521f4421eb2bc28092.png"
   },
-  61794: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_sapling.c7e56e9bb507d43b16b1.png"
+  61690: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_sapling.c7e56e9bb507d43b16b1.png"
   },
-  61799: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/palm_trapdoor.5d44053227da3c895981.png"
+  61699: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/palm_trapdoor.5d44053227da3c895981.png"
   },
-  61808: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/parsnip_plant_stage0.3886f29c84ee49ee9c2d.png"
+  61706: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/parsnip_plant_stage0.3886f29c84ee49ee9c2d.png"
   },
-  61811: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/parsnip_plant_stage1.9acc86279b7fdb9e99ac.png"
+  61714: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/parsnip_plant_stage1.9acc86279b7fdb9e99ac.png"
   },
-  61816: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/parsnip_plant_stage2.b4375bdff91b92cc522e.png"
+  61718: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/parsnip_plant_stage2.b4375bdff91b92cc522e.png"
   },
-  61818: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear.67351d7685fb2b75f046.png"
+  61725: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear.67351d7685fb2b75f046.png"
   },
-  61821: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_door.00b00826ddb87555e75d.png"
+  61728: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_door.00b00826ddb87555e75d.png"
   },
-  61829: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_fence.57d245e574381faa477f.png"
+  61735: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_fence.57d245e574381faa477f.png"
   },
-  61838: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_fence_gate.b401ee0c1f7221e1da29.png"
+  61737: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_fence_gate.b401ee0c1f7221e1da29.png"
   },
-  61841: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_item_pedestal.091b4192b5d1152688f1.png"
+  61740: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_item_pedestal.091b4192b5d1152688f1.png"
   },
-  61850: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_sapling.bb7f9fe03cbd3a03c351.png"
+  61743: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_sapling.bb7f9fe03cbd3a03c351.png"
   },
-  61857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pear_trapdoor.014ed69c3f7390648bb3.png"
+  61748: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pear_trapdoor.014ed69c3f7390648bb3.png"
   },
-  61860: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pearlescent_moonfish.125f28e1174b9b52042e.png"
+  61753: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pearlescent_moonfish.125f28e1174b9b52042e.png"
   },
-  61867: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pebble.48bd7148b88b8329ac9b.png"
+  61756: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pebble.48bd7148b88b8329ac9b.png"
   },
-  61869: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/permafrost_halibut.c0ba5891a65dd3ce5b29.png"
+  61762: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/permafrost_halibut.c0ba5891a65dd3ce5b29.png"
   },
-  61874: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pig_painting.a2540f2d06cfd59e4358.png"
+  61770: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pig_painting.a2540f2d06cfd59e4358.png"
   },
-  61881: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pig_spawn_orb.c8abf4f3de4ad38a58ed.png"
+  61776: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pig_spawn_orb.c8abf4f3de4ad38a58ed.png"
   },
-  61887: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pig_spawner_block_icon.561f84c2d0c646925025.png"
+  61784: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pig_spawner_block_icon.561f84c2d0c646925025.png"
   },
-  61893: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_door.8af6576b8d5101084776.png"
+  61787: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_door.8af6576b8d5101084776.png"
   },
-  61900: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_fence.4410a5caf400feba4b42.png"
+  61796: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_fence.4410a5caf400feba4b42.png"
   },
-  61908: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_fence_gate.b879351a630c059754b5.png"
+  61803: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_fence_gate.b879351a630c059754b5.png"
   },
-  61914: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_fern.9246ba38000c33971c01.png"
+  61806: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_fern.9246ba38000c33971c01.png"
   },
-  61917: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_grass.9339a2186b62aeb03004.png"
+  61811: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_grass.9339a2186b62aeb03004.png"
   },
-  61919: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_item_pedestal.bab2be7439b72017b940.png"
+  61818: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_item_pedestal.bab2be7439b72017b940.png"
   },
-  61924: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_sapling.e81e6472ff1caec8e047.png"
+  61821: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_sapling.e81e6472ff1caec8e047.png"
   },
-  61929: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pine_trapdoor.29ed7cdf1e177046bf01.png"
+  61825: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pine_trapdoor.29ed7cdf1e177046bf01.png"
   },
-  61937: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_balloon.25aa219678dc47403522.png"
+  61831: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_balloon.25aa219678dc47403522.png"
   },
-  61939: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_bed.de3d4b127a9c02e0c96e.png"
+  61834: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_bed.de3d4b127a9c02e0c96e.png"
   },
-  61941: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_directional_arrow.e69ebd259b262a31ebdd.png"
+  61841: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_directional_arrow.e69ebd259b262a31ebdd.png"
   },
-  61948: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_heavy_paintball_gun.def6712ae98a6e60e686.png"
+  61846: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_heavy_paintball_gun.def6712ae98a6e60e686.png"
   },
-  61957: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_kart.4cfc48c51491cdd31b74.png"
+  61848: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_kart.4cfc48c51491cdd31b74.png"
   },
-  61961: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paint_bow.f396cfe6743d31fe2927.png"
+  61851: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paint_bow.f396cfe6743d31fe2927.png"
   },
-  61968: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paint_bow_charging_2.67f53c4a028fcab475e1.png"
+  61860: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paint_bow_charging_2.67f53c4a028fcab475e1.png"
   },
-  61974: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paint_bow_charging_3.ffd8a430997e2f0acf81.png"
+  61868: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paint_bow_charging_3.ffd8a430997e2f0acf81.png"
   },
-  61983: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paint_bow_charging_4.188035862031d6abc9ee.png"
+  61871: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paint_bow_charging_4.188035862031d6abc9ee.png"
   },
-  61989: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paintball.55870b5ed2e1d6b1c0b2.png"
+  61878: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paintball.55870b5ed2e1d6b1c0b2.png"
   },
-  61993: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_paintball_gun.dd705aa4b029885f8653.png"
+  61887: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_paintball_gun.dd705aa4b029885f8653.png"
   },
-  62002: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_popup_tower.65f6d28c38ce05d18171.png"
+  61891: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_popup_tower.65f6d28c38ce05d18171.png"
   },
-  62006: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_strongbed.304aeb693f29dcf93dc6.png"
+  61899: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_strongbed.304aeb693f29dcf93dc6.png"
   },
-  62008: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pink_tulip.f6463eb4309d4df8c87c.png"
+  61906: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pink_tulip.f6463eb4309d4df8c87c.png"
   },
-  62010: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pipe.1e45178e4070e1014ae0.png"
+  61914: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pipe.1e45178e4070e1014ae0.png"
   },
-  62014: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pithead.9a958116c62347adb345.png"
+  61920: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pithead.9a958116c62347adb345.png"
   },
-  62021: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/placeholder.fc4ffe2bcb99a26e6461.png"
+  61923: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/placeholder.fc4ffe2bcb99a26e6461.png"
   },
-  62027: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum.49b0918d08837eb1c8d1.png"
+  61931: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum.49b0918d08837eb1c8d1.png"
   },
-  62031: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_door.77d579f30c46300f1397.png"
+  61936: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_door.77d579f30c46300f1397.png"
   },
-  62036: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_fence.4c1a9525878183e80bd9.png"
+  61938: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_fence.4c1a9525878183e80bd9.png"
   },
-  62042: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_fence_gate.cd8f798fa4064445ff6d.png"
+  61945: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_fence_gate.cd8f798fa4064445ff6d.png"
   },
-  62049: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_item_pedestal.1cb5e3a9cb21b0d5374e.png"
+  61947: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_item_pedestal.1cb5e3a9cb21b0d5374e.png"
   },
-  62052: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_sapling.74d8cd91e65bb5d1ed70.png"
+  61950: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_sapling.74d8cd91e65bb5d1ed70.png"
   },
-  62058: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plum_trapdoor.df2226f024c1cf4d20a9.png"
+  61952: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plum_trapdoor.df2226f024c1cf4d20a9.png"
   },
-  62065: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/plutonium_pellet.9a5208bece3a4f0ea452.png"
+  61956: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/plutonium_pellet.9a5208bece3a4f0ea452.png"
   },
-  62068: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pocket_terminal.a909e4fbb2cf52078f34.png"
+  61964: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pocket_terminal.a909e4fbb2cf52078f34.png"
   },
-  62075: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/poison.590465b6aed70dea091b.png"
+  61967: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/poison.590465b6aed70dea091b.png"
   },
-  62078: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/poison_arrow.b7e2d87836c44460a1b9.png"
+  61972: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/poison_arrow.b7e2d87836c44460a1b9.png"
   },
-  62081: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/polarflash_electron.5e602f007ba346349107.png"
+  61974: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/polarflash_electron.5e602f007ba346349107.png"
   },
-  62089: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/poop.42538b1fa350d78e6843.png"
+  61979: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/poop.42538b1fa350d78e6843.png"
   },
-  62098: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/poppy.30e041818d6d868c6eb9.png"
+  61982: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/poppy.30e041818d6d868c6eb9.png"
   },
-  62103: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/porridge.16cd43f2d423d3d53b18.png"
+  61989: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/porridge.16cd43f2d423d3d53b18.png"
   },
-  62107: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potato_plant_stage0.2788be967438450ff282.png"
+  61992: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potato_plant_stage0.2788be967438450ff282.png"
   },
-  62113: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potato_plant_stage1.55123fd2e713e229625f.png"
+  61995: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potato_plant_stage1.55123fd2e713e229625f.png"
   },
-  62116: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potato_plant_stage2.c2f1df6b4551ab514e5f.png"
+  62002: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potato_plant_stage2.c2f1df6b4551ab514e5f.png"
   },
-  62124: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potato_seeds.14a5d53378955824aff8.png"
+  62004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potato_seeds.14a5d53378955824aff8.png"
   },
-  62129: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potion.859cb589bf0cd9460b27.png"
+  62008: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potion.859cb589bf0cd9460b27.png"
   },
-  62138: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/potion_table.c8292102dcaf609bd86a.png"
+  62011: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/potion_table.c8292102dcaf609bd86a.png"
   },
-  62142: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/power_coupler.d814466f0553a5b97c73.png"
+  62014: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/power_coupler.d814466f0553a5b97c73.png"
   },
-  62145: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pull_charm.9aeea4c0fc4a8b377ebd.png"
+  62022: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pull_charm.9aeea4c0fc4a8b377ebd.png"
   },
-  62152: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pumpkin_pie.ef2e27d7aaec9ae0873d.png"
+  62027: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pumpkin_pie.ef2e27d7aaec9ae0873d.png"
   },
-  62161: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pumpkin_seeds.1b18683b84fc9908aa7b.png"
+  62031: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pumpkin_seeds.1b18683b84fc9908aa7b.png"
   },
-  62170: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_balloon.a27969598a466d131a73.png"
+  62034: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_balloon.a27969598a466d131a73.png"
   },
-  62176: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_bed.d2baf8c9c0c641859f9b.png"
+  62040: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_bed.d2baf8c9c0c641859f9b.png"
   },
-  62182: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_directional_arrow.67152b342bc83accafd1.png"
+  62047: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_directional_arrow.67152b342bc83accafd1.png"
   },
-  62189: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_heavy_paintball_gun.6d014958c16758ff9be0.png"
+  62056: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_heavy_paintball_gun.6d014958c16758ff9be0.png"
   },
-  62196: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_kart.cc7e821390717412defe.png"
+  62063: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_kart.cc7e821390717412defe.png"
   },
-  62202: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paint_bow.8b6e7f1ace495daa6641.png"
+  62071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paint_bow.8b6e7f1ace495daa6641.png"
   },
-  62209: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paint_bow_charging_2.7d6a8f0c0aee6b5d0b8b.png"
+  62073: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paint_bow_charging_2.7d6a8f0c0aee6b5d0b8b.png"
   },
-  62215: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paint_bow_charging_3.0484f0cda38b6a497583.png"
+  62075: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paint_bow_charging_3.0484f0cda38b6a497583.png"
   },
-  62219: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paint_bow_charging_4.3ceb76aa6dbbd9916406.png"
+  62084: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paint_bow_charging_4.3ceb76aa6dbbd9916406.png"
   },
-  62225: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paintball.5b5004337aa33e6ffad8.png"
+  62088: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paintball.5b5004337aa33e6ffad8.png"
   },
-  62232: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_paintball_gun.3b4f7131f7bd48da454f.png"
+  62092: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_paintball_gun.3b4f7131f7bd48da454f.png"
   },
-  62240: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_popup_tower.ef7e10bf29621d4372b9.png"
+  62097: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_popup_tower.ef7e10bf29621d4372b9.png"
   },
-  62247: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/purple_strongbed.2c7d392b4cc6c4d88b05.png"
+  62106: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/purple_strongbed.2c7d392b4cc6c4d88b05.png"
   },
-  62256: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pyroclast_eel.10cb62f9b95e3b50944c.png"
+  62109: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pyroclast_eel.10cb62f9b95e3b50944c.png"
   },
-  62262: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/pyroscale_grouper.60e8dfb028ebea29880a.png"
+  62116: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/pyroscale_grouper.60e8dfb028ebea29880a.png"
   },
-  62270: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/radiant_spark.61ade2b8a7f271413397.png"
+  62118: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/radiant_spark.61ade2b8a7f271413397.png"
   },
-  62279: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rainbow_guppy.83414c8d9abc73f2dfa0.png"
+  62127: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rainbow_guppy.83414c8d9abc73f2dfa0.png"
   },
-  62281: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_beef.2365fe5a957fe6b1162e.png"
+  62135: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_beef.2365fe5a957fe6b1162e.png"
   },
-  62285: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_copper.65f1be3cea04ce549330.png"
+  62140: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_copper.65f1be3cea04ce549330.png"
   },
-  62287: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_gold.d36356c3f526b0a89d97.png"
+  62142: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_gold.d36356c3f526b0a89d97.png"
   },
-  62291: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_iron.5ed058fa5b57a7fdece8.png"
+  62151: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_iron.5ed058fa5b57a7fdece8.png"
   },
-  62293: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_mutton.4ec1eca0b702db1146b5.png"
+  62154: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_mutton.4ec1eca0b702db1146b5.png"
   },
-  62296: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_porkchop.4b9461ebcb01f412a82b.png"
+  62163: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_porkchop.4b9461ebcb01f412a82b.png"
   },
-  62302: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_potato.c05f247486bd3ea3b5d8.png"
+  62170: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_potato.c05f247486bd3ea3b5d8.png"
   },
-  62306: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_uranium.c74de8f10aa416533895.png"
+  62173: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_uranium.c74de8f10aa416533895.png"
   },
-  62312: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_venison.2b7acfc7976950eb0932.png"
+  62175: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_venison.2b7acfc7976950eb0932.png"
   },
-  62316: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/raw_voltite.0485db6ebc869c6453cd.png"
+  62182: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/raw_voltite.0485db6ebc869c6453cd.png"
   },
-  62320: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/reactor_blueprint.d9b6b2d96bfd4cd33a2b.png"
+  62188: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/reactor_blueprint.d9b6b2d96bfd4cd33a2b.png"
   },
-  62326: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/recall_beacon.d3eac26d8532c77206e2.png"
+  62196: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/recall_beacon.d3eac26d8532c77206e2.png"
   },
-  62328: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_balloon.5f71a5dcf67a71302070.png"
+  62202: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_balloon.5f71a5dcf67a71302070.png"
   },
-  62333: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_bed.dd086220dfe1243d53eb.png"
+  62207: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_bed.dd086220dfe1243d53eb.png"
   },
-  62340: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_cabbage.3057b8abf4a125d9b794.png"
+  62212: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_cabbage.3057b8abf4a125d9b794.png"
   },
-  62345: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_cabbage_stage0.be41914ec5488e190bb9.png"
+  62219: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_cabbage_stage0.be41914ec5488e190bb9.png"
   },
-  62349: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_cabbage_stage1.8ce9374d81b2d97e0fdd.png"
+  62225: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_cabbage_stage1.8ce9374d81b2d97e0fdd.png"
   },
-  62356: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_cabbage_stage2.caf6e59b98605c8b68d4.png"
+  62229: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_cabbage_stage2.caf6e59b98605c8b68d4.png"
   },
-  62364: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_directional_arrow.504dfd4c76694953b387.png"
+  62231: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_directional_arrow.504dfd4c76694953b387.png"
   },
-  62371: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_heavy_paintball_gun.127639b9823c41d9cbb5.png"
+  62235: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_heavy_paintball_gun.127639b9823c41d9cbb5.png"
   },
-  62378: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_kart.b741395448221ae9f81d.png"
+  62240: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_kart.b741395448221ae9f81d.png"
   },
-  62383: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_mushroom.3f8d0b597caf1a064b78.png"
+  62243: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_mushroom.3f8d0b597caf1a064b78.png"
   },
-  62392: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paint_bow.5a9f839d8d6cb2730377.png"
+  62252: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paint_bow.5a9f839d8d6cb2730377.png"
   },
-  62400: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paint_bow_charging_2.a1a2a4e20e7fb584cbf5.png"
+  62256: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paint_bow_charging_2.a1a2a4e20e7fb584cbf5.png"
   },
-  62409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paint_bow_charging_3.bae784cfde730a5c02a3.png"
+  62264: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paint_bow_charging_3.bae784cfde730a5c02a3.png"
   },
-  62415: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paint_bow_charging_4.c482a409d1294e6e8668.png"
+  62266: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paint_bow_charging_4.c482a409d1294e6e8668.png"
   },
-  62423: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paintball.32461509920eaaa64495.png"
+  62269: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paintball.32461509920eaaa64495.png"
   },
-  62428: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_paintball_gun.4a36176d8be969ea2487.png"
+  62272: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_paintball_gun.4a36176d8be969ea2487.png"
   },
-  62436: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_popup_tower.f0274af4cc0494119a1c.png"
+  62276: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_popup_tower.f0274af4cc0494119a1c.png"
   },
-  62440: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_pyreside.74720a1f057e35a4ab3d.png"
+  62279: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_pyreside.74720a1f057e35a4ab3d.png"
   },
-  62447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_snapper.5a40c3d12f6434bd2177.png"
+  62284: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_snapper.5a40c3d12f6434bd2177.png"
   },
-  62455: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_strongbed.1018853d157017b0eb51.png"
+  62291: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_strongbed.1018853d157017b0eb51.png"
   },
-  62462: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/red_tulip.dc171a26716ddeb5724a.png"
+  62296: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/red_tulip.dc171a26716ddeb5724a.png"
   },
-  62468: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/reedglass_minnow.84eb745343fedeb692f5.png"
+  62299: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/reedglass_minnow.84eb745343fedeb692f5.png"
   },
-  62475: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/reef_sardine.cc44869a0ac9a77853ae.png"
+  62301: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/reef_sardine.cc44869a0ac9a77853ae.png"
   },
-  62480: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/regen_arrow.deefed26444a6481b4eb.png"
+  62303: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/regen_arrow.deefed26444a6481b4eb.png"
   },
-  62486: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/regen_potion.3a2ff886a4bef79017db.png"
+  62307: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/regen_potion.3a2ff886a4bef79017db.png"
   },
-  62491: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/reinforced_ball.ed1af82829c3ef758985.png"
+  62309: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/reinforced_ball.ed1af82829c3ef758985.png"
   },
-  62495: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/reinforced_pebble.b4e8b79c221d3c201f6b.png"
+  62313: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/reinforced_pebble.b4e8b79c221d3c201f6b.png"
   },
-  62501: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/relay_coil.aa52f7926823d2076c8e.png"
+  62316: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/relay_coil.aa52f7926823d2076c8e.png"
   },
-  62507: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rice.ab55aae9cf7f73bdb22e.png"
+  62324: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rice.ab55aae9cf7f73bdb22e.png"
   },
-  62512: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rice_seeds.096b587ed340d399b525.png"
+  62329: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rice_seeds.096b587ed340d399b525.png"
   },
-  62520: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rimesnouted_lancetfish.fbf4d5167e70fd058f2f.png"
+  62332: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rimesnouted_lancetfish.fbf4d5167e70fd058f2f.png"
   },
-  62524: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/roast_dinner.4324fef2708203f2ab0f.png"
+  62341: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/roast_dinner.4324fef2708203f2ab0f.png"
   },
-  62529: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rocket.bb91415b269ccacdd317.png"
+  62347: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rocket.bb91415b269ccacdd317.png"
   },
-  62538: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/root_flounder.14283c1f3d2a5718d02f.png"
+  62353: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/root_flounder.14283c1f3d2a5718d02f.png"
   },
-  62547: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/root_perch.5d140eae059a019efcb4.png"
+  62357: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/root_perch.5d140eae059a019efcb4.png"
   },
-  62553: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rotslab_eel.f2ff7dfdf15085e60309.png"
+  62363: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rotslab_eel.f2ff7dfdf15085e60309.png"
   },
-  62556: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rotten_brain.e808bf985c93f347827b.png"
+  62372: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rotten_brain.e808bf985c93f347827b.png"
   },
-  62563: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rotten_flesh.8bab1d95d1e474f45943.png"
+  62375: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rotten_flesh.8bab1d95d1e474f45943.png"
   },
-  62568: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rpg.087386949f66b195ef8d.png"
+  62383: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rpg.087386949f66b195ef8d.png"
   },
-  62574: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite.c9b43f2bd4f391eca7ee.png"
+  62391: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite.c9b43f2bd4f391eca7ee.png"
   },
-  62581: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_armour_2.d1f88a635f6869ab5b5f.png"
+  62398: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_armour_2.d1f88a635f6869ab5b5f.png"
   },
-  62590: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_axe.6fd6079c538321d31efc.png"
+  62406: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_axe.6fd6079c538321d31efc.png"
   },
-  62592: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_boomerang.b8016511f93eee323f8a.png"
+  62414: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_boomerang.b8016511f93eee323f8a.png"
   },
-  62596: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_boots.edea544e483de4d53464.png"
+  62420: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_boots.edea544e483de4d53464.png"
   },
-  62604: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_bow.72d07b9dd7593e68bf60.png"
+  62429: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_bow.72d07b9dd7593e68bf60.png"
   },
-  62609: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_bow_charging_2.50a82b8e0dbcde08c0e3.png"
+  62432: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_bow_charging_2.50a82b8e0dbcde08c0e3.png"
   },
-  62617: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_bow_charging_3.1d77b296937a73513ba2.png"
+  62441: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_bow_charging_3.1d77b296937a73513ba2.png"
   },
-  62622: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_bow_charging_4.14515eed4d1cda3ab87e.png"
+  62447: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_bow_charging_4.14515eed4d1cda3ab87e.png"
   },
-  62629: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_chestplate.e88632a70105b35f64e1.png"
+  62454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_chestplate.e88632a70105b35f64e1.png"
   },
-  62638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_club.1364741167171f1c0cf8.png"
+  62461: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_club.1364741167171f1c0cf8.png"
   },
-  62645: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_crossbow.56adf7fc47a95d3ba955.png"
+  62469: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_crossbow.56adf7fc47a95d3ba955.png"
   },
-  62647: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_crossbow_charged.425b8a2090cad922b163.png"
+  62477: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_crossbow_charged.425b8a2090cad922b163.png"
   },
-  62651: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_crossbow_charging_2.59421060346a3a791d4c.png"
+  62486: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_crossbow_charging_2.59421060346a3a791d4c.png"
   },
-  62659: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_crossbow_charging_3.52078e43d2ad39dbe4ce.png"
+  62493: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_crossbow_charging_3.52078e43d2ad39dbe4ce.png"
   },
-  62667: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_crossbow_charging_4.12c79e65838321451cf0.png"
+  62499: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_crossbow_charging_4.12c79e65838321451cf0.png"
   },
-  62672: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_dagger.12fe6b52d3d15c5266a3.png"
+  62506: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_dagger.12fe6b52d3d15c5266a3.png"
   },
-  62677: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_fragment.5e408ffa5300fb72cb72.png"
+  62508: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_fragment.5e408ffa5300fb72cb72.png"
   },
-  62686: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_gauntlets.20f97a9491bd95e02674.png"
+  62510: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_gauntlets.20f97a9491bd95e02674.png"
   },
-  62688: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_helmet.d27f4f4f76b79c1445e2.png"
+  62515: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_helmet.d27f4f4f76b79c1445e2.png"
   },
-  62696: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_hoe.974f22a494f15eaff3ee.png"
+  62520: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_hoe.974f22a494f15eaff3ee.png"
   },
-  62704: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_leggings.323987b891c6b6706f40.png"
+  62528: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_leggings.323987b891c6b6706f40.png"
   },
-  62706: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_mace.2d13d1dfd00a569beaa8.png"
+  62531: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_mace.2d13d1dfd00a569beaa8.png"
   },
-  62710: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_pickaxe.ffc82852201589cfde41.png"
+  62534: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_pickaxe.ffc82852201589cfde41.png"
   },
-  62719: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_shovel.44f354833f7725cc8a60.png"
+  62538: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_shovel.44f354833f7725cc8a60.png"
   },
-  62728: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_spear.6cdc5f045e1972bf7270.png"
+  62544: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_spear.6cdc5f045e1972bf7270.png"
   },
-  62730: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_sword.ad812456b131357eda73.png"
+  62546: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_sword.ad812456b131357eda73.png"
   },
-  62732: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rubellite_whip.c9f3c402079df681d7c3.png"
+  62548: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rubellite_whip.c9f3c402079df681d7c3.png"
   },
-  62741: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rust_scad.171cfd4441431b188adc.png"
+  62557: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rust_scad.171cfd4441431b188adc.png"
   },
-  62743: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/rusty_rod.53c52abb9e4cd1efb757.png"
+  62565: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/rusty_rod.53c52abb9e4cd1efb757.png"
   },
-  62746: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/saddle.4e1c3c296ffec6cda94f.png"
+  62573: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/saddle.4e1c3c296ffec6cda94f.png"
   },
-  62749: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/salad.f78baeeddba4e9dbdfc1.png"
+  62578: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/salad.f78baeeddba4e9dbdfc1.png"
   },
-  62758: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/salvaging_table.f7cde993601e083ae6ae.png"
+  62585: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/salvaging_table.f7cde993601e083ae6ae.png"
   },
-  62767: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sandbelly_piranha.f634aa245f2b6846ecfc.png"
+  62592: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sandbelly_piranha.f634aa245f2b6846ecfc.png"
   },
-  62772: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_armour_2.53da1e527c48b877866b.png"
+  62598: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_armour_2.53da1e527c48b877866b.png"
   },
-  62774: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_blade.3d37b4381ec57c7c5f12.png"
+  62604: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_blade.3d37b4381ec57c7c5f12.png"
   },
-  62779: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_boots.0df60f839f45d53b57db.png"
+  62608: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_boots.0df60f839f45d53b57db.png"
   },
-  62786: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_bow.dd2193ccfeb79156b67a.png"
+  62614: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_bow.dd2193ccfeb79156b67a.png"
   },
-  62795: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_bow_charging_2.64d23989c5581badc951.png"
+  62622: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_bow_charging_2.64d23989c5581badc951.png"
   },
-  62801: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_bow_charging_3.b9906f0f7a99a367cc55.png"
+  62624: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_bow_charging_3.b9906f0f7a99a367cc55.png"
   },
-  62809: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_bow_charging_4.1ee4cad3a24bbd3e1fe9.png"
+  62629: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_bow_charging_4.1ee4cad3a24bbd3e1fe9.png"
   },
-  62818: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_chestplate.3d33e8b8ffaafdfad9e6.png"
+  62637: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_chestplate.3d33e8b8ffaafdfad9e6.png"
   },
-  62826: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_club.8112caa407a0a101e707.png"
+  62640: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_club.8112caa407a0a101e707.png"
   },
-  62831: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_crossbow.b90ddc1c846009091ba4.png"
+  62644: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_crossbow.b90ddc1c846009091ba4.png"
   },
-  62839: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_crossbow_charged.9ae206c3e357ce57d167.png"
+  62647: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_crossbow_charged.9ae206c3e357ce57d167.png"
   },
-  62843: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_crossbow_charging_2.bbc17660c08b1ebaa13a.png"
+  62652: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_crossbow_charging_2.bbc17660c08b1ebaa13a.png"
   },
-  62848: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_crossbow_charging_3.04b89d8961bcb278525f.png"
+  62654: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_crossbow_charging_3.04b89d8961bcb278525f.png"
   },
-  62857: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_crossbow_charging_4.c4fd7aff9a20b604da0a.png"
+  62658: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_crossbow_charging_4.c4fd7aff9a20b604da0a.png"
   },
-  62864: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_dagger.e9a03cf00945c12ee497.png"
+  62667: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_dagger.e9a03cf00945c12ee497.png"
   },
-  62867: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_gauntlets.2164cd9bf622609b5cf2.png"
+  62670: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_gauntlets.2164cd9bf622609b5cf2.png"
   },
-  62869: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_guard.747bd5a026191ba18981.png"
+  62679: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_guard.747bd5a026191ba18981.png"
   },
-  62875: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_handle.3cc085b00ad4551b6418.png"
+  62685: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_handle.3cc085b00ad4551b6418.png"
   },
-  62882: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_helmet.40a85d105b48c28c33d9.png"
+  62688: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_helmet.40a85d105b48c28c33d9.png"
   },
-  62888: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_leggings.b90eae4d3ba00a399cb2.png"
+  62697: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_leggings.b90eae4d3ba00a399cb2.png"
   },
-  62891: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_mace.78a1285b1b00da59b024.png"
+  62701: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_mace.78a1285b1b00da59b024.png"
   },
-  62900: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_shard.4b0a9960a7d2d39dd11f.png"
+  62705: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_shard.4b0a9960a7d2d39dd11f.png"
   },
-  62908: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_spear.31a12491a9388c79ad41.png"
+  62712: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_spear.31a12491a9388c79ad41.png"
   },
-  62911: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_staff.ff065da93ff186040e17.png"
+  62719: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_staff.ff065da93ff186040e17.png"
   },
-  62913: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_sword.15c4480450068a1ea085.png"
+  62725: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_sword.15c4480450068a1ea085.png"
   },
-  62916: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sanguine_whip.71f69ef8fa8f286ac406.png"
+  62727: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sanguine_whip.71f69ef8fa8f286ac406.png"
   },
-  62924: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/scorched_sunfish.6e15267e9ec642473c55.png"
+  62731: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/scorched_sunfish.6e15267e9ec642473c55.png"
   },
-  62932: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/scored_dace.559abc15d3b6d26fefcd.png"
+  62735: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/scored_dace.559abc15d3b6d26fefcd.png"
   },
-  62940: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/seahorse.e1a0a3847cc122b63fd2.png"
+  62741: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/seahorse.e1a0a3847cc122b63fd2.png"
   },
-  62942: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite.39bb3275f6eb7115a365.png"
+  62746: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite.39bb3275f6eb7115a365.png"
   },
-  62950: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_armour_2.63f0a58c09752e15be49.png"
+  62752: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_armour_2.63f0a58c09752e15be49.png"
   },
-  62957: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_axe.4c01b433c6a91ba72b7c.png"
+  62761: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_axe.4c01b433c6a91ba72b7c.png"
   },
-  62962: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_boomerang.5f896e2185e8fa2732ce.png"
+  62769: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_boomerang.5f896e2185e8fa2732ce.png"
   },
-  62969: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_boots.2fea43759c52564ebd5c.png"
+  62777: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_boots.2fea43759c52564ebd5c.png"
   },
-  62974: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_bow.750c732c11edab42da07.png"
+  62781: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_bow.750c732c11edab42da07.png"
   },
-  62978: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_bow_charging_2.df21d5dd980874fe3f45.png"
+  62789: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_bow_charging_2.df21d5dd980874fe3f45.png"
   },
-  62983: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_bow_charging_3.b002edadbe62a0169c32.png"
+  62798: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_bow_charging_3.b002edadbe62a0169c32.png"
   },
-  62990: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_bow_charging_4.a9500f42e19fb7d02c0b.png"
+  62800: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_bow_charging_4.a9500f42e19fb7d02c0b.png"
   },
-  62993: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_chestplate.af6ccfe43b31ace2ebbc.png"
+  62803: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_chestplate.af6ccfe43b31ace2ebbc.png"
   },
-  62997: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_club.bd6b497f5825765a2e3b.png"
+  62812: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_club.bd6b497f5825765a2e3b.png"
   },
-  63002: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_crossbow.39cf10b238a3af26d76b.png"
+  62820: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_crossbow.39cf10b238a3af26d76b.png"
   },
-  63010: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_crossbow_charged.e205a92f7e000fc4005c.png"
+  62826: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_crossbow_charged.e205a92f7e000fc4005c.png"
   },
-  63017: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_crossbow_charging_2.f1351798997b4e6c0d19.png"
+  62835: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_crossbow_charging_2.f1351798997b4e6c0d19.png"
   },
-  63025: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_crossbow_charging_3.9c0beb54b899464b96a3.png"
+  62838: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_crossbow_charging_3.9c0beb54b899464b96a3.png"
   },
-  63031: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_crossbow_charging_4.f2198bfb354193c0b71e.png"
+  62845: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_crossbow_charging_4.f2198bfb354193c0b71e.png"
   },
-  63034: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_dagger.258527aa60ae9ee551fe.png"
+  62853: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_dagger.258527aa60ae9ee551fe.png"
   },
-  63043: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_fragment.85b44e556bbf44d2e705.png"
+  62858: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_fragment.85b44e556bbf44d2e705.png"
   },
-  63052: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_gauntlets.d62406c9809857007efb.png"
+  62867: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_gauntlets.d62406c9809857007efb.png"
   },
-  63054: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_helmet.1acc1a75ba5bf5ea2425.png"
+  62870: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_helmet.1acc1a75ba5bf5ea2425.png"
   },
-  63056: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_hoe.553e71a1609dfdd50ac8.png"
+  62879: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_hoe.553e71a1609dfdd50ac8.png"
   },
-  63061: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_leggings.54a5999c62687bbb2588.png"
+  62886: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_leggings.54a5999c62687bbb2588.png"
   },
-  63070: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_mace.5e9ee5b7dcda993ada87.png"
+  62895: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_mace.5e9ee5b7dcda993ada87.png"
   },
-  63076: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_pickaxe.a4d0f9d42e8c35143be8.png"
+  62902: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_pickaxe.a4d0f9d42e8c35143be8.png"
   },
-  63079: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_shovel.3f3950f715cc001b4966.png"
+  62911: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_shovel.3f3950f715cc001b4966.png"
   },
-  63084: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_spear.90ba6108a1f4aa322b51.png"
+  62920: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_spear.90ba6108a1f4aa322b51.png"
   },
-  63090: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_sword.789785891e276d7bd616.png"
+  62924: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_sword.789785891e276d7bd616.png"
   },
-  63095: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/serpentite_whip.c56033b5493c7eecaeeb.png"
+  62932: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/serpentite_whip.c56033b5493c7eecaeeb.png"
   },
-  63100: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/shadeback_ray.0da74cbe3cc0f9ee57b6.png"
+  62936: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/shadeback_ray.0da74cbe3cc0f9ee57b6.png"
   },
-  63105: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/shadow_rose.9780b0d37b88f705d599.png"
+  62944: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/shadow_rose.9780b0d37b88f705d599.png"
   },
-  63107: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/shears.318f76bfb9072a2c2a39.png"
+  62946: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/shears.318f76bfb9072a2c2a39.png"
   },
-  63110: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sheep_painting.92a16b60c6719e40ceea.png"
+  62953: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sheep_painting.92a16b60c6719e40ceea.png"
   },
-  63116: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sheep_spawn_orb.225089a660ab5d5640f8.png"
+  62957: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sheep_spawn_orb.225089a660ab5d5640f8.png"
   },
-  63121: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sheep_spawner_block_icon.4ad5e868df6d2709aa8f.png"
+  62961: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sheep_spawner_block_icon.4ad5e868df6d2709aa8f.png"
   },
-  63126: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sheeps_milk.0e916e45b0da96e6d503.png"
+  62964: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sheeps_milk.0e916e45b0da96e6d503.png"
   },
-  63130: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/shield_arrow.adfc93b3d7cd7a516604.png"
+  62968: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/shield_arrow.adfc93b3d7cd7a516604.png"
   },
-  63135: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/shield_potion.56147717d258b882279e.png"
+  62972: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/shield_potion.56147717d258b882279e.png"
   },
-  63137: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/showcase.f142283e352f5044d5ee.png"
+  62975: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/showcase.f142283e352f5044d5ee.png"
   },
-  63146: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/siege_core.38778b47a11d63cd426a.png"
+  62978: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/siege_core.38778b47a11d63cd426a.png"
   },
-  63152: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/silver_dragonfish.33f4b523d8cba1730f7f.png"
+  62981: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/silver_dragonfish.33f4b523d8cba1730f7f.png"
   },
-  63161: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sky_pack.14751e0c521f66e1e25c.png"
+  62985: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sky_pack.14751e0c521f66e1e25c.png"
   },
-  63166: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/slime_spawn_orb.421e4f8cb326c30bf640.png"
+  62988: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/slime_spawn_orb.421e4f8cb326c30bf640.png"
   },
-  63173: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/slime_spawner_block_icon.da9acc5353ef468460a3.png"
+  62993: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/slime_spawner_block_icon.da9acc5353ef468460a3.png"
   },
-  63178: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/slime_trail.c3c43b8cf45fe5324fb9.png"
+  62995: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/slime_trail.c3c43b8cf45fe5324fb9.png"
   },
-  63181: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/slowness_arrow.636e1928b3087229a585.png"
+  63004: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/slowness_arrow.636e1928b3087229a585.png"
   },
-  63184: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/slowness_potion.b9c5dc669a75773c160b.png"
+  63011: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/slowness_potion.b9c5dc669a75773c160b.png"
   },
-  63189: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_cactus.db4b875acd802ae1191b.png"
+  63014: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_cactus.db4b875acd802ae1191b.png"
   },
-  63197: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_black_icon.9103c47fd98c0be0e3f2.png"
+  63016: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_black_icon.9103c47fd98c0be0e3f2.png"
   },
-  63204: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_blue_icon.968883453165a1ee4b57.png"
+  63022: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_blue_icon.968883453165a1ee4b57.png"
   },
-  63207: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_brown_icon.739f837b3e378af76a1d.png"
+  63024: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_brown_icon.739f837b3e378af76a1d.png"
   },
-  63216: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_cyan_icon.6f84113e55d70b403452.png"
+  63026: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_cyan_icon.6f84113e55d70b403452.png"
   },
-  63223: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_gray_icon.b5210536165dedaaeb97.png"
+  63033: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_gray_icon.b5210536165dedaaeb97.png"
   },
-  63228: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_green_icon.8615ac082e2f83548c86.png"
+  63037: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_green_icon.8615ac082e2f83548c86.png"
   },
-  63235: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_light_blue_icon.aaeae788c1236fa73084.png"
+  63045: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_light_blue_icon.aaeae788c1236fa73084.png"
   },
-  63244: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_light_gray_icon.fdef231e7e8ca445a65e.png"
+  63051: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_light_gray_icon.fdef231e7e8ca445a65e.png"
   },
-  63246: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_lime_icon.2025cbdaf7f8cd39b515.png"
+  63054: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_lime_icon.2025cbdaf7f8cd39b515.png"
   },
-  63253: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_magenta_icon.6a96b5701da8bce867f3.png"
+  63060: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_magenta_icon.6a96b5701da8bce867f3.png"
   },
-  63261: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_orange_icon.93a3c82d1c11e310a2b2.png"
+  63066: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_orange_icon.93a3c82d1c11e310a2b2.png"
   },
-  63267: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_pink_icon.bc575cd3f92abb8ef41e.png"
+  63073: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_pink_icon.bc575cd3f92abb8ef41e.png"
   },
-  63269: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_purple_icon.5824f6f411c67c90f87d.png"
+  63078: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_purple_icon.5824f6f411c67c90f87d.png"
   },
-  63271: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_red_icon.c75e45b584848c25a6dc.png"
+  63086: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_red_icon.c75e45b584848c25a6dc.png"
   },
-  63277: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_white_icon.f2ed64eeda4a3da3a42a.png"
+  63095: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_white_icon.f2ed64eeda4a3da3a42a.png"
   },
-  63283: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/small_pod_yellow_icon.1e1cefe81360e7865b49.png"
+  63102: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/small_pod_yellow_icon.1e1cefe81360e7865b49.png"
   },
-  63291: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/smoke_grenade.e890d234f18e70948cf1.png"
+  63106: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/smoke_grenade.e890d234f18e70948cf1.png"
   },
-  63298: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/snakehead.f2c74f314068e19456c0.png"
+  63112: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/snakehead.f2c74f314068e19456c0.png"
   },
-  63302: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/snow_haddock.7ca1bb50667f7c0a5a08.png"
+  63121: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/snow_haddock.7ca1bb50667f7c0a5a08.png"
   },
-  63309: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/snowball.f9b83057782f8e2ae9cc.png"
+  63126: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/snowball.f9b83057782f8e2ae9cc.png"
   },
-  63311: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/snowdash.1a7648ba61f9d6014fa8.png"
+  63135: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/snowdash.1a7648ba61f9d6014fa8.png"
   },
-  63318: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/solar_panel.4eed061c3743c5f64260.png"
+  63138: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/solar_panel.4eed061c3743c5f64260.png"
   },
-  63323: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_armour_2.ffdb4ab204f4a7c778c0.png"
+  63146: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_armour_2.ffdb4ab204f4a7c778c0.png"
   },
-  63325: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_boots.1a8a5304fd3f49480643.png"
+  63149: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_boots.1a8a5304fd3f49480643.png"
   },
-  63327: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_bow.10b31301458b3b372388.png"
+  63155: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_bow.10b31301458b3b372388.png"
   },
-  63335: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_bow_charging_2.f2c4e9ae8a07b4991f6b.png"
+  63157: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_bow_charging_2.f2c4e9ae8a07b4991f6b.png"
   },
-  63339: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_bow_charging_3.6015a5589a9c35a88883.png"
+  63166: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_bow_charging_3.6015a5589a9c35a88883.png"
   },
-  63344: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_bow_charging_4.285d687584bb9a511451.png"
+  63170: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_bow_charging_4.285d687584bb9a511451.png"
   },
-  63350: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_chestplate.e7a7cbad47fa3b7e526b.png"
+  63178: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_chestplate.e7a7cbad47fa3b7e526b.png"
   },
-  63353: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_club.94ebc5fa9b92b26661b1.png"
+  63181: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_club.94ebc5fa9b92b26661b1.png"
   },
-  63356: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_crossbow.4c2d1ca34471917a7b26.png"
+  63189: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_crossbow.4c2d1ca34471917a7b26.png"
   },
-  63363: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_crossbow_charged.f73b4762fc1c2d611bc4.png"
+  63198: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_crossbow_charged.f73b4762fc1c2d611bc4.png"
   },
-  63371: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_crossbow_charging_2.619637d809feed3bcc68.png"
+  63202: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_crossbow_charging_2.619637d809feed3bcc68.png"
   },
-  63373: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_crossbow_charging_3.9a9e4d704e0552be13c9.png"
+  63209: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_crossbow_charging_3.9a9e4d704e0552be13c9.png"
   },
-  63378: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_crossbow_charging_4.c2e862ebe6f85c168690.png"
+  63215: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_crossbow_charging_4.c2e862ebe6f85c168690.png"
   },
-  63386: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_dagger.1474632923906a9b28b8.png"
+  63223: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_dagger.1474632923906a9b28b8.png"
   },
-  63392: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_door.0026087bc4226bda23eb.png"
+  63230: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_door.0026087bc4226bda23eb.png"
   },
-  63396: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_fence.0dc78c11fe927a448f5d.png"
+  63234: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_fence.0dc78c11fe927a448f5d.png"
   },
-  63405: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_fence_gate.9a4ae63100acd36254e6.png"
+  63243: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_fence_gate.9a4ae63100acd36254e6.png"
   },
-  63407: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_gauntlets.1ab9578b7ab08d58f981.png"
+  63250: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_gauntlets.1ab9578b7ab08d58f981.png"
   },
-  63409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_grass.16aa1c506434ba29d2ef.png"
+  63258: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_grass.16aa1c506434ba29d2ef.png"
   },
-  63412: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_helmet.a6e9d367d2146c47aad0.png"
+  63263: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_helmet.a6e9d367d2146c47aad0.png"
   },
-  63420: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_item_pedestal.5c981580bad214e7df9c.png"
+  63270: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_item_pedestal.5c981580bad214e7df9c.png"
   },
-  63429: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_leggings.3cf407408a30962cdd27.png"
+  63275: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_leggings.3cf407408a30962cdd27.png"
   },
-  63432: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_mace.50c11d32a43b0a47fdb6.png"
+  63282: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_mace.50c11d32a43b0a47fdb6.png"
   },
-  63435: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_sapling.789fd28d738c93ece82f.png"
+  63289: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_sapling.789fd28d738c93ece82f.png"
   },
-  63438: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_shard.fffeb7e8c6a20f948f83.png"
+  63293: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_shard.fffeb7e8c6a20f948f83.png"
   },
-  63447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_spear.c713bca9231175745703.png"
+  63300: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_spear.c713bca9231175745703.png"
   },
-  63449: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_staff.db1e821f211dfd64a266.png"
+  63302: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_staff.db1e821f211dfd64a266.png"
   },
-  63453: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_sword.468e046d73691217296c.png"
+  63308: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_sword.468e046d73691217296c.png"
   },
-  63459: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_trapdoor.25d477d58844f722654d.png"
+  63315: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_trapdoor.25d477d58844f722654d.png"
   },
-  63468: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spectral_whip.4eda2aaeb7867d8189fb.png"
+  63320: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spectral_whip.4eda2aaeb7867d8189fb.png"
   },
-  63473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/speed_arrow.624a52fd9871b2bf0e73.png"
+  63329: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/speed_arrow.624a52fd9871b2bf0e73.png"
   },
-  63478: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/speed_potion.fd5183d76145c085f6e2.png"
+  63335: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/speed_potion.fd5183d76145c085f6e2.png"
   },
-  63483: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/speed_rod.e277c77106aca9eb946e.png"
+  63341: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/speed_rod.e277c77106aca9eb946e.png"
   },
-  63491: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/speedboat.221f983f4386a06bc8d9.png"
+  63347: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/speedboat.221f983f4386a06bc8d9.png"
   },
-  63500: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spent_pellet.bde6279bc5745b8fa209.png"
+  63356: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spent_pellet.bde6279bc5745b8fa209.png"
   },
-  63506: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spiked_boots.2540c84c81d421781bbb.png"
+  63360: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spiked_boots.2540c84c81d421781bbb.png"
   },
-  63510: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_diamond.4c3a82c94a3ec4ecf712.png"
+  63368: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_diamond.4c3a82c94a3ec4ecf712.png"
   },
-  63516: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_gold.d602bdff340cd911b10a.png"
+  63376: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_gold.d602bdff340cd911b10a.png"
   },
-  63522: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_iron.b6645ea5b7a3652d9aa9.png"
+  63384: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_iron.b6645ea5b7a3652d9aa9.png"
   },
-  63531: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_kill.bb99462b79941a69a8ee.png"
+  63386: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_kill.bb99462b79941a69a8ee.png"
   },
-  63537: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_stone.528de7cbddb16728c348.png"
+  63392: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_stone.528de7cbddb16728c348.png"
   },
-  63544: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spikes_wood.979cf3f00f6716c131d0.png"
+  63401: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spikes_wood.979cf3f00f6716c131d0.png"
   },
-  63551: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spined_stickleback.b1da978183fd56f23a0e.png"
+  63407: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spined_stickleback.b1da978183fd56f23a0e.png"
   },
-  63553: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_bear_spawn_orb.20b32d9ff0734c24520f.png"
+  63412: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_bear_spawn_orb.20b32d9ff0734c24520f.png"
   },
-  63555: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_bear_spawner_block_icon.3bc04ef5f8bc6a511a76.png"
+  63418: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_bear_spawner_block_icon.3bc04ef5f8bc6a511a76.png"
   },
-  63558: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_golem_spawn_orb.aca1a72f86ebf0e0b837.png"
+  63424: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_golem_spawn_orb.aca1a72f86ebf0e0b837.png"
   },
-  63564: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_golem_spawner_block_icon.436a4cb053e6f599374c.png"
+  63429: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_golem_spawner_block_icon.436a4cb053e6f599374c.png"
   },
-  63566: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_gorilla_spawn_orb.28195fca5578ed249fba.png"
+  63434: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_gorilla_spawn_orb.28195fca5578ed249fba.png"
   },
-  63572: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_gorilla_spawner_block_icon.318a441d46a8e2eefdd5.png"
+  63438: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_gorilla_spawner_block_icon.318a441d46a8e2eefdd5.png"
   },
-  63577: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_saddle.15155ae6f1d95c08d5cc.png"
+  63440: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_saddle.15155ae6f1d95c08d5cc.png"
   },
-  63585: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_stag_spawn_orb.4d28ec6519b92b0c37c1.png"
+  63446: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_stag_spawn_orb.4d28ec6519b92b0c37c1.png"
   },
-  63587: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_stag_spawner_block_icon.37fed858090e42faf9b8.png"
+  63454: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_stag_spawner_block_icon.37fed858090e42faf9b8.png"
   },
-  63595: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_wolf_spawn_orb.457829838a4f578087c9.png"
+  63458: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_wolf_spawn_orb.457829838a4f578087c9.png"
   },
-  63601: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/spirit_wolf_spawner_block_icon.a82aa0eff42a9231599b.png"
+  63464: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/spirit_wolf_spawner_block_icon.a82aa0eff42a9231599b.png"
   },
-  63604: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_aura_xp_potion.ad516d0c505d433b004a.png"
+  63470: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_aura_xp_potion.ad516d0c505d433b004a.png"
   },
-  63609: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_brain_rot_potion.5080ffde67b52c4573d5.png"
+  63477: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_brain_rot_potion.5080ffde67b52c4573d5.png"
   },
-  63616: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_defense_potion.554f8ea695d576e699d3.png"
+  63480: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_defense_potion.554f8ea695d576e699d3.png"
   },
-  63625: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_double_jump_potion.52c281472edd48e50ddc.png"
+  63488: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_double_jump_potion.52c281472edd48e50ddc.png"
   },
-  63630: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_haste_potion.c6d102dbdbfe9a586bd0.png"
+  63497: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_haste_potion.c6d102dbdbfe9a586bd0.png"
   },
-  63636: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_heal_potion.53237eafe7e4f033c4c7.png"
+  63503: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_heal_potion.53237eafe7e4f033c4c7.png"
   },
-  63640: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_heat_resistance_potion.a6cc1fab05252d19ef86.png"
+  63506: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_heat_resistance_potion.a6cc1fab05252d19ef86.png"
   },
-  63649: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_instant_damage_potion.c6a52336a182ad390a3d.png"
+  63512: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_instant_damage_potion.c6a52336a182ad390a3d.png"
   },
-  63652: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_invisibility_potion.652c5c5cf6d235ebf2dd.png"
+  63519: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_invisibility_potion.652c5c5cf6d235ebf2dd.png"
   },
-  63657: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_jump_potion.da093135c80da78a5327.png"
+  63528: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_jump_potion.da093135c80da78a5327.png"
   },
-  63663: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_knockback_potion.4c1501da1968ac8d976e.png"
+  63533: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_knockback_potion.4c1501da1968ac8d976e.png"
   },
-  63669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_milk_potion.413cddfe9cfcc2392457.png"
+  63536: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_milk_potion.413cddfe9cfcc2392457.png"
   },
-  63675: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_mining_yield_potion.17f5920845b07925d888.png"
+  63541: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_mining_yield_potion.17f5920845b07925d888.png"
   },
-  63684: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_poison.a8d8936478e3e15b6daf.png"
+  63549: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_poison.a8d8936478e3e15b6daf.png"
   },
-  63691: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_regen_potion.2d992adf5bd03e8696ae.png"
+  63558: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_regen_potion.2d992adf5bd03e8696ae.png"
   },
-  63700: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_shield_potion.9263122b1ccc1d34d493.png"
+  63567: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_shield_potion.9263122b1ccc1d34d493.png"
   },
-  63707: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_slowness_potion.902e9ed2d792345b800f.png"
+  63570: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_slowness_potion.902e9ed2d792345b800f.png"
   },
-  63715: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_speed_potion.caf1acb57403fb053507.png"
+  63579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_speed_potion.caf1acb57403fb053507.png"
   },
-  63724: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_strength_potion.9e1746b870259431c0f6.png"
+  63583: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_strength_potion.9e1746b870259431c0f6.png"
   },
-  63727: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_weakness_potion.a6e940cc4ddff5a12881.png"
+  63588: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_weakness_potion.a6e940cc4ddff5a12881.png"
   },
-  63736: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splash_x_ray_vision_potion.0563e6645618b9f01bcc.png"
+  63596: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splash_x_ray_vision_potion.0563e6645618b9f01bcc.png"
   },
-  63740: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/splitter_pipe.af576d3ef1e3e8fb65b8.png"
+  63605: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/splitter_pipe.af576d3ef1e3e8fb65b8.png"
   },
-  63742: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stag_spawn_orb.d99cb6eca4749d972d76.png"
+  63608: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stag_spawn_orb.d99cb6eca4749d972d76.png"
   },
-  63747: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stag_spawner_block_icon.e52c7bc1abac1384d6f5.png"
+  63611: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stag_spawner_block_icon.e52c7bc1abac1384d6f5.png"
   },
-  63754: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stalker_spawn_orb.673d070fc2bf86619d41.png"
+  63617: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stalker_spawn_orb.673d070fc2bf86619d41.png"
   },
-  63763: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stalker_spawner_block_icon.6f4943e594d1e15630e2.png"
+  63623: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stalker_spawner_block_icon.6f4943e594d1e15630e2.png"
   },
-  63769: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/star_alloy.2199a56f0a6a500f1f98.png"
+  63627: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/star_alloy.2199a56f0a6a500f1f98.png"
   },
-  63777: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/starbore_drill.7f7935f6cfcf13fc10d3.png"
+  63634: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/starbore_drill.7f7935f6cfcf13fc10d3.png"
   },
-  63779: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/steak.0c462106b6b946bf7902.png"
+  63643: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/steak.0c462106b6b946bf7902.png"
   },
-  63786: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/steel_bar.6089e924c53d753854e5.png"
+  63646: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/steel_bar.6089e924c53d753854e5.png"
   },
-  63793: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stick.9f0437056b663c299eab.png"
+  63652: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stick.9f0437056b663c299eab.png"
   },
-  63797: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/still_lava_bucket.1540ec57bbcb90af99ac.png"
+  63661: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/still_lava_bucket.1540ec57bbcb90af99ac.png"
   },
-  63805: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/still_water_bucket.c31ea94aa3afaac72a61.png"
+  63667: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/still_water_bucket.c31ea94aa3afaac72a61.png"
   },
-  63810: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_axe.20082fa6158f1ea0a269.png"
+  63671: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_axe.20082fa6158f1ea0a269.png"
   },
-  63813: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_blade.0a0db93857ea9da4da5a.png"
+  63679: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_blade.0a0db93857ea9da4da5a.png"
   },
-  63822: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_boomerang.787cf5b63c0ec0be57d3.png"
+  63684: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_boomerang.787cf5b63c0ec0be57d3.png"
   },
-  63829: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_bow.e23566af15e2b608cda7.png"
+  63690: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_bow.e23566af15e2b608cda7.png"
   },
-  63837: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_bow_charging_2.924985823600865493c7.png"
+  63699: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_bow_charging_2.924985823600865493c7.png"
   },
-  63839: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_bow_charging_3.004a6211e708baf4993d.png"
+  63702: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_bow_charging_3.004a6211e708baf4993d.png"
   },
-  63844: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_bow_charging_4.942baee1cbedb7c0f9f8.png"
+  63704: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_bow_charging_4.942baee1cbedb7c0f9f8.png"
   },
-  63849: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_club.390fa83f767b56f17cee.png"
+  63712: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_club.390fa83f767b56f17cee.png"
   },
-  63855: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_crossbow.2866220af40b464df6b0.png"
+  63714: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_crossbow.2866220af40b464df6b0.png"
   },
-  63859: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_crossbow_charged.a814f933bb8dcdc7190e.png"
+  63723: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_crossbow_charged.a814f933bb8dcdc7190e.png"
   },
-  63861: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_crossbow_charging_2.fa23e62edc76bdeddf77.png"
+  63727: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_crossbow_charging_2.fa23e62edc76bdeddf77.png"
   },
-  63865: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_crossbow_charging_3.10e35325aab21f1e4cfb.png"
+  63734: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_crossbow_charging_3.10e35325aab21f1e4cfb.png"
   },
-  63868: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_crossbow_charging_4.f7e109dd56ce024c098b.png"
+  63739: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_crossbow_charging_4.f7e109dd56ce024c098b.png"
   },
-  63876: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_dagger.016082105b78c39af65f.png"
+  63748: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_dagger.016082105b78c39af65f.png"
   },
-  63884: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_enchanting_table.601fff431af97b977291.png"
+  63752: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_enchanting_table.601fff431af97b977291.png"
   },
-  63887: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_grouper.02c901be33b5a10cc297.png"
+  63755: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_grouper.02c901be33b5a10cc297.png"
   },
-  63891: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_guard.1c9729ad79f8c36425dc.png"
+  63759: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_guard.1c9729ad79f8c36425dc.png"
   },
-  63898: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_handle.f0b0b955a856aff6a239.png"
+  63768: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_handle.f0b0b955a856aff6a239.png"
   },
-  63903: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_hoe.0fd035ae77cd3425c2fb.png"
+  63772: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_hoe.0fd035ae77cd3425c2fb.png"
   },
-  63912: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_key.70b593fd1a01a121b94d.png"
+  63778: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_key.70b593fd1a01a121b94d.png"
   },
-  63919: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_mace.9714336bca8d915bf117.png"
+  63783: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_mace.9714336bca8d915bf117.png"
   },
-  63927: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_pickaxe.8129e5c95c819f02271d.png"
+  63792: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_pickaxe.8129e5c95c819f02271d.png"
   },
-  63933: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_shovel.648b6f2cb8d588987d5e.png"
+  63801: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_shovel.648b6f2cb8d588987d5e.png"
   },
-  63936: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_spear.aeaf6fe02762625526e2.png"
+  63805: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_spear.aeaf6fe02762625526e2.png"
   },
-  63944: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_sword.5bc8ad08e567e71050f3.png"
+  63812: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_sword.5bc8ad08e567e71050f3.png"
   },
-  63952: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_trophy.500e60b8aa0e58d3a2aa.png"
+  63819: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_trophy.500e60b8aa0e58d3a2aa.png"
   },
-  63957: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stone_whip.5d766f66b89d93d1a960.png"
+  63821: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stone_whip.5d766f66b89d93d1a960.png"
   },
-  63963: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strawberry_bush_stage0.707abb9be614ae42e9df.png"
+  63827: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strawberry_bush_stage0.707abb9be614ae42e9df.png"
   },
-  63969: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strawberry_bush_stage1.e2ce067529a2f8e98081.png"
+  63833: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strawberry_bush_stage1.e2ce067529a2f8e98081.png"
   },
-  63978: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strawberry_bush_stage2.d898a6544088ad5a7687.png"
+  63837: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strawberry_bush_stage2.d898a6544088ad5a7687.png"
   },
-  63985: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strength_arrow.20cbae1021aaf6499ed3.png"
+  63840: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strength_arrow.20cbae1021aaf6499ed3.png"
   },
-  63989: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strength_potion.4fd19587a19efc671bca.png"
+  63848: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strength_potion.4fd19587a19efc671bca.png"
   },
-  63992: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/string.90fb59015dec34b646ca.png"
+  63853: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/string.90fb59015dec34b646ca.png"
   },
-  63995: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strongfish_green.1011c9a18b738472b59a.png"
+  63855: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strongfish_green.1011c9a18b738472b59a.png"
   },
-  63997: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strongfish_moon.0dcdd72c535b8d2f0323.png"
+  63861: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strongfish_moon.0dcdd72c535b8d2f0323.png"
   },
-  64001: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/strongfish_red.dcea90487cf9da4a8b66.png"
+  63867: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/strongfish_red.dcea90487cf9da4a8b66.png"
   },
-  64007: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/stuffed_pepper.9984ec0a4c07bf76c731.png"
+  63871: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/stuffed_pepper.9984ec0a4c07bf76c731.png"
   },
-  64010: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sturdy_rod.89c15c94c68b40f27074.png"
+  63873: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sturdy_rod.89c15c94c68b40f27074.png"
   },
-  64015: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sugar_cane_plant_stage0.2928703a140faafdf81a.png"
+  63875: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sugar_cane_plant_stage0.2928703a140faafdf81a.png"
   },
-  64022: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sugar_cane_plant_stage1.d46f403f644263db1c78.png"
+  63879: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sugar_cane_plant_stage1.d46f403f644263db1c78.png"
   },
-  64024: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sugar_cane_plant_stage2.5ead46df1c8ed428ea4e.png"
+  63884: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sugar_cane_plant_stage2.5ead46df1c8ed428ea4e.png"
   },
-  64030: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sugar_cane_plant_stage2_top.22f322f20c2243c08435.png"
+  63891: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sugar_cane_plant_stage2_top.22f322f20c2243c08435.png"
   },
-  64039: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sumpback_carp.e3147f5019ea2a24653f.png"
+  63897: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sumpback_carp.e3147f5019ea2a24653f.png"
   },
-  64041: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sunset_minnow.38561211d0b3d51bd014.png"
+  63904: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sunset_minnow.38561211d0b3d51bd014.png"
   },
-  64048: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/super_rpg.3980bdf1f97f25f248ff.png"
+  63907: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/super_rpg.3980bdf1f97f25f248ff.png"
   },
-  64050: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/sushi.af5e1c0b5a20a1eda0ea.png"
+  63914: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/sushi.af5e1c0b5a20a1eda0ea.png"
   },
-  64056: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/swap_orb.5a4b74457739c936a5cf.png"
+  63921: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/swap_orb.5a4b74457739c936a5cf.png"
   },
-  64061: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tall_grass_bottom.d1486ff65d7053080df2.png"
+  63925: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tall_grass_bottom.d1486ff65d7053080df2.png"
   },
-  64069: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tall_grass_top.c47b5954f3b634c3e8d3.png"
+  63928: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tall_grass_top.c47b5954f3b634c3e8d3.png"
   },
-  64073: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tallgrass.4023a10eead730ba902e.png"
+  63933: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tallgrass.4023a10eead730ba902e.png"
   },
-  64078: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tangle_resistant_rod.e4e879d83970a5096e83.png"
+  63940: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tangle_resistant_rod.e4e879d83970a5096e83.png"
   },
-  64081: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tarpon.cc8f3d006fd48b513992.png"
+  63946: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tarpon.cc8f3d006fd48b513992.png"
   },
-  64083: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/teleport_heart.f2e4f19e8b5ad596ff2e.png"
+  63953: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/teleport_heart.f2e4f19e8b5ad596ff2e.png"
   },
-  64089: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/teleportation_potion.03b9d85ef9e9d285666f.png"
+  63957: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/teleportation_potion.03b9d85ef9e9d285666f.png"
   },
-  64093: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/threadfin_bream.1b576089249eaa5ff4c5.png"
+  63963: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/threadfin_bream.1b576089249eaa5ff4c5.png"
   },
-  64095: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tiki_terror_spawn_orb.d3aea312527843c14f86.png"
+  63970: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tiki_terror_spawn_orb.d3aea312527843c14f86.png"
   },
-  64101: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tiki_terror_spawner_block_icon.400df784d38b77ac0de8.png"
+  63972: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tiki_terror_spawner_block_icon.400df784d38b77ac0de8.png"
   },
-  64105: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/timed_spike_bomb.b7871308bea0db64c553.png"
+  63981: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/timed_spike_bomb.b7871308bea0db64c553.png"
   },
-  64112: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/timed_spike_bomb_charging_2.ff7f6d5f7ab235b7476e.png"
+  63990: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/timed_spike_bomb_charging_2.ff7f6d5f7ab235b7476e.png"
   },
-  64121: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/timed_spike_bomb_charging_3.ebcdddf9bd96f5e95627.png"
+  63994: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/timed_spike_bomb_charging_3.ebcdddf9bd96f5e95627.png"
   },
-  64129: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/timed_spike_bomb_charging_4.13a2812ed9b6ec26ef5e.png"
+  64e3: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/timed_spike_bomb_charging_4.13a2812ed9b6ec26ef5e.png"
   },
-  64134: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tomato.e7617b7a90240ff8f0da.png"
+  64005: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tomato.e7617b7a90240ff8f0da.png"
   },
-  64142: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tomato_plant_stage0.88ec6a308e2b5208057e.png"
+  64011: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tomato_plant_stage0.88ec6a308e2b5208057e.png"
   },
-  64144: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tomato_plant_stage1.0f51dcf40612a56dfc4b.png"
+  64014: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tomato_plant_stage1.0f51dcf40612a56dfc4b.png"
   },
-  64146: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tomato_plant_stage2.406c8cc0e768b506cb0f.png"
+  64022: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tomato_plant_stage2.406c8cc0e768b506cb0f.png"
   },
-  64152: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tomato_plant_stage2_top.e3c3e386cc51643d7435.png"
+  64028: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tomato_plant_stage2_top.e3c3e386cc51643d7435.png"
   },
-  64160: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch.179c69f3e33d42b9cdf9.png"
+  64033: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch.179c69f3e33d42b9cdf9.png"
   },
-  64168: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_black.dfce4ad592bd4d6fadec.png"
+  64041: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_black.dfce4ad592bd4d6fadec.png"
   },
-  64175: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_blue.c31bb6d335f9ce111822.png"
+  64047: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_blue.c31bb6d335f9ce111822.png"
   },
-  64182: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_brown.134f6aa06aab853da3e9.png"
+  64055: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_brown.134f6aa06aab853da3e9.png"
   },
-  64190: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_cyan.eea34504941dac7ea1e3.png"
+  64062: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_cyan.eea34504941dac7ea1e3.png"
   },
-  64196: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_gray.6d42e5b972bd1c9db7e7.png"
+  64071: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_gray.6d42e5b972bd1c9db7e7.png"
   },
-  64200: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_green.094cda24ed4438dc5657.png"
+  64079: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_green.094cda24ed4438dc5657.png"
   },
-  64209: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_light_blue.c4e379bcdb4b53e44b41.png"
+  64084: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_light_blue.c4e379bcdb4b53e44b41.png"
   },
-  64216: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_light_gray.f3f738aa9aa660005fbe.png"
+  64092: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_light_gray.f3f738aa9aa660005fbe.png"
   },
-  64222: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_lime.1c68e40bb4c69acbaae6.png"
+  64100: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_lime.1c68e40bb4c69acbaae6.png"
   },
-  64229: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_magenta.caccfa4967e2c4e16949.png"
+  64103: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_magenta.caccfa4967e2c4e16949.png"
   },
-  64232: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_orange.cf85bb2702abfaef9eb4.png"
+  64108: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_orange.cf85bb2702abfaef9eb4.png"
   },
-  64234: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_pink.0f2d12662c94208b4c8b.png"
+  64114: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_pink.0f2d12662c94208b4c8b.png"
   },
-  64242: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_purple.67664df6b5dbff915395.png"
+  64123: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_purple.67664df6b5dbff915395.png"
   },
-  64247: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_red.84dd920286db776482d7.png"
+  64125: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_red.84dd920286db776482d7.png"
   },
-  64251: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_white.1d63ee0333d46017cd97.png"
+  64133: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_white.1d63ee0333d46017cd97.png"
   },
-  64254: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/torch_yellow.63be56258df9f6b1043e.png"
+  64137: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/torch_yellow.63be56258df9f6b1043e.png"
   },
-  64258: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/toxin_ball.3914d6432917873c3d70.png"
+  64142: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/toxin_ball.3914d6432917873c3d70.png"
   },
-  64266: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/tri_pointed_needlefish.5a49274d7e0c68fddddb.png"
+  64144: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/tri_pointed_needlefish.5a49274d7e0c68fddddb.png"
   },
-  64274: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/truffle.3bbb43403fc456358da2.png"
+  64149: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/truffle.3bbb43403fc456358da2.png"
   },
-  64278: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/truffle_oil.0c0c758d262429b6238e.png"
+  64155: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/truffle_oil.0c0c758d262429b6238e.png"
   },
-  64280: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/unlucky_bomb.b734b065a2a33b774f04.png"
+  64162: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/unlucky_bomb.b734b065a2a33b774f04.png"
   },
-  64287: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/updraft.549a985d3c04068ac957.png"
+  64164: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/updraft.549a985d3c04068ac957.png"
   },
-  64291: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/uranium_grit.2739facaf6004d1d8e00.png"
+  64166: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/uranium_grit.2739facaf6004d1d8e00.png"
   },
-  64294: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/uranium_pellet.98dc39d1a7b96baaa0df.png"
+  64170: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/uranium_pellet.98dc39d1a7b96baaa0df.png"
   },
-  64301: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/veg_soup.c31eae8c241fa6356136.png"
+  64175: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/veg_soup.c31eae8c241fa6356136.png"
   },
-  64309: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/vein_breaker.49a1ac37e5429add07fe.png"
+  64184: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/vein_breaker.49a1ac37e5429add07fe.png"
   },
-  64311: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/vending_machine.b86a3b856a67929528b1.png"
+  64186: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/vending_machine.b86a3b856a67929528b1.png"
   },
-  64316: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/vine.4d485b02f3aaee2b47ee.png"
+  64188: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/vine.4d485b02f3aaee2b47ee.png"
   },
-  64323: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/vine_coloured.eb013da6a9ca501ce07a.png"
+  64193: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/vine_coloured.eb013da6a9ca501ce07a.png"
   },
-  64328: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/void_net.a01a20ea3b802fe5a14e.png"
+  64201: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/void_net.a01a20ea3b802fe5a14e.png"
   },
-  64332: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/volcanic_catfish.4ca95805901ab82f211c.png"
+  64210: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/volcanic_catfish.4ca95805901ab82f211c.png"
   },
-  64338: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/volcanic_semperi.ff5a4c7bc5f796a7ab74.png"
+  64216: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/volcanic_semperi.ff5a4c7bc5f796a7ab74.png"
   },
-  64340: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltite_cell.0feb1f137e8b3640a9d4.png"
+  64225: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltite_cell.0feb1f137e8b3640a9d4.png"
   },
-  64346: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltite_dust.712ff89b4b433382b9d3.png"
+  64227: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltite_dust.712ff89b4b433382b9d3.png"
   },
-  64350: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_armour_2.2985cc38fe18d535f3cb.png"
+  64231: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_armour_2.2985cc38fe18d535f3cb.png"
   },
-  64354: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_boots.ad2e7189dbd0219a8ebd.png"
+  64238: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_boots.ad2e7189dbd0219a8ebd.png"
   },
-  64358: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_chestplate.10287caaf2697f6c9687.png"
+  64245: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_chestplate.10287caaf2697f6c9687.png"
   },
-  64365: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_gauntlets.68f879a73a5d7ca01c48.png"
+  64252: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_gauntlets.68f879a73a5d7ca01c48.png"
   },
-  64369: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_helmet.0b5e79a64571adf0e9be.png"
+  64260: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_helmet.0b5e79a64571adf0e9be.png"
   },
-  64374: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/voltplate_leggings.64c15dcf25d90e2136fa.png"
+  64266: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/voltplate_leggings.64c15dcf25d90e2136fa.png"
   },
-  64380: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/warped_trapdoor.25d477d58844f722654d.png"
+  64273: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/warped_trapdoor.25d477d58844f722654d.png"
   },
-  64382: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/water_bottle.3d7c4351a4ce829a6a4f.png"
+  64280: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/water_bottle.3d7c4351a4ce829a6a4f.png"
   },
-  64388: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/water_bucket.8706824e8667497734f5.png"
+  64288: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/water_bucket.8706824e8667497734f5.png"
   },
-  64390: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/watermelon_seeds.6f088f06e25aed52cf40.png"
+  64292: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/watermelon_seeds.6f088f06e25aed52cf40.png"
   },
-  64396: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/watermelon_slice.a4834dcedbfbaa43fe13.png"
+  64294: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/watermelon_slice.a4834dcedbfbaa43fe13.png"
   },
-  64400: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/weakness_arrow.f5225d78018e9b8f7f22.png"
+  64300: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/weakness_arrow.f5225d78018e9b8f7f22.png"
   },
-  64407: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/weakness_potion.340e9a742a67b0837912.png"
+  64306: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/weakness_potion.340e9a742a67b0837912.png"
   },
-  64409: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wheat.fa0f52338c8c342fc6b2.png"
+  64315: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wheat.fa0f52338c8c342fc6b2.png"
   },
-  64414: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wheat_seeds.fc28697814b038127520.png"
+  64320: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wheat_seeds.fc28697814b038127520.png"
   },
-  64417: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wheatfish.8ba702542af538ad634b.png"
+  64324: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wheatfish.8ba702542af538ad634b.png"
   },
-  64422: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wheel.cfe844c7e15f73dbe5f5.png"
+  64333: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wheel.cfe844c7e15f73dbe5f5.png"
   },
-  64426: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_balloon.833f4e779517fd821fa5.png"
+  64335: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_balloon.833f4e779517fd821fa5.png"
   },
-  64429: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_bed.79fdecb72085e53e0b7a.png"
+  64343: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_bed.79fdecb72085e53e0b7a.png"
   },
-  64438: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_directional_arrow.a038ec4f309df85fac56.png"
+  64345: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_directional_arrow.a038ec4f309df85fac56.png"
   },
-  64443: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_heavy_paintball_gun.7b786a5b3d336e2ff3d4.png"
+  64350: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_heavy_paintball_gun.7b786a5b3d336e2ff3d4.png"
   },
-  64447: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_kart.b770358e8a1b5608b7dd.png"
+  64355: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_kart.b770358e8a1b5608b7dd.png"
   },
-  64456: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paint_bow.cb9af76dc0290fe54f35.png"
+  64361: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paint_bow.cb9af76dc0290fe54f35.png"
   },
-  64460: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paint_bow_charging_2.4725e1ef3b9fe2aac7fa.png"
+  64365: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paint_bow_charging_2.4725e1ef3b9fe2aac7fa.png"
   },
-  64462: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paint_bow_charging_3.d4104998c6234fb41e33.png"
+  64374: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paint_bow_charging_3.d4104998c6234fb41e33.png"
   },
-  64464: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paint_bow_charging_4.d8b726258d60aafe1b98.png"
+  64379: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paint_bow_charging_4.d8b726258d60aafe1b98.png"
   },
-  64469: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paintball.1ab3b58a45c915f5641a.png"
+  64381: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paintball.1ab3b58a45c915f5641a.png"
   },
-  64473: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_paintball_gun.dbdae503717b1ab1bf0e.png"
+  64385: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_paintball_gun.dbdae503717b1ab1bf0e.png"
   },
-  64482: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_popup_tower.b7f4ccf087fe2c2c0dae.png"
+  64392: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_popup_tower.b7f4ccf087fe2c2c0dae.png"
   },
-  64487: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_strongbed.dc3407ac52d55f4f4ab9.png"
+  64397: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_strongbed.dc3407ac52d55f4f4ab9.png"
   },
-  64492: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/white_tulip.7855711c5ddaa5d51278.png"
+  64402: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/white_tulip.7855711c5ddaa5d51278.png"
   },
-  64494: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wildcat_painting.7665936e7385c2d0d3d5.png"
+  64411: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wildcat_painting.7665936e7385c2d0d3d5.png"
   },
-  64503: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wildcat_spawn_orb.c4e8c3b3e898321c3ed0.png"
+  64419: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wildcat_spawn_orb.c4e8c3b3e898321c3ed0.png"
   },
-  64511: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wildcat_spawner_block_icon.3195a458d56382968a19.png"
+  64428: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wildcat_spawner_block_icon.3195a458d56382968a19.png"
   },
-  64514: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wire.ec7e49635241f8071059.png"
+  64433: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wire.ec7e49635241f8071059.png"
   },
-  64516: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wireless_terminal.c4a8ac924e834638d0d2.png"
+  64438: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wireless_terminal.c4a8ac924e834638d0d2.png"
   },
-  64525: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wolf_painting.6e3ae9494865c0d06884.png"
+  64441: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wolf_painting.6e3ae9494865c0d06884.png"
   },
-  64533: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wolf_spawn_orb.d743087237c7c737deb0.png"
+  64447: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wolf_spawn_orb.d743087237c7c737deb0.png"
   },
-  64537: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wolf_spawner_block_icon.c32c69b870e8e654e094.png"
+  64456: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wolf_spawner_block_icon.c32c69b870e8e654e094.png"
   },
-  64541: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_armour_2.7fa2d805081c7d30729c.png"
+  64462: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_armour_2.7fa2d805081c7d30729c.png"
   },
-  64549: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_blade.8d235f59ed33aab5cd03.png"
+  64471: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_blade.8d235f59ed33aab5cd03.png"
   },
-  64558: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_boomerang.15bf93512d1a72535f30.png"
+  64476: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_boomerang.15bf93512d1a72535f30.png"
   },
-  64567: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_boots.2f49dbee759122d42d0d.png"
+  64485: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_boots.2f49dbee759122d42d0d.png"
   },
-  64575: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_bow.8a5d6c9064c98cdbb416.png"
+  64489: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_bow.8a5d6c9064c98cdbb416.png"
   },
-  64581: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_bow_charging_2.1dc962531bd0231d1fdf.png"
+  64493: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_bow_charging_2.1dc962531bd0231d1fdf.png"
   },
-  64585: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_bow_charging_3.7d59a3bee7cc3185c8df.png"
+  64499: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_bow_charging_3.7d59a3bee7cc3185c8df.png"
   },
-  64593: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_bow_charging_4.97d5ebf1e315032a977c.png"
+  64506: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_bow_charging_4.97d5ebf1e315032a977c.png"
   },
-  64599: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_chestplate.fa1c8080ba0281b2b992.png"
+  64513: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_chestplate.fa1c8080ba0281b2b992.png"
   },
-  64605: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_club.9b61b9d2d6b669490c45.png"
+  64521: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_club.9b61b9d2d6b669490c45.png"
   },
-  64608: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_crossbow.9e6328bea8e97686edc6.png"
+  64529: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_crossbow.9e6328bea8e97686edc6.png"
   },
-  64614: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_crossbow_charged.7148080397bfa1ce0dad.png"
+  64533: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_crossbow_charged.7148080397bfa1ce0dad.png"
   },
-  64619: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_crossbow_charging_2.93c5b620e6aff2a6fe3a.png"
+  64541: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_crossbow_charging_2.93c5b620e6aff2a6fe3a.png"
   },
-  64624: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_crossbow_charging_3.5aedfc2dad2e7b2d7413.png"
+  64545: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_crossbow_charging_3.5aedfc2dad2e7b2d7413.png"
   },
-  64631: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_crossbow_charging_4.1df399770445a86f3d62.png"
+  64549: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_crossbow_charging_4.1df399770445a86f3d62.png"
   },
-  64638: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_dagger.a519f8d32fffec3aa265.png"
+  64551: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_dagger.a519f8d32fffec3aa265.png"
   },
-  64647: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_enchanting_table.6fad7ccd1676d32fbf29.png"
+  64560: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_enchanting_table.6fad7ccd1676d32fbf29.png"
   },
-  64653: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_gauntlets.71e9af82289ba51b657c.png"
+  64566: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_gauntlets.71e9af82289ba51b657c.png"
   },
-  64660: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_guard.4b6b22f2b17daeddc824.png"
+  64571: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_guard.4b6b22f2b17daeddc824.png"
   },
-  64669: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_handle.b145a2be350b582e7949.png"
+  64577: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_handle.b145a2be350b582e7949.png"
   },
-  64674: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_helmet.9c2dd50283ee3f68a124.png"
+  64579: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_helmet.9c2dd50283ee3f68a124.png"
   },
-  64682: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_leggings.89e3831cce689fba46fa.png"
+  64585: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_leggings.89e3831cce689fba46fa.png"
   },
-  64687: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_mace.d71b8b7ef297ec59f510.png"
+  64588: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_mace.d71b8b7ef297ec59f510.png"
   },
-  64693: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_spear.152190a0e0cb3d886d20.png"
+  64596: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_spear.152190a0e0cb3d886d20.png"
   },
-  64697: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_trophy.c3b97a60a3af6ced7793.png"
+  64604: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_trophy.c3b97a60a3af6ced7793.png"
   },
-  64699: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wood_whip.dd11c6df437302d992d6.png"
+  64608: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wood_whip.dd11c6df437302d992d6.png"
   },
-  64702: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_axe.89b509382eb5c01b01b1.png"
+  64611: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_axe.89b509382eb5c01b01b1.png"
   },
-  64711: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_hoe.e2fcc7281ea874b92643.png"
+  64614: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_hoe.e2fcc7281ea874b92643.png"
   },
-  64718: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_key.a4de632d599b24e66dc3.png"
+  64616: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_key.a4de632d599b24e66dc3.png"
   },
-  64726: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_pickaxe.19590026aac4b54b502d.png"
+  64624: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_pickaxe.19590026aac4b54b502d.png"
   },
-  64730: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_shovel.a2526b439ddce51279fe.png"
+  64630: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_shovel.a2526b439ddce51279fe.png"
   },
-  64733: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wooden_sword.e16df3a892cf4c72dc36.png"
+  64634: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wooden_sword.e16df3a892cf4c72dc36.png"
   },
-  64741: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/workbench.9fa89dcd2ecc5c77cb07.png"
+  64639: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/workbench.9fa89dcd2ecc5c77cb07.png"
   },
-  64744: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/worldbuilder_wand.b944c812cb8864a2da6d.png"
+  64646: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/worldbuilder_wand.b944c812cb8864a2da6d.png"
   },
-  64749: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/wrench.d694b9a6eb66e2ff1cff.png"
+  64654: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/wrench.d694b9a6eb66e2ff1cff.png"
   },
-  64754: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/x_ray_vision_arrow.0e72ae484af7ccc9f081.png"
+  64660: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/x_ray_vision_arrow.0e72ae484af7ccc9f081.png"
   },
-  64761: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/x_ray_vision_potion.0e549bc0540815c2bec3.png"
+  64663: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/x_ray_vision_potion.0e549bc0540815c2bec3.png"
   },
-  64767: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_balloon.31e274ea1f810d8c600c.png"
+  64670: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_balloon.31e274ea1f810d8c600c.png"
   },
-  64776: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_bed.1c59345ef0c97b0e9f31.png"
+  64674: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_bed.1c59345ef0c97b0e9f31.png"
   },
-  64783: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_directional_arrow.4aa90e46b0086e6d6486.png"
+  64678: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_directional_arrow.4aa90e46b0086e6d6486.png"
   },
-  64788: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_heavy_paintball_gun.811749b6df332c67e3ad.png"
+  64686: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_heavy_paintball_gun.811749b6df332c67e3ad.png"
   },
-  64797: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_kart.21cb957b7722caa182b2.png"
+  64690: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_kart.21cb957b7722caa182b2.png"
   },
-  64805: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paint_bow.78c4c1ca90d2c2f5c385.png"
+  64693: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paint_bow.78c4c1ca90d2c2f5c385.png"
   },
-  64814: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paint_bow_charging_2.44f5e25d46eeedec68a3.png"
+  64700: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paint_bow_charging_2.44f5e25d46eeedec68a3.png"
   },
-  64816: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paint_bow_charging_3.010b1c1e9841dc2501c7.png"
+  64709: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paint_bow_charging_3.010b1c1e9841dc2501c7.png"
   },
-  64825: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paint_bow_charging_4.db7bd5882283c9bbbf21.png"
+  64713: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paint_bow_charging_4.db7bd5882283c9bbbf21.png"
   },
-  64830: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paintball.92adf4392c2fcbdeedb2.png"
+  64721: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paintball.92adf4392c2fcbdeedb2.png"
   },
-  64832: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_paintball_gun.526fed9852fcc7a3b9b1.png"
+  64725: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_paintball_gun.526fed9852fcc7a3b9b1.png"
   },
-  64836: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_popup_tower.5a71be472e7775dbb479.png"
+  64731: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_popup_tower.5a71be472e7775dbb479.png"
   },
-  64841: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yellow_strongbed.c705d6de6a09381b64a9.png"
+  64733: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yellow_strongbed.c705d6de6a09381b64a9.png"
   },
-  64849: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/yoghurt_pot.2b6de9af538ddb1200ad.png"
+  64741: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/yoghurt_pot.2b6de9af538ddb1200ad.png"
   },
-  53796: (JJ, ZJ, cJ) => {
-    JJ.exports = cJ.p + "static/media/textureNotFound.029fa6a29c3200287f61.png"
+  53627: (XX, RX, CX) => {
+    XX.exports = CX.p + "static/media/textureNotFound.029fa6a29c3200287f61.png"
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

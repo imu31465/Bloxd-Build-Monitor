@@ -1,301 +1,301 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  43051: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      openMobLineupPreview: () => rJ,
-      openMobPreview: () => BJ,
-      openPetPreview: () => mJ
+  43093: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      openMobLineupPreview: () => HX,
+      openMobPreview: () => wX,
+      openPetPreview: () => sX
     });
-    var eJ = cJ(41786),
-      sJ = cJ(42033),
-      nJ = cJ(43053),
-      WJ = cJ(38699),
-      PJ = cJ(38576),
-      xJ = cJ(42198),
-      FJ = cJ(43073),
-      iJ = cJ(39962),
-      hJ = cJ(38668),
-      SJ = cJ(38643),
-      RJ = cJ(38570),
-      CJ = cJ(39866),
-      tJ = cJ(39862),
-      gJ = cJ(39591),
-      pJ = cJ(38671),
-      qJ = cJ(2396),
-      jJ = cJ(43081),
-      IJ = cJ(3198);
-    const wJ = new Map;
+    var fX = CX(41789),
+      aX = CX(42057),
+      nX = CX(43101),
+      AX = CX(38657),
+      oX = CX(38542),
+      iX = CX(42212),
+      LX = CX(43121),
+      cX = CX(39980),
+      dX = CX(38629),
+      hX = CX(38608),
+      PX = CX(38533),
+      GX = CX(39892),
+      NX = CX(39884),
+      eX = CX(39622),
+      bX = CX(38638),
+      QX = CX(2458),
+      TX = CX(43125),
+      uX = CX(3191);
+    const jX = new Map;
 
-    function LJ(JJ, ZJ) {
-      const cJ = function(JJ) {
-        return JJ.flatMap((JJ => {
-          var ZJ;
-          let [cJ, eJ] = JJ;
-          const sJ = void 0 === eJ || null === (ZJ = (0, IJ.k)(cJ, eJ)) || void 0 === ZJ ? void 0 : ZJ.attachments;
-          return null !== sJ && void 0 !== sJ ? sJ : []
+    function SX(XX, RX) {
+      const CX = function(XX) {
+        return XX.flatMap((XX => {
+          var RX;
+          let [CX, fX] = XX;
+          const aX = void 0 === fX || null === (RX = (0, uX.j)(CX, fX)) || void 0 === RX ? void 0 : RX.attachments;
+          return null !== aX && void 0 !== aX ? aX : []
         }))
-      }(ZJ).map((ZJ => function(JJ, ZJ) {
+      }(RX).map((RX => function(XX, RX) {
         let {
-          modelGlb: cJ,
-          texture: eJ,
-          animation: sJ
-        } = ZJ;
-        const nJ = void 0 !== sJ,
-          WJ = `${(0,pJ.f)(cJ,eJ)}|${nJ}`;
-        let PJ = wJ.get(WJ);
-        return PJ || (PJ = (0, jJ.e)(JJ, cJ, eJ, {
-          keepTransforms: nJ,
+          modelGlb: CX,
+          texture: fX,
+          animation: aX
+        } = RX;
+        const nX = void 0 !== aX,
+          AX = `${(0,bX.j)(CX,fX)}|${nX}`;
+        let oX = jX.get(AX);
+        return oX || (oX = (0, TX.e)(XX, CX, fX, {
+          keepTransforms: nX,
           backFaceCulling: !1
-        }).then(jJ.g, (JJ => {
-          throw wJ.delete(WJ), JJ
-        })), wJ.set(WJ, PJ)), PJ
-      }(JJ, ZJ).then((JJ => ({
-        attachment: ZJ,
-        nodes: JJ
-      })), (JJ => (console.error(`Mob preview: could not load ${ZJ.modelGlb}`, JJ), null)))));
-      return Promise.all(cJ).then((JJ => JJ.filter((JJ => null !== JJ))))
+        }).then(TX.h, (XX => {
+          throw jX.delete(AX), XX
+        })), jX.set(AX, oX)), oX
+      }(XX, RX).then((XX => ({
+        attachment: RX,
+        nodes: XX
+      })), (XX => (console.error(`Mob preview: could not load ${RX.modelGlb}`, XX), null)))));
+      return Promise.all(CX).then((XX => XX.filter((XX => null !== XX))))
     }
-    var AJ = cJ(39639),
-      bJ = cJ(39613),
-      EJ = cJ(39285),
-      HJ = cJ(39123);
-    cJ(43084), cJ(42458), cJ(43089);
-    const aJ = 22,
-      vJ = 13,
-      zJ = Math.PI - Math.PI / 16,
-      QJ = 6,
-      VJ = Math.PI / 4;
-    let GJ = null;
-    const kJ = {},
-      dJ = new Map;
+    var zX = CX(39680),
+      WX = CX(39646),
+      ZX = CX(39294),
+      JX = CX(39110);
+    CX(43131), CX(42455), CX(43137);
+    const pX = 22,
+      BX = 13,
+      VX = Math.PI - Math.PI / 16,
+      MX = 6,
+      UX = Math.PI / 4;
+    let FX = null;
+    const xX = {},
+      yX = new Map;
 
-    function MJ() {
-      if (null !== GJ) return GJ;
-      const JJ = document.createElement("canvas");
-      JJ.classList.add("MobPreviewCanvas");
-      const ZJ = new eJ.d(JJ, !0, {
+    function kX() {
+      if (null !== FX) return FX;
+      const XX = document.createElement("canvas");
+      XX.classList.add("MobPreviewCanvas");
+      const RX = new fX.c(XX, !0, {
         preserveDrawingBuffer: !0
       });
-      ZJ.YeJ = (0, qJ.e)().Dh.engine.YeJ;
-      const cJ = new sJ.c(ZJ);
-      cJ.clearColor = new WJ.b(0, 0, 0, 0), cJ.ambientColor = new WJ.Color3(1, 1, 1);
-      const FJ = new nJ.d("Cp", Math.PI / 2, Math.PI / 2, aJ, PJ.Jt.Zero(), cJ),
-        iJ = new xJ.b("light", new PJ.Jt(-.1, 1, -.3), cJ);
-      return iJ.diffuse = new WJ.Color3(1, 1, 1), iJ.specular = new WJ.Color3(1, 1, 1), iJ.groundColor = new WJ.Color3(.5, .5, .5), GJ = {
-        engine: ZJ,
-        hg: cJ,
-        canvas: JJ,
-        camera: FJ
-      }, GJ
+      RX.bfX = (0, QX.f)().Yd.engine.bfX;
+      const CX = new aX.c(RX);
+      CX.clearColor = new AX.d(0, 0, 0, 0), CX.ambientColor = new AX.Color3(1, 1, 1);
+      const LX = new nX.c("ib", Math.PI / 2, Math.PI / 2, pX, oX.tG.Zero(), CX),
+        cX = new iX.e("light", new oX.tG(-.1, 1, -.3), CX);
+      return cX.diffuse = new AX.Color3(1, 1, 1), cX.specular = new AX.Color3(1, 1, 1), cX.groundColor = new AX.Color3(.5, .5, .5), FX = {
+        engine: RX,
+        fe: CX,
+        canvas: XX,
+        camera: LX
+      }, FX
     }
 
-    function YJ(JJ) {
-      return kJ[JJ] ??= (0, gJ.p)(JJ, MJ().hg, !0).catch((ZJ => {
-        throw delete kJ[JJ], ZJ
-      })), kJ[JJ]
+    function mX(XX) {
+      return xX[XX] ??= (0, eX.u)(XX, kX().fe, !0).catch((RX => {
+        throw delete xX[XX], RX
+      })), xX[XX]
     }
 
-    function uJ(JJ) {
-      let ZJ = dJ.get(JJ);
-      return ZJ || (ZJ = EJ.v[JJ].loadModel(MJ().hg, !1).then((JJ => (JJ.Xw(!1), JJ)), (ZJ => {
-        throw dJ.delete(JJ), ZJ
-      })), dJ.set(JJ, ZJ)), ZJ
+    function vX(XX) {
+      let RX = yX.get(XX);
+      return RX || (RX = ZX.y[XX].loadModel(kX().fe, !1).then((XX => (XX.OW(!1), XX)), (RX => {
+        throw yX.delete(XX), RX
+      })), yX.set(XX, RX)), RX
     }
 
-    function OJ() {
-      return 2 * aJ * Math.tan(MJ().camera.fov / 2)
+    function KX() {
+      return 2 * pX * Math.tan(kX().camera.fov / 2)
     }
 
-    function KJ(JJ) {
-      var ZJ, cJ, eJ;
+    function qX(XX) {
+      var RX, CX, fX;
       let {
-        mobType: sJ,
-        variation: nJ,
-        animation: WJ
-      } = JJ, xJ = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, IJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const wJ = null !== (ZJ = null === xJ || void 0 === xJ ? void 0 : xJ.size) && void 0 !== ZJ ? ZJ : 1,
-        aJ = null !== (cJ = null === xJ || void 0 === xJ ? void 0 : xJ.cosmetics) && void 0 !== cJ ? cJ : [],
-        QJ = null !== (eJ = null === xJ || void 0 === xJ ? void 0 : xJ.WE) && void 0 !== eJ ? eJ : null;
-      let VJ = !1,
-        GJ = null,
-        kJ = null;
+        mobType: aX,
+        variation: nX,
+        animation: AX
+      } = XX, iX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, uX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const jX = null !== (RX = null === iX || void 0 === iX ? void 0 : iX.size) && void 0 !== RX ? RX : 1,
+        pX = null !== (CX = null === iX || void 0 === iX ? void 0 : iX.cosmetics) && void 0 !== CX ? CX : [],
+        MX = null !== (fX = null === iX || void 0 === iX ? void 0 : iX.iJ) && void 0 !== fX ? fX : null;
+      let UX = !1,
+        FX = null,
+        xX = null;
       const {
-        engine: dJ,
-        hg: KJ
-      } = MJ(), lJ = KJ.onBeforeRenderObservable.add((() => {
-        var JJ;
-        null === (JJ = kJ) || void 0 === JJ || JJ.render(dJ.getDeltaTime())
-      })), NJ = null === QJ ? null : uJ(QJ).catch((JJ => (console.error(`Mob preview: could not load ${QJ}`, JJ), null)));
-      return Promise.all([YJ(sJ), NJ, LJ(MJ().hg, aJ)]).then((JJ => {
-        var ZJ, cJ, eJ, LJ;
-        let [dJ, YJ, uJ] = JJ;
-        if (VJ) return;
-        const KJ = (0, qJ.e)().Dh.ZY,
+        engine: yX,
+        fe: qX
+      } = kX(), lX = qX.onBeforeRenderObservable.add((() => {
+        var XX;
+        null === (XX = xX) || void 0 === XX || XX.render(yX.getDeltaTime())
+      })), YX = null === MX ? null : vX(MX).catch((XX => (console.error(`Mob preview: could not load ${MX}`, XX), null)));
+      return Promise.all([mX(aX), YX, SX(kX().fe, pX)]).then((XX => {
+        var RX, CX, fX, SX;
+        let [yX, mX, vX] = XX;
+        if (UX) return;
+        const qX = (0, QX.f)().Yd.Hx,
           {
-            hitBoxDimensions: lJ
-          } = (0, iJ.b)(sJ),
-          NJ = vJ / Math.max(lJ.height, lJ.width);
-        if (GJ = (0, gJ.j)(sJ, NJ * wJ, !0, !0), KJ.setPosition(GJ, IJ, -lJ.height * NJ / 2 + (null !== (ZJ = null === xJ || void 0 === xJ ? void 0 : xJ.lift) && void 0 !== ZJ ? ZJ : 0) * OJ(), 0), KJ.setRotationEulerY(GJ, zJ), dJ.meshApi instanceof bJ.b && aJ.length > 0) {
-          for (const [JJ, ZJ] of aJ) dJ.meshApi.updatePlayerCosmetic(null, GJ, JJ, ZJ, !0);
-          ! function(JJ, ZJ) {
-            const cJ = (0, qJ.e)().Dh.ZY;
+            hitBoxDimensions: lX
+          } = (0, cX.d)(aX),
+          YX = BX / Math.max(lX.height, lX.width);
+        if (FX = (0, eX.m)(aX, YX * jX, !0, !0), qX.setPosition(FX, uX, -lX.height * YX / 2 + (null !== (RX = null === iX || void 0 === iX ? void 0 : iX.lift) && void 0 !== RX ? RX : 0) * KX(), 0), qX.setRotationEulerY(FX, VX), yX.meshApi instanceof WX.d && pX.length > 0) {
+          for (const [XX, RX] of pX) yX.meshApi.updatePlayerCosmetic(null, FX, XX, RX, !0);
+          ! function(XX, RX) {
+            const CX = (0, QX.f)().Yd.Hx;
             for (const {
-                attachment: eJ,
-                nodes: sJ
+                attachment: fX,
+                nodes: aX
               }
-              of JJ) {
-              const JJ = sJ.get(eJ.modelNode);
-              JJ ? (0, jJ.l)((0, pJ.d)(JJ, `${JJ.name}Worn`), eJ, cJ, ZJ) : console.error(`Mob preview: attachment node ${eJ.modelNode} not found in ${eJ.modelGlb}`)
+              of XX) {
+              const XX = aX.get(fX.modelNode);
+              XX ? (0, TX.o)((0, bX.c)(XX, `${XX.name}Worn`), fX, CX, RX) : console.error(`Mob preview: attachment node ${fX.modelNode} not found in ${fX.modelGlb}`)
             }
-          }(uJ, GJ)
-        } else dJ.meshApi.updateVariation(GJ, sJ, null !== nJ && void 0 !== nJ ? nJ : "default");
-        null !== QJ && null !== YJ && function(JJ, ZJ, cJ, eJ) {
-          var sJ;
-          const nJ = EJ.v[JJ],
-            WJ = (0, CJ.l)();
-          (0, CJ.g)(nJ, null === (sJ = (0, AJ.c)(cJ).meshMetadata.heldItemPositionParams) || void 0 === sJ ? void 0 : sJ.itemOffset, WJ);
-          const xJ = HJ.c * WJ.Nh.y,
-            iJ = WJ.usesQuaternion ? WJ.quaternion : PJ.Quaternion.FromEulerVector(WJ.rotation),
-            hJ = new FJ.c(`${ZJ.name}Hand`, MJ().hg);
-          hJ.position.yV((0, tJ.b)(WJ.position, iJ, xJ, nJ.heldModelOffsetY())), hJ.rotationQuaternion = iJ, hJ.Nh.set(WJ.Nh.x, xJ, WJ.Nh.z), ZJ.clone(`${ZJ.name}Held`, hJ).Xw(!0);
-          const SJ = (0, qJ.e)().Dh.ZY;
-          SJ.attachTransformNode(hJ, eJ, SJ.getNamedNode(eJ, "ArmRightMesh"))
-        }(QJ, YJ, sJ, GJ), KJ.set(GJ, "aOpacity", 1);
-        const yJ = null !== (cJ = (0, AJ.c)(sJ).meshMetadata.lifeformTypeForModelOverride) && void 0 !== cJ ? cJ : sJ;
-        kJ = new RJ.AnimatorState, kJ.thinInstMgr = KJ, kJ.FY = GJ, kJ.FeJ = KJ.weJ(GJ, 0), kJ.modelLifeformType = yJ, kJ.nodeNameAliases = null !== (eJ = null === (LJ = (0, hJ.d)(yJ)) || void 0 === LJ ? void 0 : LJ.nodeNameAliases) && void 0 !== eJ ? eJ : null, kJ.startAnimation(WJ, SJ.c.Movement)
-      })).catch((JJ => {
-        console.error(`Mob preview: could not load ${sJ}`, JJ)
+          }(vX, FX)
+        } else yX.meshApi.updateVariation(FX, aX, null !== nX && void 0 !== nX ? nX : "default");
+        null !== MX && null !== mX && function(XX, RX, CX, fX) {
+          var aX;
+          const nX = ZX.y[XX],
+            AX = (0, GX.i)();
+          (0, GX.e)(nX, null === (aX = (0, zX.e)(CX).meshMetadata.heldItemPositionParams) || void 0 === aX ? void 0 : aX.itemOffset, AX);
+          const iX = JX.d * AX.qd.y,
+            cX = AX.usesQuaternion ? AX.quaternion : oX.Quaternion.FromEulerVector(AX.rotation),
+            dX = new LX.b(`${RX.name}Hand`, kX().fe);
+          dX.position.YV((0, NX.b)(AX.position, cX, iX, nX.heldModelOffsetY())), dX.rotationQuaternion = cX, dX.qd.set(AX.qd.x, iX, AX.qd.z), RX.clone(`${RX.name}Held`, dX).OW(!0);
+          const hX = (0, QX.f)().Yd.Hx;
+          hX.attachTransformNode(dX, fX, hX.getNamedNode(fX, "ArmRightMesh"))
+        }(MX, mX, aX, FX), qX.set(FX, "aOpacity", 1);
+        const DX = null !== (CX = (0, zX.e)(aX).meshMetadata.lifeformTypeForModelOverride) && void 0 !== CX ? CX : aX;
+        xX = new PX.AnimatorState, xX.thinInstMgr = qX, xX.Ay = FX, xX.DCX = qX.CfX(FX, 0), xX.modelLifeformType = DX, xX.nodeNameAliases = null !== (fX = null === (SX = (0, dX.e)(DX)) || void 0 === SX ? void 0 : SX.nodeNameAliases) && void 0 !== fX ? fX : null, xX.startAnimation(AX, hX.h.Movement)
+      })).catch((XX => {
+        console.error(`Mob preview: could not load ${aX}`, XX)
       })), () => {
-        VJ = !0, KJ.onBeforeRenderObservable.remove(lJ), null !== GJ && (0, qJ.e)().Dh.ZY.delete(GJ)
+        UX = !0, qX.onBeforeRenderObservable.remove(lX), null !== FX && (0, QX.f)().Yd.Hx.delete(FX)
       }
     }
 
-    function lJ(JJ, ZJ) {
-      return KJ({
+    function lX(XX, RX) {
+      return qX({
         mobType: "NPC",
         variation: null,
-        animation: JJ.animation
-      }, JJ, ZJ)
+        animation: XX.animation
+      }, XX, RX)
     }
 
-    function NJ(JJ) {
+    function YX(XX) {
       let {
-        mobType: ZJ,
-        variation: cJ,
-        metaInfo: eJ,
-        tamed: sJ
-      } = JJ, nJ = !1, WJ = null, PJ = 0;
-      const xJ = (0, qJ.e)(),
-        FJ = xJ.Dh.ZY,
-        iJ = JJ => {
-          PJ += VJ * (JJ / 1e3) % (2 * Math.PI), FJ.setRotationEulerY(WJ, PJ)
+        mobType: RX,
+        variation: CX,
+        metaInfo: fX,
+        tamed: aX
+      } = XX, nX = !1, AX = null, oX = 0;
+      const iX = (0, QX.f)(),
+        LX = iX.Yd.Hx,
+        cX = XX => {
+          oX += UX * (XX / 1e3) % (2 * Math.PI), LX.setRotationEulerY(AX, oX)
         };
-      return YJ(ZJ).then((JJ => {
-        if (nJ) return;
-        WJ = (0, gJ.j)(ZJ, QJ, !0, !0), FJ.setPosition(WJ, 0, -QJ, 0), JJ.meshApi.updateVariation(WJ, ZJ, cJ);
-        const PJ = {
-          wool: "Sheared" !== eJ,
-          saddle: "Saddled" === eJ,
-          antlers: "Antlers" === eJ,
-          collar: sJ
+      return mX(RX).then((XX => {
+        if (nX) return;
+        AX = (0, eX.m)(RX, MX, !0, !0), LX.setPosition(AX, 0, -MX, 0), XX.meshApi.updateVariation(AX, RX, CX);
+        const oX = {
+          wool: "Sheared" !== fX,
+          saddle: "Saddled" === fX,
+          antlers: "Antlers" === fX,
+          collar: aX
         };
-        for (const [ZJ, cJ] of Object.entries(PJ)) FJ.hasGroup(WJ, ZJ) && JJ.meshApi.setMeshGroupVisibility(WJ, ZJ, cJ);
-        FJ.set(WJ, "aOpacity", 1), xJ.on("renderTickBegin", iJ)
-      })).catch((JJ => {
-        console.error(`Pet preview: could not load ${ZJ}`, JJ)
+        for (const [RX, CX] of Object.entries(oX)) LX.hasGroup(AX, RX) && XX.meshApi.setMeshGroupVisibility(AX, RX, CX);
+        LX.set(AX, "aOpacity", 1), iX.on("renderTickBegin", cX)
+      })).catch((XX => {
+        console.error(`Pet preview: could not load ${RX}`, XX)
       })), () => {
-        nJ = !0, xJ.off("renderTickBegin", iJ), null !== WJ && FJ.delete(WJ)
+        nX = !0, iX.off("renderTickBegin", cX), null !== AX && LX.delete(AX)
       }
     }
-    class yJ {
-      constructor(JJ, ZJ) {
-        this.place = ZJ, this.remove = null;
+    class DX {
+      constructor(XX, RX) {
+        this.place = RX, this.remove = null;
         const {
-          engine: cJ,
-          hg: eJ,
-          canvas: sJ
-        } = MJ();
-        JJ.appendChild(sJ), cJ.resize(), cJ.runRenderLoop((() => {
-          eJ.render()
+          engine: CX,
+          fe: fX,
+          canvas: aX
+        } = kX();
+        XX.appendChild(aX), CX.resize(), CX.runRenderLoop((() => {
+          fX.render()
         }))
       }
-      show(JJ) {
-        var ZJ;
-        null === (ZJ = this.remove) || void 0 === ZJ || ZJ.call(this), this.remove = this.place(JJ)
+      show(XX) {
+        var RX;
+        null === (RX = this.remove) || void 0 === RX || RX.call(this), this.remove = this.place(XX)
       }
-      resize(JJ, ZJ) {
+      resize(XX, RX) {
         const {
-          engine: cJ,
-          canvas: eJ
-        } = MJ();
-        eJ.width = JJ, eJ.height = ZJ, cJ.resize()
+          engine: CX,
+          canvas: fX
+        } = kX();
+        fX.width = XX, fX.height = RX, CX.resize()
       }
       close() {
-        var JJ;
-        MJ().engine.stopRenderLoop(), null === (JJ = this.remove) || void 0 === JJ || JJ.call(this), this.remove = null
+        var XX;
+        kX().engine.stopRenderLoop(), null === (XX = this.remove) || void 0 === XX || XX.call(this), this.remove = null
       }
     }
-    class DJ {
-      constructor(JJ) {
+    class IX {
+      constructor(XX) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.preview = new yJ(JJ, (() => () => {}))
+        }, this.aspect = 1, this.placed = [], this.preview = new DX(XX, (() => () => {}))
       }
-      show(JJ) {
-        JJ.figures !== this.view.figures && this.preload(JJ.figures), this.view = JJ, this.place()
+      show(XX) {
+        XX.figures !== this.view.figures && this.preload(XX.figures), this.view = XX, this.place()
       }
-      resize(JJ, ZJ) {
-        this.preview.resize(JJ, ZJ), this.aspect = JJ / ZJ, this.place()
+      resize(XX, RX) {
+        this.preview.resize(XX, RX), this.aspect = XX / RX, this.place()
       }
       close() {
         this.preview.close();
-        for (const JJ of this.placed) null === JJ || void 0 === JJ || JJ.remove();
+        for (const XX of this.placed) null === XX || void 0 === XX || XX.remove();
         this.placed = []
       }
-      preload(JJ) {
-        const ZJ = () => {};
-        YJ("NPC").catch(ZJ);
+      preload(XX) {
+        const RX = () => {};
+        mX("NPC").catch(RX);
         for (const {
-            WE: cJ,
-            cosmetics: eJ
+            iJ: CX,
+            cosmetics: fX
           }
-          of JJ) null !== cJ && uJ(cJ).catch(ZJ), LJ(MJ().hg, eJ).catch(ZJ)
+          of XX) null !== CX && vX(CX).catch(RX), SX(kX().fe, fX).catch(RX)
       }
       place() {
         const {
-          figures: JJ,
-          shown: ZJ
-        } = this.view, cJ = JJ.map(((cJ, eJ) => {
-          var sJ;
-          const nJ = null !== (sJ = this.placed[eJ]) && void 0 !== sJ ? sJ : null;
-          if (!ZJ[eJ]) return null === nJ || void 0 === nJ || nJ.remove(), null;
-          const WJ = (PJ = (eJ + .5) / JJ.length, xJ = this.aspect, (.5 - PJ) * OJ() * xJ);
-          var PJ, xJ;
-          return null !== nJ && nJ.figure === cJ && nJ.x === WJ ? nJ : (null === nJ || void 0 === nJ || nJ.remove(), {
-            figure: cJ,
-            x: WJ,
-            remove: lJ(cJ, WJ)
+          figures: XX,
+          shown: RX
+        } = this.view, CX = XX.map(((CX, fX) => {
+          var aX;
+          const nX = null !== (aX = this.placed[fX]) && void 0 !== aX ? aX : null;
+          if (!RX[fX]) return null === nX || void 0 === nX || nX.remove(), null;
+          const AX = (oX = (fX + .5) / XX.length, iX = this.aspect, (.5 - oX) * KX() * iX);
+          var oX, iX;
+          return null !== nX && nX.figure === CX && nX.x === AX ? nX : (null === nX || void 0 === nX || nX.remove(), {
+            figure: CX,
+            x: AX,
+            remove: lX(CX, AX)
           })
         }));
-        for (const eJ of this.placed.slice(JJ.length)) null === eJ || void 0 === eJ || eJ.remove();
-        this.placed = cJ
+        for (const fX of this.placed.slice(XX.length)) null === fX || void 0 === fX || fX.remove();
+        this.placed = CX
       }
     }
 
-    function BJ(JJ) {
-      return new yJ(JJ, KJ)
+    function wX(XX) {
+      return new DX(XX, qX)
     }
 
-    function rJ(JJ) {
-      return new DJ(JJ)
+    function HX(XX) {
+      return new IX(XX)
     }
 
-    function mJ(JJ) {
-      return new yJ(JJ, NJ)
+    function sX(XX) {
+      return new DX(XX, YX)
     }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

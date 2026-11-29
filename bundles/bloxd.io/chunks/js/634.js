@@ -1,582 +1,582 @@
 export const id = 634;
 export const ids = [634];
 export const modules = {
-  54464: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      ReadExrDataAsync: () => hZ,
-      _ExrTextureLoader: () => iZ
+  54263: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      ReadExrDataAsync: () => dR,
+      _ExrTextureLoader: () => cR
     });
-    var eJ = cJ(40256),
-      sJ = cJ(38615),
-      nJ = cJ(42016);
-    const WJ = 4,
-      PJ = 4,
-      xJ = 1,
-      FJ = 2,
-      iJ = 8,
-      hJ = 65536,
-      SJ = hJ >> 3,
-      RJ = 14,
-      CJ = 65537,
-      tJ = 1 << RJ,
-      gJ = tJ - 1,
-      pJ = 59,
-      qJ = 63,
-      jJ = 2 + qJ - pJ;
-    var IJ, wJ;
+    var fX = CX(40278),
+      aX = CX(38584),
+      nX = CX(42047);
+    const AX = 4,
+      oX = 4,
+      iX = 1,
+      LX = 2,
+      cX = 8,
+      dX = 65536,
+      hX = dX >> 3,
+      PX = 14,
+      GX = 65537,
+      NX = 1 << PX,
+      eX = NX - 1,
+      bX = 59,
+      QX = 63,
+      TX = 2 + QX - bX;
+    var uX, jX;
 
-    function LJ(JJ, ZJ) {
-      const cJ = new Uint8Array(JJ);
-      let eJ = 0;
-      for (; 0 != cJ[ZJ.value + eJ];) eJ += 1;
-      const sJ = (new TextDecoder).decode(cJ.slice(ZJ.value, ZJ.value + eJ));
-      return ZJ.value = ZJ.value + eJ + 1, sJ
+    function SX(XX, RX) {
+      const CX = new Uint8Array(XX);
+      let fX = 0;
+      for (; 0 != CX[RX.value + fX];) fX += 1;
+      const aX = (new TextDecoder).decode(CX.slice(RX.value, RX.value + fX));
+      return RX.value = RX.value + fX + 1, aX
     }
 
-    function AJ(JJ, ZJ) {
-      const cJ = JJ.getInt32(ZJ.value, !0);
-      return ZJ.value += WJ, cJ
+    function zX(XX, RX) {
+      const CX = XX.getInt32(RX.value, !0);
+      return RX.value += AX, CX
     }
 
-    function bJ(JJ, ZJ) {
-      const cJ = JJ.getUint32(ZJ.value, !0);
-      return ZJ.value += WJ, cJ
+    function WX(XX, RX) {
+      const CX = XX.getUint32(RX.value, !0);
+      return RX.value += AX, CX
     }
 
-    function EJ(JJ, ZJ) {
-      const cJ = JJ.getUint8(ZJ.value);
-      return ZJ.value += xJ, cJ
+    function ZX(XX, RX) {
+      const CX = XX.getUint8(RX.value);
+      return RX.value += iX, CX
     }
 
-    function HJ(JJ, ZJ) {
-      const cJ = JJ.getUint16(ZJ.value, !0);
-      return ZJ.value += FJ, cJ
+    function JX(XX, RX) {
+      const CX = XX.getUint16(RX.value, !0);
+      return RX.value += LX, CX
     }
 
-    function aJ(JJ, ZJ) {
-      const cJ = JJ[ZJ.value];
-      return ZJ.value += xJ, cJ
+    function pX(XX, RX) {
+      const CX = XX[RX.value];
+      return RX.value += iX, CX
     }
 
-    function vJ(JJ, ZJ) {
-      let cJ;
-      return cJ = "getBigInt64" in DataView.prototype ? Number(JJ.getBigInt64(ZJ.value, !0)) : JJ.getUint32(ZJ.value + 4, !0) + Number(JJ.getUint32(ZJ.value, !0) << 32), ZJ.value += iJ, cJ
+    function BX(XX, RX) {
+      let CX;
+      return CX = "getBigInt64" in DataView.prototype ? Number(XX.getBigInt64(RX.value, !0)) : XX.getUint32(RX.value + 4, !0) + Number(XX.getUint32(RX.value, !0) << 32), RX.value += cX, CX
     }
 
-    function zJ(JJ, ZJ) {
-      const cJ = JJ.getFloat32(ZJ.value, !0);
-      return ZJ.value += PJ, cJ
+    function VX(XX, RX) {
+      const CX = XX.getFloat32(RX.value, !0);
+      return RX.value += oX, CX
     }
 
-    function QJ(JJ, ZJ) {
-      return (0, nJ.e)(HJ(JJ, ZJ))
+    function MX(XX, RX) {
+      return (0, nX.c)(JX(XX, RX))
     }
 
-    function VJ(JJ, ZJ) {
-      return (0, nJ.i)((0, sJ.Clamp)(zJ(JJ, ZJ), -nJ.g, nJ.g))
+    function UX(XX, RX) {
+      return (0, nX.h)((0, aX.Clamp)(VX(XX, RX), -nX.e, nX.e))
     }
 
-    function GJ(JJ, ZJ, cJ, eJ) {
-      switch (cJ) {
+    function FX(XX, RX, CX, fX) {
+      switch (CX) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(JJ, ZJ, cJ) {
-            const eJ = (new TextDecoder).decode(new Uint8Array(JJ).slice(ZJ.value, ZJ.value + cJ));
-            return ZJ.value = ZJ.value + cJ, eJ
-          }(JJ.buffer, ZJ, eJ);
+          return function(XX, RX, CX) {
+            const fX = (new TextDecoder).decode(new Uint8Array(XX).slice(RX.value, RX.value + CX));
+            return RX.value = RX.value + CX, fX
+          }(XX.buffer, RX, fX);
         case "chlist":
-          return function(JJ, ZJ, cJ) {
-            const eJ = ZJ.value,
-              sJ = [];
-            for (; ZJ.value < eJ + cJ - 1;) {
-              const cJ = LJ(JJ.buffer, ZJ),
-                eJ = AJ(JJ, ZJ),
-                nJ = EJ(JJ, ZJ);
-              ZJ.value += 3;
-              const WJ = AJ(JJ, ZJ),
-                PJ = AJ(JJ, ZJ);
-              sJ.push({
-                name: cJ,
-                pixelType: eJ,
-                pLinear: nJ,
-                xSampling: WJ,
-                ySampling: PJ
+          return function(XX, RX, CX) {
+            const fX = RX.value,
+              aX = [];
+            for (; RX.value < fX + CX - 1;) {
+              const CX = SX(XX.buffer, RX),
+                fX = zX(XX, RX),
+                nX = ZX(XX, RX);
+              RX.value += 3;
+              const AX = zX(XX, RX),
+                oX = zX(XX, RX);
+              aX.push({
+                name: CX,
+                pixelType: fX,
+                pLinear: nX,
+                xSampling: AX,
+                ySampling: oX
               })
             }
-            return ZJ.value += 1, sJ
-          }(JJ, ZJ, eJ);
+            return RX.value += 1, aX
+          }(XX, RX, fX);
         case "chromaticities":
-          return function(JJ, ZJ) {
+          return function(XX, RX) {
             return {
-              redX: zJ(JJ, ZJ),
-              redY: zJ(JJ, ZJ),
-              greenX: zJ(JJ, ZJ),
-              greenY: zJ(JJ, ZJ),
-              blueX: zJ(JJ, ZJ),
-              blueY: zJ(JJ, ZJ),
-              whiteX: zJ(JJ, ZJ),
-              whiteY: zJ(JJ, ZJ)
+              redX: VX(XX, RX),
+              redY: VX(XX, RX),
+              greenX: VX(XX, RX),
+              greenY: VX(XX, RX),
+              blueX: VX(XX, RX),
+              blueY: VX(XX, RX),
+              whiteX: VX(XX, RX),
+              whiteY: VX(XX, RX)
             }
-          }(JJ, ZJ);
+          }(XX, RX);
         case "compression":
-          return function(JJ, ZJ) {
-            return EJ(JJ, ZJ)
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            return ZX(XX, RX)
+          }(XX, RX);
         case "box2i":
-          return function(JJ, ZJ) {
+          return function(XX, RX) {
             return {
-              xMin: AJ(JJ, ZJ),
-              yMin: AJ(JJ, ZJ),
-              xMax: AJ(JJ, ZJ),
-              yMax: AJ(JJ, ZJ)
+              xMin: zX(XX, RX),
+              yMin: zX(XX, RX),
+              xMax: zX(XX, RX),
+              yMax: zX(XX, RX)
             }
-          }(JJ, ZJ);
+          }(XX, RX);
         case "lineOrder":
-          return function(JJ, ZJ) {
-            const cJ = EJ(JJ, ZJ);
-            return wJ[cJ]
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            const CX = ZX(XX, RX);
+            return jX[CX]
+          }(XX, RX);
         case "float":
-          return zJ(JJ, ZJ);
+          return VX(XX, RX);
         case "v2f":
-          return function(JJ, ZJ) {
-            return [zJ(JJ, ZJ), zJ(JJ, ZJ)]
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            return [VX(XX, RX), VX(XX, RX)]
+          }(XX, RX);
         case "v3f":
-          return function(JJ, ZJ) {
-            return [zJ(JJ, ZJ), zJ(JJ, ZJ), zJ(JJ, ZJ)]
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            return [VX(XX, RX), VX(XX, RX), VX(XX, RX)]
+          }(XX, RX);
         case "int":
-          return AJ(JJ, ZJ);
+          return zX(XX, RX);
         case "rational":
-          return function(JJ, ZJ) {
-            return [AJ(JJ, ZJ), bJ(JJ, ZJ)]
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            return [zX(XX, RX), WX(XX, RX)]
+          }(XX, RX);
         case "timecode":
-          return function(JJ, ZJ) {
-            return [bJ(JJ, ZJ), bJ(JJ, ZJ)]
-          }(JJ, ZJ);
+          return function(XX, RX) {
+            return [WX(XX, RX), WX(XX, RX)]
+          }(XX, RX);
         case "preview":
-          return ZJ.value += eJ, "skipped";
+          return RX.value += fX, "skipped";
         default:
-          return void(ZJ.value += eJ)
+          return void(RX.value += fX)
       }
     }
 
-    function kJ(JJ) {
-      for (let ZJ = 1; ZJ < JJ.length; ZJ++) {
-        const cJ = JJ[ZJ - 1] + JJ[ZJ] - 128;
-        JJ[ZJ] = cJ
+    function xX(XX) {
+      for (let RX = 1; RX < XX.length; RX++) {
+        const CX = XX[RX - 1] + XX[RX] - 128;
+        XX[RX] = CX
       }
     }
 
-    function dJ(JJ, ZJ) {
-      let cJ = 0,
-        eJ = Math.floor((JJ.length + 1) / 2),
-        sJ = 0;
-      const nJ = JJ.length - 1;
-      for (; !(sJ > nJ) && (ZJ[sJ++] = JJ[cJ++], !(sJ > nJ));) ZJ[sJ++] = JJ[eJ++]
-    }! function(JJ) {
-      JJ[JJ.NO_COMPRESSION = 0] = "NO_COMPRESSION", JJ[JJ.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", JJ[JJ.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", JJ[JJ.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", JJ[JJ.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", JJ[JJ.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(IJ || (IJ = {})),
-    function(JJ) {
-      JJ[JJ.INCREASING_Y = 0] = "INCREASING_Y", JJ[JJ.DECREASING_Y = 1] = "DECREASING_Y"
-    }(wJ || (wJ = {}));
-    const MJ = 20000630;
+    function yX(XX, RX) {
+      let CX = 0,
+        fX = Math.floor((XX.length + 1) / 2),
+        aX = 0;
+      const nX = XX.length - 1;
+      for (; !(aX > nX) && (RX[aX++] = XX[CX++], !(aX > nX));) RX[aX++] = XX[fX++]
+    }! function(XX) {
+      XX[XX.NO_COMPRESSION = 0] = "NO_COMPRESSION", XX[XX.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", XX[XX.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", XX[XX.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", XX[XX.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", XX[XX.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(uX || (uX = {})),
+    function(XX) {
+      XX[XX.INCREASING_Y = 0] = "INCREASING_Y", XX[XX.DECREASING_Y = 1] = "DECREASING_Y"
+    }(jX || (jX = {}));
+    const kX = 20000630;
 
-    function YJ(JJ, ZJ) {
-      if (JJ.getUint32(0, !0) != MJ) throw new Error("Incorrect OpenEXR format");
-      const cJ = JJ.getUint8(4),
-        sJ = JJ.getUint8(5),
-        nJ = {
-          singleTile: !!(2 & sJ),
-          longName: !!(4 & sJ),
-          deepFormat: !!(8 & sJ),
-          multiPart: !!(16 & sJ)
+    function mX(XX, RX) {
+      if (XX.getUint32(0, !0) != kX) throw new Error("Incorrect OpenEXR format");
+      const CX = XX.getUint8(4),
+        aX = XX.getUint8(5),
+        nX = {
+          singleTile: !!(2 & aX),
+          longName: !!(4 & aX),
+          deepFormat: !!(8 & aX),
+          multiPart: !!(16 & aX)
         };
-      ZJ.value = 8;
-      const WJ = {};
-      let PJ = !0;
-      for (; PJ;) {
-        const cJ = LJ(JJ.buffer, ZJ);
-        if (cJ) {
-          const sJ = LJ(JJ.buffer, ZJ),
-            nJ = GJ(JJ, ZJ, sJ, bJ(JJ, ZJ));
-          void 0 === nJ ? eJ.b.Warn(`Unknown header attribute type ${sJ}'.`) : WJ[cJ] = nJ
-        } else PJ = !1
+      RX.value = 8;
+      const AX = {};
+      let oX = !0;
+      for (; oX;) {
+        const CX = SX(XX.buffer, RX);
+        if (CX) {
+          const aX = SX(XX.buffer, RX),
+            nX = FX(XX, RX, aX, WX(XX, RX));
+          void 0 === nX ? fX.e.Warn(`Unknown header attribute type ${aX}'.`) : AX[CX] = nX
+        } else oX = !1
       }
-      if (0 != (-5 & sJ)) throw new Error("Unsupported file format");
+      if (0 != (-5 & aX)) throw new Error("Unsupported file format");
       return {
-        version: cJ,
-        spec: nJ,
-        ...WJ
-      }
-    }
-    const uJ = 32768,
-      OJ = 65535;
-
-    function KJ(JJ, ZJ, cJ, eJ, sJ) {
-      for (; cJ < JJ;) ZJ = ZJ << 8 | aJ(eJ, sJ), cJ += 8;
-      return {
-        l: ZJ >> (cJ -= JJ) & (1 << JJ) - 1,
-        c: ZJ,
-        lc: cJ
+        version: CX,
+        spec: nX,
+        ...AX
       }
     }
+    const vX = 32768,
+      KX = 65535;
 
-    function lJ(JJ, ZJ, cJ, eJ) {
+    function qX(XX, RX, CX, fX, aX) {
+      for (; CX < XX;) RX = RX << 8 | pX(fX, aX), CX += 8;
       return {
-        c: JJ = JJ << 8 | aJ(cJ, eJ),
-        lc: ZJ += 8
+        l: RX >> (CX -= XX) & (1 << XX) - 1,
+        c: RX,
+        lc: CX
       }
     }
 
-    function NJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ) {
-      if (JJ == ZJ) {
-        if (eJ < 8) {
-          const JJ = lJ(cJ, eJ, sJ, nJ);
-          cJ = JJ.c, eJ = JJ.lc
+    function lX(XX, RX, CX, fX) {
+      return {
+        c: XX = XX << 8 | pX(CX, fX),
+        lc: RX += 8
+      }
+    }
+
+    function YX(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
+      if (XX == RX) {
+        if (fX < 8) {
+          const XX = lX(CX, fX, aX, nX);
+          CX = XX.c, fX = XX.lc
         }
-        let JJ = cJ >> (eJ -= 8);
-        if (JJ = new Uint8Array([JJ])[0], PJ.value + JJ > xJ) return null;
-        const ZJ = WJ[PJ.value - 1];
-        for (; JJ-- > 0;) WJ[PJ.value++] = ZJ
+        let XX = CX >> (fX -= 8);
+        if (XX = new Uint8Array([XX])[0], oX.value + XX > iX) return null;
+        const RX = AX[oX.value - 1];
+        for (; XX-- > 0;) AX[oX.value++] = RX
       } else {
-        if (!(PJ.value < xJ)) return null;
-        WJ[PJ.value++] = JJ
+        if (!(oX.value < iX)) return null;
+        AX[oX.value++] = XX
       }
       return {
-        c: cJ,
-        lc: eJ
+        c: CX,
+        lc: fX
       }
     }
-    const yJ = new Array(59);
+    const DX = new Array(59);
 
-    function DJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      const WJ = ZJ;
-      let PJ = 0,
-        xJ = 0;
-      for (; eJ <= sJ; eJ++) {
-        if (WJ.value - ZJ.value > cJ) return;
-        let FJ = KJ(6, PJ, xJ, JJ, WJ);
-        const iJ = FJ.l;
-        if (PJ = FJ.c, xJ = FJ.lc, nJ[eJ] = iJ, iJ == qJ) {
-          if (WJ.value - ZJ.value > cJ) throw new Error("Error in HufUnpackEncTable");
-          FJ = KJ(8, PJ, xJ, JJ, WJ);
-          let iJ = FJ.l + jJ;
-          if (PJ = FJ.c, xJ = FJ.lc, eJ + iJ > sJ + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; iJ--;) nJ[eJ++] = 0;
-          eJ--
-        } else if (iJ >= pJ) {
-          let JJ = iJ - pJ + 2;
-          if (eJ + JJ > sJ + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; JJ--;) nJ[eJ++] = 0;
-          eJ--
+    function IX(XX, RX, CX, fX, aX, nX) {
+      const AX = RX;
+      let oX = 0,
+        iX = 0;
+      for (; fX <= aX; fX++) {
+        if (AX.value - RX.value > CX) return;
+        let LX = qX(6, oX, iX, XX, AX);
+        const cX = LX.l;
+        if (oX = LX.c, iX = LX.lc, nX[fX] = cX, cX == QX) {
+          if (AX.value - RX.value > CX) throw new Error("Error in HufUnpackEncTable");
+          LX = qX(8, oX, iX, XX, AX);
+          let cX = LX.l + TX;
+          if (oX = LX.c, iX = LX.lc, fX + cX > aX + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; cX--;) nX[fX++] = 0;
+          fX--
+        } else if (cX >= bX) {
+          let XX = cX - bX + 2;
+          if (fX + XX > aX + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; XX--;) nX[fX++] = 0;
+          fX--
         }
-      }! function(JJ) {
-        for (let cJ = 0; cJ <= 58; ++cJ) yJ[cJ] = 0;
-        for (let cJ = 0; cJ < CJ; ++cJ) yJ[JJ[cJ]] += 1;
-        let ZJ = 0;
-        for (let cJ = 58; cJ > 0; --cJ) {
-          const JJ = ZJ + yJ[cJ] >> 1;
-          yJ[cJ] = ZJ, ZJ = JJ
+      }! function(XX) {
+        for (let CX = 0; CX <= 58; ++CX) DX[CX] = 0;
+        for (let CX = 0; CX < GX; ++CX) DX[XX[CX]] += 1;
+        let RX = 0;
+        for (let CX = 58; CX > 0; --CX) {
+          const XX = RX + DX[CX] >> 1;
+          DX[CX] = RX, RX = XX
         }
-        for (let cJ = 0; cJ < CJ; ++cJ) {
-          const ZJ = JJ[cJ];
-          ZJ > 0 && (JJ[cJ] = ZJ | yJ[ZJ]++ << 6)
+        for (let CX = 0; CX < GX; ++CX) {
+          const RX = XX[CX];
+          RX > 0 && (XX[CX] = RX | DX[RX]++ << 6)
         }
-      }(nJ)
+      }(nX)
     }
 
-    function BJ(JJ) {
-      return 63 & JJ
+    function wX(XX) {
+      return 63 & XX
     }
 
-    function rJ(JJ) {
-      return JJ >> 6
+    function HX(XX) {
+      return XX >> 6
     }
 
-    function mJ(JJ, ZJ, cJ, eJ, sJ, nJ) {
-      const WJ = cJ.value,
-        PJ = bJ(ZJ, cJ),
-        xJ = bJ(ZJ, cJ);
-      cJ.value += 4;
-      const FJ = bJ(ZJ, cJ);
-      if (cJ.value += 4, PJ < 0 || PJ >= CJ || xJ < 0 || xJ >= CJ) throw new Error("Wrong HUF_ENCSIZE");
-      const iJ = new Array(CJ),
-        hJ = new Array(tJ);
-      ! function(JJ) {
-        for (let ZJ = 0; ZJ < tJ; ZJ++) JJ[ZJ] = {}, JJ[ZJ].len = 0, JJ[ZJ].lit = 0, JJ[ZJ].p = null
-      }(hJ);
-      if (DJ(JJ, cJ, eJ - (cJ.value - WJ), PJ, xJ, iJ), FJ > 8 * (eJ - (cJ.value - WJ))) throw new Error("Wrong hufUncompress");
-      ! function(JJ, ZJ, cJ, eJ) {
-        for (; ZJ <= cJ; ZJ++) {
-          const cJ = rJ(JJ[ZJ]),
-            sJ = BJ(JJ[ZJ]);
-          if (cJ >> sJ) throw new Error("Invalid table entry");
-          if (sJ > RJ) {
-            const JJ = eJ[cJ >> sJ - RJ];
-            if (JJ.len) throw new Error("Invalid table entry");
-            if (JJ.lit++, JJ.p) {
-              const ZJ = JJ.p;
-              JJ.p = new Array(JJ.lit);
-              for (let cJ = 0; cJ < JJ.lit - 1; ++cJ) JJ.p[cJ] = ZJ[cJ]
-            } else JJ.p = new Array(1);
-            JJ.p[JJ.lit - 1] = ZJ
-          } else if (sJ) {
-            let JJ = 0;
-            for (let nJ = 1 << RJ - sJ; nJ > 0; nJ--) {
-              const nJ = eJ[(cJ << RJ - sJ) + JJ];
-              if (nJ.len || nJ.p) throw new Error("Invalid table entry");
-              nJ.len = sJ, nJ.lit = ZJ, JJ++
+    function sX(XX, RX, CX, fX, aX, nX) {
+      const AX = CX.value,
+        oX = WX(RX, CX),
+        iX = WX(RX, CX);
+      CX.value += 4;
+      const LX = WX(RX, CX);
+      if (CX.value += 4, oX < 0 || oX >= GX || iX < 0 || iX >= GX) throw new Error("Wrong HUF_ENCSIZE");
+      const cX = new Array(GX),
+        dX = new Array(NX);
+      ! function(XX) {
+        for (let RX = 0; RX < NX; RX++) XX[RX] = {}, XX[RX].len = 0, XX[RX].lit = 0, XX[RX].p = null
+      }(dX);
+      if (IX(XX, CX, fX - (CX.value - AX), oX, iX, cX), LX > 8 * (fX - (CX.value - AX))) throw new Error("Wrong hufUncompress");
+      ! function(XX, RX, CX, fX) {
+        for (; RX <= CX; RX++) {
+          const CX = HX(XX[RX]),
+            aX = wX(XX[RX]);
+          if (CX >> aX) throw new Error("Invalid table entry");
+          if (aX > PX) {
+            const XX = fX[CX >> aX - PX];
+            if (XX.len) throw new Error("Invalid table entry");
+            if (XX.lit++, XX.p) {
+              const RX = XX.p;
+              XX.p = new Array(XX.lit);
+              for (let CX = 0; CX < XX.lit - 1; ++CX) XX.p[CX] = RX[CX]
+            } else XX.p = new Array(1);
+            XX.p[XX.lit - 1] = RX
+          } else if (aX) {
+            let XX = 0;
+            for (let nX = 1 << PX - aX; nX > 0; nX--) {
+              const nX = fX[(CX << PX - aX) + XX];
+              if (nX.len || nX.p) throw new Error("Invalid table entry");
+              nX.len = aX, nX.lit = RX, XX++
             }
           }
         }
-      }(iJ, PJ, xJ, hJ),
-      function(JJ, ZJ, cJ, eJ, sJ, nJ, WJ, PJ, xJ) {
-        let FJ = 0,
-          iJ = 0;
-        const hJ = WJ,
-          SJ = Math.trunc(eJ.value + (sJ + 7) / 8);
-        for (; eJ.value < SJ;) {
-          let sJ = lJ(FJ, iJ, cJ, eJ);
-          for (FJ = sJ.c, iJ = sJ.lc; iJ >= RJ;) {
-            const WJ = ZJ[FJ >> iJ - RJ & gJ];
-            if (WJ.len) {
-              iJ -= WJ.len;
-              const JJ = NJ(WJ.lit, nJ, FJ, iJ, cJ, eJ, PJ, xJ, hJ);
-              JJ && (FJ = JJ.c, iJ = JJ.lc)
+      }(cX, oX, iX, dX),
+      function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
+        let LX = 0,
+          cX = 0;
+        const dX = AX,
+          hX = Math.trunc(fX.value + (aX + 7) / 8);
+        for (; fX.value < hX;) {
+          let aX = lX(LX, cX, CX, fX);
+          for (LX = aX.c, cX = aX.lc; cX >= PX;) {
+            const AX = RX[LX >> cX - PX & eX];
+            if (AX.len) {
+              cX -= AX.len;
+              const XX = YX(AX.lit, nX, LX, cX, CX, fX, oX, iX, dX);
+              XX && (LX = XX.c, cX = XX.lc)
             } else {
-              if (!WJ.p) throw new Error("hufDecode issues");
-              let ZJ;
-              for (ZJ = 0; ZJ < WJ.lit; ZJ++) {
-                const RJ = BJ(JJ[WJ.p[ZJ]]);
-                for (; iJ < RJ && eJ.value < SJ;) sJ = lJ(FJ, iJ, cJ, eJ), FJ = sJ.c, iJ = sJ.lc;
-                if (iJ >= RJ && rJ(JJ[WJ.p[ZJ]]) == (FJ >> iJ - RJ & (1 << RJ) - 1)) {
-                  iJ -= RJ;
-                  const JJ = NJ(WJ.p[ZJ], nJ, FJ, iJ, cJ, eJ, PJ, xJ, hJ);
-                  JJ && (FJ = JJ.c, iJ = JJ.lc);
+              if (!AX.p) throw new Error("hufDecode issues");
+              let RX;
+              for (RX = 0; RX < AX.lit; RX++) {
+                const PX = wX(XX[AX.p[RX]]);
+                for (; cX < PX && fX.value < hX;) aX = lX(LX, cX, CX, fX), LX = aX.c, cX = aX.lc;
+                if (cX >= PX && HX(XX[AX.p[RX]]) == (LX >> cX - PX & (1 << PX) - 1)) {
+                  cX -= PX;
+                  const XX = YX(AX.p[RX], nX, LX, cX, CX, fX, oX, iX, dX);
+                  XX && (LX = XX.c, cX = XX.lc);
                   break
                 }
               }
-              if (ZJ == WJ.lit) throw new Error("HufDecode issues")
+              if (RX == AX.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const CJ = 8 - sJ & 7;
-        for (FJ >>= CJ, iJ -= CJ; iJ > 0;) {
-          const JJ = ZJ[FJ << RJ - iJ & gJ];
-          if (!JJ.len) throw new Error("HufDecode issues");
+        const GX = 8 - aX & 7;
+        for (LX >>= GX, cX -= GX; cX > 0;) {
+          const XX = RX[LX << PX - cX & eX];
+          if (!XX.len) throw new Error("HufDecode issues");
           {
-            iJ -= JJ.len;
-            const ZJ = NJ(JJ.lit, nJ, FJ, iJ, cJ, eJ, PJ, xJ, hJ);
-            ZJ && (FJ = ZJ.c, iJ = ZJ.lc)
+            cX -= XX.len;
+            const RX = YX(XX.lit, nX, LX, cX, CX, fX, oX, iX, dX);
+            RX && (LX = RX.c, cX = RX.lc)
           }
         }
-      }(iJ, hJ, JJ, cJ, FJ, xJ, nJ, sJ, {
+      }(cX, dX, XX, CX, LX, iX, nX, aX, {
         value: 0
       })
     }
 
-    function fJ(JJ) {
-      return 65535 & JJ
+    function OX(XX) {
+      return 65535 & XX
     }
 
-    function XJ(JJ) {
-      const ZJ = fJ(JJ);
-      return ZJ > 32767 ? ZJ - 65536 : ZJ
+    function gX(XX) {
+      const RX = OX(XX);
+      return RX > 32767 ? RX - 65536 : RX
     }
 
-    function UJ(JJ, ZJ) {
-      const cJ = XJ(JJ),
-        eJ = XJ(ZJ),
-        sJ = cJ + (1 & eJ) + (eJ >> 1);
+    function EX(XX, RX) {
+      const CX = gX(XX),
+        fX = gX(RX),
+        aX = CX + (1 & fX) + (fX >> 1);
       return {
-        a: sJ,
-        b: sJ - eJ
+        a: aX,
+        b: aX - fX
       }
     }
 
-    function TJ(JJ, ZJ) {
-      const cJ = fJ(JJ),
-        eJ = fJ(ZJ),
-        sJ = cJ - (eJ >> 1) & OJ;
+    function tX(XX, RX) {
+      const CX = OX(XX),
+        fX = OX(RX),
+        aX = CX - (fX >> 1) & KX;
       return {
-        a: eJ + sJ - uJ & OJ,
-        b: sJ
+        a: fX + aX - vX & KX,
+        b: aX
       }
     }
 
-    function oJ(JJ, ZJ, cJ, eJ, sJ, nJ, WJ) {
-      const PJ = WJ < 16384,
-        xJ = cJ > sJ ? sJ : cJ;
-      let FJ, iJ, hJ = 1;
-      for (; hJ <= xJ;) hJ <<= 1;
-      for (hJ >>= 1, FJ = hJ, hJ >>= 1; hJ >= 1;) {
-        iJ = 0;
-        const WJ = iJ + nJ * (sJ - FJ),
-          xJ = nJ * hJ,
-          SJ = nJ * FJ,
-          RJ = eJ * hJ,
-          CJ = eJ * FJ;
-        let tJ, gJ, pJ, qJ;
-        for (; iJ <= WJ; iJ += SJ) {
-          let sJ = iJ;
-          const nJ = iJ + eJ * (cJ - FJ);
-          for (; sJ <= nJ; sJ += CJ) {
-            const cJ = sJ + RJ,
-              eJ = sJ + xJ,
-              nJ = eJ + RJ;
-            if (PJ) {
-              let WJ = UJ(JJ[sJ + ZJ], JJ[eJ + ZJ]);
-              tJ = WJ.a, pJ = WJ.b, WJ = UJ(JJ[cJ + ZJ], JJ[nJ + ZJ]), gJ = WJ.a, qJ = WJ.b, WJ = UJ(tJ, gJ), JJ[sJ + ZJ] = WJ.a, JJ[cJ + ZJ] = WJ.b, WJ = UJ(pJ, qJ), JJ[eJ + ZJ] = WJ.a, JJ[nJ + ZJ] = WJ.b
+    function rX(XX, RX, CX, fX, aX, nX, AX) {
+      const oX = AX < 16384,
+        iX = CX > aX ? aX : CX;
+      let LX, cX, dX = 1;
+      for (; dX <= iX;) dX <<= 1;
+      for (dX >>= 1, LX = dX, dX >>= 1; dX >= 1;) {
+        cX = 0;
+        const AX = cX + nX * (aX - LX),
+          iX = nX * dX,
+          hX = nX * LX,
+          PX = fX * dX,
+          GX = fX * LX;
+        let NX, eX, bX, QX;
+        for (; cX <= AX; cX += hX) {
+          let aX = cX;
+          const nX = cX + fX * (CX - LX);
+          for (; aX <= nX; aX += GX) {
+            const CX = aX + PX,
+              fX = aX + iX,
+              nX = fX + PX;
+            if (oX) {
+              let AX = EX(XX[aX + RX], XX[fX + RX]);
+              NX = AX.a, bX = AX.b, AX = EX(XX[CX + RX], XX[nX + RX]), eX = AX.a, QX = AX.b, AX = EX(NX, eX), XX[aX + RX] = AX.a, XX[CX + RX] = AX.b, AX = EX(bX, QX), XX[fX + RX] = AX.a, XX[nX + RX] = AX.b
             } else {
-              let WJ = TJ(JJ[sJ + ZJ], JJ[eJ + ZJ]);
-              tJ = WJ.a, pJ = WJ.b, WJ = TJ(JJ[cJ + ZJ], JJ[nJ + ZJ]), gJ = WJ.a, qJ = WJ.b, WJ = TJ(tJ, gJ), JJ[sJ + ZJ] = WJ.a, JJ[cJ + ZJ] = WJ.b, WJ = TJ(pJ, qJ), JJ[eJ + ZJ] = WJ.a, JJ[nJ + ZJ] = WJ.b
+              let AX = tX(XX[aX + RX], XX[fX + RX]);
+              NX = AX.a, bX = AX.b, AX = tX(XX[CX + RX], XX[nX + RX]), eX = AX.a, QX = AX.b, AX = tX(NX, eX), XX[aX + RX] = AX.a, XX[CX + RX] = AX.b, AX = tX(bX, QX), XX[fX + RX] = AX.a, XX[nX + RX] = AX.b
             }
           }
-          if (cJ & hJ) {
-            const cJ = sJ + xJ;
-            let eJ;
-            eJ = PJ ? UJ(JJ[sJ + ZJ], JJ[cJ + ZJ]) : TJ(JJ[sJ + ZJ], JJ[cJ + ZJ]), tJ = eJ.a, JJ[cJ + ZJ] = eJ.b, JJ[sJ + ZJ] = tJ
+          if (CX & dX) {
+            const CX = aX + iX;
+            let fX;
+            fX = oX ? EX(XX[aX + RX], XX[CX + RX]) : tX(XX[aX + RX], XX[CX + RX]), NX = fX.a, XX[CX + RX] = fX.b, XX[aX + RX] = NX
           }
         }
-        if (sJ & hJ) {
-          let sJ = iJ;
-          const nJ = iJ + eJ * (cJ - FJ);
-          for (; sJ <= nJ; sJ += CJ) {
-            const cJ = sJ + RJ;
-            let eJ;
-            eJ = PJ ? UJ(JJ[sJ + ZJ], JJ[cJ + ZJ]) : TJ(JJ[sJ + ZJ], JJ[cJ + ZJ]), tJ = eJ.a, JJ[cJ + ZJ] = eJ.b, JJ[sJ + ZJ] = tJ
+        if (aX & dX) {
+          let aX = cX;
+          const nX = cX + fX * (CX - LX);
+          for (; aX <= nX; aX += GX) {
+            const CX = aX + PX;
+            let fX;
+            fX = oX ? EX(XX[aX + RX], XX[CX + RX]) : tX(XX[aX + RX], XX[CX + RX]), NX = fX.a, XX[CX + RX] = fX.b, XX[aX + RX] = NX
           }
         }
-        FJ = hJ, hJ >>= 1
+        LX = dX, dX >>= 1
       }
-      return iJ
+      return cX
     }
 
-    function JZ(JJ) {
-      return new DataView(JJ.array.buffer, JJ.offset.value, JJ.size)
+    function XR(XX) {
+      return new DataView(XX.array.buffer, XX.offset.value, XX.size)
     }
 
-    function ZZ(JJ) {
-      const ZJ = JJ.viewer.buffer.slice(JJ.offset.value, JJ.offset.value + JJ.size),
-        cJ = new Uint8Array(function(JJ) {
-          let ZJ = JJ.byteLength;
-          const cJ = [];
-          let eJ = 0;
-          const sJ = new DataView(JJ);
-          for (; ZJ > 0;) {
-            const JJ = sJ.getInt8(eJ++);
-            if (JJ < 0) {
-              const nJ = -JJ;
-              ZJ -= nJ + 1;
-              for (let JJ = 0; JJ < nJ; JJ++) cJ.push(sJ.getUint8(eJ++))
+    function RR(XX) {
+      const RX = XX.viewer.buffer.slice(XX.offset.value, XX.offset.value + XX.size),
+        CX = new Uint8Array(function(XX) {
+          let RX = XX.byteLength;
+          const CX = [];
+          let fX = 0;
+          const aX = new DataView(XX);
+          for (; RX > 0;) {
+            const XX = aX.getInt8(fX++);
+            if (XX < 0) {
+              const nX = -XX;
+              RX -= nX + 1;
+              for (let XX = 0; XX < nX; XX++) CX.push(aX.getUint8(fX++))
             } else {
-              const nJ = JJ;
-              ZJ -= 2;
-              const WJ = sJ.getUint8(eJ++);
-              for (let JJ = 0; JJ < nJ + 1; JJ++) cJ.push(WJ)
+              const nX = XX;
+              RX -= 2;
+              const AX = aX.getUint8(fX++);
+              for (let XX = 0; XX < nX + 1; XX++) CX.push(AX)
             }
           }
-          return cJ
-        }(ZJ)),
-        eJ = new Uint8Array(cJ.length);
-      return kJ(cJ), dJ(cJ, eJ), new DataView(eJ.buffer)
+          return CX
+        }(RX)),
+        fX = new Uint8Array(CX.length);
+      return xX(CX), yX(CX, fX), new DataView(fX.buffer)
     }
 
-    function cZ(JJ) {
-      const ZJ = JJ.array.slice(JJ.offset.value, JJ.offset.value + JJ.size),
-        cJ = fflate.unzlibSync(ZJ),
-        eJ = new Uint8Array(cJ.length);
-      return kJ(cJ), dJ(cJ, eJ), new DataView(eJ.buffer)
+    function CR(XX) {
+      const RX = XX.array.slice(XX.offset.value, XX.offset.value + XX.size),
+        CX = fflate.unzlibSync(RX),
+        fX = new Uint8Array(CX.length);
+      return xX(CX), yX(CX, fX), new DataView(fX.buffer)
     }
 
-    function eZ(JJ) {
-      const ZJ = JJ.array.slice(JJ.offset.value, JJ.offset.value + JJ.size),
-        cJ = fflate.unzlibSync(ZJ),
-        eJ = JJ.lines * JJ.channels * JJ.width,
-        sJ = 1 == JJ.type ? new Uint16Array(eJ) : new Uint32Array(eJ);
-      let nJ = 0,
-        WJ = 0;
-      const PJ = new Array(4);
-      for (let xJ = 0; xJ < JJ.lines; xJ++)
-        for (let ZJ = 0; ZJ < JJ.channels; ZJ++) {
-          let ZJ = 0;
-          switch (JJ.type) {
+    function fR(XX) {
+      const RX = XX.array.slice(XX.offset.value, XX.offset.value + XX.size),
+        CX = fflate.unzlibSync(RX),
+        fX = XX.lines * XX.channels * XX.width,
+        aX = 1 == XX.type ? new Uint16Array(fX) : new Uint32Array(fX);
+      let nX = 0,
+        AX = 0;
+      const oX = new Array(4);
+      for (let iX = 0; iX < XX.lines; iX++)
+        for (let RX = 0; RX < XX.channels; RX++) {
+          let RX = 0;
+          switch (XX.type) {
             case 1:
-              PJ[0] = nJ, PJ[1] = PJ[0] + JJ.width, nJ = PJ[1] + JJ.width;
-              for (let eJ = 0; eJ < JJ.width; ++eJ) {
-                ZJ += cJ[PJ[0]++] << 8 | cJ[PJ[1]++], sJ[WJ] = ZJ, WJ++
+              oX[0] = nX, oX[1] = oX[0] + XX.width, nX = oX[1] + XX.width;
+              for (let fX = 0; fX < XX.width; ++fX) {
+                RX += CX[oX[0]++] << 8 | CX[oX[1]++], aX[AX] = RX, AX++
               }
               break;
             case 2:
-              PJ[0] = nJ, PJ[1] = PJ[0] + JJ.width, PJ[2] = PJ[1] + JJ.width, nJ = PJ[2] + JJ.width;
-              for (let eJ = 0; eJ < JJ.width; ++eJ) {
-                ZJ += cJ[PJ[0]++] << 24 | cJ[PJ[1]++] << 16 | cJ[PJ[2]++] << 8, sJ[WJ] = ZJ, WJ++
+              oX[0] = nX, oX[1] = oX[0] + XX.width, oX[2] = oX[1] + XX.width, nX = oX[2] + XX.width;
+              for (let fX = 0; fX < XX.width; ++fX) {
+                RX += CX[oX[0]++] << 24 | CX[oX[1]++] << 16 | CX[oX[2]++] << 8, aX[AX] = RX, AX++
               }
           }
         }
-      return new DataView(sJ.buffer)
+      return new DataView(aX.buffer)
     }
 
-    function sZ(JJ) {
-      const ZJ = JJ.viewer,
-        cJ = {
-          value: JJ.offset.value
+    function aR(XX) {
+      const RX = XX.viewer,
+        CX = {
+          value: XX.offset.value
         },
-        eJ = new Uint16Array(JJ.width * JJ.scanlineBlockSize * (JJ.channels * JJ.type)),
-        sJ = new Uint8Array(SJ);
-      let nJ = 0;
-      const WJ = new Array(JJ.channels);
-      for (let FJ = 0; FJ < JJ.channels; FJ++) WJ[FJ] = {}, WJ[FJ].start = nJ, WJ[FJ].end = WJ[FJ].start, WJ[FJ].nx = JJ.width, WJ[FJ].ny = JJ.lines, WJ[FJ].size = JJ.type, nJ += WJ[FJ].nx * WJ[FJ].ny * WJ[FJ].size;
-      const PJ = HJ(ZJ, cJ),
-        xJ = HJ(ZJ, cJ);
-      if (xJ >= SJ) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (PJ <= xJ)
-        for (let FJ = 0; FJ < xJ - PJ + 1; FJ++) sJ[FJ + PJ] = EJ(ZJ, cJ);
-      const iJ = new Uint16Array(hJ),
-        RJ = function(JJ, ZJ) {
-          let cJ = 0;
-          for (let sJ = 0; sJ < hJ; ++sJ)(0 == sJ || JJ[sJ >> 3] & 1 << (7 & sJ)) && (ZJ[cJ++] = sJ);
-          const eJ = cJ - 1;
-          for (; cJ < hJ;) ZJ[cJ++] = 0;
-          return eJ
-        }(sJ, iJ),
-        CJ = bJ(ZJ, cJ);
-      mJ(JJ.array, ZJ, cJ, CJ, eJ, nJ);
-      for (let FJ = 0; FJ < JJ.channels; ++FJ) {
-        const JJ = WJ[FJ];
-        for (let ZJ = 0; ZJ < WJ[FJ].size; ++ZJ) oJ(eJ, JJ.start + ZJ, JJ.nx, JJ.size, JJ.ny, JJ.nx * JJ.size, RJ)
-      }! function(JJ, ZJ, cJ) {
-        for (let eJ = 0; eJ < cJ; ++eJ) ZJ[eJ] = JJ[ZJ[eJ]]
-      }(iJ, eJ, nJ);
-      let tJ = 0;
-      const gJ = new Uint8Array(eJ.buffer.byteLength);
-      for (let hJ = 0; hJ < JJ.lines; hJ++)
-        for (let ZJ = 0; ZJ < JJ.channels; ZJ++) {
-          const JJ = WJ[ZJ],
-            cJ = JJ.nx * JJ.size,
-            sJ = new Uint8Array(eJ.buffer, JJ.end * FJ, cJ * FJ);
-          gJ.set(sJ, tJ), tJ += cJ * FJ, JJ.end += cJ
+        fX = new Uint16Array(XX.width * XX.scanlineBlockSize * (XX.channels * XX.type)),
+        aX = new Uint8Array(hX);
+      let nX = 0;
+      const AX = new Array(XX.channels);
+      for (let LX = 0; LX < XX.channels; LX++) AX[LX] = {}, AX[LX].start = nX, AX[LX].end = AX[LX].start, AX[LX].nx = XX.width, AX[LX].ny = XX.lines, AX[LX].size = XX.type, nX += AX[LX].nx * AX[LX].ny * AX[LX].size;
+      const oX = JX(RX, CX),
+        iX = JX(RX, CX);
+      if (iX >= hX) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (oX <= iX)
+        for (let LX = 0; LX < iX - oX + 1; LX++) aX[LX + oX] = ZX(RX, CX);
+      const cX = new Uint16Array(dX),
+        PX = function(XX, RX) {
+          let CX = 0;
+          for (let aX = 0; aX < dX; ++aX)(0 == aX || XX[aX >> 3] & 1 << (7 & aX)) && (RX[CX++] = aX);
+          const fX = CX - 1;
+          for (; CX < dX;) RX[CX++] = 0;
+          return fX
+        }(aX, cX),
+        GX = WX(RX, CX);
+      sX(XX.array, RX, CX, GX, fX, nX);
+      for (let LX = 0; LX < XX.channels; ++LX) {
+        const XX = AX[LX];
+        for (let RX = 0; RX < AX[LX].size; ++RX) rX(fX, XX.start + RX, XX.nx, XX.size, XX.ny, XX.nx * XX.size, PX)
+      }! function(XX, RX, CX) {
+        for (let fX = 0; fX < CX; ++fX) RX[fX] = XX[RX[fX]]
+      }(cX, fX, nX);
+      let NX = 0;
+      const eX = new Uint8Array(fX.buffer.byteLength);
+      for (let dX = 0; dX < XX.lines; dX++)
+        for (let RX = 0; RX < XX.channels; RX++) {
+          const XX = AX[RX],
+            CX = XX.nx * XX.size,
+            aX = new Uint8Array(fX.buffer, XX.end * LX, CX * LX);
+          eX.set(aX, NX), NX += CX * LX, XX.end += CX
         }
-      return new DataView(gJ.buffer)
+      return new DataView(eX.buffer)
     }
-    var nZ, WZ = cJ(42042);
-    ! function(JJ) {
-      JJ[JJ.Float = 0] = "Float", JJ[JJ.HalfFloat = 1] = "HalfFloat"
-    }(nZ || (nZ = {}));
-    class PZ {}
-    async function xZ(JJ, ZJ, cJ, eJ) {
-      const sJ = {
+    var nR, AR = CX(42064);
+    ! function(XX) {
+      XX[XX.Float = 0] = "Float", XX[XX.HalfFloat = 1] = "HalfFloat"
+    }(nR || (nR = {}));
+    class oR {}
+    async function iR(XX, RX, CX, fX) {
+      const aX = {
         size: 0,
-        viewer: ZJ,
-        array: new Uint8Array(ZJ.buffer),
-        offset: cJ,
-        width: JJ.dataWindow.xMax - JJ.dataWindow.xMin + 1,
-        height: JJ.dataWindow.yMax - JJ.dataWindow.yMin + 1,
-        channels: JJ.channels.length,
+        viewer: RX,
+        array: new Uint8Array(RX.buffer),
+        offset: CX,
+        width: XX.dataWindow.xMax - XX.dataWindow.xMin + 1,
+        height: XX.dataWindow.yMax - XX.dataWindow.yMin + 1,
+        channels: XX.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (JJ.compression) {
-        case IJ.NO_COMPRESSION:
-          sJ.lines = 1, sJ.uncompress = JZ;
+      switch (XX.compression) {
+        case uX.NO_COMPRESSION:
+          aX.lines = 1, aX.uncompress = XR;
           break;
-        case IJ.RLE_COMPRESSION:
-          sJ.lines = 1, sJ.uncompress = ZZ;
+        case uX.RLE_COMPRESSION:
+          aX.lines = 1, aX.uncompress = RR;
           break;
-        case IJ.ZIPS_COMPRESSION:
-          sJ.lines = 1, sJ.uncompress = cZ, await WZ.h.LoadScriptAsync(PZ.FFLATEUrl);
+        case uX.ZIPS_COMPRESSION:
+          aX.lines = 1, aX.uncompress = CR, await AR.h.LoadScriptAsync(oR.FFLATEUrl);
           break;
-        case IJ.ZIP_COMPRESSION:
-          sJ.lines = 16, sJ.uncompress = cZ, await WZ.h.LoadScriptAsync(PZ.FFLATEUrl);
+        case uX.ZIP_COMPRESSION:
+          aX.lines = 16, aX.uncompress = CR, await AR.h.LoadScriptAsync(oR.FFLATEUrl);
           break;
-        case IJ.PIZ_COMPRESSION:
-          sJ.lines = 32, sJ.uncompress = sZ;
+        case uX.PIZ_COMPRESSION:
+          aX.lines = 32, aX.uncompress = aR;
           break;
-        case IJ.PXR24_COMPRESSION:
-          sJ.lines = 16, sJ.uncompress = eZ, await WZ.h.LoadScriptAsync(PZ.FFLATEUrl);
+        case uX.PXR24_COMPRESSION:
+          aX.lines = 16, aX.uncompress = fR, await AR.h.LoadScriptAsync(oR.FFLATEUrl);
           break;
         default:
-          throw new Error(IJ[JJ.compression] + " is unsupported")
+          throw new Error(uX[XX.compression] + " is unsupported")
       }
-      sJ.scanlineBlockSize = sJ.lines;
-      const nJ = {};
-      for (const PJ of JJ.channels) switch (PJ.name) {
+      aX.scanlineBlockSize = aX.lines;
+      const nX = {};
+      for (const oX of XX.channels) switch (oX.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          nJ[PJ.name] = !0, sJ.type = PJ.pixelType
+          nX[oX.name] = !0, aX.type = oX.pixelType
       }
-      let WJ = !1;
-      if (nJ.R && nJ.G && nJ.B && nJ.A) sJ.outputChannels = 4, sJ.decodeChannels = {
+      let AX = !1;
+      if (nX.R && nX.G && nX.B && nX.A) aX.outputChannels = 4, aX.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (nJ.R && nJ.G && nJ.B) WJ = !0, sJ.outputChannels = 4, sJ.decodeChannels = {
+      else if (nX.R && nX.G && nX.B) AX = !0, aX.outputChannels = 4, aX.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (nJ.R && nJ.G) sJ.outputChannels = 2, sJ.decodeChannels = {
+      else if (nX.R && nX.G) aX.outputChannels = 2, aX.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (nJ.R) sJ.outputChannels = 1, sJ.decodeChannels = {
+      else if (nX.R) aX.outputChannels = 1, aX.decodeChannels = {
         R: 0
       };
       else {
-        if (!nJ.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        sJ.outputChannels = 1, sJ.decodeChannels = {
+        if (!nX.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        aX.outputChannels = 1, aX.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === sJ.type) switch (eJ) {
-        case nZ.Float:
-          sJ.getter = QJ, sJ.inputSize = FJ;
+      if (1 === aX.type) switch (fX) {
+        case nR.Float:
+          aX.getter = MX, aX.inputSize = LX;
           break;
-        case nZ.HalfFloat:
-          sJ.getter = HJ, sJ.inputSize = FJ
+        case nR.HalfFloat:
+          aX.getter = JX, aX.inputSize = LX
       } else {
-        if (2 !== sJ.type) throw new Error("Unsupported pixelType " + sJ.type + " for " + JJ.compression);
-        switch (eJ) {
-          case nZ.Float:
-            sJ.getter = zJ, sJ.inputSize = PJ;
+        if (2 !== aX.type) throw new Error("Unsupported pixelType " + aX.type + " for " + XX.compression);
+        switch (fX) {
+          case nR.Float:
+            aX.getter = VX, aX.inputSize = oX;
             break;
-          case nZ.HalfFloat:
-            sJ.getter = VJ, sJ.inputSize = PJ
+          case nR.HalfFloat:
+            aX.getter = UX, aX.inputSize = oX
         }
       }
-      sJ.blockCount = sJ.height / sJ.scanlineBlockSize;
-      for (let PJ = 0; PJ < sJ.blockCount; PJ++) vJ(ZJ, cJ);
-      const xJ = sJ.width * sJ.height * sJ.outputChannels;
-      switch (eJ) {
-        case nZ.Float:
-          sJ.byteArray = new Float32Array(xJ), sJ.textureType = 1, WJ && sJ.byteArray.fill(1, 0, xJ);
+      aX.blockCount = aX.height / aX.scanlineBlockSize;
+      for (let oX = 0; oX < aX.blockCount; oX++) BX(RX, CX);
+      const iX = aX.width * aX.height * aX.outputChannels;
+      switch (fX) {
+        case nR.Float:
+          aX.byteArray = new Float32Array(iX), aX.textureType = 1, AX && aX.byteArray.fill(1, 0, iX);
           break;
-        case nZ.HalfFloat:
-          sJ.byteArray = new Uint16Array(xJ), sJ.textureType = 2, WJ && sJ.byteArray.fill(15360, 0, xJ);
+        case nR.HalfFloat:
+          aX.byteArray = new Uint16Array(iX), aX.textureType = 2, AX && aX.byteArray.fill(15360, 0, iX);
           break;
         default:
-          throw new Error("Unsupported type: " + eJ)
+          throw new Error("Unsupported type: " + fX)
       }
-      let iJ = 0;
-      for (const PJ of JJ.channels) void 0 !== sJ.decodeChannels[PJ.name] && (sJ.channelLineOffsets[PJ.name] = iJ * sJ.width), iJ += 2 * PJ.pixelType;
-      return sJ.bytesPerLine = sJ.width * iJ, sJ.outLineWidth = sJ.width * sJ.outputChannels, "INCREASING_Y" === JJ.lineOrder ? sJ.scanOrder = JJ => JJ : sJ.scanOrder = JJ => sJ.height - 1 - JJ, 4 == sJ.outputChannels ? (sJ.format = 5, sJ.linearSpace = !0) : (sJ.format = 6, sJ.linearSpace = !1), sJ
+      let cX = 0;
+      for (const oX of XX.channels) void 0 !== aX.decodeChannels[oX.name] && (aX.channelLineOffsets[oX.name] = cX * aX.width), cX += 2 * oX.pixelType;
+      return aX.bytesPerLine = aX.width * cX, aX.outLineWidth = aX.width * aX.outputChannels, "INCREASING_Y" === XX.lineOrder ? aX.scanOrder = XX => XX : aX.scanOrder = XX => aX.height - 1 - XX, 4 == aX.outputChannels ? (aX.format = 5, aX.linearSpace = !0) : (aX.format = 6, aX.linearSpace = !1), aX
     }
 
-    function FZ(JJ, ZJ, cJ, eJ) {
-      const sJ = {
+    function LR(XX, RX, CX, fX) {
+      const aX = {
         value: 0
       };
-      for (let nJ = 0; nJ < JJ.height / JJ.scanlineBlockSize; nJ++) {
-        const WJ = AJ(cJ, eJ) - ZJ.dataWindow.yMin;
-        JJ.size = bJ(cJ, eJ), JJ.lines = WJ + JJ.scanlineBlockSize > JJ.height ? JJ.height - WJ : JJ.scanlineBlockSize;
-        const PJ = JJ.size < JJ.lines * JJ.bytesPerLine && JJ.uncompress ? JJ.uncompress(JJ) : JZ(JJ);
-        eJ.value += JJ.size;
-        for (let cJ = 0; cJ < JJ.scanlineBlockSize; cJ++) {
-          const eJ = nJ * JJ.scanlineBlockSize,
-            WJ = cJ + JJ.scanOrder(eJ);
-          if (WJ >= JJ.height) continue;
-          const xJ = cJ * JJ.bytesPerLine,
-            FJ = (JJ.height - 1 - WJ) * JJ.outLineWidth;
-          for (let cJ = 0; cJ < JJ.channels; cJ++) {
-            const eJ = ZJ.channels[cJ].name,
-              nJ = JJ.channelLineOffsets[eJ],
-              WJ = JJ.decodeChannels[eJ];
-            if (void 0 !== WJ) {
-              sJ.value = xJ + nJ;
-              for (let ZJ = 0; ZJ < JJ.width; ZJ++) {
-                const cJ = FJ + ZJ * JJ.outputChannels + WJ;
-                JJ.byteArray && (JJ.byteArray[cJ] = JJ.getter(PJ, sJ))
+      for (let nX = 0; nX < XX.height / XX.scanlineBlockSize; nX++) {
+        const AX = zX(CX, fX) - RX.dataWindow.yMin;
+        XX.size = WX(CX, fX), XX.lines = AX + XX.scanlineBlockSize > XX.height ? XX.height - AX : XX.scanlineBlockSize;
+        const oX = XX.size < XX.lines * XX.bytesPerLine && XX.uncompress ? XX.uncompress(XX) : XR(XX);
+        fX.value += XX.size;
+        for (let CX = 0; CX < XX.scanlineBlockSize; CX++) {
+          const fX = nX * XX.scanlineBlockSize,
+            AX = CX + XX.scanOrder(fX);
+          if (AX >= XX.height) continue;
+          const iX = CX * XX.bytesPerLine,
+            LX = (XX.height - 1 - AX) * XX.outLineWidth;
+          for (let CX = 0; CX < XX.channels; CX++) {
+            const fX = RX.channels[CX].name,
+              nX = XX.channelLineOffsets[fX],
+              AX = XX.decodeChannels[fX];
+            if (void 0 !== AX) {
+              aX.value = iX + nX;
+              for (let RX = 0; RX < XX.width; RX++) {
+                const CX = LX + RX * XX.outputChannels + AX;
+                XX.byteArray && (XX.byteArray[CX] = XX.getter(oX, aX))
               }
             }
           }
         }
       }
     }
-    PZ.DefaultOutputType = nZ.HalfFloat, PZ.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class iZ {
+    oR.DefaultOutputType = nR.HalfFloat, oR.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class cR {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(JJ, ZJ, cJ, eJ, sJ) {
+      loadCubeData(XX, RX, CX, fX, aX) {
         throw ".exr not supported in Cube."
       }
-      loadData(JJ, ZJ, cJ) {
-        const sJ = new DataView(JJ.buffer),
-          nJ = {
+      loadData(XX, RX, CX) {
+        const aX = new DataView(XX.buffer),
+          nX = {
             value: 0
           },
-          WJ = YJ(sJ, nJ);
-        xZ(WJ, sJ, nJ, PZ.DefaultOutputType).then((JJ => {
-          FZ(JJ, WJ, sJ, nJ);
-          const eJ = WJ.dataWindow.xMax - WJ.dataWindow.xMin + 1,
-            PJ = WJ.dataWindow.yMax - WJ.dataWindow.yMin + 1;
-          cJ(eJ, PJ, ZJ.generateMipMaps, !1, (() => {
-            const cJ = ZJ.TC();
-            ZJ.format = WJ.format, ZJ.type = JJ.textureType, ZJ.invertY = !1, ZJ._gammaSpace = !WJ.linearSpace, JJ.byteArray && cJ._uploadDataToTextureDirectly(ZJ, JJ.byteArray, 0, 0, void 0, !0)
+          AX = mX(aX, nX);
+        iR(AX, aX, nX, oR.DefaultOutputType).then((XX => {
+          LR(XX, AX, aX, nX);
+          const fX = AX.dataWindow.xMax - AX.dataWindow.xMin + 1,
+            oX = AX.dataWindow.yMax - AX.dataWindow.yMin + 1;
+          CX(fX, oX, RX.generateMipMaps, !1, (() => {
+            const CX = RX.gG();
+            RX.format = AX.format, RX.type = XX.textureType, RX.invertY = !1, RX._gammaSpace = !AX.linearSpace, XX.byteArray && CX._uploadDataToTextureDirectly(RX, XX.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((JJ => {
-          eJ.b.Error("Failed to load EXR texture: ", JJ)
+        })).catch((XX => {
+          fX.e.Error("Failed to load EXR texture: ", XX)
         }))
       }
     }
-    async function hZ(JJ) {
-      const ZJ = new DataView(JJ),
-        cJ = {
+    async function dR(XX) {
+      const RX = new DataView(XX),
+        CX = {
           value: 0
         },
-        sJ = YJ(ZJ, cJ);
+        aX = mX(RX, CX);
       try {
-        const JJ = await xZ(sJ, ZJ, cJ, nZ.Float);
-        return FZ(JJ, sJ, ZJ, cJ), JJ.byteArray ? {
-          width: sJ.dataWindow.xMax - sJ.dataWindow.xMin + 1,
-          height: sJ.dataWindow.yMax - sJ.dataWindow.yMin + 1,
-          data: new Float32Array(JJ.byteArray)
-        } : (eJ.b.Error("Failed to decode EXR data: No byte array available."), {
+        const XX = await iR(aX, RX, CX, nR.Float);
+        return LR(XX, aX, RX, CX), XX.byteArray ? {
+          width: aX.dataWindow.xMax - aX.dataWindow.xMin + 1,
+          height: aX.dataWindow.yMax - aX.dataWindow.yMin + 1,
+          data: new Float32Array(XX.byteArray)
+        } : (fX.e.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (nJ) {
-        eJ.b.Error("Failed to load EXR data: ", nJ)
+      } catch (nX) {
+        fX.e.Error("Failed to load EXR data: ", nX)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

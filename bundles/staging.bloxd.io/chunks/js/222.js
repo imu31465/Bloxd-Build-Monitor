@@ -1,266 +1,266 @@
 export const id = 222;
 export const ids = [222];
 export const modules = {
-  37860: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      isMoreOptionsInFooter: () => OJ,
-      showOnboardingPopup: () => KJ
+  37808: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      isMoreOptionsInFooter: () => KX,
+      showOnboardingPopup: () => qX
     });
-    var eJ = cJ(45),
-      sJ = cJ(1201),
-      nJ = cJ(1427),
-      WJ = cJ(1536),
-      PJ = cJ(1134),
-      xJ = cJ(5078),
-      FJ = cJ(1660),
-      iJ = cJ(378),
-      hJ = cJ(1656),
-      SJ = cJ(3198),
-      RJ = cJ(1116),
-      CJ = cJ.n(RJ),
-      tJ = cJ(1140),
-      gJ = cJ(37866),
-      pJ = cJ(3380),
-      qJ = cJ(4824),
-      jJ = cJ(1138),
-      IJ = cJ(1409),
-      wJ = cJ(1317);
-    const LJ = "OnboardingMorePanel";
+    var fX = CX(58),
+      aX = CX(1275),
+      nX = CX(1503),
+      AX = CX(1590),
+      oX = CX(1209),
+      iX = CX(4977),
+      LX = CX(1717),
+      cX = CX(395),
+      dX = CX(1711),
+      hX = CX(3191),
+      PX = CX(1189),
+      GX = CX.n(PX),
+      NX = CX(1216),
+      eX = CX(37816),
+      bX = CX(3374),
+      QX = CX(4731),
+      TX = CX(1213),
+      uX = CX(1482),
+      jX = CX(1373);
+    const SX = "OnboardingMorePanel";
 
-    function AJ(JJ) {
+    function zX(XX) {
       let {
-        open: ZJ,
-        onToggle: cJ
-      } = JJ;
+        open: RX,
+        onToggle: CX
+      } = XX;
       const {
-        t: eJ
-      } = (0, sJ.y)();
-      return (0, wJ.jsxs)("button", {
+        t: fX
+      } = (0, aX.E)();
+      return (0, jX.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": ZJ,
-        "aria-controls": ZJ ? LJ : void 0,
+        "aria-expanded": RX,
+        "aria-controls": RX ? SX : void 0,
         onClick: () => {
-          ZJ || (0, xJ.o)("more"), cJ()
+          RX || (0, iX.p)("more"), CX()
         },
-        children: [eJ("homePage:onboardingMoreOptions"), (0, wJ.jsx)(IJ.e, {
-          name: ZJ ? "caret-up" : "caret-down"
+        children: [fX("homePage:onboardingMoreOptions"), (0, jX.jsx)(uX.c, {
+          name: RX ? "caret-up" : "caret-down"
         })]
       })
     }
-    const bJ = Object.entries(FJ.d).filter((JJ => {
-      let [, ZJ] = JJ;
-      return "default" === ZJ.cosmeticPack
+    const WX = Object.entries(LX.b).filter((XX => {
+      let [, RX] = XX;
+      return "default" === RX.cosmeticPack
     }));
 
-    function EJ(JJ) {
-      return hJ.d.default.colourGroups[JJ].colours.map(((JJ, ZJ) => {
+    function ZX(XX) {
+      return dX.c.default.colourGroups[XX].colours.map(((XX, RX) => {
         let {
-          rbg: cJ,
-          order: eJ
-        } = JJ;
+          rbg: CX,
+          order: fX
+        } = XX;
         return {
-          rbg: cJ,
-          order: eJ,
-          index: ZJ
+          rbg: CX,
+          order: fX,
+          index: RX
         }
-      })).sort(((JJ, ZJ) => JJ.order - ZJ.order))
+      })).sort(((XX, RX) => XX.order - RX.order))
     }
-    const HJ = EJ("eyes"),
-      aJ = EJ("skin");
+    const JX = ZX("eyes"),
+      pX = ZX("skin");
 
-    function vJ(JJ, ZJ) {
-      var cJ;
-      if (void 0 === ZJ || "default" !== (null === (cJ = (0, SJ.k)(JJ, ZJ)) || void 0 === cJ ? void 0 : cJ.cosmeticPack)) return null;
-      const eJ = (0, SJ.i)(ZJ);
-      return eJ && [eJ[0], Number(eJ[1])]
-    }
-
-    function zJ(JJ, ZJ, cJ) {
-      return `${JJ}_${ZJ}_${cJ}`
+    function BX(XX, RX) {
+      var CX;
+      if (void 0 === RX || "default" !== (null === (CX = (0, hX.j)(XX, RX)) || void 0 === CX ? void 0 : CX.cosmeticPack)) return null;
+      const fX = (0, hX.h)(RX);
+      return fX && [fX[0], Number(fX[1])]
     }
 
-    function QJ(JJ) {
+    function VX(XX, RX, CX) {
+      return `${XX}_${RX}_${CX}`
+    }
+
+    function MX(XX) {
       let {
-        label: ZJ,
-        colours: cJ,
-        picked: eJ,
-        onPick: nJ
-      } = JJ;
+        label: RX,
+        colours: CX,
+        picked: fX,
+        onPick: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, sJ.y)();
-      return (0, wJ.jsxs)("div", {
+        t: AX
+      } = (0, aX.E)();
+      return (0, jX.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, wJ.jsx)("div", {
+        children: [(0, jX.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: ZJ
-        }), (0, wJ.jsx)("div", {
+          children: RX
+        }), (0, jX.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": ZJ,
-          children: cJ.map(((JJ, ZJ) => {
+          "aria-label": RX,
+          children: CX.map(((XX, RX) => {
             let {
-              rbg: cJ,
-              index: sJ
-            } = JJ;
-            return (0, wJ.jsx)("button", {
+              rbg: CX,
+              index: aX
+            } = XX;
+            return (0, jX.jsx)("button", {
               type: "button",
-              className: CJ()("OnboardingSwatch", {
-                OnboardingSwatchSelected: sJ === eJ
+              className: GX()("OnboardingSwatch", {
+                OnboardingSwatchSelected: aX === fX
               }),
               style: {
-                backgroundColor: `rgb(${cJ.join(",")})`
+                backgroundColor: `rgb(${CX.join(",")})`
               },
               role: "radio",
-              "aria-checked": sJ === eJ,
-              "aria-label": WJ("homePage:onboardingColour", {
-                number: ZJ + 1
+              "aria-checked": aX === fX,
+              "aria-label": AX("homePage:onboardingColour", {
+                number: RX + 1
               }),
               onClick: () => {
-                nJ(sJ)
+                nX(aX)
               }
-            }, sJ)
+            }, aX)
           }))
         })]
       })
     }
 
-    function VJ(JJ) {
+    function UX(XX) {
       let {
-        moreOptions: ZJ,
-        onToggleMoreOptions: cJ,
-        moreOptionsBelowPresets: nJ
-      } = JJ;
+        moreOptions: RX,
+        onToggleMoreOptions: CX,
+        moreOptionsBelowPresets: nX
+      } = XX;
       const {
-        t: WJ
-      } = (0, sJ.y)(), {
-        userContext: PJ,
-        isUserContextUpdating: FJ
-      } = (0, jJ.b)(), [, hJ] = (0, eJ.useReducer)((JJ => JJ + 1), 0), SJ = (0, eJ.useRef)({}), RJ = (0, eJ.useRef)(null), IJ = (0, eJ.useRef)({}), EJ = (0, qJ.b)(), VJ = {
-        ...PJ.getPlayerCosmetics(),
-        ...RJ.current
-      }, GJ = (0, eJ.useRef)(null);
-      (0, eJ.useEffect)((() => {
-        var JJ;
-        ZJ && (null === (JJ = GJ.current) || void 0 === JJ || JJ.scrollIntoView({
+        t: AX
+      } = (0, aX.E)(), {
+        userContext: oX,
+        isUserContextUpdating: LX
+      } = (0, TX.e)(), [, dX] = (0, fX.useReducer)((XX => XX + 1), 0), hX = (0, fX.useRef)({}), PX = (0, fX.useRef)(null), uX = (0, fX.useRef)({}), ZX = (0, QX.b)(), UX = {
+        ...oX.getPlayerCosmetics(),
+        ...PX.current
+      }, FX = (0, fX.useRef)(null);
+      (0, fX.useEffect)((() => {
+        var XX;
+        RX && (null === (XX = FX.current) || void 0 === XX || XX.scrollIntoView({
           block: "nearest"
         }))
-      }), [ZJ]);
-      const kJ = (JJ, ZJ) => {
-          (0, gJ.b)(JJ, Object.entries(ZJ)), EJ.current ? hJ() : JJ.publishUpdateIfCurrent()
+      }), [RX]);
+      const xX = (XX, RX) => {
+          (0, eX.b)(XX, Object.entries(RX)), ZX.current ? dX() : XX.publishUpdateIfCurrent()
         },
-        dJ = function(JJ) {
+        yX = function(XX) {
           let {
-            isDefault: ZJ = !1
+            isDefault: RX = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const cJ = {
-            ...!FJ && PJ.isLoggedIn() ? IJ.current : RJ.current,
-            ...JJ
+          const CX = {
+            ...!LX && oX.isLoggedIn() ? uX.current : PX.current,
+            ...XX
           };
-          if (!FJ) return RJ.current = null, IJ.current = {}, void kJ(PJ, cJ);
-          RJ.current = cJ, ZJ || (IJ.current = {
-            ...IJ.current,
-            ...JJ
-          }), hJ(), tJ.userContextManager.getCurrentUserContext().then((JJ => {
-            if (RJ.current !== cJ) return;
-            RJ.current = null;
-            const ZJ = IJ.current;
-            IJ.current = {};
-            const eJ = JJ.isLoggedIn() ? ZJ : cJ;
-            0 !== Object.keys(eJ).length ? kJ(JJ, eJ) : EJ.current && hJ()
-          })).catch((JJ => {
-            console.warn("Couldn't put on the onboarding look held for the account", JJ), RJ.current === cJ && (RJ.current = null, IJ.current = {}, EJ.current && hJ())
+          if (!LX) return PX.current = null, uX.current = {}, void xX(oX, CX);
+          PX.current = CX, RX || (uX.current = {
+            ...uX.current,
+            ...XX
+          }), dX(), NX.userContextManager.getCurrentUserContext().then((XX => {
+            if (PX.current !== CX) return;
+            PX.current = null;
+            const RX = uX.current;
+            uX.current = {};
+            const fX = XX.isLoggedIn() ? RX : CX;
+            0 !== Object.keys(fX).length ? xX(XX, fX) : ZX.current && dX()
+          })).catch((XX => {
+            console.warn("Couldn't put on the onboarding look held for the account", XX), PX.current === CX && (PX.current = null, uX.current = {}, ZX.current && dX())
           }))
         },
-        MJ = (0, eJ.useRef)(!1);
-      (0, eJ.useEffect)((() => {
-        MJ.current || (MJ.current = !0, !FJ && PJ.isLoggedIn() || dJ((0, iJ.qc)(bJ)[1].cosmetics, {
+        kX = (0, fX.useRef)(!1);
+      (0, fX.useEffect)((() => {
+        kX.current || (kX.current = !0, !LX && oX.isLoggedIn() || yX((0, cX.uc)(WX)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, eJ.useEffect)((() => () => {
-        PJ.publishUpdateIfCurrent()
-      }), [PJ]);
-      const YJ = vJ("eyes", VJ.eyes),
-        uJ = vJ("skin", VJ.skin);
-      return (0, wJ.jsxs)(wJ.Fragment, {
-        children: [(0, wJ.jsx)("div", {
+      }), []), (0, fX.useEffect)((() => () => {
+        oX.publishUpdateIfCurrent()
+      }), [oX]);
+      const mX = BX("eyes", UX.eyes),
+        vX = BX("skin", UX.skin);
+      return (0, jX.jsxs)(jX.Fragment, {
+        children: [(0, jX.jsx)("div", {
           className: "OnboardingPresets",
-          children: bJ.map(((JJ, ZJ) => {
-            let [cJ, {
-              cosmetics: eJ
-            }] = JJ;
-            const sJ = function(JJ, ZJ) {
-              return Object.entries(ZJ).every((ZJ => {
-                let [cJ, eJ] = ZJ;
-                return "skin" === cJ || ("eyes" === cJ ? (null === (sJ = vJ("eyes", JJ.eyes)) || void 0 === sJ ? void 0 : sJ[0]) === (null === (nJ = vJ("eyes", eJ)) || void 0 === nJ ? void 0 : nJ[0]) : JJ[cJ] === eJ);
-                var sJ, nJ
+          children: WX.map(((XX, RX) => {
+            let [CX, {
+              cosmetics: fX
+            }] = XX;
+            const aX = function(XX, RX) {
+              return Object.entries(RX).every((RX => {
+                let [CX, fX] = RX;
+                return "skin" === CX || ("eyes" === CX ? (null === (aX = BX("eyes", XX.eyes)) || void 0 === aX ? void 0 : aX[0]) === (null === (nX = BX("eyes", fX)) || void 0 === nX ? void 0 : nX[0]) : XX[CX] === fX);
+                var aX, nX
               }))
-            }(VJ, eJ);
-            return (0, wJ.jsx)("button", {
+            }(UX, fX);
+            return (0, jX.jsx)("button", {
               type: "button",
-              className: CJ()("OnboardingPreset", {
-                OnboardingPresetSelected: sJ
+              className: GX()("OnboardingPreset", {
+                OnboardingPresetSelected: aX
               }),
-              "aria-label": WJ("homePage:onboardingPreset", {
-                number: ZJ + 1
+              "aria-label": AX("homePage:onboardingPreset", {
+                number: RX + 1
               }),
-              "aria-pressed": sJ,
+              "aria-pressed": aX,
               onClick: () => {
-                (0, xJ.o)(`preset.${cJ}`);
+                (0, iX.p)(`preset.${CX}`);
                 const {
-                  eyes: JJ,
-                  skin: ZJ
-                } = SJ.current;
-                dJ({
-                  ...eJ,
-                  ...void 0 !== JJ && {
-                    eyes: zJ("eyes", vJ("eyes", eJ.eyes)[0], JJ)
+                  eyes: XX,
+                  skin: RX
+                } = hX.current;
+                yX({
+                  ...fX,
+                  ...void 0 !== XX && {
+                    eyes: VX("eyes", BX("eyes", fX.eyes)[0], XX)
                   },
-                  ...void 0 !== ZJ && {
-                    skin: zJ("skin", "0", ZJ)
+                  ...void 0 !== RX && {
+                    skin: VX("skin", "0", RX)
                   }
                 })
               },
-              children: (0, wJ.jsx)("div", {
+              children: (0, jX.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${cJ}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${CX}_preview.png)`
                 }
               })
-            }, cJ)
+            }, CX)
           }))
-        }), nJ && (0, wJ.jsx)(AJ, {
-          open: ZJ,
-          onToggle: cJ
-        }), ZJ && (0, wJ.jsxs)("div", {
-          ref: GJ,
-          id: LJ,
+        }), nX && (0, jX.jsx)(zX, {
+          open: RX,
+          onToggle: CX
+        }), RX && (0, jX.jsxs)("div", {
+          ref: FX,
+          id: SX,
           className: "OnboardingMore",
-          children: [(0, wJ.jsx)("div", {
+          children: [(0, jX.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, wJ.jsx)(pJ.b, {
-              cosmetics: VJ
+            children: (0, jX.jsx)(bX.c, {
+              cosmetics: UX
             })
-          }), (0, wJ.jsxs)("div", {
+          }), (0, jX.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, wJ.jsx)(QJ, {
-              label: WJ("homePage:onboardingEyeColour"),
-              colours: HJ,
-              picked: null === YJ || void 0 === YJ ? void 0 : YJ[1],
-              onPick: JJ => {
-                var ZJ;
-                (0, xJ.o)("eyes"), SJ.current.eyes = JJ, dJ({
-                  eyes: zJ("eyes", null !== (ZJ = null === YJ || void 0 === YJ ? void 0 : YJ[0]) && void 0 !== ZJ ? ZJ : "0", JJ)
+            children: [(0, jX.jsx)(MX, {
+              label: AX("homePage:onboardingEyeColour"),
+              colours: JX,
+              picked: null === mX || void 0 === mX ? void 0 : mX[1],
+              onPick: XX => {
+                var RX;
+                (0, iX.p)("eyes"), hX.current.eyes = XX, yX({
+                  eyes: VX("eyes", null !== (RX = null === mX || void 0 === mX ? void 0 : mX[0]) && void 0 !== RX ? RX : "0", XX)
                 })
               }
-            }), (0, wJ.jsx)(QJ, {
-              label: WJ("homePage:onboardingSkinColour"),
-              colours: aJ,
-              picked: null === uJ || void 0 === uJ ? void 0 : uJ[1],
-              onPick: JJ => {
-                (0, xJ.o)("skin"), SJ.current.skin = JJ, dJ({
-                  skin: zJ("skin", "0", JJ)
+            }), (0, jX.jsx)(MX, {
+              label: AX("homePage:onboardingSkinColour"),
+              colours: pX,
+              picked: null === vX || void 0 === vX ? void 0 : vX[1],
+              onPick: XX => {
+                (0, iX.p)("skin"), hX.current.skin = XX, yX({
+                  skin: VX("skin", "0", XX)
                 })
               }
             })]
@@ -268,371 +268,371 @@ export const modules = {
         })]
       })
     }
-    var GJ = cJ(1297),
-      kJ = cJ(16),
-      dJ = cJ(35363),
-      MJ = cJ(1400),
-      YJ = cJ(1803);
+    var FX = CX(1348),
+      xX = CX(23),
+      yX = CX(35377),
+      kX = CX(1479),
+      mX = CX(1860);
 
-    function uJ(JJ) {
+    function vX(XX) {
       const {
-        t: ZJ
-      } = (0, sJ.y)(), {
-        userContext: cJ,
-        isUserContextUpdating: nJ
-      } = (0, jJ.b)(), PJ = nJ ? null : cJ.getPlayerName(), FJ = (0, eJ.useRef)(null), [iJ, hJ] = (0, eJ.useState)((() => null === PJ ? (0, GJ.h)() : null)), [SJ, RJ] = (0, eJ.useState)(null), [CJ, tJ] = (0, eJ.useState)(!1), gJ = (0, eJ.useRef)("Ih"), pJ = (0, qJ.b)(), LJ = (0, eJ.useRef)(null !== iJ), AJ = (0, eJ.useRef)(!1), bJ = (0, eJ.useRef)(null), EJ = null !== iJ && void 0 !== iJ ? iJ : PJ, HJ = (0, eJ.useRef)(null), aJ = JJ => {
-        FJ.current && (FJ.current.value = JJ), hJ(JJ)
-      }, vJ = (0, eJ.useRef)(!1);
-      (0, eJ.useEffect)((() => {
-        var JJ, ZJ;
-        !CJ && vJ.current && (vJ.current = !1, null === (JJ = FJ.current) || void 0 === JJ || JJ.focus(), null === (ZJ = FJ.current) || void 0 === ZJ || ZJ.select())
-      }), [CJ]);
-      const zJ = (0, eJ.useRef)(null);
-      (0, eJ.useEffect)((() => {
-        var JJ;
-        null !== SJ && (null === (JJ = zJ.current) || void 0 === JJ || JJ.scrollIntoView({
+        t: RX
+      } = (0, aX.E)(), {
+        userContext: CX,
+        isUserContextUpdating: nX
+      } = (0, TX.e)(), oX = nX ? null : CX.getPlayerName(), LX = (0, fX.useRef)(null), [cX, dX] = (0, fX.useState)((() => null === oX ? (0, FX.h)() : null)), [hX, PX] = (0, fX.useState)(null), [GX, NX] = (0, fX.useState)(!1), eX = (0, fX.useRef)("Td"), bX = (0, QX.b)(), SX = (0, fX.useRef)(null !== cX), zX = (0, fX.useRef)(!1), WX = (0, fX.useRef)(null), ZX = null !== cX && void 0 !== cX ? cX : oX, JX = (0, fX.useRef)(null), pX = XX => {
+        LX.current && (LX.current.value = XX), dX(XX)
+      }, BX = (0, fX.useRef)(!1);
+      (0, fX.useEffect)((() => {
+        var XX, RX;
+        !GX && BX.current && (BX.current = !1, null === (XX = LX.current) || void 0 === XX || XX.focus(), null === (RX = LX.current) || void 0 === RX || RX.select())
+      }), [GX]);
+      const VX = (0, fX.useRef)(null);
+      (0, fX.useEffect)((() => {
+        var XX;
+        null !== hX && (null === (XX = VX.current) || void 0 === XX || XX.scrollIntoView({
           block: "nearest"
         }))
-      }), [SJ]);
-      const QJ = (JJ, ZJ) => {
-        const cJ = document.activeElement === FJ.current || vJ.current;
-        tJ(!0), RJ(null), JJ.then((JJ => {
-          pJ.current && (tJ(!1), vJ.current = cJ, ZJ(JJ))
+      }), [hX]);
+      const MX = (XX, RX) => {
+        const CX = document.activeElement === LX.current || BX.current;
+        NX(!0), PX(null), XX.then((XX => {
+          bX.current && (NX(!1), BX.current = CX, RX(XX))
         }))
       };
-      (0, eJ.useEffect)((() => {
-        var JJ, ZJ;
-        kJ.d.get("isTouchScreen") || (null === (JJ = FJ.current) || void 0 === JJ || JJ.focus(), null === (ZJ = FJ.current) || void 0 === ZJ || ZJ.select())
+      (0, fX.useEffect)((() => {
+        var XX, RX;
+        xX.d.get("isTouchScreen") || (null === (XX = LX.current) || void 0 === XX || XX.focus(), null === (RX = LX.current) || void 0 === RX || RX.select())
       }), []);
-      const VJ = () => {
-          (0, xJ.p)(gJ.current), JJ()
+      const UX = () => {
+          (0, iX.q)(eX.current), XX()
         },
-        uJ = (JJ, ZJ) => {
-          var cJ, eJ;
-          if (bJ.current === JJ) return gJ.current = null !== (cJ = null === (eJ = HJ.current) || void 0 === eJ ? void 0 : eJ.outcome) && void 0 !== cJ ? cJ : "Ih", void VJ();
-          bJ.current = JJ, RJ(ZJ)
+        vX = (XX, RX) => {
+          var CX, fX;
+          if (WX.current === XX) return eX.current = null !== (CX = null === (fX = JX.current) || void 0 === fX ? void 0 : fX.outcome) && void 0 !== CX ? CX : "Td", void UX();
+          WX.current = XX, PX(RX)
         },
-        OJ = JJ => "refused" === JJ.outcome ? JJ.message : ZJ((0, dJ.i)(JJ.failure)),
-        KJ = JJ => !(JJ.length >= GJ.n) && (RJ({
+        KX = XX => "refused" === XX.outcome ? XX.message : RX((0, yX.f)(XX.failure)),
+        qX = XX => !(XX.length >= FX.m) && (PX({
           kind: "error",
-          message: ZJ("homePage:changeNameMinLengthError", {
-            length: GJ.n
+          message: RX("homePage:changeNameMinLengthError", {
+            length: FX.m
           })
         }), !0),
-        lJ = JJ => {
-          var eJ, sJ, nJ;
-          JJ.toLowerCase() !== (null === (eJ = null !== (sJ = null === (nJ = HJ.current) || void 0 === nJ ? void 0 : nJ.name) && void 0 !== sJ ? sJ : PJ) || void 0 === eJ ? void 0 : eJ.toLowerCase()) ? KJ(JJ) || QJ((0, dJ.e)(cJ, JJ), (cJ => {
-            "taken" !== cJ.outcome ? "refused" !== cJ.outcome && "failed" !== cJ.outcome ? cJ.name !== JJ ? (gJ.current = "suffixed", HJ.current = {
-              name: cJ.name,
-              outcome: gJ.current
-            }, aJ(cJ.name), RJ({
+        lX = XX => {
+          var fX, aX, nX;
+          XX.toLowerCase() !== (null === (fX = null !== (aX = null === (nX = JX.current) || void 0 === nX ? void 0 : nX.name) && void 0 !== aX ? aX : oX) || void 0 === fX ? void 0 : fX.toLowerCase()) ? qX(XX) || MX((0, yX.d)(CX, XX), (CX => {
+            "taken" !== CX.outcome ? "refused" !== CX.outcome && "failed" !== CX.outcome ? CX.name !== XX ? (eX.current = "suffixed", JX.current = {
+              name: CX.name,
+              outcome: eX.current
+            }, pX(CX.name), PX({
               kind: "suffixed",
-              taken: JJ,
-              name: cJ.name
-            })) : VJ() : uJ(JJ, {
+              taken: XX,
+              name: CX.name
+            })) : UX() : vX(XX, {
               kind: "error",
-              message: OJ(cJ)
-            }) : uJ(JJ, {
+              message: KX(CX)
+            }) : vX(XX, {
               kind: "error",
-              message: ZJ("homePage:onboardingNameAllTaken")
+              message: RX("homePage:onboardingNameAllTaken")
             })
-          })) : VJ()
+          })) : UX()
         };
-      (0, eJ.useEffect)((() => {
-        if (!CJ || null !== PJ || !AJ.current) return;
-        const JJ = setTimeout((() => {
-          AJ.current = !1, tJ(!1), uJ(EJ, {
+      (0, fX.useEffect)((() => {
+        if (!GX || null !== oX || !zX.current) return;
+        const XX = setTimeout((() => {
+          zX.current = !1, NX(!1), vX(ZX, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(JJ)
+          clearTimeout(XX)
         }
-      }), [CJ, PJ]), (0, eJ.useEffect)((() => {
-        if (null === PJ) return;
-        const JJ = LJ.current && "Ih" === gJ.current && cJ.isLoggedIn();
-        LJ.current = !1, bJ.current = null, "noAccount" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) && RJ(null), JJ && aJ(PJ), AJ.current && (AJ.current = !1, tJ(!1), lJ(JJ ? PJ : EJ))
-      }), [PJ]);
-      const NJ = "error" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) ? SJ.message : "noAccount" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) ? ZJ("homePage:onboardingNameNoAccount") : null;
+      }), [GX, oX]), (0, fX.useEffect)((() => {
+        if (null === oX) return;
+        const XX = SX.current && "Td" === eX.current && CX.isLoggedIn();
+        SX.current = !1, WX.current = null, "noAccount" === (null === hX || void 0 === hX ? void 0 : hX.kind) && PX(null), XX && pX(oX), zX.current && (zX.current = !1, NX(!1), lX(XX ? oX : ZX))
+      }), [oX]);
+      const YX = "error" === (null === hX || void 0 === hX ? void 0 : hX.kind) ? hX.message : "noAccount" === (null === hX || void 0 === hX ? void 0 : hX.kind) ? RX("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, wJ.jsxs)("div", {
+        field: (0, jX.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: zJ,
-          children: [(0, wJ.jsx)("div", {
+          ref: VX,
+          children: [(0, jX.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: ZJ("general:name")
-          }), null === EJ && (0, wJ.jsx)(MJ.d, {}), null !== EJ && (0, wJ.jsxs)("div", {
+            children: RX("general:name")
+          }), null === ZX && (0, jX.jsx)(kX.c, {}), null !== ZX && (0, jX.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, wJ.jsx)(YJ.d, {
+            children: [(0, jX.jsx)(mX.c, {
               className: "OnboardingNameInput",
-              ariaLabel: ZJ("general:name"),
-              maxLength: GJ.l,
-              defaultValue: EJ,
-              domRef: FJ,
-              forcedText: CJ ? EJ : null,
+              ariaLabel: RX("general:name"),
+              maxLength: FX.j,
+              defaultValue: ZX,
+              domRef: LX,
+              forcedText: GX ? ZX : null,
               onEnter: () => {
-                var JJ;
-                null === (JJ = FJ.current) || void 0 === JJ || JJ.blur()
+                var XX;
+                null === (XX = LX.current) || void 0 === XX || XX.blur()
               },
-              onValueChange: JJ => {
-                const cJ = (0, GJ.r)(JJ);
-                cJ !== JJ && FJ.current && (FJ.current.value = cJ), RJ(cJ !== JJ ? {
+              onValueChange: XX => {
+                const CX = (0, FX.r)(XX);
+                CX !== XX && LX.current && (LX.current.value = CX), PX(CX !== XX ? {
                   kind: "error",
-                  message: ZJ("homePage:nameCharacters")
-                } : null), cJ !== EJ && (gJ.current = "changed"), hJ(cJ)
+                  message: RX("homePage:nameCharacters")
+                } : null), CX !== ZX && (eX.current = "changed"), dX(CX)
               }
-            }), (0, wJ.jsx)(WJ.e, {
+            }), (0, jX.jsx)(AX.d, {
               className: "OnboardingRandomName",
-              ariaLabel: ZJ("homePage:onboardingRandomName"),
-              disabled: CJ,
+              ariaLabel: RX("homePage:onboardingRandomName"),
+              disabled: GX,
               onClick: () => {
                 (() => {
-                  if (RJ(null), null === PJ || cJ.isLoggedIn()) return aJ((0, GJ.h)()), void(gJ.current = "rolled");
-                  QJ((0, dJ.o)(cJ), (JJ => {
-                    var ZJ, eJ;
-                    if ("refused" === JJ.outcome || "failed" === JJ.outcome) return aJ(cJ.getPlayerName()), gJ.current = null !== (ZJ = null === (eJ = HJ.current) || void 0 === eJ ? void 0 : eJ.outcome) && void 0 !== ZJ ? ZJ : "Ih", void RJ({
+                  if (PX(null), null === oX || CX.isLoggedIn()) return pX((0, FX.h)()), void(eX.current = "rolled");
+                  MX((0, yX.k)(CX), (XX => {
+                    var RX, fX;
+                    if ("refused" === XX.outcome || "failed" === XX.outcome) return pX(CX.getPlayerName()), eX.current = null !== (RX = null === (fX = JX.current) || void 0 === fX ? void 0 : fX.outcome) && void 0 !== RX ? RX : "Td", void PX({
                       kind: "error",
-                      message: OJ(JJ)
+                      message: KX(XX)
                     });
-                    gJ.current = "rolled", HJ.current = {
-                      name: JJ.name,
+                    eX.current = "rolled", JX.current = {
+                      name: XX.name,
                       outcome: "rolled"
-                    }, aJ(JJ.name)
+                    }, pX(XX.name)
                   }))
                 })()
               },
-              children: (0, wJ.jsx)(IJ.e, {
+              children: (0, jX.jsx)(uX.c, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === SJ || void 0 === SJ ? void 0 : SJ.kind) && (0, wJ.jsx)("div", {
+          }), "suffixed" === (null === hX || void 0 === hX ? void 0 : hX.kind) && (0, jX.jsx)("div", {
             className: "OnboardingNameNote",
-            children: ZJ("homePage:onboardingNameSuffixed", {
-              taken: SJ.taken,
-              name: SJ.name
+            children: RX("homePage:onboardingNameSuffixed", {
+              taken: hX.taken,
+              name: hX.name
             })
-          }), null !== NJ && (0, wJ.jsx)("div", {
+          }), null !== YX && (0, jX.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: NJ
+            children: YX
           })]
         }),
         submit: () => {
-          if (!CJ && null !== EJ) {
-            if (null === PJ) {
-              if (KJ(EJ)) return;
-              return vJ.current = document.activeElement === FJ.current, AJ.current = !0, tJ(!0), void RJ(null)
+          if (!GX && null !== ZX) {
+            if (null === oX) {
+              if (qX(ZX)) return;
+              return BX.current = document.activeElement === LX.current, zX.current = !0, NX(!0), void PX(null)
             }
-            lJ(EJ)
+            lX(ZX)
           }
         },
-        busy: CJ,
-        ready: null !== EJ
+        busy: GX,
+        ready: null !== ZX
       }
     }
 
-    function OJ(JJ) {
-      return JJ < 500
+    function KX(XX) {
+      return XX < 500
     }
 
-    function KJ() {
-      const JJ = {
+    function qX() {
+      const XX = {
           finished: !1
         },
-        ZJ = {
+        RX = {
           press: null
         };
-      return nJ.NotificationProvider.showCustomPopup({
-        body: cJ => (0, wJ.jsx)(lJ, {
+      return nX.NotificationProvider.showCustomPopup({
+        body: CX => (0, jX.jsx)(lX, {
           onFinish: () => {
-            (0, xJ.k)(), JJ.finished = !0, cJ()
+            (0, iX.l)(), XX.finished = !0, CX()
           },
-          doneRef: ZJ
+          doneRef: RX
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         dismiss: () => {
-          var JJ;
-          null === (JJ = ZJ.press) || void 0 === JJ || JJ.call(ZJ)
+          var XX;
+          null === (XX = RX.press) || void 0 === XX || XX.call(RX)
         },
         onClose: () => {
-          JJ.finished || (0, xJ.h)()
+          XX.finished || (0, iX.h)()
         }
       })
     }
 
-    function lJ(JJ) {
+    function lX(XX) {
       let {
-        onFinish: ZJ,
-        doneRef: cJ
-      } = JJ;
+        onFinish: RX,
+        doneRef: CX
+      } = XX;
       const {
-        t: nJ
-      } = (0, sJ.y)(), FJ = uJ(ZJ), iJ = FJ.ready && !FJ.busy ? FJ.submit : null;
-      (0, eJ.useEffect)((() => (cJ.press = iJ, () => {
-        cJ.press = null
+        t: nX
+      } = (0, aX.E)(), LX = vX(RX), cX = LX.ready && !LX.busy ? LX.submit : null;
+      (0, fX.useEffect)((() => (CX.press = cX, () => {
+        CX.press = null
       })));
-      const [hJ, SJ] = (0, eJ.useState)(!1), RJ = (0, PJ.k)(((JJ, ZJ) => OJ(ZJ))), CJ = () => {
-        SJ(!hJ)
+      const [dX, hX] = (0, fX.useState)(!1), PX = (0, oX.j)(((XX, RX) => KX(RX))), GX = () => {
+        hX(!dX)
       };
-      return (0, eJ.useEffect)((() => {
-        (0, xJ.t)()
-      }), []), (0, wJ.jsxs)("div", {
+      return (0, fX.useEffect)((() => {
+        (0, iX.u)()
+      }), []), (0, jX.jsxs)("div", {
         className: "Onboarding",
-        children: [(0, wJ.jsx)("div", {
+        children: [(0, jX.jsx)("div", {
           className: "OnboardingTitle",
-          children: nJ("homePage:onboardingTitle")
-        }), (0, wJ.jsxs)("div", {
+          children: nX("homePage:onboardingTitle")
+        }), (0, jX.jsxs)("div", {
           className: "OnboardingBody",
-          children: [FJ.field, (0, wJ.jsx)(VJ, {
-            moreOptions: hJ,
-            onToggleMoreOptions: CJ,
-            moreOptionsBelowPresets: !RJ
+          children: [LX.field, (0, jX.jsx)(UX, {
+            moreOptions: dX,
+            onToggleMoreOptions: GX,
+            moreOptionsBelowPresets: !PX
           })]
-        }), (0, wJ.jsxs)("div", {
+        }), (0, jX.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [RJ && (0, wJ.jsx)(AJ, {
-            open: hJ,
-            onToggle: CJ
-          }), (0, wJ.jsx)(WJ.o, {
+          children: [PX && (0, jX.jsx)(zX, {
+            open: dX,
+            onToggle: GX
+          }), (0, jX.jsx)(AX.n, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            loading: FJ.busy,
-            disabled: !FJ.ready,
-            onClick: FJ.submit,
-            children: nJ("homePage:onboardingDone")
+            loading: LX.busy,
+            disabled: !LX.ready,
+            onClick: LX.submit,
+            children: nX("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  37866: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => WJ
+  37816: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX
     });
-    var eJ = cJ(2085),
-      sJ = cJ(1591);
-    const nJ = new class {
+    var fX = CX(2140),
+      aX = CX(1649);
+    const nX = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1
       }
-      save(JJ, ZJ) {
-        JJ !== this.userContext && this.sendHeld(), this.userContext = JJ;
-        for (const [eJ, sJ] of ZJ) this.pending.set(eJ, sJ);
+      save(XX, RX) {
+        XX !== this.userContext && this.sendHeld(), this.userContext = XX;
+        for (const [fX, aX] of RX) this.pending.set(fX, aX);
         if (null !== this.timer) return;
-        const cJ = this.lastSentAt + 1100 - Date.now();
-        cJ <= 0 ? this.send(JJ) : (this.timer = setTimeout((() => {
+        const CX = this.lastSentAt + 1100 - Date.now();
+        CX <= 0 ? this.send(XX) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), cJ), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), CX), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(JJ) {
-        const ZJ = Array.from(this.pending, (JJ => {
-          let [ZJ, cJ] = JJ;
+      send(XX) {
+        const RX = Array.from(this.pending, (XX => {
+          let [RX, CX] = XX;
           return {
-            xs: ZJ,
-            Fs: cJ
+            Aa: RX,
+            oa: CX
           }
         }));
-        this.pending.clear(), this.lastSentAt = Date.now(), sJ.b.updateCosmetics(JJ, ZJ).catch((JJ => {
-          console.error("Failed to update cosmetics", JJ)
+        this.pending.clear(), this.lastSentAt = Date.now(), aX.b.updateCosmetics(XX, RX).catch((XX => {
+          console.error("Failed to update cosmetics", XX)
         }))
       }
     };
 
-    function WJ(JJ, ZJ) {
-      for (const [cJ, eJ] of ZJ) JJ.setPlayerCosmetics(cJ, eJ);
-      if (null === eJ.gameBridge.latest("connectedGame").websocketUrl) nJ.save(JJ, ZJ);
+    function AX(XX, RX) {
+      for (const [CX, fX] of RX) XX.setPlayerCosmetics(CX, fX);
+      if (null === fX.gameBridge.latest("connectedGame").websocketUrl) nX.save(XX, RX);
       else
-        for (const [cJ, sJ] of ZJ) eJ.gameBridge.send("updateMyCosmetic", {
-          xs: cJ,
-          Fs: sJ
+        for (const [CX, aX] of RX) fX.gameBridge.send("updateMyCosmetic", {
+          Aa: CX,
+          oa: aX
         })
     }
   },
-  35363: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      e: () => qJ,
-      i: () => FJ,
-      l: () => tJ,
-      o: () => CJ
+  35377: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => QX,
+      f: () => LX,
+      i: () => NX,
+      k: () => GX
     });
-    var eJ = cJ(150),
-      sJ = cJ(1297),
-      nJ = cJ(1215),
-      WJ = cJ(1140),
-      PJ = cJ(1877);
-    const xJ = {
+    var fX = CX(177),
+      aX = CX(1348),
+      nX = CX(1288),
+      AX = CX(1216),
+      oX = CX(1921);
+    const iX = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function FJ(JJ) {
-      return xJ[JJ]
+    function LX(XX) {
+      return iX[XX]
     }
 
-    function iJ(JJ) {
-      return (0, PJ.c)(JJ) ? "outdated" : JJ instanceof eJ.b ? 429 === JJ.httpCode ? "busy" : "server" : "offline"
+    function cX(XX) {
+      return (0, oX.b)(XX) ? "outdated" : XX instanceof fX.e ? 429 === XX.httpCode ? "busy" : "server" : "offline"
     }
 
-    function hJ(JJ, ZJ, cJ) {
-      return (0, WJ.postJsonWithMetricsCookiesAndJsonResponse)(`${nJ.clientSideServerUrls.indexUrl}${ZJ}`, cJ, {
+    function dX(XX, RX, CX) {
+      return (0, AX.postJsonWithMetricsCookiesAndJsonResponse)(`${nX.clientSideServerUrls.indexUrl}${RX}`, CX, {
         retries: 3
-      }, JJ.getMetricsCookies()).catch((JJ => (console.error("Bad response from the server when trying to change name:", ZJ, JJ), {
+      }, XX.getMetricsCookies()).catch((XX => (console.error("Bad response from the server when trying to change name:", RX, XX), {
         outcome: "failed",
-        failure: iJ(JJ)
+        failure: cX(XX)
       })))
     }
 
-    function SJ(JJ) {
-      return "outcome" in JJ && "failed" === JJ.outcome
+    function hX(XX) {
+      return "outcome" in XX && "failed" === XX.outcome
     }
 
-    function RJ(JJ) {
-      return console.error("Error when trying to get with new name from DB", JJ), {
+    function PX(XX) {
+      return console.error("Error when trying to get with new name from DB", XX), {
         outcome: "refused",
-        message: JJ
+        message: XX
       }
     }
-    async function CJ(JJ) {
-      const ZJ = await hJ(JJ, "/index/name/random", {});
-      return SJ(ZJ) ? ZJ : "err" in ZJ ? RJ(ZJ.err) : (JJ.setPlayerName(ZJ.name), {
+    async function GX(XX) {
+      const RX = await dX(XX, "/index/name/random", {});
+      return hX(RX) ? RX : "err" in RX ? PX(RX.err) : (XX.setPlayerName(RX.name), {
         outcome: "changed",
-        name: ZJ.name
+        name: RX.name
       })
     }
-    async function tJ(JJ, ZJ) {
-      const cJ = await hJ(JJ, "/index/name/update", {
-        name: ZJ
+    async function NX(XX, RX) {
+      const CX = await dX(XX, "/index/name/update", {
+        name: RX
       });
-      return SJ(cJ) ? cJ : "err" in cJ ? RJ(cJ.err) : cJ.nameExists ? {
+      return hX(CX) ? CX : "err" in CX ? PX(CX.err) : CX.nameExists ? {
         outcome: "taken"
-      } : (JJ.setPlayerName(ZJ), {
+      } : (XX.setPlayerName(RX), {
         outcome: "changed",
-        name: ZJ
+        name: RX
       })
     }
 
-    function gJ(JJ, ZJ) {
-      let cJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const eJ = 1 === ZJ ? 1 : 10 ** (ZJ - 1),
-        nJ = String(eJ + Math.floor(cJ() * (10 ** ZJ - eJ)));
-      return `${JJ.slice(0,sJ.l-ZJ)}${nJ}`
+    function eX(XX, RX) {
+      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const fX = 1 === RX ? 1 : 10 ** (RX - 1),
+        nX = String(fX + Math.floor(CX() * (10 ** RX - fX)));
+      return `${XX.slice(0,aX.j-RX)}${nX}`
     }
-    const pJ = [1, 2, 3, 4];
-    async function qJ(JJ, ZJ) {
-      const cJ = await tJ(JJ, ZJ);
-      if ("taken" !== cJ.outcome) return cJ;
-      for (const eJ of pJ) {
-        const cJ = gJ(ZJ, eJ),
-          sJ = await tJ(JJ, cJ);
-        if ("taken" !== sJ.outcome) return sJ
+    const bX = [1, 2, 3, 4];
+    async function QX(XX, RX) {
+      const CX = await NX(XX, RX);
+      if ("taken" !== CX.outcome) return CX;
+      for (const fX of bX) {
+        const CX = eX(RX, fX),
+          aX = await NX(XX, CX);
+        if ("taken" !== aX.outcome) return aX
       }
       return {
         outcome: "taken"
@@ -641,4 +641,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

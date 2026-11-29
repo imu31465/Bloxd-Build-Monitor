@@ -1,26 +1,26 @@
 export const id = 115;
 export const ids = [115];
 export const modules = {
-  5766: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => IJ
+  5625: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => uX
     });
-    var eJ = cJ(1623),
-      sJ = cJ(45),
-      nJ = cJ(1201),
-      WJ = cJ(1138),
-      PJ = cJ(1125),
-      xJ = cJ(2248),
-      FJ = cJ(1610),
-      iJ = cJ(1400),
-      hJ = cJ(1122),
-      SJ = cJ(16),
-      RJ = cJ(1536),
-      CJ = cJ(1409),
-      tJ = cJ(3739),
-      gJ = cJ(1637),
-      pJ = cJ(1317);
-    const qJ = [{
+    var fX = CX(1676),
+      aX = CX(58),
+      nX = CX(1275),
+      AX = CX(1213),
+      oX = CX(1200),
+      iX = CX(2306),
+      LX = CX(1665),
+      cX = CX(1479),
+      dX = CX(1192),
+      hX = CX(23),
+      PX = CX(1590),
+      GX = CX(1482),
+      NX = CX(3683),
+      eX = CX(1693),
+      bX = CX(1373);
+    const QX = [{
         id: "myGames",
         icon: "joystick",
         title: "studio:myGames"
@@ -33,79 +33,79 @@ export const modules = {
         icon: "file-lines",
         title: "general:docs"
       }],
-      jJ = {
+      TX = {
         myGames: "/studio",
         leaderboard: "/studio/leaderboard",
         docs: "/studio/docs"
       };
 
-    function IJ() {
+    function uX() {
       const {
-        t: JJ
-      } = (0, nJ.y)(), ZJ = (0, FJ.useNavigatePreserveSearch)(), cJ = (0, eJ.q)(), {
-        isUserContextUpdating: IJ
-      } = (0, WJ.b)(), wJ = (0, xJ.d)(), LJ = (0, PJ.i)(), AJ = (bJ = cJ.pathname).startsWith(gJ.r) ? null : bJ.startsWith(jJ.docs) ? "docs" : bJ.startsWith(jJ.leaderboard) ? "leaderboard" : "myGames";
-      var bJ;
-      const EJ = function(JJ) {
-        if (!JJ.startsWith(gJ.r)) return {
+        t: XX
+      } = (0, nX.E)(), RX = (0, LX.useNavigatePreserveSearch)(), CX = (0, fX.r)(), {
+        isUserContextUpdating: uX
+      } = (0, AX.e)(), jX = (0, iX.e)(), SX = (0, oX.i)(), zX = (WX = CX.pathname).startsWith(eX.y) ? null : WX.startsWith(TX.docs) ? "docs" : WX.startsWith(TX.leaderboard) ? "leaderboard" : "myGames";
+      var WX;
+      const ZX = function(XX) {
+        if (!XX.startsWith(eX.y)) return {
           title: "studio:leaveStudio",
           icon: "left-from-bracket",
           to: "/"
         };
-        const ZJ = (0, FJ.getPreviousLocation)();
+        const RX = (0, LX.getPreviousLocation)();
         return {
           title: "general:back",
           icon: "arrow-left",
-          to: null !== ZJ && ZJ.startsWith(jJ.myGames) ? -1 : jJ.myGames
+          to: null !== RX && RX.startsWith(TX.myGames) ? -1 : TX.myGames
         }
-      }(cJ.pathname);
-      return (0, sJ.useEffect)((() => {
-        SJ.d.set({
+      }(CX.pathname);
+      return (0, aX.useEffect)((() => {
+        hX.d.set({
           gameState: "studio",
           openEverythingMenuName: null
         })
-      }), []), (0, pJ.jsxs)("div", {
+      }), []), (0, bX.jsxs)("div", {
         className: "StudioLayout AnimFadeIn",
-        children: [wJ && (0, pJ.jsx)("aside", {
+        children: [jX && (0, bX.jsx)("aside", {
           className: "StudioLayoutLeft",
-          children: (0, pJ.jsx)(tJ.e, {})
-        }), (0, pJ.jsxs)("div", {
+          children: (0, bX.jsx)(NX.e, {})
+        }), (0, bX.jsxs)("div", {
           className: "StudioLayoutRight",
-          children: [(0, pJ.jsxs)("div", {
+          children: [(0, bX.jsxs)("div", {
             className: "StudioTop",
-            children: [(0, pJ.jsx)(hJ.c, {
+            children: [(0, bX.jsx)(dX.e, {
               show: !0,
-              socialBarIsDocked: wJ
-            }), (0, pJ.jsxs)("nav", {
+              socialBarIsDocked: jX
+            }), (0, bX.jsxs)("nav", {
               className: "StudioNav",
-              children: [(0, pJ.jsx)(RJ.c, {
-                icon: EJ.icon,
+              children: [(0, bX.jsx)(PX.b, {
+                icon: ZX.icon,
                 onClick: () => {
-                  ZJ(EJ.to)
+                  RX(ZX.to)
                 },
-                children: JJ(EJ.title)
-              }), (0, pJ.jsx)("div", {
+                children: XX(ZX.title)
+              }), (0, bX.jsx)("div", {
                 className: "StudioNavTabs",
-                children: qJ.map((cJ => (0, pJ.jsxs)(RJ.X, {
-                  active: AJ === cJ.id,
-                  href: jJ[cJ.id],
+                children: QX.map((CX => (0, bX.jsxs)(PX.R, {
+                  active: zX === CX.id,
+                  href: TX[CX.id],
                   onClick: () => {
-                    ZJ(jJ[cJ.id])
+                    RX(TX[CX.id])
                   },
-                  children: [(0, pJ.jsx)(CJ.e, {
-                    name: cJ.icon
-                  }), !LJ && JJ(cJ.title)]
-                }, cJ.id)))
+                  children: [(0, bX.jsx)(GX.c, {
+                    name: CX.icon
+                  }), !SX && XX(CX.title)]
+                }, CX.id)))
               })]
             })]
-          }), (0, pJ.jsxs)("main", {
+          }), (0, bX.jsxs)("main", {
             className: "StudioBottom",
-            children: [IJ && (0, pJ.jsx)("div", {
+            children: [uX && (0, bX.jsx)("div", {
               className: "StudioCentredMessage",
-              children: (0, pJ.jsx)(iJ.d, {})
-            }), !IJ && (0, pJ.jsx)("div", {
+              children: (0, bX.jsx)(cX.c, {})
+            }), !uX && (0, bX.jsx)("div", {
               className: "StudioContent",
-              children: (0, pJ.jsx)(eJ.e, {})
+              children: (0, bX.jsx)(fX.e, {})
             })]
           })]
         })]
@@ -114,4 +114,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

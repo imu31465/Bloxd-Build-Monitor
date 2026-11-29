@@ -1,378 +1,378 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  42514: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      startWasmPadGameplay: () => OJ
+  42511: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      startWasmPadGameplay: () => KX
     });
-    cJ(42523);
-    var eJ = cJ(42527),
-      sJ = cJ(42543),
-      nJ = cJ(2113),
-      WJ = cJ(42561),
-      PJ = cJ(5685),
-      xJ = cJ(5671),
-      FJ = cJ(42569),
-      iJ = cJ(42576),
-      hJ = cJ(5692),
-      SJ = cJ(42636),
-      RJ = cJ(3452),
-      CJ = cJ(10153),
-      tJ = cJ(42536),
-      gJ = cJ(10130),
-      pJ = cJ(40690);
-    const qJ = JJ => {
-        const ZJ = hJ.b.indexOf(JJ);
-        if (ZJ < 0) throw new Error(`No core action "${JJ}"`);
-        return ZJ
+    CX(42519);
+    var fX = CX(42528),
+      aX = CX(42549),
+      nX = CX(2165),
+      AX = CX(42555),
+      oX = CX(5538),
+      iX = CX(5525),
+      LX = CX(42561),
+      cX = CX(42566),
+      dX = CX(5548),
+      hX = CX(42646),
+      PX = CX(3442),
+      GX = CX(10042),
+      NX = CX(42537),
+      eX = CX(10021),
+      bX = CX(40719);
+    const QX = XX => {
+        const RX = dX.b.indexOf(XX);
+        if (RX < 0) throw new Error(`No core action "${XX}"`);
+        return RX
       },
-      jJ = qJ("primary-fire"),
-      IJ = qJ("alt-fire"),
-      wJ = qJ("mid-fire"),
-      LJ = qJ("jump"),
-      AJ = qJ("ReloadGun"),
-      bJ = qJ("SwapCameraZoom"),
-      EJ = qJ("Zoom"),
-      HJ = qJ("TouchAction1"),
-      aJ = {
-        SpecialAction1: qJ("SpecialAction1"),
-        SpecialAction2: qJ("SpecialAction2")
+      TX = QX("primary-fire"),
+      uX = QX("alt-fire"),
+      jX = QX("mid-fire"),
+      SX = QX("jump"),
+      zX = QX("ReloadGun"),
+      WX = QX("SwapCameraZoom"),
+      ZX = QX("Zoom"),
+      JX = QX("TouchAction1"),
+      pX = {
+        SpecialAction1: QX("SpecialAction1"),
+        SpecialAction2: QX("SpecialAction2")
       },
-      vJ = (JJ, ZJ) => {
-        (0, RJ.v)(PJ.I.PadAction, JJ, 0, 0, (0, RJ.s)(ZJ, performance.now()))
+      BX = (XX, RX) => {
+        (0, PX.v)(oX.O.PadAction, XX, 0, 0, (0, PX.r)(RX, performance.now()))
       },
-      zJ = JJ => {
-        vJ(JJ, WJ.Kd.Down)
+      VX = XX => {
+        BX(XX, AX.ud.Down)
       },
-      QJ = JJ => {
-        vJ(JJ, 0)
+      MX = XX => {
+        BX(XX, 0)
       },
-      VJ = JJ => {
-        zJ(JJ), QJ(JJ)
+      UX = XX => {
+        VX(XX), MX(XX)
       },
-      GJ = () => {
-        const JJ = (0, iJ.f)();
-        return null !== JJ && void 0 !== JJ && JJ.isCoreRunning ? JJ : null
+      FX = () => {
+        const XX = (0, cX.h)();
+        return null !== XX && void 0 !== XX && XX.isCoreRunning ? XX : null
       },
-      kJ = JJ => WJ.z.playerFlags(JJ.api.apiView, 0),
-      dJ = JJ => null !== JJ && WJ.z.targetBlockId(JJ.api.apiView, 0) !== WJ.xd,
-      MJ = () => {
-        const JJ = (0, CJ.e)(),
-          ZJ = new tJ.b;
-        let cJ = !1;
-        const eJ = (JJ, ZJ) => {
-            (0, RJ.v)(PJ.I.PadLook, WJ.Sd.Rate, JJ, ZJ, 0)
+      xX = XX => AX.v.playerFlags(XX.api.apiView, 0),
+      yX = XX => null !== XX && AX.v.targetBlockId(XX.api.apiView, 0) !== AX.$c,
+      kX = () => {
+        const XX = (0, GX.b)(),
+          RX = new NX.d;
+        let CX = !1;
+        const fX = (XX, RX) => {
+            (0, PX.v)(oX.O.PadLook, AX.Dd.Rate, XX, RX, 0)
           },
-          sJ = () => {
-            cJ = !1, ZJ.reset(), eJ(0, 0)
+          aX = () => {
+            CX = !1, RX.reset(), fX(0, 0)
           };
         return {
-          update: (sJ, nJ, xJ) => {
-            cJ || (JJ.discardPending(), cJ = !0);
-            const FJ = (0, tJ.m)(ZJ, sJ, nJ, xJ, performance.now());
-            eJ(FJ.yawRadPerSec, FJ.pitchRadPerSec);
-            const iJ = JJ.drainLookDelta();
-            0 === iJ.YG && 0 === iJ.lG || (0, RJ.v)(PJ.I.PadLook, WJ.Sd.Gyro, iJ.YG, iJ.lG, 0)
+          update: (aX, nX, iX) => {
+            CX || (XX.discardPending(), CX = !0);
+            const LX = (0, NX.q)(RX, aX, nX, iX, performance.now());
+            fX(LX.yawRadPerSec, LX.pitchRadPerSec);
+            const cX = XX.drainLookDelta();
+            0 === cX.pU && 0 === cX.kU || (0, PX.v)(oX.O.PadLook, AX.Dd.Gyro, cX.pU, cX.kU, 0)
           },
-          release: sJ,
-          uninstall: sJ
+          release: aX,
+          uninstall: aX
         }
       },
-      YJ = () => {
-        const JJ = GJ();
-        return null !== JJ && 0 !== (kJ(JJ) & WJ.Vd.PadSneakToggled)
+      mX = () => {
+        const XX = FX();
+        return null !== XX && 0 !== (xX(XX) & AX.Kd.PadSneakToggled)
       },
-      uJ = () => {
-        const JJ = (JJ => {
-          const ZJ = JJ => function() {
-            return (0, SJ.c)(), JJ(...arguments)
+      vX = () => {
+        const XX = (XX => {
+          const RX = XX => function() {
+            return (0, hX.b)(), XX(...arguments)
           };
           return {
-            primaryFireDown: ZJ((JJ => (vJ(jJ, WJ.Kd.Down | (JJ ? WJ.Kd.Repeat : 0)), 0))),
-            primaryFireUp: ZJ((() => {
-              QJ(jJ)
+            primaryFireDown: RX((XX => (BX(TX, AX.ud.Down | (XX ? AX.ud.Repeat : 0)), 0))),
+            primaryFireUp: RX((() => {
+              MX(TX)
             })),
-            altFireDown: ZJ((() => (zJ(IJ), 0))),
-            altFireUp: ZJ((() => {
-              QJ(IJ)
+            altFireDown: RX((() => (VX(uX), 0))),
+            altFireUp: RX((() => {
+              MX(uX)
             })),
-            jumpDown: ZJ((() => {
-              VJ(LJ)
+            jumpDown: RX((() => {
+              UX(SX)
             })),
-            specialActionDown: ZJ((JJ => {
-              zJ(aJ[JJ])
+            specialActionDown: RX((XX => {
+              VX(pX[XX])
             })),
-            specialActionUp: ZJ((JJ => {
-              QJ(aJ[JJ])
+            specialActionUp: RX((XX => {
+              MX(pX[XX])
             })),
-            reloadGun: ZJ((() => {
-              VJ(AJ)
+            reloadGun: RX((() => {
+              UX(zX)
             })),
-            dropItem: ZJ((JJ => {
-              vJ(WJ.Md.Drop, WJ.Kd.Down | (JJ ? WJ.Kd.Stack : 0))
+            dropItem: RX((XX => {
+              BX(AX.xd.Drop, AX.ud.Down | (XX ? AX.ud.Stack : 0))
             })),
-            swapCameraZoom: ZJ((() => {
-              VJ(bJ)
+            swapCameraZoom: RX((() => {
+              UX(WX)
             })),
-            zoom: ZJ((JJ => {
-              JJ ? zJ(EJ) : QJ(EJ)
+            zoom: RX((XX => {
+              XX ? VX(ZX) : MX(ZX)
             })),
-            pickBlock: ZJ((() => (VJ(wJ), dJ(JJ()))))
+            pickBlock: RX((() => (UX(jX), yX(XX()))))
           }
-        })(GJ);
-        let ZJ = !1,
-          cJ = null;
-        const eJ = () => {
-          var JJ;
-          null === (JJ = cJ) || void 0 === JJ || JJ(), cJ = null
+        })(FX);
+        let RX = !1,
+          CX = null;
+        const fX = () => {
+          var XX;
+          null === (XX = CX) || void 0 === XX || XX(), CX = null
         };
         return {
-          bodies: () => JJ,
-          look: MJ(),
-          move: (JJ, cJ) => {
-            var sJ;
-            eJ();
+          bodies: () => XX,
+          look: kX(),
+          move: (XX, CX) => {
+            var aX;
+            fX();
             const {
-              bits: nJ,
-              flips: PJ
-            } = (JJ => {
-              if (null === JJ) return {
-                bits: WJ.Od.Peek,
+              bits: nX,
+              flips: oX
+            } = (XX => {
+              if (null === XX) return {
+                bits: AX.zd.Peek,
                 flips: 0
               };
-              const ZJ = JJ.sneakHeld ? WJ.Od.SneakHeld : 0;
-              return "hold" === JJ.mode ? {
-                bits: ZJ | WJ.Od.SneakHoldMode,
-                flips: JJ.sneakTogglePressed ? 1 : 0
+              const RX = XX.sneakHeld ? AX.zd.SneakHeld : 0;
+              return "hold" === XX.mode ? {
+                bits: RX | AX.zd.SneakHoldMode,
+                flips: XX.sneakTogglePressed ? 1 : 0
               } : {
-                bits: ZJ,
-                flips: JJ.sneakPressed || JJ.sneakTogglePressed ? 1 : 0
+                bits: RX,
+                flips: XX.sneakPressed || XX.sneakTogglePressed ? 1 : 0
               }
-            })(cJ);
-            null !== (sJ = GJ()) && void 0 !== sJ && sJ.padMove(JJ.x, JJ.y, JJ.magnitude, JJ.headingOffset, (JJ => WJ.Od.Active | (JJ.jumpHeld ? WJ.Od.JumpHeld : 0) | (JJ.jumpPressed ? WJ.Od.JumpPressed : 0) | (JJ.running ? WJ.Od.Running : 0) | (JJ.sprintHeld ? WJ.Od.SprintHeld : 0))(JJ) | nJ, PJ) && (ZJ = !0), (0, gJ.d)(YJ())
+            })(CX);
+            null !== (aX = FX()) && void 0 !== aX && aX.padMove(XX.x, XX.y, XX.magnitude, XX.headingOffset, (XX => AX.zd.Active | (XX.jumpHeld ? AX.zd.JumpHeld : 0) | (XX.jumpPressed ? AX.zd.JumpPressed : 0) | (XX.running ? AX.zd.Running : 0) | (XX.sprintHeld ? AX.zd.SprintHeld : 0))(XX) | nX, oX) && (RX = !0), (0, eX.g)(mX())
           },
           stopMoving: () => {
-            var JJ;
-            ZJ && (ZJ = !(null !== (JJ = GJ()) && void 0 !== JJ && JJ.padMove(0, 0, 0, 0, 0, 0)), eJ(), cJ = (0, xJ.y)((() => {
-              eJ(), (0, gJ.d)(YJ())
+            var XX;
+            RX && (RX = !(null !== (XX = FX()) && void 0 !== XX && XX.padMove(0, 0, 0, 0, 0, 0)), fX(), CX = (0, iX.w)((() => {
+              fX(), (0, eX.g)(mX())
             })))
           },
-          uninstall: eJ,
-          deviceChanged: JJ => {
-            var cJ;
-            "touch" === JJ ? ((0, gJ.d)(!1), null !== (cJ = GJ()) && void 0 !== cJ && cJ.padMove(0, 0, 0, 0, WJ.Od.EndToggle, 0) && (ZJ = !1)) : "gamepad" === JJ && (0, gJ.d)(YJ())
+          uninstall: fX,
+          deviceChanged: XX => {
+            var CX;
+            "touch" === XX ? ((0, eX.g)(!1), null !== (CX = FX()) && void 0 !== CX && CX.padMove(0, 0, 0, 0, AX.zd.EndToggle, 0) && (RX = !1)) : "gamepad" === XX && (0, eX.g)(mX())
           },
-          hasPlayer: () => null !== GJ(),
+          hasPlayer: () => null !== FX(),
           isPlayerDead: () => {
-            var JJ;
-            return !1 === (null === (JJ = GJ()) || void 0 === JJ ? void 0 : JJ.localPlayerAlive())
+            var XX;
+            return !1 === (null === (XX = FX()) || void 0 === XX ? void 0 : XX.localPlayerAlive())
           },
           isReplayMode: () => {
-            const JJ = GJ();
-            return null !== JJ && 0 !== (kJ(JJ) & WJ.Vd.Replay)
+            const XX = FX();
+            return null !== XX && 0 !== (xX(XX) & AX.Kd.Replay)
           },
           isFreeCameraOn: () => {
-            const JJ = GJ();
-            return null !== JJ && 0 !== (kJ(JJ) & WJ.Vd.FreeCam)
+            const XX = FX();
+            return null !== XX && 0 !== (xX(XX) & AX.Kd.FreeCam)
           },
-          targetsBlock: () => dJ(GJ()),
+          targetsBlock: () => yX(FX()),
           selectedSlotEmpty: () => {
-            var JJ;
-            return !(null !== (JJ = GJ()) && void 0 !== JJ && JJ.items.xx())
+            var XX;
+            return !(null !== (XX = FX()) && void 0 !== XX && XX.items.ii())
           },
-          pickBlockAllowed: () => !!nJ.b.get("creative") && !!nJ.b.get("canPickBlocks"),
-          zoomAllowed: () => !!nJ.b.get("canUseZoomKey"),
-          scrollHotbar: JJ => {
-            vJ(WJ.Md.Hotbar, WJ.Kd.Down | (JJ > 0 ? WJ.Kd.Next : 0))
+          pickBlockAllowed: () => !!nX.d.get("creative") && !!nX.d.get("canPickBlocks"),
+          zoomAllowed: () => !!nX.d.get("canUseZoomKey"),
+          scrollHotbar: XX => {
+            BX(AX.xd.Hotbar, AX.ud.Down | (XX > 0 ? AX.ud.Next : 0))
           },
-          hasFullInventory: FJ.l,
-          hasLobbyTab: () => (0, pJ.c)({
-            lobbyLeaderboardInfo: nJ.b.get("lobbyLeaderboardInfo"),
-            lobbyManage: nJ.b.get("lobbyManage")
+          hasFullInventory: LX.m,
+          hasLobbyTab: () => (0, bX.b)({
+            lobbyLeaderboardInfo: nX.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: nX.d.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var JJ, ZJ, cJ, eJ;
-            const sJ = GJ();
+            var XX, RX, CX, fX;
+            const aX = FX();
             return {
-              holdingGun: !1 !== (null === sJ || void 0 === sJ ? void 0 : sJ.localPlayerAlive()) && "Gun" === (null === sJ || void 0 === sJ || null === (JJ = sJ.items.xx()) || void 0 === JJ || null === (ZJ = JJ.typeObj) || void 0 === ZJ ? void 0 : ZJ.type),
-              customButtons: null !== (cJ = nJ.b.get("customButtons")) && void 0 !== cJ ? cJ : null,
-              touchscreenActionButton: null !== (eJ = nJ.b.get("touchscreenActionButton")) && void 0 !== eJ ? eJ : null
+              holdingGun: !1 !== (null === aX || void 0 === aX ? void 0 : aX.localPlayerAlive()) && "Gun" === (null === aX || void 0 === aX || null === (XX = aX.items.ii()) || void 0 === XX || null === (RX = XX.typeObj) || void 0 === RX ? void 0 : RX.type),
+              customButtons: null !== (CX = nX.d.get("customButtons")) && void 0 !== CX ? CX : null,
+              touchscreenActionButton: null !== (fX = nX.d.get("touchscreenActionButton")) && void 0 !== fX ? fX : null
             }
           },
-          pressTouchButton: JJ => {
-            JJ ? zJ(HJ) : QJ(HJ)
+          pressTouchButton: XX => {
+            XX ? VX(JX) : MX(JX)
           }
         }
       },
-      OJ = () => {
-        const JJ = (0, sJ.b)(uJ()),
-          ZJ = (0, eJ.c)(),
-          cJ = null;
+      KX = () => {
+        const XX = (0, aX.e)(vX()),
+          RX = (0, fX.d)(),
+          CX = null;
         return () => {
-          JJ(), ZJ(), null === cJ || void 0 === cJ || cJ()
+          XX(), RX(), null === CX || void 0 === CX || CX()
         }
       }
   },
-  5671: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      C: () => vJ,
-      D: () => qJ,
-      F: () => WJ,
-      I: () => PJ,
-      J: () => EJ,
-      d: () => bJ,
-      h: () => IJ,
-      j: () => QJ,
-      k: () => zJ,
-      o: () => pJ,
-      q: () => LJ,
-      s: () => jJ,
-      u: () => wJ,
-      y: () => HJ,
-      z: () => aJ
+  5525: (XX, RX, CX) => {
+    CX.d(RX, {
+      A: () => QX,
+      C: () => AX,
+      D: () => oX,
+      F: () => ZX,
+      e: () => WX,
+      g: () => uX,
+      h: () => MX,
+      k: () => VX,
+      l: () => bX,
+      n: () => SX,
+      r: () => TX,
+      s: () => jX,
+      w: () => JX,
+      x: () => pX,
+      y: () => BX
     });
-    var eJ = cJ(5674);
-    const sJ = {
+    var fX = CX(5532);
+    const aX = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let nJ = sJ;
+    let nX = aX;
 
-    function WJ(JJ) {
-      nJ = null !== JJ && void 0 !== JJ ? JJ : sJ
+    function AX(XX) {
+      nX = null !== XX && void 0 !== XX ? XX : aX
     }
 
-    function PJ() {
-      return nJ
+    function oX() {
+      return nX
     }
-    const xJ = new Set,
-      FJ = new Set;
-    let iJ = -1;
-    const hJ = new Set,
-      SJ = new Set;
-    let RJ = 0,
-      CJ = 0;
-    const tJ = new Set,
-      gJ = new Set;
+    const iX = new Set,
+      LX = new Set;
+    let cX = -1;
+    const dX = new Set,
+      hX = new Set;
+    let PX = 0,
+      GX = 0;
+    const NX = new Set,
+      eX = new Set;
 
-    function pJ(JJ) {
-      return xJ.add(JJ), () => {
-        xJ.delete(JJ)
+    function bX(XX) {
+      return iX.add(XX), () => {
+        iX.delete(XX)
       }
     }
 
-    function qJ(JJ, ZJ) {
-      for (const eJ of xJ) try {
-        eJ(JJ)
-      } catch (cJ) {
-        ZJ(cJ)
+    function QX(XX, RX) {
+      for (const fX of iX) try {
+        fX(XX)
+      } catch (CX) {
+        RX(CX)
       }
     }
 
-    function jJ(JJ) {
-      return FJ.add(JJ), () => {
-        FJ.delete(JJ)
+    function TX(XX) {
+      return LX.add(XX), () => {
+        LX.delete(XX)
       }
     }
 
-    function IJ(JJ, ZJ) {
-      const cJ = iJ < 0 ? 0 : JJ - iJ;
-      iJ = JJ;
-      for (const sJ of FJ) try {
-        sJ(cJ)
-      } catch (eJ) {
-        ZJ(eJ)
+    function uX(XX, RX) {
+      const CX = cX < 0 ? 0 : XX - cX;
+      cX = XX;
+      for (const aX of LX) try {
+        aX(CX)
+      } catch (fX) {
+        RX(fX)
       }
     }
 
-    function wJ(JJ) {
-      return hJ.add(JJ), () => {
-        hJ.delete(JJ)
+    function jX(XX) {
+      return dX.add(XX), () => {
+        dX.delete(XX)
       }
     }
 
-    function LJ(JJ) {
-      return SJ.add(JJ), () => {
-        SJ.delete(JJ)
+    function SX(XX) {
+      return hX.add(XX), () => {
+        hX.delete(XX)
       }
     }
-    let AJ = 0;
+    let zX = 0;
 
-    function bJ(JJ) {
-      AJ += JJ
+    function WX(XX) {
+      zX += XX
     }
 
-    function EJ() {
-      const JJ = AJ;
-      return AJ = 0, JJ
+    function ZX() {
+      const XX = zX;
+      return zX = 0, XX
     }
 
-    function HJ(JJ) {
-      return tJ.add(JJ), () => {
-        tJ.delete(JJ)
-      }
-    }
-
-    function aJ(JJ) {
-      return gJ.add(JJ), () => {
-        gJ.delete(JJ)
+    function JX(XX) {
+      return NX.add(XX), () => {
+        NX.delete(XX)
       }
     }
 
-    function vJ() {
-      RJ = 0, CJ = 0, iJ = -1
+    function pX(XX) {
+      return eX.add(XX), () => {
+        eX.delete(XX)
+      }
     }
 
-    function zJ(JJ, ZJ) {
-      if ("paced" === JJ) return CJ += ZJ, null;
-      if ("drawn" !== JJ && "skipped" !== JJ) return null;
-      const cJ = ZJ + CJ;
-      return CJ = 0, cJ
+    function BX() {
+      PX = 0, GX = 0, cX = -1
     }
 
-    function QJ(JJ, ZJ, cJ, sJ) {
-      const nJ = (0, eJ.h)(ZJ),
-        WJ = JJ > 0 ? performance.now() : 0;
-      for (let eJ = 0; eJ < JJ; eJ++)
-        for (const JJ of tJ) try {
-          JJ()
-        } catch (PJ) {
-          sJ(PJ)
+    function VX(XX, RX) {
+      if ("paced" === XX) return GX += RX, null;
+      if ("drawn" !== XX && "skipped" !== XX) return null;
+      const CX = RX + GX;
+      return GX = 0, CX
+    }
+
+    function MX(XX, RX, CX, aX) {
+      const nX = (0, fX.j)(RX),
+        AX = XX > 0 ? performance.now() : 0;
+      for (let fX = 0; fX < XX; fX++)
+        for (const XX of NX) try {
+          XX()
+        } catch (oX) {
+          aX(oX)
         }
-      if (JJ > 0 && bJ(performance.now() - WJ), null !== cJ) {
-        for (const JJ of hJ) try {
-          JJ(cJ)
-        } catch (PJ) {
-          sJ(PJ)
+      if (XX > 0 && WX(performance.now() - AX), null !== CX) {
+        for (const XX of dX) try {
+          XX(CX)
+        } catch (oX) {
+          aX(oX)
         }
-        RJ += cJ
+        PX += CX
       }
-      if ("drawn" === ZJ) {
-        const JJ = RJ;
-        RJ = 0;
-        for (const ZJ of SJ) try {
-          ZJ(JJ)
-        } catch (PJ) {
-          sJ(PJ)
+      if ("drawn" === RX) {
+        const XX = PX;
+        PX = 0;
+        for (const RX of hX) try {
+          RX(XX)
+        } catch (oX) {
+          aX(oX)
         }
       }
-      for (const eJ of gJ) try {
-        eJ(JJ, nJ)
-      } catch (PJ) {
-        sJ(PJ)
+      for (const fX of eX) try {
+        fX(XX, nX)
+      } catch (oX) {
+        aX(oX)
       }
     }
   },
-  5692: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      b: () => sJ,
-      f: () => nJ,
-      i: () => WJ,
-      k: () => eJ,
-      m: () => PJ
+  5548: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => aX,
+      f: () => nX,
+      h: () => AX,
+      l: () => fX,
+      p: () => oX
     });
-    const eJ = {
+    const fX = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -570,8 +570,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      sJ = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      nJ = {
+      aX = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      nX = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -634,7 +634,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      WJ = {
+      AX = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -642,153 +642,153 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      PJ = [16]
+      oX = [16]
   },
-  42636: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => nJ,
-      f: () => sJ
+  42646: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => AX,
+      d: () => nX,
+      h: () => aX
     });
-    let eJ = null;
+    let fX = null;
 
-    function sJ(JJ) {
-      eJ = JJ
+    function aX(XX) {
+      fX = XX
     }
 
-    function nJ(JJ) {
-      eJ === JJ && (eJ = null)
+    function nX(XX) {
+      fX === XX && (fX = null)
     }
 
-    function WJ() {
-      var JJ;
-      null === (JJ = eJ) || void 0 === JJ || JJ()
+    function AX() {
+      var XX;
+      null === (XX = fX) || void 0 === XX || XX()
     }
   },
-  5695: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => PJ,
-      f: () => WJ,
-      h: () => FJ
+  5555: (XX, RX, CX) => {
+    CX.d(RX, {
+      e: () => oX,
+      h: () => AX,
+      l: () => LX
     });
-    var eJ = cJ(3445),
-      sJ = cJ(3452);
-    const nJ = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+    var fX = CX(3440),
+      aX = CX(3442);
+    const nX = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function WJ(JJ) {
-      return JJ instanceof HTMLElement && (!!(JJ.isContentEditable || JJ instanceof HTMLTextAreaElement || JJ instanceof HTMLSelectElement) || JJ instanceof HTMLInputElement && !nJ.has(JJ.type))
+    function AX(XX) {
+      return XX instanceof HTMLElement && (!!(XX.isContentEditable || XX instanceof HTMLTextAreaElement || XX instanceof HTMLSelectElement) || XX instanceof HTMLInputElement && !nX.has(XX.type))
     }
 
-    function PJ(JJ) {
-      let ZJ = null;
-      const cJ = cJ => {
-          const sJ = WJ(cJ);
-          sJ !== ZJ && (ZJ = sJ, JJ(eJ.i.UiCapture, eJ.z.Keyboard, 0, 0, sJ ? eJ.z.Keyboard : 0))
+    function oX(XX) {
+      let RX = null;
+      const CX = CX => {
+          const aX = AX(CX);
+          aX !== RX && (RX = aX, XX(fX.k.UiCapture, fX.v.Keyboard, 0, 0, aX ? fX.v.Keyboard : 0))
         },
-        sJ = JJ => {
-          cJ(JJ.target)
+        aX = XX => {
+          CX(XX.target)
         },
-        nJ = JJ => {
-          cJ(JJ.relatedTarget)
+        nX = XX => {
+          CX(XX.relatedTarget)
         },
-        PJ = () => {
-          cJ(document.activeElement)
+        oX = () => {
+          CX(document.activeElement)
         },
-        xJ = {
+        iX = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", sJ, xJ), document.addEventListener("focusout", nJ, xJ), document.addEventListener("keydown", PJ, xJ), cJ(document.activeElement), () => {
-        document.removeEventListener("focusin", sJ, xJ), document.removeEventListener("focusout", nJ, xJ), document.removeEventListener("keydown", PJ, xJ)
+      return document.addEventListener("focusin", aX, iX), document.addEventListener("focusout", nX, iX), document.addEventListener("keydown", oX, iX), CX(document.activeElement), () => {
+        document.removeEventListener("focusin", aX, iX), document.removeEventListener("focusout", nX, iX), document.removeEventListener("keydown", oX, iX)
       }
     }
-    const xJ = new Map;
+    const iX = new Map;
 
-    function FJ(JJ, ZJ) {
-      var cJ;
-      let eJ = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      xJ.set(eJ, (null !== (cJ = xJ.get(eJ)) && void 0 !== cJ ? cJ : 0) & ~JJ | ZJ & JJ);
-      let nJ = 0;
-      for (const sJ of xJ.values()) nJ |= sJ;
-      return (0, sJ.C)(JJ, nJ & JJ)
+    function LX(XX, RX) {
+      var CX;
+      let fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      iX.set(fX, (null !== (CX = iX.get(fX)) && void 0 !== CX ? CX : 0) & ~XX | RX & XX);
+      let nX = 0;
+      for (const aX of iX.values()) nX |= aX;
+      return (0, aX.E)(XX, nX & XX)
     }
   },
-  38413: (JJ, ZJ, cJ) => {
-    function eJ(JJ) {
-      return JJ.includes("Leaf Bed")
+  38396: (XX, RX, CX) => {
+    function fX(XX) {
+      return XX.includes("Leaf Bed")
     }
 
-    function sJ(JJ) {
-      return / Bed(?: Head)?(?:\||$)/.test(JJ) && !eJ(JJ)
+    function aX(XX) {
+      return / Bed(?: Head)?(?:\||$)/.test(XX) && !fX(XX)
     }
 
-    function nJ(JJ) {
-      return JJ.includes(" Strongbed")
+    function nX(XX) {
+      return XX.includes(" Strongbed")
     }
 
-    function WJ(JJ) {
-      return eJ(JJ) || sJ(JJ) || nJ(JJ)
+    function AX(XX) {
+      return fX(XX) || aX(XX) || nX(XX)
     }
-    cJ.d(ZJ, {
-      d: () => WJ,
-      f: () => eJ,
-      g: () => nJ,
-      j: () => sJ
+    CX.d(RX, {
+      e: () => AX,
+      g: () => fX,
+      h: () => nX,
+      j: () => aX
     })
   },
-  38407: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => FJ
+  38391: (XX, RX, CX) => {
+    CX.d(RX, {
+      b: () => LX
     });
-    var eJ = cJ(38413),
-      sJ = cJ(5835);
-    const nJ = [],
-      WJ = [],
-      PJ = [],
-      xJ = [];
-    for (const iJ of Object.keys(sJ.q))(0, eJ.f)(iJ) ? nJ.push(iJ) : (0, eJ.j)(iJ) && WJ.push(iJ), (0, eJ.g)(iJ) && PJ.push(iJ), (iJ.includes(" Bed Head") || iJ.includes(" Strongbed Head")) && xJ.push(iJ);
-    const FJ = {
-      leafBeds: nJ,
-      woolBeds: WJ,
-      strongBeds: PJ,
-      beds: [...nJ, ...WJ, ...PJ],
-      bedHeads: xJ,
+    var fX = CX(38396),
+      aX = CX(5691);
+    const nX = [],
+      AX = [],
+      oX = [],
+      iX = [];
+    for (const cX of Object.keys(aX.o))(0, fX.g)(cX) ? nX.push(cX) : (0, fX.j)(cX) && AX.push(cX), (0, fX.h)(cX) && oX.push(cX), (cX.includes(" Bed Head") || cX.includes(" Strongbed Head")) && iX.push(cX);
+    const LX = {
+      leafBeds: nX,
+      woolBeds: AX,
+      strongBeds: oX,
+      beds: [...nX, ...AX, ...oX],
+      bedHeads: iX,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7537: (JJ, ZJ, cJ) => {
-    cJ.d(ZJ, {
-      c: () => WJ,
-      e: () => sJ,
-      f: () => xJ,
-      i: () => nJ,
-      k: () => FJ,
-      o: () => eJ,
-      r: () => PJ
+  7402: (XX, RX, CX) => {
+    CX.d(RX, {
+      d: () => AX,
+      f: () => aX,
+      j: () => iX,
+      l: () => nX,
+      o: () => LX,
+      p: () => fX,
+      t: () => oX
     });
-    let eJ = function(JJ) {
-        return JJ[JJ.DEFAULT = 0] = "DEFAULT", JJ[JJ.BOAT = 1] = "BOAT", JJ[JJ.GLIDER = 2] = "GLIDER", JJ[JJ.BALLOON = 3] = "BALLOON", JJ[JJ.SLEEPING = 4] = "SLEEPING", JJ[JJ.RIDING_MOB = 5] = "RIDING_MOB", JJ[JJ.CAR = 6] = "CAR", JJ[JJ.HOVERCRAFT = 7] = "HOVERCRAFT", JJ
+    let fX = function(XX) {
+        return XX[XX.DEFAULT = 0] = "DEFAULT", XX[XX.BOAT = 1] = "BOAT", XX[XX.GLIDER = 2] = "GLIDER", XX[XX.BALLOON = 3] = "BALLOON", XX[XX.SLEEPING = 4] = "SLEEPING", XX[XX.RIDING_MOB = 5] = "RIDING_MOB", XX[XX.CAR = 6] = "CAR", XX[XX.HOVERCRAFT = 7] = "HOVERCRAFT", XX
       }({}),
-      sJ = function(JJ) {
-        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.OBSIDIAN = 1] = "OBSIDIAN", JJ[JJ.SPEED = 2] = "SPEED", JJ
+      aX = function(XX) {
+        return XX[XX.WOOD = 0] = "WOOD", XX[XX.OBSIDIAN = 1] = "OBSIDIAN", XX[XX.SPEED = 2] = "SPEED", XX
       }({}),
-      nJ = function(JJ) {
-        return JJ[JJ.WOOD = 0] = "WOOD", JJ[JJ.IRON = 1] = "IRON", JJ[JJ.GOLD = 2] = "GOLD", JJ[JJ.DIAMOND = 3] = "DIAMOND", JJ
+      nX = function(XX) {
+        return XX[XX.WOOD = 0] = "WOOD", XX[XX.IRON = 1] = "IRON", XX[XX.GOLD = 2] = "GOLD", XX[XX.DIAMOND = 3] = "DIAMOND", XX
       }({}),
-      WJ = function(JJ) {
-        return JJ[JJ.YELLOW = 0] = "YELLOW", JJ[JJ.WHITE = 1] = "WHITE", JJ[JJ.RED = 2] = "RED", JJ[JJ.PURPLE = 3] = "PURPLE", JJ[JJ.PINK = 4] = "PINK", JJ[JJ.ORANGE = 5] = "ORANGE", JJ[JJ.MAGENTA = 6] = "MAGENTA", JJ[JJ.LIME = 7] = "LIME", JJ[JJ.LIGHT_GRAY = 8] = "LIGHT_GRAY", JJ[JJ.LIGHT_BLUE = 9] = "LIGHT_BLUE", JJ[JJ.GREEN = 10] = "GREEN", JJ[JJ.GRAY = 11] = "GRAY", JJ[JJ.CYAN = 12] = "CYAN", JJ[JJ.BROWN = 13] = "BROWN", JJ[JJ.BLUE = 14] = "BLUE", JJ[JJ.BLACK = 15] = "BLACK", JJ
+      AX = function(XX) {
+        return XX[XX.YELLOW = 0] = "YELLOW", XX[XX.WHITE = 1] = "WHITE", XX[XX.RED = 2] = "RED", XX[XX.PURPLE = 3] = "PURPLE", XX[XX.PINK = 4] = "PINK", XX[XX.ORANGE = 5] = "ORANGE", XX[XX.MAGENTA = 6] = "MAGENTA", XX[XX.LIME = 7] = "LIME", XX[XX.LIGHT_GRAY = 8] = "LIGHT_GRAY", XX[XX.LIGHT_BLUE = 9] = "LIGHT_BLUE", XX[XX.GREEN = 10] = "GREEN", XX[XX.GRAY = 11] = "GRAY", XX[XX.CYAN = 12] = "CYAN", XX[XX.BROWN = 13] = "BROWN", XX[XX.BLUE = 14] = "BLUE", XX[XX.BLACK = 15] = "BLACK", XX
       }({}),
-      PJ = function(JJ) {
-        return JJ[JJ.ROTATION_1 = 0] = "ROTATION_1", JJ[JJ.ROTATION_2 = 1] = "ROTATION_2", JJ[JJ.ROTATION_3 = 2] = "ROTATION_3", JJ[JJ.ROTATION_4 = 3] = "ROTATION_4", JJ
+      oX = function(XX) {
+        return XX[XX.ROTATION_1 = 0] = "ROTATION_1", XX[XX.ROTATION_2 = 1] = "ROTATION_2", XX[XX.ROTATION_3 = 2] = "ROTATION_3", XX[XX.ROTATION_4 = 3] = "ROTATION_4", XX
       }({}),
-      xJ = function(JJ) {
-        return JJ[JJ.KART = 0] = "KART", JJ[JJ.OFF_ROADER = 1] = "OFF_ROADER", JJ[JJ.CAR = 2] = "CAR", JJ[JJ.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", JJ[JJ.ARMORED_CAR = 4] = "ARMORED_CAR", JJ[JJ.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", JJ[JJ.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", JJ[JJ.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", JJ
+      iX = function(XX) {
+        return XX[XX.KART = 0] = "KART", XX[XX.OFF_ROADER = 1] = "OFF_ROADER", XX[XX.CAR = 2] = "CAR", XX[XX.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", XX[XX.ARMORED_CAR = 4] = "ARMORED_CAR", XX[XX.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", XX[XX.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", XX[XX.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", XX
       }({});
-    eJ.DEFAULT, eJ.BOAT, sJ.SPEED, eJ.GLIDER, nJ.DIAMOND, eJ.BALLOON, WJ.BLACK, eJ.SLEEPING, PJ.ROTATION_4, eJ.RIDING_MOB, eJ.CAR, xJ.MOONSTONE_MINING_DRILL, eJ.HOVERCRAFT;
-    let FJ = function(JJ) {
-      return JJ[JJ.NORMAL = 0] = "NORMAL", JJ[JJ.GLIDING = 1] = "GLIDING", JJ[JJ.FLOATING = 2] = "FLOATING", JJ
+    fX.DEFAULT, fX.BOAT, aX.SPEED, fX.GLIDER, nX.DIAMOND, fX.BALLOON, AX.BLACK, fX.SLEEPING, oX.ROTATION_4, fX.RIDING_MOB, fX.CAR, iX.MOONSTONE_MINING_DRILL, fX.HOVERCRAFT;
+    let LX = function(XX) {
+      return XX[XX.NORMAL = 0] = "NORMAL", XX[XX.GLIDING = 1] = "GLIDING", XX[XX.FLOATING = 2] = "FLOATING", XX
     }({})
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);

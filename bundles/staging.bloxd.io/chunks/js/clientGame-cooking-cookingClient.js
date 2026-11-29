@@ -1,26 +1,26 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  41080: (JJ, ZJ, cJ) => {
-    cJ.r(ZJ), cJ.d(ZJ, {
-      default: () => sJ
+  41088: (XX, RX, CX) => {
+    CX.r(RX), CX.d(RX, {
+      default: () => aX
     });
-    const eJ = [
+    const fX = [
         [25, 8, 56],
         [25, 8, 54]
       ],
-      sJ = function(JJ, ZJ, cJ) {
-        let sJ;
+      aX = function(XX, RX, CX) {
+        let aX;
         return {
-          onCreate: JJ => {
-            sJ = JJ
+          onCreate: XX => {
+            aX = XX
           },
-          onPlayerAltAction: (JJ, ZJ, cJ, nJ, WJ, PJ) => {
-            eJ.some((JJ => JJ[0] === ZJ && JJ[2] === nJ)) && sJ.openShop(JJ, !1)
+          onPlayerAltAction: (XX, RX, CX, nX, AX, oX) => {
+            fX.some((XX => XX[0] === RX && XX[2] === nX)) && aX.openShop(XX, !1)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const JJ in modules) Object.freeze(modules[JJ]);
+for (const XX in modules) Object.freeze(modules[XX]);
