@@ -1,291 +1,291 @@
-export const id = 53;
-export const ids = [53, 233];
+export const id = 54;
+export const ids = [54, 237];
 export const modules = {
-  35595: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      packDisplayName: () => NX,
-      packModelMessage: () => eX,
-      packModelSummary: () => QX,
-      refusedPackModels: () => bX
+  35992: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      packDisplayName: () => rC,
+      packModelMessage: () => yC,
+      packModelSummary: () => XC,
+      refusedPackModels: () => iC
     });
-    var fX = CX(35603),
-      aX = CX(35610);
-    const nX = "DRACO",
-      AX = 0,
-      oX = 1,
-      iX = 0,
-      LX = 1,
-      cX = 32768;
+    var oC = lC(35997),
+      aC = lC(36004);
+    const PC = "DRACO",
+      AC = 0,
+      KC = 1,
+      LC = 0,
+      vC = 1,
+      bC = 32768;
 
-    function dX(XX) {
-      const RX = new DataView(XX.buffer, XX.byteOffset, XX.byteLength);
-      let CX = 0;
-      const fX = () => {
-          if (CX >= XX.byteLength) throw new RangeError("past the stream");
-          return XX[CX++]
+    function cC(CC) {
+      const DC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
+      let lC = 0;
+      const oC = () => {
+          if (lC >= CC.byteLength) throw new RangeError("past the stream");
+          return CC[lC++]
         },
-        aX = () => {
-          if (CX + 4 > XX.byteLength) throw new RangeError("past the stream");
-          const fX = RX.getUint32(CX, !0);
-          return CX += 4, fX
+        aC = () => {
+          if (lC + 4 > CC.byteLength) throw new RangeError("past the stream");
+          const oC = DC.getUint32(lC, !0);
+          return lC += 4, oC
         },
-        dX = () => {
-          let XX = 0;
-          for (let RX = 0; RX < 35; RX += 7) {
-            const CX = fX();
-            if (XX += (127 & CX) * 2 ** RX, 0 === (128 & CX)) return XX
+        cC = () => {
+          let CC = 0;
+          for (let DC = 0; DC < 35; DC += 7) {
+            const lC = oC();
+            if (CC += (127 & lC) * 2 ** DC, 0 === (128 & lC)) return CC
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let XX = 0; XX < nX.length; XX++)
-          if (fX() !== nX.charCodeAt(XX)) return null;
-        const RX = fX(),
-          hX = fX(),
-          PX = fX(),
-          GX = fX(),
-          NX = fX() | fX() << 8;
-        if (2 !== RX) return null;
-        0 !== (NX & cX) && function(XX, RX, CX) {
-          const fX = () => {
-              RX(CX())
+        for (let CC = 0; CC < PC.length; CC++)
+          if (oC() !== PC.charCodeAt(CC)) return null;
+        const DC = oC(),
+          hC = oC(),
+          kC = oC(),
+          QC = oC(),
+          rC = oC() | oC() << 8;
+        if (2 !== DC) return null;
+        0 !== (rC & bC) && function(CC, DC, lC) {
+          const oC = () => {
+              DC(lC())
             },
-            aX = () => {
-              let CX = 1,
-                aX = !0;
-              for (; CX > 0;) {
-                CX--, aX || fX(), aX = !1;
-                const nX = XX();
-                for (let CX = 0; CX < nX; CX++) fX(), RX(XX());
-                CX += XX()
+            aC = () => {
+              let lC = 1,
+                aC = !0;
+              for (; lC > 0;) {
+                lC--, aC || oC(), aC = !1;
+                const PC = CC();
+                for (let lC = 0; lC < PC; lC++) oC(), DC(CC());
+                lC += CC()
               }
             },
-            nX = XX();
-          for (let AX = 0; AX < nX; AX++) XX(), aX();
-          aX()
-        }(dX, (RX => {
-          if (CX + RX > XX.byteLength) throw new RangeError("past the stream");
-          CX += RX
-        }), fX);
-        const eX = hX < 2 ? aX : dX;
-        if (PX === AX) return {
+            PC = CC();
+          for (let AC = 0; AC < PC; AC++) CC(), aC();
+          aC()
+        }(cC, (DC => {
+          if (lC + DC > CC.byteLength) throw new RangeError("past the stream");
+          lC += DC
+        }), oC);
+        const yC = hC < 2 ? aC : cC;
+        if (kC === AC) return {
           faces: 0,
-          vertices: aX(),
-          minor: hX
+          vertices: aC(),
+          minor: hC
         };
-        if (PX !== oX) return null;
-        if (GX === iX) {
+        if (kC !== KC) return null;
+        if (QC === LC) {
           return {
-            faces: eX(),
-            vertices: eX(),
-            minor: hX
+            faces: yC(),
+            vertices: yC(),
+            minor: hC
           }
         }
-        if (GX !== LX) return null;
-        fX(), hX < 2 && dX();
-        const bX = dX();
+        if (QC !== vC) return null;
+        oC(), hC < 2 && cC();
+        const iC = cC();
         return {
-          faces: dX(),
-          vertices: bX,
-          minor: hX
+          faces: cC(),
+          vertices: iC,
+          minor: hC
         }
       } catch {
         return null
       }
     }
 
-    function hX(XX, RX, CX) {
-      var fX, aX;
-      if (null === (fX = null === (aX = XX.extensionsUsed) || void 0 === aX ? void 0 : aX.includes("KHR_draco_mesh_compression")) || void 0 === fX || !fX) return null;
-      for (const NX of null !== (nX = XX.meshes) && void 0 !== nX ? nX : []) {
-        var nX;
-        for (const fX of NX.primitives) {
-          var AX, oX, iX, LX, cX, hX;
-          const aX = null === (AX = fX.extensions) || void 0 === AX ? void 0 : AX.KHR_draco_mesh_compression;
-          if ("object" !== typeof aX || null === aX) continue;
-          const nX = null === (oX = XX.bufferViews) || void 0 === oX ? void 0 : oX[aX.bufferView];
-          if (null === RX || void 0 === nX) return PX;
-          const NX = null !== (iX = nX.byteOffset) && void 0 !== iX ? iX : 0,
-            eX = dX(RX.subarray(NX, NX + nX.byteLength));
-          if (null === eX && !CX) continue;
-          const bX = null !== (LX = XX.accessors) && void 0 !== LX ? LX : [],
-            QX = null === (cX = bX[fX.attributes.POSITION]) || void 0 === cX ? void 0 : cX.count,
-            TX = void 0 === fX.indices ? 0 : null === (hX = bX[fX.indices]) || void 0 === hX ? void 0 : hX.count;
-          if (null === eX || void 0 === QX || void 0 === TX || 3 * eX.faces !== TX || eX.vertices > QX) return PX;
-          if (CX && eX.minor < 2) return GX
+    function hC(CC, DC, lC) {
+      var oC, aC;
+      if (null === (oC = null === (aC = CC.extensionsUsed) || void 0 === aC ? void 0 : aC.includes("KHR_draco_mesh_compression")) || void 0 === oC || !oC) return null;
+      for (const rC of null !== (PC = CC.meshes) && void 0 !== PC ? PC : []) {
+        var PC;
+        for (const oC of rC.primitives) {
+          var AC, KC, LC, vC, bC, hC;
+          const aC = null === (AC = oC.extensions) || void 0 === AC ? void 0 : AC.KHR_draco_mesh_compression;
+          if ("object" !== typeof aC || null === aC) continue;
+          const PC = null === (KC = CC.bufferViews) || void 0 === KC ? void 0 : KC[aC.bufferView];
+          if (null === DC || void 0 === PC) return kC;
+          const rC = null !== (LC = PC.byteOffset) && void 0 !== LC ? LC : 0,
+            yC = cC(DC.subarray(rC, rC + PC.byteLength));
+          if (null === yC && !lC) continue;
+          const iC = null !== (vC = CC.accessors) && void 0 !== vC ? vC : [],
+            XC = null === (bC = iC[oC.attributes.POSITION]) || void 0 === bC ? void 0 : bC.count,
+            RC = void 0 === oC.indices ? 0 : null === (hC = iC[oC.indices]) || void 0 === hC ? void 0 : hC.count;
+          if (null === yC || void 0 === XC || void 0 === RC || 3 * yC.faces !== RC || yC.vertices > XC) return kC;
+          if (lC && yC.minor < 2) return QC
         }
       }
       return null
     }
-    const PX = "has a Draco stream whose counts don't match its accessors",
-      GX = "has a Draco stream too old to decode: export it again";
+    const kC = "has a Draco stream whose counts don't match its accessors",
+      QC = "has a Draco stream too old to decode: export it again";
 
-    function NX(XX) {
-      var RX;
-      return null !== (RX = XX.name) && void 0 !== RX ? RX : XX.fromFolderName || XX.id
+    function rC(CC) {
+      var DC;
+      return null !== (DC = CC.name) && void 0 !== DC ? DC : CC.fromFolderName || CC.id
     }
 
-    function eX(XX, RX, CX) {
-      return `Texture pack "${XX}": model "${RX}" was not loaded because it ${CX}. The default model is used instead.`
+    function yC(CC, DC, lC) {
+      return `Texture pack "${CC}": model "${DC}" was not loaded because it ${lC}. The default model is used instead.`
     }
 
-    function bX(XX, RX, CX) {
+    function iC(CC, DC, lC) {
       let {
-        strictDraco: nX = !1
+        strictDraco: PC = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const AX = {};
-      for (const [oX, iX] of Object.entries(RX)) {
-        let RX;
-        if (iX.startsWith("data:")) try {
-          const XX = new Uint8Array((0, aX.x)(iX));
-          if (RX = (0, fX.b)(XX), null === RX) {
+      const AC = {};
+      for (const [KC, LC] of Object.entries(DC)) {
+        let DC;
+        if (LC.startsWith("data:")) try {
+          const CC = new Uint8Array((0, aC.q)(LC));
+          if (DC = (0, oC.d)(CC), null === DC) {
             const {
-              json: CX,
-              bin: fX
-            } = (0, aX.I)(XX);
-            RX = hX(CX, fX, nX)
+              json: lC,
+              bin: oC
+            } = (0, aC.w)(CC);
+            DC = hC(lC, oC, PC)
           }
         } catch {
-          RX = "is not a binary glTF 2.0 file"
-        } else RX = "loads data from outside the file";
-        RX && (AX[oX] = RX, CX && console.warn(eX(XX, oX, RX)))
+          DC = "is not a binary glTF 2.0 file"
+        } else DC = "loads data from outside the file";
+        DC && (AC[KC] = DC, lC && console.warn(yC(CC, KC, DC)))
       }
-      return AX
+      return AC
     }
 
-    function QX(XX, RX) {
-      const CX = Object.keys(RX);
-      if (0 === CX.length) return null;
-      if (1 === CX.length) return eX(XX, CX[0], RX[CX[0]]);
-      const fX = CX.map((XX => `"${XX}" ${RX[XX]}`)).join("; ");
-      return `Texture pack "${XX}": ${CX.length} models were not loaded (${fX}). The default models are used instead.`
+    function XC(CC, DC) {
+      const lC = Object.keys(DC);
+      if (0 === lC.length) return null;
+      if (1 === lC.length) return yC(CC, lC[0], DC[lC[0]]);
+      const oC = lC.map((CC => `"${CC}" ${DC[CC]}`)).join("; ");
+      return `Texture pack "${CC}": ${lC.length} models were not loaded (${oC}). The default models are used instead.`
     }
   },
-  65015: (XX, RX, CX) => {
-    CX.d(RX, {
-      packAssets: () => bX
+  65261: (CC, DC, lC) => {
+    lC.d(DC, {
+      packAssets: () => iC
     });
-    var fX = CX(2385),
-      aX = CX(2364),
-      nX = CX(35595),
-      AX = CX(4436),
-      oX = CX(4463);
+    var oC = lC(2479),
+      aC = lC(2462),
+      PC = lC(35992),
+      AC = lC(4665),
+      KC = lC(4696);
 
-    function iX(XX, RX, CX, fX) {
-      const aX = `${(0,AX.e)(XX,RX)}|sheets${CX}`;
-      return fX === oX.b ? aX : `${aX}|layers${fX}`
+    function LC(CC, DC, lC, oC) {
+      const aC = `${(0,AC.e)(CC,DC)}|sheets${lC}`;
+      return oC === KC.b ? aC : `${aC}|layers${oC}`
     }
-    var LX = CX(4470),
-      cX = CX(4419),
-      dX = CX(4406),
-      hX = CX(4439);
-    var PX = CX(55058);
-    const GX = 256;
-    let NX = null,
-      eX = null;
+    var vC = lC(4703),
+      bC = lC(4625),
+      cC = lC(4615),
+      hC = lC(4667);
+    var kC = lC(55457);
+    const QC = 256;
+    let rC = null,
+      yC = null;
 
-    function bX(XX) {
-      var RX;
-      let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oX.b;
-      if ((null === (RX = NX) || void 0 === RX ? void 0 : RX.pack) === XX.pack && NX.maxLayerWidth === CX) return NX.assets;
-      const bX = (0, PX.e)(XX.pack, (0, PX.h)(XX));
-      if (null === bX || !(0, aX.f)(bX)) return Promise.resolve(null);
-      const TX = async function(XX, RX, CX) {
-        var PX;
-        const NX = null !== (PX = XX.textureOverrides) && void 0 !== PX ? PX : {},
+    function iC(CC) {
+      var DC;
+      let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KC.b;
+      if ((null === (DC = rC) || void 0 === DC ? void 0 : DC.pack) === CC.pack && rC.maxLayerWidth === lC) return rC.assets;
+      const iC = (0, kC.h)(CC.pack, (0, kC.k)(CC));
+      if (null === iC || !(0, aC.h)(iC)) return Promise.resolve(null);
+      const RC = async function(CC, DC, lC) {
+        var kC;
+        const rC = null !== (kC = CC.textureOverrides) && void 0 !== kC ? kC : {},
           {
-            id: bX,
-            version: TX
-          } = XX.metaData,
-          uX = RX && bX !== fX.m.CUSTOM,
-          jX = {};
-        uX && (eX = jX);
-        let SX, zX, WX = uX ? await async function(XX, RX, CX, fX) {
-          const aX = iX(XX, RX, CX, oX.b),
-            nX = iX(XX, RX, CX, fX),
-            LX = await (0, AX.i)((XX => XX === aX || XX === nX));
-          return null !== LX && (fX === oX.b || LX.blockAtlasWidth <= fX) ? LX : null
-        }(bX, TX, GX, CX): null;
-        if (null === WX) {
+            id: iC,
+            version: RC
+          } = CC.metaData,
+          EC = DC && iC !== oC.p.CUSTOM,
+          xC = {};
+        EC && (yC = xC);
+        let nC, wC, uC = EC ? await async function(CC, DC, lC, oC) {
+          const aC = LC(CC, DC, lC, KC.b),
+            PC = LC(CC, DC, lC, oC),
+            vC = await (0, AC.k)((CC => CC === aC || CC === PC));
+          return null !== vC && (oC === KC.b || vC.blockAtlasWidth <= oC) ? vC : null
+        }(iC, RC, QC, lC): null;
+        if (null === uC) {
           const {
-            blockMetadata: XX,
-            getDefaultTexture: RX,
-            textureNameToIndex: nX
-          } = await (0, aX.k)(), oX = (0, cX.c)(XX, ((XX, CX) => ({
-            url: QX(NX, RX, XX, "block" === CX ? dX.h.BLOCK : dX.h.ITEM)
-          }))), LX = await
-          function(XX, RX, CX, fX, aX, nX) {
-            return (0, hX.e)((AX => AX.WasmTextureWorker.generateRequired(XX, RX, CX, fX, aX, nX)))
-          }(XX, nX, oX, bX === fX.e, CX, GX), PX = LX.assets;
-          WX = {
-            ...PX,
+            blockMetadata: CC,
+            getDefaultTexture: DC,
+            textureNameToIndex: PC
+          } = await (0, aC.l)(), KC = (0, bC.d)(CC, ((CC, lC) => ({
+            url: XC(rC, DC, CC, "block" === lC ? cC.f.BLOCK : cC.f.ITEM)
+          }))), vC = await
+          function(CC, DC, lC, oC, aC, PC) {
+            return (0, hC.d)((AC => AC.WasmTextureWorker.generateRequired(CC, DC, lC, oC, aC, PC)))
+          }(CC, PC, KC, iC === oC.b, lC, QC), kC = vC.assets;
+          uC = {
+            ...kC,
             averageColors: {}
-          }, SX = LX.averageColors(), uX && (zX = SX.then((async XX => {
-            null !== XX && eX === jX && await
-            function(XX, RX, CX, fX, aX) {
-              return (0, AX.o)(iX(XX, RX, fX, aX), CX)
-            }(bX, TX, {
-              ...PX,
-              averageColors: XX
-            }, GX, LX.layerCap)
+          }, nC = vC.averageColors(), EC && (wC = nC.then((async CC => {
+            null !== CC && yC === xC && await
+            function(CC, DC, lC, oC, aC) {
+              return (0, AC.q)(LC(CC, DC, oC, aC), lC)
+            }(iC, RC, {
+              ...kC,
+              averageColors: CC
+            }, QC, vC.layerCap)
           })))
         }
-        return function(XX, RX) {
-          var CX, fX;
-          let aX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((oX = XX.averageColors, 0 === Object.keys(null !== oX && void 0 !== oX ? oX : {}).length ? null : XX.averageColors)),
-            AX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var oX;
-          const iX = null !== (CX = RX.textureOverrides) && void 0 !== CX ? CX : {},
-            cX = null !== (fX = RX.modelOverrides) && void 0 !== fX ? fX : {},
-            dX = 0 === Object.keys(cX).length ? {} : (0, nX.refusedPackModels)((0, nX.packDisplayName)(RX.metaData), cX, !0, {
+        return function(CC, DC) {
+          var lC, oC;
+          let aC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((KC = CC.averageColors, 0 === Object.keys(null !== KC && void 0 !== KC ? KC : {}).length ? null : CC.averageColors)),
+            AC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var KC;
+          const LC = null !== (lC = DC.textureOverrides) && void 0 !== lC ? lC : {},
+            bC = null !== (oC = DC.modelOverrides) && void 0 !== oC ? oC : {},
+            cC = 0 === Object.keys(bC).length ? {} : (0, PC.refusedPackModels)((0, PC.packDisplayName)(DC.metaData), bC, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: hX,
-              rotatedBlockTextures: PX
-            } = XX,
-            GX = XX => {
-              var RX, CX;
-              return null !== (RX = null !== (CX = hX[XX]) && void 0 !== CX ? CX : PX[XX]) && void 0 !== RX ? RX : null
+              animatedBlockTextures: hC,
+              rotatedBlockTextures: kC
+            } = CC,
+            QC = CC => {
+              var DC, lC;
+              return null !== (DC = null !== (lC = hC[CC]) && void 0 !== lC ? lC : kC[CC]) && void 0 !== DC ? DC : null
             };
           return {
             terrain: {
-              atlasSheets: XX.blockAtlasArr,
-              texture: GX
+              atlasSheets: CC.blockAtlasArr,
+              texture: QC
             },
-            sheetPixels: [...XX.blockAtlasPixels],
-            heldUntil: AX,
-            sheetLayout: XX.imagesPerAtlas,
-            sheetWidth: XX.blockAtlasWidth,
-            armourAtlasUrl: XX.armourAtlas,
-            texture: XX => {
-              var RX, CX;
-              return null !== (RX = null !== (CX = GX(XX)) && void 0 !== CX ? CX : (0, LX.c)(iX, XX)) && void 0 !== RX ? RX : null
+            sheetPixels: [...CC.blockAtlasPixels],
+            heldUntil: AC,
+            sheetLayout: CC.imagesPerAtlas,
+            sheetWidth: CC.blockAtlasWidth,
+            armourAtlasUrl: CC.armourAtlas,
+            texture: CC => {
+              var DC, lC;
+              return null !== (DC = null !== (lC = QC(CC)) && void 0 !== lC ? lC : (0, vC.e)(LC, CC)) && void 0 !== DC ? DC : null
             },
-            model: XX => void 0 === dX[XX] && cX[XX] || null,
-            averageColours: aX
+            model: CC => void 0 === cC[CC] && bC[CC] || null,
+            averageColours: aC
           }
-        }(WX, XX, SX, zX)
-      }(bX, null === XX.gameSource, CX), uX = {
-        pack: XX.pack,
-        maxLayerWidth: CX,
-        assets: TX
+        }(uC, CC, nC, wC)
+      }(iC, null === CC.gameSource, lC), EC = {
+        pack: CC.pack,
+        maxLayerWidth: lC,
+        assets: RC
       };
-      return NX = uX, TX.catch((() => {
-        NX === uX && (NX = null)
-      })), TX
+      return rC = EC, RC.catch((() => {
+        rC === EC && (rC = null)
+      })), RC
     }
 
-    function QX(XX, RX, fX, aX) {
-      const nX = (0, LX.c)(XX, fX);
-      if (nX) return nX;
+    function XC(CC, DC, oC, aC) {
+      const PC = (0, vC.e)(CC, oC);
+      if (PC) return PC;
       try {
-        return RX(fX, aX).url
+        return DC(oC, aC).url
       } catch {
-        return CX(4529)
+        return lC(4771)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

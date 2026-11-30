@@ -1,17 +1,17 @@
-export const id = 59;
-export const ids = [59];
+export const id = 60;
+export const ids = [60];
 export const modules = {
-  55049: (XX, RX, CX) => {
-    CX.d(RX, {
-      startRenderProbe: () => dX
+  55448: (CC, DC, lC) => {
+    lC.d(DC, {
+      startRenderProbe: () => cC
     });
-    var fX = CX(691),
-      aX = CX(5042),
-      nX = CX(3947),
-      AX = CX(5214);
-    const oX = 1e3,
-      iX = 36e5,
-      LX = [{
+    var oC = lC(710),
+      aC = lC(5401),
+      PC = lC(4101),
+      AC = lC(5569);
+    const KC = 1e3,
+      LC = 36e5,
+      vC = [{
         field: "decodeProbe",
         name: "decode probe"
       }, {
@@ -19,32 +19,32 @@ export const modules = {
         name: "particle probe"
       }];
 
-    function cX(XX, RX, CX) {
-      var aX, nX;
-      return `${XX}; ${CX?`os ${CX.os}, gpu ${null!==(aX=CX.gpuFamily)&&void 0!==aX?aX:"unknown"} ${null!==(nX=CX.gpuModel)&&void 0!==nX?nX:"unknown"}`:"device unknown"}, version ${fX.c}; ${RX}`
+    function bC(CC, DC, lC) {
+      var aC, PC;
+      return `${CC}; ${lC?`os ${lC.os}, gpu ${null!==(aC=lC.gpuFamily)&&void 0!==aC?aC:"unknown"} ${null!==(PC=lC.gpuModel)&&void 0!==PC?PC:"unknown"}`:"device unknown"}, version ${oC.c}; ${DC}`
     }
 
-    function dX(XX) {
-      var RX;
-      const CX = null !== (RX = null === XX || void 0 === XX ? void 0 : XX.backend) && void 0 !== RX ? RX : "none";
-      if ("webgl" !== CX) {
-        const XX = (0, AX.d)();
+    function cC(CC) {
+      var DC;
+      const lC = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.backend) && void 0 !== DC ? DC : "none";
+      if ("webgl" !== lC) {
+        const CC = (0, AC.e)();
         for (const {
-            field: RX
+            field: DC
           }
-          of LX) delete XX[RX];
-        return void(0, nX.n)("renderprobe", `decode and particle probes not run: the renderer is ${CX}, and they read WebGL2's draws`)
+          of vC) delete CC[DC];
+        return void(0, PC.m)("renderprobe", `decode and particle probes not run: the renderer is ${lC}, and they read WebGL2's draws`)
       }
-      const fX = (0, AX.d)();
+      const oC = (0, AC.e)();
       for (const {
-          field: dX,
-          name: hX
+          field: cC,
+          name: hC
         }
-        of LX)(0, AX.f)(fX, dX, ["1", "pending"], iX, oX).then((XX => {
-        void 0 !== XX && (0, nX.n)("renderprobe", cX(hX, XX, (0, aX.d)(!1)))
+        of vC)(0, AC.f)(oC, cC, ["1", "pending"], LC, KC).then((CC => {
+        void 0 !== CC && (0, PC.m)("renderprobe", bC(hC, CC, (0, aC.c)(!1)))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

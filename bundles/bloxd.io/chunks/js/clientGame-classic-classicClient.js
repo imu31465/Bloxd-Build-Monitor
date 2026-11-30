@@ -1,35 +1,35 @@
 export const id = 12;
 export const ids = [12, 13];
 export const modules = {
-  40032: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX
+  40582: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC
     });
-    var fX = CX(40039);
-    const aX = [0, 0, 0];
-    class nX {
-      constructor(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aX;
-        this.pool = XX, this.origin = RX, this.count = 0, this.free = []
+    var oC = lC(40585);
+    const aC = [0, 0, 0];
+    class PC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC;
+        this.pool = CC, this.origin = DC, this.count = 0, this.free = []
       }
       take() {
-        var XX;
-        const RX = null !== (XX = this.free.pop()) && void 0 !== XX ? XX : this.count++;
-        return RX >= this.pool.dh && this.pool.grow(Math.max(2 * this.pool.dh, RX + 1)), this.hide(RX), RX
+        var CC;
+        const DC = null !== (CC = this.free.pop()) && void 0 !== CC ? CC : this.count++;
+        return DC >= this.pool.mc && this.pool.grow(Math.max(2 * this.pool.mc, DC + 1)), this.hide(DC), DC
       }
-      release(XX) {
-        this.hide(XX), this.free.push(XX)
+      release(CC) {
+        this.hide(CC), this.free.push(CC)
       }
-      write(XX, RX, CX, aX) {
+      write(CC, DC, lC, aC) {
         const {
-          records: nX
+          records: PC
         } = this.pool, {
-          origin: AX
-        } = this, oX = XX * fX.e;
-        nX[oX] = RX - AX[0], nX[oX + 1] = CX - AX[1], nX[oX + 2] = aX - AX[2], nX[oX + fX.i] = 0, this.pool.markDirty(XX)
+          origin: AC
+        } = this, KC = CC * oC.b;
+        PC[KC] = DC - AC[0], PC[KC + 1] = lC - AC[1], PC[KC + 2] = aC - AC[2], PC[KC + oC.e] = 0, this.pool.markDirty(CC)
       }
-      hide(XX) {
-        this.pool.records[XX * fX.e + fX.i] = 1, this.pool.markDirty(XX)
+      hide(CC) {
+        this.pool.records[CC * oC.b + oC.e] = 1, this.pool.markDirty(CC)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class AX {
-      constructor(XX, RX, CX) {
-        this.api = XX, this.model = RX, this.initialCapacity = CX, this.kinds = new Map, this.origin = [0, 0, 0]
+    class AC {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.model = DC, this.initialCapacity = lC, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(XX) {
-        let RX = this.kinds.get(XX);
-        if (void 0 === RX) {
-          const CX = this.api.createInstancePool({
+      kindOf(CC) {
+        let DC = this.kinds.get(CC);
+        if (void 0 === DC) {
+          const lC = this.api.createInstancePool({
             ...this.model,
-            item: XX
+            item: CC
           }, this.initialCapacity);
-          null === CX || void 0 === CX || CX.setOrigin(this.origin[0], this.origin[1], this.origin[2]), RX = CX && new nX(CX, this.origin), this.kinds.set(XX, RX)
+          null === lC || void 0 === lC || lC.setOrigin(this.origin[0], this.origin[1], this.origin[2]), DC = lC && new PC(lC, this.origin), this.kinds.set(CC, DC)
         }
-        return RX
+        return DC
       }
-      follow(XX) {
+      follow(CC) {
         const {
-          origin: RX
+          origin: DC
         } = this;
-        if (Math.abs(XX[0] - RX[0]) <= 512 && Math.abs(XX[1] - RX[1]) <= 512 && Math.abs(XX[2] - RX[2]) <= 512) return !1;
-        RX[0] = Math.floor(XX[0]), RX[1] = Math.floor(XX[1]), RX[2] = Math.floor(XX[2]);
-        for (const CX of this.kinds.values()) null === CX || void 0 === CX || CX.pool.setOrigin(RX[0], RX[1], RX[2]);
+        if (Math.abs(CC[0] - DC[0]) <= 512 && Math.abs(CC[1] - DC[1]) <= 512 && Math.abs(CC[2] - DC[2]) <= 512) return !1;
+        DC[0] = Math.floor(CC[0]), DC[1] = Math.floor(CC[1]), DC[2] = Math.floor(CC[2]);
+        for (const lC of this.kinds.values()) null === lC || void 0 === lC || lC.pool.setOrigin(DC[0], DC[1], DC[2]);
         return !0
       }
       commit() {
-        for (const XX of this.kinds.values()) null === XX || void 0 === XX || XX.commit()
+        for (const CC of this.kinds.values()) null === CC || void 0 === CC || CC.commit()
       }
       dispose() {
-        for (const XX of this.kinds.values()) null === XX || void 0 === XX || XX.dispose();
+        for (const CC of this.kinds.values()) null === CC || void 0 === CC || CC.dispose();
         this.kinds.clear()
       }
     }
   },
-  40922: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      default: () => hX
+  41408: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => hC
     });
-    const fX = "Pipe",
-      aX = "Extractor Pipe",
-      nX = (new Set([fX, aX]), new Set([fX, aX, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var AX = CX(40032);
-    class oX {
-      constructor(XX) {
-        this.api = XX, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new AX.e(XX, {
+    const oC = "Pipe",
+      aC = "Extractor Pipe",
+      PC = (new Set([oC, aC]), new Set([oC, aC, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var AC = lC(40582);
+    class KC {
+      constructor(CC) {
+        this.api = CC, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new AC.c(CC, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(XX) {
-        if (XX.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${XX.id} with < 2 waypoints`);
-        const RX = this.kinds.kindOf(XX.itemName);
-        if (!RX) return void(this.unshown.has(XX.itemName) || (this.unshown.add(XX.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${XX.itemName}"`)));
-        this.remove(XX.id);
-        const CX = function(XX) {
-          return (XX.waypoints.length - 1) / 2 * 1e3
-        }(XX);
-        if (Date.now() - XX.startTimeMs > CX + 2e3) return;
-        const fX = RX.take();
-        this.items.set(XX.id, {
-          kind: RX,
-          slot: fX,
-          waypoints: XX.waypoints,
-          startTimeMs: XX.startTimeMs,
-          durationMs: CX
+      onSpawn(CC) {
+        if (CC.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${CC.id} with < 2 waypoints`);
+        const DC = this.kinds.kindOf(CC.itemName);
+        if (!DC) return void(this.unshown.has(CC.itemName) || (this.unshown.add(CC.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${CC.itemName}"`)));
+        this.remove(CC.id);
+        const lC = function(CC) {
+          return (CC.waypoints.length - 1) / 2 * 1e3
+        }(CC);
+        if (Date.now() - CC.startTimeMs > lC + 2e3) return;
+        const oC = DC.take();
+        this.items.set(CC.id, {
+          kind: DC,
+          slot: oC,
+          waypoints: CC.waypoints,
+          startTimeMs: CC.startTimeMs,
+          durationMs: lC
         })
       }
-      onEnd(XX) {
-        this.remove(XX.id)
+      onEnd(CC) {
+        this.remove(CC.id)
       }
-      fW() {
+      uE() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const XX = Date.now();
+        const CC = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [RX, CX] of this.items) XX - CX.startTimeMs > CX.durationMs + 2e3 ? this.remove(RX) : this.write(CX, XX);
+        for (const [DC, lC] of this.items) CC - lC.startTimeMs > lC.durationMs + 2e3 ? this.remove(DC) : this.write(lC, CC);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(XX) {
-        const RX = this.items.get(XX);
-        RX && (RX.kind.release(RX.slot), this.items.delete(XX))
+      remove(CC) {
+        const DC = this.items.get(CC);
+        DC && (DC.kind.release(DC.slot), this.items.delete(CC))
       }
-      write(XX, RX) {
-        const CX = XX.waypoints.length - 1;
-        let fX = (RX - XX.startTimeMs) / XX.durationMs;
-        fX < 0 ? fX = 0 : fX > 1 && (fX = 1);
-        const aX = fX * CX;
-        let nX = Math.floor(aX);
-        nX >= CX && (nX = CX - 1);
-        const AX = aX - nX,
-          [oX, iX, LX] = XX.waypoints[nX],
-          [cX, dX, hX] = XX.waypoints[nX + 1];
-        XX.kind.write(XX.slot, oX + (cX - oX) * AX + .5, iX + (dX - iX) * AX + .5, LX + (hX - LX) * AX + .5)
+      write(CC, DC) {
+        const lC = CC.waypoints.length - 1;
+        let oC = (DC - CC.startTimeMs) / CC.durationMs;
+        oC < 0 ? oC = 0 : oC > 1 && (oC = 1);
+        const aC = oC * lC;
+        let PC = Math.floor(aC);
+        PC >= lC && (PC = lC - 1);
+        const AC = aC - PC,
+          [KC, LC, vC] = CC.waypoints[PC],
+          [bC, cC, hC] = CC.waypoints[PC + 1];
+        CC.kind.write(CC.slot, KC + (bC - KC) * AC + .5, LC + (cC - LC) * AC + .5, vC + (hC - vC) * AC + .5)
       }
     }
-    const iX = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      LX = new Set(iX);
-    class cX {
+    const LC = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      vC = new Set(LC);
+    class bC {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(XX) {
-        this.api = XX, this.pipeVisualizer = new oX(XX)
+      onCreate(CC) {
+        this.api = CC, this.pipeVisualizer = new KC(CC)
       }
       onClose() {
-        var XX;
-        null === (XX = this.pipeVisualizer) || void 0 === XX || XX.dispose(), this.pipeVisualizer = null
+        var CC;
+        null === (CC = this.pipeVisualizer) || void 0 === CC || CC.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(XX, RX) {
+      onReceivedMessageFromServer(CC, DC) {
         const {
-          pipeVisualizer: CX
+          pipeVisualizer: lC
         } = this;
-        if (CX)
-          if ("pipeItemSpawnBatch" === XX)
-            for (const fX of RX.items) CX.onSpawn(fX);
-          else if ("pipeItemEndBatch" === XX)
-          for (const fX of RX.items) CX.onEnd(fX)
+        if (lC)
+          if ("pipeItemSpawnBatch" === CC)
+            for (const oC of DC.items) lC.onSpawn(oC);
+          else if ("pipeItemEndBatch" === CC)
+          for (const oC of DC.items) lC.onEnd(oC)
       }
-      fW() {
-        var XX;
-        null === (XX = this.pipeVisualizer) || void 0 === XX || XX.fW()
+      uE() {
+        var CC;
+        null === (CC = this.pipeVisualizer) || void 0 === CC || CC.uE()
       }
-      onPlayerAttemptAltAction(XX, RX, CX, fX, aX, AX) {
-        var oX;
-        if (!LX.has(this.api.getMetaInfo(aX).rootName)) return;
-        const iX = null === (oX = this.api.ACX(XX)) || void 0 === oX ? void 0 : oX.name;
-        return void 0 !== iX && nX.has(iX) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(CC, DC, lC, oC, aC, AC) {
+        var KC;
+        if (!vC.has(this.api.getMetaInfo(aC).rootName)) return;
+        const LC = null === (KC = this.api.joC(CC)) || void 0 === KC ? void 0 : KC.name;
+        return void 0 !== LC && PC.has(LC) ? "preventAction" : void 0
       }
     }
-    var dX = CX(40926);
-    const hX = function(XX, RX, CX) {
-      if ("smp2" === CX) return (0, dX.makeSmp2ClientGame)();
-      if ("survivalFactory" !== CX && "survivalFactoryPersistent" !== CX) {
+    var cC = lC(41415);
+    const hC = function(CC, DC, lC) {
+      if ("smp2" === lC) return (0, cC.makeSmp2ClientGame)();
+      if ("survivalFactory" !== lC && "survivalFactoryPersistent" !== lC) {
         return {}
       }
-      const fX = new cX;
+      const oC = new bC;
       return {
-        onCreate: XX => {
-          fX.onCreate(XX)
+        onCreate: CC => {
+          oC.onCreate(CC)
         },
         onClose: () => {
-          fX.onClose()
+          oC.onClose()
         },
-        onReceivedMessageFromServer: (XX, RX) => {
-          fX.onReceivedMessageFromServer(XX, RX)
+        onReceivedMessageFromServer: (CC, DC) => {
+          oC.onReceivedMessageFromServer(CC, DC)
         },
-        Id: () => {
-          fX.fW()
+        jc: () => {
+          oC.uE()
         },
-        altVetoBlocks: iX,
-        onPlayerAttemptAltAction: (XX, RX, CX, aX, nX, AX) => fX.onPlayerAttemptAltAction(XX, RX, CX, aX, nX, AX)
+        altVetoBlocks: LC,
+        onPlayerAttemptAltAction: (CC, DC, lC, aC, PC, AC) => oC.onPlayerAttemptAltAction(CC, DC, lC, aC, PC, AC)
       }
     }
   },
-  40935: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX,
-      g: () => AX,
-      h: () => oX
+  41423: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      e: () => AC,
+      f: () => KC
     });
-    var fX = CX(40942),
-      aX = CX(27);
-    const nX = "smp2OnboardingView",
-      AX = 5e3;
-    class oX {
+    var oC = lC(41432),
+      aC = lC(29);
+    const PC = "smp2OnboardingView",
+      AC = 5e3;
+    class KC {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(XX) {
-        let [RX, CX, aX] = XX;
-        const nX = fX.f[RX];
-        if (void 0 === nX) return;
+      receivePath(CC) {
+        let [DC, lC, aC] = CC;
+        const PC = oC.h[DC];
+        if (void 0 === PC) return;
         const {
-          title: AX,
-          steps: oX
-        } = fX.b[nX];
-        this.ed({
+          title: AC,
+          steps: KC
+        } = oC.d[PC];
+        this.zb({
           ...this.view,
-          path: CX < oX.length ? {
-            title: AX,
-            steps: oX,
-            step: CX,
-            progress: aX
+          path: lC < KC.length ? {
+            title: AC,
+            steps: KC,
+            step: lC,
+            progress: aC
           } : null
         })
       }
-      receiveReward(XX) {
-        let [RX, CX] = XX;
-        const aX = fX.j[RX];
-        if (void 0 !== aX && !this.seenRewardIds.has(CX)) {
-          var nX;
-          if (this.seenRewardIds.add(CX), this.queued.push({
-              ...aX,
-              id: CX
-            }), null === this.view.reward) this.ed({
+      receiveReward(CC) {
+        let [DC, lC] = CC;
+        const aC = oC.l[DC];
+        if (void 0 !== aC && !this.seenRewardIds.has(lC)) {
+          var PC;
+          if (this.seenRewardIds.add(lC), this.queued.push({
+              ...aC,
+              id: lC
+            }), null === this.view.reward) this.zb({
             ...this.view,
-            reward: null !== (nX = this.queued.shift()) && void 0 !== nX ? nX : null
+            reward: null !== (PC = this.queued.shift()) && void 0 !== PC ? PC : null
           });
           this.runTimers()
         }
       }
-      setShowing(XX) {
-        this.showing = XX, this.runTimers()
+      setShowing(CC) {
+        this.showing = CC, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var XX;
-          this.rewardTimer = null, this.ed({
+          var CC;
+          this.rewardTimer = null, this.zb({
             ...this.view,
-            reward: null !== (XX = this.queued.shift()) && void 0 !== XX ? XX : null
+            reward: null !== (CC = this.queued.shift()) && void 0 !== CC ? CC : null
           }), this.runTimers()
-        }), AX)) : this.clearTimers()
+        }), AC)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      ed(XX) {
-        this.view = XX, aX.j.ed(nX, XX)
+      zb(CC) {
+        this.view = CC, aC.h.zb(PC, CC)
       }
     }
   },
-  40926: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      makeSmp2ClientGame: () => dX
+  41415: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      makeSmp2ClientGame: () => cC
     });
-    var fX = CX(58);
-    const aX = "smp2FirstSpawn",
-      nX = "smp2Path",
-      AX = "smp2Reward";
-    var oX = CX(1845),
-      iX = CX(3727),
-      LX = CX(3483),
-      cX = CX(40935);
+    var oC = lC(81);
+    const aC = "smp2FirstSpawn",
+      PC = "smp2Path",
+      AC = "smp2Reward";
+    var KC = lC(1917),
+      LC = lC(3907),
+      vC = lC(3597),
+      bC = lC(41423);
 
-    function dX() {
-      let XX = !1,
-        RX = !1,
-        dX = "loading",
-        hX = !1;
-      const PX = () => {
-          !XX || RX || hX || "loading" === dX || (RX = !0, (0, oX.g)({
+    function cC() {
+      let CC = !1,
+        DC = !1,
+        cC = "loading",
+        hC = !1;
+      const kC = () => {
+          !CC || DC || hC || "loading" === cC || (DC = !0, (0, KC.f)({
             id: "smp2.first_spawn",
-            value: dX
+            value: cC
           }))
         },
-        GX = new cX.h;
-      let NX = null;
+        QC = new bC.f;
+      let rC = null;
       return {
         onCreate: () => {
-          CX.e(182).then((() => CX(54148))).then((XX => {
+          lC.e(178).then((() => lC(54628))).then((CC => {
             let {
-              Smp2OnboardingUi: RX
-            } = XX;
-            hX || (NX = (0, LX.J)((0, fX.createElement)(RX, {
-              store: GX
-            })), dX = "cards")
-          })).catch((XX => {
-            hX || (dX = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, iX.c)(XX) ? " (chunk load failed)" : ""), XX))
-          })).finally(PX)
+              Smp2OnboardingUi: DC
+            } = CC;
+            hC || (rC = (0, vC.I)((0, oC.createElement)(DC, {
+              store: QC
+            })), cC = "cards")
+          })).catch((CC => {
+            hC || (cC = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, LC.h)(CC) ? " (chunk load failed)" : ""), CC))
+          })).finally(kC)
         },
         onClose: () => {
-          var XX;
-          "loading" === dX && (dX = "no_cards"), PX(), hX = !0, null === (XX = NX) || void 0 === XX || XX(), GX.dispose()
+          var CC;
+          "loading" === cC && (cC = "no_cards"), kC(), hC = !0, null === (CC = rC) || void 0 === CC || CC(), QC.dispose()
         },
-        onReceivedMessageFromServer: (RX, CX) => {
-          RX === aX ? (XX = !0, PX()) : RX === nX ? GX.receivePath(CX) : RX === AX && GX.receiveReward(CX)
+        onReceivedMessageFromServer: (DC, lC) => {
+          DC === aC ? (CC = !0, kC()) : DC === PC ? QC.receivePath(lC) : DC === AC && QC.receiveReward(lC)
         }
       }
     }
   },
-  40942: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => nX,
-      f: () => fX,
-      j: () => oX,
-      n: () => AX
+  41432: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      h: () => oC,
+      l: () => KC,
+      p: () => AC
     });
-    const fX = ["starter_path", "portal_first"],
-      aX = "Iron Pickaxe",
-      nX = {
+    const oC = ["starter_path", "portal_first"],
+      aC = "Iron Pickaxe",
+      PC = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function AX(XX) {
-      return "logs" === XX.goal ? XX.amount : 1
+    function AC(CC) {
+      return "logs" === CC.goal ? CC.amount : 1
     }
-    const oX = [{
+    const KC = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${aX} is waiting for you`,
-      icon: aX
+      text: `A free ${aC} is waiting for you`,
+      icon: aC
     }, {
       title: "Welcome back!",
-      text: `Here's your ${aX}`,
-      icon: aX
+      text: `Here's your ${aC}`,
+      icon: aC
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    fX.flatMap((XX => [...nX[XX].steps.map((RX => `${XX}:${RX.key}`)), `${XX}:done`]))
+    oC.flatMap((CC => [...PC[CC].steps.map((DC => `${CC}:${DC.key}`)), `${CC}:done`]))
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

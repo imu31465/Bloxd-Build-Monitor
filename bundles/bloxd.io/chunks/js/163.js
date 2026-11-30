@@ -1,273 +1,277 @@
 export const id = 163;
 export const ids = [163];
 export const modules = {
-  54132: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      compilePagePack: () => LX,
-      prefetchCompiler: () => oX,
-      reconcileHint: () => iX
+  7954: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      BloxdDiscordActivitySdk: () => RC
     });
-    var fX = CX(7582),
-      aX = CX(7633),
-      nX = CX(7604),
-      AX = CX(7625);
-
-    function oX() {
-      (0, fX.loadPageShaderPackCompiler)()
-    }
-    async function iX() {
-      const XX = await (0, fX.loadPageShaderPackCompiler)();
-      await (XX ? (0, aX.reconcileStoredShaderPackHint)(XX) : (0, aX.forgetShaderPackActiveHint)())
-    }
-    async function LX(XX) {
-      const RX = await (0, fX.loadPageShaderPackCompiler)();
-      if (!RX) return {
-        status: "none"
+    var oC = lC(7960),
+      aC = lC(1361),
+      PC = lC(1312),
+      AC = lC(702),
+      KC = lC(1386),
+      LC = lC(2004),
+      vC = lC(1541),
+      bC = lC(907),
+      cC = lC(22),
+      hC = lC(1323),
+      kC = lC(3466),
+      QC = function(CC) {
+        return CC.APPLICATION_COMMANDS = "applications.commands", CC.IDENTIFY = "identify", CC.EMAIL = "email", CC.GUILDS = "guilds", CC.READ_DM_CHANNELS = "dm_channels.read", CC.WRITE_ACTIVITIES = "rpc.activities.write", CC
+      }(QC || {}),
+      rC = function(CC) {
+        return CC[CC.CLOSE_NORMAL = 1e3] = "CLOSE_NORMAL", CC[CC.CLOSE_UNSUPPORTED = 1003] = "CLOSE_UNSUPPORTED", CC[CC.CLOSE_ABNORMAL = 1006] = "CLOSE_ABNORMAL", CC[CC.INVALID_CLIENTID = 4e3] = "INVALID_CLIENTID", CC[CC.INVALID_ORIGIN = 4001] = "INVALID_ORIGIN", CC[CC.RATELIMITED = 4002] = "RATELIMITED", CC[CC.TOKEN_REVOKED = 4003] = "TOKEN_REVOKED", CC[CC.INVALID_VERSION = 4004] = "INVALID_VERSION", CC[CC.INVALID_ENCODING = 4005] = "INVALID_ENCODING", CC
+      }(rC || {}),
+      yC = function(CC) {
+        return CC[CC.PLAYING = 0] = "PLAYING", CC[CC.STREAMING = 1] = "STREAMING", CC[CC.LISTENING = 2] = "LISTENING", CC[CC.WATCHING = 3] = "WATCHING", CC[CC.CUSTOM = 4] = "CUSTOM", CC[CC.COMPETING = 5] = "COMPETING", CC
+      }(yC || {});
+    const iC = {
+        Minigames: "Playing",
+        Puzzle: "Solving",
+        Escape: "Escaping",
+        Parkour: "Parkouring",
+        "Cool Parkour": "Parkouring",
+        "Two Player Parkour": "Parkouring",
+        "Clutch Parkour": "Parkouring",
+        "Challenging Parkour": "Parkouring",
+        "Progressive Parkour": "Parkouring",
+        "Themed Parkour": "Parkouring",
+        Obby: "Parkouring",
+        Tower: "Climbing",
+        Roleplay: "Roleplaying",
+        Arena: "Battling",
+        Duels: "Duelling",
+        Shooting: "Shooting",
+        Survival: "Surviving",
+        Simulator: "Grinding",
+        Tycoon: "Building",
+        Clicker: "Clicking",
+        PvE: "Battling",
+        Building: "Building",
+        Horror: "Surviving",
+        "Lucky Block": "Battling",
+        Racing: "Racing",
+        Driving: "Driving",
+        "Cool Build": "Building",
+        Holiday: "Celebrating",
+        Adventure: "Adventuring",
+        Other: "Being mischievous"
+      },
+      XC = {
+        goalRush: "Playing",
+        heroesvbrainrots: "Battling",
+        hideseek: "Playing",
+        bingo: "Playing"
       };
-      const CX = await (0, AX.d)(XX, RX),
-        oX = (0, aX.storedPackOutcome)(CX, RX);
-      if ("none" === oX.kind) return {
-        status: "none"
-      };
-      const iX = RX.bXX((0, aX.storedShaderPackFiles)(CX), (0, nX.shaderPackTextures)());
-      if ("blocked" === oX.kind) return {
-        status: "blocked",
-        messageKey: oX.messageKey,
-        variants: 0 === iX.errors.length ? iX.variants : null
-      };
-      if (iX.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", iX.errors), {
-        status: "none"
-      };
-      const {
-        name: LX,
-        keepCircleShadows: cX
-      } = CX.manifest;
-      return {
-        status: "active",
-        pack: {
-          name: LX,
-          variants: iX.variants,
-          keepCircleShadows: !0 === cX
-        }
+    class RC {
+      constructor(CC) {
+        this.discordSdk = CC, this.guildNameCache = {}, this.startTime = Date.now(), this.cachedAccessToken = null, this.activityUpdateId = 0
       }
-    }
-  },
-  7633: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      forgetShaderPackActiveHint: () => BX,
-      isOtherApiVersion: () => WX,
-      isShaderPackActive: () => uX,
-      isShaderPackChangePending: () => zX,
-      markShaderPackChangePending: () => SX,
-      pageShaderPackValidationVersion: () => ZX,
-      reconcileStoredShaderPackHint: () => pX,
-      removeShaderPack: () => TX,
-      replaceShaderPack: () => eX,
-      saveShaderPack: () => NX,
-      shaderPackNeedsCheck: () => JX,
-      storedPackOutcome: () => jX,
-      storedShaderPackFiles: () => hX,
-      toStoredShaderPack: () => dX
-    });
-    var fX = CX(5929),
-      aX = CX(5922),
-      nX = CX(34),
-      AX = CX(4694),
-      oX = CX(7642),
-      iX = CX(7604);
-    const LX = "shaderPackChangePending";
-    let cX = null;
-
-    function dX(XX, RX, CX) {
-      return {
-        manifest: XX.manifest,
-        files: (0, fX.y)(XX.files),
-        validation: RX,
-        ...CX && {
-          listing: CX
-        }
-      }
-    }
-
-    function hX(XX) {
-      return Object.keys(XX.files).map((RX => ({
-        path: RX,
-        source: XX.files[RX]
-      })))
-    }
-    let PX = Promise.resolve();
-
-    function GX(XX) {
-      const RX = PX.then(XX);
-      return PX = RX.catch((() => {})), RX
-    }
-
-    function NX(XX, RX) {
-      return GX((() => bX(XX, RX)))
-    }
-
-    function eX(XX, RX, CX) {
-      return GX((async () => JSON.stringify(await (0, oX.f)()) === JSON.stringify(XX) && (null === RX ? (await QX(), !0) : bX(RX, CX))))
-    }
-    async function bX(XX, RX) {
-      const CX = await nX.g.setItem(oX.b, XX);
-      return CX && VX(XX, RX), CX
-    }
-    async function QX() {
-      await nX.g.removeItem(oX.b), nX.k.removeItem(AX.e)
-    }
-
-    function TX() {
-      return GX(QX)
-    }
-
-    function uX(XX, RX) {
-      return "active" === jX(XX, RX).kind
-    }
-
-    function jX(XX, RX) {
-      var CX;
-      return null === XX ? {
-        kind: "none",
-        reason: "nothingStored"
-      } : WX(XX) ? {
-        kind: "none",
-        reason: "otherApiVersion"
-      } : !1 !== (null === (CX = XX.validation) || void 0 === CX ? void 0 : CX.ok) || XX.validation.fromRecheck ? null === RX ? {
-        kind: "none",
-        reason: "noCompiler"
-      } : JX(XX, RX) ? {
-        kind: "blocked",
-        messageKey: "shaderPack:failedUnchecked"
-      } : XX.validation.ok ? {
-        kind: "active"
-      } : {
-        kind: "blocked",
-        messageKey: "shaderPack:failedValidation"
-      } : {
-        kind: "none",
-        reason: "failedWhenLoaded"
-      }
-    }
-
-    function SX() {
-      nX.m.setItem(LX, performance.timeOrigin)
-    }
-
-    function zX() {
-      return nX.m.getItem(LX) === performance.timeOrigin
-    }
-
-    function WX(XX) {
-      return !(0, aX.e)(XX.manifest.apiVersion)
-    }
-
-    function ZX(XX) {
-      return cX ??= XX.jF((0, iX.shaderPackTextures)()), cX
-    }
-
-    function JX(XX, RX) {
-      var CX;
-      return (null === (CX = XX.validation) || void 0 === CX ? void 0 : CX.headerVersion) !== ZX(RX)
-    }
-
-    function pX(XX) {
-      return GX((async () => {
-        VX(await (0, oX.f)(!0), XX)
-      }))
-    }
-
-    function BX() {
-      return GX((async () => {
-        nX.k.removeItem(AX.e)
-      }))
-    }
-
-    function VX(XX, RX) {
-      uX(XX, RX) ? nX.k.setItem(AX.e, !0) : nX.k.removeItem(AX.e)
-    }
-  },
-  7625: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => iX,
-      f: () => oX
-    });
-    var fX = CX(7633),
-      aX = CX(7604),
-      nX = CX(127);
-    const AX = 100;
-    async function oX(XX, RX) {
-      var CX;
-      let fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (CX = navigator.gpu) && void 0 !== CX ? CX : null;
-      const AX = XX.bXX(RX, (0, aX.shaderPackTextures)());
-      if (AX.errors.length > 0) return LX(XX, AX.errors, AX.offInStrict);
-      const oX = await async function(XX) {
-        if (!XX) return null;
+      static async setup() {
+        console.log("Setting up Discord SDK with client id", hC.c.discordClientID);
+        const CC = new oC.c(hC.c.discordClientID);
+        let DC = !1;
+        setTimeout((() => {
+          DC || (console.warn("Discord SDK took too long to initialize"), (0, LC.reloadBloxd)())
+        }), 15e3), await CC.ready(), DC = !0;
         try {
-          const RX = await (0, nX.w)(XX);
-          return RX ? await RX.requestDevice() : null
-        } catch (RX) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", RX), null
+          const {
+            enabled: DC
+          } = await CC.commands.encourageHardwareAcceleration();
+          DC || console.warn("Hardware acceleration not enabled in the Discord client")
+        } catch (aC) {
+          console.error("Failed to encourage hardware acceleration in the Discord client", aC)
         }
-      }(fX);
-      if (!oX) return null;
-      let iX = !1;
-      oX.lost.then((() => {
-        iX = !0
-      }));
-      try {
-        const RX = await Promise.all(AX.validationModules.map((RX => async function(XX, RX, CX) {
-          RX.pushErrorScope("validation");
-          const fX = RX.createShaderModule({
-              code: CX.code
-            }),
-            aX = RX.popErrorScope(),
-            {
-              messages: nX
-            } = await fX.getCompilationInfo(),
-            AX = nX.filter((XX => "error" === XX.type)).map((RX => XX.mapValidationMessage(CX, RX))),
-            oX = await aX;
-          oX && 0 === AX.length && AX.push({
-            file: null,
-            line: 0,
-            message: oX.message,
-            variants: [CX.key]
-          });
-          return AX
-        }(XX, oX, RX))));
-        return iX ? null : LX(XX, XX.ofX(RX.flat()), AX.offInStrict)
-      } catch (cX) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", cX), null
-      } finally {
-        oX.destroy()
+        const lC = new RC(CC);
+        return lC.isMobilePlatform() && (lC.applyDiscordSafeAreaNotch(), window.addEventListener("resize", (() => {
+          lC.applyDiscordSafeAreaNotch()
+        }))), lC
       }
-    }
-    async function iX(XX, RX) {
-      var CX;
-      if (!(0, fX.shaderPackNeedsCheck)(XX, RX) || (0, fX.isOtherApiVersion)(XX)) return XX;
-      const aX = await oX(RX, (0, fX.storedShaderPackFiles)(XX));
-      if (!aX) return XX;
-      const nX = !1 === (null === (CX = XX.validation) || void 0 === CX ? void 0 : CX.ok) && !XX.validation.fromRecheck,
-        AX = {
-          ...XX,
-          validation: nX ? aX : {
-            ...aX,
-            fromRecheck: !0
+      async updateActivityDescription(CC) {
+        const DC = ++this.activityUpdateId;
+        let lC, oC;
+        switch (CC) {
+          case "homePage":
+            lC = "Chilling in the Main Menu";
+            break;
+          case "inGame": {
+            const CC = await this.getInGameDescriptions();
+            lC = CC.primary, oC = CC.secondary;
+            break
           }
+        }
+        DC === this.activityUpdateId && await this.discordSdk.commands.setActivity({
+          activity: {
+            type: yC.PLAYING,
+            details: lC,
+            state: oC,
+            assets: {
+              large_image: "icon",
+              large_text: lC
+            },
+            timestamps: {
+              start: this.startTime
+            }
+          }
+        }).catch((CC => {
+          console.error(`Failed to update Discord activity rich presence with description="${lC}":`, CC)
+        }))
+      }
+      async getInGameDescriptions() {
+        const CC = (0, vC.e)(),
+          {
+            verb: DC,
+            title: lC
+          } = await this.getGameVerbAndTitle(CC.requestedGameNameWithVariation);
+        if ((0, vC.g)(CC)) return {
+          primary: `${DC} in a Discord World`
         };
-      return await (0, fX.replaceShaderPack)(XX, AX, RX) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), AX
-    }
-
-    function LX(XX, RX, CX) {
-      return {
-        headerVersion: (0, fX.pageShaderPackValidationVersion)(XX),
-        ok: 0 === RX.length,
-        errors: RX.slice(0, AX),
-        moreErrors: Math.max(0, RX.length - AX),
-        offInStrict: CX
+        const oC = `${DC} in ${lC}`;
+        return (0, AC.O)(CC.lobbyName) ? {
+          primary: oC
+        } : {
+          primary: oC,
+          secondary: `Lobby ${CC.lobbyName}`
+        }
+      }
+      async getGameVerbAndTitle(CC) {
+        var DC;
+        const lC = "Playing";
+        if ((0, AC.O)(CC)) return {
+          verb: lC,
+          title: "Bloxd"
+        };
+        const oC = (0, bC.h)(CC);
+        var aC;
+        if (null !== oC) return {
+          verb: null !== (aC = XC[CC]) && void 0 !== aC ? aC : iC[oC.type],
+          title: await (0, PC.B)(KC.d.ENGLISH, oC.title)
+        };
+        const LC = await (0, kC.c)(CC);
+        return {
+          verb: null !== (DC = LC && iC[LC.gameCategory]) && void 0 !== DC ? DC : lC,
+          title: (null === LC || void 0 === LC ? void 0 : LC.name) || "a Custom World"
+        }
+      }
+      getCurrentChannelType() {
+        const {
+          channelId: CC,
+          guildId: DC
+        } = this.getCurrentChannelAndGuild();
+        return null !== DC ? aC.e.GUILD : null !== CC ? aC.e.DM : null
+      }
+      getRequiredScopeForCurrentChannel() {
+        const CC = this.getCurrentChannelType(),
+          DC = [QC.APPLICATION_COMMANDS, QC.IDENTIFY, QC.EMAIL, QC.GUILDS, QC.WRITE_ACTIVITIES];
+        switch (CC) {
+          case aC.e.DM:
+          case aC.e.GUILD:
+            return [...DC];
+          default:
+            throw new Error(`Unknown Discord channel type: ${CC}`)
+        }
+      }
+      getCurrentChannelAndGuild() {
+        const {
+          channelId: CC,
+          guildId: DC
+        } = this.discordSdk;
+        return {
+          channelId: null !== CC && void 0 !== CC ? CC : null,
+          guildId: null !== DC && void 0 !== DC ? DC : null
+        }
+      }
+      getInstanceId() {
+        return this.discordSdk.instanceId
+      }
+      async askDiscordUserForAuthorization() {
+        const CC = this.getRequiredScopeForCurrentChannel(),
+          {
+            code: DC
+          } = await this.discordSdk.commands.authorize({
+            client_id: hC.c.discordClientID,
+            response_type: "code",
+            state: "",
+            prompt: "none",
+            scope: CC
+          });
+        return DC
+      }
+      getCachedAccessToken() {
+        return this.cachedAccessToken
+      }
+      setCachedAccessToken(CC) {
+        this.cachedAccessToken = CC
+      }
+      registerGuild(CC, DC) {
+        this.guildNameCache[CC] = DC
+      }
+      async authenticate(CC) {
+        return this.discordSdk.commands.authenticate({
+          access_token: CC
+        }).then((CC => null !== CC))
+      }
+      async getUserLocale() {
+        try {
+          const {
+            locale: CC
+          } = await this.discordSdk.commands.userSettingsGetLocale();
+          return CC
+        } catch (CC) {
+          return console.error("Failed to get user locale from Discord:", CC.stack), null
+        }
+      }
+      async getChannelName(CC) {
+        return this.discordSdk.commands.getChannel({
+          channel_id: CC
+        }).then((CC => CC.name)).catch((CC => "Your Current Discord Chat"))
+      }
+      async getDiscordContextFromChannelId(CC) {
+        const DC = await this.getChannelName(CC);
+        return aC.l.from({
+          type: aC.e.DM,
+          channelId: CC,
+          channelName: DC
+        })
+      }
+      getDiscordContextFromGuildId(CC) {
+        const DC = this.guildNameCache[CC];
+        return (0, AC.O)(DC) ? null : aC.i.from({
+          type: aC.e.GUILD,
+          guildId: CC,
+          guildName: DC
+        })
+      }
+      async getCurrentDiscordContext() {
+        const {
+          channelId: CC,
+          guildId: DC
+        } = this.getCurrentChannelAndGuild();
+        return null !== DC ? this.getDiscordContextFromGuildId(DC) : null !== CC ? this.getDiscordContextFromChannelId(CC) : null
+      }
+      exit(CC) {
+        console.log("Exiting Discord Activity:", CC), this.discordSdk.close(rC.CLOSE_NORMAL, CC)
+      }
+      isMobilePlatform() {
+        return this.discordSdk.platform === oC.e.MOBILE
+      }
+      applyDiscordSafeAreaNotch() {
+        const CC = getComputedStyle(document.documentElement),
+          DC = (DC, lC) => {
+            const oC = parseFloat(CC.getPropertyValue(`--discord-safe-area-inset-${DC}`));
+            return isNaN(oC) || 0 === lC ? 0 : oC / lC * 100
+          };
+        cC.e.set({
+          notchSize: {
+            top: DC("top", window.innerHeight),
+            right: Math.max(DC("right", window.innerWidth), 7),
+            bottom: 0,
+            left: DC("left", window.innerWidth)
+          }
+        })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

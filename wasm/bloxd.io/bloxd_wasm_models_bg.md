@@ -1,13 +1,17 @@
 # WASM module: `bloxd_wasm_models_bg`
 
-> environment **bloxd.io** · build `rsoc6a.fa9d956b` · analyzed 2026-11-29T13:25:35+09:00
-> source: https://bloxd.io/static/media/bloxd_wasm_models_bg.3b39a1cf38c9f7adcd6f.wasm
-> 478,484 bytes (467.3 KB) · sha256 `299d1264403931e6…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **bloxd.io** · build `u1vbvt.471173eb` · analyzed 2026-12-01T00:57:56+09:00
+> source: https://bloxd.io/static/media/bloxd_wasm_models_bg.d9e08f72658a5b7cb846.wasm
+> 478,499 bytes (467.3 KB) · sha256 `7c5724e7c948fa73…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- name-section module id `c6240d304ab5caf5.893` → `1ebfe6c5a057fb35.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 478,484 → 478,499 bytes (+15)
+- data bytes 76,035 → 76,050
+- name-section module id `1ebfe6c5a057fb35.893` → `19d7e3610ed8d8e8.893` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/22 names kept (identifier names are randomly assigned per build; compare signatures instead)
+- new embedded strings: `  !!""##$$%%&&''(())**++,,--.#/#############################`; `23456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklR`
+- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `9I?KSCA;=U{23456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ab`
 
 ## Overview
 
@@ -18,10 +22,10 @@
 | Code bytes (function bodies) | 399,466 (390.1 KB) |
 | Total local variables | 2,166 |
 | Instructions (scanable bodies) | 189,066 |
-| Data segments / bytes | 195 / 76,035 |
+| Data segments / bytes | 195 / 76,050 |
 | Element segments / entries | 1 / 46 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `1ebfe6c5a057fb35.893` |
+| name-section module id | `19d7e3610ed8d8e8.893` |
 | Sections | 12 |
 
 ## Sections
@@ -38,7 +42,7 @@
 | 9 | element | 90 | 1 |
 | 12 | datacount | 2 | — |
 | 10 | code | 399,934 | 290 |
-| 11 | data | 77,623 | 195 |
+| 11 | data | 77,638 | 195 |
 | 0 | custom:name | 28 | — |
 
 ## Types
@@ -51,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `ocoI.ENgg` | func | `(i32) -> ()` |
-| 1 | `ocoI.xB9h` | func | `(i32) -> ()` |
-| 2 | `ocoI.Za2Y` | func | `(i32 i32) -> ()` |
-| 3 | `ocoI.rH0H` | func | `(i32 i32) -> (i32)` |
-| 4 | `ocoI.Q7tr` | func | `(i32 i32) -> ()` |
+| 0 | `ghH0.mWoh` | func | `(i32) -> ()` |
+| 1 | `ghH0.aFoN` | func | `(i32) -> ()` |
+| 2 | `ghH0.eSmX` | func | `(i32 i32) -> ()` |
+| 3 | `ghH0.xf2Y` | func | `(i32 i32) -> (i32)` |
+| 4 | `ghH0.IeyL` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -63,28 +67,28 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `P9uo` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
-| `MVhQ` | func | 291 | `(i32) -> ()` |
-| `FjNf` | func | 258 | `() -> (i32 i32)` |
-| `EmBj` | func | 152 | `() -> (i32)` |
-| `IpYR` | func | 213 | `(i32) -> (i32)` |
-| `Tpv9` | func | 245 | `() -> ()` |
-| `GASD` | func | 245 | `() -> ()` |
-| `dmq1` | func | 137 | `(i32 i32) -> ()` |
-| `Ivq1` | func | 293 | `() -> (i32)` |
-| `aqrm` | func | 246 | `(i32 i32) -> (i32)` |
-| `Cymq` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
-| `cJ4z` | func | 93 | `() -> (i32)` |
+| `QpJ2` | func | 74 | `() -> (i32)` |
+| `H0Dw` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `tbu0` | func | 267 | `() -> (i32)` |
-| `tM7s` | func | 248 | `(i32 i32 i32 i32) -> (i32)` |
-| `W8AP` | global | 2 | `` |
-| `eLE4` | func | 74 | `() -> (i32)` |
-| `r8Qr` | func | 49 | `() -> (i32)` |
-| `M4tX` | func | 273 | `(i32 i32 i32) -> ()` |
-| `ttjh` | func | 220 | `(i32) -> ()` |
-| `HFsH` | func | 290 | `(i32) -> (i32)` |
-| `JSg1` | global | 1 | `` |
+| `CJv1` | func | 291 | `(i32) -> ()` |
+| `U1aw` | func | 290 | `(i32) -> (i32)` |
+| `ZRB9` | func | 273 | `(i32 i32 i32) -> ()` |
+| `jLsq` | func | 293 | `() -> (i32)` |
+| `MX7D` | func | 256 | `(i32 i32 i32) -> (i32 i32)` |
+| `SK2j` | func | 49 | `() -> (i32)` |
+| `DB2K` | func | 245 | `() -> ()` |
+| `P0lT` | func | 258 | `() -> (i32 i32)` |
+| `di9T` | func | 220 | `(i32) -> ()` |
+| `tLno` | func | 152 | `() -> (i32)` |
+| `qxLv` | func | 213 | `(i32) -> (i32)` |
+| `UuN1` | global | 2 | `` |
+| `TI0j` | func | 252 | `(i32 i32 i32 i32) -> (i32 i32)` |
+| `iqU6` | func | 245 | `() -> ()` |
+| `MzAa` | func | 137 | `(i32 i32) -> ()` |
+| `qU1b` | func | 93 | `() -> (i32)` |
+| `GwJT` | func | 246 | `(i32 i32) -> (i32)` |
+| `nL0T` | global | 1 | `` |
+| `R9dS` | func | 267 | `() -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -92,7 +96,7 @@
 
 - memory 0: min 18 pages · max ∞ · shared=False
 - table 0: funcref · min 47 · max 47
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1130480, `i32` = i32.const 1130700
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1130496, `i32` = i32.const 1130716
 
 ## Functions
 
@@ -162,6 +166,7 @@ Edgebreaker predictive traversal decode support is disabledFailed to start attri
 Parallelogram prediction requires corner tableMultiParallelogram prediction is disabledTexCoordsDeprecated prediction is disabledConstrainedMultiParallelogram prediction requires corner tablePosition 
 Invalid attribute component countData-to-corner map references an invalid vertexData-to-corner map references an invalid cornerSymbol decode needs at least one componentBuffer ran out reading the symb
 `````````^^^^^^^^^]]]]]]]]]\\\\\\\\\[[[[[[[[[ZZZZZZZZZYYYYYYYYYXXXXXXXXXRRRRRRRRRWWWWWWWWW_________QQQQQQQQQVVVVVVVVVUUUUUUUUUTTTTTTTTTSSSSSSSSS<<<<<<<<<=========>>>>>>>>>?????????@@@@@@@@@AAAAAAAAABB
+  !!""##$$%%&&''(())**++,,--.#/###############################################'0'''''''''''''''''''''''''''''''''''''''''''''''%1%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%(2((((((((((((((((((((((
 ?bloxdProcessedassetextensionsUsedextensionsRequiredbuffersbufferViewsaccessorsscenescenesnodesmeshesmaterialstexturessamplersimagesanimationsskinsindextexCoordextensionsnameprimitivesweightsextraschi
 Portable texture-coordinate prediction value count overflowentry-to-point mapposition parentGeneral errorIO errorInvalid parameterUnsupported versionUnknown versionUnsupported featureBitstream version
 OPAQUEMASKBLENDbufferbyteOffsetbyteLengthbyteStridebufferViewoffsetversionminVersionurimimeTypemagFilterminFilterwrapSwrapTsamplersourcecomponentTypenormalizedcounttypeminmaxsparseJPEGWebPKTX2non-PNG2
@@ -172,7 +177,6 @@ NoneUndefinedDifferenceMeshPredictionParallelogramMeshPredictionMultiParallelogr
 attempted to take ownership of Rust value while it was borrowedresumesteerdepenetrationRisechunkHashmeshLightchunkIngestblockEditsmovementTicknetReadnetSendcoreFramereplaySteplightCompute
 POSITIONNORMALTEXCOORD_0TEXCOORD_1COLOR_0KHR_texture_transformKHR_materials_unlitbaseColorFactormetallicFactorroughnessFactorbaseColorTextureKHR_draco_mesh_compressionNorthEastSouthWest
 Edgebreaker point assignment traversal did not terminateInconsistent corner table for attribute traversalPoint cloud decode support is disabledfacesdecoded attribute bytes
-9I?KSCA;=U{23456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dRV[_dmnopqrstuvwxyz{|}~
 ```
 
 ## Opcode histogram (aggregated)

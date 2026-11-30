@@ -1,717 +1,717 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  38128: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => eX,
-      c: () => bX,
-      d: () => hX,
-      e: () => dX
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var fX = CX(35490),
-      aX = CX(3483),
-      nX = CX(3490),
-      AX = CX(9891),
-      oX = CX(1585),
-      iX = CX(58),
-      LX = CX(82),
-      cX = CX(1373);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function dX() {
-      var XX;
-      return (0, oX.d)(aX.f, (0, aX.v)()), (0, cX.jsx)(cX.Fragment, {
-        children: null === (XX = (0, aX.v)()) || void 0 === XX ? void 0 : XX.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function hX(XX) {
-      var RX;
+    function hC(CC) {
+      var DC;
       let {
-        show: CX
-      } = XX;
-      (0, oX.d)(aX.f, (0, aX.v)());
-      const LX = null === (RX = (0, aX.v)()) || void 0 === RX ? void 0 : RX.menu;
-      return (0, iX.useEffect)((() => {
-        var XX;
-        CX || (null === LX || void 0 === LX || null === (XX = LX.onClose) || void 0 === XX || XX.call(LX), (0, nX.r)())
-      }), [CX, LX]), (0, iX.useEffect)((() => CX ? (0, AX.e)(nX.A, nX.f) : void 0), [CX]), (0, cX.jsx)(fX.d, {
-        showing: CX,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === LX || void 0 === LX ? void 0 : LX.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const PX = new Map,
-      GX = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function NX(XX, RX) {
-      RX ? PX.set(XX, RX) : PX.delete(XX);
-      for (const CX of GX) CX()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function eX(XX) {
+    function yC(CC) {
       let {
-        placement: RX = "bottom"
-      } = XX;
-      const CX = (0, iX.useRef)(null);
-      return (0, iX.useLayoutEffect)((() => {
-        const XX = CX.current;
-        return NX(RX, XX), () => {
-          PX.get(RX) === XX && NX(RX, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [RX]), (0, cX.jsx)("div", {
-        ref: CX,
-        id: `clientGameHud-${RX}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function bX(XX) {
+    function iC(CC) {
       let {
-        children: RX,
-        placement: CX = "bottom"
-      } = XX;
-      const [fX, aX] = (0, iX.useState)((() => {
-        var XX;
-        return null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, iX.useEffect)((() => {
-        const XX = () => {
-          var XX;
-          aX(null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return GX.add(XX), XX(), () => {
-          GX.delete(XX)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [CX]), fX ? (0, LX.createPortal)(RX, fX) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  35490: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => nX
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var fX = CX(5237),
-      aX = CX(5241);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function nX(XX) {
+    function PC(CC) {
       let {
-        children: RX,
-        showing: CX,
-        globallyUniqueKey: nX,
-        alwaysMountChildren: AX = !1,
-        doGameplayStartStopOnShow: oX = !0,
-        keepsMovement: iX = !1
-      } = XX;
-      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
     }
   },
-  38341: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => WX,
-      h: () => SX,
-      j: () => zX,
-      k: () => GX
+  38939: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => uC,
+      e: () => nC,
+      i: () => wC,
+      k: () => QC
     });
-    var fX = CX(1189),
-      aX = CX.n(fX),
-      nX = CX(58),
-      AX = CX(82),
-      oX = CX(1521),
-      iX = CX(1590),
-      LX = CX(1517),
-      cX = CX(1356),
-      dX = CX(1275),
-      hX = CX(38349),
-      PX = CX(1373);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(81),
+      AC = lC(100),
+      KC = lC(1627),
+      LC = lC(1700),
+      vC = lC(1621),
+      bC = lC(1413),
+      cC = lC(1312),
+      hC = lC(38943),
+      kC = lC(1431);
 
-    function GX(XX) {
-      const [RX, CX] = (0, nX.useState)((() => (0, hX.p)(XX)));
-      return (0, nX.useEffect)((() => (CX((0, hX.p)(XX)), (0, hX.L)((() => {
-        CX((0, hX.p)(XX))
-      })))), [XX]), RX
+    function QC(CC) {
+      const [DC, lC] = (0, PC.useState)((() => (0, hC.j)(CC)));
+      return (0, PC.useEffect)((() => (lC((0, hC.j)(CC)), (0, hC.J)((() => {
+        lC((0, hC.j)(CC))
+      })))), [CC]), DC
     }
 
-    function NX(XX, RX) {
-      "function" === typeof XX ? XX(RX) : XX && (XX.current = RX)
+    function rC(CC, DC) {
+      "function" === typeof CC ? CC(DC) : CC && (CC.current = DC)
     }
 
-    function eX(XX) {
+    function yC(CC) {
       let {
-        tutorial: RX,
-        step: CX,
-        enabled: fX = !0
-      } = XX;
-      const aX = GX(RX);
-      return fX && aX === CX
+        tutorial: DC,
+        step: lC,
+        enabled: oC = !0
+      } = CC;
+      const aC = QC(DC);
+      return oC && aC === lC
     }
 
-    function bX(XX, RX) {
-      const CX = (0, hX.r)(XX),
-        fX = CX.indexOf(RX);
-      return !CX.slice(fX + 1).some((RX => (0, hX.y)(XX, RX)))
+    function iC(CC, DC) {
+      const lC = (0, hC.m)(CC),
+        oC = lC.indexOf(DC);
+      return !lC.slice(oC + 1).some((DC => (0, hC.u)(CC, DC)))
     }
 
-    function QX(XX, RX, CX, fX) {
+    function XC(CC, DC, lC, oC) {
       let {
-        tutorial: aX,
-        step: nX,
-        waitForClick: AX = !1,
-        onPrevious: oX
-      } = XX;
-      const iX = RX && (0, hX.u)(aX, nX),
-        LX = RX && !bX(aX, nX),
-        dX = AX ? fX : CX;
-      let PX = null;
-      iX ? PX = () => {
-        null === oX || void 0 === oX || oX(), (0, hX.t)(aX, nX)
-      } : LX && (PX = () => {
-        (0, hX.n)(aX)
-      }), (0, cX.q)("popup", null !== dX && void 0 !== dX ? dX : CX, PX, RX && null !== dX, null, iX ? void 0 : "controller:menusSkipTutorial")
+        tutorial: aC,
+        step: PC,
+        waitForClick: AC = !1,
+        onPrevious: KC
+      } = CC;
+      const LC = DC && (0, hC.r)(aC, PC),
+        vC = DC && !iC(aC, PC),
+        cC = AC ? oC : lC;
+      let kC = null;
+      LC ? kC = () => {
+        null === KC || void 0 === KC || KC(), (0, hC.n)(aC, PC)
+      } : vC && (kC = () => {
+        (0, hC.h)(aC)
+      }), (0, bC.r)("popup", null !== cC && void 0 !== cC ? cC : lC, kC, DC && null !== cC, null, LC ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function TX(XX) {
+    function RC(CC) {
       let {
-        tutorial: RX,
-        step: CX,
-        text: fX,
-        waitForClick: aX = !1,
-        onPrevious: nX
-      } = XX;
+        tutorial: DC,
+        step: lC,
+        text: oC,
+        waitForClick: aC = !1,
+        onPrevious: PC
+      } = CC;
       const {
-        t: AX
-      } = (0, dX.E)(), oX = bX(RX, CX);
-      return (0, PX.jsxs)(PX.Fragment, {
-        children: [(0, PX.jsx)("div", {
+        t: AC
+      } = (0, cC.E)(), KC = iC(DC, lC);
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, kC.jsx)("div", {
           className: "TutorialStepText",
-          children: fX
-        }), (0, PX.jsxs)("div", {
+          children: oC
+        }), (0, kC.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, hX.u)(RX, CX) && (0, PX.jsx)(iX.h, {
+          children: [(0, hC.r)(DC, lC) && (0, kC.jsx)(LC.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === nX || void 0 === nX || nX(), (0, hX.t)(RX, CX)
+              null === PC || void 0 === PC || PC(), (0, hC.n)(DC, lC)
             },
-            children: AX("tutorial:back")
-          }), !aX && (0, PX.jsx)(iX.d, {
+            children: AC("tutorial:back")
+          }), !aC && (0, kC.jsx)(LC.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, hX.g)(CX)
+              (0, hC.d)(lC)
             },
             padDefaultFocus: !0,
-            children: AX(oX ? "tutorial:done" : "tutorial:next")
-          }), !oX && (0, PX.jsx)(iX.h, {
+            children: AC(KC ? "tutorial:done" : "tutorial:next")
+          }), !KC && (0, kC.jsx)(LC.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, hX.n)(RX)
+              (0, hC.h)(DC)
             },
-            children: AX("tutorial:skip")
+            children: AC("tutorial:skip")
           })]
         })]
       })
     }
-    const uX = 6;
+    const EC = 6;
 
-    function jX(XX) {
+    function xC(CC) {
       let {
-        rect: RX,
-        margin: CX
-      } = XX;
-      const fX = Math.max(0, RX.top - CX),
-        aX = RX.bottom + CX,
-        nX = Math.max(0, RX.left - CX),
-        AX = RX.right + CX;
-      return (0, PX.jsxs)(PX.Fragment, {
-        children: [(0, PX.jsx)("div", {
+        rect: DC,
+        margin: lC
+      } = CC;
+      const oC = Math.max(0, DC.top - lC),
+        aC = DC.bottom + lC,
+        PC = Math.max(0, DC.left - lC),
+        AC = DC.right + lC;
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: fX
+            height: oC
           }
-        }), (0, PX.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: aX,
+            top: aC,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, PX.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: fX,
+            top: oC,
             left: 0,
-            width: nX,
-            height: aX - fX
+            width: PC,
+            height: aC - oC
           }
-        }), (0, PX.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: fX,
-            left: AX,
+            top: oC,
+            left: AC,
             right: 0,
-            height: aX - fX
+            height: aC - oC
           }
         })]
       })
     }
 
-    function SX(XX) {
+    function nC(CC) {
       let {
-        target: RX,
-        placement: CX,
-        boxRef: fX,
-        className: iX,
-        spotlight: cX = !0,
-        spotlightMargin: dX = uX,
-        children: hX
-      } = XX;
+        target: DC,
+        placement: lC,
+        boxRef: oC,
+        className: LC,
+        spotlight: bC = !0,
+        spotlightMargin: cC = EC,
+        children: hC
+      } = CC;
       const {
-        getArrowProps: GX,
-        getTooltipProps: NX,
-        setTooltipRef: eX,
-        setTriggerRef: bX,
-        update: QX
-      } = (0, oX.e)({
-        placement: CX,
+        getArrowProps: QC,
+        getTooltipProps: rC,
+        setTooltipRef: yC,
+        setTriggerRef: iC,
+        update: XC
+      } = (0, KC.b)({
+        placement: lC,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, dX]
+        offset: [0, cC]
       });
-      (0, nX.useLayoutEffect)((() => {
-        bX(RX)
-      }), [RX, bX]);
-      const TX = function(XX, RX) {
-        const [CX, fX] = (0, nX.useState)(null);
-        return (0, nX.useEffect)((() => {
-          if (!RX || !XX) return void fX(null);
-          let CX = 0,
-            aX = null;
-          const nX = () => {
-            const RX = XX.getBoundingClientRect();
-            aX && RX.left === aX.left && RX.top === aX.top && RX.width === aX.width && RX.height === aX.height || (aX = RX, fX(RX)), CX = requestAnimationFrame(nX)
+      (0, PC.useLayoutEffect)((() => {
+        iC(DC)
+      }), [DC, iC]);
+      const RC = function(CC, DC) {
+        const [lC, oC] = (0, PC.useState)(null);
+        return (0, PC.useEffect)((() => {
+          if (!DC || !CC) return void oC(null);
+          let lC = 0,
+            aC = null;
+          const PC = () => {
+            const DC = CC.getBoundingClientRect();
+            aC && DC.left === aC.left && DC.top === aC.top && DC.width === aC.width && DC.height === aC.height || (aC = DC, oC(DC)), lC = requestAnimationFrame(PC)
           };
-          return nX(), () => {
-            cancelAnimationFrame(CX)
+          return PC(), () => {
+            cancelAnimationFrame(lC)
           }
-        }), [XX, RX]), CX
-      }(RX, cX);
-      (0, nX.useEffect)((() => {
-        null === QX || void 0 === QX || QX()
-      }), [TX, QX]), (0, nX.useEffect)((() => {
-        if (cX || !RX || !QX) return;
-        const XX = new ResizeObserver((() => {
-          QX()
+        }), [CC, DC]), lC
+      }(DC, bC);
+      (0, PC.useEffect)((() => {
+        null === XC || void 0 === XC || XC()
+      }), [RC, XC]), (0, PC.useEffect)((() => {
+        if (bC || !DC || !XC) return;
+        const CC = new ResizeObserver((() => {
+          XC()
         }));
-        return XX.observe(RX), RX.parentElement && XX.observe(RX.parentElement), () => {
-          XX.disconnect()
+        return CC.observe(DC), DC.parentElement && CC.observe(DC.parentElement), () => {
+          CC.disconnect()
         }
-      }), [RX, cX, QX]), (0, nX.useEffect)((() => {
-        cX && (null === RX || void 0 === RX || RX.scrollIntoView({
+      }), [DC, bC, XC]), (0, PC.useEffect)((() => {
+        bC && (null === DC || void 0 === DC || DC.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [RX, cX]);
-      const SX = (0, nX.useCallback)((XX => {
-        eX(XX), fX && (fX.current = XX)
-      }), [eX, fX]);
-      return (0, AX.createPortal)((0, PX.jsxs)(PX.Fragment, {
-        children: [TX && (0, PX.jsx)(jX, {
-          rect: TX,
-          margin: dX
-        }), (0, PX.jsxs)("div", {
-          ref: SX,
-          ...NX({
-            className: aX()("tooltip-container SmallTextLight TutorialStep", iX)
+      }), [DC, bC]);
+      const nC = (0, PC.useCallback)((CC => {
+        yC(CC), oC && (oC.current = CC)
+      }), [yC, oC]);
+      return (0, AC.createPortal)((0, kC.jsxs)(kC.Fragment, {
+        children: [RC && (0, kC.jsx)(xC, {
+          rect: RC,
+          margin: cC
+        }), (0, kC.jsxs)("div", {
+          ref: nC,
+          ...rC({
+            className: aC()("tooltip-container SmallTextLight TutorialStep", LC)
           }),
-          children: [hX, (0, PX.jsx)("div", {
-            ...GX({
+          children: [hC, (0, kC.jsx)("div", {
+            ...QC({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, LX.i)())
+      }), (0, vC.g)())
     }
-    const zX = (0, nX.forwardRef)((function(XX, RX) {
+    const wC = (0, PC.forwardRef)((function(CC, DC) {
       let {
-        placement: CX = "right",
-        children: fX,
-        ...aX
-      } = XX;
-      const AX = eX(aX),
-        oX = (0, nX.useRef)(null),
-        iX = (0, nX.useRef)(null);
-      QX(aX, AX, oX, iX);
-      const [LX, cX] = (0, nX.useState)(null), dX = fX.ref, hX = (0, nX.useCallback)((XX => {
-        iX.current = XX, cX(XX), NX(RX, XX), NX(dX, XX)
-      }), [RX, dX]);
-      return (0, PX.jsxs)(PX.Fragment, {
-        children: [(0, nX.cloneElement)(fX, {
-          ref: hX
-        }), AX && (0, PX.jsx)(SX, {
-          target: LX,
-          placement: CX,
-          boxRef: oX,
-          children: (0, PX.jsx)(TX, {
-            ...aX
+        placement: lC = "right",
+        children: oC,
+        ...aC
+      } = CC;
+      const AC = yC(aC),
+        KC = (0, PC.useRef)(null),
+        LC = (0, PC.useRef)(null);
+      XC(aC, AC, KC, LC);
+      const [vC, bC] = (0, PC.useState)(null), cC = oC.ref, hC = (0, PC.useCallback)((CC => {
+        LC.current = CC, bC(CC), rC(DC, CC), rC(cC, CC)
+      }), [DC, cC]);
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, PC.cloneElement)(oC, {
+          ref: hC
+        }), AC && (0, kC.jsx)(nC, {
+          target: vC,
+          placement: lC,
+          boxRef: KC,
+          children: (0, kC.jsx)(RC, {
+            ...aC
           })
         })]
       })
     }));
 
-    function WX(XX) {
-      const RX = eX(XX),
-        CX = (0, nX.useRef)(null);
-      return QX(XX, RX, CX, null), RX ? (0, AX.createPortal)((0, PX.jsx)("div", {
+    function uC(CC) {
+      const DC = yC(CC),
+        lC = (0, PC.useRef)(null);
+      return XC(CC, DC, lC, null), DC ? (0, AC.createPortal)((0, kC.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, PX.jsx)("div", {
-          ref: CX,
+        children: (0, kC.jsx)("div", {
+          ref: lC,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, PX.jsx)(TX, {
-            ...XX
+          children: (0, kC.jsx)(RC, {
+            ...CC
           })
         })
-      }), (0, LX.i)()) : null
+      }), (0, vC.g)()) : null
     }
   },
-  38196: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => oX,
-      g: () => iX,
-      k: () => LX,
-      m: () => cX,
-      p: () => GX
+  35967: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => KC,
+      g: () => LC,
+      j: () => vC,
+      k: () => bC,
+      o: () => QC
     });
-    var fX = CX(58),
-      aX = CX(4334),
-      nX = CX(3570),
-      AX = CX(27);
-    const oX = 8,
-      iX = "InGameHeaderContainer",
-      LX = "TopRightElements";
+    var oC = lC(81),
+      aC = lC(4542),
+      PC = lC(3691),
+      AC = lC(29);
+    const KC = 8,
+      LC = "InGameHeaderContainer",
+      vC = "TopRightElements";
 
-    function cX(XX) {
-      const [RX] = (0, aX.b)(), [CX, nX] = (0, fX.useState)(!1);
-      return (0, fX.useLayoutEffect)((() => {
-        if (!XX) return;
-        const RX = document.querySelector(`.${iX}`),
-          CX = document.querySelector(`.${LX}`),
-          fX = () => {
-            const fX = XX.getBoundingClientRect(),
-              aX = RX ? RX.getBoundingClientRect().right : 0,
-              AX = CX ? CX.getBoundingClientRect().left : window.innerWidth,
-              iX = fX.left < aX + oX,
-              LX = fX.right > AX - oX;
-            nX(iX || LX)
+    function bC(CC) {
+      const [DC] = (0, aC.b)(), [lC, PC] = (0, oC.useState)(!1);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const DC = document.querySelector(`.${LC}`),
+          lC = document.querySelector(`.${vC}`),
+          oC = () => {
+            const oC = CC.getBoundingClientRect(),
+              aC = DC ? DC.getBoundingClientRect().right : 0,
+              AC = lC ? lC.getBoundingClientRect().left : window.innerWidth,
+              LC = oC.left < aC + KC,
+              vC = oC.right > AC - KC;
+            PC(LC || vC)
           };
-        fX();
-        const aX = new ResizeObserver(fX);
-        return aX.observe(XX), RX && aX.observe(RX), CX && aX.observe(CX), () => {
-          aX.disconnect()
+        oC();
+        const aC = new ResizeObserver(oC);
+        return aC.observe(CC), DC && aC.observe(DC), lC && aC.observe(lC), () => {
+          aC.disconnect()
         }
-      }), [XX, RX]), CX
+      }), [CC, DC]), lC
     }
-    const dX = `.InGameUi .${iX}`,
-      hX = [dX, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      PX = 1e3;
+    const cC = `.InGameUi .${LC}`,
+      hC = [cC, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      kC = 1e3;
 
-    function GX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XX,
-        CX = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [aX, iX] = (0, fX.useState)(null);
-      return (0, fX.useLayoutEffect)((() => {
-        if (!XX) return;
-        const fX = new ResizeObserver((() => {
-          LX()
+    function QC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC,
+        lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [aC, LC] = (0, oC.useState)(null);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const oC = new ResizeObserver((() => {
+          vC()
         }));
-        fX.observe(XX), RX && RX !== XX && fX.observe(RX);
-        let aX = [];
+        oC.observe(CC), DC && DC !== CC && oC.observe(DC);
+        let aC = [];
 
-        function LX() {
-          var nX, AX, LX;
-          const cX = XX.getBoundingClientRect(),
-            PX = function() {
-              const XX = hX.map((XX => document.querySelector(XX))).filter((XX => null !== XX));
-              for (const RX of XX) aX.includes(RX) || fX.observe(RX);
-              for (const RX of aX) XX.includes(RX) || fX.unobserve(RX);
-              return aX = XX, XX
+        function vC() {
+          var PC, AC, vC;
+          const bC = CC.getBoundingClientRect(),
+            kC = function() {
+              const CC = hC.map((CC => document.querySelector(CC))).filter((CC => null !== CC));
+              for (const DC of CC) aC.includes(DC) || oC.observe(DC);
+              for (const DC of aC) CC.includes(DC) || oC.unobserve(DC);
+              return aC = CC, CC
             }(),
-            GX = PX.filter((XX => {
-              const RX = XX.getBoundingClientRect();
-              return RX.width > 0 && RX.height > 0 && cX.left < RX.right + oX && cX.right > RX.left - oX
+            QC = kC.filter((CC => {
+              const DC = CC.getBoundingClientRect();
+              return DC.width > 0 && DC.height > 0 && bC.left < DC.right + KC && bC.right > DC.left - KC
             }));
-          if (0 === GX.length && !CX) return void iX(null);
-          const NX = PX.find((XX => XX.matches(dX))),
-            eX = Math.max(null !== (nX = null === NX || void 0 === NX ? void 0 : NX.getBoundingClientRect().bottom) && void 0 !== nX ? nX : 0, ...GX.map((XX => XX.getBoundingClientRect().bottom))),
-            bX = null !== (AX = null === RX || void 0 === RX || null === (LX = RX.offsetParent) || void 0 === LX ? void 0 : LX.getBoundingClientRect().top) && void 0 !== AX ? AX : 0;
-          iX(Math.ceil(eX + oX / 2) - Math.round(bX))
+          if (0 === QC.length && !lC) return void LC(null);
+          const rC = kC.find((CC => CC.matches(cC))),
+            yC = Math.max(null !== (PC = null === rC || void 0 === rC ? void 0 : rC.getBoundingClientRect().bottom) && void 0 !== PC ? PC : 0, ...QC.map((CC => CC.getBoundingClientRect().bottom))),
+            iC = null !== (AC = null === DC || void 0 === DC || null === (vC = DC.offsetParent) || void 0 === vC ? void 0 : vC.getBoundingClientRect().top) && void 0 !== AC ? AC : 0;
+          LC(Math.ceil(yC + KC / 2) - Math.round(iC))
         }
-        const cX = setInterval(LX, PX);
-        LX(), window.addEventListener("resize", LX);
-        const GX = (0, AX.m)(nX.f, LX);
+        const bC = setInterval(vC, kC);
+        vC(), window.addEventListener("resize", vC);
+        const QC = (0, AC.j)(PC.f, vC);
         return () => {
-          fX.disconnect(), clearInterval(cX), window.removeEventListener("resize", LX), GX()
+          oC.disconnect(), clearInterval(bC), window.removeEventListener("resize", vC), QC()
         }
-      }), [XX, RX, CX]), aX
+      }), [CC, DC, lC]), aC
     }
   },
-  39591: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => LX,
-      d: () => fX,
-      f: () => oX,
-      h: () => aX,
-      j: () => AX,
-      l: () => nX
+  40152: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => vC,
+      f: () => oC,
+      i: () => KC,
+      j: () => aC,
+      m: () => AC,
+      q: () => PC
     });
-    const fX = 1.001,
-      aX = .501,
-      nX = .025,
-      AX = .75,
-      oX = .08,
-      iX = 4;
+    const oC = 1.001,
+      aC = .501,
+      PC = .025,
+      AC = .75,
+      KC = .08,
+      LC = 4;
 
-    function LX() {
-      const XX = aX,
-        RX = nX,
-        CX = XX - RX / 2,
-        fX = (2 * XX - 2 * RX) / (2 * iX - 1),
-        AX = [];
-      for (const aX of [-CX, CX])
-        for (const nX of [-CX, CX])
-          for (let CX = 0; CX < iX; CX++) {
-            const oX = -XX + RX + fX * (2 * CX + .5);
-            AX.push([fX, RX, RX, oX, aX, nX]), AX.push([RX, fX, RX, aX, oX, nX]), AX.push([RX, RX, fX, aX, nX, oX])
+    function vC() {
+      const CC = aC,
+        DC = PC,
+        lC = CC - DC / 2,
+        oC = (2 * CC - 2 * DC) / (2 * LC - 1),
+        AC = [];
+      for (const aC of [-lC, lC])
+        for (const PC of [-lC, lC])
+          for (let lC = 0; lC < LC; lC++) {
+            const KC = -CC + DC + oC * (2 * lC + .5);
+            AC.push([oC, DC, DC, KC, aC, PC]), AC.push([DC, oC, DC, aC, KC, PC]), AC.push([DC, DC, oC, aC, PC, KC])
           }
-      for (const aX of [-CX, CX])
-        for (const XX of [-CX, CX])
-          for (const fX of [-CX, CX]) AX.push([RX, RX, RX, aX, XX, fX]);
-      return AX
+      for (const aC of [-lC, lC])
+        for (const CC of [-lC, lC])
+          for (const oC of [-lC, lC]) AC.push([DC, DC, DC, aC, CC, oC]);
+      return AC
     }
   },
-  9891: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => nX,
-      e: () => aX
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let fX = null;
-    const aX = function(XX) {
-        const RX = {
-          cycle: XX,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return fX = RX, () => {
-          fX === RX && (fX = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      nX = () => {
-        var XX;
-        return null !== (XX = fX) && void 0 !== XX && XX.canCycle() ? fX.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  40050: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => AX,
-      g: () => oX,
-      i: () => iX
+  40598: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      g: () => KC,
+      k: () => LC
     });
-    const fX = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      aX = [0, 1, 2, 0, 2, 3],
-      nX = [4, 5];
+    const oC = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      aC = [0, 1, 2, 0, 2, 3],
+      PC = [4, 5];
 
-    function AX(XX, RX, CX, fX, aX) {
-      for (let AX = 0; AX < 6; AX++) nX.includes(AX) === aX && LX(XX, RX, CX, fX, AX)
+    function AC(CC, DC, lC, oC, aC) {
+      for (let AC = 0; AC < 6; AC++) PC.includes(AC) === aC && vC(CC, DC, lC, oC, AC)
     }
 
-    function oX(XX, RX, CX, fX) {
-      for (let aX = 0; aX < 6; aX++) LX(XX, RX, CX, fX, aX)
+    function KC(CC, DC, lC, oC) {
+      for (let aC = 0; aC < 6; aC++) vC(CC, DC, lC, oC, aC)
     }
 
-    function iX(XX, RX, CX, nX, AX) {
-      for (let oX = 0; oX < 6; oX++)
-        for (const iX of [0, 1]) {
-          const [LX, cX, dX] = [iX + 2, iX + 1, (iX + 3) % 4], hX = XX.length / 3;
-          for (const [RX, aX] of [
-              [iX, cX],
-              [LX, cX],
-              [LX, dX],
-              [iX, dX]
+    function LC(CC, DC, lC, PC, AC) {
+      for (let KC = 0; KC < 6; KC++)
+        for (const LC of [0, 1]) {
+          const [vC, bC, cC] = [LC + 2, LC + 1, (LC + 3) % 4], hC = CC.length / 3;
+          for (const [DC, aC] of [
+              [LC, bC],
+              [vC, bC],
+              [vC, cC],
+              [LC, cC]
             ])
-            for (let iX = 0; iX < 3; iX++) {
-              const LX = fX[3 * (4 * oX + RX) + iX],
-                cX = fX[3 * (4 * oX + aX) + iX];
-              XX.push((LX + (cX - LX) * AX) * nX / 2 + CX[iX])
+            for (let LC = 0; LC < 3; LC++) {
+              const vC = oC[3 * (4 * KC + DC) + LC],
+                bC = oC[3 * (4 * KC + aC) + LC];
+              CC.push((vC + (bC - vC) * AC) * PC / 2 + lC[LC])
             }
-          for (const XX of aX) RX.push(hX + XX)
+          for (const CC of aC) DC.push(hC + CC)
         }
     }
 
-    function LX(XX, RX, CX, nX, AX) {
-      let [oX, iX, LX] = CX, [cX, dX, hX] = nX;
-      const PX = XX.length / 3;
-      for (let aX = 4 * AX; aX < 4 * AX + 4; aX++) XX.push(fX[3 * aX] * cX / 2 + oX, fX[3 * aX + 1] * dX / 2 + iX, fX[3 * aX + 2] * hX / 2 + LX);
-      for (const fX of aX) RX.push(PX + fX)
+    function vC(CC, DC, lC, PC, AC) {
+      let [KC, LC, vC] = lC, [bC, cC, hC] = PC;
+      const kC = CC.length / 3;
+      for (let aC = 4 * AC; aC < 4 * AC + 4; aC++) CC.push(oC[3 * aC] * bC / 2 + KC, oC[3 * aC + 1] * cC / 2 + LC, oC[3 * aC + 2] * hC / 2 + vC);
+      for (const oC of aC) DC.push(kC + oC)
     }
   },
-  41201: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => oX,
-      f: () => iX,
-      h: () => AX,
-      j: () => LX,
-      l: () => cX
+  41722: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC,
+      h: () => LC,
+      l: () => AC,
+      m: () => vC,
+      q: () => bC
     });
-    var fX = CX(41207),
-      aX = CX(40050);
-    const nX = .35,
-      AX = {
+    var oC = lC(41730),
+      aC = lC(40598);
+    const PC = .35,
+      AC = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      oX = {
+      KC = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      iX = [.95, .2, .15];
-    class LX {
+      LC = [.95, .2, .15];
+    class vC {
       constructor() {
         this.groups = []
       }
-      add(XX, RX, CX, aX, nX) {
-        let AX = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : fX.c;
-        for (const fX of this.groups)
-          if (hX(fX, aX, nX)) return fX.cells.push(XX, RX, CX), void fX.boxes.push(AX);
+      add(CC, DC, lC, aC, PC) {
+        let AC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : oC.e;
+        for (const oC of this.groups)
+          if (hC(oC, aC, PC)) return oC.cells.push(CC, DC, lC), void oC.boxes.push(AC);
         this.groups.push({
-          rgb: aX,
-          look: nX,
-          cells: [XX, RX, CX],
-          boxes: [AX]
+          rgb: aC,
+          look: PC,
+          cells: [CC, DC, lC],
+          boxes: [AC]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class cX {
-      constructor(XX) {
-        this.api = XX, this.shown = []
+    class bC {
+      constructor(CC) {
+        this.api = CC, this.shown = []
       }
-      show(XX) {
-        const RX = [];
-        for (const CX of XX) {
-          const XX = this.shown.findIndex((XX => {
+      show(CC) {
+        const DC = [];
+        for (const lC of CC) {
+          const CC = this.shown.findIndex((CC => {
             let {
-              group: RX
-            } = XX;
-            return hX(RX, CX.rgb, CX.look) && PX(RX, CX)
-          })); - 1 === XX ? RX.push(this.build(CX)) : (RX.push(this.shown[XX]), this.shown.splice(XX, 1))
+              group: DC
+            } = CC;
+            return hC(DC, lC.rgb, lC.look) && kC(DC, lC)
+          })); - 1 === CC ? DC.push(this.build(lC)) : (DC.push(this.shown[CC]), this.shown.splice(CC, 1))
         }
-        this.dispose(), this.shown = RX
+        this.dispose(), this.shown = DC
       }
       dispose() {
         for (const {
-            meshes: XX
+            meshes: CC
           }
           of this.shown)
-          for (const RX of XX) this.api.disposeGameMesh(RX);
+          for (const DC of CC) this.api.disposeGameMesh(DC);
         this.shown = []
       }
-      build(XX) {
+      build(CC) {
         const {
-          rgb: RX,
-          look: CX,
-          boxes: fX
-        } = XX, AX = [RX[0] + (1 - RX[0]) * nX, RX[1] + (1 - RX[1]) * nX, RX[2] + (1 - RX[2]) * nX], oX = [this.buildMesh(XX.cells, RX, CX.alpha, ((XX, RX, aX, nX) => {
-          dX(XX, RX, aX, fX[nX], CX.size, !1)
-        })), this.buildMesh(XX.cells, AX, CX.alpha, ((XX, RX, aX, nX) => {
-          dX(XX, RX, aX, fX[nX], CX.size, !0)
+          rgb: DC,
+          look: lC,
+          boxes: oC
+        } = CC, AC = [DC[0] + (1 - DC[0]) * PC, DC[1] + (1 - DC[1]) * PC, DC[2] + (1 - DC[2]) * PC], KC = [this.buildMesh(CC.cells, DC, lC.alpha, ((CC, DC, aC, PC) => {
+          cC(CC, DC, aC, oC[PC], lC.size, !1)
+        })), this.buildMesh(CC.cells, AC, lC.alpha, ((CC, DC, aC, PC) => {
+          cC(CC, DC, aC, oC[PC], lC.size, !0)
         }))];
-        return CX.crossed && oX.push(this.buildMesh(XX.cells, RX, .9, ((XX, RX, fX) => {
-          (0, aX.i)(XX, RX, fX, CX.size + .01, .12)
+        return lC.crossed && KC.push(this.buildMesh(CC.cells, DC, .9, ((CC, DC, oC) => {
+          (0, aC.k)(CC, DC, oC, lC.size + .01, .12)
         }))), {
-          group: XX,
-          meshes: oX
+          group: CC,
+          meshes: KC
         }
       }
-      buildMesh(XX, RX, CX, fX) {
-        const aX = [XX[0], XX[1], XX[2]],
-          nX = [],
-          AX = [];
-        for (let oX = 0; oX < XX.length; oX += 3) fX(nX, AX, [XX[oX] - aX[0] + .5, XX[oX + 1] - aX[1] + .5, XX[oX + 2] - aX[2] + .5], oX / 3);
+      buildMesh(CC, DC, lC, oC) {
+        const aC = [CC[0], CC[1], CC[2]],
+          PC = [],
+          AC = [];
+        for (let KC = 0; KC < CC.length; KC += 3) oC(PC, AC, [CC[KC] - aC[0] + .5, CC[KC + 1] - aC[1] + .5, CC[KC + 2] - aC[2] + .5], KC / 3);
         return this.api.createGameMesh({
-          positions: nX,
-          indices: AX
+          positions: PC,
+          indices: AC
         }, {
-          rgb: [RX[0], RX[1], RX[2]],
-          alpha: CX
-        }, aX)
+          rgb: [DC[0], DC[1], DC[2]],
+          alpha: lC
+        }, aC)
       }
     }
 
-    function dX(XX, RX, CX, fX, nX, AX) {
-      for (let oX = 0; oX < fX.length; oX += 6) {
-        const iX = [0, 0, 0],
-          LX = [0, 0, 0];
-        for (let XX = 0; XX < 3; XX++) iX[XX] = CX[XX] + ((fX[oX + XX] + fX[oX + XX + 3]) / 2 - .5) * nX, LX[XX] = (fX[oX + XX + 3] - fX[oX + XX]) * nX;
-        (0, aX.c)(XX, RX, iX, LX, AX)
+    function cC(CC, DC, lC, oC, PC, AC) {
+      for (let KC = 0; KC < oC.length; KC += 6) {
+        const LC = [0, 0, 0],
+          vC = [0, 0, 0];
+        for (let CC = 0; CC < 3; CC++) LC[CC] = lC[CC] + ((oC[KC + CC] + oC[KC + CC + 3]) / 2 - .5) * PC, vC[CC] = (oC[KC + CC + 3] - oC[KC + CC]) * PC;
+        (0, aC.d)(CC, DC, LC, vC, AC)
       }
     }
 
-    function hX(XX, RX, CX) {
-      return XX.rgb[0] === RX[0] && XX.rgb[1] === RX[1] && XX.rgb[2] === RX[2] && XX.look === CX
+    function hC(CC, DC, lC) {
+      return CC.rgb[0] === DC[0] && CC.rgb[1] === DC[1] && CC.rgb[2] === DC[2] && CC.look === lC
     }
 
-    function PX(XX, RX) {
-      if (XX.cells.length !== RX.cells.length) return !1;
-      for (let CX = 0; CX < XX.cells.length; CX++)
-        if (XX.cells[CX] !== RX.cells[CX]) return !1;
-      return XX.boxes.every(((XX, CX) => XX === RX.boxes[CX]))
+    function kC(CC, DC) {
+      if (CC.cells.length !== DC.cells.length) return !1;
+      for (let lC = 0; lC < CC.cells.length; lC++)
+        if (CC.cells[lC] !== DC.cells[lC]) return !1;
+      return CC.boxes.every(((CC, lC) => CC === DC.boxes[lC]))
     }
   },
-  41214: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      default: () => Pf
+  41734: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => ho
     });
-    const fX = [0, 90, 180, 270],
-      aX = "plotsblueprint";
-    var nX = CX(58),
-      AX = CX(3483),
-      oX = CX(23),
-      iX = CX(1585),
-      LX = CX(2206),
-      cX = CX(1275),
-      dX = CX(1189),
-      hX = CX.n(dX),
-      PX = CX(1803),
-      GX = CX(41221),
-      NX = CX(38128),
-      eX = CX(1482),
-      bX = CX(2124),
-      QX = CX(2204),
-      TX = CX(4646),
-      uX = CX(1926);
+    const oC = [0, 90, 180, 270],
+      aC = "plotsblueprint";
+    var PC = lC(81),
+      AC = lC(3597),
+      KC = lC(22),
+      LC = lC(1692),
+      vC = lC(2282),
+      bC = lC(1312),
+      cC = lC(1214),
+      hC = lC.n(cC),
+      kC = lC(1885),
+      QC = lC(41740),
+      rC = lC(38756),
+      yC = lC(1581),
+      iC = lC(2203),
+      XC = lC(2267),
+      RC = lC(4890),
+      EC = lC(2004);
 
-    function jX() {}
-    const SX = (0, nX.createContext)({
+    function xC() {}
+    const nC = (0, PC.createContext)({
       hint: null,
-      journalRef: jX,
-      placementCardRef: jX,
-      buildRef: jX
+      journalRef: xC,
+      placementCardRef: xC,
+      buildRef: xC
     });
-    var zX = CX(27);
-    const WX = [
+    var wC = lC(29);
+    const uC = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      ZX = {
+      jC = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -785,18 +785,18 @@ export const modules = {
           tier: "large"
         }
       },
-      JX = ["small", "medium", "large"].flatMap((XX => WX.flat().filter((RX => ZX[RX].tier === XX))));
+      SC = ["small", "medium", "large"].flatMap((CC => uC.flat().filter((DC => jC[DC].tier === CC))));
 
-    function pX(XX) {
-      return ZX[XX]
+    function BC(CC) {
+      return jC[CC]
     }
-    const BX = new Map(WX.flatMap((XX => XX.slice(1).map(((RX, CX) => [RX, XX[CX]])))));
+    const sC = new Map(uC.flatMap((CC => CC.slice(1).map(((DC, lC) => [DC, CC[lC]])))));
 
-    function VX(XX) {
-      var RX;
-      return null !== (RX = BX.get(XX)) && void 0 !== RX ? RX : null
+    function ZC(CC) {
+      var DC;
+      return null !== (DC = sC.get(CC)) && void 0 !== DC ? DC : null
     }
-    const MX = {
+    const UC = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -819,110 +819,110 @@ export const modules = {
       }
     };
 
-    function UX(XX, RX) {
-      const CX = new Set(XX),
-        fX = function(XX) {
-          const RX = new Set(XX);
-          return new Set(JX.filter((XX => {
-            const CX = VX(XX);
-            return null === CX || RX.has(CX)
+    function TC(CC, DC) {
+      const lC = new Set(CC),
+        oC = function(CC) {
+          const DC = new Set(CC);
+          return new Set(SC.filter((CC => {
+            const lC = ZC(CC);
+            return null === lC || DC.has(lC)
           })))
-        }(CX);
-      return JX.map((XX => {
-        const aX = XX === RX;
-        if (CX.has(XX)) return {
-          id: XX,
-          active: aX,
+        }(lC);
+      return SC.map((CC => {
+        const aC = CC === DC;
+        if (lC.has(CC)) return {
+          id: CC,
+          active: aC,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const nX = MX[XX],
-          AX = void 0 === nX || nX.firstBuild && CX.size > 0 ? null : nX.key;
-        return fX.has(XX) ? {
-          id: XX,
-          active: aX,
-          note: AX,
+        const PC = UC[CC],
+          AC = void 0 === PC || PC.firstBuild && lC.size > 0 ? null : PC.key;
+        return oC.has(CC) ? {
+          id: CC,
+          active: aC,
+          note: AC,
           state: "open",
           unlockedBy: null
         } : {
-          id: XX,
-          active: aX,
-          note: AX,
+          id: CC,
+          active: aC,
+          note: AC,
           state: "locked",
-          unlockedBy: VX(XX)
+          unlockedBy: ZC(CC)
         }
       }))
     }
-    const FX = "plotsJournalChanged";
-    class xX {
-      constructor(XX, RX) {
-        this.api = XX, this.placement = RX, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
-          this.placement.stop(), this.Wd(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = XX => {
-          this.placement.start(XX), (0, AX.h)()
+    const dC = "plotsJournalChanged";
+    class MC {
+      constructor(CC, DC) {
+        this.api = CC, this.placement = DC, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+          this.placement.stop(), this.Pc(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
+        }, this.build = CC => {
+          this.placement.start(CC), (0, AC.k)()
         }, this.putAway = () => {
-          this.api.sendCommand(`${aX} cancel`)
+          this.api.sendCommand(`${aC} cancel`)
         }
       }
       getPages() {
         return this.pages
       }
-      ld(XX) {
-        let [, RX, CX] = XX;
-        this.pages = UX(RX, CX), zX.j.ed(FX, this.pages, !0)
+      nc(CC) {
+        let [, DC, lC] = CC;
+        this.pages = TC(DC, lC), wC.h.zb(dC, this.pages, !0)
       }
-      openFromServer(XX) {
-        let [, RX] = XX;
-        this.openRequested = RX, this.Id()
+      openFromServer(CC) {
+        let [, DC] = CC;
+        this.openRequested = DC, this.jc()
       }
-      Id() {
-        const XX = this.openRequested;
-        null === XX || oX.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, PX.p)() || (0, uX.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = XX, (0, AX.x)()))
+      jc() {
+        const CC = this.openRequested;
+        null === CC || KC.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, kC.p)() || (0, EC.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = CC, (0, AC.x)()))
       }
-      Wd(XX) {
-        this.reported.has(XX) || (this.reported.add(XX), this.api.sendCommand(`${aX} report ${XX}`))
+      Pc(CC) {
+        this.reported.has(CC) || (this.reported.add(CC), this.api.sendCommand(`${aC} report ${CC}`))
       }
     }
-    var yX = CX(1373);
-    const kX = "KeyJ";
+    var IC = lC(1431);
+    const eC = "KeyJ";
 
-    function mX(XX) {
+    function qC(CC) {
       let {
-        journal: RX
-      } = XX;
-      const CX = (0, iX.d)(FX, RX.getPages()),
+        journal: DC
+      } = CC;
+      const lC = (0, LC.k)(dC, DC.getPages()),
         {
-          isTouchScreen: fX
-        } = (0, oX.n)(["isTouchScreen"]),
+          isTouchScreen: oC
+        } = (0, KC.n)(["isTouchScreen"]),
         {
-          t: aX
-        } = (0, cX.E)(),
-        LX = (0, nX.useContext)(SX),
-        dX = null !== CX;
-      return (0, nX.useEffect)((() => dX ? (0, GX.e)(kX) : void 0), [dX]), (0, TX.e)((XX => dX && XX.code === kX && !XX.repeat && !(0, uX.isTypingInInput)()), (XX => {
-        (0, PX.F)(XX, !0, AX.x)
-      })), null === CX ? null : (0, yX.jsx)(NX.c, {
+          t: aC
+        } = (0, bC.E)(),
+        vC = (0, PC.useContext)(nC),
+        cC = null !== lC;
+      return (0, PC.useEffect)((() => cC ? (0, QC.d)(eC) : void 0), [cC]), (0, RC.e)((CC => cC && CC.code === eC && !CC.repeat && !(0, EC.isTypingInInput)()), (CC => {
+        (0, kC.O)(CC, !0, AC.x)
+      })), null === lC ? null : (0, IC.jsx)(rC.f, {
         placement: "topRight",
-        children: (0, yX.jsx)("div", {
+        children: (0, IC.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, yX.jsxs)("button", {
-            ref: LX.journalRef,
+          children: (0, IC.jsxs)("button", {
+            ref: vC.journalRef,
             type: "button",
-            className: hX()("PlotsJournalButton SmallTextBold", {
-              Touch: fX
+            className: hC()("PlotsJournalButton SmallTextBold", {
+              Touch: oC
             }),
-            onClick: AX.x,
-            children: [(0, yX.jsx)("span", {
+            onClick: AC.x,
+            children: [(0, IC.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, yX.jsx)(bX.b, {
+              children: (0, IC.jsx)(iC.c, {
                 itemName: "Book",
                 amount: 0
               })
-            }), aX("plotsGame:journalButton"), !fX && (0, yX.jsx)(QX.b, {
+            }), aC("plotsGame:journalButton"), !oC && (0, IC.jsx)(XC.d, {
               className: "PlotsJournalButtonKey",
-              keyCode: kX
-            }), "openJournal" === LX.hint && (0, yX.jsx)(eX.c, {
+              keyCode: eC
+            }), "openJournal" === vC.hint && (0, IC.jsx)(yC.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -930,114 +930,114 @@ export const modules = {
         })
       })
     }
-    var vX = CX(5691);
-    const KX = [0, 90, 180, 270],
-      qX = /^(meta\|rot\d)\|([lrud]+)$/,
-      lX = "nesw",
-      YX = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      DX = function(XX) {
-        const RX = new WeakMap;
-        return (CX, fX) => {
-          let aX = RX.get(CX);
-          return void 0 === aX && (aX = XX(CX, fX), RX.set(CX, aX)), aX
+    var tC = lC(10709);
+    const FC = [0, 90, 180, 270],
+      JC = /^(meta\|rot\d)\|([lrud]+)$/,
+      OC = "nesw",
+      VC = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      HC = function(CC) {
+        const DC = new WeakMap;
+        return (lC, oC) => {
+          let aC = DC.get(lC);
+          return void 0 === aC && (aC = CC(lC, oC), DC.set(lC, aC)), aC
         }
-      }((XX => new IX(XX)));
-    class IX {
-      constructor(XX) {
-        this.blockMetadata = XX, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const RX = new Set(Object.keys(XX).map((RX => XX[RX].id)));
-        RX.add(0), this.maxBlockId = Math.max(...RX)
+      }((CC => new WC(CC)));
+    class WC {
+      constructor(CC) {
+        this.blockMetadata = CC, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const DC = new Set(Object.keys(CC).map((DC => CC[DC].id)));
+        DC.add(0), this.maxBlockId = Math.max(...DC)
       }
       static
-      for (XX) {
-        return DX(XX)
+      for (CC) {
+        return HC(CC)
       }
-      getBlockIdMapping(XX, RX) {
-        const CX = this.getBlockIdMappingKey(XX, RX);
-        let fX = this.blockIdMappings.get(CX);
-        return void 0 === fX && KX.includes(XX) && (fX = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, XX, RX), this.blockIdMappings.set(CX, fX)), fX
+      getBlockIdMapping(CC, DC) {
+        const lC = this.getBlockIdMappingKey(CC, DC);
+        let oC = this.blockIdMappings.get(lC);
+        return void 0 === oC && FC.includes(CC) && (oC = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, CC, DC), this.blockIdMappings.set(lC, oC)), oC
       }
-      turnBlockId(XX, RX, CX) {
-        return this.mapBlockId(this.blockMetadata[XX], RX, this.getRotationMapping(RX, CX), CX)
+      turnBlockId(CC, DC, lC) {
+        return this.mapBlockId(this.blockMetadata[CC], DC, this.getRotationMapping(DC, lC), lC)
       }
-      getBlockIdMappingKey(XX, RX) {
-        return `r${XX}|m${Number(RX)}`
+      getBlockIdMappingKey(CC, DC) {
+        return `r${CC}|m${Number(DC)}`
       }
-      createBlockIdMapping(XX, RX, CX, fX) {
-        const aX = new Uint16Array(RX + 1),
-          nX = this.getRotationMapping(CX, fX);
-        for (const AX in XX) {
-          const RX = XX[AX];
-          aX[RX.id] = this.mapBlockId(RX, CX, nX, fX)
+      createBlockIdMapping(CC, DC, lC, oC) {
+        const aC = new Uint16Array(DC + 1),
+          PC = this.getRotationMapping(lC, oC);
+        for (const AC in CC) {
+          const DC = CC[AC];
+          aC[DC.id] = this.mapBlockId(DC, lC, PC, oC)
         }
-        return aX
+        return aC
       }
-      getRotationMapping(XX, RX) {
-        const CX = Math.round(XX / 90),
-          fX = new Uint8Array(4);
-        for (let aX = 0; aX < 4; aX++) fX[aX] = (4 + aX - CX) % 4;
-        if (RX) {
-          let XX = fX[0];
-          fX[0] = fX[1], fX[1] = XX, XX = fX[2], fX[2] = fX[3], fX[3] = XX
+      getRotationMapping(CC, DC) {
+        const lC = Math.round(CC / 90),
+          oC = new Uint8Array(4);
+        for (let aC = 0; aC < 4; aC++) oC[aC] = (4 + aC - lC) % 4;
+        if (DC) {
+          let CC = oC[0];
+          oC[0] = oC[1], oC[1] = CC, CC = oC[2], oC[2] = oC[3], oC[3] = CC
         }
-        return fX
+        return oC
       }
-      mapBlockId(XX, RX, CX, fX) {
-        var aX;
+      mapBlockId(CC, DC, lC, oC) {
+        var aC;
         const {
-          blockMetadata: nX
-        } = this, AX = Math.round(RX / 90), {
-          id: oX,
-          meta: iX
-        } = XX, {
-          rot: LX,
-          rootName: cX,
-          metaStr: dX
-        } = iX;
-        let hX;
-        const [, PX, GX] = null !== (aX = YX.exec(dX)) && void 0 !== aX ? aX : [];
-        if (void 0 !== PX) {
-          var NX, eX;
-          hX = null !== (NX = null === (eX = nX[`${cX}|meta|${[lX.split("").filter(((XX,RX)=>PX.split("").some((XX=>{const CX=lX.indexOf(XX);return((fX?3-CX:CX)+AX)%4===RX})))).join(""),GX].filter(Boolean).join("|")}`]) || void 0 === eX ? void 0 : eX.id) && void 0 !== NX ? NX : oX
-        } else if (null === LX) hX = oX;
+          blockMetadata: PC
+        } = this, AC = Math.round(DC / 90), {
+          id: KC,
+          meta: LC
+        } = CC, {
+          rot: vC,
+          rootName: bC,
+          metaStr: cC
+        } = LC;
+        let hC;
+        const [, kC, QC] = null !== (aC = VC.exec(cC)) && void 0 !== aC ? aC : [];
+        if (void 0 !== kC) {
+          var rC, yC;
+          hC = null !== (rC = null === (yC = PC[`${bC}|meta|${[OC.split("").filter(((CC,DC)=>kC.split("").some((CC=>{const lC=OC.indexOf(CC);return((oC?3-lC:lC)+AC)%4===DC})))).join(""),QC].filter(Boolean).join("|")}`]) || void 0 === yC ? void 0 : yC.id) && void 0 !== rC ? rC : KC
+        } else if (null === vC) hC = KC;
         else {
-          var bX, QX;
-          const XX = CX[LX - 1] + 1;
-          let RX = dX.replace(`rot${LX}`, `rot${XX}`);
-          fX && iX.stairsCorner && (RX = RX.replace(/(Left|Right)$/, (XX => "Left" === XX ? "Right" : "Left"))), fX && "Chest" === cX && (RX = RX.replace(/\|(left|right)$/, ((XX, RX) => "left" === RX ? "|right" : "|left")));
-          const aX = qX.exec(RX);
-          if (fX && null !== aX) {
-            const XX = "lrud".split("").filter((XX => aX[2].includes("l" === XX ? "r" : "r" === XX ? "l" : XX)));
-            RX = `${aX[1]}|${XX.join("")}`
+          var iC, XC;
+          const CC = lC[vC - 1] + 1;
+          let DC = cC.replace(`rot${vC}`, `rot${CC}`);
+          oC && LC.stairsCorner && (DC = DC.replace(/(Left|Right)$/, (CC => "Left" === CC ? "Right" : "Left"))), oC && "Chest" === bC && (DC = DC.replace(/\|(left|right)$/, ((CC, DC) => "left" === DC ? "|right" : "|left")));
+          const aC = JC.exec(DC);
+          if (oC && null !== aC) {
+            const CC = "lrud".split("").filter((CC => aC[2].includes("l" === CC ? "r" : "r" === CC ? "l" : CC)));
+            DC = `${aC[1]}|${CC.join("")}`
           }
-          const AX = `${cX}|${RX}`;
-          if (hX = null !== (bX = null === (QX = nX[AX]) || void 0 === QX ? void 0 : QX.id) && void 0 !== bX ? bX : null, null === hX) {
-            const XX = nX[cX];
-            hX = XX.rootMetaDesc === AX ? XX.id : oX
+          const AC = `${bC}|${DC}`;
+          if (hC = null !== (iC = null === (XC = PC[AC]) || void 0 === XC ? void 0 : XC.id) && void 0 !== iC ? iC : null, null === hC) {
+            const CC = PC[bC];
+            hC = CC.rootMetaDesc === AC ? CC.id : KC
           }
         }
-        return hX
+        return hC
       }
     }
 
-    function wX(XX, RX, CX) {
+    function mC(CC, DC, lC) {
       let {
-        xRotationMappedOrigin: fX,
-        shouldSwapXZ: aX
-      } = CX;
-      const nX = aX ? RX : XX;
-      return null === fX ? nX : fX - nX
+        xRotationMappedOrigin: oC,
+        shouldSwapXZ: aC
+      } = lC;
+      const PC = aC ? DC : CC;
+      return null === oC ? PC : oC - PC
     }
 
-    function HX(XX, RX, CX) {
+    function fC(CC, DC, lC) {
       let {
-        zRotationMappedOrigin: fX,
-        shouldSwapXZ: aX
-      } = CX;
-      const nX = aX ? XX : RX;
-      return null === fX ? nX : fX - nX
+        zRotationMappedOrigin: oC,
+        shouldSwapXZ: aC
+      } = lC;
+      const PC = aC ? CC : DC;
+      return null === oC ? PC : oC - PC
     }
-    const sX = {
+    const GC = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -1099,304 +1099,305 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      OX = new Map;
+      gC = new Map;
 
-    function gX(XX, RX) {
-      const CX = `${XX}|${RX}`;
-      let fX = OX.get(CX);
-      if (void 0 === fX) {
+    function zC(CC, DC) {
+      const lC = `${CC}|${DC}`;
+      let oC = gC.get(lC);
+      if (void 0 === oC) {
         const {
-          size: aX,
-          palette: nX,
-          layers: AX
-        } = sX[XX], oX = 90 === RX || 270 === RX, [iX, LX] = oX ? [aX[2], aX[0]] : [aX[0], aX[2]], cX = function(XX, RX, CX) {
-          let fX = null,
-            aX = null,
-            nX = !1;
-          switch (XX) {
+          size: aC,
+          palette: PC,
+          layers: AC
+        } = GC[CC], KC = 90 === DC || 270 === DC, [LC, vC] = KC ? [aC[2], aC[0]] : [aC[0], aC[2]], bC = function(CC, DC, lC) {
+          let oC = null,
+            aC = null,
+            PC = !1;
+          switch (CC) {
             case 0:
               break;
             case 90:
-              fX = RX - 1, nX = !0;
+              oC = DC - 1, PC = !0;
               break;
             case 180:
-              fX = RX - 1, aX = CX - 1;
+              oC = DC - 1, aC = lC - 1;
               break;
             case 270:
-              aX = CX - 1, nX = !0;
+              aC = lC - 1, PC = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${XX}`)
+              throw new Error(`Invalid rotation: ${CC}`)
           }
           return {
-            xRotationMappedOrigin: fX,
-            zRotationMappedOrigin: aX,
-            shouldSwapXZ: nX
+            xRotationMappedOrigin: oC,
+            zRotationMappedOrigin: aC,
+            shouldSwapXZ: PC
           }
-        }(RX, iX, LX), dX = IX.for(vX.k), hX = nX.map((XX => (0, vX.g)(dX.turnBlockId((0, vX.n)(XX), RX, !1)))), PX = [];
-        AX.forEach(((XX, RX) => {
-          XX.split(" ").forEach(((XX, CX) => {
-            for (let fX = 0; fX < XX.length; fX++)
-              if ("." !== XX[fX]) {
-                const aX = [wX(fX, CX, cX), RX, HX(fX, CX, cX)];
-                PX.push({
-                  offset: aX,
-                  block: hX[XX.charCodeAt(fX) - "a".charCodeAt(0)]
+        }(DC, LC, vC), cC = WC.for(tC.j), hC = PC.map((CC => (0, tC.h)(cC.turnBlockId((0, tC.m)(CC), DC, !1)))), kC = [];
+        AC.forEach(((CC, DC) => {
+          CC.split(" ").forEach(((CC, lC) => {
+            for (let oC = 0; oC < CC.length; oC++)
+              if ("." !== CC[oC]) {
+                const aC = [mC(oC, lC, bC), DC, fC(oC, lC, bC)];
+                kC.push({
+                  offset: aC,
+                  block: hC[CC.charCodeAt(oC) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), fX = {
-          size: [iX, aX[1], LX],
-          cells: PX
-        }, OX.set(CX, fX)
+        })), oC = {
+          size: [LC, aC[1], vC],
+          cells: kC
+        }, gC.set(lC, oC)
       }
-      return fX
+      return oC
     }
-    const EX = "plotsBuildProgressChanged",
-      tX = new Map;
+    const YC = "plotsBuildProgressChanged",
+      NC = new Map;
 
-    function rX(XX, RX, CX) {
-      let fX = 0,
-        aX = 0;
-      return function(XX) {
-        let RX = tX.get(XX);
-        if (void 0 === RX) {
-          const fX = [];
+    function pC(CC, DC, lC) {
+      let oC = 0,
+        aC = 0;
+      return function(CC) {
+        let DC = NC.get(CC);
+        if (void 0 === DC) {
+          const oC = [];
           for (const {
-              offset: RX
+              offset: DC
             }
-            of gX(XX, 0).cells) {
-            var CX;
-            fX[RX[1]] = (null !== (CX = fX[RX[1]]) && void 0 !== CX ? CX : 0) + 1
+            of zC(CC, 0).cells) {
+            var lC;
+            oC[DC[1]] = (null !== (lC = oC[DC[1]]) && void 0 !== lC ? lC : 0) + 1
           }
-          RX = fX, tX.set(XX, RX)
+          DC = oC, NC.set(CC, DC)
         }
-        return RX
-      }(XX).forEach(((XX, CX) => {
-        fX += XX, CX > RX && (aX += XX)
+        return DC
+      }(CC).forEach(((CC, lC) => {
+        oC += CC, lC > DC && (aC += CC)
       })), {
-        id: XX,
-        filled: fX - aX - CX,
-        total: fX
+        id: CC,
+        filled: oC - aC - lC,
+        total: oC
       }
     }
-    class XR {
+    class CD {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(XX) {
-        this.shown = XX, this.topOpen = 0, null === XX && this.ed(null)
+      show(CC) {
+        this.shown = CC, this.topOpen = 0, null === CC && this.zb(null)
       }
-      update(XX, RX, CX) {
-        const fX = this.shown;
-        null !== fX && (XX >= RX && (this.topOpen = CX), this.ed(rX(fX.id, RX - fX.y, XX >= RX ? CX : this.topOpen + CX)))
+      update(CC, DC, lC) {
+        const oC = this.shown;
+        null !== oC && (CC >= DC && (this.topOpen = lC), this.zb(pC(oC.id, DC - oC.y, CC >= DC ? lC : this.topOpen + lC)))
       }
-      ed(XX) {
-        const RX = this.progress;
-        (null === XX || void 0 === XX ? void 0 : XX.id) === (null === RX || void 0 === RX ? void 0 : RX.id) && (null === XX || void 0 === XX ? void 0 : XX.filled) === (null === RX || void 0 === RX ? void 0 : RX.filled) && (null === XX || void 0 === XX ? void 0 : XX.total) === (null === RX || void 0 === RX ? void 0 : RX.total) || (this.progress = XX, zX.j.ed(EX, XX, !0))
+      zb(CC) {
+        const DC = this.progress;
+        (null === CC || void 0 === CC ? void 0 : CC.id) === (null === DC || void 0 === DC ? void 0 : DC.id) && (null === CC || void 0 === CC ? void 0 : CC.filled) === (null === DC || void 0 === DC ? void 0 : DC.filled) && (null === CC || void 0 === CC ? void 0 : CC.total) === (null === DC || void 0 === DC ? void 0 : DC.total) || (this.progress = CC, wC.h.zb(YC, CC, !0))
       }
     }
-    const RR = "plotsPlotChanged",
-      CR = "plotsGuideChanged",
-      fR = "plotsGuideDone";
-    class aR {
+    const DD = "plotsPlotChanged",
+      lD = "plotsGuideChanged",
+      oD = "plotsGuideDone";
+    class aD {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(XX) {
-        this.plot = XX, zX.j.ed(RR, XX, !0)
+      receivePlot(CC) {
+        this.plot = CC, wC.h.zb(DD, CC, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(XX) {
-        this.guide = XX, zX.j.ed(CR, XX, !0)
+      receiveGuide(CC) {
+        this.guide = CC, wC.h.zb(lD, CC, !0)
       }
       receiveGuideDone() {
-        zX.j.ed(fR, void 0, !0)
+        wC.h.zb(oD, void 0, !0)
       }
     }
-    var nR = CX(1356),
-      AR = CX(40097),
-      oR = CX(38341),
-      iR = CX(1616);
+    var PD = lC(1413),
+      AD = lC(40638),
+      KD = lC(38939),
+      LD = lC(1721);
 
-    function LR(XX) {
+    function vD(CC) {
       let {
-        onSkip: RX,
-        className: CX
-      } = XX;
+        onSkip: DC,
+        className: lC
+      } = CC;
       const {
-        t: fX
-      } = (0, cX.E)();
-      return (0, yX.jsx)("button", {
+        t: oC
+      } = (0, bC.E)();
+      return (0, IC.jsx)("button", {
         type: "button",
-        className: hX()("PlotsGuideSkipButton", CX),
-        ...(0, iR.i)(RX, "pointerup"),
-        children: fX("tutorial:skip")
+        className: hC()("PlotsGuideSkipButton", lC),
+        ...(0, LD.f)(DC, "pointerup"),
+        children: oC("tutorial:skip")
       })
     }
 
-    function cR(XX) {
+    function bD(CC) {
       let {
-        target: RX,
-        placement: CX,
-        spotlight: fX = null,
-        children: aX
-      } = XX;
+        target: DC,
+        placement: lC,
+        spotlight: oC = null,
+        children: aC
+      } = CC;
       const {
-        t: AX
-      } = (0, cX.E)(), oX = (0, nX.useRef)(RX);
-      return oX.current = RX, (0, nR.q)("popup", oX, null === fX ? null : fX.onSkip, null !== fX, null, "controller:menusSkipTutorial"), (0, yX.jsxs)(oR.h, {
-        target: RX,
-        placement: CX,
-        className: hX()("PlotsGuideBubble", {
-          Passive: null === fX
+        t: AC
+      } = (0, bC.E)(), KC = (0, PC.useRef)(DC);
+      return KC.current = DC, (0, PD.r)("popup", KC, null === oC ? null : oC.onSkip, null !== oC, null, "controller:menusSkipTutorial"), (0, IC.jsxs)(KD.e, {
+        target: DC,
+        placement: lC,
+        className: hC()("PlotsGuideBubble", {
+          Passive: null === oC
         }),
-        spotlight: null !== fX,
+        spotlight: null !== oC,
         spotlightMargin: 30,
-        children: [(0, yX.jsxs)("div", {
+        children: [(0, IC.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, yX.jsx)("img", {
+          children: [(0, IC.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: AR,
+            src: AD,
             alt: "",
             draggable: !1
-          }), (0, yX.jsx)("span", {
+          }), (0, IC.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: AX("plotsGame:maverickName")
-          }), null !== fX && (0, yX.jsx)(LR, {
-            onSkip: fX.onSkip
+            children: AC("plotsGame:maverickName")
+          }), null !== oC && (0, IC.jsx)(vD, {
+            onSkip: oC.onSkip
           })]
-        }), (0, yX.jsx)("p", {
+        }), (0, IC.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: aX
+          children: aC
         })]
       })
     }
 
-    function dR(XX) {
+    function cD(CC) {
       let {
-        className: RX,
-        icon: CX,
-        title: fX,
-        children: aX
-      } = XX;
-      return (0, yX.jsxs)("div", {
-        className: hX()("PlotsCard", RX),
+        className: DC,
+        icon: lC,
+        title: oC,
+        children: aC
+      } = CC;
+      return (0, IC.jsxs)("div", {
+        className: hC()("PlotsCard", DC),
         role: "status",
-        children: [(0, yX.jsx)("span", {
+        "data-passing-over-row": "",
+        children: [(0, IC.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, yX.jsx)(eX.c, {
-            name: CX
+          children: (0, IC.jsx)(yC.b, {
+            name: lC
           })
-        }), (0, yX.jsxs)("div", {
+        }), (0, IC.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, yX.jsx)("div", {
+          children: [(0, IC.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: fX
-          }), aX]
+            children: oC
+          }), aC]
         })]
       })
     }
 
-    function hR(XX) {
+    function hD(CC) {
       let {
-        progress: RX,
-        goal: CX
-      } = XX;
-      const fX = Math.min(RX, CX);
-      return (0, yX.jsxs)("div", {
+        progress: DC,
+        goal: lC
+      } = CC;
+      const oC = Math.min(DC, lC);
+      return (0, IC.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, yX.jsx)("div", {
+        children: [(0, IC.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": CX,
-          "aria-valuenow": fX,
-          children: (0, yX.jsx)("div", {
+          "aria-valuemax": lC,
+          "aria-valuenow": oC,
+          children: (0, IC.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${fX/CX})`
+              transform: `scaleX(${oC/lC})`
             }
           })
-        }), (0, yX.jsxs)("span", {
+        }), (0, IC.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [fX, "/", CX]
+          children: [oC, "/", lC]
         })]
       })
     }
 
-    function PR(XX) {
+    function kD(CC) {
       let {
-        progress: RX,
-        guide: CX
-      } = XX;
+        progress: DC,
+        guide: lC
+      } = CC;
       const {
-        t: fX
-      } = (0, cX.E)(), {
-        isTouchScreen: aX
-      } = (0, oX.n)(["isTouchScreen"]), nX = RX.filled < 5;
-      return (0, yX.jsxs)(yX.Fragment, {
-        children: [(nX || RX.total - RX.filled <= 5) && (0, yX.jsx)("div", {
+        t: oC
+      } = (0, bC.E)(), {
+        isTouchScreen: aC
+      } = (0, KC.n)(["isTouchScreen"]), PC = DC.filled < 5;
+      return (0, IC.jsxs)(IC.Fragment, {
+        children: [(PC || DC.total - DC.filled <= 5) && (0, IC.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, yX.jsx)("div", {
-            ref: CX.bindHand,
+          children: (0, IC.jsx)("div", {
+            ref: lC.bindHand,
             className: "PlotsGuideHand",
-            children: (0, yX.jsx)(eX.c, {
+            children: (0, IC.jsx)(yC.b, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, yX.jsx)(NX.c, {
+        }), (0, IC.jsx)(rC.f, {
           placement: "bottom",
-          children: (0, yX.jsxs)(dR, {
+          children: (0, IC.jsxs)(cD, {
             icon: "hammer",
-            title: fX(pX(RX.id).displayName.translationKey),
-            children: [nX && (0, yX.jsx)("div", {
+            title: oC(BC(DC.id).displayName.translationKey),
+            children: [PC && (0, IC.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: aX ? fX("plotsGame:guideBuildTouch") : GR(fX)
-            }), (0, yX.jsx)(hR, {
-              progress: RX.filled,
-              goal: RX.total
+              children: aC ? oC("plotsGame:guideBuildTouch") : QD(oC)
+            }), (0, IC.jsx)(hD, {
+              progress: DC.filled,
+              goal: DC.total
             })]
           })
         })]
       })
     }
 
-    function GR(XX) {
-      const RX = LX.A["alt-fire"][0];
-      return "Mouse3" === RX ? XX("plotsGame:guideBuildRightClick") : XX("plotsGame:guideBuildKeys", {
-        key: (0, LX.s)(RX)
+    function QD(CC) {
+      const DC = vC.x["alt-fire"][0];
+      return "Mouse3" === DC ? CC("plotsGame:guideBuildRightClick") : CC("plotsGame:guideBuildKeys", {
+        key: (0, vC.n)(DC)
       })
     }
 
-    function NR() {
-      return (0, yX.jsx)("div", {
+    function rD() {
+      return (0, IC.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, yX.jsx)(eX.c, {
+        children: (0, IC.jsx)(yC.b, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var eR = CX(1385),
-      bR = CX(3692),
-      QR = CX(39922),
-      TR = CX(39711),
-      uR = CX(38391),
-      jR = CX(5727),
-      SR = CX(5748),
-      zR = CX(395),
-      WR = CX(39317);
-    const ZR = new Map([
+    var yD = lC(1438),
+      iD = lC(3875),
+      XD = lC(40480),
+      RD = lC(40251),
+      ED = lC(38991),
+      xD = lC(10737),
+      nD = lC(10756),
+      wD = lC(382),
+      uD = lC(39914);
+    const jD = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1416,320 +1417,320 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      JR = [...uR.b.blockRemoveActionRoots, ...TR.c, ...jR.g, "Board", "Code Block", "Custom Lobby Block"],
-      pR = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
-    let BR = null;
+      SD = [...ED.c.blockRemoveActionRoots, ...RD.e, ...xD.h, "Board", "Code Block", "Custom Lobby Block"],
+      BD = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full)$/;
+    let sD = null;
 
-    function VR() {
-      return BR ??= function() {
-        const XX = MR(),
-          RX = Math.max(...XX.map((XX => vX.k[XX].id))) + 1,
-          CX = new Int32Array(RX),
-          fX = new Int32Array(RX),
-          aX = new Uint8Array(RX).fill(1),
-          nX = new Uint8Array(RX),
-          AX = new Uint8Array(RX),
-          oX = new Array(RX).fill("Air"),
-          iX = new Map,
-          LX = XX => {
-            let RX = iX.get(XX);
-            return void 0 === RX && (RX = iX.size + 1, iX.set(XX, RX)), RX
+    function ZD() {
+      return sD ??= function() {
+        const CC = UD(),
+          DC = Math.max(...CC.map((CC => tC.j[CC].id))) + 1,
+          lC = new Int32Array(DC),
+          oC = new Int32Array(DC),
+          aC = new Uint8Array(DC).fill(1),
+          PC = new Uint8Array(DC),
+          AC = new Uint8Array(DC),
+          KC = new Array(DC).fill("Air"),
+          LC = new Map,
+          vC = CC => {
+            let DC = LC.get(CC);
+            return void 0 === DC && (DC = LC.size + 1, LC.set(CC, DC)), DC
           },
-          cX = new Set(JR);
-        for (const hX of XX) {
-          var dX;
+          bC = new Set(SD);
+        for (const hC of CC) {
+          var cC;
           const {
-            id: XX,
-            meta: RX,
-            altActionable: iX,
-            canBePlacedOver: PX
-          } = vX.k[hX];
-          CX[XX] = LX(UR(hX));
-          const GX = RX.stairsCorner;
-          if (null === GX) fX[XX] = CX[XX];
+            id: CC,
+            meta: DC,
+            altActionable: LC,
+            canBePlacedOver: kC
+          } = tC.j[hC];
+          lC[CC] = vC(TD(hC));
+          const QC = DC.stairsCorner;
+          if (null === QC) oC[CC] = lC[CC];
           else {
-            const CX = GX.endsWith("Right");
-            fX[XX] = LX(`${RX.rootName}|rot${CX?RX.rot%4+1:RX.rot}|${RX.halfblockPlacement}|${GX.replace("Right","Left")}`)
+            const lC = QC.endsWith("Right");
+            oC[CC] = vC(`${DC.rootName}|rot${lC?DC.rot%4+1:DC.rot}|${DC.halfblockPlacement}|${QC.replace("Right","Left")}`)
           }
-          aX[XX] = PX ? 1 : 0, nX[XX] = iX || null !== RX.open || hX in WR.c || cX.has(RX.rootName) || void 0 !== (0, TR.e)(RX.rootName) ? 1 : 0;
+          aC[CC] = kC ? 1 : 0, PC[CC] = LC || null !== DC.open || hC in uD.e || bC.has(DC.rootName) || void 0 !== (0, RD.f)(DC.rootName) ? 1 : 0;
           const {
-            rootName: NX
-          } = RX;
-          AX[XX] = null !== RX.open || TR.c.includes(NX) || NX.includes("Bookshelf") || NX.includes("Mailbox") ? 1 : 0, oX[XX] = null !== (dX = (0, QR.f)(XX)) && void 0 !== dX ? dX : NX
+            rootName: rC
+          } = DC;
+          AC[CC] = null !== DC.open || RD.e.includes(rC) || rC.includes("Bookshelf") || rC.includes("Mailbox") ? 1 : 0, KC[CC] = null !== (cC = (0, XD.i)(CC)) && void 0 !== cC ? cC : rC
         }
         return {
-          kinds: CX,
-          shapes: fX,
-          empty: aX,
-          inUse: nX,
-          ownAltActionMessage: AX,
-          placingItems: oX
+          kinds: lC,
+          shapes: oC,
+          empty: aC,
+          inUse: PC,
+          ownAltActionMessage: AC,
+          placingItems: KC
         }
-      }(), BR
+      }(), sD
     }
 
-    function MR() {
-      return Object.keys(vX.k).filter((XX => vX.k[XX].name === XX))
+    function UD() {
+      return Object.keys(tC.j).filter((CC => tC.j[CC].name === CC))
     }
 
-    function UR(XX) {
-      var RX;
-      const CX = vX.k[XX],
+    function TD(CC) {
+      var DC;
+      const lC = tC.j[CC],
         {
-          rootName: fX,
-          rot: aX
-        } = CX.meta,
-        [, ...nX] = (null !== (RX = CX.rootMetaDesc) && void 0 !== RX ? RX : XX).split("|"),
-        AX = nX.filter((XX => !("meta" === XX || pR.test(XX) || (0, SR.A)(CX) && /^[nesw]+$/.test(XX) || jR.g.includes(fX) && /^[lrud]+$/.test(XX) || zR.Q.includes(fX) && /^(left|right)$/.test(XX))));
-      return [fX, ...AX].map((XX => "fenceGate" === CX.model && XX === `rot${aX}` ? "rot" + ((aX - 1) % 2 + 1) : XX)).join("|")
+          rootName: oC,
+          rot: aC
+        } = lC.meta,
+        [, ...PC] = (null !== (DC = lC.rootMetaDesc) && void 0 !== DC ? DC : CC).split("|"),
+        AC = PC.filter((CC => !("meta" === CC || BD.test(CC) || (0, nD.v)(lC) && /^[nesw]+$/.test(CC) || xD.h.includes(oC) && /^[lrud]+$/.test(CC) || wD.G.includes(oC) && /^(left|right)$/.test(CC))));
+      return [oC, ...AC].map((CC => "fenceGate" === lC.model && CC === `rot${aC}` ? "rot" + ((aC - 1) % 2 + 1) : CC)).join("|")
     }
 
-    function FR(XX, RX) {
+    function dD(CC, DC) {
       const {
-        kinds: CX,
-        shapes: fX
-      } = VR();
-      return CX[XX] === CX[RX] || fX[XX] === fX[RX]
+        kinds: lC,
+        shapes: oC
+      } = ZD();
+      return lC[CC] === lC[DC] || oC[CC] === oC[DC]
     }
 
-    function xR(XX) {
-      return 1 === VR().empty[XX]
+    function MD(CC) {
+      return 1 === ZD().empty[CC]
     }
 
-    function yR(XX) {
-      return VR().placingItems[XX]
+    function ID(CC) {
+      return ZD().placingItems[CC]
     }
 
-    function kR(XX) {
-      return ZR.get(vX.k[XX].meta.rootName)
+    function eD(CC) {
+      return jD.get(tC.j[CC].meta.rootName)
     }
-    var mR = CX(41207),
-      vR = CX(210);
-    class KR {
-      constructor(XX) {
-        this.api = XX, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var qD = lC(41730),
+      tD = lC(226);
+    class FD {
+      constructor(CC) {
+        this.api = CC, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(XX) {
-        const RX = vR.d.Ud;
+      watch(CC) {
+        const DC = tD.c.kc;
         this.chunks = [];
-        for (let CX = 0; CX < XX.length; CX += 3) {
-          const fX = Math.floor(XX[CX] / RX),
-            aX = Math.floor(XX[CX + 1] / RX),
-            nX = Math.floor(XX[CX + 2] / RX);
-          this.watches(fX, aX, nX) || this.chunks.push(fX, aX, nX)
+        for (let lC = 0; lC < CC.length; lC += 3) {
+          const oC = Math.floor(CC[lC] / DC),
+            aC = Math.floor(CC[lC + 1] / DC),
+            PC = Math.floor(CC[lC + 2] / DC);
+          this.watches(oC, aC, PC) || this.chunks.push(oC, aC, PC)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const XX = performance.now();
-        if (XX - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = XX;
-        let RX = !1;
-        for (let CX = 0; CX < this.chunks.length; CX += 3) {
-          const XX = this.api.getChunkVersion(this.chunks[CX], this.chunks[CX + 1], this.chunks[CX + 2]);
-          this.versions[CX / 3] !== XX && (this.versions[CX / 3] = XX, RX = !0)
+        const CC = performance.now();
+        if (CC - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = CC;
+        let DC = !1;
+        for (let lC = 0; lC < this.chunks.length; lC += 3) {
+          const CC = this.api.getChunkVersion(this.chunks[lC], this.chunks[lC + 1], this.chunks[lC + 2]);
+          this.versions[lC / 3] !== CC && (this.versions[lC / 3] = CC, DC = !0)
         }
-        return RX
+        return DC
       }
-      watches(XX, RX, CX) {
-        for (let fX = 0; fX < this.chunks.length; fX += 3)
-          if (this.chunks[fX] === XX && this.chunks[fX + 1] === RX && this.chunks[fX + 2] === CX) return !0;
+      watches(CC, DC, lC) {
+        for (let oC = 0; oC < this.chunks.length; oC += 3)
+          if (this.chunks[oC] === CC && this.chunks[oC + 1] === DC && this.chunks[oC + 2] === lC) return !0;
         return !1
       }
     }
-    var qR = CX(41201);
+    var JD = lC(41722);
 
-    function lR(XX, RX, CX, fX, aX) {
-      if (!XX.isBlockInLoadedChunk(RX, fX - 6, CX) || !XX.isBlockInLoadedChunk(RX, fX + 6 + aX, CX) || !XX.canModifyBlockAt(RX, fX, CX)) return NaN;
-      let nX = fX - 1;
-      if (0 !== XX.getBlockId(RX, nX, CX)) {
-        for (; nX < fX + 6 && 0 !== XX.getBlockId(RX, nX + 1, CX);) nX++;
-        return nX
+    function OD(CC, DC, lC, oC, aC) {
+      if (!CC.isBlockInLoadedChunk(DC, oC - 6, lC) || !CC.isBlockInLoadedChunk(DC, oC + 6 + aC, lC) || !CC.canModifyBlockAt(DC, oC, lC)) return NaN;
+      let PC = oC - 1;
+      if (0 !== CC.getBlockId(DC, PC, lC)) {
+        for (; PC < oC + 6 && 0 !== CC.getBlockId(DC, PC + 1, lC);) PC++;
+        return PC
       }
-      for (; nX > fX - 6;)
-        if (nX--, 0 !== XX.getBlockId(RX, nX, CX)) return nX;
+      for (; PC > oC - 6;)
+        if (PC--, 0 !== CC.getBlockId(DC, PC, lC)) return PC;
       return NaN
     }
 
-    function YR(XX, RX, CX, fX, aX) {
-      let nX = 0;
-      for (let AX = fX + 1; AX <= fX + aX; AX++) 0 !== XX.getBlockId(RX, AX, CX) && nX++;
-      return nX
+    function VD(CC, DC, lC, oC, aC) {
+      let PC = 0;
+      for (let AC = oC + 1; AC <= oC + aC; AC++) 0 !== CC.getBlockId(DC, AC, lC) && PC++;
+      return PC
     }
 
-    function DR(XX) {
-      const RX = new Map;
-      for (const AX of XX) {
-        var CX;
-        if (Number.isNaN(AX)) return null;
-        RX.set(AX, (null !== (CX = RX.get(AX)) && void 0 !== CX ? CX : 0) + 1)
+    function HD(CC) {
+      const DC = new Map;
+      for (const AC of CC) {
+        var lC;
+        if (Number.isNaN(AC)) return null;
+        DC.set(AC, (null !== (lC = DC.get(AC)) && void 0 !== lC ? lC : 0) + 1)
       }
-      let fX = NaN,
-        aX = 0;
-      for (const [AX, oX] of RX)(oX > aX || oX === aX && AX < fX) && (fX = AX, aX = oX);
-      let nX = 0;
-      for (const AX of XX) nX += Math.abs(AX - fX);
-      return nX
+      let oC = NaN,
+        aC = 0;
+      for (const [AC, KC] of DC)(KC > aC || KC === aC && AC < oC) && (oC = AC, aC = KC);
+      let PC = 0;
+      for (const AC of CC) PC += Math.abs(AC - oC);
+      return PC
     }
 
-    function IR(XX, RX, CX, fX) {
+    function WD(CC, DC, lC, oC) {
       const {
-        eye: aX,
-        forward: nX,
-        tanHalfFovX: AX,
-        tanHalfFovY: oX
-      } = XX, [iX, LX] = function(XX) {
-        let [RX, CX, fX] = XX;
-        const aX = Math.hypot(RX, fX),
-          [nX, AX] = [fX / aX, -RX / aX];
+        eye: aC,
+        forward: PC,
+        tanHalfFovX: AC,
+        tanHalfFovY: KC
+      } = CC, [LC, vC] = function(CC) {
+        let [DC, lC, oC] = CC;
+        const aC = Math.hypot(DC, oC),
+          [PC, AC] = [oC / aC, -DC / aC];
         return [
-          [nX, 0, AX],
-          [CX * AX, fX * nX - RX * AX, -CX * nX]
+          [PC, 0, AC],
+          [lC * AC, oC * PC - DC * AC, -lC * PC]
         ]
-      }(nX), [cX, dX] = [RX * AX, CX * oX], hX = nX[0] + cX * iX[0] + dX * LX[0], PX = nX[1] + dX * LX[1], GX = nX[2] + cX * iX[2] + dX * LX[2], NX = (fX - aX[1]) / PX;
-      return NX > 0 && NX < 1 / 0 ? [aX[0] + NX * hX, aX[2] + NX * GX] : null
+      }(PC), [bC, cC] = [DC * AC, lC * KC], hC = PC[0] + bC * LC[0] + cC * vC[0], kC = PC[1] + cC * vC[1], QC = PC[2] + bC * LC[2] + cC * vC[2], rC = (oC - aC[1]) / kC;
+      return rC > 0 && rC < 1 / 0 ? [aC[0] + rC * hC, aC[2] + rC * QC] : null
     }
-    const wR = "plotsBlueprintPlacementChanged",
-      HR = {
+    const mD = "plotsBlueprintPlacementChanged",
+      fD = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class sR {
-      constructor(XX, RX) {
-        this.api = XX, this.localPlayerId = RX, this.placing = null, this.view = null, this.camera = {
+    class GD {
+      constructor(CC, DC) {
+        this.api = CC, this.localPlayerId = DC, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = XX => {
-          var RX, CX, fX, nX;
-          const AX = null !== (RX = null === (CX = this.placing) || void 0 === CX ? void 0 : CX.rotation) && void 0 !== RX ? RX : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = CC => {
+          var DC, lC, oC, PC;
+          const AC = null !== (DC = null === (lC = this.placing) || void 0 === lC ? void 0 : lC.rotation) && void 0 !== DC ? DC : 0,
             {
-              size: oX
-            } = gX(XX, AX),
-            iX = this.api.iW(this.localPlayerId),
-            [LX, cX] = null !== (fX = null !== (nX = function(XX, RX, CX, fX) {
-              const [aX, nX, AX] = RX, [oX, iX, LX] = [Math.floor(CX[0]), Math.floor(CX[1]), Math.floor(CX[2])], cX = 6 + Math.max(aX, AX) / 2, [dX, hX] = [Math.ceil(cX + aX / 2), Math.ceil(cX + AX / 2)], [PX, GX] = [oX - dX, LX - hX], [NX, eX] = [2 * dX + 1, 2 * hX + 1], bX = new Float64Array(NX * eX), QX = new Uint16Array(NX * eX);
-              for (let zX = 0; zX < NX; zX++)
-                for (let RX = 0; RX < eX; RX++) {
-                  const CX = lR(XX, PX + zX, GX + RX, iX, nX);
-                  bX[zX * eX + RX] = CX, Number.isNaN(CX) || (QX[zX * eX + RX] = YR(XX, PX + zX, GX + RX, CX, nX))
+              size: KC
+            } = zC(CC, AC),
+            LC = this.api.ZE(this.localPlayerId),
+            [vC, bC] = null !== (oC = null !== (PC = function(CC, DC, lC, oC) {
+              const [aC, PC, AC] = DC, [KC, LC, vC] = [Math.floor(lC[0]), Math.floor(lC[1]), Math.floor(lC[2])], bC = 6 + Math.max(aC, AC) / 2, [cC, hC] = [Math.ceil(bC + aC / 2), Math.ceil(bC + AC / 2)], [kC, QC] = [KC - cC, vC - hC], [rC, yC] = [2 * cC + 1, 2 * hC + 1], iC = new Float64Array(rC * yC), XC = new Uint16Array(rC * yC);
+              for (let wC = 0; wC < rC; wC++)
+                for (let DC = 0; DC < yC; DC++) {
+                  const lC = OD(CC, kC + wC, QC + DC, LC, PC);
+                  iC[wC * yC + DC] = lC, Number.isNaN(lC) || (XC[wC * yC + DC] = VD(CC, kC + wC, QC + DC, lC, PC))
                 }
-              const TX = Math.hypot(fX[0], fX[2]),
-                uX = [];
-              let jX = null,
-                SX = 1 / 0;
-              for (let zX = 0; zX + aX <= NX; zX++)
-                for (let XX = 0; XX + AX <= eX; XX++) {
-                  const [RX, nX] = [PX + zX, GX + XX], [iX, dX] = [RX + aX / 2 - CX[0], nX + AX / 2 - CX[2]], hX = Math.hypot(iX, dX);
-                  if (hX > cX || oX >= RX - 2 && oX < RX + aX + 2 && LX >= nX - 2 && LX < nX + AX + 2) continue;
-                  uX.length = 0;
-                  let NX = 0;
-                  for (let CX = 0; CX < aX; CX++)
-                    for (let RX = 0; RX < AX; RX++) uX.push(bX[(zX + CX) * eX + XX + RX]), NX += QX[(zX + CX) * eX + XX + RX];
-                  const WX = DR(uX);
-                  if (null === WX) continue;
-                  const ZX = hX + 3 * (WX + NX) + (1 - (0 === TX ? 1 : (iX * fX[0] + dX * fX[2]) / (hX * TX))) / 2 * 6;
-                  ZX < SX && (SX = ZX, jX = [RX, nX])
+              const RC = Math.hypot(oC[0], oC[2]),
+                EC = [];
+              let xC = null,
+                nC = 1 / 0;
+              for (let wC = 0; wC + aC <= rC; wC++)
+                for (let CC = 0; CC + AC <= yC; CC++) {
+                  const [DC, PC] = [kC + wC, QC + CC], [LC, cC] = [DC + aC / 2 - lC[0], PC + AC / 2 - lC[2]], hC = Math.hypot(LC, cC);
+                  if (hC > bC || KC >= DC - 2 && KC < DC + aC + 2 && vC >= PC - 2 && vC < PC + AC + 2) continue;
+                  EC.length = 0;
+                  let rC = 0;
+                  for (let lC = 0; lC < aC; lC++)
+                    for (let DC = 0; DC < AC; DC++) EC.push(iC[(wC + lC) * yC + CC + DC]), rC += XC[(wC + lC) * yC + CC + DC];
+                  const uC = HD(EC);
+                  if (null === uC) continue;
+                  const jC = hC + 3 * (uC + rC) + (1 - (0 === RC ? 1 : (LC * oC[0] + cC * oC[2]) / (hC * RC))) / 2 * 6;
+                  jC < nC && (nC = jC, xC = [DC, PC])
                 }
-              return jX
-            }(this.api, oX, iX, this.camera.forward)) && void 0 !== nX ? nX : this.cornerOnTarget(oX)) && void 0 !== fX ? fX : [Math.floor(iX[0]) + 2, Math.floor(iX[2])];
+              return xC
+            }(this.api, KC, LC, this.camera.forward)) && void 0 !== PC ? PC : this.cornerOnTarget(KC)) && void 0 !== oC ? oC : [Math.floor(LC[0]) + 2, Math.floor(LC[2])];
           this.placing = {
-            id: XX,
-            rotation: AX,
-            corner: [LX, this.playerLevel(), cX],
+            id: CC,
+            rotation: AC,
+            corner: [vC, this.playerLevel(), bC],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendCommand(`${aX} preview`)
+          }, this.update(), this.api.sendCommand(`${aC} preview`)
         }, this.rotate = () => {
           const {
-            id: XX,
-            rotation: RX,
-            corner: CX
-          } = this.placing, aX = fX[(fX.indexOf(RX) + 1) % fX.length], [nX, , AX] = gX(XX, RX).size, [oX, , iX] = gX(XX, aX).size;
-          this.moveTo(CX[0] + Math.floor(nX / 2) - Math.floor(oX / 2), CX[2] + Math.floor(AX / 2) - Math.floor(iX / 2), aX)
-        }, this.hoverAt = (XX, RX) => {
-          this.placing.hover = [XX, RX], this.moveCentreTo(this.camera, XX, RX)
+            id: CC,
+            rotation: DC,
+            corner: lC
+          } = this.placing, aC = oC[(oC.indexOf(DC) + 1) % oC.length], [PC, , AC] = zC(CC, DC).size, [KC, , LC] = zC(CC, aC).size;
+          this.moveTo(lC[0] + Math.floor(PC / 2) - Math.floor(KC / 2), lC[2] + Math.floor(AC / 2) - Math.floor(LC / 2), aC)
+        }, this.hoverAt = (CC, DC) => {
+          this.placing.hover = [CC, DC], this.moveCentreTo(this.camera, CC, DC)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (XX, RX) => {
-          const CX = this.placing,
+        }, this.beginDrag = (CC, DC) => {
+          const lC = this.placing,
             {
-              eye: fX,
-              forward: aX,
-              tanHalfFovX: nX,
-              tanHalfFovY: AX
+              eye: oC,
+              forward: aC,
+              tanHalfFovX: PC,
+              tanHalfFovY: AC
             } = this.camera,
-            oX = {
-              eye: [fX[0], fX[1], fX[2]],
-              forward: [aX[0], aX[1], aX[2]],
-              tanHalfFovX: nX,
-              tanHalfFovY: AX
+            KC = {
+              eye: [oC[0], oC[1], oC[2]],
+              forward: [aC[0], aC[1], aC[2]],
+              tanHalfFovX: PC,
+              tanHalfFovY: AC
             },
-            iX = CX.corner[1],
-            LX = IR(oX, XX, RX, iX);
-          CX.hover = null, CX.drag = LX && {
-            view: oX,
-            ground: LX,
-            corner: [CX.corner[0], CX.corner[2]],
-            level: iX
+            LC = lC.corner[1],
+            vC = WD(KC, CC, DC, LC);
+          lC.hover = null, lC.drag = vC && {
+            view: KC,
+            ground: vC,
+            corner: [lC.corner[0], lC.corner[2]],
+            level: LC
           }
-        }, this.dragTo = (XX, RX) => {
-          const CX = this.placing.drag,
-            fX = CX && IR(CX.view, XX, RX, CX.level);
-          null !== CX && null !== fX && this.moveTo(CX.corner[0] + Math.round(fX[0] - CX.ground[0]), CX.corner[1] + Math.round(fX[1] - CX.ground[1]))
+        }, this.dragTo = (CC, DC) => {
+          const lC = this.placing.drag,
+            oC = lC && WD(lC.view, CC, DC, lC.level);
+          null !== lC && null !== oC && this.moveTo(lC.corner[0] + Math.round(oC[0] - lC.ground[0]), lC.corner[1] + Math.round(oC[1] - lC.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const XX = this.view;
-          XX.waiting || (XX.blocked ? this.ed({
-            ...XX,
+          const CC = this.view;
+          CC.waiting || (CC.blocked ? this.zb({
+            ...CC,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const XX = this.placing,
+          const CC = this.placing,
             {
-              id: RX,
-              rotation: CX,
-              corner: fX
-            } = XX;
-          this.api.sendCommand(`${aX} place ${RX} ${fX.join(" ")} ${CX}`), XX.sent = {
+              id: DC,
+              rotation: lC,
+              corner: oC
+            } = CC;
+          this.api.sendCommand(`${aC} place ${DC} ${oC.join(" ")} ${lC}`), CC.sent = {
             atMs: performance.now(),
-            corner: [...fX],
-            rotation: CX,
+            corner: [...oC],
+            rotation: lC,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendCommand(`${aX} preview off`))
-        }, this.chunkWatch = new KR(XX), this.meshes = new qR.l(XX)
+          null !== this.placing && (this.close(), this.api.sendCommand(`${aC} preview off`))
+        }, this.chunkWatch = new FD(CC), this.meshes = new JD.q(CC)
       }
       getView() {
         return this.view
       }
-      Id() {
-        const XX = this.placing;
-        null !== XX && (null !== XX.sent && !XX.sent.timedOut && performance.now() - XX.sent.atMs > 3e3 ? (XX.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(XX) || this.chunkWatch.changed() || this.view.settled !== OR(XX, this.view.blocked)) && this.update())
+      jc() {
+        const CC = this.placing;
+        null !== CC && (null !== CC.sent && !CC.sent.timedOut && performance.now() - CC.sent.atMs > 3e3 ? (CC.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(CC) || this.chunkWatch.changed() || this.view.settled !== gD(CC, this.view.blocked)) && this.update())
       }
-      afterRender(XX) {
-        ! function(XX, RX) {
-          for (let CX = 0; CX < 3; CX++) RX.eye[CX] = XX.cameraPosition[CX], RX.forward[CX] = XX.cameraDirection[CX];
-          RX.tanHalfFovX = XX.tanHalfFovX, RX.tanHalfFovY = XX.tanHalfFovY
-        }(XX, this.camera);
-        const RX = this.placing;
-        null !== RX && null !== RX.hover && this.moveCentreTo(this.camera, RX.hover[0], RX.hover[1])
+      afterRender(CC) {
+        ! function(CC, DC) {
+          for (let lC = 0; lC < 3; lC++) DC.eye[lC] = CC.cameraPosition[lC], DC.forward[lC] = CC.cameraDirection[lC];
+          DC.tanHalfFovX = CC.tanHalfFovX, DC.tanHalfFovY = CC.tanHalfFovY
+        }(CC, this.camera);
+        const DC = this.placing;
+        null !== DC && null !== DC.hover && this.moveCentreTo(this.camera, DC.hover[0], DC.hover[1])
       }
-      ld(XX) {
-        const RX = this.placing;
-        if (null === RX || null === RX.sent || "active" !== XX[0]) return;
+      nc(CC) {
+        const DC = this.placing;
+        if (null === DC || null === DC.sent || "active" !== CC[0]) return;
         const {
-          sent: CX
-        } = RX, [, fX, aX, nX, AX, oX, iX] = XX;
-        aX && fX === RX.id && iX === CX.rotation && nX === CX.corner[0] && AX === CX.corner[1] && oX === CX.corner[2] && this.close()
+          sent: lC
+        } = DC, [, oC, aC, PC, AC, KC, LC] = CC;
+        aC && oC === DC.id && LC === lC.rotation && PC === lC.corner[0] && AC === lC.corner[1] && KC === lC.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -1737,1238 +1738,1238 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(XX) {
-        let [RX, , CX] = XX;
-        const fX = this.api.getTargetedBlock();
-        if (null === fX) return null;
-        const [aX, , nX] = fX.position;
-        return [aX - Math.floor(RX / 2), nX - Math.floor(CX / 2)]
+      cornerOnTarget(CC) {
+        let [DC, , lC] = CC;
+        const oC = this.api.getTargetedBlock();
+        if (null === oC) return null;
+        const [aC, , PC] = oC.position;
+        return [aC - Math.floor(DC / 2), PC - Math.floor(lC / 2)]
       }
       playerLevel() {
-        var XX;
-        const [RX, CX, fX] = this.api.iW(this.localPlayerId);
-        if (null !== (XX = this.api.getLocalPlayerMovement()) && void 0 !== XX && XX.onGround) return Math.ceil(CX - .01);
-        const [aX, nX, AX] = [Math.floor(RX), Math.floor(CX), Math.floor(fX)];
-        for (let oX = nX; oX >= nX - 2; oX--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(aX, oX, AX))) return oX + 1;
-        return nX
+        var CC;
+        const [DC, lC, oC] = this.api.ZE(this.localPlayerId);
+        if (null !== (CC = this.api.getLocalPlayerMovement()) && void 0 !== CC && CC.onGround) return Math.ceil(lC - .01);
+        const [aC, PC, AC] = [Math.floor(DC), Math.floor(lC), Math.floor(oC)];
+        for (let KC = PC; KC >= PC - 2; KC--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(aC, KC, AC))) return KC + 1;
+        return PC
       }
-      followPlayerLevel(XX) {
-        if (gR(XX)) return !1;
-        const RX = this.playerLevel();
-        return RX !== XX.corner[1] && (XX.corner[1] = RX, !0)
+      followPlayerLevel(CC) {
+        if (zD(CC)) return !1;
+        const DC = this.playerLevel();
+        return DC !== CC.corner[1] && (CC.corner[1] = DC, !0)
       }
-      moveCentreTo(XX, RX, CX) {
-        const fX = this.placing,
-          aX = IR(XX, RX, CX, fX.corner[1]);
-        if (null !== aX) {
-          const [XX, , RX] = gX(fX.id, fX.rotation).size;
-          this.moveTo(Math.round(aX[0] - XX / 2), Math.round(aX[1] - RX / 2))
+      moveCentreTo(CC, DC, lC) {
+        const oC = this.placing,
+          aC = WD(CC, DC, lC, oC.corner[1]);
+        if (null !== aC) {
+          const [CC, , DC] = zC(oC.id, oC.rotation).size;
+          this.moveTo(Math.round(aC[0] - CC / 2), Math.round(aC[1] - DC / 2))
         }
       }
-      moveTo(XX, RX) {
-        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const fX = this.placing;
-        if (gR(fX)) return;
-        const [aX, nX, AX] = fX.corner;
-        if (this.centreOnPlot(aX, AX) && !this.centreOnPlot(XX, RX, CX))
-          if (this.centreOnPlot(XX, AX, CX)) RX = AX;
+      moveTo(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const oC = this.placing;
+        if (zD(oC)) return;
+        const [aC, PC, AC] = oC.corner;
+        if (this.centreOnPlot(aC, AC) && !this.centreOnPlot(CC, DC, lC))
+          if (this.centreOnPlot(CC, AC, lC)) DC = AC;
           else {
-            if (!this.centreOnPlot(aX, RX, CX)) return;
-            XX = aX
-          } XX === aX && RX === AX && CX === fX.rotation || (fX.rotation = CX, fX.corner = [XX, nX, RX], fX.moved = !0, fX.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(aC, DC, lC)) return;
+            CC = aC
+          } CC === aC && DC === AC && lC === oC.rotation || (oC.rotation = lC, oC.corner = [CC, PC, DC], oC.moved = !0, oC.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(XX, RX) {
-        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: fX,
-          corner: aX
-        } = this.placing, [nX, , AX] = gX(fX, CX).size;
-        return this.api.canModifyBlockAt(XX + Math.floor(nX / 2), aX[1], RX + Math.floor(AX / 2))
+          id: oC,
+          corner: aC
+        } = this.placing, [PC, , AC] = zC(oC, lC).size;
+        return this.api.canModifyBlockAt(CC + Math.floor(PC / 2), aC[1], DC + Math.floor(AC / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.ed(null)
+        this.placing = null, this.meshes.dispose(), this.zb(null)
       }
       update() {
         const {
-          id: XX,
-          rotation: RX,
-          corner: CX,
-          refusals: fX
-        } = this.placing, aX = new qR.j, nX = [];
-        let AX = !1,
-          oX = 0;
+          id: CC,
+          rotation: DC,
+          corner: lC,
+          refusals: oC
+        } = this.placing, aC = new JD.m, PC = [];
+        let AC = !1,
+          KC = 0;
         for (const {
-            offset: dX,
-            block: hX
+            offset: cC,
+            block: hC
           }
-          of gX(XX, RX).cells) {
-          const [XX, RX, fX] = [CX[0] + dX[0], CX[1] + dX[1], CX[2] + dX[2]];
-          nX.push(XX, RX, fX);
-          const iX = !this.api.canModifyBlockAt(XX, RX, fX),
-            LX = this.api.getBlockId(XX, RX, fX),
-            cX = !xR(LX) && !FR(this.api.blockNameToBlockId(hX), LX);
-          AX ||= iX, oX += cX ? 1 : 0, iX || cX ? aX.add(XX, RX, fX, qR.f, qR.c) : aX.add(XX, RX, fX, kR(hX), HR, (0, mR.g)(hX))
+          of zC(CC, DC).cells) {
+          const [CC, DC, oC] = [lC[0] + cC[0], lC[1] + cC[1], lC[2] + cC[2]];
+          PC.push(CC, DC, oC);
+          const LC = !this.api.canModifyBlockAt(CC, DC, oC),
+            vC = this.api.getBlockId(CC, DC, oC),
+            bC = !MD(vC) && !dD(this.api.blockNameToBlockId(hC), vC);
+          AC ||= LC, KC += bC ? 1 : 0, LC || bC ? aC.add(CC, DC, oC, JD.h, JD.d) : aC.add(CC, DC, oC, eD(hC), fD, (0, qD.h)(hC))
         }
-        this.chunkWatch.watch(nX), this.meshes.show(aX.toArray());
-        const iX = this.view,
-          LX = gR(this.placing),
-          cX = OR(this.placing, AX);
-        (null === iX || void 0 === iX ? void 0 : iX.id) === XX && iX.blocked === AX && iX.toClear === oX && iX.waiting === LX && iX.refusals === fX && iX.settled === cX || this.ed({
-          id: XX,
-          blocked: AX,
-          toClear: oX,
-          waiting: LX,
-          refusals: fX,
-          settled: cX
+        this.chunkWatch.watch(PC), this.meshes.show(aC.toArray());
+        const LC = this.view,
+          vC = zD(this.placing),
+          bC = gD(this.placing, AC);
+        (null === LC || void 0 === LC ? void 0 : LC.id) === CC && LC.blocked === AC && LC.toClear === KC && LC.waiting === vC && LC.refusals === oC && LC.settled === bC || this.zb({
+          id: CC,
+          blocked: AC,
+          toClear: KC,
+          waiting: vC,
+          refusals: oC,
+          settled: bC
         })
       }
-      ed(XX) {
-        this.view = XX, zX.j.ed(wR, XX, !0)
+      zb(CC) {
+        this.view = CC, wC.h.zb(mD, CC, !0)
       }
     }
 
-    function OR(XX, RX) {
+    function gD(CC, DC) {
       let {
-        moved: CX,
-        stillSinceMs: fX
-      } = XX;
-      return !RX && performance.now() - fX >= (CX ? 1500 : 6e3)
+        moved: lC,
+        stillSinceMs: oC
+      } = CC;
+      return !DC && performance.now() - oC >= (lC ? 1500 : 6e3)
     }
 
-    function gR(XX) {
+    function zD(CC) {
       let {
-        sent: RX
-      } = XX;
-      return null !== RX && !RX.timedOut
+        sent: DC
+      } = CC;
+      return null !== DC && !DC.timedOut
     }
-    var ER = CX(5241);
-    class tR {
-      constructor(XX) {
-        this.placement = XX, this.press = null
+    var YD = lC(5593);
+    class ND {
+      constructor(CC) {
+        this.placement = CC, this.press = null
       }
-      down(XX) {
+      down(CC) {
         if (null !== this.press) return !1;
         const {
-          id: RX,
-          mouse: CX,
-          x: fX,
-          y: aX,
-          atMs: nX
-        } = XX;
+          id: DC,
+          mouse: lC,
+          x: oC,
+          y: aC,
+          atMs: PC
+        } = CC;
         return this.press = {
-          id: RX,
-          mouse: CX,
-          x: fX,
-          y: aX,
-          atMs: nX,
+          id: DC,
+          mouse: lC,
+          x: oC,
+          y: aC,
+          atMs: PC,
           moved: !1
-        }, CX || this.placement.beginDrag(XX.ndcX, XX.ndcY), !0
+        }, lC || this.placement.beginDrag(CC.ndcX, CC.ndcY), !0
       }
-      move(XX) {
-        const RX = this.press;
-        null !== RX && RX.id === XX.id && (RX.moved ||= Math.hypot(XX.x - RX.x, XX.y - RX.y) > 8), XX.mouse ? this.placement.hoverAt(XX.ndcX, XX.ndcY) : (null === RX || void 0 === RX ? void 0 : RX.id) === XX.id && this.placement.dragTo(XX.ndcX, XX.ndcY)
+      move(CC) {
+        const DC = this.press;
+        null !== DC && DC.id === CC.id && (DC.moved ||= Math.hypot(CC.x - DC.x, CC.y - DC.y) > 8), CC.mouse ? this.placement.hoverAt(CC.ndcX, CC.ndcY) : (null === DC || void 0 === DC ? void 0 : DC.id) === CC.id && this.placement.dragTo(CC.ndcX, CC.ndcY)
       }
-      up(XX) {
-        const RX = this.press;
-        (null === RX || void 0 === RX ? void 0 : RX.id) === XX.id && (this.move(XX), this.end(), !RX.moved && (RX.mouse || XX.atMs - RX.atMs <= 250) && this.placement.tap())
+      up(CC) {
+        const DC = this.press;
+        (null === DC || void 0 === DC ? void 0 : DC.id) === CC.id && (this.move(CC), this.end(), !DC.moved && (DC.mouse || CC.atMs - DC.atMs <= 250) && this.placement.tap())
       }
-      cancel(XX) {
-        var RX;
-        (null === (RX = this.press) || void 0 === RX ? void 0 : RX.id) === XX && this.end()
+      cancel(CC) {
+        var DC;
+        (null === (DC = this.press) || void 0 === DC ? void 0 : DC.id) === CC && this.end()
       }
-      leave(XX) {
+      leave(CC) {
         let {
-          id: RX,
-          mouse: CX
-        } = XX;
-        CX && this.placement.endHover(), this.cancel(RX)
+          id: DC,
+          mouse: lC
+        } = CC;
+        lC && this.placement.endHover(), this.cancel(DC)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const rR = "PlotsPlacementLayer";
+    const pD = "PlotsPlacementLayer";
 
-    function XC(XX) {
+    function Cl(CC) {
       let {
-        placement: RX
-      } = XX;
-      return null === (0, iX.d)(wR, RX.getView()) ? null : (0, yX.jsx)(RC, {
-        placement: RX
+        placement: DC
+      } = CC;
+      return null === (0, LC.k)(mD, DC.getView()) ? null : (0, IC.jsx)(Dl, {
+        placement: DC
       })
     }
 
-    function RC(XX) {
+    function Dl(CC) {
       let {
-        placement: RX
-      } = XX;
-      (0, ER.d)(!0, !0, rR);
-      const CX = (0, nX.useMemo)((() => new tR(RX)), [RX]);
-      return (0, yX.jsx)("div", {
+        placement: DC
+      } = CC;
+      (0, YD.c)(!0, !0, pD);
+      const lC = (0, PC.useMemo)((() => new ND(DC)), [DC]);
+      return (0, IC.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: XX => {
-          "mouse" === XX.pointerType && 0 !== XX.button || !CX.down(CC(XX)) || XX.currentTarget.setPointerCapture(XX.pointerId)
+        onPointerDown: CC => {
+          "mouse" === CC.pointerType && 0 !== CC.button || !lC.down(ll(CC)) || CC.currentTarget.setPointerCapture(CC.pointerId)
         },
-        onPointerMove: XX => {
-          CX.move(CC(XX))
+        onPointerMove: CC => {
+          lC.move(ll(CC))
         },
-        onPointerUp: XX => {
-          CX.up(CC(XX))
+        onPointerUp: CC => {
+          lC.up(ll(CC))
         },
-        onPointerCancel: XX => {
-          CX.cancel(XX.pointerId)
+        onPointerCancel: CC => {
+          lC.cancel(CC.pointerId)
         },
-        onLostPointerCapture: XX => {
-          CX.cancel(XX.pointerId)
+        onLostPointerCapture: CC => {
+          lC.cancel(CC.pointerId)
         },
-        onPointerLeave: XX => {
-          CX.leave(CC(XX))
+        onPointerLeave: CC => {
+          lC.leave(ll(CC))
         },
         "aria-hidden": !0
       })
     }
 
-    function CC(XX) {
+    function ll(CC) {
       const {
-        left: RX,
-        top: CX,
-        width: fX,
-        height: aX
-      } = XX.currentTarget.getBoundingClientRect();
+        left: DC,
+        top: lC,
+        width: oC,
+        height: aC
+      } = CC.currentTarget.getBoundingClientRect();
       return {
-        id: XX.pointerId,
-        mouse: "mouse" === XX.pointerType,
-        x: XX.clientX,
-        y: XX.clientY,
-        ndcX: (XX.clientX - RX) / fX * 2 - 1,
-        ndcY: 1 - (XX.clientY - CX) / aX * 2,
-        atMs: XX.timeStamp
+        id: CC.pointerId,
+        mouse: "mouse" === CC.pointerType,
+        x: CC.clientX,
+        y: CC.clientY,
+        ndcX: (CC.clientX - DC) / oC * 2 - 1,
+        ndcY: 1 - (CC.clientY - lC) / aC * 2,
+        atMs: CC.timeStamp
       }
     }
 
-    function fC() {
-      return (0, eR.m)().some((XX => XX !== eR.c && XX !== rR))
+    function ol() {
+      return (0, yD.r)().some((CC => CC !== yD.d && CC !== pD))
     }
-    const aC = 2500;
+    const al = 2500;
 
-    function nC(XX) {
+    function Pl(CC) {
       let {
-        hud: RX,
-        guide: CX,
-        tracker: fX,
-        placement: aX,
-        children: AX
-      } = XX;
+        hud: DC,
+        guide: lC,
+        tracker: oC,
+        placement: aC,
+        children: AC
+      } = CC;
       const {
-        t: dX
-      } = (0, cX.E)(), {
-        isTouchScreen: hX
-      } = (0, oX.n)(["isTouchScreen"]), PX = (0, iX.d)(CR, RX.getGuide()), GX = (0, iX.d)(RR, RX.getPlot()), NX = (0, iX.d)(EX, fX.get()), eX = function(XX) {
+        t: cC
+      } = (0, bC.E)(), {
+        isTouchScreen: hC
+      } = (0, KC.n)(["isTouchScreen"]), kC = (0, LC.k)(lD, DC.getGuide()), QC = (0, LC.k)(DD, DC.getPlot()), rC = (0, LC.k)(YC, oC.get()), yC = function(CC) {
         const {
-          openInGameMenuName: RX,
-          openEverythingMenuName: CX,
-          loadingOverlayVisible: fX
-        } = (0, oX.n)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), aX = (0, bR.e)(), [AX, LX] = (0, nX.useState)(fC);
-        (0, nX.useEffect)((() => {
-          const XX = () => {
-            LX(fC())
+          openInGameMenuName: DC,
+          openEverythingMenuName: lC,
+          loadingOverlayVisible: oC
+        } = (0, KC.n)(["openInGameMenuName", "openEverythingMenuName", "loadingOverlayVisible"]), aC = (0, iD.c)(), [AC, vC] = (0, PC.useState)(ol);
+        (0, PC.useEffect)((() => {
+          const CC = () => {
+            vC(ol())
           };
-          XX();
-          const RX = (0, eR.l)(XX),
-            CX = (0, eR.k)(XX);
+          CC();
+          const DC = (0, yD.p)(CC),
+            lC = (0, yD.l)(CC);
           return () => {
-            RX(), CX()
+            DC(), lC()
           }
         }), []);
-        const cX = (0, iX.d)(wR, XX.getView()),
-          dX = "clientGame" === RX;
+        const bC = (0, LC.k)(mD, CC.getView()),
+          cC = "clientGame" === DC;
         return {
-          hudHidden: aX || fX,
-          journalOpen: dX,
-          covered: AX || null !== CX || null !== RX && !dX,
-          placing: null === cX ? null : cX.settled ? "placeBuild" : "placeSpot"
+          hudHidden: aC || oC,
+          journalOpen: cC,
+          covered: AC || null !== lC || null !== DC && !cC,
+          placing: null === bC ? null : bC.settled ? "placeBuild" : "placeSpot"
         }
-      }(aX), bX = function(XX, RX, CX) {
-        return "none" === XX[0] || CX.hudHidden || CX.journalOpen || CX.covered ? null : null !== CX.placing ? CX.placing : null !== RX ? "build" : "choose" === XX[1] ? "openJournal" : null
-      }(PX, null === NX ? null : NX.id, eX), QX = function() {
-        const [XX, RX] = (0, nX.useState)(null), [CX, fX] = (0, nX.useState)(!1);
-        return (0, iX.c)(fR, (() => {
-          RX(performance.now())
-        })), (0, nX.useEffect)((() => {
-          if (null === XX) return;
-          const RX = window.setTimeout((() => {
-              fX(!0)
-            }), aC),
-            CX = window.setTimeout((() => {
-              fX(!1)
+      }(aC), iC = function(CC, DC, lC) {
+        return "none" === CC[0] || lC.hudHidden || lC.journalOpen || lC.covered ? null : null !== lC.placing ? lC.placing : null !== DC ? "build" : "choose" === CC[1] ? "openJournal" : null
+      }(kC, null === rC ? null : rC.id, yC), XC = function() {
+        const [CC, DC] = (0, PC.useState)(null), [lC, oC] = (0, PC.useState)(!1);
+        return (0, LC.h)(oD, (() => {
+          DC(performance.now())
+        })), (0, PC.useEffect)((() => {
+          if (null === CC) return;
+          const DC = window.setTimeout((() => {
+              oC(!0)
+            }), al),
+            lC = window.setTimeout((() => {
+              oC(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(RX), window.clearTimeout(CX)
+            window.clearTimeout(DC), window.clearTimeout(lC)
           }
-        }), [XX]), CX
-      }() && !eX.hudHidden && !eX.covered && !eX.journalOpen && null === eX.placing, [TX, uX] = (0, nX.useState)(!1);
-      (0, nX.useEffect)((() => {
-        eX.journalOpen && uX(!0)
-      }), [eX.journalOpen]);
-      const [jX, zX] = (0, nX.useState)(null), [WX, ZX] = (0, nX.useState)(null), [JX, pX] = (0, nX.useState)(null), BX = (0, nX.useMemo)((() => ({
-        hint: bX,
-        journalRef: zX,
-        placementCardRef: ZX,
-        buildRef: pX
-      })), [bX]), VX = "plot" === GX[0] && "own" === GX[5], MX = hX && !TX && VX ? {
-        onSkip: CX.skip
+        }), [CC]), lC
+      }() && !yC.hudHidden && !yC.covered && !yC.journalOpen && null === yC.placing, [RC, EC] = (0, PC.useState)(!1);
+      (0, PC.useEffect)((() => {
+        yC.journalOpen && EC(!0)
+      }), [yC.journalOpen]);
+      const [xC, wC] = (0, PC.useState)(null), [uC, jC] = (0, PC.useState)(null), [SC, BC] = (0, PC.useState)(null), sC = (0, PC.useMemo)((() => ({
+        hint: iC,
+        journalRef: wC,
+        placementCardRef: jC,
+        buildRef: BC
+      })), [iC]), ZC = "plot" === QC[0] && "own" === QC[5], UC = hC && !RC && ZC ? {
+        onSkip: lC.skip
       } : null;
-      return (0, yX.jsxs)(SX.Provider, {
-        value: BX,
-        children: [AX, "openJournal" === bX && null !== jX && (0, yX.jsx)(cR, {
-          target: jX,
+      return (0, IC.jsxs)(nC.Provider, {
+        value: sC,
+        children: [AC, "openJournal" === iC && null !== xC && (0, IC.jsx)(bD, {
+          target: xC,
           placement: "left",
-          spotlight: MX,
-          children: hX ? dX("plotsGame:guideOpenJournal") : dX("plotsGame:guideOpenJournalKeys", {
-            key: (0, LX.s)(kX)
+          spotlight: UC,
+          children: hC ? cC("plotsGame:guideOpenJournal") : cC("plotsGame:guideOpenJournalKeys", {
+            key: (0, vC.n)(eC)
           })
-        }), "placeSpot" === bX && null !== WX && (0, yX.jsxs)(yX.Fragment, {
-          children: [hX && (0, yX.jsx)(NR, {}), (0, yX.jsx)(cR, {
-            target: WX,
+        }), "placeSpot" === iC && null !== uC && (0, IC.jsxs)(IC.Fragment, {
+          children: [hC && (0, IC.jsx)(rD, {}), (0, IC.jsx)(bD, {
+            target: uC,
             placement: "top",
-            children: dX(hX ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: cC(hC ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === bX && null !== JX && null !== WX && (0, yX.jsx)(cR, {
-          target: hX ? JX : WX,
+        }), "placeBuild" === iC && null !== SC && null !== uC && (0, IC.jsx)(bD, {
+          target: hC ? SC : uC,
           placement: "top",
-          children: dX(hX ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === bX && null !== NX && (0, yX.jsx)(PR, {
-          progress: NX,
-          guide: CX
-        }), QX && null !== jX && (0, yX.jsx)(cR, {
-          target: jX,
+          children: cC(hC ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === iC && null !== rC && (0, IC.jsx)(kD, {
+          progress: rC,
+          guide: lC
+        }), XC && null !== xC && (0, IC.jsx)(bD, {
+          target: xC,
           placement: "left",
-          children: dX("plotsGame:guideMoreBuilds")
+          children: cC("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var AC = CX(40023),
-      oC = CX(40029);
-    class iC {
-      constructor(XX, RX, CX) {
-        this.api = XX, this.localPlayerId = RX, this.nextCell = CX, this.hand = null, this.skip = () => {
+    var Al = lC(40568),
+      Kl = lC(40575);
+    class Ll {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.localPlayerId = DC, this.nextCell = lC, this.hand = null, this.skip = () => {
           this.api.sendCommand("plotsguide skip")
-        }, this.bindHand = XX => {
-          this.hand = XX
+        }, this.bindHand = CC => {
+          this.hand = CC
         }
       }
-      afterRender(XX) {
-        const RX = this.hand;
-        if (null === RX) return;
-        const CX = this.nextCell.get();
-        if (null === CX) return void(0, AC.f)(RX, !0);
-        const fX = (0, oC.b)(RX, XX, this.api.getPositionView(this.localPlayerId), CX, 1, 40);
-        null !== fX && (0, AC.e)(RX, Math.round(100 * fX.x) / 100, Math.round(100 * fX.y) / 100)
+      afterRender(CC) {
+        const DC = this.hand;
+        if (null === DC) return;
+        const lC = this.nextCell.get();
+        if (null === lC) return void(0, Al.f)(DC, !0);
+        const oC = (0, Kl.c)(DC, CC, this.api.getPositionView(this.localPlayerId), lC, 1, 40);
+        null !== oC && (0, Al.e)(DC, Math.round(100 * oC.x) / 100, Math.round(100 * oC.y) / 100)
       }
     }
-    var LC = CX(1590),
-      cC = CX(5233),
-      dC = CX(1209);
-    const hC = {
-        farm_hut: CX.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: CX.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: CX.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: CX.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: CX.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: CX.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: CX.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: CX.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: CX.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: CX.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: CX.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: CX.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var vl = lC(1700),
+      bl = lC(5584),
+      cl = lC(845);
+    const hl = {
+        farm_hut: lC.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: lC.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: lC.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: lC.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: lC.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: lC.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: lC.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: lC.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: lC.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: lC.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: lC.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: lC.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      PC = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      GC = ["market_stand", "rusticHome_tent", "farm_hut"].map((XX => ({
-        id: XX,
-        blocks: gX(XX, 0).cells.length
-      }))).sort(((XX, RX) => XX.blocks - RX.blocks)).map(((XX, RX) => ({
-        ...XX,
-        effortKey: PC[RX]
+      kl = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      Ql = ["market_stand", "rusticHome_tent", "farm_hut"].map((CC => ({
+        id: CC,
+        blocks: zC(CC, 0).cells.length
+      }))).sort(((CC, DC) => CC.blocks - DC.blocks)).map(((CC, DC) => ({
+        ...CC,
+        effortKey: kl[DC]
       })));
 
-    function NC(XX) {
+    function rl(CC) {
       let {
-        onBuild: RX
-      } = XX;
+        onBuild: DC
+      } = CC;
       const {
-        t: CX
-      } = (0, cX.E)();
-      return (0, yX.jsx)("div", {
+        t: lC
+      } = (0, bC.E)();
+      return (0, IC.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, yX.jsxs)("div", {
+        children: (0, IC.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, yX.jsx)("h3", {
+          children: [(0, IC.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: CX("plotsGame:guidePickTitle")
-          }), (0, yX.jsxs)("p", {
+            children: lC("plotsGame:guidePickTitle")
+          }), (0, IC.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, yX.jsx)("img", {
-              src: AR,
+            children: [(0, IC.jsx)("img", {
+              src: AD,
               alt: "",
               draggable: !1
-            }), CX("plotsGame:guidePickNote")]
-          }), (0, yX.jsx)("div", {
+            }), lC("plotsGame:guidePickNote")]
+          }), (0, IC.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: GC.map((XX => {
+            children: Ql.map((CC => {
               let {
-                id: fX,
-                blocks: aX,
-                effortKey: nX
-              } = XX;
-              return (0, yX.jsxs)("article", {
+                id: oC,
+                blocks: aC,
+                effortKey: PC
+              } = CC;
+              return (0, IC.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, yX.jsx)("button", {
+                children: [(0, IC.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    RX(fX)
+                    DC(oC)
                   },
-                  children: (0, yX.jsx)("img", {
-                    src: hC[fX],
+                  children: (0, IC.jsx)("img", {
+                    src: hl[oC],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, yX.jsxs)("div", {
+                }), (0, IC.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, yX.jsxs)("span", {
+                  children: [(0, IC.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, yX.jsx)("span", {
+                    children: [(0, IC.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: CX(pX(fX).displayName.translationKey)
-                    }), (0, yX.jsx)("span", {
+                      children: lC(BC(oC).displayName.translationKey)
+                    }), (0, IC.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: CX(nX)
-                    }), (0, yX.jsx)("span", {
+                      children: lC(PC)
+                    }), (0, IC.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: CX("plotsGame:journalBlocks", {
-                        blocks: String(aX)
+                      children: lC("plotsGame:journalBlocks", {
+                        blocks: String(aC)
                       })
                     })]
-                  }), (0, yX.jsx)(LC.n, {
+                  }), (0, IC.jsx)(vl.k, {
                     onClick: () => {
-                      RX(fX)
+                      DC(oC)
                     },
-                    children: CX("plotsGame:placementBuild")
+                    children: lC("plotsGame:placementBuild")
                   })]
                 })]
-              }, fX)
+              }, oC)
             }))
           })]
         })
       })
     }
 
-    function eC(XX) {
+    function yl(CC) {
       let {
-        direction: RX,
-        disabled: CX,
-        onTurn: fX
-      } = XX;
+        direction: DC,
+        disabled: lC,
+        onTurn: oC
+      } = CC;
       const {
-        t: aX
-      } = (0, cX.E)();
-      return (0, yX.jsx)("div", {
-        className: hX()("PlotsJournalArrow", RX),
-        children: (0, yX.jsx)(LC.d, {
-          disabled: CX,
-          ariaLabel: aX("Forward" === RX ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: aC
+      } = (0, bC.E)();
+      return (0, IC.jsx)("div", {
+        className: hC()("PlotsJournalArrow", DC),
+        children: (0, IC.jsx)(vl.f, {
+          disabled: lC,
+          ariaLabel: aC("Forward" === DC ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            fX(RX)
+            oC(DC)
           },
-          children: (0, yX.jsx)(eX.c, {
+          children: (0, IC.jsx)(yC.b, {
             name: "angle-up"
           })
         })
       })
     }
-    const bC = {
+    const il = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function QC(XX) {
+    function Xl(CC) {
       let {
-        page: RX,
-        building: CX,
-        onBuild: fX,
-        onPutAway: aX
-      } = XX;
+        page: DC,
+        building: lC,
+        onBuild: oC,
+        onPutAway: aC
+      } = CC;
       const {
-        t: nX
-      } = (0, cX.E)(), {
-        displayName: AX,
-        tier: oX
-      } = pX(RX.id), iX = gX(RX.id, 0).cells.length, LX = "locked" === RX.state, dX = CX ? LC.d : LC.n;
-      return (0, yX.jsxs)("article", {
-        className: hX()("PlotsJournalPage", {
-          Locked: LX
+        t: PC
+      } = (0, bC.E)(), {
+        displayName: AC,
+        tier: KC
+      } = BC(DC.id), LC = zC(DC.id, 0).cells.length, vC = "locked" === DC.state, cC = lC ? vl.f : vl.k;
+      return (0, IC.jsxs)("article", {
+        className: hC()("PlotsJournalPage", {
+          Locked: vC
         }),
-        children: [(0, yX.jsx)("h3", {
+        children: [(0, IC.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: nX(AX.translationKey)
-        }), (0, yX.jsxs)("div", {
+          children: PC(AC.translationKey)
+        }), (0, IC.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [nX(bC[oX]), " \xb7 ", nX("plotsGame:journalBlocks", {
-            blocks: String(iX)
+          children: [PC(il[KC]), " \xb7 ", PC("plotsGame:journalBlocks", {
+            blocks: String(LC)
           })]
-        }), (0, yX.jsxs)("div", {
+        }), (0, IC.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [JX.map((XX => (0, yX.jsx)("img", {
-            className: hX()({
-              Shown: XX === RX.id
+          children: [SC.map((CC => (0, IC.jsx)("img", {
+            className: hC()({
+              Shown: CC === DC.id
             }),
-            src: hC[XX],
+            src: hl[CC],
             alt: "",
             draggable: !1
-          }, XX))), "completed" === RX.state && (0, yX.jsx)("span", {
+          }, CC))), "completed" === DC.state && (0, IC.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: nX("plotsGame:journalBuilt")
-          }), LX && (0, yX.jsx)("span", {
+            children: PC("plotsGame:journalBuilt")
+          }), vC && (0, IC.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, yX.jsx)(eX.c, {
+            children: (0, IC.jsx)(yC.b, {
               name: "lock"
             })
           })]
-        }), null !== RX.note && (0, yX.jsx)("p", {
+        }), null !== DC.note && (0, IC.jsx)("p", {
           className: "PlotsJournalNote",
-          children: nX(RX.note)
-        }), (0, yX.jsxs)("div", {
+          children: PC(DC.note)
+        }), (0, IC.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === RX.state && (0, yX.jsx)("p", {
+          children: ["locked" === DC.state && (0, IC.jsx)("p", {
             className: "PlotsJournalHint",
-            children: nX("plotsGame:journalLocked", {
-              name: nX(pX(RX.unlockedBy).displayName.translationKey)
+            children: PC("plotsGame:journalLocked", {
+              name: PC(BC(DC.unlockedBy).displayName.translationKey)
             })
-          }), RX.active && (0, yX.jsxs)(yX.Fragment, {
-            children: [(0, yX.jsx)("p", {
+          }), DC.active && (0, IC.jsxs)(IC.Fragment, {
+            children: [(0, IC.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: nX("plotsGame:journalBuilding")
-            }), (0, yX.jsx)(LC.h, {
-              onClick: aX,
-              children: nX("plotsGame:journalPutAway")
+              children: PC("plotsGame:journalBuilding")
+            }), (0, IC.jsx)(vl.h, {
+              onClick: aC,
+              children: PC("plotsGame:journalPutAway")
             })]
-          }), !LX && !RX.active && (0, yX.jsx)(dX, {
+          }), !vC && !DC.active && (0, IC.jsx)(cC, {
             onClick: () => {
-              fX(RX.id)
+              oC(DC.id)
             },
-            children: nX("plotsGame:placementBuild")
+            children: PC("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function TC(XX) {
+    function Rl(CC) {
       let {
-        className: RX,
-        page: CX,
-        hidden: fX,
-        building: aX,
-        journal: nX
-      } = XX;
-      return (0, yX.jsxs)("div", {
-        ref: XX => {
-          null !== XX && (XX.inert = fX)
+        className: DC,
+        page: lC,
+        hidden: oC,
+        building: aC,
+        journal: PC
+      } = CC;
+      return (0, IC.jsxs)("div", {
+        ref: CC => {
+          null !== CC && (CC.inert = oC)
         },
-        className: hX()("PlotsJournalSide", RX),
-        children: [void 0 !== CX && (0, yX.jsx)(QC, {
-          page: CX,
-          building: aX,
-          onBuild: nX.build,
-          onPutAway: nX.putAway
-        }), void 0 === CX && (0, yX.jsx)("div", {
+        className: hC()("PlotsJournalSide", DC),
+        children: [void 0 !== lC && (0, IC.jsx)(Xl, {
+          page: lC,
+          building: aC,
+          onBuild: PC.build,
+          onPutAway: PC.putAway
+        }), void 0 === lC && (0, IC.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var uC = CX(2110);
+    var El = lC(2178);
 
-    function jC(XX) {
-      return Math.cos((0, uC.l)(XX))
+    function xl(CC) {
+      return Math.cos((0, El.o)(CC))
     }
 
-    function SC(XX) {
-      return (0, uC.D)(Math.acos(zR.e.clamp(XX, -1, 1)))
+    function nl(CC) {
+      return (0, El.H)(Math.acos(wD.d.clamp(CC, -1, 1)))
     }
 
-    function zC(XX, RX, CX, fX, aX) {
-      const nX = Math.abs(RX - XX),
-        AX = (0, uC.D)(aX / (CX * Math.abs(Math.sin((0, uC.l)(XX))))),
-        oX = 450 * Math.min(1, nX / fX),
-        iX = AX > 0 ? 3 * nX / AX : 1 / 0;
-      return Math.round(Math.max(120, Math.min(oX, iX)))
+    function wl(CC, DC, lC, oC, aC) {
+      const PC = Math.abs(DC - CC),
+        AC = (0, El.H)(aC / (lC * Math.abs(Math.sin((0, El.o)(CC))))),
+        KC = 450 * Math.min(1, PC / oC),
+        LC = AC > 0 ? 3 * PC / AC : 1 / 0;
+      return Math.round(Math.max(120, Math.min(KC, LC)))
     }
-    class WC {
+    class ul {
       constructor() {
         this.samples = []
       }
-      add(XX, RX) {
+      add(CC, DC) {
         for (this.samples.push({
-            x: XX,
-            at: RX
-          }); RX - this.samples[0].at > 100;) this.samples.shift()
+            x: CC,
+            at: DC
+          }); DC - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const XX = this.samples[0],
-          RX = this.samples[this.samples.length - 1];
-        return RX.at > XX.at ? (RX.x - XX.x) / (RX.at - XX.at) : 0
+        const CC = this.samples[0],
+          DC = this.samples[this.samples.length - 1];
+        return DC.at > CC.at ? (DC.x - CC.x) / (DC.at - CC.at) : 0
       }
     }
 
-    function ZC(XX) {
-      return SC(new DOMMatrixReadOnly(getComputedStyle(XX).transform).m11)
+    function jl(CC) {
+      return nl(new DOMMatrixReadOnly(getComputedStyle(CC).transform).m11)
     }
 
-    function JC(XX, RX) {
-      XX.style.transform = `rotateY(${-RX}deg)`, XX.classList.add("Turning")
+    function Sl(CC, DC) {
+      CC.style.transform = `rotateY(${-DC}deg)`, CC.classList.add("Turning")
     }
 
-    function pC(XX, RX, CX) {
-      const [fX, aX] = (0, nX.useState)(CX), AX = (0, nX.useRef)(null), oX = (0, nX.useRef)(null), iX = (0, nX.useRef)({
+    function Bl(CC, DC, lC) {
+      const [oC, aC] = (0, PC.useState)(lC), AC = (0, PC.useRef)(null), KC = (0, PC.useRef)(null), LC = (0, PC.useRef)({
         Forward: null,
         Back: null
-      }), LX = RX ? 2 : 1, cX = RX ? 180 : 90, dX = fX - fX % LX, hX = dX > 0, PX = dX + LX < XX, GX = (0, nX.useCallback)((() => {
-        const XX = oX.current;
-        return null === XX ? dX : (oX.current = null, XX.animation.cancel(), (RX = iX.current[XX.direction]).style.transform = "", RX.classList.remove("Turning"), null === XX.next ? dX : (aX(XX.next), XX.next));
-        var RX
-      }), [dX]), NX = (0, nX.useCallback)(((XX, RX, CX, fX) => {
-        const aX = iX.current[XX],
-          nX = ZC(aX),
-          AX = RX === ("Forward" === XX) ? cX : 0;
-        JC(aX, AX);
-        const dX = aX.animate([{
-          transform: `rotateY(${-nX}deg)`
+      }), vC = DC ? 2 : 1, bC = DC ? 180 : 90, cC = oC - oC % vC, hC = cC > 0, kC = cC + vC < CC, QC = (0, PC.useCallback)((() => {
+        const CC = KC.current;
+        return null === CC ? cC : (KC.current = null, CC.animation.cancel(), (DC = LC.current[CC.direction]).style.transform = "", DC.classList.remove("Turning"), null === CC.next ? cC : (aC(CC.next), CC.next));
+        var DC
+      }), [cC]), rC = (0, PC.useCallback)(((CC, DC, lC, oC) => {
+        const aC = LC.current[CC],
+          PC = jl(aC),
+          AC = DC === ("Forward" === CC) ? bC : 0;
+        Sl(aC, AC);
+        const cC = aC.animate([{
+          transform: `rotateY(${-PC}deg)`
         }, {
-          transform: `rotateY(${-AX}deg)`
+          transform: `rotateY(${-AC}deg)`
         }], {
-          duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : zC(nX, AX, aX.offsetWidth, cX, AX > nX ? -CX : CX),
+          duration: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : wl(PC, AC, aC.offsetWidth, bC, AC > PC ? -lC : lC),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        oX.current = {
-          direction: XX,
-          animation: dX,
-          next: RX ? fX + ("Forward" === XX ? LX : -LX) : null
-        }, dX.onfinish = () => {
-          var XX;
-          (null === (XX = oX.current) || void 0 === XX ? void 0 : XX.animation) === dX && GX()
+        KC.current = {
+          direction: CC,
+          animation: cC,
+          next: DC ? oC + ("Forward" === CC ? vC : -vC) : null
+        }, cC.onfinish = () => {
+          var CC;
+          (null === (CC = KC.current) || void 0 === CC ? void 0 : CC.animation) === cC && QC()
         }
-      }), [LX, cX, GX]), eX = (0, nX.useCallback)((RX => {
-        if (null !== AX.current) return;
-        const CX = GX();
-        ("Forward" === RX ? CX + LX < XX : CX > 0) && NX(RX, !0, 0, CX)
-      }), [GX, NX, LX, XX]);
-      (0, nX.useEffect)((() => () => {
-        var XX;
-        null === (XX = oX.current) || void 0 === XX || XX.animation.cancel()
-      }), []), (0, nX.useEffect)((() => {
-        const XX = XX => {
-          var RX;
-          XX.pointerId !== (null === (RX = AX.current) || void 0 === RX ? void 0 : RX.pointerId) || AX.current.following || (AX.current = null)
+      }), [vC, bC, QC]), yC = (0, PC.useCallback)((DC => {
+        if (null !== AC.current) return;
+        const lC = QC();
+        ("Forward" === DC ? lC + vC < CC : lC > 0) && rC(DC, !0, 0, lC)
+      }), [QC, rC, vC, CC]);
+      (0, PC.useEffect)((() => () => {
+        var CC;
+        null === (CC = KC.current) || void 0 === CC || CC.animation.cancel()
+      }), []), (0, PC.useEffect)((() => {
+        const CC = CC => {
+          var DC;
+          CC.pointerId !== (null === (DC = AC.current) || void 0 === DC ? void 0 : DC.pointerId) || AC.current.following || (AC.current = null)
         };
-        return window.addEventListener("pointerup", XX), () => {
-          window.removeEventListener("pointerup", XX)
+        return window.addEventListener("pointerup", CC), () => {
+          window.removeEventListener("pointerup", CC)
         }
       }), []);
-      const bX = (XX, RX, CX) => {
-          const fX = function(XX, RX, CX, fX) {
-            return (XX < 0 ? CX : fX) ? zR.e.clampAbs(XX, RX) : Math.sign(XX) * RX * (1 - 1 / (.55 * Math.abs(XX) / RX + 1))
-          }(XX.base + CX, LX * XX.width, PX, hX);
-          return "Forward" === RX ? Math.min(fX, 0) : Math.max(fX, 0)
+      const iC = (CC, DC, lC) => {
+          const oC = function(CC, DC, lC, oC) {
+            return (CC < 0 ? lC : oC) ? wD.d.clampAbs(CC, DC) : Math.sign(CC) * DC * (1 - 1 / (.55 * Math.abs(CC) / DC + 1))
+          }(CC.base + lC, vC * CC.width, kC, hC);
+          return "Forward" === DC ? Math.min(oC, 0) : Math.max(oC, 0)
         },
-        QX = (XX, RX) => {
-          const CX = AX.current;
-          if (AX.current = null, null === CX.direction) return;
-          CX.speed.add(XX, RX);
-          const fX = CX.speed.get(),
-            aX = bX(CX, CX.direction, XX - CX.x);
-          NX(CX.direction, null !== function(XX, RX, CX, fX, aX) {
-            if (Math.abs(RX) >= .3 ? Math.sign(RX) !== Math.sign(XX) : Math.abs(XX) < .5 * CX) return null;
-            const nX = XX < 0 ? "Forward" : "Back";
-            return ("Forward" === nX ? fX : aX) ? nX : null
-          }(aX, fX, LX * CX.width, PX, hX), fX, dX)
+        XC = (CC, DC) => {
+          const lC = AC.current;
+          if (AC.current = null, null === lC.direction) return;
+          lC.speed.add(CC, DC);
+          const oC = lC.speed.get(),
+            aC = iC(lC, lC.direction, CC - lC.x);
+          rC(lC.direction, null !== function(CC, DC, lC, oC, aC) {
+            if (Math.abs(DC) >= .3 ? Math.sign(DC) !== Math.sign(CC) : Math.abs(CC) < .5 * lC) return null;
+            const PC = CC < 0 ? "Forward" : "Back";
+            return ("Forward" === PC ? oC : aC) ? PC : null
+          }(aC, oC, vC * lC.width, kC, hC), oC, cC)
         },
-        TX = {
-          onPointerDown: XX => {
-            var RX;
-            if (!XX.isPrimary || 0 !== XX.button || null !== oX.current && null !== XX.target.closest("button")) return;
-            const CX = new WC;
-            CX.add(XX.clientX, XX.timeStamp);
-            const fX = iX.current.Forward.offsetWidth,
-              aX = oX.current;
-            oX.current = null;
-            let nX = 0;
-            if (null !== aX) {
-              const RX = iX.current[aX.direction],
-                CX = ZC(RX);
-              aX.animation.cancel(), JC(RX, CX), nX = function(XX, RX, CX, fX) {
-                return (XX < 0 ? CX : fX) ? XX : Math.sign(XX) * RX * (1 / (1 - Math.min(Math.abs(XX) / RX, .99)) - 1) / .55
-              }(function(XX, RX, CX, fX) {
-                return CX * (jC(RX) - jC("Forward" === XX ? 0 : fX))
-              }(aX.direction, CX, fX, cX), LX * fX, PX, hX), XX.currentTarget.setPointerCapture(XX.pointerId)
+        RC = {
+          onPointerDown: CC => {
+            var DC;
+            if (!CC.isPrimary || 0 !== CC.button || null !== KC.current && null !== CC.target.closest("button")) return;
+            const lC = new ul;
+            lC.add(CC.clientX, CC.timeStamp);
+            const oC = LC.current.Forward.offsetWidth,
+              aC = KC.current;
+            KC.current = null;
+            let PC = 0;
+            if (null !== aC) {
+              const DC = LC.current[aC.direction],
+                lC = jl(DC);
+              aC.animation.cancel(), Sl(DC, lC), PC = function(CC, DC, lC, oC) {
+                return (CC < 0 ? lC : oC) ? CC : Math.sign(CC) * DC * (1 / (1 - Math.min(Math.abs(CC) / DC, .99)) - 1) / .55
+              }(function(CC, DC, lC, oC) {
+                return lC * (xl(DC) - xl("Forward" === CC ? 0 : oC))
+              }(aC.direction, lC, oC, bC), vC * oC, kC, hC), CC.currentTarget.setPointerCapture(CC.pointerId)
             }
-            AX.current = {
-              pointerId: XX.pointerId,
-              x: XX.clientX,
-              y: XX.clientY,
-              base: nX,
-              width: fX,
-              following: null !== aX,
-              direction: null !== (RX = null === aX || void 0 === aX ? void 0 : aX.direction) && void 0 !== RX ? RX : null,
-              speed: CX
+            AC.current = {
+              pointerId: CC.pointerId,
+              x: CC.clientX,
+              y: CC.clientY,
+              base: PC,
+              width: oC,
+              following: null !== aC,
+              direction: null !== (DC = null === aC || void 0 === aC ? void 0 : aC.direction) && void 0 !== DC ? DC : null,
+              speed: lC
             }
           },
-          onPointerMove: XX => {
-            const RX = AX.current;
-            if (null === RX || XX.pointerId !== RX.pointerId) return;
-            if (0 === XX.buttons) return void QX(XX.clientX, XX.timeStamp);
-            const CX = XX.clientX - RX.x;
-            !RX.following && function(XX, RX) {
-              return Math.abs(XX) > 8 && Math.abs(XX) > Math.abs(RX)
-            }(CX, XX.clientY - RX.y) && (RX.following = !0, RX.direction = CX < 0 ? "Forward" : "Back", XX.currentTarget.setPointerCapture(XX.pointerId)), null !== RX.direction && (RX.speed.add(XX.clientX, XX.timeStamp), JC(iX.current[RX.direction], function(XX, RX, CX, fX) {
-              const aX = CX * jC("Forward" === XX ? 0 : fX) + RX;
-              return zR.e.clamp(SC(aX / CX), 0, fX)
-            }(RX.direction, bX(RX, RX.direction, CX), RX.width, cX)))
+          onPointerMove: CC => {
+            const DC = AC.current;
+            if (null === DC || CC.pointerId !== DC.pointerId) return;
+            if (0 === CC.buttons) return void XC(CC.clientX, CC.timeStamp);
+            const lC = CC.clientX - DC.x;
+            !DC.following && function(CC, DC) {
+              return Math.abs(CC) > 8 && Math.abs(CC) > Math.abs(DC)
+            }(lC, CC.clientY - DC.y) && (DC.following = !0, DC.direction = lC < 0 ? "Forward" : "Back", CC.currentTarget.setPointerCapture(CC.pointerId)), null !== DC.direction && (DC.speed.add(CC.clientX, CC.timeStamp), Sl(LC.current[DC.direction], function(CC, DC, lC, oC) {
+              const aC = lC * xl("Forward" === CC ? 0 : oC) + DC;
+              return wD.d.clamp(nl(aC / lC), 0, oC)
+            }(DC.direction, iC(DC, DC.direction, lC), DC.width, bC)))
           },
-          onPointerUp: XX => {
-            var RX;
-            XX.pointerId === (null === (RX = AX.current) || void 0 === RX ? void 0 : RX.pointerId) && QX(XX.clientX, XX.timeStamp)
+          onPointerUp: CC => {
+            var DC;
+            CC.pointerId === (null === (DC = AC.current) || void 0 === DC ? void 0 : DC.pointerId) && XC(CC.clientX, CC.timeStamp)
           },
-          onPointerCancel: XX => {
-            const RX = AX.current;
-            XX.pointerId === (null === RX || void 0 === RX ? void 0 : RX.pointerId) && (AX.current = null, null !== RX.direction && NX(RX.direction, !1, 0, dX))
+          onPointerCancel: CC => {
+            const DC = AC.current;
+            CC.pointerId === (null === DC || void 0 === DC ? void 0 : DC.pointerId) && (AC.current = null, null !== DC.direction && rC(DC.direction, !1, 0, cC))
           }
         };
       return {
-        first: dX,
-        step: LX,
-        canGoBack: hX,
-        canGoForward: PX,
-        turnPage: eX,
-        leaves: iX,
-        pagesHandlers: TX
+        first: cC,
+        step: vC,
+        canGoBack: hC,
+        canGoForward: kC,
+        turnPage: yC,
+        leaves: LC,
+        pagesHandlers: RC
       }
     }
 
-    function BC(XX, RX) {
-      return XX > RX && XX >= 600
+    function sl(CC, DC) {
+      return CC > DC && CC >= 600
     }
 
-    function VC(XX) {
+    function Zl(CC) {
       let {
-        journal: RX,
-        hud: CX,
-        guide: fX
-      } = XX;
+        journal: DC,
+        hud: lC,
+        guide: oC
+      } = CC;
       const {
-        t: aX
-      } = (0, cX.E)(), oX = (0, iX.d)(FX, RX.getPages()), LX = (0, iX.d)(CR, CX.getGuide()), dX = oX.find((XX => XX.active)), PX = (GX = LX, NX = void 0 === dX ? null : dX.id, "active" === GX[0] && null === NX);
-      var GX, NX;
-      const eX = (0, dC.j)(BC),
+        t: aC
+      } = (0, bC.E)(), KC = (0, LC.k)(dC, DC.getPages()), vC = (0, LC.k)(lD, lC.getGuide()), cC = KC.find((CC => CC.active)), kC = (QC = vC, rC = void 0 === cC ? null : cC.id, "active" === QC[0] && null === rC);
+      var QC, rC;
+      const yC = (0, cl.k)(sl),
         {
-          first: bX,
-          step: QX,
-          canGoBack: jX,
-          canGoForward: SX,
-          turnPage: zX,
-          leaves: WX,
-          pagesHandlers: ZX
-        } = pC(oX.length, eX, (() => function(XX) {
-          const RX = XX.findIndex((XX => XX.active));
-          return -1 !== RX ? RX : Math.max(0, XX.findIndex((XX => "open" === XX.state)))
-        }(oX)));
-      (0, nX.useEffect)((() => {
-        RX.onOpened()
-      }), [RX]), (0, TX.e)((XX => !PX && ("ArrowLeft" === XX.code || "ArrowRight" === XX.code) && !(0, uX.isTypingInInput)()), (XX => {
-        XX.stopPropagation(), zX("ArrowLeft" === XX.code ? "Back" : "Forward")
+          first: iC,
+          step: XC,
+          canGoBack: xC,
+          canGoForward: nC,
+          turnPage: wC,
+          leaves: uC,
+          pagesHandlers: jC
+        } = Bl(KC.length, yC, (() => function(CC) {
+          const DC = CC.findIndex((CC => CC.active));
+          return -1 !== DC ? DC : Math.max(0, CC.findIndex((CC => "open" === CC.state)))
+        }(KC)));
+      (0, PC.useEffect)((() => {
+        DC.onOpened()
+      }), [DC]), (0, RC.e)((CC => !kC && ("ArrowLeft" === CC.code || "ArrowRight" === CC.code) && !(0, EC.isTypingInInput)()), (CC => {
+        CC.stopPropagation(), wC("ArrowLeft" === CC.code ? "Back" : "Forward")
       }));
-      const JX = void 0 !== dX,
-        pX = (XX, CX, fX) => (0, yX.jsx)(TC, {
-          className: XX,
-          page: CX >= 0 && CX < oX.length ? oX[CX] : void 0,
-          hidden: fX,
-          building: JX,
-          journal: RX
+      const SC = void 0 !== cC,
+        BC = (CC, lC, oC) => (0, IC.jsx)(Rl, {
+          className: CC,
+          page: lC >= 0 && lC < KC.length ? KC[lC] : void 0,
+          hidden: oC,
+          building: SC,
+          journal: DC
         });
-      return (0, yX.jsx)(cC.b, {
-        close: AX.i,
+      return (0, IC.jsx)(bl.e, {
+        close: AC.l,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
-        children: (0, yX.jsxs)("section", {
-          className: hX()("PlotsJournal", {
-            Spread: eX
+        children: (0, IC.jsxs)("section", {
+          className: hC()("PlotsJournal", {
+            Spread: yC
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": aX("plotsGame:journalTitle"),
-          children: [(0, yX.jsx)(LC.j, {
+          "aria-label": aC("plotsGame:journalTitle"),
+          children: [(0, IC.jsx)(vl.i, {
             className: "PlotsJournalClose",
-            onClick: AX.i
-          }), "active" === LX[0] && (0, yX.jsx)(LR, {
+            onClick: AC.l
+          }), "active" === vC[0] && (0, IC.jsx)(vD, {
             className: "PlotsJournalGuideSkip",
-            onSkip: fX.skip
-          }), PX && (0, yX.jsx)(NC, {
-            onBuild: RX.build
-          }), !PX && (0, yX.jsx)(eC, {
+            onSkip: oC.skip
+          }), kC && (0, IC.jsx)(rl, {
+            onBuild: DC.build
+          }), !kC && (0, IC.jsx)(yl, {
             direction: "Back",
-            disabled: !jX,
-            onTurn: zX
-          }), (0, yX.jsx)("div", {
-            hidden: PX,
+            disabled: !xC,
+            onTurn: wC
+          }), (0, IC.jsx)("div", {
+            hidden: kC,
             className: "PlotsJournalBookPages",
-            ...ZX,
-            children: (0, yX.jsxs)("div", {
+            ...jC,
+            children: (0, IC.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [eX && pX("Left", bX - 2, !0), pX("Right", bX + 2 * QX - 1, !0), (0, yX.jsxs)("div", {
-                ref: XX => {
-                  WX.current.Back = XX
+              children: [yC && BC("Left", iC - 2, !0), BC("Right", iC + 2 * XC - 1, !0), (0, IC.jsxs)("div", {
+                ref: CC => {
+                  uC.current.Back = CC
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [pX("Recto", bX - 1, !0), eX && pX("Verso", bX, !1)]
-              }), (0, yX.jsxs)("div", {
-                ref: XX => {
-                  WX.current.Forward = XX
+                children: [BC("Recto", iC - 1, !0), yC && BC("Verso", iC, !1)]
+              }), (0, IC.jsxs)("div", {
+                ref: CC => {
+                  uC.current.Forward = CC
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [pX("Recto", bX + QX - 1, !1), eX && pX("Verso", bX + QX, !0)]
+                children: [BC("Recto", iC + XC - 1, !1), yC && BC("Verso", iC + XC, !0)]
               })]
             })
-          }), !PX && (0, yX.jsx)(eC, {
+          }), !kC && (0, IC.jsx)(yl, {
             direction: "Forward",
-            disabled: !SX,
-            onTurn: zX
+            disabled: !nC,
+            onTurn: wC
           })]
         })
       })
     }
 
-    function MC(XX, RX, CX, fX, aX) {
-      const nX = Math.hypot(...RX.dir);
-      if (!Number.isFinite(nX) || 0 === nX) return -1;
+    function Ul(CC, DC, lC, oC, aC) {
+      const PC = Math.hypot(...DC.dir);
+      if (!Number.isFinite(PC) || 0 === PC) return -1;
       const {
-        from: AX,
-        reach: oX,
-        solid: iX
-      } = RX, LX = [RX.dir[0] / nX, RX.dir[1] / nX, RX.dir[2] / nX], cX = null === iX ? oX : Math.min(oX, function(XX, RX, CX) {
-        const fX = UC(XX, RX, CX);
-        if (fX !== 1 / 0) return fX;
-        return (CX[0] + .5 - XX[0]) * RX[0] + (CX[1] + .5 - XX[1]) * RX[1] + (CX[2] + .5 - XX[2]) * RX[2]
-      }(AX, LX, iX) + .75);
-      let dX = -1,
-        hX = 1 / 0,
-        PX = 1 / 0;
-      for (let GX = 0; GX < XX.length; GX += 4) {
-        const RX = [XX[GX], XX[GX + 1], XX[GX + 2]],
-          nX = aX(GX) ? oX : cX;
-        let iX = -1,
-          NX = UC(AX, LX, RX);
-        if (NX > nX) {
-          const XX = [RX[0] + .5 - AX[0], RX[1] + .5 - AX[1], RX[2] + .5 - AX[2]];
-          if (NX = XX[0] * LX[0] + XX[1] * LX[1] + XX[2] * LX[2], NX <= 0 || NX > nX) continue;
-          if (iX = Math.hypot(XX[0] - NX * LX[0], XX[1] - NX * LX[1], XX[2] - NX * LX[2]), iX > .7 || !fX(GX)) continue
-        }(iX < hX || iX === hX && NX < PX) && CX(GX) && (dX = GX, hX = iX, PX = NX)
+        from: AC,
+        reach: KC,
+        solid: LC
+      } = DC, vC = [DC.dir[0] / PC, DC.dir[1] / PC, DC.dir[2] / PC], bC = null === LC ? KC : Math.min(KC, function(CC, DC, lC) {
+        const oC = Tl(CC, DC, lC);
+        if (oC !== 1 / 0) return oC;
+        return (lC[0] + .5 - CC[0]) * DC[0] + (lC[1] + .5 - CC[1]) * DC[1] + (lC[2] + .5 - CC[2]) * DC[2]
+      }(AC, vC, LC) + .75);
+      let cC = -1,
+        hC = 1 / 0,
+        kC = 1 / 0;
+      for (let QC = 0; QC < CC.length; QC += 4) {
+        const DC = [CC[QC], CC[QC + 1], CC[QC + 2]],
+          PC = aC(QC) ? KC : bC;
+        let LC = -1,
+          rC = Tl(AC, vC, DC);
+        if (rC > PC) {
+          const CC = [DC[0] + .5 - AC[0], DC[1] + .5 - AC[1], DC[2] + .5 - AC[2]];
+          if (rC = CC[0] * vC[0] + CC[1] * vC[1] + CC[2] * vC[2], rC <= 0 || rC > PC) continue;
+          if (LC = Math.hypot(CC[0] - rC * vC[0], CC[1] - rC * vC[1], CC[2] - rC * vC[2]), LC > .7 || !oC(QC)) continue
+        }(LC < hC || LC === hC && rC < kC) && lC(QC) && (cC = QC, hC = LC, kC = rC)
       }
-      return dX
+      return cC
     }
 
-    function UC(XX, RX, CX) {
-      let fX = 0,
-        aX = 1 / 0;
-      for (let nX = 0; nX < 3; nX++) {
-        const AX = CX[nX] - XX[nX];
-        if (0 === RX[nX]) {
-          if (AX > 0 || AX + 1 < 0) return 1 / 0;
+    function Tl(CC, DC, lC) {
+      let oC = 0,
+        aC = 1 / 0;
+      for (let PC = 0; PC < 3; PC++) {
+        const AC = lC[PC] - CC[PC];
+        if (0 === DC[PC]) {
+          if (AC > 0 || AC + 1 < 0) return 1 / 0;
           continue
         }
-        const oX = AX / RX[nX],
-          iX = (AX + 1) / RX[nX];
-        fX = Math.max(fX, Math.min(oX, iX)), aX = Math.min(aX, Math.max(oX, iX))
+        const KC = AC / DC[PC],
+          LC = (AC + 1) / DC[PC];
+        oC = Math.max(oC, Math.min(KC, LC)), aC = Math.min(aC, Math.max(KC, LC))
       }
-      return fX <= aX ? fX : 1 / 0
+      return oC <= aC ? oC : 1 / 0
     }
-    var FC = CX(38355),
-      xC = CX(39591),
-      yC = CX(40050);
-    const kC = [1, 1, 1];
-    class mC {
-      constructor(XX) {
-        this.api = XX, this.meshes = null, this.shown = null
+    var dl = lC(38960),
+      Ml = lC(40152),
+      Il = lC(40598);
+    const el = [1, 1, 1];
+    class ql {
+      constructor(CC) {
+        this.api = CC, this.meshes = null, this.shown = null
       }
-      show(XX) {
-        if (!(0, FC.f)(XX, this.shown))
-          if (this.shown = null === XX ? null : [XX[0], XX[1], XX[2]], null !== this.meshes)
-            for (const RX of this.meshes) this.api.setGameMesh(RX, null === XX ? {
+      show(CC) {
+        if (!(0, dl.c)(CC, this.shown))
+          if (this.shown = null === CC ? null : [CC[0], CC[1], CC[2]], null !== this.meshes)
+            for (const DC of this.meshes) this.api.setGameMesh(DC, null === CC ? {
               visible: !1
             } : {
-              anchor: XX,
+              anchor: CC,
               visible: !0
             });
-          else if (null !== XX) {
-          const RX = [xC.d, xC.d, xC.d, 0, 0, 0];
-          this.meshes = [this.build([RX], xC.f, XX), this.build((0, xC.c)(), xC.j, XX)]
+          else if (null !== CC) {
+          const DC = [Ml.f, Ml.f, Ml.f, 0, 0, 0];
+          this.meshes = [this.build([DC], Ml.i, CC), this.build((0, Ml.d)(), Ml.m, CC)]
         }
       }
       dispose() {
-        for (const RX of null !== (XX = this.meshes) && void 0 !== XX ? XX : []) {
-          var XX;
-          this.api.disposeGameMesh(RX)
+        for (const DC of null !== (CC = this.meshes) && void 0 !== CC ? CC : []) {
+          var CC;
+          this.api.disposeGameMesh(DC)
         }
         this.meshes = null, this.shown = null
       }
-      build(XX, RX, CX) {
-        const fX = [],
-          aX = [];
-        for (const [nX, AX, oX, iX, LX, cX] of XX)(0, yC.g)(fX, aX, [iX + .5, LX + .5, cX + .5], [nX, AX, oX]);
+      build(CC, DC, lC) {
+        const oC = [],
+          aC = [];
+        for (const [PC, AC, KC, LC, vC, bC] of CC)(0, Il.g)(oC, aC, [LC + .5, vC + .5, bC + .5], [PC, AC, KC]);
         return this.api.createGameMesh({
-          positions: fX,
-          indices: aX
+          positions: oC,
+          indices: aC
         }, {
-          rgb: kC,
-          alpha: RX,
+          rgb: el,
+          alpha: DC,
           onTop: !0
-        }, CX)
+        }, lC)
       }
     }
 
-    function vC(XX, RX) {
-      const CX = vR.d.Gb / 2;
-      return XX[0] < RX[0] + CX && XX[0] + 1 > RX[0] - CX && XX[1] < RX[1] + vR.d.Nb && XX[1] + 1 > RX[1] && XX[2] < RX[2] + CX && XX[2] + 1 > RX[2] - CX
+    function tl(CC, DC) {
+      const lC = tD.c.ii / 2;
+      return CC[0] < DC[0] + lC && CC[0] + 1 > DC[0] - lC && CC[1] < DC[1] + tD.c.Xi && CC[1] + 1 > DC[1] && CC[2] < DC[2] + lC && CC[2] + 1 > DC[2] - lC
     }
 
-    function KC(XX, RX) {
-      return XX.getClientOption(RX, "blockReach") + 1
+    function Fl(CC, DC) {
+      return CC.getClientOption(DC, "blockReach") + 1
     }
-    class qC {
-      constructor(XX, RX, CX) {
-        this.api = XX, this.localPlayerId = RX, this.foreseen = CX, this.cells = [], this.playerCells = [], this.next = null
+    class Jl {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.localPlayerId = DC, this.foreseen = lC, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(XX) {
-        this.cells = XX
+      setCells(CC) {
+        this.cells = CC
       }
       playerMoved() {
-        return lC(this.api.getPositionView(this.localPlayerId)).some(((XX, RX) => XX !== this.playerCells[RX]))
+        return Ol(this.api.getPositionView(this.localPlayerId)).some(((CC, DC) => CC !== this.playerCells[DC]))
       }
-      UP(XX) {
-        const RX = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...lC(RX)), this.next = this.pickFrom(null === XX ? [RX[0], RX[1] + 1, RX[2]] : (0, FC.b)(XX), (() => !1)), this.next
+      yk(CC) {
+        const DC = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...Ol(DC)), this.next = this.pickFrom(null === CC ? [DC[0], DC[1] + 1, DC[2]] : (0, dl.b)(CC), (() => !1)), this.next
       }
-      pickFrom(XX, RX) {
-        const CX = this.api.getPositionView(this.localPlayerId),
-          fX = [CX[0], CX[1] + vR.d.Nb * vR.d.playerEyeToHeightRatio, CX[2]],
-          aX = KC(this.api, this.localPlayerId),
+      pickFrom(CC, DC) {
+        const lC = this.api.getPositionView(this.localPlayerId),
+          oC = [lC[0], lC[1] + tD.c.Xi * tD.c.playerEyeToHeightRatio, lC[2]],
+          aC = Fl(this.api, this.localPlayerId),
           {
-            cells: nX
+            cells: PC
           } = this,
-          AX = XX => [nX[XX], nX[XX + 1], nX[XX + 2]],
-          oX = function(XX, RX, CX, fX, aX, nX) {
-            let AX = -1,
-              oX = -1,
-              iX = 1 / 0;
-            for (let LX = 0; LX < XX.length; LX += RX) {
-              const RX = (nX(LX) ? 2 : 0) + (fX(LX) ? 1 : 0);
-              if (RX < oX || aX(LX)) continue;
-              const cX = (XX[LX] + .5 - CX[0]) ** 2 + (XX[LX + 1] + .5 - CX[1]) ** 2 + (XX[LX + 2] + .5 - CX[2]) ** 2;
-              (RX > oX || cX < iX) && (AX = LX, oX = RX, iX = cX)
+          AC = CC => [PC[CC], PC[CC + 1], PC[CC + 2]],
+          KC = function(CC, DC, lC, oC, aC, PC) {
+            let AC = -1,
+              KC = -1,
+              LC = 1 / 0;
+            for (let vC = 0; vC < CC.length; vC += DC) {
+              const DC = (PC(vC) ? 2 : 0) + (oC(vC) ? 1 : 0);
+              if (DC < KC || aC(vC)) continue;
+              const bC = (CC[vC] + .5 - lC[0]) ** 2 + (CC[vC + 1] + .5 - lC[1]) ** 2 + (CC[vC + 2] + .5 - lC[2]) ** 2;
+              (DC > KC || bC < LC) && (AC = vC, KC = DC, LC = bC)
             }
-            return AX
-          }(nX, 4, XX, (XX => 1 === nX[XX + 3]), (XX => {
-            const fX = AX(XX);
-            return vC(fX, CX) || this.foreseen.has(fX.join()) || RX(fX)
-          }), (XX => function(XX, RX, CX) {
-            return (RX[0] + .5 - XX[0]) ** 2 + (RX[1] + .5 - XX[1]) ** 2 + (RX[2] + .5 - XX[2]) ** 2 <= CX ** 2
-          }(fX, AX(XX), aX)));
-        return -1 === oX ? null : AX(oX)
+            return AC
+          }(PC, 4, CC, (CC => 1 === PC[CC + 3]), (CC => {
+            const oC = AC(CC);
+            return tl(oC, lC) || this.foreseen.has(oC.join()) || DC(oC)
+          }), (CC => function(CC, DC, lC) {
+            return (DC[0] + .5 - CC[0]) ** 2 + (DC[1] + .5 - CC[1]) ** 2 + (DC[2] + .5 - CC[2]) ** 2 <= lC ** 2
+          }(oC, AC(CC), aC)));
+        return -1 === KC ? null : AC(KC)
       }
     }
 
-    function lC(XX) {
-      let [RX, CX, fX] = XX;
-      const aX = vR.d.Gb / 2;
-      return [Math.floor(RX), Math.floor(CX), Math.floor(fX), Math.floor(RX - aX), Math.floor(RX + aX), Math.floor(CX + vR.d.Nb), Math.floor(fX - aX), Math.floor(fX + aX)]
+    function Ol(CC) {
+      let [DC, lC, oC] = CC;
+      const aC = tD.c.ii / 2;
+      return [Math.floor(DC), Math.floor(lC), Math.floor(oC), Math.floor(DC - aC), Math.floor(DC + aC), Math.floor(lC + tD.c.Xi), Math.floor(oC - aC), Math.floor(oC + aC)]
     }
-    class YC {
-      constructor(XX, RX, CX) {
-        this.api = XX, this.localPlayerId = RX, this.pickNext = CX, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class Vl {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.localPlayerId = DC, this.pickNext = lC, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(XX) {
-        const [RX, , CX] = XX.cameraDirection, fX = Math.hypot(RX, CX);
-        fX > .001 && (this.heading = [RX / fX, CX / fX])
+      look(CC) {
+        const [DC, , lC] = CC.cameraDirection, oC = Math.hypot(DC, lC);
+        oC > .001 && (this.heading = [DC / oC, lC / oC])
       }
-      tapped(XX, RX, CX) {
-        const fX = KC(this.api, this.localPlayerId),
+      tapped(CC, DC, lC) {
+        const oC = Fl(this.api, this.localPlayerId),
           {
-            origin: aX,
-            direction: nX
+            origin: aC,
+            direction: PC
           } = this.api.getActionRay(),
-          AX = [...aX],
-          oX = [
-            [AX, [AX[0] + nX[0] * fX, AX[1] + nX[1] * fX, AX[2] + nX[2] * fX]]
+          AC = [...aC],
+          KC = [
+            [AC, [AC[0] + PC[0] * oC, AC[1] + PC[1] * oC, AC[2] + PC[2] * oC]]
           ];
-        null !== XX && oX.push([AX, (0, FC.b)(XX)]), this.tap = {
-          lines: oX,
-          next: RX,
-          ms: CX
+        null !== CC && KC.push([AC, (0, dl.b)(CC)]), this.tap = {
+          lines: KC,
+          next: DC,
+          ms: lC
         }
       }
-      filled(XX, RX) {
-        this.tap = null, this.turnFrom(XX, RX), this.retry(RX)
+      filled(CC, DC) {
+        this.tap = null, this.turnFrom(CC, DC), this.retry(DC)
       }
-      arrived(XX, RX) {
+      arrived(CC, DC) {
         const {
-          tap: CX
+          tap: lC
         } = this;
-        if (null === CX || RX - CX.ms > 1500) return null;
-        const fX = (0, FC.b)(XX);
-        return (0, FC.f)(CX.next, XX) || CX.lines.some((XX => {
-          let [RX, CX] = XX;
-          return function(XX, RX, CX) {
-            const fX = [CX[0] - RX[0], CX[1] - RX[1], CX[2] - RX[2]],
-              aX = [XX[0] - RX[0], XX[1] - RX[1], XX[2] - RX[2]],
-              nX = fX[0] ** 2 + fX[1] ** 2 + fX[2] ** 2,
-              AX = 0 === nX ? 0 : Math.min(1, Math.max(0, (aX[0] * fX[0] + aX[1] * fX[1] + aX[2] * fX[2]) / nX));
-            return Math.hypot(aX[0] - fX[0] * AX, aX[1] - fX[1] * AX, aX[2] - fX[2] * AX)
-          }(fX, RX, CX) <= .9
-        })) ? (this.tap = null, this.turnFrom(XX, RX), CX.ms) : null
+        if (null === lC || DC - lC.ms > 1500) return null;
+        const oC = (0, dl.b)(CC);
+        return (0, dl.c)(lC.next, CC) || lC.lines.some((CC => {
+          let [DC, lC] = CC;
+          return function(CC, DC, lC) {
+            const oC = [lC[0] - DC[0], lC[1] - DC[1], lC[2] - DC[2]],
+              aC = [CC[0] - DC[0], CC[1] - DC[1], CC[2] - DC[2]],
+              PC = oC[0] ** 2 + oC[1] ** 2 + oC[2] ** 2,
+              AC = 0 === PC ? 0 : Math.min(1, Math.max(0, (aC[0] * oC[0] + aC[1] * oC[1] + aC[2] * oC[2]) / PC));
+            return Math.hypot(aC[0] - oC[0] * AC, aC[1] - oC[1] * AC, aC[2] - oC[2] * AC)
+          }(oC, DC, lC) <= .9
+        })) ? (this.tap = null, this.turnFrom(CC, DC), lC.ms) : null
       }
-      turnFrom(XX, RX) {
+      turnFrom(CC, DC) {
         this.pending = {
-          from: XX,
-          ms: RX,
-          turnMs: Math.max(50, Math.min(250, RX - this.lastFillMs))
-        }, this.lastFillMs = RX
+          from: CC,
+          ms: DC,
+          turnMs: Math.max(50, Math.min(250, DC - this.lastFillMs))
+        }, this.lastFillMs = DC
       }
-      retry(XX) {
+      retry(CC) {
         const {
-          pending: RX
+          pending: DC
         } = this;
-        if (null === RX) return;
-        if (XX - RX.ms > 1500) return void(this.pending = null);
-        const CX = this.pickNext((0, FC.b)(RX.from), (XX => (0, FC.f)(XX, RX.from)));
-        if (null === CX) return;
+        if (null === DC) return;
+        if (CC - DC.ms > 1500) return void(this.pending = null);
+        const lC = this.pickNext((0, dl.b)(DC.from), (CC => (0, dl.c)(CC, DC.from)));
+        if (null === lC) return;
         this.pending = null;
         const {
-          turning: fX
+          turning: oC
         } = this;
-        if (null !== fX && XX < fX.endMs && (0, FC.f)(fX.to, CX)) return;
-        const aX = this.api.getActionRay().origin,
-          nX = [CX[0] + .5 - aX[0], CX[1] + .5 - aX[1], CX[2] + .5 - aX[2]],
-          AX = Math.hypot(nX[0], nX[2]);
-        if (AX < .3) {
-          const XX = Math.max(AX, .001);
-          nX[0] = this.heading[0] * XX, nX[2] = this.heading[1] * XX
+        if (null !== oC && CC < oC.endMs && (0, dl.c)(oC.to, lC)) return;
+        const aC = this.api.getActionRay().origin,
+          PC = [lC[0] + .5 - aC[0], lC[1] + .5 - aC[1], lC[2] + .5 - aC[2]],
+          AC = Math.hypot(PC[0], PC[2]);
+        if (AC < .3) {
+          const CC = Math.max(AC, .001);
+          PC[0] = this.heading[0] * CC, PC[2] = this.heading[1] * CC
         }
-        this.api.turnCamera(nX, RX.turnMs), this.turning = {
-          to: CX,
-          endMs: XX + RX.turnMs
+        this.api.turnCamera(PC, DC.turnMs), this.turning = {
+          to: lC,
+          endMs: CC + DC.turnMs
         }
       }
     }
-    class DC {
-      constructor(XX, RX, CX, fX) {
-        this.api = XX, this.localPlayerId = RX, this.juice = CX, this.tracker = fX, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new KR(XX), this.meshes = new qR.l(XX), this.outline = new mC(XX), this.nextCell = new qC(XX, RX, this.foreseen), this.turn = new YC(XX, RX, ((XX, RX) => this.nextCell.pickFrom(XX, RX)))
+    class Hl {
+      constructor(CC, DC, lC, oC) {
+        this.api = CC, this.localPlayerId = DC, this.juice = lC, this.tracker = oC, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new FD(CC), this.meshes = new JD.q(CC), this.outline = new ql(CC), this.nextCell = new Jl(CC, DC, this.foreseen), this.turn = new Vl(CC, DC, ((CC, DC) => this.nextCell.pickFrom(CC, DC)))
       }
-      ld(XX) {
-        const RX = "active" === XX[0] ? `${XX[1]}|${XX[3]}|${XX[4]}|${XX[5]}|${XX[6]}` : "";
-        if ("active" !== XX[0]) "built" === XX[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      nc(CC) {
+        const DC = "active" === CC[0] ? `${CC[1]}|${CC[3]}|${CC[4]}|${CC[5]}|${CC[6]}` : "";
+        if ("active" !== CC[0]) "built" === CC[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , CX, fX, aX, nX] = XX;
-          RX !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = CX) : CX === this.layerY ? this.burstUnlisted(fX) : CX > this.layerY && this.finishLayer(CX), this.layerY = CX, this.layerCells.has(CX) || this.layerCells.set(CX, fX.filter(IC)), this.ghostCells = fX, this.palette = aX, this.occupiedCells = nX
+          const [, , , , , , , lC, oC, aC, PC] = CC;
+          DC !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = lC) : lC === this.layerY ? this.burstUnlisted(oC) : lC > this.layerY && this.finishLayer(lC), this.layerY = lC, this.layerCells.has(lC) || this.layerCells.set(lC, oC.filter(Wl)), this.ghostCells = oC, this.palette = aC, this.occupiedCells = PC
         }
-        RX !== this.blueprint && (this.tracker.show("active" === XX[0] && XX[2] ? {
-          id: XX[1],
-          y: XX[4]
-        } : null), this.blueprint = RX, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((XX => this.api.blockNameToBlockId(XX))), this.chunkWatch.watch([...this.ghostCells.filter(IC), ...this.occupiedCells]), this.refresh()
+        DC !== this.blueprint && (this.tracker.show("active" === CC[0] && CC[2] ? {
+          id: CC[1],
+          y: CC[4]
+        } : null), this.blueprint = DC, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((CC => this.api.blockNameToBlockId(CC))), this.chunkWatch.watch([...this.ghostCells.filter(Wl), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(XX) {
-        this.burstUnlisted([]), XX > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = XX)
+      finishLayer(CC) {
+        this.burstUnlisted([]), CC > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = CC)
       }
-      Id() {
+      jc() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const XX = performance.now();
-        let RX = !1;
-        for (const [fX, aX] of this.foreseen) {
-          var CX;
-          if (XX - aX > 1e3) this.foreseen.delete(fX), RX = !0, (null === (CX = this.lastFilled) || void 0 === CX ? void 0 : CX.join()) === fX && (this.lastFilled = this.lastSeenFilled)
-        }(RX || this.nextCell.playerMoved()) && this.showNext()
+        const CC = performance.now();
+        let DC = !1;
+        for (const [oC, aC] of this.foreseen) {
+          var lC;
+          if (CC - aC > 1e3) this.foreseen.delete(oC), DC = !0, (null === (lC = this.lastFilled) || void 0 === lC ? void 0 : lC.join()) === oC && (this.lastFilled = this.lastSeenFilled)
+        }(DC || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(XX) {
-        const RX = new Set;
-        for (let aX = 0; aX < XX.length; aX += 4) RX.add(`${XX[aX]},${XX[aX+1]},${XX[aX+2]}`);
-        const CX = [],
+      burstUnlisted(CC) {
+        const DC = new Set;
+        for (let aC = 0; aC < CC.length; aC += 4) DC.add(`${CC[aC]},${CC[aC+1]},${CC[aC+2]}`);
+        const lC = [],
           {
-            ghostCells: fX
+            ghostCells: oC
           } = this;
-        for (let aX = 0; aX < fX.length; aX += 4) {
-          const XX = `${fX[aX]},${fX[aX+1]},${fX[aX+2]}`;
-          !RX.has(XX) && this.open.delete(XX) && CX.push(this.filledCell(aX))
+        for (let aC = 0; aC < oC.length; aC += 4) {
+          const CC = `${oC[aC]},${oC[aC+1]},${oC[aC+2]}`;
+          !DC.has(CC) && this.open.delete(CC) && lC.push(this.filledCell(aC))
         }
-        this.burst(CX)
+        this.burst(lC)
       }
       refresh() {
         const {
-          ghostCells: XX,
-          palette: RX,
-          occupiedCells: CX
-        } = this, fX = new qR.j, aX = new Set, nX = [], AX = [];
-        let oX = 0;
-        for (let iX = 0; iX < XX.length; iX += 4) {
-          const [CX, LX, cX, dX] = [XX[iX], XX[iX + 1], XX[iX + 2], XX[iX + 3]], hX = this.api.getBlockId(CX, LX, cX), PX = `${CX},${LX},${cX}`, GX = FR(this.blockIds[dX], hX);
-          !GX && xR(hX) ? fX.add(CX, LX, cX, kR(RX[dX]), qR.h, (0, mR.g)(RX[dX])) : GX ? this.open.has(PX) && nX.push(this.filledCell(iX)) : fX.add(CX, LX, cX, qR.f, qR.c), GX || oX++, !GX && this.api.isBlockInLoadedChunk(CX, LX, cX) && (aX.add(PX), AX.push(CX, LX, cX, xR(hX) ? 0 : 1))
+          ghostCells: CC,
+          palette: DC,
+          occupiedCells: lC
+        } = this, oC = new JD.m, aC = new Set, PC = [], AC = [];
+        let KC = 0;
+        for (let LC = 0; LC < CC.length; LC += 4) {
+          const [lC, vC, bC, cC] = [CC[LC], CC[LC + 1], CC[LC + 2], CC[LC + 3]], hC = this.api.getBlockId(lC, vC, bC), kC = `${lC},${vC},${bC}`, QC = dD(this.blockIds[cC], hC);
+          !QC && MD(hC) ? oC.add(lC, vC, bC, eD(DC[cC]), JD.l, (0, qD.h)(DC[cC])) : QC ? this.open.has(kC) && PC.push(this.filledCell(LC)) : oC.add(lC, vC, bC, JD.h, JD.d), QC || KC++, !QC && this.api.isBlockInLoadedChunk(lC, vC, bC) && (aC.add(kC), AC.push(lC, vC, bC, MD(hC) ? 0 : 1))
         }
-        this.open = aX, this.nextCell.setCells(AX), this.tracker.update(this.layerY, this.topLayerY, oX);
-        for (let iX = 0; iX < CX.length; iX += 3) {
-          const [XX, RX, aX] = [CX[iX], CX[iX + 1], CX[iX + 2]];
-          xR(this.api.getBlockId(XX, RX, aX)) || fX.add(XX, RX, aX, qR.f, qR.c)
+        this.open = aC, this.nextCell.setCells(AC), this.tracker.update(this.layerY, this.topLayerY, KC);
+        for (let LC = 0; LC < lC.length; LC += 3) {
+          const [CC, DC, aC] = [lC[LC], lC[LC + 1], lC[LC + 2]];
+          MD(this.api.getBlockId(CC, DC, aC)) || oC.add(CC, DC, aC, JD.h, JD.d)
         }
-        this.meshes.show(fX.toArray()), this.burst(nX), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(oC.toArray()), this.burst(PC), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(XX) {
-        const RX = performance.now(),
-          CX = [];
-        for (const [aX, nX, AX] of XX) {
-          const XX = [aX, nX, AX];
-          this.lastSeenFilled = XX, this.foreseen.delete(XX.join()) || CX.push(XX)
+      burst(CC) {
+        const DC = performance.now(),
+          lC = [];
+        for (const [aC, PC, AC] of CC) {
+          const CC = [aC, PC, AC];
+          this.lastSeenFilled = CC, this.foreseen.delete(CC.join()) || lC.push(CC)
         }
-        const fX = this.isHolding(RX);
-        for (const aX of CX) {
-          if (this.lastFilled = aX, fX && this.pressFilled) {
-            this.turn.filled(aX, RX);
+        const oC = this.isHolding(DC);
+        for (const aC of lC) {
+          if (this.lastFilled = aC, oC && this.pressFilled) {
+            this.turn.filled(aC, DC);
             continue
           }
-          const XX = this.turn.arrived(aX, RX);
-          if (null !== XX) {
-            this.pressFilled = fX;
-            for (const [RX, CX] of this.foreseen) CX <= XX && this.foreseen.delete(RX)
+          const CC = this.turn.arrived(aC, DC);
+          if (null !== CC) {
+            this.pressFilled = oC;
+            for (const [DC, lC] of this.foreseen) lC <= CC && this.foreseen.delete(DC)
           }
         }
-        this.juice.filled(XX)
+        this.juice.filled(CC)
       }
       showNext() {
-        var XX;
-        this.outline.show(null !== (XX = this.aimed) && void 0 !== XX ? XX : this.nextCell.UP(this.lastFilled))
+        var CC;
+        this.outline.show(null !== (CC = this.aimed) && void 0 !== CC ? CC : this.nextCell.yk(this.lastFilled))
       }
-      afterRender(XX) {
-        var RX;
-        this.turn.look(XX);
-        const CX = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === CX ? null : CX.position), this.outline.show(null !== (RX = this.aimed) && void 0 !== RX ? RX : this.nextCell.get())
+      afterRender(CC) {
+        var DC;
+        this.turn.look(CC);
+        const lC = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === lC ? null : lC.position), this.outline.show(null !== (DC = this.aimed) && void 0 !== DC ? DC : this.nextCell.get())
       }
-      isHolding(XX) {
-        return null !== this.altMs && XX - this.altMs <= 500
+      isHolding(CC) {
+        return null !== this.altMs && CC - this.altMs <= 500
       }
-      attemptAltAction(XX) {
-        const RX = performance.now();
-        if (this.isHolding(RX) || (this.pressFilled = !1), this.altMs = RX, this.pressFilled) return "preventPlacement";
-        const CX = this.findAimed(XX);
-        if (null !== CX) return this.foreseen.set(CX.join(), RX), this.lastFilled = CX, this.aimed = null, this.showNext(), this.turn.filled(CX, RX), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(CC) {
+        const DC = performance.now();
+        if (this.isHolding(DC) || (this.pressFilled = !1), this.altMs = DC, this.pressFilled) return "preventPlacement";
+        const lC = this.findAimed(CC);
+        if (null !== lC) return this.foreseen.set(lC.join(), DC), this.lastFilled = lC, this.aimed = null, this.showNext(), this.turn.filled(lC, DC), this.pressFilled = !0, "preventPlacement";
         {
-          const CX = this.nextCell.get();
-          null !== CX && this.turn.tapped(XX, CX, RX)
+          const lC = this.nextCell.get();
+          null !== lC && this.turn.tapped(CC, lC, DC)
         }
       }
       holdPressOnEntity() {
-        const XX = performance.now();
-        this.pressFilled && this.isHolding(XX) && (this.altMs = XX)
+        const CC = performance.now();
+        this.pressFilled && this.isHolding(CC) && (this.altMs = CC)
       }
-      findAimed(XX) {
-        return function(XX, RX, CX, fX, aX, nX, AX) {
-          const oX = XX.ACX(RX),
-            iX = null === oX || null === XX.blockNameToBlockId(oX.name, !0) ? null : oX.name,
-            LX = XX.getPositionView(RX),
+      findAimed(CC) {
+        return function(CC, DC, lC, oC, aC, PC, AC) {
+          const KC = CC.joC(DC),
+            LC = null === KC || null === CC.blockNameToBlockId(KC.name, !0) ? null : KC.name,
+            vC = CC.getPositionView(DC),
             {
-              origin: cX,
-              direction: dX
-            } = XX.getActionRay(),
-            hX = MC(fX, {
-              from: cX,
-              dir: dX,
-              reach: KC(XX, RX),
-              solid: CX
-            }, (RX => {
-              const CX = [fX[RX], fX[RX + 1], fX[RX + 2]];
-              return !FR(aX[fX[RX + 3]], XX.getBlockId(...CX)) && !AX.has(CX.join()) && XX.isBlockInLoadedChunk(...CX) && !vC(CX, LX)
-            }), (XX => null === iX || iX === yR(aX[fX[XX + 3]])), (XX => null !== nX && fX[XX] === nX[0] && fX[XX + 1] === nX[1] && fX[XX + 2] === nX[2]));
-          return -1 === hX ? null : [fX[hX], fX[hX + 1], fX[hX + 2]]
-        }(this.api, this.localPlayerId, XX, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: bC,
+              direction: cC
+            } = CC.getActionRay(),
+            hC = Ul(oC, {
+              from: bC,
+              dir: cC,
+              reach: Fl(CC, DC),
+              solid: lC
+            }, (DC => {
+              const lC = [oC[DC], oC[DC + 1], oC[DC + 2]];
+              return !dD(aC[oC[DC + 3]], CC.getBlockId(...lC)) && !AC.has(lC.join()) && CC.isBlockInLoadedChunk(...lC) && !tl(lC, vC)
+            }), (CC => null === LC || LC === ID(aC[oC[CC + 3]])), (CC => null !== PC && oC[CC] === PC[0] && oC[CC + 1] === PC[1] && oC[CC + 2] === PC[2]));
+          return -1 === hC ? null : [oC[hC], oC[hC + 1], oC[hC + 2]]
+        }(this.api, this.localPlayerId, CC, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(XX) {
+      filledCell(CC) {
         const {
-          ghostCells: RX
-        } = this, [CX, fX, aX] = kR(this.palette[RX[XX + 3]]);
-        return [RX[XX], RX[XX + 1], RX[XX + 2], CX, fX, aX]
+          ghostCells: DC
+        } = this, [lC, oC, aC] = eD(this.palette[DC[CC + 3]]);
+        return [DC[CC], DC[CC + 1], DC[CC + 2], lC, oC, aC]
       }
     }
 
-    function IC(XX, RX) {
-      return RX % 4 !== 3
+    function Wl(CC, DC) {
+      return DC % 4 !== 3
     }
-    class wC {
-      constructor(XX) {
-        this.api = XX, this.sent = !1
+    class ml {
+      constructor(CC) {
+        this.api = CC, this.sent = !1
       }
-      Id() {
-        this.sent || oX.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendCommand("plotsentered"))
+      jc() {
+        this.sent || KC.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendCommand("plotsentered"))
       }
     }
-    var HC = CX(3047),
-      sC = CX(40786);
+    var fl = lC(3176),
+      Gl = lC(41255);
 
-    function OC(XX, RX, CX) {
-      const fX = [255 * XX, 255 * RX, 255 * CX],
-        [aX, nX, AX] = fX.map((XX => XX + .4 * (255 - XX)));
+    function gl(CC, DC, lC) {
+      const oC = [255 * CC, 255 * DC, 255 * lC],
+        [aC, PC, AC] = oC.map((CC => CC + .4 * (255 - CC)));
       return {
         texture: "square_particle",
-        dh: 48,
-        minLifeTime: .3 / sC.e,
-        maxLifeTime: .55 / sC.e,
+        mc: 48,
+        minLifeTime: .3 / Gl.b,
+        maxLifeTime: .55 / Gl.b,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * sC.e * sC.e, 0],
+        gravity: [0, -14 * Gl.b * Gl.b, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...fX, 1],
-          maxColor: [aX, nX, AX, 1]
+          minColor: [...oC, 1],
+          maxColor: [aC, PC, AC, 1]
         }, {
           timeFraction: 1,
-          minColor: [...fX, 0],
-          maxColor: [aX, nX, AX, 0]
+          minColor: [...oC, 0],
+          maxColor: [aC, PC, AC, 0]
         }],
-        blendMode: HC.g.Standard
+        blendMode: fl.g.Standard
       }
     }
-    const gC = {
+    const zl = {
       texture: "glint",
       mipmaps: !1,
-      dh: 96,
-      minLifeTime: .5 / sC.e,
-      maxLifeTime: .9 / sC.e,
+      mc: 96,
+      minLifeTime: .5 / Gl.b,
+      maxLifeTime: .9 / Gl.b,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * sC.e * sC.e, 0],
+      gravity: [0, 2 * Gl.b * Gl.b, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -2977,112 +2978,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: HC.g.OneOne
+      blendMode: fl.g.OneOne
     };
-    class EC {
-      constructor(XX, RX) {
-        this.api = XX, this.localPlayerId = RX, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class Yl {
+      constructor(CC, DC) {
+        this.api = CC, this.localPlayerId = DC, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(XX) {
+      filled(CC) {
         if (this.api.particlesEnabled())
-          for (const [RX, CX, fX, aX, nX, AX] of XX.slice(0, 3)) {
-            const XX = `${aX},${nX},${AX}`;
-            let oX = this.chips.get(XX);
-            void 0 === oX && (oX = this.api.createParticles(OC(aX, nX, AX), {
-              pos: [RX + .5, CX + .5, fX + .5]
-            }), this.chips.set(XX, oX));
-            for (let RX = 0; RX < 8; RX++) this.setPoint(RX, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            oX.emitPoints([RX + .5, CX + .5, fX + .5], this.points, 8)
+          for (const [DC, lC, oC, aC, PC, AC] of CC.slice(0, 3)) {
+            const CC = `${aC},${PC},${AC}`;
+            let KC = this.chips.get(CC);
+            void 0 === KC && (KC = this.api.createParticles(gl(aC, PC, AC), {
+              pos: [DC + .5, lC + .5, oC + .5]
+            }), this.chips.set(CC, KC));
+            for (let DC = 0; DC < 8; DC++) this.setPoint(DC, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            KC.emitPoints([DC + .5, lC + .5, oC + .5], this.points, 8)
           }
       }
-      layerDone(XX) {
+      layerDone(CC) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const RX = XX.length / 3;
-        if (0 === RX || !this.api.particlesEnabled()) return;
-        const CX = Math.min(RX, 48),
-          [fX, aX, nX] = [XX[0] + .5, XX[1] + 1, XX[2] + .5];
-        let AX = 0;
-        for (let oX = 0; oX < CX; oX++) {
-          const iX = 3 * Math.floor(oX * RX / CX);
-          for (let RX = 0; RX < 2; RX++) this.setPoint(AX++, XX[iX] + Math.random() - fX, XX[iX + 1] + 1 - aX, XX[iX + 2] + Math.random() - nX, .6 + .8 * Math.random())
+        const DC = CC.length / 3;
+        if (0 === DC || !this.api.particlesEnabled()) return;
+        const lC = Math.min(DC, 48),
+          [oC, aC, PC] = [CC[0] + .5, CC[1] + 1, CC[2] + .5];
+        let AC = 0;
+        for (let KC = 0; KC < lC; KC++) {
+          const LC = 3 * Math.floor(KC * DC / lC);
+          for (let DC = 0; DC < 2; DC++) this.setPoint(AC++, CC[LC] + Math.random() - oC, CC[LC + 1] + 1 - aC, CC[LC + 2] + Math.random() - PC, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(gC, {
-          pos: [fX, aX, nX]
-        }), this.sparkles.emitPoints([fX, aX, nX], this.points, AX)
+        this.sparkles ??= this.api.createParticles(zl, {
+          pos: [oC, aC, PC]
+        }), this.sparkles.emitPoints([oC, aC, PC], this.points, AC)
       }
       dispose() {
-        var XX;
-        for (const RX of this.chips.values()) RX.stop();
-        this.chips.clear(), null === (XX = this.sparkles) || void 0 === XX || XX.stop(), this.sparkles = null
+        var CC;
+        for (const DC of this.chips.values()) DC.stop();
+        this.chips.clear(), null === (CC = this.sparkles) || void 0 === CC || CC.stop(), this.sparkles = null
       }
-      setPoint(XX, RX, CX, fX, aX) {
-        const nX = 4 * XX;
-        this.points[nX] = RX, this.points[nX + 1] = CX, this.points[nX + 2] = fX, this.points[nX + 3] = aX
+      setPoint(CC, DC, lC, oC, aC) {
+        const PC = 4 * CC;
+        this.points[PC] = DC, this.points[PC + 1] = lC, this.points[PC + 2] = oC, this.points[PC + 3] = aC
       }
     }
-    const tC = "SpecialAction1",
-      rC = "KeyY",
-      Xf = "KeyX";
+    const Nl = "SpecialAction1",
+      pl = "KeyY",
+      Co = "KeyX";
 
-    function Rf(XX) {
+    function Do(CC) {
       let {
-        placement: RX
-      } = XX;
-      const CX = (0, iX.d)(wR, RX.getView()),
+        placement: DC
+      } = CC;
+      const lC = (0, LC.k)(mD, DC.getView()),
         {
-          t: fX
-        } = (0, cX.E)(),
+          t: oC
+        } = (0, bC.E)(),
         {
-          isTouchScreen: aX
-        } = (0, oX.n)(["isTouchScreen"]),
-        AX = (0, nX.useContext)(SX),
-        dX = null !== CX,
-        GX = dX && !CX.blocked && !CX.waiting;
-      if ((0, TX.e)((XX => dX && !XX.repeat && !(0, uX.isTypingInInput)() && !(0, PX.p)() && !aX), (XX => {
-          const CX = function(XX, RX, CX) {
-            if (XX === Xf) return RX.stop;
-            if (XX === rC) return CX ? RX.build : ff;
-            return LX.A[tC].includes(XX) ? RX.rotate : null
-          }(XX.code, RX, GX);
-          null !== CX && (XX.stopPropagation(), CX())
-        })), !dX) return null;
-      let eX = aX ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return CX.blocked ? eX = "plotsGame:placementOffPlot" : CX.toClear > 0 ? eX = "plotsGame:placementClear" : "placeSpot" !== AX.hint && "placeBuild" !== AX.hint || (eX = null), (0, yX.jsx)(NX.c, {
+          isTouchScreen: aC
+        } = (0, KC.n)(["isTouchScreen"]),
+        AC = (0, PC.useContext)(nC),
+        cC = null !== lC,
+        QC = cC && !lC.blocked && !lC.waiting;
+      if ((0, RC.e)((CC => cC && !CC.repeat && !(0, EC.isTypingInInput)() && !(0, kC.p)() && !aC), (CC => {
+          const lC = function(CC, DC, lC) {
+            if (CC === Co) return DC.stop;
+            if (CC === pl) return lC ? DC.build : ao;
+            return vC.x[Nl].includes(CC) ? DC.rotate : null
+          }(CC.code, DC, QC);
+          null !== lC && (CC.stopPropagation(), lC())
+        })), !cC) return null;
+      let yC = aC ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return lC.blocked ? yC = "plotsGame:placementOffPlot" : lC.toClear > 0 ? yC = "plotsGame:placementClear" : "placeSpot" !== AC.hint && "placeBuild" !== AC.hint || (yC = null), (0, IC.jsx)(rC.f, {
         placement: "bottom",
-        children: (0, yX.jsxs)("div", {
-          ref: AX.placementCardRef,
+        children: (0, IC.jsxs)("div", {
+          ref: AC.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, yX.jsx)("div", {
+          children: [(0, IC.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: fX(pX(CX.id).displayName.translationKey)
-          }), null !== eX && (0, yX.jsx)("div", {
-            className: hX()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: CX.refusals > 0
+            children: oC(BC(lC.id).displayName.translationKey)
+          }), null !== yC && (0, IC.jsx)("div", {
+            className: hC()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: lC.refusals > 0
             }),
-            children: fX(eX)
-          }, CX.refusals), (0, yX.jsxs)("div", {
+            children: oC(yC)
+          }, lC.refusals), (0, IC.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, yX.jsxs)(LC.d, {
-              onClick: RX.rotate,
-              children: [(0, yX.jsx)(Cf, {
-                noaAction: tC
-              }), fX("plotsGame:placementRotate")]
-            }), (0, yX.jsxs)(LC.I, {
-              onClick: RX.stop,
-              children: [(0, yX.jsx)(Cf, {
-                keyCode: Xf
-              }), fX("general:cancel")]
-            }), (0, yX.jsx)("span", {
-              ref: AX.buildRef,
-              className: hX()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === AX.hint && GX && aX
+            children: [(0, IC.jsxs)(vl.f, {
+              onClick: DC.rotate,
+              children: [(0, IC.jsx)(oo, {
+                noaAction: Nl
+              }), oC("plotsGame:placementRotate")]
+            }), (0, IC.jsxs)(vl.J, {
+              onClick: DC.stop,
+              children: [(0, IC.jsx)(oo, {
+                keyCode: Co
+              }), oC("general:cancel")]
+            }), (0, IC.jsx)("span", {
+              ref: AC.buildRef,
+              className: hC()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === AC.hint && QC && aC
               }),
-              children: (0, yX.jsxs)(LC.n, {
-                disabled: !GX,
-                onClick: RX.build,
-                children: [(0, yX.jsx)(Cf, {
-                  keyCode: rC
-                }), fX("plotsGame:placementBuild")]
+              children: (0, IC.jsxs)(vl.k, {
+                disabled: !QC,
+                onClick: DC.build,
+                children: [(0, IC.jsx)(oo, {
+                  keyCode: pl
+                }), oC("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3090,495 +3091,495 @@ export const modules = {
       })
     }
 
-    function Cf(XX) {
-      return (0, yX.jsx)(QX.b, {
+    function oo(CC) {
+      return (0, IC.jsx)(XC.d, {
         className: "PlotsPlacementKey",
-        ...XX
+        ...CC
       })
     }
 
-    function ff() {}
-    var af = CX(3374),
-      nf = CX(38196),
-      Af = CX(2188),
-      of = CX(1344);
-    const Lf = {
+    function ao() {}
+    var Po = lC(3468),
+      Ao = lC(35967),
+      Ko = lC(2256),
+      Lo = lC(1396);
+    const vo = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function df(XX) {
+    function bo(CC) {
       let {
-        hud: RX
-      } = XX;
-      const CX = (0, iX.d)(RR, RX.getPlot()),
-        [fX, aX] = (0, nX.useState)(null),
-        AX = (0, nf.m)(fX);
-      if ("none" === CX[0]) return null;
-      const [, oX, LX, cX, dX, PX] = CX;
-      return (0, yX.jsx)("div", {
-        className: hX()("PlotsPlotBannerContainer", {
-          Below: AX
+        hud: DC
+      } = CC;
+      const lC = (0, LC.k)(DD, DC.getPlot()),
+        [oC, aC] = (0, PC.useState)(null),
+        AC = (0, Ao.k)(oC);
+      if ("none" === lC[0]) return null;
+      const [, KC, vC, bC, cC, kC] = lC;
+      return (0, IC.jsx)("div", {
+        className: hC()("PlotsPlotBannerContainer", {
+          Below: AC
         }),
-        children: (0, yX.jsx)(hf, {
-          plotX: oX,
-          plotZ: LX,
-          ownerName: cX,
-          ownerId: dX,
-          relation: PX,
-          plaqueRef: aX
-        }, `${oX},${LX}`)
+        children: (0, IC.jsx)(co, {
+          plotX: KC,
+          plotZ: vC,
+          ownerName: bC,
+          ownerId: cC,
+          relation: kC,
+          plaqueRef: aC
+        }, `${KC},${vC}`)
       })
     }
 
-    function hf(XX) {
-      var RX, CX;
+    function co(CC) {
+      var DC, lC;
       let {
-        plotX: fX,
-        plotZ: aX,
-        ownerName: nX,
-        ownerId: AX,
-        relation: oX,
-        plaqueRef: iX
-      } = XX;
+        plotX: oC,
+        plotZ: aC,
+        ownerName: PC,
+        ownerId: AC,
+        relation: KC,
+        plaqueRef: LC
+      } = CC;
       const {
-        t: LX
-      } = (0, cX.E)(), dX = (0, Af.h)("hiddenPlayerNames"), PX = (0, Af.h)("players"), GX = null === AX ? null : null !== (RX = null === (CX = PX.byId[AX]) || void 0 === CX ? void 0 : CX.cosmetics) && void 0 !== RX ? RX : null, NX = LX("plotsGame:plotBannerCoords", {
-        x: fX,
-        z: aX
-      }), bX = "own" === oX || null !== nX;
-      return (0, yX.jsxs)("div", {
-        ref: iX,
-        className: hX()("PlotsPlotBanner", {
-          Own: "own" === oX,
-          Shared: "shared" === oX
+        t: vC
+      } = (0, bC.E)(), cC = (0, Ko.g)("hiddenPlayerNames"), kC = (0, Ko.g)("players"), QC = null === AC ? null : null !== (DC = null === (lC = kC.byId[AC]) || void 0 === lC ? void 0 : lC.cosmetics) && void 0 !== DC ? DC : null, rC = vC("plotsGame:plotBannerCoords", {
+        x: oC,
+        z: aC
+      }), iC = "own" === KC || null !== PC;
+      return (0, IC.jsxs)("div", {
+        ref: LC,
+        className: hC()("PlotsPlotBanner", {
+          Own: "own" === KC,
+          Shared: "shared" === KC
         }),
         role: "status",
-        children: [(0, yX.jsxs)("span", {
-          className: hX()("PlotsPlotBannerSeal", {
-            Face: null !== GX
+        children: [(0, IC.jsxs)("span", {
+          className: hC()("PlotsPlotBannerSeal", {
+            Face: null !== QC
           }),
-          children: [null !== GX && (0, yX.jsx)(af.c, {
-            cosmetics: GX
-          }), null === GX && (0, yX.jsx)(eX.c, {
-            name: Lf[oX]
+          children: [null !== QC && (0, IC.jsx)(Po.c, {
+            cosmetics: QC
+          }), null === QC && (0, IC.jsx)(yC.b, {
+            name: vo[KC]
           })]
-        }), (0, yX.jsxs)("div", {
+        }), (0, IC.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, yX.jsxs)("div", {
+          children: [(0, IC.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === oX && LX("plotsGame:plotBannerYours"), "own" !== oX && null !== nX && LX("plotsGame:plotBannerOwner", {
-              name: (0, of.e)(nX, dX)
-            }), !bX && NX]
-          }), bX && (0, yX.jsxs)("div", {
+            children: ["own" === KC && vC("plotsGame:plotBannerYours"), "own" !== KC && null !== PC && vC("plotsGame:plotBannerOwner", {
+              name: (0, Lo.f)(PC, cC)
+            }), !iC && rC]
+          }), iC && (0, IC.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [NX, "shared" === oX && (0, yX.jsx)("span", {
+            children: [rC, "shared" === KC && (0, IC.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: LX("plotsGame:plotBannerShared")
+              children: vC("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const Pf = function(XX, RX, CX, fX) {
+    const ho = function(CC, DC, lC, oC) {
       let {
-        localPlayerId: aX
-      } = fX;
-      const oX = new aR;
-      let iX = null,
-        LX = null,
-        cX = null,
-        dX = null,
-        hX = null,
-        PX = null;
-      const GX = [];
+        localPlayerId: aC
+      } = oC;
+      const KC = new aD;
+      let LC = null,
+        vC = null,
+        bC = null,
+        cC = null,
+        hC = null,
+        kC = null;
+      const QC = [];
       return {
-        onCreate: XX => {
-          iX = new EC(XX, aX);
-          const RX = new XR;
-          LX = new DC(XX, aX, iX, RX), cX = new sR(XX, aX), dX = new xX(XX, cX), hX = new iC(XX, aX, LX.nextCell), PX = new wC(XX), GX.push((0, AX.J)((0, nX.createElement)(nC, {
-            hud: oX,
-            guide: hX,
-            tracker: RX,
-            placement: cX
-          }, (0, nX.createElement)(df, {
-            hud: oX
-          }), (0, nX.createElement)(mX, {
-            journal: dX
-          }), (0, nX.createElement)(XC, {
-            placement: cX
-          }), (0, nX.createElement)(Rf, {
-            placement: cX
+        onCreate: CC => {
+          LC = new Yl(CC, aC);
+          const DC = new CD;
+          vC = new Hl(CC, aC, LC, DC), bC = new GD(CC, aC), cC = new MC(CC, bC), hC = new Ll(CC, aC, vC.nextCell), kC = new ml(CC), QC.push((0, AC.I)((0, PC.createElement)(Pl, {
+            hud: KC,
+            guide: hC,
+            tracker: DC,
+            placement: bC
+          }, (0, PC.createElement)(bo, {
+            hud: KC
+          }), (0, PC.createElement)(qC, {
+            journal: cC
+          }), (0, PC.createElement)(Cl, {
+            placement: bC
+          }), (0, PC.createElement)(Do, {
+            placement: bC
           })), {
-            content: (0, nX.createElement)(VC, {
-              journal: dX,
-              hud: oX,
-              guide: hX
+            content: (0, PC.createElement)(Zl, {
+              journal: cC,
+              hud: KC,
+              guide: hC
             })
           }))
         },
-        Id: () => {
-          PX.Id(), LX.Id(), cX.Id(), dX.Id()
+        jc: () => {
+          kC.jc(), vC.jc(), bC.jc(), cC.jc()
         },
-        onPlayerAttemptAltAction: (XX, RX, CX, fX, aX, nX) => {
-          if (null !== nX) return void LX.holdPressOnEntity();
-          const AX = void 0 === RX ? null : [RX, CX, fX];
-          return LX.attemptAltAction(AX)
+        onPlayerAttemptAltAction: (CC, DC, lC, oC, aC, PC) => {
+          if (null !== PC) return void vC.holdPressOnEntity();
+          const AC = void 0 === DC ? null : [DC, lC, oC];
+          return vC.attemptAltAction(AC)
         },
         onPlayerClickUp: () => {
-          LX.endPress()
+          vC.endPress()
         },
-        onAfterRender: (XX, RX) => {
-          cX.afterRender(RX), LX.afterRender(RX), hX.afterRender(RX)
+        onAfterRender: (CC, DC) => {
+          bC.afterRender(DC), vC.afterRender(DC), hC.afterRender(DC)
         },
         onClose: () => {
-          for (const XX of GX) XX();
-          iX.dispose(), LX.dispose(), cX.dispose(), iX = null, LX = null, cX = null, dX = null, hX = null, PX = null
+          for (const CC of QC) CC();
+          LC.dispose(), vC.dispose(), bC.dispose(), LC = null, vC = null, bC = null, cC = null, hC = null, kC = null
         },
-        onReceivedMessageFromServer: (XX, RX) => {
-          if ("plotsPlot" === XX) oX.receivePlot(RX);
-          else if ("plotsBlueprint" === XX) {
-            const XX = RX;
-            LX.ld(XX), cX.ld(XX)
-          } else "plotsJournal" === XX ? dX.ld(RX) : "plotsJournalOpen" === XX ? dX.openFromServer(RX) : "plotsPreviewEnd" === XX ? cX.endFromServer() : "plotsGuide" === XX ? oX.receiveGuide(RX) : "plotsGuideDone" === XX && oX.receiveGuideDone()
+        onReceivedMessageFromServer: (CC, DC) => {
+          if ("plotsPlot" === CC) KC.receivePlot(DC);
+          else if ("plotsBlueprint" === CC) {
+            const CC = DC;
+            vC.nc(CC), bC.nc(CC)
+          } else "plotsJournal" === CC ? cC.nc(DC) : "plotsJournalOpen" === CC ? cC.openFromServer(DC) : "plotsPreviewEnd" === CC ? bC.endFromServer() : "plotsGuide" === CC ? KC.receiveGuide(DC) : "plotsGuideDone" === CC && KC.receiveGuideDone()
         }
       }
     }
   },
-  40029: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => oX
+  40575: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC
     });
-    var fX = CX(40023);
-    const aX = 5,
-      nX = [0, 0, 0],
-      AX = {
+    var oC = lC(40568);
+    const aC = 5,
+      PC = [0, 0, 0],
+      AC = {
         x: 0,
         y: 0,
         distSq: 0
       };
 
-    function oX(XX, RX, CX, oX, iX, LX) {
-      let [cX, dX, hX] = oX;
-      const PX = (cX + .5 - CX[0]) ** 2 + (dX - CX[1]) ** 2 + (hX + .5 - CX[2]) ** 2;
-      let GX = null;
-      PX <= LX ** 2 && (nX[0] = cX + .5, nX[1] = dX + iX, nX[2] = hX + .5, GX = RX.projectWorldPosToViewport(nX));
-      const NX = null !== GX && GX.x > -aX && GX.x < 100 + aX && GX.y > -aX && GX.y < 100 + aX;
-      return (0, fX.f)(XX, !NX), NX ? (AX.x = GX.x, AX.y = GX.y, AX.distSq = PX, AX) : null
+    function KC(CC, DC, lC, KC, LC, vC) {
+      let [bC, cC, hC] = KC;
+      const kC = (bC + .5 - lC[0]) ** 2 + (cC - lC[1]) ** 2 + (hC + .5 - lC[2]) ** 2;
+      let QC = null;
+      kC <= vC ** 2 && (PC[0] = bC + .5, PC[1] = cC + LC, PC[2] = hC + .5, QC = DC.projectWorldPosToViewport(PC));
+      const rC = null !== QC && QC.x > -aC && QC.x < 100 + aC && QC.y > -aC && QC.y < 100 + aC;
+      return (0, oC.f)(CC, !rC), rC ? (AC.x = QC.x, AC.y = QC.y, AC.distSq = kC, AC) : null
     }
   },
-  40786: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => fX,
-      h: () => nX
+  41255: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => oC,
+      d: () => PC
     });
-    const fX = 1 / .6,
-      aX = {
+    const oC = 1 / .6,
+      aC = {
         kind: "smokePuff"
       };
-    class nX {
-      constructor(XX, RX, CX) {
-        this.style = XX, this.dh = RX, this.half = CX, this.particles = null, this.lastFrame = -1
+    class PC {
+      constructor(CC, DC, lC) {
+        this.style = CC, this.mc = DC, this.half = lC, this.particles = null, this.lastFrame = -1
       }
-      emit(XX, RX, CX) {
-        let nX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return CX !== this.lastFrame && (this.lastFrame = CX, this.particles || (this.particles = XX.createParticles(function(XX, RX) {
+      emit(CC, DC, lC) {
+        let PC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return lC !== this.lastFrame && (this.lastFrame = lC, this.particles || (this.particles = CC.createParticles(function(CC, DC) {
           const [
-            [CX, nX, AX],
-            [oX, iX, LX]
-          ] = XX.colours;
+            [lC, PC, AC],
+            [KC, LC, vC]
+          ] = CC.colours;
           return {
-            texture: XX.soft ? aX : "square_particle",
-            dh: RX,
-            minLifeTime: XX.life[0] / fX,
-            maxLifeTime: XX.life[1] / fX,
-            minEmitPower: XX.power[0] * fX,
-            maxEmitPower: XX.power[1] * fX,
-            minSize: XX.size[0],
-            maxSize: XX.size[1],
+            texture: CC.soft ? aC : "square_particle",
+            mc: DC,
+            minLifeTime: CC.life[0] / oC,
+            maxLifeTime: CC.life[1] / oC,
+            minEmitPower: CC.power[0] * oC,
+            maxEmitPower: CC.power[1] * oC,
+            minSize: CC.size[0],
+            maxSize: CC.size[1],
             emitRate: 0,
-            gravity: [0, XX.lift * fX * fX, 0],
-            dir1: [-XX.spread, 1, -XX.spread],
-            dir2: [XX.spread, 1, XX.spread],
+            gravity: [0, CC.lift * oC * oC, 0],
+            dir1: [-CC.spread, 1, -CC.spread],
+            dir2: [CC.spread, 1, CC.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [CX, nX, AX, XX.alpha],
-              maxColor: [oX, iX, LX, XX.alpha]
+              minColor: [lC, PC, AC, CC.alpha],
+              maxColor: [KC, LC, vC, CC.alpha]
             }, {
               timeFraction: 1,
-              minColor: [CX, nX, AX, 0],
-              maxColor: [oX, iX, LX, 0]
+              minColor: [lC, PC, AC, 0],
+              maxColor: [KC, LC, vC, 0]
             }],
-            blendMode: XX.blendMode
+            blendMode: CC.blendMode
           }
-        }(this.style, this.dh), {
-          pos: RX,
+        }(this.style, this.mc), {
+          pos: DC,
           half: this.half
-        })), this.particles.moveTo(RX, this.half), this.particles.emit(nX), !0)
+        })), this.particles.moveTo(DC, this.half), this.particles.emit(PC), !0)
       }
       dispose() {
-        var XX;
-        null === (XX = this.particles) || void 0 === XX || XX.stop(), this.particles = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null
       }
     }
   },
-  41221: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX,
-      g: () => oX,
-      h: () => iX
+  41740: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => KC,
+      f: () => LC
     });
-    const fX = new Map,
-      aX = [];
+    const oC = new Map,
+      aC = [];
 
-    function nX() {
-      for (const XX of aX) XX()
+    function PC() {
+      for (const CC of aC) CC()
     }
 
-    function AX(XX) {
-      var RX;
-      return fX.set(XX, (null !== (RX = fX.get(XX)) && void 0 !== RX ? RX : 0) + 1), nX(), () => {
-        const RX = fX.get(XX) - 1;
-        0 === RX ? fX.delete(XX) : fX.set(XX, RX), nX()
+    function AC(CC) {
+      var DC;
+      return oC.set(CC, (null !== (DC = oC.get(CC)) && void 0 !== DC ? DC : 0) + 1), PC(), () => {
+        const DC = oC.get(CC) - 1;
+        0 === DC ? oC.delete(CC) : oC.set(CC, DC), PC()
       }
     }
 
-    function oX() {
-      return [...fX.keys()]
+    function KC() {
+      return [...oC.keys()]
     }
 
-    function iX(XX) {
-      aX.push(XX)
+    function LC(CC) {
+      aC.push(CC)
     }
   },
-  38349: (XX, RX, CX) => {
-    CX.d(RX, {
-      D: () => kX,
-      H: () => mX,
-      K: () => xX,
-      L: () => vX,
-      c: () => iX,
-      g: () => BX,
-      k: () => oX,
-      n: () => FX,
-      p: () => JX,
-      r: () => SX,
-      t: () => UX,
-      u: () => MX,
-      y: () => ZX,
-      z: () => yX
+  38943: (CC, DC, lC) => {
+    lC.d(DC, {
+      A: () => eC,
+      E: () => qC,
+      G: () => MC,
+      J: () => tC,
+      b: () => LC,
+      d: () => sC,
+      f: () => KC,
+      h: () => dC,
+      j: () => SC,
+      m: () => nC,
+      n: () => TC,
+      r: () => UC,
+      u: () => jC,
+      y: () => IC
     });
-    var fX = CX(34);
-    const aX = {
+    var oC = lC(46);
+    const aC = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      nX = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      AX = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      oX = nX.filter((XX => "docsButton" !== XX)),
-      iX = AX.filter((XX => "aiHelperButton" !== XX)),
-      LX = "codeEditorTutorials",
-      cX = {
+      PC = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      AC = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      KC = PC.filter((CC => "docsButton" !== CC)),
+      LC = AC.filter((CC => "aiHelperButton" !== CC)),
+      vC = "codeEditorTutorials",
+      bC = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      dX = {
+      cC = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let hX = null,
-      PX = null;
-    const GX = new Set,
-      NX = new Set;
-    let eX = null;
-    const bX = new Set,
-      QX = new Set;
+    let hC = null,
+      kC = null;
+    const QC = new Set,
+      rC = new Set;
+    let yC = null;
+    const iC = new Set,
+      XC = new Set;
 
-    function TX() {
-      QX.forEach((XX => {
-        XX()
+    function RC() {
+      XC.forEach((CC => {
+        CC()
       }))
     }
 
-    function uX() {
-      if (!hX) {
-        const XX = fX.k.getItem(LX);
-        hX = {
+    function EC() {
+      if (!hC) {
+        const CC = oC.i.getItem(vC);
+        hC = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof XX && null !== XX ? XX : {}
+          ..."object" === typeof CC && null !== CC ? CC : {}
         }
       }
-      return hX
+      return hC
     }
 
-    function jX(XX) {
-      const RX = uX();
-      RX[XX] || (hX = {
-        ...RX,
-        [XX]: !0
-      }, fX.k.setItem(LX, hX))
+    function xC(CC) {
+      const DC = EC();
+      DC[CC] || (hC = {
+        ...DC,
+        [CC]: !0
+      }, oC.i.setItem(vC, hC))
     }
 
-    function SX(XX) {
-      return "docsOverview" === XX ? nX : "aiHelperOverview" === XX ? AX : PX ? aX[PX] : []
+    function nC(CC) {
+      return "docsOverview" === CC ? PC : "aiHelperOverview" === CC ? AC : kC ? aC[kC] : []
     }
 
-    function zX(XX) {
-      return ("worldCodeButton" !== XX || !uX().worldCodeIntroShown) && !bX.has(XX)
+    function wC(CC) {
+      return ("worldCodeButton" !== CC || !EC().worldCodeIntroShown) && !iC.has(CC)
     }
 
-    function WX(XX) {
-      var RX;
-      return (null === (RX = eX) || void 0 === RX ? void 0 : RX.name) === XX ? eX.stepsDone : GX
+    function uC(CC) {
+      var DC;
+      return (null === (DC = yC) || void 0 === DC ? void 0 : DC.name) === CC ? yC.stepsDone : QC
     }
 
-    function ZX(XX, RX) {
-      if (! function(XX) {
-          return eX ? eX.name === XX : "welcome" === XX
-        }(XX) || !zX(RX) || WX(XX).has(RX)) return !1;
-      if (eX) return !0;
-      const CX = cX[RX];
-      return CX ? !uX()[CX] || NX.has(RX) : !uX()[dX[XX]]
+    function jC(CC, DC) {
+      if (! function(CC) {
+          return yC ? yC.name === CC : "welcome" === CC
+        }(CC) || !wC(DC) || uC(CC).has(DC)) return !1;
+      if (yC) return !0;
+      const lC = bC[DC];
+      return lC ? !EC()[lC] || rC.has(DC) : !EC()[cC[CC]]
     }
 
-    function JX(XX) {
-      var RX;
-      return null !== (RX = SX(XX).find((RX => ZX(XX, RX)))) && void 0 !== RX ? RX : null
+    function SC(CC) {
+      var DC;
+      return null !== (DC = nC(CC).find((DC => jC(CC, DC)))) && void 0 !== DC ? DC : null
     }
 
-    function pX(XX) {
-      var RX;
-      jX(dX[XX]), (null === (RX = eX) || void 0 === RX ? void 0 : RX.name) === XX && (eX = null)
+    function BC(CC) {
+      var DC;
+      xC(cC[CC]), (null === (DC = yC) || void 0 === DC ? void 0 : DC.name) === CC && (yC = null)
     }
 
-    function BX(XX) {
-      const RX = (eX ? [eX.name] : ["welcome", "docsOverview"]).find((RX => JX(RX) === XX));
-      if (!RX) return;
-      WX(RX).add(XX);
-      const CX = cX[XX];
-      CX && (jX(CX), eX || NX.add(XX)), null === JX(RX) && pX(RX), TX()
+    function sC(CC) {
+      const DC = (yC ? [yC.name] : ["welcome", "docsOverview"]).find((DC => SC(DC) === CC));
+      if (!DC) return;
+      uC(DC).add(CC);
+      const lC = bC[CC];
+      lC && (xC(lC), yC || rC.add(CC)), null === SC(DC) && BC(DC), RC()
     }
 
-    function VX(XX, RX) {
-      const CX = SX(XX),
-        fX = WX(XX);
-      for (let aX = CX.indexOf(RX) - 1; aX >= 0; aX--)
-        if (fX.has(CX[aX]) && zX(CX[aX])) return CX[aX];
+    function ZC(CC, DC) {
+      const lC = nC(CC),
+        oC = uC(CC);
+      for (let aC = lC.indexOf(DC) - 1; aC >= 0; aC--)
+        if (oC.has(lC[aC]) && wC(lC[aC])) return lC[aC];
       return null
     }
 
-    function MX(XX, RX) {
-      return null !== VX(XX, RX)
+    function UC(CC, DC) {
+      return null !== ZC(CC, DC)
     }
 
-    function UX(XX, RX) {
-      const CX = VX(XX, RX);
-      CX && (WX(XX).delete(CX), TX())
+    function TC(CC, DC) {
+      const lC = ZC(CC, DC);
+      lC && (uC(CC).delete(lC), RC())
     }
 
-    function FX(XX) {
-      pX(XX), "welcome" === XX && SX("welcome").forEach((XX => {
-        const RX = cX[XX];
-        RX && jX(RX)
-      })), TX()
+    function dC(CC) {
+      BC(CC), "welcome" === CC && nC("welcome").forEach((CC => {
+        const DC = bC[CC];
+        DC && xC(DC)
+      })), RC()
     }
 
-    function xX(XX) {
-      eX = {
-        name: XX,
+    function MC(CC) {
+      yC = {
+        name: CC,
         stepsDone: new Set
-      }, TX()
+      }, RC()
     }
 
-    function yX() {
-      (eX || 0 !== GX.size || 0 !== NX.size) && (eX = null, GX.clear(), NX.clear(), TX())
+    function IC() {
+      (yC || 0 !== QC.size || 0 !== rC.size) && (yC = null, QC.clear(), rC.clear(), RC())
     }
 
-    function kX(XX, RX) {
-      const CX = RX ? XX : PX === XX ? null : PX;
-      CX !== PX && (PX = CX, TX())
+    function eC(CC, DC) {
+      const lC = DC ? CC : kC === CC ? null : kC;
+      lC !== kC && (kC = lC, RC())
     }
 
-    function mX(XX, RX) {
-      bX.has(XX) === RX && (RX ? bX.delete(XX) : bX.add(XX), TX())
+    function qC(CC, DC) {
+      iC.has(CC) === DC && (DC ? iC.delete(CC) : iC.add(CC), RC())
     }
 
-    function vX(XX) {
-      return QX.add(XX), () => {
-        QX.delete(XX)
+    function tC(CC) {
+      return XC.add(CC), () => {
+        XC.delete(CC)
       }
     }
   },
-  40023: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX,
-      f: () => nX
+  40568: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      f: () => PC
     });
-    const fX = new WeakMap;
+    const oC = new WeakMap;
 
-    function aX(XX) {
-      let RX = fX.get(XX);
-      return RX || (RX = {
-        hidden: XX.hidden,
+    function aC(CC) {
+      let DC = oC.get(CC);
+      return DC || (DC = {
+        hidden: CC.hidden,
         x: NaN,
         y: NaN
-      }, fX.set(XX, RX)), RX
+      }, oC.set(CC, DC)), DC
     }
 
-    function nX(XX, RX) {
-      const CX = aX(XX);
-      CX.hidden !== RX && (CX.hidden = RX, XX.hidden = RX)
+    function PC(CC, DC) {
+      const lC = aC(CC);
+      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
     }
 
-    function AX(XX, RX, CX) {
-      const fX = aX(XX);
-      fX.x === RX && fX.y === CX || (fX.x = RX, fX.y = CX, XX.style.translate = `${RX}vw ${CX}vh`)
+    function AC(CC, DC, lC) {
+      const oC = aC(CC);
+      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
     }
   },
-  39930: (XX, RX, CX) => {
-    CX.d(RX, {
-      A: () => jX,
-      C: () => uX,
-      G: () => hX,
-      H: () => NX,
-      L: () => bX,
-      O: () => aX,
-      b: () => cX,
-      c: () => iX,
-      e: () => TX,
-      f: () => LX,
-      i: () => oX,
-      k: () => AX,
-      l: () => nX,
-      o: () => zX,
-      r: () => PX,
-      v: () => SX,
-      w: () => WX
+  40497: (CC, DC, lC) => {
+    lC.d(DC, {
+      B: () => uC,
+      D: () => xC,
+      F: () => EC,
+      I: () => hC,
+      L: () => rC,
+      M: () => iC,
+      O: () => aC,
+      c: () => bC,
+      e: () => LC,
+      i: () => RC,
+      j: () => vC,
+      n: () => KC,
+      o: () => AC,
+      s: () => PC,
+      u: () => wC,
+      w: () => kC,
+      x: () => nC
     });
-    var fX = CX(5776);
+    var oC = lC(10796);
 
-    function aX(XX) {
-      return Math.floor(XX).toLocaleString("en-US")
+    function aC(CC) {
+      return Math.floor(CC).toLocaleString("en-US")
     }
-    const nX = 2e3,
-      AX = .005,
-      oX = .001,
-      iX = 2,
-      LX = "Fluid Tank",
-      cX = "Coolant Mixer",
-      dX = 144;
+    const PC = 2e3,
+      AC = .005,
+      KC = .001,
+      LC = 2,
+      vC = "Fluid Tank",
+      bC = "Coolant Mixer",
+      cC = 144;
 
-    function hX(XX) {
-      const RX = XX.split("|")[0];
-      return (0, fX.j)(RX) ? RX === fX.e ? "cryo" : "water" : null
+    function hC(CC) {
+      const DC = CC.split("|")[0];
+      return (0, oC.g)(DC) ? DC === oC.c ? "cryo" : "water" : null
     }
-    const PX = [
+    const kC = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -3586,43 +3587,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      GX = 63;
+      QC = 63;
 
-    function NX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const CX = RX ? function(XX, RX, CX) {
-        const fX = PX.findIndex((fX => {
-          let [aX, nX, AX] = fX;
-          return aX === XX && nX === RX && AX === CX
+    function rC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const lC = DC ? function(CC, DC, lC) {
+        const oC = kC.findIndex((oC => {
+          let [aC, PC, AC] = oC;
+          return aC === CC && PC === DC && AC === lC
         }));
-        return fX < 0 ? 0 : 1 << fX
-      }(RX[0], RX[1], RX[2]) : 0;
-      return "maker" === XX ? {
-        kind: XX,
-        faces: CX
-      } : "user" === XX ? {
-        kind: XX,
-        faces: GX & ~CX
+        return oC < 0 ? 0 : 1 << oC
+      }(DC[0], DC[1], DC[2]) : 0;
+      return "maker" === CC ? {
+        kind: CC,
+        faces: lC
+      } : "user" === CC ? {
+        kind: CC,
+        faces: QC & ~lC
       } : {
-        kind: XX,
-        faces: GX
+        kind: CC,
+        faces: QC
       }
     }
 
-    function eX(XX) {
-      return "pipe" === XX || "tank" === XX || "maker" === XX
+    function yC(CC) {
+      return "pipe" === CC || "tank" === CC || "maker" === CC
     }
 
-    function bX(XX, RX, CX) {
-      return 0 !== (XX.faces & 1 << CX) && 0 !== (RX.faces & 1 << (1 ^ CX)) && (eX(XX.kind) || eX(RX.kind))
+    function iC(CC, DC, lC) {
+      return 0 !== (CC.faces & 1 << lC) && 0 !== (DC.faces & 1 << (1 ^ lC)) && (yC(CC.kind) || yC(DC.kind))
     }
-    const QX = (XX, RX, CX, fX) => ({
-        input: XX,
-        inputAmount: fX,
-        output: RX,
-        outputAmount: CX
+    const XC = (CC, DC, lC, oC) => ({
+        input: CC,
+        inputAmount: oC,
+        output: DC,
+        outputAmount: lC
       }),
-      TX = {
+      RC = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -3641,7 +3642,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [QX("Uranium Grit", "Uranium Pellet", 1, 12), QX("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [XC("Uranium Grit", "Uranium Pellet", 1, 12), XC("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -3662,68 +3663,68 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [QX("Biomass", "", 0, 1)],
+          recipes: [XC("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: dX,
+          cryoMade: cC,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function uX(XX, RX) {
-      return 1e3 * (null !== RX && void 0 !== RX ? RX : 0) / XX.opMs
+    function EC(CC, DC) {
+      return 1e3 * (null !== DC && void 0 !== DC ? DC : 0) / CC.opMs
     }
 
-    function jX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const CX = uX(TX["Coolant Mixer"], dX) * RX;
-      return XX <= 0 ? 0 : Math.ceil(XX / CX - 1e-9)
+    function xC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const lC = EC(RC["Coolant Mixer"], cC) * DC;
+      return CC <= 0 ? 0 : Math.ceil(CC / lC - 1e-9)
     }
-    const SX = "baf2Water",
-      zX = "baf2waterclose",
-      WX = "baf2wateropen"
+    const nC = "baf2Water",
+      wC = "baf2waterclose",
+      uC = "baf2wateropen"
   },
-  41207: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => AX,
-      g: () => dX
+  41730: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      h: () => cC
     });
-    var fX = CX(5691),
-      aX = CX(5721),
-      nX = CX(5745);
-    const AX = [0, 0, 0, 1, 1, 1],
-      oX = (0, aX.c)([
+    var oC = lC(10709),
+      aC = lC(10729),
+      PC = lC(10749);
+    const AC = [0, 0, 0, 1, 1, 1],
+      KC = (0, aC.e)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      iX = (0, aX.c)([
+      LC = (0, aC.e)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      LX = (0, aX.c)([
+      vC = (0, aC.e)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      cX = [0, 1, 2, 3].map((XX => (0, aX.c)((0, aX.o)([
+      bC = [0, 1, 2, 3].map((CC => (0, aC.e)((0, aC.o)([
         [3, 2, 0, 5, 7, 3]
-      ], XX))));
+      ], CC))));
 
-    function dX(XX) {
+    function cC(CC) {
       const {
-        pe: RX,
-        model: CX,
-        blockModel: aX,
-        meta: dX
-      } = fX.k[XX];
-      return void 0 !== RX ? RX : "CentreCross" === CX ? oX : null !== aX && void 0 !== aX && aX.startsWith("torch") ? dX.halfblockPlacement === nX.b.side ? cX[dX.rot - 1] : dX.halfblockPlacement === nX.b.top ? LX : iX : AX
+        jy: DC,
+        model: lC,
+        blockModel: aC,
+        meta: cC
+      } = oC.j[CC];
+      return void 0 !== DC ? DC : "CentreCross" === lC ? KC : null !== aC && void 0 !== aC && aC.startsWith("torch") ? cC.halfblockPlacement === PC.b.side ? bC[cC.rot - 1] : cC.halfblockPlacement === PC.b.top ? vC : LC : AC
     }
   },
-  39922: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => FX,
-      f: () => xX
+  40480: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => dC,
+      i: () => MC
     });
-    var fX = CX(5691),
-      aX = CX(5727);
-    const nX = [
+    var oC = lC(10709),
+      aC = lC(10737);
+    const PC = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -3731,45 +3732,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var AX = CX(5748),
-      oX = CX(39754),
-      iX = CX(5745);
-    const LX = {
+    var AC = lC(10756),
+      KC = lC(40292),
+      LC = lC(10749);
+    const vC = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function cX(XX) {
-      let [RX, CX] = XX;
-      return [-CX, RX]
+    function bC(CC) {
+      let [DC, lC] = CC;
+      return [-lC, DC]
     }
 
-    function dX(XX, RX) {
-      return XX[0] === RX[0] && XX[1] === RX[1]
+    function cC(CC, DC) {
+      return CC[0] === DC[0] && CC[1] === DC[1]
     }
 
-    function hX(XX, RX) {
-      return XX[0] * RX[0] + XX[1] * RX[1] === 0
+    function hC(CC, DC) {
+      return CC[0] * DC[0] + CC[1] * DC[1] === 0
     }
-    const PX = [
+    const kC = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var GX = CX(5774);
+    var QC = lC(10787);
 
-    function NX(XX, RX, CX, fX, aX) {
-      return RX < GX.p || RX >= GX.p + GX.q || Math.floor(XX / GX.w) === Math.floor(fX / GX.w) && Math.floor(CX / GX.w) === Math.floor(aX / GX.w)
+    function rC(CC, DC, lC, oC, aC) {
+      return DC < QC.q || DC >= QC.q + QC.t || Math.floor(CC / QC.z) === Math.floor(oC / QC.z) && Math.floor(lC / QC.z) === Math.floor(aC / QC.z)
     }
-    const eX = "Splitter",
-      bX = "Sorting Gate",
-      QX = new Set(GX.M),
-      TX = new Set([...GX.M, "Belt Loader", "Fast Loader", bX]),
-      uX = new Set(GX.u),
-      jX = [
+    const yC = "Splitter",
+      iC = "Sorting Gate",
+      XC = new Set(QC.N),
+      RC = new Set([...QC.N, "Belt Loader", "Fast Loader", iC]),
+      EC = new Set(QC.x),
+      xC = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -3778,259 +3779,259 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function SX(XX) {
-      var RX, CX;
-      return null !== (RX = null === (CX = fX.k[XX]) || void 0 === CX ? void 0 : CX.meta.rootName) && void 0 !== RX ? RX : ""
+    function nC(CC) {
+      var DC, lC;
+      return null !== (DC = null === (lC = oC.j[CC]) || void 0 === lC ? void 0 : lC.meta.rootName) && void 0 !== DC ? DC : ""
     }
 
-    function zX(XX) {
-      return SX(XX) === GX.k && (0, GX.V)(fX.k[XX].name)
+    function wC(CC) {
+      return nC(CC) === QC.g && (0, QC.$)(oC.j[CC].name)
     }
-    var WX = CX(5736),
-      ZX = CX(5756);
-    const JX = [
+    var uC = lC(10745),
+      jC = lC(10765);
+    const SC = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function pX(XX) {
-      var RX, CX;
-      const aX = null === (RX = fX.k[XX]) || void 0 === RX ? void 0 : RX.meta;
-      return (null === aX || void 0 === aX ? void 0 : aX.rootName) !== ZX.q ? null : {
-        rot: null !== (CX = aX.rot) && void 0 !== CX ? CX : 1,
-        half: (0, ZX.f)(aX.rootName, aX.metaStr)
+    function BC(CC) {
+      var DC, lC;
+      const aC = null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.meta;
+      return (null === aC || void 0 === aC ? void 0 : aC.rootName) !== jC.o ? null : {
+        rot: null !== (lC = aC.rot) && void 0 !== lC ? lC : 1,
+        half: (0, jC.f)(aC.rootName, aC.metaStr)
       }
     }
 
-    function BX(XX, RX, CX, fX) {
-      return pX(XX(RX, CX, fX))
+    function sC(CC, DC, lC, oC) {
+      return BC(CC(DC, lC, oC))
     }
 
-    function VX(XX, RX, CX, fX, aX) {
+    function ZC(CC, DC, lC, oC, aC) {
       let {
-        rot: nX,
-        half: AX
-      } = aX;
-      const [oX, iX] = (0, ZX.m)(nX, AX), LX = BX(XX, RX + oX, CX, fX + iX);
-      return null !== LX && LX.rot === nX && LX.half === ZX.t[AX]
+        rot: PC,
+        half: AC
+      } = aC;
+      const [KC, LC] = (0, jC.m)(PC, AC), vC = sC(CC, DC + KC, lC, oC + LC);
+      return null !== vC && vC.rot === PC && vC.half === jC.s[AC]
     }
-    var MX = CX(39926);
-    const UX = [new class {
+    var UC = lC(40489);
+    const TC = [new class {
       constructor() {
-        this.reshapeOffsets = PX
+        this.reshapeOffsets = kC
       }
-      handles(XX) {
-        var RX;
-        return "Stairs" === (null === (RX = fX.k[XX]) || void 0 === RX ? void 0 : RX.model)
+      handles(CC) {
+        var DC;
+        return "Stairs" === (null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.model)
       }
-      affects(XX) {
-        return this.handles(XX)
+      affects(CC) {
+        return this.handles(CC)
       }
-      shape(XX, RX, CX, aX, nX) {
-        const AX = this.stairsOf(nX),
-          oX = this.cornerAt(XX, RX, CX, aX, AX),
-          LX = AX.half === iX.b.top ? "top" : "bot";
-        return (0, fX.n)(`${fX.k[nX].meta.rootName}|meta|rot${AX.rot}|${LX}${null===oX?"":`|${oX}`}`)
+      shape(CC, DC, lC, aC, PC) {
+        const AC = this.stairsOf(PC),
+          KC = this.cornerAt(CC, DC, lC, aC, AC),
+          vC = AC.half === LC.b.top ? "top" : "bot";
+        return (0, oC.m)(`${oC.j[PC].meta.rootName}|meta|rot${AC.rot}|${vC}${null===KC?"":`|${KC}`}`)
       }
-      stairsOf(XX) {
+      stairsOf(CC) {
         const {
-          rot: RX,
-          halfblockPlacement: CX
-        } = fX.k[XX].meta;
+          rot: DC,
+          halfblockPlacement: lC
+        } = oC.j[CC].meta;
         return {
-          rot: RX,
-          half: CX
+          rot: DC,
+          half: lC
         }
       }
-      stairsAt(XX, RX, CX, fX) {
-        const aX = XX(RX, CX, fX);
-        return this.handles(aX) ? this.stairsOf(aX) : null
+      stairsAt(CC, DC, lC, oC) {
+        const aC = CC(DC, lC, oC);
+        return this.handles(aC) ? this.stairsOf(aC) : null
       }
-      cornerAt(XX, RX, CX, fX, aX) {
+      cornerAt(CC, DC, lC, oC, aC) {
         let {
-          rot: nX,
-          half: AX
-        } = aX;
-        const oX = LX[nX],
-          iX = aX => {
-            let [oX, iX] = aX;
-            const LX = this.stairsAt(XX, RX + oX, CX, fX + iX);
-            return null !== LX && LX.rot === nX && LX.half === AX
+          rot: PC,
+          half: AC
+        } = aC;
+        const KC = vC[PC],
+          LC = aC => {
+            let [KC, LC] = aC;
+            const vC = this.stairsAt(CC, DC + KC, lC, oC + LC);
+            return null !== vC && vC.rot === PC && vC.half === AC
           },
-          PX = this.stairsAt(XX, RX + oX[0], CX, fX + oX[1]);
-        if (null !== PX && PX.half === AX) {
-          const XX = LX[PX.rot];
-          if (hX(oX, XX) && !iX([-XX[0], -XX[1]])) return dX(XX, cX(oX)) ? "outerLeft" : "outerRight"
+          kC = this.stairsAt(CC, DC + KC[0], lC, oC + KC[1]);
+        if (null !== kC && kC.half === AC) {
+          const CC = vC[kC.rot];
+          if (hC(KC, CC) && !LC([-CC[0], -CC[1]])) return cC(CC, bC(KC)) ? "outerLeft" : "outerRight"
         }
-        const GX = this.stairsAt(XX, RX - oX[0], CX, fX - oX[1]);
-        if (null !== GX && GX.half === AX) {
-          const XX = LX[GX.rot];
-          if (hX(oX, XX) && !iX(XX)) return dX(XX, cX(oX)) ? "innerLeft" : "innerRight"
+        const QC = this.stairsAt(CC, DC - KC[0], lC, oC - KC[1]);
+        if (null !== QC && QC.half === AC) {
+          const CC = vC[QC.rot];
+          if (hC(KC, CC) && !LC(CC)) return cC(CC, bC(KC)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = nX, this.rootIds = new Set(aX.g.map((XX => (0, fX.n)(XX))))
+        this.reshapeOffsets = PC, this.rootIds = new Set(aC.h.map((CC => (0, oC.m)(CC))))
       }
-      handles(XX) {
-        var RX;
-        const CX = null === (RX = fX.k[XX]) || void 0 === RX ? void 0 : RX.meta;
-        return void 0 !== CX && this.rootIds.has(CX.rootId)
+      handles(CC) {
+        var DC;
+        const lC = null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.meta;
+        return void 0 !== lC && this.rootIds.has(lC.rootId)
       }
-      affects(XX) {
-        return this.handles(XX)
+      affects(CC) {
+        return this.handles(CC)
       }
-      placedBy(XX) {
-        return fX.k[XX].meta.rootName === aX.m ? null : aX.m
+      placedBy(CC) {
+        return oC.j[CC].meta.rootName === aC.m ? null : aC.m
       }
-      shape(XX, RX, CX, nX, AX) {
+      shape(CC, DC, lC, PC, AC) {
         const {
-          rootId: oX,
-          rootName: iX,
-          rot: LX
-        } = fX.k[AX].meta;
-        let cX = 0;
-        return aX.s[LX].forEach(((aX, AX) => {
-          var iX;
-          let [dX, hX, PX] = aX;
-          const GX = null === (iX = fX.k[XX(RX + dX, CX + hX, nX + PX)]) || void 0 === iX ? void 0 : iX.meta;
-          (null === GX || void 0 === GX ? void 0 : GX.rootId) === oX && GX.rot === LX && (cX |= 1 << AX)
-        })), (0, fX.n)((0, aX.e)(iX, LX, cX))
+          rootId: KC,
+          rootName: LC,
+          rot: vC
+        } = oC.j[AC].meta;
+        let bC = 0;
+        return aC.x[vC].forEach(((aC, AC) => {
+          var LC;
+          let [cC, hC, kC] = aC;
+          const QC = null === (LC = oC.j[CC(DC + cC, lC + hC, PC + kC)]) || void 0 === LC ? void 0 : LC.meta;
+          (null === QC || void 0 === QC ? void 0 : QC.rootId) === KC && QC.rot === vC && (bC |= 1 << AC)
+        })), (0, oC.m)((0, aC.f)(LC, vC, bC))
       }
-    }, ...AX.e.map((XX => new oX.c(XX))), new class {
+    }, ...AC.d.map((CC => new KC.e(CC))), new class {
       constructor() {
-        this.reshapeOffsets = jX
+        this.reshapeOffsets = xC
       }
-      handles(XX) {
-        const RX = SX(XX);
-        return QX.has(RX) || RX === GX.k
+      handles(CC) {
+        const DC = nC(CC);
+        return XC.has(DC) || DC === QC.g
       }
-      affects(XX) {
-        const RX = SX(XX);
-        return TX.has(RX) || uX.has(RX) || RX === eX || RX === GX.k || void 0 !== GX.d[RX]
+      affects(CC) {
+        const DC = nC(CC);
+        return RC.has(DC) || EC.has(DC) || DC === yC || DC === QC.g || void 0 !== QC.d[DC]
       }
-      shape(XX, RX, CX, aX, nX, AX) {
+      shape(CC, DC, lC, aC, PC, AC) {
         const {
-          rootName: oX,
-          rot: iX
-        } = fX.k[nX].meta;
-        return oX === GX.k ? AX ? nX : function(XX, RX, CX, aX, nX) {
-          const [AX, oX] = GX.h[nX - 1];
-          for (let iX = 1; iX <= GX.I; iX++) {
-            const [LX, cX] = [RX - AX * iX, aX - oX * iX], dX = XX(LX, CX, cX);
-            if (SX(dX) === GX.k && fX.k[dX].meta.rot === nX && NX(RX, CX, aX, LX, cX)) return (0, fX.n)((0, GX.cb)(nX, !zX(dX)))
+          rootName: KC,
+          rot: LC
+        } = oC.j[PC].meta;
+        return KC === QC.g ? AC ? PC : function(CC, DC, lC, aC, PC) {
+          const [AC, KC] = QC.e[PC - 1];
+          for (let LC = 1; LC <= QC.K; LC++) {
+            const [vC, bC] = [DC - AC * LC, aC - KC * LC], cC = CC(vC, lC, bC);
+            if (nC(cC) === QC.g && oC.j[cC].meta.rot === PC && rC(DC, lC, aC, vC, bC)) return (0, oC.m)((0, QC.gb)(PC, !wC(cC)))
           }
-          return (0, fX.n)((0, GX.cb)(nX, !1))
-        }(XX, RX, CX, aX, iX) : (0, fX.n)((0, GX.N)(oX, iX, function(XX, RX, CX, aX, nX) {
-          const [AX, oX] = GX.h[nX - 1], iX = (nX, AX) => function(XX, RX, CX) {
-            var aX;
-            const nX = null === (aX = fX.k[XX]) || void 0 === aX ? void 0 : aX.meta;
-            if (!nX) return !1;
-            const AX = nX.rootName,
-              oX = TX.has(AX) || zX(XX);
-            if (!oX && !uX.has(AX) && AX !== eX) return !1;
-            const [iX, LX] = GX.h[nX.rot - 1];
-            if (oX && iX === -RX && LX === -CX) return !0;
-            if (uX.has(AX)) return iX === RX && LX === CX;
-            const cX = fX.k[XX].name;
-            return (AX === eX ? (0, GX.bb)(cX, iX, LX) : AX === bX ? [(0, GX.R)(cX, iX, LX)] : []).some((XX => {
-              let [fX, aX] = XX;
-              return fX === -RX && aX === -CX
+          return (0, oC.m)((0, QC.gb)(PC, !1))
+        }(CC, DC, lC, aC, LC) : (0, oC.m)((0, QC.R)(KC, LC, function(CC, DC, lC, aC, PC) {
+          const [AC, KC] = QC.e[PC - 1], LC = (PC, AC) => function(CC, DC, lC) {
+            var aC;
+            const PC = null === (aC = oC.j[CC]) || void 0 === aC ? void 0 : aC.meta;
+            if (!PC) return !1;
+            const AC = PC.rootName,
+              KC = RC.has(AC) || wC(CC);
+            if (!KC && !EC.has(AC) && AC !== yC) return !1;
+            const [LC, vC] = QC.e[PC.rot - 1];
+            if (KC && LC === -DC && vC === -lC) return !0;
+            if (EC.has(AC)) return LC === DC && vC === lC;
+            const bC = oC.j[CC].name;
+            return (AC === yC ? (0, QC.fb)(bC, LC, vC) : AC === iC ? [(0, QC.V)(bC, LC, vC)] : []).some((CC => {
+              let [oC, aC] = CC;
+              return oC === -DC && aC === -lC
             }))
-          }(XX(RX + nX, CX, aX + AX), nX, AX), LX = XX(RX - AX, CX, aX - oX), cX = SX(LX) === eX && fX.k[LX].meta.rot === nX, dX = 1 === GX.d[SX(XX(RX, CX - 1, aX))] || -1 === GX.d[SX(XX(RX, CX + 1, aX))];
-          if (dX || cX || iX(-AX, -oX)) return null;
-          const hX = iX(-oX, AX),
-            PX = iX(oX, -AX);
-          if (hX === PX) return null;
-          return hX ? "turnLeft" : "turnRight"
-        }(XX, RX, CX, aX, iX)))
+          }(CC(DC + PC, lC, aC + AC), PC, AC), vC = CC(DC - AC, lC, aC - KC), bC = nC(vC) === yC && oC.j[vC].meta.rot === PC, cC = 1 === QC.d[nC(CC(DC, lC - 1, aC))] || -1 === QC.d[nC(CC(DC, lC + 1, aC))];
+          if (cC || bC || LC(-AC, -KC)) return null;
+          const hC = LC(-KC, AC),
+            kC = LC(KC, -AC);
+          if (hC === kC) return null;
+          return hC ? "turnLeft" : "turnRight"
+        }(CC, DC, lC, aC, LC)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = JX, this.rootId = (0, fX.n)(ZX.q)
+        this.reshapeOffsets = SC, this.rootId = (0, oC.m)(jC.o)
       }
-      handles(XX) {
-        var RX;
-        return (null === (RX = fX.k[XX]) || void 0 === RX ? void 0 : RX.meta.rootId) === this.rootId
+      handles(CC) {
+        var DC;
+        return (null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.meta.rootId) === this.rootId
       }
-      affects(XX) {
-        return this.handles(XX)
+      affects(CC) {
+        return this.handles(CC)
       }
-      shape(XX, RX, CX, aX, nX, AX) {
-        const oX = pX(nX);
-        return (0, fX.n)((iX = oX.rot, null !== (LX = AX ? this.reshapedHalf(XX, RX, CX, aX, oX) : this.placedHalf(XX, RX, CX, aX, oX.rot)) ? (0, ZX.b)(ZX.q, iX, LX) : 1 === iX ? ZX.q : `${ZX.q}|meta|rot${iX}`));
-        var iX, LX
+      shape(CC, DC, lC, aC, PC, AC) {
+        const KC = BC(PC);
+        return (0, oC.m)((LC = KC.rot, null !== (vC = AC ? this.reshapedHalf(CC, DC, lC, aC, KC) : this.placedHalf(CC, DC, lC, aC, KC.rot)) ? (0, jC.c)(jC.o, LC, vC) : 1 === LC ? jC.o : `${jC.o}|meta|rot${LC}`));
+        var LC, vC
       }
-      placedHalf(XX, RX, CX, fX, aX) {
-        const [nX, AX] = WX.d[aX];
-        for (const [oX, iX] of [
+      placedHalf(CC, DC, lC, oC, aC) {
+        const [PC, AC] = uC.c[aC];
+        for (const [KC, LC] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const LX = RX + iX * nX,
-            cX = fX + iX * AX,
-            dX = BX(XX, LX, CX, cX);
-          if (null !== dX && dX.rot === aX && (null === dX.half || !VX(XX, LX, CX, cX, dX))) return oX
+          const vC = DC + LC * PC,
+            bC = oC + LC * AC,
+            cC = sC(CC, vC, lC, bC);
+          if (null !== cC && cC.rot === aC && (null === cC.half || !ZC(CC, vC, lC, bC, cC))) return KC
         }
         return null
       }
-      reshapedHalf(XX, RX, CX, fX, aX) {
-        if (null !== aX.half && VX(XX, RX, CX, fX, aX)) return aX.half;
-        for (const nX of ["right", "left"]) {
-          const [AX, oX] = (0, ZX.m)(aX.rot, nX), iX = BX(XX, RX + AX, CX, fX + oX);
-          if (null !== iX && iX.rot === aX.rot && iX.half === ZX.t[nX]) return nX
+      reshapedHalf(CC, DC, lC, oC, aC) {
+        if (null !== aC.half && ZC(CC, DC, lC, oC, aC)) return aC.half;
+        for (const PC of ["right", "left"]) {
+          const [AC, KC] = (0, jC.m)(aC.rot, PC), LC = sC(CC, DC + AC, lC, oC + KC);
+          if (null !== LC && LC.rot === aC.rot && LC.half === jC.s[PC]) return PC
         }
         return null
       }
-    }, new MX.c];
+    }, new UC.b];
 
-    function FX(XX, RX, CX, fX, aX) {
-      let nX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      for (const AX of UX)
-        if (AX.handles(aX)) return AX.shape(XX, RX, CX, fX, aX, nX);
-      return aX
+    function dC(CC, DC, lC, oC, aC) {
+      let PC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      for (const AC of TC)
+        if (AC.handles(aC)) return AC.shape(CC, DC, lC, oC, aC, PC);
+      return aC
     }
 
-    function xX(XX) {
-      for (const fX of UX) {
-        var RX, CX;
-        if (fX.handles(XX)) return null !== (RX = null === (CX = fX.placedBy) || void 0 === CX ? void 0 : CX.call(fX, XX)) && void 0 !== RX ? RX : null
+    function MC(CC) {
+      for (const oC of TC) {
+        var DC, lC;
+        if (oC.handles(CC)) return null !== (DC = null === (lC = oC.placedBy) || void 0 === lC ? void 0 : lC.call(oC, CC)) && void 0 !== DC ? DC : null
       }
       return null
     }
   },
-  39926: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => ZX,
-      e: () => uX,
-      h: () => TX
+  40489: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => jC,
+      f: () => EC,
+      g: () => RC
     });
-    var fX = CX(5691),
-      aX = CX(5714),
-      nX = CX(5776),
-      AX = CX(39930),
-      oX = CX(5774);
-    const iX = (0, AX.H)("pipe"),
-      LX = (0, AX.H)("tank"),
-      cX = (0, AX.H)("port"),
-      dX = "Reactor Port";
+    var oC = lC(10709),
+      aC = lC(10727),
+      PC = lC(10796),
+      AC = lC(40497),
+      KC = lC(10787);
+    const LC = (0, AC.L)("pipe"),
+      vC = (0, AC.L)("tank"),
+      bC = (0, AC.L)("port"),
+      cC = "Reactor Port";
 
-    function hX(XX, RX, CX) {
-      const fX = new Set([nX.f, nX.e, dX, ...RX, ...CX, ...XX ? [AX.f] : []]);
+    function hC(CC, DC, lC) {
+      const oC = new Set([PC.e, PC.c, cC, ...DC, ...lC, ...CC ? [AC.j] : []]);
       return {
-        makers: new Set(RX),
-        roots: fX
+        makers: new Set(DC),
+        roots: oC
       }
     }
-    const PX = {
-        water: hX(!0, ["Condenser"], ["Centrifuge", "Synthesizer", AX.b]),
-        cryo: hX(!1, [AX.b], [])
+    const kC = {
+        water: hC(!0, ["Condenser"], ["Centrifuge", "Synthesizer", AC.c]),
+        cryo: hC(!1, [AC.c], [])
       },
-      GX = new Set([...PX.water.roots, ...PX.cryo.roots]),
-      NX = {
+      QC = new Set([...kC.water.roots, ...kC.cryo.roots]),
+      rC = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -4038,140 +4039,140 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      eX = aX.e.map((XX => NX[XX])),
-      bX = eX.map((XX => {
-        let [RX, CX, fX] = XX;
-        return AX.r.findIndex((XX => {
-          let [aX, nX, AX] = XX;
-          return aX === RX && nX === CX && AX === fX
+      yC = aC.d.map((CC => rC[CC])),
+      iC = yC.map((CC => {
+        let [DC, lC, oC] = CC;
+        return AC.w.findIndex((CC => {
+          let [aC, PC, AC] = CC;
+          return aC === DC && PC === lC && AC === oC
         }))
       }));
 
-    function QX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const CX = fX.k[XX],
-        aX = null === CX || void 0 === CX ? void 0 : CX.meta.rootName,
-        hX = PX[RX];
-      if (!aX || !hX.roots.has(aX)) return null;
-      if ((0, nX.j)(aX)) return (0, AX.G)(CX.name) === RX ? iX : null;
-      if (aX === AX.f) return LX;
-      if (aX === dX) return CX.name.endsWith("|Water") ? cX : null;
-      const [GX, NX] = oX.h[(CX.meta.rot || 1) - 1];
-      return (0, AX.H)(hX.makers.has(aX) ? "maker" : "user", [-GX, 0, -NX])
+    function XC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const lC = oC.j[CC],
+        aC = null === lC || void 0 === lC ? void 0 : lC.meta.rootName,
+        hC = kC[DC];
+      if (!aC || !hC.roots.has(aC)) return null;
+      if ((0, PC.g)(aC)) return (0, AC.I)(lC.name) === DC ? LC : null;
+      if (aC === AC.j) return vC;
+      if (aC === cC) return lC.name.endsWith("|Water") ? bC : null;
+      const [QC, rC] = KC.e[(lC.meta.rot || 1) - 1];
+      return (0, AC.L)(hC.makers.has(aC) ? "maker" : "user", [-QC, 0, -rC])
     }
 
-    function TX(XX, RX, CX, aX) {
-      let nX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function RC(CC, DC, lC, aC) {
+      let PC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: oX
-      } = PX[nX];
-      return eX.some(((LX, cX) => {
-        var dX, hX;
-        let [PX, GX, NX] = LX;
-        const eX = XX(RX + PX, CX + GX, aX + NX),
-          TX = QX(eX, nX);
-        return null !== TX && oX.has(null !== (dX = null === (hX = fX.k[eX]) || void 0 === hX ? void 0 : hX.meta.rootName) && void 0 !== dX ? dX : "") && !(0, AX.L)(iX, TX, bX[cX])
+        makers: KC
+      } = kC[PC];
+      return yC.some(((vC, bC) => {
+        var cC, hC;
+        let [kC, QC, rC] = vC;
+        const yC = CC(DC + kC, lC + QC, aC + rC),
+          RC = XC(yC, PC);
+        return null !== RC && KC.has(null !== (cC = null === (hC = oC.j[yC]) || void 0 === hC ? void 0 : hC.meta.rootName) && void 0 !== cC ? cC : "") && !(0, AC.M)(LC, RC, iC[bC])
       }))
     }
 
-    function uX(XX) {
-      const RX = fX.k[XX];
-      return RX ? (0, AX.G)(RX.name) : null
+    function EC(CC) {
+      const DC = oC.j[CC];
+      return DC ? (0, AC.I)(DC.name) : null
     }
-    let jX = null;
+    let xC = null;
 
-    function SX(XX) {
-      if (!jX) {
-        jX = new Map;
-        for (const XX of ["water", "cryo"])
-          for (let RX = 0; RX < 64; RX++)
-            for (const CX of [!1, !0]) jX.set((0, nX.k)(XX, RX, CX), {
-              DP: XX,
-              mask: RX,
-              full: CX
+    function nC(CC) {
+      if (!xC) {
+        xC = new Map;
+        for (const CC of ["water", "cryo"])
+          for (let DC = 0; DC < 64; DC++)
+            for (const lC of [!1, !0]) xC.set((0, PC.k)(CC, DC, lC), {
+              Bk: CC,
+              mask: DC,
+              full: lC
             })
       }
-      return jX.get(XX)
+      return xC.get(CC)
     }
-    const zX = new Map(Array.from({
-      length: nX.h + 1
-    }, ((XX, RX) => [(0, nX.o)(RX), RX])));
+    const wC = new Map(Array.from({
+      length: PC.f + 1
+    }, ((CC, DC) => [(0, PC.n)(DC), DC])));
 
-    function WX(XX, RX, CX, aX, nX, AX) {
-      return eX.some(((oX, iX) => {
-        var LX, cX, dX;
-        let [hX, PX, GX] = oX;
-        if (0 === (AX >> iX & 1)) return !1;
-        const NX = null !== (LX = null === (cX = fX.k[XX(RX + hX, CX + PX, aX + GX)]) || void 0 === cX ? void 0 : cX.name) && void 0 !== LX ? LX : "",
-          eX = SX(NX);
-        return eX ? eX.DP === nX && eX.full : (null !== (dX = function(XX) {
-          var RX;
-          return null !== (RX = zX.get(XX)) && void 0 !== RX ? RX : null
-        }(NX)) && void 0 !== dX ? dX : 0) > 0
+    function uC(CC, DC, lC, aC, PC, AC) {
+      return yC.some(((KC, LC) => {
+        var vC, bC, cC;
+        let [hC, kC, QC] = KC;
+        if (0 === (AC >> LC & 1)) return !1;
+        const rC = null !== (vC = null === (bC = oC.j[CC(DC + hC, lC + kC, aC + QC)]) || void 0 === bC ? void 0 : bC.name) && void 0 !== vC ? vC : "",
+          yC = nC(rC);
+        return yC ? yC.Bk === PC && yC.full : (null !== (cC = function(CC) {
+          var DC;
+          return null !== (DC = wC.get(CC)) && void 0 !== DC ? DC : null
+        }(rC)) && void 0 !== cC ? cC : 0) > 0
       }))
     }
-    class ZX {
+    class jC {
       constructor() {
-        this.reshapeOffsets = eX
+        this.reshapeOffsets = yC
       }
-      handles(XX) {
-        return null !== uX(XX)
+      handles(CC) {
+        return null !== EC(CC)
       }
-      affects(XX) {
-        var RX, CX;
-        return GX.has(null !== (RX = null === (CX = fX.k[XX]) || void 0 === CX ? void 0 : CX.meta.rootName) && void 0 !== RX ? RX : "")
+      affects(CC) {
+        var DC, lC;
+        return QC.has(null !== (DC = null === (lC = oC.j[CC]) || void 0 === lC ? void 0 : lC.meta.rootName) && void 0 !== DC ? DC : "")
       }
-      placedBy(XX) {
-        var RX;
-        return (null === (RX = fX.k[XX]) || void 0 === RX ? void 0 : RX.meta.rootName) === nX.e ? nX.f : null
+      placedBy(CC) {
+        var DC;
+        return (null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.meta.rootName) === PC.c ? PC.e : null
       }
-      shape(XX, RX, CX, aX, oX, LX) {
-        var cX, dX, hX;
-        const PX = null !== (cX = null === (dX = fX.k[oX]) || void 0 === dX ? void 0 : dX.name) && void 0 !== cX ? cX : "",
-          GX = LX || PX !== nX.f ? null !== (hX = (0, AX.G)(PX)) && void 0 !== hX ? hX : "water" : function(XX, RX, CX, fX) {
-            return eX.some(((aX, nX) => {
-              let [oX, LX, cX] = aX;
-              const dX = QX(XX(RX + oX, CX + LX, fX + cX), "cryo");
-              return null !== dX && "port" !== dX.kind && (0, AX.L)(iX, dX, bX[nX])
+      shape(CC, DC, lC, aC, KC, vC) {
+        var bC, cC, hC;
+        const kC = null !== (bC = null === (cC = oC.j[KC]) || void 0 === cC ? void 0 : cC.name) && void 0 !== bC ? bC : "",
+          QC = vC || kC !== PC.e ? null !== (hC = (0, AC.I)(kC)) && void 0 !== hC ? hC : "water" : function(CC, DC, lC, oC) {
+            return yC.some(((aC, PC) => {
+              let [KC, vC, bC] = aC;
+              const cC = XC(CC(DC + KC, lC + vC, oC + bC), "cryo");
+              return null !== cC && "port" !== cC.kind && (0, AC.M)(LC, cC, iC[PC])
             })) ? "cryo" : "water"
-          }(XX, RX, CX, aX),
-          NX = function(XX, RX, CX, fX) {
-            let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              nX = 0;
-            return eX.forEach(((oX, LX) => {
-              let [cX, dX, hX] = oX;
-              const PX = QX(XX(RX + cX, CX + dX, fX + hX), aX);
-              PX && (0, AX.L)(iX, PX, bX[LX]) && (nX |= 1 << LX)
-            })), nX
-          }(XX, RX, CX, aX, GX),
-          TX = LX ? function(XX) {
-            var RX;
-            return !0 === (null === (RX = SX(XX)) || void 0 === RX ? void 0 : RX.full)
-          }(PX) : WX(XX, RX, CX, aX, GX, NX);
-        return (0, fX.n)((0, nX.k)(GX, NX, TX))
+          }(CC, DC, lC, aC),
+          rC = function(CC, DC, lC, oC) {
+            let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              PC = 0;
+            return yC.forEach(((KC, vC) => {
+              let [bC, cC, hC] = KC;
+              const kC = XC(CC(DC + bC, lC + cC, oC + hC), aC);
+              kC && (0, AC.M)(LC, kC, iC[vC]) && (PC |= 1 << vC)
+            })), PC
+          }(CC, DC, lC, aC, QC),
+          RC = vC ? function(CC) {
+            var DC;
+            return !0 === (null === (DC = nC(CC)) || void 0 === DC ? void 0 : DC.full)
+          }(kC) : uC(CC, DC, lC, aC, QC, rC);
+        return (0, oC.m)((0, PC.k)(QC, rC, RC))
       }
     }
   },
-  38355: (XX, RX, CX) => {
-    function fX(XX, RX) {
-      return null === XX || null === RX ? XX === RX : XX[0] === RX[0] && XX[1] === RX[1] && XX[2] === RX[2]
+  38960: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      return null === CC || null === DC ? CC === DC : CC[0] === DC[0] && CC[1] === DC[1] && CC[2] === DC[2]
     }
 
-    function aX(XX) {
-      return [XX[0] + .5, XX[1] + .5, XX[2] + .5]
+    function aC(CC) {
+      return [CC[0] + .5, CC[1] + .5, CC[2] + .5]
     }
-    CX.d(RX, {
-      b: () => aX,
-      f: () => fX
+    lC.d(DC, {
+      b: () => aC,
+      c: () => oC
     })
   },
-  39711: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => fX,
-      e: () => nX
+  40251: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC,
+      f: () => PC
     });
-    const fX = ["Chest", "Loot Chest", "Moonstone Chest"],
-      aX = [{
+    const oC = ["Chest", "Loot Chest", "Moonstone Chest"],
+      aC = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -4191,56 +4192,56 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function nX(XX) {
-      return aX.find((RX => RX.exactMatch ? XX === RX.name : XX.includes(RX.name)))
+    function PC(CC) {
+      return aC.find((DC => DC.exactMatch ? CC === DC.name : CC.includes(DC.name)))
     }
   },
-  38396: (XX, RX, CX) => {
-    function fX(XX) {
-      return XX.includes("Leaf Bed")
+  38996: (CC, DC, lC) => {
+    function oC(CC) {
+      return CC.includes("Leaf Bed")
     }
 
-    function aX(XX) {
-      return / Bed(?: Head)?(?:\||$)/.test(XX) && !fX(XX)
+    function aC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
     }
 
-    function nX(XX) {
-      return XX.includes(" Strongbed")
+    function PC(CC) {
+      return CC.includes(" Strongbed")
     }
 
-    function AX(XX) {
-      return fX(XX) || aX(XX) || nX(XX)
+    function AC(CC) {
+      return oC(CC) || aC(CC) || PC(CC)
     }
-    CX.d(RX, {
-      e: () => AX,
-      g: () => fX,
-      h: () => nX,
-      j: () => aX
+    lC.d(DC, {
+      c: () => AC,
+      f: () => oC,
+      g: () => PC,
+      k: () => aC
     })
   },
-  38391: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => LX
+  38991: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => vC
     });
-    var fX = CX(38396),
-      aX = CX(5691);
-    const nX = [],
-      AX = [],
-      oX = [],
-      iX = [];
-    for (const cX of Object.keys(aX.o))(0, fX.g)(cX) ? nX.push(cX) : (0, fX.j)(cX) && AX.push(cX), (0, fX.h)(cX) && oX.push(cX), (cX.includes(" Bed Head") || cX.includes(" Strongbed Head")) && iX.push(cX);
-    const LX = {
-      leafBeds: nX,
-      woolBeds: AX,
-      strongBeds: oX,
-      beds: [...nX, ...AX, ...oX],
-      bedHeads: iX,
+    var oC = lC(38996),
+      aC = lC(10709);
+    const PC = [],
+      AC = [],
+      KC = [],
+      LC = [];
+    for (const bC of Object.keys(aC.n))(0, oC.f)(bC) ? PC.push(bC) : (0, oC.k)(bC) && AC.push(bC), (0, oC.g)(bC) && KC.push(bC), (bC.includes(" Bed Head") || bC.includes(" Strongbed Head")) && LC.push(bC);
+    const vC = {
+      leafBeds: PC,
+      woolBeds: AC,
+      strongBeds: KC,
+      beds: [...PC, ...AC, ...KC],
+      bedHeads: LC,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  40097: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  40638: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,73 +1,73 @@
 export const id = 19;
 export const ids = [19];
 export const modules = {
-  41133: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      default: () => aX
+  41639: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => aC
     });
-    const fX = .4,
-      aX = function(XX, RX, CX, aX) {
-        let nX, {
-            localPlayerId: AX
-          } = aX,
-          oX = !1,
-          iX = null,
-          LX = null,
-          cX = null,
-          dX = 1,
-          hX = null,
-          PX = 0,
-          GX = 0;
+    const oC = .4,
+      aC = function(CC, DC, lC, aC) {
+        let PC, {
+            localPlayerId: AC
+          } = aC,
+          KC = !1,
+          LC = null,
+          vC = null,
+          bC = null,
+          cC = 1,
+          hC = null,
+          kC = 0,
+          QC = 0;
 
-        function NX() {
-          if (hX) {
-            const XX = hX;
-            XX.fade(XX.getVolume(), 0, 500), setTimeout((() => {
-              XX.stop()
-            }), 500), hX = null
+        function rC() {
+          if (hC) {
+            const CC = hC;
+            CC.fade(CC.getVolume(), 0, 500), setTimeout((() => {
+              CC.stop()
+            }), 500), hC = null
           }
-          GX = 0
+          QC = 0
         }
 
-        function eX(XX) {
-          var RX;
-          if (!iX || oX || null === LX) return void(hX && NX());
-          const CX = Date.now();
-          if (!hX || CX - PX > 54e3) {
-            if (hX) {
-              const XX = hX;
-              XX.fade(XX.getVolume(), 0, 2e3), setTimeout((() => {
-                XX.stop()
+        function yC(CC) {
+          var DC;
+          if (!LC || KC || null === vC) return void(hC && rC());
+          const lC = Date.now();
+          if (!hC || lC - kC > 54e3) {
+            if (hC) {
+              const CC = hC;
+              CC.fade(CC.getVolume(), 0, 2e3), setTimeout((() => {
+                CC.stop()
               }), 2e3)
             }
-            hX = nX.playSound(AX, "crowdAmbience", fX, 1), PX = CX, GX = fX
+            hC = PC.playSound(AC, "crowdAmbience", oC, 1), kC = lC, QC = oC
           }
-          const aX = function() {
-              if (null === LX || null === cX || !iX) return 0;
-              const XX = nX.getPositionView(iX);
-              if (!XX) return 0;
-              const RX = Math.abs(XX[2] - LX),
-                CX = Math.abs(XX[2] - cX),
-                fX = Math.min(RX, CX);
-              return Math.max(0, 1 - fX / dX)
+          const aC = function() {
+              if (null === vC || null === bC || !LC) return 0;
+              const CC = PC.getPositionView(LC);
+              if (!CC) return 0;
+              const DC = Math.abs(CC[2] - vC),
+                lC = Math.abs(CC[2] - bC),
+                oC = Math.min(DC, lC);
+              return Math.max(0, 1 - oC / cC)
             }(),
-            eX = XX / 1e3;
-          GX += (fX + .6 * aX - GX) * Math.min(1, 2 * eX), null === (RX = hX) || void 0 === RX || RX.setRelativeVolume(GX)
+            yC = CC / 1e3;
+          QC += (oC + .6 * aC - QC) * Math.min(1, 2 * yC), null === (DC = hC) || void 0 === DC || DC.setRelativeVolume(QC)
         }
         return {
-          onCreate: XX => {
-            nX = XX
+          onCreate: CC => {
+            PC = CC
           },
-          onReceivedMessageFromServer: (XX, RX) => {
-            var CX;
-            "ballState" === XX ? (iX = null !== (CX = RX.eId) && void 0 !== CX ? CX : null, iX || NX()) : "frozen" === XX ? oX = RX.frozen : "pitchInfo" === XX && (LX = RX.goalZRed, cX = RX.goalZBlue, dX = Math.abs(cX - LX) / 2)
+          onReceivedMessageFromServer: (CC, DC) => {
+            var lC;
+            "ballState" === CC ? (LC = null !== (lC = DC.eId) && void 0 !== lC ? lC : null, LC || rC()) : "frozen" === CC ? KC = DC.frozen : "pitchInfo" === CC && (vC = DC.goalZRed, bC = DC.goalZBlue, cC = Math.abs(bC - vC) / 2)
           },
-          Id: XX => {
-            eX(XX)
+          jc: CC => {
+            yC(CC)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

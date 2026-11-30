@@ -1,66 +1,84 @@
 export const id = 220;
-export const ids = [220];
+export const ids = [220, 221];
 export const modules = {
-  35369: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      ALL_DEV_TOOLS: () => AX,
-      coreDevTools: () => LX,
-      devTools: () => iX
+  35638: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      reportJsMainStall: () => KC,
+      resetJsMainStallReport: () => LC
     });
-    var fX = CX(710),
-      aX = CX(1400),
-      nX = CX(35372);
-    const AX = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function oX() {
-      const {
-        noaDevTools: XX
-      } = await CX.e(270).then((() => CX(43068)));
-      return XX
+    var oC = lC(35644),
+      aC = lC(2033),
+      PC = lC(35648);
+    let AC = !1;
+
+    function KC(CC, DC, lC, KC) {
+      AC || (AC = !0, (0, aC.reportClientError)("wasm_load", (0, PC.e)(CC, DC, lC, KC, (0, PC.g)()), "JS-mainStall", !0, oC.CAPPED_COUNTS_VISIT_CAP))
     }
-    const iX = new class {
-        constructor() {
-          this.loadHost = oX, this.tools = AX
-        }
-        setHost(XX) {
-          this.tools = null === XX ? AX : XX.tools, this.loadHost = null === XX ? oX : async () => XX
-        }
-        supports(XX) {
-          return this.tools.has(XX)
-        }
-        async downloadScene(XX, RX) {
-          const CX = await this.loadHost();
-          await CX.downloadScene(XX, RX)
-        }
-        async setAmbientLightIntensity(XX) {
-          const RX = await this.loadHost();
-          await RX.setAmbientLightIntensity(XX)
-        }
-        async capturePhoto(XX, RX, CX) {
-          return (await this.loadHost()).capturePhoto(XX, RX, CX)
-        }
-        async snapshotNextFrame() {
-          return (await this.loadHost()).snapshotNextFrame()
-        }
-      },
-      LX = {
-        tools: nX.c,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        },
-        snapshotNextFrame: async () => {
-          throw new Error("No game is drawing yet")
-        }
-      };
-    fX.I && iX.setHost(LX), (0, aX.D)((() => {
-      iX.setHost(LX)
-    }))
+
+    function LC() {
+      AC = !1
+    }
+  },
+  35648: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => KC,
+      g: () => AC
+    });
+    var oC = lC(299),
+      aC = lC(152),
+      PC = lC(35654);
+
+    function AC() {
+      var CC, DC, lC;
+      return null !== (CC = (0, oC.l)(null !== (DC = null === (lC = (0, aC.p)()) || void 0 === lC ? void 0 : lC.renderer) && void 0 !== DC ? DC : null, (0, aC.m)())) && void 0 !== CC ? CC : "unknown"
+    }
+
+    function KC(CC, DC, lC, oC, aC) {
+      const AC = null === DC ? "untimed" : `${Math.round(DC)} ms`;
+      return `frames stalled, ${lC}, gpu ${(0,PC.d)(aC)}, blocking ${AC}, drawn ${Math.round(CC)} ms apart, timers ${oC.timers}, timer gap ${Math.round(oC.longestGapMs)} ms`
+    }
+  },
+  35644: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      CAPPED_COUNTS_VISIT_CAP: () => PC,
+      reportCappedWasmFailure: () => LC,
+      reportUncappedWasmFailure: () => KC,
+      reportWasmCrash: () => aC,
+      reportWasmFailure: () => AC
+    });
+    var oC = lC(2033);
+
+    function aC(CC) {
+      (0, oC.reportClientError)("wasm_load", CC.message, CC.code)
+    }
+    const PC = oC.MAX_ERRORS_PER_VISIT - 4;
+
+    function AC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, oC.MAX_ERRORS_PER_VISIT, {
+        context: aC
+      })
+    }
+
+    function KC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, 1 / 0, {
+        context: aC
+      })
+    }
+
+    function LC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, PC, {
+        context: aC
+      })
+    }
+  },
+  35654: (CC, DC, lC) => {
+    function oC(CC) {
+      return String(CC).replace(/\d/g, (CC => String.fromCharCode(97 + Number(CC))))
+    }
+    lC.d(DC, {
+      d: () => oC
+    })
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

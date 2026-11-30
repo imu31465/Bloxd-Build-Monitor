@@ -1,139 +1,183 @@
-export const id = 71;
-export const ids = [71];
+export const id = 72;
+export const ids = [72];
 export const modules = {
-  37879: (XX, RX, CX) => {
-    async function fX(XX) {
-      const RX = await fetch(XX, {
+  38525: (CC, DC, lC) => {
+    async function oC(CC) {
+      const DC = await fetch(CC, {
         priority: "low"
       });
-      if (!RX.ok) throw new Error(`Fetching ${XX} failed: HTTP ${RX.status}`);
-      const CX = RX.body.getReader();
-      for (; !(await CX.read()).done;);
+      if (!DC.ok) throw new Error(`Fetching ${CC} failed: HTTP ${DC.status}`);
+      const lC = DC.body.getReader();
+      for (; !(await lC.read()).done;);
     }
-    CX.d(RX, {
-      b: () => fX
+    lC.d(DC, {
+      d: () => oC
     })
   },
-  42663: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      prefetchWasmClient: () => zX,
-      probeWebgl2AheadOfJoin: () => cX.X,
-      startJoinLoad: () => TX,
-      startLoadAheadOfJoin: () => jX
+  43183: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      prefetchWasmClient: () => wC,
+      probeWebgl2AheadOfJoin: () => bC.O,
+      startJoinLoad: () => RC,
+      startLoadAheadOfJoin: () => xC
     });
-    var fX = CX(2471),
-      aX = CX(37600),
-      nX = CX(42666),
-      AX = CX(1406),
-      oX = CX(42683),
-      iX = (CX(42717), CX(37879)),
-      LX = CX(2379),
-      cX = CX(42725),
-      dX = CX(42865),
-      hX = CX(37743);
-    const PX = "[bloxd-wasm-client]";
-    let GX = null,
-      NX = null,
-      eX = null,
-      bX = null,
-      QX = null;
+    var oC = lC(2567),
+      aC = lC(38019),
+      PC = lC(43191),
+      AC = lC(1458),
+      KC = lC(38188),
+      LC = (lC(38291), lC(38525)),
+      vC = lC(2475),
+      bC = lC(38179),
+      cC = lC(43202),
+      hC = lC(38156);
+    const kC = "[bloxd-wasm-client]";
+    let QC = null,
+      rC = null,
+      yC = null,
+      iC = null,
+      XC = null;
 
-    function TX() {
-      return bX ??= (async () => {
+    function RC() {
+      return iC ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const XX = await (0, cX.T)();
-        if (null === XX) return;
-        if ((0, oX.q)(XX)) return (0, cX.$)("none"), void uX("none");
-        (0, cX.$)(XX.backend);
-        const RX = await XX.load();
-        uX(RX.name);
-        const CX = "unloaded" === (0, fX.B)();
-        if (CX && (0, cX.m)(), !await (0, dX.e)(RX)) return void console.warn(`${PX} the join's early wasm load failed: the boot loads the client itself`);
-        if (!CX) return;
-        const nX = (0, aX.h)(RX.name);
-        void 0 !== nX ? (0, AX.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(nX.ms)
+        const CC = await (0, bC.L)();
+        if (null === CC) return;
+        if ((0, KC.u)(CC)) return (0, bC.Q)("none"), void EC("none");
+        (0, bC.Q)(CC.backend);
+        const DC = await CC.load();
+        EC(DC.name);
+        const lC = "unloaded" === (0, oC.B)();
+        if (lC && (0, bC.k)(), !await (0, cC.d)(DC)) return void console.warn(`${kC} the join's early wasm load failed: the boot loads the client itself`);
+        if (!lC) return;
+        const PC = (0, aC.j)(DC.name);
+        void 0 !== PC ? (0, AC.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(PC.ms)
         }, {
-          path: nX.path,
-          build: RX.name
-        }) : console.warn(`${PX} the join's wasm load left no record of how it compiled ${RX.name}`)
-      })().catch((XX => {
-        console.warn(`${PX} the join's early wasm load did not start: the boot loads the client itself`, XX)
-      })), bX
+          path: PC.path,
+          build: DC.name
+        }) : console.warn(`${kC} the join's wasm load left no record of how it compiled ${DC.name}`)
+      })().catch((CC => {
+        console.warn(`${kC} the join's early wasm load did not start: the boot loads the client itself`, CC)
+      })), iC
     }
 
-    function uX(XX) {
-      null !== QX && (0, AX.logClientMeasurement)("wasm_compile_ahead", {
-        hit: QX === XX ? 1 : 0
+    function EC(CC) {
+      null !== XC && (0, AC.logClientMeasurement)("wasm_compile_ahead", {
+        hit: XC === CC ? 1 : 0
       }, {
-        guessed: QX,
-        loaded: XX
+        guessed: XC,
+        loaded: CC
       })
     }
 
-    function jX() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === eX) {
-        var RX;
-        const CX = null !== (RX = XX.joinStarted) && void 0 !== RX ? RX : () => !1;
-        eX = Promise.all([zX(XX), SX(CX)]).then((() => {}))
+    function xC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === yC) {
+        var DC;
+        const lC = null !== (DC = CC.joinStarted) && void 0 !== DC ? DC : () => !1;
+        yC = Promise.all([wC(CC), nC(lC)]).then((() => {}))
       }
-      return eX
+      return yC
     }
 
-    function SX(XX) {
-      return NX ??= (async () => {
+    function nC(CC) {
+      return rC ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const RX = await (0, cX.i)();
-        null === RX || XX() || "unloaded" !== (0, fX.B)() || (QX = RX.name, await (0, aX.c)([RX, nX.f], "low"))
-      })().catch((XX => {
-        console.warn(`${PX} the compile ahead of the join did not start: the join loads the client itself`, XX)
-      })), NX
+        const DC = await (0, bC.g)();
+        null === DC || CC() || "unloaded" !== (0, oC.B)() || (XC = DC.name, await (0, aC.c)([DC, PC.f], "low"))
+      })().catch((CC => {
+        console.warn(`${kC} the compile ahead of the join did not start: the join loads the client itself`, CC)
+      })), rC
     }
 
-    function zX() {
+    function wC() {
       let {
-        joinStarted: XX = () => !1,
-        language: RX = ""
+        joinStarted: CC = () => !1,
+        language: DC = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return GX ??= async function(XX, RX) {
-        if (!await async function(XX) {
-            if (XX()) return !1;
-            let RX;
+      return QC ??= async function(CC, DC) {
+        if (!await async function(CC) {
+            if (CC()) return !1;
+            let DC;
             try {
-              var CX;
-              const XX = await fetch((0, LX.f)("static/js/rsoc6a.wasmJoinFiles.json"), {
-                ...LX.b,
+              var lC;
+              const CC = await fetch((0, vC.h)("static/js/u1vbvt.wasmJoinFiles.json"), {
+                ...vC.e,
                 priority: "low"
               });
-              if (XX.ok && /\bno-store\b/.test(null !== (CX = XX.headers.get("Cache-Control")) && void 0 !== CX ? CX : "")) return !1;
-              RX = await (0, LX.h)(XX)
-            } catch (aX) {
-              return console.warn(`${PX} the join's chunk list did not load: the join downloads its chunks itself`, aX), !XX()
+              if (CC.ok && /\bno-store\b/.test(null !== (lC = CC.headers.get("Cache-Control")) && void 0 !== lC ? lC : "")) return !1;
+              DC = await (0, vC.i)(CC)
+            } catch (aC) {
+              return console.warn(`${kC} the join's chunk list did not load: the join downloads its chunks itself`, aC), !CC()
             }
-            if (XX()) return !1;
-            const fX = document.createElement("link").relList.supports("prefetch");
-            for (const nX of RX) {
-              const XX = (0, LX.f)(nX);
-              fX ? WX(XX) : (0, iX.b)(XX).catch((RX => {
-                console.warn(`${PX} prefetching ${XX} failed`, RX)
+            if (CC()) return !1;
+            const oC = document.createElement("link").relList.supports("prefetch");
+            for (const PC of DC) {
+              const CC = (0, vC.h)(PC);
+              oC ? uC(CC) : (0, LC.d)(CC).catch((DC => {
+                console.warn(`${kC} prefetching ${CC} failed`, DC)
               }))
             }
             return !0
-          }(XX)) return;
-        const CX = [(0, iX.b)((0, hX.g)())];
-        (0, hX.c)(RX) && CX.push((0, iX.b)((0, hX.h)()));
-        await Promise.all(CX)
-      }(XX, RX).catch((XX => {
-        console.warn(`${PX} the prefetch failed: the join downloads the client itself`, XX)
-      })), GX
+          }(CC)) return;
+        const lC = [(0, LC.d)((0, hC.h)())];
+        (0, hC.d)(DC) && lC.push((0, LC.d)((0, hC.k)()));
+        await Promise.all(lC)
+      }(CC, DC).catch((CC => {
+        console.warn(`${kC} the prefetch failed: the join downloads the client itself`, CC)
+      })), QC
     }
 
-    function WX(XX) {
-      const RX = document.createElement("link");
-      RX.rel = "prefetch", RX.href = XX, XX.endsWith(".js") && (RX.crossOrigin = "anonymous"), document.head.appendChild(RX)
+    function uC(CC) {
+      const DC = document.createElement("link");
+      DC.rel = "prefetch", DC.href = CC, CC.endsWith(".js") && (DC.crossOrigin = "anonymous"), document.head.appendChild(DC)
+    }
+  },
+  43202: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => LC,
+      g: () => vC
+    });
+    var oC = lC(38019),
+      aC = lC(43191),
+      PC = lC(5424),
+      AC = lC(346),
+      KC = lC(38221);
+    async function LC(CC, DC) {
+      return await Promise.all([(0, PC.h)(void 0, !0), (0, AC.o)()]), (0, oC.k)(CC, aC.f, {
+        ...DC,
+        memoryMaximumBytes: (0, KC.p)()
+      })
+    }
+    async function vC() {
+      return await (0, PC.h)(void 0, !0), (0, oC.l)((0, KC.p)())
+    }
+  },
+  43200: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/bloxd_wasm_models_bg.d9e08f72658a5b7cb846.wasm"
+  },
+  43198: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/bloxd_wasm_workers_bg.1fb5aa1e79253b53d805.wasm"
+  },
+  43191: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      f: () => oC
+    });
+    const oC = {
+      name: "bloxd_wasm_workers",
+      url: function() {
+        return new lC.U(lC(43198))
+      }
+    };
+    const aC = {
+      name: "bloxd_wasm_models",
+      url: function() {
+        return new lC.U(lC(43200))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

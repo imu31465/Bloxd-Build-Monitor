@@ -1,70 +1,55 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  7705: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      GameDistributionSdkAdaptor: () => nX
+  8e3: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      AdsenseForGamesSdkAdaptor: () => PC
     });
-    var fX = CX(1451),
-      aX = CX(1262);
-    class nX extends fX.e {
-      constructor(XX) {
-        super(), this.setOnEndCb = XX, this.name = "gamedistribution"
+    var oC = lC(1532),
+      aC = lC(1290);
+    class PC extends oC.c {
+      constructor() {
+        super(), this.name = "adsense"
       }
       static async setup() {
-        let XX;
-        let RX;
-        return window.GD_OPTIONS = {
-          gameId: "b35b336d21654aa5a378480d13ed7225",
-          onEvent: CX => {
-            const fX = () => {
-              RX && (window.adCompleteSoResume(), RX = !1), XX && (XX(), XX = null)
-            };
-            switch (CX.name) {
-              case "SDK_GAME_START":
-                console.log("Gamedis SDK_GAME_START"), RX = !1, XX ? (XX(), XX = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
-                break;
-              case "SDK_GAME_PAUSE":
-                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
-                  preventMovement: !0
-                }), RX = !0;
-                break;
-              case "SDK_ERROR":
-                console.error("Gamedis SDK_ERROR fired"), fX();
-                break;
-              case "SDK_GDPR_TRACKING":
-              case "SDK_GDPR_TARGETING":
-              default:
-                break;
-              case "AD_ERROR":
-                console.error("Gamedis AD_ERROR fired"), fX();
-                break;
-              case "AD_IS_ALREADY_RUNNING":
-                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), fX();
-                break;
-              case "DISPLAYAD_ERROR":
-                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(CX)
-            }
+        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(CC) {
+          window.adsbygoogle.push(CC)
+        }, window.adConfig({
+          preloadAdBreaks: "on",
+          sound: "on",
+          onReady: () => {
+            console.log("adsense for games ready")
           }
-        }, await (0, aX.c)("https://html5.api.gamedistribution.com/main.min.js", {
-          id: "gamedistribution-jssdk"
-        }), new nX((RX => {
-          XX = RX
-        }))
+        }), await (0, aC.b)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
+          "data-ad-client": "ca-pub-5991928098122027",
+          "data-ad-frequency-hint": "120s",
+          type: "text/javascript"
+        }), console.log("Loaded adsense for games"), new PC
       }
-      playVideoAd(XX, RX) {
-        this.setOnEndCb(XX), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
-      }
-      willRequestBanner() {
-        return void 0 !== window.gdsdk.AdType.Display
-      }
-      renderBanner(XX) {
-        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(XX.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, XX.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
-          containerId: XX.divId
-        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((XX => console.info(XX)))) : console.error("window.gdsdk.AdType.Display is undefined")
+      playVideoAd(CC, DC) {
+        console.log("playPreroll requested");
+        let lC = !1;
+        const oC = setTimeout((() => {
+          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), lC = !0, CC()
+        }), 3e3);
+        window.adBreak({
+          type: "video_start" === DC ? "start" : "next",
+          name: DC,
+          beforeAd: () => {
+            console.log("beforeAd called"), clearTimeout(oC), window.adStartSoPause(null, {
+              preventMovement: !0
+            })
+          },
+          afterAd: () => {
+            console.log("afterAd called"), window.adCompleteSoResume()
+          },
+          adBreakDone: DC => {
+            console.log("adBreakDone called", DC), clearTimeout(oC), lC || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), CC())
+          }
+        })
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

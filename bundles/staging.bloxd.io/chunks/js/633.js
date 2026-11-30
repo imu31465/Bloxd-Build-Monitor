@@ -1,176 +1,105 @@
 export const id = 633;
 export const ids = [633];
 export const modules = {
-  54256: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      _TGATextureLoader: () => oX
+  54654: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      _IESTextureLoader: () => KC
     });
-    var fX = CX(40278);
+    var oC = lC(39177);
 
-    function aX(XX) {
-      let RX = 0;
-      return {
-        id_length: XX[RX++],
-        colormap_type: XX[RX++],
-        image_type: XX[RX++],
-        colormap_index: XX[RX++] | XX[RX++] << 8,
-        colormap_length: XX[RX++] | XX[RX++] << 8,
-        colormap_size: XX[RX++],
-        origin: [XX[RX++] | XX[RX++] << 8, XX[RX++] | XX[RX++] << 8],
-        width: XX[RX++] | XX[RX++] << 8,
-        height: XX[RX++] | XX[RX++] << 8,
-        pixel_size: XX[RX++],
-        flags: XX[17]
+    function aC(CC) {
+      return CC.split(" ").filter((CC => "" !== CC)).map((CC => parseFloat(CC)))
+    }
+
+    function PC(CC, DC, lC) {
+      for (; lC.length !== DC;) {
+        const DC = aC(CC.lines[CC.index++]);
+        lC.push(...DC)
       }
     }
 
-    function nX(XX, RX) {
-      if (RX.length < 19) return void fX.e.Error("Unable to load TGA file - Not enough data to contain header");
-      let CX = 18;
-      const nX = aX(RX);
-      if (nX.id_length + CX > RX.length) return void fX.e.Error("Unable to load TGA file - Not enough data");
-      CX += nX.id_length;
-      let oX, iX = !1,
-        LX = !1,
-        cX = !1;
-      switch (nX.image_type) {
-        case 9:
-          iX = !0;
-        case 1:
-          LX = !0;
-          break;
-        case 10:
-          iX = !0;
-        case 2:
-          break;
-        case 11:
-          iX = !0;
-        case 3:
-          cX = !0
-      }
-      const dX = nX.pixel_size >> 3,
-        hX = nX.width * nX.height * dX;
-      let PX, GX, NX, eX, bX, QX, TX;
-      if (LX && (PX = RX.subarray(CX, CX += nX.colormap_length * (nX.colormap_size >> 3))), iX) {
-        let XX, fX, aX;
-        oX = new Uint8Array(hX);
-        let nX = 0;
-        const AX = new Uint8Array(dX);
-        for (; CX < hX && nX < hX;)
-          if (XX = RX[CX++], fX = 1 + (127 & XX), 128 & XX) {
-            for (aX = 0; aX < dX; ++aX) AX[aX] = RX[CX++];
-            for (aX = 0; aX < fX; ++aX) oX.set(AX, nX + aX * dX);
-            nX += dX * fX
-          } else {
-            for (fX *= dX, aX = 0; aX < fX; ++aX) oX[nX + aX] = RX[CX++];
-            nX += fX
-          }
-      } else oX = RX.subarray(CX, CX + (LX ? nX.width * nX.height : hX));
-      switch ((48 & nX.flags) >> 4) {
-        default:
-        case 2:
-          GX = 0, eX = 1, TX = nX.width, NX = 0, bX = 1, QX = nX.height;
-          break;
-        case 0:
-          GX = 0, eX = 1, TX = nX.width, NX = nX.height - 1, bX = -1, QX = -1;
-          break;
-        case 3:
-          GX = nX.width - 1, eX = -1, TX = -1, NX = 0, bX = 1, QX = nX.height;
-          break;
-        case 1:
-          GX = nX.width - 1, eX = -1, TX = -1, NX = nX.height - 1, bX = -1, QX = -1
-      }
-      const uX = "_getImageData" + (cX ? "Grey" : "") + nX.pixel_size + "bits",
-        jX = AX[uX](nX, PX, oX, NX, bX, QX, GX, eX, TX);
-      XX.gG()._uploadDataToTextureDirectly(XX, jX)
+    function AC(CC, DC, lC) {
+      let aC = 0,
+        PC = 0,
+        AC = 0,
+        KC = 0,
+        LC = 0,
+        vC = 0;
+      for (let oC = 0; oC < CC.numberOfHorizontalAngles - 1; oC++)
+        if (lC < CC.horizontalAngles[oC + 1] || oC === CC.numberOfHorizontalAngles - 2) {
+          PC = oC, AC = CC.horizontalAngles[oC], KC = CC.horizontalAngles[oC + 1];
+          break
+        } for (let oC = 0; oC < CC.numberOfVerticalAngles - 1; oC++)
+        if (DC < CC.verticalAngles[oC + 1] || oC === CC.numberOfVerticalAngles - 2) {
+          aC = oC, LC = CC.verticalAngles[oC], vC = CC.verticalAngles[oC + 1];
+          break
+        } const bC = KC - AC,
+        cC = vC - LC;
+      if (0 === cC) return 0;
+      const hC = 0 === bC ? 0 : (lC - AC) / bC,
+        kC = (DC - LC) / cC,
+        QC = 0 === bC ? PC : PC + 1,
+        rC = (0, oC.Lerp)(CC.candelaValues[PC][aC], CC.candelaValues[QC][aC], hC),
+        yC = (0, oC.Lerp)(CC.candelaValues[PC][aC + 1], CC.candelaValues[QC][aC + 1], hC);
+      return (0, oC.Lerp)(rC, yC, kC)
     }
-    const AX = {
-      GetTGAHeader: aX,
-      UploadContent: nX,
-      _getImageData8bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = RX,
-          dX = XX.width,
-          hX = XX.height;
-        let PX, GX, NX, eX = 0;
-        const bX = new Uint8Array(dX * hX * 4);
-        for (NX = fX; NX !== nX; NX += aX)
-          for (GX = AX; GX !== iX; GX += oX, eX++) PX = LX[eX], bX[4 * (GX + dX * NX) + 3] = 255, bX[4 * (GX + dX * NX) + 2] = cX[3 * PX + 0], bX[4 * (GX + dX * NX) + 1] = cX[3 * PX + 1], bX[4 * (GX + dX * NX) + 0] = cX[3 * PX + 2];
-        return bX
-      },
-      _getImageData16bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = XX.width,
-          dX = XX.height;
-        let hX, PX, GX, NX = 0;
-        const eX = new Uint8Array(cX * dX * 4);
-        for (GX = fX; GX !== nX; GX += aX)
-          for (PX = AX; PX !== iX; PX += oX, NX += 2) {
-            hX = LX[NX + 0] + (LX[NX + 1] << 8);
-            const XX = 255 * ((31744 & hX) >> 10) / 31 | 0,
-              RX = 255 * ((992 & hX) >> 5) / 31 | 0,
-              CX = 255 * (31 & hX) / 31 | 0;
-            eX[4 * (PX + cX * GX) + 0] = XX, eX[4 * (PX + cX * GX) + 1] = RX, eX[4 * (PX + cX * GX) + 2] = CX, eX[4 * (PX + cX * GX) + 3] = 32768 & hX ? 0 : 255
-          }
-        return eX
-      },
-      _getImageData24bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = XX.width,
-          dX = XX.height;
-        let hX, PX, GX = 0;
-        const NX = new Uint8Array(cX * dX * 4);
-        for (PX = fX; PX !== nX; PX += aX)
-          for (hX = AX; hX !== iX; hX += oX, GX += 3) NX[4 * (hX + cX * PX) + 3] = 255, NX[4 * (hX + cX * PX) + 2] = LX[GX + 0], NX[4 * (hX + cX * PX) + 1] = LX[GX + 1], NX[4 * (hX + cX * PX) + 0] = LX[GX + 2];
-        return NX
-      },
-      _getImageData32bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = XX.width,
-          dX = XX.height;
-        let hX, PX, GX = 0;
-        const NX = new Uint8Array(cX * dX * 4);
-        for (PX = fX; PX !== nX; PX += aX)
-          for (hX = AX; hX !== iX; hX += oX, GX += 4) NX[4 * (hX + cX * PX) + 2] = LX[GX + 0], NX[4 * (hX + cX * PX) + 1] = LX[GX + 1], NX[4 * (hX + cX * PX) + 0] = LX[GX + 2], NX[4 * (hX + cX * PX) + 3] = LX[GX + 3];
-        return NX
-      },
-      _getImageDataGrey8bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = XX.width,
-          dX = XX.height;
-        let hX, PX, GX, NX = 0;
-        const eX = new Uint8Array(cX * dX * 4);
-        for (GX = fX; GX !== nX; GX += aX)
-          for (PX = AX; PX !== iX; PX += oX, NX++) hX = LX[NX], eX[4 * (PX + cX * GX) + 0] = hX, eX[4 * (PX + cX * GX) + 1] = hX, eX[4 * (PX + cX * GX) + 2] = hX, eX[4 * (PX + cX * GX) + 3] = 255;
-        return eX
-      },
-      _getImageDataGrey16bits: function(XX, RX, CX, fX, aX, nX, AX, oX, iX) {
-        const LX = CX,
-          cX = XX.width,
-          dX = XX.height;
-        let hX, PX, GX = 0;
-        const NX = new Uint8Array(cX * dX * 4);
-        for (PX = fX; PX !== nX; PX += aX)
-          for (hX = AX; hX !== iX; hX += oX, GX += 2) NX[4 * (hX + cX * PX) + 0] = LX[GX + 0], NX[4 * (hX + cX * PX) + 1] = LX[GX + 0], NX[4 * (hX + cX * PX) + 2] = LX[GX + 0], NX[4 * (hX + cX * PX) + 3] = LX[GX + 1];
-        return NX
-      }
-    };
-    class oX {
+    class KC {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
-        throw ".env not supported in Cube."
+        throw ".ies not supported in Cube."
       }
-      loadData(XX, RX, CX) {
-        const fX = new Uint8Array(XX.buffer, XX.byteOffset, XX.byteLength),
-          AX = aX(fX);
-        CX(AX.width, AX.height, RX.generateMipMaps, !1, (() => {
-          nX(RX, fX)
+      loadData(CC, DC, lC) {
+        const oC = function(CC) {
+          const DC = {
+              lines: new TextDecoder("utf-8").decode(CC).split("\n"),
+              index: 0
+            },
+            lC = {
+              version: DC.lines[0],
+              candelaValues: [],
+              horizontalAngles: [],
+              verticalAngles: [],
+              numberOfHorizontalAngles: 0,
+              numberOfVerticalAngles: 0
+            };
+          for (DC.index = 1; DC.lines.length > 0 && !DC.lines[DC.index].includes("TILT=");) DC.index++;
+          DC.lines[DC.index].includes("INCLUDE"), DC.index++;
+          const oC = aC(DC.lines[DC.index++]);
+          lC.numberOfLights = oC[0], lC.lumensPerLamp = oC[1], lC.numberOfVerticalAngles = oC[3], lC.numberOfHorizontalAngles = oC[4], lC.photometricType = oC[5], lC.unitsType = oC[6], lC.width = oC[7], lC.length = oC[8], lC.height = oC[9], DC.index++;
+          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++) lC.candelaValues[aC] = [];
+          PC(DC, lC.numberOfVerticalAngles, lC.verticalAngles), PC(DC, lC.numberOfHorizontalAngles, lC.horizontalAngles);
+          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++) PC(DC, lC.numberOfVerticalAngles, lC.candelaValues[aC]);
+          let KC = -1;
+          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++)
+            for (let CC = 0; CC < lC.numberOfVerticalAngles; CC++) KC = Math.max(KC, lC.candelaValues[aC][CC]);
+          if (KC > 0)
+            for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++)
+              for (let CC = 0; CC < lC.numberOfVerticalAngles; CC++) lC.candelaValues[aC][CC] /= KC;
+          const LC = 180,
+            vC = 360,
+            bC = new Float32Array(64800),
+            cC = lC.horizontalAngles[0],
+            hC = lC.horizontalAngles[lC.numberOfHorizontalAngles - 1];
+          for (let aC = 0; aC < 64800; aC++) {
+            let CC = aC % vC;
+            const DC = Math.floor(aC / vC);
+            hC - cC !== 0 && (CC < cC || CC >= hC) && (CC %= 2 * hC, CC > hC && (CC = 2 * hC - CC)), bC[DC + CC * LC] = AC(lC, DC, CC)
+          }
+          return {
+            width: 180,
+            height: 1,
+            data: bC
+          }
+        }(new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength));
+        lC(oC.width, oC.height, !!DC.useMipMaps, !1, (() => {
+          const CC = DC.eQ();
+          DC.type = 1, DC.format = 6, DC._gammaSpace = !1, CC._uploadDataToTextureDirectly(DC, oC.data)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

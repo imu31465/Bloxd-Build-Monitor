@@ -1,1055 +1,1118 @@
 export const id = 181;
 export const ids = [181];
 export const modules = {
-  38128: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => eX,
-      c: () => bX,
-      d: () => hX,
-      e: () => dX
+  43443: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => kC,
+      g: () => vC,
+      k: () => cC,
+      l: () => bC,
+      p: () => hC
     });
-    var fX = CX(35490),
-      aX = CX(3483),
-      nX = CX(3490),
-      AX = CX(9891),
-      oX = CX(1585),
-      iX = CX(58),
-      LX = CX(82),
-      cX = CX(1373);
-
-    function dX() {
-      var XX;
-      return (0, oX.d)(aX.f, (0, aX.v)()), (0, cX.jsx)(cX.Fragment, {
-        children: null === (XX = (0, aX.v)()) || void 0 === XX ? void 0 : XX.content
-      })
+    var oC = lC(1355),
+      aC = lC(3271),
+      PC = lC(39228),
+      AC = lC(39614);
+    class KC {
+      constructor(CC, DC) {
+        this.pose = CC, this.nodes = void 0, this.nodes = CC.boneNames.map((CC => DC.get(CC)))
+      }
+      write(CC) {
+        this.pose.pose(CC), (0, AC.r)(this.pose, this.nodes)
+      }
     }
 
-    function hX(XX) {
-      var RX;
+    function LC(CC) {
+      CC.unfreezeWorldMatrix();
+      for (const DC of CC.getChildren()) LC(DC)
+    }
+    async function vC(CC, DC, lC, oC) {
       let {
-        show: CX
-      } = XX;
-      (0, oX.d)(aX.f, (0, aX.v)());
-      const LX = null === (RX = (0, aX.v)()) || void 0 === RX ? void 0 : RX.menu;
-      return (0, iX.useEffect)((() => {
-        var XX;
-        CX || (null === LX || void 0 === LX || null === (XX = LX.onClose) || void 0 === XX || XX.call(LX), (0, nX.r)())
-      }), [CX, LX]), (0, iX.useEffect)((() => CX ? (0, AX.e)(nX.A, nX.f) : void 0), [CX]), (0, cX.jsx)(fX.d, {
-        showing: CX,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === LX || void 0 === LX ? void 0 : LX.content
-      })
-    }
-    const PX = new Map,
-      GX = new Set;
-
-    function NX(XX, RX) {
-      RX ? PX.set(XX, RX) : PX.delete(XX);
-      for (const CX of GX) CX()
+        keepTransforms: aC,
+        backFaceCulling: AC
+      } = oC;
+      const KC = await (0, PC.i)(DC, CC),
+        vC = (0, PC.c)(null !== lC && void 0 !== lC ? lC : DC, CC, void 0, AC);
+      (0, PC.m)(KC, vC, {
+        keepTransforms: aC,
+        backFaceCulling: AC,
+        onProcessedMesh: DC => {
+          CC.taC(DC, !1), DC.isVisible = !1
+        }
+      });
+      for (const PC of KC.rootNodes) LC(PC);
+      return KC
     }
 
-    function eX(XX) {
-      let {
-        placement: RX = "bottom"
-      } = XX;
-      const CX = (0, iX.useRef)(null);
-      return (0, iX.useLayoutEffect)((() => {
-        const XX = CX.current;
-        return NX(RX, XX), () => {
-          PX.get(RX) === XX && NX(RX, null)
-        }
-      }), [RX]), (0, cX.jsx)("div", {
-        ref: CX,
-        id: `clientGameHud-${RX}`,
-        style: {
-          display: "contents"
-        }
-      })
+    function bC(CC, DC) {
+      for (const lC of [CC, ...CC.getChildMeshes()]) "isVisible" in lC && (lC.isVisible = DC)
     }
 
-    function bX(XX) {
-      let {
-        children: RX,
-        placement: CX = "bottom"
-      } = XX;
-      const [fX, aX] = (0, iX.useState)((() => {
-        var XX;
-        return null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null
-      }));
-      return (0, iX.useEffect)((() => {
-        const XX = () => {
-          var XX;
-          aX(null !== (XX = PX.get(CX)) && void 0 !== XX ? XX : null)
-        };
-        return GX.add(XX), XX(), () => {
-          GX.delete(XX)
-        }
-      }), [CX]), fX ? (0, LX.createPortal)(RX, fX) : null
+    function cC(CC) {
+      const DC = new Map;
+      for (const lC of CC.getNodes()) DC.set(lC.name, lC);
+      return DC
+    }
+
+    function hC(CC, DC, lC, oC) {
+      bC(CC, !0), (0, PC.q)(CC, DC.overlayColour), lC.attachTransformNode(CC, oC, lC.getNamedNode(oC, DC.destNode))
+    }
+    class kC {
+      constructor(CC, DC, lC) {
+        this.mr = CC, this.thinInstMgr = DC, this.iH = lC, this.modelCache = {}, this.attachmentsByType = {}, this.shownBones = [], this.cosmeticNames = {}
+      }
+      loadModel(CC, DC, lC) {
+        const oC = (0, PC.g)(CC, DC);
+        return oC in this.modelCache || (this.modelCache[oC] = (async () => {
+          try {
+            const oC = cC(await vC(this.mr, CC, DC, {
+                keepTransforms: void 0 !== lC,
+                backFaceCulling: !1
+              })),
+              aC = void 0 === lC ? null : (0, AC.n)(lC, (CC => {
+                const DC = oC.get(CC);
+                return DC ? (0, AC.j)(DC) : null
+              }));
+            return {
+              nodesByName: oC,
+              bones: null === aC ? null : new KC(aC, oC)
+            }
+          } catch (aC) {
+            throw delete this.modelCache[oC], console.error(`Failed to load preview attachment ${oC}:`, aC), aC
+          }
+        })()), this.modelCache[oC]
+      }
+      async update(CC, DC) {
+        var lC;
+        const {
+          thinInstMgr: PC,
+          iH: AC
+        } = this;
+        this.cosmeticNames[CC] = DC;
+        const KC = this.attachmentsByType[CC];
+        if (KC)
+          for (const {
+              mesh: aC,
+              destNode: vC,
+              bones: cC
+            }
+            of KC) {
+            null !== cC && (0, oC.fb)(this.shownBones, cC), bC(aC, !1);
+            const CC = PC.getNamedNode(AC, vC);
+            PC.detachTransformNodeIfFound(aC, AC, CC)
+          }
+        this.attachmentsByType[CC] = [];
+        const LC = (0, aC.k)(CC, DC);
+        if (null !== LC && void 0 !== LC && null !== (lC = LC.attachments) && void 0 !== lC && lC.length)
+          for (const oC of LC.attachments) {
+            let lC;
+            try {
+              lC = await this.loadModel(oC.modelGlb, oC.texture, oC.animation)
+            } catch {
+              continue
+            }
+            if (this.cosmeticNames[CC] !== DC) return;
+            const aC = lC.nodesByName.get(oC.modelNode);
+            aC ? (hC(aC, oC, PC, AC), this.attachmentsByType[CC].push({
+              mesh: aC,
+              destNode: oC.destNode,
+              bones: lC.bones
+            }), null !== lC.bones && this.shownBones.push(lC.bones)) : console.error(`Preview attachment node ${oC.modelNode} not found in ${oC.modelGlb}`)
+          }
+      }
+      writePoses(CC) {
+        for (const DC of this.shownBones) DC.write(CC)
+      }
     }
   },
-  35490: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => nX
+  43420: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      openMobLineupPreview: () => fC,
+      openMobPreview: () => mC,
+      openPetPreview: () => GC
     });
-    var fX = CX(5237),
-      aX = CX(5241);
+    var oC = lC(42352),
+      aC = lC(42639),
+      PC = lC(43429),
+      AC = lC(39266),
+      KC = lC(39136),
+      LC = lC(42788),
+      vC = lC(43441),
+      bC = lC(40543),
+      cC = lC(39222),
+      hC = lC(39194),
+      kC = lC(39131),
+      QC = lC(40447),
+      rC = lC(40438),
+      yC = lC(40187),
+      iC = lC(39228),
+      XC = lC(2551),
+      RC = lC(43443),
+      EC = lC(3271);
+    const xC = new Map;
 
-    function nX(XX) {
+    function nC(CC, DC) {
+      const lC = function(CC) {
+        return CC.flatMap((CC => {
+          var DC;
+          let [lC, oC] = CC;
+          const aC = void 0 === oC || null === (DC = (0, EC.k)(lC, oC)) || void 0 === DC ? void 0 : DC.attachments;
+          return null !== aC && void 0 !== aC ? aC : []
+        }))
+      }(DC).map((DC => function(CC, DC) {
+        let {
+          modelGlb: lC,
+          texture: oC,
+          animation: aC
+        } = DC;
+        const PC = void 0 !== aC,
+          AC = `${(0,iC.g)(lC,oC)}|${PC}`;
+        let KC = xC.get(AC);
+        return KC || (KC = (0, RC.g)(CC, lC, oC, {
+          keepTransforms: PC,
+          backFaceCulling: !1
+        }).then(RC.k, (CC => {
+          throw xC.delete(AC), CC
+        })), xC.set(AC, KC)), KC
+      }(CC, DC).then((CC => ({
+        attachment: DC,
+        nodes: CC
+      })), (CC => (console.error(`Mob preview: could not load ${DC.modelGlb}`, CC), null)))));
+      return Promise.all(lC).then((CC => CC.filter((CC => null !== CC))))
+    }
+    var wC = lC(40227),
+      uC = lC(40207),
+      jC = lC(39893),
+      SC = lC(39695);
+    lC(43451), lC(43008), lC(43457);
+    const BC = 22,
+      sC = 13,
+      ZC = Math.PI - Math.PI / 16,
+      UC = 6,
+      TC = Math.PI / 4;
+    let dC = null;
+    const MC = {},
+      IC = new Map;
+
+    function eC() {
+      if (null !== dC) return dC;
+      const CC = document.createElement("canvas");
+      CC.classList.add("MobPreviewCanvas");
+      const DC = new oC.b(CC, !0, {
+        preserveDrawingBuffer: !0
+      });
+      DC.FaC = (0, XC.e)().wc.engine.FaC;
+      const lC = new aC.e(DC);
+      lC.clearColor = new AC.e(0, 0, 0, 0), lC.ambientColor = new AC.Color3(1, 1, 1);
+      const vC = new PC.d("ci", Math.PI / 2, Math.PI / 2, BC, KC.tQ.Zero(), lC),
+        bC = new LC.b("light", new KC.tQ(-.1, 1, -.3), lC);
+      return bC.diffuse = new AC.Color3(1, 1, 1), bC.specular = new AC.Color3(1, 1, 1), bC.groundColor = new AC.Color3(.5, .5, .5), dC = {
+        engine: DC,
+        mr: lC,
+        canvas: CC,
+        camera: vC
+      }, dC
+    }
+
+    function qC(CC) {
+      return MC[CC] ??= (0, yC.r)(CC, eC().mr, !0).catch((DC => {
+        throw delete MC[CC], DC
+      })), MC[CC]
+    }
+
+    function tC(CC) {
+      let DC = IC.get(CC);
+      return DC || (DC = jC.u[CC].loadModel(eC().mr, !1).then((CC => (CC.fn(!1), CC)), (DC => {
+        throw IC.delete(CC), DC
+      })), IC.set(CC, DC)), DC
+    }
+
+    function FC() {
+      return 2 * BC * Math.tan(eC().camera.fov / 2)
+    }
+
+    function JC(CC) {
+      var DC, lC, oC;
       let {
-        children: RX,
-        showing: CX,
-        globallyUniqueKey: nX,
-        alwaysMountChildren: AX = !1,
-        doGameplayStartStopOnShow: oX = !0,
-        keepsMovement: iX = !1
-      } = XX;
-      return (0, aX.d)(!0, CX, nX, iX), (0, fX.e)(oX, CX), CX || AX ? RX : null
+        mobType: aC,
+        variation: PC,
+        animation: AC
+      } = CC, LC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, EC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const xC = null !== (DC = null === LC || void 0 === LC ? void 0 : LC.size) && void 0 !== DC ? DC : 1,
+        BC = null !== (lC = null === LC || void 0 === LC ? void 0 : LC.cosmetics) && void 0 !== lC ? lC : [],
+        UC = null !== (oC = null === LC || void 0 === LC ? void 0 : LC.qB) && void 0 !== oC ? oC : null;
+      let TC = !1,
+        dC = null,
+        MC = null;
+      const {
+        engine: IC,
+        mr: JC
+      } = eC(), OC = JC.onBeforeRenderObservable.add((() => {
+        var CC;
+        null === (CC = MC) || void 0 === CC || CC.render(IC.getDeltaTime())
+      })), VC = null === UC ? null : tC(UC).catch((CC => (console.error(`Mob preview: could not load ${UC}`, CC), null)));
+      return Promise.all([qC(aC), VC, nC(eC().mr, BC)]).then((CC => {
+        var DC, lC, oC, nC;
+        let [IC, qC, tC] = CC;
+        if (TC) return;
+        const JC = (0, XC.e)().wc.kH,
+          {
+            hitBoxDimensions: OC
+          } = (0, bC.d)(aC),
+          VC = sC / Math.max(OC.height, OC.width);
+        if (dC = (0, yC.i)(aC, VC * xC, !0, !0), JC.setPosition(dC, EC, -OC.height * VC / 2 + (null !== (DC = null === LC || void 0 === LC ? void 0 : LC.lift) && void 0 !== DC ? DC : 0) * FC(), 0), JC.setRotationEulerY(dC, ZC), IC.meshApi instanceof uC.c && BC.length > 0) {
+          for (const [CC, DC] of BC) IC.meshApi.updatePlayerCosmetic(null, dC, CC, DC, !0);
+          ! function(CC, DC) {
+            const lC = (0, XC.e)().wc.kH;
+            for (const {
+                attachment: PC,
+                nodes: AC
+              }
+              of CC) {
+              const CC = AC.get(PC.modelNode);
+              if (!CC) {
+                console.error(`Mob preview: attachment node ${PC.modelNode} not found in ${PC.modelGlb}`);
+                continue
+              }
+              let KC = null;
+              try {
+                KC = (0, iC.b)(CC, `${CC.name}Worn`), (0, RC.p)(KC, PC, lC, DC)
+              } catch (aC) {
+                var oC;
+                console.error(`Mob preview: could not wear ${PC.modelNode} of ${PC.modelGlb}`, aC), null === (oC = KC) || void 0 === oC || oC.dispose()
+              }
+            }
+          }(tC, dC)
+        } else IC.meshApi.updateVariation(dC, aC, null !== PC && void 0 !== PC ? PC : "default");
+        null !== UC && null !== qC && function(CC, DC, lC, oC) {
+          var aC;
+          const PC = jC.u[CC],
+            AC = (0, QC.k)();
+          (0, QC.f)(PC, null === (aC = (0, wC.b)(lC).meshMetadata.heldItemPositionParams) || void 0 === aC ? void 0 : aC.itemOffset, AC);
+          const LC = SC.c * AC.xc.y,
+            bC = AC.usesQuaternion ? AC.quaternion : KC.Quaternion.FromEulerVector(AC.rotation),
+            cC = new vC.d(`${DC.name}Hand`, eC().mr);
+          cC.position.mF((0, rC.c)(AC.position, bC, LC, PC.heldModelOffsetY())), cC.rotationQuaternion = bC, cC.xc.set(AC.xc.x, LC, AC.xc.z), DC.clone(`${DC.name}Held`, cC).fn(!0);
+          const hC = (0, XC.e)().wc.kH;
+          hC.attachTransformNode(cC, oC, hC.getNamedNode(oC, "ArmRightMesh"))
+        }(UC, qC, aC, dC), JC.set(dC, "aOpacity", 1);
+        const HC = null !== (lC = (0, wC.b)(aC).meshMetadata.lifeformTypeForModelOverride) && void 0 !== lC ? lC : aC;
+        MC = new kC.AnimatorState, MC.thinInstMgr = JC, MC.iH = dC, MC.vaC = JC.naC(dC, 0), MC.modelLifeformType = HC, MC.nodeNameAliases = null !== (oC = null === (nC = (0, cC.c)(HC)) || void 0 === nC ? void 0 : nC.nodeNameAliases) && void 0 !== oC ? oC : null, MC.startAnimation(AC, hC.d.Movement)
+      })).catch((CC => {
+        console.error(`Mob preview: could not load ${aC}`, CC)
+      })), () => {
+        TC = !0, JC.onBeforeRenderObservable.remove(OC), null !== dC && (0, XC.e)().wc.kH.delete(dC)
+      }
+    }
+
+    function OC(CC, DC) {
+      return JC({
+        mobType: "NPC",
+        variation: null,
+        animation: CC.animation
+      }, CC, DC)
+    }
+
+    function VC(CC) {
+      let {
+        mobType: DC,
+        variation: lC,
+        metaInfo: oC,
+        tamed: aC
+      } = CC, PC = !1, AC = null, KC = 0;
+      const LC = (0, XC.e)(),
+        vC = LC.wc.kH,
+        bC = CC => {
+          KC += TC * (CC / 1e3) % (2 * Math.PI), vC.setRotationEulerY(AC, KC)
+        };
+      return qC(DC).then((CC => {
+        if (PC) return;
+        AC = (0, yC.i)(DC, UC, !0, !0), vC.setPosition(AC, 0, -UC, 0), CC.meshApi.updateVariation(AC, DC, lC);
+        const KC = {
+          wool: "Sheared" !== oC,
+          saddle: "Saddled" === oC,
+          antlers: "Antlers" === oC,
+          collar: aC
+        };
+        for (const [DC, lC] of Object.entries(KC)) vC.hasGroup(AC, DC) && CC.meshApi.setMeshGroupVisibility(AC, DC, lC);
+        vC.set(AC, "aOpacity", 1), LC.on("renderTickBegin", bC)
+      })).catch((CC => {
+        console.error(`Pet preview: could not load ${DC}`, CC)
+      })), () => {
+        PC = !0, LC.off("renderTickBegin", bC), null !== AC && vC.delete(AC)
+      }
+    }
+    class HC {
+      constructor(CC, DC) {
+        this.place = DC, this.remove = null;
+        const {
+          engine: lC,
+          mr: oC,
+          canvas: aC
+        } = eC();
+        CC.appendChild(aC), lC.resize(), lC.runRenderLoop((() => {
+          oC.render()
+        }))
+      }
+      show(CC) {
+        var DC;
+        null === (DC = this.remove) || void 0 === DC || DC.call(this), this.remove = this.place(CC)
+      }
+      resize(CC, DC) {
+        const {
+          engine: lC,
+          canvas: oC
+        } = eC();
+        oC.width = CC, oC.height = DC, lC.resize()
+      }
+      close() {
+        var CC;
+        eC().engine.stopRenderLoop(), null === (CC = this.remove) || void 0 === CC || CC.call(this), this.remove = null
+      }
+    }
+    class WC {
+      constructor(CC) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.preview = new HC(CC, (() => () => {}))
+      }
+      show(CC) {
+        CC.figures !== this.view.figures && this.preload(CC.figures), this.view = CC, this.place()
+      }
+      resize(CC, DC) {
+        this.preview.resize(CC, DC), this.aspect = CC / DC, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const CC of this.placed) null === CC || void 0 === CC || CC.remove();
+        this.placed = []
+      }
+      preload(CC) {
+        const DC = () => {};
+        qC("NPC").catch(DC);
+        for (const {
+            qB: lC,
+            cosmetics: oC
+          }
+          of CC) null !== lC && tC(lC).catch(DC), nC(eC().mr, oC).catch(DC)
+      }
+      place() {
+        const {
+          figures: CC,
+          shown: DC
+        } = this.view, lC = CC.map(((lC, oC) => {
+          var aC;
+          const PC = null !== (aC = this.placed[oC]) && void 0 !== aC ? aC : null;
+          if (!DC[oC]) return null === PC || void 0 === PC || PC.remove(), null;
+          const AC = (KC = (oC + .5) / CC.length, LC = this.aspect, (.5 - KC) * FC() * LC);
+          var KC, LC;
+          return null !== PC && PC.figure === lC && PC.x === AC ? PC : (null === PC || void 0 === PC || PC.remove(), {
+            figure: lC,
+            x: AC,
+            remove: OC(lC, AC)
+          })
+        }));
+        for (const oC of this.placed.slice(CC.length)) null === oC || void 0 === oC || oC.remove();
+        this.placed = lC
+      }
+    }
+
+    function mC(CC) {
+      return new HC(CC, JC)
+    }
+
+    function fC(CC) {
+      return new WC(CC)
+    }
+
+    function GC(CC) {
+      return new HC(CC, VC)
     }
   },
-  9891: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => nX,
-      e: () => aX
+  40924: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => hC
     });
-    let fX = null;
-    const aX = function(XX) {
-        const RX = {
-          cycle: XX,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return fX = RX, () => {
-          fX === RX && (fX = null)
+    var oC = lC(39276),
+      aC = lC(39384),
+      PC = lC(39367),
+      AC = lC(39297),
+      KC = lC(39279);
+
+    function LC(CC) {
+      return `\n\t\t\t\t${(0,KC.A)(CC,"mat2","rotate",[{name:"ang",type:"float"}],`\
+      n\ t\ t\ t\ t\ t$ {
+        (0, KC.C)(CC, "float", "s", "sin(ang)")
+      }\
+      n\ t\ t\ t\ t\ t$ {
+        (0, KC.C)(CC, "float", "c", "cos(ang)")
+      }\
+      n\ t\ t\ t\ t\ treturn $ {
+        (0, KC.o)(CC, "mat2", "c", "s", "-s", "c")
+      };\
+      n\ t\ t\ t\ t`)}\n\t\t\t`
+    }
+
+    function vC(CC, DC) {
+      let lC = (0, KC.Bb)(CC, "skele" + (DC - 1));
+      for (let aC = DC - 2; aC >= 0; aC--) lC = (0, KC.tb)(CC, `boneIdx == ${aC}`, (0, KC.Bb)(CC, `skele${aC}`), lC);
+      const oC = "bone.yz + rotate(bone.x) * pivot - pivot";
+      return `\n\t\t\t\t${(0,KC.C)(CC,"int","boneIdx",(0,KC.wb)(CC,"BLOXD_CAPE_MAX_Y - positionUpdated.y"))}\n\t\t\t\t${(0,KC.C)(CC,"vec3","bone",lC)}\n\t\t\t\t${(0,KC.C)(CC,"vec2","pivot",(0,KC.o)(CC,"vec2","0.0",`${(0,KC.Kb)(CC,"position")}.z`))}\n\t\t\t\t${(0,KC.ab)(CC)?`positionUpdated = vec3f(positionUpdated.x, positionUpdated.yz + (${oC}));`:`positionUpdated.yz += ${oC};`}\n\t\t`
+    }
+
+    function bC(CC) {
+      return `\n\t\t\t\t#ifdef NORMAL\n\t\t\t\tnormalUpdated = ${(0,KC.o)(CC,"vec3","normalUpdated.x","rotate(bone.x) * normalUpdated.yz")};\n\t\t\t\t#endif\n\t\t`
+    }
+    const cC = {
+        x: 0,
+        y: 0,
+        z: 0,
+        Nb(CC, DC) {
+          return this.x = CC[DC], this.y = CC[DC + 1], this.z = CC[DC + 2], this
         }
       },
-      nX = () => {
-        var XX;
-        return null !== (XX = fX) && void 0 !== XX && XX.canCycle() ? fX.cycle : null
-      }
+      hC = {
+        name: "Cape",
+        className: "CapeMaterialPlugin",
+        priority: 200,
+        defines: (CC, DC) => ({
+          ...(0, oC.d)("CAPE"),
+          BLOXD_CAPE_BONES: `${CC}`,
+          BLOXD_CAPE_MAX_Y: (0, aC.Bb)(DC)
+        }),
+        getUniforms(CC) {
+          return (0, PC.c)(function(CC) {
+            const DC = [];
+            for (let lC = 0; lC < CC; lC++) DC.push({
+              name: `skele${lC}`,
+              type: "highp vec3"
+            });
+            return DC
+          }(this.skeleLen), "vertex", CC)
+        },
+        bind(CC) {
+          for (let DC = 0; DC < this.skeleLen; DC++) CC.updateVector3(`skele${DC}`, cC.Nb(this.skele, 3 * DC))
+        },
+        uniformsVersion() {
+          return this.bonesVersion
+        },
+        getCustomCode(CC, DC) {
+          return "vertex" !== CC ? null : {
+            CUSTOM_VERTEX_DEFINITIONS: LC(DC),
+            CUSTOM_VERTEX_UPDATE_POSITION: vC(DC, this.skeleLen),
+            CUSTOM_VERTEX_UPDATE_NORMAL: bC(DC)
+          }
+        }
+      };
+    (0, AC.n)(hC)
   },
-  40218: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => AX
+  40823: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => bC,
+      g: () => cC
     });
-    var fX = CX(40211),
-      aX = CX(1373);
-    const nX = 1.5;
+    var oC = lC(39276),
+      aC = lC(39367),
+      PC = lC(39279),
+      AC = lC(39297);
+    const KC = "bloxdTextLodBias",
+      LC = [{
+        name: KC,
+        type: "float"
+      }],
+      vC = "bloxdTextSample",
+      bC = {
+        planes: -.5,
+        boards: -.5
+      },
+      cC = {
+        name: "TextSampler",
+        className: "TextSamplerMaterialPlugin",
+        priority: 60,
+        defines: () => (0, oC.d)("TEXT_SAMPLER"),
+        getUniforms: CC => (0, aC.c)(LC, "fragment", CC),
+        bind(CC) {
+          CC.updateFloat(KC, this.lodBias)
+        },
+        uniformsVersion: () => 0,
+        getCustomCode(CC, DC) {
+          if ("fragment" !== CC) return null;
+          const lC = (0, PC.J)(DC, `vec4 ${vC}(sampler2D s, vec2 uv, float bias)`, `fn ${vC}(t: texture_2d<f32>, ts: sampler, uv: vec2f, bias: f32) -> vec4f`),
+            oC = (0, PC.J)(DC, "texture2D(s, uv, bias)", "textureSampleBias(t, ts, uv, bias)"),
+            aC = `${(0,PC.T)(DC,"vDiffuseUV")} + uvOffset`,
+            AC = (0, PC.J)(DC, `${vC}(diffuseSampler, ${aC}, ${(0,PC.Bb)(DC,KC)})`, `${vC}(diffuseSampler, diffuseSamplerSampler, ${aC}, ${(0,PC.Bb)(DC,KC)})`);
+          return {
+            CUSTOM_FRAGMENT_DEFINITIONS: `\n\t\t\t\t${lC} {\n\t\t\t\t\t${(0,PC.C)(DC,"vec4","texel",oC)}\n\t\t\t\t\t// 8-bit premultiplied rounding can put the quotient just over 1; only alpha 0 hits the floor,\n\t\t\t\t\t// where the colour is 0 anyway.\n\t\t\t\t\treturn ${(0,PC.o)(DC,"vec4",`clamp(texel.rgb / max(texel.a, 1.0 / 255.0), ${(0,PC.o)(DC,"vec3","0.0")}, ${(0,PC.o)(DC,"vec3","1.0")})`,"texel.a")};\n\t\t\t\t}\n\t\t\t`,
+            [(0, PC.D)(DC)]: `baseColor = ${AC};`
+          }
+        }
+      };
+    (0, AC.n)(cC)
+  },
+  43457: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      CapeMaterialPlugin: () => EC,
+      HueTintMaterialPlugin: () => xC,
+      LifeformMaterialPlugin: () => nC,
+      OverlayMaterialPlugin: () => wC
+    });
+    var oC = lC(43459),
+      aC = lC(40096);
+    class PC extends((0, oC.d)(aC.d)) {}(0, oC.g)(aC.d, PC);
+    var AC = lC(39378);
+    class KC extends((0, oC.d)(AC.f)) {}(0, oC.g)(AC.f, KC);
+    var LC = lC(39949);
+    class vC extends((0, oC.d)(LC.f)) {}(0, oC.g)(LC.f, vC);
+    var bC = lC(39408),
+      cC = lC(42810),
+      hC = lC(39401);
+    class kC extends((0, oC.d)(hC.d)) {
+      constructor(CC, DC, lC) {
+        super(CC, DC, lC), (0, bC.l)(CC)
+      }
+      dispose(CC) {
+        (0, bC.m)(this._material), super.dispose(CC)
+      }
+    }(0, oC.g)(hC.d, kC), (0, hC.h)({
+      disableUnusedSpecularTerm: oC.c,
+      isLightingDisabled: CC => CC instanceof cC.StandardMaterial && CC.disableLighting
+    });
+    var QC = lC(40823);
+    class rC extends((0, oC.d)(QC.g)) {}(0, oC.g)(QC.g, rC);
+    var yC = lC(40924),
+      iC = lC(39274),
+      XC = lC(40215),
+      RC = lC(39392);
+    class EC extends((0, oC.d)(yC.d)) {}(0, oC.g)(yC.d, EC);
+    class xC extends((0, oC.d)(iC.c)) {}(0, oC.g)(iC.c, xC);
+    class nC extends((0, oC.d)(XC.k)) {}(0, oC.g)(XC.k, nC);
+    class wC extends((0, oC.d)(RC.c)) {}(0, oC.g)(RC.c, wC)
+  },
+  10262: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      i: () => AC,
+      m: () => KC,
+      n: () => LC
+    });
+    var oC = lC(29);
+    const aC = "touchSprintChanged";
+    let PC = !0;
 
-    function AX(XX) {
-      let {
-        zoom: RX,
-        zoomInLabel: CX,
-        zoomOutLabel: AX
-      } = XX;
-      return (0, aX.jsxs)("div", {
-        className: "ClientGameMapZoomControls",
-        children: [(0, aX.jsx)("button", {
-          type: "button",
-          "aria-label": CX,
-          disabled: RX.view.zoom >= fX.b,
-          onClick: () => {
-            RX.zoomBy(nX)
-          },
-          children: "+"
-        }), (0, aX.jsx)("button", {
-          type: "button",
-          "aria-label": AX,
-          disabled: RX.view.zoom <= 1,
-          onClick: () => {
-            RX.zoomBy(1 / nX)
-          },
-          children: "\u2212"
-        })]
+    function AC() {
+      return PC
+    }
+
+    function KC(CC) {
+      CC !== PC && (PC = CC, oC.h.zb(aC, CC))
+    }
+
+    function LC(CC, DC) {
+      return null !== CC && null !== DC && CC > DC
+    }
+  },
+  43459: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => VC,
+      d: () => RC,
+      g: () => zC
+    });
+    var oC = lC(42810),
+      aC = lC(43464),
+      PC = lC(43512),
+      AC = lC(43471),
+      KC = lC(39924),
+      LC = lC(39933),
+      vC = lC(39937),
+      bC = lC(39942),
+      cC = lC(39359),
+      hC = lC(39324),
+      kC = lC(39327),
+      QC = lC(43476),
+      rC = lC(39297),
+      yC = lC(39313),
+      iC = lC(39279);
+
+    function XC(CC, DC) {
+      return Object.assign((function(CC, lC, oC, aC) {
+        return DC(this.featureState, CC, lC, oC, aC)
+      }), {
+        oc: CC
       })
     }
-  },
-  40080: (XX, RX, CX) => {
-    function fX(XX, RX, CX) {
-      var fX;
-      const {
-        width: aX,
-        height: nX
-      } = CX, AX = null !== (fX = XX.text) && void 0 !== fX ? fX : XX, oX = (AX.x / 100 - .5) * aX, iX = (AX.y / 100 - .5) * nX, LX = aX / 2 - RX.x;
-      if (null !== XX.text && Math.abs(oX) <= LX && iX >= RX.top - nX / 2 && iX <= nX / 2 - RX.bottom) return {
-        x: AX.x,
-        y: AX.y
-      };
-      const cX = Math.min(0 === oX ? 1 / 0 : LX / Math.abs(oX), iX > 0 ? (nX / 2 - RX.bottom) / iX : iX < 0 ? (RX.top - nX / 2) / iX : 1 / 0);
-      return !Number.isFinite(cX) || cX < 0 ? {
-        x: 50,
-        y: 50
-      } : {
-        x: 50 + oX * cX / aX * 100,
-        y: 50 + iX * cX / nX * 100
+
+    function RC(CC) {
+      const DC = class extends QC.e {
+          constructor(DC, lC) {
+            const oC = (0, yC.Y)(DC),
+              aC = oC && (0, yC.x)(oC, CC.name);
+            for (var PC = arguments.length, AC = new Array(PC > 2 ? PC - 2 : 0), KC = 2; KC < PC; KC++) AC[KC - 2] = arguments[KC];
+            super(DC, CC.name, CC.priority, aC ? aC.defines : CC.defines(...AC), !1), this.featureState = void 0, this.featureState = lC, this._pluginManager._addPlugin(this), this._enable(!0), (0, yC.A)(this._material, CC, this.featureState, this._pluginDefineNames)
+          }
+          getClassName() {
+            return CC.className
+          }
+          isCompatible(CC) {
+            return CC === iC.d.GLSL || CC === iC.d.WGSL
+          }
+        },
+        lC = (0, rC.h)(CC);
+      for (const [oC, aC] of Object.entries(rC.e)) {
+        const PC = CC[oC];
+        if (PC) {
+          const CC = lC[oC];
+          Object.defineProperty(DC.prototype, aC, {
+            value: XC(PC, CC),
+            writable: !0,
+            configurable: !0
+          })
+        }
+      }
+      return DC
+    }
+    class EC extends(RC(KC.e)) {}
+    var xC = lC(42352),
+      nC = lC(43485),
+      wC = lC(43488);
+
+    function uC(CC, DC, lC) {
+      return (0, wC.d)(lC, DC.urls, (() => async function(CC, DC, lC) {
+        const {
+          width: oC
+        } = CC[0].getSize(), aC = CC.map(((CC, lC) => {
+          var aC;
+          const PC = Math.round(CC.getSize().height / oC),
+            AC = null === DC || void 0 === DC ? void 0 : DC[lC];
+          return {
+            pixels: AC && AC.byteLength === oC * oC * PC * 4 ? AC : null !== (aC = jC.get(CC.getInternalTexture())) && void 0 !== aC ? aC : CC._readPixelsSync(),
+            layers: PC
+          }
+        })), PC = Math.min(lC.eQ().getCaps().texture2DArrayMaxLayerCount, 256), KC = (0, wC.c)(aC, oC, PC).map((CC => {
+          let {
+            pixels: DC,
+            layers: aC
+          } = CC;
+          return {
+            atlas: new nC.d(DC, oC, oC, aC, xC.b.TEXTUREFORMAT_RGBA, lC, !0, !1, AC.d.NEAREST_NEAREST_MIPLINEAR),
+            layers: aC
+          }
+        }));
+        return CC.forEach(((CC, DC) => {
+          const oC = CC.getInternalTexture();
+          jC.has(oC) || (! function(CC, DC) {
+            const lC = DC.createRawTexture(new Uint8Array(4), 1, 1, xC.b.TEXTUREFORMAT_RGBA, !1, !1, AC.d.NEAREST_SAMPLINGMODE);
+            CC._hardwareTexture.release(), DC.unbindAllTextures(), lC._swapAndDie(CC, !1)
+          }(oC, lC.eQ()), jC.set(oC, aC[DC].pixels))
+        })), KC
+      }(CC, DC.pixels, lC)))
+    }
+    const jC = new WeakMap;
+    var SC = lC(39947);
+    class BC extends(RC(LC.h)) {
+      constructor(CC, DC) {
+        super(CC, DC), this.loaded = new Set, this.mirrors = void 0, this.mirrors = DC.textures.map((CC => CC.mirror)), DC.useWebGL2 && !DC.imagesPerAtlas.length && DC.textureAtlases.splice(0, DC.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((CC, DC) => {
+          CC.onLoadObservable.add((CC => {
+            this.setTextureArrayData(CC, DC).catch((CC => {
+              console.error(`Failed to build the texture arrays, at atlas ${DC}`, CC)
+            }))
+          }))
+        })), (0, SC.k)(DC, CC.shaderLanguage)
+      }
+      async setTextureArrayData(CC, DC) {
+        const lC = this.featureState,
+          {
+            width: oC,
+            height: aC
+          } = CC.getSize(),
+          PC = this._material.shaderLanguage;
+        if (!lC.useWebGL2) return void(0, SC.d)(this._material, lC, DC, oC, Math.round(aC / oC), PC);
+        if (this.loaded.add(DC), this.loaded.size < this.mirrors.length) return;
+        const AC = await uC(this.mirrors, lC.sources, this._material.YV());
+        (0, SC.c)(this._material, lC, AC, oC, PC)
       }
     }
-    CX.d(RX, {
-      b: () => fX
+    var sC = lC(43496),
+      ZC = lC(42854),
+      UC = lC(39136),
+      TC = lC(43504),
+      dC = lC(42951),
+      MC = lC(42848),
+      IC = lC(43441),
+      eC = lC(39576),
+      qC = lC(43507);
+    class tC extends sC.b {
+      getData() {
+        return null
+      }
+      _rebuild() {}
+      restore() {
+        super._rebuild()
+      }
+    }
+    const FC = {
+      Mesh: TC.c,
+      TransformNode: IC.d,
+      Yb: sC.b,
+      VertexBuffer: sC.d,
+      BoundingInfo: ZC.d,
+      tQ: UC.tQ,
+      ArenaBuffer: tC,
+      SubMesh: MC.d,
+      VertexData: dC.e,
+      MirroredGeometry: qC.e,
+      meshFromArrays: qC.i,
+      plainMeshFromArrays: qC.j
+    };
+    (0, eC.g)(FC);
+    var JC = lC(39408);
+    class OC extends(RC(bC.i)) {
+      constructor(CC, DC) {
+        if (super(CC, DC), CC instanceof oC.StandardMaterial && DC.dirLightCount > 0) {
+          const DC = CC,
+            lC = DC._blockDirtyMechanism;
+          DC._blockDirtyMechanism = !0, CC.disableLighting = !0, DC._blockDirtyMechanism = lC;
+          const oC = (0, yC.Y)(CC);
+          oC && (oC.disableLighting = !0, (0, yC.X)(oC))
+        }(0, JC.l)(CC)
+      }
+      dispose(CC) {
+        (0, JC.m)(this._material), super.dispose(CC)
+      }
+    }
+
+    function VC(CC, DC) {
+      if (!(DC instanceof oC.StandardMaterial) || DC.specularTexture) return;
+      const {
+        r: lC,
+        g: aC,
+        b: PC
+      } = DC.specularColor;
+      0 === lC && 0 === aC && 0 === PC && (CC.SPECULARTERM = !1)
+    }(0, bC.h)({
+      disableUnusedSpecularTerm: VC
+    });
+    var HC = lC(39332),
+      WC = lC(39587);
+    const mC = new RegExp(`^#define ${vC.d}\\s*$`, "m");
+    class fC extends(RC(vC.i)) {
+      constructor(CC, DC) {
+        super(CC, DC), this.uQ = !1, DC.ditherOnlyWhileFading && (WC.d.add(CC), this.prewarmDitherTwins(CC))
+      }
+      prewarmDitherTwins(CC) {
+        const DC = new WeakSet;
+        CC.onEffectCreatedObservable.add((lC => {
+          let {
+            effect: oC,
+            subMesh: aC
+          } = lC;
+          if (this.featureState.prewarmingDither || DC.has(oC)) return;
+          DC.add(oC);
+          const PC = null === aC || void 0 === aC ? void 0 : aC.getMesh();
+          PC && !mC.test(oC.defines) && CC.YV().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(PC) || DC.delete(oC)
+          }))
+        }))
+      }
+      prewarmDither(CC) {
+        if (this.uQ || CC.jT()) return !1;
+        const DC = new MC.d(0, 0, 0, 0, 0, CC, void 0, !1, !1);
+        this.featureState.prewarmingDither = !0;
+        try {
+          this._material.isReadyForSubMesh(CC, DC)
+        } finally {
+          this.featureState.prewarmingDither = !1
+        }
+        return null !== DC.effect
+      }
+      dispose(CC) {
+        this.uQ = !0, super.dispose(CC)
+      }
+    }
+    class GC extends(RC(cC.b)) {}
+    const gC = new Map;
+
+    function zC(CC, DC) {
+      gC.set(CC, DC)
+    }
+    zC(KC.e, EC), zC(LC.h, BC), zC(vC.i, fC), zC(bC.i, OC), zC(cC.b, GC), (0, hC.d)({
+      create: (CC, DC) => {
+        const lC = new oC.StandardMaterial(CC.name, DC);
+        return (0, HC.n)(CC, lC), lC.detailMap._pluginDefineNames
+      },
+      write: (CC, DC, lC) => {
+        (0, HC.V)(CC.mirror, DC, lC)
+      },
+      addFeature: (CC, DC, lC) => {
+        const oC = gC.get(DC.feature);
+        if (!oC) throw new Error(`${DC.feature.name} has no plugin class (registerPluginClass)`);
+        new oC(CC.mirror, DC.state, ...lC)
+      },
+      texture: (CC, DC, lC) => {
+        let {
+          url: oC,
+          noMipmap: aC,
+          invertY: PC,
+          samplingMode: KC,
+          data: LC,
+          sets: vC
+        } = lC;
+        if (!LC) {
+          const lC = new AC.d(oC, DC, aC, PC, KC);
+          return Object.assign(lC, vC), void(0, kC.I)(CC, lC)
+        }
+        const bC = {},
+          cC = new Promise(((CC, DC) => {
+            bC.onLoad = CC, bC.onError = (CC, lC) => {
+              DC(new Error(`${LC.context}: ${(null===lC||void 0===lC?void 0:lC.message)||CC||"Failed to load texture"}`))
+            }
+          })),
+          {
+            mimeType: hC,
+            bytes: QC,
+            label: rC
+          } = LC,
+          yC = {
+            noMipmap: aC,
+            invertY: !1,
+            samplingMode: KC,
+            ...bC,
+            mimeType: hC,
+            loaderOptions: void 0,
+            useSRGBBuffer: !1
+          },
+          iC = new AC.d(null, DC, yC);
+        HC.q.set(iC, cC), Object.assign(iC, vC), iC.updateURL(oC, QC);
+        const XC = iC.getInternalTexture();
+        XC && (XC.label = rC), CC.uvSet = iC.coordinatesIndex, CC.matrix.set((0, HC.M)(iC)), (0, kC.I)(CC, iC)
+      },
+      cube: (CC, DC, lC) => {
+        let {
+          rootUrl: oC,
+          files: PC,
+          noMipmap: KC,
+          luminance: LC
+        } = lC;
+        const {
+          samplingMode: vC
+        } = CC.sampler, bC = vC === (0, kC.z)(KC) ? null : () => {
+          (0, HC.J)(cC, vC)
+        }, cC = new aC.d(oC, DC, null, KC, PC, bC, null, (0, kC.x)(LC));
+        cC.coordinatesMode = AC.d.SKYBOX_MODE, (0, kC.I)(CC, cC)
+      },
+      canvas: (CC, DC, lC) => {
+        let {
+          width: oC,
+          height: aC,
+          mipmaps: KC,
+          samplingMode: LC,
+          hasAlpha: vC = !1,
+          wrap: bC = AC.d.CLAMP_ADDRESSMODE
+        } = lC;
+        const cC = new PC.e(DC, {
+          width: oC,
+          height: aC
+        }, CC, KC, LC);
+        cC.hasAlpha = vC, cC.wrapU = bC, cC.wrapV = bC;
+        const hC = (0, HC.z)(cC);
+        return (0, HC.B)(hC, cC), hC
+      }
     })
   },
-  40117: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX
+  43507: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => bC,
+      i: () => cC,
+      j: () => hC
     });
-    const fX = 4,
-      aX = 12e3,
-      nX = 1e3;
-    class AX {
+    var oC = lC(43496),
+      aC = lC(42614),
+      PC = lC(42854),
+      AC = lC(42954),
+      KC = lC(43504),
+      LC = lC(42951),
+      vC = lC(39458);
+    class bC extends AC.d {
       constructor() {
-        let {
-          limit: XX = fX,
-          windowMs: RX = aX,
-          spacingMs: CX = nX,
-          now: AX = Date.now
-        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = XX, this.windowMs = RX, this.spacingMs = CX, this.now = AX
+        super(...arguments), this.model = null, this.onGeometryUpdated = (CC, DC) => {
+          this.releaseUnlessInstanced(DC)
+        }, this.onLinked = null
       }
-      isPacing() {
-        return !this.canSendPriority() || this.isPriorityWaiting()
+      link(CC) {
+        var DC;
+        (0, vC.s)(CC), this.model = CC, null === (DC = this.onLinked) || void 0 === DC || DC.call(this, CC)
       }
-      canSendPriority() {
-        return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
+      relink() {
+        this.release();
+        const CC = [];
+        for (const aC of Object.values(this._vertexBuffers))
+          if (!aC.getIsInstanced()) {
+            const {
+              byteOffset: DC,
+              byteStride: lC,
+              type: oC,
+              normalized: PC
+            } = aC;
+            CC.push({
+              kind: aC.getKind(),
+              data: aC.getData(),
+              offset: DC,
+              stride: lC,
+              components: aC.getSize(),
+              glType: oC,
+              isNormalized: PC
+            })
+          } const DC = this._indices.length ? this._indices : null,
+          {
+            minimum: lC,
+            maximum: oC
+          } = this.extend;
+        this.link(new vC.i(CC, DC, this.getTotalVertices(), new Float64Array(lC.OaC()), new Float64Array(oC.OaC())))
       }
-      tryStart() {
-        for (const XX of this.priority) XX.flush();
-        return !this.isPacing() && (this.start(), !0)
-      }
-      start() {
-        this.prune();
-        const XX = this.now();
-        this.sent.push(XX), this.lastSentAt = XX, this.schedule(), this.notify()
-      }
-      addPriority(XX) {
-        return this.priority.add(XX), () => {
-          this.priority.delete(XX)
+      copy(CC) {
+        if (!this.model) return super.copy(CC);
+        const DC = new bC(CC, this.YV()),
+          lC = this.VaC(void 0, !0);
+        lC && DC.setIndices(lC);
+        let AC = !1;
+        for (const PC in this._vertexBuffers) {
+          const CC = this._vertexBuffers[PC],
+            lC = CC.getData();
+          if (!lC) continue;
+          const KC = CC.getSize(),
+            {
+              type: LC,
+              byteOffset: vC,
+              byteStride: bC,
+              normalized: cC
+            } = CC;
+          AC ||= CC.isUpdatable();
+          const hC = CC.getIsInstanced() ? (lC instanceof Array ? 4 * lC.length : lC.byteLength) / bC : this.getTotalVertices(),
+            kC = (0, aC.p)(lC, KC, LC, vC, bC, hC, !0),
+            QC = {
+              updatable: CC.isUpdatable(),
+              stride: KC,
+              type: LC,
+              normalized: cC,
+              takeBufferOwnership: !0,
+              instanced: CC.getIsInstanced()
+            };
+          DC.setVerticesBuffer(new oC.d(this.eQ(), kC, PC, QC), hC)
         }
+        return DC._updatable = AC, DC._boundingInfo = new PC.d(this.extend.minimum, this.extend.maximum), DC.relink(), DC
       }
-      subscribe(XX) {
-        return this.listeners.add(XX), () => {
-          this.listeners.delete(XX)
+      static mergeMeshes(CC, DC, lC, oC, aC, PC) {
+        const LC = CC[0].YV(),
+          vC = new KC.c(CC[0].name + "_merged", LC),
+          cC = new bC(AC.d.RandomId(), LC, void 0, !1, vC);
+        try {
+          if (!KC.c.MergeMeshes(CC, DC, lC, vC, aC, PC)) return vC.dispose(), null
+        } catch (hC) {
+          throw vC.dispose(), hC
         }
+        return cC.relink(), vC
+      }
+      removeVerticesData(CC) {
+        this.releaseUnlessInstanced(CC), super.removeVerticesData(CC)
       }
       dispose() {
-        this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
+        this.release(), super.dispose()
       }
-      isPriorityWaiting() {
-        for (const XX of this.priority)
-          if (XX.waiting()) return !0;
-        return !1
+      releaseUnlessInstanced(CC) {
+        var DC;
+        CC && null !== (DC = this.getVertexBuffer(CC)) && void 0 !== DC && DC.getIsInstanced() || this.release()
       }
-      prune() {
-        const XX = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= XX;) this.sent.shift()
-      }
-      schedule() {
-        this.clearTimer();
-        const XX = this.now(),
-          RX = this.lastSentAt + this.spacingMs,
-          CX = Math.min(RX > XX ? RX : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        CX !== 1 / 0 && (this.timer = setTimeout((() => {
-          this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, CX - XX)))
-      }
-      notify() {
-        for (const XX of this.listeners) XX()
-      }
-      clearTimer() {
-        null !== this.timer && (clearTimeout(this.timer), this.timer = null)
-      }
-    }
-  },
-  40211: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => aX,
-      e: () => fX,
-      h: () => iX,
-      i: () => cX,
-      m: () => hX,
-      p: () => dX
-    });
-    const fX = {
-        zoom: 1,
-        x: 0,
-        y: 0
-      },
-      aX = 12,
-      nX = {
-        x0: 0,
-        y0: 0,
-        x1: 1,
-        y1: 1
-      },
-      AX = .45;
-
-    function oX(XX, RX, CX) {
-      return Math.min(CX, Math.max(RX, XX))
-    }
-
-    function iX(XX, RX, CX) {
-      const fX = Math.min(1, CX * RX / XX),
-        aX = Math.min(1, XX / (CX * RX));
-      return {
-        x0: (1 - fX) / 2,
-        y0: (1 - aX) / 2,
-        x1: (1 + fX) / 2,
-        y1: (1 + aX) / 2
+      release() {
+        this.model && ((0, vC.z)(this.model), this.model = null)
       }
     }
 
-    function LX(XX, RX, CX, fX) {
-      const aX = RX * (fX - CX);
-      if (aX <= 1) return .5 - RX * (CX + fX) / 2;
-      const nX = AX * Math.min(1, aX - 1);
-      return oX(XX, 1 - RX * fX - nX, nX - RX * CX)
-    }
-
-    function cX(XX, RX) {
-      const CX = oX(XX.zoom, 1, aX);
-      return {
-        zoom: CX,
-        x: LX(XX.x, CX, RX.x0, RX.x1),
-        y: LX(XX.y, CX, RX.y0, RX.y1)
-      }
-    }
-
-    function dX(XX, RX, CX, fX) {
-      let AX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : nX;
-      const iX = oX(XX.zoom * RX, 1, aX),
-        LX = iX / XX.zoom;
-      return cX({
-        zoom: iX,
-        x: CX - (CX - XX.x) * LX,
-        y: fX - (fX - XX.y) * LX
-      }, AX)
-    }
-
-    function hX(XX, RX, CX) {
-      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nX;
-      return cX({
-        zoom: XX.zoom,
-        x: XX.x + RX,
-        y: XX.y + CX
-      }, fX)
-    }
-  },
-  40124: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => AX
-    });
-    var fX = CX(58),
-      aX = CX(40088),
-      nX = CX(1373);
-
-    function AX(XX) {
-      let {
-        icon: RX
-      } = XX;
-      const CX = (0, fX.useCallback)((XX => {
-        null === XX || void 0 === XX || XX.replaceChildren((0, aX.d)(RX))
-      }), [RX]);
-      return (0, nX.jsx)("span", {
-        className: "SkyblockMapIconSlot",
-        ref: CX
-      })
-    }
-  },
-  40088: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => zX,
-      g: () => SX
-    });
-    const fX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
-      aX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
-      nX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
-    var AX = CX(40091);
-    const oX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
-    var iX = CX(40097);
-    var LX = CX(40102);
-    var cX = CX(40108);
-    const dX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
-    CX(58);
-    const hX = CX.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
-    const PX = CX.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
-      GX = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
-    var NX = CX(19664),
-      eX = CX(21734),
-      bX = CX(24075),
-      QX = CX(25663),
-      TX = CX(27328);
-    const uX = {
-      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
-      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
-      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
-      carrot: NX,
-      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
-      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
-      combat_1: eX,
-      cow: oX,
-      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
-      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
-      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
-      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
-      farm: CX(27346),
-      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
-      fishing: fX,
-      fishing_1: fX,
-      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
-      guardian_gold: aX,
-      guardian_iron: nX,
-      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
-      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
-      melon: bX,
-      mines: QX,
-      mining_1: QX,
-      npc: AX,
-      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
-      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
-      npc_cow: oX,
-      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
-      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
-      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
-      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
-      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
-      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
-      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
-      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
-      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
-      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
-      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
-      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
-      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
-      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
-      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
-      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
-      npc_gold_guardian: aX,
-      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
-      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
-      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
-      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
-      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
-      npc_iron_guardian: nX,
-      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
-      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
-      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
-      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
-      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
-      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
-      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
-      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
-      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
-      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
-      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
-      npc_portal_mage: iX,
-      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
-      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
-      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
-      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
-      npc_tentacle_guy: LX,
-      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
-      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
-      npc_wolf_security: cX,
-      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
-      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
-      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
-      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
-      quest_search: hX,
-      quest_talk: PX,
-      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
-      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
-      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
-      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
-      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
-      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
-      unknown: GX,
-      watermelon: TX
-    };
-
-    function jX(XX, RX) {
-      const CX = document.createElement("img");
-      return CX.className = RX, CX.src = XX, CX.alt = "", CX.draggable = !1, CX
-    }
-
-    function SX(XX) {
-      return Object.hasOwn(uX, XX) || XX.startsWith("npc_")
-    }
-
-    function zX(XX) {
-      var RX;
-      const CX = null !== (RX = uX[XX]) && void 0 !== RX ? RX : XX.startsWith("npc_") ? AX : GX;
-      if ("portal" !== XX) return jX(CX, "SkyblockMapIcon");
-      const fX = document.createElement("span");
-      fX.className = "SkyblockMapIcon Portal";
-      const aX = document.createElement("span");
-      return aX.className = "SkyblockMapIconTint", aX.style.maskImage = aX.style.webkitMaskImage = `url("${dX}")`, fX.append(jX(CX, "SkyblockMapIconLayer"), aX, jX(dX, "SkyblockMapIconLayer SkyblockMapIconShade")), fX
-    }
-  },
-  40234: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => eX
-    });
-    var fX = CX(1189),
-      aX = CX.n(fX),
-      nX = CX(35523),
-      AX = CX(5233),
-      oX = CX(1590),
-      iX = CX(2124),
-      LX = CX(3873),
-      cX = CX(1275),
-      dX = CX(1373);
-
-    function hX(XX) {
-      let {
-        itemName: RX,
-        amount: CX,
-        owned: fX
-      } = XX;
-      return (0, dX.jsxs)("span", {
-        className: aX()("SmugglerPackPrice", {
-          Short: CX > fX
-        }),
-        children: [(0, dX.jsx)("span", {
-          className: "SmugglerPackPriceIcon",
-          children: (0, dX.jsx)(iX.b, {
-            itemName: RX,
-            amount: 0
-          })
-        }), (0, dX.jsx)("span", {
-          children: (0, nX.e)(CX)
-        })]
-      })
-    }
-
-    function PX(XX, RX) {
-      return RX.justBought ? XX.justBought : RX.soldOut ? XX.soldOut : XX.buy
-    }
-
-    function GX(XX, RX, CX) {
-      const fX = Math.ceil((CX - Date.now()) / 6e4);
-      return fX <= 0 ? XX(RX.rotatesSoon) : fX < 60 ? XX(RX.rotatesMinutes, {
-        minutes: String(fX)
-      }) : XX(RX.rotatesHours, {
-        hours: String(Math.floor(fX / 60)),
-        minutes: String(fX % 60)
-      })
-    }
-
-    function NX(XX) {
-      let {
-        keys: RX,
-        deal: CX,
-        pending: fX,
-        boughtCount: nX,
-        onBuy: AX
-      } = XX;
-      const {
-        t: LX
-      } = (0, cX.E)(), GX = function(XX) {
-        return XX.prices.every((XX => {
-          let {
-            amount: RX,
-            owned: CX
-          } = XX;
-          return RX <= CX
-        }))
-      }(CX);
-      return (0, dX.jsxs)("div", {
-        className: aX()("SmugglerPackPocket", {
-          Bought: CX.justBought,
-          Unaffordable: !GX,
-          SoldOut: CX.soldOut && !CX.justBought
-        }),
-        children: [(0, dX.jsx)("span", {
-          className: "SmugglerPackBuckle",
-          "aria-hidden": "true"
-        }), (0, dX.jsxs)("div", {
-          className: "SmugglerPackGoods",
-          children: [(0, dX.jsx)(iX.b, {
-            itemName: CX.itemName,
-            amount: 0,
-            enchantmentTier: CX.enchantmentTier
-          }), CX.amount > 1 && (0, dX.jsx)("span", {
-            className: "SmugglerPackAmount",
-            children: LX(RX.amount, {
-              amount: CX.amount
-            })
-          })]
-        }), (0, dX.jsx)("h3", {
-          children: CX.displayName
-        }), (0, dX.jsxs)("div", {
-          className: "SmugglerPackDeal",
-          children: [(0, dX.jsx)("div", {
-            className: "SmugglerPackPrices",
-            children: CX.prices.map((XX => (0, dX.jsx)(hX, {
-              ...XX
-            }, XX.itemName)))
-          }), (0, dX.jsx)(oX.d, {
-            className: "SmugglerPackBuy",
-            disabled: CX.soldOut || !GX || fX,
-            onClick: () => {
-              AX(CX.slot)
-            },
-            children: LX(PX(RX, CX))
-          })]
-        })]
-      }, CX.justBought ? nX : 0)
-    }
-
-    function eX(XX) {
-      let {
-        keys: RX,
-        open: CX,
-        onDismiss: fX,
-        wallet: nX,
-        deals: iX,
-        rotatesAtMs: PX,
-        status: eX,
-        pending: bX,
-        boughtCount: QX,
-        onBuy: TX,
-        panelRef: uX,
-        onKeyDown: jX
-      } = XX;
-      const {
-        t: SX
-      } = (0, cX.E)();
-      return (0, LX.d)(15e3, CX), (0, dX.jsx)(AX.b, {
-        show: CX,
-        close: fX,
-        togglePointerLock: !1,
-        ignorePressesAsShown: !0,
-        className: "SmugglerPackOverlay",
-        children: (0, dX.jsxs)("section", {
-          className: "SmugglerPackPanel",
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": "smugglerPackTitle",
-          tabIndex: -1,
-          ref: uX,
-          onKeyDown: jX,
-          children: [(0, dX.jsx)("span", {
-            className: "SmugglerPackStrap Left",
-            "aria-hidden": "true"
-          }), (0, dX.jsx)("span", {
-            className: "SmugglerPackStrap Right",
-            "aria-hidden": "true"
-          }), (0, dX.jsxs)("header", {
-            className: "SmugglerPackFlap",
-            children: [(0, dX.jsxs)("div", {
-              children: [(0, dX.jsx)("h2", {
-                id: "smugglerPackTitle",
-                children: SX(RX.title)
-              }), (0, dX.jsx)("p", {
-                children: SX(RX.intro)
-              })]
-            }), (0, dX.jsxs)("div", {
-              className: "SmugglerPackFlapActions",
-              children: [(0, dX.jsx)("div", {
-                className: "SmugglerPackWallet",
-                children: nX.map((XX => {
-                  let {
-                    itemName: RX,
-                    amount: CX
-                  } = XX;
-                  return (0, dX.jsx)(hX, {
-                    itemName: RX,
-                    amount: CX,
-                    owned: CX
-                  }, RX)
-                }))
-              }), (0, dX.jsx)(oX.j, {
-                onClick: fX
-              })]
-            })]
-          }), (0, dX.jsx)("div", {
-            className: "SmugglerPackPockets",
-            children: iX.map((XX => (0, dX.jsx)(NX, {
-              keys: RX,
-              deal: XX,
-              pending: bX,
-              boughtCount: QX,
-              onBuy: TX
-            }, XX.slot)))
-          }), (0, dX.jsxs)("footer", {
-            className: "SmugglerPackBedroll",
-            children: [(0, dX.jsx)("span", {
-              className: "SmugglerPackRotates",
-              children: GX(SX, RX, PX)
-            }), null !== eX && (0, dX.jsx)("span", {
-              className: aX()("SmugglerPackStatus", eX.tone),
-              children: eX.text
-            })]
-          })]
-        })
-      })
-    }
-  },
-  40242: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => aX
-    });
-    var fX = CX(37839);
-
-    function aX(XX, RX) {
-      XX.playSound(RX, (0, fX.f)("rpgHandleSmallLeather"), 1, 1), XX.playSound(RX, "chestOpen", .6, 1)
-    }
-  },
-  40209: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => oX
-    });
-    var fX = CX(58),
-      aX = CX(40211);
-    const nX = 4,
-      AX = .0015;
-
-    function oX(XX, RX, CX, oX) {
-      const [iX, LX] = (0, fX.useState)(aX.e);
-      (0, fX.useEffect)((() => {
-        LX(aX.e)
-      }), [CX]), (0, fX.useEffect)((() => {
-        const CX = XX.current;
-        if (!RX || !CX) return;
-        const fX = () => (0, aX.h)(CX.clientWidth, CX.clientHeight, oX),
-          iX = XX => {
-            const RX = CX.getBoundingClientRect();
-            return {
-              x: (XX.clientX - RX.left) / RX.width,
-              y: (XX.clientY - RX.top) / RX.height
-            }
-          },
-          cX = new Map;
-        let dX = {
-            x: 0,
-            y: 0
-          },
-          hX = !1,
-          PX = 0;
-        const GX = XX => {
-            XX.preventDefault();
-            const RX = XX.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * XX.deltaY : XX.deltaY,
-              CX = iX(XX);
-            LX((XX => (0, aX.p)(XX, Math.exp(-RX * AX), CX.x, CX.y, fX())))
-          },
-          NX = XX => {
-            "mouse" === XX.pointerType && 0 !== XX.button || (cX.set(XX.pointerId, iX(XX)), 1 === cX.size && (dX = {
-              x: XX.clientX,
-              y: XX.clientY
-            }, hX = !1), PX = 0)
-          },
-          eX = XX => {
-            const RX = cX.get(XX.pointerId);
-            if (!RX) return;
-            const AX = iX(XX);
-            if (cX.set(XX.pointerId, AX), 2 === cX.size) {
-              const [XX, RX] = [...cX.values()], CX = Math.hypot(XX.x - RX.x, XX.y - RX.y);
-              if (PX > 0) {
-                const nX = CX / PX;
-                LX((CX => (0, aX.p)(CX, nX, (XX.x + RX.x) / 2, (XX.y + RX.y) / 2, fX())))
-              }
-              return PX = CX, void(hX = !0)
-            }!hX && Math.hypot(XX.clientX - dX.x, XX.clientY - dX.y) < nX || (hX || (hX = !0, CX.setPointerCapture(XX.pointerId)), LX((XX => (0, aX.m)(XX, AX.x - RX.x, AX.y - RX.y, fX()))))
-          },
-          bX = XX => {
-            cX.delete(XX.pointerId), PX = 0
-          },
-          QX = XX => {
-            hX && (XX.stopPropagation(), XX.preventDefault(), hX = !1)
-          },
-          TX = new ResizeObserver((() => {
-            LX((XX => (0, aX.i)(XX, fX())))
-          }));
-        return TX.observe(CX), CX.addEventListener("wheel", GX, {
-          passive: !1
-        }), CX.addEventListener("pointerdown", NX), CX.addEventListener("pointermove", eX), CX.addEventListener("pointerup", bX), CX.addEventListener("pointercancel", bX), CX.addEventListener("click", QX, !0), () => {
-          TX.disconnect(), CX.removeEventListener("wheel", GX), CX.removeEventListener("pointerdown", NX), CX.removeEventListener("pointermove", eX), CX.removeEventListener("pointerup", bX), CX.removeEventListener("pointercancel", bX), CX.removeEventListener("click", QX, !0)
-        }
-      }), [XX, RX, CX, oX]);
-      return {
-        view: iX,
-        zoomBy: RX => {
-          const CX = XX.current;
-          CX && LX((XX => (0, aX.p)(XX, RX, .5, .5, (0, aX.h)(CX.clientWidth, CX.clientHeight, oX))))
-        }
-      }
-    }
-  },
-  35523: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => aX,
-      e: () => AX
-    });
-    const fX = [{
-      threshold: 10n ** 180n,
-      suffix: "NoQig"
-    }, {
-      threshold: 10n ** 177n,
-      suffix: "OcQig"
-    }, {
-      threshold: 10n ** 174n,
-      suffix: "SpQig"
-    }, {
-      threshold: 10n ** 171n,
-      suffix: "SQig"
-    }, {
-      threshold: 10n ** 168n,
-      suffix: "QiQig"
-    }, {
-      threshold: 10n ** 165n,
-      suffix: "QaQig"
-    }, {
-      threshold: 10n ** 162n,
-      suffix: "TQig"
-    }, {
-      threshold: 10n ** 159n,
-      suffix: "DQig"
-    }, {
-      threshold: 10n ** 156n,
-      suffix: "UQig"
-    }, {
-      threshold: 10n ** 153n,
-      suffix: "Qig"
-    }, {
-      threshold: 10n ** 150n,
-      suffix: "NoQag"
-    }, {
-      threshold: 10n ** 147n,
-      suffix: "OcQag"
-    }, {
-      threshold: 10n ** 144n,
-      suffix: "SpQag"
-    }, {
-      threshold: 10n ** 141n,
-      suffix: "SQag"
-    }, {
-      threshold: 10n ** 138n,
-      suffix: "QiQag"
-    }, {
-      threshold: 10n ** 135n,
-      suffix: "QaQag"
-    }, {
-      threshold: 10n ** 132n,
-      suffix: "TQag"
-    }, {
-      threshold: 10n ** 129n,
-      suffix: "DQag"
-    }, {
-      threshold: 10n ** 126n,
-      suffix: "UQag"
-    }, {
-      threshold: 10n ** 123n,
-      suffix: "Qag"
-    }, {
-      threshold: 10n ** 120n,
-      suffix: "NoTg"
-    }, {
-      threshold: 10n ** 117n,
-      suffix: "OcTg"
-    }, {
-      threshold: 10n ** 114n,
-      suffix: "SpTg"
-    }, {
-      threshold: 10n ** 111n,
-      suffix: "STg"
-    }, {
-      threshold: 10n ** 108n,
-      suffix: "QiTg"
-    }, {
-      threshold: 10n ** 105n,
-      suffix: "QaTg"
-    }, {
-      threshold: 10n ** 102n,
-      suffix: "TTg"
-    }, {
-      threshold: 10n ** 99n,
-      suffix: "DTg"
-    }, {
-      threshold: 10n ** 96n,
-      suffix: "UTg"
-    }, {
-      threshold: 10n ** 93n,
-      suffix: "Tg"
-    }, {
-      threshold: 10n ** 90n,
-      suffix: "NoVg"
-    }, {
-      threshold: 10n ** 87n,
-      suffix: "OcVg"
-    }, {
-      threshold: 10n ** 84n,
-      suffix: "SpVg"
-    }, {
-      threshold: 10n ** 81n,
-      suffix: "SVg"
-    }, {
-      threshold: 10n ** 78n,
-      suffix: "QiVg"
-    }, {
-      threshold: 10n ** 75n,
-      suffix: "QaVg"
-    }, {
-      threshold: 10n ** 72n,
-      suffix: "TVg"
-    }, {
-      threshold: 10n ** 69n,
-      suffix: "DVg"
-    }, {
-      threshold: 10n ** 66n,
-      suffix: "UVg"
-    }, {
-      threshold: 10n ** 63n,
-      suffix: "Vg"
-    }, {
-      threshold: 10n ** 60n,
-      suffix: "NoD"
-    }, {
-      threshold: 10n ** 57n,
-      suffix: "OcD"
-    }, {
-      threshold: 10n ** 54n,
-      suffix: "SpD"
-    }, {
-      threshold: 10n ** 51n,
-      suffix: "SD"
-    }, {
-      threshold: 10n ** 48n,
-      suffix: "QiD"
-    }, {
-      threshold: 10n ** 45n,
-      suffix: "QaD"
-    }, {
-      threshold: 10n ** 42n,
-      suffix: "TD"
-    }, {
-      threshold: 10n ** 39n,
-      suffix: "DD"
-    }, {
-      threshold: 10n ** 36n,
-      suffix: "UD"
-    }, {
-      threshold: 10n ** 33n,
-      suffix: "D"
-    }, {
-      threshold: 10n ** 30n,
-      suffix: "No"
-    }, {
-      threshold: 10n ** 27n,
-      suffix: "Oc"
-    }, {
-      threshold: 10n ** 24n,
-      suffix: "Sep"
-    }, {
-      threshold: 10n ** 21n,
-      suffix: "S"
-    }, {
-      threshold: 10n ** 18n,
-      suffix: "Qi"
-    }, {
-      threshold: 10n ** 15n,
-      suffix: "Qa"
-    }, {
-      threshold: 10n ** 12n,
-      suffix: "T"
-    }, {
-      threshold: 10n ** 9n,
-      suffix: "B"
-    }, {
-      threshold: 10n ** 6n,
-      suffix: "M"
-    }, {
-      threshold: 1000n,
-      suffix: "K"
-    }];
-
-    function aX(XX) {
-      let RX, CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof XX) {
-        if (!Number.isFinite(XX)) return "0";
-        if (Math.abs(XX) < 100) {
-          const RX = XX < 0 ? "-" : "",
-            CX = Math.abs(XX);
-          return CX >= 10 ? `${RX}${CX.toFixed(1).replace(/\.0$/,"")}` : `${RX}${CX.toFixed(2).replace(/\.?0+$/,"")}`
-        }
-        RX = BigInt(Math.floor(XX))
-      } else RX = XX;
-      const aX = RX < 0n ? -RX : RX,
-        nX = RX < 0n ? "-" : "",
-        AX = aX.toString();
-      if (AX.length <= CX) return `${nX}${AX}`;
-      const oX = 3 * Math.floor((AX.length - 1) / 3);
-      if (oX < 3) return `${nX}${AX}`;
-      if (oX > 3 * fX.length) {
-        const XX = AX[0],
-          RX = AX.slice(1, 3).replace(/0+$/, "");
-        return `${nX}${RX?`${XX}.${RX}`:XX}e${AX.length-1}`
-      }
-      const {
-        threshold: iX,
-        suffix: LX
-      } = fX[fX.length - oX / 3], cX = aX / iX, dX = Number(1000n * (aX % iX) / iX), hX = Number(cX) + dX / 1e3;
-      let PX;
-      return PX = hX >= 100 ? Math.floor(hX).toString() : hX >= 10 ? hX.toFixed(1).replace(/\.0$/, "") : hX.toFixed(2).replace(/\.?0+$/, ""), `${nX}${PX}${LX}`
-    }
-    const nX = fX.map((XX => {
-      let {
-        threshold: RX,
-        suffix: CX
-      } = XX;
-      return {
-        threshold: Number(RX),
-        suffix: CX
-      }
-    })).filter((XX => {
-      let {
-        threshold: RX
-      } = XX;
-      return Number.isFinite(RX)
-    }));
-
-    function AX(XX) {
-      const RX = Math.abs(XX),
-        CX = XX < 0 ? "-" : "";
+    function cC(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new KC.c(CC, lC);
+      const aC = (0, vC.p)(DC),
+        {
+          positions: PC,
+          normals: cC,
+          uvs: hC,
+          indices: kC,
+          named: QC = {}
+        } = DC,
+        rC = new LC.e;
+      rC.positions = PC, rC.normals = null !== cC && void 0 !== cC ? cC : null, rC.uvs = null !== hC && void 0 !== hC ? hC : null, rC.indices = kC;
+      const yC = new bC(AC.d.RandomId(), lC, rC, !1, oC);
       for (const {
-          threshold: fX,
-          suffix: aX
+          kind: AC,
+          components: KC
         }
-        of nX)
-        if (RX >= fX) {
-          const XX = RX / fX;
-          if (XX >= 1e3) return `${CX}${RX.toExponential(2).replace("e+","e")}`;
-          let nX;
-          return nX = XX >= 100 ? Math.floor(XX).toString() : XX >= 10 ? XX.toFixed(1).replace(/\.0$/, "") : XX.toFixed(2).replace(/\.?0+$/, ""), `${CX}${nX}${aX}`
-        } return `${CX}${RX}`
+        of aC.vertexAttributes) AC in QC && oC.setVerticesData(AC, QC[AC], !1, KC);
+      return yC.link(aC), oC
+    }
+
+    function hC(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const aC = new KC.c(CC, lC),
+        {
+          positions: PC,
+          normals: AC,
+          uvs: vC,
+          indices: bC
+        } = DC;
+      return Object.assign(new LC.e, {
+        positions: PC,
+        normals: AC,
+        uvs: vC,
+        indices: bC
+      }).applyToMesh(aC, oC), aC
     }
   },
-  19664: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
-  },
-  21734: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
-  },
-  24075: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
-  },
-  25663: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
-  },
-  27328: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
-  },
-  27346: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
-  },
-  40091: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
-  },
-  40097: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
-  },
-  40102: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
-  },
-  40108: XX => {
-    XX.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
+  43488: (CC, DC, lC) => {
+    function oC(CC, DC, lC) {
+      const oC = DC * DC * 4,
+        aC = CC[0].layers,
+        PC = aC * (CC.length - 1) + CC[CC.length - 1].layers,
+        AC = new Uint8Array(PC * oC);
+      CC.forEach(((DC, lC) => {
+        const PC = lC + 1 < CC.length ? Math.min(DC.layers, aC) : DC.layers;
+        AC.set(new Uint8Array(DC.pixels.buffer, DC.pixels.byteOffset, PC * oC), lC * aC * oC)
+      }));
+      const KC = Math.max(1, Math.min(PC, lC || PC));
+      if (KC === PC) return [{
+        pixels: AC,
+        layers: PC
+      }];
+      const LC = [];
+      for (let vC = 0; vC < PC; vC += KC) {
+        const CC = Math.min(PC, vC + KC);
+        LC.push({
+          pixels: AC.slice(vC * oC, CC * oC),
+          layers: CC - vC
+        })
+      }
+      return LC
+    }
+    lC.d(DC, {
+      c: () => oC,
+      d: () => PC
+    });
+    const aC = new WeakMap;
+
+    function PC(CC, DC, lC) {
+      var oC, PC;
+      const AC = null !== (oC = aC.get(CC)) && void 0 !== oC ? oC : new Map;
+      aC.set(CC, AC);
+      const KC = null !== (PC = AC.get(DC[0])) && void 0 !== PC ? PC : [];
+      AC.set(DC[0], KC);
+      const LC = KC.find((CC => CC.urls.length === DC.length && CC.urls.every(((CC, lC) => CC === DC[lC]))));
+      if (LC) return LC.built;
+      const vC = {
+        urls: [...DC],
+        built: lC()
+      };
+      return KC.push(vC), vC.built.catch((() => {
+        KC.splice(KC.indexOf(vC), 1)
+      })), vC.built
+    }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,68 +1,68 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  40789: (XX, RX, CX) => {
-    function fX(XX) {
-      return void 0 === XX ? void 0 : [XX[0], XX[1], XX[2]]
+  41257: (CC, DC, lC) => {
+    function oC(CC) {
+      return void 0 === CC ? void 0 : [CC[0], CC[1], CC[2]]
     }
 
-    function aX(XX) {
-      const RX = XX.particles;
+    function aC(CC) {
+      const DC = CC.particles;
       return {
         opts: {
-          texture: RX.texture,
-          dh: RX.dh,
-          minLifeTime: RX.minLifeTime,
-          maxLifeTime: RX.maxLifeTime,
-          minSize: RX.minSize,
-          maxSize: RX.maxSize,
-          minEmitPower: RX.minEmitPower,
-          maxEmitPower: RX.maxEmitPower,
-          emitRate: RX.emitRate,
-          gravity: fX(RX.gravity),
-          dir1: fX(RX.dir1),
-          dir2: fX(RX.dir2),
-          colorGradients: RX.colorGradients,
-          blendMode: RX.blendMode
+          texture: DC.texture,
+          mc: DC.mc,
+          minLifeTime: DC.minLifeTime,
+          maxLifeTime: DC.maxLifeTime,
+          minSize: DC.minSize,
+          maxSize: DC.maxSize,
+          minEmitPower: DC.minEmitPower,
+          maxEmitPower: DC.maxEmitPower,
+          emitRate: DC.emitRate,
+          gravity: oC(DC.gravity),
+          dir1: oC(DC.dir1),
+          dir2: oC(DC.dir2),
+          colorGradients: DC.colorGradients,
+          blendMode: DC.blendMode
         },
-        half: [RX.width / 2, RX.height / 2, RX.depth / 2]
+        half: [DC.width / 2, DC.height / 2, DC.depth / 2]
       }
     }
-    CX.d(RX, {
-      e: () => aX
+    lC.d(DC, {
+      c: () => aC
     })
   },
-  40760: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX,
-      f: () => LX,
-      g: () => iX,
-      j: () => AX
+  41239: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      e: () => vC,
+      i: () => LC,
+      l: () => AC
     });
-    var fX = CX(219);
-    const aX = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      nX = "PetRoot";
-    let AX = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      oX = aX;
+    var oC = lC(235);
+    const aC = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      PC = "PetRoot";
+    let AC = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      KC = aC;
     new Map, new Map;
 
-    function iX(XX) {
-      var RX;
-      return null !== (RX = (0, fX.d)(AX, XX)) && void 0 !== RX ? RX : null
+    function LC(CC) {
+      var DC;
+      return null !== (DC = (0, oC.d)(AC, CC)) && void 0 !== DC ? DC : null
     }
 
-    function LX(XX) {
-      var RX;
-      return null !== (RX = (0, fX.d)(oX, XX)) && void 0 !== RX ? RX : null
+    function vC(CC) {
+      var DC;
+      return null !== (DC = (0, oC.d)(KC, CC)) && void 0 !== DC ? DC : null
     }
   },
-  40795: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => fX,
-      e: () => aX,
-      i: () => nX
+  41262: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC,
+      h: () => aC,
+      i: () => PC
     });
-    class fX {
+    class oC {
       constructor() {
         this.pose = {
           pos: [0, 0, 0],
@@ -70,355 +70,355 @@ export const modules = {
           mode: "flying",
           seated: !1,
           clip: void 0
-        }, this.Ue = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.Zy = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
       }
-      step(XX) {
-        var RX;
+      step(CC) {
+        var DC;
         const {
-          feet: CX,
-          heading: fX,
-          tuning: AX
-        } = XX, oX = Math.min(Math.max(XX.dt, 0), .1), {
-          pose: iX,
-          Ue: LX,
-          target: cX
+          feet: lC,
+          heading: oC,
+          tuning: AC
+        } = CC, KC = Math.min(Math.max(CC.dt, 0), .1), {
+          pose: LC,
+          Zy: vC,
+          target: bC
         } = this;
-        if (this.started && oX > 0) {
-          const XX = Math.hypot(CX[0] - this.lastFeet[0], CX[1] - this.lastFeet[1], CX[2] - this.lastFeet[2]);
-          this.speed += (XX / oX - this.speed) * Math.min(oX / .15, 1)
+        if (this.started && KC > 0) {
+          const CC = Math.hypot(lC[0] - this.lastFeet[0], lC[1] - this.lastFeet[1], lC[2] - this.lastFeet[2]);
+          this.speed += (CC / KC - this.speed) * Math.min(KC / .15, 1)
         }
-        this.lastFeet[0] = CX[0], this.lastFeet[1] = CX[1], this.lastFeet[2] = CX[2], this.stillS = this.speed > .3 ? 0 : this.stillS + oX;
-        const dX = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === dX && "perched" === iX.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += oX, iX.mode = dX;
-        const hX = Math.sin(fX),
-          PX = Math.cos(fX);
-        "perched" === dX ? (nX(cX, CX, AX.perchOffset, hX, PX), cX[1] += XX.headTopY - CX[1]) : (nX(cX, CX, AX.followOffset, hX, PX), cX[1] += aX(AX, XX.timeS));
+        this.lastFeet[0] = lC[0], this.lastFeet[1] = lC[1], this.lastFeet[2] = lC[2], this.stillS = this.speed > .3 ? 0 : this.stillS + KC;
+        const cC = this.stillS >= .6 ? "perched" : "flying";
+        "flying" === cC && "perched" === LC.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += KC, LC.mode = cC;
+        const hC = Math.sin(oC),
+          kC = Math.cos(oC);
+        "perched" === cC ? (PC(bC, lC, AC.perchOffset, hC, kC), bC[1] += CC.headTopY - lC[1]) : (PC(bC, lC, AC.followOffset, hC, kC), bC[1] += aC(AC, CC.timeS));
         const {
-          pos: GX
-        } = iX, NX = Math.hypot(cX[0] - GX[0], cX[1] - GX[1], cX[2] - GX[2]);
-        if (!this.started || NX > 8 || "perched" === dX && (this.perchLocked || NX < .05)) this.perchLocked = this.started && "perched" === dX, GX[0] = cX[0], GX[1] = cX[1], GX[2] = cX[2], LX[0] = LX[1] = LX[2] = 0;
+          pos: QC
+        } = LC, rC = Math.hypot(bC[0] - QC[0], bC[1] - QC[1], bC[2] - QC[2]);
+        if (!this.started || rC > 8 || "perched" === cC && (this.perchLocked || rC < .05)) this.perchLocked = this.started && "perched" === cC, QC[0] = bC[0], QC[1] = bC[1], QC[2] = bC[2], vC[0] = vC[1] = vC[2] = 0;
         else {
-          const XX = AX.followStiffness;
-          for (let RX = 0; RX < 3; RX++) LX[RX] += (XX * XX * (cX[RX] - GX[RX]) - 2 * XX * LX[RX]) * oX, GX[RX] += LX[RX] * oX
+          const CC = AC.followStiffness;
+          for (let DC = 0; DC < 3; DC++) vC[DC] += (CC * CC * (bC[DC] - QC[DC]) - 2 * CC * vC[DC]) * KC, QC[DC] += vC[DC] * KC
         }
-        const eX = fX + AX.yawOffset;
-        var bX;
-        return this.started ? iX.yaw += ((bX = eX - iX.yaw) - 2 * Math.PI * Math.round(bX / (2 * Math.PI))) * Math.min(8 * oX, 1) : iX.yaw = eX, this.started = !0, iX.seated = "perched" === dX && this.perchLocked, iX.clip = null === (RX = AX.clips) || void 0 === RX ? void 0 : RX[this.NC(dX)], iX
+        const yC = oC + AC.yawOffset;
+        var iC;
+        return this.started ? LC.yaw += ((iC = yC - LC.yaw) - 2 * Math.PI * Math.round(iC / (2 * Math.PI))) * Math.min(8 * KC, 1) : LC.yaw = yC, this.started = !0, LC.seated = "perched" === cC && this.perchLocked, LC.clip = null === (DC = AC.clips) || void 0 === DC ? void 0 : DC[this.yP(cC)], LC
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
       }
-      NC(XX) {
-        return "perched" === XX ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      yP(CC) {
+        return "perched" === CC ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function aX(XX, RX) {
-      return XX.bobAmplitude * Math.sin(2 * Math.PI * XX.bobHz * RX)
+    function aC(CC, DC) {
+      return CC.bobAmplitude * Math.sin(2 * Math.PI * CC.bobHz * DC)
     }
 
-    function nX(XX, RX, CX, fX, aX) {
-      const [nX, AX, oX] = CX;
-      XX[0] = RX[0] + nX * aX + oX * fX, XX[1] = RX[1] + AX, XX[2] = RX[2] - nX * fX + oX * aX
+    function PC(CC, DC, lC, oC, aC) {
+      const [PC, AC, KC] = lC;
+      CC[0] = DC[0] + PC * aC + KC * oC, CC[1] = DC[1] + AC, CC[2] = DC[2] - PC * oC + KC * aC
     }
   },
-  5577: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => xX,
-      g: () => FX
+  5975: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => MC,
+      g: () => dC
     });
-    var fX = CX(5581),
-      aX = CX(381);
-    const nX = 120,
-      AX = 260,
-      oX = 1.15,
-      iX = 1.2,
-      LX = 2,
-      cX = 1.08,
-      dX = .8,
-      hX = .95,
-      PX = 8,
-      GX = "[\"')\\]\u300d\u300f\uff09]*",
-      NX = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${GX}$`),
-      eX = new RegExp(`[?\uff1f]${GX}$`),
-      bX = new RegExp(`[!\uff01]${GX}$`),
-      QX = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      TX = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      uX = new RegExp(`[${TX}]`),
-      jX = new RegExp(`[${TX}]|[^${TX}]+`, "g"),
-      SX = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var oC = lC(5977),
+      aC = lC(368);
+    const PC = 120,
+      AC = 260,
+      KC = 1.15,
+      LC = 1.2,
+      vC = 2,
+      bC = 1.08,
+      cC = .8,
+      hC = .95,
+      kC = 8,
+      QC = "[\"')\\]\u300d\u300f\uff09]*",
+      rC = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${QC}$`),
+      yC = new RegExp(`[?\uff1f]${QC}$`),
+      iC = new RegExp(`[!\uff01]${QC}$`),
+      XC = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      RC = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      EC = new RegExp(`[${RC}]`),
+      xC = new RegExp(`[${RC}]|[^${RC}]+`, "g"),
+      nC = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function zX(XX) {
-      let RX = 2166136261;
-      for (let CX = 0; CX < XX.length; CX++) RX ^= XX.charCodeAt(CX), RX = Math.imul(RX, 16777619);
-      return (RX >>> 0) / 4294967295 * 2 - 1
+    function wC(CC) {
+      let DC = 2166136261;
+      for (let lC = 0; lC < CC.length; lC++) DC ^= CC.charCodeAt(lC), DC = Math.imul(DC, 16777619);
+      return (DC >>> 0) / 4294967295 * 2 - 1
     }
 
-    function WX(XX) {
-      var RX;
-      if (uX.test(XX)) return 1;
-      const CX = XX.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        fX = CX.replace(/[^0-9]/g, "");
-      if (fX.length > 0 && !/\p{L}/u.test(CX)) return Math.min(fX.length, 4);
-      const aX = null !== (RX = CX.match(SX)) && void 0 !== RX ? RX : [];
-      if (0 === aX.length) {
-        var nX, AX;
-        const XX = null !== (nX = null === (AX = CX.match(/\p{L}/gu)) || void 0 === AX ? void 0 : AX.length) && void 0 !== nX ? nX : 0;
-        return 0 === XX ? 0 : Math.min(Math.max(1, Math.round(XX / 2.5)), PX)
+    function uC(CC) {
+      var DC;
+      if (EC.test(CC)) return 1;
+      const lC = CC.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        oC = lC.replace(/[^0-9]/g, "");
+      if (oC.length > 0 && !/\p{L}/u.test(lC)) return Math.min(oC.length, 4);
+      const aC = null !== (DC = lC.match(nC)) && void 0 !== DC ? DC : [];
+      if (0 === aC.length) {
+        var PC, AC;
+        const CC = null !== (PC = null === (AC = lC.match(/\p{L}/gu)) || void 0 === AC ? void 0 : AC.length) && void 0 !== PC ? PC : 0;
+        return 0 === CC ? 0 : Math.min(Math.max(1, Math.round(CC / 2.5)), kC)
       }
-      const oX = CX.replace(/[^\p{L}]/gu, ""),
-        iX = aX.length > 1 && "e" === aX.at(-1) && oX.endsWith("e") && !oX.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(XX.replace(/[^\p{L}]/gu, ""));
-      return Math.min(aX.length - (iX ? 1 : 0), PX)
+      const KC = lC.replace(/[^\p{L}]/gu, ""),
+        LC = aC.length > 1 && "e" === aC.at(-1) && KC.endsWith("e") && !KC.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(CC.replace(/[^\p{L}]/gu, ""));
+      return Math.min(aC.length - (LC ? 1 : 0), kC)
     }
 
-    function ZX(XX) {
-      return XX.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function jC(CC) {
+      return CC.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function JX(XX) {
-      const RX = XX.replace(/[^\p{L}]/gu, "");
-      return RX.length >= 2 && RX === RX.toUpperCase() && RX !== RX.toLowerCase()
+    function SC(CC) {
+      const DC = CC.replace(/[^\p{L}]/gu, "");
+      return DC.length >= 2 && DC === DC.toUpperCase() && DC !== DC.toLowerCase()
     }
 
-    function pX(XX, RX) {
-      var CX;
-      const PX = RX && (0, fX.k)(RX),
-        GX = null !== (CX = null === PX || void 0 === PX ? void 0 : PX.syllableMs) && void 0 !== CX ? CX : fX.d,
-        TX = function(XX) {
-          const RX = [];
-          for (const fX of (0, aX.pc)(XX))
-            if ("string" === typeof fX)
-              for (const XX of fX.split(/(\s+)/)) {
-                if ("" === XX) continue;
-                if (/^\s+$/.test(XX)) {
-                  RX.push({
+    function BC(CC, DC) {
+      var lC;
+      const kC = DC && (0, oC.h)(DC),
+        QC = null !== (lC = null === kC || void 0 === kC ? void 0 : kC.syllableMs) && void 0 !== lC ? lC : oC.b,
+        RC = function(CC) {
+          const DC = [];
+          for (const oC of (0, aC.fc)(CC))
+            if ("string" === typeof oC)
+              for (const CC of oC.split(/(\s+)/)) {
+                if ("" === CC) continue;
+                if (/^\s+$/.test(CC)) {
+                  DC.push({
                     kind: "space",
-                    text: XX
+                    text: CC
                   });
                   continue
                 }
-                if (!uX.test(XX)) {
-                  RX.push({
+                if (!EC.test(CC)) {
+                  DC.push({
                     kind: "word",
-                    text: XX,
+                    text: CC,
                     delayMs: 0
                   });
                   continue
                 }
-                let fX = !0;
-                for (const aX of null !== (CX = XX.match(jX)) && void 0 !== CX ? CX : []) {
-                  var CX;
-                  const XX = RX.at(-1);
-                  fX || "word" !== (null === XX || void 0 === XX ? void 0 : XX.kind) || uX.test(aX) || /[\p{L}\p{N}]/u.test(aX) ? (fX || RX.push({
+                let oC = !0;
+                for (const aC of null !== (lC = CC.match(xC)) && void 0 !== lC ? lC : []) {
+                  var lC;
+                  const CC = DC.at(-1);
+                  oC || "word" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || EC.test(aC) || /[\p{L}\p{N}]/u.test(aC) ? (oC || DC.push({
                     kind: "space",
                     text: "\u200b"
-                  }), RX.push({
+                  }), DC.push({
                     kind: "word",
-                    text: aX,
+                    text: aC,
                     delayMs: 0
-                  }), fX = !1) : XX.text += aX
+                  }), oC = !1) : CC.text += aC
                 }
-              } else RX.push({
+              } else DC.push({
                 kind: "icon",
-                text: fX.icon,
+                text: oC.icon,
                 delayMs: 0
               });
-          return RX
-        }(XX),
-        SX = [];
-      let pX = [];
-      for (const fX of TX) "space" !== fX.kind && (pX.push(fX), NX.test(fX.text) && (SX.push(pX), pX = []));
-      SX.push(pX);
-      const BX = [];
-      let VX = 0;
-      for (const fX of SX) {
-        var MX, UX;
-        const XX = null !== (MX = null === (UX = fX.at(-1)) || void 0 === UX ? void 0 : UX.text) && void 0 !== MX ? MX : "",
-          RX = eX.test(XX),
-          CX = bX.test(XX),
-          aX = fX.map((XX => "word" === XX.kind ? WX(XX.text) : 1)),
-          TX = aX.findLastIndex((XX => XX > 0));
-        for (const [eX, bX] of fX.entries()) {
-          const XX = "word" === bX.kind,
-            fX = aX[eX];
-          bX.delayMs = VX;
-          for (let aX = 0; PX && aX < fX; aX++) {
+          return DC
+        }(CC),
+        nC = [];
+      let BC = [];
+      for (const oC of RC) "space" !== oC.kind && (BC.push(oC), rC.test(oC.text) && (nC.push(BC), BC = []));
+      nC.push(BC);
+      const sC = [];
+      let ZC = 0;
+      for (const oC of nC) {
+        var UC, TC;
+        const CC = null !== (UC = null === (TC = oC.at(-1)) || void 0 === TC ? void 0 : TC.text) && void 0 !== UC ? UC : "",
+          DC = yC.test(CC),
+          lC = iC.test(CC),
+          aC = oC.map((CC => "word" === CC.kind ? uC(CC.text) : 1)),
+          RC = aC.findLastIndex((CC => CC > 0));
+        for (const [yC, iC] of oC.entries()) {
+          const CC = "word" === iC.kind,
+            oC = aC[yC];
+          iC.delayMs = ZC;
+          for (let aC = 0; kC && aC < oC; aC++) {
             const {
-              intonation: nX
-            } = PX;
-            let AX = TX > 0 ? -nX.declineSemitones * (eX / TX) : 0;
-            AX += zX(`${ZX(bX.text)}|${aX}`) * nX.variationSemitones;
-            const NX = Math.min(1, nX.variationSemitones);
-            let QX = PX.glideSemitones,
-              uX = 1;
-            CX && (AX += nX.exclaimLiftSemitones, uX *= oX), RX && eX === TX && (AX += nX.questionRiseSemitones * (fX > 1 ? .5 + .5 * aX / (fX - 1) : 1), aX === fX - 1 && (QX = Math.abs(QX) + nX.questionRiseSemitones / 2)), XX && JX(bX.text) && (AX += LX * NX, uX *= iX), fX > 1 && 0 === aX && (AX += dX * NX, uX *= cX), BX.push({
-              atMs: VX + aX * GX,
-              semitones: AX,
-              glideSemitones: QX,
-              durationMs: aX < fX - 1 ? Math.min(PX.durationMs, GX * hX) : PX.durationMs,
-              level: uX
+              intonation: PC
+            } = kC;
+            let AC = RC > 0 ? -PC.declineSemitones * (yC / RC) : 0;
+            AC += wC(`${jC(iC.text)}|${aC}`) * PC.variationSemitones;
+            const rC = Math.min(1, PC.variationSemitones);
+            let XC = kC.glideSemitones,
+              EC = 1;
+            lC && (AC += PC.exclaimLiftSemitones, EC *= KC), DC && yC === RC && (AC += PC.questionRiseSemitones * (oC > 1 ? .5 + .5 * aC / (oC - 1) : 1), aC === oC - 1 && (XC = Math.abs(XC) + PC.questionRiseSemitones / 2)), CC && SC(iC.text) && (AC += vC * rC, EC *= LC), oC > 1 && 0 === aC && (AC += cC * rC, EC *= bC), sC.push({
+              atMs: ZC + aC * QC,
+              semitones: AC,
+              glideSemitones: XC,
+              durationMs: aC < oC - 1 ? Math.min(kC.durationMs, QC * hC) : kC.durationMs,
+              level: EC
             })
           }
-          VX += fX * GX + (NX.test(bX.text) ? AX : QX.test(bX.text) ? nX : 0)
+          ZC += oC * QC + (rC.test(iC.text) ? AC : XC.test(iC.text) ? PC : 0)
         }
       }
       return {
-        pieces: TX.map((XX => "space" === XX.kind ? XX : "icon" === XX.kind ? {
+        pieces: RC.map((CC => "space" === CC.kind ? CC : "icon" === CC.kind ? {
           kind: "icon",
-          icon: XX.text,
-          delayMs: XX.delayMs
+          icon: CC.text,
+          delayMs: CC.delayMs
         } : {
           kind: "word",
-          text: XX.text,
-          delayMs: XX.delayMs
+          text: CC.text,
+          delayMs: CC.delayMs
         })),
-        blips: BX
+        blips: sC
       }
     }
-    var BX = CX(1275),
-      VX = CX(1335),
-      MX = CX(2148);
+    var sC = lC(1312),
+      ZC = lC(1386),
+      UC = lC(2220);
 
-    function UX(XX) {
-      if ("string" === typeof XX) return XX;
-      const RX = VX.d.get().getCurrentLanguageCode();
-      return (0, BX.r)(RX, XX.translationKey, (0, BX.q)(XX.params, MX.d.shown))
+    function TC(CC) {
+      if ("string" === typeof CC) return CC;
+      const DC = ZC.e.get().getCurrentLanguageCode();
+      return (0, sC.t)(DC, CC.translationKey, (0, sC.s)(CC.params, UC.e.shown))
     }
 
-    function FX(XX) {
-      const RX = void 0 === XX.voice ? null : (0, fX.m)(XX.voice),
-        CX = RX && (0, fX.k)(RX);
+    function dC(CC) {
+      const DC = void 0 === CC.voice ? null : (0, oC.l)(CC.voice),
+        lC = DC && (0, oC.h)(DC);
       return {
-        plan: pX(UX(XX.line), CX),
-        synth: CX
+        plan: BC(TC(CC.line), lC),
+        synth: lC
       }
     }
 
-    function xX(XX) {
-      const RX = [];
-      let CX = [];
-      for (const [aX, nX] of XX.entries()) {
-        var fX;
-        "space" === nX.kind && (" " !== nX.text || "icon" !== (null === (fX = XX[aX + 1]) || void 0 === fX ? void 0 : fX.kind)) ? (CX.length > 0 && RX.push(CX), RX.push([nX]), CX = []) : CX.push(nX)
+    function MC(CC) {
+      const DC = [];
+      let lC = [];
+      for (const [aC, PC] of CC.entries()) {
+        var oC;
+        "space" === PC.kind && (" " !== PC.text || "icon" !== (null === (oC = CC[aC + 1]) || void 0 === oC ? void 0 : oC.kind)) ? (lC.length > 0 && DC.push(lC), DC.push([PC]), lC = []) : lC.push(PC)
       }
-      return CX.length > 0 && RX.push(CX), RX
+      return lC.length > 0 && DC.push(lC), DC
     }
   },
-  5590: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => cX,
-      f: () => dX
+  5982: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => bC,
+      d: () => cC
     });
-    var fX = CX(5599),
-      aX = CX(23);
-    const nX = .25,
-      AX = .85,
-      oX = .02,
-      iX = .01;
+    var oC = lC(5990),
+      aC = lC(22);
+    const PC = .25,
+      AC = .85,
+      KC = .02,
+      LC = .01;
 
-    function LX(XX, RX, CX, fX, aX, nX, oX) {
+    function vC(CC, DC, lC, oC, aC, PC, KC) {
       const {
-        waveform: iX,
-        pitchHz: LX,
-        attackMs: cX,
-        releaseMs: dX,
-        lowpassHz: hX
-      } = CX, PX = aX + fX.durationMs / 1e3, GX = LX * 2 ** (fX.semitones / 12), NX = XX.createOscillator();
-      NX.type = iX, NX.frequency.setValueAtTime(GX, aX), NX.frequency.exponentialRampToValueAtTime(GX * 2 ** (fX.glideSemitones / 12), PX);
-      const eX = aX + Math.min(cX, fX.durationMs) / 1e3,
-        bX = XX.createGain();
-      bX.gain.setValueAtTime(0, aX), bX.gain.linearRampToValueAtTime(nX, eX), bX.gain.linearRampToValueAtTime(nX * AX, Math.max(eX, PX - dX / 1e3)), bX.gain.linearRampToValueAtTime(0, PX);
-      const QX = [NX];
-      if (null !== hX) {
-        const RX = XX.createBiquadFilter();
-        RX.type = "lowpass", RX.frequency.value = hX, QX.push(RX)
+        waveform: LC,
+        pitchHz: vC,
+        attackMs: bC,
+        releaseMs: cC,
+        lowpassHz: hC
+      } = lC, kC = aC + oC.durationMs / 1e3, QC = vC * 2 ** (oC.semitones / 12), rC = CC.createOscillator();
+      rC.type = LC, rC.frequency.setValueAtTime(QC, aC), rC.frequency.exponentialRampToValueAtTime(QC * 2 ** (oC.glideSemitones / 12), kC);
+      const yC = aC + Math.min(bC, oC.durationMs) / 1e3,
+        iC = CC.createGain();
+      iC.gain.setValueAtTime(0, aC), iC.gain.linearRampToValueAtTime(PC, yC), iC.gain.linearRampToValueAtTime(PC * AC, Math.max(yC, kC - cC / 1e3)), iC.gain.linearRampToValueAtTime(0, kC);
+      const XC = [rC];
+      if (null !== hC) {
+        const DC = CC.createBiquadFilter();
+        DC.type = "lowpass", DC.frequency.value = hC, XC.push(DC)
       }
-      QX.push(bX, RX);
-      for (let AX = 1; AX < QX.length; AX++) QX[AX - 1].connect(QX[AX]);
-      return NX.onended = () => {
-        for (const XX of QX.slice(0, -1)) XX.disconnect();
-        oX()
-      }, NX.start(aX), NX.stop(PX), NX
+      XC.push(iC, DC);
+      for (let AC = 1; AC < XC.length; AC++) XC[AC - 1].connect(XC[AC]);
+      return rC.onended = () => {
+        for (const CC of XC.slice(0, -1)) CC.disconnect();
+        KC()
+      }, rC.start(aC), rC.stop(kC), rC
     }
 
-    function cX(XX, RX, CX, fX, aX, AX) {
-      if (0 === fX.length) return AX(), () => {};
-      const cX = nX * CX.volume * aX,
-        dX = XX.createGain();
-      dX.connect(RX);
-      const hX = XX.currentTime + oX,
-        PX = new Set;
-      for (const nX of fX) {
-        const RX = LX(XX, dX, CX, nX, hX + nX.atMs / 1e3, cX * nX.level, (() => {
-          PX.delete(RX), 0 === PX.size && (dX.disconnect(), AX())
+    function bC(CC, DC, lC, oC, aC, AC) {
+      if (0 === oC.length) return AC(), () => {};
+      const bC = PC * lC.volume * aC,
+        cC = CC.createGain();
+      cC.connect(DC);
+      const hC = CC.currentTime + KC,
+        kC = new Set;
+      for (const PC of oC) {
+        const DC = vC(CC, cC, lC, PC, hC + PC.atMs / 1e3, bC * PC.level, (() => {
+          kC.delete(DC), 0 === kC.size && (cC.disconnect(), AC())
         }));
-        PX.add(RX)
+        kC.add(DC)
       }
       return () => {
-        const RX = XX.currentTime;
-        dX.gain.setTargetAtTime(0, RX, iX);
-        for (const XX of PX) try {
-          XX.stop(RX + 5 * iX)
+        const DC = CC.currentTime;
+        cC.gain.setTargetAtTime(0, DC, LC);
+        for (const CC of kC) try {
+          CC.stop(DC + 5 * LC)
         } catch {}
       }
     }
 
-    function dX(XX, RX) {
-      var CX;
-      const nX = fX.Howler.ctx,
-        AX = fX.Howler.masterGain;
-      if (!nX || !AX || !aX.d.get("soundOnFromAd")) return () => {};
-      const oX = fX.Howler;
-      return null === (CX = oX._autoResume) || void 0 === CX || CX.call(oX), cX(nX, AX, XX, RX, aX.d.get("soundVolume"), (() => {
-        var XX;
-        null === (XX = oX._autoSuspend) || void 0 === XX || XX.call(oX)
+    function cC(CC, DC) {
+      var lC;
+      const PC = oC.Howler.ctx,
+        AC = oC.Howler.masterGain;
+      if (!PC || !AC || !aC.e.get("soundOnFromAd")) return () => {};
+      const KC = oC.Howler;
+      return null === (lC = KC._autoResume) || void 0 === lC || lC.call(KC), bC(PC, AC, CC, DC, aC.e.get("soundVolume"), (() => {
+        var CC;
+        null === (CC = KC._autoSuspend) || void 0 === CC || CC.call(KC)
       }))
     }
   },
-  40778: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      closeClientGame: () => dR,
-      createDefaultClientPlugins: () => cR
+  41251: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      closeClientGame: () => cD,
+      createDefaultClientPlugins: () => bD
     });
-    var fX = CX(395);
+    var oC = lC(382);
 
-    function aX() {
-      let XX;
+    function aC() {
+      let CC;
       return {
-        onCreate(RX) {
-          XX = RX
+        onCreate(DC) {
+          CC = DC
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(RX, CX, aX, nX, AX, oX) {
-          var iX, LX;
-          if ("Iron Chest" !== XX.getMetaInfo(AX).rootName) return;
-          if (!XX.hasEffect(RX, "Thief")) return;
-          const cX = XX.getBlockData(CX, aX, nX);
-          return XX.getPlayerDbId(RX) !== (null === cX || void 0 === cX || null === (iX = cX.persisted) || void 0 === iX || null === (LX = iX.shared) || void 0 === LX ? void 0 : LX.ownerDbId) ? (XX.sendMessage(RX, [{
+        onPlayerAttemptAltAction(DC, lC, aC, PC, AC, KC) {
+          var LC, vC;
+          if ("Iron Chest" !== CC.getMetaInfo(AC).rootName) return;
+          if (!CC.hasEffect(DC, "Thief")) return;
+          const bC = CC.getBlockData(lC, aC, PC);
+          return CC.getPlayerDbId(DC) !== (null === bC || void 0 === bC || null === (LC = bC.persisted) || void 0 === LC || null === (vC = LC.shared) || void 0 === vC ? void 0 : vC.ownerDbId) ? (CC.sendMessage(DC, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: fX.T.redUiText
+              color: oC.I.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var nX = CX(3047),
-      AX = CX(1329);
-    const oX = 8.4,
-      iX = 1e-4,
-      LX = .15,
-      cX = .04,
-      dX = [.12, .04, .12],
-      hX = 26,
-      PX = {
+    var PC = lC(3176),
+      AC = lC(1370);
+    const KC = 8.4,
+      LC = 1e-4,
+      vC = .15,
+      bC = .04,
+      cC = [.12, .04, .12],
+      hC = 26,
+      kC = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
-        dh: 1,
-        minLifeTime: iX,
-        maxLifeTime: iX,
+        mc: 1,
+        minLifeTime: LC,
+        maxLifeTime: LC,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -431,19 +431,19 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: nX.g.Standard
+        blendMode: PC.g.Standard
       },
-      GX = {
+      QC = {
         texture: "bubble",
         mipmaps: !1,
-        dh: 96,
+        mc: 96,
         minLifeTime: .3,
         maxLifeTime: .65,
         minSize: .08,
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: hX,
+        emitRate: hC,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -457,159 +457,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: nX.g.Standard
+        blendMode: PC.g.Standard
       },
-      NX = [0, 0, 0],
-      eX = [0, 0, 0];
+      rC = [0, 0, 0],
+      yC = [0, 0, 0];
 
-    function bX(XX) {
-      const RX = new Map;
-      let CX = null;
+    function iC(CC) {
+      const DC = new Map;
+      let lC = null;
 
-      function fX(XX) {
-        var RX, CX;
-        null === (RX = XX.bubbles) || void 0 === RX || RX.stop(), null === (CX = XX.fish) || void 0 === CX || CX.stop()
+      function oC(CC) {
+        var DC, lC;
+        null === (DC = CC.bubbles) || void 0 === DC || DC.stop(), null === (lC = CC.fish) || void 0 === lC || lC.stop()
       }
 
-      function aX(CX) {
-        if (!CX.readDrawnPosition(XX, eX)) {
-          for (const XX of RX.values()) {
-            var fX;
-            null === (fX = XX.bubbles) || void 0 === fX || fX.setEmitRate(0)
+      function aC(lC) {
+        if (!lC.readDrawnPosition(CC, yC)) {
+          for (const CC of DC.values()) {
+            var oC;
+            null === (oC = CC.bubbles) || void 0 === oC || oC.setEmitRate(0)
           }
           return
         }
-        const aX = performance.now();
-        for (const [XX, AX] of RX) {
-          var nX;
-          if (null === (nX = AX.bubbles) || void 0 === nX || nX.setEmitRate(0), !CX.readDrawnPosition(XX, NX)) continue;
-          if (!((NX[0] - eX[0]) ** 2 + (NX[1] - eX[1]) ** 2 + (NX[2] - eX[2]) ** 2 < 900)) continue;
-          const RX = Math.max(0, AX.biteAt - aX),
-            fX = AX.approachDurationMs > 0 ? Math.min(1, 1 - RX / AX.approachDurationMs) : 1,
-            iX = (AX.approachDurationMs - RX) / 1e3,
-            bX = AX.phase + .25 * Math.sin(1.7 * iX + AX.phase),
-            QX = Math.min(AX.approachDurationMs / 3e3 * 2.8, oX) * (1 - fX) * (1 + .15 * Math.sin(2.1 * iX + AX.phase)),
-            TX = Math.min(1, 4 * (1 - fX)),
-            uX = (.45 * Math.sin(4.1 * iX + AX.phase) + .18 * Math.sin(9.7 * iX + 2 * AX.phase)) * TX,
-            jX = NX[0] + Math.cos(bX) * QX - Math.sin(bX) * uX,
-            SX = Math.ceil(AX.surfaceY),
-            zX = NX[2] + Math.sin(bX) * QX + Math.cos(bX) * uX,
+        const aC = performance.now();
+        for (const [CC, AC] of DC) {
+          var PC;
+          if (null === (PC = AC.bubbles) || void 0 === PC || PC.setEmitRate(0), !lC.readDrawnPosition(CC, rC)) continue;
+          if (!((rC[0] - yC[0]) ** 2 + (rC[1] - yC[1]) ** 2 + (rC[2] - yC[2]) ** 2 < 900)) continue;
+          const DC = Math.max(0, AC.biteAt - aC),
+            oC = AC.approachDurationMs > 0 ? Math.min(1, 1 - DC / AC.approachDurationMs) : 1,
+            LC = (AC.approachDurationMs - DC) / 1e3,
+            iC = AC.phase + .25 * Math.sin(1.7 * LC + AC.phase),
+            XC = Math.min(AC.approachDurationMs / 3e3 * 2.8, KC) * (1 - oC) * (1 + .15 * Math.sin(2.1 * LC + AC.phase)),
+            RC = Math.min(1, 4 * (1 - oC)),
+            EC = (.45 * Math.sin(4.1 * LC + AC.phase) + .18 * Math.sin(9.7 * LC + 2 * AC.phase)) * RC,
+            xC = rC[0] + Math.cos(iC) * XC - Math.sin(iC) * EC,
+            nC = Math.ceil(AC.surfaceY),
+            wC = rC[2] + Math.sin(iC) * XC + Math.cos(iC) * EC,
             {
-              fishAt: WX,
-              bubblesAt: ZX
-            } = AX;
-          WX[0] = ZX[0] = jX, WX[1] = SX + LX, ZX[1] = SX + cX, WX[2] = ZX[2] = zX, AX.fish ??= CX.createParticles(PX, {
-            pos: WX
-          }), AX.fish.moveTo(WX), AX.fish.emit(1), AX.bubbles ??= CX.createParticles(GX, {
-            pos: ZX,
-            half: dX
-          }), AX.bubbles.moveTo(ZX), AX.bubbles.setEmitRate(hX + 32 * (.5 + .5 * Math.sin(9 * iX + AX.phase)) ** 4 + 13 * fX)
+              fishAt: uC,
+              bubblesAt: jC
+            } = AC;
+          uC[0] = jC[0] = xC, uC[1] = nC + vC, jC[1] = nC + bC, uC[2] = jC[2] = wC, AC.fish ??= lC.createParticles(kC, {
+            pos: uC
+          }), AC.fish.moveTo(uC), AC.fish.emit(1), AC.bubbles ??= lC.createParticles(QC, {
+            pos: jC,
+            half: cC
+          }), AC.bubbles.moveTo(jC), AC.bubbles.setEmitRate(hC + 32 * (.5 + .5 * Math.sin(9 * LC + AC.phase)) ** 4 + 13 * oC)
         }
       }
       return {
-        onCreate(XX) {
-          CX = XX
+        onCreate(CC) {
+          lC = CC
         },
         onAfterRender() {
-          CX && aX(CX)
+          lC && aC(lC)
         },
         onClose() {
-          for (const XX of RX.values()) fX(XX);
-          RX.clear(), CX = null
+          for (const CC of DC.values()) oC(CC);
+          DC.clear(), lC = null
         },
-        onReceivedMessageFromServer(XX, CX) {
-          if (XX !== AX.z) return;
+        onReceivedMessageFromServer(CC, lC) {
+          if (CC !== AC.B) return;
           const {
-            hookId: aX,
-            waiting: nX
-          } = CX;
-          if (nX) RX.has(aX) || RX.set(aX, {
+            hookId: aC,
+            waiting: PC
+          } = lC;
+          if (PC) DC.has(aC) || DC.set(aC, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + nX.remainingMs,
-            approachDurationMs: nX.durationMs,
-            surfaceY: nX.surfaceY,
+            biteAt: performance.now() + PC.remainingMs,
+            approachDurationMs: PC.durationMs,
+            surfaceY: PC.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const XX = RX.get(aX);
-            XX && fX(XX), RX.delete(aX)
+            const CC = DC.get(aC);
+            CC && oC(CC), DC.delete(aC)
           }
         }
       }
     }
-    var QX = CX(5590),
-      TX = CX(5577);
+    var XC = lC(5982),
+      RC = lC(5975);
 
-    function uX(XX) {
-      let RX, CX = null,
-        fX = null;
-      const aX = () => {
-        var XX;
-        null === (XX = fX) || void 0 === XX || XX(), fX = null
+    function EC(CC) {
+      let DC, lC = null,
+        oC = null;
+      const aC = () => {
+        var CC;
+        null === (CC = oC) || void 0 === CC || CC(), oC = null
       };
       return {
-        onCreate(fX) {
-          RX = fX, CX = RX.getClientOption(XX, "dialogue")
+        onCreate(oC) {
+          DC = oC, lC = DC.getClientOption(CC, "dialogue")
         },
         onAfterRender() {
-          if (!RX) return;
-          const nX = RX.getClientOption(XX, "dialogue");
-          if (nX === CX) return;
-          if (CX = nX, aX(), !nX || !1 === nX.animateIn) return;
+          if (!DC) return;
+          const PC = DC.getClientOption(CC, "dialogue");
+          if (PC === lC) return;
+          if (lC = PC, aC(), !PC || !1 === PC.animateIn) return;
           const {
-            plan: AX,
-            synth: oX
-          } = (0, TX.g)(nX);
-          oX && (fX = (0, QX.f)(oX, AX.blips))
+            plan: AC,
+            synth: KC
+          } = (0, RC.g)(PC);
+          KC && (oC = (0, XC.d)(KC, AC.blips))
         },
-        onClose: aX
+        onClose: aC
       }
     }
-    var jX = CX(40786);
-    const SX = [
+    var xC = lC(41255);
+    const nC = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      zX = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      WX = [0, 1, 2, 0, 2, 3];
+      wC = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      uC = [0, 1, 2, 0, 2, 3];
 
-    function ZX(XX, RX, CX) {
-      var fX;
-      let [aX, nX, AX] = RX;
-      if (XX.hasPackModel("Furnace")) return null;
-      const oX = ((null !== (fX = XX.getMetaInfo(CX).rot) && void 0 !== fX ? fX : 1) - 1) * Math.PI / 2,
-        iX = Math.PI + oX,
-        LX = Math.cos(iX),
-        cX = Math.sin(iX),
-        dX = [];
-      for (const [GX, NX] of SX) dX.push(GX * LX, NX, -GX * cX);
-      const hX = {
-          positions: dX,
-          indices: WX,
-          uvs: zX
+    function jC(CC, DC, lC) {
+      var oC;
+      let [aC, PC, AC] = DC;
+      if (CC.hasPackModel("Furnace")) return null;
+      const KC = ((null !== (oC = CC.getMetaInfo(lC).rot) && void 0 !== oC ? oC : 1) - 1) * Math.PI / 2,
+        LC = Math.PI + KC,
+        vC = Math.cos(LC),
+        bC = Math.sin(LC),
+        cC = [];
+      for (const [QC, rC] of nC) cC.push(QC * vC, rC, -QC * bC);
+      const hC = {
+          positions: cC,
+          indices: uC,
+          uvs: wC
         },
-        PX = [aX + .5 + .51 * Math.sin(oX), nX + .375, AX + .5 + .51 * Math.cos(oX)];
-      return XX.createGameMesh(hX, {
+        kC = [aC + .5 + .51 * Math.sin(KC), PC + .375, AC + .5 + .51 * Math.cos(KC)];
+      return CC.createGameMesh(hC, {
         kind: "furnaceFire"
-      }, PX)
+      }, kC)
     }
 
-    function JX(XX) {
-      return Math.floor(XX / 200) % 3
+    function SC(CC) {
+      return Math.floor(CC / 200) % 3
     }
 
-    function pX(XX, RX, CX) {
-      XX.setGameMesh(RX, {
-        uvOffset: [0, CX / 3]
+    function BC(CC, DC, lC) {
+      CC.setGameMesh(DC, {
+        uvOffset: [0, lC / 3]
       })
     }
-    const BX = [.12, .025, .12],
-      VX = [{
+    const sC = [.12, .025, .12],
+      ZC = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -622,7 +622,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: nX.g.Standard,
+          blendMode: PC.g.Standard,
           soft: !0
         },
         perSecond: 7
@@ -639,140 +639,140 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: nX.g.Add,
+          blendMode: PC.g.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class MX {
+    class UC {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(XX, RX) {
-        const CX = XX.getBlockId(RX[0], RX[1], RX[2]);
-        if ("Furnace" !== XX.getMetaInfo(CX).rootName) return;
-        const fX = performance.now();
-        let aX = this.smokes.find((XX => XX.pos[0] === RX[0] && XX.pos[1] === RX[1] && XX.pos[2] === RX[2] && XX.eo === CX));
-        if (aX || (aX = {
-            pos: [RX[0], RX[1], RX[2]],
-            eo: CX,
-            endMs: fX,
+      start(CC, DC) {
+        const lC = CC.getBlockId(DC[0], DC[1], DC[2]);
+        if ("Furnace" !== CC.getMetaInfo(lC).rootName) return;
+        const oC = performance.now();
+        let aC = this.smokes.find((CC => CC.pos[0] === DC[0] && CC.pos[1] === DC[1] && CC.pos[2] === DC[2] && CC.xK === lC));
+        if (aC || (aC = {
+            pos: [DC[0], DC[1], DC[2]],
+            xK: lC,
+            endMs: oC,
             lastBurstMs: -1 / 0,
-            pending: new Array(VX.length).fill(0),
-            fire: ZX(XX, RX, CX)
-          }, this.smokes.push(aX), null !== aX.fire && (pX(XX, aX.fire, JX(fX)), this.shownFireFrame = -1)), aX.endMs = fX + 6e3, this.smokes.length > 4) {
-          const RX = this.smokes.reduce(((XX, RX) => RX.endMs < XX.endMs ? RX : XX));
-          UX(XX, RX), this.smokes.splice(this.smokes.indexOf(RX), 1)
+            pending: new Array(ZC.length).fill(0),
+            fire: jC(CC, DC, lC)
+          }, this.smokes.push(aC), null !== aC.fire && (BC(CC, aC.fire, SC(oC)), this.shownFireFrame = -1)), aC.endMs = oC + 6e3, this.smokes.length > 4) {
+          const DC = this.smokes.reduce(((CC, DC) => DC.endMs < CC.endMs ? DC : CC));
+          TC(CC, DC), this.smokes.splice(this.smokes.indexOf(DC), 1)
         }
-        fX - aX.lastBurstMs >= 300 && (aX.lastBurstMs = fX, VX.forEach(((XX, RX) => {
-          aX.pending[RX] += XX.style.count
+        oC - aC.lastBurstMs >= 300 && (aC.lastBurstMs = oC, ZC.forEach(((CC, DC) => {
+          aC.pending[DC] += CC.style.count
         })))
       }
-      onAfterRender(XX, RX) {
+      onAfterRender(CC, DC) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const CX = performance.now();
-        this.smokes = this.smokes.filter((RX => {
-          const [fX, aX, nX] = RX.pos, AX = CX < RX.endMs && XX.getBlockId(fX, aX, nX) === RX.eo;
-          return AX || UX(XX, RX), AX
+        const lC = performance.now();
+        this.smokes = this.smokes.filter((DC => {
+          const [oC, aC, PC] = DC.pos, AC = lC < DC.endMs && CC.getBlockId(oC, aC, PC) === DC.xK;
+          return AC || TC(CC, DC), AC
         }));
-        const fX = JX(CX);
-        if (fX !== this.shownFireFrame) {
-          this.shownFireFrame = fX;
-          for (const RX of this.smokes) null !== RX.fire && pX(XX, RX.fire, fX)
+        const oC = SC(lC);
+        if (oC !== this.shownFireFrame) {
+          this.shownFireFrame = oC;
+          for (const DC of this.smokes) null !== DC.fire && BC(CC, DC.fire, oC)
         }
-        if (!XX.particlesEnabled()) {
-          for (const XX of this.smokes) XX.pending.fill(0);
+        if (!CC.particlesEnabled()) {
+          for (const CC of this.smokes) CC.pending.fill(0);
           return
         }
-        const aX = Math.min(RX, 250) / 1e3;
-        for (const nX of this.smokes) {
-          const [RX, fX, AX] = nX.pos;
-          if (0 !== XX.getBlockId(RX, fX + 1, AX)) {
-            nX.pending.fill(0);
+        const aC = Math.min(DC, 250) / 1e3;
+        for (const PC of this.smokes) {
+          const [DC, oC, AC] = PC.pos;
+          if (0 !== CC.getBlockId(DC, oC + 1, AC)) {
+            PC.pending.fill(0);
             continue
           }
-          const oX = (nX.endMs - CX) / 6e3,
-            iX = this.centre;
-          iX[0] = RX + .5, iX[1] = fX + 1.275, iX[2] = AX + .5, VX.forEach(((RX, CX) => {
-            nX.pending[CX] += RX.perSecond * oX * aX;
-            const fX = Math.floor(nX.pending[CX]);
-            fX > 0 && this.emit(XX, CX, iX, fX) && (nX.pending[CX] -= fX)
+          const KC = (PC.endMs - lC) / 6e3,
+            LC = this.centre;
+          LC[0] = DC + .5, LC[1] = oC + 1.275, LC[2] = AC + .5, ZC.forEach(((DC, lC) => {
+            PC.pending[lC] += DC.perSecond * KC * aC;
+            const oC = Math.floor(PC.pending[lC]);
+            oC > 0 && this.emit(CC, lC, LC, oC) && (PC.pending[lC] -= oC)
           }))
         }
       }
-      dispose(XX) {
-        for (const CX of this.smokes) UX(XX, CX);
+      dispose(CC) {
+        for (const lC of this.smokes) TC(CC, lC);
         this.smokes = [];
-        for (const CX of null !== (RX = this.puffers) && void 0 !== RX ? RX : []) {
-          var RX;
-          CX.dispose()
+        for (const lC of null !== (DC = this.puffers) && void 0 !== DC ? DC : []) {
+          var DC;
+          lC.dispose()
         }
         this.puffers = null
       }
-      emit(XX, RX, CX, fX) {
-        return this.puffers ??= VX.map((XX => {
+      emit(CC, DC, lC, oC) {
+        return this.puffers ??= ZC.map((CC => {
           let {
-            style: RX,
-            perSecond: CX
-          } = XX;
-          const fX = (RX.count / .3 + CX) * RX.life[1];
-          return new jX.h(RX, Math.ceil(4 * fX), BX)
-        })), this.puffers[RX].emit(XX, CX, this.renderFrame, fX)
+            style: DC,
+            perSecond: lC
+          } = CC;
+          const oC = (DC.count / .3 + lC) * DC.life[1];
+          return new xC.d(DC, Math.ceil(4 * oC), sC)
+        })), this.puffers[DC].emit(CC, lC, this.renderFrame, oC)
       }
     }
 
-    function UX(XX, RX) {
-      null !== RX.fire && (XX.disposeGameMesh(RX.fire), RX.fire = null)
+    function TC(CC, DC) {
+      null !== DC.fire && (CC.disposeGameMesh(DC.fire), DC.fire = null)
     }
 
-    function FX() {
-      let XX;
-      const RX = new MX;
+    function dC() {
+      let CC;
+      const DC = new UC;
       return {
-        onCreate(RX) {
-          XX = RX
+        onCreate(DC) {
+          CC = DC
         },
-        onReceivedMessageFromServer(CX, fX) {
-          CX === AX.C && RX.start(XX, fX)
+        onReceivedMessageFromServer(lC, oC) {
+          lC === AC.F && DC.start(CC, oC)
         },
-        onAfterRender(CX) {
-          RX.onAfterRender(XX, CX)
+        onAfterRender(lC) {
+          DC.onAfterRender(CC, lC)
         },
         onClose() {
-          RX.dispose(XX)
+          DC.dispose(CC)
         }
       }
     }
-    var xX = CX(210),
-      yX = CX(40760),
-      kX = CX(40789),
-      mX = CX(40795);
-    class vX {
-      constructor(XX, RX, CX) {
-        this.api = XX, this.wearer = RX, this.name = CX, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new mX.c, this.shown = !1, this.raised = 0
+    var MC = lC(226),
+      IC = lC(41239),
+      eC = lC(41257),
+      qC = lC(41262);
+    class tC {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.wearer = DC, this.name = lC, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new qC.d, this.shown = !1, this.raised = 0
       }
-      update(XX) {
-        var RX;
-        const CX = (0, yX.g)(this.name);
-        if (!CX) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === CX.model && this.madeFrom.scale === CX.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(CX.model, CX.scale), this.madeFrom = CX, !this.model)) return void this.raiseNametag(0);
-        if (!(XX.drawn && !XX.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const fX = this.motion.step({
-          dt: XX.dt,
-          feet: XX.feet,
-          heading: XX.heading,
-          headTopY: XX.headTopY,
-          tuning: CX,
-          timeS: XX.timeS
+      update(CC) {
+        var DC;
+        const lC = (0, IC.i)(this.name);
+        if (!lC) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === lC.model && this.madeFrom.scale === lC.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(lC.model, lC.scale), this.madeFrom = lC, !this.model)) return void this.raiseNametag(0);
+        if (!(CC.drawn && !CC.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const oC = this.motion.step({
+          dt: CC.dt,
+          feet: CC.feet,
+          heading: CC.heading,
+          headTopY: CC.headTopY,
+          tuning: lC,
+          timeS: CC.timeS
         });
-        this.model.setPose(fX.pos, fX.yaw + Math.PI), this.model.setClip(null !== (RX = fX.clip) && void 0 !== RX ? RX : null);
-        const aX = fX.seated ? CX : null;
-        aX !== this.perchedWith && (this.perchedWith = aX, this.model.setPerch(aX && {
-          cC: this.wearer,
-          offset: aX.perchOffset,
-          yaw: aX.yawOffset
-        })), this.setShown(!0), this.raiseNametag(CX.nametagRaise)
+        this.model.setPose(oC.pos, oC.yaw + Math.PI), this.model.setClip(null !== (DC = oC.clip) && void 0 !== DC ? DC : null);
+        const aC = oC.seated ? lC : null;
+        aC !== this.perchedWith && (this.perchedWith = aC, this.model.setPerch(aC && {
+          hP: this.wearer,
+          offset: aC.perchOffset,
+          yaw: aC.yawOffset
+        })), this.setShown(!0), this.raiseNametag(lC.nametagRaise)
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -780,66 +780,66 @@ export const modules = {
       dispose() {
         this.freeModel(), this.raiseNametag(0)
       }
-      raiseNametag(XX) {
-        XX !== this.raised && (this.raised = XX, this.api.setNametagOffset(this.wearer, XX))
+      raiseNametag(CC) {
+        CC !== this.raised && (this.raised = CC, this.api.setNametagOffset(this.wearer, CC))
       }
       freeModel() {
-        var XX;
-        null === (XX = this.model) || void 0 === XX || XX.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var CC;
+        null === (CC = this.model) || void 0 === CC || CC.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
-      setShown(XX) {
-        this.model && XX !== this.shown && (this.shown = XX, this.model.setVisible(XX))
+      setShown(CC) {
+        this.model && CC !== this.shown && (this.shown = CC, this.model.setVisible(CC))
       }
     }
-    class KX {
-      constructor(XX, RX) {
-        this.api = XX, this.name = RX, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
+    class FC {
+      constructor(CC, DC) {
+        this.api = CC, this.name = DC, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
       }
-      update(XX) {
-        const RX = (0, yX.f)(this.name);
-        if (RX !== this.madeFrom && this.stop(), !RX) return;
-        const CX = XX.ownFirstPerson ? RX.ownInFirstPerson : XX.drawn;
-        if (CX) {
+      update(CC) {
+        const DC = (0, IC.e)(this.name);
+        if (DC !== this.madeFrom && this.stop(), !DC) return;
+        const lC = CC.ownFirstPerson ? DC.ownInFirstPerson : CC.drawn;
+        if (lC) {
           const {
-            centre: CX
+            centre: lC
           } = this;
-          if ((0, mX.i)(CX, XX.feet, RX.offset, Math.sin(XX.heading), Math.cos(XX.heading)), this.particles) this.particles.moveTo(CX, this.half);
+          if ((0, qC.i)(lC, CC.feet, DC.offset, Math.sin(CC.heading), Math.cos(CC.heading)), this.particles) this.particles.moveTo(lC, this.half);
           else {
-            const XX = (0, kX.e)(RX);
-            this.half = XX.half, this.particles = this.api.createParticles(XX.opts, {
-              pos: CX,
-              half: XX.half
-            }), this.madeFrom = RX, this.emitting = !0
+            const CC = (0, eC.c)(DC);
+            this.half = CC.half, this.particles = this.api.createParticles(CC.opts, {
+              pos: lC,
+              half: CC.half
+            }), this.madeFrom = DC, this.emitting = !0
           }
         }
-        this.particles && CX !== this.emitting && (this.emitting = CX, this.particles.setEmitRate(CX ? RX.particles.emitRate : 0))
+        this.particles && lC !== this.emitting && (this.emitting = lC, this.particles.setEmitRate(lC ? DC.particles.emitRate : 0))
       }
       stop() {
-        var XX;
-        null === (XX = this.particles) || void 0 === XX || XX.stop(), this.particles = null, this.madeFrom = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    const qX = .25,
-      lX = 48,
-      YX = 4,
-      DX = 24,
-      IX = 12,
-      wX = .6,
-      HX = 1 / xX.d.playerEyeToHeightRatio;
+    const JC = .25,
+      OC = 48,
+      VC = 4,
+      HC = 24,
+      WC = 12,
+      mC = .6,
+      fC = 1 / MC.c.playerEyeToHeightRatio;
 
-    function sX(XX, RX, CX) {
-      const fX = XX.filter((XX => XX[RX] <= lX));
-      return fX.sort(((XX, CX) => XX[RX] - CX[RX])), new Set(fX.slice(0, CX).map((XX => XX.id)))
+    function GC(CC, DC, lC) {
+      const oC = CC.filter((CC => CC[DC] <= OC));
+      return oC.sort(((CC, lC) => CC[DC] - lC[DC])), new Set(oC.slice(0, lC).map((CC => CC.id)))
     }
 
-    function OX() {
-      let XX;
-      const RX = new Map;
-      let CX = 0,
-        fX = 0;
-      const aX = [0, 0, 0],
-        nX = {
-          feet: aX,
+    function gC() {
+      let CC;
+      const DC = new Map;
+      let lC = 0,
+        oC = 0;
+      const aC = [0, 0, 0],
+        PC = {
+          feet: aC,
           heading: 0,
           headTopY: 0,
           drawn: !1,
@@ -848,96 +848,96 @@ export const modules = {
           timeS: 0
         };
 
-      function AX(XX) {
-        var RX, CX;
-        null === (RX = XX.pet) || void 0 === RX || RX.dispose(), null === (CX = XX.aura) || void 0 === CX || CX.stop()
+      function AC(CC) {
+        var DC, lC;
+        null === (DC = CC.pet) || void 0 === DC || DC.dispose(), null === (lC = CC.aura) || void 0 === lC || lC.stop()
       }
 
-      function oX(RX, CX) {
-        var fX, AX;
+      function KC(DC, lC) {
+        var oC, AC;
         const {
-          id: oX
-        } = RX, iX = XX.readDrawnPosition(oX, aX) ? XX.getDrawnHeading(oX) : null, LX = null === iX ? null : XX.getDrawnEyeHeight(oX);
-        if (null === iX || null === LX) nX.drawn = !1, nX.ownFirstPerson = !1;
+          id: KC
+        } = DC, LC = CC.readDrawnPosition(KC, aC) ? CC.getDrawnHeading(KC) : null, vC = null === LC ? null : CC.getDrawnEyeHeight(KC);
+        if (null === LC || null === vC) PC.drawn = !1, PC.ownFirstPerson = !1;
         else {
-          const RX = CX.cameraPosition;
-          nX.heading = iX, nX.headTopY = aX[1] + LX * HX, nX.drawn = XX.isAlive(oX) && XX.isEntityDrawn(oX), nX.ownFirstPerson = XX.isLocalPlayer(oX) && XX.isAlive(oX) && Math.hypot(RX[0] - aX[0], RX[1] - aX[1] - LX, RX[2] - aX[2]) < wX
+          const DC = lC.cameraPosition;
+          PC.heading = LC, PC.headTopY = aC[1] + vC * fC, PC.drawn = CC.isAlive(KC) && CC.isEntityDrawn(KC), PC.ownFirstPerson = CC.isLocalPlayer(KC) && CC.isAlive(KC) && Math.hypot(DC[0] - aC[0], DC[1] - aC[1] - vC, DC[2] - aC[2]) < mC
         }
-        null === (fX = RX.pet) || void 0 === fX || fX.update(nX), null === (AX = RX.aura) || void 0 === AX || AX.update(nX)
+        null === (oC = DC.pet) || void 0 === oC || oC.update(PC), null === (AC = DC.aura) || void 0 === AC || AC.update(PC)
       }
       return {
-        onCreate(RX) {
-          XX = RX
+        onCreate(DC) {
+          CC = DC
         },
-        onAfterRender(iX, LX) {
-          const cX = iX / 1e3;
-          fX += cX, CX -= cX, CX <= 0 && (CX = qX, function(CX) {
-            const fX = [];
-            for (const AX of XX.getPlayerIds()) {
-              const nX = XX.getPlayerCosmetics(AX),
-                oX = void 0 !== (null === nX || void 0 === nX ? void 0 : nX.pet) && (0, yX.g)(nX.pet) ? nX.pet : null,
-                iX = void 0 !== (null === nX || void 0 === nX ? void 0 : nX.aura) && (0, yX.f)(nX.aura) ? nX.aura : null;
-              if (null === oX && null === iX || !XX.readDrawnPosition(AX, aX)) continue;
-              const LX = Math.hypot(aX[0] - CX[0], aX[1] - CX[1], aX[2] - CX[2]),
-                cX = RX.get(AX);
-              fX.push({
-                id: AX,
-                pet: oX,
-                aura: iX,
-                petDist: null === oX ? 1 / 0 : LX - (null !== cX && void 0 !== cX && cX.pet ? YX : 0),
-                auraDist: null === iX ? 1 / 0 : LX - (null !== cX && void 0 !== cX && cX.aura ? YX : 0)
+        onAfterRender(LC, vC) {
+          const bC = LC / 1e3;
+          oC += bC, lC -= bC, lC <= 0 && (lC = JC, function(lC) {
+            const oC = [];
+            for (const AC of CC.getPlayerIds()) {
+              const PC = CC.getPlayerCosmetics(AC),
+                KC = void 0 !== (null === PC || void 0 === PC ? void 0 : PC.pet) && (0, IC.i)(PC.pet) ? PC.pet : null,
+                LC = void 0 !== (null === PC || void 0 === PC ? void 0 : PC.aura) && (0, IC.e)(PC.aura) ? PC.aura : null;
+              if (null === KC && null === LC || !CC.readDrawnPosition(AC, aC)) continue;
+              const vC = Math.hypot(aC[0] - lC[0], aC[1] - lC[1], aC[2] - lC[2]),
+                bC = DC.get(AC);
+              oC.push({
+                id: AC,
+                pet: KC,
+                aura: LC,
+                petDist: null === KC ? 1 / 0 : vC - (null !== bC && void 0 !== bC && bC.pet ? VC : 0),
+                auraDist: null === LC ? 1 / 0 : vC - (null !== bC && void 0 !== bC && bC.aura ? VC : 0)
               })
             }
-            const nX = sX(fX, "petDist", DX),
-              oX = XX.particlesEnabled() ? sX(fX, "auraDist", IX) : new Set,
-              iX = new Set;
+            const PC = GC(oC, "petDist", HC),
+              KC = CC.particlesEnabled() ? GC(oC, "auraDist", WC) : new Set,
+              LC = new Set;
             for (const {
-                id: aX,
-                pet: AX,
-                aura: NX
+                id: aC,
+                pet: AC,
+                aura: rC
               }
-              of fX) {
-              var LX, cX, dX;
-              const CX = null !== (LX = RX.get(aX)) && void 0 !== LX ? LX : {
-                  id: aX,
+              of oC) {
+              var vC, bC, cC;
+              const lC = null !== (vC = DC.get(aC)) && void 0 !== vC ? vC : {
+                  id: aC,
                   pet: null,
                   aura: null
                 },
-                fX = nX.has(aX) ? AX : null,
-                eX = oX.has(aX) ? NX : null;
-              var hX, PX, GX;
-              (null === (cX = CX.pet) || void 0 === cX ? void 0 : cX.name) !== fX ? (null === (hX = CX.pet) || void 0 === hX || hX.dispose(), CX.pet = null === fX ? null : new vX(XX, aX, fX)) : null === (PX = CX.pet) || void 0 === PX || PX.refreshNametag(), (null === (dX = CX.aura) || void 0 === dX ? void 0 : dX.name) !== eX && (null === (GX = CX.aura) || void 0 === GX || GX.stop(), CX.aura = null === eX ? null : new KX(XX, eX)), (CX.pet || CX.aura) && (RX.set(aX, CX), iX.add(aX))
+                oC = PC.has(aC) ? AC : null,
+                yC = KC.has(aC) ? rC : null;
+              var hC, kC, QC;
+              (null === (bC = lC.pet) || void 0 === bC ? void 0 : bC.name) !== oC ? (null === (hC = lC.pet) || void 0 === hC || hC.dispose(), lC.pet = null === oC ? null : new tC(CC, aC, oC)) : null === (kC = lC.pet) || void 0 === kC || kC.refreshNametag(), (null === (cC = lC.aura) || void 0 === cC ? void 0 : cC.name) !== yC && (null === (QC = lC.aura) || void 0 === QC || QC.stop(), lC.aura = null === yC ? null : new FC(CC, yC)), (lC.pet || lC.aura) && (DC.set(aC, lC), LC.add(aC))
             }
-            for (const [XX, aX] of RX) iX.has(XX) || (AX(aX), RX.delete(XX))
-          }(LX.cameraPosition)), nX.dt = cX, nX.timeS = fX;
-          for (const XX of RX.values()) oX(XX, LX)
+            for (const [CC, aC] of DC) LC.has(CC) || (AC(aC), DC.delete(CC))
+          }(vC.cameraPosition)), PC.dt = bC, PC.timeS = oC;
+          for (const CC of DC.values()) KC(CC, vC)
         },
         onClose() {
-          for (const XX of RX.values()) AX(XX);
-          RX.clear()
+          for (const CC of DC.values()) AC(CC);
+          DC.clear()
         }
       }
     }
-    var gX = CX(9895);
-    const EX = "skyblockLoot",
-      tX = "autoPickupClick";
-    var rX = CX(1845);
+    var zC = lC(10122);
+    const YC = "skyblockLoot",
+      NC = "autoPickupClick";
+    var pC = lC(1917);
 
-    function XR(XX, RX) {
+    function CD(CC, DC) {
       return [{
         timeFraction: 0,
-        minColor: [255 * XX[0], 255 * XX[1], 255 * XX[2], 1],
-        maxColor: [255 * RX[0], 255 * RX[1], 255 * RX[2], 1]
+        minColor: [255 * CC[0], 255 * CC[1], 255 * CC[2], 1],
+        maxColor: [255 * DC[0], 255 * DC[1], 255 * DC[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const RR = [0, 0, 0],
-      CR = {
+    const DD = [0, 0, 0],
+      lD = {
         texture: "glint",
         mipmaps: !1,
-        dh: 24,
+        mc: 24,
         minLifeTime: .18,
         maxLifeTime: .35,
         minSize: .07,
@@ -945,23 +945,23 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: RR,
-        dir2: RR,
-        blendMode: nX.g.OneOne
+        dir1: DD,
+        dir2: DD,
+        blendMode: PC.g.OneOne
       },
-      fR = {
-        ...CR,
-        colorGradients: XR([1, .88, .38], [1, .65, .15])
+      oD = {
+        ...lD,
+        colorGradients: CD([1, .88, .38], [1, .65, .15])
       },
-      aR = {
-        ...CR,
-        colorGradients: XR([.55, .95, 1], [.9, 1, 1])
+      aD = {
+        ...lD,
+        colorGradients: CD([.55, .95, 1], [.9, 1, 1])
       },
-      nR = [.5, .5, .5],
-      AR = {
+      PD = [.5, .5, .5],
+      AD = {
         texture: "glint",
         mipmaps: !1,
-        dh: 24,
+        mc: 24,
         minLifeTime: .2,
         maxLifeTime: .4,
         minSize: .12,
@@ -969,24 +969,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: XR([1, .12, .12], [1, .35, .2]),
-        blendMode: nX.g.OneOne
+        colorGradients: CD([1, .12, .12], [1, .35, .2]),
+        blendMode: PC.g.OneOne
       };
-    class oR {
+    class KD {
       constructor() {
         this.drops = new Map
       }
-      ld(XX, RX) {
-        if ("overflowFlash" === RX.kind) {
-          const [CX, fX, aX] = RX.position, nX = XX.createParticles(AR, {
-            pos: [CX, fX, aX],
-            half: nR
+      nc(CC, DC) {
+        if ("overflowFlash" === DC.kind) {
+          const [lC, oC, aC] = DC.position, PC = CC.createParticles(AD, {
+            pos: [lC, oC, aC],
+            half: PD
           });
-          return nX.emit(18), void nX.stop()
+          return PC.emit(18), void PC.stop()
         }
-        this.drops.has(RX.itemId) || this.drops.set(RX.itemId, {
-          owner: RX.owner,
-          cosmetic: RX.cosmetic,
+        this.drops.has(DC.itemId) || this.drops.set(DC.itemId, {
+          owner: DC.owner,
+          cosmetic: DC.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -995,168 +995,168 @@ export const modules = {
           particles: null
         })
       }
-      Id(XX) {
+      jc(CC) {
         if (0 === this.drops.size) return;
-        const RX = performance.now(),
-          CX = XX.getCameraPosition();
-        let fX = 0;
-        for (const nX of this.drops.values()) null !== nX.particles && fX++;
-        for (const [nX, AX] of this.drops) {
-          const oX = XX.getPositionView(nX);
-          if (null === oX) {
-            var aX;
-            if (AX.seen || RX - AX.markedAt > 5e3) null !== AX.particles && fX--, null === (aX = AX.particles) || void 0 === aX || aX.stop(), this.drops.delete(nX);
+        const DC = performance.now(),
+          lC = CC.getCameraPosition();
+        let oC = 0;
+        for (const PC of this.drops.values()) null !== PC.particles && oC++;
+        for (const [PC, AC] of this.drops) {
+          const KC = CC.getPositionView(PC);
+          if (null === KC) {
+            var aC;
+            if (AC.seen || DC - AC.markedAt > 5e3) null !== AC.particles && oC--, null === (aC = AC.particles) || void 0 === aC || aC.stop(), this.drops.delete(PC);
             continue
           }
-          AX.cosmetic || !XX.isLocalPlayer(AX.owner) || AX.pickupDelayCleared || (XX.clearPickupDelay(nX), AX.pickupDelayCleared = !0);
-          const iX = AX.lastPosition,
-            LX = AX.seen && (oX[0] - iX[0]) ** 2 + (oX[1] - iX[1]) ** 2 + (oX[2] - iX[2]) ** 2 > 4e-4,
-            cX = (oX[0] - CX[0]) ** 2 + (oX[1] - CX[1]) ** 2 + (oX[2] - CX[2]) ** 2 < 2025;
-          AX.seen = !0, iX[0] = oX[0], iX[1] = oX[1], iX[2] = oX[2], LX && (AX.lastMovingAt = RX), null !== AX.particles && (!cX || RX - AX.lastMovingAt > 500) && (AX.particles.stop(), AX.particles = null, fX--), LX && cX && null === AX.particles && fX < 32 && (AX.particles = XX.createParticles(AX.cosmetic ? aR : fR, {
-            pos: oX
-          }), fX++), null !== AX.particles && (AX.particles.moveTo(oX), AX.particles.setEmitRate(LX ? 12 : 0)), !LX && null === AX.particles && RX - Math.max(AX.lastMovingAt, AX.markedAt) > 2e3 && this.drops.delete(nX)
+          AC.cosmetic || !CC.isLocalPlayer(AC.owner) || AC.pickupDelayCleared || (CC.clearPickupDelay(PC), AC.pickupDelayCleared = !0);
+          const LC = AC.lastPosition,
+            vC = AC.seen && (KC[0] - LC[0]) ** 2 + (KC[1] - LC[1]) ** 2 + (KC[2] - LC[2]) ** 2 > 4e-4,
+            bC = (KC[0] - lC[0]) ** 2 + (KC[1] - lC[1]) ** 2 + (KC[2] - lC[2]) ** 2 < 2025;
+          AC.seen = !0, LC[0] = KC[0], LC[1] = KC[1], LC[2] = KC[2], vC && (AC.lastMovingAt = DC), null !== AC.particles && (!bC || DC - AC.lastMovingAt > 500) && (AC.particles.stop(), AC.particles = null, oC--), vC && bC && null === AC.particles && oC < 32 && (AC.particles = CC.createParticles(AC.cosmetic ? aD : oD, {
+            pos: KC
+          }), oC++), null !== AC.particles && (AC.particles.moveTo(KC), AC.particles.setEmitRate(vC ? 12 : 0)), !vC && null === AC.particles && DC - Math.max(AC.lastMovingAt, AC.markedAt) > 2e3 && this.drops.delete(PC)
         }
       }
       dispose() {
-        for (const RX of this.drops.values()) {
-          var XX;
-          null === (XX = RX.particles) || void 0 === XX || XX.stop()
+        for (const DC of this.drops.values()) {
+          var CC;
+          null === (CC = DC.particles) || void 0 === CC || CC.stop()
         }
         this.drops.clear()
       }
     }
-    const iR = new Set;
+    const LD = new Set;
 
-    function LR() {
-      let XX;
-      const RX = new oR;
+    function vD() {
+      let CC;
+      const DC = new KD;
       return {
-        onCreate(RX) {
-          XX = RX
+        onCreate(DC) {
+          CC = DC
         },
-        onReceivedMessageFromServer(CX, fX) {
-          if (CX === EX) RX.ld(XX, fX);
-          else if (CX === tX) {
-            const XX = fX,
-              RX = `${XX.id}|${XX.value}`;
-            iR.has(RX) || (iR.add(RX), (0, rX.g)({
-              id: XX.id,
-              value: XX.value
+        onReceivedMessageFromServer(lC, oC) {
+          if (lC === YC) DC.nc(CC, oC);
+          else if (lC === NC) {
+            const CC = oC,
+              DC = `${CC.id}|${CC.value}`;
+            LD.has(DC) || (LD.add(DC), (0, pC.f)({
+              id: CC.id,
+              value: CC.value
             }))
           }
         },
-        Id() {
-          RX.Id(XX)
+        jc() {
+          DC.jc(CC)
         },
         onClose() {
-          RX.dispose()
+          DC.dispose()
         }
       }
     }
 
-    function cR(XX, RX, CX, fX) {
+    function bD(CC, DC, lC, oC) {
       return {
-        cosmeticCompanions: OX(),
-        dialogue: uX(fX.localPlayerId),
-        fishing: bX(fX.localPlayerId),
-        furnaceSmoke: FX(),
-        ironChest: aX(),
-        localBlockBroken: (0, gX.c)(),
-        magnetLoot: LR()
+        cosmeticCompanions: gC(),
+        dialogue: EC(oC.localPlayerId),
+        fishing: iC(oC.localPlayerId),
+        furnaceSmoke: dC(),
+        ironChest: aC(),
+        localBlockBroken: (0, zC.c)(),
+        magnetLoot: vD()
       }
     }
 
-    function dR(XX, RX) {
-      for (const aX of [XX, ...null !== RX && void 0 !== RX ? RX : []]) try {
-        var CX;
-        null === aX || void 0 === aX || null === (CX = aX.onClose) || void 0 === CX || CX.call(aX)
-      } catch (fX) {
-        console.error("Error in client onClose callback", fX)
+    function cD(CC, DC) {
+      for (const aC of [CC, ...null !== DC && void 0 !== DC ? DC : []]) try {
+        var lC;
+        null === aC || void 0 === aC || null === (lC = aC.onClose) || void 0 === lC || lC.call(aC)
+      } catch (oC) {
+        console.error("Error in client onClose callback", oC)
       }
     }
   },
-  9895: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => nX,
-      g: () => aX
+  10122: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      f: () => aC
     });
-    var fX = CX(27);
-    const aX = "localBlockBroken";
+    var oC = lC(29);
+    const aC = "localBlockBroken";
 
-    function nX() {
+    function PC() {
       return {
-        onPlayerChangeBlock(XX, RX, CX, nX, AX, oX) {
-          "Air" === oX && fX.j.ed(aX)
+        onPlayerChangeBlock(CC, DC, lC, PC, AC, KC) {
+          "Air" === KC && oC.h.zb(aC)
         }
       }
     }
   },
-  40786: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => fX,
-      h: () => nX
+  41255: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => oC,
+      d: () => PC
     });
-    const fX = 1 / .6,
-      aX = {
+    const oC = 1 / .6,
+      aC = {
         kind: "smokePuff"
       };
-    class nX {
-      constructor(XX, RX, CX) {
-        this.style = XX, this.dh = RX, this.half = CX, this.particles = null, this.lastFrame = -1
+    class PC {
+      constructor(CC, DC, lC) {
+        this.style = CC, this.mc = DC, this.half = lC, this.particles = null, this.lastFrame = -1
       }
-      emit(XX, RX, CX) {
-        let nX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return CX !== this.lastFrame && (this.lastFrame = CX, this.particles || (this.particles = XX.createParticles(function(XX, RX) {
+      emit(CC, DC, lC) {
+        let PC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return lC !== this.lastFrame && (this.lastFrame = lC, this.particles || (this.particles = CC.createParticles(function(CC, DC) {
           const [
-            [CX, nX, AX],
-            [oX, iX, LX]
-          ] = XX.colours;
+            [lC, PC, AC],
+            [KC, LC, vC]
+          ] = CC.colours;
           return {
-            texture: XX.soft ? aX : "square_particle",
-            dh: RX,
-            minLifeTime: XX.life[0] / fX,
-            maxLifeTime: XX.life[1] / fX,
-            minEmitPower: XX.power[0] * fX,
-            maxEmitPower: XX.power[1] * fX,
-            minSize: XX.size[0],
-            maxSize: XX.size[1],
+            texture: CC.soft ? aC : "square_particle",
+            mc: DC,
+            minLifeTime: CC.life[0] / oC,
+            maxLifeTime: CC.life[1] / oC,
+            minEmitPower: CC.power[0] * oC,
+            maxEmitPower: CC.power[1] * oC,
+            minSize: CC.size[0],
+            maxSize: CC.size[1],
             emitRate: 0,
-            gravity: [0, XX.lift * fX * fX, 0],
-            dir1: [-XX.spread, 1, -XX.spread],
-            dir2: [XX.spread, 1, XX.spread],
+            gravity: [0, CC.lift * oC * oC, 0],
+            dir1: [-CC.spread, 1, -CC.spread],
+            dir2: [CC.spread, 1, CC.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [CX, nX, AX, XX.alpha],
-              maxColor: [oX, iX, LX, XX.alpha]
+              minColor: [lC, PC, AC, CC.alpha],
+              maxColor: [KC, LC, vC, CC.alpha]
             }, {
               timeFraction: 1,
-              minColor: [CX, nX, AX, 0],
-              maxColor: [oX, iX, LX, 0]
+              minColor: [lC, PC, AC, 0],
+              maxColor: [KC, LC, vC, 0]
             }],
-            blendMode: XX.blendMode
+            blendMode: CC.blendMode
           }
-        }(this.style, this.dh), {
-          pos: RX,
+        }(this.style, this.mc), {
+          pos: DC,
           half: this.half
-        })), this.particles.moveTo(RX, this.half), this.particles.emit(nX), !0)
+        })), this.particles.moveTo(DC, this.half), this.particles.emit(PC), !0)
       }
       dispose() {
-        var XX;
-        null === (XX = this.particles) || void 0 === XX || XX.stop(), this.particles = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null
       }
     }
   },
-  5581: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => aX,
-      e: () => fX,
-      i: () => nX,
-      k: () => iX,
-      m: () => AX
+  5977: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      d: () => oC,
+      g: () => PC,
+      h: () => LC,
+      l: () => AC
     });
-    const fX = ["sine", "triangle", "square", "sawtooth"],
-      aX = 55,
-      nX = {
+    const oC = ["sine", "triangle", "square", "sawtooth"],
+      aC = 55,
+      PC = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1295,39 +1295,39 @@ export const modules = {
         }
       };
 
-    function AX(XX) {
-      return "string" !== typeof XX ? XX : Object.hasOwn(nX, XX) ? nX[XX] : null
+    function AC(CC) {
+      return "string" !== typeof CC ? CC : Object.hasOwn(PC, CC) ? PC[CC] : null
     }
 
-    function oX(XX, RX, CX) {
-      return Math.min(CX, Math.max(RX, XX))
+    function KC(CC, DC, lC) {
+      return Math.min(lC, Math.max(DC, CC))
     }
 
-    function iX(XX) {
-      const RX = oX(XX.durationMs, 10, 500),
-        CX = oX(XX.attackMs, 0, RX),
+    function LC(CC) {
+      const DC = KC(CC.durationMs, 10, 500),
+        lC = KC(CC.attackMs, 0, DC),
         {
-          intonation: aX
-        } = XX;
+          intonation: aC
+        } = CC;
       return {
-        waveform: fX.includes(XX.waveform) ? XX.waveform : "sine",
-        pitchHz: oX(XX.pitchHz, 20, 4e3),
-        glideSemitones: oX(XX.glideSemitones, -24, 24),
-        durationMs: RX,
-        attackMs: CX,
-        releaseMs: oX(XX.releaseMs, 0, RX - CX),
-        lowpassHz: null === XX.lowpassHz ? null : oX(XX.lowpassHz, 20, 2e4),
-        volume: oX(XX.volume, 0, 2),
+        waveform: oC.includes(CC.waveform) ? CC.waveform : "sine",
+        pitchHz: KC(CC.pitchHz, 20, 4e3),
+        glideSemitones: KC(CC.glideSemitones, -24, 24),
+        durationMs: DC,
+        attackMs: lC,
+        releaseMs: KC(CC.releaseMs, 0, DC - lC),
+        lowpassHz: null === CC.lowpassHz ? null : KC(CC.lowpassHz, 20, 2e4),
+        volume: KC(CC.volume, 0, 2),
         intonation: {
-          variationSemitones: oX(aX.variationSemitones, 0, 6),
-          declineSemitones: oX(aX.declineSemitones, 0, 12),
-          questionRiseSemitones: oX(aX.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: oX(aX.exclaimLiftSemitones, 0, 12)
+          variationSemitones: KC(aC.variationSemitones, 0, 6),
+          declineSemitones: KC(aC.declineSemitones, 0, 12),
+          questionRiseSemitones: KC(aC.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: KC(aC.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: oX(XX.syllableMs, 25, 200)
+        syllableMs: KC(CC.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

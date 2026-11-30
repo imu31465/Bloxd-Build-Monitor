@@ -1,128 +1,128 @@
-/*! For license information please see rsoc6a.fa-renderer.1a4e5710.chunk.js.LICENSE.txt */
+/*! For license information please see u1vbvt.fa-renderer.d605bdb1.chunk.js.LICENSE.txt */
 export const id = 39;
 export const ids = [39];
 export const modules = {
-  7746: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      FontAwesomeIcon: () => WX
+  8016: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      FontAwesomeIcon: () => uC
     });
-    var fX = CX(7742),
-      aX = CX(5827),
-      nX = CX.n(aX),
-      AX = CX(58);
+    var oC = lC(8010),
+      aC = lC(6128),
+      PC = lC.n(aC),
+      AC = lC(81);
 
-    function oX(XX, RX) {
-      (null == RX || RX > XX.length) && (RX = XX.length);
-      for (var CX = 0, fX = Array(RX); CX < RX; CX++) fX[CX] = XX[CX];
-      return fX
+    function KC(CC, DC) {
+      (null == DC || DC > CC.length) && (DC = CC.length);
+      for (var lC = 0, oC = Array(DC); lC < DC; lC++) oC[lC] = CC[lC];
+      return oC
     }
 
-    function iX(XX, RX, CX) {
-      return (RX = function(XX) {
-        var RX = function(XX, RX) {
-          if ("object" != typeof XX || !XX) return XX;
-          var CX = XX[Symbol.toPrimitive];
-          if (void 0 !== CX) {
-            var fX = CX.call(XX, RX || "default");
-            if ("object" != typeof fX) return fX;
+    function LC(CC, DC, lC) {
+      return (DC = function(CC) {
+        var DC = function(CC, DC) {
+          if ("object" != typeof CC || !CC) return CC;
+          var lC = CC[Symbol.toPrimitive];
+          if (void 0 !== lC) {
+            var oC = lC.call(CC, DC || "default");
+            if ("object" != typeof oC) return oC;
             throw new TypeError("@@toPrimitive must return a primitive value.")
           }
-          return ("string" === RX ? String : Number)(XX)
-        }(XX, "string");
-        return "symbol" == typeof RX ? RX : RX + ""
-      }(RX)) in XX ? Object.defineProperty(XX, RX, {
-        value: CX,
+          return ("string" === DC ? String : Number)(CC)
+        }(CC, "string");
+        return "symbol" == typeof DC ? DC : DC + ""
+      }(DC)) in CC ? Object.defineProperty(CC, DC, {
+        value: lC,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : XX[RX] = CX, XX
+      }) : CC[DC] = lC, CC
     }
 
-    function LX(XX, RX) {
-      var CX = Object.keys(XX);
+    function vC(CC, DC) {
+      var lC = Object.keys(CC);
       if (Object.getOwnPropertySymbols) {
-        var fX = Object.getOwnPropertySymbols(XX);
-        RX && (fX = fX.filter((function(RX) {
-          return Object.getOwnPropertyDescriptor(XX, RX).enumerable
-        }))), CX.push.apply(CX, fX)
+        var oC = Object.getOwnPropertySymbols(CC);
+        DC && (oC = oC.filter((function(DC) {
+          return Object.getOwnPropertyDescriptor(CC, DC).enumerable
+        }))), lC.push.apply(lC, oC)
       }
-      return CX
+      return lC
     }
 
-    function cX(XX) {
-      for (var RX = 1; RX < arguments.length; RX++) {
-        var CX = null != arguments[RX] ? arguments[RX] : {};
-        RX % 2 ? LX(Object(CX), !0).forEach((function(RX) {
-          iX(XX, RX, CX[RX])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(XX, Object.getOwnPropertyDescriptors(CX)) : LX(Object(CX)).forEach((function(RX) {
-          Object.defineProperty(XX, RX, Object.getOwnPropertyDescriptor(CX, RX))
+    function bC(CC) {
+      for (var DC = 1; DC < arguments.length; DC++) {
+        var lC = null != arguments[DC] ? arguments[DC] : {};
+        DC % 2 ? vC(Object(lC), !0).forEach((function(DC) {
+          LC(CC, DC, lC[DC])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(CC, Object.getOwnPropertyDescriptors(lC)) : vC(Object(lC)).forEach((function(DC) {
+          Object.defineProperty(CC, DC, Object.getOwnPropertyDescriptor(lC, DC))
         }))
       }
-      return XX
+      return CC
     }
 
-    function dX(XX, RX) {
-      return function(XX) {
-        if (Array.isArray(XX)) return XX
-      }(XX) || function(XX, RX) {
-        var CX = null == XX ? null : "undefined" != typeof Symbol && XX[Symbol.iterator] || XX["@@iterator"];
-        if (null != CX) {
-          var fX, aX, nX, AX, oX = [],
-            iX = !0,
-            LX = !1;
+    function cC(CC, DC) {
+      return function(CC) {
+        if (Array.isArray(CC)) return CC
+      }(CC) || function(CC, DC) {
+        var lC = null == CC ? null : "undefined" != typeof Symbol && CC[Symbol.iterator] || CC["@@iterator"];
+        if (null != lC) {
+          var oC, aC, PC, AC, KC = [],
+            LC = !0,
+            vC = !1;
           try {
-            if (nX = (CX = CX.call(XX)).next, 0 === RX) {
-              if (Object(CX) !== CX) return;
-              iX = !1
+            if (PC = (lC = lC.call(CC)).next, 0 === DC) {
+              if (Object(lC) !== lC) return;
+              LC = !1
             } else
-              for (; !(iX = (fX = nX.call(CX)).done) && (oX.push(fX.value), oX.length !== RX); iX = !0);
-          } catch (XX) {
-            LX = !0, aX = XX
+              for (; !(LC = (oC = PC.call(lC)).done) && (KC.push(oC.value), KC.length !== DC); LC = !0);
+          } catch (CC) {
+            vC = !0, aC = CC
           } finally {
             try {
-              if (!iX && null != CX.return && (AX = CX.return(), Object(AX) !== AX)) return
+              if (!LC && null != lC.return && (AC = lC.return(), Object(AC) !== AC)) return
             } finally {
-              if (LX) throw aX
+              if (vC) throw aC
             }
           }
-          return oX
+          return KC
         }
-      }(XX, RX) || GX(XX, RX) || function() {
+      }(CC, DC) || QC(CC, DC) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function hX(XX) {
-      return function(XX) {
-        if (Array.isArray(XX)) return oX(XX)
-      }(XX) || function(XX) {
-        if ("undefined" != typeof Symbol && null != XX[Symbol.iterator] || null != XX["@@iterator"]) return Array.from(XX)
-      }(XX) || GX(XX) || function() {
+    function hC(CC) {
+      return function(CC) {
+        if (Array.isArray(CC)) return KC(CC)
+      }(CC) || function(CC) {
+        if ("undefined" != typeof Symbol && null != CC[Symbol.iterator] || null != CC["@@iterator"]) return Array.from(CC)
+      }(CC) || QC(CC) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function PX(XX) {
-      return PX = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(XX) {
-        return typeof XX
-      } : function(XX) {
-        return XX && "function" == typeof Symbol && XX.constructor === Symbol && XX !== Symbol.prototype ? "symbol" : typeof XX
-      }, PX(XX)
+    function kC(CC) {
+      return kC = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
+        return typeof CC
+      } : function(CC) {
+        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
+      }, kC(CC)
     }
 
-    function GX(XX, RX) {
-      if (XX) {
-        if ("string" == typeof XX) return oX(XX, RX);
-        var CX = {}.toString.call(XX).slice(8, -1);
-        return "Object" === CX && XX.constructor && (CX = XX.constructor.name), "Map" === CX || "Set" === CX ? Array.from(XX) : "Arguments" === CX || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(CX) ? oX(XX, RX) : void 0
+    function QC(CC, DC) {
+      if (CC) {
+        if ("string" == typeof CC) return KC(CC, DC);
+        var lC = {}.toString.call(CC).slice(8, -1);
+        return "Object" === lC && CC.constructor && (lC = CC.constructor.name), "Map" === lC || "Set" === lC ? Array.from(CC) : "Arguments" === lC || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(lC) ? KC(CC, DC) : void 0
       }
     }
-    var NX;
+    var rC;
     try {
-      var eX = CX(7754);
-      NX = eX.version
-    } catch (JX) {
-      NX = "undefined" !== typeof process && {
+      var yC = lC(8018);
+      rC = yC.version
+    } catch (SC) {
+      rC = "undefined" !== typeof process && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -133,95 +133,95 @@ export const modules = {
       }.FA_VERSION || "7.0.0"
     }
 
-    function bX(XX) {
-      var RX = XX.beat,
-        CX = XX.fade,
-        fX = XX.beatFade,
-        aX = XX.bounce,
-        nX = XX.shake,
-        AX = XX.flash,
-        oX = XX.spin,
-        LX = XX.spinPulse,
-        cX = XX.spinReverse,
-        hX = XX.pulse,
-        PX = XX.fixedWidth,
-        GX = XX.inverse,
-        eX = XX.border,
-        bX = XX.listItem,
-        QX = XX.flip,
-        TX = XX.size,
-        uX = XX.rotation,
-        jX = XX.pull,
-        SX = XX.swapOpacity,
-        zX = XX.rotateBy,
-        WX = XX.widthAuto,
-        ZX = function(XX, RX) {
-          for (var CX = dX(XX.split("-"), 2), fX = CX[0], aX = CX[1], nX = dX(RX.split("-"), 2), AX = nX[0], oX = nX[1], iX = fX.split("."), LX = AX.split("."), cX = 0; cX < Math.max(iX.length, LX.length); cX++) {
-            var hX = iX[cX] || "0",
-              PX = LX[cX] || "0",
-              GX = parseInt(hX, 10),
-              NX = parseInt(PX, 10);
-            if (GX !== NX) return GX > NX
+    function iC(CC) {
+      var DC = CC.beat,
+        lC = CC.fade,
+        oC = CC.beatFade,
+        aC = CC.bounce,
+        PC = CC.shake,
+        AC = CC.flash,
+        KC = CC.spin,
+        vC = CC.spinPulse,
+        bC = CC.spinReverse,
+        hC = CC.pulse,
+        kC = CC.fixedWidth,
+        QC = CC.inverse,
+        yC = CC.border,
+        iC = CC.listItem,
+        XC = CC.flip,
+        RC = CC.size,
+        EC = CC.rotation,
+        xC = CC.pull,
+        nC = CC.swapOpacity,
+        wC = CC.rotateBy,
+        uC = CC.widthAuto,
+        jC = function(CC, DC) {
+          for (var lC = cC(CC.split("-"), 2), oC = lC[0], aC = lC[1], PC = cC(DC.split("-"), 2), AC = PC[0], KC = PC[1], LC = oC.split("."), vC = AC.split("."), bC = 0; bC < Math.max(LC.length, vC.length); bC++) {
+            var hC = LC[bC] || "0",
+              kC = vC[bC] || "0",
+              QC = parseInt(hC, 10),
+              rC = parseInt(kC, 10);
+            if (QC !== rC) return QC > rC
           }
-          for (var eX = 0; eX < Math.max(iX.length, LX.length); eX++) {
-            var bX = iX[eX] || "0",
-              QX = LX[eX] || "0";
-            if (bX !== QX && bX.length !== QX.length) return bX.length < QX.length
+          for (var yC = 0; yC < Math.max(LC.length, vC.length); yC++) {
+            var iC = LC[yC] || "0",
+              XC = vC[yC] || "0";
+            if (iC !== XC && iC.length !== XC.length) return iC.length < XC.length
           }
-          return !(aX && !oX)
-        }(NX, "7.0.0"),
-        JX = iX(iX(iX(iX(iX(iX({
-          "fa-beat": RX,
-          "fa-fade": CX,
-          "fa-beat-fade": fX,
-          "fa-bounce": aX,
-          "fa-shake": nX,
-          "fa-flash": AX,
-          "fa-spin": oX,
-          "fa-spin-reverse": cX,
-          "fa-spin-pulse": LX,
-          "fa-pulse": hX,
-          "fa-fw": PX,
-          "fa-inverse": GX,
-          "fa-border": eX,
-          "fa-li": bX,
-          "fa-flip": !0 === QX,
-          "fa-flip-horizontal": "horizontal" === QX || "both" === QX,
-          "fa-flip-vertical": "vertical" === QX || "both" === QX
-        }, "fa-".concat(TX), "undefined" !== typeof TX && null !== TX), "fa-rotate-".concat(uX), "undefined" !== typeof uX && null !== uX && 0 !== uX), "fa-pull-".concat(jX), "undefined" !== typeof jX && null !== jX), "fa-swap-opacity", SX), "fa-rotate-by", ZX && zX), "fa-width-auto", ZX && WX);
-      return Object.keys(JX).map((function(XX) {
-        return JX[XX] ? XX : null
-      })).filter((function(XX) {
-        return XX
+          return !(aC && !KC)
+        }(rC, "7.0.0"),
+        SC = LC(LC(LC(LC(LC(LC({
+          "fa-beat": DC,
+          "fa-fade": lC,
+          "fa-beat-fade": oC,
+          "fa-bounce": aC,
+          "fa-shake": PC,
+          "fa-flash": AC,
+          "fa-spin": KC,
+          "fa-spin-reverse": bC,
+          "fa-spin-pulse": vC,
+          "fa-pulse": hC,
+          "fa-fw": kC,
+          "fa-inverse": QC,
+          "fa-border": yC,
+          "fa-li": iC,
+          "fa-flip": !0 === XC,
+          "fa-flip-horizontal": "horizontal" === XC || "both" === XC,
+          "fa-flip-vertical": "vertical" === XC || "both" === XC
+        }, "fa-".concat(RC), "undefined" !== typeof RC && null !== RC), "fa-rotate-".concat(EC), "undefined" !== typeof EC && null !== EC && 0 !== EC), "fa-pull-".concat(xC), "undefined" !== typeof xC && null !== xC), "fa-swap-opacity", nC), "fa-rotate-by", jC && wC), "fa-width-auto", jC && uC);
+      return Object.keys(SC).map((function(CC) {
+        return SC[CC] ? CC : null
+      })).filter((function(CC) {
+        return CC
       }))
     }
 
-    function QX(XX) {
-      return RX = XX, (RX -= 0) === RX ? XX : (XX = XX.replace(/[\-_\s]+(.)?/g, (function(XX, RX) {
-        return RX ? RX.toUpperCase() : ""
-      }))).substr(0, 1).toLowerCase() + XX.substr(1);
-      var RX
+    function XC(CC) {
+      return DC = CC, (DC -= 0) === DC ? CC : (CC = CC.replace(/[\-_\s]+(.)?/g, (function(CC, DC) {
+        return DC ? DC.toUpperCase() : ""
+      }))).substr(0, 1).toLowerCase() + CC.substr(1);
+      var DC
     }
-    var TX = ["style"];
-    var uX = !1;
+    var RC = ["style"];
+    var EC = !1;
     try {
-      uX = !0
-    } catch (JX) {}
+      EC = !0
+    } catch (SC) {}
 
-    function jX(XX) {
-      return XX && "object" === PX(XX) && XX.prefix && XX.iconName && XX.icon ? XX : fX.parse.icon ? fX.parse.icon(XX) : null === XX ? null : XX && "object" === PX(XX) && XX.prefix && XX.iconName ? XX : Array.isArray(XX) && 2 === XX.length ? {
-        prefix: XX[0],
-        iconName: XX[1]
-      } : "string" === typeof XX ? {
+    function xC(CC) {
+      return CC && "object" === kC(CC) && CC.prefix && CC.iconName && CC.icon ? CC : oC.parse.icon ? oC.parse.icon(CC) : null === CC ? null : CC && "object" === kC(CC) && CC.prefix && CC.iconName ? CC : Array.isArray(CC) && 2 === CC.length ? {
+        prefix: CC[0],
+        iconName: CC[1]
+      } : "string" === typeof CC ? {
         prefix: "fas",
-        iconName: XX
+        iconName: CC
       } : void 0
     }
 
-    function SX(XX, RX) {
-      return Array.isArray(RX) && RX.length > 0 || !Array.isArray(RX) && RX ? iX({}, XX, RX) : {}
+    function nC(CC, DC) {
+      return Array.isArray(DC) && DC.length > 0 || !Array.isArray(DC) && DC ? LC({}, CC, DC) : {}
     }
-    var zX = {
+    var wC = {
         border: !1,
         className: "",
         mask: null,
@@ -251,369 +251,369 @@ export const modules = {
         swapOpacity: !1,
         widthAuto: !1
       },
-      WX = AX.forwardRef((function(XX, RX) {
-        var CX = cX(cX({}, zX), XX),
-          aX = CX.icon,
-          nX = CX.mask,
-          AX = CX.symbol,
-          oX = CX.className,
-          iX = CX.title,
-          LX = CX.titleId,
-          dX = CX.maskId,
-          PX = jX(aX),
-          GX = SX("classes", [].concat(hX(bX(CX)), hX((oX || "").split(" ")))),
-          NX = SX("transform", "string" === typeof CX.transform ? fX.parse.transform(CX.transform) : CX.transform),
-          eX = SX("mask", jX(nX)),
-          QX = (0, fX.icon)(PX, cX(cX(cX(cX({}, GX), NX), eX), {}, {
-            symbol: AX,
-            title: iX,
-            titleId: LX,
-            maskId: dX
+      uC = AC.forwardRef((function(CC, DC) {
+        var lC = bC(bC({}, wC), CC),
+          aC = lC.icon,
+          PC = lC.mask,
+          AC = lC.symbol,
+          KC = lC.className,
+          LC = lC.title,
+          vC = lC.titleId,
+          cC = lC.maskId,
+          kC = xC(aC),
+          QC = nC("classes", [].concat(hC(iC(lC)), hC((KC || "").split(" ")))),
+          rC = nC("transform", "string" === typeof lC.transform ? oC.parse.transform(lC.transform) : lC.transform),
+          yC = nC("mask", xC(PC)),
+          XC = (0, oC.icon)(kC, bC(bC(bC(bC({}, QC), rC), yC), {}, {
+            symbol: AC,
+            title: LC,
+            titleId: vC,
+            maskId: cC
           }));
-        if (!QX) return function() {
-          var XX;
-          !uX && console && "function" === typeof console.error && (XX = console).error.apply(XX, arguments)
-        }("Could not find icon", PX), null;
-        var TX = QX.abstract,
-          WX = {
-            ref: RX
+        if (!XC) return function() {
+          var CC;
+          !EC && console && "function" === typeof console.error && (CC = console).error.apply(CC, arguments)
+        }("Could not find icon", kC), null;
+        var RC = XC.abstract,
+          uC = {
+            ref: DC
           };
-        return Object.keys(CX).forEach((function(XX) {
-          zX.hasOwnProperty(XX) || (WX[XX] = CX[XX])
-        })), ZX(TX[0], WX)
+        return Object.keys(lC).forEach((function(CC) {
+          wC.hasOwnProperty(CC) || (uC[CC] = lC[CC])
+        })), jC(RC[0], uC)
       }));
-    WX.displayName = "FontAwesomeIcon", WX.propTypes = {
-      beat: nX().bool,
-      border: nX().bool,
-      beatFade: nX().bool,
-      bounce: nX().bool,
-      className: nX().string,
-      fade: nX().bool,
-      flash: nX().bool,
-      mask: nX().oneOfType([nX().object, nX().array, nX().string]),
-      maskId: nX().string,
-      fixedWidth: nX().bool,
-      inverse: nX().bool,
-      flip: nX().oneOf([!0, !1, "horizontal", "vertical", "both"]),
-      icon: nX().oneOfType([nX().object, nX().array, nX().string]),
-      listItem: nX().bool,
-      pull: nX().oneOf(["right", "left"]),
-      pulse: nX().bool,
-      rotation: nX().oneOf([0, 90, 180, 270]),
-      rotateBy: nX().bool,
-      shake: nX().bool,
-      size: nX().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
-      spin: nX().bool,
-      spinPulse: nX().bool,
-      spinReverse: nX().bool,
-      symbol: nX().oneOfType([nX().bool, nX().string]),
-      title: nX().string,
-      titleId: nX().string,
-      transform: nX().oneOfType([nX().string, nX().object]),
-      swapOpacity: nX().bool,
-      widthAuto: nX().bool
+    uC.displayName = "FontAwesomeIcon", uC.propTypes = {
+      beat: PC().bool,
+      border: PC().bool,
+      beatFade: PC().bool,
+      bounce: PC().bool,
+      className: PC().string,
+      fade: PC().bool,
+      flash: PC().bool,
+      mask: PC().oneOfType([PC().object, PC().array, PC().string]),
+      maskId: PC().string,
+      fixedWidth: PC().bool,
+      inverse: PC().bool,
+      flip: PC().oneOf([!0, !1, "horizontal", "vertical", "both"]),
+      icon: PC().oneOfType([PC().object, PC().array, PC().string]),
+      listItem: PC().bool,
+      pull: PC().oneOf(["right", "left"]),
+      pulse: PC().bool,
+      rotation: PC().oneOf([0, 90, 180, 270]),
+      rotateBy: PC().bool,
+      shake: PC().bool,
+      size: PC().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
+      spin: PC().bool,
+      spinPulse: PC().bool,
+      spinReverse: PC().bool,
+      symbol: PC().oneOfType([PC().bool, PC().string]),
+      title: PC().string,
+      titleId: PC().string,
+      transform: PC().oneOfType([PC().string, PC().object]),
+      swapOpacity: PC().bool,
+      widthAuto: PC().bool
     };
-    var ZX = function XX(RX, CX) {
-      var fX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      if ("string" === typeof CX) return CX;
-      var aX = (CX.children || []).map((function(CX) {
-          return XX(RX, CX)
+    var jC = function CC(DC, lC) {
+      var oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      if ("string" === typeof lC) return lC;
+      var aC = (lC.children || []).map((function(lC) {
+          return CC(DC, lC)
         })),
-        nX = Object.keys(CX.attributes || {}).reduce((function(XX, RX) {
-          var fX = CX.attributes[RX];
-          switch (RX) {
+        PC = Object.keys(lC.attributes || {}).reduce((function(CC, DC) {
+          var oC = lC.attributes[DC];
+          switch (DC) {
             case "class":
-              XX.attrs.className = fX, delete CX.attributes.class;
+              CC.attrs.className = oC, delete lC.attributes.class;
               break;
             case "style":
-              XX.attrs.style = fX.split(";").map((function(XX) {
-                return XX.trim()
-              })).filter((function(XX) {
-                return XX
-              })).reduce((function(XX, RX) {
-                var CX, fX = RX.indexOf(":"),
-                  aX = QX(RX.slice(0, fX)),
-                  nX = RX.slice(fX + 1).trim();
-                return aX.startsWith("webkit") ? XX[(CX = aX, CX.charAt(0).toUpperCase() + CX.slice(1))] = nX : XX[aX] = nX, XX
+              CC.attrs.style = oC.split(";").map((function(CC) {
+                return CC.trim()
+              })).filter((function(CC) {
+                return CC
+              })).reduce((function(CC, DC) {
+                var lC, oC = DC.indexOf(":"),
+                  aC = XC(DC.slice(0, oC)),
+                  PC = DC.slice(oC + 1).trim();
+                return aC.startsWith("webkit") ? CC[(lC = aC, lC.charAt(0).toUpperCase() + lC.slice(1))] = PC : CC[aC] = PC, CC
               }), {});
               break;
             default:
-              0 === RX.indexOf("aria-") || 0 === RX.indexOf("data-") ? XX.attrs[RX.toLowerCase()] = fX : XX.attrs[QX(RX)] = fX
+              0 === DC.indexOf("aria-") || 0 === DC.indexOf("data-") ? CC.attrs[DC.toLowerCase()] = oC : CC.attrs[XC(DC)] = oC
           }
-          return XX
+          return CC
         }), {
           attrs: {}
         }),
-        AX = fX.style,
-        oX = void 0 === AX ? {} : AX,
-        iX = function(XX, RX) {
-          if (null == XX) return {};
-          var CX, fX, aX = function(XX, RX) {
-            if (null == XX) return {};
-            var CX = {};
-            for (var fX in XX)
-              if ({}.hasOwnProperty.call(XX, fX)) {
-                if (-1 !== RX.indexOf(fX)) continue;
-                CX[fX] = XX[fX]
-              } return CX
-          }(XX, RX);
+        AC = oC.style,
+        KC = void 0 === AC ? {} : AC,
+        LC = function(CC, DC) {
+          if (null == CC) return {};
+          var lC, oC, aC = function(CC, DC) {
+            if (null == CC) return {};
+            var lC = {};
+            for (var oC in CC)
+              if ({}.hasOwnProperty.call(CC, oC)) {
+                if (-1 !== DC.indexOf(oC)) continue;
+                lC[oC] = CC[oC]
+              } return lC
+          }(CC, DC);
           if (Object.getOwnPropertySymbols) {
-            var nX = Object.getOwnPropertySymbols(XX);
-            for (fX = 0; fX < nX.length; fX++) CX = nX[fX], -1 === RX.indexOf(CX) && {}.propertyIsEnumerable.call(XX, CX) && (aX[CX] = XX[CX])
+            var PC = Object.getOwnPropertySymbols(CC);
+            for (oC = 0; oC < PC.length; oC++) lC = PC[oC], -1 === DC.indexOf(lC) && {}.propertyIsEnumerable.call(CC, lC) && (aC[lC] = CC[lC])
           }
-          return aX
-        }(fX, TX);
-      return nX.attrs.style = cX(cX({}, nX.attrs.style), oX), RX.apply(void 0, [CX.tag, cX(cX({}, nX.attrs), iX)].concat(hX(aX)))
-    }.bind(null, AX.createElement)
+          return aC
+        }(oC, RC);
+      return PC.attrs.style = bC(bC({}, PC.attrs.style), KC), DC.apply(void 0, [lC.tag, bC(bC({}, PC.attrs), LC)].concat(hC(aC)))
+    }.bind(null, AC.createElement)
   },
-  5836: (XX, RX, CX) => {
-    var fX = CX(5843);
+  6131: (CC, DC, lC) => {
+    var oC = lC(6135);
 
-    function aX() {}
+    function aC() {}
 
-    function nX() {}
-    nX.resetWarningCache = aX, XX.exports = function() {
-      function XX(XX, RX, CX, aX, nX, AX) {
-        if (AX !== fX) {
-          var oX = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw oX.name = "Invariant Violation", oX
+    function PC() {}
+    PC.resetWarningCache = aC, CC.exports = function() {
+      function CC(CC, DC, lC, aC, PC, AC) {
+        if (AC !== oC) {
+          var KC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw KC.name = "Invariant Violation", KC
         }
       }
 
-      function RX() {
-        return XX
+      function DC() {
+        return CC
       }
-      XX.isRequired = XX;
-      var CX = {
-        array: XX,
-        bigint: XX,
-        bool: XX,
-        func: XX,
-        number: XX,
-        object: XX,
-        string: XX,
-        symbol: XX,
-        any: XX,
-        arrayOf: RX,
-        element: XX,
-        elementType: XX,
-        instanceOf: RX,
-        node: XX,
-        objectOf: RX,
-        oneOf: RX,
-        oneOfType: RX,
-        shape: RX,
-        exact: RX,
-        checkPropTypes: nX,
-        resetWarningCache: aX
+      CC.isRequired = CC;
+      var lC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: DC,
+        element: CC,
+        elementType: CC,
+        instanceOf: DC,
+        node: CC,
+        objectOf: DC,
+        oneOf: DC,
+        oneOfType: DC,
+        shape: DC,
+        exact: DC,
+        checkPropTypes: PC,
+        resetWarningCache: aC
       };
-      return CX.PropTypes = CX, CX
+      return lC.PropTypes = lC, lC
     }
   },
-  5827: (XX, RX, CX) => {
-    XX.exports = CX(5836)()
+  6128: (CC, DC, lC) => {
+    CC.exports = lC(6131)()
   },
-  5843: XX => {
-    XX.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  6135: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  7742: (XX, RX, CX) => {
-    function fX(XX, RX) {
-      (null == RX || RX > XX.length) && (RX = XX.length);
-      for (var CX = 0, fX = Array(RX); CX < RX; CX++) fX[CX] = XX[CX];
-      return fX
+  8010: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      (null == DC || DC > CC.length) && (DC = CC.length);
+      for (var lC = 0, oC = Array(DC); lC < DC; lC++) oC[lC] = CC[lC];
+      return oC
     }
 
-    function aX(XX, RX) {
-      for (var CX = 0; CX < RX.length; CX++) {
-        var fX = RX[CX];
-        fX.enumerable = fX.enumerable || !1, fX.configurable = !0, "value" in fX && (fX.writable = !0), Object.defineProperty(XX, dX(fX.key), fX)
+    function aC(CC, DC) {
+      for (var lC = 0; lC < DC.length; lC++) {
+        var oC = DC[lC];
+        oC.enumerable = oC.enumerable || !1, oC.configurable = !0, "value" in oC && (oC.writable = !0), Object.defineProperty(CC, cC(oC.key), oC)
       }
     }
 
-    function nX(XX, RX) {
-      var CX = "undefined" != typeof Symbol && XX[Symbol.iterator] || XX["@@iterator"];
-      if (!CX) {
-        if (Array.isArray(XX) || (CX = PX(XX)) || RX && XX && "number" == typeof XX.length) {
-          CX && (XX = CX);
-          var fX = 0,
-            aX = function() {};
+    function PC(CC, DC) {
+      var lC = "undefined" != typeof Symbol && CC[Symbol.iterator] || CC["@@iterator"];
+      if (!lC) {
+        if (Array.isArray(CC) || (lC = kC(CC)) || DC && CC && "number" == typeof CC.length) {
+          lC && (CC = lC);
+          var oC = 0,
+            aC = function() {};
           return {
-            s: aX,
+            s: aC,
             n: function() {
-              return fX >= XX.length ? {
+              return oC >= CC.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: XX[fX++]
+                value: CC[oC++]
               }
             },
-            e: function(XX) {
-              throw XX
+            e: function(CC) {
+              throw CC
             },
-            f: aX
+            f: aC
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var nX, AX = !0,
-        oX = !1;
+      var PC, AC = !0,
+        KC = !1;
       return {
         s: function() {
-          CX = CX.call(XX)
+          lC = lC.call(CC)
         },
         n: function() {
-          var XX = CX.next();
-          return AX = XX.done, XX
+          var CC = lC.next();
+          return AC = CC.done, CC
         },
-        e: function(XX) {
-          oX = !0, nX = XX
+        e: function(CC) {
+          KC = !0, PC = CC
         },
         f: function() {
           try {
-            AX || null == CX.return || CX.return()
+            AC || null == lC.return || lC.return()
           } finally {
-            if (oX) throw nX
+            if (KC) throw PC
           }
         }
       }
     }
 
-    function AX(XX, RX, CX) {
-      return (RX = dX(RX)) in XX ? Object.defineProperty(XX, RX, {
-        value: CX,
+    function AC(CC, DC, lC) {
+      return (DC = cC(DC)) in CC ? Object.defineProperty(CC, DC, {
+        value: lC,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : XX[RX] = CX, XX
+      }) : CC[DC] = lC, CC
     }
 
-    function oX(XX, RX) {
-      var CX = Object.keys(XX);
+    function KC(CC, DC) {
+      var lC = Object.keys(CC);
       if (Object.getOwnPropertySymbols) {
-        var fX = Object.getOwnPropertySymbols(XX);
-        RX && (fX = fX.filter((function(RX) {
-          return Object.getOwnPropertyDescriptor(XX, RX).enumerable
-        }))), CX.push.apply(CX, fX)
+        var oC = Object.getOwnPropertySymbols(CC);
+        DC && (oC = oC.filter((function(DC) {
+          return Object.getOwnPropertyDescriptor(CC, DC).enumerable
+        }))), lC.push.apply(lC, oC)
       }
-      return CX
+      return lC
     }
 
-    function iX(XX) {
-      for (var RX = 1; RX < arguments.length; RX++) {
-        var CX = null != arguments[RX] ? arguments[RX] : {};
-        RX % 2 ? oX(Object(CX), !0).forEach((function(RX) {
-          AX(XX, RX, CX[RX])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(XX, Object.getOwnPropertyDescriptors(CX)) : oX(Object(CX)).forEach((function(RX) {
-          Object.defineProperty(XX, RX, Object.getOwnPropertyDescriptor(CX, RX))
+    function LC(CC) {
+      for (var DC = 1; DC < arguments.length; DC++) {
+        var lC = null != arguments[DC] ? arguments[DC] : {};
+        DC % 2 ? KC(Object(lC), !0).forEach((function(DC) {
+          AC(CC, DC, lC[DC])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(CC, Object.getOwnPropertyDescriptors(lC)) : KC(Object(lC)).forEach((function(DC) {
+          Object.defineProperty(CC, DC, Object.getOwnPropertyDescriptor(lC, DC))
         }))
       }
-      return XX
+      return CC
     }
 
-    function LX(XX, RX) {
-      return function(XX) {
-        if (Array.isArray(XX)) return XX
-      }(XX) || function(XX, RX) {
-        var CX = null == XX ? null : "undefined" != typeof Symbol && XX[Symbol.iterator] || XX["@@iterator"];
-        if (null != CX) {
-          var fX, aX, nX, AX, oX = [],
-            iX = !0,
-            LX = !1;
+    function vC(CC, DC) {
+      return function(CC) {
+        if (Array.isArray(CC)) return CC
+      }(CC) || function(CC, DC) {
+        var lC = null == CC ? null : "undefined" != typeof Symbol && CC[Symbol.iterator] || CC["@@iterator"];
+        if (null != lC) {
+          var oC, aC, PC, AC, KC = [],
+            LC = !0,
+            vC = !1;
           try {
-            if (nX = (CX = CX.call(XX)).next, 0 === RX) {
-              if (Object(CX) !== CX) return;
-              iX = !1
+            if (PC = (lC = lC.call(CC)).next, 0 === DC) {
+              if (Object(lC) !== lC) return;
+              LC = !1
             } else
-              for (; !(iX = (fX = nX.call(CX)).done) && (oX.push(fX.value), oX.length !== RX); iX = !0);
-          } catch (XX) {
-            LX = !0, aX = XX
+              for (; !(LC = (oC = PC.call(lC)).done) && (KC.push(oC.value), KC.length !== DC); LC = !0);
+          } catch (CC) {
+            vC = !0, aC = CC
           } finally {
             try {
-              if (!iX && null != CX.return && (AX = CX.return(), Object(AX) !== AX)) return
+              if (!LC && null != lC.return && (AC = lC.return(), Object(AC) !== AC)) return
             } finally {
-              if (LX) throw aX
+              if (vC) throw aC
             }
           }
-          return oX
+          return KC
         }
-      }(XX, RX) || PX(XX, RX) || function() {
+      }(CC, DC) || kC(CC, DC) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function cX(XX) {
-      return function(XX) {
-        if (Array.isArray(XX)) return fX(XX)
-      }(XX) || function(XX) {
-        if ("undefined" != typeof Symbol && null != XX[Symbol.iterator] || null != XX["@@iterator"]) return Array.from(XX)
-      }(XX) || PX(XX) || function() {
+    function bC(CC) {
+      return function(CC) {
+        if (Array.isArray(CC)) return oC(CC)
+      }(CC) || function(CC) {
+        if ("undefined" != typeof Symbol && null != CC[Symbol.iterator] || null != CC["@@iterator"]) return Array.from(CC)
+      }(CC) || kC(CC) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function dX(XX) {
-      var RX = function(XX, RX) {
-        if ("object" != typeof XX || !XX) return XX;
-        var CX = XX[Symbol.toPrimitive];
-        if (void 0 !== CX) {
-          var fX = CX.call(XX, RX || "default");
-          if ("object" != typeof fX) return fX;
+    function cC(CC) {
+      var DC = function(CC, DC) {
+        if ("object" != typeof CC || !CC) return CC;
+        var lC = CC[Symbol.toPrimitive];
+        if (void 0 !== lC) {
+          var oC = lC.call(CC, DC || "default");
+          if ("object" != typeof oC) return oC;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === RX ? String : Number)(XX)
-      }(XX, "string");
-      return "symbol" == typeof RX ? RX : RX + ""
+        return ("string" === DC ? String : Number)(CC)
+      }(CC, "string");
+      return "symbol" == typeof DC ? DC : DC + ""
     }
 
-    function hX(XX) {
-      return hX = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(XX) {
-        return typeof XX
-      } : function(XX) {
-        return XX && "function" == typeof Symbol && XX.constructor === Symbol && XX !== Symbol.prototype ? "symbol" : typeof XX
-      }, hX(XX)
+    function hC(CC) {
+      return hC = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
+        return typeof CC
+      } : function(CC) {
+        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
+      }, hC(CC)
     }
 
-    function PX(XX, RX) {
-      if (XX) {
-        if ("string" == typeof XX) return fX(XX, RX);
-        var CX = {}.toString.call(XX).slice(8, -1);
-        return "Object" === CX && XX.constructor && (CX = XX.constructor.name), "Map" === CX || "Set" === CX ? Array.from(XX) : "Arguments" === CX || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(CX) ? fX(XX, RX) : void 0
+    function kC(CC, DC) {
+      if (CC) {
+        if ("string" == typeof CC) return oC(CC, DC);
+        var lC = {}.toString.call(CC).slice(8, -1);
+        return "Object" === lC && CC.constructor && (lC = CC.constructor.name), "Map" === lC || "Set" === lC ? Array.from(CC) : "Arguments" === lC || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(lC) ? oC(CC, DC) : void 0
       }
     }
-    CX.r(RX), CX.d(RX, {
-      api: () => gC,
+    lC.r(DC), lC.d(DC, {
+      api: () => zl,
       config: () => aa,
-      counter: () => Pa,
+      counter: () => ka,
       dom: () => Aa,
-      findIconDefinition: () => ia,
-      icon: () => ca,
-      layer: () => da,
-      library: () => na,
-      noAuto: () => fa,
-      parse: () => oa,
+      findIconDefinition: () => La,
+      icon: () => ba,
+      layer: () => ca,
+      library: () => Pa,
+      noAuto: () => oa,
+      parse: () => Ka,
       text: () => ha,
-      toHtml: () => La
+      toHtml: () => va
     });
-    var GX = function() {},
-      NX = {},
-      eX = {},
-      bX = null,
-      QX = {
-        mark: GX,
-        measure: GX
+    var QC = function() {},
+      rC = {},
+      yC = {},
+      iC = null,
+      XC = {
+        mark: QC,
+        measure: QC
       };
     try {
-      "undefined" !== typeof window && (NX = window), "undefined" !== typeof document && (eX = document), "undefined" !== typeof MutationObserver && (bX = MutationObserver), "undefined" !== typeof performance && (QX = performance)
-    } catch (DX) {}
-    var TX, uX, jX = (NX.navigator || {}).userAgent,
-      SX = void 0 === jX ? "" : jX,
-      zX = NX,
-      WX = eX,
-      ZX = bX,
-      JX = QX,
-      pX = (zX.document, !!WX.documentElement && !!WX.head && "function" === typeof WX.addEventListener && "function" === typeof WX.createElement),
-      BX = ~SX.indexOf("MSIE") || ~SX.indexOf("Trident/"),
-      VX = {
+      "undefined" !== typeof window && (rC = window), "undefined" !== typeof document && (yC = document), "undefined" !== typeof MutationObserver && (iC = MutationObserver), "undefined" !== typeof performance && (XC = performance)
+    } catch (HC) {}
+    var RC, EC, xC = (rC.navigator || {}).userAgent,
+      nC = void 0 === xC ? "" : xC,
+      wC = rC,
+      uC = yC,
+      jC = iC,
+      SC = XC,
+      BC = (wC.document, !!uC.documentElement && !!uC.head && "function" === typeof uC.addEventListener && "function" === typeof uC.createElement),
+      sC = ~nC.indexOf("MSIE") || ~nC.indexOf("Trident/"),
+      ZC = {
         classic: {
           fa: "solid",
           fas: "solid",
@@ -722,28 +722,28 @@ export const modules = {
           faufsb: "semibold"
         }
       },
-      MX = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
-      UX = "classic",
-      FX = "duotone",
-      xX = "sharp",
-      yX = "sharp-duotone",
-      kX = "chisel",
-      mX = "etch",
-      vX = "graphite",
-      KX = "jelly",
-      qX = "jelly-duo",
-      lX = "jelly-fill",
-      YX = "notdog",
-      DX = "notdog-duo",
-      IX = "slab",
-      wX = "slab-press",
-      HX = "thumbprint",
-      sX = "utility",
-      OX = "utility-duo",
-      gX = "utility-fill",
-      EX = "whiteboard",
-      tX = [UX, FX, xX, yX, kX, mX, vX, KX, qX, lX, YX, DX, IX, wX, HX, sX, OX, gX, EX],
-      rX = (AX(AX(AX(AX(AX(AX(AX(AX(AX(AX(TX = {}, UX, "Classic"), FX, "Duotone"), xX, "Sharp"), yX, "Sharp Duotone"), kX, "Chisel"), mX, "Etch"), vX, "Graphite"), KX, "Jelly"), qX, "Jelly Duo"), lX, "Jelly Fill"), AX(AX(AX(AX(AX(AX(AX(AX(AX(TX, YX, "Notdog"), DX, "Notdog Duo"), IX, "Slab"), wX, "Slab Press"), HX, "Thumbprint"), sX, "Utility"), OX, "Utility Duo"), gX, "Utility Fill"), EX, "Whiteboard"), new Map([
+      UC = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
+      TC = "classic",
+      dC = "duotone",
+      MC = "sharp",
+      IC = "sharp-duotone",
+      eC = "chisel",
+      qC = "etch",
+      tC = "graphite",
+      FC = "jelly",
+      JC = "jelly-duo",
+      OC = "jelly-fill",
+      VC = "notdog",
+      HC = "notdog-duo",
+      WC = "slab",
+      mC = "slab-press",
+      fC = "thumbprint",
+      GC = "utility",
+      gC = "utility-duo",
+      zC = "utility-fill",
+      YC = "whiteboard",
+      NC = [TC, dC, MC, IC, eC, qC, tC, FC, JC, OC, VC, HC, WC, mC, fC, GC, gC, zC, YC],
+      pC = (AC(AC(AC(AC(AC(AC(AC(AC(AC(AC(RC = {}, TC, "Classic"), dC, "Duotone"), MC, "Sharp"), IC, "Sharp Duotone"), eC, "Chisel"), qC, "Etch"), tC, "Graphite"), FC, "Jelly"), JC, "Jelly Duo"), OC, "Jelly Fill"), AC(AC(AC(AC(AC(AC(AC(AC(AC(RC, VC, "Notdog"), HC, "Notdog Duo"), WC, "Slab"), mC, "Slab Press"), fC, "Thumbprint"), GC, "Utility"), gC, "Utility Duo"), zC, "Utility Fill"), YC, "Whiteboard"), new Map([
         ["classic", {
           defaultShortPrefixId: "fas",
           defaultStyleId: "solid",
@@ -878,26 +878,26 @@ export const modules = {
           defaultFontWeight: 600
         }]
       ])),
-      XR = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
-      RR = {
+      CD = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
+      DD = {
         fak: "kit",
         "fa-kit": "kit"
       },
-      CR = {
+      lD = {
         fakd: "kit-duotone",
         "fa-kit-duotone": "kit-duotone"
       },
-      fR = (AX(AX({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      oD = (AC(AC({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         kit: "fak"
       }),
-      aR = {
+      aD = {
         "kit-duotone": "fakd"
       },
-      nR = "duotone-group",
-      AR = "swap-opacity",
-      oR = "primary",
-      iR = "secondary",
-      LR = (AX(AX(AX(AX(AX(AX(AX(AX(AX(AX(uX = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), AX(AX(AX(AX(AX(AX(AX(AX(AX(uX, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), AX(AX({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      PD = "duotone-group",
+      AD = "swap-opacity",
+      KD = "primary",
+      LD = "secondary",
+      vD = (AC(AC(AC(AC(AC(AC(AC(AC(AC(AC(EC = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), AC(AC(AC(AC(AC(AC(AC(AC(AC(EC, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), AC(AC({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         classic: {
           fab: "fa-brands",
           fad: "fa-duotone",
@@ -969,10 +969,10 @@ export const modules = {
           faufsb: "fa-semibold"
         }
       }),
-      cR = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
-      dR = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-      hR = dR.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
-      PR = [].concat(cX(Object.keys({
+      bD = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
+      cD = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      hD = cD.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+      kD = [].concat(bC(Object.keys({
         classic: ["fas", "far", "fal", "fat", "fad"],
         duotone: ["fadr", "fadl", "fadt"],
         sharp: ["fass", "fasr", "fasl", "fast"],
@@ -992,41 +992,41 @@ export const modules = {
         utility: ["fausb"],
         "utility-duo": ["faudsb"],
         "utility-fill": ["faufsb"]
-      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", nR, AR, oR, iR]).concat(dR.map((function(XX) {
-        return "".concat(XX, "x")
-      }))).concat(hR.map((function(XX) {
-        return "w-".concat(XX)
+      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", PD, AD, KD, LD]).concat(cD.map((function(CC) {
+        return "".concat(CC, "x")
+      }))).concat(hD.map((function(CC) {
+        return "w-".concat(CC)
       }))),
-      GR = "___FONT_AWESOME___",
-      NR = "svg-inline--fa",
-      eR = "data-fa-i2svg",
-      bR = "data-fa-pseudo-element",
-      QR = "data-prefix",
-      TR = "data-icon",
-      uR = "fontawesome-i2svg",
-      jR = ["HTML", "HEAD", "STYLE", "SCRIPT"],
-      SR = ["::before", "::after", ":before", ":after"],
-      zR = function() {
+      QD = "___FONT_AWESOME___",
+      rD = "svg-inline--fa",
+      yD = "data-fa-i2svg",
+      iD = "data-fa-pseudo-element",
+      XD = "data-prefix",
+      RD = "data-icon",
+      ED = "fontawesome-i2svg",
+      xD = ["HTML", "HEAD", "STYLE", "SCRIPT"],
+      nD = ["::before", "::after", ":before", ":after"],
+      wD = function() {
         try {
           return !0
-        } catch (XX) {
+        } catch (CC) {
           return !1
         }
       }();
 
-    function WR(XX) {
-      return new Proxy(XX, {
-        get: function(XX, RX) {
-          return RX in XX ? XX[RX] : XX[UX]
+    function uD(CC) {
+      return new Proxy(CC, {
+        get: function(CC, DC) {
+          return DC in CC ? CC[DC] : CC[TC]
         }
       })
     }
-    var ZR = iX({}, VX);
-    ZR[UX] = iX(iX(iX(iX({}, {
+    var jD = LC({}, ZC);
+    jD[TC] = LC(LC(LC(LC({}, {
       "fa-duotone": "duotone"
-    }), VX[UX]), RR), CR);
-    var JR = WR(ZR),
-      pR = iX({}, {
+    }), ZC[TC]), DD), lD);
+    var SD = uD(jD),
+      BD = LC({}, {
         chisel: {
           regular: "facr"
         },
@@ -1098,16 +1098,16 @@ export const modules = {
           semibold: "fawsb"
         }
       });
-    pR[UX] = iX(iX(iX(iX({}, {
+    BD[TC] = LC(LC(LC(LC({}, {
       duotone: "fad"
-    }), pR[UX]), fR), aR);
-    var BR = WR(pR),
-      VR = iX({}, LR);
-    VR[UX] = iX(iX({}, VR[UX]), {
+    }), BD[TC]), oD), aD);
+    var sD = uD(BD),
+      ZD = LC({}, vD);
+    ZD[TC] = LC(LC({}, ZD[TC]), {
       fak: "fa-kit"
     });
-    var MR = WR(VR),
-      UR = iX({}, {
+    var UD = uD(ZD),
+      TD = LC({}, {
         classic: {
           "fa-brands": "fab",
           "fa-duotone": "fad",
@@ -1179,14 +1179,14 @@ export const modules = {
           "fa-semibold": "faufsb"
         }
       });
-    UR[UX] = iX(iX({}, UR[UX]), {
+    TD[TC] = LC(LC({}, TD[TC]), {
       "fa-kit": "fak"
     });
-    WR(UR);
-    var FR = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
-      xR = "fa-layers-text",
-      yR = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
-      kR = (WR(iX({}, {
+    uD(TD);
+    var dD = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
+      MD = "fa-layers-text",
+      ID = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
+      eD = (uD(LC({}, {
         classic: {
           900: "fas",
           400: "far",
@@ -1258,15 +1258,15 @@ export const modules = {
           600: "faufsb"
         }
       })), ["class", "data-prefix", "data-icon", "data-fa-transform", "data-fa-mask"]),
-      mR = {
+      qD = {
         GROUP: "duotone-group",
         SWAP_OPACITY: "swap-opacity",
         PRIMARY: "primary",
         SECONDARY: "secondary"
       },
-      vR = [].concat(cX(["kit"]), cX(PR)),
-      KR = zX.FontAwesomeConfig || {};
-    if (WX && "function" === typeof WX.querySelector) {
+      tD = [].concat(bC(["kit"]), bC(kD)),
+      FD = wC.FontAwesomeConfig || {};
+    if (uC && "function" === typeof uC.querySelector) {
       [
         ["data-family-prefix", "familyPrefix"],
         ["data-css-prefix", "cssPrefix"],
@@ -1283,24 +1283,24 @@ export const modules = {
         ["data-keep-original-source", "keepOriginalSource"],
         ["data-measure-performance", "measurePerformance"],
         ["data-show-missing-icons", "showMissingIcons"]
-      ].forEach((function(XX) {
-        var RX = LX(XX, 2),
-          CX = RX[0],
-          fX = RX[1],
-          aX = function(XX) {
-            return "" === XX || "false" !== XX && ("true" === XX || XX)
-          }(function(XX) {
-            var RX = WX.querySelector("script[" + XX + "]");
-            if (RX) return RX.getAttribute(XX)
-          }(CX));
-        void 0 !== aX && null !== aX && (KR[fX] = aX)
+      ].forEach((function(CC) {
+        var DC = vC(CC, 2),
+          lC = DC[0],
+          oC = DC[1],
+          aC = function(CC) {
+            return "" === CC || "false" !== CC && ("true" === CC || CC)
+          }(function(CC) {
+            var DC = uC.querySelector("script[" + CC + "]");
+            if (DC) return DC.getAttribute(CC)
+          }(lC));
+        void 0 !== aC && null !== aC && (FD[oC] = aC)
       }))
     }
-    var qR = {
+    var JD = {
       styleDefault: "solid",
-      familyDefault: UX,
+      familyDefault: TC,
       cssPrefix: "fa",
-      replacementClass: NR,
+      replacementClass: rD,
       autoReplaceSvg: !0,
       autoAddCss: !0,
       searchPseudoElements: !1,
@@ -1312,36 +1312,36 @@ export const modules = {
       measurePerformance: !1,
       showMissingIcons: !0
     };
-    KR.familyPrefix && (KR.cssPrefix = KR.familyPrefix);
-    var lR = iX(iX({}, qR), KR);
-    lR.autoReplaceSvg || (lR.observeMutations = !1);
-    var YR = {};
-    Object.keys(qR).forEach((function(XX) {
-      Object.defineProperty(YR, XX, {
+    FD.familyPrefix && (FD.cssPrefix = FD.familyPrefix);
+    var OD = LC(LC({}, JD), FD);
+    OD.autoReplaceSvg || (OD.observeMutations = !1);
+    var VD = {};
+    Object.keys(JD).forEach((function(CC) {
+      Object.defineProperty(VD, CC, {
         enumerable: !0,
-        set: function(RX) {
-          lR[XX] = RX, DR.forEach((function(XX) {
-            return XX(YR)
+        set: function(DC) {
+          OD[CC] = DC, HD.forEach((function(CC) {
+            return CC(VD)
           }))
         },
         get: function() {
-          return lR[XX]
+          return OD[CC]
         }
       })
-    })), Object.defineProperty(YR, "familyPrefix", {
+    })), Object.defineProperty(VD, "familyPrefix", {
       enumerable: !0,
-      set: function(XX) {
-        lR.cssPrefix = XX, DR.forEach((function(XX) {
-          return XX(YR)
+      set: function(CC) {
+        OD.cssPrefix = CC, HD.forEach((function(CC) {
+          return CC(VD)
         }))
       },
       get: function() {
-        return lR.cssPrefix
+        return OD.cssPrefix
       }
-    }), zX.FontAwesomeConfig = YR;
-    var DR = [];
-    var IR = 16,
-      wR = {
+    }), wC.FontAwesomeConfig = VD;
+    var HD = [];
+    var WD = 16,
+      mD = {
         size: 16,
         x: 0,
         y: 0,
@@ -1350,369 +1350,369 @@ export const modules = {
         flipY: !1
       };
 
-    function HR() {
-      for (var XX = 12, RX = ""; XX-- > 0;) RX += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
-      return RX
+    function fD() {
+      for (var CC = 12, DC = ""; CC-- > 0;) DC += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
+      return DC
     }
 
-    function sR(XX) {
-      for (var RX = [], CX = (XX || []).length >>> 0; CX--;) RX[CX] = XX[CX];
-      return RX
+    function GD(CC) {
+      for (var DC = [], lC = (CC || []).length >>> 0; lC--;) DC[lC] = CC[lC];
+      return DC
     }
 
-    function OR(XX) {
-      return XX.classList ? sR(XX.classList) : (XX.getAttribute("class") || "").split(" ").filter((function(XX) {
-        return XX
+    function gD(CC) {
+      return CC.classList ? GD(CC.classList) : (CC.getAttribute("class") || "").split(" ").filter((function(CC) {
+        return CC
       }))
     }
 
-    function gR(XX) {
-      return "".concat(XX).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function zD(CC) {
+      return "".concat(CC).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
 
-    function ER(XX) {
-      return Object.keys(XX || {}).reduce((function(RX, CX) {
-        return RX + "".concat(CX, ": ").concat(XX[CX].trim(), ";")
+    function YD(CC) {
+      return Object.keys(CC || {}).reduce((function(DC, lC) {
+        return DC + "".concat(lC, ": ").concat(CC[lC].trim(), ";")
       }), "")
     }
 
-    function tR(XX) {
-      return XX.size !== wR.size || XX.x !== wR.x || XX.y !== wR.y || XX.rotate !== wR.rotate || XX.flipX || XX.flipY
+    function ND(CC) {
+      return CC.size !== mD.size || CC.x !== mD.x || CC.y !== mD.y || CC.rotate !== mD.rotate || CC.flipX || CC.flipY
     }
 
-    function rR() {
-      var XX = "fa",
-        RX = NR,
-        CX = YR.cssPrefix,
-        fX = YR.replacementClass,
-        aX = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
-      if (CX !== XX || fX !== RX) {
-        var nX = new RegExp("\\.".concat(XX, "\\-"), "g"),
-          AX = new RegExp("\\--".concat(XX, "\\-"), "g"),
-          oX = new RegExp("\\.".concat(RX), "g");
-        aX = aX.replace(nX, ".".concat(CX, "-")).replace(AX, "--".concat(CX, "-")).replace(oX, ".".concat(fX))
+    function pD() {
+      var CC = "fa",
+        DC = rD,
+        lC = VD.cssPrefix,
+        oC = VD.replacementClass,
+        aC = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
+      if (lC !== CC || oC !== DC) {
+        var PC = new RegExp("\\.".concat(CC, "\\-"), "g"),
+          AC = new RegExp("\\--".concat(CC, "\\-"), "g"),
+          KC = new RegExp("\\.".concat(DC), "g");
+        aC = aC.replace(PC, ".".concat(lC, "-")).replace(AC, "--".concat(lC, "-")).replace(KC, ".".concat(oC))
       }
-      return aX
+      return aC
     }
-    var XC = !1;
+    var Cl = !1;
 
-    function RC() {
-      YR.autoAddCss && !XC && (! function(XX) {
-        if (XX && pX) {
-          var RX = WX.createElement("style");
-          RX.setAttribute("type", "text/css"), RX.innerHTML = XX;
-          for (var CX = WX.head.childNodes, fX = null, aX = CX.length - 1; aX > -1; aX--) {
-            var nX = CX[aX],
-              AX = (nX.tagName || "").toUpperCase();
-            ["STYLE", "LINK"].indexOf(AX) > -1 && (fX = nX)
+    function Dl() {
+      VD.autoAddCss && !Cl && (! function(CC) {
+        if (CC && BC) {
+          var DC = uC.createElement("style");
+          DC.setAttribute("type", "text/css"), DC.innerHTML = CC;
+          for (var lC = uC.head.childNodes, oC = null, aC = lC.length - 1; aC > -1; aC--) {
+            var PC = lC[aC],
+              AC = (PC.tagName || "").toUpperCase();
+            ["STYLE", "LINK"].indexOf(AC) > -1 && (oC = PC)
           }
-          WX.head.insertBefore(RX, fX)
+          uC.head.insertBefore(DC, oC)
         }
-      }(rR()), XC = !0)
+      }(pD()), Cl = !0)
     }
-    var CC = {
+    var ll = {
         mixout: function() {
           return {
             dom: {
-              css: rR,
-              insertCss: RC
+              css: pD,
+              insertCss: Dl
             }
           }
         },
         hooks: function() {
           return {
             beforeDOMElementCreation: function() {
-              RC()
+              Dl()
             },
             beforeI2svg: function() {
-              RC()
+              Dl()
             }
           }
         }
       },
-      fC = zX || {};
-    fC[GR] || (fC[GR] = {}), fC[GR].styles || (fC[GR].styles = {}), fC[GR].hooks || (fC[GR].hooks = {}), fC[GR].shims || (fC[GR].shims = []);
-    var aC = fC[GR],
-      nC = [],
-      AC = function() {
-        WX.removeEventListener("DOMContentLoaded", AC), oC = 1, nC.map((function(XX) {
-          return XX()
+      ol = wC || {};
+    ol[QD] || (ol[QD] = {}), ol[QD].styles || (ol[QD].styles = {}), ol[QD].hooks || (ol[QD].hooks = {}), ol[QD].shims || (ol[QD].shims = []);
+    var al = ol[QD],
+      Pl = [],
+      Al = function() {
+        uC.removeEventListener("DOMContentLoaded", Al), Kl = 1, Pl.map((function(CC) {
+          return CC()
         }))
       },
-      oC = !1;
+      Kl = !1;
 
-    function iC(XX) {
-      var RX = XX.tag,
-        CX = XX.attributes,
-        fX = void 0 === CX ? {} : CX,
-        aX = XX.children,
-        nX = void 0 === aX ? [] : aX;
-      return "string" === typeof XX ? gR(XX) : "<".concat(RX, " ").concat(function(XX) {
-        return Object.keys(XX || {}).reduce((function(RX, CX) {
-          return RX + "".concat(CX, '="').concat(gR(XX[CX]), '" ')
+    function Ll(CC) {
+      var DC = CC.tag,
+        lC = CC.attributes,
+        oC = void 0 === lC ? {} : lC,
+        aC = CC.children,
+        PC = void 0 === aC ? [] : aC;
+      return "string" === typeof CC ? zD(CC) : "<".concat(DC, " ").concat(function(CC) {
+        return Object.keys(CC || {}).reduce((function(DC, lC) {
+          return DC + "".concat(lC, '="').concat(zD(CC[lC]), '" ')
         }), "").trim()
-      }(fX), ">").concat(nX.map(iC).join(""), "</").concat(RX, ">")
+      }(oC), ">").concat(PC.map(Ll).join(""), "</").concat(DC, ">")
     }
 
-    function LC(XX, RX, CX) {
-      if (XX && XX[RX] && XX[RX][CX]) return {
-        prefix: RX,
-        iconName: CX,
-        icon: XX[RX][CX]
+    function vl(CC, DC, lC) {
+      if (CC && CC[DC] && CC[DC][lC]) return {
+        prefix: DC,
+        iconName: lC,
+        icon: CC[DC][lC]
       }
     }
-    pX && ((oC = (WX.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(WX.readyState)) || WX.addEventListener("DOMContentLoaded", AC));
-    var cC = function(XX, RX, CX, fX) {
-      var aX, nX, AX, oX = Object.keys(XX),
-        iX = oX.length,
-        LX = void 0 !== fX ? function(XX, RX) {
-          return function(CX, fX, aX, nX) {
-            return XX.call(RX, CX, fX, aX, nX)
+    BC && ((Kl = (uC.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(uC.readyState)) || uC.addEventListener("DOMContentLoaded", Al));
+    var bl = function(CC, DC, lC, oC) {
+      var aC, PC, AC, KC = Object.keys(CC),
+        LC = KC.length,
+        vC = void 0 !== oC ? function(CC, DC) {
+          return function(lC, oC, aC, PC) {
+            return CC.call(DC, lC, oC, aC, PC)
           }
-        }(RX, fX) : RX;
-      for (void 0 === CX ? (aX = 1, AX = XX[oX[0]]) : (aX = 0, AX = CX); aX < iX; aX++) AX = LX(AX, XX[nX = oX[aX]], nX, XX);
-      return AX
+        }(DC, oC) : DC;
+      for (void 0 === lC ? (aC = 1, AC = CC[KC[0]]) : (aC = 0, AC = lC); aC < LC; aC++) AC = vC(AC, CC[PC = KC[aC]], PC, CC);
+      return AC
     };
 
-    function dC(XX) {
-      return 1 !== cX(XX).length ? null : XX.codePointAt(0).toString(16)
+    function cl(CC) {
+      return 1 !== bC(CC).length ? null : CC.codePointAt(0).toString(16)
     }
 
-    function hC(XX) {
-      return Object.keys(XX).reduce((function(RX, CX) {
-        var fX = XX[CX];
-        return !!fX.icon ? RX[fX.iconName] = fX.icon : RX[CX] = fX, RX
+    function hl(CC) {
+      return Object.keys(CC).reduce((function(DC, lC) {
+        var oC = CC[lC];
+        return !!oC.icon ? DC[oC.iconName] = oC.icon : DC[lC] = oC, DC
       }), {})
     }
 
-    function PC(XX, RX) {
-      var CX = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
-        fX = void 0 !== CX && CX,
-        aX = hC(RX);
-      "function" !== typeof aC.hooks.addPack || fX ? aC.styles[XX] = iX(iX({}, aC.styles[XX] || {}), aX) : aC.hooks.addPack(XX, hC(RX)), "fas" === XX && PC("fa", RX)
+    function kl(CC, DC) {
+      var lC = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
+        oC = void 0 !== lC && lC,
+        aC = hl(DC);
+      "function" !== typeof al.hooks.addPack || oC ? al.styles[CC] = LC(LC({}, al.styles[CC] || {}), aC) : al.hooks.addPack(CC, hl(DC)), "fas" === CC && kl("fa", DC)
     }
-    var GC = aC.styles,
-      NC = aC.shims,
-      eC = Object.keys(MR),
-      bC = eC.reduce((function(XX, RX) {
-        return XX[RX] = Object.keys(MR[RX]), XX
+    var Ql = al.styles,
+      rl = al.shims,
+      yl = Object.keys(UD),
+      il = yl.reduce((function(CC, DC) {
+        return CC[DC] = Object.keys(UD[DC]), CC
       }), {}),
-      QC = null,
-      TC = {},
-      uC = {},
-      jC = {},
-      SC = {},
-      zC = {};
+      Xl = null,
+      Rl = {},
+      El = {},
+      xl = {},
+      nl = {},
+      wl = {};
 
-    function WC(XX, RX) {
-      var CX, fX = RX.split("-"),
-        aX = fX[0],
-        nX = fX.slice(1).join("-");
-      return aX !== XX || "" === nX || (CX = nX, ~vR.indexOf(CX)) ? null : nX
+    function ul(CC, DC) {
+      var lC, oC = DC.split("-"),
+        aC = oC[0],
+        PC = oC.slice(1).join("-");
+      return aC !== CC || "" === PC || (lC = PC, ~tD.indexOf(lC)) ? null : PC
     }
-    var ZC, JC = function() {
-      var XX = function(XX) {
-        return cC(GC, (function(RX, CX, fX) {
-          return RX[fX] = cC(CX, XX, {}), RX
+    var jl, Sl = function() {
+      var CC = function(CC) {
+        return bl(Ql, (function(DC, lC, oC) {
+          return DC[oC] = bl(lC, CC, {}), DC
         }), {})
       };
-      TC = XX((function(XX, RX, CX) {
-        (RX[3] && (XX[RX[3]] = CX), RX[2]) && RX[2].filter((function(XX) {
-          return "number" === typeof XX
-        })).forEach((function(RX) {
-          XX[RX.toString(16)] = CX
+      Rl = CC((function(CC, DC, lC) {
+        (DC[3] && (CC[DC[3]] = lC), DC[2]) && DC[2].filter((function(CC) {
+          return "number" === typeof CC
+        })).forEach((function(DC) {
+          CC[DC.toString(16)] = lC
         }));
-        return XX
-      })), uC = XX((function(XX, RX, CX) {
-        (XX[CX] = CX, RX[2]) && RX[2].filter((function(XX) {
-          return "string" === typeof XX
-        })).forEach((function(RX) {
-          XX[RX] = CX
+        return CC
+      })), El = CC((function(CC, DC, lC) {
+        (CC[lC] = lC, DC[2]) && DC[2].filter((function(CC) {
+          return "string" === typeof CC
+        })).forEach((function(DC) {
+          CC[DC] = lC
         }));
-        return XX
-      })), zC = XX((function(XX, RX, CX) {
-        var fX = RX[2];
-        return XX[CX] = CX, fX.forEach((function(RX) {
-          XX[RX] = CX
-        })), XX
+        return CC
+      })), wl = CC((function(CC, DC, lC) {
+        var oC = DC[2];
+        return CC[lC] = lC, oC.forEach((function(DC) {
+          CC[DC] = lC
+        })), CC
       }));
-      var RX = "far" in GC || YR.autoFetchSvg,
-        CX = cC(NC, (function(XX, CX) {
-          var fX = CX[0],
-            aX = CX[1],
-            nX = CX[2];
-          return "far" !== aX || RX || (aX = "fas"), "string" === typeof fX && (XX.names[fX] = {
-            prefix: aX,
-            iconName: nX
-          }), "number" === typeof fX && (XX.unicodes[fX.toString(16)] = {
-            prefix: aX,
-            iconName: nX
-          }), XX
+      var DC = "far" in Ql || VD.autoFetchSvg,
+        lC = bl(rl, (function(CC, lC) {
+          var oC = lC[0],
+            aC = lC[1],
+            PC = lC[2];
+          return "far" !== aC || DC || (aC = "fas"), "string" === typeof oC && (CC.names[oC] = {
+            prefix: aC,
+            iconName: PC
+          }), "number" === typeof oC && (CC.unicodes[oC.toString(16)] = {
+            prefix: aC,
+            iconName: PC
+          }), CC
         }), {
           names: {},
           unicodes: {}
         });
-      jC = CX.names, SC = CX.unicodes, QC = UC(YR.styleDefault, {
-        family: YR.familyDefault
+      xl = lC.names, nl = lC.unicodes, Xl = Tl(VD.styleDefault, {
+        family: VD.familyDefault
       })
     };
 
-    function pC(XX, RX) {
-      return (TC[XX] || {})[RX]
+    function Bl(CC, DC) {
+      return (Rl[CC] || {})[DC]
     }
 
-    function BC(XX, RX) {
-      return (zC[XX] || {})[RX]
+    function sl(CC, DC) {
+      return (wl[CC] || {})[DC]
     }
 
-    function VC(XX) {
-      return jC[XX] || {
+    function Zl(CC) {
+      return xl[CC] || {
         prefix: null,
         iconName: null
       }
     }
 
-    function MC() {
-      return QC
+    function Ul() {
+      return Xl
     }
-    ZC = function(XX) {
-      QC = UC(XX.styleDefault, {
-        family: YR.familyDefault
+    jl = function(CC) {
+      Xl = Tl(CC.styleDefault, {
+        family: VD.familyDefault
       })
-    }, DR.push(ZC), JC();
+    }, HD.push(jl), Sl();
 
-    function UC(XX) {
-      var RX = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
-        CX = void 0 === RX ? UX : RX,
-        fX = JR[CX][XX];
-      if (CX === FX && !XX) return "fad";
-      var aX = BR[CX][XX] || BR[CX][fX],
-        nX = XX in aC.styles ? XX : null;
-      return aX || nX || null
+    function Tl(CC) {
+      var DC = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
+        lC = void 0 === DC ? TC : DC,
+        oC = SD[lC][CC];
+      if (lC === dC && !CC) return "fad";
+      var aC = sD[lC][CC] || sD[lC][oC],
+        PC = CC in al.styles ? CC : null;
+      return aC || PC || null
     }
 
-    function FC(XX) {
-      return XX.sort().filter((function(XX, RX, CX) {
-        return CX.indexOf(XX) === RX
+    function dl(CC) {
+      return CC.sort().filter((function(CC, DC, lC) {
+        return lC.indexOf(CC) === DC
       }))
     }
-    var xC = cR.concat(XR);
+    var Ml = bD.concat(CD);
 
-    function yC(XX) {
-      var RX = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
-        CX = void 0 !== RX && RX,
-        fX = null,
-        aX = FC(XX.filter((function(XX) {
-          return xC.includes(XX)
+    function Il(CC) {
+      var DC = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
+        lC = void 0 !== DC && DC,
+        oC = null,
+        aC = dl(CC.filter((function(CC) {
+          return Ml.includes(CC)
         }))),
-        nX = FC(XX.filter((function(XX) {
-          return !xC.includes(XX)
+        PC = dl(CC.filter((function(CC) {
+          return !Ml.includes(CC)
         }))),
-        AX = LX(aX.filter((function(XX) {
-          return fX = XX, !MX.includes(XX)
+        AC = vC(aC.filter((function(CC) {
+          return oC = CC, !UC.includes(CC)
         })), 1)[0],
-        oX = void 0 === AX ? null : AX,
-        cX = function(XX) {
-          var RX = UX,
-            CX = eC.reduce((function(XX, RX) {
-              return XX[RX] = "".concat(YR.cssPrefix, "-").concat(RX), XX
+        KC = void 0 === AC ? null : AC,
+        bC = function(CC) {
+          var DC = TC,
+            lC = yl.reduce((function(CC, DC) {
+              return CC[DC] = "".concat(VD.cssPrefix, "-").concat(DC), CC
             }), {});
-          return tX.forEach((function(fX) {
-            (XX.includes(CX[fX]) || XX.some((function(XX) {
-              return bC[fX].includes(XX)
-            }))) && (RX = fX)
-          })), RX
-        }(aX),
-        dX = iX(iX({}, function(XX) {
-          var RX = [],
-            CX = null;
-          return XX.forEach((function(XX) {
-            var fX = WC(YR.cssPrefix, XX);
-            fX ? CX = fX : XX && RX.push(XX)
+          return NC.forEach((function(oC) {
+            (CC.includes(lC[oC]) || CC.some((function(CC) {
+              return il[oC].includes(CC)
+            }))) && (DC = oC)
+          })), DC
+        }(aC),
+        cC = LC(LC({}, function(CC) {
+          var DC = [],
+            lC = null;
+          return CC.forEach((function(CC) {
+            var oC = ul(VD.cssPrefix, CC);
+            oC ? lC = oC : CC && DC.push(CC)
           })), {
-            iconName: CX,
-            rest: RX
+            iconName: lC,
+            rest: DC
           }
-        }(nX)), {}, {
-          prefix: UC(oX, {
-            family: cX
+        }(PC)), {}, {
+          prefix: Tl(KC, {
+            family: bC
           })
         });
-      return iX(iX(iX({}, dX), function(XX) {
-        var RX = XX.values,
-          CX = XX.family,
-          fX = XX.canonical,
-          aX = XX.givenPrefix,
-          nX = void 0 === aX ? "" : aX,
-          AX = XX.styles,
-          oX = void 0 === AX ? {} : AX,
-          iX = XX.config,
-          LX = void 0 === iX ? {} : iX,
-          cX = CX === FX,
-          dX = RX.includes("fa-duotone") || RX.includes("fad"),
-          hX = "duotone" === LX.familyDefault,
-          PX = "fad" === fX.prefix || "fa-duotone" === fX.prefix;
-        !cX && (dX || hX || PX) && (fX.prefix = "fad");
-        (RX.includes("fa-brands") || RX.includes("fab")) && (fX.prefix = "fab");
-        if (!fX.prefix && kC.includes(CX)) {
-          if (Object.keys(oX).find((function(XX) {
-              return mC.includes(XX)
-            })) || LX.autoFetchSvg) {
-            var GX = rX.get(CX).defaultShortPrefixId;
-            fX.prefix = GX, fX.iconName = BC(fX.prefix, fX.iconName) || fX.iconName
+      return LC(LC(LC({}, cC), function(CC) {
+        var DC = CC.values,
+          lC = CC.family,
+          oC = CC.canonical,
+          aC = CC.givenPrefix,
+          PC = void 0 === aC ? "" : aC,
+          AC = CC.styles,
+          KC = void 0 === AC ? {} : AC,
+          LC = CC.config,
+          vC = void 0 === LC ? {} : LC,
+          bC = lC === dC,
+          cC = DC.includes("fa-duotone") || DC.includes("fad"),
+          hC = "duotone" === vC.familyDefault,
+          kC = "fad" === oC.prefix || "fa-duotone" === oC.prefix;
+        !bC && (cC || hC || kC) && (oC.prefix = "fad");
+        (DC.includes("fa-brands") || DC.includes("fab")) && (oC.prefix = "fab");
+        if (!oC.prefix && el.includes(lC)) {
+          if (Object.keys(KC).find((function(CC) {
+              return ql.includes(CC)
+            })) || vC.autoFetchSvg) {
+            var QC = pC.get(lC).defaultShortPrefixId;
+            oC.prefix = QC, oC.iconName = sl(oC.prefix, oC.iconName) || oC.iconName
           }
         }
-        "fa" !== fX.prefix && "fa" !== nX || (fX.prefix = MC() || "fas");
-        return fX
+        "fa" !== oC.prefix && "fa" !== PC || (oC.prefix = Ul() || "fas");
+        return oC
       }({
-        values: XX,
-        family: cX,
-        styles: GC,
-        config: YR,
-        canonical: dX,
-        givenPrefix: fX
-      })), function(XX, RX, CX) {
-        var fX = CX.prefix,
-          aX = CX.iconName;
-        if (XX || !fX || !aX) return {
-          prefix: fX,
-          iconName: aX
+        values: CC,
+        family: bC,
+        styles: Ql,
+        config: VD,
+        canonical: cC,
+        givenPrefix: oC
+      })), function(CC, DC, lC) {
+        var oC = lC.prefix,
+          aC = lC.iconName;
+        if (CC || !oC || !aC) return {
+          prefix: oC,
+          iconName: aC
         };
-        var nX = "fa" === RX ? VC(aX) : {},
-          AX = BC(fX, aX);
-        aX = nX.iconName || AX || aX, "far" !== (fX = nX.prefix || fX) || GC.far || !GC.fas || YR.autoFetchSvg || (fX = "fas");
+        var PC = "fa" === DC ? Zl(aC) : {},
+          AC = sl(oC, aC);
+        aC = PC.iconName || AC || aC, "far" !== (oC = PC.prefix || oC) || Ql.far || !Ql.fas || VD.autoFetchSvg || (oC = "fas");
         return {
-          prefix: fX,
-          iconName: aX
+          prefix: oC,
+          iconName: aC
         }
-      }(CX, fX, dX))
+      }(lC, oC, cC))
     }
-    var kC = tX.filter((function(XX) {
-        return XX !== UX || XX !== FX
+    var el = NC.filter((function(CC) {
+        return CC !== TC || CC !== dC
       })),
-      mC = Object.keys(LR).filter((function(XX) {
-        return XX !== UX
-      })).map((function(XX) {
-        return Object.keys(LR[XX])
+      ql = Object.keys(vD).filter((function(CC) {
+        return CC !== TC
+      })).map((function(CC) {
+        return Object.keys(vD[CC])
       })).flat();
-    var vC = function() {
-        return function(XX, RX, CX) {
-          return RX && aX(XX.prototype, RX), CX && aX(XX, CX), Object.defineProperty(XX, "prototype", {
+    var tl = function() {
+        return function(CC, DC, lC) {
+          return DC && aC(CC.prototype, DC), lC && aC(CC, lC), Object.defineProperty(CC, "prototype", {
             writable: !1
-          }), XX
-        }((function XX() {
-          ! function(XX, RX) {
-            if (!(XX instanceof RX)) throw new TypeError("Cannot call a class as a function")
-          }(this, XX), this.definitions = {}
+          }), CC
+        }((function CC() {
+          ! function(CC, DC) {
+            if (!(CC instanceof DC)) throw new TypeError("Cannot call a class as a function")
+          }(this, CC), this.definitions = {}
         }), [{
           key: "add",
           value: function() {
-            for (var XX = this, RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-            var aX = CX.reduce(this._pullDefinitions, {});
-            Object.keys(aX).forEach((function(RX) {
-              XX.definitions[RX] = iX(iX({}, XX.definitions[RX] || {}), aX[RX]), PC(RX, aX[RX]);
-              var CX = MR[UX][RX];
-              CX && PC(CX, aX[RX]), JC()
+            for (var CC = this, DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+            var aC = lC.reduce(this._pullDefinitions, {});
+            Object.keys(aC).forEach((function(DC) {
+              CC.definitions[DC] = LC(LC({}, CC.definitions[DC] || {}), aC[DC]), kl(DC, aC[DC]);
+              var lC = UD[TC][DC];
+              lC && kl(lC, aC[DC]), Sl()
             }))
           }
         }, {
@@ -1722,201 +1722,201 @@ export const modules = {
           }
         }, {
           key: "_pullDefinitions",
-          value: function(XX, RX) {
-            var CX = RX.prefix && RX.iconName && RX.icon ? {
-              0: RX
-            } : RX;
-            return Object.keys(CX).map((function(RX) {
-              var fX = CX[RX],
-                aX = fX.prefix,
-                nX = fX.iconName,
-                AX = fX.icon,
-                oX = AX[2];
-              XX[aX] || (XX[aX] = {}), oX.length > 0 && oX.forEach((function(RX) {
-                "string" === typeof RX && (XX[aX][RX] = AX)
-              })), XX[aX][nX] = AX
-            })), XX
+          value: function(CC, DC) {
+            var lC = DC.prefix && DC.iconName && DC.icon ? {
+              0: DC
+            } : DC;
+            return Object.keys(lC).map((function(DC) {
+              var oC = lC[DC],
+                aC = oC.prefix,
+                PC = oC.iconName,
+                AC = oC.icon,
+                KC = AC[2];
+              CC[aC] || (CC[aC] = {}), KC.length > 0 && KC.forEach((function(DC) {
+                "string" === typeof DC && (CC[aC][DC] = AC)
+              })), CC[aC][PC] = AC
+            })), CC
           }
         }])
       }(),
-      KC = [],
-      qC = {},
-      lC = {},
-      YC = Object.keys(lC);
+      Fl = [],
+      Jl = {},
+      Ol = {},
+      Vl = Object.keys(Ol);
 
-    function DC(XX, RX) {
-      for (var CX = arguments.length, fX = new Array(CX > 2 ? CX - 2 : 0), aX = 2; aX < CX; aX++) fX[aX - 2] = arguments[aX];
-      return (qC[XX] || []).forEach((function(XX) {
-        RX = XX.apply(null, [RX].concat(fX))
-      })), RX
+    function Hl(CC, DC) {
+      for (var lC = arguments.length, oC = new Array(lC > 2 ? lC - 2 : 0), aC = 2; aC < lC; aC++) oC[aC - 2] = arguments[aC];
+      return (Jl[CC] || []).forEach((function(CC) {
+        DC = CC.apply(null, [DC].concat(oC))
+      })), DC
     }
 
-    function IC(XX) {
-      for (var RX = arguments.length, CX = new Array(RX > 1 ? RX - 1 : 0), fX = 1; fX < RX; fX++) CX[fX - 1] = arguments[fX];
-      (qC[XX] || []).forEach((function(XX) {
-        XX.apply(null, CX)
+    function Wl(CC) {
+      for (var DC = arguments.length, lC = new Array(DC > 1 ? DC - 1 : 0), oC = 1; oC < DC; oC++) lC[oC - 1] = arguments[oC];
+      (Jl[CC] || []).forEach((function(CC) {
+        CC.apply(null, lC)
       }))
     }
 
-    function wC() {
-      var XX = arguments[0],
-        RX = Array.prototype.slice.call(arguments, 1);
-      return lC[XX] ? lC[XX].apply(null, RX) : void 0
+    function ml() {
+      var CC = arguments[0],
+        DC = Array.prototype.slice.call(arguments, 1);
+      return Ol[CC] ? Ol[CC].apply(null, DC) : void 0
     }
 
-    function HC(XX) {
-      "fa" === XX.prefix && (XX.prefix = "fas");
-      var RX = XX.iconName,
-        CX = XX.prefix || MC();
-      if (RX) return RX = BC(CX, RX) || RX, LC(sC.definitions, CX, RX) || LC(aC.styles, CX, RX)
+    function fl(CC) {
+      "fa" === CC.prefix && (CC.prefix = "fas");
+      var DC = CC.iconName,
+        lC = CC.prefix || Ul();
+      if (DC) return DC = sl(lC, DC) || DC, vl(Gl.definitions, lC, DC) || vl(al.styles, lC, DC)
     }
-    var sC = new vC,
-      OC = {
+    var Gl = new tl,
+      gl = {
         i2svg: function() {
-          var XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return pX ? (IC("beforeI2svg", XX), wC("pseudoElements2svg", XX), wC("i2svg", XX)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
+          var CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return BC ? (Wl("beforeI2svg", CC), ml("pseudoElements2svg", CC), ml("i2svg", CC)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
         },
         watch: function() {
-          var XX, RX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            CX = RX.autoReplaceSvgRoot;
-          !1 === YR.autoReplaceSvg && (YR.autoReplaceSvg = !0), YR.observeMutations = !0, XX = function() {
-            EC({
-              autoReplaceSvgRoot: CX
-            }), IC("watch", RX)
-          }, pX && (oC ? setTimeout(XX, 0) : nC.push(XX))
+          var CC, DC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            lC = DC.autoReplaceSvgRoot;
+          !1 === VD.autoReplaceSvg && (VD.autoReplaceSvg = !0), VD.observeMutations = !0, CC = function() {
+            Yl({
+              autoReplaceSvgRoot: lC
+            }), Wl("watch", DC)
+          }, BC && (Kl ? setTimeout(CC, 0) : Pl.push(CC))
         }
       },
-      gC = {
+      zl = {
         noAuto: function() {
-          YR.autoReplaceSvg = !1, YR.observeMutations = !1, IC("noAuto")
+          VD.autoReplaceSvg = !1, VD.observeMutations = !1, Wl("noAuto")
         },
-        config: YR,
-        dom: OC,
+        config: VD,
+        dom: gl,
         parse: {
-          icon: function(XX) {
-            if (null === XX) return null;
-            if ("object" === hX(XX) && XX.prefix && XX.iconName) return {
-              prefix: XX.prefix,
-              iconName: BC(XX.prefix, XX.iconName) || XX.iconName
+          icon: function(CC) {
+            if (null === CC) return null;
+            if ("object" === hC(CC) && CC.prefix && CC.iconName) return {
+              prefix: CC.prefix,
+              iconName: sl(CC.prefix, CC.iconName) || CC.iconName
             };
-            if (Array.isArray(XX) && 2 === XX.length) {
-              var RX = 0 === XX[1].indexOf("fa-") ? XX[1].slice(3) : XX[1],
-                CX = UC(XX[0]);
+            if (Array.isArray(CC) && 2 === CC.length) {
+              var DC = 0 === CC[1].indexOf("fa-") ? CC[1].slice(3) : CC[1],
+                lC = Tl(CC[0]);
               return {
-                prefix: CX,
-                iconName: BC(CX, RX) || RX
+                prefix: lC,
+                iconName: sl(lC, DC) || DC
               }
             }
-            if ("string" === typeof XX && (XX.indexOf("".concat(YR.cssPrefix, "-")) > -1 || XX.match(FR))) {
-              var fX = yC(XX.split(" "), {
+            if ("string" === typeof CC && (CC.indexOf("".concat(VD.cssPrefix, "-")) > -1 || CC.match(dD))) {
+              var oC = Il(CC.split(" "), {
                 skipLookups: !0
               });
               return {
-                prefix: fX.prefix || MC(),
-                iconName: BC(fX.prefix, fX.iconName) || fX.iconName
+                prefix: oC.prefix || Ul(),
+                iconName: sl(oC.prefix, oC.iconName) || oC.iconName
               }
             }
-            if ("string" === typeof XX) {
-              var aX = MC();
+            if ("string" === typeof CC) {
+              var aC = Ul();
               return {
-                prefix: aX,
-                iconName: BC(aX, XX) || XX
+                prefix: aC,
+                iconName: sl(aC, CC) || CC
               }
             }
           }
         },
-        library: sC,
-        findIconDefinition: HC,
-        toHtml: iC
+        library: Gl,
+        findIconDefinition: fl,
+        toHtml: Ll
       },
-      EC = function() {
-        var XX = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).autoReplaceSvgRoot,
-          RX = void 0 === XX ? WX : XX;
-        (Object.keys(aC.styles).length > 0 || YR.autoFetchSvg) && pX && YR.autoReplaceSvg && gC.dom.i2svg({
-          node: RX
+      Yl = function() {
+        var CC = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).autoReplaceSvgRoot,
+          DC = void 0 === CC ? uC : CC;
+        (Object.keys(al.styles).length > 0 || VD.autoFetchSvg) && BC && VD.autoReplaceSvg && zl.dom.i2svg({
+          node: DC
         })
       };
 
-    function tC(XX, RX) {
-      return Object.defineProperty(XX, "abstract", {
-        get: RX
-      }), Object.defineProperty(XX, "html", {
+    function Nl(CC, DC) {
+      return Object.defineProperty(CC, "abstract", {
+        get: DC
+      }), Object.defineProperty(CC, "html", {
         get: function() {
-          return XX.abstract.map((function(XX) {
-            return iC(XX)
+          return CC.abstract.map((function(CC) {
+            return Ll(CC)
           }))
         }
-      }), Object.defineProperty(XX, "node", {
+      }), Object.defineProperty(CC, "node", {
         get: function() {
-          if (pX) {
-            var RX = WX.createElement("div");
-            return RX.innerHTML = XX.html, RX.children
+          if (BC) {
+            var DC = uC.createElement("div");
+            return DC.innerHTML = CC.html, DC.children
           }
         }
-      }), XX
+      }), CC
     }
 
-    function rC(XX) {
-      var RX = XX.icons,
-        CX = RX.main,
-        fX = RX.mask,
-        aX = XX.prefix,
-        nX = XX.iconName,
-        AX = XX.transform,
-        oX = XX.symbol,
-        LX = XX.maskId,
-        cX = XX.extra,
-        dX = XX.watchable,
-        hX = void 0 !== dX && dX,
-        PX = fX.found ? fX : CX,
-        GX = PX.width,
-        NX = PX.height,
-        eX = [YR.replacementClass, nX ? "".concat(YR.cssPrefix, "-").concat(nX) : ""].filter((function(XX) {
-          return -1 === cX.classes.indexOf(XX)
-        })).filter((function(XX) {
-          return "" !== XX || !!XX
-        })).concat(cX.classes).join(" "),
-        bX = {
+    function pl(CC) {
+      var DC = CC.icons,
+        lC = DC.main,
+        oC = DC.mask,
+        aC = CC.prefix,
+        PC = CC.iconName,
+        AC = CC.transform,
+        KC = CC.symbol,
+        vC = CC.maskId,
+        bC = CC.extra,
+        cC = CC.watchable,
+        hC = void 0 !== cC && cC,
+        kC = oC.found ? oC : lC,
+        QC = kC.width,
+        rC = kC.height,
+        yC = [VD.replacementClass, PC ? "".concat(VD.cssPrefix, "-").concat(PC) : ""].filter((function(CC) {
+          return -1 === bC.classes.indexOf(CC)
+        })).filter((function(CC) {
+          return "" !== CC || !!CC
+        })).concat(bC.classes).join(" "),
+        iC = {
           children: [],
-          attributes: iX(iX({}, cX.attributes), {}, {
-            "data-prefix": aX,
-            "data-icon": nX,
-            class: eX,
-            role: cX.attributes.role || "img",
-            viewBox: "0 0 ".concat(GX, " ").concat(NX)
+          attributes: LC(LC({}, bC.attributes), {}, {
+            "data-prefix": aC,
+            "data-icon": PC,
+            class: yC,
+            role: bC.attributes.role || "img",
+            viewBox: "0 0 ".concat(QC, " ").concat(rC)
           })
         };
-      (function(XX) {
-        return ["aria-label", "aria-labelledby", "title", "role"].some((function(RX) {
-          return RX in XX
+      (function(CC) {
+        return ["aria-label", "aria-labelledby", "title", "role"].some((function(DC) {
+          return DC in CC
         }))
-      })(cX.attributes) || cX.attributes["aria-hidden"] || (bX.attributes["aria-hidden"] = "true"), hX && (bX.attributes[eR] = "");
-      var QX = iX(iX({}, bX), {}, {
-          prefix: aX,
-          iconName: nX,
-          main: CX,
-          mask: fX,
-          maskId: LX,
-          transform: AX,
-          symbol: oX,
-          styles: iX({}, cX.styles)
+      })(bC.attributes) || bC.attributes["aria-hidden"] || (iC.attributes["aria-hidden"] = "true"), hC && (iC.attributes[yD] = "");
+      var XC = LC(LC({}, iC), {}, {
+          prefix: aC,
+          iconName: PC,
+          main: lC,
+          mask: oC,
+          maskId: vC,
+          transform: AC,
+          symbol: KC,
+          styles: LC({}, bC.styles)
         }),
-        TX = fX.found && CX.found ? wC("generateAbstractMask", QX) || {
+        RC = oC.found && lC.found ? ml("generateAbstractMask", XC) || {
           children: [],
           attributes: {}
-        } : wC("generateAbstractIcon", QX) || {
+        } : ml("generateAbstractIcon", XC) || {
           children: [],
           attributes: {}
         },
-        uX = TX.children,
-        jX = TX.attributes;
-      return QX.children = uX, QX.attributes = jX, oX ? function(XX) {
-        var RX = XX.prefix,
-          CX = XX.iconName,
-          fX = XX.children,
-          aX = XX.attributes,
-          nX = XX.symbol,
-          AX = !0 === nX ? "".concat(RX, "-").concat(YR.cssPrefix, "-").concat(CX) : nX;
+        EC = RC.children,
+        xC = RC.attributes;
+      return XC.children = EC, XC.attributes = xC, KC ? function(CC) {
+        var DC = CC.prefix,
+          lC = CC.iconName,
+          oC = CC.children,
+          aC = CC.attributes,
+          PC = CC.symbol,
+          AC = !0 === PC ? "".concat(DC, "-").concat(VD.cssPrefix, "-").concat(lC) : PC;
         return [{
           tag: "svg",
           attributes: {
@@ -1924,267 +1924,267 @@ export const modules = {
           },
           children: [{
             tag: "symbol",
-            attributes: iX(iX({}, aX), {}, {
-              id: AX
+            attributes: LC(LC({}, aC), {}, {
+              id: AC
             }),
-            children: fX
+            children: oC
           }]
         }]
-      }(QX) : function(XX) {
-        var RX = XX.children,
-          CX = XX.main,
-          fX = XX.mask,
-          aX = XX.attributes,
-          nX = XX.styles,
-          AX = XX.transform;
-        if (tR(AX) && CX.found && !fX.found) {
-          var oX = {
-            x: CX.width / CX.height / 2,
+      }(XC) : function(CC) {
+        var DC = CC.children,
+          lC = CC.main,
+          oC = CC.mask,
+          aC = CC.attributes,
+          PC = CC.styles,
+          AC = CC.transform;
+        if (ND(AC) && lC.found && !oC.found) {
+          var KC = {
+            x: lC.width / lC.height / 2,
             y: .5
           };
-          aX.style = ER(iX(iX({}, nX), {}, {
-            "transform-origin": "".concat(oX.x + AX.x / 16, "em ").concat(oX.y + AX.y / 16, "em")
+          aC.style = YD(LC(LC({}, PC), {}, {
+            "transform-origin": "".concat(KC.x + AC.x / 16, "em ").concat(KC.y + AC.y / 16, "em")
           }))
         }
         return [{
           tag: "svg",
-          attributes: aX,
-          children: RX
+          attributes: aC,
+          children: DC
         }]
-      }(QX)
+      }(XC)
     }
 
-    function Xf(XX) {
-      var RX = XX.content,
-        CX = XX.width,
-        fX = XX.height,
-        aX = XX.transform,
-        nX = XX.extra,
-        AX = XX.watchable,
-        oX = void 0 !== AX && AX,
-        LX = iX(iX({}, nX.attributes), {}, {
-          class: nX.classes.join(" ")
+    function Co(CC) {
+      var DC = CC.content,
+        lC = CC.width,
+        oC = CC.height,
+        aC = CC.transform,
+        PC = CC.extra,
+        AC = CC.watchable,
+        KC = void 0 !== AC && AC,
+        vC = LC(LC({}, PC.attributes), {}, {
+          class: PC.classes.join(" ")
         });
-      oX && (LX[eR] = "");
-      var cX = iX({}, nX.styles);
-      tR(aX) && (cX.transform = function(XX) {
-        var RX = XX.transform,
-          CX = XX.width,
-          fX = void 0 === CX ? 16 : CX,
-          aX = XX.height,
-          nX = void 0 === aX ? 16 : aX,
-          AX = XX.startCentered,
-          oX = void 0 !== AX && AX,
-          iX = "";
-        return iX += oX && BX ? "translate(".concat(RX.x / IR - fX / 2, "em, ").concat(RX.y / IR - nX / 2, "em) ") : oX ? "translate(calc(-50% + ".concat(RX.x / IR, "em), calc(-50% + ").concat(RX.y / IR, "em)) ") : "translate(".concat(RX.x / IR, "em, ").concat(RX.y / IR, "em) "), iX += "scale(".concat(RX.size / IR * (RX.flipX ? -1 : 1), ", ").concat(RX.size / IR * (RX.flipY ? -1 : 1), ") "), iX + "rotate(".concat(RX.rotate, "deg) ")
+      KC && (vC[yD] = "");
+      var bC = LC({}, PC.styles);
+      ND(aC) && (bC.transform = function(CC) {
+        var DC = CC.transform,
+          lC = CC.width,
+          oC = void 0 === lC ? 16 : lC,
+          aC = CC.height,
+          PC = void 0 === aC ? 16 : aC,
+          AC = CC.startCentered,
+          KC = void 0 !== AC && AC,
+          LC = "";
+        return LC += KC && sC ? "translate(".concat(DC.x / WD - oC / 2, "em, ").concat(DC.y / WD - PC / 2, "em) ") : KC ? "translate(calc(-50% + ".concat(DC.x / WD, "em), calc(-50% + ").concat(DC.y / WD, "em)) ") : "translate(".concat(DC.x / WD, "em, ").concat(DC.y / WD, "em) "), LC += "scale(".concat(DC.size / WD * (DC.flipX ? -1 : 1), ", ").concat(DC.size / WD * (DC.flipY ? -1 : 1), ") "), LC + "rotate(".concat(DC.rotate, "deg) ")
       }({
-        transform: aX,
+        transform: aC,
         startCentered: !0,
-        width: CX,
-        height: fX
-      }), cX["-webkit-transform"] = cX.transform);
-      var dX = ER(cX);
-      dX.length > 0 && (LX.style = dX);
-      var hX = [];
-      return hX.push({
+        width: lC,
+        height: oC
+      }), bC["-webkit-transform"] = bC.transform);
+      var cC = YD(bC);
+      cC.length > 0 && (vC.style = cC);
+      var hC = [];
+      return hC.push({
         tag: "span",
-        attributes: LX,
-        children: [RX]
-      }), hX
+        attributes: vC,
+        children: [DC]
+      }), hC
     }
-    var Rf = aC.styles;
+    var Do = al.styles;
 
-    function Cf(XX) {
-      var RX = XX[0],
-        CX = XX[1],
-        fX = LX(XX.slice(4), 1)[0];
+    function oo(CC) {
+      var DC = CC[0],
+        lC = CC[1],
+        oC = vC(CC.slice(4), 1)[0];
       return {
         found: !0,
-        width: RX,
-        height: CX,
-        icon: Array.isArray(fX) ? {
+        width: DC,
+        height: lC,
+        icon: Array.isArray(oC) ? {
           tag: "g",
           attributes: {
-            class: "".concat(YR.cssPrefix, "-").concat(mR.GROUP)
+            class: "".concat(VD.cssPrefix, "-").concat(qD.GROUP)
           },
           children: [{
             tag: "path",
             attributes: {
-              class: "".concat(YR.cssPrefix, "-").concat(mR.SECONDARY),
+              class: "".concat(VD.cssPrefix, "-").concat(qD.SECONDARY),
               fill: "currentColor",
-              d: fX[0]
+              d: oC[0]
             }
           }, {
             tag: "path",
             attributes: {
-              class: "".concat(YR.cssPrefix, "-").concat(mR.PRIMARY),
+              class: "".concat(VD.cssPrefix, "-").concat(qD.PRIMARY),
               fill: "currentColor",
-              d: fX[1]
+              d: oC[1]
             }
           }]
         } : {
           tag: "path",
           attributes: {
             fill: "currentColor",
-            d: fX
+            d: oC
           }
         }
       }
     }
-    var ff = {
+    var ao = {
       found: !1,
       width: 512,
       height: 512
     };
 
-    function af(XX, RX) {
-      var CX = RX;
-      return "fa" === RX && null !== YR.styleDefault && (RX = MC()), new Promise((function(fX, aX) {
-        if ("fa" === CX) {
-          var nX = VC(XX) || {};
-          XX = nX.iconName || XX, RX = nX.prefix || RX
+    function Po(CC, DC) {
+      var lC = DC;
+      return "fa" === DC && null !== VD.styleDefault && (DC = Ul()), new Promise((function(oC, aC) {
+        if ("fa" === lC) {
+          var PC = Zl(CC) || {};
+          CC = PC.iconName || CC, DC = PC.prefix || DC
         }
-        if (XX && RX && Rf[RX] && Rf[RX][XX]) return fX(Cf(Rf[RX][XX]));
-        ! function(XX, RX) {
-          zR || YR.showMissingIcons || !XX || console.error('Icon with name "'.concat(XX, '" and prefix "').concat(RX, '" is missing.'))
-        }(XX, RX), fX(iX(iX({}, ff), {}, {
-          icon: YR.showMissingIcons && XX && wC("missingIconAbstract") || {}
+        if (CC && DC && Do[DC] && Do[DC][CC]) return oC(oo(Do[DC][CC]));
+        ! function(CC, DC) {
+          wD || VD.showMissingIcons || !CC || console.error('Icon with name "'.concat(CC, '" and prefix "').concat(DC, '" is missing.'))
+        }(CC, DC), oC(LC(LC({}, ao), {}, {
+          icon: VD.showMissingIcons && CC && ml("missingIconAbstract") || {}
         }))
       }))
     }
-    var nf = function() {},
-      Af = YR.measurePerformance && JX && JX.mark && JX.measure ? JX : {
-        mark: nf,
-        measure: nf
+    var Ao = function() {},
+      Ko = VD.measurePerformance && SC && SC.mark && SC.measure ? SC : {
+        mark: Ao,
+        measure: Ao
       },
-      of = 'FA "7.2.0"',
-      Lf = function(XX) {
-        Af.mark("".concat(of, " ").concat(XX, " ends")), Af.measure("".concat(of, " ").concat(XX), "".concat(of, " ").concat(XX, " begins"), "".concat(of, " ").concat(XX, " ends"))
+      Lo = 'FA "7.2.0"',
+      vo = function(CC) {
+        Ko.mark("".concat(Lo, " ").concat(CC, " ends")), Ko.measure("".concat(Lo, " ").concat(CC), "".concat(Lo, " ").concat(CC, " begins"), "".concat(Lo, " ").concat(CC, " ends"))
       },
-      df = function(XX) {
-        return Af.mark("".concat(of, " ").concat(XX, " begins")),
+      bo = function(CC) {
+        return Ko.mark("".concat(Lo, " ").concat(CC, " begins")),
           function() {
-            return Lf(XX)
+            return vo(CC)
           }
       },
-      hf = function() {};
+      co = function() {};
 
-    function Pf(XX) {
-      return "string" === typeof(XX.getAttribute ? XX.getAttribute(eR) : null)
+    function ho(CC) {
+      return "string" === typeof(CC.getAttribute ? CC.getAttribute(yD) : null)
     }
 
-    function Gf(XX) {
-      return WX.createElementNS("http://www.w3.org/2000/svg", XX)
+    function ko(CC) {
+      return uC.createElementNS("http://www.w3.org/2000/svg", CC)
     }
 
-    function Nf(XX) {
-      return WX.createElement(XX)
+    function Qo(CC) {
+      return uC.createElement(CC)
     }
 
-    function ef(XX) {
-      var RX = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
-        CX = void 0 === RX ? "svg" === XX.tag ? Gf : Nf : RX;
-      if ("string" === typeof XX) return WX.createTextNode(XX);
-      var fX = CX(XX.tag);
-      return Object.keys(XX.attributes || []).forEach((function(RX) {
-        fX.setAttribute(RX, XX.attributes[RX])
-      })), (XX.children || []).forEach((function(XX) {
-        fX.appendChild(ef(XX, {
-          ceFn: CX
+    function ro(CC) {
+      var DC = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
+        lC = void 0 === DC ? "svg" === CC.tag ? ko : Qo : DC;
+      if ("string" === typeof CC) return uC.createTextNode(CC);
+      var oC = lC(CC.tag);
+      return Object.keys(CC.attributes || []).forEach((function(DC) {
+        oC.setAttribute(DC, CC.attributes[DC])
+      })), (CC.children || []).forEach((function(CC) {
+        oC.appendChild(ro(CC, {
+          ceFn: lC
         }))
-      })), fX
+      })), oC
     }
-    var bf = {
-      replace: function(XX) {
-        var RX = XX[0];
-        if (RX.parentNode)
-          if (XX[1].forEach((function(XX) {
-              RX.parentNode.insertBefore(ef(XX), RX)
-            })), null === RX.getAttribute(eR) && YR.keepOriginalSource) {
-            var CX = WX.createComment(function(XX) {
-              var RX = " ".concat(XX.outerHTML, " ");
-              return "".concat(RX, "Font Awesome fontawesome.com ")
-            }(RX));
-            RX.parentNode.replaceChild(CX, RX)
-          } else RX.remove()
+    var yo = {
+      replace: function(CC) {
+        var DC = CC[0];
+        if (DC.parentNode)
+          if (CC[1].forEach((function(CC) {
+              DC.parentNode.insertBefore(ro(CC), DC)
+            })), null === DC.getAttribute(yD) && VD.keepOriginalSource) {
+            var lC = uC.createComment(function(CC) {
+              var DC = " ".concat(CC.outerHTML, " ");
+              return "".concat(DC, "Font Awesome fontawesome.com ")
+            }(DC));
+            DC.parentNode.replaceChild(lC, DC)
+          } else DC.remove()
       },
-      nest: function(XX) {
-        var RX = XX[0],
-          CX = XX[1];
-        if (~OR(RX).indexOf(YR.replacementClass)) return bf.replace(XX);
-        var fX = new RegExp("".concat(YR.cssPrefix, "-.*"));
-        if (delete CX[0].attributes.id, CX[0].attributes.class) {
-          var aX = CX[0].attributes.class.split(" ").reduce((function(XX, RX) {
-            return RX === YR.replacementClass || RX.match(fX) ? XX.toSvg.push(RX) : XX.toNode.push(RX), XX
+      nest: function(CC) {
+        var DC = CC[0],
+          lC = CC[1];
+        if (~gD(DC).indexOf(VD.replacementClass)) return yo.replace(CC);
+        var oC = new RegExp("".concat(VD.cssPrefix, "-.*"));
+        if (delete lC[0].attributes.id, lC[0].attributes.class) {
+          var aC = lC[0].attributes.class.split(" ").reduce((function(CC, DC) {
+            return DC === VD.replacementClass || DC.match(oC) ? CC.toSvg.push(DC) : CC.toNode.push(DC), CC
           }), {
             toNode: [],
             toSvg: []
           });
-          CX[0].attributes.class = aX.toSvg.join(" "), 0 === aX.toNode.length ? RX.removeAttribute("class") : RX.setAttribute("class", aX.toNode.join(" "))
+          lC[0].attributes.class = aC.toSvg.join(" "), 0 === aC.toNode.length ? DC.removeAttribute("class") : DC.setAttribute("class", aC.toNode.join(" "))
         }
-        var nX = CX.map((function(XX) {
-          return iC(XX)
+        var PC = lC.map((function(CC) {
+          return Ll(CC)
         })).join("\n");
-        RX.setAttribute(eR, ""), RX.innerHTML = nX
+        DC.setAttribute(yD, ""), DC.innerHTML = PC
       }
     };
 
-    function Qf(XX) {
-      XX()
+    function io(CC) {
+      CC()
     }
 
-    function Tf(XX, RX) {
-      var CX = "function" === typeof RX ? RX : hf;
-      if (0 === XX.length) CX();
+    function Xo(CC, DC) {
+      var lC = "function" === typeof DC ? DC : co;
+      if (0 === CC.length) lC();
       else {
-        var fX = Qf;
-        "async" === YR.mutateApproach && (fX = zX.requestAnimationFrame || Qf), fX((function() {
-          var RX = !0 === YR.autoReplaceSvg ? bf.replace : bf[YR.autoReplaceSvg] || bf.replace,
-            fX = df("mutate");
-          XX.map(RX), fX(), CX()
+        var oC = io;
+        "async" === VD.mutateApproach && (oC = wC.requestAnimationFrame || io), oC((function() {
+          var DC = !0 === VD.autoReplaceSvg ? yo.replace : yo[VD.autoReplaceSvg] || yo.replace,
+            oC = bo("mutate");
+          CC.map(DC), oC(), lC()
         }))
       }
     }
-    var uf = !1;
+    var Ro = !1;
 
-    function jf() {
-      uf = !0
+    function Eo() {
+      Ro = !0
     }
 
-    function Sf() {
-      uf = !1
+    function xo() {
+      Ro = !1
     }
-    var zf = null;
+    var no = null;
 
-    function Wf(XX) {
-      if (ZX && YR.observeMutations) {
-        var RX = XX.treeCallback,
-          CX = void 0 === RX ? hf : RX,
-          fX = XX.nodeCallback,
-          aX = void 0 === fX ? hf : fX,
-          nX = XX.pseudoElementsCallback,
-          AX = void 0 === nX ? hf : nX,
-          oX = XX.observeMutationsRoot,
-          iX = void 0 === oX ? WX : oX;
-        zf = new ZX((function(XX) {
-          if (!uf) {
-            var RX = MC();
-            sR(XX).forEach((function(XX) {
-              if ("childList" === XX.type && XX.addedNodes.length > 0 && !Pf(XX.addedNodes[0]) && (YR.searchPseudoElements && AX(XX.target), CX(XX.target)), "attributes" === XX.type && XX.target.parentNode && YR.searchPseudoElements && AX([XX.target], !0), "attributes" === XX.type && Pf(XX.target) && ~kR.indexOf(XX.attributeName))
-                if ("class" === XX.attributeName && function(XX) {
-                    var RX = XX.getAttribute ? XX.getAttribute(QR) : null,
-                      CX = XX.getAttribute ? XX.getAttribute(TR) : null;
-                    return RX && CX
-                  }(XX.target)) {
-                  var fX = yC(OR(XX.target)),
-                    nX = fX.prefix,
-                    oX = fX.iconName;
-                  XX.target.setAttribute(QR, nX || RX), oX && XX.target.setAttribute(TR, oX)
-                } else(iX = XX.target) && iX.classList && iX.classList.contains && iX.classList.contains(YR.replacementClass) && aX(XX.target);
-              var iX
+    function wo(CC) {
+      if (jC && VD.observeMutations) {
+        var DC = CC.treeCallback,
+          lC = void 0 === DC ? co : DC,
+          oC = CC.nodeCallback,
+          aC = void 0 === oC ? co : oC,
+          PC = CC.pseudoElementsCallback,
+          AC = void 0 === PC ? co : PC,
+          KC = CC.observeMutationsRoot,
+          LC = void 0 === KC ? uC : KC;
+        no = new jC((function(CC) {
+          if (!Ro) {
+            var DC = Ul();
+            GD(CC).forEach((function(CC) {
+              if ("childList" === CC.type && CC.addedNodes.length > 0 && !ho(CC.addedNodes[0]) && (VD.searchPseudoElements && AC(CC.target), lC(CC.target)), "attributes" === CC.type && CC.target.parentNode && VD.searchPseudoElements && AC([CC.target], !0), "attributes" === CC.type && ho(CC.target) && ~eD.indexOf(CC.attributeName))
+                if ("class" === CC.attributeName && function(CC) {
+                    var DC = CC.getAttribute ? CC.getAttribute(XD) : null,
+                      lC = CC.getAttribute ? CC.getAttribute(RD) : null;
+                    return DC && lC
+                  }(CC.target)) {
+                  var oC = Il(gD(CC.target)),
+                    PC = oC.prefix,
+                    KC = oC.iconName;
+                  CC.target.setAttribute(XD, PC || DC), KC && CC.target.setAttribute(RD, KC)
+                } else(LC = CC.target) && LC.classList && LC.classList.contains && LC.classList.contains(VD.replacementClass) && aC(CC.target);
+              var LC
             }))
           }
-        })), pX && zf.observe(iX, {
+        })), BC && no.observe(LC, {
           childList: !0,
           attributes: !0,
           characterData: !0,
@@ -2193,42 +2193,42 @@ export const modules = {
       }
     }
 
-    function Zf(XX) {
-      var RX, CX, fX = XX.getAttribute("data-prefix"),
-        aX = XX.getAttribute("data-icon"),
-        nX = void 0 !== XX.innerText ? XX.innerText.trim() : "",
-        AX = yC(OR(XX));
-      return AX.prefix || (AX.prefix = MC()), fX && aX && (AX.prefix = fX, AX.iconName = aX), AX.iconName && AX.prefix || (AX.prefix && nX.length > 0 && (AX.iconName = (RX = AX.prefix, CX = XX.innerText, (uC[RX] || {})[CX] || pC(AX.prefix, dC(XX.innerText)))), !AX.iconName && YR.autoFetchSvg && XX.firstChild && XX.firstChild.nodeType === Node.TEXT_NODE && (AX.iconName = XX.firstChild.data)), AX
+    function uo(CC) {
+      var DC, lC, oC = CC.getAttribute("data-prefix"),
+        aC = CC.getAttribute("data-icon"),
+        PC = void 0 !== CC.innerText ? CC.innerText.trim() : "",
+        AC = Il(gD(CC));
+      return AC.prefix || (AC.prefix = Ul()), oC && aC && (AC.prefix = oC, AC.iconName = aC), AC.iconName && AC.prefix || (AC.prefix && PC.length > 0 && (AC.iconName = (DC = AC.prefix, lC = CC.innerText, (El[DC] || {})[lC] || Bl(AC.prefix, cl(CC.innerText)))), !AC.iconName && VD.autoFetchSvg && CC.firstChild && CC.firstChild.nodeType === Node.TEXT_NODE && (AC.iconName = CC.firstChild.data)), AC
     }
 
-    function Jf(XX) {
-      var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function jo(CC) {
+      var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           styleParser: !0
         },
-        CX = Zf(XX),
-        fX = CX.iconName,
-        aX = CX.prefix,
-        nX = CX.rest,
-        AX = function(XX) {
-          return sR(XX.attributes).reduce((function(XX, RX) {
-            return "class" !== XX.name && "style" !== XX.name && (XX[RX.name] = RX.value), XX
+        lC = uo(CC),
+        oC = lC.iconName,
+        aC = lC.prefix,
+        PC = lC.rest,
+        AC = function(CC) {
+          return GD(CC.attributes).reduce((function(CC, DC) {
+            return "class" !== CC.name && "style" !== CC.name && (CC[DC.name] = DC.value), CC
           }), {})
-        }(XX),
-        oX = DC("parseNodeAttributes", {}, XX),
-        LX = RX.styleParser ? function(XX) {
-          var RX = XX.getAttribute("style"),
-            CX = [];
-          return RX && (CX = RX.split(";").reduce((function(XX, RX) {
-            var CX = RX.split(":"),
-              fX = CX[0],
-              aX = CX.slice(1);
-            return fX && aX.length > 0 && (XX[fX] = aX.join(":").trim()), XX
-          }), {})), CX
-        }(XX) : [];
-      return iX({
-        iconName: fX,
-        prefix: aX,
-        transform: wR,
+        }(CC),
+        KC = Hl("parseNodeAttributes", {}, CC),
+        vC = DC.styleParser ? function(CC) {
+          var DC = CC.getAttribute("style"),
+            lC = [];
+          return DC && (lC = DC.split(";").reduce((function(CC, DC) {
+            var lC = DC.split(":"),
+              oC = lC[0],
+              aC = lC.slice(1);
+            return oC && aC.length > 0 && (CC[oC] = aC.join(":").trim()), CC
+          }), {})), lC
+        }(CC) : [];
+      return LC({
+        iconName: oC,
+        prefix: aC,
+        transform: mD,
         mask: {
           iconName: null,
           prefix: null,
@@ -2237,271 +2237,271 @@ export const modules = {
         maskId: null,
         symbol: !1,
         extra: {
-          classes: nX,
-          styles: LX,
-          attributes: AX
+          classes: PC,
+          styles: vC,
+          attributes: AC
         }
-      }, oX)
+      }, KC)
     }
-    var pf = aC.styles;
+    var So = al.styles;
 
-    function Bf(XX) {
-      var RX = "nest" === YR.autoReplaceSvg ? Jf(XX, {
+    function Bo(CC) {
+      var DC = "nest" === VD.autoReplaceSvg ? jo(CC, {
         styleParser: !1
-      }) : Jf(XX);
-      return ~RX.extra.classes.indexOf(xR) ? wC("generateLayersText", XX, RX) : wC("generateSvgReplacementMutation", XX, RX)
+      }) : jo(CC);
+      return ~DC.extra.classes.indexOf(MD) ? ml("generateLayersText", CC, DC) : ml("generateSvgReplacementMutation", CC, DC)
     }
 
-    function Vf(XX) {
-      var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (!pX) return Promise.resolve();
-      var CX = WX.documentElement.classList,
-        fX = function(XX) {
-          return CX.add("".concat(uR, "-").concat(XX))
+    function so(CC) {
+      var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (!BC) return Promise.resolve();
+      var lC = uC.documentElement.classList,
+        oC = function(CC) {
+          return lC.add("".concat(ED, "-").concat(CC))
         },
-        aX = function(XX) {
-          return CX.remove("".concat(uR, "-").concat(XX))
+        aC = function(CC) {
+          return lC.remove("".concat(ED, "-").concat(CC))
         },
-        nX = YR.autoFetchSvg ? [].concat(cX(XR), cX(cR)) : MX.concat(Object.keys(pf));
-      nX.includes("fa") || nX.push("fa");
-      var AX = [".".concat(xR, ":not([").concat(eR, "])")].concat(nX.map((function(XX) {
-        return ".".concat(XX, ":not([").concat(eR, "])")
+        PC = VD.autoFetchSvg ? [].concat(bC(CD), bC(bD)) : UC.concat(Object.keys(So));
+      PC.includes("fa") || PC.push("fa");
+      var AC = [".".concat(MD, ":not([").concat(yD, "])")].concat(PC.map((function(CC) {
+        return ".".concat(CC, ":not([").concat(yD, "])")
       }))).join(", ");
-      if (0 === AX.length) return Promise.resolve();
-      var oX = [];
+      if (0 === AC.length) return Promise.resolve();
+      var KC = [];
       try {
-        oX = sR(XX.querySelectorAll(AX))
-      } catch (dX) {}
-      if (!(oX.length > 0)) return Promise.resolve();
-      fX("pending"), aX("complete");
-      var iX = df("onTree"),
-        LX = oX.reduce((function(XX, RX) {
+        KC = GD(CC.querySelectorAll(AC))
+      } catch (cC) {}
+      if (!(KC.length > 0)) return Promise.resolve();
+      oC("pending"), aC("complete");
+      var LC = bo("onTree"),
+        vC = KC.reduce((function(CC, DC) {
           try {
-            var CX = Bf(RX);
-            CX && XX.push(CX)
-          } catch (dX) {
-            zR || "MissingIcon" === dX.name && console.error(dX)
+            var lC = Bo(DC);
+            lC && CC.push(lC)
+          } catch (cC) {
+            wD || "MissingIcon" === cC.name && console.error(cC)
           }
-          return XX
+          return CC
         }), []);
-      return new Promise((function(XX, CX) {
-        Promise.all(LX).then((function(CX) {
-          Tf(CX, (function() {
-            fX("active"), fX("complete"), aX("pending"), "function" === typeof RX && RX(), iX(), XX()
+      return new Promise((function(CC, lC) {
+        Promise.all(vC).then((function(lC) {
+          Xo(lC, (function() {
+            oC("active"), oC("complete"), aC("pending"), "function" === typeof DC && DC(), LC(), CC()
           }))
-        })).catch((function(XX) {
-          iX(), CX(XX)
+        })).catch((function(CC) {
+          LC(), lC(CC)
         }))
       }))
     }
 
-    function Mf(XX) {
-      var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      Bf(XX).then((function(XX) {
-        XX && Tf([XX], RX)
+    function Zo(CC) {
+      var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      Bo(CC).then((function(CC) {
+        CC && Xo([CC], DC)
       }))
     }
-    var Uf = function(XX) {
-        var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          CX = RX.transform,
-          fX = void 0 === CX ? wR : CX,
-          aX = RX.symbol,
-          nX = void 0 !== aX && aX,
-          AX = RX.mask,
-          oX = void 0 === AX ? null : AX,
-          LX = RX.maskId,
-          cX = void 0 === LX ? null : LX,
-          dX = RX.classes,
-          hX = void 0 === dX ? [] : dX,
-          PX = RX.attributes,
-          GX = void 0 === PX ? {} : PX,
-          NX = RX.styles,
-          eX = void 0 === NX ? {} : NX;
-        if (XX) {
-          var bX = XX.prefix,
-            QX = XX.iconName,
-            TX = XX.icon;
-          return tC(iX({
+    var Uo = function(CC) {
+        var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          lC = DC.transform,
+          oC = void 0 === lC ? mD : lC,
+          aC = DC.symbol,
+          PC = void 0 !== aC && aC,
+          AC = DC.mask,
+          KC = void 0 === AC ? null : AC,
+          vC = DC.maskId,
+          bC = void 0 === vC ? null : vC,
+          cC = DC.classes,
+          hC = void 0 === cC ? [] : cC,
+          kC = DC.attributes,
+          QC = void 0 === kC ? {} : kC,
+          rC = DC.styles,
+          yC = void 0 === rC ? {} : rC;
+        if (CC) {
+          var iC = CC.prefix,
+            XC = CC.iconName,
+            RC = CC.icon;
+          return Nl(LC({
             type: "icon"
-          }, XX), (function() {
-            return IC("beforeDOMElementCreation", {
-              iconDefinition: XX,
-              params: RX
-            }), rC({
+          }, CC), (function() {
+            return Wl("beforeDOMElementCreation", {
+              iconDefinition: CC,
+              params: DC
+            }), pl({
               icons: {
-                main: Cf(TX),
-                mask: oX ? Cf(oX.icon) : {
+                main: oo(RC),
+                mask: KC ? oo(KC.icon) : {
                   found: !1,
                   width: null,
                   height: null,
                   icon: {}
                 }
               },
-              prefix: bX,
-              iconName: QX,
-              transform: iX(iX({}, wR), fX),
-              symbol: nX,
-              maskId: cX,
+              prefix: iC,
+              iconName: XC,
+              transform: LC(LC({}, mD), oC),
+              symbol: PC,
+              maskId: bC,
               extra: {
-                attributes: GX,
-                styles: eX,
-                classes: hX
+                attributes: QC,
+                styles: yC,
+                classes: hC
               }
             })
           }))
         }
       },
-      Ff = {
+      To = {
         mixout: function() {
           return {
-            icon: (XX = Uf, function(RX) {
-              var CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                fX = (RX || {}).icon ? RX : HC(RX || {}),
-                aX = CX.mask;
-              return aX && (aX = (aX || {}).icon ? aX : HC(aX || {})), XX(fX, iX(iX({}, CX), {}, {
-                mask: aX
+            icon: (CC = Uo, function(DC) {
+              var lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                oC = (DC || {}).icon ? DC : fl(DC || {}),
+                aC = lC.mask;
+              return aC && (aC = (aC || {}).icon ? aC : fl(aC || {})), CC(oC, LC(LC({}, lC), {}, {
+                mask: aC
               }))
             })
           };
-          var XX
+          var CC
         },
         hooks: function() {
           return {
-            mutationObserverCallbacks: function(XX) {
-              return XX.treeCallback = Vf, XX.nodeCallback = Mf, XX
+            mutationObserverCallbacks: function(CC) {
+              return CC.treeCallback = so, CC.nodeCallback = Zo, CC
             }
           }
         },
-        provides: function(XX) {
-          XX.i2svg = function(XX) {
-            var RX = XX.node,
-              CX = void 0 === RX ? WX : RX,
-              fX = XX.callback;
-            return Vf(CX, void 0 === fX ? function() {} : fX)
-          }, XX.generateSvgReplacementMutation = function(XX, RX) {
-            var CX = RX.iconName,
-              fX = RX.prefix,
-              aX = RX.transform,
-              nX = RX.symbol,
-              AX = RX.mask,
-              oX = RX.maskId,
-              iX = RX.extra;
-            return new Promise((function(RX, cX) {
-              Promise.all([af(CX, fX), AX.iconName ? af(AX.iconName, AX.prefix) : Promise.resolve({
+        provides: function(CC) {
+          CC.i2svg = function(CC) {
+            var DC = CC.node,
+              lC = void 0 === DC ? uC : DC,
+              oC = CC.callback;
+            return so(lC, void 0 === oC ? function() {} : oC)
+          }, CC.generateSvgReplacementMutation = function(CC, DC) {
+            var lC = DC.iconName,
+              oC = DC.prefix,
+              aC = DC.transform,
+              PC = DC.symbol,
+              AC = DC.mask,
+              KC = DC.maskId,
+              LC = DC.extra;
+            return new Promise((function(DC, bC) {
+              Promise.all([Po(lC, oC), AC.iconName ? Po(AC.iconName, AC.prefix) : Promise.resolve({
                 found: !1,
                 width: 512,
                 height: 512,
                 icon: {}
-              })]).then((function(AX) {
-                var cX = LX(AX, 2),
-                  dX = cX[0],
-                  hX = cX[1];
-                RX([XX, rC({
+              })]).then((function(AC) {
+                var bC = vC(AC, 2),
+                  cC = bC[0],
+                  hC = bC[1];
+                DC([CC, pl({
                   icons: {
-                    main: dX,
-                    mask: hX
+                    main: cC,
+                    mask: hC
                   },
-                  prefix: fX,
-                  iconName: CX,
-                  transform: aX,
-                  symbol: nX,
-                  maskId: oX,
-                  extra: iX,
+                  prefix: oC,
+                  iconName: lC,
+                  transform: aC,
+                  symbol: PC,
+                  maskId: KC,
+                  extra: LC,
                   watchable: !0
                 })])
-              })).catch(cX)
+              })).catch(bC)
             }))
-          }, XX.generateAbstractIcon = function(XX) {
-            var RX, CX = XX.children,
-              fX = XX.attributes,
-              aX = XX.main,
-              nX = XX.transform,
-              AX = ER(XX.styles);
-            return AX.length > 0 && (fX.style = AX), tR(nX) && (RX = wC("generateAbstractTransformGrouping", {
-              main: aX,
-              transform: nX,
-              containerWidth: aX.width,
-              iconWidth: aX.width
-            })), CX.push(RX || aX.icon), {
-              children: CX,
-              attributes: fX
+          }, CC.generateAbstractIcon = function(CC) {
+            var DC, lC = CC.children,
+              oC = CC.attributes,
+              aC = CC.main,
+              PC = CC.transform,
+              AC = YD(CC.styles);
+            return AC.length > 0 && (oC.style = AC), ND(PC) && (DC = ml("generateAbstractTransformGrouping", {
+              main: aC,
+              transform: PC,
+              containerWidth: aC.width,
+              iconWidth: aC.width
+            })), lC.push(DC || aC.icon), {
+              children: lC,
+              attributes: oC
             }
           }
         }
       },
-      xf = {
+      Mo = {
         mixout: function() {
           return {
-            layer: function(XX) {
-              var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                CX = RX.classes,
-                fX = void 0 === CX ? [] : CX;
-              return tC({
+            layer: function(CC) {
+              var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                lC = DC.classes,
+                oC = void 0 === lC ? [] : lC;
+              return Nl({
                 type: "layer"
               }, (function() {
-                IC("beforeDOMElementCreation", {
-                  assembler: XX,
-                  params: RX
+                Wl("beforeDOMElementCreation", {
+                  assembler: CC,
+                  params: DC
                 });
-                var CX = [];
-                return XX((function(XX) {
-                  Array.isArray(XX) ? XX.map((function(XX) {
-                    CX = CX.concat(XX.abstract)
-                  })) : CX = CX.concat(XX.abstract)
+                var lC = [];
+                return CC((function(CC) {
+                  Array.isArray(CC) ? CC.map((function(CC) {
+                    lC = lC.concat(CC.abstract)
+                  })) : lC = lC.concat(CC.abstract)
                 })), [{
                   tag: "span",
                   attributes: {
-                    class: ["".concat(YR.cssPrefix, "-layers")].concat(cX(fX)).join(" ")
+                    class: ["".concat(VD.cssPrefix, "-layers")].concat(bC(oC)).join(" ")
                   },
-                  children: CX
+                  children: lC
                 }]
               }))
             }
           }
         }
       },
-      yf = {
+      Io = {
         mixout: function() {
           return {
-            counter: function(XX) {
-              var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                CX = RX.title,
-                fX = void 0 === CX ? null : CX,
-                aX = RX.classes,
-                nX = void 0 === aX ? [] : aX,
-                AX = RX.attributes,
-                oX = void 0 === AX ? {} : AX,
-                LX = RX.styles,
-                dX = void 0 === LX ? {} : LX;
-              return tC({
+            counter: function(CC) {
+              var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                lC = DC.title,
+                oC = void 0 === lC ? null : lC,
+                aC = DC.classes,
+                PC = void 0 === aC ? [] : aC,
+                AC = DC.attributes,
+                KC = void 0 === AC ? {} : AC,
+                vC = DC.styles,
+                cC = void 0 === vC ? {} : vC;
+              return Nl({
                 type: "counter",
-                content: XX
+                content: CC
               }, (function() {
-                return IC("beforeDOMElementCreation", {
-                    content: XX,
-                    params: RX
+                return Wl("beforeDOMElementCreation", {
+                    content: CC,
+                    params: DC
                   }),
-                  function(XX) {
-                    var RX = XX.content,
-                      CX = XX.extra,
-                      fX = iX(iX({}, CX.attributes), {}, {
-                        class: CX.classes.join(" ")
+                  function(CC) {
+                    var DC = CC.content,
+                      lC = CC.extra,
+                      oC = LC(LC({}, lC.attributes), {}, {
+                        class: lC.classes.join(" ")
                       }),
-                      aX = ER(CX.styles);
-                    aX.length > 0 && (fX.style = aX);
-                    var nX = [];
-                    return nX.push({
+                      aC = YD(lC.styles);
+                    aC.length > 0 && (oC.style = aC);
+                    var PC = [];
+                    return PC.push({
                       tag: "span",
-                      attributes: fX,
-                      children: [RX]
-                    }), nX
+                      attributes: oC,
+                      children: [DC]
+                    }), PC
                   }({
-                    content: XX.toString(),
-                    title: fX,
+                    content: CC.toString(),
+                    title: oC,
                     extra: {
-                      attributes: oX,
-                      styles: dX,
-                      classes: ["".concat(YR.cssPrefix, "-layers-counter")].concat(cX(nX))
+                      attributes: KC,
+                      styles: cC,
+                      classes: ["".concat(VD.cssPrefix, "-layers-counter")].concat(bC(PC))
                     }
                   })
               }))
@@ -2509,64 +2509,64 @@ export const modules = {
           }
         }
       },
-      kf = {
+      eo = {
         mixout: function() {
           return {
-            text: function(XX) {
-              var RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                CX = RX.transform,
-                fX = void 0 === CX ? wR : CX,
-                aX = RX.classes,
-                nX = void 0 === aX ? [] : aX,
-                AX = RX.attributes,
-                oX = void 0 === AX ? {} : AX,
-                LX = RX.styles,
-                dX = void 0 === LX ? {} : LX;
-              return tC({
+            text: function(CC) {
+              var DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                lC = DC.transform,
+                oC = void 0 === lC ? mD : lC,
+                aC = DC.classes,
+                PC = void 0 === aC ? [] : aC,
+                AC = DC.attributes,
+                KC = void 0 === AC ? {} : AC,
+                vC = DC.styles,
+                cC = void 0 === vC ? {} : vC;
+              return Nl({
                 type: "text",
-                content: XX
+                content: CC
               }, (function() {
-                return IC("beforeDOMElementCreation", {
-                  content: XX,
-                  params: RX
-                }), Xf({
-                  content: XX,
-                  transform: iX(iX({}, wR), fX),
+                return Wl("beforeDOMElementCreation", {
+                  content: CC,
+                  params: DC
+                }), Co({
+                  content: CC,
+                  transform: LC(LC({}, mD), oC),
                   extra: {
-                    attributes: oX,
-                    styles: dX,
-                    classes: ["".concat(YR.cssPrefix, "-layers-text")].concat(cX(nX))
+                    attributes: KC,
+                    styles: cC,
+                    classes: ["".concat(VD.cssPrefix, "-layers-text")].concat(bC(PC))
                   }
                 })
               }))
             }
           }
         },
-        provides: function(XX) {
-          XX.generateLayersText = function(XX, RX) {
-            var CX = RX.transform,
-              fX = RX.extra,
-              aX = null,
-              nX = null;
-            if (BX) {
-              var AX = parseInt(getComputedStyle(XX).fontSize, 10),
-                oX = XX.getBoundingClientRect();
-              aX = oX.width / AX, nX = oX.height / AX
+        provides: function(CC) {
+          CC.generateLayersText = function(CC, DC) {
+            var lC = DC.transform,
+              oC = DC.extra,
+              aC = null,
+              PC = null;
+            if (sC) {
+              var AC = parseInt(getComputedStyle(CC).fontSize, 10),
+                KC = CC.getBoundingClientRect();
+              aC = KC.width / AC, PC = KC.height / AC
             }
-            return Promise.resolve([XX, Xf({
-              content: XX.innerHTML,
-              width: aX,
-              height: nX,
-              transform: CX,
-              extra: fX,
+            return Promise.resolve([CC, Co({
+              content: CC.innerHTML,
+              width: aC,
+              height: PC,
+              transform: lC,
+              extra: oC,
               watchable: !0
             })])
           }
         }
       },
-      mf = new RegExp('"', "ug"),
-      vf = [1105920, 1112319],
-      Kf = iX(iX(iX(iX({}, {
+      qo = new RegExp('"', "ug"),
+      to = [1105920, 1112319],
+      Fo = LC(LC(LC(LC({}, {
         FontAwesome: {
           normal: "fas",
           400: "fas"
@@ -2696,70 +2696,70 @@ export const modules = {
           normal: "fakd"
         }
       }),
-      qf = Object.keys(Kf).reduce((function(XX, RX) {
-        return XX[RX.toLowerCase()] = Kf[RX], XX
+      Jo = Object.keys(Fo).reduce((function(CC, DC) {
+        return CC[DC.toLowerCase()] = Fo[DC], CC
       }), {}),
-      lf = Object.keys(qf).reduce((function(XX, RX) {
-        var CX = qf[RX];
-        return XX[RX] = CX[900] || cX(Object.entries(CX))[0][1], XX
+      Oo = Object.keys(Jo).reduce((function(CC, DC) {
+        var lC = Jo[DC];
+        return CC[DC] = lC[900] || bC(Object.entries(lC))[0][1], CC
       }), {});
 
-    function Yf(XX, RX) {
-      var CX = "".concat("data-fa-pseudo-element-pending").concat(RX.replace(":", "-"));
-      return new Promise((function(fX, aX) {
-        if (null !== XX.getAttribute(CX)) return fX();
-        var nX = sR(XX.children).filter((function(XX) {
-            return XX.getAttribute(bR) === RX
+    function Vo(CC, DC) {
+      var lC = "".concat("data-fa-pseudo-element-pending").concat(DC.replace(":", "-"));
+      return new Promise((function(oC, aC) {
+        if (null !== CC.getAttribute(lC)) return oC();
+        var PC = GD(CC.children).filter((function(CC) {
+            return CC.getAttribute(iD) === DC
           }))[0],
-          AX = zX.getComputedStyle(XX, RX),
-          oX = AX.getPropertyValue("font-family"),
-          LX = oX.match(yR),
-          dX = AX.getPropertyValue("font-weight"),
-          hX = AX.getPropertyValue("content");
-        if (nX && !LX) return XX.removeChild(nX), fX();
-        if (LX && "none" !== hX && "" !== hX) {
-          var PX = AX.getPropertyValue("content"),
-            GX = function(XX, RX) {
-              var CX = XX.replace(/^['"]|['"]$/g, "").toLowerCase(),
-                fX = parseInt(RX),
-                aX = isNaN(fX) ? "normal" : fX;
-              return (qf[CX] || {})[aX] || lf[CX]
-            }(oX, dX),
-            NX = function(XX) {
-              return dC(cX(XX.replace(mf, ""))[0] || "")
-            }(PX),
-            eX = LX[0].startsWith("FontAwesome"),
-            bX = function(XX) {
-              var RX = XX.getPropertyValue("font-feature-settings").includes("ss01"),
-                CX = XX.getPropertyValue("content").replace(mf, ""),
-                fX = CX.codePointAt(0),
-                aX = fX >= vf[0] && fX <= vf[1],
-                nX = 2 === CX.length && CX[0] === CX[1];
-              return aX || nX || RX
-            }(AX),
-            QX = pC(GX, NX),
-            TX = QX;
-          if (eX) {
-            var uX = function(XX) {
-              var RX = SC[XX],
-                CX = pC("fas", XX);
-              return RX || (CX ? {
+          AC = wC.getComputedStyle(CC, DC),
+          KC = AC.getPropertyValue("font-family"),
+          vC = KC.match(ID),
+          cC = AC.getPropertyValue("font-weight"),
+          hC = AC.getPropertyValue("content");
+        if (PC && !vC) return CC.removeChild(PC), oC();
+        if (vC && "none" !== hC && "" !== hC) {
+          var kC = AC.getPropertyValue("content"),
+            QC = function(CC, DC) {
+              var lC = CC.replace(/^['"]|['"]$/g, "").toLowerCase(),
+                oC = parseInt(DC),
+                aC = isNaN(oC) ? "normal" : oC;
+              return (Jo[lC] || {})[aC] || Oo[lC]
+            }(KC, cC),
+            rC = function(CC) {
+              return cl(bC(CC.replace(qo, ""))[0] || "")
+            }(kC),
+            yC = vC[0].startsWith("FontAwesome"),
+            iC = function(CC) {
+              var DC = CC.getPropertyValue("font-feature-settings").includes("ss01"),
+                lC = CC.getPropertyValue("content").replace(qo, ""),
+                oC = lC.codePointAt(0),
+                aC = oC >= to[0] && oC <= to[1],
+                PC = 2 === lC.length && lC[0] === lC[1];
+              return aC || PC || DC
+            }(AC),
+            XC = Bl(QC, rC),
+            RC = XC;
+          if (yC) {
+            var EC = function(CC) {
+              var DC = nl[CC],
+                lC = Bl("fas", CC);
+              return DC || (lC ? {
                 prefix: "fas",
-                iconName: CX
+                iconName: lC
               } : null) || {
                 prefix: null,
                 iconName: null
               }
-            }(NX);
-            uX.iconName && uX.prefix && (QX = uX.iconName, GX = uX.prefix)
+            }(rC);
+            EC.iconName && EC.prefix && (XC = EC.iconName, QC = EC.prefix)
           }
-          if (!QX || bX || nX && nX.getAttribute(QR) === GX && nX.getAttribute(TR) === TX) fX();
+          if (!XC || iC || PC && PC.getAttribute(XD) === QC && PC.getAttribute(RD) === RC) oC();
           else {
-            XX.setAttribute(CX, TX), nX && XX.removeChild(nX);
-            var jX = {
+            CC.setAttribute(lC, RC), PC && CC.removeChild(PC);
+            var xC = {
                 iconName: null,
                 prefix: null,
-                transform: wR,
+                transform: mD,
                 symbol: !1,
                 mask: {
                   iconName: null,
@@ -2773,181 +2773,181 @@ export const modules = {
                   attributes: {}
                 }
               },
-              SX = jX.extra;
-            SX.attributes[bR] = RX, af(QX, GX).then((function(aX) {
-              var nX = rC(iX(iX({}, jX), {}, {
+              nC = xC.extra;
+            nC.attributes[iD] = DC, Po(XC, QC).then((function(aC) {
+              var PC = pl(LC(LC({}, xC), {}, {
                   icons: {
-                    main: aX,
+                    main: aC,
                     mask: {
                       prefix: null,
                       iconName: null,
                       rest: []
                     }
                   },
-                  prefix: GX,
-                  iconName: TX,
-                  extra: SX,
+                  prefix: QC,
+                  iconName: RC,
+                  extra: nC,
                   watchable: !0
                 })),
-                AX = WX.createElementNS("http://www.w3.org/2000/svg", "svg");
-              "::before" === RX ? XX.insertBefore(AX, XX.firstChild) : XX.appendChild(AX), AX.outerHTML = nX.map((function(XX) {
-                return iC(XX)
-              })).join("\n"), XX.removeAttribute(CX), fX()
-            })).catch(aX)
+                AC = uC.createElementNS("http://www.w3.org/2000/svg", "svg");
+              "::before" === DC ? CC.insertBefore(AC, CC.firstChild) : CC.appendChild(AC), AC.outerHTML = PC.map((function(CC) {
+                return Ll(CC)
+              })).join("\n"), CC.removeAttribute(lC), oC()
+            })).catch(aC)
           }
-        } else fX()
+        } else oC()
       }))
     }
 
-    function Df(XX) {
-      return Promise.all([Yf(XX, "::before"), Yf(XX, "::after")])
+    function Ho(CC) {
+      return Promise.all([Vo(CC, "::before"), Vo(CC, "::after")])
     }
 
-    function If(XX) {
-      return XX.parentNode !== document.head && !~jR.indexOf(XX.tagName.toUpperCase()) && !XX.getAttribute(bR) && (!XX.parentNode || "svg" !== XX.parentNode.tagName)
+    function Wo(CC) {
+      return CC.parentNode !== document.head && !~xD.indexOf(CC.tagName.toUpperCase()) && !CC.getAttribute(iD) && (!CC.parentNode || "svg" !== CC.parentNode.tagName)
     }
-    var wf = function(XX) {
-        return !!XX && SR.some((function(RX) {
-          return XX.includes(RX)
+    var mo = function(CC) {
+        return !!CC && nD.some((function(DC) {
+          return CC.includes(DC)
         }))
       },
-      Hf = function(XX) {
-        if (!XX) return [];
-        var RX = new Set,
-          CX = XX.split(/,(?![^()]*\))/).map((function(XX) {
-            return XX.trim()
+      fo = function(CC) {
+        if (!CC) return [];
+        var DC = new Set,
+          lC = CC.split(/,(?![^()]*\))/).map((function(CC) {
+            return CC.trim()
           }));
-        CX = CX.flatMap((function(XX) {
-          return XX.includes("(") ? XX : XX.split(",").map((function(XX) {
-            return XX.trim()
+        lC = lC.flatMap((function(CC) {
+          return CC.includes("(") ? CC : CC.split(",").map((function(CC) {
+            return CC.trim()
           }))
         }));
-        var fX, aX = nX(CX);
+        var oC, aC = PC(lC);
         try {
-          for (aX.s(); !(fX = aX.n()).done;) {
-            var AX = fX.value;
-            if (wf(AX)) {
-              var oX = SR.reduce((function(XX, RX) {
-                return XX.replace(RX, "")
-              }), AX);
-              "" !== oX && "*" !== oX && RX.add(oX)
+          for (aC.s(); !(oC = aC.n()).done;) {
+            var AC = oC.value;
+            if (mo(AC)) {
+              var KC = nD.reduce((function(CC, DC) {
+                return CC.replace(DC, "")
+              }), AC);
+              "" !== KC && "*" !== KC && DC.add(KC)
             }
           }
-        } catch (iX) {
-          aX.e(iX)
+        } catch (LC) {
+          aC.e(LC)
         } finally {
-          aX.f()
+          aC.f()
         }
-        return RX
+        return DC
       };
 
-    function sf(XX) {
-      if (pX) {
-        var RX;
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) RX = XX;
-        else if (YR.searchPseudoElementsFullScan) RX = XX.querySelectorAll("*");
+    function Go(CC) {
+      if (BC) {
+        var DC;
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) DC = CC;
+        else if (VD.searchPseudoElementsFullScan) DC = CC.querySelectorAll("*");
         else {
-          var CX, fX = new Set,
-            aX = nX(document.styleSheets);
+          var lC, oC = new Set,
+            aC = PC(document.styleSheets);
           try {
-            for (aX.s(); !(CX = aX.n()).done;) {
-              var AX = CX.value;
+            for (aC.s(); !(lC = aC.n()).done;) {
+              var AC = lC.value;
               try {
-                var oX, iX = nX(AX.cssRules);
+                var KC, LC = PC(AC.cssRules);
                 try {
-                  for (iX.s(); !(oX = iX.n()).done;) {
-                    var LX, cX = oX.value,
-                      dX = nX(Hf(cX.selectorText));
+                  for (LC.s(); !(KC = LC.n()).done;) {
+                    var vC, bC = KC.value,
+                      cC = PC(fo(bC.selectorText));
                     try {
-                      for (dX.s(); !(LX = dX.n()).done;) {
-                        var hX = LX.value;
-                        fX.add(hX)
+                      for (cC.s(); !(vC = cC.n()).done;) {
+                        var hC = vC.value;
+                        oC.add(hC)
                       }
-                    } catch (GX) {
-                      dX.e(GX)
+                    } catch (QC) {
+                      cC.e(QC)
                     } finally {
-                      dX.f()
+                      cC.f()
                     }
                   }
-                } catch (GX) {
-                  iX.e(GX)
+                } catch (QC) {
+                  LC.e(QC)
                 } finally {
-                  iX.f()
+                  LC.f()
                 }
-              } catch (NX) {
-                YR.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(AX.href, " (").concat(NX.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
+              } catch (rC) {
+                VD.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(AC.href, " (").concat(rC.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
               }
             }
-          } catch (GX) {
-            aX.e(GX)
+          } catch (QC) {
+            aC.e(QC)
           } finally {
-            aX.f()
+            aC.f()
           }
-          if (!fX.size) return;
-          var PX = Array.from(fX).join(", ");
+          if (!oC.size) return;
+          var kC = Array.from(oC).join(", ");
           try {
-            RX = XX.querySelectorAll(PX)
-          } catch (eX) {}
+            DC = CC.querySelectorAll(kC)
+          } catch (yC) {}
         }
-        return new Promise((function(XX, CX) {
-          var fX = sR(RX).filter(If).map(Df),
-            aX = df("searchPseudoElements");
-          jf(), Promise.all(fX).then((function() {
-            aX(), Sf(), XX()
+        return new Promise((function(CC, lC) {
+          var oC = GD(DC).filter(Wo).map(Ho),
+            aC = bo("searchPseudoElements");
+          Eo(), Promise.all(oC).then((function() {
+            aC(), xo(), CC()
           })).catch((function() {
-            aX(), Sf(), CX()
+            aC(), xo(), lC()
           }))
         }))
       }
     }
-    var Of = {
+    var go = {
         hooks: function() {
           return {
-            mutationObserverCallbacks: function(XX) {
-              return XX.pseudoElementsCallback = sf, XX
+            mutationObserverCallbacks: function(CC) {
+              return CC.pseudoElementsCallback = Go, CC
             }
           }
         },
-        provides: function(XX) {
-          XX.pseudoElements2svg = function(XX) {
-            var RX = XX.node,
-              CX = void 0 === RX ? WX : RX;
-            YR.searchPseudoElements && sf(CX)
+        provides: function(CC) {
+          CC.pseudoElements2svg = function(CC) {
+            var DC = CC.node,
+              lC = void 0 === DC ? uC : DC;
+            VD.searchPseudoElements && Go(lC)
           }
         }
       },
-      gf = !1,
-      Ef = function(XX) {
-        return XX.toLowerCase().split(" ").reduce((function(XX, RX) {
-          var CX = RX.toLowerCase().split("-"),
-            fX = CX[0],
-            aX = CX.slice(1).join("-");
-          if (fX && "h" === aX) return XX.flipX = !0, XX;
-          if (fX && "v" === aX) return XX.flipY = !0, XX;
-          if (aX = parseFloat(aX), isNaN(aX)) return XX;
-          switch (fX) {
+      zo = !1,
+      Yo = function(CC) {
+        return CC.toLowerCase().split(" ").reduce((function(CC, DC) {
+          var lC = DC.toLowerCase().split("-"),
+            oC = lC[0],
+            aC = lC.slice(1).join("-");
+          if (oC && "h" === aC) return CC.flipX = !0, CC;
+          if (oC && "v" === aC) return CC.flipY = !0, CC;
+          if (aC = parseFloat(aC), isNaN(aC)) return CC;
+          switch (oC) {
             case "grow":
-              XX.size = XX.size + aX;
+              CC.size = CC.size + aC;
               break;
             case "shrink":
-              XX.size = XX.size - aX;
+              CC.size = CC.size - aC;
               break;
             case "left":
-              XX.x = XX.x - aX;
+              CC.x = CC.x - aC;
               break;
             case "right":
-              XX.x = XX.x + aX;
+              CC.x = CC.x + aC;
               break;
             case "up":
-              XX.y = XX.y - aX;
+              CC.y = CC.y - aC;
               break;
             case "down":
-              XX.y = XX.y + aX;
+              CC.y = CC.y + aC;
               break;
             case "rotate":
-              XX.rotate = XX.rotate + aX
+              CC.rotate = CC.rotate + aC
           }
-          return XX
+          return CC
         }), {
           size: 16,
           x: 0,
@@ -2957,244 +2957,244 @@ export const modules = {
           rotate: 0
         })
       },
-      tf = {
+      No = {
         mixout: function() {
           return {
             parse: {
-              transform: function(XX) {
-                return Ef(XX)
+              transform: function(CC) {
+                return Yo(CC)
               }
             }
           }
         },
         hooks: function() {
           return {
-            parseNodeAttributes: function(XX, RX) {
-              var CX = RX.getAttribute("data-fa-transform");
-              return CX && (XX.transform = Ef(CX)), XX
+            parseNodeAttributes: function(CC, DC) {
+              var lC = DC.getAttribute("data-fa-transform");
+              return lC && (CC.transform = Yo(lC)), CC
             }
           }
         },
-        provides: function(XX) {
-          XX.generateAbstractTransformGrouping = function(XX) {
-            var RX = XX.main,
-              CX = XX.transform,
-              fX = XX.containerWidth,
-              aX = XX.iconWidth,
-              nX = {
-                transform: "translate(".concat(fX / 2, " 256)")
+        provides: function(CC) {
+          CC.generateAbstractTransformGrouping = function(CC) {
+            var DC = CC.main,
+              lC = CC.transform,
+              oC = CC.containerWidth,
+              aC = CC.iconWidth,
+              PC = {
+                transform: "translate(".concat(oC / 2, " 256)")
               },
-              AX = "translate(".concat(32 * CX.x, ", ").concat(32 * CX.y, ") "),
-              oX = "scale(".concat(CX.size / 16 * (CX.flipX ? -1 : 1), ", ").concat(CX.size / 16 * (CX.flipY ? -1 : 1), ") "),
-              LX = "rotate(".concat(CX.rotate, " 0 0)"),
-              cX = {
-                outer: nX,
+              AC = "translate(".concat(32 * lC.x, ", ").concat(32 * lC.y, ") "),
+              KC = "scale(".concat(lC.size / 16 * (lC.flipX ? -1 : 1), ", ").concat(lC.size / 16 * (lC.flipY ? -1 : 1), ") "),
+              vC = "rotate(".concat(lC.rotate, " 0 0)"),
+              bC = {
+                outer: PC,
                 inner: {
-                  transform: "".concat(AX, " ").concat(oX, " ").concat(LX)
+                  transform: "".concat(AC, " ").concat(KC, " ").concat(vC)
                 },
                 path: {
-                  transform: "translate(".concat(aX / 2 * -1, " -256)")
+                  transform: "translate(".concat(aC / 2 * -1, " -256)")
                 }
               };
             return {
               tag: "g",
-              attributes: iX({}, cX.outer),
+              attributes: LC({}, bC.outer),
               children: [{
                 tag: "g",
-                attributes: iX({}, cX.inner),
+                attributes: LC({}, bC.inner),
                 children: [{
-                  tag: RX.icon.tag,
-                  children: RX.icon.children,
-                  attributes: iX(iX({}, RX.icon.attributes), cX.path)
+                  tag: DC.icon.tag,
+                  children: DC.icon.children,
+                  attributes: LC(LC({}, DC.icon.attributes), bC.path)
                 }]
               }]
             }
           }
         }
       },
-      rf = {
+      po = {
         x: 0,
         y: 0,
         width: "100%",
         height: "100%"
       };
 
-    function Xa(XX) {
-      var RX = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      return XX.attributes && (XX.attributes.fill || RX) && (XX.attributes.fill = "black"), XX
+    function Ca(CC) {
+      var DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      return CC.attributes && (CC.attributes.fill || DC) && (CC.attributes.fill = "black"), CC
     }
-    var Ra = {
+    var Da = {
         hooks: function() {
           return {
-            parseNodeAttributes: function(XX, RX) {
-              var CX = RX.getAttribute("data-fa-mask"),
-                fX = CX ? yC(CX.split(" ").map((function(XX) {
-                  return XX.trim()
+            parseNodeAttributes: function(CC, DC) {
+              var lC = DC.getAttribute("data-fa-mask"),
+                oC = lC ? Il(lC.split(" ").map((function(CC) {
+                  return CC.trim()
                 }))) : {
                   prefix: null,
                   iconName: null,
                   rest: []
                 };
-              return fX.prefix || (fX.prefix = MC()), XX.mask = fX, XX.maskId = RX.getAttribute("data-fa-mask-id"), XX
+              return oC.prefix || (oC.prefix = Ul()), CC.mask = oC, CC.maskId = DC.getAttribute("data-fa-mask-id"), CC
             }
           }
         },
-        provides: function(XX) {
-          XX.generateAbstractMask = function(XX) {
-            var RX, CX = XX.children,
-              fX = XX.attributes,
-              aX = XX.main,
-              nX = XX.mask,
-              AX = XX.maskId,
-              oX = XX.transform,
-              LX = aX.width,
-              cX = aX.icon,
-              dX = nX.width,
-              hX = nX.icon,
-              PX = function(XX) {
-                var RX = XX.transform,
-                  CX = XX.containerWidth,
-                  fX = XX.iconWidth,
-                  aX = {
-                    transform: "translate(".concat(CX / 2, " 256)")
+        provides: function(CC) {
+          CC.generateAbstractMask = function(CC) {
+            var DC, lC = CC.children,
+              oC = CC.attributes,
+              aC = CC.main,
+              PC = CC.mask,
+              AC = CC.maskId,
+              KC = CC.transform,
+              vC = aC.width,
+              bC = aC.icon,
+              cC = PC.width,
+              hC = PC.icon,
+              kC = function(CC) {
+                var DC = CC.transform,
+                  lC = CC.containerWidth,
+                  oC = CC.iconWidth,
+                  aC = {
+                    transform: "translate(".concat(lC / 2, " 256)")
                   },
-                  nX = "translate(".concat(32 * RX.x, ", ").concat(32 * RX.y, ") "),
-                  AX = "scale(".concat(RX.size / 16 * (RX.flipX ? -1 : 1), ", ").concat(RX.size / 16 * (RX.flipY ? -1 : 1), ") "),
-                  oX = "rotate(".concat(RX.rotate, " 0 0)");
+                  PC = "translate(".concat(32 * DC.x, ", ").concat(32 * DC.y, ") "),
+                  AC = "scale(".concat(DC.size / 16 * (DC.flipX ? -1 : 1), ", ").concat(DC.size / 16 * (DC.flipY ? -1 : 1), ") "),
+                  KC = "rotate(".concat(DC.rotate, " 0 0)");
                 return {
-                  outer: aX,
+                  outer: aC,
                   inner: {
-                    transform: "".concat(nX, " ").concat(AX, " ").concat(oX)
+                    transform: "".concat(PC, " ").concat(AC, " ").concat(KC)
                   },
                   path: {
-                    transform: "translate(".concat(fX / 2 * -1, " -256)")
+                    transform: "translate(".concat(oC / 2 * -1, " -256)")
                   }
                 }
               }({
-                transform: oX,
-                containerWidth: dX,
-                iconWidth: LX
+                transform: KC,
+                containerWidth: cC,
+                iconWidth: vC
               }),
-              GX = {
+              QC = {
                 tag: "rect",
-                attributes: iX(iX({}, rf), {}, {
+                attributes: LC(LC({}, po), {}, {
                   fill: "white"
                 })
               },
-              NX = cX.children ? {
-                children: cX.children.map(Xa)
+              rC = bC.children ? {
+                children: bC.children.map(Ca)
               } : {},
-              eX = {
+              yC = {
                 tag: "g",
-                attributes: iX({}, PX.inner),
-                children: [Xa(iX({
-                  tag: cX.tag,
-                  attributes: iX(iX({}, cX.attributes), PX.path)
-                }, NX))]
+                attributes: LC({}, kC.inner),
+                children: [Ca(LC({
+                  tag: bC.tag,
+                  attributes: LC(LC({}, bC.attributes), kC.path)
+                }, rC))]
               },
-              bX = {
+              iC = {
                 tag: "g",
-                attributes: iX({}, PX.outer),
-                children: [eX]
+                attributes: LC({}, kC.outer),
+                children: [yC]
               },
-              QX = "mask-".concat(AX || HR()),
-              TX = "clip-".concat(AX || HR()),
-              uX = {
+              XC = "mask-".concat(AC || fD()),
+              RC = "clip-".concat(AC || fD()),
+              EC = {
                 tag: "mask",
-                attributes: iX(iX({}, rf), {}, {
-                  id: QX,
+                attributes: LC(LC({}, po), {}, {
+                  id: XC,
                   maskUnits: "userSpaceOnUse",
                   maskContentUnits: "userSpaceOnUse"
                 }),
-                children: [GX, bX]
+                children: [QC, iC]
               },
-              jX = {
+              xC = {
                 tag: "defs",
                 children: [{
                   tag: "clipPath",
                   attributes: {
-                    id: TX
+                    id: RC
                   },
-                  children: (RX = hX, "g" === RX.tag ? RX.children : [RX])
-                }, uX]
+                  children: (DC = hC, "g" === DC.tag ? DC.children : [DC])
+                }, EC]
               };
-            return CX.push(jX, {
+            return lC.push(xC, {
               tag: "rect",
-              attributes: iX({
+              attributes: LC({
                 fill: "currentColor",
-                "clip-path": "url(#".concat(TX, ")"),
-                mask: "url(#".concat(QX, ")")
-              }, rf)
+                "clip-path": "url(#".concat(RC, ")"),
+                mask: "url(#".concat(XC, ")")
+              }, po)
             }), {
-              children: CX,
-              attributes: fX
+              children: lC,
+              attributes: oC
             }
           }
         }
       },
-      Ca = {
-        provides: function(XX) {
-          var RX = !1;
-          zX.matchMedia && (RX = zX.matchMedia("(prefers-reduced-motion: reduce)").matches), XX.missingIconAbstract = function() {
-            var XX = [],
-              CX = {
+      la = {
+        provides: function(CC) {
+          var DC = !1;
+          wC.matchMedia && (DC = wC.matchMedia("(prefers-reduced-motion: reduce)").matches), CC.missingIconAbstract = function() {
+            var CC = [],
+              lC = {
                 fill: "currentColor"
               },
-              fX = {
+              oC = {
                 attributeType: "XML",
                 repeatCount: "indefinite",
                 dur: "2s"
               };
-            XX.push({
+            CC.push({
               tag: "path",
-              attributes: iX(iX({}, CX), {}, {
+              attributes: LC(LC({}, lC), {}, {
                 d: "M156.5,447.7l-12.6,29.5c-18.7-9.5-35.9-21.2-51.5-34.9l22.7-22.7C127.6,430.5,141.5,440,156.5,447.7z M40.6,272H8.5 c1.4,21.2,5.4,41.7,11.7,61.1L50,321.2C45.1,305.5,41.8,289,40.6,272z M40.6,240c1.4-18.8,5.2-37,11.1-54.1l-29.5-12.6 C14.7,194.3,10,216.7,8.5,240H40.6z M64.3,156.5c7.8-14.9,17.2-28.8,28.1-41.5L69.7,92.3c-13.7,15.6-25.5,32.8-34.9,51.5 L64.3,156.5z M397,419.6c-13.9,12-29.4,22.3-46.1,30.4l11.9,29.8c20.7-9.9,39.8-22.6,56.9-37.6L397,419.6z M115,92.4 c13.9-12,29.4-22.3,46.1-30.4l-11.9-29.8c-20.7,9.9-39.8,22.6-56.8,37.6L115,92.4z M447.7,355.5c-7.8,14.9-17.2,28.8-28.1,41.5 l22.7,22.7c13.7-15.6,25.5-32.9,34.9-51.5L447.7,355.5z M471.4,272c-1.4,18.8-5.2,37-11.1,54.1l29.5,12.6 c7.5-21.1,12.2-43.5,13.6-66.8H471.4z M321.2,462c-15.7,5-32.2,8.2-49.2,9.4v32.1c21.2-1.4,41.7-5.4,61.1-11.7L321.2,462z M240,471.4c-18.8-1.4-37-5.2-54.1-11.1l-12.6,29.5c21.1,7.5,43.5,12.2,66.8,13.6V471.4z M462,190.8c5,15.7,8.2,32.2,9.4,49.2h32.1 c-1.4-21.2-5.4-41.7-11.7-61.1L462,190.8z M92.4,397c-12-13.9-22.3-29.4-30.4-46.1l-29.8,11.9c9.9,20.7,22.6,39.8,37.6,56.9 L92.4,397z M272,40.6c18.8,1.4,36.9,5.2,54.1,11.1l12.6-29.5C317.7,14.7,295.3,10,272,8.5V40.6z M190.8,50 c15.7-5,32.2-8.2,49.2-9.4V8.5c-21.2,1.4-41.7,5.4-61.1,11.7L190.8,50z M442.3,92.3L419.6,115c12,13.9,22.3,29.4,30.5,46.1 l29.8-11.9C470,128.5,457.3,109.4,442.3,92.3z M397,92.4l22.7-22.7c-15.6-13.7-32.8-25.5-51.5-34.9l-12.6,29.5 C370.4,72.1,384.4,81.5,397,92.4z"
               })
             });
-            var aX = iX(iX({}, fX), {}, {
+            var aC = LC(LC({}, oC), {}, {
                 attributeName: "opacity"
               }),
-              nX = {
+              PC = {
                 tag: "circle",
-                attributes: iX(iX({}, CX), {}, {
+                attributes: LC(LC({}, lC), {}, {
                   cx: "256",
                   cy: "364",
                   r: "28"
                 }),
                 children: []
               };
-            return RX || nX.children.push({
+            return DC || PC.children.push({
               tag: "animate",
-              attributes: iX(iX({}, fX), {}, {
+              attributes: LC(LC({}, oC), {}, {
                 attributeName: "r",
                 values: "28;14;28;28;14;28;"
               })
             }, {
               tag: "animate",
-              attributes: iX(iX({}, aX), {}, {
+              attributes: LC(LC({}, aC), {}, {
                 values: "1;0;1;1;0;1;"
               })
-            }), XX.push(nX), XX.push({
+            }), CC.push(PC), CC.push({
               tag: "path",
-              attributes: iX(iX({}, CX), {}, {
+              attributes: LC(LC({}, lC), {}, {
                 opacity: "1",
                 d: "M263.7,312h-16c-6.6,0-12-5.4-12-12c0-71,77.4-63.9,77.4-107.8c0-20-17.8-40.2-57.4-40.2c-29.1,0-44.3,9.6-59.2,28.7 c-3.9,5-11.1,6-16.2,2.4l-13.1-9.2c-5.6-3.9-6.9-11.8-2.6-17.2c21.2-27.2,46.4-44.7,91.2-44.7c52.3,0,97.4,29.8,97.4,80.2 c0,67.6-77.4,63.5-77.4,107.8C275.7,306.6,270.3,312,263.7,312z"
               }),
-              children: RX ? [] : [{
+              children: DC ? [] : [{
                 tag: "animate",
-                attributes: iX(iX({}, aX), {}, {
+                attributes: LC(LC({}, aC), {}, {
                   values: "1;0;0;0;0;1;"
                 })
               }]
-            }), RX || XX.push({
+            }), DC || CC.push({
               tag: "path",
-              attributes: iX(iX({}, CX), {}, {
+              attributes: LC(LC({}, lC), {}, {
                 opacity: "0",
                 d: "M232.5,134.5l7,168c0.3,6.4,5.6,11.5,12,11.5h9c6.4,0,11.7-5.1,12-11.5l7-168c0.3-6.8-5.2-12.5-12-12.5h-23 C237.7,122,232.2,127.7,232.5,134.5z"
               }),
               children: [{
                 tag: "animate",
-                attributes: iX(iX({}, aX), {}, {
+                attributes: LC(LC({}, aC), {}, {
                   values: "0;0;1;1;0;0;"
                 })
               }]
@@ -3203,35 +3203,35 @@ export const modules = {
               attributes: {
                 class: "missing"
               },
-              children: XX
+              children: CC
             }
           }
         }
       };
-    ! function(XX, RX) {
-      var CX = RX.mixoutsTo;
-      KC = XX, qC = {}, Object.keys(lC).forEach((function(XX) {
-        -1 === YC.indexOf(XX) && delete lC[XX]
-      })), KC.forEach((function(XX) {
-        var RX = XX.mixout ? XX.mixout() : {};
-        if (Object.keys(RX).forEach((function(XX) {
-            "function" === typeof RX[XX] && (CX[XX] = RX[XX]), "object" === hX(RX[XX]) && Object.keys(RX[XX]).forEach((function(fX) {
-              CX[XX] || (CX[XX] = {}), CX[XX][fX] = RX[XX][fX]
+    ! function(CC, DC) {
+      var lC = DC.mixoutsTo;
+      Fl = CC, Jl = {}, Object.keys(Ol).forEach((function(CC) {
+        -1 === Vl.indexOf(CC) && delete Ol[CC]
+      })), Fl.forEach((function(CC) {
+        var DC = CC.mixout ? CC.mixout() : {};
+        if (Object.keys(DC).forEach((function(CC) {
+            "function" === typeof DC[CC] && (lC[CC] = DC[CC]), "object" === hC(DC[CC]) && Object.keys(DC[CC]).forEach((function(oC) {
+              lC[CC] || (lC[CC] = {}), lC[CC][oC] = DC[CC][oC]
             }))
-          })), XX.hooks) {
-          var fX = XX.hooks();
-          Object.keys(fX).forEach((function(XX) {
-            qC[XX] || (qC[XX] = []), qC[XX].push(fX[XX])
+          })), CC.hooks) {
+          var oC = CC.hooks();
+          Object.keys(oC).forEach((function(CC) {
+            Jl[CC] || (Jl[CC] = []), Jl[CC].push(oC[CC])
           }))
         }
-        XX.provides && XX.provides(lC)
+        CC.provides && CC.provides(Ol)
       }))
-    }([CC, Ff, xf, yf, kf, Of, {
+    }([ll, To, Mo, Io, eo, go, {
       mixout: function() {
         return {
           dom: {
             unwatch: function() {
-              jf(), gf = !0
+              Eo(), zo = !0
             }
           }
         }
@@ -3239,47 +3239,47 @@ export const modules = {
       hooks: function() {
         return {
           bootstrap: function() {
-            Wf(DC("mutationObserverCallbacks", {}))
+            wo(Hl("mutationObserverCallbacks", {}))
           },
           noAuto: function() {
-            zf && zf.disconnect()
+            no && no.disconnect()
           },
-          watch: function(XX) {
-            var RX = XX.observeMutationsRoot;
-            gf ? Sf() : Wf(DC("mutationObserverCallbacks", {
-              observeMutationsRoot: RX
+          watch: function(CC) {
+            var DC = CC.observeMutationsRoot;
+            zo ? xo() : wo(Hl("mutationObserverCallbacks", {
+              observeMutationsRoot: DC
             }))
           }
         }
       }
-    }, tf, Ra, Ca, {
+    }, No, Da, la, {
       hooks: function() {
         return {
-          parseNodeAttributes: function(XX, RX) {
-            var CX = RX.getAttribute("data-fa-symbol"),
-              fX = null !== CX && ("" === CX || CX);
-            return XX.symbol = fX, XX
+          parseNodeAttributes: function(CC, DC) {
+            var lC = DC.getAttribute("data-fa-symbol"),
+              oC = null !== lC && ("" === lC || lC);
+            return CC.symbol = oC, CC
           }
         }
       }
     }], {
-      mixoutsTo: gC
+      mixoutsTo: zl
     });
-    var fa = gC.noAuto,
-      aa = gC.config,
-      na = gC.library,
-      Aa = gC.dom,
-      oa = gC.parse,
-      ia = gC.findIconDefinition,
-      La = gC.toHtml,
-      ca = gC.icon,
-      da = gC.layer,
-      ha = gC.text,
-      Pa = gC.counter
+    var oa = zl.noAuto,
+      aa = zl.config,
+      Pa = zl.library,
+      Aa = zl.dom,
+      Ka = zl.parse,
+      La = zl.findIconDefinition,
+      va = zl.toHtml,
+      ba = zl.icon,
+      ca = zl.layer,
+      ha = zl.text,
+      ka = zl.counter
   },
-  7754: XX => {
-    XX.exports = JSON.parse('{"description":"The iconic font, CSS, and SVG framework","keywords":["font","awesome","fontawesome","icon","svg","bootstrap"],"homepage":"https://fontawesome.com","bugs":{"url":"https://github.com/FortAwesome/Font-Awesome/issues"},"author":"The Font Awesome Team (https://github.com/orgs/FortAwesome/people)","repository":{"type":"git","url":"https://github.com/FortAwesome/Font-Awesome"},"engines":{"node":">=6"},"dependencies":{"@fortawesome/fontawesome-common-types":"7.2.0"},"version":"7.2.0","name":"@fortawesome/fontawesome-svg-core","main":"index.js","module":"index.mjs","jsnext:main":"index.mjs","style":"styles.css","license":"MIT","types":"./index.d.ts","exports":{".":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","style":"./styles.css","default":"./index.js"},"./index":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./index.js":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./plugins":{"types":"./index.d.ts","module":"./plugins.mjs","import":"./plugins.mjs","default":"./plugins.mjs"},"./import.macro":"./import.macro.js","./import.macro.js":"./import.macro.js","./styles":"./styles.css","./styles.css":"./styles.css","./package.json":"./package.json"},"sideEffects":["./index.js","./index.mjs","./styles.css"]}')
+  8018: CC => {
+    CC.exports = JSON.parse('{"description":"The iconic font, CSS, and SVG framework","keywords":["font","awesome","fontawesome","icon","svg","bootstrap"],"homepage":"https://fontawesome.com","bugs":{"url":"https://github.com/FortAwesome/Font-Awesome/issues"},"author":"The Font Awesome Team (https://github.com/orgs/FortAwesome/people)","repository":{"type":"git","url":"https://github.com/FortAwesome/Font-Awesome"},"engines":{"node":">=6"},"dependencies":{"@fortawesome/fontawesome-common-types":"7.2.0"},"version":"7.2.0","name":"@fortawesome/fontawesome-svg-core","main":"index.js","module":"index.mjs","jsnext:main":"index.mjs","style":"styles.css","license":"MIT","types":"./index.d.ts","exports":{".":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","style":"./styles.css","default":"./index.js"},"./index":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./index.js":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./plugins":{"types":"./index.d.ts","module":"./plugins.mjs","import":"./plugins.mjs","default":"./plugins.mjs"},"./import.macro":"./import.macro.js","./import.macro.js":"./import.macro.js","./styles":"./styles.css","./styles.css":"./styles.css","./package.json":"./package.json"},"sideEffects":["./index.js","./index.mjs","./styles.css"]}')
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,56 +1,75 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  38142: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => AX,
-      e: () => aX,
-      i: () => nX
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var fX = CX(58);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function aX(XX) {
-      return oX(XX, iX)
+    function PC(CC) {
+      let {
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
+    }
+  },
+  38770: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => aC,
+      i: () => PC
+    });
+    var oC = lC(81);
+
+    function aC(CC) {
+      return KC(CC, LC)
     }
 
-    function nX(XX) {
-      return oX(XX, LX)
+    function PC(CC) {
+      return KC(CC, vC)
     }
 
-    function AX(XX) {
-      return `${Math.floor(XX/60)}:${String(XX%60).padStart(2,"0")}`
+    function AC(CC) {
+      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
     }
 
-    function oX(XX, RX) {
-      const [, CX] = (0, fX.useState)(null);
-      return (0, fX.useEffect)((() => {
-        if (0 === XX) return;
-        const fX = window.setInterval((() => {
-          const fX = RX(XX);
-          CX((RX => (null === RX || void 0 === RX ? void 0 : RX.endsAt) === XX && RX.value === fX ? RX : {
-            endsAt: XX,
-            value: fX
+    function KC(CC, DC) {
+      const [, lC] = (0, oC.useState)(null);
+      return (0, oC.useEffect)((() => {
+        if (0 === CC) return;
+        const oC = window.setInterval((() => {
+          const oC = DC(CC);
+          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
+            endsAt: CC,
+            value: oC
           }))
         }), 250);
         return () => {
-          window.clearInterval(fX)
+          window.clearInterval(oC)
         }
-      }), [XX, RX]), RX(XX)
+      }), [CC, DC]), DC(CC)
     }
 
-    function iX(XX) {
-      return (XX - performance.now()) / 1e3
+    function LC(CC) {
+      return (CC - performance.now()) / 1e3
     }
 
-    function LX(XX) {
-      return Math.max(0, Math.ceil(iX(XX)))
+    function vC(CC) {
+      return Math.max(0, Math.ceil(LC(CC)))
     }
   },
-  38190: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => aX
+  38808: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC
     });
-    const fX = [{
+    const oC = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -67,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function aX(XX, RX, CX) {
-      const aX = Math.abs(XX - RX),
-        nX = Date.now() - CX;
-      for (const AX of fX)
-        if (XX < AX.maxDist) return aX >= AX.hardUpdateDist || nX > AX.timeBetweenSoftChecks && aX >= AX.softUpdateDist;
+    function aC(CC, DC, lC) {
+      const aC = Math.abs(CC - DC),
+        PC = Date.now() - lC;
+      for (const AC of oC)
+        if (CC < AC.maxDist) return aC >= AC.hardUpdateDist || PC > AC.timeBetweenSoftChecks && aC >= AC.softUpdateDist;
       return !1
     }
   },
-  40007: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX,
-      g: () => oX
+  40557: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      h: () => KC
     });
-    var fX = CX(395),
-      aX = CX(35503),
-      nX = CX(4511);
+    var oC = lC(382),
+      aC = lC(35846),
+      PC = lC(4738);
 
-    function AX(XX) {
-      const RX = (0, nX.e)(XX);
-      return (0, fX.kc)(XX, void 0 === RX ? void 0 : (0, aX.displayNameOf)(RX))
+    function AC(CC) {
+      const DC = (0, PC.c)(CC);
+      return (0, oC.ac)(CC, void 0 === DC ? void 0 : (0, aC.displayNameOf)(DC))
     }
 
-    function oX(XX, RX) {
-      return XX(AX(RX))
+    function KC(CC, DC) {
+      return CC(AC(DC))
     }
   },
-  40016: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX,
-      f: () => oX,
-      j: () => AX
+  40566: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      h: () => KC,
+      k: () => AC
     });
-    var fX = CX(3568);
-    const aX = "(max-height: 420px), (max-width: 650px)";
+    var oC = lC(850);
+    const aC = "(max-height: 420px), (max-width: 650px)";
 
-    function nX() {
-      return (0, fX.b)(aX)
+    function PC() {
+      return (0, oC.b)(aC)
     }
 
-    function AX(XX) {
-      return (0, fX.i)(aX, XX)
+    function AC(CC) {
+      return (0, oC.h)(aC, CC)
     }
 
-    function oX() {
-      return (0, fX.f)(aX)
+    function KC() {
+      return (0, oC.f)(aC)
     }
   },
-  40023: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX,
-      f: () => nX
+  40568: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      f: () => PC
     });
-    const fX = new WeakMap;
+    const oC = new WeakMap;
 
-    function aX(XX) {
-      let RX = fX.get(XX);
-      return RX || (RX = {
-        hidden: XX.hidden,
+    function aC(CC) {
+      let DC = oC.get(CC);
+      return DC || (DC = {
+        hidden: CC.hidden,
         x: NaN,
         y: NaN
-      }, fX.set(XX, RX)), RX
+      }, oC.set(CC, DC)), DC
     }
 
-    function nX(XX, RX) {
-      const CX = aX(XX);
-      CX.hidden !== RX && (CX.hidden = RX, XX.hidden = RX)
+    function PC(CC, DC) {
+      const lC = aC(CC);
+      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
     }
 
-    function AX(XX, RX, CX) {
-      const fX = aX(XX);
-      fX.x === RX && fX.y === CX || (fX.x = RX, fX.y = CX, XX.style.translate = `${RX}vw ${CX}vh`)
+    function AC(CC, DC, lC) {
+      const oC = aC(CC);
+      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,273 +1,394 @@
 export const id = 274;
-export const ids = [273, 274];
+export const ids = [274];
 export const modules = {
-  64780: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      RegisterShaderMaterial: () => fX.e,
-      ShaderMaterial: () => fX.r,
-      ShaderMaterialCreateFromSnippetAsync: () => fX.f,
-      ShaderMaterialParse: () => fX.o,
-      ShaderMaterialParseFromFileAsync: () => fX.g,
-      ShaderMaterialParseFromSnippetAsync: () => fX.k
+  39213: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC,
+      g: () => AC,
+      k: () => aC
     });
-    var fX = CX(42445);
-    (0, fX.e)()
-  },
-  39261: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => aX
-    });
-    var fX = CX(39263);
-    class aX {
-      static GetPlanes(XX) {
-        const RX = [];
-        for (let CX = 0; CX < 6; CX++) RX.push(new fX.b(0, 0, 0, 0));
-        return aX.GetPlanesToRef(XX, RX), RX
+    const oC = 1024,
+      aC = 16,
+      PC = 36e4;
+    class AC {
+      constructor(CC) {
+        this.boneCount = CC, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * CC), this.position = new Float64Array(3 * CC), this.scale = new Float64Array(3 * CC).fill(1), this.touched = new Uint8Array(CC)
       }
-      static GetNearPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] + CX[2], RX.normal.y = CX[7] + CX[6], RX.normal.z = CX[11] + CX[10], RX.d = CX[15] + CX[14], RX.normalize()
+      clampToLimits() {
+        for (let CC = 0; CC < this.boneCount; CC++)
+          if (0 !== this.touched[CC])
+            for (let DC = 3 * CC; DC < 3 * CC + 3; DC++) {
+              const CC = this.rotation[DC],
+                lC = this.position[DC],
+                AC = this.scale[DC];
+              CC >= -36e4 && CC <= PC || (this.rotation[DC] = LC(CC, PC)), lC >= -1024 && lC <= oC || (this.position[DC] = LC(lC, oC)), AC >= -aC && AC <= aC || (this.scale[DC] = LC(AC, aC, 1))
+            }
       }
-      static GetFarPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] - CX[2], RX.normal.y = CX[7] - CX[6], RX.normal.z = CX[11] - CX[10], RX.d = CX[15] - CX[14], RX.normalize()
-      }
-      static GetLeftPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] + CX[0], RX.normal.y = CX[7] + CX[4], RX.normal.z = CX[11] + CX[8], RX.d = CX[15] + CX[12], RX.normalize()
-      }
-      static GetRightPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] - CX[0], RX.normal.y = CX[7] - CX[4], RX.normal.z = CX[11] - CX[8], RX.d = CX[15] - CX[12], RX.normalize()
-      }
-      static GetTopPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] - CX[1], RX.normal.y = CX[7] - CX[5], RX.normal.z = CX[11] - CX[9], RX.d = CX[15] - CX[13], RX.normalize()
-      }
-      static GetBottomPlaneToRef(XX, RX) {
-        const CX = XX.m;
-        RX.normal.x = CX[3] + CX[1], RX.normal.y = CX[7] + CX[5], RX.normal.z = CX[11] + CX[9], RX.d = CX[15] + CX[13], RX.normalize()
-      }
-      static GetPlanesToRef(XX, RX) {
-        aX.GetNearPlaneToRef(XX, RX[0]), aX.GetFarPlaneToRef(XX, RX[1]), aX.GetLeftPlaneToRef(XX, RX[2]), aX.GetRightPlaneToRef(XX, RX[3]), aX.GetTopPlaneToRef(XX, RX[4]), aX.GetBottomPlaneToRef(XX, RX[5])
-      }
-      static IsPointInFrustum(XX, RX) {
-        for (let CX = 0; CX < 6; CX++)
-          if (RX[CX].dotCoordinate(XX) < 0) return !1;
-        return !0
-      }
-    }
-  },
-  39263: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => aX
-    });
-    var fX = CX(38547);
-    class aX {
-      constructor(XX, RX, CX, aX) {
-        this.normal = new fX.r(XX, RX, CX), this.d = aX
-      }
-      CaX() {
-        return [this.normal.x, this.normal.y, this.normal.z, this.d]
-      }
-      clone() {
-        return new aX(this.normal.x, this.normal.y, this.normal.z, this.d)
-      }
-      getClassName() {
-        return "Plane"
-      }
-      getHashCode() {
-        let XX = this.normal.getHashCode();
-        return XX = 397 * XX ^ this.d, XX
-      }
-      normalize() {
-        const XX = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let RX = 0;
-        return 0 !== XX && (RX = 1 / XX), this.normal.x *= RX, this.normal.y *= RX, this.normal.z *= RX, this.d *= RX, this
-      }
-      transform(XX) {
-        const RX = aX._TmpMatrix;
-        XX.invertToRef(RX);
-        const CX = RX.m,
-          fX = this.normal.x,
-          nX = this.normal.y,
-          AX = this.normal.z,
-          oX = this.d,
-          iX = fX * CX[0] + nX * CX[1] + AX * CX[2] + oX * CX[3],
-          LX = fX * CX[4] + nX * CX[5] + AX * CX[6] + oX * CX[7],
-          cX = fX * CX[8] + nX * CX[9] + AX * CX[10] + oX * CX[11],
-          dX = fX * CX[12] + nX * CX[13] + AX * CX[14] + oX * CX[15];
-        return new aX(iX, LX, cX, dX)
-      }
-      dotCoordinate(XX) {
-        return this.normal.x * XX.x + this.normal.y * XX.y + this.normal.z * XX.z + this.d
-      }
-      copyFromPoints(XX, RX, CX) {
-        const fX = RX.x - XX.x,
-          aX = RX.y - XX.y,
-          nX = RX.z - XX.z,
-          AX = CX.x - XX.x,
-          oX = CX.y - XX.y,
-          iX = CX.z - XX.z,
-          LX = aX * iX - nX * oX,
-          cX = nX * AX - fX * iX,
-          dX = fX * oX - aX * AX,
-          hX = Math.sqrt(LX * LX + cX * cX + dX * dX);
-        let PX;
-        return PX = 0 !== hX ? 1 / hX : 0, this.normal.x = LX * PX, this.normal.y = cX * PX, this.normal.z = dX * PX, this.d = -(this.normal.x * XX.x + this.normal.y * XX.y + this.normal.z * XX.z), this
-      }
-      isFrontFacingTo(XX, RX) {
-        return fX.r.Dot(this.normal, XX) <= RX
-      }
-      signedDistanceTo(XX) {
-        return fX.r.Dot(XX, this.normal) + this.d
-      }
-      static FromArray(XX) {
-        return new aX(XX[0], XX[1], XX[2], XX[3])
-      }
-      static FromPoints(XX, RX, CX) {
-        const fX = new aX(0, 0, 0, 0);
-        return fX.copyFromPoints(XX, RX, CX), fX
-      }
-      static FromPositionAndNormal(XX, RX) {
-        const CX = new aX(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(XX, RX, CX)
-      }
-      static FromPositionAndNormalToRef(XX, RX, CX) {
-        return CX.normal.YV(RX), CX.normal.normalize(), CX.d = -XX.dot(CX.normal), CX
-      }
-      static SignedDistanceToPlaneFromPositionAndNormal(XX, RX, CX) {
-        const aX = -(RX.x * XX.x + RX.y * XX.y + RX.z * XX.z);
-        return fX.r.Dot(CX, RX) + aX
-      }
-    }
-    aX._TmpMatrix = fX.b.Identity()
-  },
-  40274: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX
-    });
-    var fX = CX(40278);
-    const aX = (XX, RX, CX) => XX ? XX.getClassName && "Mesh" === XX.getClassName() ? null : !XX.getClassName || "SubMesh" !== XX.getClassName() && "PhysicsBody" !== XX.getClassName() ? XX.clone ? XX.clone() : Array.isArray(XX) ? XX.slice() : CX && "object" === typeof XX ? {
-      ...XX
-    } : null : XX.clone(RX) : null;
-    class nX {
-      static DeepCopy(XX, RX, CX, nX) {
-        let AX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const oX = function(XX) {
-          const RX = [];
-          do {
-            const CX = Object.getOwnPropertyNames(XX);
-            for (const XX of CX) - 1 === RX.indexOf(XX) && RX.push(XX)
-          } while (XX = Object.getPrototypeOf(XX));
-          return RX
-        }(XX);
-        for (const LX of oX) {
-          if ("_" === LX[0] && (!nX || -1 === nX.indexOf(LX))) continue;
-          if (LX.endsWith("Observable")) continue;
-          if (CX && -1 !== CX.indexOf(LX)) continue;
-          const oX = XX[LX],
-            cX = typeof oX;
-          if ("function" !== cX) try {
-            if ("object" === cX)
-              if (oX instanceof Uint8Array) RX[LX] = Uint8Array.from(oX);
-              else if (oX instanceof Array) {
-              if (RX[LX] = [], oX.length > 0)
-                if ("object" == typeof oX[0])
-                  for (let XX = 0; XX < oX.length; XX++) {
-                    const CX = aX(oX[XX], RX, AX); - 1 === RX[LX].indexOf(CX) && RX[LX].push(CX)
-                  } else RX[LX] = oX.slice(0)
-            } else RX[LX] = aX(oX, RX, AX);
-            else RX[LX] = oX
-          } catch (iX) {
-            fX.e.Warn(iX.message)
+      reset() {
+        for (let CC = 0; CC < this.boneCount; CC++)
+          if (0 !== this.touched[CC]) {
+            this.touched[CC] = 0;
+            for (let DC = 3 * CC; DC < 3 * CC + 3; DC++) this.rotation[DC] = 0, this.position[DC] = 0, this.scale[DC] = 1
           }
+      }
+    }
+    class KC {
+      constructor(CC) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * CC), this.position = new Float64Array(3 * CC), this.scaleDelta = new Float64Array(3 * CC), this.boneWeight = new Float64Array(CC), this.touched = new Uint8Array(CC), this.overrides = new Uint8Array(CC), this.touchedBones = new Int32Array(CC)
+      }
+      touch(CC, DC, lC) {
+        0 === this.touched[CC] && (this.touched[CC] = 1, this.touchedBones[this.touchedCount++] = CC), this.boneWeight[CC] += DC, lC && (this.overrides[CC] = 1)
+      }
+      applyTo(CC, DC, lC) {
+        let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let aC = 0; aC < this.touchedCount; aC++) {
+          const PC = this.touchedBones[aC],
+            AC = this.boneWeight[PC];
+          if (lC || 1 === this.overrides[PC]) {
+            const lC = DC * Math.min(1, AC);
+            for (let DC = 3 * PC; DC < 3 * PC + 3; DC++) CC.rotation[DC] += (this.rotation[DC] / AC - CC.rotation[DC]) * lC, CC.position[DC] += (this.position[DC] / AC - CC.position[DC]) * lC, CC.scale[DC] += (1 + this.scaleDelta[DC] / AC - CC.scale[DC]) * lC
+          } else {
+            const lC = oC && AC > 1 ? DC / AC : DC;
+            for (let DC = 3 * PC; DC < 3 * PC + 3; DC++) CC.rotation[DC] += this.rotation[DC] * lC, CC.position[DC] += this.position[DC] * lC, CC.scale[DC] *= 1 + this.scaleDelta[DC] * lC
+          }
+          CC.touched[PC] = 1
         }
       }
+      clear() {
+        for (let CC = 0; CC < this.touchedCount; CC++) {
+          const DC = this.touchedBones[CC];
+          this.touched[DC] = 0, this.overrides[DC] = 0, this.boneWeight[DC] = 0;
+          for (let CC = 3 * DC; CC < 3 * DC + 3; CC++) this.rotation[CC] = 0, this.position[CC] = 0, this.scaleDelta[CC] = 0
+        }
+        this.touchedCount = 0
+      }
+    }
+
+    function LC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(CC) ? lC : Math.min(DC, Math.max(-DC, CC))
     }
   },
-  39424: (XX, RX, CX) => {
-    function fX() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (XX => {
-        const RX = 16 * Math.random() | 0;
-        return ("x" === XX ? RX : 3 & RX | 8).toString(16)
-      }))
-    }
-    CX.d(RX, {
-      e: () => fX
-    })
-  },
-  40278: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => fX
+  39204: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => LC,
+      g: () => KC
     });
-    class fX {
-      static _CheckLimit(XX, RX) {
-        let CX = fX._LogLimitOutputs[XX];
-        return CX ? CX.current++ : (CX = {
-          limit: RX,
-          current: 1
-        }, fX._LogLimitOutputs[XX] = CX), CX.current <= CX.limit
+    var oC = lC(39194),
+      aC = lC(382),
+      PC = lC(2178),
+      AC = lC(39213);
+
+    function KC(CC) {
+      if ("RP" in CC) return jC.createAnimationScript(CC);
+      return new bC(CC).createAnimationScript()
+    }
+
+    function LC(CC, DC, lC, aC) {
+      const PC = CC.RP <= 0 ? 1 : DC + lC * Math.max(0, aC) / CC.RP;
+      return CC.EP === oC.h.LoopOnLastFrame ? PC % 1 : CC.EP === oC.h.NoLoop && PC >= 1 ? null : Math.min(1, PC)
+    }
+    class vC {
+      createAnimationScript(CC) {
+        const {
+          RP: DC,
+          loop: lC,
+          xP: oC
+        } = CC;
+        return {
+          RP: Math.round(DC),
+          EP: this.createLoopMode(null !== lC && void 0 !== lC && lC),
+          xP: this.createNodeSkeletonAnimationScript(null !== oC && void 0 !== oC ? oC : null)
+        }
       }
-      static _GenerateLimitMessage(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const CX = fX._LogLimitOutputs[XX];
-        if (!CX || !fX.MessageLimitReached) return;
-        const aX = this._Levels[RX];
-        CX.current === CX.limit && fX[aX.name](fX.MessageLimitReached.replace(/%LIMIT%/g, "" + CX.limit).replace(/%TYPE%/g, aX.name ?? ""))
+      createLoopMode(CC) {
+        switch (CC) {
+          case !1:
+            return oC.h.NoLoop;
+          case !0:
+            return oC.h.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return oC.h.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${CC}`)
       }
-      static _AddLogEntry(XX) {
-        fX._LogCache = XX + fX._LogCache, fX.OnNewCacheEntry && fX.OnNewCacheEntry(XX)
+      createNodeSkeletonAnimationScript(CC) {
+        if (null === CC) return null;
+        const DC = {};
+        for (const lC in CC) {
+          const oC = CC[lC];
+          DC[lC] = this.createNodeAnimationScript(oC)
+        }
+        return DC
       }
-      static _FormatMessage(XX) {
-        const RX = XX => XX < 10 ? "0" + XX : "" + XX,
-          CX = new Date;
-        return "[" + RX(CX.getHours()) + ":" + RX(CX.getMinutes()) + ":" + RX(CX.getSeconds()) + "]: " + XX
+      createNodeAnimationScript(CC) {
+        const {
+          timeline: DC
+        } = CC, lC = DC.filter((CC => Number.isFinite(CC.timeFraction)));
+        return lC.sort(((CC, DC) => CC.timeFraction - DC.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(lC, "rotation", kC),
+          position: this.createTimelineFromKeyframes(lC, "position", rC),
+          scale: this.createTimelineFromKeyframes(lC, "scale", rC, iC)
+        }
       }
-      static _LogDisabled(XX, RX) {}
-      static _LogEnabled() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RX = arguments.length > 1 ? arguments[1] : void 0,
-          CX = arguments.length > 2 ? arguments[2] : void 0;
-        const aX = Array.isArray(RX) ? RX[0] : RX;
-        if (void 0 !== CX && !fX._CheckLimit(aX, CX)) return;
-        const nX = fX._FormatMessage(aX),
-          AX = this._Levels[XX],
-          oX = Array.isArray(RX) ? RX.slice(1) : [];
-        AX.logFunc && AX.logFunc("BJS - " + nX, ...oX);
-        const iX = `<div style='color:${AX.color}'>${nX}</div><br>`;
-        fX._AddLogEntry(iX), fX._GenerateLimitMessage(aX, XX)
-      }
-      static get LogCache() {
-        return fX._LogCache
-      }
-      static ClearLogCache() {
-        fX._LogCache = "", fX._LogLimitOutputs = {}, fX.errorsCount = 0
-      }
-      static set LogLevels(XX) {
-        fX.Log = fX._LogDisabled, fX.Warn = fX._LogDisabled, fX.Error = fX._LogDisabled;
-        const RX = [fX.MessageLogLevel, fX.WarningLogLevel, fX.ErrorLogLevel];
-        for (const CX of RX)
-          if ((XX & CX) === CX) {
-            const XX = this._Levels[CX];
-            fX[XX.name] = fX._LogEnabled.bind(fX, CX)
+      createTimelineFromKeyframes(CC, DC, lC) {
+        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC => CC;
+        const aC = [];
+        for (const vC of CC) {
+          const CC = vC[DC];
+          if (CC) {
+            const DC = this.createAnimationFrameWithoutPrecomputes(vC.timeFraction, CC, oC);
+            cC(DC) && aC.push(DC)
           }
+        }
+        const PC = [];
+        for (let vC = 0; vC < aC.length; vC++) {
+          var AC, KC, LC;
+          const CC = aC[vC],
+            DC = null !== (AC = aC[vC - 1]) && void 0 !== AC ? AC : CC,
+            oC = null !== (KC = aC[vC + 1]) && void 0 !== KC ? KC : CC,
+            bC = null !== (LC = aC[vC + 2]) && void 0 !== LC ? LC : oC;
+          PC.push({
+            ...CC,
+            ...lC(DC.post, DC.timeFraction, CC.post, CC.timeFraction, oC.pre, oC.timeFraction, bC.pre, bC.timeFraction)
+          })
+        }
+        return PC
+      }
+      createAnimationFrameWithoutPrecomputes(CC, DC, lC) {
+        let oC, aC, PC = null;
+        var AC;
+        if ("object" === typeof DC && "point" in DC) PC = null !== (AC = DC.uP) && void 0 !== AC ? AC : null, oC = DC.point, aC = DC.point;
+        else if ("object" === typeof DC && "pre" in DC) {
+          var KC;
+          PC = null !== (KC = DC.uP) && void 0 !== KC ? KC : null, oC = DC.pre, aC = DC.post
+        } else oC = DC, aC = DC;
+        return {
+          timeFraction: CC,
+          uP: this.createLerpMode(PC),
+          pre: lC(oC),
+          post: lC(aC)
+        }
+      }
+      createLerpMode(CC) {
+        return null === CC ? oC.f.Linear : vC.LERP_MODE_SCHEMA_MAPPING[CC]
       }
     }
-    fX.NoneLogLevel = 0, fX.MessageLogLevel = 1, fX.WarningLogLevel = 2, fX.ErrorLogLevel = 4, fX.AllLogLevel = 7, fX.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fX._LogCache = "", fX._LogLimitOutputs = {}, fX._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], fX.errorsCount = 0, fX.Log = fX._LogEnabled.bind(fX, fX.MessageLogLevel), fX.Warn = fX._LogEnabled.bind(fX, fX.WarningLogLevel), fX.Error = fX._LogEnabled.bind(fX, fX.ErrorLogLevel)
+    vC.LERP_MODE_SCHEMA_MAPPING = {
+      linear: oC.f.Linear,
+      "catmull-rom-spline": oC.f.CatmullRomSpline
+    };
+    class bC {
+      constructor(CC) {
+        this.animationSchema = CC
+      }
+      createAnimationScript() {
+        const {
+          animation_length: CC,
+          loop: DC,
+          bones: lC
+        } = this.animationSchema;
+        return {
+          RP: Math.round(1e3 * CC),
+          EP: this.createLoopMode(null !== DC && void 0 !== DC && DC),
+          xP: this.createNodeSkeletonAnimationScript(null !== lC && void 0 !== lC ? lC : null)
+        }
+      }
+      createLoopMode(CC) {
+        switch (CC) {
+          case !1:
+            return oC.h.NoLoop;
+          case !0:
+            return oC.h.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return oC.h.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${CC}`)
+      }
+      createNodeSkeletonAnimationScript(CC) {
+        if (null === CC) return null;
+        const DC = {};
+        for (const lC in CC) {
+          const oC = CC[lC];
+          DC[lC] = this.createNodeAnimationScript(oC)
+        }
+        return DC
+      }
+      createNodeAnimationScript(CC) {
+        const {
+          rotation: DC,
+          position: lC,
+          scale: oC
+        } = CC;
+        return {
+          rotation: this.createAnimationTimeline(null !== DC && void 0 !== DC ? DC : null, RC, kC, !0),
+          position: this.createAnimationTimeline(null !== lC && void 0 !== lC ? lC : null, xC, rC, !1),
+          scale: this.createAnimationTimeline(null !== oC && void 0 !== oC ? oC : null, yC, rC, !1)
+        }
+      }
+      createAnimationTimeline(CC, DC, lC, oC) {
+        if (null === CC) return [];
+        (Array.isArray(CC) || "number" === typeof CC) && (CC = {
+          "0.0": CC
+        });
+        const aC = Object.entries(CC).map((CC => {
+          let [lC, oC] = CC;
+          const aC = Number(lC) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(aC, oC, DC)
+        })).filter(cC);
+        aC.sort(((CC, DC) => CC.timeFraction - DC.timeFraction)), oC && function(CC) {
+          for (let DC = 1; DC < CC.length; DC++) {
+            const lC = CC[DC - 1].post,
+              oC = CC[DC],
+              aC = nC(oC.pre),
+              PC = nC(oC.post),
+              AC = uC(lC, oC.pre);
+            uC(lC, aC) < AC && (CC[DC] = {
+              ...oC,
+              pre: aC,
+              post: PC
+            })
+          }
+        }(aC);
+        const PC = [];
+        for (let vC = 0; vC < aC.length; vC++) {
+          var AC, KC, LC;
+          const CC = aC[vC],
+            DC = null !== (AC = aC[vC - 1]) && void 0 !== AC ? AC : CC,
+            oC = null !== (KC = aC[vC + 1]) && void 0 !== KC ? KC : CC,
+            bC = null !== (LC = aC[vC + 2]) && void 0 !== LC ? LC : oC;
+          PC.push({
+            ...CC,
+            ...lC(DC.post, DC.timeFraction, CC.post, CC.timeFraction, oC.pre, oC.timeFraction, bC.pre, bC.timeFraction)
+          })
+        }
+        return PC
+      }
+      createAnimationFrameWithoutPrecomputes(CC, DC, lC) {
+        let oC, aC, PC = null;
+        if ("object" === typeof DC && "post" in DC) {
+          var AC;
+          PC = null !== (AC = DC.lerp_mode) && void 0 !== AC ? AC : null, aC = lC(DC.post), oC = void 0 !== DC.pre ? lC(DC.pre) : aC
+        } else {
+          const CC = lC(DC);
+          aC = CC, oC = CC
+        }
+        return {
+          timeFraction: CC,
+          uP: this.createLerpMode(PC),
+          pre: oC,
+          post: aC
+        }
+      }
+      createLerpMode(CC) {
+        return null === CC ? oC.f.Linear : bC.LERP_MODE_SCHEMA_MAPPING[CC]
+      }
+    }
+
+    function cC(CC) {
+      return Number.isFinite(CC.timeFraction) && hC(CC.pre) && hC(CC.post)
+    }
+
+    function hC(CC) {
+      return Number.isFinite(CC[0]) && Number.isFinite(CC[1]) && Number.isFinite(CC[2])
+    }
+
+    function kC(CC, DC, lC, oC, aC, PC, AC, KC) {
+      const LC = PC - DC,
+        vC = PC - oC,
+        bC = KC - oC,
+        cC = [null, null, null];
+      for (let hC = 0; hC < cC.length; hC++) cC[hC] = QC(CC[hC], lC[hC], aC[hC], AC[hC], LC, bC);
+      return {
+        jP: vC,
+        SP: cC
+      }
+    }
+
+    function QC(CC, DC, lC, oC, PC, AC) {
+      return {
+        sP: aC.d.computeShortestRotation(CC, lC) / PC,
+        ZP: aC.d.computeShortestRotation(DC, oC) / AC,
+        delta: aC.d.computeShortestRotation(DC, lC)
+      }
+    }
+
+    function rC(CC, DC, lC, oC, aC, PC, AC, KC) {
+      const LC = PC - DC,
+        vC = PC - oC,
+        bC = KC - oC,
+        cC = [null, null, null];
+      for (let hC = 0; hC < cC.length; hC++) cC[hC] = {
+        sP: (aC[hC] - CC[hC]) / LC,
+        ZP: (AC[hC] - lC[hC]) / bC,
+        delta: aC[hC] - lC[hC]
+      };
+      return {
+        jP: vC,
+        SP: cC
+      }
+    }
+
+    function yC(CC) {
+      return iC("number" === typeof CC ? [CC, CC, CC] : CC)
+    }
+
+    function iC(CC) {
+      return [XC(CC[0]), XC(CC[1]), XC(CC[2])]
+    }
+
+    function XC(CC) {
+      return Number.isFinite(CC) ? Math.min(AC.k, Math.max(-AC.k, CC)) : CC
+    }
+
+    function RC(CC) {
+      const [DC, lC, oC] = CC, AC = -(0, PC.o)(DC), KC = -(0, PC.o)(lC), LC = (0, PC.o)(oC), vC = aC.d.quaternionFromEulerZYX(AC, KC, LC);
+      return aC.d.eulerYXZFromQuaternion(vC)
+    }
+    bC.LERP_MODE_SCHEMA_MAPPING = {
+      linear: oC.f.Linear,
+      catmullrom: oC.f.CatmullRomSpline
+    };
+    const EC = 1 / 16;
+
+    function xC(CC) {
+      return [-CC[0] * EC, CC[1] * EC, CC[2] * EC]
+    }
+
+    function nC(CC) {
+      const [DC, lC, oC] = CC;
+      return [DC >= 0 ? Math.PI - DC : -Math.PI - DC, wC(lC + Math.PI), wC(oC + Math.PI)]
+    }
+
+    function wC(CC) {
+      return aC.d.mod(CC + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function uC(CC, DC) {
+      return Math.abs(aC.d.computeShortestRotation(CC[0], DC[0])) + Math.abs(aC.d.computeShortestRotation(CC[1], DC[1])) + Math.abs(aC.d.computeShortestRotation(CC[2], DC[2]))
+    }
+    const jC = new vC
+  },
+  39194: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC,
+      d: () => PC,
+      f: () => oC,
+      h: () => aC
+    });
+    let oC = function(CC) {
+        return CC[CC.Linear = 0] = "Linear", CC[CC.CatmullRomSpline = 1] = "CatmullRomSpline", CC
+      }({}),
+      aC = function(CC) {
+        return CC[CC.NoLoop = 0] = "NoLoop", CC[CC.LoopOnLastFrame = 1] = "LoopOnLastFrame", CC[CC.HoldOnLastFrame = 2] = "HoldOnLastFrame", CC
+      }({}),
+      PC = function(CC) {
+        return CC[CC.Movement = 0] = "Movement", CC[CC.Action = 1] = "Action", CC[CC.Emote = 2] = "Emote", CC[CC.Custom = 3] = "Custom", CC
+      }({}),
+      AC = function(CC) {
+        return CC[CC.Start = 0] = "Start", CC[CC.Stop = 1] = "Stop", CC
+      }({})
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

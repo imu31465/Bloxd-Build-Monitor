@@ -1,30 +1,30 @@
-export const id = 57;
-export const ids = [57];
+export const id = 58;
+export const ids = [58];
 export const modules = {
-  5429: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => cX
+  5798: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => bC
     });
-    var fX = CX(23),
-      aX = CX(27),
-      nX = CX(1385),
-      AX = CX(3947);
-    const oX = 3e4,
-      iX = 1e3;
+    var oC = lC(22),
+      aC = lC(29),
+      PC = lC(1438),
+      AC = lC(4101);
+    const KC = 3e4,
+      LC = 1e3;
 
-    function LX() {
-      return "visible" === document.visibilityState && "inGame" === fX.d.get("gameState") && (0, nX.r)()
+    function vC() {
+      return "visible" === document.visibilityState && "inGame" === oC.e.get("gameState") && (0, PC.z)()
     }
 
-    function cX(XX, RX) {
-      (0, AX.t)() || function(XX, RX, CX) {
-        let fX = 0;
-        const aX = setInterval((() => {
-          RX() && (fX += iX, fX >= XX && (clearInterval(aX), CX()))
-        }), iX)
-      }(oX, LX, (() => {
-        RX().then((() => {
-          XX(`saved for the player after ${oX/1e3} s of play`), (0, AX.G)(), aX.j.ed("chat", {
+    function bC(CC, DC) {
+      (0, AC.v)() || function(CC, DC, lC) {
+        let oC = 0;
+        const aC = setInterval((() => {
+          DC() && (oC += LC, oC >= CC && (clearInterval(aC), lC()))
+        }), LC)
+      }(KC, vC, (() => {
+        DC().then((() => {
+          CC(`saved for the player after ${KC/1e3} s of play`), (0, AC.F)(), aC.h.zb("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,61 +36,64 @@ export const modules = {
       }))
     }
   },
-  5421: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      installRenderDebug: () => dC,
-      renderDebugPlayable: () => PC,
-      startRenderDebug: () => hC,
-      waitForDraw: () => GC
+  5795: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      installRenderDebug: () => cl,
+      renderDebugPlayable: () => kl,
+      startRenderDebug: () => hl,
+      waitForDraw: () => Ql
     });
-    var fX = CX(2024),
-      aX = CX(5429),
-      nX = CX(3947);
-    const AX = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var oC = lC(2096),
+      aC = lC(5798),
+      PC = lC(4101);
+    const AC = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function oX(XX) {
-      return 7 & XX
+    function KC(CC) {
+      return 7 & CC
     }
 
-    function iX(XX) {
-      return XX >>> 11 & 1
+    function LC(CC) {
+      return CC >>> 11 & 1
     }
 
-    function LX(XX) {
-      return [1 + (XX >>> 18 & 63), 1 + (XX >>> 24 & 63)]
+    function vC(CC) {
+      return [1 + (CC >>> 18 & 63), 1 + (CC >>> 24 & 63)]
     }
 
-    function cX(XX, RX) {
-      const [CX, , fX] = XX, aX = oX(fX), nX = function(XX, RX, CX) {
-        return RX + (1 === (22 >>> XX & 1) ? 4 - CX : CX) & 3
-      }(aX, iX(fX), RX), AX = aX >>> 1, [cX, dX] = LX(CX), hX = 1 === nX || 2 === nX ? cX : 0, PX = nX >= 2 ? dX : 0, GX = [63 & CX, CX >>> 6 & 63, CX >>> 12 & 63];
-      return GX[2 === AX ? 0 : 2] += hX, GX[1 === AX ? 0 : 1] += PX, GX
+    function bC(CC, DC) {
+      const [lC, , oC] = CC, aC = KC(oC), PC = function(CC, DC, lC) {
+        return DC + (1 === (22 >>> CC & 1) ? 4 - lC : lC) & 3
+      }(aC, LC(oC), DC), AC = aC >>> 1, [bC, cC] = vC(lC), hC = 1 === PC || 2 === PC ? bC : 0, kC = PC >= 2 ? cC : 0, QC = [63 & lC, lC >>> 6 & 63, lC >>> 12 & 63];
+      return QC[2 === AC ? 0 : 2] += hC, QC[1 === AC ? 0 : 1] += kC, QC[1] += function(CC, DC, lC) {
+        const oC = DC >>> 1 !== 1;
+        return (oC ? lC >= 2 : 2 === DC) ? -(CC >>> 12 & 15) / 16 : oC ? (CC >>> 24 & 15) / 16 : 0
+      }(oC, aC, PC), QC
     }
 
-    function dX(XX) {
-      const RX = Math.max(...LX(XX[0]));
-      return 1 === RX ? "1" : RX <= 4 ? "2-4" : RX <= 16 ? "5-16" : "17-64"
+    function cC(CC) {
+      const DC = Math.max(...vC(CC[0]));
+      return 1 === DC ? "1" : DC <= 4 ? "2-4" : DC <= 16 ? "5-16" : "17-64"
     }
-    const hX = 16;
+    const hC = 16;
 
-    function PX(XX) {
-      let RX = 2166136261;
-      for (let CX = 0; CX < XX.length; CX++) RX = Math.imul(RX ^ XX[CX], 16777619);
-      return RX >>> 0
+    function kC(CC) {
+      let DC = 2166136261;
+      for (let lC = 0; lC < CC.length; lC++) DC = Math.imul(DC ^ CC[lC], 16777619);
+      return DC >>> 0
     }
 
-    function GX(XX, RX) {
-      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const fX = Math.max(0, RX - CX),
-        aX = Math.min(XX.length, RX + CX),
-        nX = [];
-      for (let AX = fX; AX < aX; AX++) {
-        const CX = XX[AX].toString(16).padStart(2, "0");
-        nX.push(AX === RX ? `[${CX}]` : CX)
+    function QC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const oC = Math.max(0, DC - lC),
+        aC = Math.min(CC.length, DC + lC),
+        PC = [];
+      for (let AC = oC; AC < aC; AC++) {
+        const lC = CC[AC].toString(16).padStart(2, "0");
+        PC.push(AC === DC ? `[${lC}]` : lC)
       }
-      return nX.join(" ")
+      return PC.join(" ")
     }
-    const NX = {
+    const rC = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -168,438 +171,438 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      eX = "_vs2fs_location0";
-    const bX = 0,
-      QX = 4,
-      TX = 6,
-      uX = [0, 1, 2, 0, 2, 3],
-      jX = 2048,
-      SX = 4,
-      zX = 256,
-      WX = 64,
-      ZX = 268435456,
-      JX = 65536,
-      pX = /^#version [^\n]*\/\/ program (\S+)$/m;
+      yC = "_vs2fs_location0";
+    const iC = 0,
+      XC = 4,
+      RC = 6,
+      EC = [0, 1, 2, 0, 2, 3],
+      xC = 2048,
+      nC = 4,
+      wC = 256,
+      uC = 64,
+      jC = 268435456,
+      SC = 65536,
+      BC = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function BX(XX) {
-      return null === XX.name ? `#${XX.id}` : `#${XX.id} ${XX.name}`
+    function sC(CC) {
+      return null === CC.name ? `#${CC.id}` : `#${CC.id} ${CC.name}`
     }
-    const VX = [],
-      MX = new WeakMap,
-      UX = new WeakMap,
-      FX = {
+    const ZC = [],
+      UC = new WeakMap,
+      TC = new WeakMap,
+      dC = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let xX = 1;
-    const yX = new WeakMap;
+    let MC = 1;
+    const IC = new WeakMap;
 
-    function kX(XX) {
-      if (null === XX) return 0;
-      let RX = yX.get(XX);
-      return void 0 === RX && (RX = xX++, yX.set(XX, RX)), RX
+    function eC(CC) {
+      if (null === CC) return 0;
+      let DC = IC.get(CC);
+      return void 0 === DC && (DC = MC++, IC.set(CC, DC)), DC
     }
-    class mX {
-      constructor(XX, RX) {
-        this.print = XX, this.now = RX, this.shown = 0, this.ii = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.Td = [], this.dropped = 0
+    class qC {
+      constructor(CC, DC) {
+        this.print = CC, this.now = DC, this.shown = 0, this.eK = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.pb = [], this.dropped = 0
       }
-      line(XX) {
-        const RX = this.now();
-        if (RX - this.second >= 1e3 && (this.second = RX, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.ii++, void this.store(XX);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${XX} (the last line here: the rest go to bloxdDebug.save())` : XX)
+      line(CC) {
+        const DC = this.now();
+        if (DC - this.second >= 1e3 && (this.second = DC, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.eK++, void this.store(CC);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${CC} (the last line here: the rest go to bloxdDebug.save())` : CC)
       }
-      keep(XX) {
-        this.sections++, this.store(XX)
+      keep(CC) {
+        this.sections++, this.store(CC)
       }
-      store(XX) {
-        this.Td.push(`${new Date(Date.now()).toISOString()} ${XX}`), this.Td.length > 2e4 && (this.Td.shift(), this.dropped++)
+      store(CC) {
+        this.pb.push(`${new Date(Date.now()).toISOString()} ${CC}`), this.pb.length > 2e4 && (this.pb.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.ii} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.Td].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.eK} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.pb].join("\n")
       }
     }
-    let vX = null;
+    let tC = null;
 
-    function KX() {
-      if (null === vX) {
-        const XX = new mX((XX => {
-          (0, nX.n)("render", XX)
+    function FC() {
+      if (null === tC) {
+        const CC = new qC((CC => {
+          (0, PC.m)("render", CC)
         }), (() => performance.now()));
-        (0, nX.j)("render", (() => XX.dump())), vX = XX
+        (0, PC.j)("render", (() => CC.dump())), tC = CC
       }
-      return vX
+      return tC
     }
 
-    function qX(XX) {
-      KX().line(XX)
+    function JC(CC) {
+      FC().line(CC)
     }
 
-    function lX(XX) {
-      KX().keep(XX)
+    function OC(CC) {
+      FC().keep(CC)
     }
 
-    function YX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return XX.length <= RX ? XX : `${XX.slice(0,RX)}... (${XX.length-RX} more characters)`
+    function VC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return CC.length <= DC ? CC : `${CC.slice(0,DC)}... (${CC.length-DC} more characters)`
     }
 
-    function DX(XX, RX, CX, fX, aX, nX) {
-      const AX = FX.pendingCheck;
-      if (null === AX) return;
-      const oX = "undefined" !== typeof WebGL2RenderingContext && XX instanceof WebGL2RenderingContext,
-        iX = {
-          gl: XX,
-          program: CX,
-          call: fX,
-          Je: aX,
-          instances: nX,
+    function HC(CC, DC, lC, oC, aC, PC) {
+      const AC = dC.pendingCheck;
+      if (null === AC) return;
+      const KC = "undefined" !== typeof WebGL2RenderingContext && CC instanceof WebGL2RenderingContext,
+        LC = {
+          gl: CC,
+          program: lC,
+          call: oC,
+          Ey: aC,
+          instances: PC,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (AX.draws.push(iX), oX) try {
-        const fX = function(XX) {
-          const RX = [],
-            CX = new Map,
-            fX = Math.min(16, XX.getParameter(NX.MAX_VERTEX_ATTRIBS));
-          for (let aX = 0; aX < fX; aX++) {
-            if (!XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const fX = XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              nX = XX.getVertexAttribOffset(aX, NX.VERTEX_ATTRIB_ARRAY_POINTER),
-              AX = XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_STRIDE),
-              oX = XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_SIZE),
-              iX = XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_TYPE),
-              LX = "VERTEX_ATTRIB_ARRAY_INTEGER" in XX && XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_INTEGER),
-              cX = "VERTEX_ATTRIB_ARRAY_DIVISOR" in XX ? XX.getVertexAttrib(aX, NX.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            CX.set(aX, {
-              buffer: fX,
-              offset: nX,
-              stride: AX
-            }), RX.push(`@${aX} buf#${kX(fX)} +${nX} stride ${AX} ${oX}x0x${iX.toString(16)}${LX?" int":""} div ${cX}`)
+      if (AC.draws.push(LC), KC) try {
+        const oC = function(CC) {
+          const DC = [],
+            lC = new Map,
+            oC = Math.min(16, CC.getParameter(rC.MAX_VERTEX_ATTRIBS));
+          for (let aC = 0; aC < oC; aC++) {
+            if (!CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const oC = CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              PC = CC.getVertexAttribOffset(aC, rC.VERTEX_ATTRIB_ARRAY_POINTER),
+              AC = CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_STRIDE),
+              KC = CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_SIZE),
+              LC = CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_TYPE),
+              vC = "VERTEX_ATTRIB_ARRAY_INTEGER" in CC && CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_INTEGER),
+              bC = "VERTEX_ATTRIB_ARRAY_DIVISOR" in CC ? CC.getVertexAttrib(aC, rC.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            lC.set(aC, {
+              buffer: oC,
+              offset: PC,
+              stride: AC
+            }), DC.push(`@${aC} buf#${eC(oC)} +${PC} stride ${AC} ${KC}x0x${LC.toString(16)}${vC?" int":""} div ${bC}`)
           }
           return {
-            lines: RX,
-            byLocation: CX
+            lines: DC,
+            byLocation: lC
           }
-        }(XX);
-        if (iX.attributes = fX.lines, "inst" === CX.terrain) {
+        }(CC);
+        if (LC.attributes = oC.lines, "inst" === lC.terrain) {
           const {
-            group: aX,
-            chunk: oX
-          } = function(XX, RX, CX) {
-            const fX = RX.get(TX),
-              aX = XX.getVertexAttrib(TX, NX.CURRENT_VERTEX_ATTRIB),
-              nX = fX ? `+${fX.offset}` : aX ? Array.from(aX).slice(0, 3).join(",") : "?";
-            let AX = CX.groups.get(nX);
-            return void 0 === AX && (AX = CX.groups.size, CX.groups.set(nX, AX)), {
-              group: AX,
-              chunk: nX
+            group: aC,
+            chunk: KC
+          } = function(CC, DC, lC) {
+            const oC = DC.get(RC),
+              aC = CC.getVertexAttrib(RC, rC.CURRENT_VERTEX_ATTRIB),
+              PC = oC ? `+${oC.offset}` : aC ? Array.from(aC).slice(0, 3).join(",") : "?";
+            let AC = lC.groups.get(PC);
+            return void 0 === AC && (AC = lC.groups.size, lC.groups.set(PC, AC)), {
+              group: AC,
+              chunk: PC
             }
-          }(XX, fX.byLocation, AX);
-          iX.group = aX, iX.chunk = oX;
-          for (const XX of [bX, QX]) {
-            var LX;
-            const RX = null === (LX = fX.byLocation.get(XX)) || void 0 === LX ? void 0 : LX.buffer;
-            RX && iX.pages.push({
+          }(CC, oC.byLocation, AC);
+          LC.group = aC, LC.chunk = KC;
+          for (const CC of [iC, XC]) {
+            var vC;
+            const DC = null === (vC = oC.byLocation.get(CC)) || void 0 === vC ? void 0 : vC.buffer;
+            DC && LC.pages.push({
               kind: "buf",
-              buffer: RX
+              buffer: DC
             })
-          }! function(XX, RX, CX, fX, aX, nX, AX) {
-            const oX = fX.get(bX),
-              iX = AX.parts.get(nX);
-            if (void 0 === iX && AX.parts.size >= SX) return;
-            const LX = Math.min(aX, WX, zX - (null !== iX && void 0 !== iX ? iX : 0));
-            if (null === oX || void 0 === oX || !oX.buffer || LX <= 0) return;
-            const cX = IX(XX, RX, CX);
-            if (!cX) return;
-            const dX = oX.stride || 12,
-              hX = gX(XX, oX.buffer, oX.offset, (LX - 1) * dX + 12),
-              PX = new DataView(hX.buffer),
-              GX = function(XX, RX) {
-                const CX = function(XX) {
-                    const RX = rX.get(XX);
-                    if (void 0 !== RX && (null === RX || XX.isProgram(RX))) return RX;
-                    FX.inProbe = !0;
-                    let CX = null;
+          }! function(CC, DC, lC, oC, aC, PC, AC) {
+            const KC = oC.get(iC),
+              LC = AC.parts.get(PC);
+            if (void 0 === LC && AC.parts.size >= nC) return;
+            const vC = Math.min(aC, uC, wC - (null !== LC && void 0 !== LC ? LC : 0));
+            if (null === KC || void 0 === KC || !KC.buffer || vC <= 0) return;
+            const bC = WC(CC, DC, lC);
+            if (!bC) return;
+            const cC = KC.stride || 12,
+              hC = zC(CC, KC.buffer, KC.offset, (vC - 1) * cC + 12),
+              kC = new DataView(hC.buffer),
+              QC = function(CC, DC) {
+                const lC = function(CC) {
+                    const DC = pC.get(CC);
+                    if (void 0 !== DC && (null === DC || CC.isProgram(DC))) return DC;
+                    dC.inProbe = !0;
+                    let lC = null;
                     try {
-                      CX = wX(XX, EX, tX, "fed", "the record feed")
+                      lC = mC(CC, YC, NC, "fed", "the record feed")
                     } finally {
-                      FX.inProbe = !1
+                      dC.inProbe = !1
                     }
-                    return rX.set(XX, CX), CX
-                  }(XX),
-                  fX = CX ? OX(XX, CX, RX, (() => {
-                    XX.drawArraysInstanced(NX.POINTS, 0, 1, RX)
+                    return pC.set(CC, lC), lC
+                  }(CC),
+                  oC = lC ? gC(CC, lC, DC, (() => {
+                    CC.drawArraysInstanced(rC.POINTS, 0, 1, DC)
                   }), "decode probe input (the record feed)") : null;
-                return fX ? new Uint32Array(fX.buffer) : null
-              }(XX, LX);
-            GX || AX.fed.failed++;
-            const eX = OX(XX, cX, 4 * LX, (() => {
-              XX.drawArraysInstanced(NX.POINTS, 0, 4, LX)
+                return oC ? new Uint32Array(oC.buffer) : null
+              }(CC, vC);
+            QC || AC.fed.failed++;
+            const yC = gC(CC, bC, 4 * vC, (() => {
+              CC.drawArraysInstanced(rC.POINTS, 0, 4, vC)
             }));
-            if (!eX) return;
-            AX.parts.set(nX, (null !== iX && void 0 !== iX ? iX : 0) + LX);
-            for (let NX = 0; NX < LX; NX++) {
-              const XX = NX * dX,
-                RX = [PX.getUint32(XX, !0), PX.getUint32(XX + 4, !0), PX.getUint32(XX + 8, !0)],
-                CX = GX ? [GX[3 * NX], GX[3 * NX + 1], GX[3 * NX + 2]] : RX;
-              GX && (AX.fed.records++, CX.some(((XX, CX) => XX !== RX[CX])) && (AX.fed.differing++, AX.fed.first.length < 8 && AX.fed.first.push(`part ${nX} instance ${NX}: fed ${CX.map(aR).join(" ")} buffer ${RX.map(aR).join(" ")}`)));
-              for (let fX = 0; fX < 4; fX++) {
-                const XX = 3 * (4 * NX + fX);
-                AX.vertices.push({
-                  record: CX,
-                  slot: fX,
-                  group: nX,
-                  gpu: [eX[XX], eX[XX + 1], eX[XX + 2]]
+            if (!yC) return;
+            AC.parts.set(PC, (null !== LC && void 0 !== LC ? LC : 0) + vC);
+            for (let rC = 0; rC < vC; rC++) {
+              const CC = rC * cC,
+                DC = [kC.getUint32(CC, !0), kC.getUint32(CC + 4, !0), kC.getUint32(CC + 8, !0)],
+                lC = QC ? [QC[3 * rC], QC[3 * rC + 1], QC[3 * rC + 2]] : DC;
+              QC && (AC.fed.records++, lC.some(((CC, lC) => CC !== DC[lC])) && (AC.fed.differing++, AC.fed.first.length < 8 && AC.fed.first.push(`part ${PC} instance ${rC}: fed ${lC.map(aD).join(" ")} buffer ${DC.map(aD).join(" ")}`)));
+              for (let oC = 0; oC < 4; oC++) {
+                const CC = 3 * (4 * rC + oC);
+                AC.vertices.push({
+                  record: lC,
+                  slot: oC,
+                  group: PC,
+                  gpu: [yC[CC], yC[CC + 1], yC[CC + 2]]
                 })
               }
             }
-          }(XX, RX, CX, fX.byLocation, nX, aX, AX)
+          }(CC, DC, lC, oC.byLocation, PC, aC, AC)
         } else {
-          const fX = XR(XX, RX, 16),
-            nX = XR(XX, RX, 8);
-          for (const XX of [fX, nX]) XX && iX.pages.push({
+          const oC = CD(CC, DC, 16),
+            PC = CD(CC, DC, 8);
+          for (const CC of [oC, PC]) CC && LC.pages.push({
             kind: "tex",
-            texture: XX
+            texture: CC
           });
-          fX && function(XX, RX, CX, fX, aX, nX) {
-            if (nX.parts.size >= SX) return;
-            const AX = IX(XX, RX, CX);
-            if (!AX) return;
-            let oX = 6 * zX;
-            const iX = [];
-            for (const [PX, GX] of aX) {
-              const XX = Math.min(GX, oX, Math.max(6, 6 * Math.floor(zX / aX.length)));
-              XX > 0 && (iX.push([PX, XX]), oX -= XX)
+          oC && function(CC, DC, lC, oC, aC, PC) {
+            if (PC.parts.size >= nC) return;
+            const AC = WC(CC, DC, lC);
+            if (!AC) return;
+            let KC = 6 * wC;
+            const LC = [];
+            for (const [kC, QC] of aC) {
+              const CC = Math.min(QC, KC, Math.max(6, 6 * Math.floor(wC / aC.length)));
+              CC > 0 && (LC.push([kC, CC]), KC -= CC)
             }
-            const LX = iX.reduce(((XX, RX) => {
-                let [, CX] = RX;
-                return XX + CX
+            const vC = LC.reduce(((CC, DC) => {
+                let [, lC] = DC;
+                return CC + lC
               }), 0),
-              cX = OX(XX, AX, LX, (() => {
-                for (const [RX, CX] of iX) XX.drawArrays(NX.POINTS, RX, CX)
+              bC = gC(CC, AC, vC, (() => {
+                for (const [DC, lC] of LC) CC.drawArrays(rC.POINTS, DC, lC)
               }));
-            if (!cX) return;
-            let dX = 0;
-            for (const [PX, GX] of iX) {
-              const RX = Math.floor(PX / 6),
-                CX = Math.floor((PX + GX - 1) / 6) - RX + 1,
-                aX = RR(XX, fX, jX, RX, CX);
-              for (let XX = PX; XX < PX + GX; XX++, dX++) {
-                var hX;
-                const CX = 4 * (Math.floor(XX / 6) - RX),
-                  fX = [aX[CX], aX[CX + 1], aX[CX + 2]];
-                nX.parts.set(aX[CX + 3], (null !== (hX = nX.parts.get(aX[CX + 3])) && void 0 !== hX ? hX : 0) + (XX % 6 === 0 ? 1 : 0)), nX.vertices.push({
-                  record: fX,
-                  slot: uX[XX % 6],
-                  group: aX[CX + 3],
-                  gpu: [cX[3 * dX], cX[3 * dX + 1], cX[3 * dX + 2]]
+            if (!bC) return;
+            let cC = 0;
+            for (const [kC, QC] of LC) {
+              const DC = Math.floor(kC / 6),
+                lC = Math.floor((kC + QC - 1) / 6) - DC + 1,
+                aC = DD(CC, oC, xC, DC, lC);
+              for (let CC = kC; CC < kC + QC; CC++, cC++) {
+                var hC;
+                const lC = 4 * (Math.floor(CC / 6) - DC),
+                  oC = [aC[lC], aC[lC + 1], aC[lC + 2]];
+                PC.parts.set(aC[lC + 3], (null !== (hC = PC.parts.get(aC[lC + 3])) && void 0 !== hC ? hC : 0) + (CC % 6 === 0 ? 1 : 0)), PC.vertices.push({
+                  record: oC,
+                  slot: EC[CC % 6],
+                  group: aC[lC + 3],
+                  gpu: [bC[3 * cC], bC[3 * cC + 1], bC[3 * cC + 2]]
                 })
               }
             }
-          }(XX, RX, CX, fX, aX, AX)
+          }(CC, DC, lC, oC, aC, AC)
         }
-      } catch (cX) {
-        qX(`decode probe failed on program ${BX(CX)}: ${String(cX)}`)
+      } catch (bC) {
+        JC(`decode probe failed on program ${sC(lC)}: ${String(bC)}`)
       }
     }
 
-    function IX(XX, RX, CX) {
-      if (void 0 !== CX.probe) return CX.probe && HX(XX, RX, CX.probe), CX.probe;
-      CX.probe = null, FX.inProbe = !0;
+    function WC(CC, DC, lC) {
+      if (void 0 !== lC.probe) return lC.probe && fC(CC, DC, lC.probe), lC.probe;
+      lC.probe = null, dC.inProbe = !0;
       try {
-        CX.probe = function(XX, RX) {
-          return wX(XX, (CX = RX.vertex, CX.replace(`\nvec3 ${eX} = vec3(0);\n`, `\nout vec3 ${eX};\n`)), RX.fragment, eX, `program ${BX(RX)}'s twin`);
-          var CX
-        }(XX, CX)
+        lC.probe = function(CC, DC) {
+          return mC(CC, (lC = DC.vertex, lC.replace(`\nvec3 ${yC} = vec3(0);\n`, `\nout vec3 ${yC};\n`)), DC.fragment, yC, `program ${sC(DC)}'s twin`);
+          var lC
+        }(CC, lC)
       } finally {
-        FX.inProbe = !1
+        dC.inProbe = !1
       }
-      return CX.probe && HX(XX, RX, CX.probe), CX.probe
+      return lC.probe && fC(CC, DC, lC.probe), lC.probe
     }
 
-    function wX(XX, RX, CX, fX, aX) {
-      const nX = [XX.createShader(NX.VERTEX_SHADER), XX.createShader(NX.FRAGMENT_SHADER)],
-        AX = XX.createProgram();
-      if (!AX || !nX[0] || !nX[1]) return null;
-      XX.shaderSource(nX[0], RX), XX.shaderSource(nX[1], CX);
-      for (const iX of nX) XX.compileShader(iX), XX.attachShader(AX, iX);
-      XX.transformFeedbackVaryings(AX, [fX], NX.INTERLEAVED_ATTRIBS), XX.linkProgram(AX);
-      for (const iX of nX) XX.deleteShader(iX);
-      var oX;
-      return XX.getProgramParameter(AX, NX.LINK_STATUS) ? AX : (qX(`decode probe: ${aX} failed to link: ${YX(null!==(oX=XX.getProgramInfoLog(AX))&&void 0!==oX?oX:"",300)}`), XX.deleteProgram(AX), null)
+    function mC(CC, DC, lC, oC, aC) {
+      const PC = [CC.createShader(rC.VERTEX_SHADER), CC.createShader(rC.FRAGMENT_SHADER)],
+        AC = CC.createProgram();
+      if (!AC || !PC[0] || !PC[1]) return null;
+      CC.shaderSource(PC[0], DC), CC.shaderSource(PC[1], lC);
+      for (const LC of PC) CC.compileShader(LC), CC.attachShader(AC, LC);
+      CC.transformFeedbackVaryings(AC, [oC], rC.INTERLEAVED_ATTRIBS), CC.linkProgram(AC);
+      for (const LC of PC) CC.deleteShader(LC);
+      var KC;
+      return CC.getProgramParameter(AC, rC.LINK_STATUS) ? AC : (JC(`decode probe: ${aC} failed to link: ${VC(null!==(KC=CC.getProgramInfoLog(AC))&&void 0!==KC?KC:"",300)}`), CC.deleteProgram(AC), null)
     }
 
-    function HX(XX, RX, CX) {
-      const fX = XX.getProgramParameter(RX, NX.ACTIVE_UNIFORM_BLOCKS);
-      for (let oX = 0; oX < fX; oX++) {
-        const fX = XX.getActiveUniformBlockName(RX, oX),
-          aX = null === fX ? NX.INVALID_INDEX : XX.getUniformBlockIndex(CX, fX);
-        aX !== NX.INVALID_INDEX && XX.uniformBlockBinding(CX, aX, XX.getActiveUniformBlockParameter(RX, oX, NX.UNIFORM_BLOCK_BINDING))
+    function fC(CC, DC, lC) {
+      const oC = CC.getProgramParameter(DC, rC.ACTIVE_UNIFORM_BLOCKS);
+      for (let KC = 0; KC < oC; KC++) {
+        const oC = CC.getActiveUniformBlockName(DC, KC),
+          aC = null === oC ? rC.INVALID_INDEX : CC.getUniformBlockIndex(lC, oC);
+        aC !== rC.INVALID_INDEX && CC.uniformBlockBinding(lC, aC, CC.getActiveUniformBlockParameter(DC, KC, rC.UNIFORM_BLOCK_BINDING))
       }
-      const aX = XX.getParameter(NX.CURRENT_PROGRAM);
-      XX.useProgram(CX);
-      const nX = XX.getProgramParameter(RX, NX.ACTIVE_UNIFORMS),
-        AX = XX.getActiveUniforms(RX, [...Array(nX).keys()], NX.UNIFORM_BLOCK_INDEX);
-      for (let oX = 0; oX < nX; oX++) {
-        const fX = XX.getActiveUniform(RX, oX);
-        if (!fX || -1 !== AX[oX]) continue;
-        const aX = fX.name.replace(/\[0\]$/, "");
-        for (let nX = 0; nX < fX.size; nX++) {
-          const AX = fX.size > 1 ? `${aX}[${nX}]` : fX.name,
-            oX = XX.getUniformLocation(RX, AX),
-            iX = XX.getUniformLocation(CX, AX);
-          oX && iX && sX(XX, iX, fX.type, XX.getUniform(RX, oX))
+      const aC = CC.getParameter(rC.CURRENT_PROGRAM);
+      CC.useProgram(lC);
+      const PC = CC.getProgramParameter(DC, rC.ACTIVE_UNIFORMS),
+        AC = CC.getActiveUniforms(DC, [...Array(PC).keys()], rC.UNIFORM_BLOCK_INDEX);
+      for (let KC = 0; KC < PC; KC++) {
+        const oC = CC.getActiveUniform(DC, KC);
+        if (!oC || -1 !== AC[KC]) continue;
+        const aC = oC.name.replace(/\[0\]$/, "");
+        for (let PC = 0; PC < oC.size; PC++) {
+          const AC = oC.size > 1 ? `${aC}[${PC}]` : oC.name,
+            KC = CC.getUniformLocation(DC, AC),
+            LC = CC.getUniformLocation(lC, AC);
+          KC && LC && GC(CC, LC, oC.type, CC.getUniform(DC, KC))
         }
       }
-      XX.useProgram(aX)
+      CC.useProgram(aC)
     }
 
-    function sX(XX, RX, CX, fX) {
-      const aX = ArrayBuffer.isView(fX) ? Array.from(fX) : [Number(fX)];
-      switch (CX) {
-        case NX.FLOAT:
-          return void XX.uniform1f(RX, aX[0]);
-        case NX.FLOAT_VEC2:
-          return void XX.uniform2fv(RX, aX);
-        case NX.FLOAT_VEC3:
-          return void XX.uniform3fv(RX, aX);
-        case NX.FLOAT_VEC4:
-          return void XX.uniform4fv(RX, aX);
-        case NX.FLOAT_MAT3:
-          return void XX.uniformMatrix3fv(RX, !1, aX);
-        case NX.FLOAT_MAT4:
-          return void XX.uniformMatrix4fv(RX, !1, aX);
-        case NX.UNSIGNED_INT:
-          return void XX.uniform1ui(RX, aX[0]);
-        case NX.UNSIGNED_INT_VEC2:
-          return void XX.uniform2uiv(RX, aX);
-        case NX.UNSIGNED_INT_VEC3:
-          return void XX.uniform3uiv(RX, aX);
-        case NX.UNSIGNED_INT_VEC4:
-          return void XX.uniform4uiv(RX, aX);
-        case NX.INT_VEC2:
-          return void XX.uniform2iv(RX, aX);
-        case NX.INT_VEC3:
-          return void XX.uniform3iv(RX, aX);
-        case NX.INT_VEC4:
-          return void XX.uniform4iv(RX, aX);
+    function GC(CC, DC, lC, oC) {
+      const aC = ArrayBuffer.isView(oC) ? Array.from(oC) : [Number(oC)];
+      switch (lC) {
+        case rC.FLOAT:
+          return void CC.uniform1f(DC, aC[0]);
+        case rC.FLOAT_VEC2:
+          return void CC.uniform2fv(DC, aC);
+        case rC.FLOAT_VEC3:
+          return void CC.uniform3fv(DC, aC);
+        case rC.FLOAT_VEC4:
+          return void CC.uniform4fv(DC, aC);
+        case rC.FLOAT_MAT3:
+          return void CC.uniformMatrix3fv(DC, !1, aC);
+        case rC.FLOAT_MAT4:
+          return void CC.uniformMatrix4fv(DC, !1, aC);
+        case rC.UNSIGNED_INT:
+          return void CC.uniform1ui(DC, aC[0]);
+        case rC.UNSIGNED_INT_VEC2:
+          return void CC.uniform2uiv(DC, aC);
+        case rC.UNSIGNED_INT_VEC3:
+          return void CC.uniform3uiv(DC, aC);
+        case rC.UNSIGNED_INT_VEC4:
+          return void CC.uniform4uiv(DC, aC);
+        case rC.INT_VEC2:
+          return void CC.uniform2iv(DC, aC);
+        case rC.INT_VEC3:
+          return void CC.uniform3iv(DC, aC);
+        case rC.INT_VEC4:
+          return void CC.uniform4iv(DC, aC);
         default:
-          XX.uniform1i(RX, aX[0])
+          CC.uniform1i(DC, aC[0])
       }
     }
 
-    function OX(XX, RX, CX, fX) {
-      let aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const nX = XX.getParameter(NX.CURRENT_PROGRAM),
-        AX = XX.getParameter(NX.TRANSFORM_FEEDBACK_BINDING),
-        oX = XX.getParameter(NX.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        iX = XX.getParameter(NX.COPY_READ_BUFFER_BINDING),
-        LX = XX.isEnabled(NX.RASTERIZER_DISCARD),
-        cX = XX.createTransformFeedback(),
-        dX = XX.createBuffer();
-      FX.inProbe = !0;
+    function gC(CC, DC, lC, oC) {
+      let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const PC = CC.getParameter(rC.CURRENT_PROGRAM),
+        AC = CC.getParameter(rC.TRANSFORM_FEEDBACK_BINDING),
+        KC = CC.getParameter(rC.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        LC = CC.getParameter(rC.COPY_READ_BUFFER_BINDING),
+        vC = CC.isEnabled(rC.RASTERIZER_DISCARD),
+        bC = CC.createTransformFeedback(),
+        cC = CC.createBuffer();
+      dC.inProbe = !0;
       try {
-        const nX = XX.getError();
-        nX !== NX.NO_ERROR && qX(`GL error 0x${nX.toString(16)} pending before the decode probe (the renderer's)`), XX.useProgram(RX), XX.bindTransformFeedback(NX.TRANSFORM_FEEDBACK, cX), XX.bindBuffer(NX.TRANSFORM_FEEDBACK_BUFFER, dX), XX.bufferData(NX.TRANSFORM_FEEDBACK_BUFFER, 12 * CX, NX.STREAM_READ), XX.bindBufferBase(NX.TRANSFORM_FEEDBACK_BUFFER, 0, dX), XX.enable(NX.RASTERIZER_DISCARD), XX.beginTransformFeedback(NX.POINTS), fX(), XX.endTransformFeedback(), XX.bindBufferBase(NX.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const AX = XX.getError();
-        if (AX !== NX.NO_ERROR) return qX(`${aX}: GL error 0x${AX.toString(16)} on the feedback draw`), null;
-        const oX = new Float32Array(3 * CX);
-        return XX.bindBuffer(NX.COPY_READ_BUFFER, dX), XX.getBufferSubData(NX.COPY_READ_BUFFER, 0, oX), oX
+        const PC = CC.getError();
+        PC !== rC.NO_ERROR && JC(`GL error 0x${PC.toString(16)} pending before the decode probe (the renderer's)`), CC.useProgram(DC), CC.bindTransformFeedback(rC.TRANSFORM_FEEDBACK, bC), CC.bindBuffer(rC.TRANSFORM_FEEDBACK_BUFFER, cC), CC.bufferData(rC.TRANSFORM_FEEDBACK_BUFFER, 12 * lC, rC.STREAM_READ), CC.bindBufferBase(rC.TRANSFORM_FEEDBACK_BUFFER, 0, cC), CC.enable(rC.RASTERIZER_DISCARD), CC.beginTransformFeedback(rC.POINTS), oC(), CC.endTransformFeedback(), CC.bindBufferBase(rC.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const AC = CC.getError();
+        if (AC !== rC.NO_ERROR) return JC(`${aC}: GL error 0x${AC.toString(16)} on the feedback draw`), null;
+        const KC = new Float32Array(3 * lC);
+        return CC.bindBuffer(rC.COPY_READ_BUFFER, cC), CC.getBufferSubData(rC.COPY_READ_BUFFER, 0, KC), KC
       } finally {
-        LX || XX.disable(NX.RASTERIZER_DISCARD), XX.bindTransformFeedback(NX.TRANSFORM_FEEDBACK, AX), XX.bindBuffer(NX.TRANSFORM_FEEDBACK_BUFFER, oX), XX.bindBuffer(NX.COPY_READ_BUFFER, iX), XX.deleteTransformFeedback(cX), XX.deleteBuffer(dX), XX.useProgram(nX), FX.inProbe = !1
+        vC || CC.disable(rC.RASTERIZER_DISCARD), CC.bindTransformFeedback(rC.TRANSFORM_FEEDBACK, AC), CC.bindBuffer(rC.TRANSFORM_FEEDBACK_BUFFER, KC), CC.bindBuffer(rC.COPY_READ_BUFFER, LC), CC.deleteTransformFeedback(bC), CC.deleteBuffer(cC), CC.useProgram(PC), dC.inProbe = !1
       }
     }
 
-    function gX(XX, RX, CX, fX) {
-      const aX = XX.getParameter(NX.COPY_READ_BUFFER_BINDING),
-        nX = new Uint8Array(fX);
-      return XX.bindBuffer(NX.COPY_READ_BUFFER, RX), XX.getBufferSubData(NX.COPY_READ_BUFFER, CX, nX), XX.bindBuffer(NX.COPY_READ_BUFFER, aX), nX
+    function zC(CC, DC, lC, oC) {
+      const aC = CC.getParameter(rC.COPY_READ_BUFFER_BINDING),
+        PC = new Uint8Array(oC);
+      return CC.bindBuffer(rC.COPY_READ_BUFFER, DC), CC.getBufferSubData(rC.COPY_READ_BUFFER, lC, PC), CC.bindBuffer(rC.COPY_READ_BUFFER, aC), PC
     }
-    const EX = `#version 300 es\nlayout(location = ${bX}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      tX = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      rX = new WeakMap;
+    const YC = `#version 300 es\nlayout(location = ${iC}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      NC = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      pC = new WeakMap;
 
-    function XR(XX, RX, CX) {
-      const fX = XX.getProgramParameter(RX, NX.ACTIVE_UNIFORMS),
-        aX = XX.getParameter(NX.ACTIVE_TEXTURE);
+    function CD(CC, DC, lC) {
+      const oC = CC.getProgramParameter(DC, rC.ACTIVE_UNIFORMS),
+        aC = CC.getParameter(rC.ACTIVE_TEXTURE);
       try {
-        for (let aX = 0; aX < fX; aX++) {
-          const fX = XX.getActiveUniform(RX, aX);
-          if ((null === fX || void 0 === fX ? void 0 : fX.type) !== NX.UNSIGNED_INT_SAMPLER_2D) continue;
-          const nX = XX.getUniformLocation(RX, fX.name),
-            AX = nX ? XX.getUniform(RX, nX) : -1;
-          if (AX < 0) continue;
-          XX.activeTexture(NX.TEXTURE0 + AX);
-          const oX = XX.getParameter(NX.TEXTURE_BINDING_2D);
-          if (oX && UX.get(oX) === CX) return oX
+        for (let aC = 0; aC < oC; aC++) {
+          const oC = CC.getActiveUniform(DC, aC);
+          if ((null === oC || void 0 === oC ? void 0 : oC.type) !== rC.UNSIGNED_INT_SAMPLER_2D) continue;
+          const PC = CC.getUniformLocation(DC, oC.name),
+            AC = PC ? CC.getUniform(DC, PC) : -1;
+          if (AC < 0) continue;
+          CC.activeTexture(rC.TEXTURE0 + AC);
+          const KC = CC.getParameter(rC.TEXTURE_BINDING_2D);
+          if (KC && TC.get(KC) === lC) return KC
         }
         return null
       } finally {
-        XX.activeTexture(aX)
+        CC.activeTexture(aC)
       }
     }
 
-    function RR(XX, RX, CX, fX, aX) {
-      const nX = new Uint32Array(4 * aX),
-        AX = XX.getParameter(NX.READ_FRAMEBUFFER_BINDING),
-        oX = XX.createFramebuffer();
-      XX.bindFramebuffer(NX.READ_FRAMEBUFFER, oX), XX.framebufferTexture2D(NX.READ_FRAMEBUFFER, NX.COLOR_ATTACHMENT0, NX.TEXTURE_2D, RX, 0);
+    function DD(CC, DC, lC, oC, aC) {
+      const PC = new Uint32Array(4 * aC),
+        AC = CC.getParameter(rC.READ_FRAMEBUFFER_BINDING),
+        KC = CC.createFramebuffer();
+      CC.bindFramebuffer(rC.READ_FRAMEBUFFER, KC), CC.framebufferTexture2D(rC.READ_FRAMEBUFFER, rC.COLOR_ATTACHMENT0, rC.TEXTURE_2D, DC, 0);
       try {
-        let RX = 0;
-        for (; RX < aX;) {
-          const AX = fX + RX,
-            oX = AX % CX,
-            iX = Math.min(aX - RX, CX - oX);
-          XX.readPixels(oX, Math.floor(AX / CX), iX, 1, NX.RGBA_INTEGER, NX.UNSIGNED_INT, nX.subarray(4 * RX, 4 * (RX + iX))), RX += iX
+        let DC = 0;
+        for (; DC < aC;) {
+          const AC = oC + DC,
+            KC = AC % lC,
+            LC = Math.min(aC - DC, lC - KC);
+          CC.readPixels(KC, Math.floor(AC / lC), LC, 1, rC.RGBA_INTEGER, rC.UNSIGNED_INT, PC.subarray(4 * DC, 4 * (DC + LC))), DC += LC
         }
       } finally {
-        XX.bindFramebuffer(NX.READ_FRAMEBUFFER, AX), XX.deleteFramebuffer(oX)
+        CC.bindFramebuffer(rC.READ_FRAMEBUFFER, AC), CC.deleteFramebuffer(KC)
       }
-      return nX
+      return PC
     }
 
-    function CR(XX, RX, CX) {
-      let fX = 0,
-        aX = 0;
-      for (let iX = 0; iX < RX.bytes.length; iX += JX) {
-        fX++;
-        const XX = Math.min(iX + JX, RX.bytes.length);
-        PX(RX.bytes.subarray(iX, XX)) !== PX(CX.subarray(iX, XX)) && aX++
+    function lD(CC, DC, lC) {
+      let oC = 0,
+        aC = 0;
+      for (let LC = 0; LC < DC.bytes.length; LC += SC) {
+        oC++;
+        const CC = Math.min(LC + SC, DC.bytes.length);
+        kC(DC.bytes.subarray(LC, CC)) !== kC(lC.subarray(LC, CC)) && aC++
       }
-      const nX = `${XX} ${RX.bytes.length} B cpu ${PX(RX.bytes).toString(16)} gpu ${PX(CX).toString(16)}, ${aX}/${fX} blocks differ${RX.missed?`, ${RX.missed} GPU-side writes uncopied`:""}`;
-      if (0 === aX) return nX;
+      const PC = `${CC} ${DC.bytes.length} B cpu ${kC(DC.bytes).toString(16)} gpu ${kC(lC).toString(16)}, ${aC}/${oC} blocks differ${DC.missed?`, ${DC.missed} GPU-side writes uncopied`:""}`;
+      if (0 === aC) return PC;
       const {
-        count: AX,
-        offsets: oX
-      } = function(XX, RX) {
-        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const fX = Math.min(XX.length, RX.length);
-        let aX = Math.abs(XX.length - RX.length);
-        const nX = [];
-        for (let AX = 0; AX < fX; AX++) XX[AX] !== RX[AX] && (aX++, nX.length < CX && nX.push(AX));
+        count: AC,
+        offsets: KC
+      } = function(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const oC = Math.min(CC.length, DC.length);
+        let aC = Math.abs(CC.length - DC.length);
+        const PC = [];
+        for (let AC = 0; AC < oC; AC++) CC[AC] !== DC[AC] && (aC++, PC.length < lC && PC.push(AC));
         return {
-          count: aX,
-          offsets: nX
+          count: aC,
+          offsets: PC
         }
-      }(RX.bytes, CX);
-      return lX([`${nX}: ${AX} bytes differ`, ...oX.map((XX => `  +${XX}: cpu ${GX(RX.bytes,XX)} | gpu ${GX(CX,XX)}`))].join("\n")), `${nX}: ${AX} bytes differ, first at ${oX.join(", ")} (context in the saved file)`
+      }(DC.bytes, lC);
+      return OC([`${PC}: ${AC} bytes differ`, ...KC.map((CC => `  +${CC}: cpu ${QC(DC.bytes,CC)} | gpu ${QC(lC,CC)}`))].join("\n")), `${PC}: ${AC} bytes differ, first at ${KC.join(", ")} (context in the saved file)`
     }
 
-    function fR(XX) {
-      if (0 === XX.vertices.length) return void qX(`decode probe (${XX.reason}): no terrain draw probed (${XX.draws.length} seen)`);
-      const RX = function(XX) {
-          const RX = new Map;
-          for (const fX of XX) {
-            const XX = RX.get(fX.group);
-            XX ? XX.push(fX) : RX.set(fX.group, [fX])
+    function oD(CC) {
+      if (0 === CC.vertices.length) return void JC(`decode probe (${CC.reason}): no terrain draw probed (${CC.draws.length} seen)`);
+      const DC = function(CC) {
+          const DC = new Map;
+          for (const oC of CC) {
+            const CC = DC.get(oC.group);
+            CC ? CC.push(oC) : DC.set(oC.group, [oC])
           }
-          const CX = {
-            vertices: XX.length,
+          const lC = {
+            vertices: CC.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -607,67 +610,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [fX, aX] of RX) {
-            const XX = new Map,
-              RX = aX.map((RX => {
-                const CX = cX(RX.record, RX.slot),
-                  fX = [RX.gpu[0] - CX[0], RX.gpu[1] - CX[1], RX.gpu[2] - CX[2]],
-                  aX = fX.map((XX => Math.round(64 * XX))).join(","),
-                  nX = XX.get(aX);
-                return nX ? nX.count++ : XX.set(aX, {
+          for (const [oC, aC] of DC) {
+            const CC = new Map,
+              DC = aC.map((DC => {
+                const lC = bC(DC.record, DC.slot),
+                  oC = [DC.gpu[0] - lC[0], DC.gpu[1] - lC[1], DC.gpu[2] - lC[2]],
+                  aC = oC.map((CC => Math.round(64 * CC))).join(","),
+                  PC = CC.get(aC);
+                return PC ? PC.count++ : CC.set(aC, {
                   count: 1,
-                  offset: fX
-                }), CX
+                  offset: oC
+                }), lC
               }));
-            let nX = [0, 0, 0],
-              AX = 0;
-            for (const CX of XX.values()) CX.count > AX && (AX = CX.count, nX = CX.offset);
-            CX.translations.set(fX, nX), aX.forEach(((XX, fX) => {
-              var aX;
-              const AX = [RX[fX][0] + nX[0], RX[fX][1] + nX[1], RX[fX][2] + nX[2]];
-              if (AX.every(((RX, CX) => {
-                  return fX = XX.gpu[CX], aX = RX, Math.abs(fX - aX) <= Math.max(.001, 1e-6 * Math.abs(aX));
-                  var fX, aX
+            let PC = [0, 0, 0],
+              AC = 0;
+            for (const lC of CC.values()) lC.count > AC && (AC = lC.count, PC = lC.offset);
+            lC.translations.set(oC, PC), aC.forEach(((CC, oC) => {
+              var aC;
+              const AC = [DC[oC][0] + PC[0], DC[oC][1] + PC[1], DC[oC][2] + PC[2]];
+              if (AC.every(((DC, lC) => {
+                  return oC = CC.gpu[lC], aC = DC, Math.abs(oC - aC) <= Math.max(.001, 1e-6 * Math.abs(aC));
+                  var oC, aC
                 }))) return;
-              CX.mismatches++, CX.byDirection[oX(XX.record[2])]++, CX.byDiagonal[iX(XX.record[2])]++;
-              const LX = dX(XX.record);
-              CX.byBand[LX] = (null !== (aX = CX.byBand[LX]) && void 0 !== aX ? aX : 0) + 1, CX.first.length < hX && CX.first.push({
-                ...XX,
-                expected: AX
+              lC.mismatches++, lC.byDirection[KC(CC.record[2])]++, lC.byDiagonal[LC(CC.record[2])]++;
+              const vC = cC(CC.record);
+              lC.byBand[vC] = (null !== (aC = lC.byBand[vC]) && void 0 !== aC ? aC : 0) + 1, lC.first.length < hC && lC.first.push({
+                ...CC,
+                expected: AC
               })
             }))
           }
-          return CX
-        }(XX.vertices),
-        CX = RX.byDirection.map(((XX, RX) => XX ? `${AX[RX]} ${XX}` : "")).filter(Boolean).join(" "),
-        fX = Object.entries(RX.byBand).map((XX => {
-          let [RX, CX] = XX;
-          return `${RX}: ${CX}`
+          return lC
+        }(CC.vertices),
+        lC = DC.byDirection.map(((CC, DC) => CC ? `${AC[DC]} ${CC}` : "")).filter(Boolean).join(" "),
+        oC = Object.entries(DC.byBand).map((CC => {
+          let [DC, lC] = CC;
+          return `${DC}: ${lC}`
         })).join(" ");
-      if (qX(`decode probe (${XX.reason}): ${RX.mismatches}/${RX.vertices} vertices differ from the CPU decode over ${XX.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (RX.mismatches ? ` by direction [${CX}] diagonal [0: ${RX.byDiagonal[0]} 1: ${RX.byDiagonal[1]}] extent [${fX}]` : "")), XX.fed.records > 0 || XX.fed.failed > 0) {
-        qX(`decode probe input: ${XX.fed.differing}/${XX.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (XX.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (XX.fed.failed ? `; the feed failed on ${XX.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const RX of XX.fed.first) qX(`  ${RX}`)
+      if (JC(`decode probe (${CC.reason}): ${DC.mismatches}/${DC.vertices} vertices differ from the CPU decode over ${CC.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (DC.mismatches ? ` by direction [${lC}] diagonal [0: ${DC.byDiagonal[0]} 1: ${DC.byDiagonal[1]}] extent [${oC}]` : "")), CC.fed.records > 0 || CC.fed.failed > 0) {
+        JC(`decode probe input: ${CC.fed.differing}/${CC.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (CC.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (CC.fed.failed ? `; the feed failed on ${CC.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const DC of CC.fed.first) JC(`  ${DC}`)
       }
-      for (const aX of RX.first) {
-        const [XX, RX, CX] = aX.record;
-        qX(`  mismatch part ${aX.group} r0 ${XX.toString(16)} r1 ${RX.toString(16)} r2 ${CX.toString(16)} slot ${aX.slot} (${AX[oX(CX)]}): expected ${aX.expected.map(nR).join(",")} gpu ${aX.gpu.map(nR).join(",")}`)
+      for (const aC of DC.first) {
+        const [CC, DC, lC] = aC.record;
+        JC(`  mismatch part ${aC.group} r0 ${CC.toString(16)} r1 ${DC.toString(16)} r2 ${lC.toString(16)} slot ${aC.slot} (${AC[KC(lC)]}): expected ${aC.expected.map(PD).join(",")} gpu ${aC.gpu.map(PD).join(",")}`)
       }
-      lX(`decode probe translations: ${[...RX.translations].map((XX=>{let[RX,CX]=XX;return`${RX}: ${CX.map(nR).join(",")}`})).join("; ")}`)
+      OC(`decode probe translations: ${[...DC.translations].map((CC=>{let[DC,lC]=CC;return`${DC}: ${lC.map(PD).join(",")}`})).join("; ")}`)
     }
 
-    function aR(XX) {
-      return XX.toString(16)
+    function aD(CC) {
+      return CC.toString(16)
     }
 
-    function nR(XX) {
-      return Number.isInteger(XX) ? String(XX) : XX.toFixed(3)
+    function PD(CC) {
+      return Number.isInteger(CC) ? String(CC) : CC.toFixed(3)
     }
 
-    function AR(XX) {
-      return null !== FX.pendingCheck ? Promise.resolve() : new Promise((RX => {
-        let CX = !1;
-        const fX = {
-          reason: XX,
+    function AD(CC) {
+      return null !== dC.pendingCheck ? Promise.resolve() : new Promise((DC => {
+        let lC = !1;
+        const oC = {
+          reason: CC,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -680,85 +683,85 @@ export const modules = {
             failed: 0
           }
         };
-        FX.pendingCheck = fX;
-        const aX = () => {
-            FX.pendingCheck = null;
+        dC.pendingCheck = oC;
+        const aC = () => {
+            dC.pendingCheck = null;
             try {
-              ! function(XX) {
-                qX(`draw ranges (${XX.reason}): ${XX.terrainDraws} terrain draws in the frame, the first ${XX.draws.length} here`);
-                for (const RX of XX.draws) {
-                  const XX = RX.Je.slice(0, 8).map((XX => {
-                      let [RX, CX] = XX;
-                      return `${RX}+${CX}`
+              ! function(CC) {
+                JC(`draw ranges (${CC.reason}): ${CC.terrainDraws} terrain draws in the frame, the first ${CC.draws.length} here`);
+                for (const DC of CC.draws) {
+                  const CC = DC.Ey.slice(0, 8).map((CC => {
+                      let [DC, lC] = CC;
+                      return `${DC}+${lC}`
                     })).join(" "),
-                    CX = RX.Je.length > 8 ? ` (+${RX.Je.length-8} ranges)` : "";
-                  qX(`  ${BX(RX.program)} ${RX.program.terrain} ${RX.call} ${XX}${CX} x${RX.instances}${RX.group>=0?` part ${RX.group} chunk ${RX.chunk}`:""} | ${RX.attributes.join(" | ")}`)
+                    lC = DC.Ey.length > 8 ? ` (+${DC.Ey.length-8} ranges)` : "";
+                  JC(`  ${sC(DC.program)} ${DC.program.terrain} ${DC.call} ${CC}${lC} x${DC.instances}${DC.group>=0?` part ${DC.group} chunk ${DC.chunk}`:""} | ${DC.attributes.join(" | ")}`)
                 }
-              }(fX), fR(fX);
-              fX.draws.some((XX => "undefined" !== typeof WebGL2RenderingContext && XX.gl instanceof WebGL2RenderingContext)) || 0 === fX.draws.length ? function(XX) {
-                const RX = [],
-                  CX = new Map;
-                for (const fX of XX)
-                  if ("undefined" !== typeof WebGL2RenderingContext && fX.gl instanceof WebGL2RenderingContext)
-                    for (const XX of fX.pages) CX.set("buf" === XX.kind ? XX.buffer : XX.texture, {
-                      page: XX,
-                      gl: fX.gl
+              }(oC), oD(oC);
+              oC.draws.some((CC => "undefined" !== typeof WebGL2RenderingContext && CC.gl instanceof WebGL2RenderingContext)) || 0 === oC.draws.length ? function(CC) {
+                const DC = [],
+                  lC = new Map;
+                for (const oC of CC)
+                  if ("undefined" !== typeof WebGL2RenderingContext && oC.gl instanceof WebGL2RenderingContext)
+                    for (const CC of oC.pages) lC.set("buf" === CC.kind ? CC.buffer : CC.texture, {
+                      page: CC,
+                      gl: oC.gl
                     });
-                for (const [fX, {
-                    page: aX,
-                    gl: nX
-                  }] of CX) {
-                  const XX = MX.get(fX);
-                  if (!XX) {
-                    RX.push(`${aX.kind}#${kX(fX)}: no CPU copy (${FX.uncopied} pages over the copy budget)`);
+                for (const [oC, {
+                    page: aC,
+                    gl: PC
+                  }] of lC) {
+                  const CC = UC.get(oC);
+                  if (!CC) {
+                    DC.push(`${aC.kind}#${eC(oC)}: no CPU copy (${dC.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === aX.kind) {
-                    RX.push(CR(`buf#${XX.id}`, XX, gX(nX, aX.buffer, 0, XX.bytes.length)));
+                  if ("buf" === aC.kind) {
+                    DC.push(lD(`buf#${CC.id}`, CC, zC(PC, aC.buffer, 0, CC.bytes.length)));
                     continue
                   }
-                  const CX = RR(nX, aX.texture, XX.width, 0, XX.width * XX.height),
-                    AX = 16 === XX.texelBytes ? new Uint8Array(CX.buffer) : new Uint8Array(new Uint16Array(CX).buffer);
-                  RX.push(CR(`tex#${XX.id} (${16===XX.texelBytes?"records":"light"})`, XX, AX))
+                  const lC = DD(PC, aC.texture, CC.width, 0, CC.width * CC.height),
+                    AC = 16 === CC.texelBytes ? new Uint8Array(lC.buffer) : new Uint8Array(new Uint16Array(lC).buffer);
+                  DC.push(lD(`tex#${CC.id} (${16===CC.texelBytes?"records":"light"})`, CC, AC))
                 }
-                for (const fX of RX) qX(`page readback ${fX}`)
-              }(fX.draws) : qX("page readback: none on WebGL1 (no buffer readback)")
-            } catch (XX) {
-              qX(`check failed: ${String(XX)}`)
+                for (const oC of DC) JC(`page readback ${oC}`)
+              }(oC.draws) : JC("page readback: none on WebGL1 (no buffer readback)")
+            } catch (CC) {
+              JC(`check failed: ${String(CC)}`)
             }
-            RX()
+            DC()
           },
-          nX = () => {
-            if (fX.draws.length > 0 && !CX) return CX = !0, void setTimeout(aX, 0);
-            CX || requestAnimationFrame(nX)
+          PC = () => {
+            if (oC.draws.length > 0 && !lC) return lC = !0, void setTimeout(aC, 0);
+            lC || requestAnimationFrame(PC)
           };
-        requestAnimationFrame(nX), setTimeout((() => {
-          CX || (CX = !0, aX())
+        requestAnimationFrame(PC), setTimeout((() => {
+          lC || (lC = !0, aC())
         }), 5e3)
       }))
     }
-    var oR = CX(5438);
-    const iR = 20,
-      LR = 24,
-      cR = Reflect.apply;
+    var KD = lC(5801);
+    const LD = 20,
+      vD = 24,
+      bD = Reflect.apply;
 
-    function dR(XX, RX, CX) {
-      if (!XX) return;
-      const fX = XX[RX];
-      if ("function" === typeof fX) {
-        const aX = CX(fX);
-        XX[RX] = aX, (0, oR.u)(aX, fX)
+    function cD(CC, DC, lC) {
+      if (!CC) return;
+      const oC = CC[DC];
+      if ("function" === typeof oC) {
+        const aC = lC(oC);
+        CC[DC] = aC, (0, KD.w)(aC, oC)
       }
     }
-    let hR = !1;
-    const PR = new WeakMap,
-      GR = new WeakMap,
-      NR = new WeakMap,
-      eR = {
+    let hD = !1;
+    const kD = new WeakMap,
+      QD = new WeakMap,
+      rD = new WeakMap,
+      yD = {
         gl: 0,
         lost: 0
       };
-    let bR = {
+    let iD = {
         inst: {
           draws: 0,
           faces: 0
@@ -772,307 +775,307 @@ export const modules = {
           faces: 0
         }
       },
-      QR = {
+      XD = {
         buffer: 0,
         texture: 0
       },
-      TR = 0;
+      RD = 0;
 
-    function uR(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (XX instanceof ArrayBuffer) return new Uint8Array(XX, RX, CX || void 0);
-      if (!ArrayBuffer.isView(XX)) return null;
-      const fX = "BYTES_PER_ELEMENT" in XX ? XX.BYTES_PER_ELEMENT : 1,
-        aX = XX.byteOffset + RX * fX,
-        nX = CX ? CX * fX : XX.byteLength - RX * fX;
-      return new Uint8Array(XX.buffer, aX, Math.max(0, nX))
+    function ED(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (CC instanceof ArrayBuffer) return new Uint8Array(CC, DC, lC || void 0);
+      if (!ArrayBuffer.isView(CC)) return null;
+      const oC = "BYTES_PER_ELEMENT" in CC ? CC.BYTES_PER_ELEMENT : 1,
+        aC = CC.byteOffset + DC * oC,
+        PC = lC ? lC * oC : CC.byteLength - DC * oC;
+      return new Uint8Array(CC.buffer, aC, Math.max(0, PC))
     }
 
-    function jR(XX, RX) {
-      const CX = function(XX) {
-        switch (XX) {
-          case NX.ARRAY_BUFFER:
-            return NX.ARRAY_BUFFER_BINDING;
-          case NX.ELEMENT_ARRAY_BUFFER:
-            return NX.ELEMENT_ARRAY_BUFFER_BINDING;
-          case NX.COPY_READ_BUFFER:
-            return NX.COPY_READ_BUFFER_BINDING;
-          case NX.COPY_WRITE_BUFFER:
-            return NX.COPY_WRITE_BUFFER_BINDING;
-          case NX.UNIFORM_BUFFER:
-            return NX.UNIFORM_BUFFER_BINDING;
-          case NX.PIXEL_UNPACK_BUFFER:
-            return NX.PIXEL_UNPACK_BUFFER_BINDING;
-          case NX.TRANSFORM_FEEDBACK_BUFFER:
-            return NX.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function xD(CC, DC) {
+      const lC = function(CC) {
+        switch (CC) {
+          case rC.ARRAY_BUFFER:
+            return rC.ARRAY_BUFFER_BINDING;
+          case rC.ELEMENT_ARRAY_BUFFER:
+            return rC.ELEMENT_ARRAY_BUFFER_BINDING;
+          case rC.COPY_READ_BUFFER:
+            return rC.COPY_READ_BUFFER_BINDING;
+          case rC.COPY_WRITE_BUFFER:
+            return rC.COPY_WRITE_BUFFER_BINDING;
+          case rC.UNIFORM_BUFFER:
+            return rC.UNIFORM_BUFFER_BINDING;
+          case rC.PIXEL_UNPACK_BUFFER:
+            return rC.PIXEL_UNPACK_BUFFER_BINDING;
+          case rC.TRANSFORM_FEEDBACK_BUFFER:
+            return rC.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(RX);
-      return CX ? XX.getParameter(CX) : null
+      }(DC);
+      return lC ? CC.getParameter(lC) : null
     }
 
-    function SR(XX) {
-      const RX = MX.get(XX);
-      RX && (FX.shadowBytes -= RX.bytes.length, MX.delete(XX))
+    function nD(CC) {
+      const DC = UC.get(CC);
+      DC && (dC.shadowBytes -= DC.bytes.length, UC.delete(CC))
     }
 
-    function zR(XX, RX) {
-      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        aX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      SR(XX), FX.shadowBytes + RX > ZX ? FX.uncopied++ : (FX.shadowBytes += RX, MX.set(XX, {
-        id: kX(XX),
-        bytes: new Uint8Array(RX),
-        width: CX,
-        height: fX,
-        texelBytes: aX,
+    function wD(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      nD(CC), dC.shadowBytes + DC > jC ? dC.uncopied++ : (dC.shadowBytes += DC, UC.set(CC, {
+        id: eC(CC),
+        bytes: new Uint8Array(DC),
+        width: lC,
+        height: oC,
+        texelBytes: aC,
         missed: 0
       }))
     }
 
-    function WR(XX, RX) {
-      for (const CX of ["deleteBuffer", "deleteTexture"]) dR(XX, CX, (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return CX[0] && SR(CX[0]), cR(XX, this, CX)
+    function uD(CC, DC) {
+      for (const lC of ["deleteBuffer", "deleteTexture"]) cD(CC, lC, (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return lC[0] && nD(lC[0]), bD(CC, this, lC)
       }));
-      dR(XX, "shaderSource", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return CX[0] && "string" === typeof CX[1] && PR.set(CX[0], CX[1]), cR(XX, this, CX)
-      })), dR(XX, "attachShader", (XX => function() {
-        for (var RX, CX = arguments.length, fX = new Array(CX), aX = 0; aX < CX; aX++) fX[aX] = arguments[aX];
-        const nX = fX[0],
-          AX = null !== (RX = GR.get(nX)) && void 0 !== RX ? RX : [];
-        return AX.push(fX[1]), GR.set(nX, AX), cR(XX, this, fX)
-      })), dR(XX, "linkProgram", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        return FX.inProbe || function(XX, RX) {
-          var CX, fX, aX;
-          "undefined" !== typeof HTMLCanvasElement && XX.canvas instanceof HTMLCanvasElement && function(XX) {
-            if (MR.has(XX)) return;
-            MR.add(XX);
-            for (const RX of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) XX.addEventListener(RX, (XX => {
-              eR.lost < iR && (eR.lost++, qX(`${RX}${"statusMessage"in XX?`: ${String(XX.statusMessage)}`:""}`))
+      cD(CC, "shaderSource", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return lC[0] && "string" === typeof lC[1] && kD.set(lC[0], lC[1]), bD(CC, this, lC)
+      })), cD(CC, "attachShader", (CC => function() {
+        for (var DC, lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
+        const PC = oC[0],
+          AC = null !== (DC = QD.get(PC)) && void 0 !== DC ? DC : [];
+        return AC.push(oC[1]), QD.set(PC, AC), bD(CC, this, oC)
+      })), cD(CC, "linkProgram", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        return dC.inProbe || function(CC, DC) {
+          var lC, oC, aC;
+          "undefined" !== typeof HTMLCanvasElement && CC.canvas instanceof HTMLCanvasElement && function(CC) {
+            if (UD.has(CC)) return;
+            UD.add(CC);
+            for (const DC of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) CC.addEventListener(DC, (CC => {
+              yD.lost < LD && (yD.lost++, JC(`${DC}${"statusMessage"in CC?`: ${String(CC.statusMessage)}`:""}`))
             }))
-          }(XX.canvas);
-          FX.context ??= XX;
-          const nX = null !== (CX = GR.get(RX)) && void 0 !== CX ? CX : [];
-          let AX = "",
-            oX = "";
-          for (const cX of nX) {
-            var iX;
-            const XX = null !== (iX = PR.get(cX)) && void 0 !== iX ? iX : "";
-            /\bgl_Position\b/.test(XX) ? AX = XX : oX = XX
+          }(CC.canvas);
+          dC.context ??= CC;
+          const PC = null !== (lC = QD.get(DC)) && void 0 !== lC ? lC : [];
+          let AC = "",
+            KC = "";
+          for (const bC of PC) {
+            var LC;
+            const CC = null !== (LC = kD.get(bC)) && void 0 !== LC ? LC : "";
+            /\bgl_Position\b/.test(CC) ? AC = CC : KC = CC
           }
-          const LX = {
-            id: kX(RX),
-            name: null !== (fX = null === (aX = pX.exec(AX)) || void 0 === aX ? void 0 : aX[1]) && void 0 !== fX ? fX : null,
-            gl: XX,
-            vertex: AX,
-            fragment: oX,
-            terrain: JR(AX),
+          const vC = {
+            id: eC(DC),
+            name: null !== (oC = null === (aC = BC.exec(AC)) || void 0 === aC ? void 0 : aC[1]) && void 0 !== oC ? oC : null,
+            gl: CC,
+            vertex: AC,
+            fragment: KC,
+            terrain: SD(AC),
             checked: !1,
             firstDraw: !1
           };
-          if (NR.set(RX, LX), VX.push([RX, LX]), null !== LX.terrain) {
-            const RX = nX.map((RX => {
-              var CX;
-              return null !== (CX = XX.getShaderInfoLog(RX)) && void 0 !== CX ? CX : ""
-            })).filter((XX => "" !== XX.trim()));
-            RX.length > 0 && lX(`program ${BX(LX)} (${LX.terrain}) shader logs:\n${YX(RX.join("\n"))}`)
+          if (rD.set(DC, vC), ZC.push([DC, vC]), null !== vC.terrain) {
+            const DC = PC.map((DC => {
+              var lC;
+              return null !== (lC = CC.getShaderInfoLog(DC)) && void 0 !== lC ? lC : ""
+            })).filter((CC => "" !== CC.trim()));
+            DC.length > 0 && OC(`program ${sC(vC)} (${vC.terrain}) shader logs:\n${VC(DC.join("\n"))}`)
           }
-        }(this, CX[0]), aX
-      })), dR(XX, "bufferData", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        if (!FX.inProbe) {
-          const XX = jR(this, CX[0]);
-          if (XX) {
-            var nX, AX, oX;
-            const RX = "number" === typeof CX[1] ? null : uR(CX[1], null !== (nX = CX[3]) && void 0 !== nX ? nX : 0, null !== (AX = CX[4]) && void 0 !== AX ? AX : 0);
-            var iX;
-            if (zR(XX, "number" === typeof CX[1] ? CX[1] : null !== (oX = null === RX || void 0 === RX ? void 0 : RX.length) && void 0 !== oX ? oX : 0), RX) null === (iX = MX.get(XX)) || void 0 === iX || iX.bytes.set(RX)
-          }
-        }
-        return aX
-      })), dR(XX, "bufferSubData", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        if (!FX.inProbe) {
-          var nX, AX;
-          const XX = jR(this, CX[0]),
-            RX = XX ? MX.get(XX) : void 0,
-            fX = uR(CX[2], null !== (nX = CX[3]) && void 0 !== nX ? nX : 0, null !== (AX = CX[4]) && void 0 !== AX ? AX : 0);
-          if (RX && fX) {
-            const XX = CX[1];
-            RX.bytes.set(fX.subarray(0, Math.max(0, RX.bytes.length - XX)), XX), ZR("buffer", RX, XX, fX.length)
+        }(this, lC[0]), aC
+      })), cD(CC, "bufferData", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        if (!dC.inProbe) {
+          const CC = xD(this, lC[0]);
+          if (CC) {
+            var PC, AC, KC;
+            const DC = "number" === typeof lC[1] ? null : ED(lC[1], null !== (PC = lC[3]) && void 0 !== PC ? PC : 0, null !== (AC = lC[4]) && void 0 !== AC ? AC : 0);
+            var LC;
+            if (wD(CC, "number" === typeof lC[1] ? lC[1] : null !== (KC = null === DC || void 0 === DC ? void 0 : DC.length) && void 0 !== KC ? KC : 0), DC) null === (LC = UC.get(CC)) || void 0 === LC || LC.bytes.set(DC)
           }
         }
-        return aX
-      })), RX && (dR(XX, "copyBufferSubData", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        if (!FX.inProbe) {
-          const [XX, RX, fX, aX, nX] = CX, AX = jR(this, XX), oX = jR(this, RX), iX = AX ? MX.get(AX) : void 0, LX = oX ? MX.get(oX) : void 0;
-          LX && (iX ? LX.bytes.set(iX.bytes.slice(fX, fX + nX), aX) : LX.missed++)
-        }
-        return aX
-      })), dR(XX, "texStorage2D", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX),
-          [, , nX, AX, oX] = CX;
-        if (!FX.inProbe && (nX === NX.RGBA32UI || nX === NX.RGBA16UI)) {
-          const XX = this.getParameter(NX.TEXTURE_BINDING_2D),
-            RX = nX === NX.RGBA32UI ? 16 : 8;
-          XX && (UX.set(XX, RX), zR(XX, AX * oX * RX, AX, oX, RX))
-        }
-        return aX
-      })), dR(XX, "texSubImage2D", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        return !FX.inProbe && CX.length >= 9 && CX[0] === NX.TEXTURE_2D && 0 === CX[1] && function(XX, RX) {
-          var CX;
-          const fX = XX.getParameter(NX.TEXTURE_BINDING_2D),
-            aX = fX ? MX.get(fX) : void 0;
-          if (!aX) return;
-          const [, , nX, AX, oX, iX] = RX;
-          let LX = uR(RX[8], null !== (CX = RX[9]) && void 0 !== CX ? CX : 0);
-          if (null === LX && "number" === typeof RX[8]) {
-            const CX = jR(XX, NX.PIXEL_UNPACK_BUFFER),
-              fX = CX ? MX.get(CX) : void 0;
-            LX = fX ? fX.bytes.subarray(RX[8]) : null
+        return aC
+      })), cD(CC, "bufferSubData", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        if (!dC.inProbe) {
+          var PC, AC;
+          const CC = xD(this, lC[0]),
+            DC = CC ? UC.get(CC) : void 0,
+            oC = ED(lC[2], null !== (PC = lC[3]) && void 0 !== PC ? PC : 0, null !== (AC = lC[4]) && void 0 !== AC ? AC : 0);
+          if (DC && oC) {
+            const CC = lC[1];
+            DC.bytes.set(oC.subarray(0, Math.max(0, DC.bytes.length - CC)), CC), jD("buffer", DC, CC, oC.length)
           }
-          if (null === LX) return void aX.missed++;
-          const cX = XX.getParameter(NX.UNPACK_ROW_LENGTH) || oX,
-            dX = XX.getParameter(NX.UNPACK_SKIP_ROWS),
-            hX = XX.getParameter(NX.UNPACK_SKIP_PIXELS),
-            PX = aX.texelBytes;
-          for (let GX = 0; GX < iX; GX++) {
-            const XX = ((dX + GX) * cX + hX) * PX,
-              RX = ((AX + GX) * aX.width + nX) * PX;
-            aX.bytes.set(LX.subarray(XX, XX + oX * PX), RX)
+        }
+        return aC
+      })), DC && (cD(CC, "copyBufferSubData", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        if (!dC.inProbe) {
+          const [CC, DC, oC, aC, PC] = lC, AC = xD(this, CC), KC = xD(this, DC), LC = AC ? UC.get(AC) : void 0, vC = KC ? UC.get(KC) : void 0;
+          vC && (LC ? vC.bytes.set(LC.bytes.slice(oC, oC + PC), aC) : vC.missed++)
+        }
+        return aC
+      })), cD(CC, "texStorage2D", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC),
+          [, , PC, AC, KC] = lC;
+        if (!dC.inProbe && (PC === rC.RGBA32UI || PC === rC.RGBA16UI)) {
+          const CC = this.getParameter(rC.TEXTURE_BINDING_2D),
+            DC = PC === rC.RGBA32UI ? 16 : 8;
+          CC && (TC.set(CC, DC), wD(CC, AC * KC * DC, AC, KC, DC))
+        }
+        return aC
+      })), cD(CC, "texSubImage2D", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        return !dC.inProbe && lC.length >= 9 && lC[0] === rC.TEXTURE_2D && 0 === lC[1] && function(CC, DC) {
+          var lC;
+          const oC = CC.getParameter(rC.TEXTURE_BINDING_2D),
+            aC = oC ? UC.get(oC) : void 0;
+          if (!aC) return;
+          const [, , PC, AC, KC, LC] = DC;
+          let vC = ED(DC[8], null !== (lC = DC[9]) && void 0 !== lC ? lC : 0);
+          if (null === vC && "number" === typeof DC[8]) {
+            const lC = xD(CC, rC.PIXEL_UNPACK_BUFFER),
+              oC = lC ? UC.get(lC) : void 0;
+            vC = oC ? oC.bytes.subarray(DC[8]) : null
           }
-          ZR("texture", aX, (AX * aX.width + nX) * PX, oX * iX * PX)
-        }(this, CX), aX
-      })), dR(XX, "copyTexSubImage2D", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = CX[0] === NX.TEXTURE_2D ? this.getParameter(NX.TEXTURE_BINDING_2D) : null,
-          nX = aX ? MX.get(aX) : void 0;
-        return nX && nX.missed++, cR(XX, this, CX)
+          if (null === vC) return void aC.missed++;
+          const bC = CC.getParameter(rC.UNPACK_ROW_LENGTH) || KC,
+            cC = CC.getParameter(rC.UNPACK_SKIP_ROWS),
+            hC = CC.getParameter(rC.UNPACK_SKIP_PIXELS),
+            kC = aC.texelBytes;
+          for (let QC = 0; QC < LC; QC++) {
+            const CC = ((cC + QC) * bC + hC) * kC,
+              DC = ((AC + QC) * aC.width + PC) * kC;
+            aC.bytes.set(vC.subarray(CC, CC + KC * kC), DC)
+          }
+          jD("texture", aC, (AC * aC.width + PC) * kC, KC * LC * kC)
+        }(this, lC), aC
+      })), cD(CC, "copyTexSubImage2D", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = lC[0] === rC.TEXTURE_2D ? this.getParameter(rC.TEXTURE_BINDING_2D) : null,
+          PC = aC ? UC.get(aC) : void 0;
+        return PC && PC.missed++, bD(CC, this, lC)
       })));
-      for (const CX of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"]) dR(XX, CX, (XX => function() {
-        for (var RX = arguments.length, fX = new Array(RX), aX = 0; aX < RX; aX++) fX[aX] = arguments[aX];
-        const nX = cR(XX, this, fX);
-        return FX.inProbe || BR(this, CX, fX), nX
+      for (const lC of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"]) cD(CC, lC, (CC => function() {
+        for (var DC = arguments.length, oC = new Array(DC), aC = 0; aC < DC; aC++) oC[aC] = arguments[aC];
+        const PC = bD(CC, this, oC);
+        return dC.inProbe || sD(this, lC, oC), PC
       }));
-      dR(XX, "getExtension", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        const aX = cR(XX, this, CX);
-        return aX && "object" === typeof aX && function(XX, RX, CX) {
-          const fX = {
+      cD(CC, "getExtension", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        const aC = bD(CC, this, lC);
+        return aC && "object" === typeof aC && function(CC, DC, lC) {
+          const oC = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(RX in fX) || CX.bloxdRenderDebug) return;
-          CX.bloxdRenderDebug = !0;
-          for (const aX of fX[RX]) {
-            const RX = CX[aX];
-            "function" === typeof RX && (CX[aX] = function() {
-              for (var fX = arguments.length, nX = new Array(fX), AX = 0; AX < fX; AX++) nX[AX] = arguments[AX];
-              const oX = cR(RX, CX, nX);
-              return FX.inProbe || BR(XX, aX, nX), oX
+          if (!(DC in oC) || lC.bloxdRenderDebug) return;
+          lC.bloxdRenderDebug = !0;
+          for (const aC of oC[DC]) {
+            const DC = lC[aC];
+            "function" === typeof DC && (lC[aC] = function() {
+              for (var oC = arguments.length, PC = new Array(oC), AC = 0; AC < oC; AC++) PC[AC] = arguments[AC];
+              const KC = bD(DC, lC, PC);
+              return dC.inProbe || sD(CC, aC, PC), KC
             })
           }
-        }(this, CX[0], aX), aX
+        }(this, lC[0], aC), aC
       }))
     }
 
-    function ZR(XX, RX, CX, fX) {
-      QR[XX] += fX, TR < 32 && RX.bytes.length >= 1 << 20 && (TR++, lX(`upload ${XX} #${RX.id} +${CX} ${fX} B`))
+    function jD(CC, DC, lC, oC) {
+      XD[CC] += oC, RD < 32 && DC.bytes.length >= 1 << 20 && (RD++, OC(`upload ${CC} #${DC.id} +${lC} ${oC} B`))
     }
 
-    function JR(XX) {
-      if (!XX.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(XX) || /in uvec3 _p2vs_location0\b/.test(XX) ? "inst" : "tex"
+    function SD(CC) {
+      if (!CC.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(CC) || /in uvec3 _p2vs_location0\b/.test(CC) ? "inst" : "tex"
     }
 
-    function pR(XX, RX, CX) {
-      var fX;
-      if (CX.checked) return;
-      CX.checked = !0;
-      const aX = XX.getProgramParameter(RX, NX.LINK_STATUS),
-        nX = (null !== (fX = XX.getProgramInfoLog(RX)) && void 0 !== fX ? fX : "").trim();
-      var AX;
-      null === CX.terrain && aX || (qX(`program ${BX(CX)} ${null!==(AX=CX.terrain)&&void 0!==AX?AX:"other"} link ${aX?"ok":"FAILED"}${nX?`: ${YX(nX,300)}`:""}`), nX && lX(`program ${BX(CX)} link log:\n${YX(nX)}`))
+    function BD(CC, DC, lC) {
+      var oC;
+      if (lC.checked) return;
+      lC.checked = !0;
+      const aC = CC.getProgramParameter(DC, rC.LINK_STATUS),
+        PC = (null !== (oC = CC.getProgramInfoLog(DC)) && void 0 !== oC ? oC : "").trim();
+      var AC;
+      null === lC.terrain && aC || (JC(`program ${sC(lC)} ${null!==(AC=lC.terrain)&&void 0!==AC?AC:"other"} link ${aC?"ok":"FAILED"}${PC?`: ${VC(PC,300)}`:""}`), PC && OC(`program ${sC(lC)} link log:\n${VC(PC)}`))
     }
 
-    function BR(XX, RX, CX) {
-      var fX;
-      const aX = XX.getParameter(NX.CURRENT_PROGRAM),
-        nX = aX ? NR.get(aX) : void 0;
-      if (!aX || !nX) return;
-      const AX = null !== (fX = nX.terrain) && void 0 !== fX ? fX : "other",
+    function sD(CC, DC, lC) {
+      var oC;
+      const aC = CC.getParameter(rC.CURRENT_PROGRAM),
+        PC = aC ? rD.get(aC) : void 0;
+      if (!aC || !PC) return;
+      const AC = null !== (oC = PC.terrain) && void 0 !== oC ? oC : "other",
         {
-          Je: oX,
-          instances: iX
-        } = function(XX, RX) {
-          switch (XX) {
+          Ey: KC,
+          instances: LC
+        } = function(CC, DC) {
+          switch (CC) {
             case "drawArrays":
               return {
-                Je: [
-                  [RX[1], RX[2]]
+                Ey: [
+                  [DC[1], DC[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                Je: [
-                  [RX[1], RX[2]]
-                ], instances: RX[3]
+                Ey: [
+                  [DC[1], DC[2]]
+                ], instances: DC[3]
               };
             case "drawElements":
               return {
-                Je: [
-                  [0, RX[1]]
+                Ey: [
+                  [0, DC[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                Je: [
-                  [0, RX[1]]
-                ], instances: RX[4]
+                Ey: [
+                  [0, DC[1]]
+                ], instances: DC[4]
               };
             case "multiDrawArraysWEBGL": {
-              const XX = RX[1],
-                CX = RX[3],
-                fX = RX[2],
-                aX = RX[4],
-                nX = [];
-              for (let AX = 0; AX < RX[5]; AX++) nX.push([XX[fX + AX], CX[aX + AX]]);
+              const CC = DC[1],
+                lC = DC[3],
+                oC = DC[2],
+                aC = DC[4],
+                PC = [];
+              for (let AC = 0; AC < DC[5]; AC++) PC.push([CC[oC + AC], lC[aC + AC]]);
               return {
-                Je: nX,
+                Ey: PC,
                 instances: 1
               }
             }
             default:
               return {
-                Je: [], instances: 0
+                Ey: [], instances: 0
               }
           }
-        }(RX, CX),
-        LX = "inst" === nX.terrain ? iX : oX.reduce(((XX, RX) => {
-          let [, CX] = RX;
-          return XX + CX
+        }(DC, lC),
+        vC = "inst" === PC.terrain ? LC : KC.reduce(((CC, DC) => {
+          let [, lC] = DC;
+          return CC + lC
         }), 0) / 6;
-      if (bR[AX].draws++, bR[AX].faces += LX, null === nX.terrain) return;
-      if (FX.context = XX, !nX.firstDraw) {
-        nX.firstDraw = !0, pR(XX, aX, nX), VR || (VR = !0, qX(function(XX) {
-          var RX;
-          const CX = XX.getParameter(NX.DEPTH_FUNC),
-            fX = {
+      if (iD[AC].draws++, iD[AC].faces += vC, null === PC.terrain) return;
+      if (dC.context = CC, !PC.firstDraw) {
+        PC.firstDraw = !0, BD(CC, aC, PC), ZD || (ZD = !0, JC(function(CC) {
+          var DC;
+          const lC = CC.getParameter(rC.DEPTH_FUNC),
+            oC = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -1080,319 +1083,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let aX = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in XX && XX.getParameter(NX.DRAW_FRAMEBUFFER_BINDING)) {
-            const RX = XX;
-            aX = RX.getFramebufferAttachmentParameter(NX.DRAW_FRAMEBUFFER, NX.DEPTH_ATTACHMENT, NX.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(RX.getFramebufferAttachmentParameter(NX.DRAW_FRAMEBUFFER,NX.DEPTH_ATTACHMENT,NX.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(RX.getFramebufferAttachmentParameter(NX.DRAW_FRAMEBUFFER,NX.DEPTH_ATTACHMENT,NX.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let aC = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in CC && CC.getParameter(rC.DRAW_FRAMEBUFFER_BINDING)) {
+            const DC = CC;
+            aC = DC.getFramebufferAttachmentParameter(rC.DRAW_FRAMEBUFFER, rC.DEPTH_ATTACHMENT, rC.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(DC.getFramebufferAttachmentParameter(rC.DRAW_FRAMEBUFFER,rC.DEPTH_ATTACHMENT,rC.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(DC.getFramebufferAttachmentParameter(rC.DRAW_FRAMEBUFFER,rC.DEPTH_ATTACHMENT,rC.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const nX = XX.getParameter(NX.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(RX=fX[CX])&&void 0!==RX?RX:`0x${CX.toString(16)}`} clear ${nX}${516===CX||518===CX?" (reverse-Z)":""}, samples ${String(XX.getParameter(NX.SAMPLES))}, ${aX}`
-        }(XX)));
-        const CX = XX.getError();
-        CX !== NX.NO_ERROR && eR.gl < iR && (eR.gl++, qX(`GL error 0x${CX.toString(16)} after program ${BX(nX)}'s first terrain draw (${RX})`))
+          const PC = CC.getParameter(rC.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(DC=oC[lC])&&void 0!==DC?DC:`0x${lC.toString(16)}`} clear ${PC}${516===lC||518===lC?" (reverse-Z)":""}, samples ${String(CC.getParameter(rC.SAMPLES))}, ${aC}`
+        }(CC)));
+        const lC = CC.getError();
+        lC !== rC.NO_ERROR && yD.gl < LD && (yD.gl++, JC(`GL error 0x${lC.toString(16)} after program ${sC(PC)}'s first terrain draw (${DC})`))
       }
-      const cX = FX.pendingCheck;
-      null !== cX && (cX.terrainDraws++, cX.draws.length < LR && DX(XX, aX, nX, RX, oX, iX))
+      const bC = dC.pendingCheck;
+      null !== bC && (bC.terrainDraws++, bC.draws.length < vD && HC(CC, aC, PC, DC, KC, LC))
     }
-    let VR = !1;
-    const MR = new WeakSet;
-    var UR = CX(5214),
-      FR = CX(5444);
-    const xR = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let yR = !1;
-    const kR = new WeakSet,
-      mR = new WeakMap,
-      vR = new WeakMap,
-      KR = {
+    let ZD = !1;
+    const UD = new WeakSet;
+    var TD = lC(5569),
+      dD = lC(5805);
+    const MD = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let ID = !1;
+    const eD = new WeakSet,
+      qD = new WeakMap,
+      tD = new WeakMap,
+      FD = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let qR = 0,
-      lR = !1,
-      YR = null,
-      DR = {
+    let JD = 0,
+      OD = !1,
+      VD = null,
+      HD = {
         draws: 0,
         faces: 0
       };
 
-    function IR(XX) {
-      const RX = globalThis[XX];
-      return null === RX || void 0 === RX ? void 0 : RX.prototype
+    function WD(CC) {
+      const DC = globalThis[CC];
+      return null === DC || void 0 === DC ? void 0 : DC.prototype
     }
 
-    function wR(XX) {
-      return XX && "function" === typeof XX[Symbol.iterator] ? [...XX].sort().join(" ") : ""
+    function mD(CC) {
+      return CC && "function" === typeof CC[Symbol.iterator] ? [...CC].sort().join(" ") : ""
     }
 
-    function HR(XX, RX) {
-      const CX = null !== XX && void 0 !== XX ? XX : {},
-        fX = null !== RX && void 0 !== RX ? RX : Object.keys(Object.getPrototypeOf(CX)).concat(Object.keys(CX));
-      return [...new Set(fX)].filter((XX => "number" === typeof CX[XX])).map((XX => `${XX} ${String(CX[XX])}`)).join(", ")
+    function fD(CC, DC) {
+      const lC = null !== CC && void 0 !== CC ? CC : {},
+        oC = null !== DC && void 0 !== DC ? DC : Object.keys(Object.getPrototypeOf(lC)).concat(Object.keys(lC));
+      return [...new Set(oC)].filter((CC => "number" === typeof lC[CC])).map((CC => `${CC} ${String(lC[CC])}`)).join(", ")
     }
 
-    function sR(XX, RX) {
-      var CX;
-      const fX = null !== (CX = RX.vertex) && void 0 !== CX ? CX : {};
-      if (fX.module && kR.has(fX.module)) {
-        var aX;
-        const CX = String(null !== (aX = fX.entryPoint) && void 0 !== aX ? aX : "");
-        if (CX.startsWith("vs_packed") && mR.set(XX, CX), !lR) {
-          var nX, AX, oX, iX, LX;
-          lR = !0;
-          const XX = null !== (nX = RX.depthStencil) && void 0 !== nX ? nX : {},
-            fX = null !== (AX = RX.multisample) && void 0 !== AX ? AX : {},
-            aX = String(null !== (oX = XX.depthCompare) && void 0 !== oX ? oX : "");
-          qX(`WebGPU terrain pipeline ${CX}: depth ${String(null!==(iX=XX.format)&&void 0!==iX?iX:"none")} ${aX}${aX.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(LX=fX.count)&&void 0!==LX?LX:1)}`)
+    function GD(CC, DC) {
+      var lC;
+      const oC = null !== (lC = DC.vertex) && void 0 !== lC ? lC : {};
+      if (oC.module && eD.has(oC.module)) {
+        var aC;
+        const lC = String(null !== (aC = oC.entryPoint) && void 0 !== aC ? aC : "");
+        if (lC.startsWith("vs_packed") && qD.set(CC, lC), !OD) {
+          var PC, AC, KC, LC, vC;
+          OD = !0;
+          const CC = null !== (PC = DC.depthStencil) && void 0 !== PC ? PC : {},
+            oC = null !== (AC = DC.multisample) && void 0 !== AC ? AC : {},
+            aC = String(null !== (KC = CC.depthCompare) && void 0 !== KC ? KC : "");
+          JC(`WebGPU terrain pipeline ${lC}: depth ${String(null!==(LC=CC.format)&&void 0!==LC?LC:"none")} ${aC}${aC.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(vC=oC.count)&&void 0!==vC?vC:1)}`)
         }
       }
     }
 
-    function OR(XX) {
-      dR(XX, "setPipeline", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return vR.set(this, CX[0]), cR(XX, this, CX)
+    function gD(CC) {
+      cD(CC, "setPipeline", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return tD.set(this, lC[0]), bD(CC, this, lC)
       }));
-      for (const RX of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"]) dR(XX, RX, (XX => function() {
-        const CX = vR.get(this),
-          fX = CX ? mR.get(CX) : void 0;
-        for (var aX = arguments.length, nX = new Array(aX), AX = 0; AX < aX; AX++) nX[AX] = arguments[AX];
-        return void 0 !== fX && gR(RX, fX, nX), cR(XX, this, nX)
+      for (const DC of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"]) cD(CC, DC, (CC => function() {
+        const lC = tD.get(this),
+          oC = lC ? qD.get(lC) : void 0;
+        for (var aC = arguments.length, PC = new Array(aC), AC = 0; AC < aC; AC++) PC[AC] = arguments[AC];
+        return void 0 !== oC && zD(DC, oC, PC), bD(CC, this, PC)
       }))
     }
 
-    function gR(XX, RX, CX) {
-      var fX;
-      (DR.draws++, "draw" === XX || "drawIndexed" === XX) && (DR.faces += CX[0] * (null !== (fX = CX[1]) && void 0 !== fX ? fX : 1) / 6);
-      if (null !== YR && YR.length < LR) {
-        const fX = ("draw" === XX ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === XX ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((RX, fX) => {
-          const aX = XX.endsWith("Indirect") ? CX[1] : CX[fX];
-          return `${RX} ${String(null!==aX&&void 0!==aX?aX:"instances"===RX?1:0)}`
+    function zD(CC, DC, lC) {
+      var oC;
+      (HD.draws++, "draw" === CC || "drawIndexed" === CC) && (HD.faces += lC[0] * (null !== (oC = lC[1]) && void 0 !== oC ? oC : 1) / 6);
+      if (null !== VD && VD.length < vD) {
+        const oC = ("draw" === CC ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === CC ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((DC, oC) => {
+          const aC = CC.endsWith("Indirect") ? lC[1] : lC[oC];
+          return `${DC} ${String(null!==aC&&void 0!==aC?aC:"instances"===DC?1:0)}`
         }));
-        YR.push(`  ${RX} ${XX} ${fX.join(" ")}`)
+        VD.push(`  ${DC} ${CC} ${oC.join(" ")}`)
       }
     }
 
-    function ER() {
-      if (yR || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      yR = !0, dR(IR("GPU"), "requestAdapter", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return cR(XX, this, CX).then((XX => {
-          var RX;
-          XX ? function(XX) {
-            var RX;
-            const CX = null !== (RX = XX.info) && void 0 !== RX ? RX : {};
-            qX(`WebGPU adapter ${["vendor","architecture","device","description"].map((XX=>{var RX;return`${XX} "${String(null!==(RX=CX[XX])&&void 0!==RX?RX:"")}"`})).join(" ")}${XX.isFallbackAdapter?" (fallback)":""}`), qX(`WebGPU adapter features ${wR(XX.features)}`), qX(`WebGPU adapter limits ${HR(XX.limits,xR)}`), lX(`WebGPU adapter all limits ${HR(XX.limits,null)}`)
-          }(XX) : qX(`WebGPU requestAdapter(${JSON.stringify(null!==(RX=CX[0])&&void 0!==RX?RX:{})}) gave none`);
-          return XX
+    function YD() {
+      if (ID || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      ID = !0, cD(WD("GPU"), "requestAdapter", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return bD(CC, this, lC).then((CC => {
+          var DC;
+          CC ? function(CC) {
+            var DC;
+            const lC = null !== (DC = CC.info) && void 0 !== DC ? DC : {};
+            JC(`WebGPU adapter ${["vendor","architecture","device","description"].map((CC=>{var DC;return`${CC} "${String(null!==(DC=lC[CC])&&void 0!==DC?DC:"")}"`})).join(" ")}${CC.isFallbackAdapter?" (fallback)":""}`), JC(`WebGPU adapter features ${mD(CC.features)}`), JC(`WebGPU adapter limits ${fD(CC.limits,MD)}`), OC(`WebGPU adapter all limits ${fD(CC.limits,null)}`)
+          }(CC) : JC(`WebGPU requestAdapter(${JSON.stringify(null!==(DC=lC[0])&&void 0!==DC?DC:{})}) gave none`);
+          return CC
         }))
-      })), dR(IR("GPUAdapter"), "requestDevice", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return cR(XX, this, CX).then((XX => (function(XX) {
-          qX(`WebGPU device features ${wR(XX.features)}`), qX(`WebGPU device limits ${HR(XX.limits,xR)}`), XX.addEventListener("uncapturederror", (XX => {
-            if (KR.uncaptured < iR) {
-              var RX, CX, fX;
-              KR.uncaptured++;
-              const aX = XX.error;
-              qX(`WebGPU uncaptured ${null!==(RX=null===aX||void 0===aX||null===(CX=aX.constructor)||void 0===CX?void 0:CX.name)&&void 0!==RX?RX:"error"}: ${YX(String(null!==(fX=null===aX||void 0===aX?void 0:aX.message)&&void 0!==fX?fX:""),600)}`)
+      })), cD(WD("GPUAdapter"), "requestDevice", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return bD(CC, this, lC).then((CC => (function(CC) {
+          JC(`WebGPU device features ${mD(CC.features)}`), JC(`WebGPU device limits ${fD(CC.limits,MD)}`), CC.addEventListener("uncapturederror", (CC => {
+            if (FD.uncaptured < LD) {
+              var DC, lC, oC;
+              FD.uncaptured++;
+              const aC = CC.error;
+              JC(`WebGPU uncaptured ${null!==(DC=null===aC||void 0===aC||null===(lC=aC.constructor)||void 0===lC?void 0:lC.name)&&void 0!==DC?DC:"error"}: ${VC(String(null!==(oC=null===aC||void 0===aC?void 0:aC.message)&&void 0!==oC?oC:""),600)}`)
             }
           }));
-          const RX = XX.lost;
-          null === RX || void 0 === RX || RX.then((XX => {
-            var RX;
-            qX(`WebGPU device lost (${String(XX.reason)}): ${YX(String(null!==(RX=XX.message)&&void 0!==RX?RX:""),600)}`)
+          const DC = CC.lost;
+          null === DC || void 0 === DC || DC.then((CC => {
+            var DC;
+            JC(`WebGPU device lost (${String(CC.reason)}): ${VC(String(null!==(DC=CC.message)&&void 0!==DC?DC:""),600)}`)
           }))
-        }(XX), XX)), (XX => {
-          throw qX(`WebGPU requestDevice failed: ${String(XX)}`), XX
+        }(CC), CC)), (CC => {
+          throw JC(`WebGPU requestDevice failed: ${String(CC)}`), CC
         }))
       }));
-      const XX = IR("GPUDevice");
-      dR(XX, "createShaderModule", (XX => function() {
-        for (var RX, CX, fX = arguments.length, aX = new Array(fX), nX = 0; nX < fX; nX++) aX[nX] = arguments[nX];
-        const AX = cR(XX, this, aX);
-        return function(XX, RX) {
-          const CX = RX.includes("decodeQuad");
-          CX && kR.add(XX);
-          const fX = XX.getCompilationInfo;
-          null === fX || void 0 === fX || fX.call(XX).then((XX => {
-            if (0 === XX.messages.length && !CX) return;
-            const RX = {};
-            for (const CX of XX.messages) {
-              var fX;
-              RX[String(CX.type)] = (null !== (fX = RX[String(CX.type)]) && void 0 !== fX ? fX : 0) + 1
+      const CC = WD("GPUDevice");
+      cD(CC, "createShaderModule", (CC => function() {
+        for (var DC, lC, oC = arguments.length, aC = new Array(oC), PC = 0; PC < oC; PC++) aC[PC] = arguments[PC];
+        const AC = bD(CC, this, aC);
+        return function(CC, DC) {
+          const lC = DC.includes("decodeQuad");
+          lC && eD.add(CC);
+          const oC = CC.getCompilationInfo;
+          null === oC || void 0 === oC || oC.call(CC).then((CC => {
+            if (0 === CC.messages.length && !lC) return;
+            const DC = {};
+            for (const lC of CC.messages) {
+              var oC;
+              DC[String(lC.type)] = (null !== (oC = DC[String(lC.type)]) && void 0 !== oC ? oC : 0) + 1
             }
-            const aX = XX.messages.map((XX => `${String(XX.type)} ${String(XX.lineNum)}:${String(XX.linePos)} ${String(XX.message)}`)).join("\n");
-            KR.compile < iR && (KR.compile++, qX(`WebGPU ${CX?"terrain ":""}shader module compiled: ${JSON.stringify(RX)}${aX?` first: ${YX(aX.split("\n")[0],300)}`:""}`)), aX && lX(`WebGPU shader module messages:\n${YX(aX)}`)
+            const aC = CC.messages.map((CC => `${String(CC.type)} ${String(CC.lineNum)}:${String(CC.linePos)} ${String(CC.message)}`)).join("\n");
+            FD.compile < LD && (FD.compile++, JC(`WebGPU ${lC?"terrain ":""}shader module compiled: ${JSON.stringify(DC)}${aC?` first: ${VC(aC.split("\n")[0],300)}`:""}`)), aC && OC(`WebGPU shader module messages:\n${VC(aC)}`)
           }))
-        }(AX, String(null !== (RX = (null !== (CX = aX[0]) && void 0 !== CX ? CX : {}).code) && void 0 !== RX ? RX : "")), AX
-      })), dR(XX, "createRenderPipeline", (XX => function() {
-        for (var RX, CX = arguments.length, fX = new Array(CX), aX = 0; aX < CX; aX++) fX[aX] = arguments[aX];
-        const nX = cR(XX, this, fX);
-        return sR(nX, null !== (RX = fX[0]) && void 0 !== RX ? RX : {}), nX
-      })), dR(XX, "createRenderPipelineAsync", (XX => function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return cR(XX, this, CX).then((XX => {
-          var RX;
-          return sR(XX, null !== (RX = CX[0]) && void 0 !== RX ? RX : {}), XX
-        }), (XX => {
-          var RX;
-          throw function(XX, RX) {
-            var CX, fX, aX;
-            if (KR.rejected >= iR) return;
-            KR.rejected++;
+        }(AC, String(null !== (DC = (null !== (lC = aC[0]) && void 0 !== lC ? lC : {}).code) && void 0 !== DC ? DC : "")), AC
+      })), cD(CC, "createRenderPipeline", (CC => function() {
+        for (var DC, lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
+        const PC = bD(CC, this, oC);
+        return GD(PC, null !== (DC = oC[0]) && void 0 !== DC ? DC : {}), PC
+      })), cD(CC, "createRenderPipelineAsync", (CC => function() {
+        for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        return bD(CC, this, lC).then((CC => {
+          var DC;
+          return GD(CC, null !== (DC = lC[0]) && void 0 !== DC ? DC : {}), CC
+        }), (CC => {
+          var DC;
+          throw function(CC, DC) {
+            var lC, oC, aC;
+            if (FD.rejected >= LD) return;
+            FD.rejected++;
             const {
-              reason: nX,
-              message: AX
-            } = null !== RX && void 0 !== RX ? RX : {}, oX = String(null !== (CX = (null !== (fX = XX.vertex) && void 0 !== fX ? fX : {}).entryPoint) && void 0 !== CX ? CX : "");
-            qX(`WebGPU pipeline "${String(null!==(aX=XX.label)&&void 0!==aX?aX:"")}" ${oX} rejected (${String(null!==nX&&void 0!==nX?nX:"no reason")}): ${YX(String(null!==AX&&void 0!==AX?AX:RX),600)}`)
-          }(null !== (RX = CX[0]) && void 0 !== RX ? RX : {}, XX), XX
+              reason: PC,
+              message: AC
+            } = null !== DC && void 0 !== DC ? DC : {}, KC = String(null !== (lC = (null !== (oC = CC.vertex) && void 0 !== oC ? oC : {}).entryPoint) && void 0 !== lC ? lC : "");
+            JC(`WebGPU pipeline "${String(null!==(aC=CC.label)&&void 0!==aC?aC:"")}" ${KC} rejected (${String(null!==PC&&void 0!==PC?PC:"no reason")}): ${VC(String(null!==AC&&void 0!==AC?AC:DC),600)}`)
+          }(null !== (DC = lC[0]) && void 0 !== DC ? DC : {}, CC), CC
         }))
-      })), dR(IR("GPUCanvasContext"), "configure", (XX => function() {
-        for (var RX, CX = arguments.length, fX = new Array(CX), aX = 0; aX < CX; aX++) fX[aX] = arguments[aX];
-        const nX = null !== (RX = fX[0]) && void 0 !== RX ? RX : {};
-        var AX, oX;
-        qR++ < 3 && qX(`WebGPU canvas ${String(nX.format)} ${String(null!==(AX=nX.colorSpace)&&void 0!==AX?AX:"srgb")} alpha ${String(null!==(oX=nX.alphaMode)&&void 0!==oX?oX:"opaque")}`);
-        return cR(XX, this, fX)
-      })), OR(IR("GPURenderPassEncoder")), OR(IR("GPURenderBundleEncoder"))
+      })), cD(WD("GPUCanvasContext"), "configure", (CC => function() {
+        for (var DC, lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
+        const PC = null !== (DC = oC[0]) && void 0 !== DC ? DC : {};
+        var AC, KC;
+        JD++ < 3 && JC(`WebGPU canvas ${String(PC.format)} ${String(null!==(AC=PC.colorSpace)&&void 0!==AC?AC:"srgb")} alpha ${String(null!==(KC=PC.alphaMode)&&void 0!==KC?KC:"opaque")}`);
+        return bD(CC, this, oC)
+      })), gD(WD("GPURenderPassEncoder")), gD(WD("GPURenderBundleEncoder"))
     }
-    const tR = 1e4,
-      rR = 6e4,
-      XC = 5e3,
-      RC = 3e3,
-      CC = 100;
-    let fC = null,
-      aC = !1,
-      nC = {
-        ...UR.b
+    const ND = 1e4,
+      pD = 6e4,
+      Cl = 5e3,
+      Dl = 3e3,
+      ll = 100;
+    let ol = null,
+      al = !1,
+      Pl = {
+        ...TD.b
       },
-      AC = !1,
-      oC = null,
-      iC = 0,
-      LC = () => {};
-    const cC = new Promise((XX => {
-      LC = XX
+      Al = !1,
+      Kl = null,
+      Ll = 0,
+      vl = () => {};
+    const bl = new Promise((CC => {
+      vl = CC
     }));
 
-    function dC() {
-      var XX;
-      aC || (aC = !0, nC = Object.assign(window.bloxdRenderDebug ??= {
-        ...UR.b
+    function cl() {
+      var CC;
+      al || (al = !0, Pl = Object.assign(window.bloxdRenderDebug ??= {
+        ...TD.b
       }, {
-        faceCull: "0" === (0, nX.p)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (XX = (0, nX.p)("adrenoProbe")) && void 0 !== XX ? XX : ""
-      }), qX("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), hR || "undefined" === typeof window || (hR = !0, "undefined" !== typeof WebGL2RenderingContext && WR(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && WR(WebGLRenderingContext.prototype, !1)), ER(), (0, nX.b)("renderProbe", (() => {
-        bC("console")
-      })), NC(), setInterval(TC, XC))
+        faceCull: "0" === (0, PC.o)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (CC = (0, PC.o)("adrenoProbe")) && void 0 !== CC ? CC : ""
+      }), JC("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), hD || "undefined" === typeof window || (hD = !0, "undefined" !== typeof WebGL2RenderingContext && uD(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && uD(WebGLRenderingContext.prototype, !1)), YD(), (0, PC.c)("renderProbe", (() => {
+        il("console")
+      })), rl(), setInterval(Rl, Cl))
     }
 
-    function hC(XX) {
-      var RX, CX;
-      dC(), fC = null !== (RX = null === XX || void 0 === XX ? void 0 : XX.backend) && void 0 !== RX ? RX : null;
-      const fX = `, renderer param ${null!==(CX=(0,nX.p)("renderer"))&&void 0!==CX?CX:"none"}, faceCull ${"0"===nC.faceCull?"off (whole parts)":"on"}, adrenoProbe ${nC.adrenoProbe||"none"}`;
-      qX(`${(0,FR.e)(XX)}${null===XX?"":fX}`)
+    function hl(CC) {
+      var DC, lC;
+      cl(), ol = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.backend) && void 0 !== DC ? DC : null;
+      const oC = `, renderer param ${null!==(lC=(0,PC.o)("renderer"))&&void 0!==lC?lC:"none"}, faceCull ${"0"===Pl.faceCull?"off (whole parts)":"on"}, adrenoProbe ${Pl.adrenoProbe||"none"}`;
+      JC(`${(0,dD.d)(CC)}${null===CC?"":oC}`)
     }
 
-    function PC() {
-      const XX = performance.now(),
-        RX = GC(cC, tR, rR).then((RX => bC(`${Math.round((performance.now()-XX)/1e3)} s after playable${RX?"":", no terrain drawn yet"}`)));
-      (0, aX.e)(qX, (async () => {
-        await RX, await oC
+    function kl() {
+      const CC = performance.now(),
+        DC = Ql(bl, ND, pD).then((DC => il(`${Math.round((performance.now()-CC)/1e3)} s after playable${DC?"":", no terrain drawn yet"}`)));
+      (0, aC.e)(JC, (async () => {
+        await DC, await Kl
       }))
     }
-    async function GC(XX, RX, CX) {
-      const aX = (0, fX.e)(CX).then((() => !1));
-      return await (0, fX.e)(RX), Promise.race([XX.then((() => !0)), aX])
+    async function Ql(CC, DC, lC) {
+      const aC = (0, oC.b)(lC).then((() => !1));
+      return await (0, oC.b)(DC), Promise.race([CC.then((() => !0)), aC])
     }
 
-    function NC() {
+    function rl() {
       requestAnimationFrame((() => {
-        iC++, NC()
+        Ll++, rl()
       }))
     }
 
-    function eC() {
-      var XX, RX, CX;
-      if (AC) return;
-      (AC = !0, qX(`renderer caps ${null!==(XX=nC.caps)&&void 0!==XX?XX:"(not noted)"}; terrain fetch ${null!==(RX=nC.fetch)&&void 0!==RX?RX:"(not noted)"}`), nC.adrenoProbe) && qX(`adrenoProbe ${nC.adrenoProbe} asked; in force (storage fetch only): ${null!==(CX=nC.probe)&&void 0!==CX?CX:"(not noted)"}`);
-      const fX = FX.context;
-      if (fX) {
-        for (const XX of function(XX) {
-            var RX;
-            const CX = [],
-              fX = XX.getExtension("WEBGL_debug_renderer_info"),
-              aX = fX ? XX.getParameter(fX.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              nX = fX ? XX.getParameter(fX.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            CX.push(`GL ${String(XX.getParameter(XX.VERSION))} | ${String(XX.getParameter(XX.SHADING_LANGUAGE_VERSION))} | ${String(XX.getParameter(XX.VENDOR))} / ${String(XX.getParameter(XX.RENDERER))}`), CX.push(`GL unmasked ${aX} / ${nX}`);
-            const AX = [
-              ["MAX_TEXTURE_SIZE", XX.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", XX.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", XX.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", XX.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", XX.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", XX.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", XX.MAX_RENDERBUFFER_SIZE]
+    function yl() {
+      var CC, DC, lC;
+      if (Al) return;
+      (Al = !0, JC(`renderer caps ${null!==(CC=Pl.caps)&&void 0!==CC?CC:"(not noted)"}; terrain fetch ${null!==(DC=Pl.fetch)&&void 0!==DC?DC:"(not noted)"}`), Pl.adrenoProbe) && JC(`adrenoProbe ${Pl.adrenoProbe} asked; in force (storage fetch only): ${null!==(lC=Pl.probe)&&void 0!==lC?lC:"(not noted)"}`);
+      const oC = dC.context;
+      if (oC) {
+        for (const CC of function(CC) {
+            var DC;
+            const lC = [],
+              oC = CC.getExtension("WEBGL_debug_renderer_info"),
+              aC = oC ? CC.getParameter(oC.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              PC = oC ? CC.getParameter(oC.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            lC.push(`GL ${String(CC.getParameter(CC.VERSION))} | ${String(CC.getParameter(CC.SHADING_LANGUAGE_VERSION))} | ${String(CC.getParameter(CC.VENDOR))} / ${String(CC.getParameter(CC.RENDERER))}`), lC.push(`GL unmasked ${aC} / ${PC}`);
+            const AC = [
+              ["MAX_TEXTURE_SIZE", CC.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", CC.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", CC.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", CC.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", CC.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", CC.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", CC.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in XX && AX.push(["MAX_UNIFORM_BLOCK_SIZE", XX.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", XX.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", XX.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", XX.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), CX.push(`GL limits ${AX.map((RX=>{let[CX,fX]=RX;return`${CX} ${String(XX.getParameter(fX))}`})).join(", ")}`);
-            const oX = (RX, CX) => {
-              const fX = XX.getShaderPrecisionFormat(RX, XX.HIGH_FLOAT),
-                aX = XX.getShaderPrecisionFormat(RX, XX.HIGH_INT);
-              return `${CX} highp float ${fX?`${fX.rangeMin}/${fX.rangeMax}/${fX.precision}`:"?"} int ${aX?`${aX.rangeMin}/${aX.rangeMax}/${aX.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in CC && AC.push(["MAX_UNIFORM_BLOCK_SIZE", CC.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", CC.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", CC.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", CC.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), lC.push(`GL limits ${AC.map((DC=>{let[lC,oC]=DC;return`${lC} ${String(CC.getParameter(oC))}`})).join(", ")}`);
+            const KC = (DC, lC) => {
+              const oC = CC.getShaderPrecisionFormat(DC, CC.HIGH_FLOAT),
+                aC = CC.getShaderPrecisionFormat(DC, CC.HIGH_INT);
+              return `${lC} highp float ${oC?`${oC.rangeMin}/${oC.rangeMax}/${oC.precision}`:"?"} int ${aC?`${aC.rangeMin}/${aC.rangeMax}/${aC.precision}`:"?"}`
             };
-            CX.push(`GL precision ${oX(XX.VERTEX_SHADER,"VS")}, ${oX(XX.FRAGMENT_SHADER,"FS")}`);
-            const iX = XX.getContextAttributes();
-            return CX.push(`GL context ${JSON.stringify(iX)} drawingBuffer ${XX.drawingBufferWidth}x${XX.drawingBufferHeight}${"drawingBufferFormat"in XX?` format 0x${Number(XX.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in XX?` ${String(XX.drawingBufferColorSpace)}`:""}`), CX.push(`GL extensions ${(null!==(RX=XX.getSupportedExtensions())&&void 0!==RX?RX:[]).join(" ")}`), CX
-          }(fX)) qX(XX);
+            lC.push(`GL precision ${KC(CC.VERTEX_SHADER,"VS")}, ${KC(CC.FRAGMENT_SHADER,"FS")}`);
+            const LC = CC.getContextAttributes();
+            return lC.push(`GL context ${JSON.stringify(LC)} drawingBuffer ${CC.drawingBufferWidth}x${CC.drawingBufferHeight}${"drawingBufferFormat"in CC?` format 0x${Number(CC.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in CC?` ${String(CC.drawingBufferColorSpace)}`:""}`), lC.push(`GL extensions ${(null!==(DC=CC.getSupportedExtensions())&&void 0!==DC?DC:[]).join(" ")}`), lC
+          }(oC)) JC(CC);
         ! function() {
-          if (!FX.context) return;
-          let XX = 0,
-            RX = 0;
-          for (const [CX, fX] of VX) !fX.gl.isContextLost() && fX.gl.isProgram(CX) && (RX++, pR(fX.gl, CX, fX), null !== fX.terrain && XX++);
-          qX(`programs: ${RX} live of ${VX.length} linked, ${XX} packed terrain; CPU page copies ${Math.round(FX.shadowBytes/1048576)} MiB (${FX.uncopied} over budget)`)
+          if (!dC.context) return;
+          let CC = 0,
+            DC = 0;
+          for (const [lC, oC] of ZC) !oC.gl.isContextLost() && oC.gl.isProgram(lC) && (DC++, BD(oC.gl, lC, oC), null !== oC.terrain && CC++);
+          JC(`programs: ${DC} live of ${ZC.length} linked, ${CC} packed terrain; CPU page copies ${Math.round(dC.shadowBytes/1048576)} MiB (${dC.uncopied} over budget)`)
         }()
       }
     }
 
-    function bC(XX) {
-      return oC ??= async function(XX) {
-        eC(), "webgpu" === fC ? (QC(), "1" === nC.slotCheck && qX("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), nC.slotCheck = "1", await
-          function(XX) {
-            if (null !== YR) return Promise.resolve();
-            const RX = [];
-            return YR = RX, new Promise((CX => {
+    function il(CC) {
+      return Kl ??= async function(CC) {
+        yl(), "webgpu" === ol ? (Xl(), "1" === Pl.slotCheck && JC("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), Pl.slotCheck = "1", await
+          function(CC) {
+            if (null !== VD) return Promise.resolve();
+            const DC = [];
+            return VD = DC, new Promise((lC => {
               setTimeout((() => {
-                YR = null, qX(`WebGPU draw ranges (${XX}): ${RX.length} terrain draws recorded in a second (first ${LR}; bundles replay without new ones)`);
-                for (const XX of RX) qX(XX);
-                CX()
+                VD = null, JC(`WebGPU draw ranges (${CC}): ${DC.length} terrain draws recorded in a second (first ${vD}; bundles replay without new ones)`);
+                for (const CC of DC) JC(CC);
+                lC()
               }), 1e3)
             }))
-          }(XX), await async function() {
-            if (await (0, UR.f)(nC, "slotCheck", ["1"], RC, CC), "1" === nC.slotCheck) return void qX(`slot check: no answer in ${RC} ms (only the storage fetch has one; a later answer logs on its own)`);
-            QC()
-          }()) : await AR(XX);
-        qX(`check (${XX}) done: bloxdDebug.save() downloads it all`)
-      }(XX).catch((RX => {
-        qX(`check (${XX}) failed: ${String(RX)}`)
+          }(CC), await async function() {
+            if (await (0, TD.f)(Pl, "slotCheck", ["1"], Dl, ll), "1" === Pl.slotCheck) return void JC(`slot check: no answer in ${Dl} ms (only the storage fetch has one; a later answer logs on its own)`);
+            Xl()
+          }()) : await AD(CC);
+        JC(`check (${CC}) done: bloxdDebug.save() downloads it all`)
+      }(CC).catch((DC => {
+        JC(`check (${CC}) failed: ${String(DC)}`)
       })).finally((() => {
-        oC = null
-      })), oC
+        Kl = null
+      })), Kl
     }
 
-    function QC() {
-      void 0 !== nC.slotCheck && "1" !== nC.slotCheck && (qX(nC.slotCheck), delete nC.slotCheck)
+    function Xl() {
+      void 0 !== Pl.slotCheck && "1" !== Pl.slotCheck && (JC(Pl.slotCheck), delete Pl.slotCheck)
     }
 
-    function TC() {
-      const XX = XX => iC ? (XX / iC).toFixed(1) : "0",
-        RX = function() {
-          const XX = DR;
-          return DR = {
+    function Rl() {
+      const CC = CC => Ll ? (CC / Ll).toFixed(1) : "0",
+        DC = function() {
+          const CC = HD;
+          return HD = {
             draws: 0,
             faces: 0
-          }, XX
+          }, CC
         }(),
-        CX = function() {
-          const XX = bR;
-          return bR = {
+        lC = function() {
+          const CC = iD;
+          return iD = {
             inst: {
               draws: 0,
               faces: 0
@@ -1405,30 +1408,30 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, XX
+          }, CC
         }(),
-        fX = function() {
-          const XX = QR;
-          return QR = {
+        oC = function() {
+          const CC = XD;
+          return XD = {
             buffer: 0,
             texture: 0
-          }, XX
+          }, CC
         }();
-      QC(), ("webgpu" === fC ? RX.draws : CX.inst.draws + CX.tex.draws) > 0 && LC();
-      const aX = "webgpu" === fC ? [`terrain ${XX(RX.draws)} draws ${XX(RX.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((XX => CX[XX].draws > 0)).map((RX => `${RX} ${XX(CX[RX].draws)} draws ${XX(CX[RX].faces)} faces a frame`));
-      qX(`${iC} frames: ${aX.join(", ")||"no draws"}; uploaded ${Math.round(fX.buffer/1024)} KiB to buffers, ${Math.round(fX.texture/1024)} KiB to data textures`), iC = 0
+      Xl(), ("webgpu" === ol ? DC.draws : lC.inst.draws + lC.tex.draws) > 0 && vl();
+      const aC = "webgpu" === ol ? [`terrain ${CC(DC.draws)} draws ${CC(DC.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((CC => lC[CC].draws > 0)).map((DC => `${DC} ${CC(lC[DC].draws)} draws ${CC(lC[DC].faces)} faces a frame`));
+      JC(`${Ll} frames: ${aC.join(", ")||"no draws"}; uploaded ${Math.round(oC.buffer/1024)} KiB to buffers, ${Math.round(oC.texture/1024)} KiB to data textures`), Ll = 0
     }
   },
-  5444: (XX, RX, CX) => {
-    function fX(XX) {
-      if (null === XX) return "backend: none picked (no renderer build)";
-      const RX = XX.adapter ? `${XX.adapter.vendor}/${XX.adapter.architecture}` : "none";
-      return `backend ${XX.backend}: reason ${XX.reason}, source ${XX.source}, adapter ${RX}`
+  5805: (CC, DC, lC) => {
+    function oC(CC) {
+      if (null === CC) return "backend: none picked (no renderer build)";
+      const DC = CC.adapter ? `${CC.adapter.vendor}/${CC.adapter.architecture}` : "none";
+      return `backend ${CC.backend}: reason ${CC.reason}, source ${CC.source}, adapter ${DC}`
     }
-    CX.d(RX, {
-      e: () => fX
+    lC.d(DC, {
+      d: () => oC
     })
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,112 +1,234 @@
 export const id = 621;
 export const ids = [621];
 export const modules = {
-  53887: (XX, RX, CX) => {
-    CX.d(RX, {
-      ensureLocalBloxdTypes: () => bX
+  54262: (CC, DC, lC) => {
+    function oC() {
+      return oC = Object.assign ? Object.assign.bind() : function(CC) {
+        for (var DC = 1; DC < arguments.length; DC++) {
+          var lC = arguments[DC];
+          for (var oC in lC)({}).hasOwnProperty.call(lC, oC) && (CC[oC] = lC[oC])
+        }
+        return CC
+      }, oC.apply(null, arguments)
+    }
+    lC.d(DC, {
+      e: () => hC,
+      f: () => KC
     });
-    var fX = CX(5507),
-      aX = CX(53797),
-      nX = CX(53791),
-      AX = CX(38309),
-      oX = CX(38320),
-      iX = CX(38330);
-    const LX = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
-
-    function cX(XX) {
-      return XX.replace(/^\//, "")
-    }
-
-    function dX(XX) {
-      return cX((0, oX.r)(XX.name, "")).replace(/\/$/, "")
-    }
-
-    function hX(XX) {
-      return XX.typesVfsPath.slice(XX.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function PX(XX) {
-      return JSON.stringify({
-        name: XX.specifier,
-        types: hX(XX)
-      }, null, "\t") + "\n"
-    }
-    async function GX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const CX = [];
-      for await (const [fX, aX] of XX.entries()) {
-        const XX = RX ? `${RX}/${fX}` : fX;
-        "directory" !== aX.kind ? CX.push(XX) : CX.push(...await GX(aX, XX))
-      }
-      return CX
-    }
-    async function NX(XX, RX, CX) {
-      const fX = dX(RX),
-        aX = await (0, iX.n)(XX, fX);
-      if (!aX) return;
-      const nX = new Set([hX(RX), "package.json"]);
-      if (CX)
-        for (const iX of Object.keys(RX.files)) nX.add(iX);
-      const AX = await GX(aX),
-        oX = new Set;
-      for (const dX of AX) {
-        if (nX.has(dX)) continue;
-        await (0, iX.E)(XX, `${fX}/${dX}`);
-        const RX = dX.split("/");
-        for (let XX = 1; XX < RX.length; XX++) oX.add(RX.slice(0, XX).join("/"))
-      }
-      const LX = [...oX].sort(((XX, RX) => RX.split("/").length - XX.split("/").length));
-      for (const dX of LX) try {
-        await (0, iX.E)(XX, `${fX}/${dX}`)
-      } catch (cX) {
-        if (cX instanceof DOMException && "InvalidModificationError" === cX.name) continue;
-        throw cX
-      }
-    }
-
-    function eX(XX) {
-      const RX = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
+    var aC = !1;
+    try {
+      aC = "undefined" !== typeof localStorage
+    } catch (QC) {}
+    var PC = "undefined" !== typeof process,
+      AC = aC && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || PC && {
+        NODE_ENV: "production",
+        PUBLIC_URL: "",
+        WDS_SOCKET_HOST: void 0,
+        WDS_SOCKET_PATH: void 0,
+        WDS_SOCKET_PORT: void 0,
+        FAST_REFRESH: !0,
+        REACT_APP_DEV_URLS: "false"
+      }.DEBUG ? console.log : function(CC) {
+        return ""
       };
-      for (const fX of Object.values(AX.f)) RX[fX.specifier] = [`.${fX.typesVfsPath}`];
-      const CX = [];
-      for (const fX of XX)
-        for (const XX of Object.keys(fX.files)) CX.push(cX((0, oX.r)(fX.name, XX)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: RX
+
+    function KC(CC, DC, lC, aC, PC) {
+      void 0 === aC && (aC = {});
+      var AC = oC({}, bC(lC), aC),
+        KC = function(CC, DC, lC, aC, PC) {
+          var AC = [].concat(DC),
+            KC = kC(CC, lC, aC),
+            LC = KC.compilerHost,
+            vC = KC.updateFile,
+            bC = KC.deleteFile,
+            cC = new Map,
+            hC = 0,
+            QC = oC({}, LC, {
+              getProjectVersion: function() {
+                return hC.toString()
+              },
+              getCompilationSettings: function() {
+                return lC
+              },
+              getCustomTransformers: function() {
+                return PC
+              },
+              getScriptFileNames: function() {
+                return AC.slice()
+              },
+              getScriptSnapshot: function(DC) {
+                var lC = CC.readFile(DC);
+                if (lC && "string" === typeof lC) return aC.ScriptSnapshot.fromString(lC)
+              },
+              getScriptVersion: function(CC) {
+                return cC.get(CC) || "0"
+              },
+              writeFile: CC.writeFile
+            }),
+            rC = {
+              languageServiceHost: QC,
+              updateFile: function(CC) {
+                hC++, cC.set(CC.fileName, hC.toString()), AC.includes(CC.fileName) || AC.push(CC.fileName), vC(CC)
+              },
+              deleteFile: function(CC) {
+                hC++, cC.set(CC.fileName, hC.toString());
+                var DC = AC.indexOf(CC.fileName); - 1 !== DC && AC.splice(DC, 1), bC(CC)
+              }
+            };
+          return rC
+        }(CC, DC, AC, lC, PC),
+        LC = KC.languageServiceHost,
+        vC = KC.updateFile,
+        cC = KC.deleteFile,
+        hC = lC.createLanguageService(LC),
+        QC = hC.getCompilerOptionsDiagnostics();
+      if (QC.length) {
+        var rC = kC(CC, aC, lC);
+        throw new Error(lC.formatDiagnostics(QC, rC.compilerHost))
+      }
+      return {
+        name: "vfs",
+        sys: CC,
+        languageService: hC,
+        getSourceFile: function(CC) {
+          var DC;
+          return null == (DC = hC.getProgram()) ? void 0 : DC.getSourceFile(CC)
         },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...CX]
-      }, null, "\t") + "\n"
+        createFile: function(CC, DC) {
+          vC(lC.createSourceFile(CC, DC, AC.target, !1))
+        },
+        updateFile: function(CC, DC, oC) {
+          var aC = hC.getProgram().getSourceFile(CC);
+          if (!aC) throw new Error("Did not find a source file for " + CC);
+          var PC = aC.text,
+            AC = null != oC ? oC : lC.createTextSpan(0, PC.length),
+            KC = PC.slice(0, AC.start) + DC + PC.slice(AC.start + AC.length),
+            LC = lC.updateSourceFile(aC, KC, {
+              span: AC,
+              newLength: DC.length
+            });
+          vC(LC)
+        },
+        deleteFile: function(CC) {
+          var DC = hC.getProgram().getSourceFile(CC);
+          DC && cC(DC)
+        }
+      }
     }
-    async function bX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const CX = new Set(RX.map((XX => XX.name))),
-        hX = Object.values(AX.f).flatMap((RX => {
-          const fX = cX(RX.typesVfsPath),
-            aX = `${dX(RX)}/package.json`;
-          return [...CX.has(RX.name) ? Object.entries(RX.files).map((CX => {
-            let [fX, aX] = CX;
-            return (0, iX.M)(XX, cX((0, oX.r)(RX.name, fX)), aX)
-          })) : [], (0, iX.M)(XX, fX, RX.types), (0, iX.M)(XX, aX, PX(RX))]
-        }));
-      await Promise.all([(0, iX.M)(XX, "node_modules/@bloxd/index.d.ts", fX.default), (0, iX.M)(XX, "node_modules/@bloxd/globals.d.ts", nX.b), (0, iX.M)(XX, "node_modules/@bloxd/lib.d.ts", aX.b), (0, iX.M)(XX, "node_modules/@bloxd/package.json", LX), (0, iX.M)(XX, "tsconfig.json", eX(RX)), ...hX]), await Promise.all(Object.values(AX.f).map((RX => NX(XX, RX, CX.has(RX.name)))))
+
+    function LC(CC) {
+      throw new Error("Method '" + CC + "' is not implemented.")
+    }
+
+    function vC(CC, DC) {
+      return function() {
+        for (var lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
+        var PC = DC.apply(void 0, oC),
+          KC = "string" === typeof PC ? PC.slice(0, 80) + "..." : PC;
+        return AC.apply(void 0, ["> " + CC].concat(oC)), AC("< " + KC), PC
+      }
+    }
+    var bC = function(CC) {
+        return oC({}, CC.getDefaultCompilerOptions(), {
+          jsx: CC.JsxEmit.React,
+          strict: !0,
+          esModuleInterop: !0,
+          module: CC.ModuleKind.ESNext,
+          suppressOutputPathCheck: !0,
+          skipLibCheck: !0,
+          skipDefaultLibCheck: !0
+        }, CC.versionMajorMinor && Number(CC.versionMajorMinor.split(".")[0]) >= 6 ? {
+          ignoreDeprecations: "6.0"
+        } : {
+          moduleResolution: CC.ModuleResolutionKind.NodeJs
+        })
+      },
+      cC = function(CC) {
+        return CC.replace("/", "/lib.").toLowerCase()
+      };
+
+    function hC(CC) {
+      return {
+        args: [],
+        createDirectory: function() {
+          return LC("createDirectory")
+        },
+        directoryExists: vC("directoryExists", (function(DC) {
+          return Array.from(CC.keys()).some((function(CC) {
+            return CC.startsWith(DC)
+          }))
+        })),
+        exit: function() {
+          return LC("exit")
+        },
+        fileExists: vC("fileExists", (function(DC) {
+          return CC.has(DC) || CC.has(cC(DC))
+        })),
+        getCurrentDirectory: function() {
+          return "/"
+        },
+        getDirectories: function() {
+          return []
+        },
+        getExecutingFilePath: function() {
+          return LC("getExecutingFilePath")
+        },
+        readDirectory: vC("readDirectory", (function(DC) {
+          return "/" === DC ? Array.from(CC.keys()) : []
+        })),
+        readFile: vC("readFile", (function(DC) {
+          var lC;
+          return null != (lC = CC.get(DC)) ? lC : CC.get(cC(DC))
+        })),
+        resolvePath: function(CC) {
+          return CC
+        },
+        newLine: "\n",
+        useCaseSensitiveFileNames: !0,
+        write: function() {
+          return LC("write")
+        },
+        writeFile: function(DC, lC) {
+          CC.set(DC, lC)
+        },
+        deleteFile: function(DC) {
+          CC.delete(DC)
+        }
+      }
+    }
+
+    function kC(CC, DC, lC) {
+      var aC = new Map;
+      return {
+        compilerHost: oC({}, CC, {
+          getCanonicalFileName: function(CC) {
+            return CC
+          },
+          getDefaultLibFileName: function() {
+            return "/" + lC.getDefaultLibFileName(DC)
+          },
+          getNewLine: function() {
+            return CC.newLine
+          },
+          getSourceFile: function(oC, PC) {
+            var AC, KC;
+            return aC.get(oC) || (KC = lC.createSourceFile(oC, CC.readFile(oC), null != (AC = null != PC ? PC : DC.target) ? AC : bC(lC).target, !1), aC.set(KC.fileName, KC), KC)
+          },
+          useCaseSensitiveFileNames: function() {
+            return CC.useCaseSensitiveFileNames
+          }
+        }),
+        updateFile: function(DC) {
+          var lC = aC.has(DC.fileName);
+          return CC.writeFile(DC.fileName, DC.text), aC.set(DC.fileName, DC), lC
+        },
+        deleteFile: function(DC) {
+          var lC = aC.has(DC.fileName);
+          return aC.delete(DC.fileName), CC.deleteFile(DC.fileName), lC
+        }
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

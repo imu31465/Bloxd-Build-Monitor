@@ -1,351 +1,370 @@
 export const id = 31;
 export const ids = [31];
 export const modules = {
-  5571: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => eX,
-      f: () => bX
+  5967: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      d: () => iC
     });
-    var fX = CX(1189),
-      aX = CX.n(fX),
-      nX = CX(58),
-      AX = CX(1275),
-      oX = CX(5573),
-      iX = CX(2113),
-      LX = CX(3460),
-      cX = CX(5577),
-      dX = CX(1373);
-    const hX = new WeakMap;
-    let PX = 0;
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(81),
+      AC = lC(1312),
+      KC = lC(5973),
+      LC = lC(2186),
+      vC = lC(3564),
+      bC = lC(5975),
+      cC = lC(1431);
+    const hC = new WeakMap;
+    let kC = 0;
 
-    function GX(XX) {
-      let RX = hX.get(XX);
-      return void 0 === RX && (RX = PX++, hX.set(XX, RX)), RX
+    function QC(CC) {
+      let DC = hC.get(CC);
+      return void 0 === DC && (DC = kC++, hC.set(CC, DC)), DC
     }
 
-    function NX(XX) {
+    function rC(CC) {
       let {
-        piece: RX
-      } = XX;
-      return "space" === RX.kind ? (0, dX.jsx)(dX.Fragment, {
-        children: RX.text
-      }) : (0, dX.jsx)("span", {
+        piece: DC
+      } = CC;
+      return "space" === DC.kind ? (0, cC.jsx)(cC.Fragment, {
+        children: DC.text
+      }) : (0, cC.jsx)("span", {
         className: "DialogueWord",
         style: {
-          "--word-delay": `${RX.delayMs}ms`
+          "--word-delay": `${DC.delayMs}ms`
         },
-        children: (0, dX.jsx)(oX.c, {
-          text: "icon" === RX.kind ? `[[${RX.icon}]]` : RX.text
+        children: (0, cC.jsx)(KC.c, {
+          text: "icon" === DC.kind ? `[[${DC.icon}]]` : DC.text
         })
       })
     }
 
-    function eX(XX) {
+    function yC(CC) {
       let {
-        display: RX
-      } = XX;
+        display: DC
+      } = CC;
       const {
-        selectedLanguage: CX
-      } = (0, AX.E)(), fX = (0, nX.useMemo)((() => (0, cX.c)((0, cX.g)(RX).plan.pieces)), [RX, CX.code]);
-      return (0, dX.jsxs)("div", {
-        className: aX()("Dialogue", {
-          DialogueAnimateIn: !1 !== RX.animateIn
+        selectedLanguage: lC
+      } = (0, AC.E)(), oC = (0, PC.useMemo)((() => (0, bC.c)((0, bC.g)(DC).plan.pieces)), [DC, lC.code]);
+      return (0, cC.jsxs)("div", {
+        className: aC()("Dialogue", {
+          DialogueAnimateIn: !1 !== DC.animateIn
         }),
-        children: [RX.speakerName && (0, dX.jsx)(iX.e, {
-          text: RX.speakerName,
+        children: [DC.speakerName && (0, cC.jsx)(LC.b, {
+          text: DC.speakerName,
           className: "DialogueSpeaker"
-        }), (0, dX.jsx)("p", {
+        }), (0, cC.jsx)("p", {
           className: "DialogueLine",
-          children: fX.map(((XX, RX) => 1 === XX.length && "space" === XX[0].kind ? XX[0].text : (0, dX.jsx)("span", {
+          children: oC.map(((CC, DC) => 1 === CC.length && "space" === CC[0].kind ? CC[0].text : (0, cC.jsx)("span", {
             className: "DialogueGlue",
-            children: XX.map(((XX, RX) => (0, dX.jsx)(NX, {
-              piece: XX
-            }, RX)))
-          }, RX)))
+            children: CC.map(((CC, DC) => (0, cC.jsx)(rC, {
+              piece: CC
+            }, DC)))
+          }, DC)))
         })]
       })
     }
-    const bX = (0, nX.memo)((function() {
-      const XX = (0, LX.k)("dialogue");
-      return (0, dX.jsx)("div", {
+    const iC = (0, PC.memo)((function() {
+      const CC = (0, vC.h)("dialogue");
+      return (0, cC.jsx)("div", {
         className: "DialogueAnchor",
         "data-camera-keeper": "",
         role: "status",
         "aria-live": "polite",
         "aria-atomic": "true",
-        children: XX && (0, dX.jsx)(eX, {
-          display: XX
-        }, GX(XX))
+        children: CC && (0, cC.jsx)(yC, {
+          display: CC
+        }, QC(CC))
       })
     }))
   },
-  5573: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => oX
+  5973: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC
     });
-    var fX = CX(58),
-      aX = CX(381),
-      nX = CX(2124),
-      AX = CX(1373);
+    var oC = lC(81),
+      aC = lC(368),
+      PC = lC(2203),
+      AC = lC(1431);
 
-    function oX(XX) {
+    function KC(CC) {
       let {
-        text: RX
-      } = XX;
-      const CX = [];
-      let oX = "";
-      return (0, aX.pc)(RX).forEach(((XX, RX) => {
-        if ("string" === typeof XX || !(0, nX.c)(XX.icon)) return void(oX += "string" === typeof XX ? XX : XX.icon);
-        const aX = Math.max(0, oX.trimEnd().search(/\S{1,12}$/));
-        CX.push((0, AX.jsxs)(fX.Fragment, {
-          children: [oX.slice(0, aX), (0, AX.jsxs)("span", {
+        text: DC
+      } = CC;
+      const lC = [];
+      let KC = "";
+      return (0, aC.fc)(DC).forEach(((CC, DC) => {
+        if ("string" === typeof CC || !(0, PC.d)(CC.icon)) return void(KC += "string" === typeof CC ? CC : CC.icon);
+        const aC = Math.max(0, KC.trimEnd().search(/\S{1,12}$/));
+        lC.push((0, AC.jsxs)(oC.Fragment, {
+          children: [KC.slice(0, aC), (0, AC.jsxs)("span", {
             className: "InlineIconTextGlue",
-            children: [oX.slice(aX), (0, AX.jsx)("span", {
+            children: [KC.slice(aC), (0, AC.jsx)("span", {
               className: "InlineIconTextIcon",
               role: "img",
-              "aria-label": XX.icon,
-              children: (0, AX.jsx)(nX.b, {
-                itemName: XX.icon,
+              "aria-label": CC.icon,
+              children: (0, AC.jsx)(PC.c, {
+                itemName: CC.icon,
                 amount: 0
               })
             })]
           })]
-        }, RX)), oX = ""
-      })), CX.push(oX), (0, AX.jsx)(AX.Fragment, {
-        children: CX
+        }, DC)), KC = ""
+      })), lC.push(KC), (0, AC.jsx)(AC.Fragment, {
+        children: lC
       })
     }
   },
-  5577: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => xX,
-      g: () => FX
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var fX = CX(5581),
-      aX = CX(381);
-    const nX = 120,
-      AX = 260,
-      oX = 1.15,
-      iX = 1.2,
-      LX = 2,
-      cX = 1.08,
-      dX = .8,
-      hX = .95,
-      PX = 8,
-      GX = "[\"')\\]\u300d\u300f\uff09]*",
-      NX = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${GX}$`),
-      eX = new RegExp(`[?\uff1f]${GX}$`),
-      bX = new RegExp(`[!\uff01]${GX}$`),
-      QX = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      TX = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      uX = new RegExp(`[${TX}]`),
-      jX = new RegExp(`[${TX}]|[^${TX}]+`, "g"),
-      SX = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function zX(XX) {
-      let RX = 2166136261;
-      for (let CX = 0; CX < XX.length; CX++) RX ^= XX.charCodeAt(CX), RX = Math.imul(RX, 16777619);
-      return (RX >>> 0) / 4294967295 * 2 - 1
+    function PC(CC) {
+      let {
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
+    }
+  },
+  5975: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => MC,
+      g: () => dC
+    });
+    var oC = lC(5977),
+      aC = lC(368);
+    const PC = 120,
+      AC = 260,
+      KC = 1.15,
+      LC = 1.2,
+      vC = 2,
+      bC = 1.08,
+      cC = .8,
+      hC = .95,
+      kC = 8,
+      QC = "[\"')\\]\u300d\u300f\uff09]*",
+      rC = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${QC}$`),
+      yC = new RegExp(`[?\uff1f]${QC}$`),
+      iC = new RegExp(`[!\uff01]${QC}$`),
+      XC = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      RC = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      EC = new RegExp(`[${RC}]`),
+      xC = new RegExp(`[${RC}]|[^${RC}]+`, "g"),
+      nC = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+
+    function wC(CC) {
+      let DC = 2166136261;
+      for (let lC = 0; lC < CC.length; lC++) DC ^= CC.charCodeAt(lC), DC = Math.imul(DC, 16777619);
+      return (DC >>> 0) / 4294967295 * 2 - 1
     }
 
-    function WX(XX) {
-      var RX;
-      if (uX.test(XX)) return 1;
-      const CX = XX.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        fX = CX.replace(/[^0-9]/g, "");
-      if (fX.length > 0 && !/\p{L}/u.test(CX)) return Math.min(fX.length, 4);
-      const aX = null !== (RX = CX.match(SX)) && void 0 !== RX ? RX : [];
-      if (0 === aX.length) {
-        var nX, AX;
-        const XX = null !== (nX = null === (AX = CX.match(/\p{L}/gu)) || void 0 === AX ? void 0 : AX.length) && void 0 !== nX ? nX : 0;
-        return 0 === XX ? 0 : Math.min(Math.max(1, Math.round(XX / 2.5)), PX)
+    function uC(CC) {
+      var DC;
+      if (EC.test(CC)) return 1;
+      const lC = CC.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        oC = lC.replace(/[^0-9]/g, "");
+      if (oC.length > 0 && !/\p{L}/u.test(lC)) return Math.min(oC.length, 4);
+      const aC = null !== (DC = lC.match(nC)) && void 0 !== DC ? DC : [];
+      if (0 === aC.length) {
+        var PC, AC;
+        const CC = null !== (PC = null === (AC = lC.match(/\p{L}/gu)) || void 0 === AC ? void 0 : AC.length) && void 0 !== PC ? PC : 0;
+        return 0 === CC ? 0 : Math.min(Math.max(1, Math.round(CC / 2.5)), kC)
       }
-      const oX = CX.replace(/[^\p{L}]/gu, ""),
-        iX = aX.length > 1 && "e" === aX.at(-1) && oX.endsWith("e") && !oX.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(XX.replace(/[^\p{L}]/gu, ""));
-      return Math.min(aX.length - (iX ? 1 : 0), PX)
+      const KC = lC.replace(/[^\p{L}]/gu, ""),
+        LC = aC.length > 1 && "e" === aC.at(-1) && KC.endsWith("e") && !KC.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(CC.replace(/[^\p{L}]/gu, ""));
+      return Math.min(aC.length - (LC ? 1 : 0), kC)
     }
 
-    function ZX(XX) {
-      return XX.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function jC(CC) {
+      return CC.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function JX(XX) {
-      const RX = XX.replace(/[^\p{L}]/gu, "");
-      return RX.length >= 2 && RX === RX.toUpperCase() && RX !== RX.toLowerCase()
+    function SC(CC) {
+      const DC = CC.replace(/[^\p{L}]/gu, "");
+      return DC.length >= 2 && DC === DC.toUpperCase() && DC !== DC.toLowerCase()
     }
 
-    function pX(XX, RX) {
-      var CX;
-      const PX = RX && (0, fX.k)(RX),
-        GX = null !== (CX = null === PX || void 0 === PX ? void 0 : PX.syllableMs) && void 0 !== CX ? CX : fX.d,
-        TX = function(XX) {
-          const RX = [];
-          for (const fX of (0, aX.pc)(XX))
-            if ("string" === typeof fX)
-              for (const XX of fX.split(/(\s+)/)) {
-                if ("" === XX) continue;
-                if (/^\s+$/.test(XX)) {
-                  RX.push({
+    function BC(CC, DC) {
+      var lC;
+      const kC = DC && (0, oC.h)(DC),
+        QC = null !== (lC = null === kC || void 0 === kC ? void 0 : kC.syllableMs) && void 0 !== lC ? lC : oC.b,
+        RC = function(CC) {
+          const DC = [];
+          for (const oC of (0, aC.fc)(CC))
+            if ("string" === typeof oC)
+              for (const CC of oC.split(/(\s+)/)) {
+                if ("" === CC) continue;
+                if (/^\s+$/.test(CC)) {
+                  DC.push({
                     kind: "space",
-                    text: XX
+                    text: CC
                   });
                   continue
                 }
-                if (!uX.test(XX)) {
-                  RX.push({
+                if (!EC.test(CC)) {
+                  DC.push({
                     kind: "word",
-                    text: XX,
+                    text: CC,
                     delayMs: 0
                   });
                   continue
                 }
-                let fX = !0;
-                for (const aX of null !== (CX = XX.match(jX)) && void 0 !== CX ? CX : []) {
-                  var CX;
-                  const XX = RX.at(-1);
-                  fX || "word" !== (null === XX || void 0 === XX ? void 0 : XX.kind) || uX.test(aX) || /[\p{L}\p{N}]/u.test(aX) ? (fX || RX.push({
+                let oC = !0;
+                for (const aC of null !== (lC = CC.match(xC)) && void 0 !== lC ? lC : []) {
+                  var lC;
+                  const CC = DC.at(-1);
+                  oC || "word" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || EC.test(aC) || /[\p{L}\p{N}]/u.test(aC) ? (oC || DC.push({
                     kind: "space",
                     text: "\u200b"
-                  }), RX.push({
+                  }), DC.push({
                     kind: "word",
-                    text: aX,
+                    text: aC,
                     delayMs: 0
-                  }), fX = !1) : XX.text += aX
+                  }), oC = !1) : CC.text += aC
                 }
-              } else RX.push({
+              } else DC.push({
                 kind: "icon",
-                text: fX.icon,
+                text: oC.icon,
                 delayMs: 0
               });
-          return RX
-        }(XX),
-        SX = [];
-      let pX = [];
-      for (const fX of TX) "space" !== fX.kind && (pX.push(fX), NX.test(fX.text) && (SX.push(pX), pX = []));
-      SX.push(pX);
-      const BX = [];
-      let VX = 0;
-      for (const fX of SX) {
-        var MX, UX;
-        const XX = null !== (MX = null === (UX = fX.at(-1)) || void 0 === UX ? void 0 : UX.text) && void 0 !== MX ? MX : "",
-          RX = eX.test(XX),
-          CX = bX.test(XX),
-          aX = fX.map((XX => "word" === XX.kind ? WX(XX.text) : 1)),
-          TX = aX.findLastIndex((XX => XX > 0));
-        for (const [eX, bX] of fX.entries()) {
-          const XX = "word" === bX.kind,
-            fX = aX[eX];
-          bX.delayMs = VX;
-          for (let aX = 0; PX && aX < fX; aX++) {
+          return DC
+        }(CC),
+        nC = [];
+      let BC = [];
+      for (const oC of RC) "space" !== oC.kind && (BC.push(oC), rC.test(oC.text) && (nC.push(BC), BC = []));
+      nC.push(BC);
+      const sC = [];
+      let ZC = 0;
+      for (const oC of nC) {
+        var UC, TC;
+        const CC = null !== (UC = null === (TC = oC.at(-1)) || void 0 === TC ? void 0 : TC.text) && void 0 !== UC ? UC : "",
+          DC = yC.test(CC),
+          lC = iC.test(CC),
+          aC = oC.map((CC => "word" === CC.kind ? uC(CC.text) : 1)),
+          RC = aC.findLastIndex((CC => CC > 0));
+        for (const [yC, iC] of oC.entries()) {
+          const CC = "word" === iC.kind,
+            oC = aC[yC];
+          iC.delayMs = ZC;
+          for (let aC = 0; kC && aC < oC; aC++) {
             const {
-              intonation: nX
-            } = PX;
-            let AX = TX > 0 ? -nX.declineSemitones * (eX / TX) : 0;
-            AX += zX(`${ZX(bX.text)}|${aX}`) * nX.variationSemitones;
-            const NX = Math.min(1, nX.variationSemitones);
-            let QX = PX.glideSemitones,
-              uX = 1;
-            CX && (AX += nX.exclaimLiftSemitones, uX *= oX), RX && eX === TX && (AX += nX.questionRiseSemitones * (fX > 1 ? .5 + .5 * aX / (fX - 1) : 1), aX === fX - 1 && (QX = Math.abs(QX) + nX.questionRiseSemitones / 2)), XX && JX(bX.text) && (AX += LX * NX, uX *= iX), fX > 1 && 0 === aX && (AX += dX * NX, uX *= cX), BX.push({
-              atMs: VX + aX * GX,
-              semitones: AX,
-              glideSemitones: QX,
-              durationMs: aX < fX - 1 ? Math.min(PX.durationMs, GX * hX) : PX.durationMs,
-              level: uX
+              intonation: PC
+            } = kC;
+            let AC = RC > 0 ? -PC.declineSemitones * (yC / RC) : 0;
+            AC += wC(`${jC(iC.text)}|${aC}`) * PC.variationSemitones;
+            const rC = Math.min(1, PC.variationSemitones);
+            let XC = kC.glideSemitones,
+              EC = 1;
+            lC && (AC += PC.exclaimLiftSemitones, EC *= KC), DC && yC === RC && (AC += PC.questionRiseSemitones * (oC > 1 ? .5 + .5 * aC / (oC - 1) : 1), aC === oC - 1 && (XC = Math.abs(XC) + PC.questionRiseSemitones / 2)), CC && SC(iC.text) && (AC += vC * rC, EC *= LC), oC > 1 && 0 === aC && (AC += cC * rC, EC *= bC), sC.push({
+              atMs: ZC + aC * QC,
+              semitones: AC,
+              glideSemitones: XC,
+              durationMs: aC < oC - 1 ? Math.min(kC.durationMs, QC * hC) : kC.durationMs,
+              level: EC
             })
           }
-          VX += fX * GX + (NX.test(bX.text) ? AX : QX.test(bX.text) ? nX : 0)
+          ZC += oC * QC + (rC.test(iC.text) ? AC : XC.test(iC.text) ? PC : 0)
         }
       }
       return {
-        pieces: TX.map((XX => "space" === XX.kind ? XX : "icon" === XX.kind ? {
+        pieces: RC.map((CC => "space" === CC.kind ? CC : "icon" === CC.kind ? {
           kind: "icon",
-          icon: XX.text,
-          delayMs: XX.delayMs
+          icon: CC.text,
+          delayMs: CC.delayMs
         } : {
           kind: "word",
-          text: XX.text,
-          delayMs: XX.delayMs
+          text: CC.text,
+          delayMs: CC.delayMs
         })),
-        blips: BX
+        blips: sC
       }
     }
-    var BX = CX(1275),
-      VX = CX(1335),
-      MX = CX(2148);
+    var sC = lC(1312),
+      ZC = lC(1386),
+      UC = lC(2220);
 
-    function UX(XX) {
-      if ("string" === typeof XX) return XX;
-      const RX = VX.d.get().getCurrentLanguageCode();
-      return (0, BX.r)(RX, XX.translationKey, (0, BX.q)(XX.params, MX.d.shown))
+    function TC(CC) {
+      if ("string" === typeof CC) return CC;
+      const DC = ZC.e.get().getCurrentLanguageCode();
+      return (0, sC.t)(DC, CC.translationKey, (0, sC.s)(CC.params, UC.e.shown))
     }
 
-    function FX(XX) {
-      const RX = void 0 === XX.voice ? null : (0, fX.m)(XX.voice),
-        CX = RX && (0, fX.k)(RX);
+    function dC(CC) {
+      const DC = void 0 === CC.voice ? null : (0, oC.l)(CC.voice),
+        lC = DC && (0, oC.h)(DC);
       return {
-        plan: pX(UX(XX.line), CX),
-        synth: CX
+        plan: BC(TC(CC.line), lC),
+        synth: lC
       }
     }
 
-    function xX(XX) {
-      const RX = [];
-      let CX = [];
-      for (const [aX, nX] of XX.entries()) {
-        var fX;
-        "space" === nX.kind && (" " !== nX.text || "icon" !== (null === (fX = XX[aX + 1]) || void 0 === fX ? void 0 : fX.kind)) ? (CX.length > 0 && RX.push(CX), RX.push([nX]), CX = []) : CX.push(nX)
+    function MC(CC) {
+      const DC = [];
+      let lC = [];
+      for (const [aC, PC] of CC.entries()) {
+        var oC;
+        "space" === PC.kind && (" " !== PC.text || "icon" !== (null === (oC = CC[aC + 1]) || void 0 === oC ? void 0 : oC.kind)) ? (lC.length > 0 && DC.push(lC), DC.push([PC]), lC = []) : lC.push(PC)
       }
-      return CX.length > 0 && RX.push(CX), RX
+      return lC.length > 0 && DC.push(lC), DC
     }
   },
-  40047: (XX, RX, CX) => {
-    function fX(XX, RX, CX) {
-      const fX = new Set,
-        aX = new ResizeObserver(CX),
-        nX = () => {
-          const RX = new Set(document.querySelectorAll(XX));
-          let nX = !1;
-          for (const XX of fX) RX.has(XX) || (aX.unobserve(XX), fX.delete(XX), nX = !0);
-          for (const XX of RX) fX.has(XX) || (aX.observe(XX), AX.observe(XX, {
+  40594: (CC, DC, lC) => {
+    function oC(CC, DC, lC) {
+      const oC = new Set,
+        aC = new ResizeObserver(lC),
+        PC = () => {
+          const DC = new Set(document.querySelectorAll(CC));
+          let PC = !1;
+          for (const CC of oC) DC.has(CC) || (aC.unobserve(CC), oC.delete(CC), PC = !0);
+          for (const CC of DC) oC.has(CC) || (aC.observe(CC), AC.observe(CC, {
             attributes: !0,
             attributeFilter: ["class", "style"]
-          }), fX.add(XX));
-          nX && CX()
+          }), oC.add(CC));
+          PC && lC()
         },
-        AX = new MutationObserver((RX => {
-          RX.some((XX => "attributes" === XX.type)) && CX(), RX.some((RX => function(XX, RX, CX) {
-            if ("childList" !== XX.type) return !1;
-            for (const fX of XX.addedNodes)
-              if (fX instanceof Element && (fX.matches(RX) || fX.querySelector(RX))) return !0;
-            for (const fX of XX.removedNodes)
-              if (fX instanceof Element)
-                for (const XX of CX)
-                  if (fX.contains(XX)) return !0;
+        AC = new MutationObserver((DC => {
+          DC.some((CC => "attributes" === CC.type)) && lC(), DC.some((DC => function(CC, DC, lC) {
+            if ("childList" !== CC.type) return !1;
+            for (const oC of CC.addedNodes)
+              if (oC instanceof Element && (oC.matches(DC) || oC.querySelector(DC))) return !0;
+            for (const oC of CC.removedNodes)
+              if (oC instanceof Element)
+                for (const CC of lC)
+                  if (oC.contains(CC)) return !0;
             return !1
-          }(RX, XX, fX))) && nX()
+          }(DC, CC, oC))) && PC()
         }));
-      AX.observe(document.body, {
+      AC.observe(document.body, {
         childList: !0,
         subtree: !0
       });
-      for (const oX of RX) aX.observe(oX);
-      return window.addEventListener("resize", CX), nX(), CX(), () => {
-        aX.disconnect(), AX.disconnect(), window.removeEventListener("resize", CX)
+      for (const KC of DC) aC.observe(KC);
+      return window.addEventListener("resize", lC), PC(), lC(), () => {
+        aC.disconnect(), AC.disconnect(), window.removeEventListener("resize", lC)
       }
     }
-    CX.d(RX, {
-      e: () => fX
+    lC.d(DC, {
+      b: () => oC
     })
   },
-  10070: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => oX,
-      f: () => iX
+  10265: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      f: () => LC
     });
-    var fX = CX(23),
-      aX = CX(1459),
-      nX = CX(104);
-    const AX = {
+    var oC = lC(22),
+      aC = lC(1541),
+      PC = lC(125);
+    const AC = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -388,41 +407,41 @@ export const modules = {
       }
     };
 
-    function oX() {
-      return (0, nX.isMobile)() && "function" === typeof navigator.vibrate
+    function KC() {
+      return (0, PC.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const iX = new class {
-      constructor(XX) {
-        this.deps = XX, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const LC = new class {
+      constructor(CC) {
+        this.deps = CC, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(XX, RX) {
-        var CX;
+      play(CC, DC) {
+        var lC;
         if (!this.deps.enabled()) return;
-        const fX = AX[XX],
-          aX = null !== RX && void 0 !== RX ? RX : fX.pattern;
-        if (null === aX) return void console.warn("No vibration pattern for", XX);
-        const nX = this.deps.now();
-        nX - this.lastAnyAt < 40 && fX.priority < this.playingPriority || nX - (null !== (CX = this.lastAt.get(XX)) && void 0 !== CX ? CX : -1 / 0) < fX.minGapMs || nX < this.playingUntil && fX.priority < this.playingPriority || (this.lastAt.set(XX, nX), this.lastAnyAt = nX, this.playingUntil = nX + aX.reduce(((XX, RX) => XX + RX), 0), this.playingPriority = fX.priority, this.deps.vibrate(aX))
+        const oC = AC[CC],
+          aC = null !== DC && void 0 !== DC ? DC : oC.pattern;
+        if (null === aC) return void console.warn("No vibration pattern for", CC);
+        const PC = this.deps.now();
+        PC - this.lastAnyAt < 40 && oC.priority < this.playingPriority || PC - (null !== (lC = this.lastAt.get(CC)) && void 0 !== lC ? lC : -1 / 0) < oC.minGapMs || PC < this.playingUntil && oC.priority < this.playingPriority || (this.lastAt.set(CC, PC), this.lastAnyAt = PC, this.playingUntil = PC + aC.reduce(((CC, DC) => CC + DC), 0), this.playingPriority = oC.priority, this.deps.vibrate(aC))
       }
     }({
-      vibrate: XX => {
-        navigator.vibrate([...XX])
+      vibrate: CC => {
+        navigator.vibrate([...CC])
       },
       now: () => performance.now(),
-      enabled: () => oX() && fX.d.get("isTouchScreen") && fX.d.get("clientEscMenuOptions").vibration && !(0, aX.c)()
+      enabled: () => KC() && oC.e.get("isTouchScreen") && oC.e.get("clientEscMenuOptions").vibration && !(0, aC.f)()
     })
   },
-  5581: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => aX,
-      e: () => fX,
-      i: () => nX,
-      k: () => iX,
-      m: () => AX
+  5977: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      d: () => oC,
+      g: () => PC,
+      h: () => LC,
+      l: () => AC
     });
-    const fX = ["sine", "triangle", "square", "sawtooth"],
-      aX = 55,
-      nX = {
+    const oC = ["sine", "triangle", "square", "sawtooth"],
+      aC = 55,
+      PC = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -561,39 +580,39 @@ export const modules = {
         }
       };
 
-    function AX(XX) {
-      return "string" !== typeof XX ? XX : Object.hasOwn(nX, XX) ? nX[XX] : null
+    function AC(CC) {
+      return "string" !== typeof CC ? CC : Object.hasOwn(PC, CC) ? PC[CC] : null
     }
 
-    function oX(XX, RX, CX) {
-      return Math.min(CX, Math.max(RX, XX))
+    function KC(CC, DC, lC) {
+      return Math.min(lC, Math.max(DC, CC))
     }
 
-    function iX(XX) {
-      const RX = oX(XX.durationMs, 10, 500),
-        CX = oX(XX.attackMs, 0, RX),
+    function LC(CC) {
+      const DC = KC(CC.durationMs, 10, 500),
+        lC = KC(CC.attackMs, 0, DC),
         {
-          intonation: aX
-        } = XX;
+          intonation: aC
+        } = CC;
       return {
-        waveform: fX.includes(XX.waveform) ? XX.waveform : "sine",
-        pitchHz: oX(XX.pitchHz, 20, 4e3),
-        glideSemitones: oX(XX.glideSemitones, -24, 24),
-        durationMs: RX,
-        attackMs: CX,
-        releaseMs: oX(XX.releaseMs, 0, RX - CX),
-        lowpassHz: null === XX.lowpassHz ? null : oX(XX.lowpassHz, 20, 2e4),
-        volume: oX(XX.volume, 0, 2),
+        waveform: oC.includes(CC.waveform) ? CC.waveform : "sine",
+        pitchHz: KC(CC.pitchHz, 20, 4e3),
+        glideSemitones: KC(CC.glideSemitones, -24, 24),
+        durationMs: DC,
+        attackMs: lC,
+        releaseMs: KC(CC.releaseMs, 0, DC - lC),
+        lowpassHz: null === CC.lowpassHz ? null : KC(CC.lowpassHz, 20, 2e4),
+        volume: KC(CC.volume, 0, 2),
         intonation: {
-          variationSemitones: oX(aX.variationSemitones, 0, 6),
-          declineSemitones: oX(aX.declineSemitones, 0, 12),
-          questionRiseSemitones: oX(aX.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: oX(aX.exclaimLiftSemitones, 0, 12)
+          variationSemitones: KC(aC.variationSemitones, 0, 6),
+          declineSemitones: KC(aC.declineSemitones, 0, 12),
+          questionRiseSemitones: KC(aC.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: KC(aC.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: oX(XX.syllableMs, 25, 200)
+        syllableMs: KC(CC.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

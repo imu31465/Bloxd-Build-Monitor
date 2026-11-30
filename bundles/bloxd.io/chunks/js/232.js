@@ -1,442 +1,345 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  35589: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => aX,
-      i: () => nX
+  54183: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC
     });
-    var fX = CX(4476);
+    var oC = lC(81),
+      aC = lC(4038);
 
-    function aX() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const XX = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const RX = new BroadcastChannel(fX.h);
-        RX.postMessage({
-          stored: XX
-        }), RX.close()
-      } catch {
-        return null
-      }
-      return XX
-    }
-
-    function nX(XX) {
-      const RX = "object" === typeof XX && null !== XX ? XX.stored : null;
-      return "string" === typeof RX ? RX : null
+    function PC(CC, DC, lC) {
+      const PC = (0, oC.useRef)(null),
+        {
+          width: AC,
+          height: KC
+        } = (0, aC.e)(CC);
+      (0, oC.useEffect)((() => {
+        const lC = DC(CC.current);
+        return PC.current = lC, () => {
+          lC.close(), PC.current = null
+        }
+      }), [CC, DC]), (0, oC.useEffect)((() => {
+        AC <= 0 || KC <= 0 || PC.current.resize(AC, KC)
+      }), [AC, KC]), (0, oC.useEffect)((() => {
+        PC.current.show(lC)
+      }), [lC])
     }
   },
-  35581: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => AX,
-      f: () => aX,
-      j: () => nX
+  54180: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => hC,
+      g: () => cC,
+      j: () => LC
     });
-    var fX = CX(4476);
-    async function aX(XX, RX, CX) {
-      let aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const nX = AX(await XX.getItem(fX.e, RX));
-      if (null === nX || aX()) return null;
-      const oX = await XX.getItem(fX.f, RX);
-      return aX() ? null : (await async function(XX) {
-        await Promise.all([XX.removeItem(fX.e), XX.removeItem(fX.f)])
-      }(XX).catch(CX), {
-        pack: nX,
-        source: "string" === typeof oX ? oX : null
-      })
-    }
+    var oC = lC(39204),
+      aC = lC(40763);
 
-    function nX(XX) {
-      return (0, fX.p)() ? Promise.resolve(null) : aX(XX, !1, (XX => {
-        console.error("Error removing temporary texture pack: ", XX)
-      }), fX.p)
-    }
-
-    function AX(XX) {
-      if ("object" !== typeof XX || null === XX) return null;
-      const RX = XX.metaData;
-      return "object" !== typeof RX || null === RX || "string" !== typeof RX.id ? null : XX
-    }
-  },
-  55058: (XX, RX, CX) => {
-    function fX(XX) {
-      return null === XX.gameSource ? "player" : "customGame"
-    }
-    CX.d(RX, {
-      d: () => nX,
-      e: () => NX,
-      g: () => GX,
-      h: () => fX
-    });
-    const aX = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function nX(XX) {
-      return "" === XX || "string" === typeof XX && aX.test(XX)
-    }
-
-    function AX(XX) {
-      return "object" === typeof XX && null !== XX && ("earth" === XX.type || Object.entries(XX).every((XX => {
-        let [RX, CX] = XX;
-        return "type" === RX || nX(CX)
+    function PC(CC, DC) {
+      let [lC, oC, aC] = CC;
+      return [0, .5, 1].map((CC => ({
+        timeFraction: CC,
+        rotation: {
+          uP: "catmull-rom-spline",
+          point: [lC, oC, aC + (.5 === CC ? DC : 0)]
+        }
       })))
     }
-    const oX = /(?:src|image|image-set|cross-fade)\(/i,
-      iX = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      LX = /url\(/gi,
-      cX = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      dX = new Set([...cX.map((XX => new URL(XX).origin)), "https://fonts.gstatic.com"]),
-      hX = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
 
-    function PX(XX) {
-      var RX, CX;
-      if (XX.includes("\\") || oX.test(XX)) return !0;
-      const fX = [...XX.matchAll(iX)];
-      return fX.length !== (null !== (RX = null === (CX = XX.match(LX)) || void 0 === CX ? void 0 : CX.length) && void 0 !== RX ? RX : 0) || !fX.every((XX => {
-        var RX, CX, fX;
-        let {
-          groups: aX
-        } = XX;
-        return function(XX) {
-          try {
-            return cX.every((RX => {
-              const CX = new URL(XX, RX);
-              return "data:" === CX.protocol || dX.has(CX.origin) || hX.has(CX.href)
-            }))
-          } catch {
-            return !1
+    function AC(CC, DC, lC) {
+      return {
+        RP: 3200,
+        loop: !0,
+        xP: {
+          Root: {
+            timeline: [0, .5, 1].map((CC => ({
+              timeFraction: CC,
+              position: {
+                uP: "catmull-rom-spline",
+                point: [0, .5 === CC ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((CC => ({
+              timeFraction: CC,
+              rotation: {
+                uP: "catmull-rom-spline",
+                point: [0, .25 === CC ? .12 : .75 === CC ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: PC(CC, lC)
+          },
+          ArmRightMesh: {
+            timeline: PC(DC, -lC)
           }
-        }(null !== (RX = null !== (CX = null !== (fX = null === aX || void 0 === aX ? void 0 : aX.doubleQuoted) && void 0 !== fX ? fX : null === aX || void 0 === aX ? void 0 : aX.singleQuoted) && void 0 !== CX ? CX : null === aX || void 0 === aX ? void 0 : aX.unquoted) && void 0 !== RX ? RX : "")
-      }))
+        }
+      }
+    }
+    const KC = AC([0, 0, 0], [0, 0, 0], .07),
+      LC = (0, aC.b)((0, oC.g)(KC), "mobIdle"),
+      vC = AC([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      bC = AC([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      cC = (0, aC.b)((0, oC.g)(vC), "gunReady"),
+      hC = (0, aC.b)((0, oC.g)(bC), "gunAimed")
+  },
+  40763: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      e: () => PC
+    });
+    const oC = new WeakMap;
+
+    function aC(CC, DC) {
+      return oC.set(CC, DC), CC
     }
 
-    function GX(XX) {
-      var RX, CX, fX, aX, oX, iX, LX;
-      const cX = [...Object.values(null !== (RX = XX.textureOverrides) && void 0 !== RX ? RX : {}), ...Object.values(null !== (CX = XX.modelOverrides) && void 0 !== CX ? CX : {})],
-        dX = [...Object.values(null !== (fX = null === (aX = XX.customCss) || void 0 === aX ? void 0 : aX.fontFaces) && void 0 !== fX ? fX : {}), ...Object.values(null !== (oX = null === (iX = XX.customCss) || void 0 === iX ? void 0 : iX.classStyles) && void 0 !== oX ? oX : {})].flatMap((XX => Object.values(null !== XX && void 0 !== XX ? XX : {})));
-      return !cX.every(nX) || !Object.values(null !== (LX = XX.skyBoxes) && void 0 !== LX ? LX : {}).every(AX) || dX.some((XX => "string" === typeof XX && PX(XX)))
+    function PC(CC) {
+      var DC;
+      return null !== (DC = oC.get(CC)) && void 0 !== DC ? DC : null
     }
+  },
+  35903: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      d: () => aC,
+      h: () => cC
+    });
+    var oC = lC(1811);
 
-    function NX(XX, RX) {
-      if (null === XX || "player" === RX || !GX(XX)) return XX;
-      const CX = {
-        ...XX
+    function aC(CC) {
+      var DC;
+      return {
+        ...KC.store,
+        yaw: KC.store.yaw + (null !== (DC = oC.d[CC].previewYaw) && void 0 !== DC ? DC : 0)
+      }
+    }
+    const PC = {
+        yaw: .61 * Math.PI,
+        pitch: Math.PI / 2.05,
+        radius: 30,
+        target: [0, 0, 0]
+      },
+      AC = {
+        ...PC,
+        radius: 33,
+        target: [0, 3.9, 0]
+      },
+      KC = {
+        player: PC,
+        store: AC,
+        showcase: {
+          ...AC,
+          target: [0, 1.9, 0]
+        }
       };
-      return XX.textureOverrides && (CX.textureOverrides = bX(XX.textureOverrides, nX, "texture")), XX.modelOverrides && (CX.modelOverrides = bX(XX.modelOverrides, nX, "model")), XX.skyBoxes && (CX.skyBoxes = bX(XX.skyBoxes, AX, "sky")), XX.customCss && (CX.customCss = function(XX) {
-        const RX = XX => bX(XX, (XX => "string" === typeof XX && !PX(XX)), "CSS"),
-          {
-            fontFaces: CX,
-            classStyles: fX
-          } = eX(XX) ? XX : {},
-          aX = {};
-        for (const [nX, AX] of Object.entries(eX(fX) ? fX : {})) aX[nX] = RX(AX);
-        return {
-          fontFaces: (Array.isArray(CX) ? CX : []).map(RX),
-          classStyles: aX
-        }
-      }(XX.customCss)), CX
-    }
 
-    function eX(XX) {
-      return "object" === typeof XX && null !== XX && !Array.isArray(XX)
+    function LC(CC, DC) {
+      CC instanceof Promise ? CC.then(DC).catch((CC => {
+        console.error("Couldn't open the preview", CC)
+      })) : DC(CC)
     }
-
-    function bX(XX, RX, CX) {
-      const fX = Object.entries(eX(XX) ? XX : {}),
-        aX = fX.filter((XX => {
-          let [, CX] = XX;
-          return !RX(CX)
-        }));
-      if (aX.length > 0) {
-        const XX = aX.map((XX => {
-          let [RX] = XX;
-          return RX
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${CX} files that name another site: ${XX.join(", ")}`)
-      }
-      return Object.fromEntries(fX.filter((XX => {
-        let [, CX] = XX;
-        return RX(CX)
-      })))
-    }
-  },
-  55061: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => GX,
-      e: () => TX,
-      h: () => QX
-    });
-    var fX = CX(1157),
-      aX = CX(2385),
-      nX = CX(4463),
-      AX = CX(4476),
-      oX = CX(35589),
-      iX = CX(35581),
-      LX = CX(55058),
-      cX = CX(43001),
-      dX = CX(42987),
-      hX = CX(5947);
-    const PX = {
-      pack: null,
-      gameSource: null
-    };
-    class GX {
-      constructor(XX) {
-        this.host = XX, this.ready = void 0, this.state = PX, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.vG = !1, (0, AX.l)(), this.ready = this.readStored()
-      }
-      readyWithin(XX) {
-        return Promise.race([this.ready, new Promise((RX => {
-          setTimeout(RX, XX)
-        }))])
-      }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(XX) {
-        return this.ownListeners.add(XX), () => {
-          this.ownListeners.delete(XX)
-        }
-      }
-      isUsingCustomGameTexturePack(XX) {
-        return (0, dX.e)(this.state, XX)
-      }
-      setGamePackConfirm(XX) {
-        this.confirmGamePack = XX
-      }
-      subscribe(XX) {
-        return this.listeners.set(XX, null), this.ready.then((() => {
-          this.deliver(XX)
-        })), () => {
-          this.listeners.delete(XX)
-        }
-      }
-      async setPlayerPack(XX) {
-        const RX = eX(XX) ? null : XX;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(RX), this.change({
-          pack: RX,
-          gameSource: null
-        }, !1);
-        const CX = await this.storePlayerPack(RX);
-        return CX && this.announce(), CX
-      }
-      async packForGame(XX, RX, CX) {
-        await this.readyWithin(Math.max(0, (null !== CX && void 0 !== CX ? CX : performance.now() + cX.c) - performance.now()));
-        const aX = ++this.picks,
-          nX = (0, fX.j)(XX) ? (0, fX.o)(XX) : null;
-        if (null === nX) return void this.usePlayerPack();
-        let AX;
-        const oX = function(XX) {
-          let RX;
-          const CX = new Promise(((CX, fX) => {
-            RX = setTimeout((() => {
-              fX(new Error(`no answer in ${XX} ms`))
-            }), XX)
-          }));
-          return CX.catch((() => {})), {
-            passed: CX,
-            clear: () => {
-              clearTimeout(RX)
-            }
-          }
-        }(2e4);
-        try {
-          const XX = await Promise.race([RX.packKey(nX), oX.passed]);
-          if (null !== XX && this.onGamePack && this.state.gameSource === XX) return;
-          if (null !== XX && XX === this.skippedKey) return void(this.vG || this.picks !== aX || this.usePlayerPack());
-          AX = null === XX ? null : await Promise.race([NX(nX, XX, RX), oX.passed])
-        } catch (dX) {
-          const XX = !this.vG && this.picks === aX && this.holdsOtherGamePack(nX);
-          return this.host.warn(`the texture pack of ${nX} didn't load: ${XX?"the player's own shows":"the pack in play stays"}`, dX), void(XX && this.usePlayerPack())
-        } finally {
-          oX.clear()
-        }
-        if (this.vG || this.picks !== aX) return;
-        null !== AX && (0, LX.g)(AX.pack) && (this.host.warn(`the texture pack of ${nX} names files on other sites: the player's own shows`, null), AX = null);
-        const iX = null === AX || await this.confirmed(AX.pack, nX) ? null : AX.key;
-        this.vG || this.picks !== aX || (null !== iX && (this.skippedKey = iX, AX = null), null === AX ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: AX.pack,
-          gameSource: AX.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(XX) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(XX)
-      }
-      async confirmed(XX, RX) {
-        const CX = this.confirmGamePack;
-        if (null === CX) return !0;
-        try {
-          return await CX(XX, RX)
-        } catch (fX) {
-          return this.host.warn(`the texture pack prompt of ${RX} failed: the pack is skipped`, fX), !1
-        }
-      }
-      async readPlayerPack() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== XX && this.ownAnnouncements.delete(XX)) return;
-        await this.ready;
-        const RX = this.ownChanges;
-        let CX;
-        try {
-          CX = await this.host.store.getItem(AX.c, !0)
-        } catch (aX) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", aX)
-        }
-        if (this.vG || this.ownChanges !== RX) return;
-        const fX = bX(CX);
-        (0, hX.e)(fX, this.playerPack) || (this.ownChanges++, this.setOwn(fX), this.onGamePack || this.change({
-          pack: fX,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
-      }
-      dispose() {
-        this.vG = !0, this.listeners.clear()
-      }
-      async readStored() {
-        const {
-          store: XX,
-          warn: RX
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, iX.f)(XX, !0, (XX => {
-          RX("the custom game's texture pack wasn't removed from storage", XX)
-        })).then((XX => {
-          this.takeOneShot(XX)
-        }), (XX => {
-          RX("the custom game's texture pack didn't read: the player's own shows", XX)
-        })), XX.getItem(AX.c, !0).then((XX => {
-          this.takeStoredOwn(XX)
-        }), (XX => {
-          RX("the stored texture pack didn't read: the default pack shows", XX), this.takeStoredOwn(null)
-        }))]), this.update()
-      }
-      takeOneShot(XX) {
-        var RX;
-        null === XX || this.vG || this.changes > 0 || this.picks > 0 || ((0, LX.g)(XX.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: XX.pack,
-          gameSource: null !== (RX = XX.source) && void 0 !== RX ? RX : ""
+    class vC {
+      constructor(CC) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, LC(CC, (CC => {
+          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(this.size.width, this.size.height), null !== this.view && CC.show(this.view))
         }))
       }
-      takeStoredOwn(XX) {
-        if (this.playerPicked || this.vG) return;
-        if (this.ownChanges++, this.setOwn(bX(XX)), this.onGamePack) return;
-        const RX = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = RX : this.change(RX, !1)
+      show(CC) {
+        var DC;
+        this.view = CC, null === (DC = this.opened) || void 0 === DC || DC.show(CC)
       }
-      async update() {
-        const XX = this.playerPack,
-          RX = null === XX || void 0 === XX ? void 0 : XX.metaData.id;
-        if (!XX || !RX || !this.host.fetchLatest || RX === aX.e || RX === aX.m.CUSTOM) return;
-        const CX = aX.q[RX];
-        if (void 0 === CX || XX.metaData.version >= CX) return;
-        let fX;
-        try {
-          fX = bX(await this.host.fetchLatest(RX))
-        } catch (nX) {
-          return void this.host.warn(`texture pack ${RX} didn't update to version ${CX}`, nX)
+      resize(CC, DC) {
+        var lC;
+        this.size = {
+          width: CC,
+          height: DC
+        }, null === (lC = this.opened) || void 0 === lC || lC.resize(CC, DC)
+      }
+      close() {
+        var CC;
+        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
+      }
+    }
+    class bC {
+      constructor(CC) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(CC).then((CC => CC.ready)), LC(CC, (CC => {
+          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(...this.size))
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var CC, DC;
+        return null !== (CC = null === (DC = this.opened) || void 0 === DC ? void 0 : DC.isReady()) && void 0 !== CC && CC
+      }
+      setCosmetic(CC, DC) {
+        var lC;
+        null === (lC = this.opened) || void 0 === lC || lC.setCosmetic(CC, DC)
+      }
+      setNametag(CC) {
+        var DC;
+        null === (DC = this.opened) || void 0 === DC || DC.setNametag(CC)
+      }
+      playEmote(CC) {
+        var DC;
+        null === (DC = this.opened) || void 0 === DC || DC.playEmote(CC)
+      }
+      setOrbit(CC) {
+        var DC;
+        null === (DC = this.opened) || void 0 === DC || DC.setOrbit(CC)
+      }
+      resetCamera() {
+        var CC;
+        null === (CC = this.opened) || void 0 === CC || CC.resetCamera()
+      }
+      async untilDrawn(CC) {
+        var DC;
+        await this.ready, await (null === (DC = this.opened) || void 0 === DC ? void 0 : DC.untilDrawn(CC))
+      }
+      resize() {
+        for (var CC, DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+        this.size = lC, null === (CC = this.opened) || void 0 === CC || CC.resize(...lC)
+      }
+      close() {
+        var CC;
+        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
+      }
+    }
+    const cC = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(CC) {
+        this.host = CC
+      }
+      setDefaultHost(CC) {
+        this.makeDefault = CC
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
         }
-        null === fX || this.vG || this.playerPack !== XX || (this.ownChanges++, this.setOwn(fX), this.onGamePack || this.change({
-          pack: fX,
-          gameSource: null
-        }, !1), await this.storePlayerPack(fX) && this.announce())
+        return this.host
       }
-      announce() {
-        const XX = (0, oX.e)();
-        null !== XX && this.ownAnnouncements.add(XX)
+      openMob(CC) {
+        return new vC(this.current().openMob(CC))
       }
-      setOwn(XX) {
-        this.playerPack = XX;
-        for (const CX of [...this.ownListeners]) try {
-          CX()
-        } catch (RX) {
-          this.host.warn("a texture pack listener threw", RX)
-        }
+      openPet(CC) {
+        return new vC(this.current().openPet(CC))
       }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
+      openMobLineup(CC) {
+        return new vC(this.current().openMobLineup(CC))
       }
-      async storePlayerPack(XX) {
-        try {
-          return null === XX ? (await this.host.store.removeItem(AX.c), !0) : await this.host.store.setItem(AX.c, XX)
-        } catch (RX) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", RX), !1
-        }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
       }
-      change(XX, RX) {
-        if (!this.vG) {
-          this.changes++, this.onGamePack = RX, this.state = XX;
-          for (const XX of [...this.listeners.keys()]) this.deliver(XX)
-        }
+      openCharacter(CC, DC) {
+        return new bC(this.current().openCharacter(CC, DC))
       }
-      deliver(XX) {
-        if (!this.vG && this.listeners.has(XX) && this.listeners.get(XX) !== this.state) {
-          this.listeners.set(XX, this.state);
-          try {
-            XX(this.state)
-          } catch (RX) {
-            this.host.warn("a texture pack listener threw", RX)
+    }
+  },
+  35897: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.c,
+      g: () => oC.d,
+      i: () => oC.h
+    });
+    var oC = lC(35903);
+    class aC {
+      constructor(CC) {
+        this.load = CC, this.loaded = null, this.loading = null
+      }
+      run(CC) {
+        return null !== this.loaded ? CC(this.loaded) : (this.loading ??= this.load().then((CC => (this.loaded = CC, CC)), (CC => {
+          throw this.loading = null, CC
+        })), this.loading.then(CC))
+      }
+    }
+    class PC {
+      constructor() {
+        this.sharesCharacter = !0, this.mobScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(181)]).then((() => lC(43420))))), this.characterScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(173), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(227), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(286), lC.e(180)]).then((() => lC(43520)))))
+      }
+      openMob(CC) {
+        return this.mobScene.run((DC => DC.openMobPreview(CC)))
+      }
+      openPet(CC) {
+        return this.mobScene.run((DC => DC.openPetPreview(CC)))
+      }
+      openMobLineup(CC) {
+        return this.mobScene.run((DC => DC.openMobLineupPreview(CC)))
+      }
+      openCharacter(CC, DC) {
+        return this.characterScene.run((lC => lC.openCharacterPreview(CC, DC)))
+      }
+    }
+    oC.h.setDefaultHost((() => new PC))
+  },
+  54636: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      FrontlineMvpLineup: () => cC
+    });
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(35897),
+      KC = lC(54180),
+      LC = lC(54183),
+      vC = lC(1431);
+
+    function bC(CC) {
+      return AC.i.openMobLineup(CC)
+    }
+    const cC = (0, oC.memo)((function(CC) {
+      let {
+        players: DC,
+        className: lC
+      } = CC;
+      const aC = (0, oC.useRef)(null),
+        AC = (0, oC.useMemo)((() => DC.map((CC => {
+          let {
+            cosmetics: DC,
+            size: lC,
+            heldGun: oC
+          } = CC;
+          return {
+            cosmetics: DC,
+            size: lC,
+            qB: oC.name,
+            animation: oC.aimed ? KC.c : KC.g
           }
-        }
-      }
-    }
-    async function NX(XX, RX, CX) {
-      const fX = (0, iX.c)(await CX.fetchPack(RX));
-      if (null !== fX) return {
-        pack: fX,
-        key: RX
-      };
-      const aX = await CX.packKey(XX);
-      if (null === aX) return null;
-      const nX = (0, iX.c)(await CX.fetchPack(aX));
-      if (null === nX) throw new Error(`no texture pack at ${aX}`);
-      return {
-        pack: nX,
-        key: aX
-      }
-    }
-
-    function eX(XX) {
-      return null === XX || XX.metaData.id === aX.e
-    }
-
-    function bX(XX) {
-      const RX = (0, iX.c)(XX);
-      return eX(RX) ? null : RX
-    }
-    async function QX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nX.b;
-      if (null === XX.pack) return null;
-      const {
-        packAssets: fX
-      } = await Promise.all([CX.e(234), CX.e(53)]).then((() => CX(65015)));
-      return fX(XX, RX)
-    }
-
-    function TX(XX) {
-      const RX = (0, AX.r)();
-      return null === RX ? () => {} : (RX.onmessage = RX => {
-        XX.readPlayerPack((0, oX.i)(RX.data))
-      }, () => {
-        RX.close()
+        }))), [DC]),
+        cC = function(CC) {
+          const [DC, lC] = (0, oC.useState)([]);
+          return (0, oC.useEffect)((() => {
+            lC(CC.map((() => !1)));
+            const DC = CC.map(((CC, DC) => {
+              let {
+                showAfterMs: oC
+              } = CC;
+              return window.setTimeout((() => {
+                lC((CC => CC.map(((CC, lC) => CC || lC === DC))))
+              }), oC)
+            }));
+            return () => {
+              for (const CC of DC) window.clearTimeout(CC)
+            }
+          }), [CC]), DC
+        }(DC),
+        hC = (0, oC.useMemo)((() => ({
+          figures: AC,
+          shown: cC
+        })), [AC, cC]);
+      return (0, LC.c)(aC, bC, hC), (0, vC.jsx)("div", {
+        className: PC()("MobPreview", lC),
+        ref: aC
       })
-    }
+    }))
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

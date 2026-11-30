@@ -1,30 +1,30 @@
-export const id = 67;
-export const ids = [67];
+export const id = 68;
+export const ids = [68];
 export const modules = {
-  55068: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      startPageTexturePackFeed: () => AX
+  55477: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      startPageTexturePackFeed: () => AC
     });
-    var fX = CX(1288),
-      aX = CX(34),
-      nX = CX(55061);
+    var oC = lC(1321),
+      aC = lC(46),
+      PC = lC(55462);
 
-    function AX(XX, RX) {
-      const CX = new nX.d({
-        store: aX.g,
-        warn: XX,
-        oneShot: RX,
-        fetchLatest: async XX => {
-          const RX = await fetch(`${fX.clientSideServerUrls.texturePackUrl}/${XX}.json`, {
+    function AC(CC, DC) {
+      const lC = new PC.e({
+        store: aC.h,
+        warn: CC,
+        oneShot: DC,
+        fetchLatest: async CC => {
+          const DC = await fetch(`${oC.clientSideServerUrls.texturePackUrl}/${CC}.json`, {
             cache: "reload"
           });
-          if (!RX.ok) throw new Error(`fetching texture pack ${XX} answered HTTP ${RX.status}`);
-          return await RX.json()
+          if (!DC.ok) throw new Error(`fetching texture pack ${CC} answered HTTP ${DC.status}`);
+          return await DC.json()
         }
       });
-      return (0, nX.e)(CX), CX
+      return (0, PC.i)(lC), lC
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

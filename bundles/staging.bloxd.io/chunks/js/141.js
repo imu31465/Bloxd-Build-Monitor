@@ -1,2600 +1,1889 @@
-/*! For license information please see rsoc6a.141.13abe8d4.chunk.js.LICENSE.txt */
 export const id = 141;
-export const ids = [141];
+export const ids = [141, 142];
 export const modules = {
-  7367: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      Graph: () => qX,
-      debug: () => VC,
-      default: () => UC,
-      graphlib: () => nX,
-      layout: () => PC,
-      util: () => MC,
-      version: () => nR
+  7759: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC
     });
-    var fX = Object.defineProperty,
-      aX = (XX, RX, CX) => ((XX, RX, CX) => RX in XX ? fX(XX, RX, {
-        enumerable: !0,
-        configurable: !0,
-        writable: !0,
-        value: CX
-      }) : XX[RX] = CX)(XX, "symbol" != typeof RX ? RX + "" : RX, CX),
-      nX = {};
-    ((XX, RX) => {
-      for (var CX in RX) fX(XX, CX, {
-        get: RX[CX],
-        enumerable: !0
+    var oC = lC(1431);
+
+    function aC(CC) {
+      let {
+        href: DC,
+        children: lC
+      } = CC;
+      return (0, oC.jsxs)("a", {
+        className: "WorldCodeAiExternalLink",
+        href: DC,
+        target: "_blank",
+        rel: "noreferrer noopener",
+        children: [lC, " ", (0, oC.jsx)("span", {
+          "aria-hidden": "true",
+          children: "\u2197"
+        })]
       })
-    })(nX, {
-      Graph: () => qX,
-      alg: () => bX
+    }
+  },
+  7750: (CC, DC, lC) => {
+    lC.d(DC, {
+      WorldCodeAiChatGptNotice: () => bC,
+      WorldCodeAiDeepSeekNotice: () => vC,
+      b: () => AC,
+      e: () => LC,
+      h: () => KC
     });
-    var AX = Object.defineProperty,
-      oX = (XX, RX) => {
-        for (var CX in RX) AX(XX, CX, {
-          get: RX[CX],
-          enumerable: !0
-        })
-      },
-      iX = class {
-        constructor(XX) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, XX && (this._isDirected = !("directed" in XX) || XX.directed, this._isMultigraph = "multigraph" in XX && XX.multigraph, this._isCompound = "compound" in XX && XX.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
-        }
-        isDirected() {
-          return this._isDirected
-        }
-        isMultigraph() {
-          return this._isMultigraph
-        }
-        isCompound() {
-          return this._isCompound
-        }
-        setGraph(XX) {
-          return this._label = XX, this
-        }
-        graph() {
-          return this._label
-        }
-        setDefaultNodeLabel(XX) {
-          return this._defaultNodeLabelFn = "function" != typeof XX ? () => XX : XX, this
-        }
-        nodeCount() {
-          return this._nodeCount
-        }
-        nodes() {
-          return Object.keys(this._nodes)
-        }
-        sources() {
-          return this.nodes().filter((XX => 0 === Object.keys(this._in[XX]).length))
-        }
-        sinks() {
-          return this.nodes().filter((XX => 0 === Object.keys(this._out[XX]).length))
-        }
-        setNodes(XX, RX) {
-          return XX.forEach((XX => {
-            void 0 !== RX ? this.setNode(XX, RX) : this.setNode(XX)
-          })), this
-        }
-        setNode(XX, RX) {
-          return XX in this._nodes ? (arguments.length > 1 && (this._nodes[XX] = RX), this) : (this._nodes[XX] = arguments.length > 1 ? RX : this._defaultNodeLabelFn(XX), this._isCompound && (this._parent[XX] = "\0", this._children[XX] = {}, this._children["\0"][XX] = !0), this._in[XX] = {}, this._preds[XX] = {}, this._out[XX] = {}, this._sucs[XX] = {}, ++this._nodeCount, this)
-        }
-        node(XX) {
-          return this._nodes[XX]
-        }
-        hasNode(XX) {
-          return XX in this._nodes
-        }
-        removeNode(XX) {
-          if (XX in this._nodes) {
-            let RX = XX => this.removeEdge(this._edgeObjs[XX]);
-            delete this._nodes[XX], this._isCompound && (this._removeFromParentsChildList(XX), delete this._parent[XX], this.children(XX).forEach((XX => {
-              this.setParent(XX)
-            })), delete this._children[XX]), Object.keys(this._in[XX]).forEach(RX), delete this._in[XX], delete this._preds[XX], Object.keys(this._out[XX]).forEach(RX), delete this._out[XX], delete this._sucs[XX], --this._nodeCount
-          }
-          return this
-        }
-        setParent(XX, RX) {
-          if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === RX) RX = "\0";
-          else {
-            for (let CX = RX += ""; void 0 !== CX; CX = this.parent(CX))
-              if (CX === XX) throw new Error("Setting " + RX + " as parent of " + XX + " would create a cycle");
-            this.setNode(RX)
-          }
-          return this.setNode(XX), this._removeFromParentsChildList(XX), this._parent[XX] = RX, this._children[RX][XX] = !0, this
-        }
-        parent(XX) {
-          if (this._isCompound) {
-            let RX = this._parent[XX];
-            if ("\0" !== RX) return RX
-          }
-        }
-        children() {
-          let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
-          if (this._isCompound) {
-            let RX = this._children[XX];
-            if (RX) return Object.keys(RX)
-          } else {
-            if ("\0" === XX) return this.nodes();
-            if (this.hasNode(XX)) return []
-          }
-          return []
-        }
-        predecessors(XX) {
-          let RX = this._preds[XX];
-          if (RX) return Object.keys(RX)
-        }
-        successors(XX) {
-          let RX = this._sucs[XX];
-          if (RX) return Object.keys(RX)
-        }
-        neighbors(XX) {
-          let RX = this.predecessors(XX);
-          if (RX) {
-            let CX = new Set(RX),
-              fX = this.successors(XX);
-            if (fX)
-              for (let XX of fX) CX.add(XX);
-            return Array.from(CX.values())
-          }
-        }
-        isLeaf(XX) {
-          var RX;
-          let CX;
-          return CX = this.isDirected() ? this.successors(XX) : this.neighbors(XX), 0 === (null != (RX = null == CX ? void 0 : CX.length) ? RX : 0)
-        }
-        filterNodes(XX) {
-          let RX = new this.constructor({
-            directed: this._isDirected,
-            multigraph: this._isMultigraph,
-            compound: this._isCompound
-          });
-          RX.setGraph(this.graph()), Object.entries(this._nodes).forEach((CX => {
-            let [fX, aX] = CX;
-            XX(fX) && RX.setNode(fX, aX)
-          })), Object.values(this._edgeObjs).forEach((XX => {
-            RX.hasNode(XX.v) && RX.hasNode(XX.w) && RX.setEdge(XX, this.edge(XX))
-          }));
-          let CX = {},
-            fX = XX => {
-              let aX = this.parent(XX);
-              return !aX || RX.hasNode(aX) ? (CX[XX] = aX, aX) : aX in CX ? CX[aX] : fX(aX)
-            };
-          return this._isCompound && RX.nodes().forEach((XX => RX.setParent(XX, fX(XX)))), RX
-        }
-        setDefaultEdgeLabel(XX) {
-          return this._defaultEdgeLabelFn = "function" != typeof XX ? () => XX : XX, this
-        }
-        edgeCount() {
-          return this._edgeCount
-        }
-        edges() {
-          return Object.values(this._edgeObjs)
-        }
-        setPath(XX, RX) {
-          return XX.reduce(((XX, CX) => (void 0 !== RX ? this.setEdge(XX, CX, RX) : this.setEdge(XX, CX), CX))), this
-        }
-        setEdge(XX, RX, CX, fX) {
-          let aX, nX, AX, oX, iX = !1;
-          "object" == typeof XX && null !== XX && "v" in XX ? (aX = XX.v, nX = XX.w, AX = XX.name, 2 === arguments.length && (oX = RX, iX = !0)) : (aX = XX, nX = RX, AX = fX, arguments.length > 2 && (oX = CX, iX = !0)), aX = "" + aX, nX = "" + nX, void 0 !== AX && (AX = "" + AX);
-          let cX = dX(this._isDirected, aX, nX, AX);
-          if (cX in this._edgeLabels) return iX && (this._edgeLabels[cX] = oX), this;
-          if (void 0 !== AX && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(aX), this.setNode(nX), this._edgeLabels[cX] = iX ? oX : this._defaultEdgeLabelFn(aX, nX, AX);
-          let hX = function(XX, RX, CX, fX) {
-            let aX = "" + RX,
-              nX = "" + CX;
-            if (!XX && aX > nX) {
-              let XX = aX;
-              aX = nX, nX = XX
-            }
-            let AX = {
-              v: aX,
-              w: nX
-            };
-            return fX && (AX.name = fX), AX
-          }(this._isDirected, aX, nX, AX);
-          return aX = hX.v, nX = hX.w, Object.freeze(hX), this._edgeObjs[cX] = hX, LX(this._preds[nX], aX), LX(this._sucs[aX], nX), this._in[nX][cX] = hX, this._out[aX][cX] = hX, this._edgeCount++, this
-        }
-        edge(XX, RX, CX) {
-          let fX = 1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX);
-          return this._edgeLabels[fX]
-        }
-        edgeAsObj(XX, RX, CX) {
-          let fX = 1 === arguments.length ? this.edge(XX) : this.edge(XX, RX, CX);
-          return "object" != typeof fX || null === fX ? {
-            label: fX
-          } : fX
-        }
-        hasEdge(XX, RX, CX) {
-          return (1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX)) in this._edgeLabels
-        }
-        removeEdge(XX, RX, CX) {
-          let fX = 1 === arguments.length ? hX(this._isDirected, XX) : dX(this._isDirected, XX, RX, CX),
-            aX = this._edgeObjs[fX];
-          if (aX) {
-            let XX = aX.v,
-              RX = aX.w;
-            delete this._edgeLabels[fX], delete this._edgeObjs[fX], cX(this._preds[RX], XX), cX(this._sucs[XX], RX), delete this._in[RX][fX], delete this._out[XX][fX], this._edgeCount--
-          }
-          return this
-        }
-        inEdges(XX, RX) {
-          return this.isDirected() ? this.filterEdges(this._in[XX], XX, RX) : this.nodeEdges(XX, RX)
-        }
-        outEdges(XX, RX) {
-          return this.isDirected() ? this.filterEdges(this._out[XX], XX, RX) : this.nodeEdges(XX, RX)
-        }
-        nodeEdges(XX, RX) {
-          if (XX in this._nodes) return this.filterEdges({
-            ...this._in[XX],
-            ...this._out[XX]
-          }, XX, RX)
-        }
-        _removeFromParentsChildList(XX) {
-          delete this._children[this._parent[XX]][XX]
-        }
-        filterEdges(XX, RX, CX) {
-          if (!XX) return;
-          let fX = Object.values(XX);
-          return CX ? fX.filter((XX => XX.v === RX && XX.w === CX || XX.v === CX && XX.w === RX)) : fX
-        }
-      };
+    var oC = lC(1312),
+      aC = lC(7759),
+      PC = lC(1431);
+    const AC = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      KC = "https://openai.com/policies/terms-of-use/",
+      LC = "https://openai.com/policies/privacy-policy/";
 
-    function LX(XX, RX) {
-      XX[RX] ? XX[RX]++ : XX[RX] = 1
+    function vC() {
+      const {
+        t: CC
+      } = (0, oC.E)();
+      return (0, PC.jsxs)(PC.Fragment, {
+        children: [CC("superBotXd:deepSeekNotice"), " ", (0, PC.jsx)(aC.c, {
+          href: AC,
+          children: CC("superBotXd:deepSeekPrivacyPolicy")
+        })]
+      })
     }
 
-    function cX(XX, RX) {
-      void 0 !== XX[RX] && !--XX[RX] && delete XX[RX]
+    function bC() {
+      const {
+        t: CC
+      } = (0, oC.E)();
+      return (0, PC.jsxs)(PC.Fragment, {
+        children: [CC("aiHelperChatGpt:notice"), " ", (0, PC.jsx)(aC.c, {
+          href: KC,
+          children: CC("aiHelperChatGpt:terms")
+        }), " ", (0, PC.jsx)(aC.c, {
+          href: LC,
+          children: CC("aiHelperChatGpt:privacyPolicy")
+        })]
+      })
     }
-
-    function dX(XX, RX, CX, fX) {
-      let aX = "" + RX,
-        nX = "" + CX;
-      if (!XX && aX > nX) {
-        let XX = aX;
-        aX = nX, nX = XX
-      }
-      return aX + "\x01" + nX + "\x01" + (void 0 === fX ? "\0" : fX)
-    }
-
-    function hX(XX, RX) {
-      return dX(XX, RX.v, RX.w, RX.name)
-    }
-
-    function PX(XX) {
-      let RX = {
-          options: {
-            directed: XX.isDirected(),
-            multigraph: XX.isMultigraph(),
-            compound: XX.isCompound()
-          },
-          nodes: GX(XX),
-          edges: NX(XX)
-        },
-        CX = XX.graph();
-      return void 0 !== CX && (RX.value = structuredClone(CX)), RX
-    }
-
-    function GX(XX) {
-      return XX.nodes().map((RX => {
-        let CX = XX.node(RX),
-          fX = XX.parent(RX),
-          aX = {
-            v: RX
-          };
-        return void 0 !== CX && (aX.value = CX), void 0 !== fX && (aX.parent = fX), aX
-      }))
-    }
-
-    function NX(XX) {
-      return XX.edges().map((RX => {
-        let CX = XX.edge(RX),
-          fX = {
-            v: RX.v,
-            w: RX.w
-          };
-        return void 0 !== RX.name && (fX.name = RX.name), void 0 !== CX && (fX.value = CX), fX
-      }))
-    }
-
-    function eX(XX) {
-      let RX = new iX(XX.options);
-      return void 0 !== XX.value && RX.setGraph(XX.value), XX.nodes.forEach((XX => {
-        RX.setNode(XX.v, XX.value), XX.parent && RX.setParent(XX.v, XX.parent)
-      })), XX.edges.forEach((XX => {
-        RX.setEdge({
-          v: XX.v,
-          w: XX.w,
-          name: XX.name
-        }, XX.value)
-      })), RX
-    }
-    oX({}, {
-      read: () => eX,
-      write: () => PX
+  },
+  7746: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => ZC
     });
-    var bX = {};
-    oX(bX, {
-      CycleException: () => VX,
-      bellmanFord: () => TX,
-      components: () => uX,
-      dijkstra: () => zX,
-      dijkstraAll: () => WX,
-      findCycles: () => JX,
-      floydWarshall: () => BX,
-      isAcyclic: () => UX,
-      postorder: () => kX,
-      preorder: () => mX,
-      prim: () => vX,
-      shortestPaths: () => KX,
-      tarjan: () => ZX,
-      topsort: () => MX
-    });
-    var QX = () => 1;
+    var oC = lC(81),
+      aC = lC(1312),
+      PC = lC(157),
+      AC = lC(264),
+      KC = lC(1700),
+      LC = lC(1523),
+      vC = lC(22),
+      bC = lC(1941),
+      cC = lC(4861),
+      hC = lC(4868),
+      kC = lC(4558),
+      QC = lC(1431);
 
-    function TX(XX, RX, CX, fX) {
-      return function(XX, RX, CX, fX) {
-        let aX, nX = {},
-          AX = 0,
-          oX = XX.nodes(),
-          iX = function(XX) {
-            let RX = nX[XX.v],
-              fX = nX[XX.w];
-            if (!RX || !fX) return;
-            let AX = CX(XX);
-            RX.distance + AX < fX.distance && (nX[XX.w] = {
-              distance: RX.distance + AX,
-              predecessor: XX.v
-            }, aX = !0)
-          },
-          LX = function() {
-            oX.forEach((function(XX) {
-              fX(XX).forEach((function(RX) {
-                let CX = RX.v === XX ? RX.v : RX.w,
-                  fX = CX === RX.v ? RX.w : RX.v;
-                iX({
-                  v: CX,
-                  w: fX
+    function rC(CC) {
+      let {
+        allowsPersonalizedAds: DC
+      } = CC;
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h2", {
+          children: "4. Cookies and Tracking Technologies"
+        }), (0, QC.jsx)("h3", {
+          children: "4.1 What Are Cookies?"
+        }), (0, QC.jsx)("p", {
+          children: "Cookies are small data files stored on your device that help identify you when you visit a website. They allow the site to remember your preferences and provide a smoother experience."
+        }), (0, QC.jsx)("h3", {
+          children: "4.2 Types of Cookies We Use"
+        }), (0, QC.jsx)("p", {
+          children: "We use different types of cookies to enhance your experience and ensure that Bloxd.io\xa0functions properly. Here\u2019s what each type of cookie does:"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Type of Cookie"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Purpose"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Example"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Functional Cookies"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Ensure the website works properly by enabling basic functions like navigation and settings."
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Remembering your game settings, progress or language preferences."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Analytical Cookies"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Help us understand how players use the site by collecting anonymized data (e.g., pages visited)."
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Tracking the number of visitors or identifying popular game features."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Ad Cookies"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Manage ad display frequency, prevent repetitive ads, and help detect fraudulent activity", DC ? ", and with your consent, enable personalized advertising based on your interests and browsing behavior." : "."]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Ensuring the same ad doesn\u2019t appear too frequently or detecting fraudulent ad interactions", DC ? ", and when you consent, showing you ads that are more relevant to your interests." : "."]
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Notice Acceptance Cookies"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Record whether you have acknowledged or accepted notices, such as our cookie policy."
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Storing your acceptance of our cookie banner or other notifications."
+              })
+            })]
+          }), hC.d && (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Session Recording Storage (only until a recording is sent)"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Store, on your device, parts of a recording that haven\u2019t been sent to us yet, and a small helper that finishes sending them after you close the page. They hold no ID that links them to you or your device."
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Session recordings (section 2.5)."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h3", {
+          children: "4.3 Managing Cookies"
+        }), (0, QC.jsx)("p", {
+          children: "You can control cookie settings through your browser. Below are links to guides on how to manage cookies for common browsers:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Google Chrome: Go to Settings > Privacy and Security > Clear browsing data > Cookies and other site data."
+          }), (0, QC.jsx)("li", {
+            children: "Mozilla Firefox: Go to Options > Privacy & Security > Cookies and Site Data > Clear Data."
+          }), (0, QC.jsx)("li", {
+            children: "Safari: Go to Preferences > Privacy > Manage Website Data > Remove All."
+          }), (0, QC.jsx)("li", {
+            children: "Microsoft Edge: Go to Settings > Cookies and site permissions > Manage and delete cookies and site data."
+          })]
+        })]
+      })
+    }
+
+    function yC(CC) {
+      let {
+        allowsPersonalizedAds: DC
+      } = CC;
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h2", {
+          children: "2. Information We Collect, Why We Collect It, and How It Is Used"
+        }), (0, QC.jsx)("h3", {
+          children: "2.1 Visitors"
+        }), (0, QC.jsx)("h4", {
+          children: "2.1.1 Data Collection and Usage"
+        }), (0, QC.jsxs)("p", {
+          children: ["When you interact with Bloxd.io, certain data is collected to ensure the website operates correctly and securely. By default, we apply the highest level of privacy protection for all visitors. This means that we collect only the minimal amount of information necessary to operate the website and ensure its functionality.", hC.d && " In some places we also record some visits (section 2.5).", " The following types of information may be collected:", " "]
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Type of Information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What We Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Why We Collect It"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Technical Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "IP address, browser type, device type, screen resolution, language selection"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To ensure the website functions correctly and displays in your preferred language."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Pages visited, time spent on pages, clicks, and interactions"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To analyze how the website is used and to improve player experience."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Cookie Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Cookies that store settings, advert frequency, fraud prevention", DC ? ", and with your consent, enable personalized advertising" : ""]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["To enhance your experience by remembering your preferences, save your game progress, and ensure ads are displayed an appropriate number of times and to prevent fraudulent activity.", DC ? " With your consent, cookies may also be used to enable personalized advertising based on your interests." : ""]
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Moderation Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Anonymized IP address, Chat logs, username, reports"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To maintain a safe environment in chat rooms and enforce community guidelines."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Data Retention:\xa0Data related to visitors is retained as long as the account is active, or 14 months after your last play session. If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."
+        }), (0, QC.jsx)("h3", {
+          children: "2.2 Chat Rooms"
+        }), (0, QC.jsx)("p", {
+          children: "Bloxd.io includes online social features, such as chat rooms, where players can interact. We implement several measures to ensure chat safety:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Automated Moderation: Tools are used to automatically detect and filter inappropriate content."
+          }), (0, QC.jsx)("li", {
+            children: "Manual Moderation: Human moderators review flagged content to ensure compliance with our chat safety rules."
+          }), (0, QC.jsx)("li", {
+            children: "User Reports: players can report content they believe violates guidelines, and it will be reviewed by moderators."
+          })]
+        }), hC.d && (0, QC.jsxs)(QC.Fragment, {
+          children: [(0, QC.jsx)("p", {
+            children: "We keep chat logs for moderation because it is in our legitimate interest, and our players', to keep chat safe."
+          }), (0, QC.jsx)("p", {
+            children: "Chat you send, including private messages, may appear in other players\u2019 session recordings, watched only by Bloxd staff to fix problems in the game, and staff watching one may read the chat sent in its games from these logs (section 2.5). Chat logs are kept 30 days."
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Before participating in chat rooms, players and their guardians are encouraged to review our Community Conduct."
+        }), (0, QC.jsx)("h3", {
+          children: "2.3 Registered players"
+        }), (0, QC.jsx)("h4", {
+          children: "2.3.1 Age Requirements and Parental Consent"
+        }), (0, QC.jsxs)("p", {
+          children: ["Accounts on Bloxd.io can only be created by players aged 13 or older, or by younger players with parental consent. For those registering through Google, Google will verify the user\u2019s age and obtain parental consent if required. For more details, refer to", " ", (0, QC.jsx)("a", {
+            href: "https://families.google.com/familylink/privacy/child-policy",
+            children: "Google\u2019s Child Privacy Policy"
+          }), "."]
+        }), (0, QC.jsx)("h4", {
+          children: "2.3.2 Data Collection for Registered Players"
+        }), (0, QC.jsx)("p", {
+          children: "When creating an account, the following data is collected to provide personalized services and enhance user experience:"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Type of Information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What We Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Why We Collect It"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Account Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Username, email address"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To create and manage user accounts."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Profile Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Optional profile details (e.g., avatar)"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To personalize the user experience."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Technical Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "IP address, device type, browser type"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To secure accounts and ensure the website functions correctly."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Pages visited, site interactions"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To improve the user experience and offer tailored features."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Data Retention: Data related to registered players is retained for as long as the account is active, 14 months after your last play session or If a user requests account deletion, the associated data will be deleted promptly, typically within 30 days after the request is processed."
+        }), (0, QC.jsx)("h3", {
+          children: "2.3.3 Data Collection for Store Purchases"
+        }), (0, QC.jsx)("p", {
+          children: "When making a store purchase as a registered player, the following data is collected by us or our payment partners listed in section 3.3 to provide a compliant checkout experience and access to their purchase:"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Type of Information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What We Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Why We Collect It"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Account Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "User ID, email address"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To attach any purchase made to your account."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Technical Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Transaction ID, IP address, device type, browser type"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Combat fraud and reporting."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Pages visited, site interactions, purchase history"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: hC.d ? "To secure accounts, ensure the website functions correctly, and understand how players use the store so we can improve it (section 2.6)." : "To secure accounts and ensure the website functions correctly."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Pages visited, site interactions"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To improve the user experience and offer tailored features after purchase."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Payment Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Payment Information, Billing address "
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To complete and validate your purchase"
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Our payment providers securely collect payment information and handle it according to the required security & law: Xsolla, our merchant of record, and Apple and Google, which process payments for purchases made in our iOS and Android apps. Payment information is not shared with or processed by bloxd."
+        }), (0, QC.jsx)("p", {
+          children: "Data Retention: Data related to purchases can be stored for up to 5 years after fulfilling the purposes for which the data were collected to combat fraud and for reporting purposes."
+        }), (0, QC.jsx)("h3", {
+          children: "2.4 When You Contact Us"
+        }), (0, QC.jsx)("p", {
+          children: "When you reach out to us, we collect information to help us respond to you effectively:"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Type of Information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What We Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Why We Collect It"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Contact Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Your email address or phone number"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To get back to you about your questions or concerns."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Message Content"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What you say in your message"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "To understand and address your issue or feedback."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Technical Info"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Date, time, and details of how you contacted us"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "For security and to ensure we respond appropriately."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Data Retention:\xa0We will retain the personal data collected from your inquiries for up to\xa0three months after your query is resolved or closed. This extended period allows us to ensure that any follow-up questions can be addressed. If the inquiry is from a child under the age of 13, any data collected will be deleted as soon as possible."
+        })]
+      })
+    }
+
+    function iC(CC) {
+      let {
+        allowsPersonalizedAds: DC
+      } = CC;
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h3", {
+          children: "3.3 Service Providers"
+        }), (0, QC.jsx)("p", {
+          children: "We work with trusted third-party service providers to help operate the website and apps and deliver services effectively. These providers only receive the data necessary to perform their functions and are required to maintain the confidentiality and security of your information. The key service providers we work with are categorized as follows:"
+        }), (0, QC.jsx)("h4", {
+          children: "Hosting and Data Storage"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "AWS Cloud"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Data storage and processing"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Hosts our servers and stores backup, data securely."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Digital Ocean"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Data storage and processing"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Hosts our servers and stores data securely."
+              })
+            })]
+          }), hC.d && (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Hetzner"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Session recordings and analytics data (sections 2.5 and 2.6)"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Runs, in Finland, the tool our staff use to watch session recordings and search our analytics data. It processes and plays back session recordings, which Amazon Web Services stores, and stores the tool\u2019s own staff accounts, saved charts and their results, notes and view log."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Google Firebase"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Email, User data, app usage data, device information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Provides backend services including database for registered users"
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Website Security and Performance"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://www.cloudflare.com/en-gb/privacypolicy/",
+                  children: "Cloudflare"
                 })
-              }))
-            }))
-          };
-        oX.forEach((function(XX) {
-          let CX = XX === RX ? 0 : Number.POSITIVE_INFINITY;
-          nX[XX] = {
-            distance: CX,
-            predecessor: ""
-          }
-        }));
-        let cX = oX.length;
-        for (let dX = 1; dX < cX && (aX = !1, AX++, LX(), aX); dX++);
-        if (AX === cX - 1 && (aX = !1, LX(), aX)) throw new Error("The graph contains a negative weight cycle");
-        return nX
-      }(XX, String(RX), CX || QX, fX || function(RX) {
-        var CX;
-        return null != (CX = XX.outEdges(RX)) ? CX : []
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "IP addresses, browser types, device information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Provides\xa0website security, performance optimization, and protection against malicious attacks."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://policies.google.com/privacy",
+                  children: "Google reCAPTCHA"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "IP addresses, browser types, device information"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Protection against malicious attacks."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Advertising Management"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://adinplay.com/privacy-policy",
+                  children: "Adinplay"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", DC ? ", personalized with your consent" : ""]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Manages and delivers in-game advertisements on our website."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://aditude.com/privacy",
+                  children: "Aditude"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", DC ? ", personalized with your consent" : ""]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Manages and delivers in-game advertisements on our website."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://policies.google.com/privacy",
+                  children: "Google Ads Manager"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Advertiser data, ad performance data", DC ? ", personalized with your consent" : ""]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Manages and optimizes the display of advertisements on our website."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://policies.google.com/privacy",
+                  children: "Google AdMob"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["Device advertising identifier, IP address, app usage and ad interaction data", DC ? ", personalized with your consent" : ""]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Delivers banner, interstitial, and rewarded ads within our iOS and Android mobile apps."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Analytics"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://policies.google.com/technologies/partner-sites",
+                  children: "Google Analytics"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage data, pages visited, interactions on the site"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://docs.bytebrew.io/BBSettings/privacypolicy",
+                  children: "ByteBrew"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Usage data, device data, interactions on the site"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Analyzes website usage to help us understand how the site is used and improve user experience."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Content Moderation"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://www.lassomoderation.com/privacy-policy/",
+                  children: "Lasso Moderation"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Anonymized IP addresses, chat logs, usernames, reports, custom lobby metadata, custom game metadata, thumbnail uploads"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Provides automated and manual moderation services to ensure chat safety and compliance with guidelines."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://www.purgomalum.com/",
+                  children: "PurgoMalum"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Chat logs"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Provides profanity filtering for moderating chat messages."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Payment Providers"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://xsolla.com/privacypolicy",
+                  children: "Xsolla"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "User ID, Email Address, IP addresses, Purchase History, Purchase Request"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Act as our merchant of record, handling all our secure payment protection insurance and checkout experience to complete your purchase and handle payment support."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://www.apple.com/legal/privacy/",
+                  children: "Apple"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Apple Account, payment information, purchase history"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Processes payments, refunds and payment support for purchases made in our iOS app."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "https://policies.google.com/privacy",
+                  children: "Google"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Google Account, payment information, purchase history"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Processes payments, refunds and payment support for purchases made in our Android app."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h4", {
+          children: "Platform Integrations"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Information Processed"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: "http://www.google.com/policies/privacy",
+                  children: "YouTube API Services"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Public YouTube channel identifiers submitted by creators"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Retrieves and displays publicly available YouTube content."
+              })
+            })]
+          })]
+        })]
       })
     }
-
-    function uX(XX) {
-      let RX, CX = {},
-        fX = [];
-
-      function aX(fX) {
-        var nX, AX;
-        fX in CX || (CX[fX] = !0, RX.push(fX), null == (nX = XX.successors(fX)) || nX.forEach(aX), null == (AX = XX.predecessors(fX)) || AX.forEach(aX))
-      }
-      return XX.nodes().forEach((function(XX) {
-        RX = [], aX(XX), RX.length && fX.push(RX)
-      })), fX
-    }
-    var jX = class {
-        constructor() {
-          this._arr = [], this._keyIndices = {}
-        }
-        size() {
-          return this._arr.length
-        }
-        keys() {
-          return this._arr.map((XX => XX.key))
-        }
-        has(XX) {
-          return XX in this._keyIndices
-        }
-        priority(XX) {
-          let RX = this._keyIndices[XX];
-          if (void 0 !== RX) return this._arr[RX].priority
-        }
-        min() {
-          if (0 === this.size()) throw new Error("Queue underflow");
-          return this._arr[0].key
-        }
-        add(XX, RX) {
-          let CX = this._keyIndices,
-            fX = String(XX);
-          if (!(fX in CX)) {
-            let XX = this._arr,
-              aX = XX.length;
-            return CX[fX] = aX, XX.push({
-              key: fX,
-              priority: RX
-            }), this._decrease(aX), !0
-          }
-          return !1
-        }
-        removeMin() {
-          if (0 === this.size()) throw new Error("Queue underflow");
-          this._swap(0, this._arr.length - 1);
-          let XX = this._arr.pop();
-          return delete this._keyIndices[XX.key], this._heapify(0), XX.key
-        }
-        decrease(XX, RX) {
-          let CX = this._keyIndices[XX];
-          if (void 0 === CX) throw new Error(`Key not found: ${XX}`);
-          let fX = this._arr[CX].priority;
-          if (RX > fX) throw new Error(`New priority is greater than current priority. Key: ${XX} Old: ${fX} New: ${RX}`);
-          this._arr[CX].priority = RX, this._decrease(CX)
-        }
-        _heapify(XX) {
-          let RX = this._arr,
-            CX = 2 * XX,
-            fX = CX + 1,
-            aX = XX;
-          CX < RX.length && (aX = RX[CX].priority < RX[aX].priority ? CX : aX, fX < RX.length && (aX = RX[fX].priority < RX[aX].priority ? fX : aX), aX !== XX && (this._swap(XX, aX), this._heapify(aX)))
-        }
-        _decrease(XX) {
-          let RX, CX = this._arr,
-            fX = CX[XX].priority;
-          for (; 0 !== XX && (RX = XX >> 1, !(CX[RX].priority < fX));) this._swap(XX, RX), XX = RX
-        }
-        _swap(XX, RX) {
-          let CX = this._arr,
-            fX = this._keyIndices,
-            aX = CX[XX],
-            nX = CX[RX];
-          CX[XX] = nX, CX[RX] = aX, fX[nX.key] = XX, fX[aX.key] = RX
-        }
-      },
-      SX = () => 1;
-
-    function zX(XX, RX, CX, fX) {
-      return function(XX, RX, CX, fX) {
-        let aX, nX, AX = {},
-          oX = new jX,
-          iX = function(XX) {
-            let RX = XX.v !== aX ? XX.v : XX.w,
-              fX = AX[RX];
-            if (!fX) return;
-            let iX = CX(XX),
-              LX = nX.distance + iX;
-            if (iX < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + XX + " Weight: " + iX);
-            LX < fX.distance && (fX.distance = LX, fX.predecessor = aX, oX.decrease(RX, LX))
-          };
-        for (XX.nodes().forEach((function(XX) {
-            let CX = XX === RX ? 0 : Number.POSITIVE_INFINITY;
-            AX[XX] = {
-              distance: CX,
-              predecessor: ""
-            }, oX.add(XX, CX)
-          })); oX.size() > 0;) {
-          aX = oX.removeMin();
-          let XX = AX[aX];
-          if (!XX || XX.distance === Number.POSITIVE_INFINITY) break;
-          nX = XX, fX(aX).forEach(iX)
-        }
-        return AX
-      }(XX, String(RX), CX || SX, fX || function(RX) {
-        var CX;
-        return null != (CX = XX.outEdges(RX)) ? CX : []
-      })
-    }
-
-    function WX(XX, RX, CX) {
-      return XX.nodes().reduce((function(fX, aX) {
-        return fX[aX] = zX(XX, aX, RX, CX), fX
-      }), {})
-    }
-
-    function ZX(XX) {
-      let RX = 0,
-        CX = [],
-        fX = {},
-        aX = [];
-
-      function nX(AX) {
-        var oX;
-        let iX = fX[AX] = {
-          onStack: !0,
-          lowlink: RX,
-          index: RX++
-        };
-        if (CX.push(AX), null == (oX = XX.successors(AX)) || oX.forEach((function(XX) {
-            if (XX in fX) {
-              let RX = fX[XX];
-              null != RX && RX.onStack && (iX.lowlink = Math.min(iX.lowlink, RX.index))
-            } else {
-              nX(XX);
-              let RX = fX[XX];
-              RX && (iX.lowlink = Math.min(iX.lowlink, RX.lowlink))
-            }
-          })), iX.lowlink === iX.index) {
-          let XX, RX = [];
-          do {
-            XX = CX.pop();
-            let aX = fX[XX];
-            aX && (aX.onStack = !1), RX.push(XX)
-          } while (AX !== XX);
-          aX.push(RX)
-        }
-      }
-      return XX.nodes().forEach((function(XX) {
-        XX in fX || nX(XX)
-      })), aX
-    }
-
-    function JX(XX) {
-      return ZX(XX).filter((function(RX) {
-        var CX;
-        let fX = RX[0];
-        return !!fX && (RX.length > 1 || 1 === RX.length && (null != (CX = XX.outEdges(fX, fX)) ? CX : []).length > 0)
-      }))
-    }
-    var pX = () => 1;
-
-    function BX(XX, RX, CX) {
-      return function(XX, RX, CX) {
-        let fX = {},
-          aX = XX.nodes();
-        return aX.forEach((function(XX) {
-          let nX = {};
-          fX[XX] = nX, nX[XX] = {
-            distance: 0,
-            predecessor: ""
-          }, aX.forEach((function(RX) {
-            XX !== RX && (nX[RX] = {
-              distance: Number.POSITIVE_INFINITY,
-              predecessor: ""
-            })
-          })), CX(XX).forEach((function(CX) {
-            let fX = CX.v === XX ? CX.w : CX.v,
-              aX = RX(CX);
-            nX[fX] = {
-              distance: aX,
-              predecessor: XX
-            }
-          }))
-        })), aX.forEach((function(XX) {
-          let RX = fX[XX];
-          RX && aX.forEach((function(CX) {
-            let nX = fX[CX];
-            nX && aX.forEach((function(CX) {
-              let fX = nX[XX],
-                aX = RX[CX],
-                AX = nX[CX];
-              if (fX && aX && AX) {
-                let XX = fX.distance + aX.distance;
-                XX < AX.distance && (AX.distance = XX, AX.predecessor = aX.predecessor)
-              }
-            }))
-          }))
-        })), fX
-      }(XX, RX || pX, CX || function(RX) {
-        var CX;
-        return null != (CX = XX.outEdges(RX)) ? CX : []
-      })
-    }
-    var VX = class extends Error {
-      constructor(XX) {
-        super(XX), this.name = "CycleException"
-      }
-    };
-
-    function MX(XX) {
-      let RX = {},
-        CX = {},
-        fX = [];
-      if (XX.sinks().forEach((function aX(nX) {
-          var AX;
-          if (nX in CX) throw new VX;
-          nX in RX || (CX[nX] = !0, RX[nX] = !0, null == (AX = XX.predecessors(nX)) || AX.forEach(aX), delete CX[nX], fX.push(nX))
-        })), Object.keys(RX).length !== XX.nodeCount()) throw new VX;
-      return fX
-    }
-
-    function UX(XX) {
-      try {
-        MX(XX)
-      } catch (RX) {
-        if (RX instanceof VX) return !1;
-        throw RX
-      }
-      return !0
-    }
-
-    function FX(XX, RX, CX, fX, aX) {
-      Array.isArray(RX) || (RX = [RX]);
-      let nX = RX => {
-          var CX;
-          return null != (CX = XX.isDirected() ? XX.successors(RX) : XX.neighbors(RX)) ? CX : []
+    const XC = {
+        CA: {
+          name: "Canada",
+          status: "bySubdivision"
         },
-        AX = {};
-      return RX.forEach((function(RX) {
-        if (!XX.hasNode(RX)) throw new Error("Graph does not have node: " + RX);
-        aX = xX(XX, RX, "post" === CX, AX, nX, fX, aX)
-      })), aX
-    }
-
-    function xX(XX, RX, CX, fX, aX, nX, AX) {
-      return RX in fX || (fX[RX] = !0, CX || (AX = nX(AX, RX)), aX(RX).forEach((function(RX) {
-        AX = xX(XX, RX, CX, fX, aX, nX, AX)
-      })), CX && (AX = nX(AX, RX))), AX
-    }
-
-    function yX(XX, RX, CX) {
-      return FX(XX, RX, CX, (function(XX, RX) {
-        return XX.push(RX), XX
-      }), [])
-    }
-
-    function kX(XX, RX) {
-      return yX(XX, RX, "post")
-    }
-
-    function mX(XX, RX) {
-      return yX(XX, RX, "pre")
-    }
-
-    function vX(XX, RX) {
-      var CX;
-      let fX, aX = new iX,
-        nX = {},
-        AX = new jX;
-
-      function oX(XX) {
-        let CX = XX.v === fX ? XX.w : XX.v,
-          aX = AX.priority(CX);
-        if (void 0 !== aX) {
-          let oX = RX(XX);
-          oX < aX && (nX[CX] = fX, AX.decrease(CX, oX))
-        }
-      }
-      if (0 === XX.nodeCount()) return aX;
-      XX.nodes().forEach((function(XX) {
-        AX.add(XX, Number.POSITIVE_INFINITY), aX.setNode(XX)
-      }));
-      let LX = XX.nodes()[0];
-      void 0 !== LX && AX.decrease(LX, 0);
-      let cX = !1;
-      for (; AX.size() > 0;) {
-        if (fX = AX.removeMin(), fX in nX) aX.setEdge(fX, nX[fX]);
-        else {
-          if (cX) throw new Error("Input graph is not connected: " + XX);
-          cX = !0
-        }
-        null == (CX = XX.nodeEdges(fX)) || CX.forEach(oX)
-      }
-      return aX
-    }
-
-    function KX(XX, RX, CX, fX) {
-      return function(XX, RX, CX, fX) {
-        if (void 0 === CX) return zX(XX, RX, CX, fX);
-        let aX = !1,
-          nX = XX.nodes();
-        for (let AX = 0; AX < nX.length; AX++) {
-          let oX = nX[AX];
-          if (void 0 === oX) continue;
-          let iX = fX(oX);
-          for (let XX = 0; XX < iX.length; XX++) {
-            let RX = iX[XX];
-            if (!RX) continue;
-            let fX = RX.v === oX ? RX.v : RX.w;
-            CX({
-              v: fX,
-              w: fX === RX.v ? RX.w : RX.v
-            }) < 0 && (aX = !0)
-          }
-          if (aX) return TX(XX, RX, CX, fX)
-        }
-        return zX(XX, RX, CX, fX)
-      }(XX, RX, CX, null != fX ? fX : RX => {
-        var CX;
-        return null != (CX = XX.outEdges(RX)) ? CX : []
-      })
-    }
-    var qX = iX;
-
-    function lX(XX, RX, CX, fX) {
-      let aX = fX;
-      for (; XX.hasNode(aX);) aX = rX(fX);
-      return CX.dummy = RX, XX.setNode(aX, CX), aX
-    }
-
-    function YX(XX) {
-      let RX = new qX({
-        multigraph: XX.isMultigraph()
-      }).setGraph(XX.graph());
-      return XX.nodes().forEach((CX => {
-        XX.children(CX).length || RX.setNode(CX, XX.node(CX))
-      })), XX.edges().forEach((CX => {
-        RX.setEdge(CX, XX.edge(CX))
-      })), RX
-    }
-
-    function DX(XX, RX) {
-      let CX, fX, aX = XX.x,
-        nX = XX.y,
-        AX = RX.x - aX,
-        oX = RX.y - nX,
-        iX = XX.width / 2,
-        LX = XX.height / 2;
-      if (!AX && !oX) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(oX) * iX > Math.abs(AX) * LX ? (oX < 0 && (LX = -LX), CX = LX * AX / oX, fX = LX) : (AX < 0 && (iX = -iX), CX = iX, fX = iX * oX / AX), {
-        x: aX + CX,
-        y: nX + fX
-      }
-    }
-
-    function IX(XX) {
-      let RX = XR(OX(XX) + 1).map((() => []));
-      return XX.nodes().forEach((CX => {
-        let fX = XX.node(CX),
-          aX = fX.rank;
-        void 0 !== aX && (RX[aX] || (RX[aX] = []), RX[aX][fX.order] = CX)
-      })), RX
-    }
-
-    function wX(XX, RX, CX, fX) {
-      let aX = {
-        width: 0,
-        height: 0
-      };
-      return arguments.length >= 4 && (aX.rank = CX, aX.order = fX), lX(XX, "border", aX, RX)
-    }
-    var HX = 65535;
-
-    function sX(XX, RX) {
-      if (RX.length > HX) {
-        let CX = function(XX) {
-          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HX,
-            CX = [];
-          for (let fX = 0; fX < XX.length; fX += RX) {
-            let aX = XX.slice(fX, fX + RX);
-            CX.push(aX)
-          }
-          return CX
-        }(RX);
-        return XX(...CX.map((RX => XX(...RX))))
-      }
-      return XX(...RX)
-    }
-
-    function OX(XX) {
-      let RX = XX.nodes().map((RX => {
-        let CX = XX.node(RX).rank;
-        return void 0 === CX ? Number.MIN_VALUE : CX
-      }));
-      return sX(Math.max, RX)
-    }
-
-    function gX(XX, RX) {
-      let CX = Date.now();
-      try {
-        return RX()
-      } finally {
-        console.log(XX + " time: " + (Date.now() - CX) + "ms")
-      }
-    }
-
-    function EX(XX, RX) {
-      return RX()
-    }
-    var tX = 0;
-
-    function rX(XX) {
-      return XX + "" + ++tX
-    }
-
-    function XR(XX, RX) {
-      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == RX && (RX = XX, XX = 0);
-      let fX = XX => XX < RX;
-      CX < 0 && (fX = XX => RX < XX);
-      let aX = [];
-      for (let nX = XX; fX(nX); nX += CX) aX.push(nX);
-      return aX
-    }
-
-    function RR(XX, RX) {
-      let CX = {};
-      for (let fX of RX) void 0 !== XX[fX] && (CX[fX] = XX[fX]);
-      return CX
-    }
-
-    function CR(XX, RX) {
-      let CX;
-      return CX = "string" == typeof RX ? XX => XX[RX] : RX, Object.entries(XX).reduce(((XX, RX) => {
-        let [fX, aX] = RX;
-        return XX[fX] = CX(aX, fX), XX
-      }), {})
-    }
-    var fR = "\0";
-
-    function aR(XX, RX, CX) {
-      var fX, aX, nX, AX, oX, iX;
-      if (!(XX && RX && CX && "edge" === RX.dummy && "edge" === CX.dummy && RX.edgeObj && CX.edgeObj && XX[RX.edgeObj.v] && XX[CX.edgeObj.v] && XX[RX.edgeObj.w] && XX[CX.edgeObj.w])) return 0;
-      let LX = !0;
-      RX.edgeObj.w === CX.edgeObj.w && (LX = !1);
-      let cX = LX ? null != (aX = null == (fX = XX[RX.edgeObj.v]) ? void 0 : fX.rank) ? aX : NaN : null != (AX = null == (nX = XX[RX.edgeObj.w]) ? void 0 : nX.rank) ? AX : NaN,
-        dX = Object.entries(XX).find((XX => {
-          var CX, fX;
-          return (null == (CX = XX[1].edgeObj) ? void 0 : CX.v) === RX.edgeObj.v && (null == (fX = XX[1].edgeObj) ? void 0 : fX.w) === RX.edgeObj.w && XX[1].rank === cX
-        })),
-        hX = Object.entries(XX).find((XX => {
-          var RX, fX;
-          return (null == (RX = XX[1].edgeObj) ? void 0 : RX.v) === CX.edgeObj.v && (null == (fX = XX[1].edgeObj) ? void 0 : fX.w) === CX.edgeObj.w && XX[1].rank === cX
-        }));
-      if (!dX || !hX) return 0;
-      let PX = null != (oX = dX[1].order) ? oX : NaN,
-        GX = null != (iX = hX[1].order) ? iX : NaN;
-      return isNaN(PX - GX) ? 0 : PX - GX
-    }
-    var nR = "3.1.1";
-
-    function AR(XX) {
-      XX._prev._next = XX._next, XX._next._prev = XX._prev, delete XX._next, delete XX._prev
-    }
-
-    function oR(XX, RX) {
-      if ("_next" !== XX && "_prev" !== XX) return RX
-    }
-    var iR = class {
-        constructor() {
-          aX(this, "_sentinel");
-          let XX = {};
-          XX._next = XX._prev = XX, this._sentinel = XX
-        }
-        dequeue() {
-          let XX = this._sentinel,
-            RX = XX._prev;
-          if (RX !== XX) return AR(RX), RX
-        }
-        enqueue(XX) {
-          let RX = this._sentinel;
-          XX._prev && XX._next && AR(XX), XX._next = RX._next, RX._next._prev = XX, RX._next = XX, XX._prev = RX
-        }
-        toString() {
-          let XX = [],
-            RX = this._sentinel,
-            CX = RX._prev;
-          for (; CX !== RX;) XX.push(JSON.stringify(CX, oR)), CX = CX._prev;
-          return "[" + XX.join(", ") + "]"
+        US: {
+          name: "the United States",
+          status: "bySubdivision"
+        },
+        AT: {
+          name: "Austria",
+          status: "off"
+        },
+        AX: {
+          name: "\xc5land",
+          status: "off"
+        },
+        BE: {
+          name: "Belgium",
+          status: "off"
+        },
+        BG: {
+          name: "Bulgaria",
+          status: "off"
+        },
+        CY: {
+          name: "Cyprus",
+          status: "off"
+        },
+        CZ: {
+          name: "Czechia",
+          status: "off"
+        },
+        DE: {
+          name: "Germany",
+          status: "off"
+        },
+        DK: {
+          name: "Denmark",
+          status: "off"
+        },
+        EE: {
+          name: "Estonia",
+          status: "off"
+        },
+        ES: {
+          name: "Spain",
+          status: "off"
+        },
+        FI: {
+          name: "Finland",
+          status: "off"
+        },
+        FR: {
+          name: "France",
+          status: "off"
+        },
+        GB: {
+          name: "the United Kingdom",
+          status: "off"
+        },
+        GF: {
+          name: "French Guiana",
+          status: "off"
+        },
+        GG: {
+          name: "Guernsey",
+          status: "off"
+        },
+        GI: {
+          name: "Gibraltar",
+          status: "off"
+        },
+        GP: {
+          name: "Guadeloupe",
+          status: "off"
+        },
+        GR: {
+          name: "Greece",
+          status: "off"
+        },
+        HR: {
+          name: "Croatia",
+          status: "off"
+        },
+        HU: {
+          name: "Hungary",
+          status: "off"
+        },
+        IE: {
+          name: "Ireland",
+          status: "off"
+        },
+        IM: {
+          name: "the Isle of Man",
+          status: "off"
+        },
+        IS: {
+          name: "Iceland",
+          status: "off"
+        },
+        IT: {
+          name: "Italy",
+          status: "off"
+        },
+        JE: {
+          name: "Jersey",
+          status: "off"
+        },
+        LI: {
+          name: "Liechtenstein",
+          status: "off"
+        },
+        LT: {
+          name: "Lithuania",
+          status: "off"
+        },
+        LU: {
+          name: "Luxembourg",
+          status: "off"
+        },
+        LV: {
+          name: "Latvia",
+          status: "off"
+        },
+        MF: {
+          name: "Saint Martin",
+          status: "off"
+        },
+        MQ: {
+          name: "Martinique",
+          status: "off"
+        },
+        MT: {
+          name: "Malta",
+          status: "off"
+        },
+        NL: {
+          name: "the Netherlands",
+          status: "off"
+        },
+        NO: {
+          name: "Norway",
+          status: "off"
+        },
+        PL: {
+          name: "Poland",
+          status: "off"
+        },
+        PT: {
+          name: "Portugal",
+          status: "off"
+        },
+        RE: {
+          name: "R\xe9union",
+          status: "off"
+        },
+        RO: {
+          name: "Romania",
+          status: "off"
+        },
+        SE: {
+          name: "Sweden",
+          status: "off"
+        },
+        SI: {
+          name: "Slovenia",
+          status: "off"
+        },
+        SK: {
+          name: "Slovakia",
+          status: "off"
+        },
+        YT: {
+          name: "Mayotte",
+          status: "off"
         }
       },
-      LR = () => 1;
+      RC = {
+        "CA-QC": {
+          name: "Quebec",
+          status: "linked"
+        },
+        "CA-AB": {
+          name: "Alberta",
+          status: "linked"
+        },
+        "CA-BC": {
+          name: "British Columbia",
+          status: "linked"
+        },
+        "CA-MB": {
+          name: "Manitoba",
+          status: "linked"
+        },
+        "CA-NB": {
+          name: "New Brunswick",
+          status: "linked"
+        },
+        "CA-NL": {
+          name: "Newfoundland and Labrador",
+          status: "linked"
+        },
+        "CA-NS": {
+          name: "Nova Scotia",
+          status: "linked"
+        },
+        "CA-NT": {
+          name: "the Northwest Territories",
+          status: "linked"
+        },
+        "CA-NU": {
+          name: "Nunavut",
+          status: "linked"
+        },
+        "CA-ON": {
+          name: "Ontario",
+          status: "linked"
+        },
+        "CA-PE": {
+          name: "Prince Edward Island",
+          status: "linked"
+        },
+        "CA-SK": {
+          name: "Saskatchewan",
+          status: "linked"
+        },
+        "CA-YT": {
+          name: "Yukon",
+          status: "linked"
+        },
+        "US-AK": {
+          name: "Alaska",
+          status: "linked"
+        },
+        "US-AL": {
+          name: "Alabama",
+          status: "linked"
+        },
+        "US-AR": {
+          name: "Arkansas",
+          status: "linked"
+        },
+        "US-AZ": {
+          name: "Arizona",
+          status: "linked"
+        },
+        "US-CA": {
+          name: "California",
+          status: "linked"
+        },
+        "US-CO": {
+          name: "Colorado",
+          status: "linked"
+        },
+        "US-CT": {
+          name: "Connecticut",
+          status: "linked"
+        },
+        "US-DC": {
+          name: "the District of Columbia (Washington, DC)",
+          status: "linked"
+        },
+        "US-DE": {
+          name: "Delaware",
+          status: "linked"
+        },
+        "US-FL": {
+          name: "Florida",
+          status: "linked"
+        },
+        "US-GA": {
+          name: "Georgia",
+          status: "linked"
+        },
+        "US-HI": {
+          name: "Hawaii",
+          status: "linked"
+        },
+        "US-IA": {
+          name: "Iowa",
+          status: "linked"
+        },
+        "US-ID": {
+          name: "Idaho",
+          status: "linked"
+        },
+        "US-IL": {
+          name: "Illinois",
+          status: "linked"
+        },
+        "US-IN": {
+          name: "Indiana",
+          status: "linked"
+        },
+        "US-KS": {
+          name: "Kansas",
+          status: "linked"
+        },
+        "US-KY": {
+          name: "Kentucky",
+          status: "linked"
+        },
+        "US-LA": {
+          name: "Louisiana",
+          status: "linked"
+        },
+        "US-MA": {
+          name: "Massachusetts",
+          status: "linked"
+        },
+        "US-MD": {
+          name: "Maryland",
+          status: "linked"
+        },
+        "US-ME": {
+          name: "Maine",
+          status: "linked"
+        },
+        "US-MI": {
+          name: "Michigan",
+          status: "linked"
+        },
+        "US-MN": {
+          name: "Minnesota",
+          status: "linked"
+        },
+        "US-MO": {
+          name: "Missouri",
+          status: "linked"
+        },
+        "US-MS": {
+          name: "Mississippi",
+          status: "linked"
+        },
+        "US-MT": {
+          name: "Montana",
+          status: "linked"
+        },
+        "US-NC": {
+          name: "North Carolina",
+          status: "linked"
+        },
+        "US-ND": {
+          name: "North Dakota",
+          status: "linked"
+        },
+        "US-NE": {
+          name: "Nebraska",
+          status: "linked"
+        },
+        "US-NH": {
+          name: "New Hampshire",
+          status: "linked"
+        },
+        "US-NJ": {
+          name: "New Jersey",
+          status: "linked"
+        },
+        "US-NM": {
+          name: "New Mexico",
+          status: "linked"
+        },
+        "US-NV": {
+          name: "Nevada",
+          status: "linked"
+        },
+        "US-NY": {
+          name: "New York",
+          status: "linked"
+        },
+        "US-OH": {
+          name: "Ohio",
+          status: "linked"
+        },
+        "US-OK": {
+          name: "Oklahoma",
+          status: "linked"
+        },
+        "US-OR": {
+          name: "Oregon",
+          status: "linked"
+        },
+        "US-PA": {
+          name: "Pennsylvania",
+          status: "linked"
+        },
+        "US-RI": {
+          name: "Rhode Island",
+          status: "linked"
+        },
+        "US-SC": {
+          name: "South Carolina",
+          status: "off"
+        },
+        "US-SD": {
+          name: "South Dakota",
+          status: "linked"
+        },
+        "US-TN": {
+          name: "Tennessee",
+          status: "linked"
+        },
+        "US-TX": {
+          name: "Texas",
+          status: "linked"
+        },
+        "US-UT": {
+          name: "Utah",
+          status: "linked"
+        },
+        "US-VA": {
+          name: "Virginia",
+          status: "linked"
+        },
+        "US-VT": {
+          name: "Vermont",
+          status: "linked"
+        },
+        "US-WA": {
+          name: "Washington",
+          status: "linked"
+        },
+        "US-WI": {
+          name: "Wisconsin",
+          status: "linked"
+        },
+        "US-WV": {
+          name: "West Virginia",
+          status: "linked"
+        },
+        "US-WY": {
+          name: "Wyoming",
+          status: "linked"
+        }
+      };
+    new Set;
 
-    function cR(XX, RX) {
-      if (XX.nodeCount() <= 1) return [];
-      let CX = function(XX, RX) {
-        let CX = new qX,
-          fX = 0,
-          aX = 0;
-        XX.nodes().forEach((XX => {
-          CX.setNode(XX, {
-            v: XX,
-            in: 0,
-            out: 0
+    function EC(CC, DC) {
+      return CC.replace(/^the /, "").localeCompare(DC.replace(/^the /, ""))
+    }
+    const xC = new Intl.ListFormat("en-GB", {
+      type: "conjunction"
+    });
+
+    function nC() {
+      const {
+        countries: CC,
+        subdivisions: DC
+      } = function(CC) {
+        const DC = [],
+          lC = [];
+        for (const [oC, aC] of Object.entries(XC))
+          if ("bySubdivision" === aC.status) {
+            const DC = Object.entries(RC).filter((DC => {
+              let [lC, aC] = DC;
+              return lC.startsWith(`${oC}-`) && CC(aC)
+            })).map((CC => {
+              let [, DC] = CC;
+              return DC.name
+            }));
+            DC.length > 0 && lC.push({
+              country: aC.name,
+              names: DC.sort(EC)
+            })
+          } else CC({
+            ...aC,
+            status: aC.status
+          }) && DC.push(aC.name);
+        return {
+          countries: DC.sort(EC),
+          subdivisions: lC.sort(((CC, DC) => EC(CC.country, DC.country)))
+        }
+      }((CC => {
+        let {
+          status: DC
+        } = CC;
+        return "off" === DC
+      }));
+      return (0, QC.jsxs)("ul", {
+        children: [(0, QC.jsxs)("li", {
+          children: ["Countries and territories: ", xC.format(CC), "."]
+        }), DC.map((CC => {
+          let {
+            country: DC,
+            names: lC
+          } = CC;
+          return (0, QC.jsxs)("li", {
+            children: ["In ", DC, ": ", xC.format(lC), "."]
+          }, DC)
+        }))]
+      })
+    }
+
+    function wC() {
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h3", {
+          id: "session-recordings",
+          children: "2.5 Session Recordings"
+        }), (0, QC.jsx)("p", {
+          children: "To fix problems in the game, we pick some players at random when they join Bloxd, players of any age and guests too, and record every visit they make for the next 90 days, once they have agreed to Bloxd\u2019s privacy popup. We record on bloxd.io in a web browser and in our Android and iOS apps, never in our desktop apps or on other websites and platforms that host Bloxd, such as Discord or CrazyGames."
+        }), (0, QC.jsx)("p", {
+          children: "What we record: your screen in the game and on Bloxd\u2019s pages as you see them, including chat, usernames, other players\u2019 characters and builds; where you move, click, tap and scroll, and which keys and buttons you press; which pages, games and menus you open and what happens in them, such as dying, changing a setting or starting a purchase; how smoothly the game runs (frame rate, loading times, connection and error messages), the kind of device and browser you use, your country, and when the recording was made. Text typed into input fields, such as the chat box, is hidden, as is chat you are still typing on a controller\u2019s on-screen keyboard. Everything else on screen is recorded, including the Code Editor and the World Code you write in it, the AI Helper\u2019s answers, signs, name tags, party codes, lobby names, and text a page shows back as you type, such as search hints and previews. We never record sound, your camera or microphone, payment pages or adverts. Chat you send, including private messages, can appear in other players\u2019 recordings, and staff may also read the chat sent in a recorded game from the chat logs we keep for moderation (section 2.2)."
+        }), (0, QC.jsx)("p", {
+          children: "Each recording is linked to your player ID: your account\u2019s when you are logged in, else your guest ID, so our staff can watch a picked player\u2019s recordings together. It also keeps scrambled codes made from your internet (IP) address, never the address itself."
+        }), (0, QC.jsx)("p", {
+          children: "Why: to fix problems in the game, which is in our legitimate interest. Recording the same player for 90 days shows us bugs that only appear over time, such as lost progress, and whether our fixes work. Only Bloxd staff can watch recordings, and we never use one to make decisions about anyone, such as bans. If a recording shows a bug, our staff may look at your other recordings, and may keep recording every game you play for up to 14 days to find and fix it. We use your player ID in recordings only to keep Bloxd working: to find, fix and check bugs. We never use it to contact you, to show you adverts or for anything else."
+        }), (0, QC.jsx)("p", {
+          children: "Where we never record: we only record when your IP address shows which country you\u2019re in and your device\u2019s time zone is in the same country, never when your IP address belongs to a VPN, proxy or hosting service, and never in these places:"
+        }), (0, QC.jsx)(nC, {}), (0, QC.jsx)("p", {
+          children: "Where they\u2019re kept: recordings are stored with Amazon Web Services, and their events in our analytics database at DigitalOcean, both in the United States. Our staff tool at Hetzner in Finland processes them and lets staff watch them (section 2.6). Section 6 explains how we protect data stored in other countries."
+        }), (0, QC.jsx)("p", {
+          children: "How long: we delete each recording 90 days after it is made. If our staff keep a recording to fix a bug, for example one that may come back in next year\u2019s Halloween or Christmas event, we keep that copy until the bug is fixed, and never more than a year after it was made. Chat logs, which staff may see beside a recording, are kept 30 days."
+        }), (0, QC.jsxs)("p", {
+          children: ["Your right to object: you can object to being recorded at any time, without giving a reason, whether you are logged in or a guest. Email", " ", (0, QC.jsx)("a", {
+            href: "mailto:privacy@bloxd.io",
+            children: "privacy@bloxd.io"
+          }), " with your username (guests have one too), and from your next visit we never record you under your player ID."]
+        }), (0, QC.jsxs)("p", {
+          children: ["Your rights: to have recordings of your play deleted, email us at ", (0, QC.jsx)("a", {
+            href: "mailto:privacy@bloxd.io",
+            children: "privacy@bloxd.io"
+          }), " with your username. To get a copy, email us from the email address linked to your account, or we\u2019ll ask you to show the account is yours another way; parents first show they are the child\u2019s parent (section 8.2). We can\u2019t confirm who a guest is, so we can\u2019t send guests copies, but we will stop recording them and delete their recordings. We reply within 30 days (section 8)."]
+        })]
+      })
+    }
+
+    function uC() {
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h3", {
+          children: "2.6 Our Staff Analytics Tool"
+        }), (0, QC.jsx)("p", {
+          children: "Bloxd staff use a tool we run ourselves, PostHog, on servers at Hetzner in Finland, to watch session recordings (section 2.5), which Amazon Web Services stores in the United States, and to search our analytics data. Through it, staff can see how players use Bloxd, store purchases (what was bought, when and for how much, but never card or bank details), and AI Helper questions and answers that players chose to share with us, which we keep for 30 days."
+        }), (0, QC.jsx)("p", {
+          children: "Only Bloxd staff can use it. We use each kind of data only for the reasons this policy gives for collecting it: for example, shared AI Helper conversations only to improve the AI Helper. Besides parts of session recordings, the tool keeps staff accounts, saved charts and their results, notes and a log of what staff viewed, for the times in section 7."
+        })]
+      })
+    }
+
+    function jC() {
+      return (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, QC.jsx)("h2", {
+          children: "8. Your Rights"
+        }), (0, QC.jsx)("h3", {
+          children: "8.1 Your Choices and Control"
+        }), (0, QC.jsx)("p", {
+          children: "As a user of Bloxd.io, you have the right to:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Access Your Data: Request a copy of the personal information we hold about you."
+          }), (0, QC.jsx)("li", {
+            children: "Correct Your Data: Ask us to correct any inaccurate or incomplete information."
+          }), (0, QC.jsx)("li", {
+            children: "Delete Your Data: Request the deletion of your personal information when it is no longer needed."
+          }), (0, QC.jsx)("li", {
+            children: "Limit Data Collection: Request that we limit the collection or use of your data."
+          }), (0, QC.jsx)("li", {
+            children: "Object to Data Processing: Object to certain types of data processing, such as for marketing purposes."
+          }), (0, QC.jsxs)("li", {
+            children: ["Withdraw Consent: Where we rely on your consent, withdraw it at any time, as described in section 3.2, or for the AI Helper in section", hC.d ? " 2.7" : " 2.5", "."]
+          }), hC.d && (0, QC.jsx)("li", {
+            children: "Session Recordings: you can object to being recorded, or ask to see or delete recordings of your play (section 2.5)."
+          })]
+        }), (0, QC.jsx)("h3", {
+          children: "8.2 Parental Choices and Control "
+        }), (0, QC.jsx)("p", {
+          children: "As a verified parent or guardian of a child using Bloxd.io, you have the right to:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Access Your Child\u2019s Data: Request a copy of the personal information we\u2019ve collected about your child, including details like username, email address, and chat logs."
+          }), (0, QC.jsx)("li", {
+            children: "Correct Your Child\u2019s Data: Ask us to correct any inaccurate or incomplete information about your child."
+          }), (0, QC.jsx)("li", {
+            children: "Delete Your Child\u2019s Data: Request the deletion of your child\u2019s account and all associated data. Once verified, we will delete this data promptly, typically within 30 days. This will also remove any saved progress in the game."
+          }), (0, QC.jsx)("li", {
+            children: "Limit Data Collection for Your Child: Request that we limit the collection or use of certain types of data, such as usage information, from your child."
+          })]
+        }), hC.d && (0, QC.jsx)("p", {
+          children: "For session recordings, you can also object to your child being recorded, or ask to see or delete recordings of their play (section 2.5)."
+        }), (0, QC.jsx)("h3", {
+          children: "8.3 How to Exercise Your Rights"
+        }), (0, QC.jsx)("p", {
+          children: "To exercise any of these rights, contact us using the information provided below. We may require proof of identity before proceeding with your request. Responses will typically be provided within 30 days."
+        }), (0, QC.jsx)("h3", {
+          children: "8.4 Your California Privacy Rights"
+        }), (0, QC.jsx)("p", {
+          children: "If you are a California resident, the California Consumer Privacy Act, as amended by the California Privacy Rights Act (together, the \u201cCCPA\u201d), gives you the rights below. This section supplements the rest of this Privacy Policy."
+        }), (0, QC.jsx)("p", {
+          children: "Personal Information We Collect: In the past 12 months we have collected the following categories of personal information, from you, from your device, and from the service providers listed in section 3.3, for the purposes described in sections 2 and 3:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Identifiers, such as your username, email address, user ID, IP address and device advertising identifiers."
+          }), (0, QC.jsx)("li", {
+            children: "Internet or other electronic network activity information, such as pages visited, interactions with our website and ad interactions."
+          }), (0, QC.jsx)("li", {
+            children: "Commercial information, such as your purchase history."
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Sale and Sharing of Personal Information: Our advertising partners listed in section 3.3 may collect identifiers and internet or other electronic network activity information through cookies and similar technologies on our website to deliver and measure ads. This may be considered a \u201csale\u201d or \u201csharing\u201d of personal information under the CCPA."
+        }), (0, QC.jsx)("p", {
+          children: "Under the CCPA, you have the right to:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Know: Request the categories and specific pieces of personal information we have collected about you, and how we use and disclose it."
+          }), (0, QC.jsx)("li", {
+            children: "Delete: Request the deletion of personal information we have collected from you."
+          }), (0, QC.jsx)("li", {
+            children: "Correct: Ask us to correct inaccurate personal information we hold about you."
+          }), (0, QC.jsx)("li", {
+            children: "Opt Out of Sale or Sharing: Opt out of the sale or sharing of your personal information."
+          }), (0, QC.jsx)("li", {
+            children: "Non-Discrimination: Exercise any of these rights without being treated differently by us."
+          })]
+        }), (0, QC.jsxs)("p", {
+          children: ["To opt out of the sale or sharing of your personal information, use the \u201cDo Not Sell My Personal Information\u201d link shown to California visitors in the footer of our home page and at the top of this Privacy Policy, or email us at", " ", (0, QC.jsx)("a", {
+            href: "mailto:privacy@bloxd.io",
+            children: "privacy@bloxd.io"
+          }), ". To exercise your other rights, contact us as described in section 8.3. You may also ask an authorized agent to make a request on your behalf; we may ask the agent for proof of your permission and ask you to verify your identity with us."]
+        })]
+      })
+    }
+    var SC = lC(7750);
+
+    function BC() {
+      const {
+        t: CC
+      } = (0, aC.E)(), DC = !(0, AC.shouldUseUkPrivacyPolicy)(), lC = hC.d ? "2.7" : "2.5";
+      return (0, QC.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, QC.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: CC("homePage:privacyPolicy")
+        }), (0, QC.jsx)("p", {
+          children: (0, QC.jsxs)("em", {
+            children: ["Last updated: ", cC.d.toLocaleDateString()]
           })
-        })), XX.edges().forEach((XX => {
-          let nX = CX.edge(XX.v, XX.w) || 0,
-            AX = RX(XX),
-            oX = nX + AX;
-          CX.setEdge(XX.v, XX.w, oX);
-          let iX = CX.node(XX.v),
-            LX = CX.node(XX.w);
-          aX = Math.max(aX, iX.out += AX), fX = Math.max(fX, LX.in += AX)
-        }));
-        let nX = function(XX) {
-            let RX = [];
-            for (let CX = 0; CX < XX; CX++) RX.push(CX);
-            return RX
-          }(aX + fX + 3).map((() => new iR)),
-          AX = fX + 1;
-        return CX.nodes().forEach((XX => {
-          hR(nX, AX, CX.node(XX))
-        })), {
-          graph: CX,
-          buckets: nX,
-          zeroIdx: AX
-        }
-      }(XX, RX || LR);
-      return function(XX, RX, CX) {
-        var fX;
-        let aX, nX = [],
-          AX = RX[RX.length - 1],
-          oX = RX[0];
-        for (; XX.nodeCount();) {
-          for (; aX = oX.dequeue();) dR(XX, RX, CX, aX);
-          for (; aX = AX.dequeue();) dR(XX, RX, CX, aX);
-          if (XX.nodeCount())
-            for (let AX = RX.length - 2; AX > 0; --AX)
-              if (aX = null == (fX = RX[AX]) ? void 0 : fX.dequeue(), aX) {
-                nX = nX.concat(dR(XX, RX, CX, aX, !0) || []);
-                break
-              }
-        }
-        return nX
-      }(CX.graph, CX.buckets, CX.zeroIdx).flatMap((RX => XX.outEdges(RX.v, RX.w) || []))
+        }), (0, QC.jsx)("p", {
+          children: "This Privacy Policy outlines how Bloxd LTD collects, uses, and protects your information when you visit and interact with Bloxd.io. This document is intended to provide clarity on our practices and your rights concerning your data."
+        }), (0, QC.jsx)("h2", {
+          children: "1. Who We Are"
+        }), (0, QC.jsx)("p", {
+          children: "At Bloxd.io, we take your privacy\u2014and the privacy of your children\u2014very seriously. This Privacy Policy explains how we collect, use, and protect the information of both you and your child when you use our website. Our goal is to make sure you understand what information we collect, why we collect it, and how we keep it safe. We also want to ensure that you know your rights and how you can exercise them."
+        }), (0, QC.jsx)("p", {
+          children: "Whether you\u2019re a parent, guardian, or player, this document is designed to provide you with clear and straightforward information about our privacy practices. We\u2019re committed to providing a safe and enjoyable environment for our younger players while respecting the privacy and concerns of parents and guardians."
+        }), (0, QC.jsx)(yC, {
+          allowsPersonalizedAds: DC
+        }), hC.d && (0, QC.jsxs)(QC.Fragment, {
+          children: [(0, QC.jsx)(wC, {}), (0, QC.jsx)(uC, {})]
+        }), (0, QC.jsxs)("h3", {
+          children: [lC, " The AI Helper in the Code Editor"]
+        }), (0, QC.jsx)("p", {
+          children: "The Code Editor\u2019s AI Helper answers questions about the code of games made in Bloxd.io. To answer, the AI is sent your question, your game\u2019s code, the recent messages in that chat, errors your game showed and the AI notes you kept. When the AI looks it up, it is also sent what is in your game: its blocks, your position, health and inventory, and the names and positions of players near you. Where this goes depends on the AI you use:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Bot.xd: your browser sends them to OVHcloud, a company in France, whose AI models answer."
+          }), (0, QC.jsx)("li", {
+            children: "Super Bot.xd: our game servers send them to DeepSeek, a company in China, or to OVHcloud when Super Bot.xd runs on its models. We ask for your consent before you first use DeepSeek."
+          }), (0, QC.jsxs)("li", {
+            children: ["ChatGPT: when Bot.xd isn\u2019t working on our website, you can ask ChatGPT instead. We open it in a new tab that sends OpenAI, a company in the United States, your question, the code of the file you have open, the names and line counts of your other files and the names of the functions in your main file; a question too long for that is copied for you to paste in yourself. We ask for your consent first, ChatGPT is for ages 13 and up, and OpenAI\u2019s ", (0, QC.jsx)("a", {
+              href: SC.h,
+              children: "terms"
+            }), " and ", (0, QC.jsx)("a", {
+              href: SC.e,
+              children: "privacy policy"
+            }), " apply. If you paste its answer back, the code it puts in your files goes with your later questions as part of your files; its words don\u2019t, except to your own keys while their safety check is off. We count how many answers are pasted."]
+          }), (0, QC.jsx)("li", {
+            children: "Your own API key: if you add a key from another AI company, your browser sends your questions straight to that company, and its terms and privacy policy apply. Your key is kept only in your browser."
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "Bot.xd\u2019s and Super Bot.xd\u2019s questions and answers are also sent to a safety model run by OVHcloud to check them, and so is the code sent with Super Bot.xd\u2019s questions. So are your own keys\u2019 questions and answers, unless you turn off the safety check for your own keys. A ChatGPT answer you paste back isn\u2019t checked. Where we ask for your consent, that consent is our basis for sending this data; otherwise our basis is providing the AI Helper you asked to use."
+        }), (0, QC.jsx)("p", {
+          children: "If you agree when asked, we keep what the AI was sent for each question, as listed above, and its answers, linked to your account or guest account, to improve the AI Helper. You can change this in the AI Helper\u2019s AI settings. To stop sending anything to DeepSeek or ChatGPT, stop using Super Bot.xd or ChatGPT."
+        }), (0, QC.jsx)("p", {
+          children: "Data Retention: AI Helper chats you agreed to share are deleted after 30 days."
+        }), (0, QC.jsx)("h2", {
+          children: "3. Third-Party Data Use"
+        }), (0, QC.jsx)("h3", {
+          children: "3.1 Scope of This Privacy Policy"
+        }), (0, QC.jsxs)("p", {
+          children: ["This Privacy Policy applies only to the Bloxd.io game and its related services when accessed through the official Bloxd.io website or our mobile apps (such as those on iOS and Android).", " "]
+        }), (0, QC.jsx)("p", {
+          children: "If you use Bloxd.io through a third-party platform or website, this Privacy Policy does not cover those environments. We recommend checking the privacy policies of those sites or platforms and making sure you understand how your data is used before engaging with them."
+        }), (0, QC.jsx)("p", {
+          children: "We may also work with third-party services for some features in our game. These third parties have their own privacy policies, which apply in addition to ours. We encourage you to review those policies as well."
+        }), (0, QC.jsx)("h3", {
+          children: "3.2 Advertisers"
+        }), (0, QC.jsx)("p", {
+          children: "Bloxd.io displays ads from selected partners. On our website, ads are managed and delivered by our web advertising partners; within our mobile apps (available on iOS and Android), ads are delivered through Google AdMob."
+        }), DC && (0, QC.jsx)("p", {
+          children: "With your consent, we may display personalized ads tailored to your interests based on information such as your browsing history, device information, your device\u2019s advertising identifier, and your interactions with our site and apps. Where you do not provide consent, you will only be shown non-personalized ads."
+        }), !DC && (0, QC.jsx)("p", {
+          children: "These ads are non-personalized, meaning they are not based on your personal data or browsing behavior, but rather on general context. We do not collect personal data from children under 13 for advertising purposes."
+        }), (0, QC.jsx)("p", {
+          children: "Where the EU or UK General Data Protection Regulation (GDPR) applies, our website asks for your advertising and cookie choices through a consent prompt registered with the IAB Transparency and Consent Framework when you first visit. You can review, change or withdraw your consent at any time through the consent settings link shown in the footer of our home page and at the top of this Privacy Policy, or by contacting us. Withdrawing consent does not affect processing carried out before you withdrew it."
+        }), (0, QC.jsx)(iC, {
+          allowsPersonalizedAds: DC
+        }), (0, QC.jsx)("h4", {
+          children: "AI Helper"
+        }), (0, QC.jsxs)("table", {
+          children: [(0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Service Provider"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Collect"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "What They Do"
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "OVHcloud"
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["AI Helper questions, game code and chats, as section ", lC, " describes"]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Runs the AI models that answer Bot.xd and some Super Bot.xd questions, and the safety check."
+              })
+            })]
+          }), (0, QC.jsxs)("tr", {
+            children: [(0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: (0, QC.jsx)("a", {
+                  href: SC.b,
+                  children: "DeepSeek"
+                })
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsxs)("p", {
+                children: ["AI Helper questions, game code and chats, as section ", lC, " describes"]
+              })
+            }), (0, QC.jsx)("td", {
+              children: (0, QC.jsx)("p", {
+                children: "Runs the AI model that answers Super Bot.xd questions."
+              })
+            })]
+          })]
+        }), (0, QC.jsx)("h3", {
+          children: "3.4 YouTube API Services"
+        }), (0, QC.jsxs)("p", {
+          children: ["Bloxd.io uses YouTube API Services to show YouTube videos, livestreams and Shorts from Bloxd creators on our homepage, and to find the YouTube channel that a creator links to their Bloxd profile. By using these features, you agree to be bound by the", " ", (0, QC.jsx)("a", {
+            href: "https://www.youtube.com/t/terms",
+            children: "YouTube Terms of Service"
+          }), "."]
+        }), (0, QC.jsxs)("p", {
+          children: ["YouTube API Services are provided by Google. Google\u2019s use of information is described in the Google Privacy Policy at", " ", (0, QC.jsx)("a", {
+            href: "http://www.google.com/policies/privacy",
+            children: "http://www.google.com/policies/privacy"
+          }), "."]
+        }), (0, QC.jsx)("p", {
+          children: "We only retrieve publicly available YouTube data: video titles, thumbnails, publish dates, view and live viewer counts and live status, and the channel ID for a YouTube handle a creator adds to their profile. We do not ask you to sign in with YouTube or Google for these features, and we do not access your YouTube account. Creators can remove their linked YouTube handle from their profile, or contact us to remove it, at any time; this deletes the stored channel ID straight away, and deleting an account removes it too."
+        }), (0, QC.jsx)(rC, {
+          allowsPersonalizedAds: DC
+        }), (0, QC.jsx)("h2", {
+          children: "5. Security Measures"
+        }), (0, QC.jsx)("p", {
+          children: "We take the security of your data seriously. We implement various measures to ensure your personal information is protected and manage it according to applicable data protection laws."
+        }), (0, QC.jsx)("h3", {
+          children: "5.1 Technologies and Procedures"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "We use encryption\xa0and other security technologies to safeguard your personal information during transmission and storage."
+          }), (0, QC.jsx)("li", {
+            children: "Our servers are hosted by trusted partners who apply high security standards to protect the data we store."
+          }), (0, QC.jsx)("li", {
+            children: "We regularly monitor our systems for potential vulnerabilities and use firewalls and anti-virus software to prevent unauthorized access."
+          })]
+        }), (0, QC.jsx)("h3", {
+          children: "5.2 Staff Training and Compliance"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Our team is trained to manage your data securely and in accordance with data protection laws like GDPR\xa0and COPPA."
+          }), (0, QC.jsx)("li", {
+            children: "Internal procedures are in place to ensure that only authorized personnel can access sensitive data."
+          })]
+        }), (0, QC.jsx)("h3", {
+          children: "5.3 Data Breach Notification"
+        }), (0, QC.jsx)("p", {
+          children: "In the unlikely event of a data breach that affects your personal information:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "We will promptly notify\xa0affected users, as required by law."
+          }), (0, QC.jsx)("li", {
+            children: "The notification will include:"
+          })]
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "What data was compromised."
+          }), (0, QC.jsx)("li", {
+            children: "The steps we are taking to resolve the issue and protect your data."
+          }), (0, QC.jsx)("li", {
+            children: "Recommendations for what you can do to protect yourself (e.g., change passwords)."
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "We take all necessary steps to ensure that breaches are addressed swiftly to minimize any potential harm."
+        }), (0, QC.jsx)("h2", {
+          children: "6. International Data Transfers"
+        }), (0, QC.jsxs)("p", {
+          children: ["Your data may be transferred to servers in other countries. All international transfers comply with relevant data protection regulations, ensuring that your information is safeguarded.", hC.d && " Session recordings are stored in the United States by Amazon Web Services, and their events in our analytics database at DigitalOcean in the United States. Our staff analytics tool at Hetzner in Finland processes and plays back recordings (section 2.6), and its backups are kept there and by Amazon Web Services in the United States.", " ", "The AI Helper sends data to France and China, and ChatGPT to the United States, as section ", lC, " describes. With your own API key, your questions go to the company you chose, wherever it is."]
+        }), (0, QC.jsx)("h2", {
+          children: "7. Data Retention"
+        }), (0, QC.jsx)("p", {
+          children: "We retain your data only for as long as necessary to fulfil the purposes outlined in this policy:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsx)("li", {
+            children: "Technical and Usage Data:\xa0Retained for 14 months after your last visit to the site or until you request removal and the removal is verified."
+          }), (0, QC.jsx)("li", {
+            children: "Personal Data for Registered players:\xa0Retained for as long as the account is active. Upon request for account deletion, data will be removed promptly, typically within 30 days after the request is processed."
+          }), (0, QC.jsx)("li", {
+            children: "Contact Information:\xa0Retained for three months after the query is resolved or closed. If personal data from children is collected, it will be deleted as soon as possible."
+          }), (0, QC.jsx)("li", {
+            children: "Cookies:\xa0Cookies are retained for varying periods, depending on their purpose. Functional cookies are typically retained for as long as they are needed to operate the site, while analytical cookies may be retained for a shorter period to analyze site performance."
+          }), (0, QC.jsx)("li", {
+            children: "YouTube API Data:\xa0Public video metadata retrieved from YouTube API Services is refreshed every hour and is never kept for more than 24 hours. Creator-linked YouTube handles and channel IDs are retained while the link remains on the account and deleted as soon as it is removed."
+          }), hC.d && (0, QC.jsxs)(QC.Fragment, {
+            children: [(0, QC.jsx)("li", {
+              children: "Session Recordings:\xa0Retained for 90 days after each recording, or up to one year if kept to fix a bug (section 2.5)."
+            }), (0, QC.jsx)("li", {
+              children: "Staff Analytics Tool:\xa0staff notes on a recording are deleted with it; the log of what staff viewed is kept for one year; saved charts are reviewed every year and deleted once unused for a year, and their results are refreshed or deleted within 7 days; staff accounts are deleted within 30 days of a staff member leaving (section 2.6). The tool\u2019s backups, which hold copies of all of these, are kept for 30 days."
+            })]
+          }), (0, QC.jsxs)("li", {
+            children: ["AI Helper Chats:\xa0Kept only if you agree to share them, and deleted after 30 days", hC.d && " (section 2.7)", "."]
+          })]
+        }), (0, QC.jsx)("p", {
+          children: "If we collect personal data beyond what is outlined above, we will remove it as soon as possible once it is no longer needed."
+        }), (0, QC.jsx)(jC, {}), (0, QC.jsx)("h2", {
+          children: "9. Contact Us"
+        }), (0, QC.jsx)("p", {
+          children: "Got questions or concerns? We\u2019re here to help. Reach out to us at:"
+        }), (0, QC.jsxs)("ul", {
+          children: [(0, QC.jsxs)("li", {
+            children: ["Email: ", (0, QC.jsx)("a", {
+              href: "mailto:privacy@bloxd.io",
+              children: "privacy@bloxd.io"
+            })]
+          }), (0, QC.jsx)("li", {
+            children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
+          })]
+        }), (0, QC.jsx)("h2", {
+          children: "10. Updates to This Policy"
+        }), (0, QC.jsx)("p", {
+          children: "We may update this policy occasionally to reflect changes in our practices or the law. When we do, we\u2019ll update the \u201cLast updated\u201d date at the top. Please check back occasionally to stay informed."
+        })]
+      })
     }
 
-    function dR(XX, RX, CX, fX, aX) {
-      let nX = [],
-        AX = aX ? nX : void 0;
-      return (XX.inEdges(fX.v) || []).forEach((fX => {
-        let AX = XX.edge(fX),
-          oX = XX.node(fX.v);
-        aX && nX.push({
-          v: fX.v,
-          w: fX.w
-        }), oX.out -= AX, hR(RX, CX, oX)
-      })), (XX.outEdges(fX.v) || []).forEach((fX => {
-        let aX = XX.edge(fX),
-          nX = fX.w,
-          AX = XX.node(nX);
-        AX.in -= aX, hR(RX, CX, AX)
-      })), XX.removeNode(fX.v), AX
+    function sC() {
+      const {
+        adMobPrivacyOptionsRequired: CC
+      } = (0, vC.n)(["adMobPrivacyOptionsRequired"]);
+      if (!CC) return null;
+      return (0, QC.jsx)(KC.f, {
+        className: "PrivacyChoicesButton",
+        onClick: () => {
+          (async () => {
+            try {
+              await bC.d.request("ads.showPrivacyOptions", {})
+            } catch (CC) {
+              console.error("Failed to open AdMob privacy options:", CC)
+            }
+          })()
+        },
+        children: "Manage Privacy Choices"
+      })
     }
 
-    function hR(XX, RX, CX) {
-      var fX, aX, nX;
-      CX.out ? CX.in ? null == (nX = XX[CX.out - CX.in + RX]) || nX.enqueue(CX) : null == (aX = XX[XX.length - 1]) || aX.enqueue(CX) : null == (fX = XX[0]) || fX.enqueue(CX)
-    }
-
-    function PR(XX, RX) {
-      var CX;
-      ("greedy" === XX.graph().acyclicer ? cR(XX, (CX = XX, XX => CX.edge(XX).weight)) : function(XX, RX) {
-        let CX = [],
-          fX = {},
-          aX = {};
-
-        function nX(RX) {
-          Object.hasOwn(aX, RX) || (aX[RX] = !0, fX[RX] = !0, XX.outEdges(RX).forEach((XX => {
-            Object.hasOwn(fX, XX.w) ? CX.push(XX) : nX(XX.w)
-          })), delete fX[RX])
-        }
-
-        function AX(nX) {
-          var oX;
-          Object.hasOwn(aX, nX) || (aX[nX] = !0, fX[nX] = !0, null == (oX = XX.outEdges(nX)) || oX.forEach((aX => {
-            var oX, iX;
-            Object.hasOwn(fX, aX.w) || (null == (oX = RX.node(nX)) ? void 0 : oX.rank) > (null == (iX = RX.node(aX.w)) ? void 0 : iX.rank) && function(XX, RX, CX) {
-              let fX = new Set;
-
-              function aX(RX) {
-                var nX;
-                if (XX.sources().includes(RX)) return !0;
-                fX.add(RX);
-                for (let AX of null != (nX = XX.inEdges(RX)) ? nX : [])
-                  if ((AX.v !== CX.v || AX.w !== CX.w) && !fX.has(AX.v) && aX(AX.v)) return !0;
-                return !1
-              }
-              return aX(RX)
-            }(XX, aX.w, aX) ? CX.push(aX) : AX(aX.w)
-          })), delete fX[nX])
-        }
-        let oX = nX;
-        return RX && "function" == typeof RX.node && (oX = AX), XX.sources().forEach(oX), XX.nodes().forEach(oX), CX
-      }(XX, null != RX ? RX : null)).forEach((RX => {
-        let CX = XX.edge(RX);
-        XX.removeEdge(RX), CX.forwardName = RX.name, CX.reversed = !0, XX.setEdge(RX.w, RX.v, CX, rX("rev"))
-      }))
-    }
-
-    function GR(XX) {
-      XX.graph().dummyChains = [], XX.edges().forEach((RX => function(XX, RX) {
-        let CX, fX, aX, nX = RX.v,
-          AX = XX.node(nX).rank,
-          oX = RX.w,
-          iX = XX.node(oX).rank,
-          LX = RX.name,
-          cX = XX.edge(RX),
-          dX = cX.labelRank;
-        if (iX === AX + 1) return;
-        for (XX.removeEdge(RX), aX = 0, ++AX; AX < iX; ++aX, ++AX) cX.points = [], fX = {
-          width: 0,
-          height: 0,
-          edgeLabel: cX,
-          edgeObj: RX,
-          rank: AX
-        }, CX = lX(XX, "edge", fX, "_d"), AX === dX && (fX.width = cX.width, fX.height = cX.height, fX.dummy = "edge-label", fX.labelpos = cX.labelpos), XX.setEdge(nX, CX, {
-          weight: cX.weight
-        }, LX), 0 === aX && XX.graph().dummyChains.push(CX), nX = CX;
-        XX.setEdge(nX, oX, {
-          weight: cX.weight
-        }, LX)
-      }(XX, RX)))
-    }
-
-    function NR(XX) {
-      let RX = {};
-      XX.sources().forEach((function CX(fX) {
-        let aX = XX.node(fX);
-        if (Object.hasOwn(RX, fX)) return aX.rank;
-        RX[fX] = !0;
-        let nX = XX.outEdges(fX),
-          AX = nX ? nX.map((RX => null == RX ? Number.POSITIVE_INFINITY : CX(RX.w) - XX.edge(RX).minlen)) : [],
-          oX = sX(Math.min, AX);
-        return oX === Number.POSITIVE_INFINITY && (oX = 0), aX.rank = oX
-      }))
-    }
-
-    function eR(XX, RX) {
-      return XX.node(RX.w).rank - XX.node(RX.v).rank - XX.edge(RX).minlen
-    }
-    var bR = function(XX) {
-      let RX = new qX({
-          directed: !1
-        }),
-        CX = XX.nodes();
-      if (0 === CX.length) throw new Error("Graph must have at least one node");
-      let fX, aX, nX = CX[0],
-        AX = XX.nodeCount();
-      for (RX.setNode(nX, {}); QR(RX, XX) < AX && (fX = TR(RX, XX), fX);) aX = RX.hasNode(fX.v) ? eR(XX, fX) : -eR(XX, fX), uR(RX, XX, aX);
-      return RX
-    };
-
-    function QR(XX, RX) {
-      return XX.nodes().forEach((function CX(fX) {
-        let aX = RX.nodeEdges(fX);
-        aX && aX.forEach((aX => {
-          let nX = aX.v,
-            AX = fX === nX ? aX.w : nX;
-          !XX.hasNode(AX) && !eR(RX, aX) && (XX.setNode(AX, {}), XX.setEdge(fX, AX, {}), CX(AX))
-        }))
-      })), XX.nodeCount()
-    }
-
-    function TR(XX, RX) {
-      return RX.edges().reduce(((CX, fX) => {
-        let aX = Number.POSITIVE_INFINITY;
-        return XX.hasNode(fX.v) !== XX.hasNode(fX.w) && (aX = eR(RX, fX)), aX < CX[0] ? [aX, fX] : CX
-      }), [Number.POSITIVE_INFINITY, null])[1]
-    }
-
-    function uR(XX, RX, CX) {
-      XX.nodes().forEach((XX => RX.node(XX).rank += CX))
-    }
-    var {
-      preorder: jR,
-      postorder: SR
-    } = bX, zR = WR;
-
-    function WR(XX) {
-      XX = function(XX) {
-        let RX = (new qX).setGraph(XX.graph());
-        return XX.nodes().forEach((CX => RX.setNode(CX, XX.node(CX)))), XX.edges().forEach((CX => {
-          let fX = RX.edge(CX.v, CX.w) || {
-              weight: 0,
-              minlen: 1
+    function ZC() {
+      return (0, oC.useEffect)((() => {
+        const CC = window.location.hash.slice(1);
+        var DC;
+        "" !== CC && (null === (DC = document.getElementById(CC)) || void 0 === DC || DC.scrollIntoView())
+      }), []), (0, QC.jsxs)(QC.Fragment, {
+        children: [(0, PC.isDiscordClient)() && (0, QC.jsx)(QC.Fragment, {
+          children: (0, QC.jsx)(KC.f, {
+            className: "PrivacyChoicesButton",
+            onClick: () => {
+              (0, LC.s)()
             },
-            aX = XX.edge(CX);
-          RX.setEdge(CX.v, CX.w, {
-            weight: fX.weight + aX.weight,
-            minlen: Math.max(fX.minlen, aX.minlen)
+            children: "Adjust Discord Privacy Choices"
           })
-        })), RX
-      }(XX), NR(XX);
-      let RX, CX, fX = bR(XX);
-      for (pR(fX), ZR(fX, XX); RX = VR(fX);) CX = MR(fX, XX, RX), UR(fX, XX, RX, CX)
-    }
-
-    function ZR(XX, RX) {
-      let CX = SR(XX, XX.nodes());
-      CX = CX.slice(0, CX.length - 1), CX.forEach((CX => function(XX, RX, CX) {
-        let fX = XX.node(CX).parent,
-          aX = XX.edge(CX, fX);
-        aX.cutvalue = JR(XX, RX, CX)
-      }(XX, RX, CX)))
-    }
-
-    function JR(XX, RX, CX) {
-      let fX = XX.node(CX).parent,
-        aX = !0,
-        nX = RX.edge(CX, fX),
-        AX = 0;
-      nX || (aX = !1, nX = RX.edge(fX, CX)), AX = nX.weight;
-      let oX = RX.nodeEdges(CX);
-      return oX && oX.forEach((nX => {
-        let oX = nX.v === CX,
-          iX = oX ? nX.w : nX.v;
-        if (iX !== fX) {
-          let fX = oX === aX,
-            LX = RX.edge(nX).weight;
-          if (AX += fX ? LX : -LX, function(XX, RX, CX) {
-              return XX.hasEdge(RX, CX)
-            }(XX, CX, iX)) {
-            let RX = XX.edge(CX, iX).cutvalue;
-            AX += fX ? -RX : RX
-          }
-        }
-      })), AX
-    }
-
-    function pR(XX, RX) {
-      arguments.length < 2 && (RX = XX.nodes()[0]), BR(XX, {}, 1, RX)
-    }
-
-    function BR(XX, RX, CX, fX, aX) {
-      let nX = CX,
-        AX = XX.node(fX);
-      RX[fX] = !0;
-      let oX = XX.neighbors(fX);
-      return oX && oX.forEach((aX => {
-        Object.hasOwn(RX, aX) || (CX = BR(XX, RX, CX, aX, fX))
-      })), AX.low = nX, AX.lim = CX++, aX ? AX.parent = aX : delete AX.parent, CX
-    }
-
-    function VR(XX) {
-      return XX.edges().find((RX => XX.edge(RX).cutvalue < 0))
-    }
-
-    function MR(XX, RX, CX) {
-      let fX = CX.v,
-        aX = CX.w;
-      RX.hasEdge(fX, aX) || (fX = CX.w, aX = CX.v);
-      let nX = XX.node(fX),
-        AX = XX.node(aX),
-        oX = nX,
-        iX = !1;
-      return nX.lim > AX.lim && (oX = AX, iX = !0), RX.edges().filter((RX => iX === FR(XX, XX.node(RX.v), oX) && iX !== FR(XX, XX.node(RX.w), oX))).reduce(((XX, CX) => eR(RX, CX) < eR(RX, XX) ? CX : XX))
-    }
-
-    function UR(XX, RX, CX, fX) {
-      let aX = CX.v,
-        nX = CX.w;
-      XX.removeEdge(aX, nX), XX.setEdge(fX.v, fX.w, {}), pR(XX), ZR(XX, RX),
-        function(XX, RX) {
-          let CX = XX.nodes().find((RX => !XX.node(RX).parent));
-          if (!CX) return;
-          let fX = jR(XX, [CX]);
-          fX = fX.slice(1), fX.forEach((CX => {
-            let fX = XX.node(CX).parent,
-              aX = RX.edge(CX, fX),
-              nX = !1;
-            aX || (aX = RX.edge(fX, CX), nX = !0), RX.node(CX).rank = RX.node(fX).rank + (nX ? aX.minlen : -aX.minlen)
-          }))
-        }(XX, RX)
-    }
-
-    function FR(XX, RX, CX) {
-      return CX.low <= RX.lim && RX.lim <= CX.lim
-    }
-    WR.initLowLimValues = pR, WR.initCutValues = ZR, WR.calcCutValue = JR, WR.leaveEdge = VR, WR.enterEdge = MR, WR.exchangeEdges = UR;
-    var xR = function(XX) {
-      let RX = XX.graph().ranker;
-      if ("function" == typeof RX) return RX(XX);
-      switch (RX) {
-        case "network-simplex":
-        default:
-          kR(XX);
-          break;
-        case "tight-tree":
-          ! function(XX) {
-            NR(XX), bR(XX)
-          }(XX);
-          break;
-        case "longest-path":
-          yR(XX);
-        case "none":
-      }
-    };
-    var yR = NR;
-
-    function kR(XX) {
-      zR(XX)
-    }
-    var mR = function(XX) {
-      let RX = function(XX) {
-          let RX = {},
-            CX = 0;
-
-          function fX(aX) {
-            let nX = CX;
-            XX.children(aX).forEach(fX), RX[aX] = {
-              low: nX,
-              lim: CX++
-            }
-          }
-          return XX.children(fR).forEach(fX), RX
-        }(XX),
-        CX = XX.graph();
-      if (!Array.isArray(CX.dummyChains)) return;
-      CX.dummyChains.forEach((CX => {
-        let fX = XX.node(CX),
-          aX = fX.edgeObj,
-          nX = function(XX, RX, CX, fX) {
-            let aX, nX = [],
-              AX = [],
-              oX = Math.min(RX[CX].low, RX[fX].low),
-              iX = Math.max(RX[CX].lim, RX[fX].lim);
-            aX = CX;
-            do {
-              aX = XX.parent(aX), nX.push(aX)
-            } while (aX && (RX[aX].low > oX || iX > RX[aX].lim));
-            let LX = aX,
-              cX = fX;
-            for (;
-              (cX = XX.parent(cX)) !== LX;) AX.push(cX);
-            return {
-              path: nX.concat(AX.reverse()),
-              lca: LX
-            }
-          }(XX, RX, aX.v, aX.w),
-          AX = nX.path,
-          oX = nX.lca,
-          iX = 0,
-          LX = AX[iX],
-          cX = !0;
-        for (; CX !== aX.w;) {
-          if (fX = XX.node(CX), cX) {
-            for (;
-              (LX = AX[iX]) !== oX && XX.node(LX).maxRank < fX.rank;) iX++;
-            LX === oX && (cX = !1)
-          }
-          if (!cX) {
-            for (; iX < AX.length - 1 && XX.node(AX[iX + 1]).minRank <= fX.rank;) iX++;
-            LX = AX[iX]
-          }
-          void 0 !== LX && XX.setParent(CX, LX), CX = XX.successors(CX)[0]
-        }
-      }))
-    };
-
-    function vR(XX) {
-      let RX = lX(XX, "root", {}, "_root"),
-        CX = function(XX) {
-          let RX = {};
-
-          function CX(fX, aX) {
-            let nX = XX.children(fX);
-            nX && nX.length && nX.forEach((XX => CX(XX, aX + 1))), RX[fX] = aX
-          }
-          return XX.children(fR).forEach((XX => CX(XX, 1))), RX
-        }(XX),
-        fX = Object.values(CX),
-        aX = sX(Math.max, fX) - 1,
-        nX = 2 * aX + 1;
-      XX.graph().nestingRoot = RX, XX.edges().forEach((RX => XX.edge(RX).minlen *= nX));
-      let AX = function(XX) {
-        return XX.edges().reduce(((RX, CX) => RX + XX.edge(CX).weight), 0)
-      }(XX) + 1;
-      XX.children(fR).forEach((fX => {
-        KR(XX, RX, nX, AX, aX, CX, fX)
-      })), XX.graph().nodeRankFactor = nX
-    }
-
-    function KR(XX, RX, CX, fX, aX, nX, AX) {
-      var oX;
-      let iX = XX.children(AX);
-      if (!iX.length) return void(AX !== RX && XX.setEdge(RX, AX, {
-        weight: 0,
-        minlen: CX
-      }));
-      let LX = wX(XX, "_bt"),
-        cX = wX(XX, "_bb"),
-        dX = XX.node(AX);
-      XX.setParent(LX, AX), dX.borderTop = LX, XX.setParent(cX, AX), dX.borderBottom = cX, iX.forEach((oX => {
-        var iX;
-        KR(XX, RX, CX, fX, aX, nX, oX);
-        let dX = XX.node(oX),
-          hX = dX.borderTop ? dX.borderTop : oX,
-          PX = dX.borderBottom ? dX.borderBottom : oX,
-          GX = dX.borderTop ? fX : 2 * fX,
-          NX = hX !== PX ? 1 : aX - (null != (iX = nX[AX]) ? iX : 0) + 1;
-        XX.setEdge(LX, hX, {
-          weight: GX,
-          minlen: NX,
-          nestingEdge: !0
-        }), XX.setEdge(PX, cX, {
-          weight: GX,
-          minlen: NX,
-          nestingEdge: !0
-        })
-      })), XX.parent(AX) || XX.setEdge(RX, LX, {
-        weight: 0,
-        minlen: aX + (null != (oX = nX[AX]) ? oX : 0)
+        }), (0, QC.jsx)(sC, {}), (0, QC.jsx)(kC.e, {
+          className: "PrivacyPolicyLinks"
+        }), (0, QC.jsx)(BC, {})]
       })
     }
-    var qR = function(XX) {
-      XX.children(fR).forEach((function RX(CX) {
-        let fX = XX.children(CX),
-          aX = XX.node(CX);
-        if (fX.length && fX.forEach(RX), aX && Object.hasOwn(aX, "minRank")) {
-          aX.borderLeft = [], aX.borderRight = [];
-          for (let RX = aX.minRank, fX = aX.maxRank + 1; RX < fX; ++RX) lR(XX, "borderLeft", "_bl", CX, aX, RX), lR(XX, "borderRight", "_br", CX, aX, RX)
-        }
-      }))
-    };
-
-    function lR(XX, RX, CX, fX, aX, nX) {
-      let AX = {
-          width: 0,
-          height: 0,
-          rank: nX,
-          borderType: RX
-        },
-        oX = aX[RX][nX - 1],
-        iX = lX(XX, "border", AX, CX);
-      aX[RX][nX] = iX, XX.setParent(iX, fX), oX && XX.setEdge(oX, iX, {
-        weight: 1
-      })
-    }
-
-    function YR(XX) {
-      var RX;
-      let CX = null == (RX = XX.graph().rankdir) ? void 0 : RX.toLowerCase();
-      ("bt" === CX || "rl" === CX) && function(XX) {
-        XX.nodes().forEach((RX => wR(XX.node(RX)))), XX.edges().forEach((RX => {
-          var CX;
-          let fX = XX.edge(RX);
-          null == (CX = fX.points) || CX.forEach(wR), Object.hasOwn(fX, "y") && wR(fX)
-        }))
-      }(XX), ("lr" === CX || "rl" === CX) && (function(XX) {
-        XX.nodes().forEach((RX => HR(XX.node(RX)))), XX.edges().forEach((RX => {
-          var CX;
-          let fX = XX.edge(RX);
-          null == (CX = fX.points) || CX.forEach(HR), Object.hasOwn(fX, "x") && HR(fX)
-        }))
-      }(XX), DR(XX))
-    }
-
-    function DR(XX) {
-      XX.nodes().forEach((RX => IR(XX.node(RX)))), XX.edges().forEach((RX => IR(XX.edge(RX))))
-    }
-
-    function IR(XX) {
-      let RX = XX.width;
-      XX.width = XX.height, XX.height = RX
-    }
-
-    function wR(XX) {
-      XX.y = -XX.y
-    }
-
-    function HR(XX) {
-      let RX = XX.x;
-      XX.x = XX.y, XX.y = RX
-    }
-
-    function sR(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        CX = {},
-        fX = XX.nodes().filter((RX => !XX.children(RX).length)),
-        aX = fX.map((RX => XX.node(RX).rank)),
-        nX = XR(sX(Math.max, aX) + 1).map((() => []));
-      return fX.sort(((RX, CX) => XX.node(RX).rank - XX.node(CX).rank)).forEach((function fX(aX) {
-        if (CX[aX]) return;
-        CX[aX] = !0;
-        let AX = XX.node(aX);
-        nX[AX.rank].push(aX);
-        let oX = XX.successors(aX);
-        oX && [...oX].sort(((CX, fX) => function(CX, fX) {
-          let aX = XX.node(CX),
-            nX = XX.node(fX);
-          return aR(RX, aX, nX)
-        }(CX, fX))).forEach(fX)
-      })), nX
-    }
-
-    function OR(XX, RX) {
-      let CX = 0;
-      for (let fX = 1; fX < RX.length; ++fX) CX += gR(XX, RX[fX - 1], RX[fX]);
-      return CX
-    }
-
-    function gR(XX, RX, CX) {
-      let fX = function(XX, RX) {
-          return XX.reduce(((XX, CX, fX) => (XX[CX] = RX[fX], XX)), {})
-        }(CX, CX.map(((XX, RX) => RX))),
-        aX = RX.flatMap((RX => {
-          let CX = XX.outEdges(RX);
-          return CX ? CX.map((RX => ({
-            pos: fX[RX.w],
-            weight: XX.edge(RX).weight
-          }))).sort(((XX, RX) => XX.pos - RX.pos)) : []
-        })),
-        nX = 1;
-      for (; nX < CX.length;) nX <<= 1;
-      let AX = 2 * nX - 1;
-      nX -= 1;
-      let oX = new Array(AX).fill(0),
-        iX = 0;
-      return aX.forEach((XX => {
-        let RX = XX.pos + nX;
-        oX[RX] += XX.weight;
-        let CX = 0;
-        for (; RX > 0;) RX % 2 && (CX += oX[RX + 1]), RX = RX - 1 >> 1, oX[RX] += XX.weight;
-        iX += XX.weight * CX
-      })), iX
-    }
-
-    function ER(XX, RX) {
-      let CX = {};
-      return XX.forEach(((XX, RX) => {
-          let fX = {
-            indegree: 0,
-            in: [],
-            out: [],
-            vs: [XX.v],
-            i: RX
-          };
-          void 0 !== XX.barycenter && (fX.barycenter = XX.barycenter, fX.weight = XX.weight), CX[XX.v] = fX
-        })), RX.edges().forEach((XX => {
-          let RX = CX[XX.v],
-            fX = CX[XX.w];
-          void 0 !== RX && void 0 !== fX && (fX.indegree++, RX.out.push(fX))
-        })),
-        function(XX) {
-          let RX = [];
-
-          function CX(XX) {
-            return RX => {
-              RX.merged || (void 0 === RX.barycenter || void 0 === XX.barycenter || RX.barycenter >= XX.barycenter) && function(XX, RX) {
-                let CX = 0,
-                  fX = 0;
-                XX.weight && (CX += XX.barycenter * XX.weight, fX += XX.weight), RX.weight && (CX += RX.barycenter * RX.weight, fX += RX.weight), XX.vs = RX.vs.concat(XX.vs), XX.barycenter = CX / fX, XX.weight = fX, XX.i = Math.min(RX.i, XX.i), RX.merged = !0
-              }(XX, RX)
-            }
-          }
-
-          function fX(RX) {
-            return CX => {
-              CX.in.push(RX), 0 === --CX.indegree && XX.push(CX)
-            }
-          }
-          for (; XX.length;) {
-            let aX = XX.pop();
-            RX.push(aX), aX.in.reverse().forEach(CX(aX)), aX.out.forEach(fX(aX))
-          }
-          return RX.filter((XX => !XX.merged)).map((XX => RR(XX, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(CX).filter((XX => !XX.indegree)))
-    }
-
-    function tR(XX, RX, CX, fX, aX) {
-      let nX = {},
-        AX = null,
-        oX = null,
-        iX = aX;
-      "boolean" == typeof RX ? (iX = RX, nX = {}) : RX && (nX = RX, AX = null != CX ? CX : null, oX = null != fX ? fX : null);
-      let LX = function(XX, RX) {
-          let CX = {
-            lhs: [],
-            rhs: []
-          };
-          return XX.forEach((XX => {
-            RX(XX) ? CX.lhs.push(XX) : CX.rhs.push(XX)
-          })), CX
-        }(XX, (XX => Object.hasOwn(XX, "barycenter"))),
-        cX = LX.lhs,
-        dX = LX.rhs.sort(((XX, RX) => RX.i - XX.i)),
-        hX = [],
-        PX = 0,
-        GX = 0,
-        NX = 0;
-      cX.sort(function(XX, RX, CX) {
-        return (fX, aX) => {
-          if (fX.barycenter < aX.barycenter) return -1;
-          if (fX.barycenter > aX.barycenter) return 1;
-          if (XX && ("string" == typeof fX.vs[0] || "string" == typeof aX.vs[0])) {
-            let CX = XX.node(fX.vs[0]),
-              nX = XX.node(aX.vs[0]),
-              AX = aR(RX, CX, nX);
-            if (0 !== AX) return AX
-          }
-          return CX ? aX.i - fX.i : fX.i - aX.i
-        }
-      }(oX, AX, !!iX));
-      for (let [bX, QX] of Object.entries(nX)) {
-        let XX = cX.findIndex((XX => XX.vs[0] === bX));
-        cX.splice(XX + 1, 0, QX)
-      }
-      NX = rR(hX, dX, NX), cX.forEach((XX => {
-        NX += XX.vs.length, hX.push(XX.vs), PX += XX.barycenter * XX.weight, GX += XX.weight, NX = rR(hX, dX, NX)
-      }));
-      let eX = {
-        vs: hX.flat(1)
-      };
-      return GX && (eX.barycenter = PX / GX, eX.weight = GX), eX
-    }
-
-    function rR(XX, RX, CX) {
-      let fX;
-      for (; RX.length && (fX = RX[RX.length - 1]).i <= CX;) RX.pop(), XX.push(fX.vs), CX++;
-      return CX
-    }
-
-    function XC(XX, RX, CX, fX, aX) {
-      var nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX;
-      let eX = null,
-        bX = aX;
-      "boolean" == typeof fX ? (bX = fX, eX = null) : void 0 !== fX && (eX = fX);
-      let QX = XX.children(RX),
-        TX = XX.node(RX),
-        uX = TX ? TX.borderLeft : void 0,
-        jX = TX ? TX.borderRight : void 0,
-        SX = {};
-      uX && (QX = QX.filter((XX => XX !== uX && XX !== jX)));
-      let zX = function(XX) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((RX => {
-          let CX = XX.inEdges(RX);
-          if (!CX || !CX.length) return {
-            v: RX
-          };
-          {
-            let fX = CX.reduce(((RX, CX) => {
-              let fX = XX.edge(CX),
-                aX = XX.node(CX.v);
-              return {
-                sum: RX.sum + fX.weight * aX.order,
-                weight: RX.weight + fX.weight
-              }
-            }), {
-              sum: 0,
-              weight: 0
-            });
-            return {
-              v: RX,
-              barycenter: fX.sum / fX.weight,
-              weight: fX.weight
-            }
-          }
-        }))
-      }(XX, QX);
-      zX.forEach((RX => {
-        if (XX.children(RX.v).length) {
-          let {
-            result: fX
-          } = XC(XX, RX.v, CX, eX, bX);
-          SX[RX.v] = fX, Object.hasOwn(fX, "barycenter") && function(XX, RX) {
-            void 0 !== XX.barycenter ? (XX.barycenter = (XX.barycenter * XX.weight + RX.barycenter * RX.weight) / (XX.weight + RX.weight), XX.weight += RX.weight) : (XX.barycenter = RX.barycenter, XX.weight = RX.weight)
-          }(RX, fX)
-        }
-      }));
-      let WX = ER(zX, CX);
-      ! function(XX, RX) {
-        XX.forEach((XX => {
-          XX.vs = XX.vs.flatMap((XX => RX[XX] ? RX[XX].vs : XX))
-        }))
-      }(WX, SX);
-      let ZX = {},
-        JX = !1;
-      for (let BX = 0; BX < WX.length; BX++)
-        for (let RX = BX + 1; RX < WX.length; RX++)
-          if (WX[BX] && WX[RX] && null != (nX = WX[BX]) && nX.barycenter && null != (AX = WX[RX]) && AX.barycenter && (null == (oX = WX[BX]) ? void 0 : oX.barycenter) === WX[RX].barycenter) {
-            let CX = null != (LX = null == (iX = WX[BX]) ? void 0 : iX.vs[0]) ? LX : "",
-              fX = null != (dX = null == (cX = WX[RX]) ? void 0 : cX.vs[0]) ? dX : "",
-              aX = XX.node(CX),
-              nX = XX.node(fX);
-            if ("edge" === aX.dummy && "edge" === nX.dummy && (null == (hX = aX.edgeObj) ? void 0 : hX.v) === (null == (PX = nX.edgeObj) ? void 0 : PX.v) && (null == (GX = aX.edgeObj) ? void 0 : GX.w) === (null == (NX = nX.edgeObj) ? void 0 : NX.w)) {
-              if (aX.edgeLabel.reversed) {
-                ZX[fX] = WX[BX], WX.splice(BX, 1), BX--;
-                break
-              }
-              ZX[CX] = WX[RX], WX.splice(RX, 1), RX--
-            } else JX = !0
-          } let pX = tR(WX, ZX, eX, XX, bX);
-      if (uX && jX) {
-        pX.vs = [uX, pX.vs, jX].flat(1);
-        let RX = XX.predecessors(uX);
-        if (RX && RX.length) {
-          let CX = XX.node(RX[0]),
-            fX = XX.predecessors(jX),
-            aX = XX.node(fX[0]);
-          Object.hasOwn(pX, "barycenter") || (pX.barycenter = 0, pX.weight = 0), pX.barycenter = (pX.barycenter * pX.weight + CX.order + aX.order) / (pX.weight + 2), pX.weight += 2
-        }
-      }
-      return Object.defineProperty(pX, "result", {
-        value: pX,
-        enumerable: !1,
-        configurable: !0,
-        writable: !0
-      }), Object.defineProperty(pX, "usedBias", {
-        value: JX,
-        enumerable: !1,
-        configurable: !0,
-        writable: !0
-      }), pX
-    }
-
-    function RC(XX, RX, CX, fX) {
-      fX || (fX = XX.nodes());
-      let aX = function(XX) {
-          let RX;
-          for (; XX.hasNode(RX = rX("_root")););
-          return RX
-        }(XX),
-        nX = new qX({
-          compound: !0
-        }).setGraph({
-          root: aX
-        }).setDefaultNodeLabel((RX => XX.node(RX)));
-      return fX.forEach((fX => {
-        let AX = XX.node(fX),
-          oX = XX.parent(fX);
-        if (AX.rank === RX || AX.minRank <= RX && RX <= AX.maxRank) {
-          nX.setNode(fX), nX.setParent(fX, oX || aX);
-          let iX = XX[CX](fX);
-          iX && iX.forEach((RX => {
-            let CX = RX.v === fX ? RX.w : RX.v,
-              aX = nX.edge(CX, fX),
-              AX = void 0 !== aX ? aX.weight : 0;
-            nX.setEdge(CX, fX, {
-              weight: XX.edge(RX).weight + AX
-            })
-          })), Object.hasOwn(AX, "minRank") && nX.setNode(fX, {
-            borderLeft: AX.borderLeft[RX],
-            borderRight: AX.borderRight[RX]
-          })
-        }
-      })), nX
-    }
-
-    function CC(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof RX.customOrder) return void RX.customOrder(XX, CC);
-      let fX = OX(XX),
-        aX = fC(XX, XR(1, fX + 1), "inEdges"),
-        nX = fC(XX, XR(fX - 1, -1, -1), "outEdges"),
-        AX = sR(XX, CX);
-      if (nC(XX, AX), RX.disableOptimalOrderHeuristic) return;
-      let oX, iX = Number.POSITIVE_INFINITY,
-        LX = RX.constraints || [];
-      for (let cX = 0, dX = 0; dX < 4; ++cX, ++dX) {
-        aC(cX % 2 ? aX : nX, cX % 4 >= 2, LX, CX), AX = IX(XX);
-        let RX = OR(XX, AX);
-        RX < iX ? (dX = 0, oX = Object.assign({}, AX), iX = RX) : RX === iX && (oX = structuredClone(AX))
-      }
-      nC(XX, oX)
-    }
-
-    function fC(XX, RX, CX) {
-      let fX = new Map,
-        aX = (XX, RX) => {
-          fX.has(XX) || fX.set(XX, []), fX.get(XX).push(RX)
-        };
-      for (let nX of XX.nodes()) {
-        let RX = XX.node(nX);
-        if ("number" == typeof RX.rank && aX(RX.rank, nX), "number" == typeof RX.minRank && "number" == typeof RX.maxRank)
-          for (let XX = RX.minRank; XX <= RX.maxRank; XX++) XX !== RX.rank && aX(XX, nX)
-      }
-      return RX.map((function(RX) {
-        return RC(XX, RX, CX, fX.get(RX) || [])
-      }))
-    }
-
-    function aC(XX, RX, CX, fX) {
-      let aX = !0,
-        nX = new qX;
-      XX.forEach((function(XX) {
-        CX.forEach((XX => nX.setEdge(XX.left, XX.right)));
-        let AX = XX.graph().root,
-          {
-            result: oX,
-            usedBias: iX
-          } = XC(XX, AX, nX, fX, aX);
-        RX && iX && (aX = !aX), oX.vs.forEach(((RX, CX) => XX.node(RX).order = CX)),
-          function(XX, RX, CX) {
-            let fX, aX = {};
-            CX.forEach((CX => {
-              let nX, AX, oX = XX.parent(CX);
-              for (; oX;) {
-                if (nX = XX.parent(oX), nX ? (AX = aX[nX], aX[nX] = oX) : (AX = fX, fX = oX), AX && AX !== oX) return void RX.setEdge(AX, oX);
-                oX = nX
-              }
-            }))
-          }(XX, nX, oX.vs)
-      }))
-    }
-
-    function nC(XX, RX) {
-      Object.values(RX).forEach((RX => RX.forEach(((RX, CX) => XX.node(RX).order = CX))))
-    }
-
-    function AC(XX, RX, CX) {
-      if (RX > CX) {
-        let XX = RX;
-        RX = CX, CX = XX
-      }
-      let fX = XX[RX];
-      fX || (XX[RX] = fX = {}), fX[CX] = !0
-    }
-
-    function oC(XX, RX, CX) {
-      if (RX > CX) {
-        let XX = RX;
-        RX = CX, CX = XX
-      }
-      let fX = XX[RX];
-      return void 0 !== fX && Object.hasOwn(fX, CX)
-    }
-
-    function iC(XX, RX, CX, fX) {
-      let aX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        nX = {},
-        AX = function(XX, RX, CX, fX) {
-          let aX = new qX,
-            nX = XX.graph(),
-            AX = function(XX, RX, CX) {
-              return (fX, aX, nX) => {
-                let AX, oX = fX.node(aX),
-                  iX = fX.node(nX),
-                  LX = 0;
-                if (LX += oX.width / 2, Object.hasOwn(oX, "labelpos")) switch (oX.labelpos.toLowerCase()) {
-                  case "l":
-                    AX = -oX.width / 2;
-                    break;
-                  case "r":
-                    AX = oX.width / 2
-                }
-                if (AX && (LX += CX ? AX : -AX), AX = void 0, LX += (oX.dummy ? RX : XX) / 2, LX += (iX.dummy ? RX : XX) / 2, LX += iX.width / 2, Object.hasOwn(iX, "labelpos")) switch (iX.labelpos.toLowerCase()) {
-                  case "l":
-                    AX = iX.width / 2;
-                    break;
-                  case "r":
-                    AX = -iX.width / 2
-                }
-                return AX && (LX += CX ? AX : -AX), LX
-              }
-            }(nX.nodesep, nX.edgesep, fX);
-          return RX.forEach((RX => {
-            let fX;
-            RX.forEach((RX => {
-              let nX = CX[RX];
-              if (void 0 !== nX) {
-                if (aX.setNode(nX), void 0 !== fX) {
-                  let oX = CX[fX];
-                  if (void 0 !== oX) {
-                    let CX = aX.edge(oX, nX);
-                    aX.setEdge(oX, nX, Math.max(AX(XX, RX, fX), CX || 0))
-                  }
-                }
-                fX = RX
-              }
-            }))
-          })), aX
-        }(XX, RX, CX, aX),
-        oX = aX ? "borderLeft" : "borderRight";
-
-      function iX(XX, RX) {
-        let CX = AX.nodes().slice(),
-          fX = {},
-          aX = CX.pop();
-        for (; aX;) {
-          if (fX[aX]) XX(aX);
-          else {
-            fX[aX] = !0, CX.push(aX);
-            for (let XX of RX(aX)) CX.push(XX)
-          }
-          aX = CX.pop()
-        }
-      }
-      return iX((function(XX) {
-        let RX = AX.inEdges(XX);
-        nX[XX] = RX ? RX.reduce(((XX, RX) => {
-          var CX;
-          let fX = null != (CX = nX[RX.v]) ? CX : 0,
-            aX = AX.edge(RX);
-          return Math.max(XX, fX + (void 0 !== aX ? aX : 0))
-        }), 0) : 0
-      }), (function(XX) {
-        return AX.predecessors(XX) || []
-      })), iX((function(RX) {
-        let CX = AX.outEdges(RX),
-          fX = Number.POSITIVE_INFINITY;
-        CX && (fX = CX.reduce(((XX, RX) => {
-          let CX = nX[RX.w],
-            fX = AX.edge(RX);
-          return Math.min(XX, (void 0 !== CX ? CX : 0) - (void 0 !== fX ? fX : 0))
-        }), Number.POSITIVE_INFINITY));
-        let aX = XX.node(RX);
-        fX !== Number.POSITIVE_INFINITY && aX.borderType !== oX && (nX[RX] = Math.max(void 0 !== nX[RX] ? nX[RX] : 0, fX))
-      }), (function(XX) {
-        return AX.successors(XX) || []
-      })), Object.keys(fX).forEach((XX => {
-        var RX;
-        let fX = CX[XX];
-        void 0 !== fX && (nX[XX] = null != (RX = nX[fX]) ? RX : 0)
-      })), nX
-    }
-
-    function LC(XX, RX) {
-      let CX, fX = IX(XX),
-        aX = Object.assign(function(XX, RX) {
-          let CX = {};
-          return RX.length && RX.reduce((function(RX, fX) {
-            let aX = 0,
-              nX = 0,
-              AX = RX.length,
-              oX = fX[fX.length - 1];
-            return fX.forEach(((RX, iX) => {
-              let LX = function(XX, RX) {
-                  if (XX.node(RX).dummy) {
-                    let CX = XX.predecessors(RX);
-                    if (CX) return CX.find((RX => XX.node(RX).dummy))
-                  }
-                }(XX, RX),
-                cX = LX ? XX.node(LX).order : AX;
-              (LX || RX === oX) && (fX.slice(nX, iX + 1).forEach((RX => {
-                let fX = XX.predecessors(RX);
-                fX && fX.forEach((fX => {
-                  let nX = XX.node(fX),
-                    AX = nX.order;
-                  (AX < aX || cX < AX) && (!nX.dummy || !XX.node(RX).dummy) && AC(CX, fX, RX)
-                }))
-              })), nX = iX + 1, aX = cX)
-            })), fX
-          })), CX
-        }(XX, fX), function(XX, RX) {
-          let CX = {};
-
-          function fX(RX, fX, aX, nX, AX) {
-            XR(fX, aX).forEach((fX => {
-              let aX = RX[fX];
-              if (void 0 !== aX && XX.node(aX).dummy) {
-                let RX = XX.predecessors(aX);
-                RX && RX.forEach((RX => {
-                  if (void 0 === RX) return;
-                  let fX = XX.node(RX);
-                  fX.dummy && (fX.order < nX || fX.order > AX) && AC(CX, RX, aX)
-                }))
-              }
-            }))
-          }
-          return RX.length && RX.reduce((function(RX, CX) {
-            let aX = -1,
-              nX = -1,
-              AX = 0;
-            return CX.forEach(((oX, iX) => {
-              if ("border" === XX.node(oX).dummy) {
-                let RX = XX.predecessors(oX);
-                if (RX && RX.length) {
-                  let oX = RX[0];
-                  if (void 0 === oX) return;
-                  nX = XX.node(oX).order, fX(CX, AX, iX, aX, nX), AX = iX, aX = nX
-                }
-              }
-              fX(CX, AX, CX.length, nX, RX.length)
-            })), CX
-          })), CX
-        }(XX, fX)),
-        nX = {};
-      ["u", "d"].forEach((AX => {
-        CX = "u" === AX ? fX : Object.values(fX).reverse(), ["l", "r"].forEach((fX => {
-          "r" === fX && (CX = CX.map((XX => Object.values(XX).reverse())));
-          let oX = function(XX, RX, CX, fX, aX) {
-              let nX = {},
-                AX = {},
-                oX = {};
-              return RX.forEach((XX => {
-                XX.forEach(((XX, RX) => {
-                  nX[XX] = XX, AX[XX] = XX, oX[XX] = RX
-                }))
-              })), RX.forEach((RX => {
-                let iX = -1,
-                  LX = -1,
-                  cX = !1,
-                  dX = RX,
-                  hX = RX.findIndex((RX => (null == aX ? void 0 : aX.includes(RX)) || cC(RX, XX, aX)));
-                hX > 0 && (dX = [RX[hX], ...RX.slice(0, hX), ...RX.slice(hX + 1)], cX = !0), dX.forEach((RX => {
-                  var dX;
-                  let hX = fX(RX);
-                  if (hX && hX.length) {
-                    null != aX && aX.includes(RX) && (hX = hX.filter((RX => cC(RX, XX, aX))));
-                    let fX = hX.sort(((XX, RX) => {
-                        let CX = oX[XX],
-                          fX = oX[RX];
-                        return (void 0 !== CX ? CX : 0) - (void 0 !== fX ? fX : 0)
-                      })),
-                      PX = (fX.length - 1) / 2;
-                    for (let XX = Math.floor(PX), aX = Math.ceil(PX); XX <= aX; ++XX) {
-                      let aX = fX[XX];
-                      if (void 0 === aX) continue;
-                      let hX = oX[aX];
-                      if (void 0 !== hX && AX[RX] === RX && iX < hX && oX[aX] !== LX && !oC(CX, RX, aX)) {
-                        let XX = nX[aX];
-                        void 0 !== XX && (AX[aX] = RX, AX[RX] = nX[RX] = XX, iX = hX, cX && (iX = -1, LX = null != (dX = oX[aX]) ? dX : -1, cX = !1))
-                      }
-                    }
-                  }
-                }))
-              })), {
-                root: nX,
-                align: AX
-              }
-            }(XX, CX, aX, (RX => ("u" === AX ? XX.predecessors(RX) : XX.successors(RX)) || []), RX),
-            iX = iC(XX, CX, oX.root, oX.align, "r" === fX);
-          "r" === fX && (iX = CR(iX, (XX => -XX))), nX[AX + fX] = iX
-        }))
-      }));
-      let AX = function(XX, RX) {
-        return Object.values(RX).reduce(((RX, CX) => {
-          let fX = Number.NEGATIVE_INFINITY,
-            aX = Number.POSITIVE_INFINITY;
-          Object.entries(CX).forEach((RX => {
-            let [CX, nX] = RX, AX = function(XX, RX) {
-              return XX.node(RX).width
-            }(XX, CX) / 2;
-            fX = Math.max(nX + AX, fX), aX = Math.min(nX - AX, aX)
-          }));
-          let nX = fX - aX;
-          return nX < RX[0] && (RX = [nX, CX]), RX
-        }), [Number.POSITIVE_INFINITY, null])[1]
-      }(XX, nX);
-      return function(XX, RX) {
-          let CX = Object.values(RX),
-            fX = sX(Math.min, CX),
-            aX = sX(Math.max, CX);
-          ["u", "d"].forEach((CX => {
-            ["l", "r"].forEach((nX => {
-              let AX = CX + nX,
-                oX = XX[AX];
-              if (!oX || oX === RX) return;
-              let iX = Object.values(oX),
-                LX = fX - sX(Math.min, iX);
-              "l" !== nX && (LX = aX - sX(Math.max, iX)), LX && (XX[AX] = CR(oX, (XX => XX + LX)))
-            }))
-          }))
-        }(nX, AX),
-        function(XX) {
-          let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            CX = XX.ul;
-          return CX ? CR(CX, ((CX, fX) => {
-            var aX, nX;
-            if (RX) {
-              let CX = RX.toLowerCase(),
-                aX = XX[CX];
-              if (aX && void 0 !== aX[fX]) return aX[fX]
-            }
-            let AX = Object.values(XX).map((XX => {
-              let RX = XX[fX];
-              return void 0 !== RX ? RX : 0
-            })).sort(((XX, RX) => XX - RX));
-            return ((null != (aX = AX[1]) ? aX : 0) + (null != (nX = AX[2]) ? nX : 0)) / 2
-          })) : {}
-        }(nX, XX.graph().align)
-    }
-
-    function cC(XX, RX, CX) {
-      var fX;
-      if (!CX) return !1;
-      let aX = null == (fX = RX.node(XX)) ? void 0 : fX.edgeObj;
-      if (!aX || RX.node(XX).edgeLabel.reversed) return !1;
-      let nX = CX.indexOf(null == aX ? void 0 : aX.v),
-        AX = CX.indexOf(null == aX ? void 0 : aX.w);
-      return -1 !== nX && -1 !== AX && nX === (AX + 1) % CX.length || nX === (AX - 1) % CX.length
-    }
-
-    function dC(XX, RX) {
-      (function(XX) {
-        let RX = IX(XX),
-          CX = XX.graph(),
-          fX = CX.ranksep,
-          aX = CX.rankalign,
-          nX = 0;
-        RX.forEach((RX => {
-          let CX = RX.reduce(((RX, CX) => {
-            var fX;
-            let aX = null != (fX = XX.node(CX).height) ? fX : 0;
-            return RX > aX ? RX : aX
-          }), 0);
-          RX.forEach((RX => {
-            let fX = XX.node(RX);
-            fX.y = "top" === aX ? nX + fX.height / 2 : "bottom" === aX ? nX + CX - fX.height / 2 : nX + CX / 2
-          })), nX += CX + fX
-        }))
-      })(XX = YX(XX)), Object.entries(LC(XX, RX)).forEach((RX => {
-        let [CX, fX] = RX;
-        return XX.node(CX).x = fX
-      }))
-    }
-    var hC = new WeakMap;
-
-    function PC(XX) {
-      return NC(XX, EX, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), XX
-    }
-
-    function GC(XX, RX, CX) {
-      let fX = RX;
-      for (; void 0 !== fX;) {
-        let RX = XX.parent(fX);
-        if (RX === CX) return fX;
-        fX = RX
-      }
-    }
-
-    function NC(XX, RX, CX) {
-      var fX;
-      let aX = XX.nodes().filter((RX => XX.children(RX).length)),
-        nX = {};
-      aX.forEach((fX => {
-        let aX = XX.node(fX);
-        if (aX && aX.rankdir) {
-          let AX = new qX({
-            multigraph: !0,
-            compound: !0
-          });
-          AX.setGraph({
-            rankdir: aX.rankdir
-          });
-          let oX = XX.children(fX);
-          oX.forEach((RX => {
-            let CX = {
-              ...XX.node(RX)
-            };
-            AX.setNode(RX, CX);
-            let aX = XX.parent(RX);
-            aX && aX !== fX && oX.includes(aX) && AX.setParent(RX, aX)
-          }));
-          let iX = new Set;
-          XX.edges().forEach((RX => {
-            let CX = GC(XX, RX.v, fX),
-              aX = GC(XX, RX.w, fX);
-            if (CX && aX && CX !== aX) {
-              let fX = `${CX}\0${aX}`;
-              iX.has(fX) || (iX.add(fX), AX.setEdge(CX, aX, {
-                ...XX.edge(RX)
-              }))
-            }
-          })), NC(AX, RX, CX);
-          let LX = JC(AX);
-          eC(LX, RX, CX, null), bC(AX, LX);
-          let cX = 1 / 0,
-            dX = 1 / 0,
-            hX = -1 / 0,
-            PX = -1 / 0;
-          AX.nodes().forEach((XX => {
-            if (XX === fX) return;
-            let RX = AX.node(XX);
-            RX && "number" == typeof RX.x && "number" == typeof RX.y && "number" == typeof RX.width && "number" == typeof RX.height && (cX = Math.min(cX, RX.x - RX.width / 2), hX = Math.max(hX, RX.x + RX.width / 2), dX = Math.min(dX, RX.y - RX.height / 2), PX = Math.max(PX, RX.y + RX.height / 2))
-          })), (!isFinite(cX) || !isFinite(dX) || !isFinite(hX) || !isFinite(PX)) && (cX = dX = 0, hX = PX = 0);
-          let GX = hX - cX,
-            NX = PX - dX;
-          nX[fX] = {
-            minX: cX,
-            Nf: dX,
-            maxX: hX,
-            ef: PX,
-            width: GX,
-            height: NX,
-            offsetX: cX,
-            offsetY: dX
-          }, aX._dagreClusterSubgraph = AX
-        }
-      }));
-      let AX = [],
-        oX = new Map;
-      aX.forEach((RX => {
-        let CX = XX.node(RX);
-        CX && CX.rankdir && nX[RX] && oX.set(RX, (XX.children(RX) || []).filter((XX => XX !== RX)))
-      }));
-      let iX = new Set([...oX.values()].flat()),
-        LX = new Map;
-      oX.forEach(((RX, CX) => {
-        iX.has(CX) || LX.set(CX, (RX => {
-          let CX = [],
-            fX = (XX.children(RX) || []).filter((XX => XX !== RX));
-          for (; fX.length > 0;) {
-            let RX = fX.shift();
-            CX.push(RX), (XX.children(RX) || []).filter((XX => XX !== RX)).forEach((XX => fX.push(XX)))
-          }
-          return CX
-        })(CX))
-      }));
-      let cX = new Set([...LX.values()].flat()),
-        dX = XX => {
-          for (let [RX, CX] of LX)
-            if (CX.includes(XX)) return RX;
-          return XX
-        },
-        hX = [];
-      XX.edges().forEach((RX => {
-        (cX.has(RX.v) || cX.has(RX.w)) && hX.push({
-          edge: RX,
-          label: XX.edge(RX)
-        })
-      }));
-      let PX = new Map;
-      cX.forEach((RX => {
-        let CX = XX.parent(RX);
-        PX.set(RX, "string" == typeof CX ? CX : void 0)
-      })), LX.forEach(((RX, CX) => {
-        let fX = XX.node(CX),
-          aX = [];
-        RX.forEach((RX => {
-          let CX = XX.node(RX);
-          CX && (aX.push({
-            id: RX,
-            node: CX,
-            parent: PX.get(RX)
-          }), XX.removeNode(RX))
-        }));
-        let oX = hX.filter((XX => {
-            let {
-              edge: CX
-            } = XX;
-            return RX.includes(CX.v) || RX.includes(CX.w)
-          })),
-          iX = nX[CX];
-        fX && (AX.push({
-          clusterId: CX,
-          subgraph: fX._dagreClusterSubgraph,
-          bounds: iX,
-          children: RX,
-          removedNodes: aX,
-          removedEdges: oX
-        }), fX.width = iX.width, fX.height = iX.height)
-      }));
-      let GX = new Set;
-      hX.forEach((RX => {
-        let {
-          edge: CX,
-          label: fX
-        } = RX, aX = dX(CX.v), nX = dX(CX.w);
-        if (aX !== nX && XX.hasNode(aX) && XX.hasNode(nX)) {
-          let RX = `${aX}\0${nX}`;
-          GX.has(RX) || (GX.add(RX), XX.setEdge(aX, nX, {
-            ...fX,
-            width: 0,
-            height: 0
-          }))
-        }
-      }));
-      let NX = JC(XX),
-        eX = eC(NX, RX, CX, null != (fX = hC.get(XX)) ? fX : null);
-      hC.set(XX, eX), bC(XX, NX), GX.forEach((RX => {
-        let CX = RX.indexOf("\0"),
-          fX = RX.slice(0, CX),
-          aX = RX.slice(CX + 1);
-        XX.hasEdge(fX, aX) && XX.removeEdge(fX, aX)
-      })), AX.forEach((RX => {
-        let {
-          clusterId: CX,
-          subgraph: fX,
-          bounds: aX,
-          removedNodes: nX,
-          removedEdges: AX
-        } = RX;
-        var oX, iX;
-        let LX = XX.node(CX),
-          cX = null != (oX = null == LX ? void 0 : LX.x) ? oX : 0,
-          dX = null != (iX = null == LX ? void 0 : LX.y) ? iX : 0,
-          hX = (aX.minX + aX.maxX) / 2,
-          PX = (aX.Nf + aX.ef) / 2;
-        nX.forEach((RX => {
-          let {
-            id: CX,
-            node: fX,
-            parent: aX
-          } = RX;
-          XX.setNode(CX, fX), void 0 !== aX && XX.setParent(CX, aX)
-        })), AX.forEach((RX => {
-          let {
-            edge: CX,
-            label: fX
-          } = RX;
-          XX.setEdge(CX, fX)
-        })), fX.nodes().forEach((RX => {
-          if (RX === CX) return;
-          let aX = fX.node(RX),
-            nX = XX.node(RX);
-          nX && aX && "number" == typeof aX.x && "number" == typeof aX.y && (nX.x = cX + (aX.x - hX), nX.y = dX + (aX.y - PX))
-        })), delete LX._dagreClusterSubgraph
-      })), aX.forEach((RX => {
-        var CX, fX;
-        let aX = XX.node(RX),
-          AX = nX[RX];
-        if (aX && aX.rankdir && aX._dagreClusterSubgraph && AX) {
-          let nX = aX._dagreClusterSubgraph,
-            oX = null != (CX = aX.x) ? CX : 0,
-            iX = null != (fX = aX.y) ? fX : 0,
-            LX = (AX.minX + AX.maxX) / 2,
-            cX = (AX.Nf + AX.ef) / 2;
-          nX.nodes().forEach((CX => {
-            if (CX === RX) return;
-            let fX = nX.node(CX),
-              aX = XX.node(CX);
-            if (aX && fX && "number" == typeof fX.x && "number" == typeof fX.y) {
-              let XX = fX.x - LX,
-                RX = fX.y - cX;
-              aX.x = oX + XX, aX.y = iX + RX
-            }
-          })), delete aX._dagreClusterSubgraph
-        }
-      }))
-    }
-
-    function eC(XX, RX, CX) {
-      let fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var aX, nX;
-      let AX = !1 !== (null == CX ? void 0 : CX.useDynamic),
-        oX = AX && null != (aX = null == fX ? void 0 : fX.graph) ? aX : null,
-        iX = AX && null != (nX = null == fX ? void 0 : fX.rawNodes) ? nX : null;
-      RX("    makeSpaceForEdgeLabels", (() => function(XX) {
-        let RX = XX.graph();
-        RX.ranksep /= 2, XX.edges().forEach((CX => {
-          var fX;
-          let aX = XX.edge(CX);
-          aX.minlen *= 2, "c" !== (null != (fX = aX.labelpos) ? fX : "r").toLowerCase() && ("TB" === RX.rankdir || "BT" === RX.rankdir ? aX.width += aX.labeloffset : aX.height += aX.labeloffset)
-        }))
-      }(XX))), RX("    removeSelfEdges", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          if (RX.v === RX.w) {
-            let CX = XX.node(RX.v);
-            CX.selfEdges || (CX.selfEdges = []), CX.selfEdges.push({
-              e: RX,
-              label: XX.edge(RX)
-            }), XX.removeEdge(RX)
-          }
-        }))
-      }(XX))), RX("    acyclic", (() => PR(XX, oX))), RX("    nestingGraph.run", (() => vR(XX))), RX("    rank", (() => xR(YX(XX)))), RX("    injectEdgeLabelProxies", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          let CX = XX.edge(RX);
-          if (CX.width && CX.height) {
-            let CX = XX.node(RX.v),
-              fX = {
-                rank: (XX.node(RX.w).rank - CX.rank) / 2 + CX.rank,
-                e: RX
-              };
-            lX(XX, "edge-proxy", fX, "_ep")
-          }
-        }))
-      }(XX))), RX("    removeEmptyRanks", (() => function(XX) {
-        let RX = XX.nodes().map((RX => XX.node(RX).rank)).filter((XX => void 0 !== XX)),
-          CX = sX(Math.min, RX),
-          fX = [];
-        XX.nodes().forEach((RX => {
-          let aX = XX.node(RX).rank - CX;
-          fX[aX] || (fX[aX] = []), fX[aX].push(RX)
-        }));
-        let aX = 0,
-          nX = XX.graph().nodeRankFactor;
-        Array.from(fX).forEach(((RX, CX) => {
-          void 0 === RX && CX % nX !== 0 ? --aX : void 0 !== RX && aX && RX.forEach((RX => XX.node(RX).rank += aX))
-        }))
-      }(XX))), RX("    nestingGraph.cleanup", (() => function(XX) {
-        let RX = XX.graph();
-        XX.removeNode(RX.nestingRoot), delete RX.nestingRoot, XX.edges().forEach((RX => {
-          XX.edge(RX).nestingEdge && XX.removeEdge(RX)
-        }))
-      }(XX))), RX("    normalizeRanks", (() => function(XX) {
-        let RX = XX.nodes().map((RX => {
-            let CX = XX.node(RX).rank;
-            return void 0 === CX ? Number.MAX_VALUE : CX
-          })),
-          CX = sX(Math.min, RX);
-        XX.nodes().forEach((RX => {
-          let fX = XX.node(RX);
-          Object.hasOwn(fX, "rank") && (fX.rank -= CX)
-        }))
-      }(XX))), RX("    assignRankMinMax", (() => function(XX) {
-        let RX = 0;
-        XX.nodes().forEach((CX => {
-          let fX = XX.node(CX);
-          fX.borderTop && (fX.minRank = XX.node(fX.borderTop).rank, fX.maxRank = XX.node(fX.borderBottom).rank, RX = Math.max(RX, fX.maxRank))
-        })), XX.graph().maxRank = RX
-      }(XX))), RX("    removeEdgeLabelProxies", (() => function(XX) {
-        XX.nodes().forEach((RX => {
-          let CX = XX.node(RX);
-          if ("edge-proxy" === CX.dummy) {
-            let fX = CX;
-            XX.edge(fX.e).labelRank = CX.rank, XX.removeNode(RX)
-          }
-        }))
-      }(XX))), RX("    normalize.run", (() => GR(XX))), RX("    parentDummyChains", (() => mR(XX))), RX("    addBorderSegments", (() => qR(XX))), RX("    order", (() => CC(XX, CX, iX))), RX("    insertSelfEdges", (() => function(XX) {
-        IX(XX).forEach((RX => {
-          let CX = 0;
-          RX.forEach(((RX, fX) => {
-            let aX = XX.node(RX);
-            "number" != typeof aX.rank && (aX.rank = 0), aX.order = fX + CX, (aX.selfEdges || []).forEach((RX => {
-              lX(XX, "selfedge", {
-                width: RX.label.width,
-                height: RX.label.height,
-                rank: aX.rank,
-                order: fX + ++CX,
-                e: RX.e,
-                edgeLabel: RX.label
-              }, "_se"), (!Array.isArray(RX.label.points) || 7 !== RX.label.points.length) && (RX.label.points = [{
-                x: 0,
-                y: -10
-              }, {
-                x: 0,
-                y: -10
-              }, {
-                x: 0,
-                y: 0
-              }, {
-                x: 0,
-                y: 10
-              }, {
-                x: 0,
-                y: 10
-              }, {
-                x: 0,
-                y: 0
-              }, {
-                x: 0,
-                y: 0
-              }])
-            })), delete aX.selfEdges
-          }))
-        }))
-      }(XX))), RX("    adjustCoordinateSystem", (() => function(XX) {
-        var RX;
-        let CX = null == (RX = XX.graph().rankdir) ? void 0 : RX.toLowerCase();
-        ("lr" === CX || "rl" === CX) && DR(XX)
-      }(XX))), RX("    position", (() => dC(XX, CX.corePath))), RX("    positionSelfEdges", (() => function(XX) {
-        XX.nodes().forEach((RX => {
-          let CX = XX.node(RX),
-            fX = XX => "number" == typeof XX && isFinite(XX);
-          if ("selfedge" === CX.dummy) {
-            let aX = CX,
-              nX = XX.node(aX.e.v),
-              AX = fX(null == nX ? void 0 : nX.x) ? nX.x : 0,
-              oX = fX(null == nX ? void 0 : nX.y) ? nX.y : 0,
-              iX = fX(null == nX ? void 0 : nX.width) ? nX.width : 0,
-              LX = fX(null == nX ? void 0 : nX.height) ? nX.height : 0,
-              cX = fX(CX.x) ? CX.x : AX,
-              dX = fX(CX.y) ? CX.y : oX,
-              hX = iX / 2,
-              PX = LX / 2;
-            aX.edgeLabel.points = [{
-              x: cX + hX,
-              y: dX - PX
-            }, {
-              x: cX + hX,
-              y: dX - PX
-            }, {
-              x: cX,
-              y: dX
-            }, {
-              x: cX - hX,
-              y: dX + PX
-            }, {
-              x: cX - hX,
-              y: dX + PX
-            }, {
-              x: cX,
-              y: dX
-            }, {
-              x: cX,
-              y: dX
-            }], aX.edgeLabel.x = cX, aX.edgeLabel.y = dX, XX.setEdge(aX.e, aX.edgeLabel), XX.removeNode(RX)
-          } else CX && Array.isArray(CX.selfEdges) && CX.selfEdges.forEach((XX => {
-            if (!Array.isArray(XX.label.points) || 7 !== XX.label.points.length) {
-              let RX = fX(CX.x) ? CX.x : 0,
-                aX = fX(CX.y) ? CX.y : 0,
-                nX = (fX(CX.width) ? CX.width : 0) / 2,
-                AX = (fX(CX.height) ? CX.height : 0) / 2;
-              XX.label.points = [{
-                x: RX + nX,
-                y: aX - AX
-              }, {
-                x: RX + nX,
-                y: aX - AX
-              }, {
-                x: RX,
-                y: aX
-              }, {
-                x: RX - nX,
-                y: aX + AX
-              }, {
-                x: RX - nX,
-                y: aX + AX
-              }, {
-                x: RX,
-                y: aX
-              }, {
-                x: RX,
-                y: aX
-              }]
-            }
-          }))
-        }))
-      }(XX)));
-      let LX = JSON.parse(JSON.stringify(XX._nodes));
-      return RX("    removeBorderNodes", (() => function(XX) {
-        XX.nodes().forEach((RX => {
-          if (XX.children(RX).length) {
-            let CX = XX.node(RX),
-              fX = XX.node(CX.borderTop),
-              aX = XX.node(CX.borderBottom),
-              nX = XX.node(CX.borderLeft[CX.borderLeft.length - 1]),
-              AX = XX.node(CX.borderRight[CX.borderRight.length - 1]);
-            CX.width = Math.abs(AX.x - nX.x), CX.height = Math.abs(aX.y - fX.y), CX.x = nX.x + CX.width / 2, CX.y = fX.y + CX.height / 2
-          }
-        })), XX.nodes().forEach((RX => {
-          "border" === XX.node(RX).dummy && XX.removeNode(RX)
-        }))
-      }(XX))), RX("    normalize.undo", (() => function(XX) {
-        XX.graph().dummyChains.forEach((RX => {
-          let CX, fX = XX.node(RX),
-            aX = fX.edgeLabel;
-          for (XX.setEdge(fX.edgeObj, aX); fX.dummy;) CX = XX.successors(RX)[0], XX.removeNode(RX), aX.points.push({
-            x: fX.x,
-            y: fX.y
-          }), "edge-label" === fX.dummy && (aX.x = fX.x, aX.y = fX.y, aX.width = fX.width, aX.height = fX.height), RX = CX, fX = XX.node(RX)
-        }))
-      }(XX))), RX("    fixupEdgeLabelCoords", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          let CX = XX.edge(RX);
-          if (Object.hasOwn(CX, "x")) switch (("l" === CX.labelpos || "r" === CX.labelpos) && (CX.width -= CX.labeloffset), CX.labelpos) {
-            case "l":
-              CX.x -= CX.width / 2 + CX.labeloffset;
-              break;
-            case "r":
-              CX.x += CX.width / 2 + CX.labeloffset
-          }
-        }))
-      }(XX))), RX("    undoCoordinateSystem", (() => YR(XX))), RX("    translateGraph", (() => function(XX) {
-        let RX = Number.POSITIVE_INFINITY,
-          CX = 0,
-          fX = Number.POSITIVE_INFINITY,
-          aX = 0,
-          nX = XX.graph(),
-          AX = nX.marginx || 0,
-          oX = nX.marginy || 0;
-
-        function iX(XX) {
-          let nX = XX.x,
-            AX = XX.y,
-            oX = XX.width,
-            iX = XX.height;
-          RX = Math.min(RX, nX - oX / 2), CX = Math.max(CX, nX + oX / 2), fX = Math.min(fX, AX - iX / 2), aX = Math.max(aX, AX + iX / 2)
-        }
-        XX.nodes().forEach((RX => iX(XX.node(RX)))), XX.edges().forEach((RX => {
-          let CX = XX.edge(RX);
-          Object.hasOwn(CX, "x") && iX(CX)
-        })), RX -= AX, fX -= oX, XX.nodes().forEach((CX => {
-          let aX = XX.node(CX);
-          aX.x -= RX, aX.y -= fX
-        })), XX.edges().forEach((CX => {
-          let aX = XX.edge(CX);
-          aX.points.forEach((XX => {
-            XX.x -= RX, XX.y -= fX
-          })), Object.hasOwn(aX, "x") && (aX.x -= RX), Object.hasOwn(aX, "y") && (aX.y -= fX)
-        })), nX.width = CX - RX + AX, nX.height = aX - fX + oX
-      }(XX))), RX("    assignNodeIntersects", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          if (RX.v === RX.w) return;
-          let CX, fX, aX = XX.edge(RX),
-            nX = XX.node(RX.v),
-            AX = XX.node(RX.w);
-          aX.points ? (CX = aX.points[0], fX = aX.points[aX.points.length - 1]) : (aX.points = [], CX = AX, fX = nX), aX.points.unshift(DX(nX, CX)), aX.points.push(DX(AX, fX))
-        }))
-      }(XX))), RX("    reversePoints", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          let CX = XX.edge(RX);
-          CX.reversed && CX.points.reverse()
-        }))
-      }(XX))), RX("    acyclic.undo", (() => function(XX) {
-        XX.edges().forEach((RX => {
-          let CX = XX.edge(RX);
-          if (CX.reversed) {
-            XX.removeEdge(RX);
-            let fX = CX.forwardName;
-            delete CX.reversed, delete CX.forwardName, XX.setEdge(RX.w, RX.v, CX, fX)
-          }
-        }))
-      }(XX))), {
-        graph: XX,
-        rawNodes: LX
-      }
-    }
-
-    function bC(XX, RX) {
-      XX.nodes().forEach((CX => {
-        let fX = XX.node(CX),
-          aX = RX.node(CX);
-        fX && (fX.x = aX.x, fX.y = aX.y, fX.order = aX.order, fX.rank = aX.rank, RX.children(CX).length && (fX.width = aX.width, fX.height = aX.height))
-      })), XX.edges().forEach((CX => {
-        let fX = XX.edge(CX),
-          aX = RX.edge(CX);
-        fX.points = aX.points, Object.hasOwn(aX, "x") && (fX.x = aX.x, fX.y = aX.y)
-      })), XX.graph().width = RX.graph().width, XX.graph().height = RX.graph().height
-    }
-    var QC = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      TC = {
-        ranksep: 50,
-        edgesep: 20,
-        nodesep: 50,
-        rankdir: "TB",
-        rankalign: "center"
-      },
-      uC = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      jC = ["width", "height", "rank"],
-      SC = {
-        width: 0,
-        height: 0
-      },
-      zC = ["minlen", "weight", "width", "height", "labeloffset"],
-      WC = {
-        minlen: 1,
-        weight: 1,
-        width: 0,
-        height: 0,
-        labeloffset: 10,
-        labelpos: "r"
-      },
-      ZC = ["labelpos"];
-
-    function JC(XX) {
-      let RX = new qX({
-          multigraph: !0,
-          compound: !0
-        }),
-        CX = BC(XX.graph());
-      return RX.setGraph(Object.assign({}, TC, pC(CX, QC), RR(CX, uC))), XX.nodes().forEach((CX => {
-        let fX = pC(BC(XX.node(CX)), jC);
-        Object.keys(SC).forEach((XX => {
-          void 0 === fX[XX] && (fX[XX] = SC[XX])
-        })), RX.setNode(CX, fX);
-        let aX = XX.parent(CX);
-        void 0 !== aX && RX.setParent(CX, aX)
-      })), XX.edges().forEach((CX => {
-        let fX = BC(XX.edge(CX));
-        RX.setEdge(CX, Object.assign({}, WC, pC(fX, zC), RR(fX, ZC)))
-      })), RX
-    }
-
-    function pC(XX, RX) {
-      return CR(RR(XX, RX), Number)
-    }
-
-    function BC(XX) {
-      let RX = {};
-      return XX && Object.entries(XX).forEach((XX => {
-        let [CX, fX] = XX;
-        "string" == typeof CX && (CX = CX.toLowerCase()), RX[CX] = fX
-      })), RX
-    }
-
-    function VC(XX) {
-      let RX = IX(XX),
-        CX = new qX({
-          compound: !0,
-          multigraph: !0
-        }).setGraph({});
-      return XX.nodes().forEach((RX => {
-        CX.setNode(RX, {
-          label: RX
-        }), CX.setParent(RX, "layer" + XX.node(RX).rank)
-      })), XX.edges().forEach((XX => CX.setEdge(XX.v, XX.w, {}, XX.name))), RX.forEach(((XX, RX) => {
-        let fX = "layer" + RX;
-        CX.setNode(fX, {
-          rank: "same"
-        }), XX.reduce(((XX, RX) => (CX.setEdge(XX, RX, {
-          style: "invis"
-        }), RX)))
-      })), CX
-    }
-    var MC = {
-        time: gX,
-        notime: EX
-      },
-      UC = {
-        graphlib: nX,
-        version: nR,
-        layout: PC,
-        debug: VC,
-        util: {
-          time: gX,
-          notime: EX
-        }
-      }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

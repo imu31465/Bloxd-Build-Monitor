@@ -1,66 +1,80 @@
-export const id = 48;
-export const ids = [48];
+export const id = 49;
+export const ids = [49];
 export const modules = {
-  5457: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      startMemoryDebug: () => cX
+  5823: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      startMemoryDebug: () => kC
     });
-    var fX = CX(2471),
-      aX = CX(3947);
-    const nX = 6e4,
-      AX = 5,
-      oX = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS"];
-    var iX = CX(713);
-    const LX = [];
+    var oC = lC(2567),
+      aC = lC(4101);
+    const PC = 6e4,
+      AC = 5,
+      KC = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const LC = 900,
+      vC = 30;
+    var bC = lC(732);
+    const cC = [];
+    let hC = 0;
 
-    function cX() {
-      (0, aX.t)() && (0, aX.B)(hX), dX(), setInterval(dX, nX)
+    function kC() {
+      (0, aC.v)() && (0, aC.B)(rC), QC(), setInterval(QC, PC)
     }
 
-    function dX() {
-      var XX;
+    function QC() {
+      var CC;
       const {
-        client: RX,
-        playedS: CX,
-        snapshot: nX
-      } = (0, iX.q)(), cX = null !== (XX = nX.wasmMainMiB) && void 0 !== XX ? XX : function() {
+        client: DC,
+        playedS: lC,
+        snapshot: PC
+      } = (0, bC.n)(), kC = null !== (CC = PC.wasmMainMiB) && void 0 !== CC ? CC : function() {
         try {
-          return (0, iX.$)((0, fX.y)().buffer.byteLength)
+          return (0, bC.O)((0, oC.v)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), dX = function(XX) {
-        let {
-          client: RX,
-          playedS: CX,
-          hidden: fX,
-          snapshot: aX
-        } = XX;
-        const nX = [`client=${null!==RX&&void 0!==RX?RX:"none"}`];
-        null !== CX && nX.push(`playedS=${CX}`);
-        const AX = aX.pageAgeS;
-        "number" === typeof AX && nX.push(`pageAgeS=${AX}`), nX.push("hidden=" + (fX ? 1 : 0));
-        for (const iX of oX) {
-          const XX = aX[iX];
-          "number" === typeof XX && Number.isFinite(XX) && nX.push(`${iX}=${XX}`)
-        }
-        return nX.join(" ")
-      }({
-        client: RX,
-        playedS: CX,
+      }(), QC = {
+        client: DC,
+        playedS: lC,
         hidden: document.hidden,
         snapshot: {
-          ...nX,
-          wasmMainMiB: cX
+          ...PC,
+          wasmMainMiB: kC
         }
-      });
-      (0, aX.t)() ? (LX.push(dX), LX.length >= AX && hX()) : (0, aX.n)("memory", dX)
+      }, yC = function(CC) {
+        let {
+          client: DC,
+          playedS: lC,
+          hidden: oC,
+          snapshot: aC
+        } = CC;
+        const PC = [`client=${null!==DC&&void 0!==DC?DC:"none"}`];
+        null !== lC && PC.push(`playedS=${lC}`);
+        const AC = aC.pageAgeS;
+        "number" === typeof AC && PC.push(`pageAgeS=${AC}`), PC.push("hidden=" + (oC ? 1 : 0));
+        for (const LC of KC) {
+          const CC = aC[LC];
+          "number" === typeof CC && Number.isFinite(CC) && PC.push(`${LC}=${CC}`)
+        }
+        return PC.join(" ")
+      }(QC);
+      if (!(0, aC.v)()) return void(0, aC.m)("memory", yC);
+      cC.push(yC);
+      const iC = hC < vC && function(CC) {
+        let {
+          client: DC,
+          playedS: lC,
+          hidden: oC,
+          snapshot: aC
+        } = CC;
+        return "home" === DC && !0 === aC.afterJoin && !oC && null !== lC && lC < LC
+      }(QC);
+      iC && hC++, (iC || cC.length >= AC) && rC()
     }
 
-    function hX() {
-      for (const XX of LX.splice(0))(0, aX.n)("memory", XX)
+    function rC() {
+      for (const CC of cC.splice(0))(0, aC.m)("memory", CC)
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,19 +1,29 @@
 export const id = 684;
 export const ids = [684];
 export const modules = {
-  64938: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      lodCubePixelShader: () => AX
-    });
-    var fX = CX(41826);
-    const aX = "lodCubePixelShader",
-      nX = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform samplerCube textureSampler;uniform float lod;uniform int gamma;void main(void)\n{vec2 uv=vUV*2.0-1.0;\n#ifdef POSITIVEX\ngl_FragColor=textureCube(textureSampler,vec3(1.001,uv.y,uv.x),lod);\n#endif\n#ifdef NEGATIVEX\ngl_FragColor=textureCube(textureSampler,vec3(-1.001,uv.y,uv.x),lod);\n#endif\n#ifdef POSITIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,1.001,uv.x),lod);\n#endif\n#ifdef NEGATIVEY\ngl_FragColor=textureCube(textureSampler,vec3(uv.y,-1.001,uv.x),lod);\n#endif\n#ifdef POSITIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,1.001),lod);\n#endif\n#ifdef NEGATIVEZ\ngl_FragColor=textureCube(textureSampler,vec3(uv,-1.001),lod);\n#endif\nif (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    fX.d.ShadersStore[aX] || (fX.d.ShadersStore[aX] = nX);
-    const AX = {
-      name: aX,
-      shader: nX
+  65160: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      for (const lC of CC._frameGraph._tasks)
+        if (lC?._config && lC._colorAttachment && (lC._config.rt === DC.scRT || lC._config.rst === DC.scRT)) return lC
     }
+
+    function aC(CC, DC) {
+      const lC = CC._renderingContexts[CC._renderingContexts.length - 1];
+      if (!lC?._frameGraph) return;
+      const aC = oC(DC, CC);
+      if (!aC) return;
+      if (1 === CC.msaaSamples) return void(aC._config.clr = !1);
+      const PC = aC.enabled;
+      aC._config.clr = !0, aC.enabled = !1, DC._beforeRender.unshift((() => {
+        const DC = oC(lC, CC),
+          AC = DC?._config.rst === CC.scRT && DC._config.rt._colorView;
+        aC.enabled = !!AC && PC, aC._config.clr = !AC, AC && (aC._colorAttachment.view = AC)
+      }))
+    }
+    lC.r(DC), lC.d(DC, {
+      configureSwapchainOverlayScene: () => aC
+    })
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

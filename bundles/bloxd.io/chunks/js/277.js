@@ -1,957 +1,608 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  41338: (XX, RX, CX) => {
-    XX.exports = aX;
-    var fX = CX(408);
-
-    function aX(XX, RX) {
-      if (!(this instanceof aX)) return new aX(XX, RX);
-      var CX = fX.create();
-      fX.add(CX, XX, RX), this.base = fX.min(fX.create(), XX, CX), this.vec = fX.clone(RX), this.max = fX.max(fX.create(), XX, CX), this.mag = fX.length(this.vec)
-    }
-    var nX = aX.prototype;
-    nX.width = function() {
-      return this.vec[0]
-    }, nX.height = function() {
-      return this.vec[1]
-    }, nX.depth = function() {
-      return this.vec[2]
-    }, nX.x0 = function() {
-      return this.base[0]
-    }, nX.y0 = function() {
-      return this.base[1]
-    }, nX.z0 = function() {
-      return this.base[2]
-    }, nX.x1 = function() {
-      return this.max[0]
-    }, nX.y1 = function() {
-      return this.max[1]
-    }, nX.z1 = function() {
-      return this.max[2]
-    }, nX.translate = function(XX) {
-      return fX.add(this.max, this.max, XX), fX.add(this.base, this.base, XX), this
-    }, nX.setPosition = function(XX) {
-      return fX.add(this.max, XX, this.vec), fX.copy(this.base, XX), this
-    }, nX.expand = function(XX) {
-      var RX = fX.create(),
-        CX = fX.create();
-      return fX.max(RX, XX.max, this.max), fX.min(CX, XX.base, this.base), fX.subtract(RX, RX, CX), new aX(CX, RX)
-    }, nX.intersects = function(XX) {
-      return !(XX.base[0] > this.max[0]) && (!(XX.base[1] > this.max[1]) && (!(XX.base[2] > this.max[2]) && (!(XX.max[0] < this.base[0]) && (!(XX.max[1] < this.base[1]) && !(XX.max[2] < this.base[2])))))
-    }, nX.touches = function(XX) {
-      var RX = this.union(XX);
-      return null !== RX && (0 == RX.width() || 0 == RX.height() || 0 == RX.depth())
-    }, nX.union = function(XX) {
-      if (!this.intersects(XX)) return null;
-      var RX = Math.max(XX.base[0], this.base[0]),
-        CX = Math.max(XX.base[1], this.base[1]),
-        fX = Math.max(XX.base[2], this.base[2]);
-      return new aX([RX, CX, fX], [Math.min(XX.max[0], this.max[0]) - RX, Math.min(XX.max[1], this.max[1]) - CX, Math.min(XX.max[2], this.max[2]) - fX])
-    }
-  },
-  41331: XX => {
-    XX.exports = function(XX, RX, CX, fX, aX, nX) {
-      var AX = +RX[0],
-        oX = +RX[1],
-        iX = +RX[2],
-        LX = +CX[0],
-        cX = +CX[1],
-        dX = +CX[2],
-        hX = Math.sqrt(LX * LX + cX * cX + dX * dX);
-      if (0 === hX) throw new Error("Can't raycast along a zero vector");
-      return function(XX, RX, CX, fX, aX, nX, AX, oX, iX, LX) {
-        for (var cX = 0, dX = Math.floor, hX = 0 | dX(RX), PX = 0 | dX(CX), GX = 0 | dX(fX), NX = aX > 0 ? 1 : -1, eX = nX > 0 ? 1 : -1, bX = AX > 0 ? 1 : -1, QX = Math.abs(1 / aX), TX = Math.abs(1 / nX), uX = Math.abs(1 / AX), jX = QX < 1 / 0 ? QX * (NX > 0 ? hX + 1 - RX : RX - hX) : 1 / 0, SX = TX < 1 / 0 ? TX * (eX > 0 ? PX + 1 - CX : CX - PX) : 1 / 0, zX = uX < 1 / 0 ? uX * (bX > 0 ? GX + 1 - fX : fX - GX) : 1 / 0, WX = -1; cX <= oX;) {
-          var ZX = XX(hX, PX, GX);
-          if (ZX) return iX && (iX[0] = RX + cX * aX, iX[1] = CX + cX * nX, iX[2] = fX + cX * AX), LX && (LX[0] = LX[1] = LX[2] = 0, 0 === WX && (LX[0] = -NX), 1 === WX && (LX[1] = -eX), 2 === WX && (LX[2] = -bX)), ZX;
-          jX < SX ? jX < zX ? (hX += NX, cX = jX, jX += QX, WX = 0) : (GX += bX, cX = zX, zX += uX, WX = 2) : SX < zX ? (PX += eX, cX = SX, SX += TX, WX = 1) : (GX += bX, cX = zX, zX += uX, WX = 2)
-        }
-        return iX && (iX[0] = RX + cX * aX, iX[1] = CX + cX * nX, iX[2] = fX + cX * AX), LX && (LX[0] = LX[1] = LX[2] = 0), 0
-      }(XX, AX, oX, iX, LX /= hX, cX /= hX, dX /= hX, fX = "undefined" === typeof fX ? 64 : +fX, aX, nX)
-    }
-  },
-  40728: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => oX,
-      f: () => nX
+  43395: (CC, DC, lC) => {
+    lC.d(DC, {
+      noaDevTools: () => cC
     });
-    var fX = CX(2868);
-    let aX = null;
+    var oC = lC(39540),
+      aC = lC(39524),
+      PC = lC(2551),
+      AC = lC(2004),
+      KC = lC(43324);
 
-    function nX(XX) {
-      return null !== aX && XX === aX
-    }
-
-    function AX() {
-      this.rY = !1, this.stopPropagation = !1, this.RD = !1, this.disabled = !1
-    }
-    class oX {
-      constructor(XX, RX) {
-        this.version = "0.7.0";
-        var CX = Object.assign({}, new AX, RX || {});
-        this.element = XX || document, this.rY = !!CX.rY, this.stopPropagation = !!CX.stopPropagation, this.RD = !!CX.RD, this.disabled = !!CX.disabled, this.filterEvents = (XX, RX) => !0, this.ignoreEvent = XX => !1, this.down = new fX.EventEmitter, this.up = new fX.EventEmitter, this.state = {}, this.nD = {
-          dx: 0,
-          dy: 0,
-          jRX: 0,
-          SRX: 0,
-          zRX: 0
-        }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
-          lastX: 0,
-          lastY: 0,
-          currID: null
-        }, "loading" !== document.readyState ? LX(this) : document.addEventListener("DOMContentLoaded", (XX => {
-          LX(this)
-        }), {
-          once: !0
-        })
-      }
-      bind(XX) {
-        for (var RX = arguments.length, CX = new Array(RX > 1 ? RX - 1 : 0), fX = 1; fX < RX; fX++) CX[fX - 1] = arguments[fX];
-        CX.forEach((RX => {
-          var CX = this._keyBindmap[RX] || [];
-          CX.includes(XX) || (CX.push(XX), this._keyBindmap[RX] = CX)
-        })), this.state[XX] = !!this.state[XX], this.pressCount[XX] = this.pressCount[XX] || 0, this.releaseCount[XX] = this.releaseCount[XX] || 0
-      }
-      unbind(XX) {
-        for (var RX in this._keyBindmap) {
-          var CX = this._keyBindmap[RX],
-            fX = CX.indexOf(XX);
-          fX > -1 && CX.splice(fX, 1)
-        }
-      }
-      getBindings() {
-        var XX = {};
-        for (var RX in this._keyBindmap) {
-          this._keyBindmap[RX].forEach((CX => {
-            XX[CX] = XX[CX] || [], XX[CX].push(RX)
-          }))
-        }
-        return XX
-      }
-      Id() {
-        iX(this.nD), iX(this.pressCount), iX(this.releaseCount)
-      }
-    }
-
-    function iX(XX) {
-      for (var RX in XX) XX[RX] = 0
-    }
-
-    function LX(XX) {
-      window.addEventListener("keydown", eX.bind(null, XX, !0), !1), window.addEventListener("keyup", eX.bind(null, XX, !1), !1);
-      var RX = {
-        passive: !0
+    function LC(CC) {
+      const {
+        wc: DC
+      } = CC, lC = DC.engine, oC = {
+        width: lC.getRenderWidth(),
+        height: lC.getRenderHeight()
       };
-      XX.element.addEventListener("touchstart", PX.bind(void 0, XX), {
-        passive: !1
-      }), XX.element.addEventListener("touchend", NX.bind(void 0, XX), RX), XX.element.addEventListener("mousedown", bX.bind(null, XX, !0), RX), window.document.addEventListener("mouseup", bX.bind(null, XX, !1), RX), XX.element.addEventListener("touchmove", QX.bind(null, XX), RX), XX.element.addEventListener("mousemove", QX.bind(null, XX), RX), window.PointerEvent, XX.element.addEventListener("wheel", TX.bind(null, XX), RX), XX.element.addEventListener("contextmenu", uX.bind(null, XX), !1), window.addEventListener("blur", zX.bind(null, XX), !1)
-    }
-    var cX = 0,
-      dX = 0,
-      hX = null;
-
-    function PX(XX, RX) {
-      RX.preventDefault(), GX(RX)
-    }
-
-    function GX(XX) {
-      let RX = !1;
-      for (let CX = 0; CX < XX.touches.length; ++CX)
-        if (XX.touches[CX].identifier === hX) {
-          RX = !0;
-          break
-        } if (!RX) {
-        const RX = XX.changedTouches[0];
-        cX = RX.clientX, dX = RX.clientY, hX = RX.identifier
-      }
-    }
-
-    function NX(XX, RX) {
-      for (var CX = RX.changedTouches, fX = 0; fX < CX.length; ++fX) CX[fX].identifier === hX && (hX = null)
-    }
-
-    function eX(XX, RX, CX) {
-      if (!XX.ignoreEvent(CX)) try {
-        WX(XX, CX), RX && CX.isTrusted && !CX.repeat && XX._keyStates[CX.code] && ZX(XX, CX.code)
-      } finally {
-        JX(CX.code, RX, XX, CX)
-      }
-    }
-
-    function bX(XX, RX, CX) {
-      if (!XX.ignoreEvent(CX)) try {
-        WX(XX, CX)
-      } finally {
-        ! function(XX, RX, CX) {
-          if ("pointerId" in CX)
-            if (RX) {
-              if (null !== XX._touches.currID) return;
-              XX._touches.currID = CX.pointerId
-            } else {
-              if (XX._touches.currID !== CX.pointerId) return;
-              XX._touches.currID = null
-            } var fX = "button" in CX ? CX.button + 1 : 1;
-          JX("Mouse" + fX, RX, XX, CX)
-        }(XX, RX, CX)
-      }
-    }
-
-    function QX(XX, RX) {
-      var CX = RX.movementX || RX.mozMovementX || 0,
-        fX = RX.movementY || RX.mozMovementY || 0;
-      if (RX.touches && 0 === (CX | fX)) {
-        var aX = function(XX) {
-          GX(XX);
-          for (let RX = 0; RX < XX.changedTouches.length; ++RX)
-            if (XX.changedTouches[RX].identifier == hX) {
-              const CX = XX.changedTouches[RX],
-                fX = [CX.clientX - cX, CX.clientY - dX];
-              return cX = CX.clientX, dX = CX.clientY, fX
-            } return console.error(`Did not find touch id ${hX}`), [0, 0]
-        }(RX);
-        CX = aX[0], fX = aX[1]
-      }
-      XX.nD.dx += CX, XX.nD.dy += fX
-    }
-
-    function TX(XX, RX) {
-      WX(XX, RX);
-      var CX = 1;
-      switch (RX.deltaMode) {
-        case 0:
-          CX = 1;
-          break;
-        case 1:
-          CX = 12;
-          break;
-        case 2:
-          CX = XX.element.clientHeight || window.innerHeight
-      }
-      XX.nD.jRX += (RX.deltaX || 0) * CX, XX.nD.SRX += (RX.deltaY || 0) * CX, XX.nD.zRX += (RX.deltaZ || 0) * CX
-    }
-
-    function uX(XX, RX) {
-      if (!XX.RD) return RX.preventDefault(), !1
-    }
-    var jX = {
-      AltLeft: "altKey",
-      AltRight: "altKey",
-      ControlLeft: "ctrlKey",
-      ControlRight: "ctrlKey",
-      ShiftLeft: "shiftKey",
-      ShiftRight: "shiftKey",
-      MetaLeft: "metaKey",
-      MetaRight: "metaKey"
-    };
-
-    function SX(XX, RX) {
-      return !!XX[jX[RX]] || ("AltRight" === RX || "ControlLeft" === RX) && "function" === typeof XX.getModifierState && !0 === XX.getModifierState("AltGraph")
-    }
-
-    function zX(XX, RX) {
-      for (var CX in XX._modifiersHeldThroughBlur = {}, jX) XX._keyStates[CX] && (XX._modifiersHeldThroughBlur[CX] = !0);
-      RX && RX.isTrusted && function() {
-        try {
-          return window.self !== window.top
-        } catch (XX) {
-          return !0
-        }
-      }() && (clearTimeout(XX._blurRelease), XX._blurRelease = setTimeout((function() {
-        if (!document.hasFocus())
-          for (var RX in XX._modifiersHeldThroughBlur = {}, XX._keyStates) XX._keyStates[RX] && !/^Mouse\d/.test(RX) && ZX(XX, RX)
-      }), 0))
-    }
-
-    function WX(XX, RX) {
-      var CX = XX._modifiersHeldThroughBlur;
-      if (CX && RX.isTrusted && document.hasFocus())
-        for (var fX in CX) delete CX[fX], XX._keyStates[fX] && fX !== RX.code && (SX(RX, fX) || ZX(XX, fX))
-    }
-
-    function ZX(XX, RX) {
-      const CX = {
-          code: RX,
-          preventDefault: () => {},
-          stopPropagation: () => {}
+      return {
+        canvas: lC.getRenderingCanvas(),
+        maxTextureSize: lC.getCaps().maxTextureSize,
+        Rc: () => !CC.uc,
+        resize: (CC, DC) => {
+          lC.setSize(CC, DC)
         },
-        fX = aX;
-      aX = CX;
-      try {
-        JX(RX, !1, XX, CX)
-      } finally {
-        aX = fX
-      }
-    }
-
-    function JX(XX, RX, CX, fX) {
-      var aX = CX._keyBindmap[XX];
-      aX && (pX(CX._keyStates[XX], RX) && (CX._keyStates[XX] = RX, aX.forEach((XX => {
-        (!CX.filterEvents || CX.filterEvents(fX, XX)) && function(XX, RX, CX, fX) {
-          var aX = RX ? CX.pressCount : CX.releaseCount;
-          aX[XX] = (aX[XX] || 0) + 1;
-          var nX = CX._bindPressCount[XX] || 0;
-          (nX += RX ? 1 : -1) < 0 && (nX = 0);
-          CX._bindPressCount[XX] = nX;
-          var AX = CX.state[XX];
-          if (pX(AX, nX)) {
-            CX.state[XX] = nX > 0;
-            var oX = RX ? CX.down : CX.up;
-            CX.disabled || oX.emit(XX, fX)
-          }
-        }(XX, RX, CX, fX)
-      }))), "button" in fX || (CX.rY && !fX.defaultPrevented && fX.preventDefault(), CX.stopPropagation && fX.stopPropagation()))
-    }
-
-    function pX(XX, RX) {
-      return XX ? !RX : RX
-    }
-  },
-  41319: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => fX
-    });
-    class fX {
-      constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10;
-        this.Jm = !1, this.Km = !1, this.mF = 30, this.Qm = 0, this.qm = 100, this.Lb = !1, this.fullscreen = !1, this.fW = function(XX) {}, this.Im = function(XX, RX, CX) {}, this.sd = function() {}, this.kS = function() {}, this.Av = function() {}, this.onFullscreenChanged = function() {}, this.onPointerLockError = function(XX) {}, this._data = new aX(RX),
-          function(XX) {
-            if ("loading" === document.readyState) {
-              var RX = () => {
-                document.removeEventListener("readystatechange", RX), XX()
-              };
-              document.addEventListener("readystatechange", RX)
-            } else setTimeout(XX, 0)
-          }((() => {
-            ! function(XX) {
-              var RX = XX._data,
-                CX = RX.nowObject.now();
-              RX.lastTickStarted = CX, RX.lastFrameStarted = CX, RX.lastRenderStarted = CX, RX.frameCB = () => function(XX) {
-                var RX = XX._data;
-                requestAnimationFrame(RX.frameCB), oX(XX);
-                var CX = RX.nowObject.now(),
-                  fX = CX - RX.lastFrameStarted;
-                if (RX.lastFrameStarted = CX, XX.Qm > 0) {
-                  RX.renderAccum += fX;
-                  var aX = 1e3 / XX.Qm;
-                  if (RX.renderAccum < aX) return;
-                  RX.renderAccum -= aX, RX.renderAccum > aX && (RX.renderAccum = aX)
-                }
-                var nX = CX - RX.lastRenderStarted;
-                RX.lastRenderStarted = CX;
-                var AX = 1e3 / XX.mF,
-                  iX = (CX - RX.lastTickStarted) / AX;
-                iX < 0 && (iX = 0);
-                XX.Im(nX, iX, AX), setTimeout(oX, 0, XX, !0)
-              }(XX), RX.intervalCB = () => oX(XX), requestAnimationFrame(RX.frameCB), RX.pollTime > 0 && (RX.intervalID = setInterval(RX.intervalCB, Math.max(RX.pollTime, 1e3 / XX.mF / 2)))
-            }(this),
-            function(XX, RX) {
-              if (!RX) return;
-              var CX = !1,
-                fX = !1,
-                aX = XX => {
-                  if (!!XX !== (CX = RX === document.pointerLockElement))
-                    if (XX) {
-                      var fX = RX.requestPointerLock();
-                      fX && fX.catch && fX.catch((XX => {}))
-                    } else document.exitPointerLock()
-                },
-                nX = XX => {
-                  !!XX !== (fX = RX === document.fullscreenElement) && (XX ? RX.requestFullscreen ? RX.requestFullscreen() : RX.webkitRequestFullscreen && RX.webkitRequestFullscreen() : document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen && document.webkitExitFullscreen())
-                };
-              document.addEventListener("pointerlockchange", (fX => {
-                CX = RX === document.pointerLockElement, XX.Av(CX)
-              })), document.addEventListener("fullscreenchange", (CX => {
-                fX = RX === document.fullscreenElement, XX.onFullscreenChanged(fX)
-              })), document.addEventListener("pointerlockerror", (fX => {
-                CX = RX === document.pointerLockElement, XX.onPointerLockError(fX)
-              })), Object.defineProperty(XX, "Lb", {
-                get: () => CX,
-                set: aX
-              }), Object.defineProperty(XX, "fullscreen", {
-                get: () => fX,
-                set: nX
-              }), RX.addEventListener("click", (RX => {
-                XX.Jm && aX(!0), XX.Km && nX(!0)
-              }));
-              var AX = () => XX.kS();
-              if (window.ResizeObserver) {
-                new ResizeObserver(AX).observe(RX)
-              } else window.addEventListener("resize", AX)
-            }(this, XX), this.sd()
-          }))
-      }
-    }
-
-    function aX() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      this.nowObject = performance || Date, this.pollTime = XX, this.renderAccum = 0, this.lastTickStarted = 0, this.lastFrameStarted = 0, this.lastRenderStarted = 0, this.avgTickTime = 2, this.frameCB = null, this.intervalCB = null, this.intervalID = -1
-    }
-    var nX = 3,
-      AX = 20;
-
-    function oX(XX) {
-      for (var RX = XX._data, CX = 1e3 / XX.mF, fX = RX.nowObject.now() + AX, aX = 0; RX.nowObject.now() >= RX.lastTickStarted + CX && RX.nowObject.now() < fX && ++aX <= nX;) XX.fW(CX), RX.lastTickStarted += CX;
-      var oX = 5 * (CX + 5),
-        iX = RX.nowObject.now();
-      if (iX - RX.lastTickStarted > oX)
-        for (; iX >= RX.lastTickStarted + CX;) RX.lastTickStarted += CX
-    }
-  },
-  40589: (XX, RX, CX) => {
-    function fX(XX, RX, CX, fX, aX) {
-      var nX = {};
-      return Object.keys(fX).forEach((function(XX) {
-        nX[XX] = fX[XX]
-      })), nX.enumerable = !!nX.enumerable, nX.configurable = !!nX.configurable, ("value" in nX || nX.initializer) && (nX.writable = !0), nX = CX.slice().reverse().reduce((function(CX, fX) {
-        return fX(XX, RX, CX) || CX
-      }), nX), aX && void 0 !== nX.initializer && (nX.value = nX.initializer ? nX.initializer.call(aX) : void 0, nX.initializer = void 0), void 0 === nX.initializer && (Object.defineProperty(XX, RX, nX), nX = null), nX
-    }
-    CX.d(RX, {
-      b: () => fX
-    })
-  },
-  40586: (XX, RX, CX) => {
-    function fX(XX, RX, CX, fX) {
-      CX && Object.defineProperty(XX, RX, {
-        enumerable: CX.enumerable,
-        configurable: CX.configurable,
-        writable: CX.writable,
-        value: CX.initializer ? CX.initializer.call(fX) : void 0
-      })
-    }
-    CX.d(RX, {
-      b: () => fX
-    })
-  },
-  40274: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX
-    });
-    var fX = CX(40278);
-    const aX = (XX, RX, CX) => XX ? XX.getClassName && "Mesh" === XX.getClassName() ? null : !XX.getClassName || "SubMesh" !== XX.getClassName() && "PhysicsBody" !== XX.getClassName() ? XX.clone ? XX.clone() : Array.isArray(XX) ? XX.slice() : CX && "object" === typeof XX ? {
-      ...XX
-    } : null : XX.clone(RX) : null;
-    class nX {
-      static DeepCopy(XX, RX, CX, nX) {
-        let AX = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const oX = function(XX) {
-          const RX = [];
-          do {
-            const CX = Object.getOwnPropertyNames(XX);
-            for (const XX of CX) - 1 === RX.indexOf(XX) && RX.push(XX)
-          } while (XX = Object.getPrototypeOf(XX));
-          return RX
-        }(XX);
-        for (const LX of oX) {
-          if ("_" === LX[0] && (!nX || -1 === nX.indexOf(LX))) continue;
-          if (LX.endsWith("Observable")) continue;
-          if (CX && -1 !== CX.indexOf(LX)) continue;
-          const oX = XX[LX],
-            cX = typeof oX;
-          if ("function" !== cX) try {
-            if ("object" === cX)
-              if (oX instanceof Uint8Array) RX[LX] = Uint8Array.from(oX);
-              else if (oX instanceof Array) {
-              if (RX[LX] = [], oX.length > 0)
-                if ("object" == typeof oX[0])
-                  for (let XX = 0; XX < oX.length; XX++) {
-                    const CX = aX(oX[XX], RX, AX); - 1 === RX[LX].indexOf(CX) && RX[LX].push(CX)
-                  } else RX[LX] = oX.slice(0)
-            } else RX[LX] = aX(oX, RX, AX);
-            else RX[LX] = oX
-          } catch (iX) {
-            fX.e.Warn(iX.message)
+        restoreSize: () => {
+          lC.setSize(oC.width, oC.height), DC.resize()
+        },
+        onFrameDrawn: lC => {
+          const oC = () => {
+            DC.HZ && lC()
+          };
+          return CC.on("afterRender", oC), () => {
+            CC.off("afterRender", oC)
           }
         }
       }
     }
-  },
-  40311: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => aX,
-      f: () => nX,
-      i: () => AX,
-      j: () => oX
-    });
-    var fX = CX(38664);
-    class aX {
-      constructor(XX, RX, CX) {
-        this.gradient = XX, this.color1 = RX, this.color2 = CX
-      }
-      getColorToRef(XX) {
-        this.color2 ? fX.d.LerpToRef(this.color1, this.color2, Math.random(), XX) : XX.YV(this.color1)
-      }
-    }
-    class nX {
-      constructor(XX, RX) {
-        this.gradient = XX, this.color = RX
-      }
-    }
-    class AX {
-      constructor(XX, RX, CX) {
-        this.gradient = XX, this.factor1 = RX, this.factor2 = CX
-      }
-      getFactor() {
-        return void 0 === this.factor2 || this.factor2 === this.factor1 ? this.factor1 : this.factor1 + (this.factor2 - this.factor1) * Math.random()
-      }
-    }
-    class oX {
-      static GetCurrentGradient(XX, RX, CX) {
-        if (RX[0].gradient > XX) return void CX(RX[0], RX[0], 1);
-        for (let aX = 0; aX < RX.length - 1; aX++) {
-          const fX = RX[aX],
-            nX = RX[aX + 1];
-          if (XX >= fX.gradient && XX <= nX.gradient) {
-            return void CX(fX, nX, (XX - fX.gradient) / (nX.gradient - fX.gradient))
-          }
-        }
-        const fX = RX.length - 1;
-        CX(RX[fX], RX[fX], 1)
-      }
-    }
-  },
-  40278: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => fX
-    });
-    class fX {
-      static _CheckLimit(XX, RX) {
-        let CX = fX._LogLimitOutputs[XX];
-        return CX ? CX.current++ : (CX = {
-          limit: RX,
-          current: 1
-        }, fX._LogLimitOutputs[XX] = CX), CX.current <= CX.limit
-      }
-      static _GenerateLimitMessage(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const CX = fX._LogLimitOutputs[XX];
-        if (!CX || !fX.MessageLimitReached) return;
-        const aX = this._Levels[RX];
-        CX.current === CX.limit && fX[aX.name](fX.MessageLimitReached.replace(/%LIMIT%/g, "" + CX.limit).replace(/%TYPE%/g, aX.name ?? ""))
-      }
-      static _AddLogEntry(XX) {
-        fX._LogCache = XX + fX._LogCache, fX.OnNewCacheEntry && fX.OnNewCacheEntry(XX)
-      }
-      static _FormatMessage(XX) {
-        const RX = XX => XX < 10 ? "0" + XX : "" + XX,
-          CX = new Date;
-        return "[" + RX(CX.getHours()) + ":" + RX(CX.getMinutes()) + ":" + RX(CX.getSeconds()) + "]: " + XX
-      }
-      static _LogDisabled(XX, RX) {}
-      static _LogEnabled() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RX = arguments.length > 1 ? arguments[1] : void 0,
-          CX = arguments.length > 2 ? arguments[2] : void 0;
-        const aX = Array.isArray(RX) ? RX[0] : RX;
-        if (void 0 !== CX && !fX._CheckLimit(aX, CX)) return;
-        const nX = fX._FormatMessage(aX),
-          AX = this._Levels[XX],
-          oX = Array.isArray(RX) ? RX.slice(1) : [];
-        AX.logFunc && AX.logFunc("BJS - " + nX, ...oX);
-        const iX = `<div style='color:${AX.color}'>${nX}</div><br>`;
-        fX._AddLogEntry(iX), fX._GenerateLimitMessage(aX, XX)
-      }
-      static get LogCache() {
-        return fX._LogCache
-      }
-      static ClearLogCache() {
-        fX._LogCache = "", fX._LogLimitOutputs = {}, fX.errorsCount = 0
-      }
-      static set LogLevels(XX) {
-        fX.Log = fX._LogDisabled, fX.Warn = fX._LogDisabled, fX.Error = fX._LogDisabled;
-        const RX = [fX.MessageLogLevel, fX.WarningLogLevel, fX.ErrorLogLevel];
-        for (const CX of RX)
-          if ((XX & CX) === CX) {
-            const XX = this._Levels[CX];
-            fX[XX.name] = fX._LogEnabled.bind(fX, CX)
-          }
-      }
-    }
-    fX.NoneLogLevel = 0, fX.MessageLogLevel = 1, fX.WarningLogLevel = 2, fX.ErrorLogLevel = 4, fX.AllLogLevel = 7, fX.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", fX._LogCache = "", fX._LogLimitOutputs = {}, fX._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], fX.errorsCount = 0, fX.Log = fX._LogEnabled.bind(fX, fX.MessageLogLevel), fX.Warn = fX._LogEnabled.bind(fX, fX.WarningLogLevel), fX.Error = fX._LogEnabled.bind(fX, fX.ErrorLogLevel)
-  },
-  40317: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => AX
-    });
-    var fX = CX(38547),
-      aX = CX(38584),
-      nX = CX(40274);
-    class AX {
-      constructor() {
-        this.direction1 = new fX.r(0, 1, 0), this.direction2 = new fX.r(0, 1, 0), this.minEmitBox = new fX.r(-.5, -.5, -.5), this.maxEmitBox = new fX.r(.5, .5, .5)
-      }
-      startDirectionFunction(XX, RX, CX, nX) {
-        const AX = (0, aX.RandomRange)(this.direction1.x, this.direction2.x),
-          oX = (0, aX.RandomRange)(this.direction1.y, this.direction2.y),
-          iX = (0, aX.RandomRange)(this.direction1.z, this.direction2.z);
-        if (nX) return RX.x = AX, RX.y = oX, void(RX.z = iX);
-        fX.r.TransformNormalFromFloatsToRef(AX, oX, iX, XX, RX)
-      }
-      startPositionFunction(XX, RX, CX, nX) {
-        const AX = (0, aX.RandomRange)(this.minEmitBox.x, this.maxEmitBox.x),
-          oX = (0, aX.RandomRange)(this.minEmitBox.y, this.maxEmitBox.y),
-          iX = (0, aX.RandomRange)(this.minEmitBox.z, this.maxEmitBox.z);
-        if (nX) return RX.x = AX, RX.y = oX, void(RX.z = iX);
-        fX.r.TransformCoordinatesFromFloatsToRef(AX, oX, iX, XX, RX)
-      }
-      clone() {
-        const XX = new AX;
-        return nX.e.DeepCopy(this, XX), XX
-      }
-      applyToShader(XX) {
-        XX.setVector3("direction1", this.direction1), XX.setVector3("direction2", this.direction2), XX.setVector3("minEmitBox", this.minEmitBox), XX.setVector3("maxEmitBox", this.maxEmitBox)
-      }
-      buildUniformLayout(XX) {
-        XX.addUniform("direction1", 3), XX.addUniform("direction2", 3), XX.addUniform("minEmitBox", 3), XX.addUniform("maxEmitBox", 3)
-      }
-      getEffectDefines() {
-        return "#define BOXEMITTER"
-      }
-      getClassName() {
-        return "BoxParticleEmitter"
-      }
-      serialize() {
-        const XX = {};
-        return XX.type = this.getClassName(), XX.direction1 = this.direction1.CaX(), XX.direction2 = this.direction2.CaX(), XX.minEmitBox = this.minEmitBox.CaX(), XX.maxEmitBox = this.maxEmitBox.CaX(), XX
-      }
-      parse(XX) {
-        fX.r.FromArrayToRef(XX.direction1, 0, this.direction1), fX.r.FromArrayToRef(XX.direction2, 0, this.direction2), fX.r.FromArrayToRef(XX.minEmitBox, 0, this.minEmitBox), fX.r.FromArrayToRef(XX.maxEmitBox, 0, this.maxEmitBox)
-      }
-    }
-  },
-  40269: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => oX,
-      h: () => AX
-    });
-    var fX = CX(38547),
-      aX = CX(38584),
-      nX = CX(40274);
-    class AX {
-      constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.radius = XX, this.height = RX, this.radiusRange = CX, this.directionRandomizer = aX, this._tempVector = fX.r.Zero()
-      }
-      startDirectionFunction(XX, RX, CX, nX, AX) {
-        CX.position.subtractToRef(XX.getTranslation(), this._tempVector), this._tempVector.normalize(), fX.r.TransformNormalToRef(this._tempVector, AX, this._tempVector);
-        const oX = (0, aX.RandomRange)(-this.directionRandomizer / 2, this.directionRandomizer / 2);
-        let iX = Math.atan2(this._tempVector.x, this._tempVector.z);
-        iX += (0, aX.RandomRange)(-Math.PI / 2, Math.PI / 2) * this.directionRandomizer, this._tempVector.y = oX, this._tempVector.x = Math.sin(iX), this._tempVector.z = Math.cos(iX), this._tempVector.normalize(), nX ? RX.YV(this._tempVector) : fX.r.TransformNormalFromFloatsToRef(this._tempVector.x, this._tempVector.y, this._tempVector.z, XX, RX)
-      }
-      startPositionFunction(XX, RX, CX, nX) {
-        const AX = (0, aX.RandomRange)(-this.height / 2, this.height / 2),
-          oX = (0, aX.RandomRange)(0, 2 * Math.PI),
-          iX = (0, aX.RandomRange)((1 - this.radiusRange) * (1 - this.radiusRange), 1),
-          LX = Math.sqrt(iX) * this.radius,
-          cX = LX * Math.cos(oX),
-          dX = LX * Math.sin(oX);
-        nX ? RX.LXX(cX, AX, dX) : fX.r.TransformCoordinatesFromFloatsToRef(cX, AX, dX, XX, RX)
-      }
-      clone() {
-        const XX = new AX(this.radius, this.directionRandomizer);
-        return nX.e.DeepCopy(this, XX), XX
-      }
-      applyToShader(XX) {
-        XX.setFloat("radius", this.radius), XX.setFloat("height", this.height), XX.setFloat("radiusRange", this.radiusRange), XX.setFloat("directionRandomizer", this.directionRandomizer)
-      }
-      buildUniformLayout(XX) {
-        XX.addUniform("radius", 1), XX.addUniform("height", 1), XX.addUniform("radiusRange", 1), XX.addUniform("directionRandomizer", 1)
-      }
-      getEffectDefines() {
-        return "#define CYLINDEREMITTER"
-      }
-      getClassName() {
-        return "CylinderParticleEmitter"
-      }
-      serialize() {
-        const XX = {};
-        return XX.type = this.getClassName(), XX.radius = this.radius, XX.height = this.height, XX.radiusRange = this.radiusRange, XX.directionRandomizer = this.directionRandomizer, XX
-      }
-      parse(XX) {
-        this.radius = XX.radius, this.height = XX.height, this.radiusRange = XX.radiusRange, this.directionRandomizer = XX.directionRandomizer
-      }
-    }
-    class oX extends AX {
-      constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-          aX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new fX.r(0, 1, 0),
-          nX = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : new fX.r(0, 1, 0);
-        super(XX, RX, CX), this.direction1 = aX, this.direction2 = nX
-      }
-      startDirectionFunction(XX, RX, CX, nX) {
-        const AX = (0, aX.RandomRange)(this.direction1.x, this.direction2.x),
-          oX = (0, aX.RandomRange)(this.direction1.y, this.direction2.y),
-          iX = (0, aX.RandomRange)(this.direction1.z, this.direction2.z);
-        nX ? RX.LXX(AX, oX, iX) : fX.r.TransformNormalFromFloatsToRef(AX, oX, iX, XX, RX)
-      }
-      clone() {
-        const XX = new oX(this.radius, this.height, this.radiusRange, this.direction1, this.direction2);
-        return nX.e.DeepCopy(this, XX), XX
-      }
-      applyToShader(XX) {
-        XX.setFloat("radius", this.radius), XX.setFloat("height", this.height), XX.setFloat("radiusRange", this.radiusRange), XX.setVector3("direction1", this.direction1), XX.setVector3("direction2", this.direction2)
-      }
-      buildUniformLayout(XX) {
-        XX.addUniform("radius", 1), XX.addUniform("height", 1), XX.addUniform("radiusRange", 1), XX.addUniform("direction1", 3), XX.addUniform("direction2", 3)
-      }
-      getEffectDefines() {
-        return "#define CYLINDEREMITTER\n#define DIRECTEDCYLINDEREMITTER"
-      }
-      getClassName() {
-        return "CylinderDirectedParticleEmitter"
-      }
-      serialize() {
-        const XX = super.serialize();
-        return XX.direction1 = this.direction1.CaX(), XX.direction2 = this.direction2.CaX(), XX
-      }
-      parse(XX) {
-        super.parse(XX), fX.r.FromArrayToRef(XX.direction1, 0, this.direction1), fX.r.FromArrayToRef(XX.direction2, 0, this.direction2)
-      }
-    }
-  },
-  40400: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => dX
-    });
-    const fX = .5 * (Math.sqrt(3) - 1),
-      aX = (3 - Math.sqrt(3)) / 6,
-      nX = 1 / 3,
-      AX = 1 / 6,
-      oX = (Math.sqrt(5) - 1) / 4,
-      iX = (5 - Math.sqrt(5)) / 20,
-      LX = new Float32Array([1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1, 0, 1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, -1, 0, 1, 1, 0, -1, 1, 0, 1, -1, 0, -1, -1]),
-      cX = new Float32Array([0, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 1, 0, 1, 1, 1, 0, 1, -1, 1, 0, -1, 1, 1, 0, -1, -1, -1, 0, 1, 1, -1, 0, 1, -1, -1, 0, -1, 1, -1, 0, -1, -1, 1, 1, 0, 1, 1, 1, 0, -1, 1, -1, 0, 1, 1, -1, 0, -1, -1, 1, 0, 1, -1, 1, 0, -1, -1, -1, 0, 1, -1, -1, 0, -1, 1, 1, 1, 0, 1, 1, -1, 0, 1, -1, 1, 0, 1, -1, -1, 0, -1, 1, 1, 0, -1, 1, -1, 0, -1, -1, 1, 0, -1, -1, -1, 0]);
-    const dX = class {
-      constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        const RX = "function" == typeof XX ? XX : function(XX) {
-          let RX = 0,
-            CX = 0,
-            fX = 0,
-            aX = 1;
-          const nX = function() {
-            let XX = 4022871197;
-            return function(RX) {
-              RX = RX.toString();
-              for (let CX = 0; CX < RX.length; CX++) {
-                XX += RX.charCodeAt(CX);
-                let fX = .02519603282416938 * XX;
-                XX = fX >>> 0, fX -= XX, fX *= XX, XX = fX >>> 0, fX -= XX, XX += 4294967296 * fX
-              }
-              return 2.3283064365386963e-10 * (XX >>> 0)
+    var vC = lC(35694);
+
+    function bC(CC, DC) {
+      let {
+        width: vC,
+        height: bC,
+        colouring: cC
+      } = DC;
+      const hC = "normals" === cC,
+        kC = "depth" === cC;
+      return new Promise((DC => {
+        try {
+          const QC = (0, PC.e)();
+          if (QC.wc.ar) return "screenshot" !== CC || null !== cC ? (console.warn("GLB downloads and coloured screenshots need WebGPU off in Graphics settings"), void DC()) : void(0, KC.f)(LC(QC), vC, bC).finally(DC);
+          const rC = QC.wc.engine,
+            yC = QC.wc.YV(),
+            iC = vC,
+            XC = bC;
+          Promise.all([Promise.all([lC.e(296), lC.e(297), lC.e(273)]).then((() => lC(65022))), Promise.all([lC.e(272), lC.e(271), lC.e(296), lC.e(297), lC.e(294), lC.e(298), lC.e(301), lC.e(635), lC.e(278)]).then((() => lC(65028))), Promise.all([lC.e(272), lC.e(271), lC.e(296), lC.e(297), lC.e(294), lC.e(304), lC.e(298), lC.e(306), lC.e(280)]).then((() => lC(65035))), lC.e(676).then((() => lC(65043))), Promise.all([lC.e(271), lC.e(267)]).then((() => lC(39136))), lC.e(295).then((() => lC(65051))), lC.e(276).then((() => lC(65058)))]).then((PC => {
+            const {
+              CreateScreenshotUsingRenderTarget: KC
+            } = PC[1], {
+              ShaderMaterial: LC
+            } = PC[2], {
+              ShaderLanguage: vC
+            } = PC[3], {
+              tQ: bC
+            } = PC[4], {
+              registerDevtoolsShader: cC
+            } = PC[6], QC = vC.GLSL, RC = new Map, EC = yC.meshes.filter((CC => CC.material));
+            let xC = !1,
+              nC = null;
+
+            function wC() {
+              var CC;
+              xC && (xC = !1, (0, oC.e)(yC.meshes, !1)), null === (CC = nC) || void 0 === CC || CC(), nC = null, EC.forEach((CC => {
+                const DC = RC.get(CC);
+                DC && (CC.material = DC)
+              }))
             }
-          }();
-          RX = nX(" "), CX = nX(" "), fX = nX(" "), RX -= nX(XX), RX < 0 && (RX += 1);
-          CX -= nX(XX), CX < 0 && (CX += 1);
-          fX -= nX(XX), fX < 0 && (fX += 1);
-          return function() {
-            const XX = 2091639 * RX + 2.3283064365386963e-10 * aX;
-            return RX = CX, CX = fX, fX = XX - (aX = 0 | XX)
+            if (hC) {
+              const CC = [],
+                DC = [];
+              EC.forEach((lC => {
+                const oC = lC.name.toLowerCase(),
+                  aC = lC.cW().boundingBox.center,
+                  PC = yC.activeCamera.position.subtract(aC).length();
+                oC.includes("sky") || oC.includes("background") || oC.includes("environment") || PC > 1e3 ? DC.push(lC) : CC.push(lC)
+              })), cC("devtoolsNormal", QC);
+              const lC = new LC("normalMaterial", yC, "devtoolsNormal", {
+                attributes: ["position", "normal"],
+                uniforms: ["worldViewProjection", "world"],
+                shaderLanguage: QC
+              });
+              cC("devtoolsWhite", QC);
+              const oC = new LC("whiteMaterial", yC, "devtoolsWhite", {
+                attributes: ["position"],
+                uniforms: ["worldViewProjection"],
+                shaderLanguage: QC
+              });
+              CC.forEach((CC => {
+                RC.set(CC, CC.material), CC.material = lC
+              })), DC.forEach((CC => {
+                RC.set(CC, CC.material), CC.material = oC
+              }))
+            } else if (kC) {
+              cC("devtoolsDepth", QC);
+              const CC = yC.activeCamera.position;
+              let DC = 0,
+                lC = 1 / 0;
+              EC.forEach((oC => {
+                const aC = oC.name.toLowerCase();
+                if (aC.includes("sky") || aC.includes("background") || aC.includes("environment")) return;
+                const PC = oC.cW().boundingBox.center,
+                  AC = bC.TransformCoordinates(PC, oC.getWorldMatrix()),
+                  KC = CC.subtract(AC).length();
+                KC > 1e3 || (DC = Math.max(DC, KC), lC = Math.min(lC, KC))
+              }));
+              const oC = DC - lC;
+              DC += .1 * oC, lC = Math.max(0, lC - .1 * oC), console.log(`Depth range: min=${lC.toFixed(2)}, max=${DC.toFixed(2)}, range=${oC.toFixed(2)}`), oC < 1 && (DC = lC + 10);
+              const aC = new LC("depthMaterial", yC, "devtoolsDepth", {
+                attributes: ["position"],
+                uniforms: ["worldViewProjection", "world", "cameraPosition", "maxDepth", "minDepth"],
+                shaderLanguage: QC
+              });
+              aC.setVector3("cameraPosition", CC), aC.setFloat("maxDepth", DC), aC.setFloat("minDepth", lC), EC.forEach((CC => {
+                RC.set(CC, CC.material), CC.material = aC
+              }))
+            }
+            if ((0, oC.e)(yC.meshes, !0), xC = !0, "glb" === CC && (nC = (0, aC.b)(yC.meshes)), "screenshot" === CC) {
+              let CC = `bloxd-screenshot-${iC}x${XC}-${Date.now()}.png`;
+              hC ? CC = `bloxd-screenshot-normals-${iC}x${XC}-${Date.now()}.png` : kC && (CC = `bloxd-screenshot-depth-${iC}x${XC}-${Date.now()}.png`), KC(rC, yC.activeCamera, {
+                width: iC,
+                height: XC
+              }, (function(lC) {
+                wC(), fetch(lC).then((function(CC) {
+                  return CC.blob()
+                })).then((function(lC) {
+                  (0, AC.downloadBlob)(lC, CC), DC()
+                })).catch((function(CC) {
+                  console.error("Error processing screenshot:", CC), DC()
+                }))
+              }), "image/png", void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, (function() {
+                console.error("Screenshot timed out"), wC(), DC()
+              }))
+            } else {
+              let CC = "mr";
+              hC ? CC = "scene-normals" : kC && (CC = "scene-depth"), hC || kC ? setTimeout((() => {
+                (async function() {
+                  const {
+                    StandardMaterial: CC
+                  } = await Promise.all([lC.e(272), lC.e(271), lC.e(296), lC.e(297), lC.e(294), lC.e(304), lC.e(303), lC.e(279)]).then((() => lC(42810))), {
+                    Color3: DC
+                  } = await Promise.all([lC.e(272), lC.e(275)]).then((() => lC(39266))), oC = [], aC = [];
+                  if (EC.forEach((CC => {
+                      const DC = CC.name.toLowerCase(),
+                        lC = CC.cW().boundingBox.center,
+                        PC = yC.activeCamera.position.subtract(lC).length();
+                      DC.includes("sky") || DC.includes("background") || DC.includes("environment") || PC > 1e3 ? aC.push(CC) : oC.push(CC)
+                    })), hC) oC.forEach(((lC, oC) => {
+                    const aC = lC.getVerticesData("normal");
+                    if (aC) {
+                      const PC = [];
+                      for (let CC = 0; CC < aC.length; CC += 3) {
+                        const DC = Math.abs(aC[CC]),
+                          lC = Math.abs(aC[CC + 1]),
+                          oC = Math.abs(aC[CC + 2]);
+                        PC.push(DC, lC, oC, 1)
+                      }
+                      lC.setVerticesData("color", PC);
+                      const AC = new CC(`vertexColorMat_${oC}`, yC);
+                      AC.disableLighting = !0, AC.emissiveColor = new DC(1, 1, 1), AC.specularColor = new DC(0, 0, 0), lC.material = AC
+                    }
+                  })), aC.forEach(((lC, oC) => {
+                    const aC = lC.getVerticesData("position");
+                    if (aC) {
+                      const PC = [],
+                        AC = aC.length / 3;
+                      for (let CC = 0; CC < AC; CC++) PC.push(1, 1, 1, 1);
+                      lC.setVerticesData("color", PC);
+                      const KC = new CC(`whiteMat_${oC}`, yC);
+                      KC.disableLighting = !0, KC.emissiveColor = new DC(1, 1, 1), KC.specularColor = new DC(0, 0, 0), lC.material = KC
+                    }
+                  }));
+                  else if (kC) {
+                    const lC = yC.activeCamera.position;
+                    let aC = 0,
+                      PC = 1 / 0;
+                    oC.forEach((CC => {
+                      const DC = CC.cW().boundingBox.center,
+                        oC = bC.TransformCoordinates(DC, CC.getWorldMatrix()),
+                        AC = lC.subtract(oC).length();
+                      aC = Math.max(aC, AC), PC = Math.min(PC, AC)
+                    }));
+                    const AC = aC - PC;
+                    aC += .1 * AC, PC = Math.max(0, PC - .1 * AC), AC < 1 && (aC = PC + 10), EC.forEach(((oC, AC) => {
+                      const KC = oC.name.toLowerCase(),
+                        LC = oC.cW().boundingBox.center,
+                        vC = bC.TransformCoordinates(LC, oC.getWorldMatrix()),
+                        cC = lC.subtract(vC).length();
+                      if (!(KC.includes("sky") || KC.includes("background") || KC.includes("environment") || cC > 1e3)) {
+                        const lC = 1 - Math.min(Math.max((cC - PC) / (aC - PC), 0), 1),
+                          KC = new CC(`depthMat_${AC}`, yC);
+                        KC.diffuseColor = new DC(lC, lC, lC), KC.specularColor = new DC(0, 0, 0), oC.material = KC
+                      }
+                    }))
+                  }
+                })().then((() => Promise.all([lC.e(272), lC.e(271), lC.e(296), lC.e(297), lC.e(294), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(306), lC.e(316), lC.e(635), lC.e(285), lC.e(305), lC.e(270)]).then((() => lC(65063))))).then((DC => DC.GLTF2Export.GLBAsync(yC, CC))).then((CC => {
+                  wC(), CC.downloadFiles(), DC()
+                })).catch((CC => {
+                  console.error("Error exporting GLB:", CC), wC(), DC()
+                }))
+              }), 100) : Promise.all([lC.e(272), lC.e(271), lC.e(296), lC.e(297), lC.e(294), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(306), lC.e(316), lC.e(635), lC.e(285), lC.e(305), lC.e(270)]).then((() => lC(65063))).then((lC => {
+                lC.GLTF2Export.GLBAsync(yC, CC).then((CC => {
+                  wC(), CC.downloadFiles(), DC()
+                })).catch((CC => {
+                  console.error("Error exporting GLB:", CC), wC(), DC()
+                }))
+              })).catch((CC => {
+                console.error("Error importing serializers:", CC), wC(), DC()
+              }))
+            }
+          })).catch((CC => {
+            console.error("Error downloading the scene:", CC), DC()
+          }))
+        } catch (QC) {
+          console.error("Error taking screenshot:", QC), DC()
+        }
+      }))
+    }
+    const cC = new class {
+      constructor() {
+        this.tools = vC.ALL_DEV_TOOLS
+      }
+      downloadScene(CC, DC) {
+        return bC(CC, DC)
+      }
+      async setAmbientLightIntensity(CC) {
+        const {
+          Color3: DC
+        } = await Promise.all([lC.e(272), lC.e(275)]).then((() => lC(39266)));
+        (0, PC.e)().wc.YV().ambientColor = DC.FromArray([CC, CC, CC])
+      }
+      capturePhoto(CC, DC, lC) {
+        return function(CC, DC, lC, oC) {
+          return (0, KC.c)(LC(CC), DC, lC, oC)
+        }((0, PC.e)(), CC, DC, lC)
+      }
+      snapshotNextFrame() {
+        return (0, KC.g)(LC((0, PC.e)()))
+      }
+    }
+  },
+  43324: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      f: () => vC,
+      g: () => LC
+    });
+    var oC = lC(2022);
+    const aC = 33177600,
+      PC = 3e4;
+    let AC = !1;
+
+    function KC(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+      const {
+        scale: KC = 1,
+        type: LC = "image/png",
+        quality: vC
+      } = oC;
+      return CC.Rc() ? AC ? Promise.reject(new Error("A screenshot is already being taken")) : (AC = !0, new Promise(((oC, bC) => {
+        let cC, hC = 2,
+          kC = null;
+        const QC = () => {
+          var DC;
+          AC = !1, null === (DC = kC) || void 0 === DC || DC(), clearTimeout(cC);
+          try {
+            CC.restoreSize()
+          } catch (lC) {
+            console.error("A screenshot couldn't size the canvas back", lC)
           }
-        }(XX);
-        this.p = function(XX) {
-          const RX = new Uint8Array(256);
-          for (let CX = 0; CX < 256; CX++) RX[CX] = CX;
-          for (let CX = 0; CX < 255; CX++) {
-            const fX = CX + ~~(XX() * (256 - CX)),
-              aX = RX[CX];
-            RX[CX] = RX[fX], RX[fX] = aX
+        };
+        cC = setTimeout((() => {
+          QC(), bC(new Error("No frame was drawn to capture"))
+        }), PC);
+        try {
+          const oC = function(CC, DC, lC) {
+            const oC = Math.max(1, CC),
+              PC = Math.max(1, DC),
+              AC = Math.min(1, lC / Math.max(oC, PC), Math.sqrt(aC / (oC * PC)));
+            return {
+              width: Math.max(1, Math.floor(oC * AC)),
+              height: Math.max(1, Math.floor(PC * AC))
+            }
+          }(DC, lC, CC.maxTextureSize);
+          CC.resize(oC.width, oC.height, KC * oC.width / Math.max(1, DC))
+        } catch (rC) {
+          return QC(), void bC(rC)
+        }
+        kC = CC.onFrameDrawn((() => {
+          if (hC--, hC > 0) return;
+          const {
+            canvas: DC
+          } = CC, lC = {
+            width: DC.width,
+            height: DC.height
+          };
+          try {
+            "toBlob" in DC ? DC.toBlob((CC => {
+              CC ? oC({
+                blob: CC,
+                ...lC
+              }) : bC(new Error("The canvas gave no image"))
+            }), LC, vC) : DC.convertToBlob({
+              type: LC,
+              quality: vC
+            }).then((CC => {
+              oC({
+                blob: CC,
+                ...lC
+              })
+            }), bC)
+          } catch (rC) {
+            bC(rC)
+          } finally {
+            QC()
           }
-          return RX
-        }(RX), this.perm = new Uint8Array(512), this.permMod12 = new Uint8Array(512);
-        for (let CX = 0; CX < 512; CX++) this.perm[CX] = this.p[255 & CX], this.permMod12[CX] = this.perm[CX] % 12
+        }))
+      }))) : Promise.reject(new Error("Screenshots need a game to be running"))
+    }
+
+    function LC(CC) {
+      return CC.Rc() ? new Promise(((DC, lC) => {
+        let oC;
+        const aC = CC.onFrameDrawn((() => {
+          aC(), clearTimeout(oC), createImageBitmap(CC.canvas).then(DC, lC)
+        }));
+        oC = setTimeout((() => {
+          aC(), lC(new Error("No frame was drawn to take"))
+        }), PC)
+      })) : Promise.reject(new Error("No game is drawing"))
+    }
+    async function vC(CC, DC, lC) {
+      try {
+        const aC = await KC(CC, DC, lC);
+        (0, oC.d)(aC.blob, `bloxd-screenshot-${aC.width}x${aC.height}-${Date.now()}.png`)
+      } catch (aC) {
+        console.error("Error taking screenshot:", aC)
       }
-      noise2D(XX, RX) {
-        const CX = this.permMod12,
-          nX = this.perm;
-        let AX = 0,
-          oX = 0,
-          iX = 0;
-        const cX = (XX + RX) * fX,
-          dX = Math.floor(XX + cX),
-          hX = Math.floor(RX + cX),
-          PX = (dX + hX) * aX,
-          GX = XX - (dX - PX),
-          NX = RX - (hX - PX);
-        let eX, bX;
-        GX > NX ? (eX = 1, bX = 0) : (eX = 0, bX = 1);
-        const QX = GX - eX + aX,
-          TX = NX - bX + aX,
-          uX = GX - 1 + 2 * aX,
-          jX = NX - 1 + 2 * aX,
-          SX = 255 & dX,
-          zX = 255 & hX;
-        let WX = .5 - GX * GX - NX * NX;
-        if (WX >= 0) {
-          const XX = 3 * CX[SX + nX[zX]];
-          WX *= WX, AX = WX * WX * (LX[XX] * GX + LX[XX + 1] * NX)
+    }
+  },
+  39540: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => vC,
+      e: () => KC,
+      f: () => AC
+    });
+    var oC = lC(39537),
+      aC = lC(39547);
+    let PC = 0;
+
+    function AC(CC, DC) {
+      const lC = CC;
+      lC._noaFaceGroups = null !== DC && void 0 !== DC ? DC : null, lC._noaFaceEpoch = -1, lC._noaFaceMask = -1, lC._noaFaceCount = -1, lC._noaFaceMaterial = null;
+      const oC = CC.PU;
+      oC && 1 === oC.length && (oC[0].indexStart = 0, oC[0].indexCount = CC.getTotalIndices())
+    }
+
+    function KC(CC, DC) {
+      if (DC) {
+        PC++;
+        for (const DC of CC) {
+          const CC = DC._noaFaceGroups;
+          CC && AC(DC, CC)
         }
-        let ZX = .5 - QX * QX - TX * TX;
-        if (ZX >= 0) {
-          const XX = 3 * CX[SX + eX + nX[zX + bX]];
-          ZX *= ZX, oX = ZX * ZX * (LX[XX] * QX + LX[XX + 1] * TX)
-        }
-        let JX = .5 - uX * uX - jX * jX;
-        if (JX >= 0) {
-          const XX = 3 * CX[SX + 1 + nX[zX + 1]];
-          JX *= JX, iX = JX * JX * (LX[XX] * uX + LX[XX + 1] * jX)
-        }
-        return 70 * (AX + oX + iX)
+      } else PC = Math.max(0, PC - 1)
+    }
+
+    function LC(CC, DC, lC) {
+      let aC = -1,
+        PC = 0;
+      for (let AC = 0; AC < oC.e; AC++) {
+        const lC = CC[AC],
+          KC = CC[AC + 1];
+        KC > lC && DC & 1 << oC.d[AC] && (aC < 0 && (aC = lC), PC = KC)
       }
-      noise3D(XX, RX, CX) {
-        const fX = this.permMod12,
-          aX = this.perm;
-        let oX, iX, cX, dX;
-        const hX = (XX + RX + CX) * nX,
-          PX = Math.floor(XX + hX),
-          GX = Math.floor(RX + hX),
-          NX = Math.floor(CX + hX),
-          eX = (PX + GX + NX) * AX,
-          bX = XX - (PX - eX),
-          QX = RX - (GX - eX),
-          TX = CX - (NX - eX);
-        let uX, jX, SX, zX, WX, ZX;
-        bX >= QX ? QX >= TX ? (uX = 1, jX = 0, SX = 0, zX = 1, WX = 1, ZX = 0) : bX >= TX ? (uX = 1, jX = 0, SX = 0, zX = 1, WX = 0, ZX = 1) : (uX = 0, jX = 0, SX = 1, zX = 1, WX = 0, ZX = 1) : QX < TX ? (uX = 0, jX = 0, SX = 1, zX = 0, WX = 1, ZX = 1) : bX < TX ? (uX = 0, jX = 1, SX = 0, zX = 0, WX = 1, ZX = 1) : (uX = 0, jX = 1, SX = 0, zX = 1, WX = 1, ZX = 0);
-        const JX = bX - uX + AX,
-          pX = QX - jX + AX,
-          BX = TX - SX + AX,
-          VX = bX - zX + 2 * AX,
-          MX = QX - WX + 2 * AX,
-          UX = TX - ZX + 2 * AX,
-          FX = bX - 1 + .5,
-          xX = QX - 1 + .5,
-          yX = TX - 1 + .5,
-          kX = 255 & PX,
-          mX = 255 & GX,
-          vX = 255 & NX;
-        let KX = .6 - bX * bX - QX * QX - TX * TX;
-        if (KX < 0) oX = 0;
-        else {
-          const XX = 3 * fX[kX + aX[mX + aX[vX]]];
-          KX *= KX, oX = KX * KX * (LX[XX] * bX + LX[XX + 1] * QX + LX[XX + 2] * TX)
-        }
-        let qX = .6 - JX * JX - pX * pX - BX * BX;
-        if (qX < 0) iX = 0;
-        else {
-          const XX = 3 * fX[kX + uX + aX[mX + jX + aX[vX + SX]]];
-          qX *= qX, iX = qX * qX * (LX[XX] * JX + LX[XX + 1] * pX + LX[XX + 2] * BX)
-        }
-        let lX = .6 - VX * VX - MX * MX - UX * UX;
-        if (lX < 0) cX = 0;
-        else {
-          const XX = 3 * fX[kX + zX + aX[mX + WX + aX[vX + ZX]]];
-          lX *= lX, cX = lX * lX * (LX[XX] * VX + LX[XX + 1] * MX + LX[XX + 2] * UX)
-        }
-        let YX = .6 - FX * FX - xX * xX - yX * yX;
-        if (YX < 0) dX = 0;
-        else {
-          const XX = 3 * fX[kX + 1 + aX[mX + 1 + aX[vX + 1]]];
-          YX *= YX, dX = YX * YX * (LX[XX] * FX + LX[XX + 1] * xX + LX[XX + 2] * yX)
-        }
-        return 32 * (oX + iX + cX + dX)
+      return aC < 0 ? (lC[0] = 0, lC[1] = 0, 0) : (lC[0] = aC, lC[1] = PC - aC, PC - aC)
+    }
+    class vC {
+      constructor(CC, DC) {
+        this.kc = CC, this.engine = DC, this.epoch = 0, this.eyeX = NaN, this.eyeY = NaN, this.eyeZ = NaN, this.focalPx = NaN, this.culling = !1, this.range = new Int32Array(2)
       }
-      noise4D(XX, RX, CX, fX) {
-        const aX = this.perm;
-        let nX, AX, LX, dX, hX;
-        const PX = (XX + RX + CX + fX) * oX,
-          GX = Math.floor(XX + PX),
-          NX = Math.floor(RX + PX),
-          eX = Math.floor(CX + PX),
-          bX = Math.floor(fX + PX),
-          QX = (GX + NX + eX + bX) * iX,
-          TX = XX - (GX - QX),
-          uX = RX - (NX - QX),
-          jX = CX - (eX - QX),
-          SX = fX - (bX - QX);
-        let zX = 0,
-          WX = 0,
-          ZX = 0,
-          JX = 0;
-        TX > uX ? zX++ : WX++, TX > jX ? zX++ : ZX++, TX > SX ? zX++ : JX++, uX > jX ? WX++ : ZX++, uX > SX ? WX++ : JX++, jX > SX ? ZX++ : JX++;
-        const pX = zX >= 3 ? 1 : 0,
-          BX = WX >= 3 ? 1 : 0,
-          VX = ZX >= 3 ? 1 : 0,
-          MX = JX >= 3 ? 1 : 0,
-          UX = zX >= 2 ? 1 : 0,
-          FX = WX >= 2 ? 1 : 0,
-          xX = ZX >= 2 ? 1 : 0,
-          yX = JX >= 2 ? 1 : 0,
-          kX = zX >= 1 ? 1 : 0,
-          mX = WX >= 1 ? 1 : 0,
-          vX = ZX >= 1 ? 1 : 0,
-          KX = JX >= 1 ? 1 : 0,
-          qX = TX - pX + iX,
-          lX = uX - BX + iX,
-          YX = jX - VX + iX,
-          DX = SX - MX + iX,
-          IX = TX - UX + 2 * iX,
-          wX = uX - FX + 2 * iX,
-          HX = jX - xX + 2 * iX,
-          sX = SX - yX + 2 * iX,
-          OX = TX - kX + 3 * iX,
-          gX = uX - mX + 3 * iX,
-          EX = jX - vX + 3 * iX,
-          tX = SX - KX + 3 * iX,
-          rX = TX - 1 + 4 * iX,
-          XR = uX - 1 + 4 * iX,
-          RR = jX - 1 + 4 * iX,
-          CR = SX - 1 + 4 * iX,
-          fR = 255 & GX,
-          aR = 255 & NX,
-          nR = 255 & eX,
-          AR = 255 & bX;
-        let oR = .6 - TX * TX - uX * uX - jX * jX - SX * SX;
-        if (oR < 0) nX = 0;
-        else {
-          const XX = aX[fR + aX[aR + aX[nR + aX[AR]]]] % 32 * 4;
-          oR *= oR, nX = oR * oR * (cX[XX] * TX + cX[XX + 1] * uX + cX[XX + 2] * jX + cX[XX + 3] * SX)
+      apply(CC, DC) {
+        if (!DC) return;
+        const lC = DC.getProjectionMatrix().m,
+          AC = 0 === PC && 0 === lC[15],
+          KC = DC.globalPosition,
+          {
+            engine: vC
+          } = this,
+          bC = AC ? (0, aC.d)(lC, vC.getRenderWidth(), vC.getRenderHeight()) : 0;
+        KC.x === this.eyeX && KC.y === this.eyeY && KC.z === this.eyeZ && bC === this.focalPx && AC === this.culling || (this.epoch++, this.eyeX = KC.x, this.eyeY = KC.y, this.eyeZ = KC.z, this.focalPx = bC, this.culling = AC);
+        const {
+          epoch: cC,
+          range: hC
+        } = this, kC = this.kc / 2, QC = kC * Math.sqrt(3), rC = CC.data, yC = CC.length;
+        let iC = 0;
+        for (let PC = 0; PC < yC; PC++) {
+          const CC = rC[PC],
+            DC = CC._noaFaceGroups;
+          if (DC && (CC._noaFaceEpoch !== cC || CC._noaFaceMaterial !== CC.material)) {
+            CC._noaFaceEpoch = cC, CC._noaFaceMaterial = CC.material;
+            const lC = CC.PU,
+              PC = lC && 1 === lC.length ? lC[0] : null;
+            let vC = -1;
+            if (AC && PC && (0, oC.o)(CC.material)) {
+              const lC = CC.position,
+                oC = KC.x - lC.x,
+                PC = KC.y - lC.y,
+                AC = KC.z - lC.z,
+                LC = oC - kC,
+                cC = PC - kC,
+                hC = AC - kC,
+                rC = Math.sqrt(LC * LC + cC * cC + hC * hC) + QC;
+              vC = (0, aC.k)(DC, oC, PC, AC, (0, aC.f)(rC, bC))
+            }
+            if (PC && vC !== CC._noaFaceMask) {
+              CC._noaFaceMask = vC;
+              let lC = 0,
+                aC = DC[oC.e]; - 1 !== vC && (aC = LC(DC, vC, hC), lC = hC[0]), CC._noaFaceCount = aC, PC.indexStart = 6 * lC, PC.indexCount = 6 * aC, PC.setBoundingInfo(CC.cW())
+            }
+          }
+          DC && 0 === CC._noaFaceCount || (rC[iC++] = CC)
         }
-        let iR = .6 - qX * qX - lX * lX - YX * YX - DX * DX;
-        if (iR < 0) AX = 0;
-        else {
-          const XX = aX[fR + pX + aX[aR + BX + aX[nR + VX + aX[AR + MX]]]] % 32 * 4;
-          iR *= iR, AX = iR * iR * (cX[XX] * qX + cX[XX + 1] * lX + cX[XX + 2] * YX + cX[XX + 3] * DX)
-        }
-        let LR = .6 - IX * IX - wX * wX - HX * HX - sX * sX;
-        if (LR < 0) LX = 0;
-        else {
-          const XX = aX[fR + UX + aX[aR + FX + aX[nR + xX + aX[AR + yX]]]] % 32 * 4;
-          LR *= LR, LX = LR * LR * (cX[XX] * IX + cX[XX + 1] * wX + cX[XX + 2] * HX + cX[XX + 3] * sX)
-        }
-        let cR = .6 - OX * OX - gX * gX - EX * EX - tX * tX;
-        if (cR < 0) dX = 0;
-        else {
-          const XX = aX[fR + kX + aX[aR + mX + aX[nR + vX + aX[AR + KX]]]] % 32 * 4;
-          cR *= cR, dX = cR * cR * (cX[XX] * OX + cX[XX + 1] * gX + cX[XX + 2] * EX + cX[XX + 3] * tX)
-        }
-        let dR = .6 - rX * rX - XR * XR - RR * RR - CR * CR;
-        if (dR < 0) hX = 0;
-        else {
-          const XX = aX[fR + 1 + aX[aR + 1 + aX[nR + 1 + aX[AR + 1]]]] % 32 * 4;
-          dR *= dR, hX = dR * dR * (cX[XX] * rX + cX[XX + 1] * XR + cX[XX + 2] * RR + cX[XX + 3] * CR)
-        }
-        return 27 * (nX + AX + LX + dX + hX)
+        CC.length = iC
       }
+    }
+  },
+  39524: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => LC,
+      e: () => KC
+    });
+    const oC = new WeakSet;
+    let aC = 0;
+    const PC = new Set;
+
+    function AC(CC, DC) {
+      CC._data = DC
+    }
+
+    function KC(CC) {
+      var DC, lC;
+      (null !== (DC = null === (lC = CC.getBuffer()) || void 0 === lC ? void 0 : lC.mc) && void 0 !== DC ? DC : 0) > 0 && (oC.add(CC), 0 === aC ? AC(CC, null) : PC.add(CC))
+    }
+
+    function LC(CC) {
+      aC++;
+      for (const lC of function(CC) {
+          const DC = new Set;
+          for (const aC of CC) {
+            const CC = aC.geometry;
+            for (const aC of Object.values(null !== (lC = null === CC || void 0 === CC ? void 0 : CC.getVertexBuffers()) && void 0 !== lC ? lC : {})) {
+              var lC;
+              const CC = aC.getWrapperBuffer();
+              oC.has(CC) && DC.add(CC)
+            }
+          }
+          return DC
+        }(CC)) lC.getData() || vC(lC), PC.add(lC);
+      let DC = !0;
+      return () => {
+        if (DC && (DC = !1, aC--, 0 === aC)) {
+          for (const CC of PC) AC(CC, null);
+          PC.clear()
+        }
+      }
+    }
+
+    function vC(CC) {
+      const DC = CC.getBuffer();
+      if (!DC || !(DC.mc > 0)) return;
+      const lC = CC._engine,
+        oC = new Uint8Array(DC.mc);
+      lC.bindArrayBuffer(DC), lC._gl.getBufferSubData(lC._gl.ARRAY_BUFFER, 0, oC), lC._resetVertexBufferBinding(), AC(CC, oC)
+    }
+  },
+  39537: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => PC,
+      g: () => LC,
+      i: () => oC,
+      k: () => KC,
+      l: () => aC,
+      o: () => vC
+    });
+    const oC = 6,
+      aC = [0, 2, 4, 1, 3, 5, 0, 2],
+      PC = 6,
+      AC = [1, 0, 3, 2, 5, 4];
+    for (let bC = PC; bC < aC.length; bC++)
+      if (aC[bC] !== aC[bC - PC]) throw new Error("FACE_LAYOUT must repeat a prefix of its base groups");
+    const KC = aC.length + 1,
+      LC = (() => {
+        const CC = [];
+        for (let DC = 0; DC < PC; DC++) CC[aC[DC]] = DC;
+        return CC
+      })();
+
+    function vC(CC) {
+      return !!CC && CC.backFaceCulling && (0 === CC.transparencyMode || 1 === CC.transparencyMode)
+    }
+  },
+  39547: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC,
+      f: () => LC,
+      i: () => bC,
+      k: () => vC,
+      m: () => QC
+    });
+    var oC = lC(39537);
+    const aC = 1 / 16,
+      PC = 1 / 64,
+      AC = 2048;
+    oC.i;
+
+    function KC(CC, DC, lC) {
+      return Math.min(Math.abs(CC[0] * DC), Math.abs(CC[5] * lC)) / 2
+    }
+
+    function LC(CC, DC) {
+      return aC + PC * CC * CC / DC
+    }
+
+    function vC(CC, DC, lC, aC, PC) {
+      const AC = oC.k;
+      return bC(CC[AC], CC[AC + 1], CC[AC + 2], CC[AC + 3], CC[AC + 4], CC[AC + 5], DC, lC, aC, PC)
+    }
+
+    function bC(CC, DC, lC, oC, aC, PC, AC, KC, LC, vC) {
+      return (AC <= CC - vC ? 0 : 1) | (AC >= DC + vC ? 0 : 2) | (KC <= lC - vC ? 0 : 4) | (KC >= oC + vC ? 0 : 8) | (LC <= aC - vC ? 0 : 16) | (LC >= PC + vC ? 0 : 32)
+    }
+    const cC = (() => {
+        const CC = [];
+        for (let DC = 0; DC < oC.l.length; DC++) {
+          let lC = 0;
+          for (let aC = DC + 1; aC <= oC.l.length; aC++) {
+            const PC = 1 << oC.l[aC - 1];
+            if (lC & PC) break;
+            lC |= PC, CC.push({
+              start: DC,
+              end: aC,
+              yD: lC
+            })
+          }
+        }
+        return CC
+      })(),
+      hC = [];
+
+    function kC(CC, DC) {
+      const lC = oC.g[DC];
+      return CC[lC + 1] - CC[lC]
+    }
+
+    function QC(CC, DC, lC) {
+      let aC = 0;
+      for (let AC = 0; AC < oC.i; AC++) kC(CC, AC) > 0 && (aC |= 1 << AC);
+      if (0 === (DC &= aC)) return 0;
+      if (DC === aC) return lC[0] = 0, lC[1] = CC[oC.e], 1;
+      let PC = null,
+        KC = 1 / 0;
+      for (const vC of function(CC) {
+          let DC = hC[CC];
+          if (DC) return DC;
+          const lC = new Map,
+            oC = (CC, DC) => {
+              const oC = 4 * CC + DC.length / 2;
+              lC.has(oC) || lC.set(oC, {
+                yD: CC,
+                windows: DC
+              })
+            };
+          for (const PC of cC)
+            if ((PC.yD & CC) === CC && oC(PC.yD, [PC.start, PC.end]), 0 !== (PC.yD & CC))
+              for (const DC of cC) DC.start < PC.end || 0 !== (PC.yD & DC.yD) || 0 === (DC.yD & CC) || ((PC.yD | DC.yD) & CC) !== CC || oC(PC.yD | DC.yD, [PC.start, PC.end, DC.start, DC.end]);
+          const aC = [...lC.values()];
+          return DC = aC.filter((CC => !aC.some((DC => DC !== CC && (DC.yD & CC.yD) === DC.yD && DC.windows.length <= CC.windows.length)))), hC[CC] = DC, DC
+        }(DC)) {
+        let lC = (vC.windows.length / 2 - 1) * AC;
+        const LC = vC.yD & ~DC & aC;
+        for (let DC = 0; DC < oC.i; DC++) LC & 1 << DC && (lC += kC(CC, DC));
+        lC < KC && (PC = vC, KC = lC)
+      }
+      const LC = PC.windows;
+      for (let oC = 0; oC < LC.length; oC += 2) {
+        const DC = CC[LC[oC]];
+        lC[oC] = DC, lC[oC + 1] = CC[LC[oC + 1]] - DC
+      }
+      return LC.length / 2
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

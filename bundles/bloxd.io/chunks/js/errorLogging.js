@@ -1,139 +1,139 @@
 export const id = 38;
 export const ids = [38];
 export const modules = {
-  7660: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      BaseExtension: () => XC,
-      BaseInstrumentation: () => RC,
-      BaseTransport: () => ra,
-      CSPInstrumentation: () => Ja,
-      ConsoleInstrumentation: () => UC,
-      ConsoleTransport: () => an,
-      EVENT_CLICK: () => TR,
-      EVENT_NAVIGATION: () => uR,
-      EVENT_ROUTE_CHANGE: () => JR,
-      EVENT_SESSION_EXTEND: () => WR,
-      EVENT_SESSION_RESUME: () => zR,
-      EVENT_SESSION_START: () => SR,
-      EVENT_VIEW_CHANGED: () => jR,
-      ErrorsInstrumentation: () => xC,
-      FetchTransport: () => Wn,
-      InternalLoggerLevel: () => IR,
-      LogLevel: () => TC,
-      MAX_SESSION_PERSISTENCE_TIME: () => iX,
-      NavigationInstrumentation: () => Ya,
-      Observable: () => QC,
-      PerformanceInstrumentation: () => Of,
-      PersistentSessionsManager: () => mR,
-      SESSION_EXPIRATION_TIME: () => nX,
-      SESSION_INACTIVITY_TIME: () => AX,
-      STORAGE_KEY: () => aX,
-      SessionInstrumentation: () => fC,
-      TransportItemType: () => Xn,
-      UserActionInstrumentation: () => Za,
-      UserActionState: () => ea,
-      VERSION: () => CC,
-      ViewInstrumentation: () => kC,
-      VolatileSessionsManager: () => vR,
-      WebVitalsInstrumentation: () => yf,
-      allLogLevels: () => jC,
-      browserMeta: () => Oa,
-      buildStackFrame: () => aC,
-      captureMetas: () => qn,
-      createInternalLogger: () => Vn,
-      createPromiseBuffer: () => en,
-      createSession: () => Ea,
-      deepEqual: () => QR,
-      defaultEventDomain: () => fX,
-      defaultExceptionType: () => ZC,
-      defaultGlobalObjectKey: () => Mn,
-      defaultInternalLoggerLevel: () => HR,
-      defaultLogLevel: () => uC,
-      faro: () => NX,
-      genShortID: () => bR,
-      getCurrentTimestamp: () => GR,
-      getDataFromSafariExtensions: () => hC,
-      getIgnoreUrls: () => sX,
-      getInternalFaroFromGlobalObject: () => hX,
-      getStackFramesFromError: () => GC,
-      getTransportBody: () => fn,
-      getUrlFromResource: () => gX,
-      getWebInstrumentations: () => Da,
-      globalObject: () => cX,
-      initializeFaro: () => CA,
-      internalGlobalObjectKey: () => dX,
-      isArray: () => VX,
-      isBoolean: () => ZX,
-      isDomError: () => KX,
-      isDomException: () => qX,
-      isElement: () => YX,
-      isElementDefined: () => lX,
-      yd: () => HX,
-      isError: () => mX,
-      isErrorDefined: () => kX,
-      isErrorEvent: () => vX,
-      isEvent: () => yX,
-      isEventDefined: () => xX,
-      isFunction: () => BX,
-      isInstanceOf: () => TX,
-      isInt: () => WX,
-      isInternalFaroOnGlobalObject: () => GX,
-      isMap: () => IX,
-      isMapDefined: () => DX,
-      isNull: () => jX,
-      isNumber: () => zX,
-      isObject: () => pX,
-      isPrimitive: () => FX,
-      isRegExp: () => MX,
-      isString: () => SX,
-      isSymbol: () => JX,
-      isSyntheticEvent: () => wX,
-      isThenable: () => UX,
-      isToString: () => QX,
-      isTypeof: () => bX,
-      isUndefined: () => uX,
-      makeCoreConfig: () => xn,
-      noop: () => DR,
-      osMeta: () => ga,
-      parseStacktrace: () => NC,
-      sdkMeta: () => ta,
-      setInternalFaroOnGlobalObject: () => PX,
-      transportItemTypeToBodyKey: () => Rn,
-      unknownString: () => yC,
-      userActionDataAttribute: () => gf,
-      userActionTimeoutDataAttribute: () => Ef
+  7925: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      BaseExtension: () => Cl,
+      BaseInstrumentation: () => Dl,
+      BaseTransport: () => pa,
+      CSPInstrumentation: () => Sa,
+      ConsoleInstrumentation: () => Tl,
+      ConsoleTransport: () => aP,
+      EVENT_CLICK: () => RD,
+      EVENT_NAVIGATION: () => ED,
+      EVENT_ROUTE_CHANGE: () => SD,
+      EVENT_SESSION_EXTEND: () => uD,
+      EVENT_SESSION_RESUME: () => wD,
+      EVENT_SESSION_START: () => nD,
+      EVENT_VIEW_CHANGED: () => xD,
+      ErrorsInstrumentation: () => Ml,
+      FetchTransport: () => nP,
+      InternalLoggerLevel: () => WD,
+      LogLevel: () => Rl,
+      MAX_SESSION_PERSISTENCE_TIME: () => LC,
+      NavigationInstrumentation: () => Va,
+      Observable: () => Xl,
+      PerformanceInstrumentation: () => go,
+      PersistentSessionsManager: () => qD,
+      SESSION_EXPIRATION_TIME: () => PC,
+      SESSION_INACTIVITY_TIME: () => AC,
+      STORAGE_KEY: () => aC,
+      SessionInstrumentation: () => ol,
+      TransportItemType: () => CP,
+      UserActionInstrumentation: () => ja,
+      UserActionState: () => ya,
+      VERSION: () => ll,
+      ViewInstrumentation: () => el,
+      VolatileSessionsManager: () => tD,
+      WebVitalsInstrumentation: () => Io,
+      allLogLevels: () => xl,
+      browserMeta: () => ga,
+      buildStackFrame: () => al,
+      captureMetas: () => tP,
+      createInternalLogger: () => BP,
+      createPromiseBuffer: () => QP,
+      createSession: () => Ya,
+      deepEqual: () => XD,
+      defaultEventDomain: () => oC,
+      defaultExceptionType: () => jl,
+      defaultGlobalObjectKey: () => sP,
+      defaultInternalLoggerLevel: () => fD,
+      defaultLogLevel: () => El,
+      faro: () => rC,
+      genShortID: () => iD,
+      getCurrentTimestamp: () => QD,
+      getDataFromSafariExtensions: () => hl,
+      getIgnoreUrls: () => GC,
+      getInternalFaroFromGlobalObject: () => hC,
+      getStackFramesFromError: () => Ql,
+      getTransportBody: () => oP,
+      getUrlFromResource: () => zC,
+      getWebInstrumentations: () => Ha,
+      globalObject: () => bC,
+      initializeFaro: () => pP,
+      internalGlobalObjectKey: () => cC,
+      isArray: () => ZC,
+      isBoolean: () => jC,
+      isDomError: () => FC,
+      isDomException: () => JC,
+      isElement: () => VC,
+      isElementDefined: () => OC,
+      yc: () => fC,
+      isError: () => qC,
+      isErrorDefined: () => eC,
+      isErrorEvent: () => tC,
+      isEvent: () => IC,
+      isEventDefined: () => MC,
+      isFunction: () => sC,
+      isInstanceOf: () => RC,
+      isInt: () => uC,
+      isInternalFaroOnGlobalObject: () => QC,
+      isMap: () => WC,
+      isMapDefined: () => HC,
+      isNull: () => xC,
+      isNumber: () => wC,
+      isObject: () => BC,
+      isPrimitive: () => dC,
+      isRegExp: () => UC,
+      isString: () => nC,
+      isSymbol: () => SC,
+      isSyntheticEvent: () => mC,
+      isThenable: () => TC,
+      isToString: () => XC,
+      isTypeof: () => iC,
+      isUndefined: () => EC,
+      makeCoreConfig: () => TP,
+      noop: () => HD,
+      osMeta: () => za,
+      parseStacktrace: () => rl,
+      sdkMeta: () => Na,
+      setInternalFaroOnGlobalObject: () => kC,
+      transportItemTypeToBodyKey: () => DP,
+      unknownString: () => Il,
+      userActionDataAttribute: () => zo,
+      userActionTimeoutDataAttribute: () => Yo
     });
-    const fX = "browser",
-      aX = "com.grafana.faro.session",
-      nX = 144e5,
-      AX = 9e5,
-      oX = 1e3,
-      iX = AX,
-      LX = {
+    const oC = "browser",
+      aC = "com.grafana.faro.session",
+      PC = 144e5,
+      AC = 9e5,
+      KC = 1e3,
+      LC = AC,
+      vC = {
         enabled: !0,
         persistent: !1,
-        maxSessionPersistenceTime: iX
+        maxSessionPersistenceTime: LC
       };
-    const cX = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof CX.g ? CX.g : "undefined" !== typeof self ? self : void 0;
-    const dX = "_faroInternal";
+    const bC = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof lC.g ? lC.g : "undefined" !== typeof self ? self : void 0;
+    const cC = "_faroInternal";
 
-    function hX() {
-      return cX[dX]
+    function hC() {
+      return bC[cC]
     }
 
-    function PX(XX) {
-      XX.config.isolate ? XX.internalLogger.debug("Skipping registering internal Faro instance on global object") : (XX.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(cX, dX, {
+    function kC(CC) {
+      CC.config.isolate ? CC.internalLogger.debug("Skipping registering internal Faro instance on global object") : (CC.internalLogger.debug("Registering internal Faro instance on global object"), Object.defineProperty(bC, cC, {
         configurable: !1,
         enumerable: !1,
         writable: !1,
-        value: XX
+        value: CC
       }))
     }
 
-    function GX() {
-      return dX in cX
+    function QC() {
+      return cC in bC
     }
-    let NX = {
+    let rC = {
       api: {
         pushLog: () => {},
         pushError: () => {},
@@ -160,592 +160,592 @@ export const modules = {
       }
     };
 
-    function eX(XX, RX, CX, fX, aX, nX, AX) {
-      return RX.debug("Initializing Faro"), NX = {
-          api: nX,
-          config: CX,
-          instrumentations: AX,
-          internalLogger: RX,
-          metas: fX,
-          pause: aX.pause,
-          transports: aX,
-          unpatchedConsole: XX,
-          unpause: aX.unpause
-        }, PX(NX),
-        function(XX) {
-          if (XX.config.preventGlobalExposure) XX.internalLogger.debug("Skipping registering public Faro instance in the global scope");
+    function yC(CC, DC, lC, oC, aC, PC, AC) {
+      return DC.debug("Initializing Faro"), rC = {
+          api: PC,
+          config: lC,
+          instrumentations: AC,
+          internalLogger: DC,
+          metas: oC,
+          pause: aC.pause,
+          transports: aC,
+          unpatchedConsole: CC,
+          unpause: aC.unpause
+        }, kC(rC),
+        function(CC) {
+          if (CC.config.preventGlobalExposure) CC.internalLogger.debug("Skipping registering public Faro instance in the global scope");
           else {
-            if (XX.internalLogger.debug(`Registering public faro reference in the global scope using "${XX.config.globalObjectKey}" key`), XX.config.globalObjectKey in cX) return void XX.internalLogger.warn(`Skipping global registration due to key "${XX.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
-            Object.defineProperty(cX, XX.config.globalObjectKey, {
+            if (CC.internalLogger.debug(`Registering public faro reference in the global scope using "${CC.config.globalObjectKey}" key`), CC.config.globalObjectKey in bC) return void CC.internalLogger.warn(`Skipping global registration due to key "${CC.config.globalObjectKey}" being used already. Please set "globalObjectKey" to something else or set "preventGlobalExposure" to "true"`);
+            Object.defineProperty(bC, CC.config.globalObjectKey, {
               configurable: !1,
               writable: !1,
-              value: XX
+              value: CC
             })
           }
-        }(NX), NX
+        }(rC), rC
     }
 
-    function bX(XX, RX) {
-      return typeof XX === RX
+    function iC(CC, DC) {
+      return typeof CC === DC
     }
 
-    function QX(XX, RX) {
-      return Object.prototype.toString.call(XX) === `[object ${RX}]`
+    function XC(CC, DC) {
+      return Object.prototype.toString.call(CC) === `[object ${DC}]`
     }
 
-    function TX(XX, RX) {
+    function RC(CC, DC) {
       try {
-        return XX instanceof RX
-      } catch (CX) {
+        return CC instanceof DC
+      } catch (lC) {
         return !1
       }
     }
-    const uX = XX => bX(XX, "undefined"),
-      jX = XX => bX(XX, "null"),
-      SX = XX => bX(XX, "string"),
-      zX = XX => bX(XX, "number") && !isNaN(XX) || bX(XX, "bigint"),
-      WX = XX => zX(XX) && Number.isInteger(XX),
-      ZX = XX => bX(XX, "boolean"),
-      JX = XX => bX(XX, "symbol"),
-      pX = XX => !jX(XX) && bX(XX, "object"),
-      BX = XX => bX(XX, "function"),
-      VX = XX => QX(XX, "Array"),
-      MX = XX => QX(XX, "RegExp"),
-      UX = XX => BX(null === XX || void 0 === XX ? void 0 : XX.then),
-      FX = XX => !pX(XX) && !BX(XX),
-      xX = "undefined" !== typeof Event,
-      yX = XX => xX && TX(XX, Event),
-      kX = "undefined" !== typeof Error,
-      mX = XX => kX && TX(XX, Error),
-      vX = XX => QX(XX, "ErrorEvent"),
-      KX = XX => QX(XX, "DOMError"),
-      qX = XX => QX(XX, "DOMException"),
-      lX = "undefined" !== typeof Element,
-      YX = XX => lX && TX(XX, Element),
-      DX = "undefined" !== typeof Map,
-      IX = XX => DX && TX(XX, Map),
-      wX = XX => pX(XX) && "nativeEvent" in XX && "preventDefault" in XX && "stopPropagation" in XX;
+    const EC = CC => iC(CC, "undefined"),
+      xC = CC => iC(CC, "null"),
+      nC = CC => iC(CC, "string"),
+      wC = CC => iC(CC, "number") && !isNaN(CC) || iC(CC, "bigint"),
+      uC = CC => wC(CC) && Number.isInteger(CC),
+      jC = CC => iC(CC, "boolean"),
+      SC = CC => iC(CC, "symbol"),
+      BC = CC => !xC(CC) && iC(CC, "object"),
+      sC = CC => iC(CC, "function"),
+      ZC = CC => XC(CC, "Array"),
+      UC = CC => XC(CC, "RegExp"),
+      TC = CC => sC(null === CC || void 0 === CC ? void 0 : CC.then),
+      dC = CC => !BC(CC) && !sC(CC),
+      MC = "undefined" !== typeof Event,
+      IC = CC => MC && RC(CC, Event),
+      eC = "undefined" !== typeof Error,
+      qC = CC => eC && RC(CC, Error),
+      tC = CC => XC(CC, "ErrorEvent"),
+      FC = CC => XC(CC, "DOMError"),
+      JC = CC => XC(CC, "DOMException"),
+      OC = "undefined" !== typeof Element,
+      VC = CC => OC && RC(CC, Element),
+      HC = "undefined" !== typeof Map,
+      WC = CC => HC && RC(CC, Map),
+      mC = CC => BC(CC) && "nativeEvent" in CC && "preventDefault" in CC && "stopPropagation" in CC;
 
-    function HX(XX) {
-      return null == XX || (VX(XX) || SX(XX) ? 0 === XX.length : !!pX(XX) && 0 === Object.keys(XX).length)
+    function fC(CC) {
+      return null == CC || (ZC(CC) || nC(CC) ? 0 === CC.length : !!BC(CC) && 0 === Object.keys(CC).length)
     }
 
-    function sX() {
-      return NX.transports.transports.flatMap((XX => XX.getIgnoreUrls()))
+    function GC() {
+      return rC.transports.transports.flatMap((CC => CC.getIgnoreUrls()))
     }
 
-    function OX() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      return sX().some((RX => XX && null != XX.match(RX)))
+    function gC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      return GC().some((DC => CC && null != CC.match(DC)))
     }
 
-    function gX(XX) {
-      return SX(XX) ? XX : XX instanceof URL ? XX.href : !HX(XX) && BX(null === XX || void 0 === XX ? void 0 : XX.toString) ? XX.toString() : void 0
+    function zC(CC) {
+      return nC(CC) ? CC : CC instanceof URL ? CC.href : !fC(CC) && sC(null === CC || void 0 === CC ? void 0 : CC.toString) ? CC.toString() : void 0
     }
-    const EX = "sessionStorage",
-      tX = "localStorage";
+    const YC = "sessionStorage",
+      NC = "localStorage";
 
-    function rX(XX) {
+    function pC(CC) {
       try {
-        let RX;
-        RX = window[XX];
-        const CX = "__faro_storage_test__";
-        return RX.setItem(CX, CX), RX.removeItem(CX), !0
-      } catch (CX) {
-        var RX;
-        return null === (RX = NX.internalLogger) || void 0 === RX || RX.info(`Web storage of type ${XX} is not available. Reason: ${CX}`), !1
+        let DC;
+        DC = window[CC];
+        const lC = "__faro_storage_test__";
+        return DC.setItem(lC, lC), DC.removeItem(lC), !0
+      } catch (lC) {
+        var DC;
+        return null === (DC = rC.internalLogger) || void 0 === DC || DC.info(`Web storage of type ${CC} is not available. Reason: ${lC}`), !1
       }
     }
 
-    function XR(XX, RX) {
-      return nR(RX) ? window[RX].getItem(XX) : null
+    function CD(CC, DC) {
+      return PD(DC) ? window[DC].getItem(CC) : null
     }
 
-    function RR(XX, RX, CX) {
-      if (nR(CX)) try {
-        window[CX].setItem(XX, RX)
-      } catch (fX) {}
+    function DD(CC, DC, lC) {
+      if (PD(lC)) try {
+        window[lC].setItem(CC, DC)
+      } catch (oC) {}
     }
 
-    function CR(XX, RX) {
-      nR(RX) && window[RX].removeItem(XX)
+    function lD(CC, DC) {
+      PD(DC) && window[DC].removeItem(CC)
     }
-    const fR = rX(tX),
-      aR = rX(EX);
+    const oD = pC(NC),
+      aD = pC(YC);
 
-    function nR(XX) {
-      return XX === tX ? fR : XX === EX && aR
-    }
-
-    function AR(XX) {
-      return AR = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(XX) {
-        return typeof XX
-      } : function(XX) {
-        return XX && "function" == typeof Symbol && XX.constructor === Symbol && XX !== Symbol.prototype ? "symbol" : typeof XX
-      }, AR(XX)
+    function PD(CC) {
+      return CC === NC ? oD : CC === YC && aD
     }
 
-    function oR(XX) {
-      var RX = function(XX, RX) {
-        if ("object" != AR(XX) || !XX) return XX;
-        var CX = XX[Symbol.toPrimitive];
-        if (void 0 !== CX) {
-          var fX = CX.call(XX, RX || "default");
-          if ("object" != AR(fX)) return fX;
+    function AD(CC) {
+      return AD = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
+        return typeof CC
+      } : function(CC) {
+        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
+      }, AD(CC)
+    }
+
+    function KD(CC) {
+      var DC = function(CC, DC) {
+        if ("object" != AD(CC) || !CC) return CC;
+        var lC = CC[Symbol.toPrimitive];
+        if (void 0 !== lC) {
+          var oC = lC.call(CC, DC || "default");
+          if ("object" != AD(oC)) return oC;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === RX ? String : Number)(XX)
-      }(XX, "string");
-      return "symbol" == AR(RX) ? RX : RX + ""
+        return ("string" === DC ? String : Number)(CC)
+      }(CC, "string");
+      return "symbol" == AD(DC) ? DC : DC + ""
     }
 
-    function iR(XX, RX, CX) {
-      return (RX = oR(RX)) in XX ? Object.defineProperty(XX, RX, {
-        value: CX,
+    function LD(CC, DC, lC) {
+      return (DC = KD(DC)) in CC ? Object.defineProperty(CC, DC, {
+        value: lC,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : XX[RX] = CX, XX
+      }) : CC[DC] = lC, CC
     }
 
-    function LR(XX, RX) {
-      var CX = Object.keys(XX);
+    function vD(CC, DC) {
+      var lC = Object.keys(CC);
       if (Object.getOwnPropertySymbols) {
-        var fX = Object.getOwnPropertySymbols(XX);
-        RX && (fX = fX.filter((function(RX) {
-          return Object.getOwnPropertyDescriptor(XX, RX).enumerable
-        }))), CX.push.apply(CX, fX)
+        var oC = Object.getOwnPropertySymbols(CC);
+        DC && (oC = oC.filter((function(DC) {
+          return Object.getOwnPropertyDescriptor(CC, DC).enumerable
+        }))), lC.push.apply(lC, oC)
       }
-      return CX
+      return lC
     }
 
-    function cR(XX) {
-      for (var RX = 1; RX < arguments.length; RX++) {
-        var CX = null != arguments[RX] ? arguments[RX] : {};
-        RX % 2 ? LR(Object(CX), !0).forEach((function(RX) {
-          iR(XX, RX, CX[RX])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(XX, Object.getOwnPropertyDescriptors(CX)) : LR(Object(CX)).forEach((function(RX) {
-          Object.defineProperty(XX, RX, Object.getOwnPropertyDescriptor(CX, RX))
+    function bD(CC) {
+      for (var DC = 1; DC < arguments.length; DC++) {
+        var lC = null != arguments[DC] ? arguments[DC] : {};
+        DC % 2 ? vD(Object(lC), !0).forEach((function(DC) {
+          LD(CC, DC, lC[DC])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(CC, Object.getOwnPropertyDescriptors(lC)) : vD(Object(lC)).forEach((function(DC) {
+          Object.defineProperty(CC, DC, Object.getOwnPropertyDescriptor(lC, DC))
         }))
       }
-      return XX
+      return CC
     }
 
-    function dR() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NX;
-      var RX, CX, fX;
-      const aX = XX.config.sessionTracking,
-        nX = null !== (RX = null !== (CX = null === aX || void 0 === aX || null === (fX = aX.sampler) || void 0 === fX ? void 0 : fX.call(aX, {
-          metas: XX.metas.value
-        })) && void 0 !== CX ? CX : null === aX || void 0 === aX ? void 0 : aX.samplingRate) && void 0 !== RX ? RX : 1,
-        AX = "number" === typeof nX ? function(XX) {
-          return Math.min(1, Math.max(0, XX))
-        }(nX) : 0;
-      if (!(AX > 0)) return !1;
-      if (1 === AX) return !0;
+    function cD() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rC;
+      var DC, lC, oC;
+      const aC = CC.config.sessionTracking,
+        PC = null !== (DC = null !== (lC = null === aC || void 0 === aC || null === (oC = aC.sampler) || void 0 === oC ? void 0 : oC.call(aC, {
+          metas: CC.metas.value
+        })) && void 0 !== lC ? lC : null === aC || void 0 === aC ? void 0 : aC.samplingRate) && void 0 !== DC ? DC : 1,
+        AC = "number" === typeof PC ? function(CC) {
+          return Math.min(1, Math.max(0, CC))
+        }(PC) : 0;
+      if (!(AC > 0)) return !1;
+      if (1 === AC) return !0;
       try {
-        const XX = "undefined" !== typeof window ? window.crypto : void 0;
-        if ("function" === typeof(null === XX || void 0 === XX ? void 0 : XX.getRandomValues)) {
-          const RX = new Uint32Array(1);
-          return XX.getRandomValues(RX), RX[0] / Math.pow(2, 32) < AX
+        const CC = "undefined" !== typeof window ? window.crypto : void 0;
+        if ("function" === typeof(null === CC || void 0 === CC ? void 0 : CC.getRandomValues)) {
+          const DC = new Uint32Array(1);
+          return CC.getRandomValues(DC), DC[0] / Math.pow(2, 32) < AC
         }
-      } catch (oX) {}
-      return Math.random() < AX
+      } catch (KC) {}
+      return Math.random() < AC
     }
 
-    function hR() {
+    function hD() {
       return Date.now()
     }
 
-    function PR() {
+    function kD() {
       return "undefined" !== typeof performance && "function" === typeof performance.now ? performance.now() : Date.now()
     }
 
-    function GR() {
+    function QD() {
       return (new Date).toISOString()
     }
 
-    function NR(XX) {
-      return new Date(XX).toISOString()
+    function rD(CC) {
+      return new Date(CC).toISOString()
     }
-    const eR = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
+    const yD = "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ0123456789";
 
-    function bR() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
-      const RX = new Uint32Array(XX),
-        CX = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
-      if (null === CX || void 0 === CX ? void 0 : CX.getRandomValues) CX.getRandomValues(RX);
+    function iD() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 10;
+      const DC = new Uint32Array(CC),
+        lC = "undefined" !== typeof globalThis ? globalThis.crypto : void 0;
+      if (null === lC || void 0 === lC ? void 0 : lC.getRandomValues) lC.getRandomValues(DC);
       else
-        for (let aX = 0; aX < XX; aX++) RX[aX] = Math.floor(4294967296 * Math.random());
-      let fX = "";
-      for (let aX = 0; aX < XX; aX++) fX += eR[RX[aX] % 59];
-      return fX
+        for (let aC = 0; aC < CC; aC++) DC[aC] = Math.floor(4294967296 * Math.random());
+      let oC = "";
+      for (let aC = 0; aC < CC; aC++) oC += yD[DC[aC] % 59];
+      return oC
     }
 
-    function QR(XX, RX) {
-      if (XX === RX) return !0;
-      if (bX(XX, "number") && isNaN(XX)) return bX(RX, "number") && isNaN(RX);
-      const CX = VX(XX),
-        fX = VX(RX);
-      if (CX !== fX) return !1;
-      if (CX && fX) {
-        const CX = XX.length;
-        if (CX !== RX.length) return !1;
-        for (let fX = CX; 0 !== fX--;)
-          if (!QR(XX[fX], RX[fX])) return !1;
+    function XD(CC, DC) {
+      if (CC === DC) return !0;
+      if (iC(CC, "number") && isNaN(CC)) return iC(DC, "number") && isNaN(DC);
+      const lC = ZC(CC),
+        oC = ZC(DC);
+      if (lC !== oC) return !1;
+      if (lC && oC) {
+        const lC = CC.length;
+        if (lC !== DC.length) return !1;
+        for (let oC = lC; 0 !== oC--;)
+          if (!XD(CC[oC], DC[oC])) return !1;
         return !0
       }
-      const aX = pX(XX),
-        nX = pX(RX);
-      if (aX !== nX) return !1;
-      if (XX && RX && aX && nX) {
-        const CX = Object.keys(XX),
-          fX = Object.keys(RX);
-        if (CX.length !== fX.length) return !1;
-        for (let XX of CX)
-          if (!fX.includes(XX)) return !1;
-        for (let aX of CX)
-          if (!QR(XX[aX], RX[aX])) return !1;
+      const aC = BC(CC),
+        PC = BC(DC);
+      if (aC !== PC) return !1;
+      if (CC && DC && aC && PC) {
+        const lC = Object.keys(CC),
+          oC = Object.keys(DC);
+        if (lC.length !== oC.length) return !1;
+        for (let CC of lC)
+          if (!oC.includes(CC)) return !1;
+        for (let aC of lC)
+          if (!XD(CC[aC], DC[aC])) return !1;
         return !0
       }
       return !1
     }
-    const TR = "click",
-      uR = "navigation",
-      jR = "view_changed",
-      SR = "session_start",
-      zR = "session_resume",
-      WR = "session_extend",
-      ZR = "service_name_override",
-      JR = "route_change";
+    const RD = "click",
+      ED = "navigation",
+      xD = "view_changed",
+      nD = "session_start",
+      wD = "session_resume",
+      uD = "session_extend",
+      jD = "service_name_override",
+      SD = "route_change";
 
-    function pR() {
+    function BD() {
       let {
-        sessionId: XX,
-        started: RX,
-        lastActivity: CX,
-        isSampled: fX = !0
-      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, aX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NX;
-      var nX;
-      const AX = hR(),
-        oX = null === (nX = aX.config) || void 0 === nX || null === (nX = nX.sessionTracking) || void 0 === nX ? void 0 : nX.generateSessionId;
-      return null == XX && (XX = "function" === typeof oX ? oX() : bR()), {
-        sessionId: XX,
-        lastActivity: null !== CX && void 0 !== CX ? CX : AX,
-        started: null !== RX && void 0 !== RX ? RX : AX,
-        isSampled: fX
+        sessionId: CC,
+        started: DC,
+        lastActivity: lC,
+        isSampled: oC = !0
+      } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}, aC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rC;
+      var PC;
+      const AC = hD(),
+        KC = null === (PC = aC.config) || void 0 === PC || null === (PC = PC.sessionTracking) || void 0 === PC ? void 0 : PC.generateSessionId;
+      return null == CC && (CC = "function" === typeof KC ? KC() : iD()), {
+        sessionId: CC,
+        lastActivity: null !== lC && void 0 !== lC ? lC : AC,
+        started: null !== DC && void 0 !== DC ? DC : AC,
+        isSampled: oC
       }
     }
 
-    function BR(XX) {
-      if (null == XX) return !1;
-      const RX = hR();
-      return RX - XX.started < 144e5 && RX - XX.lastActivity < AX
+    function sD(CC) {
+      if (null == CC) return !1;
+      const DC = hD();
+      return DC - CC.started < 144e5 && DC - CC.lastActivity < AC
     }
 
-    function VR(XX) {
+    function ZD(CC) {
       let {
-        fetchUserSession: RX,
-        storeUserSession: CX,
-        adoptSession: fX,
-        updateInterval: aX = 0
-      } = XX, oX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NX, iX = 0;
+        fetchUserSession: DC,
+        storeUserSession: lC,
+        adoptSession: oC,
+        updateInterval: aC = 0
+      } = CC, KC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rC, LC = 0;
       return function() {
         let {
-          forceSessionExtend: XX = !1,
-          refreshActivity: LX = !0
+          forceSessionExtend: CC = !1,
+          refreshActivity: vC = !0
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        var cX, dX;
-        if (!RX || !CX) return;
-        const hX = hR();
-        if (!XX && hX < iX && iX - hX <= aX) return;
-        const PX = oX.config.sessionTracking,
-          GX = null === PX || void 0 === PX ? void 0 : PX.persistent;
-        if (GX && !fR || !GX && !aR) return;
-        const NX = RX();
-        if (iX = Math.min(hX + aX, (null !== (cX = null === NX || void 0 === NX ? void 0 : NX.started) && void 0 !== cX ? cX : hX) + nX, (null !== (dX = null === NX || void 0 === NX ? void 0 : NX.lastActivity) && void 0 !== dX ? dX : hX) + AX), !1 === XX && BR(NX)) {
-          var eX;
-          LX && CX(cR(cR({}, NX), {}, {
-            lastActivity: hX
+        var bC, cC;
+        if (!DC || !lC) return;
+        const hC = hD();
+        if (!CC && hC < LC && LC - hC <= aC) return;
+        const kC = KC.config.sessionTracking,
+          QC = null === kC || void 0 === kC ? void 0 : kC.persistent;
+        if (QC && !oD || !QC && !aD) return;
+        const rC = DC();
+        if (LC = Math.min(hC + aC, (null !== (bC = null === rC || void 0 === rC ? void 0 : rC.started) && void 0 !== bC ? bC : hC) + PC, (null !== (cC = null === rC || void 0 === rC ? void 0 : rC.lastActivity) && void 0 !== cC ? cC : hC) + AC), !1 === CC && sD(rC)) {
+          var yC;
+          vC && lC(bD(bD({}, rC), {}, {
+            lastActivity: hC
           }));
-          const XX = null === (eX = oX.metas.value.session) || void 0 === eX ? void 0 : eX.id;
-          null != fX && null != NX.sessionMeta && NX.sessionId !== XX && fX(NX.sessionMeta)
+          const CC = null === (yC = KC.metas.value.session) || void 0 === yC ? void 0 : yC.id;
+          null != oC && null != rC.sessionMeta && rC.sessionId !== CC && oC(rC.sessionMeta)
         } else {
-          var bX, QX, TX;
-          let XX = UR(pR({
-            isSampled: dR(oX)
-          }, oX), NX, oX);
-          iX = hX + aX, CX(XX), null === (bX = oX.api) || void 0 === bX || bX.setSession(XX.sessionMeta), null === PX || void 0 === PX || null === (QX = PX.onSessionChange) || void 0 === QX || QX.call(PX, null !== (TX = null === NX || void 0 === NX ? void 0 : NX.sessionMeta) && void 0 !== TX ? TX : null, XX.sessionMeta)
+          var iC, XC, RC;
+          let CC = TD(BD({
+            isSampled: cD(KC)
+          }, KC), rC, KC);
+          LC = hC + aC, lC(CC), null === (iC = KC.api) || void 0 === iC || iC.setSession(CC.sessionMeta), null === kC || void 0 === kC || null === (XC = kC.onSessionChange) || void 0 === XC || XC.call(kC, null !== (RC = null === rC || void 0 === rC ? void 0 : rC.sessionMeta) && void 0 !== RC ? RC : null, CC.sessionMeta)
         }
       }
     }
 
-    function MR(XX) {
-      let RX, {
-          fetchUserSession: CX,
-          storeUserSession: fX,
-          updateInterval: aX = 0
-        } = XX,
-        nX = 0;
-      return XX => {
-        const AX = hR();
-        if (XX === RX && AX < nX && nX - AX <= aX) return;
-        RX = XX, nX = AX + aX;
-        const oX = CX();
-        (null === oX || void 0 === oX ? void 0 : oX.sessionId) === XX && BR(oX) && fX(cR(cR({}, oX), {}, {
-          lastActivity: AX
+    function UD(CC) {
+      let DC, {
+          fetchUserSession: lC,
+          storeUserSession: oC,
+          updateInterval: aC = 0
+        } = CC,
+        PC = 0;
+      return CC => {
+        const AC = hD();
+        if (CC === DC && AC < PC && PC - AC <= aC) return;
+        DC = CC, PC = AC + aC;
+        const KC = lC();
+        (null === KC || void 0 === KC ? void 0 : KC.sessionId) === CC && sD(KC) && oC(bD(bD({}, KC), {}, {
+          lastActivity: AC
         }))
       }
     }
 
-    function UR(XX, RX) {
-      let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NX;
-      var fX, aX, nX, AX, oX, iX;
-      const LX = cR(cR({}, XX), {}, {
+    function TD(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rC;
+      var oC, aC, PC, AC, KC, LC;
+      const vC = bD(bD({}, CC), {}, {
           sessionMeta: {
-            id: XX.sessionId,
-            attributes: xR(cR(cR(cR({}, null === (fX = CX.config.sessionTracking) || void 0 === fX || null === (fX = fX.session) || void 0 === fX ? void 0 : fX.attributes), null !== (aX = null === (nX = CX.metas.value.session) || void 0 === nX ? void 0 : nX.attributes) && void 0 !== aX ? aX : {}), {}, {
-              isSampled: XX.isSampled.toString()
+            id: CC.sessionId,
+            attributes: MD(bD(bD(bD({}, null === (oC = lC.config.sessionTracking) || void 0 === oC || null === (oC = oC.session) || void 0 === oC ? void 0 : oC.attributes), null !== (aC = null === (PC = lC.metas.value.session) || void 0 === PC ? void 0 : PC.attributes) && void 0 !== aC ? aC : {}), {}, {
+              isSampled: CC.isSampled.toString()
             }))
           }
         }),
-        cX = null !== (AX = null === (oX = CX.metas.value.session) || void 0 === oX ? void 0 : oX.overrides) && void 0 !== AX ? AX : null === RX || void 0 === RX || null === (iX = RX.sessionMeta) || void 0 === iX ? void 0 : iX.overrides;
-      HX(cX) || (LX.sessionMeta.overrides = cX);
-      const dX = null === RX || void 0 === RX ? void 0 : RX.sessionId;
-      return null != dX && (LX.sessionMeta.attributes.previousSession = dX), LX
+        bC = null !== (AC = null === (KC = lC.metas.value.session) || void 0 === KC ? void 0 : KC.overrides) && void 0 !== AC ? AC : null === DC || void 0 === DC || null === (LC = DC.sessionMeta) || void 0 === LC ? void 0 : LC.overrides;
+      fC(bC) || (vC.sessionMeta.overrides = bC);
+      const cC = null === DC || void 0 === DC ? void 0 : DC.sessionId;
+      return null != cC && (vC.sessionMeta.attributes.previousSession = cC), vC
     }
 
-    function FR(XX) {
+    function dD(CC) {
       let {
-        fetchUserSession: RX,
-        storeUserSession: CX
-      } = XX, fX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NX, aX = !1;
-      return function(XX) {
-        if (aX) return;
-        const nX = XX.session,
-          AX = RX();
-        let oX = null === nX || void 0 === nX ? void 0 : nX.id;
-        const iX = null === nX || void 0 === nX ? void 0 : nX.attributes,
-          LX = null === nX || void 0 === nX ? void 0 : nX.overrides,
-          cX = null === AX || void 0 === AX ? void 0 : AX.sessionMeta,
-          dX = null === cX || void 0 === cX ? void 0 : cX.overrides,
-          hX = !!LX && !QR(LX, dX),
-          PX = !!iX && !QR(iX, null === cX || void 0 === cX ? void 0 : cX.attributes);
-        if (nX && oX !== (null === AX || void 0 === AX ? void 0 : AX.sessionId) || PX || hX) {
-          var GX, NX;
-          const XX = null != AX && oX === AX.sessionId,
-            RX = UR(XX ? AX : pR({
-              sessionId: oX,
-              isSampled: dR(fX)
-            }, fX), AX, fX),
-            nX = null === AX || void 0 === AX || null === (GX = AX.sessionMeta) || void 0 === GX || null === (GX = GX.attributes) || void 0 === GX ? void 0 : GX.previousSession;
-          XX && null != nX && nX !== RX.sessionId && (RX.sessionMeta.attributes.previousSession = nX), (null === (NX = RX.sessionMeta.attributes) || void 0 === NX ? void 0 : NX.previousSession) === RX.sessionId && delete RX.sessionMeta.attributes.previousSession, CX(RX),
-            function(XX, RX) {
-              let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-                fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-              var aX, nX, AX;
-              if (!RX) return;
-              const oX = CX.serviceName,
-                iX = null !== (aX = null !== (nX = fX.serviceName) && void 0 !== nX ? nX : null === (AX = XX.metas.value.app) || void 0 === AX ? void 0 : AX.name) && void 0 !== aX ? aX : "";
-              oX && oX !== iX && XX.api.pushEvent(ZR, {
-                serviceName: oX,
-                previousServiceName: iX
+        fetchUserSession: DC,
+        storeUserSession: lC
+      } = CC, oC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rC, aC = !1;
+      return function(CC) {
+        if (aC) return;
+        const PC = CC.session,
+          AC = DC();
+        let KC = null === PC || void 0 === PC ? void 0 : PC.id;
+        const LC = null === PC || void 0 === PC ? void 0 : PC.attributes,
+          vC = null === PC || void 0 === PC ? void 0 : PC.overrides,
+          bC = null === AC || void 0 === AC ? void 0 : AC.sessionMeta,
+          cC = null === bC || void 0 === bC ? void 0 : bC.overrides,
+          hC = !!vC && !XD(vC, cC),
+          kC = !!LC && !XD(LC, null === bC || void 0 === bC ? void 0 : bC.attributes);
+        if (PC && KC !== (null === AC || void 0 === AC ? void 0 : AC.sessionId) || kC || hC) {
+          var QC, rC;
+          const CC = null != AC && KC === AC.sessionId,
+            DC = TD(CC ? AC : BD({
+              sessionId: KC,
+              isSampled: cD(oC)
+            }, oC), AC, oC),
+            PC = null === AC || void 0 === AC || null === (QC = AC.sessionMeta) || void 0 === QC || null === (QC = QC.attributes) || void 0 === QC ? void 0 : QC.previousSession;
+          CC && null != PC && PC !== DC.sessionId && (DC.sessionMeta.attributes.previousSession = PC), (null === (rC = DC.sessionMeta.attributes) || void 0 === rC ? void 0 : rC.previousSession) === DC.sessionId && delete DC.sessionMeta.attributes.previousSession, lC(DC),
+            function(CC, DC) {
+              let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+                oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+              var aC, PC, AC;
+              if (!DC) return;
+              const KC = lC.serviceName,
+                LC = null !== (aC = null !== (PC = oC.serviceName) && void 0 !== PC ? PC : null === (AC = CC.metas.value.app) || void 0 === AC ? void 0 : AC.name) && void 0 !== aC ? aC : "";
+              KC && KC !== LC && CC.api.pushEvent(jD, {
+                serviceName: KC,
+                previousServiceName: LC
               })
-            }(fX, hX, LX, dX), aX = !0;
+            }(oC, hC, vC, cC), aC = !0;
           try {
-            fX.api.setSession(RX.sessionMeta)
+            oC.api.setSession(DC.sessionMeta)
           } finally {
-            aX = !1
+            aC = !1
           }
         }
       }
     }
 
-    function xR(XX) {
-      const RX = {};
-      for (const CX of Object.keys(XX)) {
-        const fX = XX[CX];
-        void 0 !== fX && (RX[CX] = fX)
+    function MD(CC) {
+      const DC = {};
+      for (const lC of Object.keys(CC)) {
+        const oC = CC[lC];
+        void 0 !== oC && (DC[lC] = oC)
       }
-      return RX
+      return DC
     }
 
-    function yR() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return JSON.stringify(null !== XX && void 0 !== XX ? XX : {}, function() {
-        const XX = new WeakSet;
-        return function(RX, CX) {
-          if (pX(CX) && null !== CX) {
-            if (XX.has(CX)) return null;
-            XX.add(CX)
+    function ID() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      return JSON.stringify(null !== CC && void 0 !== CC ? CC : {}, function() {
+        const CC = new WeakSet;
+        return function(DC, lC) {
+          if (BC(lC) && null !== lC) {
+            if (CC.has(lC)) return null;
+            CC.add(lC)
           }
-          return CX
+          return lC
         }
       }())
     }
 
-    function kR() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const RX = {};
-      for (const [CX, fX] of Object.entries(XX)) RX[CX] = pX(fX) && null !== fX ? yR(fX) : String(fX);
-      return RX
+    function eD() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const DC = {};
+      for (const [lC, oC] of Object.entries(CC)) DC[lC] = BC(oC) && null !== oC ? ID(oC) : String(oC);
+      return DC
     }
-    var mR = class XX {
+    var qD = class CC {
       constructor() {
-        var RX = this;
-        let CX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NX;
-        this.context = CX, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = XX => {
+        var DC = this;
+        let lC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rC;
+        this.context = lC, this.adopting = !1, this.isAdopting = () => this.adopting, this.adoptSession = CC => {
           this.adopting = !0;
           try {
-            var RX;
-            null === (RX = this.context.api) || void 0 === RX || RX.setSession(XX)
+            var DC;
+            null === (DC = this.context.api) || void 0 === DC || DC.setSession(CC)
           } finally {
             this.adopting = !1
           }
         }, this.updateSession = function() {
           let {
-            refreshActivity: XX = !0
+            refreshActivity: CC = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return RX.updateUserSession({
-            refreshActivity: XX
+          return DC.updateUserSession({
+            refreshActivity: CC
           })
-        }, this.recordActivity = MR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession,
-          updateInterval: oX
-        }), this.updateUserSession = VR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession,
+        }, this.recordActivity = UD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession,
+          updateInterval: KC
+        }), this.updateUserSession = ZD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession,
           adoptSession: this.adoptSession,
-          updateInterval: oX
-        }, CX), this.init()
+          updateInterval: KC
+        }, lC), this.init()
       }
       static removeUserSession() {
-        CR(aX, XX.storageTypeLocal)
+        lD(aC, CC.storageTypeLocal)
       }
-      static storeUserSession(RX) {
-        RR(aX, yR(RX), XX.storageTypeLocal)
+      static storeUserSession(DC) {
+        DD(aC, ID(DC), CC.storageTypeLocal)
       }
       static fetchUserSession() {
-        const RX = XR(aX, XX.storageTypeLocal);
-        return RX ? JSON.parse(RX) : null
+        const DC = CD(aC, CC.storageTypeLocal);
+        return DC ? JSON.parse(DC) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var XX;
+            var CC;
             this.updateSession({
               refreshActivity: !1
             });
-            const RX = null === (XX = this.context.api) || void 0 === XX || null === (XX = XX.getSession()) || void 0 === XX ? void 0 : XX.id;
-            RX && this.recordActivity(RX)
+            const DC = null === (CC = this.context.api) || void 0 === CC || null === (CC = CC.getSession()) || void 0 === CC ? void 0 : CC.id;
+            DC && this.recordActivity(DC)
           }
-        })), this.context.metas.addListener(FR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession
+        })), this.context.metas.addListener(dD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession
         }, this.context))
       }
     };
-    mR.storageTypeLocal = tX;
-    var vR = class XX {
+    qD.storageTypeLocal = NC;
+    var tD = class CC {
       constructor() {
-        var RX = this;
-        let CX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NX;
-        this.context = CX, this.isAdopting = () => !1, this.updateSession = function() {
+        var DC = this;
+        let lC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rC;
+        this.context = lC, this.isAdopting = () => !1, this.updateSession = function() {
           let {
-            refreshActivity: XX = !0
+            refreshActivity: CC = !0
           } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return RX.updateUserSession({
-            refreshActivity: XX
+          return DC.updateUserSession({
+            refreshActivity: CC
           })
-        }, this.recordActivity = MR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession,
-          updateInterval: oX
-        }), this.updateUserSession = VR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession,
-          updateInterval: oX
-        }, CX), this.init()
+        }, this.recordActivity = UD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession,
+          updateInterval: KC
+        }), this.updateUserSession = ZD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession,
+          updateInterval: KC
+        }, lC), this.init()
       }
       static removeUserSession() {
-        CR(aX, XX.storageTypeSession)
+        lD(aC, CC.storageTypeSession)
       }
-      static storeUserSession(RX) {
-        RR(aX, yR(RX), XX.storageTypeSession)
+      static storeUserSession(DC) {
+        DD(aC, ID(DC), CC.storageTypeSession)
       }
       static fetchUserSession() {
-        const RX = XR(aX, XX.storageTypeSession);
-        return RX ? JSON.parse(RX) : null
+        const DC = CD(aC, CC.storageTypeSession);
+        return DC ? JSON.parse(DC) : null
       }
       init() {
         document.addEventListener("visibilitychange", (() => {
           if ("visible" === document.visibilityState) {
-            var XX;
+            var CC;
             this.updateSession({
               refreshActivity: !1
             });
-            const RX = null === (XX = this.context.api) || void 0 === XX || null === (XX = XX.getSession()) || void 0 === XX ? void 0 : XX.id;
-            RX && this.recordActivity(RX)
+            const DC = null === (CC = this.context.api) || void 0 === CC || null === (CC = CC.getSession()) || void 0 === CC ? void 0 : CC.id;
+            DC && this.recordActivity(DC)
           }
-        })), this.context.metas.addListener(FR({
-          fetchUserSession: XX.fetchUserSession,
-          storeUserSession: XX.storeUserSession
+        })), this.context.metas.addListener(dD({
+          fetchUserSession: CC.fetchUserSession,
+          storeUserSession: CC.storeUserSession
         }, this.context))
       }
     };
-    vR.storageTypeSession = EX;
-    const KR = new WeakMap;
+    tD.storageTypeSession = YC;
+    const FD = new WeakMap;
 
-    function qR(XX) {
-      let RX = KR.get(XX);
-      if (!RX) {
-        let CX = [],
-          fX = [];
-        RX = {
-          addSessionUpdateListener: XX => {
-            CX.push(XX)
+    function JD(CC) {
+      let DC = FD.get(CC);
+      if (!DC) {
+        let lC = [],
+          oC = [];
+        DC = {
+          addSessionUpdateListener: CC => {
+            lC.push(CC)
           },
-          removeSessionUpdateListener: XX => {
-            CX = CX.filter((RX => RX !== XX))
+          removeSessionUpdateListener: CC => {
+            lC = lC.filter((DC => DC !== CC))
           },
-          notifySessionUpdate: XX => {
-            CX.forEach((RX => RX(XX)))
+          notifySessionUpdate: CC => {
+            lC.forEach((DC => DC(CC)))
           },
-          shouldCapture: () => fX.every((XX => XX())),
-          addCaptureFilter: XX => {
-            fX.push(XX)
+          shouldCapture: () => oC.every((CC => CC())),
+          addCaptureFilter: CC => {
+            oC.push(CC)
           },
-          removeCaptureFilter: XX => {
-            fX = fX.filter((RX => RX !== XX))
+          removeCaptureFilter: CC => {
+            oC = oC.filter((DC => DC !== CC))
           }
-        }, KR.set(XX, RX)
+        }, FD.set(CC, DC)
       }
-      return RX
+      return DC
     }
-    var lR = class {
-      constructor(XX, RX, CX) {
-        this.metas = XX, this.transports = RX, this.onActivate = CX, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = XX => {
-          var RX, CX, fX;
-          const aX = this.pending;
-          var nX, AX;
-          if ("overrides" === XX.type) return void(this.pending = {
-            reset: null !== (nX = null === aX || void 0 === aX ? void 0 : aX.reset) && void 0 !== nX && nX,
-            inheritOverrides: null === (AX = null === aX || void 0 === aX ? void 0 : aX.inheritOverrides) || void 0 === AX || AX,
-            session: cR(cR({}, null === aX || void 0 === aX ? void 0 : aX.session), {}, {
-              overrides: cR(cR({}, null === aX || void 0 === aX ? void 0 : aX.session.overrides), XX.overrides)
+    var OD = class {
+      constructor(CC, DC, lC) {
+        this.metas = CC, this.transports = DC, this.onActivate = lC, this.waiting = !1, this.shouldCapture = () => !document.prerendering, this.discard = () => null, this.recordUpdate = CC => {
+          var DC, lC, oC;
+          const aC = this.pending;
+          var PC, AC;
+          if ("overrides" === CC.type) return void(this.pending = {
+            reset: null !== (PC = null === aC || void 0 === aC ? void 0 : aC.reset) && void 0 !== PC && PC,
+            inheritOverrides: null === (AC = null === aC || void 0 === aC ? void 0 : aC.inheritOverrides) || void 0 === AC || AC,
+            session: bD(bD({}, null === aC || void 0 === aC ? void 0 : aC.session), {}, {
+              overrides: bD(bD({}, null === aC || void 0 === aC ? void 0 : aC.session.overrides), CC.overrides)
             })
           });
-          const oX = XX.session,
-            iX = HX(oX) || null != oX && "id" in oX && !oX.id,
-            LX = null !== (RX = null === oX || void 0 === oX ? void 0 : oX.overrides) && void 0 !== RX ? RX : null === aX || void 0 === aX ? void 0 : aX.session.overrides;
+          const KC = CC.session,
+            LC = fC(KC) || null != KC && "id" in KC && !KC.id,
+            vC = null !== (DC = null === KC || void 0 === KC ? void 0 : KC.overrides) && void 0 !== DC ? DC : null === aC || void 0 === aC ? void 0 : aC.session.overrides;
           this.pending = {
-            reset: iX || !(null === oX || void 0 === oX ? void 0 : oX.id) && null !== (CX = null === aX || void 0 === aX ? void 0 : aX.reset) && void 0 !== CX && CX,
-            inheritOverrides: !(!XX.overrides && void 0 !== (null === oX || void 0 === oX ? void 0 : oX.overrides)) && (null === (fX = null === aX || void 0 === aX ? void 0 : aX.inheritOverrides) || void 0 === fX || fX),
+            reset: LC || !(null === KC || void 0 === KC ? void 0 : KC.id) && null !== (lC = null === aC || void 0 === aC ? void 0 : aC.reset) && void 0 !== lC && lC,
+            inheritOverrides: !(!CC.overrides && void 0 !== (null === KC || void 0 === KC ? void 0 : KC.overrides)) && (null === (oC = null === aC || void 0 === aC ? void 0 : aC.inheritOverrides) || void 0 === oC || oC),
             session: {
-              id: null === oX || void 0 === oX ? void 0 : oX.id,
-              attributes: (null === oX || void 0 === oX ? void 0 : oX.attributes) && cR({}, oX.attributes),
-              overrides: XX.overrides ? cR(cR({}, null === aX || void 0 === aX ? void 0 : aX.session.overrides), XX.overrides) : LX && cR({}, LX)
+              id: null === KC || void 0 === KC ? void 0 : KC.id,
+              attributes: (null === KC || void 0 === KC ? void 0 : KC.attributes) && bD({}, KC.attributes),
+              overrides: CC.overrides ? bD(bD({}, null === aC || void 0 === aC ? void 0 : aC.session.overrides), CC.overrides) : vC && bD({}, vC)
             }
           }
         }, this.activate = () => {
@@ -753,553 +753,553 @@ export const modules = {
         }
       }
       initialize() {
-        var XX, RX;
-        this.waiting = !0, qR(this.metas).addSessionUpdateListener(this.recordUpdate), qR(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (XX = (RX = this.metas).addCaptureListener) || void 0 === XX || XX.call(RX, this.activate), this.activate()
+        var CC, DC;
+        this.waiting = !0, JD(this.metas).addSessionUpdateListener(this.recordUpdate), JD(this.metas).addCaptureFilter(this.shouldCapture), this.transports.addBeforeSendHooks(this.discard), document.addEventListener("prerenderingchange", this.activate), null === (CC = (DC = this.metas).addCaptureListener) || void 0 === CC || CC.call(DC, this.activate), this.activate()
       }
       destroy() {
-        var XX, RX;
-        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), qR(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (XX = (RX = this.metas).removeCaptureListener) || void 0 === XX || XX.call(RX, this.activate), qR(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
+        var CC, DC;
+        this.waiting = !1, document.removeEventListener("prerenderingchange", this.activate), JD(this.metas).removeSessionUpdateListener(this.recordUpdate), null === (CC = (DC = this.metas).removeCaptureListener) || void 0 === CC || CC.call(DC, this.activate), JD(this.metas).removeCaptureFilter(this.shouldCapture), this.transports.removeBeforeSendHooks(this.discard)
       }
     };
 
-    function YR(XX) {
-      return (null === XX || void 0 === XX ? void 0 : XX.persistent) ? mR : vR
+    function VD(CC) {
+      return (null === CC || void 0 === CC ? void 0 : CC.persistent) ? qD : tD
     }
 
-    function DR() {}
-    let IR = function(XX) {
-      return XX[XX.OFF = 0] = "OFF", XX[XX.ERROR = 1] = "ERROR", XX[XX.WARN = 2] = "WARN", XX[XX.INFO = 3] = "INFO", XX[XX.VERBOSE = 4] = "VERBOSE", XX
+    function HD() {}
+    let WD = function(CC) {
+      return CC[CC.OFF = 0] = "OFF", CC[CC.ERROR = 1] = "ERROR", CC[CC.WARN = 2] = "WARN", CC[CC.INFO = 3] = "INFO", CC[CC.VERBOSE = 4] = "VERBOSE", CC
     }({});
-    const wR = {
-        debug: DR,
-        error: DR,
-        info: DR,
+    const mD = {
+        debug: HD,
+        error: HD,
+        info: HD,
         prefix: "Faro",
-        warn: DR
+        warn: HD
       },
-      HR = 1;
+      fD = 1;
 
-    function sR(XX) {
-      return sR = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(XX) {
-        return typeof XX
-      } : function(XX) {
-        return XX && "function" == typeof Symbol && XX.constructor === Symbol && XX !== Symbol.prototype ? "symbol" : typeof XX
-      }, sR(XX)
+    function GD(CC) {
+      return GD = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
+        return typeof CC
+      } : function(CC) {
+        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
+      }, GD(CC)
     }
 
-    function OR(XX) {
-      var RX = function(XX, RX) {
-        if ("object" != sR(XX) || !XX) return XX;
-        var CX = XX[Symbol.toPrimitive];
-        if (void 0 !== CX) {
-          var fX = CX.call(XX, RX || "default");
-          if ("object" != sR(fX)) return fX;
+    function gD(CC) {
+      var DC = function(CC, DC) {
+        if ("object" != GD(CC) || !CC) return CC;
+        var lC = CC[Symbol.toPrimitive];
+        if (void 0 !== lC) {
+          var oC = lC.call(CC, DC || "default");
+          if ("object" != GD(oC)) return oC;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === RX ? String : Number)(XX)
-      }(XX, "string");
-      return "symbol" == sR(RX) ? RX : RX + ""
+        return ("string" === DC ? String : Number)(CC)
+      }(CC, "string");
+      return "symbol" == GD(DC) ? DC : DC + ""
     }
 
-    function gR(XX, RX, CX) {
-      return (RX = OR(RX)) in XX ? Object.defineProperty(XX, RX, {
-        value: CX,
+    function zD(CC, DC, lC) {
+      return (DC = gD(DC)) in CC ? Object.defineProperty(CC, DC, {
+        value: lC,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : XX[RX] = CX, XX
+      }) : CC[DC] = lC, CC
     }
 
-    function ER(XX, RX) {
-      var CX = Object.keys(XX);
+    function YD(CC, DC) {
+      var lC = Object.keys(CC);
       if (Object.getOwnPropertySymbols) {
-        var fX = Object.getOwnPropertySymbols(XX);
-        RX && (fX = fX.filter((function(RX) {
-          return Object.getOwnPropertyDescriptor(XX, RX).enumerable
-        }))), CX.push.apply(CX, fX)
+        var oC = Object.getOwnPropertySymbols(CC);
+        DC && (oC = oC.filter((function(DC) {
+          return Object.getOwnPropertyDescriptor(CC, DC).enumerable
+        }))), lC.push.apply(lC, oC)
       }
-      return CX
+      return lC
     }
 
-    function tR(XX) {
-      for (var RX = 1; RX < arguments.length; RX++) {
-        var CX = null != arguments[RX] ? arguments[RX] : {};
-        RX % 2 ? ER(Object(CX), !0).forEach((function(RX) {
-          gR(XX, RX, CX[RX])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(XX, Object.getOwnPropertyDescriptors(CX)) : ER(Object(CX)).forEach((function(RX) {
-          Object.defineProperty(XX, RX, Object.getOwnPropertyDescriptor(CX, RX))
+    function ND(CC) {
+      for (var DC = 1; DC < arguments.length; DC++) {
+        var lC = null != arguments[DC] ? arguments[DC] : {};
+        DC % 2 ? YD(Object(lC), !0).forEach((function(DC) {
+          zD(CC, DC, lC[DC])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(CC, Object.getOwnPropertyDescriptors(lC)) : YD(Object(lC)).forEach((function(DC) {
+          Object.defineProperty(CC, DC, Object.getOwnPropertyDescriptor(lC, DC))
         }))
       }
-      return XX
+      return CC
     }
-    const rR = tR({}, console);
-    var XC = class {
+    const pD = ND({}, console);
+    var Cl = class {
         constructor() {
-          this.unpatchedConsole = rR, this.internalLogger = wR, this.config = {}, this.metas = {}
+          this.unpatchedConsole = pD, this.internalLogger = mD, this.config = {}, this.metas = {}
         }
         logDebug() {
-          for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
-          this.internalLogger.debug(`${this.name}\n`, ...RX)
+          for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
+          this.internalLogger.debug(`${this.name}\n`, ...DC)
         }
         logInfo() {
-          for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
-          this.internalLogger.info(`${this.name}\n`, ...RX)
+          for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
+          this.internalLogger.info(`${this.name}\n`, ...DC)
         }
         logWarn() {
-          for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
-          this.internalLogger.warn(`${this.name}\n`, ...RX)
+          for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
+          this.internalLogger.warn(`${this.name}\n`, ...DC)
         }
         logError() {
-          for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
-          this.internalLogger.error(`${this.name}\n`, ...RX)
+          for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
+          this.internalLogger.error(`${this.name}\n`, ...DC)
         }
       },
-      RC = class extends XC {
+      Dl = class extends Cl {
         constructor() {
           super(...arguments), this.api = {}, this.transports = {}
         }
       };
-    const CC = "2.12.1";
-    var fC = class extends RC {
+    const ll = "2.12.1";
+    var ol = class extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = CC, this.isAdoptingSession = () => !1
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-session", this.version = ll, this.isAdoptingSession = () => !1
       }
-      sendSessionStartEvent(XX) {
-        var RX;
-        const CX = XX.session;
-        if (CX && CX.id !== (null === (RX = this.notifiedSession) || void 0 === RX ? void 0 : RX.id)) {
-          var fX;
-          if (this.isAdoptingSession()) return void(this.notifiedSession = CX);
-          if (this.notifiedSession && this.notifiedSession.id === (null === (fX = CX.attributes) || void 0 === fX ? void 0 : fX.previousSession)) return this.api.pushEvent(WR, {}, void 0, {
+      sendSessionStartEvent(CC) {
+        var DC;
+        const lC = CC.session;
+        if (lC && lC.id !== (null === (DC = this.notifiedSession) || void 0 === DC ? void 0 : DC.id)) {
+          var oC;
+          if (this.isAdoptingSession()) return void(this.notifiedSession = lC);
+          if (this.notifiedSession && this.notifiedSession.id === (null === (oC = lC.attributes) || void 0 === oC ? void 0 : oC.previousSession)) return this.api.pushEvent(uD, {}, void 0, {
             skipDedupe: !0
-          }), void(this.notifiedSession = CX);
-          this.notifiedSession = CX, this.api.pushEvent(SR, {}, void 0, {
+          }), void(this.notifiedSession = lC);
+          this.notifiedSession = lC, this.api.pushEvent(nD, {}, void 0, {
             skipDedupe: !0
           })
         }
       }
-      createInitialSession(XX, RX, CX) {
-        const fX = null === CX || void 0 === CX ? void 0 : CX.session;
-        let aX, nX, AX = XX.fetchUserSession();
-        if (RX.persistent && RX.maxSessionPersistenceTime && AX) {
-          const XX = hR();
-          AX.lastActivity < XX - RX.maxSessionPersistenceTime && (mR.removeUserSession(), AX = null)
+      createInitialSession(CC, DC, lC) {
+        const oC = null === lC || void 0 === lC ? void 0 : lC.session;
+        let aC, PC, AC = CC.fetchUserSession();
+        if (DC.persistent && DC.maxSessionPersistenceTime && AC) {
+          const CC = hD();
+          AC.lastActivity < CC - DC.maxSessionPersistenceTime && (qD.removeUserSession(), AC = null)
         }
-        const oX = BR(AX);
-        if ((null === CX || void 0 === CX ? void 0 : CX.reset) || !oX || (null === fX || void 0 === fX ? void 0 : fX.id) && fX.id !== (null === AX || void 0 === AX ? void 0 : AX.sessionId)) {
-          var iX, LX, cX, dX, hX, PX;
-          nX = pR({
-            sessionId: (null === CX || void 0 === CX ? void 0 : CX.reset) ? void 0 : null !== (iX = null === fX || void 0 === fX ? void 0 : fX.id) && void 0 !== iX ? iX : null === (LX = RX.session) || void 0 === LX ? void 0 : LX.id,
-            isSampled: dR(this)
+        const KC = sD(AC);
+        if ((null === lC || void 0 === lC ? void 0 : lC.reset) || !KC || (null === oC || void 0 === oC ? void 0 : oC.id) && oC.id !== (null === AC || void 0 === AC ? void 0 : AC.sessionId)) {
+          var LC, vC, bC, cC, hC, kC;
+          PC = BD({
+            sessionId: (null === lC || void 0 === lC ? void 0 : lC.reset) ? void 0 : null !== (LC = null === oC || void 0 === oC ? void 0 : oC.id) && void 0 !== LC ? LC : null === (vC = DC.session) || void 0 === vC ? void 0 : vC.id,
+            isSampled: cD(this)
           }, this);
-          const XX = nX.sessionId,
-            GX = CX && oX ? null === AX || void 0 === AX || null === (cX = AX.sessionMeta) || void 0 === cX ? void 0 : cX.overrides : void 0,
-            NX = GX ? cR(cR({}, null === (dX = RX.session) || void 0 === dX ? void 0 : dX.overrides), GX) : null === (hX = RX.session) || void 0 === hX ? void 0 : hX.overrides;
-          nX.sessionMeta = cR({
-            id: XX,
-            attributes: cR({
-              isSampled: nX.isSampled.toString()
-            }, null === (PX = RX.session) || void 0 === PX ? void 0 : PX.attributes)
-          }, NX ? {
-            overrides: NX
-          } : {}), aX = SR
+          const CC = PC.sessionId,
+            QC = lC && KC ? null === AC || void 0 === AC || null === (bC = AC.sessionMeta) || void 0 === bC ? void 0 : bC.overrides : void 0,
+            rC = QC ? bD(bD({}, null === (cC = DC.session) || void 0 === cC ? void 0 : cC.overrides), QC) : null === (hC = DC.session) || void 0 === hC ? void 0 : hC.overrides;
+          PC.sessionMeta = bD({
+            id: CC,
+            attributes: bD({
+              isSampled: PC.isSampled.toString()
+            }, null === (kC = DC.session) || void 0 === kC ? void 0 : kC.attributes)
+          }, rC ? {
+            overrides: rC
+          } : {}), aC = nD
         } else {
-          var GX, NX;
-          const XX = null === AX || void 0 === AX ? void 0 : AX.sessionId;
-          nX = pR({
-            sessionId: XX,
-            isSampled: AX.isSampled || !1,
-            started: null === AX || void 0 === AX ? void 0 : AX.started
+          var QC, rC;
+          const CC = null === AC || void 0 === AC ? void 0 : AC.sessionId;
+          PC = BD({
+            sessionId: CC,
+            isSampled: AC.isSampled || !1,
+            started: null === AC || void 0 === AC ? void 0 : AC.started
           }, this);
-          const CX = null === AX || void 0 === AX ? void 0 : AX.sessionMeta,
-            fX = cR(cR({}, null === (GX = RX.session) || void 0 === GX ? void 0 : GX.overrides), null === CX || void 0 === CX ? void 0 : CX.overrides);
-          nX.sessionMeta = cR(cR({}, RX.session), {}, {
-            id: XX,
-            attributes: cR(cR(cR({}, null === (NX = RX.session) || void 0 === NX ? void 0 : NX.attributes), null === CX || void 0 === CX ? void 0 : CX.attributes), {}, {
-              isSampled: nX.isSampled.toString()
+          const lC = null === AC || void 0 === AC ? void 0 : AC.sessionMeta,
+            oC = bD(bD({}, null === (QC = DC.session) || void 0 === QC ? void 0 : QC.overrides), null === lC || void 0 === lC ? void 0 : lC.overrides);
+          PC.sessionMeta = bD(bD({}, DC.session), {}, {
+            id: CC,
+            attributes: bD(bD(bD({}, null === (rC = DC.session) || void 0 === rC ? void 0 : rC.attributes), null === lC || void 0 === lC ? void 0 : lC.attributes), {}, {
+              isSampled: PC.isSampled.toString()
             }),
-            overrides: fX
-          }), aX = zR
+            overrides: oC
+          }), aC = wD
         }
-        var eX;
-        if (fX && (nX.sessionMeta = cR(cR({}, nX.sessionMeta), {}, {
-            attributes: cR(cR(cR({}, null === (eX = nX.sessionMeta) || void 0 === eX ? void 0 : eX.attributes), fX.attributes), {}, {
-              isSampled: nX.isSampled.toString()
+        var yC;
+        if (oC && (PC.sessionMeta = bD(bD({}, PC.sessionMeta), {}, {
+            attributes: bD(bD(bD({}, null === (yC = PC.sessionMeta) || void 0 === yC ? void 0 : yC.attributes), oC.attributes), {}, {
+              isSampled: PC.isSampled.toString()
             })
-          }), fX.overrides)) {
-          const XX = (null === CX || void 0 === CX ? void 0 : CX.inheritOverrides) ? cR(cR({}, nX.sessionMeta.overrides), fX.overrides) : fX.overrides;
-          Object.keys(XX).length > 0 ? nX.sessionMeta.overrides = XX : delete nX.sessionMeta.overrides
+          }), oC.overrides)) {
+          const CC = (null === lC || void 0 === lC ? void 0 : lC.inheritOverrides) ? bD(bD({}, PC.sessionMeta.overrides), oC.overrides) : oC.overrides;
+          Object.keys(CC).length > 0 ? PC.sessionMeta.overrides = CC : delete PC.sessionMeta.overrides
         }
         return {
-          initialSession: nX,
-          lifecycleType: aX
+          initialSession: PC,
+          lifecycleType: aC
         }
       }
-      registerBeforeSendHook(XX) {
-        var RX;
-        this.beforeSendHook = RX => {
-          var CX, fX;
-          const aX = null === (CX = RX.meta.session) || void 0 === CX ? void 0 : CX.id;
-          aX && !this.transports.isPaused() && XX(aX);
-          const nX = null === (fX = RX.meta.session) || void 0 === fX ? void 0 : fX.attributes;
-          if (nX && "true" === (null === nX || void 0 === nX ? void 0 : nX.isSampled)) {
-            var AX;
-            let XX = JSON.parse(JSON.stringify(RX));
-            const CX = null === (AX = XX.meta.session) || void 0 === AX ? void 0 : AX.attributes;
-            var oX;
-            if (null === CX || void 0 === CX || delete CX.isSampled, 0 === Object.keys(null !== CX && void 0 !== CX ? CX : {}).length) null === (oX = XX.meta.session) || void 0 === oX || delete oX.attributes;
-            return XX
+      registerBeforeSendHook(CC) {
+        var DC;
+        this.beforeSendHook = DC => {
+          var lC, oC;
+          const aC = null === (lC = DC.meta.session) || void 0 === lC ? void 0 : lC.id;
+          aC && !this.transports.isPaused() && CC(aC);
+          const PC = null === (oC = DC.meta.session) || void 0 === oC ? void 0 : oC.attributes;
+          if (PC && "true" === (null === PC || void 0 === PC ? void 0 : PC.isSampled)) {
+            var AC;
+            let CC = JSON.parse(JSON.stringify(DC));
+            const lC = null === (AC = CC.meta.session) || void 0 === AC ? void 0 : AC.attributes;
+            var KC;
+            if (null === lC || void 0 === lC || delete lC.isSampled, 0 === Object.keys(null !== lC && void 0 !== lC ? lC : {}).length) null === (KC = CC.meta.session) || void 0 === KC || delete KC.attributes;
+            return CC
           }
           return null
-        }, null === (RX = this.transports) || void 0 === RX || RX.addBeforeSendHooks(this.beforeSendHook)
+        }, null === (DC = this.transports) || void 0 === DC || DC.addBeforeSendHooks(this.beforeSendHook)
       }
       initialize() {
-        var XX;
+        var CC;
         this.logDebug("init session instrumentation");
-        const RX = document.prerendering;
-        var CX;
-        if ((null === (XX = this.config.sessionTracking) || void 0 === XX ? void 0 : XX.enabled) && (RX || this.prerenderSession)) return null !== (CX = this.prerenderSession) && void 0 !== CX || (this.prerenderSession = new lR(this.metas, this.transports, (XX => {
-          this.prerenderSession = void 0, this.initializeSession(XX)
+        const DC = document.prerendering;
+        var lC;
+        if ((null === (CC = this.config.sessionTracking) || void 0 === CC ? void 0 : CC.enabled) && (DC || this.prerenderSession)) return null !== (lC = this.prerenderSession) && void 0 !== lC || (this.prerenderSession = new OD(this.metas, this.transports, (CC => {
+          this.prerenderSession = void 0, this.initializeSession(CC)
         }))), void this.prerenderSession.initialize();
         this.initializeSession()
       }
-      initializeSession(XX) {
-        const RX = this.config.sessionTracking;
-        if (null === RX || void 0 === RX ? void 0 : RX.enabled) {
-          var CX, fX;
-          const aX = YR(RX),
-            nX = new aX(this);
-          this.isAdoptingSession = nX.isAdopting, this.registerBeforeSendHook(nX.recordActivity);
+      initializeSession(CC) {
+        const DC = this.config.sessionTracking;
+        if (null === DC || void 0 === DC ? void 0 : DC.enabled) {
+          var lC, oC;
+          const aC = VD(DC),
+            PC = new aC(this);
+          this.isAdoptingSession = PC.isAdopting, this.registerBeforeSendHook(PC.recordActivity);
           const {
-            initialSession: AX,
-            lifecycleType: oX
-          } = this.createInitialSession(aX, RX, XX);
-          aX.storeUserSession(AX);
-          const iX = AX.sessionMeta;
-          this.notifiedSession = iX, this.api.setSession(iX), this.captureListener = () => {
-            this.transports.isPaused() || nX.updateSession({
+            initialSession: AC,
+            lifecycleType: KC
+          } = this.createInitialSession(aC, DC, CC);
+          aC.storeUserSession(AC);
+          const LC = AC.sessionMeta;
+          this.notifiedSession = LC, this.api.setSession(LC), this.captureListener = () => {
+            this.transports.isPaused() || PC.updateSession({
               refreshActivity: !1
             })
-          }, null === (CX = (fX = this.metas).addCaptureListener) || void 0 === CX || CX.call(fX, this.captureListener), oX === SR && this.api.pushEvent(SR, {}, void 0, {
+          }, null === (lC = (oC = this.metas).addCaptureListener) || void 0 === lC || lC.call(oC, this.captureListener), KC === nD && this.api.pushEvent(nD, {}, void 0, {
             skipDedupe: !0
-          }), oX === zR && this.api.pushEvent(zR, {}, void 0, {
+          }), KC === wD && this.api.pushEvent(wD, {}, void 0, {
             skipDedupe: !0
           })
         }
         this.sessionStartListener = this.sendSessionStartEvent.bind(this), this.metas.addListener(this.sessionStartListener)
       }
       destroy() {
-        var XX, RX, CX;
-        (null === (XX = this.prerenderSession) || void 0 === XX || XX.destroy(), this.captureListener) && (null === (RX = (CX = this.metas).removeCaptureListener) || void 0 === RX || RX.call(CX, this.captureListener), this.captureListener = void 0);
+        var CC, DC, lC;
+        (null === (CC = this.prerenderSession) || void 0 === CC || CC.destroy(), this.captureListener) && (null === (DC = (lC = this.metas).removeCaptureListener) || void 0 === DC || DC.call(lC, this.captureListener), this.captureListener = void 0);
         this.beforeSendHook && (this.transports.removeBeforeSendHooks(this.beforeSendHook), this.beforeSendHook = void 0), this.sessionStartListener && (this.metas.removeListener(this.sessionStartListener), this.sessionStartListener = void 0)
       }
     };
 
-    function aC(XX, RX, CX, fX) {
-      const aX = {
-        filename: XX || document.location.href,
-        function: RX || "?"
+    function al(CC, DC, lC, oC) {
+      const aC = {
+        filename: CC || document.location.href,
+        function: DC || "?"
       };
-      return void 0 !== CX && (aX.lineno = CX), void 0 !== fX && (aX.colno = fX), aX
+      return void 0 !== lC && (aC.lineno = lC), void 0 !== oC && (aC.colno = oC), aC
     }
-    const nC = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
-      AC = /\((\S*)(?::(\d+))(?::(\d+))\)/,
-      oC = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
-      iC = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
-      LC = "safari-extension",
-      cC = "safari-web-extension",
-      dC = /Minified React error #\d+;/i;
+    const Pl = /^\s*at (?:(?![a-z]+:\/\/)([^(]+?) ?\((?:address at )?)?((?:file|https?|blob|chrome-extension|address|native|eval|webpack|<anonymous>|[-a-z]+:|.*bundle|\/)?.*?)(?::(\d+))?(?::(\d+))?\)?\s*$/i,
+      Al = /\((\S*)(?::(\d+))(?::(\d+))\)/,
+      Kl = /^(?=[\s\S]*?(?:\/|bundle|\.js|\[native code]))\s*(.*?)(?:\((.*?)\))?(?:^|@)?((?:file|https?|blob|chrome|webpack|resource|moz-extension|safari-extension|safari-web-extension|capacitor)?:\/.*?|\[native code]|[^@]*(?:bundle|\d+\.js)|\/[\w\-. /=]+)(?::(\d+))?(?::(\d+))?\s*$/i,
+      Ll = /(\S+) line (\d+)(?: > eval line \d+)* > eval/i,
+      vl = "safari-extension",
+      bl = "safari-web-extension",
+      cl = /Minified React error #\d+;/i;
 
-    function hC(XX, RX) {
-      const CX = null === XX || void 0 === XX ? void 0 : XX.includes(LC),
-        fX = !CX && (null === XX || void 0 === XX ? void 0 : XX.includes("safari-web-extension"));
-      return CX || fX ? [(null === XX || void 0 === XX ? void 0 : XX.includes("@")) ? XX.split("@")[0] : XX, CX ? `${LC}:${RX}` : `${cC}:${RX}`] : [XX, RX]
+    function hl(CC, DC) {
+      const lC = null === CC || void 0 === CC ? void 0 : CC.includes(vl),
+        oC = !lC && (null === CC || void 0 === CC ? void 0 : CC.includes("safari-web-extension"));
+      return lC || oC ? [(null === CC || void 0 === CC ? void 0 : CC.includes("@")) ? CC.split("@")[0] : CC, lC ? `${vl}:${DC}` : `${bl}:${DC}`] : [CC, DC]
     }
-    const PC = 1024;
+    const kl = 1024;
 
-    function GC(XX) {
-      let RX = [];
-      XX.stacktrace ? RX = XX.stacktrace.split("\n").filter(((XX, RX) => RX % 2 === 0)) : XX.stack && (RX = XX.stack.split("\n"));
-      const CX = RX.reduce(((RX, CX, fX) => {
-        if (CX.length > PC) return RX;
-        let aX, nX, AX, oX, iX;
-        if (aX = nC.exec(CX)) {
-          if (nX = aX[1], AX = aX[2], oX = aX[3], iX = aX[4], null === AX || void 0 === AX ? void 0 : AX.startsWith("eval")) {
-            const XX = AC.exec(AX);
-            XX && (AX = XX[1], oX = XX[2], iX = XX[3])
+    function Ql(CC) {
+      let DC = [];
+      CC.stacktrace ? DC = CC.stacktrace.split("\n").filter(((CC, DC) => DC % 2 === 0)) : CC.stack && (DC = CC.stack.split("\n"));
+      const lC = DC.reduce(((DC, lC, oC) => {
+        if (lC.length > kl) return DC;
+        let aC, PC, AC, KC, LC;
+        if (aC = Pl.exec(lC)) {
+          if (PC = aC[1], AC = aC[2], KC = aC[3], LC = aC[4], null === AC || void 0 === AC ? void 0 : AC.startsWith("eval")) {
+            const CC = Al.exec(AC);
+            CC && (AC = CC[1], KC = CC[2], LC = CC[3])
           }
-          AX = (null === AX || void 0 === AX ? void 0 : AX.startsWith("address at ")) ? AX.substring(11) : AX, [nX, AX] = hC(nX, AX)
-        } else if (aX = oC.exec(CX)) {
-          if (nX = aX[1], AX = aX[3], oX = aX[4], iX = aX[5], AX && AX.includes(" > eval")) {
-            const XX = iC.exec(AX);
-            XX && (nX = nX || "eval", AX = XX[1], oX = XX[2])
-          } else 0 === fX && !iX && zX(XX.columnNumber) && (iX = String(XX.columnNumber + 1));
-          [nX, AX] = hC(nX, AX)
+          AC = (null === AC || void 0 === AC ? void 0 : AC.startsWith("address at ")) ? AC.substring(11) : AC, [PC, AC] = hl(PC, AC)
+        } else if (aC = Kl.exec(lC)) {
+          if (PC = aC[1], AC = aC[3], KC = aC[4], LC = aC[5], AC && AC.includes(" > eval")) {
+            const CC = Ll.exec(AC);
+            CC && (PC = PC || "eval", AC = CC[1], KC = CC[2])
+          } else 0 === oC && !LC && wC(CC.columnNumber) && (LC = String(CC.columnNumber + 1));
+          [PC, AC] = hl(PC, AC)
         }
-        return (AX || nX) && RX.push(aC(AX, nX, oX ? Number(oX) : void 0, iX ? Number(iX) : void 0)), RX
+        return (AC || PC) && DC.push(al(AC, PC, KC ? Number(KC) : void 0, LC ? Number(LC) : void 0)), DC
       }), []);
-      return dC.test(XX.message) ? CX.slice(1) : CX
+      return cl.test(CC.message) ? lC.slice(1) : lC
     }
 
-    function NC(XX) {
+    function rl(CC) {
       return {
-        frames: GC(XX)
+        frames: Ql(CC)
       }
     }
-    const eC = "http-request-start",
-      bC = "http-request-end";
-    var QC = class XX {
+    const yl = "http-request-start",
+      il = "http-request-end";
+    var Xl = class CC {
       constructor() {
         this.subscribers = []
       }
-      subscribe(XX) {
-        return this.subscribers.push(XX), {
-          unsubscribe: () => this.unsubscribe(XX)
+      subscribe(CC) {
+        return this.subscribers.push(CC), {
+          unsubscribe: () => this.unsubscribe(CC)
         }
       }
-      unsubscribe(XX) {
-        this.subscribers = this.subscribers.filter((RX => RX !== XX))
+      unsubscribe(CC) {
+        this.subscribers = this.subscribers.filter((DC => DC !== CC))
       }
-      notify(XX) {
-        this.subscribers.forEach((RX => RX(XX)))
+      notify(CC) {
+        this.subscribers.forEach((DC => DC(CC)))
       }
       first() {
-        const RX = new XX,
-          CX = XX => {
-            RX.notify(XX), fX.unsubscribe()
+        const DC = new CC,
+          lC = CC => {
+            DC.notify(CC), oC.unsubscribe()
           },
-          fX = this.subscribe(CX),
-          aX = RX.unsubscribe.bind(RX);
-        return this.withUnsubscribeOverride(RX, aX, CX)
+          oC = this.subscribe(lC),
+          aC = DC.unsubscribe.bind(DC);
+        return this.withUnsubscribeOverride(DC, aC, lC)
       }
-      takeWhile(RX) {
-        const CX = new XX,
-          fX = XX => {
-            RX(XX) ? CX.notify(XX) : CX.unsubscribe(fX)
+      takeWhile(DC) {
+        const lC = new CC,
+          oC = CC => {
+            DC(CC) ? lC.notify(CC) : lC.unsubscribe(oC)
           };
-        this.subscribe(fX);
-        const aX = CX.unsubscribe.bind(CX);
-        return this.withUnsubscribeOverride(CX, aX, fX)
+        this.subscribe(oC);
+        const aC = lC.unsubscribe.bind(lC);
+        return this.withUnsubscribeOverride(lC, aC, oC)
       }
-      filter(RX) {
-        const CX = new XX,
-          fX = XX => {
-            RX(XX) && CX.notify(XX)
+      filter(DC) {
+        const lC = new CC,
+          oC = CC => {
+            DC(CC) && lC.notify(CC)
           };
-        this.subscribe(fX);
-        const aX = CX.unsubscribe.bind(CX);
-        return this.withUnsubscribeOverride(CX, aX, fX)
+        this.subscribe(oC);
+        const aC = lC.unsubscribe.bind(lC);
+        return this.withUnsubscribeOverride(lC, aC, oC)
       }
       merge() {
-        const RX = new XX,
-          CX = [];
-        for (var fX = arguments.length, aX = new Array(fX), nX = 0; nX < fX; nX++) aX[nX] = arguments[nX];
-        aX.forEach((XX => {
-          const fX = XX.subscribe((XX => {
-            RX.notify(XX)
+        const DC = new CC,
+          lC = [];
+        for (var oC = arguments.length, aC = new Array(oC), PC = 0; PC < oC; PC++) aC[PC] = arguments[PC];
+        aC.forEach((CC => {
+          const oC = CC.subscribe((CC => {
+            DC.notify(CC)
           }));
-          CX.push(fX)
+          lC.push(oC)
         }));
-        const AX = RX.unsubscribeAll.bind(RX);
-        return RX.unsubscribe = () => {
-          CX.forEach((XX => XX.unsubscribe())), AX()
-        }, RX
+        const AC = DC.unsubscribeAll.bind(DC);
+        return DC.unsubscribe = () => {
+          lC.forEach((CC => CC.unsubscribe())), AC()
+        }, DC
       }
-      withUnsubscribeOverride(XX, RX, CX) {
-        return XX.unsubscribe = XX => {
-          RX(XX), this.unsubscribe(CX)
-        }, XX
+      withUnsubscribeOverride(CC, DC, lC) {
+        return CC.unsubscribe = CC => {
+          DC(CC), this.unsubscribe(lC)
+        }, CC
       }
       unsubscribeAll() {
         this.subscribers = []
       }
     };
-    let TC = function(XX) {
-      return XX.TRACE = "trace", XX.DEBUG = "debug", XX.INFO = "info", XX.LOG = "log", XX.WARN = "warn", XX.ERROR = "error", XX
+    let Rl = function(CC) {
+      return CC.TRACE = "trace", CC.DEBUG = "debug", CC.INFO = "info", CC.LOG = "log", CC.WARN = "warn", CC.ERROR = "error", CC
     }({});
-    const uC = "log",
-      jC = ["trace", "debug", "info", "log", "warn", "error"];
-    let SC, zC = !1;
-    const WC = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
-      ZC = "Error",
-      JC = XX => XX.map((XX => pX(XX) ? yR(XX) : String(XX))).join(" ");
+    const El = "log",
+      xl = ["trace", "debug", "info", "log", "warn", "error"];
+    let nl, wl = !1;
+    const ul = /^(?:[Uu]ncaught (?:exception: )?)?(?:((?:Eval|Internal|Range|Reference|Syntax|Type|URI|)Error): )?(.*)$/i,
+      jl = "Error",
+      Sl = CC => CC.map((CC => BC(CC) ? ID(CC) : String(CC))).join(" ");
 
-    function pC(XX) {
-      let RX, CX, fX, aX, nX = [];
-      if (vX(XX) && XX.error) RX = XX.error.message, CX = XX.error.name, nX = GC(XX.error);
-      else if ((fX = KX(XX)) || qX(XX)) {
+    function Bl(CC) {
+      let DC, lC, oC, aC, PC = [];
+      if (tC(CC) && CC.error) DC = CC.error.message, lC = CC.error.name, PC = Ql(CC.error);
+      else if ((oC = FC(CC)) || JC(CC)) {
         const {
-          name: aX,
-          message: nX
-        } = XX;
-        CX = null !== aX && void 0 !== aX ? aX : fX ? "DOMError" : "DOMException", RX = nX ? `${CX}: ${nX}` : CX
-      } else mX(XX) ? (CX = XX.name, RX = XX.message, nX = GC(XX)) : (pX(XX) || (aX = yX(XX))) && (CX = aX ? XX.constructor.name : void 0, RX = `Non-Error exception captured with keys: ${Object.keys(XX)}`);
-      return [RX, CX, nX]
+          name: aC,
+          message: PC
+        } = CC;
+        lC = null !== aC && void 0 !== aC ? aC : oC ? "DOMError" : "DOMException", DC = PC ? `${lC}: ${PC}` : lC
+      } else qC(CC) ? (lC = CC.name, DC = CC.message, PC = Ql(CC)) : (BC(CC) || (aC = IC(CC))) && (lC = aC ? CC.constructor.name : void 0, DC = `Non-Error exception captured with keys: ${Object.keys(CC)}`);
+      return [DC, lC, PC]
     }
 
-    function BC(XX) {
-      const [RX, CX, fX, aX, nX] = XX;
-      let AX, oX, iX = [];
-      const LX = SX(RX),
-        cX = aC(CX, "?", fX, aX);
-      return nX || !LX ? ([AX, oX, iX] = pC(null !== nX && void 0 !== nX ? nX : RX), 0 === iX.length && (iX = [cX])) : LX && ([AX, oX] = function(XX) {
-        var RX, CX;
-        const fX = XX.match(WC),
-          aX = null !== (RX = null === fX || void 0 === fX ? void 0 : fX[1]) && void 0 !== RX ? RX : ZC;
-        return [null !== (CX = null === fX || void 0 === fX ? void 0 : fX[2]) && void 0 !== CX ? CX : XX, aX]
-      }(RX), iX = [cX]), {
-        value: AX,
-        type: oX,
-        stackFrames: iX
+    function sl(CC) {
+      const [DC, lC, oC, aC, PC] = CC;
+      let AC, KC, LC = [];
+      const vC = nC(DC),
+        bC = al(lC, "?", oC, aC);
+      return PC || !vC ? ([AC, KC, LC] = Bl(null !== PC && void 0 !== PC ? PC : DC), 0 === LC.length && (LC = [bC])) : vC && ([AC, KC] = function(CC) {
+        var DC, lC;
+        const oC = CC.match(ul),
+          aC = null !== (DC = null === oC || void 0 === oC ? void 0 : oC[1]) && void 0 !== DC ? DC : jl;
+        return [null !== (lC = null === oC || void 0 === oC ? void 0 : oC[2]) && void 0 !== lC ? lC : CC, aC]
+      }(DC), LC = [bC]), {
+        value: AC,
+        type: KC,
+        stackFrames: LC
       }
     }
 
-    function VC(XX, RX) {
-      return mX(XX[0]) ? BC(XX) : {
-        value: RX(XX)
+    function Zl(CC, DC) {
+      return qC(CC[0]) ? sl(CC) : {
+        value: DC(CC)
       }
     }
-    const MC = XX => XX.map((XX => {
+    const Ul = CC => CC.map((CC => {
       try {
-        return String(XX)
-      } catch (RX) {
+        return String(CC)
+      } catch (DC) {
         return ""
       }
     })).join(" ");
-    var UC = class XX extends RC {
+    var Tl = class CC extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = CC, this.errorSerializer = MC
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-console", this.version = ll, this.errorSerializer = Ul
       }
       initialize() {
-        var RX, CX;
-        const fX = this.config.consoleInstrumentation,
-          aX = (null === fX || void 0 === fX ? void 0 : fX.serializeErrors) || !!(null === fX || void 0 === fX ? void 0 : fX.errorSerializer);
-        this.errorSerializer = aX ? null !== (RX = null === fX || void 0 === fX ? void 0 : fX.errorSerializer) && void 0 !== RX ? RX : JC : MC;
-        const nX = null !== (CX = null === fX || void 0 === fX ? void 0 : fX.disabledLevels) && void 0 !== CX ? CX : XX.defaultDisabledLevels,
-          AX = function(XX) {
-            if (SC || (SC = new QC), !zC) {
-              const RX = null !== XX && void 0 !== XX ? XX : rR;
-              jC.forEach((XX => {
-                console[XX] = function() {
-                  for (var CX, fX = arguments.length, aX = new Array(fX), nX = 0; nX < fX; nX++) aX[nX] = arguments[nX];
-                  SC.notify({
+        var DC, lC;
+        const oC = this.config.consoleInstrumentation,
+          aC = (null === oC || void 0 === oC ? void 0 : oC.serializeErrors) || !!(null === oC || void 0 === oC ? void 0 : oC.errorSerializer);
+        this.errorSerializer = aC ? null !== (DC = null === oC || void 0 === oC ? void 0 : oC.errorSerializer) && void 0 !== DC ? DC : Sl : Ul;
+        const PC = null !== (lC = null === oC || void 0 === oC ? void 0 : oC.disabledLevels) && void 0 !== lC ? lC : CC.defaultDisabledLevels,
+          AC = function(CC) {
+            if (nl || (nl = new Xl), !wl) {
+              const DC = null !== CC && void 0 !== CC ? CC : pD;
+              xl.forEach((CC => {
+                console[CC] = function() {
+                  for (var lC, oC = arguments.length, aC = new Array(oC), PC = 0; PC < oC; PC++) aC[PC] = arguments[PC];
+                  nl.notify({
                     type: "console",
-                    level: XX,
-                    args: aX
-                  }), null === (CX = RX[XX]) || void 0 === CX || CX.apply(console, aX)
+                    level: CC,
+                    args: aC
+                  }), null === (lC = DC[CC]) || void 0 === lC || lC.apply(console, aC)
                 }
-              })), zC = !0
+              })), wl = !0
             }
-            return SC
+            return nl
           }(this.unpatchedConsole);
-        this.subscription = AX.subscribe((RX => {
+        this.subscription = AC.subscribe((DC => {
           let {
-            level: CX,
-            args: aX
-          } = RX;
-          if (!nX.includes(CX)) try {
-            if (CX !== TC.ERROR || (null === fX || void 0 === fX ? void 0 : fX.consoleErrorAsLog))
-              if (CX === TC.ERROR && (null === fX || void 0 === fX ? void 0 : fX.consoleErrorAsLog)) {
+            level: lC,
+            args: aC
+          } = DC;
+          if (!PC.includes(lC)) try {
+            if (lC !== Rl.ERROR || (null === oC || void 0 === oC ? void 0 : oC.consoleErrorAsLog))
+              if (lC === Rl.ERROR && (null === oC || void 0 === oC ? void 0 : oC.consoleErrorAsLog)) {
                 const {
-                  value: RX,
-                  type: fX,
-                  stackFrames: nX
-                } = VC(aX, this.errorSerializer);
-                this.api.pushLog(RX ? [XX.consoleErrorPrefix + RX] : aX, {
-                  level: CX,
+                  value: DC,
+                  type: oC,
+                  stackFrames: PC
+                } = Zl(aC, this.errorSerializer);
+                this.api.pushLog(DC ? [CC.consoleErrorPrefix + DC] : aC, {
+                  level: lC,
                   context: {
-                    value: null !== RX && void 0 !== RX ? RX : "",
-                    type: null !== fX && void 0 !== fX ? fX : "",
-                    stackFrames: (null === nX || void 0 === nX ? void 0 : nX.length) ? JC(nX) : ""
+                    value: null !== DC && void 0 !== DC ? DC : "",
+                    type: null !== oC && void 0 !== oC ? oC : "",
+                    stackFrames: (null === PC || void 0 === PC ? void 0 : PC.length) ? Sl(PC) : ""
                   }
                 })
-              } else this.api.pushLog(aX, {
-                level: CX
+              } else this.api.pushLog(aC, {
+                level: lC
               });
             else {
               const {
-                value: RX,
-                type: CX,
-                stackFrames: fX
-              } = VC(aX, this.errorSerializer);
-              if (RX && !CX && !fX) return void this.api.pushError(new Error(XX.consoleErrorPrefix + RX));
-              this.api.pushError(new Error(XX.consoleErrorPrefix + RX), {
-                type: CX,
-                stackFrames: fX
+                value: DC,
+                type: lC,
+                stackFrames: oC
+              } = Zl(aC, this.errorSerializer);
+              if (DC && !lC && !oC) return void this.api.pushError(new Error(CC.consoleErrorPrefix + DC));
+              this.api.pushError(new Error(CC.consoleErrorPrefix + DC), {
+                type: lC,
+                stackFrames: oC
               })
             }
-          } catch (AX) {
-            this.logError(AX)
+          } catch (AC) {
+            this.logError(AC)
           }
         }))
       }
       destroy() {
-        var XX;
-        null === (XX = this.subscription) || void 0 === XX || XX.unsubscribe(), this.subscription = void 0
+        var CC;
+        null === (CC = this.subscription) || void 0 === CC || CC.unsubscribe(), this.subscription = void 0
       }
     };
-    UC.defaultDisabledLevels = [TC.DEBUG, TC.TRACE, TC.LOG], UC.consoleErrorPrefix = "console.error: ";
-    const FC = [];
-    var xC = class extends RC {
+    Tl.defaultDisabledLevels = [Rl.DEBUG, Rl.TRACE, Rl.LOG], Tl.consoleErrorPrefix = "console.error: ";
+    const dl = [];
+    var Ml = class extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = CC
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-errors", this.version = ll
       }
       initialize() {
         this.logDebug("Initializing"),
-          function(XX) {
-            const RX = window.onerror;
+          function(CC) {
+            const DC = window.onerror;
             window.onerror = function() {
-              for (var CX = arguments.length, fX = new Array(CX), aX = 0; aX < CX; aX++) fX[aX] = arguments[aX];
+              for (var lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
               try {
                 const {
-                  value: RX,
-                  type: CX,
-                  stackFrames: aX
-                } = BC(fX), nX = fX[4];
-                if (RX) {
-                  const fX = {
-                    type: CX,
-                    stackFrames: aX
+                  value: DC,
+                  type: lC,
+                  stackFrames: aC
+                } = sl(oC), PC = oC[4];
+                if (DC) {
+                  const oC = {
+                    type: lC,
+                    stackFrames: aC
                   };
-                  null != nX && (fX.originalError = nX), XX.pushError(new Error(RX), fX)
+                  null != PC && (oC.originalError = PC), CC.pushError(new Error(DC), oC)
                 }
               } finally {
-                null === RX || void 0 === RX || RX.apply(window, fX)
+                null === DC || void 0 === DC || DC.apply(window, oC)
               }
             }
           }(this.api),
-          function(XX) {
-            const RX = RX => {
-              var CX;
-              let fX, aX, nX = RX;
-              if (nX.reason) nX = RX.reason;
-              else if (null === (CX = RX.detail) || void 0 === CX ? void 0 : CX.reason) {
-                var AX;
-                nX = null === (AX = RX.detail) || void 0 === AX ? void 0 : AX.reason
+          function(CC) {
+            const DC = DC => {
+              var lC;
+              let oC, aC, PC = DC;
+              if (PC.reason) PC = DC.reason;
+              else if (null === (lC = DC.detail) || void 0 === lC ? void 0 : lC.reason) {
+                var AC;
+                PC = null === (AC = DC.detail) || void 0 === AC ? void 0 : AC.reason
               }
-              let oX = [];
-              FX(nX) ? (fX = `Non-Error promise rejection captured with value: ${String(nX)}`, aX = "UnhandledRejection") : [fX, aX, oX] = pC(nX), fX && XX.pushError(new Error(fX), {
-                type: aX,
-                stackFrames: oX
+              let KC = [];
+              dC(PC) ? (oC = `Non-Error promise rejection captured with value: ${String(PC)}`, aC = "UnhandledRejection") : [oC, aC, KC] = Bl(PC), oC && CC.pushError(new Error(oC), {
+                type: aC,
+                stackFrames: KC
               })
             };
-            window.addEventListener("unhandledrejection", RX), FC.push(RX)
+            window.addEventListener("unhandledrejection", DC), dl.push(DC)
           }(this.api)
       }
     };
-    const yC = "unknown";
-    var kC = class extends RC {
+    const Il = "unknown";
+    var el = class extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = CC, this.waitingForActivation = !1, this.sendViewChangedEvent = XX => {
-          var RX;
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-view", this.version = ll, this.waitingForActivation = !1, this.sendViewChangedEvent = CC => {
+          var DC;
           if (this.waitingForActivation || document.prerendering) return;
-          const CX = XX.view;
-          if (CX && CX.name !== (null === (RX = this.notifiedView) || void 0 === RX ? void 0 : RX.name)) {
-            var fX, aX, nX;
-            const XX = null !== (fX = null === (aX = this.notifiedView) || void 0 === aX ? void 0 : aX.name) && void 0 !== fX ? fX : yC;
-            this.notifiedView = CX, this.api.pushEvent(jR, {
-              fromView: XX,
-              toView: null !== (nX = CX.name) && void 0 !== nX ? nX : yC
+          const lC = CC.view;
+          if (lC && lC.name !== (null === (DC = this.notifiedView) || void 0 === DC ? void 0 : DC.name)) {
+            var oC, aC, PC;
+            const CC = null !== (oC = null === (aC = this.notifiedView) || void 0 === aC ? void 0 : aC.name) && void 0 !== oC ? oC : Il;
+            this.notifiedView = lC, this.api.pushEvent(xD, {
+              fromView: CC,
+              toView: null !== (PC = lC.name) && void 0 !== PC ? PC : Il
             }, void 0, {
               skipDedupe: !0
             })
@@ -1319,1150 +1319,1150 @@ export const modules = {
         this.waitingForActivation = !1, this.metas.removeListener(this.sendViewChangedEvent), document.removeEventListener("prerenderingchange", this.prerenderListener)
       }
     };
-    class mC {
+    class ql {
       t;
       o = 0;
       i = [];
-      l(XX) {
-        if (XX.hadRecentInput) return;
-        const RX = this.i[0],
-          CX = this.i.at(-1);
-        this.o && RX && CX && XX.startTime - CX.startTime < 1e3 && XX.startTime - RX.startTime < 5e3 ? (this.o += XX.value, this.i.push(XX)) : (this.o = XX.value, this.i = [XX]), this.t?.(XX)
+      l(CC) {
+        if (CC.hadRecentInput) return;
+        const DC = this.i[0],
+          lC = this.i.at(-1);
+        this.o && DC && lC && CC.startTime - lC.startTime < 1e3 && CC.startTime - DC.startTime < 5e3 ? (this.o += CC.value, this.i.push(CC)) : (this.o = CC.value, this.i = [CC]), this.t?.(CC)
       }
     }
-    const vC = () => {
-        const XX = performance.getEntriesByType("navigation")[0];
-        if (XX && XX.responseStart > 0 && XX.responseStart < performance.now()) return XX
+    const tl = () => {
+        const CC = performance.getEntriesByType("navigation")[0];
+        if (CC && CC.responseStart > 0 && CC.responseStart < performance.now()) return CC
       },
-      KC = XX => {
+      Fl = CC => {
         if ("loading" === document.readyState) return "loading";
-        const RX = vC();
-        if (RX) {
-          if (XX < RX.domInteractive) return "loading";
-          if (0 === RX.domContentLoadedEventStart || XX < RX.domContentLoadedEventStart) return "dom-interactive";
-          if (0 === RX.domComplete || XX < RX.domComplete) return "dom-content-loaded"
+        const DC = tl();
+        if (DC) {
+          if (CC < DC.domInteractive) return "loading";
+          if (0 === DC.domContentLoadedEventStart || CC < DC.domContentLoadedEventStart) return "dom-interactive";
+          if (0 === DC.domComplete || CC < DC.domComplete) return "dom-content-loaded"
         }
         return "complete"
       },
-      qC = XX => {
-        const RX = XX.nodeName;
-        return 1 === XX.nodeType ? RX.toLowerCase() : RX.toUpperCase().replace(/^#/, "")
+      Jl = CC => {
+        const DC = CC.nodeName;
+        return 1 === CC.nodeType ? DC.toLowerCase() : DC.toUpperCase().replace(/^#/, "")
       },
-      lC = XX => {
-        let RX = "";
+      Ol = CC => {
+        let DC = "";
         try {
-          for (; 9 !== XX?.nodeType;) {
-            const CX = XX,
-              fX = CX.id ? "#" + CX.id : [qC(CX), ...Array.from(CX.classList ?? []).sort()].join(".");
-            if (RX.length + fX.length > 99) return RX || fX;
-            if (RX = RX ? fX + ">" + RX : fX, CX.id) break;
-            XX = CX.parentNode
+          for (; 9 !== CC?.nodeType;) {
+            const lC = CC,
+              oC = lC.id ? "#" + lC.id : [Jl(lC), ...Array.from(lC.classList ?? []).sort()].join(".");
+            if (DC.length + oC.length > 99) return DC || oC;
+            if (DC = DC ? oC + ">" + DC : oC, lC.id) break;
+            CC = lC.parentNode
           }
         } catch {}
-        return RX
+        return DC
       },
-      YC = new WeakMap;
+      Vl = new WeakMap;
 
-    function DC(XX, RX) {
-      let CX = YC.get(RX);
-      return CX || (CX = new WeakMap, YC.set(RX, CX)), CX.get(XX) || CX.set(XX, new RX), CX.get(XX)
+    function Hl(CC, DC) {
+      let lC = Vl.get(DC);
+      return lC || (lC = new WeakMap, Vl.set(DC, lC)), lC.get(CC) || lC.set(CC, new DC), lC.get(CC)
     }
-    let IC = -1;
-    const wC = () => IC,
-      HC = XX => {
-        addEventListener("pageshow", (RX => {
-          RX.persisted && (IC = RX.timeStamp, XX(RX))
+    let Wl = -1;
+    const ml = () => Wl,
+      fl = CC => {
+        addEventListener("pageshow", (DC => {
+          DC.persisted && (Wl = DC.timeStamp, CC(DC))
         }), !0)
       },
-      sC = (XX, RX, CX, fX) => {
-        let aX, nX;
-        return AX => {
-          RX.value >= 0 && (AX || fX) && (nX = RX.value - (aX ?? 0), (nX || void 0 === aX) && (aX = RX.value, RX.delta = nX, RX.rating = ((XX, RX) => XX > RX[1] ? "poor" : XX > RX[0] ? "needs-improvement" : "good")(RX.value, CX), XX(RX)))
+      Gl = (CC, DC, lC, oC) => {
+        let aC, PC;
+        return AC => {
+          DC.value >= 0 && (AC || oC) && (PC = DC.value - (aC ?? 0), (PC || void 0 === aC) && (aC = DC.value, DC.delta = PC, DC.rating = ((CC, DC) => CC > DC[1] ? "poor" : CC > DC[0] ? "needs-improvement" : "good")(DC.value, lC), CC(DC)))
         }
       },
-      OC = XX => {
-        requestAnimationFrame((() => requestAnimationFrame((() => XX()))))
+      gl = CC => {
+        requestAnimationFrame((() => requestAnimationFrame((() => CC()))))
       },
-      gC = () => vC()?.activationStart ?? 0;
-    let EC = -1;
-    const tC = new Set,
-      rC = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
-      Xf = XX => {
+      zl = () => tl()?.activationStart ?? 0;
+    let Yl = -1;
+    const Nl = new Set,
+      pl = () => "hidden" !== document.visibilityState || document.prerendering ? 1 / 0 : 0,
+      Co = CC => {
         if ("hidden" === document.visibilityState) {
-          if ("visibilitychange" === XX.type)
-            for (const XX of tC) XX();
-          isFinite(EC) || (EC = "visibilitychange" === XX.type ? XX.timeStamp : 0, removeEventListener("prerenderingchange", Xf, !0))
+          if ("visibilitychange" === CC.type)
+            for (const CC of Nl) CC();
+          isFinite(Yl) || (Yl = "visibilitychange" === CC.type ? CC.timeStamp : 0, removeEventListener("prerenderingchange", Co, !0))
         }
       },
-      Rf = function() {
-        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (EC = 1 / 0), EC < 0) {
-          const XX = gC(),
-            RX = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((RX => "hidden" === RX.name && RX.startTime >= XX))?.startTime;
-          EC = RX ?? rC(), addEventListener("visibilitychange", Xf, !0), addEventListener("prerenderingchange", Xf, !0), HC((() => {
+      Do = function() {
+        if (arguments.length > 0 && void 0 !== arguments[0] && arguments[0] && (Yl = 1 / 0), Yl < 0) {
+          const CC = zl(),
+            DC = document.prerendering ? void 0 : globalThis.performance.getEntriesByType("visibility-state").find((DC => "hidden" === DC.name && DC.startTime >= CC))?.startTime;
+          Yl = DC ?? pl(), addEventListener("visibilitychange", Co, !0), addEventListener("prerenderingchange", Co, !0), fl((() => {
             setTimeout((() => {
-              EC = rC()
+              Yl = pl()
             }))
           }))
         }
         return {
           get firstHiddenTime() {
-            return EC
+            return Yl
           },
-          onHidden(XX) {
-            tC.add(XX)
+          onHidden(CC) {
+            Nl.add(CC)
           }
         }
       },
-      Cf = function(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          CX = arguments.length > 2 ? arguments[2] : void 0,
-          fX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          aX = arguments.length > 4 ? arguments[4] : void 0,
-          nX = arguments.length > 5 ? arguments[5] : void 0,
-          AX = arguments.length > 6 ? arguments[6] : void 0;
-        const oX = vC(),
-          iX = oX?.navigationId || 0;
-        let LX = "navigate";
-        return CX ? LX = CX : wC() >= 0 ? LX = "back-forward-cache" : oX && (document.prerendering || gC() > 0 ? LX = "prerender" : document.wasDiscarded ? LX = "restore" : oX.type && (LX = oX.type.replace(/_/g, "-"))), {
-          name: XX,
-          value: RX,
+      oo = function(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          lC = arguments.length > 2 ? arguments[2] : void 0,
+          oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          aC = arguments.length > 4 ? arguments[4] : void 0,
+          PC = arguments.length > 5 ? arguments[5] : void 0,
+          AC = arguments.length > 6 ? arguments[6] : void 0;
+        const KC = tl(),
+          LC = KC?.navigationId || 0;
+        let vC = "navigate";
+        return lC ? vC = lC : ml() >= 0 ? vC = "back-forward-cache" : KC && (document.prerendering || zl() > 0 ? vC = "prerender" : document.wasDiscarded ? vC = "restore" : KC.type && (vC = KC.type.replace(/_/g, "-"))), {
+          name: CC,
+          value: DC,
           rating: "good",
           delta: 0,
           entries: [],
           id: `v6-${Date.now()}-${Math.floor(8999999999999*Math.random())+1e12}`,
-          navigationType: LX,
-          navigationId: fX || iX,
-          navigationInteractionId: aX,
-          navigationURL: nX || oX?.name,
-          navigationStartTime: AX || 0
+          navigationType: vC,
+          navigationId: oC || LC,
+          navigationInteractionId: aC,
+          navigationURL: PC || KC?.name,
+          navigationStartTime: AC || 0
         }
       },
-      ff = function(XX, RX) {
-        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      ao = function(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
         try {
-          const fX = XX.filter((XX => PerformanceObserver.supportedEntryTypes.includes(XX)));
-          if (fX.length > 0) {
-            const XX = new PerformanceObserver((XX => {
+          const oC = CC.filter((CC => PerformanceObserver.supportedEntryTypes.includes(CC)));
+          if (oC.length > 0) {
+            const CC = new PerformanceObserver((CC => {
               queueMicrotask((() => {
-                const CX = XX.getEntries();
-                fX.length > 1 && CX.sort(((XX, RX) => XX.startTime + XX.duration - (RX.startTime + RX.duration))), RX(CX)
+                const lC = CC.getEntries();
+                oC.length > 1 && lC.sort(((CC, DC) => CC.startTime + CC.duration - (DC.startTime + DC.duration))), DC(lC)
               }))
             }));
-            for (const RX of fX) XX.observe({
-              type: RX,
+            for (const DC of oC) CC.observe({
+              type: DC,
               buffered: !0,
-              ...CX
+              ...lC
             });
-            return XX
+            return CC
           }
         } catch {}
       },
-      af = XX => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && XX && XX.reportSoftNavs,
-      nf = (XX, RX) => {
-        if (XX.set(RX.navigationId, RX), XX.size > 2) {
-          const RX = XX.keys().next().value;
-          void 0 !== RX && XX.delete(RX)
+      Po = CC => globalThis.PerformanceObserver?.supportedEntryTypes?.includes("soft-navigation") && "function" == typeof globalThis.PerformanceSoftNavigation?.prototype?.getLargestInteractionContentfulPaint && CC && CC.reportSoftNavs,
+      Ao = (CC, DC) => {
+        if (CC.set(DC.navigationId, DC), CC.size > 2) {
+          const DC = CC.keys().next().value;
+          void 0 !== DC && CC.delete(DC)
         }
       },
-      Af = XX => {
-        let RX = !1;
+      Ko = CC => {
+        let DC = !1;
         return () => {
-          RX || (XX(), RX = !0)
+          DC || (CC(), DC = !0)
         }
       };
-    class of {
+    class Lo {
       u
     }
-    const Lf = XX => {
-        document.prerendering ? addEventListener("prerenderingchange", XX, !0) : XX()
+    const vo = CC => {
+        document.prerendering ? addEventListener("prerenderingchange", CC, !0) : CC()
       },
-      df = [1800, 3e3],
-      hf = function(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const CX = af(RX);
-        Lf((() => {
-          const fX = DC(RX, of),
-            aX = Rf();
-          let nX, AX = Cf("FCP");
-          const oX = ff(["paint"], (XX => {
-            for (const RX of XX) "first-contentful-paint" === RX.name && (oX.disconnect(), RX.startTime < aX.firstHiddenTime && (AX.value = Math.max(RX.startTime - gC(), 0), AX.entries.push(RX), AX.navigationId = RX.navigationId || AX.navigationId, nX(!0)))
+      bo = [1800, 3e3],
+      co = function(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const lC = Po(DC);
+        vo((() => {
+          const oC = Hl(DC, Lo),
+            aC = Do();
+          let PC, AC = oo("FCP");
+          const KC = ao(["paint"], (CC => {
+            for (const DC of CC) "first-contentful-paint" === DC.name && (KC.disconnect(), DC.startTime < aC.firstHiddenTime && (AC.value = Math.max(DC.startTime - zl(), 0), AC.entries.push(DC), AC.navigationId = DC.navigationId || AC.navigationId, PC(!0)))
           }));
-          oX && (nX = sC(XX, AX, df, RX.reportAllChanges), HC((CX => {
-            AX = Cf("FCP", -1, "back-forward-cache", AX.navigationId, AX.navigationInteractionId, AX.navigationURL, wC()), nX = sC(XX, AX, df, RX.reportAllChanges), OC((() => {
-              AX.value = performance.now() - CX.timeStamp, nX(!0)
+          KC && (PC = Gl(CC, AC, bo, DC.reportAllChanges), fl((lC => {
+            AC = oo("FCP", -1, "back-forward-cache", AC.navigationId, AC.navigationInteractionId, AC.navigationURL, ml()), PC = Gl(CC, AC, bo, DC.reportAllChanges), gl((() => {
+              AC.value = performance.now() - lC.timeStamp, PC(!0)
             }))
-          }))), CX && ff(["soft-navigation"], (CX => {
-            CX.forEach((CX => {
-              fX.u && CX.navigationId && nf(fX.u, CX);
-              const aX = Math.max((CX.presentationTime || CX.paintTime || 0) - CX.startTime, 0);
-              AX = Cf("FCP", aX, "soft-navigation", CX.navigationId, CX.interactionId, CX.name, CX.startTime), nX = sC(XX, AX, df, RX.reportAllChanges), nX(!0)
+          }))), lC && ao(["soft-navigation"], (lC => {
+            lC.forEach((lC => {
+              oC.u && lC.navigationId && Ao(oC.u, lC);
+              const aC = Math.max((lC.presentationTime || lC.paintTime || 0) - lC.startTime, 0);
+              AC = oo("FCP", aC, "soft-navigation", lC.navigationId, lC.interactionId, lC.name, lC.startTime), PC = Gl(CC, AC, bo, DC.reportAllChanges), PC(!0)
             }))
-          }), RX)
+          }), DC)
         }))
       },
-      Pf = [.1, .25],
-      Gf = XX => XX.find((XX => 1 === XX.node?.nodeType)) || XX[0];
-    let Nf = 0,
-      ef = 1 / 0,
-      bf = 0;
-    const Qf = XX => {
-      for (const RX of XX) RX.interactionId && (ef = Math.min(ef, RX.interactionId), bf = Math.max(bf, RX.interactionId), Nf = bf ? (bf - ef) / 7 + 1 : 0)
+      ho = [.1, .25],
+      ko = CC => CC.find((CC => 1 === CC.node?.nodeType)) || CC[0];
+    let Qo = 0,
+      ro = 1 / 0,
+      yo = 0;
+    const io = CC => {
+      for (const DC of CC) DC.interactionId && (ro = Math.min(ro, DC.interactionId), yo = Math.max(yo, DC.interactionId), Qo = yo ? (yo - ro) / 7 + 1 : 0)
     };
-    let Tf;
-    const uf = () => Tf ? Nf : performance.interactionCount ?? 0;
-    class jf {
+    let Xo;
+    const Ro = () => Xo ? Qo : performance.interactionCount ?? 0;
+    class Eo {
       h = 0;
       v = [];
       p = new Map;
       m;
       M;
       T() {
-        return uf() - this.h
+        return Ro() - this.h
       }
       D() {
-        this.h = uf(), this.v.length = 0, this.p.clear()
+        this.h = Ro(), this.v.length = 0, this.p.clear()
       }
-      S(XX) {
-        const RX = this.T(),
-          CX = Math.min(this.v.length - 1, Math.floor(RX / 50));
-        return !RX || -1 !== CX || "soft-navigation" !== XX && "back-forward-cache" !== XX ? this.v[CX] : {
+      S(CC) {
+        const DC = this.T(),
+          lC = Math.min(this.v.length - 1, Math.floor(DC / 50));
+        return !DC || -1 !== lC || "soft-navigation" !== CC && "back-forward-cache" !== CC ? this.v[lC] : {
           k: 8,
           id: -1,
           entries: []
         }
       }
-      l(XX) {
-        if (this.m?.(XX), !XX.interactionId) return;
-        const RX = this.v.at(-1);
-        let CX = this.p.get(XX.interactionId);
-        if (CX || this.v.length < 10 || XX.duration > RX.k) {
-          if (CX ? XX.duration > CX.k ? (CX.entries = [XX], CX.k = XX.duration) : XX.duration === CX.k && XX.startTime === CX.entries[0].startTime && CX.entries.push(XX) : (CX = {
-              id: XX.interactionId,
-              entries: [XX],
-              k: XX.duration
-            }, this.p.set(CX.id, CX), this.v.push(CX)), this.v.sort(((XX, RX) => RX.k - XX.k)), this.v.length > 10) {
-            const XX = this.v.splice(10);
-            for (const RX of XX) this.p.delete(RX.id)
+      l(CC) {
+        if (this.m?.(CC), !CC.interactionId) return;
+        const DC = this.v.at(-1);
+        let lC = this.p.get(CC.interactionId);
+        if (lC || this.v.length < 10 || CC.duration > DC.k) {
+          if (lC ? CC.duration > lC.k ? (lC.entries = [CC], lC.k = CC.duration) : CC.duration === lC.k && CC.startTime === lC.entries[0].startTime && lC.entries.push(CC) : (lC = {
+              id: CC.interactionId,
+              entries: [CC],
+              k: CC.duration
+            }, this.p.set(lC.id, lC), this.v.push(lC)), this.v.sort(((CC, DC) => DC.k - CC.k)), this.v.length > 10) {
+            const CC = this.v.splice(10);
+            for (const DC of CC) this.p.delete(DC.id)
           }
-          this.M?.(CX)
+          this.M?.(lC)
         }
       }
     }
-    const Sf = XX => {
-        const RX = "requestIdleCallback" in globalThis ? 1e3 : 0,
-          CX = globalThis.requestIdleCallback || setTimeout,
-          fX = globalThis.cancelIdleCallback || clearTimeout;
-        if ("hidden" === document.visibilityState) XX();
+    const xo = CC => {
+        const DC = "requestIdleCallback" in globalThis ? 1e3 : 0,
+          lC = globalThis.requestIdleCallback || setTimeout,
+          oC = globalThis.cancelIdleCallback || clearTimeout;
+        if ("hidden" === document.visibilityState) CC();
         else {
-          const aX = Af(XX);
-          let nX = -1;
-          const AX = () => {
-            fX(nX), aX()
+          const aC = Ko(CC);
+          let PC = -1;
+          const AC = () => {
+            oC(PC), aC()
           };
-          addEventListener("visibilitychange", AX, {
+          addEventListener("visibilitychange", AC, {
             once: !0,
             capture: !0
-          }), nX = CX((() => {
-            removeEventListener("visibilitychange", AX, {
+          }), PC = lC((() => {
+            removeEventListener("visibilitychange", AC, {
               capture: !0
-            }), aX()
+            }), aC()
           }), {
-            timeout: RX
+            timeout: DC
           })
         }
       },
-      zf = [200, 500],
-      Wf = function(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const CX = DC(RX = Object.assign({}, RX), jf);
-        let fX = [],
-          aX = [],
-          nX = 0;
-        const AX = new WeakMap,
-          oX = new WeakMap;
-        let iX = !1;
-        const LX = () => {
-            iX || (iX = !0, Sf(cX))
+      no = [200, 500],
+      wo = function(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const lC = Hl(DC = Object.assign({}, DC), Eo);
+        let oC = [],
+          aC = [],
+          PC = 0;
+        const AC = new WeakMap,
+          KC = new WeakMap;
+        let LC = !1;
+        const vC = () => {
+            LC || (LC = !0, xo(bC))
           },
-          cX = () => {
-            const XX = new Set(CX.v.map((XX => AX.get(XX.entries[0])))),
-              RX = aX.length - 10;
-            aX = aX.filter(((CX, fX) => fX >= RX || XX.has(CX)));
-            const oX = new Set;
-            for (const CX of aX) {
-              const XX = dX(CX.startTime, CX.processingEnd);
-              for (const RX of XX) oX.add(RX)
+          bC = () => {
+            const CC = new Set(lC.v.map((CC => AC.get(CC.entries[0])))),
+              DC = aC.length - 10;
+            aC = aC.filter(((lC, oC) => oC >= DC || CC.has(lC)));
+            const KC = new Set;
+            for (const lC of aC) {
+              const CC = cC(lC.startTime, lC.processingEnd);
+              for (const DC of CC) KC.add(DC)
             }
-            const LX = fX.length - 10;
-            fX = fX.filter(((XX, RX) => oX.has(XX) || RX >= LX && XX.startTime > nX)), iX = !1
+            const vC = oC.length - 10;
+            oC = oC.filter(((CC, DC) => KC.has(CC) || DC >= vC && CC.startTime > PC)), LC = !1
           };
-        CX.m = XX => {
-          const CX = XX.startTime + XX.duration;
-          let fX;
-          nX = Math.max(nX, XX.processingEnd);
-          for (let nX = aX.length - 1; nX >= 0; nX--) {
-            const AX = aX[nX];
-            if (Math.abs(CX - AX.renderTime) <= 8) {
-              fX = AX, fX.startTime = Math.min(XX.startTime, fX.startTime), fX.processingStart = Math.min(XX.processingStart, fX.processingStart), fX.processingEnd = Math.max(XX.processingEnd, fX.processingEnd), RX.includeProcessedEventEntries && fX.entries.push(XX);
+        lC.m = CC => {
+          const lC = CC.startTime + CC.duration;
+          let oC;
+          PC = Math.max(PC, CC.processingEnd);
+          for (let PC = aC.length - 1; PC >= 0; PC--) {
+            const AC = aC[PC];
+            if (Math.abs(lC - AC.renderTime) <= 8) {
+              oC = AC, oC.startTime = Math.min(CC.startTime, oC.startTime), oC.processingStart = Math.min(CC.processingStart, oC.processingStart), oC.processingEnd = Math.max(CC.processingEnd, oC.processingEnd), DC.includeProcessedEventEntries && oC.entries.push(CC);
               break
             }
           }
-          fX || (fX = {
-            startTime: XX.startTime,
-            processingStart: XX.processingStart,
-            processingEnd: XX.processingEnd,
-            renderTime: CX,
-            entries: RX.includeProcessedEventEntries ? [XX] : []
-          }, aX.push(fX)), XX.interactionId && AX.set(XX, fX), LX()
-        }, CX.M = XX => {
-          if (!oX.get(XX)) {
-            const CX = XX.entries.find((XX => XX.target))?.target;
-            if (CX) {
-              const fX = RX.generateTarget?.(CX) ?? lC(CX);
-              oX.set(XX, fX)
+          oC || (oC = {
+            startTime: CC.startTime,
+            processingStart: CC.processingStart,
+            processingEnd: CC.processingEnd,
+            renderTime: lC,
+            entries: DC.includeProcessedEventEntries ? [CC] : []
+          }, aC.push(oC)), CC.interactionId && AC.set(CC, oC), vC()
+        }, lC.M = CC => {
+          if (!KC.get(CC)) {
+            const lC = CC.entries.find((CC => CC.target))?.target;
+            if (lC) {
+              const oC = DC.generateTarget?.(lC) ?? Ol(lC);
+              KC.set(CC, oC)
             } else {
-              const RX = XX.entries.find((XX => XX.targetSelector))?.targetSelector;
-              RX && oX.set(XX, RX)
+              const DC = CC.entries.find((CC => CC.targetSelector))?.targetSelector;
+              DC && KC.set(CC, DC)
             }
           }
         };
-        const dX = (XX, RX) => {
-          const CX = [];
-          for (const aX of fX)
-            if (!(aX.startTime + aX.duration < XX)) {
-              if (aX.startTime > RX) break;
-              CX.push(aX)
-            } return CX
+        const cC = (CC, DC) => {
+          const lC = [];
+          for (const aC of oC)
+            if (!(aC.startTime + aC.duration < CC)) {
+              if (aC.startTime > DC) break;
+              lC.push(aC)
+            } return lC
         };
-        ff(["long-animation-frame"], (XX => {
-            fX = fX.concat(XX), LX()
-          }), RX),
-          function(XX) {
-            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        ao(["long-animation-frame"], (CC => {
+            oC = oC.concat(CC), vC()
+          }), DC),
+          function(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             if (!globalThis.PerformanceEventTiming || !("interactionId" in PerformanceEventTiming.prototype)) return;
-            const CX = Rf();
-            Lf((() => {
-              "interactionCount" in performance || Tf || (Tf = ff(["event"], Qf, {
+            const lC = Do();
+            vo((() => {
+              "interactionCount" in performance || Xo || (Xo = ao(["event"], io, {
                 durationThreshold: 0
               }));
-              let fX, aX = Cf("INP");
-              const nX = DC(RX, jf),
-                AX = (CX, AX, oX, iX, LX) => {
-                  nX.D(), aX = Cf("INP", -1, CX, AX, oX, iX, LX), fX = sC(XX, aX, zf, RX.reportAllChanges)
+              let oC, aC = oo("INP");
+              const PC = Hl(DC, Eo),
+                AC = (lC, AC, KC, LC, vC) => {
+                  PC.D(), aC = oo("INP", -1, lC, AC, KC, LC, vC), oC = Gl(CC, aC, no, DC.reportAllChanges)
                 },
-                oX = () => {
-                  const XX = nX.S(aX.navigationType);
-                  XX && XX.k !== aX.value && (aX.value = XX.k, aX.entries = XX.entries, fX())
+                KC = () => {
+                  const CC = PC.S(aC.navigationType);
+                  CC && CC.k !== aC.value && (aC.value = CC.k, aC.entries = CC.entries, oC())
                 },
-                iX = XX => {
-                  oX(), fX(!0), AX("soft-navigation", XX.navigationId, XX.interactionId, XX.name, XX.startTime)
+                LC = CC => {
+                  KC(), oC(!0), AC("soft-navigation", CC.navigationId, CC.interactionId, CC.name, CC.startTime)
                 },
-                LX = function(XX) {
-                  let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-                  Sf((() => {
-                    for (const RX of XX) "soft-navigation" !== RX.entryType ? nX.l(RX) : iX(RX);
-                    oX(), RX && fX(!0)
+                vC = function(CC) {
+                  let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+                  xo((() => {
+                    for (const DC of CC) "soft-navigation" !== DC.entryType ? PC.l(DC) : LC(DC);
+                    KC(), DC && oC(!0)
                   }))
                 },
-                cX = ["event", "first-input"];
-              af(RX) && cX.push("soft-navigation");
-              const dX = ff(cX, LX, {
-                ...RX,
-                durationThreshold: RX.durationThreshold ?? 40
+                bC = ["event", "first-input"];
+              Po(DC) && bC.push("soft-navigation");
+              const cC = ao(bC, vC, {
+                ...DC,
+                durationThreshold: DC.durationThreshold ?? 40
               });
-              fX = sC(XX, aX, zf, RX.reportAllChanges), dX && (CX.onHidden((() => {
-                LX(dX.takeRecords(), !0)
-              })), HC((() => {
-                AX("back-forward-cache", aX.navigationId, aX.navigationInteractionId, aX.navigationURL, wC())
+              oC = Gl(CC, aC, no, DC.reportAllChanges), cC && (lC.onHidden((() => {
+                vC(cC.takeRecords(), !0)
+              })), fl((() => {
+                AC("back-forward-cache", aC.navigationId, aC.navigationInteractionId, aC.navigationURL, ml())
               })))
             }))
-          }((RX => {
-            XX((XX => {
-              if (0 === XX.entries.length) {
-                const RX = XX.navigationStartTime || 0,
-                  CX = {
+          }((DC => {
+            CC((CC => {
+              if (0 === CC.entries.length) {
+                const DC = CC.navigationStartTime || 0,
+                  lC = {
                     processedEventEntries: [],
                     longAnimationFrameEntries: [],
                     inputDelay: 0,
                     processingDuration: 0,
-                    presentationDelay: XX.value,
-                    loadState: KC(RX)
+                    presentationDelay: CC.value,
+                    loadState: Fl(DC)
                   };
-                return Object.assign(XX, {
-                  attribution: CX
+                return Object.assign(CC, {
+                  attribution: lC
                 })
               }
-              const RX = XX.entries[0],
-                fX = AX.get(RX),
-                aX = Math.max(fX.processingStart, RX.startTime),
-                nX = Math.max(RX.startTime + RX.duration, aX),
-                iX = Math.min(fX.processingEnd, nX),
-                LX = fX.entries.sort(((XX, RX) => XX.processingStart - RX.processingStart)),
-                cX = dX(RX.startTime, iX),
-                hX = CX.p.get(RX.interactionId),
-                PX = {
-                  interactionTarget: oX.get(hX),
-                  interactionType: RX.name.startsWith("key") ? "keyboard" : "pointer",
-                  interactionTime: RX.startTime,
-                  nextPaintTime: nX,
-                  processedEventEntries: LX,
-                  longAnimationFrameEntries: cX,
-                  inputDelay: aX - RX.startTime,
-                  processingDuration: iX - aX,
-                  presentationDelay: nX - iX,
-                  loadState: KC(RX.startTime),
+              const DC = CC.entries[0],
+                oC = AC.get(DC),
+                aC = Math.max(oC.processingStart, DC.startTime),
+                PC = Math.max(DC.startTime + DC.duration, aC),
+                LC = Math.min(oC.processingEnd, PC),
+                vC = oC.entries.sort(((CC, DC) => CC.processingStart - DC.processingStart)),
+                bC = cC(DC.startTime, LC),
+                hC = lC.p.get(DC.interactionId),
+                kC = {
+                  interactionTarget: KC.get(hC),
+                  interactionType: DC.name.startsWith("key") ? "keyboard" : "pointer",
+                  interactionTime: DC.startTime,
+                  nextPaintTime: PC,
+                  processedEventEntries: vC,
+                  longAnimationFrameEntries: bC,
+                  inputDelay: aC - DC.startTime,
+                  processingDuration: LC - aC,
+                  presentationDelay: PC - LC,
+                  loadState: Fl(DC.startTime),
                   longestScript: void 0,
                   totalScriptDuration: void 0,
                   totalStyleAndLayoutDuration: void 0,
                   totalPaintDuration: void 0,
                   totalUnattributedDuration: void 0
                 };
-              return (XX => {
-                const RX = XX.interactionTime,
-                  CX = XX.nextPaintTime;
-                if (!XX.longAnimationFrameEntries?.length || !RX || !CX) return;
-                const fX = XX.inputDelay,
-                  aX = XX.processingDuration;
-                let nX, AX, oX = 0,
-                  iX = 0,
-                  LX = 0,
-                  cX = 0;
-                for (const PX of XX.longAnimationFrameEntries) {
-                  iX = iX + PX.startTime + PX.duration - PX.styleAndLayoutStart;
-                  for (const XX of PX.scripts) {
-                    const CX = XX.startTime + XX.duration;
-                    if (CX < RX) continue;
-                    const LX = CX - Math.max(RX, XX.startTime),
-                      dX = XX.duration ? LX / XX.duration * XX.forcedStyleAndLayoutDuration : 0;
-                    oX += LX - dX, iX += dX, LX > cX && (AX = XX.startTime < RX + fX ? "input-delay" : XX.startTime >= RX + fX + aX ? "presentation-delay" : "processing-duration", nX = XX, cX = LX)
+              return (CC => {
+                const DC = CC.interactionTime,
+                  lC = CC.nextPaintTime;
+                if (!CC.longAnimationFrameEntries?.length || !DC || !lC) return;
+                const oC = CC.inputDelay,
+                  aC = CC.processingDuration;
+                let PC, AC, KC = 0,
+                  LC = 0,
+                  vC = 0,
+                  bC = 0;
+                for (const kC of CC.longAnimationFrameEntries) {
+                  LC = LC + kC.startTime + kC.duration - kC.styleAndLayoutStart;
+                  for (const CC of kC.scripts) {
+                    const lC = CC.startTime + CC.duration;
+                    if (lC < DC) continue;
+                    const vC = lC - Math.max(DC, CC.startTime),
+                      cC = CC.duration ? vC / CC.duration * CC.forcedStyleAndLayoutDuration : 0;
+                    KC += vC - cC, LC += cC, vC > bC && (AC = CC.startTime < DC + oC ? "input-delay" : CC.startTime >= DC + oC + aC ? "presentation-delay" : "processing-duration", PC = CC, bC = vC)
                   }
                 }
-                const dX = XX.longAnimationFrameEntries.at(-1),
-                  hX = dX ? dX.startTime + dX.duration : 0;
-                hX >= RX + fX + aX && (LX = CX - hX), nX && AX && (XX.longestScript = {
-                  entry: nX,
-                  subpart: AX,
-                  intersectingDuration: cX
-                }), XX.totalScriptDuration = oX, XX.totalStyleAndLayoutDuration = iX, XX.totalPaintDuration = LX, XX.totalUnattributedDuration = CX - RX - oX - iX - LX
-              })(PX), Object.assign(XX, {
-                attribution: PX
+                const cC = CC.longAnimationFrameEntries.at(-1),
+                  hC = cC ? cC.startTime + cC.duration : 0;
+                hC >= DC + oC + aC && (vC = lC - hC), PC && AC && (CC.longestScript = {
+                  entry: PC,
+                  subpart: AC,
+                  intersectingDuration: bC
+                }), CC.totalScriptDuration = KC, CC.totalStyleAndLayoutDuration = LC, CC.totalPaintDuration = vC, CC.totalUnattributedDuration = lC - DC - KC - LC - vC
+              })(kC), Object.assign(CC, {
+                attribution: kC
               })
-            })(RX))
-          }), RX)
+            })(DC))
+          }), DC)
       };
-    class Zf {
+    class uo {
       m;
       u;
-      l(XX) {
-        this.m?.(XX)
+      l(CC) {
+        this.m?.(CC)
       }
     }
-    const Jf = [2500, 4e3];
-    let pf = 50;
-    const Bf = [];
-    ff(["resource"], (XX => {
-      for (const RX of XX) Bf.push(RX), Bf.length > pf && Bf.shift()
+    const jo = [2500, 4e3];
+    let So = 50;
+    const Bo = [];
+    ao(["resource"], (CC => {
+      for (const DC of CC) Bo.push(DC), Bo.length > So && Bo.shift()
     }));
-    const Vf = [800, 1800],
-      Mf = XX => {
-        document.prerendering ? Lf((() => Mf(XX))) : "complete" !== document.readyState ? addEventListener("load", (() => Mf(XX)), !0) : setTimeout(XX)
+    const so = [800, 1800],
+      Zo = CC => {
+        document.prerendering ? vo((() => Zo(CC))) : "complete" !== document.readyState ? addEventListener("load", (() => Zo(CC)), !0) : setTimeout(CC)
       },
-      Uf = "load_state",
-      Ff = "time_to_first_byte";
-    var xf = class {
-        constructor(XX, RX) {
-          this.corePushMeasurement = XX, this.webVitalConfig = RX
+      Uo = "load_state",
+      To = "time_to_first_byte";
+    var Mo = class {
+        constructor(CC, DC) {
+          this.corePushMeasurement = CC, this.webVitalConfig = DC
         }
         initialize() {
           this.measureCLS(), this.measureFCP(), this.measureINP(), this.measureLCP(), this.measureTTFB()
         }
         measureCLS() {
-          var XX;
-          ! function(XX) {
-            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const CX = DC(RX = Object.assign({}, RX), mC),
-              fX = new WeakMap;
-            CX.t = XX => {
-                if (XX?.sources?.length) {
-                  const CX = Gf(XX.sources),
-                    aX = CX?.node;
-                  if (aX) {
-                    const XX = RX.generateTarget?.(aX) ?? lC(aX);
-                    fX.set(CX, XX)
+          var CC;
+          ! function(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const lC = Hl(DC = Object.assign({}, DC), ql),
+              oC = new WeakMap;
+            lC.t = CC => {
+                if (CC?.sources?.length) {
+                  const lC = ko(CC.sources),
+                    aC = lC?.node;
+                  if (aC) {
+                    const CC = DC.generateTarget?.(aC) ?? Ol(aC);
+                    oC.set(lC, CC)
                   }
                 }
               },
-              function(XX) {
-                let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-                const CX = Rf();
-                hf(Af((() => {
-                  let fX, aX = Cf("CLS", 0);
-                  const nX = DC(RX, mC),
-                    AX = (CX, AX, oX, iX, LX) => {
-                      aX = Cf("CLS", 0, CX, AX, oX, iX, LX), nX.o = 0, fX = sC(XX, aX, Pf, RX.reportAllChanges)
+              function(CC) {
+                let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+                const lC = Do();
+                co(Ko((() => {
+                  let oC, aC = oo("CLS", 0);
+                  const PC = Hl(DC, ql),
+                    AC = (lC, AC, KC, LC, vC) => {
+                      aC = oo("CLS", 0, lC, AC, KC, LC, vC), PC.o = 0, oC = Gl(CC, aC, ho, DC.reportAllChanges)
                     },
-                    oX = function() {
-                      let XX = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-                      nX.o > aX.value && (aX.value = nX.o, aX.entries = nX.i), fX(XX)
+                    KC = function() {
+                      let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+                      PC.o > aC.value && (aC.value = PC.o, aC.entries = PC.i), oC(CC)
                     },
-                    iX = XX => {
-                      oX(!0), AX("soft-navigation", XX.navigationId, XX.interactionId, XX.name, XX.startTime)
+                    LC = CC => {
+                      KC(!0), AC("soft-navigation", CC.navigationId, CC.interactionId, CC.name, CC.startTime)
                     },
-                    LX = XX => {
-                      for (const RX of XX) "soft-navigation" !== RX.entryType ? nX.l(RX) : iX(RX);
-                      oX()
+                    vC = CC => {
+                      for (const DC of CC) "soft-navigation" !== DC.entryType ? PC.l(DC) : LC(DC);
+                      KC()
                     },
-                    cX = ["layout-shift"];
-                  af(RX) && cX.push("soft-navigation");
-                  const dX = ff(cX, LX);
-                  dX && (fX = sC(XX, aX, Pf, RX.reportAllChanges), CX.onHidden((() => {
-                    LX(dX.takeRecords()), fX(!0)
-                  })), HC((() => {
-                    AX("back-forward-cache", aX.navigationId, aX.navigationInteractionId, aX.navigationURL, wC()), OC(fX)
-                  })), setTimeout(fX))
+                    bC = ["layout-shift"];
+                  Po(DC) && bC.push("soft-navigation");
+                  const cC = ao(bC, vC);
+                  cC && (oC = Gl(CC, aC, ho, DC.reportAllChanges), lC.onHidden((() => {
+                    vC(cC.takeRecords()), oC(!0)
+                  })), fl((() => {
+                    AC("back-forward-cache", aC.navigationId, aC.navigationInteractionId, aC.navigationURL, ml()), gl(oC)
+                  })), setTimeout(oC))
                 })))
-              }((RX => {
-                XX((XX => {
-                  let RX = {};
-                  if (XX.entries.length) {
-                    const CX = XX.entries.reduce(((XX, RX) => XX.value > RX.value ? XX : RX));
-                    if (CX?.sources?.length) {
-                      const XX = Gf(CX.sources);
-                      XX && (RX = {
-                        largestShiftTarget: fX.get(XX),
-                        largestShiftTime: CX.startTime,
-                        largestShiftValue: CX.value,
-                        largestShiftSource: XX,
-                        largestShiftEntry: CX,
-                        loadState: KC(CX.startTime)
+              }((DC => {
+                CC((CC => {
+                  let DC = {};
+                  if (CC.entries.length) {
+                    const lC = CC.entries.reduce(((CC, DC) => CC.value > DC.value ? CC : DC));
+                    if (lC?.sources?.length) {
+                      const CC = ko(lC.sources);
+                      CC && (DC = {
+                        largestShiftTarget: oC.get(CC),
+                        largestShiftTime: lC.startTime,
+                        largestShiftValue: lC.value,
+                        largestShiftSource: CC,
+                        largestShiftEntry: lC,
+                        loadState: Fl(lC.startTime)
                       })
                     }
                   }
-                  return Object.assign(XX, {
-                    attribution: RX
+                  return Object.assign(CC, {
+                    attribution: DC
                   })
-                })(RX))
-              }), RX)
-          }((XX => {
+                })(DC))
+              }), DC)
+          }((CC => {
             const {
-              loadState: RX,
-              largestShiftValue: CX,
-              largestShiftTime: fX,
-              largestShiftTarget: aX
-            } = XX.attribution, nX = this.buildInitialValues(XX);
-            this.addIfPresent(nX, "largest_shift_value", CX), this.addIfPresent(nX, "largest_shift_time", fX);
-            const AX = this.buildInitialContext(XX);
-            this.addIfPresent(AX, Uf, RX), this.addIfPresent(AX, "largest_shift_target", aX), this.pushMeasurement(nX, AX)
+              loadState: DC,
+              largestShiftValue: lC,
+              largestShiftTime: oC,
+              largestShiftTarget: aC
+            } = CC.attribution, PC = this.buildInitialValues(CC);
+            this.addIfPresent(PC, "largest_shift_value", lC), this.addIfPresent(PC, "largest_shift_time", oC);
+            const AC = this.buildInitialContext(CC);
+            this.addIfPresent(AC, Uo, DC), this.addIfPresent(AC, "largest_shift_target", aC), this.pushMeasurement(PC, AC)
           }), {
-            reportAllChanges: null === (XX = this.webVitalConfig) || void 0 === XX ? void 0 : XX.reportAllChanges
+            reportAllChanges: null === (CC = this.webVitalConfig) || void 0 === CC ? void 0 : CC.reportAllChanges
           })
         }
         measureFCP() {
-          var XX;
-          ! function(XX) {
-            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            const CX = DC(RX = Object.assign({}, RX), of);
-            af(RX) && (CX.u = new Map), hf((RX => {
-              XX((XX => {
-                let RX = {
+          var CC;
+          ! function(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            const lC = Hl(DC = Object.assign({}, DC), Lo);
+            Po(DC) && (lC.u = new Map), co((DC => {
+              CC((CC => {
+                let DC = {
                   timeToFirstByte: 0,
-                  firstByteToFCP: XX.value,
-                  loadState: KC(wC())
+                  firstByteToFCP: CC.value,
+                  loadState: Fl(ml())
                 };
-                if ("soft-navigation" !== XX.navigationType) {
-                  if (XX.entries.length) {
-                    const CX = vC(),
-                      fX = XX.entries.at(-1);
-                    if (CX) {
-                      const aX = CX.responseStart,
-                        nX = CX.activationStart || 0,
-                        AX = Math.max(0, aX - nX);
-                      RX = {
-                        timeToFirstByte: AX,
-                        firstByteToFCP: XX.value - AX,
-                        loadState: KC(XX.entries[0].startTime),
-                        navigationEntry: CX,
-                        fcpEntry: fX
+                if ("soft-navigation" !== CC.navigationType) {
+                  if (CC.entries.length) {
+                    const lC = tl(),
+                      oC = CC.entries.at(-1);
+                    if (lC) {
+                      const aC = lC.responseStart,
+                        PC = lC.activationStart || 0,
+                        AC = Math.max(0, aC - PC);
+                      DC = {
+                        timeToFirstByte: AC,
+                        firstByteToFCP: CC.value - AC,
+                        loadState: Fl(CC.entries[0].startTime),
+                        navigationEntry: lC,
+                        fcpEntry: oC
                       }
                     }
                   }
                 } else {
-                  const fX = CX.u?.get(XX.navigationId);
-                  fX && (RX = {
+                  const oC = lC.u?.get(CC.navigationId);
+                  oC && (DC = {
                     timeToFirstByte: 0,
-                    firstByteToFCP: XX.value,
+                    firstByteToFCP: CC.value,
                     loadState: "complete",
-                    navigationEntry: fX
+                    navigationEntry: oC
                   })
                 }
-                return Object.assign(XX, {
-                  attribution: RX
+                return Object.assign(CC, {
+                  attribution: DC
                 })
-              })(RX))
-            }), RX)
-          }((XX => {
+              })(DC))
+            }), DC)
+          }((CC => {
             const {
-              firstByteToFCP: RX,
-              timeToFirstByte: CX,
-              loadState: fX
-            } = XX.attribution, aX = this.buildInitialValues(XX);
-            this.addIfPresent(aX, "first_byte_to_fcp", RX), this.addIfPresent(aX, Ff, CX);
-            const nX = this.buildInitialContext(XX);
-            this.addIfPresent(nX, Uf, fX), this.pushMeasurement(aX, nX)
+              firstByteToFCP: DC,
+              timeToFirstByte: lC,
+              loadState: oC
+            } = CC.attribution, aC = this.buildInitialValues(CC);
+            this.addIfPresent(aC, "first_byte_to_fcp", DC), this.addIfPresent(aC, To, lC);
+            const PC = this.buildInitialContext(CC);
+            this.addIfPresent(PC, Uo, oC), this.pushMeasurement(aC, PC)
           }), {
-            reportAllChanges: null === (XX = this.webVitalConfig) || void 0 === XX ? void 0 : XX.reportAllChanges
+            reportAllChanges: null === (CC = this.webVitalConfig) || void 0 === CC ? void 0 : CC.reportAllChanges
           })
         }
         measureINP() {
-          var XX;
-          Wf((XX => {
-            var RX;
+          var CC;
+          wo((CC => {
+            var DC;
             const {
-              interactionTime: CX,
-              presentationDelay: fX,
-              inputDelay: aX,
-              processingDuration: nX,
-              nextPaintTime: AX,
-              loadState: oX,
-              interactionTarget: iX,
-              interactionType: LX,
-              totalScriptDuration: cX,
-              totalStyleAndLayoutDuration: dX,
-              totalPaintDuration: hX,
-              totalUnattributedDuration: PX,
-              longestScript: GX
-            } = XX.attribution, NX = this.buildInitialValues(XX);
-            this.addIfPresent(NX, "interaction_time", CX), this.addIfPresent(NX, "presentation_delay", fX), this.addIfPresent(NX, "input_delay", aX), this.addIfPresent(NX, "processing_duration", nX), this.addIfPresent(NX, "next_paint_time", AX), this.addNumberIfDefined(NX, "total_script_duration", cX), this.addNumberIfDefined(NX, "total_style_and_layout_duration", dX), this.addNumberIfDefined(NX, "total_paint_duration", hX), this.addNumberIfDefined(NX, "total_unattributed_duration", PX), this.addNumberIfDefined(NX, "longest_script_intersecting_duration", null === GX || void 0 === GX ? void 0 : GX.intersectingDuration);
-            const eX = this.buildInitialContext(XX);
-            this.addIfPresent(eX, Uf, oX), this.addIfPresent(eX, "interaction_target", iX), this.addIfPresent(eX, "interaction_type", LX), this.addIfPresent(eX, "longest_script_subpart", null === GX || void 0 === GX ? void 0 : GX.subpart), this.addIfPresent(eX, "longest_script_invoker_type", null === GX || void 0 === GX ? void 0 : GX.entry.invokerType), (null === (RX = this.webVitalConfig) || void 0 === RX ? void 0 : RX.trackAttributionSources) && (this.addIfPresent(eX, "longest_script_invoker", null === GX || void 0 === GX ? void 0 : GX.entry.invoker), this.addIfPresent(eX, "longest_script_source_url", null === GX || void 0 === GX ? void 0 : GX.entry.sourceURL), this.addIfPresent(eX, "longest_script_source_function_name", null === GX || void 0 === GX ? void 0 : GX.entry.sourceFunctionName), this.addIfPresent(eX, "longest_script_source_char_position", void 0 !== (null === GX || void 0 === GX ? void 0 : GX.entry.sourceCharPosition) ? String(GX.entry.sourceCharPosition) : void 0)), this.pushMeasurement(NX, eX)
+              interactionTime: lC,
+              presentationDelay: oC,
+              inputDelay: aC,
+              processingDuration: PC,
+              nextPaintTime: AC,
+              loadState: KC,
+              interactionTarget: LC,
+              interactionType: vC,
+              totalScriptDuration: bC,
+              totalStyleAndLayoutDuration: cC,
+              totalPaintDuration: hC,
+              totalUnattributedDuration: kC,
+              longestScript: QC
+            } = CC.attribution, rC = this.buildInitialValues(CC);
+            this.addIfPresent(rC, "interaction_time", lC), this.addIfPresent(rC, "presentation_delay", oC), this.addIfPresent(rC, "input_delay", aC), this.addIfPresent(rC, "processing_duration", PC), this.addIfPresent(rC, "next_paint_time", AC), this.addNumberIfDefined(rC, "total_script_duration", bC), this.addNumberIfDefined(rC, "total_style_and_layout_duration", cC), this.addNumberIfDefined(rC, "total_paint_duration", hC), this.addNumberIfDefined(rC, "total_unattributed_duration", kC), this.addNumberIfDefined(rC, "longest_script_intersecting_duration", null === QC || void 0 === QC ? void 0 : QC.intersectingDuration);
+            const yC = this.buildInitialContext(CC);
+            this.addIfPresent(yC, Uo, KC), this.addIfPresent(yC, "interaction_target", LC), this.addIfPresent(yC, "interaction_type", vC), this.addIfPresent(yC, "longest_script_subpart", null === QC || void 0 === QC ? void 0 : QC.subpart), this.addIfPresent(yC, "longest_script_invoker_type", null === QC || void 0 === QC ? void 0 : QC.entry.invokerType), (null === (DC = this.webVitalConfig) || void 0 === DC ? void 0 : DC.trackAttributionSources) && (this.addIfPresent(yC, "longest_script_invoker", null === QC || void 0 === QC ? void 0 : QC.entry.invoker), this.addIfPresent(yC, "longest_script_source_url", null === QC || void 0 === QC ? void 0 : QC.entry.sourceURL), this.addIfPresent(yC, "longest_script_source_function_name", null === QC || void 0 === QC ? void 0 : QC.entry.sourceFunctionName), this.addIfPresent(yC, "longest_script_source_char_position", void 0 !== (null === QC || void 0 === QC ? void 0 : QC.entry.sourceCharPosition) ? String(QC.entry.sourceCharPosition) : void 0)), this.pushMeasurement(rC, yC)
           }), {
-            reportAllChanges: null === (XX = this.webVitalConfig) || void 0 === XX ? void 0 : XX.reportAllChanges
+            reportAllChanges: null === (CC = this.webVitalConfig) || void 0 === CC ? void 0 : CC.reportAllChanges
           })
         }
         measureLCP() {
-          var XX;
-          ! function(XX) {
-            let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-            null != (RX = Object.assign({}, RX)).resourceBufferSize && (pf = RX.resourceBufferSize);
-            const CX = DC(RX, Zf),
-              fX = new WeakMap;
-            af(RX) && (CX.u = new Map), CX.m = XX => {
-                const CX = XX.element;
-                if (CX) {
-                  const aX = RX.generateTarget?.(CX) ?? lC(CX);
-                  fX.set(XX, aX)
-                } else XX.id && fX.set(XX, `#${XX.id}`)
+          var CC;
+          ! function(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+            null != (DC = Object.assign({}, DC)).resourceBufferSize && (So = DC.resourceBufferSize);
+            const lC = Hl(DC, uo),
+              oC = new WeakMap;
+            Po(DC) && (lC.u = new Map), lC.m = CC => {
+                const lC = CC.element;
+                if (lC) {
+                  const aC = DC.generateTarget?.(lC) ?? Ol(lC);
+                  oC.set(CC, aC)
+                } else CC.id && oC.set(CC, `#${CC.id}`)
               },
-              function(XX) {
-                let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                  CX = !1;
-                const fX = af(RX);
-                Lf((() => {
-                  let aX, nX = Rf(),
-                    AX = Cf("LCP");
-                  const oX = DC(RX, Zf),
-                    iX = (fX, oX, iX, LX, cX) => {
-                      AX = Cf("LCP", -1, fX, oX, iX, LX, cX), aX = sC(XX, AX, Jf, RX.reportAllChanges), CX = !1, "soft-navigation" === fX && (nX = Rf(!0))
+              function(CC) {
+                let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                  lC = !1;
+                const oC = Po(DC);
+                vo((() => {
+                  let aC, PC = Do(),
+                    AC = oo("LCP");
+                  const KC = Hl(DC, uo),
+                    LC = (oC, KC, LC, vC, bC) => {
+                      AC = oo("LCP", -1, oC, KC, LC, vC, bC), aC = Gl(CC, AC, jo, DC.reportAllChanges), lC = !1, "soft-navigation" === oC && (PC = Do(!0))
                     },
-                    LX = XX => {
-                      oX.u && XX.navigationId && nf(oX.u, XX), CX || aX(!0), iX("soft-navigation", XX.navigationId, XX.interactionId, XX.name, XX.startTime);
-                      const RX = XX.getLargestInteractionContentfulPaint?.();
-                      RX && cX([RX])
+                    vC = CC => {
+                      KC.u && CC.navigationId && Ao(KC.u, CC), lC || aC(!0), LC("soft-navigation", CC.navigationId, CC.interactionId, CC.name, CC.startTime);
+                      const DC = CC.getLargestInteractionContentfulPaint?.();
+                      DC && bC([DC])
                     },
-                    cX = XX => {
-                      RX.reportAllChanges || fX || (XX = XX.slice(-1));
-                      for (const RX of XX) {
-                        if (!RX) continue;
-                        if ("soft-navigation" === RX.entryType) {
-                          LX(RX);
+                    bC = CC => {
+                      DC.reportAllChanges || oC || (CC = CC.slice(-1));
+                      for (const DC of CC) {
+                        if (!DC) continue;
+                        if ("soft-navigation" === DC.entryType) {
+                          vC(DC);
                           continue
                         }
-                        let XX = 0,
-                          CX = [],
-                          fX = RX.startTime;
-                        if ("largest-contentful-paint" === RX.entryType) XX = Math.max(RX.startTime - gC(), 0), oX.l(RX), CX = [RX];
-                        else if ("interaction-contentful-paint" === RX.entryType) {
-                          const aX = RX;
-                          if (!AX.navigationId) continue;
-                          if ("interactionId" in aX && aX.interactionId != AX.navigationInteractionId) continue;
-                          fX = aX.largestContentfulPaint?.renderTime || 0, XX = Math.max(fX - RX.startTime, 0), aX.largestContentfulPaint && (oX.l(aX.largestContentfulPaint), CX = [aX.largestContentfulPaint])
+                        let CC = 0,
+                          lC = [],
+                          oC = DC.startTime;
+                        if ("largest-contentful-paint" === DC.entryType) CC = Math.max(DC.startTime - zl(), 0), KC.l(DC), lC = [DC];
+                        else if ("interaction-contentful-paint" === DC.entryType) {
+                          const aC = DC;
+                          if (!AC.navigationId) continue;
+                          if ("interactionId" in aC && aC.interactionId != AC.navigationInteractionId) continue;
+                          oC = aC.largestContentfulPaint?.renderTime || 0, CC = Math.max(oC - DC.startTime, 0), aC.largestContentfulPaint && (KC.l(aC.largestContentfulPaint), lC = [aC.largestContentfulPaint])
                         }
-                        fX < nX.firstHiddenTime && (AX.value = XX, AX.entries = CX, aX())
+                        oC < PC.firstHiddenTime && (AC.value = CC, AC.entries = lC, aC())
                       }
                     },
-                    dX = ["largest-contentful-paint"];
-                  fX && dX.push("interaction-contentful-paint", "soft-navigation");
-                  const hX = ff(dX, cX);
-                  if (hX) {
-                    aX = sC(XX, AX, Jf, RX.reportAllChanges);
-                    const nX = ["keydown", "click", "visibilitychange"],
-                      oX = XX => {
-                        if (XX.isTrusted && !CX) {
-                          const XX = AX.id;
-                          Sf((() => {
-                            if (!CX) {
-                              if (!fX) {
-                                hX.disconnect();
-                                for (const XX of nX) removeEventListener(XX, oX, {
+                    cC = ["largest-contentful-paint"];
+                  oC && cC.push("interaction-contentful-paint", "soft-navigation");
+                  const hC = ao(cC, bC);
+                  if (hC) {
+                    aC = Gl(CC, AC, jo, DC.reportAllChanges);
+                    const PC = ["keydown", "click", "visibilitychange"],
+                      KC = CC => {
+                        if (CC.isTrusted && !lC) {
+                          const CC = AC.id;
+                          xo((() => {
+                            if (!lC) {
+                              if (!oC) {
+                                hC.disconnect();
+                                for (const CC of PC) removeEventListener(CC, KC, {
                                   capture: !0
                                 })
                               }
-                              XX === AX.id && (CX = !0, aX(!0))
+                              CC === AC.id && (lC = !0, aC(!0))
                             }
                           }))
                         }
                       };
-                    for (const XX of nX) addEventListener(XX, oX, {
+                    for (const CC of PC) addEventListener(CC, KC, {
                       capture: !0
                     });
-                    HC((fX => {
-                      iX("back-forward-cache", AX.navigationId, AX.navigationInteractionId, AX.navigationURL, wC()), aX = sC(XX, AX, Jf, RX.reportAllChanges), OC((() => {
-                        AX.value = performance.now() - fX.timeStamp, CX = !0, aX(!0)
+                    fl((oC => {
+                      LC("back-forward-cache", AC.navigationId, AC.navigationInteractionId, AC.navigationURL, ml()), aC = Gl(CC, AC, jo, DC.reportAllChanges), gl((() => {
+                        AC.value = performance.now() - oC.timeStamp, lC = !0, aC(!0)
                       }))
                     }))
                   }
                 }))
-              }((RX => {
-                XX((XX => {
-                  let RX = {
+              }((DC => {
+                CC((CC => {
+                  let DC = {
                     timeToFirstByte: 0,
                     resourceLoadDelay: 0,
                     resourceLoadDuration: 0,
-                    elementRenderDelay: XX.value
+                    elementRenderDelay: CC.value
                   };
-                  if (XX.entries.length) {
-                    const aX = XX.entries.at(-1),
-                      nX = XX => XX.name === aX.url && (XX.requestStart || XX.startTime) <= aX.startTime,
-                      AX = aX.url && (Bf.findLast(nX) || performance.getEntriesByType("resource").findLast(nX));
-                    let oX;
-                    RX.target = fX.get(aX), RX.lcpEntry = aX, aX.url && (RX.url = aX.url), AX && (RX.lcpResourceEntry = AX);
-                    let iX = 0,
-                      LX = 0;
-                    if ("soft-navigation" !== XX.navigationType ? (oX = vC(), iX = oX?.activationStart ?? 0, LX = oX?.responseStart ?? 0) : (iX = XX.navigationStartTime || 0, oX = CX.u?.get(XX.navigationId)), oX) {
-                      const CX = Math.max(0, LX - iX),
-                        fX = Math.max(CX, AX ? (AX.requestStart || AX.startTime) - iX : 0),
-                        aX = Math.min(XX.value, Math.max(fX, AX ? AX.responseEnd - iX : 0));
-                      RX = {
-                        ...RX,
-                        timeToFirstByte: CX,
-                        resourceLoadDelay: fX - CX,
-                        resourceLoadDuration: aX - fX,
-                        elementRenderDelay: XX.value - aX,
-                        navigationEntry: oX
+                  if (CC.entries.length) {
+                    const aC = CC.entries.at(-1),
+                      PC = CC => CC.name === aC.url && (CC.requestStart || CC.startTime) <= aC.startTime,
+                      AC = aC.url && (Bo.findLast(PC) || performance.getEntriesByType("resource").findLast(PC));
+                    let KC;
+                    DC.target = oC.get(aC), DC.lcpEntry = aC, aC.url && (DC.url = aC.url), AC && (DC.lcpResourceEntry = AC);
+                    let LC = 0,
+                      vC = 0;
+                    if ("soft-navigation" !== CC.navigationType ? (KC = tl(), LC = KC?.activationStart ?? 0, vC = KC?.responseStart ?? 0) : (LC = CC.navigationStartTime || 0, KC = lC.u?.get(CC.navigationId)), KC) {
+                      const lC = Math.max(0, vC - LC),
+                        oC = Math.max(lC, AC ? (AC.requestStart || AC.startTime) - LC : 0),
+                        aC = Math.min(CC.value, Math.max(oC, AC ? AC.responseEnd - LC : 0));
+                      DC = {
+                        ...DC,
+                        timeToFirstByte: lC,
+                        resourceLoadDelay: oC - lC,
+                        resourceLoadDuration: aC - oC,
+                        elementRenderDelay: CC.value - aC,
+                        navigationEntry: KC
                       }
                     }
                   }
-                  return Object.assign(XX, {
-                    attribution: RX
+                  return Object.assign(CC, {
+                    attribution: DC
                   })
-                })(RX))
-              }), RX)
-          }((XX => {
-            var RX;
+                })(DC))
+              }), DC)
+          }((CC => {
+            var DC;
             const {
-              elementRenderDelay: CX,
-              resourceLoadDelay: fX,
-              resourceLoadDuration: aX,
-              timeToFirstByte: nX,
-              target: AX,
-              url: oX,
-              lcpResourceEntry: iX
-            } = XX.attribution, LX = this.buildInitialValues(XX);
-            this.addIfPresent(LX, "element_render_delay", CX), this.addIfPresent(LX, "resource_load_delay", fX), this.addIfPresent(LX, "resource_load_duration", aX), this.addIfPresent(LX, Ff, nX);
-            const cX = this.buildInitialContext(XX);
-            this.addIfPresent(cX, "element", AX), (null === (RX = this.webVitalConfig) || void 0 === RX ? void 0 : RX.trackAttributionSources) && (this.addIfPresent(cX, "resource_url", oX), this.addIfPresent(cX, "resource_delivery_type", null === iX || void 0 === iX ? void 0 : iX.deliveryType), this.addIfPresent(cX, "resource_initiator_type", null === iX || void 0 === iX ? void 0 : iX.initiatorType)), this.pushMeasurement(LX, cX)
+              elementRenderDelay: lC,
+              resourceLoadDelay: oC,
+              resourceLoadDuration: aC,
+              timeToFirstByte: PC,
+              target: AC,
+              url: KC,
+              lcpResourceEntry: LC
+            } = CC.attribution, vC = this.buildInitialValues(CC);
+            this.addIfPresent(vC, "element_render_delay", lC), this.addIfPresent(vC, "resource_load_delay", oC), this.addIfPresent(vC, "resource_load_duration", aC), this.addIfPresent(vC, To, PC);
+            const bC = this.buildInitialContext(CC);
+            this.addIfPresent(bC, "element", AC), (null === (DC = this.webVitalConfig) || void 0 === DC ? void 0 : DC.trackAttributionSources) && (this.addIfPresent(bC, "resource_url", KC), this.addIfPresent(bC, "resource_delivery_type", null === LC || void 0 === LC ? void 0 : LC.deliveryType), this.addIfPresent(bC, "resource_initiator_type", null === LC || void 0 === LC ? void 0 : LC.initiatorType)), this.pushMeasurement(vC, bC)
           }), {
-            reportAllChanges: null === (XX = this.webVitalConfig) || void 0 === XX ? void 0 : XX.reportAllChanges
+            reportAllChanges: null === (CC = this.webVitalConfig) || void 0 === CC ? void 0 : CC.reportAllChanges
           })
         }
         measureTTFB() {
-          var XX;
-          ! function(XX) {
-            ! function(XX) {
-              let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-              const CX = af(RX);
-              let fX = Cf("TTFB"),
-                aX = sC(XX, fX, Vf, RX.reportAllChanges);
-              Mf((() => {
-                const nX = vC();
-                if (nX) {
-                  const AX = nX.responseStart;
-                  fX.value = Math.max(AX - gC(), 0), fX.entries = [nX], aX(!0), HC((() => {
-                    fX = Cf("TTFB", 0, "back-forward-cache", fX.navigationId, fX.navigationInteractionId, fX.navigationURL, wC()), aX = sC(XX, fX, Vf, RX.reportAllChanges), aX(!0)
-                  })), CX && ff(["soft-navigation"], (CX => {
-                    CX.forEach((CX => {
-                      CX.navigationId && (fX = Cf("TTFB", 0, "soft-navigation", CX.navigationId, CX.interactionId, CX.name, CX.startTime), fX.entries = [CX], aX = sC(XX, fX, Vf, RX.reportAllChanges), aX(!0))
+          var CC;
+          ! function(CC) {
+            ! function(CC) {
+              let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+              const lC = Po(DC);
+              let oC = oo("TTFB"),
+                aC = Gl(CC, oC, so, DC.reportAllChanges);
+              Zo((() => {
+                const PC = tl();
+                if (PC) {
+                  const AC = PC.responseStart;
+                  oC.value = Math.max(AC - zl(), 0), oC.entries = [PC], aC(!0), fl((() => {
+                    oC = oo("TTFB", 0, "back-forward-cache", oC.navigationId, oC.navigationInteractionId, oC.navigationURL, ml()), aC = Gl(CC, oC, so, DC.reportAllChanges), aC(!0)
+                  })), lC && ao(["soft-navigation"], (lC => {
+                    lC.forEach((lC => {
+                      lC.navigationId && (oC = oo("TTFB", 0, "soft-navigation", lC.navigationId, lC.interactionId, lC.name, lC.startTime), oC.entries = [lC], aC = Gl(CC, oC, so, DC.reportAllChanges), aC(!0))
                     }))
-                  }), RX)
+                  }), DC)
                 }
               }))
-            }((RX => {
-              XX((XX => {
-                const RX = XX.entries[0];
-                let CX = {
+            }((DC => {
+              CC((CC => {
+                const DC = CC.entries[0];
+                let lC = {
                   waitingDuration: 0,
                   cacheDuration: 0,
                   dnsDuration: 0,
                   connectionDuration: 0,
                   requestDuration: 0,
-                  navigationEntry: RX
+                  navigationEntry: DC
                 };
-                if (XX.entries.length && RX instanceof PerformanceNavigationTiming) {
-                  const fX = RX.activationStart || 0,
-                    aX = Math.max((RX.workerStart || RX.fetchStart || 0) - fX, 0),
-                    nX = Math.max(RX.domainLookupStart - fX, 0),
-                    AX = Math.max(RX.connectStart - fX, 0),
-                    oX = Math.max(RX.connectEnd - fX, 0);
-                  CX = {
-                    waitingDuration: aX,
-                    cacheDuration: nX - aX,
-                    dnsDuration: AX - nX,
-                    connectionDuration: oX - AX,
-                    requestDuration: XX.value - oX,
-                    navigationEntry: RX
+                if (CC.entries.length && DC instanceof PerformanceNavigationTiming) {
+                  const oC = DC.activationStart || 0,
+                    aC = Math.max((DC.workerStart || DC.fetchStart || 0) - oC, 0),
+                    PC = Math.max(DC.domainLookupStart - oC, 0),
+                    AC = Math.max(DC.connectStart - oC, 0),
+                    KC = Math.max(DC.connectEnd - oC, 0);
+                  lC = {
+                    waitingDuration: aC,
+                    cacheDuration: PC - aC,
+                    dnsDuration: AC - PC,
+                    connectionDuration: KC - AC,
+                    requestDuration: CC.value - KC,
+                    navigationEntry: DC
                   }
                 }
-                return Object.assign(XX, {
-                  attribution: CX
+                return Object.assign(CC, {
+                  attribution: lC
                 })
-              })(RX))
+              })(DC))
             }), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
-          }((XX => {
+          }((CC => {
             const {
-              dnsDuration: RX,
-              connectionDuration: CX,
-              requestDuration: fX,
-              waitingDuration: aX,
-              cacheDuration: nX
-            } = XX.attribution, AX = this.buildInitialValues(XX);
-            this.addIfPresent(AX, "dns_duration", RX), this.addIfPresent(AX, "connection_duration", CX), this.addIfPresent(AX, "request_duration", fX), this.addIfPresent(AX, "waiting_duration", aX), this.addIfPresent(AX, "cache_duration", nX);
-            const oX = this.buildInitialContext(XX);
-            this.pushMeasurement(AX, oX)
+              dnsDuration: DC,
+              connectionDuration: lC,
+              requestDuration: oC,
+              waitingDuration: aC,
+              cacheDuration: PC
+            } = CC.attribution, AC = this.buildInitialValues(CC);
+            this.addIfPresent(AC, "dns_duration", DC), this.addIfPresent(AC, "connection_duration", lC), this.addIfPresent(AC, "request_duration", oC), this.addIfPresent(AC, "waiting_duration", aC), this.addIfPresent(AC, "cache_duration", PC);
+            const KC = this.buildInitialContext(CC);
+            this.pushMeasurement(AC, KC)
           }), {
-            reportAllChanges: null === (XX = this.webVitalConfig) || void 0 === XX ? void 0 : XX.reportAllChanges
+            reportAllChanges: null === (CC = this.webVitalConfig) || void 0 === CC ? void 0 : CC.reportAllChanges
           })
         }
-        buildInitialValues(XX) {
+        buildInitialValues(CC) {
           return {
-            [XX.name.toLowerCase()]: XX.value,
-            delta: XX.delta
+            [CC.name.toLowerCase()]: CC.value,
+            delta: CC.delta
           }
         }
-        buildInitialContext(XX) {
-          var RX;
-          const CX = null !== (RX = XR("com.grafana.faro.lastNavigationId", EX)) && void 0 !== RX ? RX : yC;
+        buildInitialContext(CC) {
+          var DC;
+          const lC = null !== (DC = CD("com.grafana.faro.lastNavigationId", YC)) && void 0 !== DC ? DC : Il;
           return {
-            id: XX.id,
-            rating: XX.rating,
-            navigation_type: XX.navigationType,
-            navigation_entry_id: CX
+            id: CC.id,
+            rating: CC.rating,
+            navigation_type: CC.navigationType,
+            navigation_entry_id: lC
           }
         }
-        pushMeasurement(XX, RX) {
+        pushMeasurement(CC, DC) {
           this.corePushMeasurement({
             type: "web-vitals",
-            values: XX
+            values: CC
           }, {
-            context: RX
+            context: DC
           })
         }
-        addIfPresent(XX, RX, CX) {
-          CX && (XX[RX] = CX)
+        addIfPresent(CC, DC, lC) {
+          lC && (CC[DC] = lC)
         }
-        addNumberIfDefined(XX, RX, CX) {
-          void 0 !== CX && (XX[RX] = CX)
+        addNumberIfDefined(CC, DC, lC) {
+          void 0 !== lC && (CC[DC] = lC)
         }
       },
-      yf = class extends RC {
+      Io = class extends Dl {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = CC
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-web-vitals", this.version = ll
         }
         initialize() {
-          this.logDebug("Initializing"), new xf(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
+          this.logDebug("Initializing"), new Mo(this.api.pushMeasurement, this.config.webVitalsInstrumentation).initialize()
         }
       };
-    const kf = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
+    const eo = /^00-[a-f0-9]{32}-[a-f0-9]{16}-[0-9]{1,2}$/;
 
-    function mf() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-      for (const RX of XX)
-        if ("traceparent" === RX.name) {
-          if (!kf.test(RX.description)) continue;
-          const [, XX, CX] = RX.description.split("-");
-          if (null != XX && null != CX) return {
-            traceId: XX,
-            spanId: CX
+    function qo() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+      for (const DC of CC)
+        if ("traceparent" === DC.name) {
+          if (!eo.test(DC.description)) continue;
+          const [, CC, lC] = DC.description.split("-");
+          if (null != CC && null != lC) return {
+            traceId: CC,
+            spanId: lC
           };
           break
         }
     }
 
-    function vf(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function to(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         wallNow: Date.now(),
         monoNow: performance.now()
       };
       const {
-        wallNow: CX,
-        monoNow: fX
-      } = RX;
-      return Math.min(CX, CX - (fX - XX))
+        wallNow: lC,
+        monoNow: oC
+      } = DC;
+      return Math.min(lC, lC - (oC - CC))
     }
 
-    function Kf(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      for (const [CX, fX] of Object.entries(RX)) {
-        const RX = XX[CX];
-        return null != RX && (VX(fX) ? fX.includes(RX) : RX === fX)
+    function Fo(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      for (const [lC, oC] of Object.entries(DC)) {
+        const DC = CC[lC];
+        return null != DC && (ZC(oC) ? oC.includes(DC) : DC === oC)
       }
       return !0
     }
 
-    function qf(XX) {
+    function Jo(CC) {
       const {
-        connectEnd: RX,
-        connectStart: CX,
-        decodedBodySize: fX,
-        domainLookupEnd: aX,
-        domainLookupStart: nX,
-        duration: AX,
-        encodedBodySize: oX,
-        fetchStart: iX,
-        initiatorType: LX,
-        name: cX,
-        nextHopProtocol: dX,
-        redirectEnd: hX,
-        redirectStart: PX,
-        renderBlockingStatus: GX,
-        requestStart: NX,
-        responseEnd: eX,
-        responseStart: bX,
-        responseStatus: QX,
-        secureConnectionStart: TX,
-        transferSize: uX,
-        workerStart: jX
-      } = XX;
+        connectEnd: DC,
+        connectStart: lC,
+        decodedBodySize: oC,
+        domainLookupEnd: aC,
+        domainLookupStart: PC,
+        duration: AC,
+        encodedBodySize: KC,
+        fetchStart: LC,
+        initiatorType: vC,
+        name: bC,
+        nextHopProtocol: cC,
+        redirectEnd: hC,
+        redirectStart: kC,
+        renderBlockingStatus: QC,
+        requestStart: rC,
+        responseEnd: yC,
+        responseStart: iC,
+        responseStatus: XC,
+        secureConnectionStart: RC,
+        transferSize: EC,
+        workerStart: xC
+      } = CC;
       return {
-        name: cX,
-        httpHost: Yf(cX),
-        duration: Df(AX),
-        tcpHandshakeTime: Df(RX - CX),
-        dnsLookupTime: Df(aX - nX),
-        tlsNegotiationTime: Df(RX - TX),
-        responseStatus: Df(QX),
-        redirectTime: Df(hX - PX),
-        requestTime: Df(bX - NX),
-        responseTime: Df(eX - bX),
-        fetchTime: Df(eX - iX),
-        serviceWorkerTime: Df(jX > 0 ? iX - jX : 0),
-        decodedBodySize: Df(fX),
-        encodedBodySize: Df(oX),
+        name: bC,
+        httpHost: Vo(bC),
+        duration: Ho(AC),
+        tcpHandshakeTime: Ho(DC - lC),
+        dnsLookupTime: Ho(aC - PC),
+        tlsNegotiationTime: Ho(DC - RC),
+        responseStatus: Ho(XC),
+        redirectTime: Ho(hC - kC),
+        requestTime: Ho(iC - rC),
+        responseTime: Ho(yC - iC),
+        fetchTime: Ho(yC - LC),
+        serviceWorkerTime: Ho(xC > 0 ? LC - xC : 0),
+        decodedBodySize: Ho(oC),
+        encodedBodySize: Ho(KC),
         cacheHitStatus: function() {
-          let XX = "fullLoad";
-          0 === uX ? fX > 0 && (XX = "cache") : null != QX ? 304 === QX && (XX = "conditionalFetch") : oX > 0 && uX < oX && (XX = "conditionalFetch");
-          return XX
+          let CC = "fullLoad";
+          0 === EC ? oC > 0 && (CC = "cache") : null != XC ? 304 === XC && (CC = "conditionalFetch") : KC > 0 && EC < KC && (CC = "conditionalFetch");
+          return CC
         }(),
-        renderBlockingStatus: Df(GX),
-        protocol: dX,
-        initiatorType: LX,
+        renderBlockingStatus: Ho(QC),
+        protocol: cC,
+        initiatorType: vC,
         visibilityState: document.visibilityState,
-        ttfb: Df(bX - NX),
-        transferSize: Df(uX)
+        ttfb: Ho(iC - rC),
+        transferSize: Ho(EC)
       }
     }
 
-    function lf(XX) {
+    function Oo(CC) {
       const {
-        activationStart: RX,
-        domComplete: CX,
-        domContentLoadedEventEnd: fX,
-        domContentLoadedEventStart: aX,
-        domInteractive: nX,
-        fetchStart: AX,
-        loadEventEnd: oX,
-        loadEventStart: iX,
-        responseStart: LX,
-        type: cX
-      } = XX, dX = function() {
-        var XX;
-        return null != (null === (XX = performance.timing) || void 0 === XX ? void 0 : XX.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
+        activationStart: DC,
+        domComplete: lC,
+        domContentLoadedEventEnd: oC,
+        domContentLoadedEventStart: aC,
+        domInteractive: PC,
+        fetchStart: AC,
+        loadEventEnd: KC,
+        loadEventStart: LC,
+        responseStart: vC,
+        type: bC
+      } = CC, cC = function() {
+        var CC;
+        return null != (null === (CC = performance.timing) || void 0 === CC ? void 0 : CC.domLoading) ? performance.timing.domLoading - performance.timeOrigin : null
       }();
-      return cR(cR({}, qf(XX)), {}, {
-        pageLoadTime: Df(CX - AX),
-        documentParsingTime: Df(dX ? nX - dX : null),
-        domProcessingTime: Df(CX - nX),
-        domContentLoadHandlerTime: Df(fX - aX),
-        onLoadTime: Df(oX - iX),
-        ttfb: Df(Math.max(LX - (null !== RX && void 0 !== RX ? RX : 0), 0)),
-        type: cX
+      return bD(bD({}, Jo(CC)), {}, {
+        pageLoadTime: Ho(lC - AC),
+        documentParsingTime: Ho(cC ? PC - cC : null),
+        domProcessingTime: Ho(lC - PC),
+        domContentLoadHandlerTime: Ho(oC - aC),
+        onLoadTime: Ho(KC - LC),
+        ttfb: Ho(Math.max(vC - (null !== DC && void 0 !== DC ? DC : 0), 0)),
+        type: bC
       })
     }
 
-    function Yf(XX) {
+    function Vo(CC) {
       try {
-        return new URL(XX).host || yC
-      } catch (RX) {
-        return yC
+        return new URL(CC).host || Il
+      } catch (DC) {
+        return Il
       }
     }
 
-    function Df(XX) {
-      return null == XX ? yC : "number" === typeof XX ? Math.round(XX > 0 ? XX : 0).toString() : XX.toString()
+    function Ho(CC) {
+      return null == CC ? Il : "number" === typeof CC ? Math.round(CC > 0 ? CC : 0).toString() : CC.toString()
     }
-    const If = {
+    const Wo = {
       initiatorType: ["xmlhttprequest", "fetch"]
     };
 
-    function wf(XX, RX, CX, fX, aX, nX, AX) {
+    function mo(CC, DC, lC, oC, aC, PC, AC) {
       try {
-        var oX = XX[nX](AX),
-          iX = oX.value
-      } catch (XX) {
-        return void CX(XX)
+        var KC = CC[PC](AC),
+          LC = KC.value
+      } catch (CC) {
+        return void lC(CC)
       }
-      oX.done ? RX(iX) : Promise.resolve(iX).then(fX, aX)
+      KC.done ? DC(LC) : Promise.resolve(LC).then(oC, aC)
     }
 
-    function Hf(XX) {
+    function fo(CC) {
       return function() {
-        var RX = this,
-          CX = arguments;
-        return new Promise((function(fX, aX) {
-          var nX = XX.apply(RX, CX);
+        var DC = this,
+          lC = arguments;
+        return new Promise((function(oC, aC) {
+          var PC = CC.apply(DC, lC);
 
-          function AX(XX) {
-            wf(nX, fX, aX, AX, oX, "next", XX)
+          function AC(CC) {
+            mo(PC, oC, aC, AC, KC, "next", CC)
           }
 
-          function oX(XX) {
-            wf(nX, fX, aX, AX, oX, "throw", XX)
+          function KC(CC) {
+            mo(PC, oC, aC, AC, KC, "throw", CC)
           }
-          AX(void 0)
+          AC(void 0)
         }))
       }
     }
-    const sf = new QC;
-    var Of = class extends RC {
+    const Go = new Xl;
+    var go = class extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = CC
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-performance", this.version = ll
       }
       initialize() {
-        var XX = this;
+        var CC = this;
         if (!("PerformanceObserver" in window)) return void this.logDebug("performance observer not supported. Disable performance instrumentation.");
-        let RX = !1;
-        const CX = () => {
-          ! function(XX) {
-            if ("complete" === document.readyState) XX();
+        let DC = !1;
+        const lC = () => {
+          ! function(CC) {
+            if ("complete" === document.readyState) CC();
             else {
-              const RX = () => {
-                "complete" === document.readyState && (XX(), document.removeEventListener("readystatechange", RX))
+              const DC = () => {
+                "complete" === document.readyState && (CC(), document.removeEventListener("readystatechange", DC))
               };
-              document.addEventListener("readystatechange", RX)
+              document.addEventListener("readystatechange", DC)
             }
-          }(Hf((function*() {
-            if (RX) return;
-            const CX = XX.api.pushEvent,
+          }(fo((function*() {
+            if (DC) return;
+            const lC = CC.api.pushEvent,
               {
-                faroNavigationId: fX
-              } = yield function(XX) {
-                let RX;
-                const CX = new Promise((XX => {
-                  RX = XX
+                faroNavigationId: oC
+              } = yield function(CC) {
+                let DC;
+                const lC = new Promise((CC => {
+                  DC = CC
                 }));
-                return new PerformanceObserver((CX => {
-                  var fX;
-                  const [aX] = CX.getEntries();
-                  if (null == aX || OX(aX.name)) return;
-                  const nX = aX.toJSON();
-                  let AX = mf(null === nX || void 0 === nX ? void 0 : nX.serverTiming);
-                  const oX = null !== (fX = XR("com.grafana.faro.lastNavigationId", EX)) && void 0 !== fX ? fX : yC,
-                    iX = cR(cR({}, lf(nX)), {}, {
-                      faroNavigationId: bR(),
-                      faroPreviousNavigationId: oX
+                return new PerformanceObserver((lC => {
+                  var oC;
+                  const [aC] = lC.getEntries();
+                  if (null == aC || gC(aC.name)) return;
+                  const PC = aC.toJSON();
+                  let AC = qo(null === PC || void 0 === PC ? void 0 : PC.serverTiming);
+                  const KC = null !== (oC = CD("com.grafana.faro.lastNavigationId", YC)) && void 0 !== oC ? oC : Il,
+                    LC = bD(bD({}, Oo(PC)), {}, {
+                      faroNavigationId: iD(),
+                      faroPreviousNavigationId: KC
                     });
-                  RR("com.grafana.faro.lastNavigationId", iX.faroNavigationId, EX), XX("faro.performance.navigation", iX, void 0, {
-                    spanContext: AX,
-                    timestampOverwriteMs: vf(nX.startTime)
-                  }), RX(iX)
+                  DD("com.grafana.faro.lastNavigationId", LC.faroNavigationId, YC), CC("faro.performance.navigation", LC, void 0, {
+                    spanContext: AC,
+                    timestampOverwriteMs: to(PC.startTime)
+                  }), DC(LC)
                 })).observe({
                   type: "navigation",
                   buffered: !0
-                }), CX
-              }(CX);
-            RX || null == fX || function(XX, RX, CX, fX) {
-              const aX = fX.trackResources;
-              new PerformanceObserver((fX => {
-                const nX = fX.getEntries(),
-                  AX = {
+                }), lC
+              }(lC);
+            DC || null == oC || function(CC, DC, lC, oC) {
+              const aC = oC.trackResources;
+              new PerformanceObserver((oC => {
+                const PC = oC.getEntries(),
+                  AC = {
                     wallNow: Date.now(),
                     monoNow: performance.now()
                   };
-                for (const oX of nX) {
-                  if (OX(oX.name)) continue;
-                  null === CX || void 0 === CX || CX.notify({
+                for (const KC of PC) {
+                  if (gC(KC.name)) continue;
+                  null === lC || void 0 === lC || lC.notify({
                     type: "resource"
                   });
-                  const fX = oX.toJSON();
-                  let nX = mf(null === fX || void 0 === fX ? void 0 : fX.serverTiming);
-                  (null == aX && Kf(fX, If) || aX) && RX("faro.performance.resource", cR(cR({}, qf(fX)), {}, {
-                    faroNavigationId: XX,
-                    faroResourceId: bR()
+                  const oC = KC.toJSON();
+                  let PC = qo(null === oC || void 0 === oC ? void 0 : oC.serverTiming);
+                  (null == aC && Fo(oC, Wo) || aC) && DC("faro.performance.resource", bD(bD({}, Jo(oC)), {}, {
+                    faroNavigationId: CC,
+                    faroResourceId: iD()
                   }), void 0, {
-                    spanContext: nX,
-                    timestampOverwriteMs: vf(fX.startTime, AX)
+                    spanContext: PC,
+                    timestampOverwriteMs: to(oC.startTime, AC)
                   })
                 }
               })).observe({
                 type: "resource",
                 buffered: !0
               })
-            }(fX, CX, sf, XX.config)
+            }(oC, lC, Go, CC.config)
           })))
         };
         this.cancelInitialization = () => {
-          RX = !0, document.removeEventListener("prerenderingchange", CX)
-        }, document.prerendering ? document.addEventListener("prerenderingchange", CX, {
+          DC = !0, document.removeEventListener("prerenderingchange", lC)
+        }, document.prerendering ? document.addEventListener("prerenderingchange", lC, {
           once: !0
-        }) : CX()
+        }) : lC()
       }
       destroy() {
-        var XX;
-        null === (XX = this.cancelInitialization) || void 0 === XX || XX.call(this), this.cancelInitialization = void 0
+        var CC;
+        null === (CC = this.cancelInitialization) || void 0 === CC || CC.call(this), this.cancelInitialization = void 0
       }
     };
-    const gf = "data-faro-user-action-name",
-      Ef = gf.replace(/-name$/, "-timeout"),
-      tf = 1e3;
+    const zo = "data-faro-user-action-name",
+      Yo = zo.replace(/-name$/, "-timeout"),
+      No = 1e3;
 
-    function rf(XX) {
-      return `data-${(XX.startsWith("data-")?XX.slice(5):XX).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
+    function po(CC) {
+      return `data-${(CC.startsWith("data-")?CC.slice(5):CC).replace(/([a-z0-9])([A-Z])/g,"$1-$2").toLowerCase()}`
     }
 
-    function Xa(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
-        CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DR;
-      if (void 0 === XX) return RX;
-      let fX = NaN;
+    function Ca(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 100,
+        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HD;
+      if (void 0 === CC) return DC;
+      let oC = NaN;
       try {
-        fX = "string" === typeof XX && "" === XX.trim() ? NaN : Number(XX)
-      } catch (aX) {}
-      return !Number.isFinite(fX) || fX <= 0 ? (CX(`initialActivityTimeout must be a finite number greater than zero; using ${RX} ms`), RX) : fX > 1e3 ? (CX(`initialActivityTimeout cannot exceed ${tf} ms; clamping to the maximum`), tf) : fX
+        oC = "string" === typeof CC && "" === CC.trim() ? NaN : Number(CC)
+      } catch (aC) {}
+      return !Number.isFinite(oC) || oC <= 0 ? (lC(`initialActivityTimeout must be a finite number greater than zero; using ${DC} ms`), DC) : oC > 1e3 ? (lC(`initialActivityTimeout cannot exceed ${No} ms; clamping to the maximum`), No) : oC
     }
 
-    function Ra(XX, RX, CX) {
-      return void 0 !== XX && window.clearTimeout(XX), window.setTimeout((() => {
-        RX()
-      }), CX)
+    function Da(CC, DC, lC) {
+      return void 0 !== CC && window.clearTimeout(CC), window.setTimeout((() => {
+        DC()
+      }), lC)
     }
 
-    function Ca(XX) {
-      return XX.type === bC
+    function la(CC) {
+      return CC.type === il
     }
-    let fa, aa;
+    let oa, aa;
 
-    function na() {
-      return fa || (fa = new QC), aa || (aa = new MutationObserver(((XX, RX) => {
-        fa.notify({
+    function Pa() {
+      return oa || (oa = new Xl), aa || (aa = new MutationObserver(((CC, DC) => {
+        oa.notify({
           type: "dom-mutation"
         })
       })), aa.observe(document, {
@@ -2470,141 +2470,141 @@ export const modules = {
         childList: !0,
         subtree: !0,
         characterData: !0
-      })), fa
+      })), oa
     }
     const Aa = "fetch",
-      oa = "xhr";
-    let ia, La, ca, da, ha = !1;
+      Ka = "xhr";
+    let La, va, ba, ca, ha = !1;
 
-    function Pa() {
-      if (ia) return ia;
+    function ka() {
+      if (La) return La;
 
-      function XX(XX) {
-        ia.notify({
-          type: eC,
-          request: XX
+      function CC(CC) {
+        La.notify({
+          type: yl,
+          request: CC
         })
       }
 
-      function RX(XX) {
-        ia.notify({
-          type: bC,
-          request: XX
+      function DC(CC) {
+        La.notify({
+          type: il,
+          request: CC
         })
       }
-      return ia = new QC, ha || (! function(XX) {
+      return La = new Xl, ha || (! function(CC) {
         let {
-          onRequestEnd: RX,
-          onRequestStart: CX
-        } = XX;
-        ca || (ca = window.fetch);
+          onRequestEnd: DC,
+          onRequestStart: lC
+        } = CC;
+        ba || (ba = window.fetch);
         window.fetch = function() {
-          var XX, fX;
-          const aX = null !== (XX = gX(arguments[0])) && void 0 !== XX ? XX : "",
-            nX = OX(aX),
-            AX = (null !== (fX = arguments[1]) && void 0 !== fX ? fX : {}).method,
-            oX = bR();
-          return nX || CX({
-            url: aX,
-            method: AX,
-            requestId: oX,
+          var CC, oC;
+          const aC = null !== (CC = zC(arguments[0])) && void 0 !== CC ? CC : "",
+            PC = gC(aC),
+            AC = (null !== (oC = arguments[1]) && void 0 !== oC ? oC : {}).method,
+            KC = iD();
+          return PC || lC({
+            url: aC,
+            method: AC,
+            requestId: KC,
             apiType: Aa
-          }), ca.apply(this, arguments).then((XX => (nX || RX({
-            url: aX,
-            method: AX,
-            requestId: oX,
+          }), ba.apply(this, arguments).then((CC => (PC || DC({
+            url: aC,
+            method: AC,
+            requestId: KC,
             apiType: Aa
-          }), XX))).catch((XX => {
-            throw nX || RX({
-              url: aX,
-              method: AX,
-              requestId: oX,
+          }), CC))).catch((CC => {
+            throw PC || DC({
+              url: aC,
+              method: AC,
+              requestId: KC,
               apiType: Aa
-            }), XX
+            }), CC
           }))
         }
       }({
-        onRequestStart: XX,
-        onRequestEnd: RX
-      }), function(XX) {
+        onRequestStart: CC,
+        onRequestEnd: DC
+      }), function(CC) {
         let {
-          onRequestStart: RX,
-          onRequestEnd: CX
-        } = XX;
-        La || (La = XMLHttpRequest.prototype.open);
+          onRequestStart: DC,
+          onRequestEnd: lC
+        } = CC;
+        va || (va = XMLHttpRequest.prototype.open);
         XMLHttpRequest.prototype.open = function() {
-          const XX = arguments[1],
-            fX = OX(XX),
-            aX = arguments[0],
-            nX = bR();
+          const CC = arguments[1],
+            oC = gC(CC),
+            aC = arguments[0],
+            PC = iD();
           this.addEventListener("loadstart", (function() {
-            fX || RX({
-              url: XX,
-              method: aX,
-              requestId: nX,
-              apiType: oa
+            oC || DC({
+              url: CC,
+              method: aC,
+              requestId: PC,
+              apiType: Ka
             })
           })), this.addEventListener("load", (function() {
-            fX || CX({
-              url: XX,
-              method: aX,
-              requestId: nX,
-              apiType: oa
+            oC || lC({
+              url: CC,
+              method: aC,
+              requestId: PC,
+              apiType: Ka
             })
           })), this.addEventListener("error", (function() {
-            fX || CX({
-              url: XX,
-              method: aX,
-              requestId: nX,
-              apiType: oa
+            oC || lC({
+              url: CC,
+              method: aC,
+              requestId: PC,
+              apiType: Ka
             })
           })), this.addEventListener("abort", (function() {
-            fX || CX({
-              url: XX,
-              method: aX,
-              requestId: nX,
-              apiType: oa
+            oC || lC({
+              url: CC,
+              method: aC,
+              requestId: PC,
+              apiType: Ka
             })
-          })), La.apply(this, arguments)
+          })), va.apply(this, arguments)
         }
       }({
-        onRequestStart: XX,
-        onRequestEnd: RX
-      }), ha = !0), ia
+        onRequestStart: CC,
+        onRequestEnd: DC
+      }), ha = !0), La
     }
-    let Ga, Na = !1;
-    let ea = function(XX) {
-      return XX[XX.Started = 0] = "Started", XX[XX.Halted = 1] = "Halted", XX[XX.Cancelled = 2] = "Cancelled", XX[XX.Ended = 3] = "Ended", XX
+    let Qa, ra = !1;
+    let ya = function(CC) {
+      return CC[CC.Started = 0] = "Started", CC[CC.Halted = 1] = "Halted", CC[CC.Cancelled = 2] = "Cancelled", CC[CC.Ended = 3] = "Ended", CC
     }({});
-    var ba = class {
-      constructor(XX, RX) {
-        let CX = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
-        this.userAction = XX, this.logDebug = RX, this.initialActivityTimeout = CX, this.http = Pa(), this.dom = na(), this.perf = (da || (da = new QC), Na || (Ga = sf.subscribe((XX => {
-          "resource" === XX.type && da.notify({
+    var ia = class {
+      constructor(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 100;
+        this.userAction = CC, this.logDebug = DC, this.initialActivityTimeout = lC, this.http = ka(), this.dom = Pa(), this.perf = (ca || (ca = new Xl), ra || (Qa = Go.subscribe((CC => {
+          "resource" === CC.type && ca.notify({
             type: "resource-entry"
           })
-        })), Na = !0), da), this.isValid = !1, this.runningRequests = new Map
+        })), ra = !0), ca), this.isValid = !1, this.runningRequests = new Map
       }
       attach() {
-        this.allMonitorsSub = (new QC).merge(this.http, this.dom, this.perf).takeWhile((() => [ea.Started, ea.Halted].includes(this.userAction.getState()))).filter((XX => !!(this.userAction.getState() !== ea.Halted || Ca(XX) && this.runningRequests.has(XX.request.requestId)))).subscribe((XX => {
-          (function(XX) {
-            return XX.type === eC
-          })(XX) && this.runningRequests.set(XX.request.requestId, XX.request), Ca(XX) && this.runningRequests.delete(XX.request.requestId), Ca(XX) ? this.userAction.getState() === ea.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
-        })), this.stateSub = this.userAction.filter((XX => [ea.Ended, ea.Cancelled].includes(XX))).first().subscribe((() => this.cleanup())), this.startupTid = Ra(this.startupTid, (() => {
+        this.allMonitorsSub = (new Xl).merge(this.http, this.dom, this.perf).takeWhile((() => [ya.Started, ya.Halted].includes(this.userAction.getState()))).filter((CC => !!(this.userAction.getState() !== ya.Halted || la(CC) && this.runningRequests.has(CC.request.requestId)))).subscribe((CC => {
+          (function(CC) {
+            return CC.type === yl
+          })(CC) && this.runningRequests.set(CC.request.requestId, CC.request), la(CC) && this.runningRequests.delete(CC.request.requestId), la(CC) ? this.userAction.getState() === ya.Halted && 0 === this.runningRequests.size && this.endAction() : (this.isValid || (this.isValid = !0, this.clearTimer(this.startupTid)), this.scheduleFollowUp())
+        })), this.stateSub = this.userAction.filter((CC => [ya.Ended, ya.Cancelled].includes(CC))).first().subscribe((() => this.cleanup())), this.startupTid = Da(this.startupTid, (() => {
           this.logDebug("User action not sent; no DOM, resource, or HTTP activity:", this.userAction.name), this.cancelAction()
         }), this.initialActivityTimeout)
       }
       scheduleFollowUp() {
         this.clearTimer(this.followUpTid), this.followUpTid = window.setTimeout((() => {
-          this.userAction.getState() === ea.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
+          this.userAction.getState() === ya.Started && this.runningRequests.size > 0 ? this.haltAction() : this.isValid ? this.endAction() : this.cancelAction()
         }), 100)
       }
       haltAction() {
-        this.userAction.getState() === ea.Started && (this.userAction.halt(), this.startHaltTimeout())
+        this.userAction.getState() === ya.Started && (this.userAction.halt(), this.startHaltTimeout())
       }
       startHaltTimeout() {
-        this.clearTimer(this.haltTid), this.haltTid = Ra(this.haltTid, (() => {
-          this.userAction.getState() === ea.Halted && this.endAction()
+        this.clearTimer(this.haltTid), this.haltTid = Da(this.haltTid, (() => {
+          this.userAction.getState() === ya.Halted && this.endAction()
         }), 1e4)
       }
       endAction() {
@@ -2614,183 +2614,183 @@ export const modules = {
         this.userAction.cancel(), this.cleanup()
       }
       cleanup() {
-        var XX, RX;
-        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (XX = this.allMonitorsSub) || void 0 === XX || XX.unsubscribe(), null === (RX = this.stateSub) || void 0 === RX || RX.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
+        var CC, DC;
+        this.clearTimer(this.startupTid), this.clearTimer(this.followUpTid), this.clearTimer(this.haltTid), null === (CC = this.allMonitorsSub) || void 0 === CC || CC.unsubscribe(), null === (DC = this.stateSub) || void 0 === DC || DC.unsubscribe(), this.allMonitorsSub = void 0, this.stateSub = void 0, this.runningRequests.clear()
       }
-      clearTimer(XX) {
-        void 0 !== XX && window.clearTimeout(XX)
+      clearTimer(CC) {
+        void 0 !== CC && window.clearTimeout(CC)
       }
     };
 
-    function Qa(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DR;
-      var CX;
+    function Xa(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HD;
+      var lC;
       const {
-        api: fX,
-        config: aX,
-        internalLogger: nX
-      } = XX, AX = Xa(null === (CX = aX.userActionsInstrumentation) || void 0 === CX ? void 0 : CX.initialActivityTimeout, 100, RX);
+        api: oC,
+        config: aC,
+        internalLogger: PC
+      } = CC, AC = Ca(null === (lC = aC.userActionsInstrumentation) || void 0 === lC ? void 0 : lC.initialActivityTimeout, 100, DC);
       return {
-        processUserEvent: function(XX) {
-          var RX, CX;
-          const nX = null !== (RX = null === (CX = aX.userActionsInstrumentation) || void 0 === CX ? void 0 : CX.dataAttributeName) && void 0 !== RX ? RX : gf,
-            AX = XX.target;
-          if (!(AX instanceof Element)) return;
-          const oX = function(XX, RX) {
-              let CX = XX;
-              for (; CX;) {
-                if (CX.hasAttribute(RX)) return CX;
-                CX = CX.parentElement
+        processUserEvent: function(CC) {
+          var DC, lC;
+          const PC = null !== (DC = null === (lC = aC.userActionsInstrumentation) || void 0 === lC ? void 0 : lC.dataAttributeName) && void 0 !== DC ? DC : zo,
+            AC = CC.target;
+          if (!(AC instanceof Element)) return;
+          const KC = function(CC, DC) {
+              let lC = CC;
+              for (; lC;) {
+                if (lC.hasAttribute(DC)) return lC;
+                lC = lC.parentElement
               }
               return null
-            }(AX, rf(nX)),
-            iX = function(XX, RX) {
-              if (!XX) return;
-              const CX = function(XX) {
-                  return rf(XX).slice(5).replace(/-(.)/g, ((XX, RX) => RX.toUpperCase()))
-                }(RX),
-                fX = XX.dataset;
-              for (const aX in fX)
-                if (aX === CX) return fX[aX]
-            }(oX, nX);
-          if (!oX || !iX) return;
-          const LX = function(XX, RX) {
-            const CX = XX.getAttribute(function(XX) {
-              const RX = rf(XX);
-              return RX.endsWith("-name") ? `${RX.slice(0,-5)}-timeout` : `${RX}-timeout`
-            }(RX));
-            return null === CX ? void 0 : Number(CX)
-          }(oX, nX);
-          fX.startUserAction(iX, {}, {
-            triggerName: XX.type,
-            initialActivityTimeout: LX
+            }(AC, po(PC)),
+            LC = function(CC, DC) {
+              if (!CC) return;
+              const lC = function(CC) {
+                  return po(CC).slice(5).replace(/-(.)/g, ((CC, DC) => DC.toUpperCase()))
+                }(DC),
+                oC = CC.dataset;
+              for (const aC in oC)
+                if (aC === lC) return oC[aC]
+            }(KC, PC);
+          if (!KC || !LC) return;
+          const vC = function(CC, DC) {
+            const lC = CC.getAttribute(function(CC) {
+              const DC = po(CC);
+              return DC.endsWith("-name") ? `${DC.slice(0,-5)}-timeout` : `${DC}-timeout`
+            }(DC));
+            return null === lC ? void 0 : Number(lC)
+          }(KC, PC);
+          oC.startUserAction(LC, {}, {
+            triggerName: CC.type,
+            initialActivityTimeout: vC
           })
         },
-        processUserActionStarted: function(XX, CX) {
-          const fX = XX,
-            aX = Xa(CX, AX, RX);
-          new ba(fX, nX.debug, aX).attach()
+        processUserActionStarted: function(CC, lC) {
+          const oC = CC,
+            aC = Ca(lC, AC, DC);
+          new ia(oC, PC.debug, aC).attach()
         }
       }
     }
-    const Ta = "user_action_start",
-      ua = {
+    const Ra = "user_action_start",
+      Ea = {
         Normal: "normal",
         Critical: "critical"
       };
-    var ja = class {
+    var xa = class {
         constructor() {
           this.buffer = []
         }
-        addItem(XX) {
-          this.buffer.push(XX)
+        addItem(CC) {
+          this.buffer.push(CC)
         }
-        flushBuffer(XX) {
-          if (BX(XX))
-            for (const RX of this.buffer) XX(RX);
+        flushBuffer(CC) {
+          if (sC(CC))
+            for (const DC of this.buffer) CC(DC);
           this.buffer.length = 0
         }
         size() {
           return this.buffer.length
         }
       },
-      Sa = class extends QC {
-        constructor(XX) {
+      na = class extends Xl {
+        constructor(CC) {
           let {
-            name: RX,
-            parentId: CX,
-            trigger: fX,
-            transports: aX,
-            attributes: nX,
-            trackUserActionsExcludeItem: AX,
-            importance: oX = ua.Normal,
-            pushEvent: iX
-          } = XX;
-          super(), this.name = RX, this.attributes = nX, this.id = bR(), this.trigger = fX, this.parentId = null !== CX && void 0 !== CX ? CX : this.id, this.trackUserActionsExcludeItem = AX, this.importance = oX, this._pushEvent = iX, this._itemBuffer = new ja, this._transports = aX, this._state = 0, this._start()
+            name: DC,
+            parentId: lC,
+            trigger: oC,
+            transports: aC,
+            attributes: PC,
+            trackUserActionsExcludeItem: AC,
+            importance: KC = Ea.Normal,
+            pushEvent: LC
+          } = CC;
+          super(), this.name = DC, this.attributes = PC, this.id = iD(), this.trigger = oC, this.parentId = null !== lC && void 0 !== lC ? lC : this.id, this.trackUserActionsExcludeItem = AC, this.importance = KC, this._pushEvent = LC, this._itemBuffer = new xa, this._transports = aC, this._state = 0, this._start()
         }
-        addItem(XX) {
-          return 0 === this._state && (this._itemBuffer.addItem(XX), !0)
+        addItem(CC) {
+          return 0 === this._state && (this._itemBuffer.addItem(CC), !0)
         }
         _start() {
-          this._state = 0, 0 === this._state && (this.startTime = hR(), this._startTimeMono = PR())
+          this._state = 0, 0 === this._state && (this.startTime = hD(), this._startTimeMono = kD())
         }
         halt() {
           0 === this._state && (this._state = 1, this.notify(this._state))
         }
         cancel() {
-          0 === this._state && this._itemBuffer.flushBuffer((XX => {
-            this._transports.execute(XX)
+          0 === this._state && this._itemBuffer.flushBuffer((CC => {
+            this._transports.execute(CC)
           })), this._state = 2, this.notify(this._state)
         }
         end() {
           if (2 === this._state) return;
-          const XX = hR(),
-            RX = PR() - this._startTimeMono;
-          this._state = 3, this._itemBuffer.flushBuffer((XX => {
-            if (function(XX, RX) {
-                return (null === RX || void 0 === RX ? void 0 : RX(XX)) || "measurement" === XX.type && "web-vitals" === XX.payload.type
-              }(XX, this.trackUserActionsExcludeItem)) return void this._transports.execute(XX);
-            const RX = tR(tR({}, XX), {}, {
-              payload: tR(tR({}, XX.payload), {}, {
+          const CC = hD(),
+            DC = kD() - this._startTimeMono;
+          this._state = 3, this._itemBuffer.flushBuffer((CC => {
+            if (function(CC, DC) {
+                return (null === DC || void 0 === DC ? void 0 : DC(CC)) || "measurement" === CC.type && "web-vitals" === CC.payload.type
+              }(CC, this.trackUserActionsExcludeItem)) return void this._transports.execute(CC);
+            const DC = ND(ND({}, CC), {}, {
+              payload: ND(ND({}, CC.payload), {}, {
                 action: {
                   parentId: this.id,
                   name: this.name
                 }
               })
             });
-            this._transports.execute(RX)
-          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", tR({
+            this._transports.execute(DC)
+          })), this._state = 3, this.notify(this._state), this._pushEvent("faro.user.action", ND({
             userActionName: this.name,
             userActionStartTime: this.startTime.toString(),
-            userActionEndTime: XX.toString(),
-            userActionDuration: RX.toString(),
+            userActionEndTime: CC.toString(),
+            userActionDuration: DC.toString(),
             userActionTrigger: this.trigger,
             userActionImportance: this.importance
-          }, kR(this.attributes)), void 0, {
+          }, eD(this.attributes)), void 0, {
             timestampOverwriteMs: this.startTime,
-            customPayloadTransformer: XX => (XX.action = {
+            customPayloadTransformer: CC => (CC.action = {
               id: this.id,
               name: this.name
-            }, XX)
+            }, CC)
           })
         }
         getState() {
           return this._state
         }
       };
-    const za = new QC;
+    const wa = new Xl;
 
-    function Wa(XX, RX) {
-      return !!XX && (0 === (null === XX || void 0 === XX ? void 0 : XX.getState()) && (XX.addItem(RX), !0))
+    function ua(CC, DC) {
+      return !!CC && (0 === (null === CC || void 0 === CC ? void 0 : CC.getState()) && (CC.addItem(DC), !0))
     }
-    var Za = class extends RC {
+    var ja = class extends Dl {
         constructor() {
-          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = CC
+          super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-user-action", this.version = ll
         }
         initialize() {
           const {
-            processUserEvent: XX,
-            processUserActionStarted: RX
-          } = Qa(NX, (XX => this.logWarn(XX)));
-          this._processUserEvent = XX, this._processKeydown = RX => {
-            [" ", "Enter"].includes(RX.key) && XX(RX)
-          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = za.subscribe((XX => {
+            processUserEvent: CC,
+            processUserActionStarted: DC
+          } = Xa(rC, (CC => this.logWarn(CC)));
+          this._processUserEvent = CC, this._processKeydown = DC => {
+            [" ", "Enter"].includes(DC.key) && CC(DC)
+          }, window.addEventListener("pointerdown", this._processUserEvent), window.addEventListener("keydown", this._processKeydown), this._userActionSub = wa.subscribe((CC => {
             let {
-              type: CX,
-              userAction: fX,
-              initialActivityTimeout: aX
-            } = XX;
-            "user_action_start" === CX && RX(fX, aX)
+              type: lC,
+              userAction: oC,
+              initialActivityTimeout: aC
+            } = CC;
+            "user_action_start" === lC && DC(oC, aC)
           }))
         }
         destroy() {
-          var XX;
-          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (XX = this._userActionSub) || void 0 === XX || XX.unsubscribe()
+          var CC;
+          this._processUserEvent && window.removeEventListener("pointerdown", this._processUserEvent), this._processKeydown && window.removeEventListener("keydown", this._processKeydown), null === (CC = this._userActionSub) || void 0 === CC || CC.unsubscribe()
         }
       },
-      Ja = class extends RC {
+      Sa = class extends Dl {
         constructor() {
-          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = CC, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
+          super(), this.name = "@grafana/faro-web-sdk:instrumentation-csp", this.version = ll, this.boundSecuritypolicyviolationHandler = this.securitypolicyviolationHandler.bind(this)
         }
         initialize() {
           document.addEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
@@ -2798,239 +2798,239 @@ export const modules = {
         destroy() {
           document.removeEventListener("securitypolicyviolation", this.boundSecuritypolicyviolationHandler)
         }
-        securitypolicyviolationHandler(XX) {
-          const RX = {
-            blockedURI: XX.blockedURI,
-            columnNumber: XX.columnNumber,
-            disposition: XX.disposition,
-            documentURI: XX.documentURI,
-            effectiveDirective: XX.effectiveDirective,
-            lineNumber: XX.lineNumber,
-            originalPolicy: XX.originalPolicy,
-            referrer: XX.referrer,
-            sample: XX.sample,
-            sourceFile: XX.sourceFile,
-            statusCode: XX.statusCode,
-            violatedDirective: XX.violatedDirective
+        securitypolicyviolationHandler(CC) {
+          const DC = {
+            blockedURI: CC.blockedURI,
+            columnNumber: CC.columnNumber,
+            disposition: CC.disposition,
+            documentURI: CC.documentURI,
+            effectiveDirective: CC.effectiveDirective,
+            lineNumber: CC.lineNumber,
+            originalPolicy: CC.originalPolicy,
+            referrer: CC.referrer,
+            sample: CC.sample,
+            sourceFile: CC.sourceFile,
+            statusCode: CC.statusCode,
+            violatedDirective: CC.violatedDirective
           };
-          this.api.pushEvent("securitypolicyviolation", kR(RX))
+          this.api.pushEvent("securitypolicyviolation", eD(DC))
         }
       };
-    var pa = class extends QC {
-      constructor(XX, RX) {
-        var CX, fX, aX, nX;
-        super(), this._tracking = !1, this.eventsObservable = XX, this._options = {
-          inactivityMs: null !== (CX = null === RX || void 0 === RX ? void 0 : RX.inactivityMs) && void 0 !== CX ? CX : 100,
-          drainTimeoutMs: null !== (fX = null === RX || void 0 === RX ? void 0 : RX.drainTimeoutMs) && void 0 !== fX ? fX : 1e4,
-          isOperationStart: null !== (aX = null === RX || void 0 === RX ? void 0 : RX.isOperationStart) && void 0 !== aX ? aX : () => {},
-          isOperationEnd: null !== (nX = null === RX || void 0 === RX ? void 0 : RX.isOperationEnd) && void 0 !== nX ? nX : () => {}
+    var Ba = class extends Xl {
+      constructor(CC, DC) {
+        var lC, oC, aC, PC;
+        super(), this._tracking = !1, this.eventsObservable = CC, this._options = {
+          inactivityMs: null !== (lC = null === DC || void 0 === DC ? void 0 : DC.inactivityMs) && void 0 !== lC ? lC : 100,
+          drainTimeoutMs: null !== (oC = null === DC || void 0 === DC ? void 0 : DC.drainTimeoutMs) && void 0 !== oC ? oC : 1e4,
+          isOperationStart: null !== (aC = null === DC || void 0 === DC ? void 0 : DC.isOperationStart) && void 0 !== aC ? aC : () => {},
+          isOperationEnd: null !== (PC = null === DC || void 0 === DC ? void 0 : DC.isOperationEnd) && void 0 !== PC ? PC : () => {}
         }, this._initialize()
       }
       _initialize() {
-        this.eventsObservable.filter((() => this._tracking)).subscribe((XX => {
-          var RX;
-          this._lastEventTime = PR(), null === (RX = this._currentEvents) || void 0 === RX || RX.push(XX);
-          const CX = this._options.isOperationStart(XX);
-          var fX;
-          CX && (null === (fX = this._activeOperations) || void 0 === fX || fX.set(CX, !0));
-          const aX = this._options.isOperationEnd(XX);
-          var nX;
-          aX && (null === (nX = this._activeOperations) || void 0 === nX || nX.delete(aX));
+        this.eventsObservable.filter((() => this._tracking)).subscribe((CC => {
+          var DC;
+          this._lastEventTime = kD(), null === (DC = this._currentEvents) || void 0 === DC || DC.push(CC);
+          const lC = this._options.isOperationStart(CC);
+          var oC;
+          lC && (null === (oC = this._activeOperations) || void 0 === oC || oC.set(lC, !0));
+          const aC = this._options.isOperationEnd(CC);
+          var PC;
+          aC && (null === (PC = this._activeOperations) || void 0 === PC || PC.delete(aC));
           this._scheduleInactivityCheck()
         }))
       }
       startTracking() {
-        this._tracking || (this._tracking = !0, this._startTime = PR(), this._lastEventTime = this._startTime, this.notify({
+        this._tracking || (this._tracking = !0, this._startTime = kD(), this._lastEventTime = this._startTime, this.notify({
           message: "tracking-started"
         }), this._currentEvents = [], this._activeOperations = new Map, this._scheduleInactivityCheck())
       }
       stopTracking() {
-        let XX;
-        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), XX = this.hasActiveOperations() ? PR() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
+        let CC;
+        this._tracking = !1, this._clearTimer(this._inactivityTid), this._clearTimer(this._drainTid), CC = this.hasActiveOperations() ? kD() - this._startTime : this._lastEventTime ? this._lastEventTime - this._startTime : 0, this.notify({
           message: "tracking-ended",
           events: this._currentEvents,
-          duration: XX
+          duration: CC
         })
       }
       _scheduleInactivityCheck() {
-        this._inactivityTid = Ba(this._inactivityTid, (() => {
+        this._inactivityTid = sa(this._inactivityTid, (() => {
           this.hasActiveOperations() ? this._startDrainTimeout() : this.stopTracking()
         }), this._options.inactivityMs)
       }
       _startDrainTimeout() {
-        this._drainTid = Ba(this._drainTid, (() => {
+        this._drainTid = sa(this._drainTid, (() => {
           this.stopTracking()
         }), this._options.drainTimeoutMs)
       }
       hasActiveOperations() {
         return !!this._activeOperations && this._activeOperations.size > 0
       }
-      _clearTimer(XX) {
-        XX && clearTimeout(XX)
+      _clearTimer(CC) {
+        CC && clearTimeout(CC)
       }
     };
 
-    function Ba(XX, RX, CX) {
-      return XX && clearTimeout(XX), XX = setTimeout((() => {
-        RX()
-      }), CX)
+    function sa(CC, DC, lC) {
+      return CC && clearTimeout(CC), CC = setTimeout((() => {
+        DC()
+      }), lC)
     }
-    let Va;
-    const Ma = new Set,
-      Ua = new Map;
-    let Fa, xa, ya, ka, ma, va, Ka, qa, la = !1;
-    var Ya = class extends RC {
+    let Za;
+    const Ua = new Set,
+      Ta = new Map;
+    let da, Ma, Ia, ea, qa, ta, Fa, Ja, Oa = !1;
+    var Va = class extends Dl {
       constructor() {
-        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = CC
+        super(...arguments), this.name = "@grafana/faro-web-sdk:instrumentation-navigation", this.version = ll
       }
       initialize() {
-        const XX = Pa(),
-          RX = na(),
-          CX = function() {
-            function XX(XX, RX) {
-              const CX = null !== RX && void 0 !== RX ? RX : location.href;
-              CX !== xa && (Fa.notify({
+        const CC = ka(),
+          DC = Pa(),
+          lC = function() {
+            function CC(CC, DC) {
+              const lC = null !== DC && void 0 !== DC ? DC : location.href;
+              lC !== Ma && (da.notify({
                 type: "url-change",
-                from: xa,
-                to: CX,
-                trigger: XX
-              }), xa = CX)
+                from: Ma,
+                to: lC,
+                trigger: CC
+              }), Ma = lC)
             }
-            if (Fa || (Fa = new QC, xa = location.href), !la)
+            if (da || (da = new Xl, Ma = location.href), !Oa)
               if ("navigation" in window && "NavigateEvent" in window) {
-                Ka = RX => {
+                Fa = DC => {
                   try {
-                    const CX = null === RX || void 0 === RX ? void 0 : RX.destination;
-                    (null === CX || void 0 === CX ? void 0 : CX.sameDocument) && "string" === typeof CX.url && XX("navigate", CX.url)
-                  } catch (CX) {}
-                }, window.navigation.addEventListener("navigate", Ka);
-                const RX = window.NavigateEvent;
-                RX && RX.prototype && "function" === typeof RX.prototype.intercept && (qa || (qa = RX.prototype.intercept), RX.prototype.intercept = function(RX) {
+                    const lC = null === DC || void 0 === DC ? void 0 : DC.destination;
+                    (null === lC || void 0 === lC ? void 0 : lC.sameDocument) && "string" === typeof lC.url && CC("navigate", lC.url)
+                  } catch (lC) {}
+                }, window.navigation.addEventListener("navigate", Fa);
+                const DC = window.NavigateEvent;
+                DC && DC.prototype && "function" === typeof DC.prototype.intercept && (Ja || (Ja = DC.prototype.intercept), DC.prototype.intercept = function(DC) {
                   try {
-                    const RX = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
-                      CX = null === this || void 0 === this ? void 0 : this.destination;
-                    RX && CX && !1 === CX.sameDocument && "string" === typeof CX.url && XX("navigate-intercept", CX.url)
-                  } catch (CX) {}
-                  return qa.call(this, RX)
-                }), la = !0
-              } else ya || (ya = window.history.pushState), window.history.pushState = function() {
-                for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-                const aX = ya.apply(window.history, CX);
-                return XX("pushState"), aX
-              }, ka || (ka = window.history.replaceState), window.history.replaceState = function() {
-                for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-                const aX = ka.apply(window.history, CX);
-                return XX("replaceState"), aX
-              }, ma = () => XX("popstate"), va = () => XX("hashchange"), window.addEventListener("popstate", ma), window.addEventListener("hashchange", va), la = !0;
-            return Fa
+                    const DC = !!(null === this || void 0 === this ? void 0 : this.canIntercept),
+                      lC = null === this || void 0 === this ? void 0 : this.destination;
+                    DC && lC && !1 === lC.sameDocument && "string" === typeof lC.url && CC("navigate-intercept", lC.url)
+                  } catch (lC) {}
+                  return Ja.call(this, DC)
+                }), Oa = !0
+              } else Ia || (Ia = window.history.pushState), window.history.pushState = function() {
+                for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+                const aC = Ia.apply(window.history, lC);
+                return CC("pushState"), aC
+              }, ea || (ea = window.history.replaceState), window.history.replaceState = function() {
+                for (var DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
+                const aC = ea.apply(window.history, lC);
+                return CC("replaceState"), aC
+              }, qa = () => CC("popstate"), ta = () => CC("hashchange"), window.addEventListener("popstate", qa), window.addEventListener("hashchange", ta), Oa = !0;
+            return da
           }(),
-          fX = (aX = ["pointerdown", "keydown"], Va || (Va = new QC), aX.forEach((XX => {
-            if (!Ma.has(XX)) {
-              const RX = () => {
-                Va.notify({
+          oC = (aC = ["pointerdown", "keydown"], Za || (Za = new Xl), aC.forEach((CC => {
+            if (!Ua.has(CC)) {
+              const DC = () => {
+                Za.notify({
                   type: "interaction",
-                  name: XX
+                  name: CC
                 })
               };
-              window.addEventListener(XX, RX), Ma.add(XX), Ua.set(XX, RX)
+              window.addEventListener(CC, DC), Ua.add(CC), Ta.set(CC, DC)
             }
-          })), Va);
-        var aX;
-        const nX = new pa((new QC).merge(XX, RX, CX), {
+          })), Za);
+        var aC;
+        const PC = new Ba((new Xl).merge(CC, DC, lC), {
           inactivityMs: 100,
           drainTimeoutMs: 1e4,
-          isOperationStart: XX => function(XX) {
-            return XX.type === eC
-          }(XX) ? XX.request.requestId : void 0,
-          isOperationEnd: XX => function(XX) {
-            return XX.type === bC
-          }(XX) ? XX.request.requestId : void 0
+          isOperationStart: CC => function(CC) {
+            return CC.type === yl
+          }(CC) ? CC.request.requestId : void 0,
+          isOperationEnd: CC => function(CC) {
+            return CC.type === il
+          }(CC) ? CC.request.requestId : void 0
         });
-        nX.filter((XX => "tracking-ended" === XX.message)).subscribe((XX => {
-          var RX, CX;
-          if ((null === (RX = XX.events) || void 0 === RX ? void 0 : RX.some((XX => "url-change" === XX.type))) && (null === (CX = XX.events) || void 0 === CX ? void 0 : CX.some((XX => "dom-mutation" === XX.type)))) {
-            var fX;
-            const RX = null === (fX = XX.events) || void 0 === fX ? void 0 : fX.find((XX => "url-change" === XX.type));
-            NX.api.pushEvent("faro.navigation", {
-              fromUrl: null === RX || void 0 === RX ? void 0 : RX.from,
-              toUrl: null === RX || void 0 === RX ? void 0 : RX.to,
+        PC.filter((CC => "tracking-ended" === CC.message)).subscribe((CC => {
+          var DC, lC;
+          if ((null === (DC = CC.events) || void 0 === DC ? void 0 : DC.some((CC => "url-change" === CC.type))) && (null === (lC = CC.events) || void 0 === lC ? void 0 : lC.some((CC => "dom-mutation" === CC.type)))) {
+            var oC;
+            const DC = null === (oC = CC.events) || void 0 === oC ? void 0 : oC.find((CC => "url-change" === CC.type));
+            rC.api.pushEvent("faro.navigation", {
+              fromUrl: null === DC || void 0 === DC ? void 0 : DC.from,
+              toUrl: null === DC || void 0 === DC ? void 0 : DC.to,
               sameDocument: String(!0),
-              duration: XX.duration
+              duration: CC.duration
             })
           }
-        })), fX.subscribe((() => {
-          nX.startTracking()
+        })), oC.subscribe((() => {
+          PC.startTracking()
         }))
       }
     };
 
-    function Da() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      const RX = [new Za, new xC, new yf, new fC, new kC, new Ya];
-      return !1 !== XX.enablePerformanceInstrumentation && RX.unshift(new Of), !1 !== XX.enableContentSecurityPolicyInstrumentation && RX.push(new Ja), !1 !== XX.captureConsole && RX.push(new UC), RX
+    function Ha() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      const DC = [new ja, new Ml, new Io, new ol, new el, new Va];
+      return !1 !== CC.enablePerformanceInstrumentation && DC.unshift(new go), !1 !== CC.enableContentSecurityPolicyInstrumentation && DC.push(new Sa), !1 !== CC.captureConsole && DC.push(new Tl), DC
     }
-    var Ia = CX(7666);
-    let wa, Ha;
+    var Wa = lC(7934);
+    let ma, fa;
 
-    function sa() {
-      const XX = "undefined" !== typeof navigator ? navigator.userAgent : "";
-      return wa === XX && Ha || (Ha = new Ia.UAParser(XX).getResult(), wa = XX), Ha
+    function Ga() {
+      const CC = "undefined" !== typeof navigator ? navigator.userAgent : "";
+      return ma === CC && fa || (fa = new Wa.UAParser(CC).getResult(), ma = CC), fa
     }
-    const Oa = () => {
+    const ga = () => {
         const {
-          browser: XX,
-          os: RX,
-          ua: CX
-        } = sa(), {
-          name: fX,
-          version: aX
-        } = XX, {
-          name: nX,
-          version: AX
-        } = RX, oX = navigator.language, iX = CX.includes("Mobi"), LX = function() {
-          if (!fX || !aX) return;
+          browser: CC,
+          os: DC,
+          ua: lC
+        } = Ga(), {
+          name: oC,
+          version: aC
+        } = CC, {
+          name: PC,
+          version: AC
+        } = DC, KC = navigator.language, LC = lC.includes("Mobi"), vC = function() {
+          if (!oC || !aC) return;
           if ("userAgentData" in navigator && navigator.userAgentData) return navigator.userAgentData.brands
         }();
         return {
           browser: {
-            name: null !== fX && void 0 !== fX ? fX : yC,
-            version: null !== aX && void 0 !== aX ? aX : yC,
-            os: `${null!==nX&&void 0!==nX?nX:yC} ${null!==AX&&void 0!==AX?AX:yC}`,
-            userAgent: null !== CX && void 0 !== CX ? CX : yC,
-            language: null !== oX && void 0 !== oX ? oX : yC,
-            mobile: iX,
-            brands: null !== LX && void 0 !== LX ? LX : yC,
+            name: null !== oC && void 0 !== oC ? oC : Il,
+            version: null !== aC && void 0 !== aC ? aC : Il,
+            os: `${null!==PC&&void 0!==PC?PC:Il} ${null!==AC&&void 0!==AC?AC:Il}`,
+            userAgent: null !== lC && void 0 !== lC ? lC : Il,
+            language: null !== KC && void 0 !== KC ? KC : Il,
+            mobile: LC,
+            brands: null !== vC && void 0 !== vC ? vC : Il,
             viewportWidth: `${window.innerWidth}`,
             viewportHeight: `${window.innerHeight}`
           }
         }
       },
-      ga = () => {
+      za = () => {
         const {
-          name: XX,
-          version: RX
-        } = sa().os;
-        if (!XX && !RX) return {};
-        const CX = {};
-        return XX && (CX.name = XX), RX && (CX.version = RX), {
-          os: CX
+          name: CC,
+          version: DC
+        } = Ga().os;
+        if (!CC && !DC) return {};
+        const lC = {};
+        return CC && (lC.name = CC), DC && (lC.version = DC), {
+          os: lC
         }
       };
 
-    function Ea(XX) {
-      var RX, CX, fX;
+    function Ya(CC) {
+      var DC, lC, oC;
       return {
-        id: null !== (RX = null === (CX = NX.config) || void 0 === CX || null === (CX = CX.sessionTracking) || void 0 === CX || null === (fX = CX.generateSessionId) || void 0 === fX ? void 0 : fX.call(CX)) && void 0 !== RX ? RX : bR(),
-        attributes: XX
+        id: null !== (DC = null === (lC = rC.config) || void 0 === lC || null === (lC = lC.sessionTracking) || void 0 === lC || null === (oC = lC.generateSessionId) || void 0 === oC ? void 0 : oC.call(lC)) && void 0 !== DC ? DC : iD(),
+        attributes: CC
       }
     }
-    const ta = () => ({
+    const Na = () => ({
       sdk: {
         name: "faro-web",
-        version: CC
+        version: ll
       }
     });
-    var ra = class extends XC {
+    var pa = class extends Cl {
       isBatched() {
         return !1
       }
@@ -3038,10 +3038,10 @@ export const modules = {
         return []
       }
     };
-    let Xn = function(XX) {
-      return XX.EXCEPTION = "exception", XX.LOG = "log", XX.MEASUREMENT = "measurement", XX.TRACE = "trace", XX.EVENT = "event", XX
+    let CP = function(CC) {
+      return CC.EXCEPTION = "exception", CC.LOG = "log", CC.MEASUREMENT = "measurement", CC.TRACE = "trace", CC.EVENT = "event", CC
     }({});
-    const Rn = {
+    const DP = {
       exception: "exceptions",
       log: "logs",
       measurement: "measurements",
@@ -3049,356 +3049,356 @@ export const modules = {
       event: "events"
     };
 
-    function Cn(XX, RX) {
-      var CX, fX;
-      if (void 0 === RX) return XX;
-      if (void 0 === XX) return {
-        resourceSpans: RX
+    function lP(CC, DC) {
+      var lC, oC;
+      if (void 0 === DC) return CC;
+      if (void 0 === CC) return {
+        resourceSpans: DC
       };
-      const aX = null === (CX = XX.resourceSpans) || void 0 === CX ? void 0 : CX[0];
-      if (void 0 === aX) return XX;
-      const nX = (null === aX || void 0 === aX ? void 0 : aX.scopeSpans) || [],
-        AX = (null === RX || void 0 === RX || null === (fX = RX[0]) || void 0 === fX ? void 0 : fX.scopeSpans) || [];
-      return tR(tR({}, XX), {}, {
-        resourceSpans: [tR(tR({}, aX), {}, {
-          scopeSpans: [...nX, ...AX]
+      const aC = null === (lC = CC.resourceSpans) || void 0 === lC ? void 0 : lC[0];
+      if (void 0 === aC) return CC;
+      const PC = (null === aC || void 0 === aC ? void 0 : aC.scopeSpans) || [],
+        AC = (null === DC || void 0 === DC || null === (oC = DC[0]) || void 0 === oC ? void 0 : oC.scopeSpans) || [];
+      return ND(ND({}, CC), {}, {
+        resourceSpans: [ND(ND({}, aC), {}, {
+          scopeSpans: [...PC, ...AC]
         })]
       })
     }
 
-    function fn(XX) {
-      let RX = {
+    function oP(CC) {
+      let DC = {
         meta: {}
       };
-      return void 0 !== XX[0] && (RX.meta = XX[0].meta), XX.forEach((XX => {
-        switch (XX.type) {
+      return void 0 !== CC[0] && (DC.meta = CC[0].meta), CC.forEach((CC => {
+        switch (CC.type) {
           case "log":
           case "event":
           case "exception":
           case "measurement": {
-            const CX = Rn[XX.type],
-              fX = RX[CX];
-            RX = tR(tR({}, RX), {}, {
-              [CX]: void 0 === fX ? [XX.payload] : [...fX, XX.payload]
+            const lC = DP[CC.type],
+              oC = DC[lC];
+            DC = ND(ND({}, DC), {}, {
+              [lC]: void 0 === oC ? [CC.payload] : [...oC, CC.payload]
             });
             break
           }
           case "trace":
-            RX = tR(tR({}, RX), {}, {
-              traces: Cn(RX.traces, XX.payload.resourceSpans)
+            DC = ND(ND({}, DC), {}, {
+              traces: lP(DC.traces, CC.payload.resourceSpans)
             })
         }
-      })), RX
+      })), DC
     }
-    var an = class extends ra {
+    var aP = class extends pa {
       constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        super(), this.options = XX, this.name = "@grafana/faro-web-sdk:transport-console", this.version = CC
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        super(), this.options = CC, this.name = "@grafana/faro-web-sdk:transport-console", this.version = ll
       }
-      send(XX) {
-        var RX;
-        return this.unpatchedConsole[null !== (RX = this.options.level) && void 0 !== RX ? RX : TC.DEBUG]("New event", fn([XX]))
+      send(CC) {
+        var DC;
+        return this.unpatchedConsole[null !== (DC = this.options.level) && void 0 !== DC ? DC : Rl.DEBUG]("New event", oP([CC]))
       }
     };
-    const nn = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      An = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
-      Ln = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
-      cn = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
-      dn = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      hn = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const PP = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun), ([0-9]{2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) ([0-9]{4}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      AP = /^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday), ([0-9]{2})-(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-([0-9]{2}) ([0-9]{2}):([0-9]{2}):([0-9]{2}) GMT$/,
+      KP = /^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (?:(?:([0-9]{2}))|(?: ([0-9]))) ([0-9]{2}):([0-9]{2}):([0-9]{2}) ([0-9]{4})$/,
+      LP = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      vP = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      bP = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
-    function Pn(XX) {
+    function cP(CC) {
       let {
-        weekday: RX,
-        day: CX,
-        month: fX,
-        year: aX,
-        hour: nX,
-        minute: AX,
-        second: oX
-      } = XX;
-      if (aX < 1900 || CX < 1 || nX > 23 || AX > 59 || oX > 60) return;
-      const iX = 60 === oX,
-        LX = new Date(0);
-      return LX.setUTCFullYear(aX, fX, CX), LX.setUTCHours(nX, AX, iX ? 59 : oX, 0), LX.getUTCDay() === RX && LX.getUTCDate() === CX && LX.getUTCMonth() === fX && LX.getUTCFullYear() === aX && LX.getUTCHours() === nX && LX.getUTCMinutes() === AX && LX.getUTCSeconds() === (iX ? 59 : oX) ? LX.getTime() + (iX ? 1e3 : 0) : void 0
+        weekday: DC,
+        day: lC,
+        month: oC,
+        year: aC,
+        hour: PC,
+        minute: AC,
+        second: KC
+      } = CC;
+      if (aC < 1900 || lC < 1 || PC > 23 || AC > 59 || KC > 60) return;
+      const LC = 60 === KC,
+        vC = new Date(0);
+      return vC.setUTCFullYear(aC, oC, lC), vC.setUTCHours(PC, AC, LC ? 59 : KC, 0), vC.getUTCDay() === DC && vC.getUTCDate() === lC && vC.getUTCMonth() === oC && vC.getUTCFullYear() === aC && vC.getUTCHours() === PC && vC.getUTCMinutes() === AC && vC.getUTCSeconds() === (LC ? 59 : KC) ? vC.getTime() + (LC ? 1e3 : 0) : void 0
     }
-    var Gn = class {
-      constructor(XX) {
-        this.options = XX, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
+    var hP = class {
+      constructor(CC) {
+        this.options = CC, this.admitted = 0, this.inProgress = 0, this.sequence = 0, this.nextSendAt = 0, this.attemptQueue = [], this.waiting = [], this.unloading = !1
       }
       reserve() {
-        var XX = this;
+        var CC = this;
         if (this.admitted >= this.options.bufferSize) return;
         this.admitted++;
-        const RX = this.sequence++;
-        let CX = !1;
+        const DC = this.sequence++;
+        let lC = !1;
         return {
           deliver: function() {
-            var CX = Hf((function*(CX) {
-              const fX = XX.options.getNow();
-              let aX, nX = 0;
+            var lC = fo((function*(lC) {
+              const oC = CC.options.getNow();
+              let aC, PC = 0;
               for (;;) {
-                var AX, oX, iX;
-                const LX = XX.options.retry.maxAttempts - nX,
-                  cX = yield XX.runAttempt((() => CX(LX, XX.unloading)), nX > 0);
-                if (nX += cX.attemptsMade, "success" === cX.kind) return {
+                var AC, KC, LC;
+                const vC = CC.options.retry.maxAttempts - PC,
+                  bC = yield CC.runAttempt((() => lC(vC, CC.unloading)), PC > 0);
+                if (PC += bC.attemptsMade, "success" === bC.kind) return {
                   kind: "success",
-                  attempts: nX,
-                  elapsedTimeMs: XX.options.getNow() - fX
+                  attempts: PC,
+                  elapsedTimeMs: CC.options.getNow() - oC
                 };
-                if (aX = cX.failure, "terminal" === cX.kind || XX.unloading) return {
+                if (aC = bC.failure, "terminal" === bC.kind || CC.unloading) return {
                   kind: "terminal",
-                  attempts: nX,
-                  elapsedTimeMs: XX.options.getNow() - fX,
-                  failure: aX
+                  attempts: PC,
+                  elapsedTimeMs: CC.options.getNow() - oC,
+                  failure: aC
                 };
-                if (nX >= XX.options.retry.maxAttempts) return {
+                if (PC >= CC.options.retry.maxAttempts) return {
                   kind: "terminal",
-                  attempts: nX,
-                  elapsedTimeMs: XX.options.getNow() - fX,
-                  failure: aX,
+                  attempts: PC,
+                  elapsedTimeMs: CC.options.getNow() - oC,
+                  failure: aC,
                   reason: "retries-exhausted"
                 };
-                if (null != cX.retryAfterMs && cX.retryAfterMs > XX.options.retry.maxBackoffMs) return {
+                if (null != bC.retryAfterMs && bC.retryAfterMs > CC.options.retry.maxBackoffMs) return {
                   kind: "terminal",
-                  attempts: nX,
-                  elapsedTimeMs: XX.options.getNow() - fX,
-                  failure: aX,
+                  attempts: PC,
+                  elapsedTimeMs: CC.options.getNow() - oC,
+                  failure: aC,
                   reason: "retry-after-too-long"
                 };
-                const dX = Math.min(null !== (AX = cX.retryAfterMs) && void 0 !== AX ? AX : XX.options.retry.initialBackoffMs * Math.pow(XX.options.retry.backoffMultiplier, nX - 1), XX.options.retry.maxBackoffMs);
-                if (null === (oX = (iX = XX.options).onRetry) || void 0 === oX || oX.call(iX, dX, nX + 1), yield XX.waitForTurn(RX, dX)) {
-                  const RX = XX.options.retry.maxAttempts - nX,
-                    aX = yield XX.runAttempt((() => CX(RX, !0)));
-                  return nX += aX.attemptsMade, {
-                    kind: "success" === aX.kind ? "success" : "terminal",
-                    attempts: nX,
-                    elapsedTimeMs: XX.options.getNow() - fX,
-                    failure: "success" === aX.kind ? void 0 : aX.failure
+                const cC = Math.min(null !== (AC = bC.retryAfterMs) && void 0 !== AC ? AC : CC.options.retry.initialBackoffMs * Math.pow(CC.options.retry.backoffMultiplier, PC - 1), CC.options.retry.maxBackoffMs);
+                if (null === (KC = (LC = CC.options).onRetry) || void 0 === KC || KC.call(LC, cC, PC + 1), yield CC.waitForTurn(DC, cC)) {
+                  const DC = CC.options.retry.maxAttempts - PC,
+                    aC = yield CC.runAttempt((() => lC(DC, !0)));
+                  return PC += aC.attemptsMade, {
+                    kind: "success" === aC.kind ? "success" : "terminal",
+                    attempts: PC,
+                    elapsedTimeMs: CC.options.getNow() - oC,
+                    failure: "success" === aC.kind ? void 0 : aC.failure
                   }
                 }
               }
             }));
-            return function(XX) {
-              return CX.apply(this, arguments)
+            return function(CC) {
+              return lC.apply(this, arguments)
             }
           }(),
           release: () => {
-            CX || (CX = !0, this.admitted--)
+            lC || (lC = !0, this.admitted--)
           }
         }
       }
       flush() {
         this.unloading = !0, this.nextSendAt = 0;
-        const XX = this.waiting.splice(0);
+        const CC = this.waiting.splice(0);
         null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0);
-        for (const RX of XX) RX.resolve(!0);
+        for (const DC of CC) DC.resolve(!0);
         this.runNextAttempt()
       }
       resume() {
         this.unloading = !1
       }
-      runAttempt(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return new Promise(((CX, fX) => {
+      runAttempt(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return new Promise(((lC, oC) => {
           this.attemptQueue.push({
             run: () => {
               this.inProgress++;
-              const RX = () => {
+              const DC = () => {
                 this.inProgress--, this.runNextAttempt()
               };
-              XX().then((XX => {
-                RX(), CX(XX)
-              }), (XX => {
-                RX(), fX(XX)
+              CC().then((CC => {
+                DC(), lC(CC)
+              }), (CC => {
+                DC(), oC(CC)
               }))
             },
-            isRedelivery: RX
+            isRedelivery: DC
           }), this.runNextAttempt()
         }))
       }
       runNextAttempt() {
         for (null != this.redeliveryTimer && (clearTimeout(this.redeliveryTimer), this.redeliveryTimer = void 0); this.inProgress < this.options.concurrency && this.attemptQueue.length > 0;) {
-          const XX = this.options.getNow(),
-            RX = this.attemptQueue.findIndex((RX => {
+          const CC = this.options.getNow(),
+            DC = this.attemptQueue.findIndex((DC => {
               let {
-                isRedelivery: CX
-              } = RX;
-              return this.unloading || !CX || XX >= this.nextSendAt
+                isRedelivery: lC
+              } = DC;
+              return this.unloading || !lC || CC >= this.nextSendAt
             }));
-          if (RX < 0) return void(this.redeliveryTimer = setTimeout((() => {
+          if (DC < 0) return void(this.redeliveryTimer = setTimeout((() => {
             this.redeliveryTimer = void 0, this.runNextAttempt()
-          }), Math.max(0, this.nextSendAt - XX)));
-          const [CX] = this.attemptQueue.splice(RX, 1);
-          CX.isRedelivery && !this.unloading && (this.nextSendAt = XX + 1), CX.run()
+          }), Math.max(0, this.nextSendAt - CC)));
+          const [lC] = this.attemptQueue.splice(DC, 1);
+          lC.isRedelivery && !this.unloading && (this.nextSendAt = CC + 1), lC.run()
         }
       }
-      waitForTurn(XX, RX) {
-        const CX = Math.min(RX * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
-        return new Promise((RX => {
+      waitForTurn(CC, DC) {
+        const lC = Math.min(DC * (1 + .2 * this.options.getRandom()), this.options.retry.maxBackoffMs);
+        return new Promise((DC => {
           this.waiting.push({
-            sequence: XX,
-            readyAt: this.options.getNow() + CX,
-            resolve: RX
-          }), this.waiting.sort(((XX, RX) => XX.readyAt === RX.readyAt ? XX.sequence - RX.sequence : XX.readyAt - RX.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
+            sequence: CC,
+            readyAt: this.options.getNow() + lC,
+            resolve: DC
+          }), this.waiting.sort(((CC, DC) => CC.readyAt === DC.readyAt ? CC.sequence - DC.sequence : CC.readyAt - DC.readyAt)), null != this.waitingTimer && (clearTimeout(this.waitingTimer), this.waitingTimer = void 0), this.scheduleNext()
         }))
       }
       scheduleNext() {
         if (null != this.waitingTimer || 0 === this.waiting.length) return;
-        const XX = this.waiting[0],
-          RX = XX.readyAt;
+        const CC = this.waiting[0],
+          DC = CC.readyAt;
         this.waitingTimer = setTimeout((() => {
           this.waitingTimer = void 0;
-          const RX = this.waiting.indexOf(XX);
-          RX >= 0 && this.waiting.splice(RX, 1), XX.resolve(!1), this.scheduleNext()
-        }), Math.max(0, RX - this.options.getNow()))
+          const DC = this.waiting.indexOf(CC);
+          DC >= 0 && this.waiting.splice(DC, 1), CC.resolve(!1), this.scheduleNext()
+        }), Math.max(0, DC - this.options.getNow()))
       }
     };
 
-    function Nn(XX, RX) {
-      if (null == XX) return {};
-      var CX, fX, aX = function(XX, RX) {
-        if (null == XX) return {};
-        var CX = {};
-        for (var fX in XX)
-          if ({}.hasOwnProperty.call(XX, fX)) {
-            if (RX.includes(fX)) continue;
-            CX[fX] = XX[fX]
-          } return CX
-      }(XX, RX);
+    function kP(CC, DC) {
+      if (null == CC) return {};
+      var lC, oC, aC = function(CC, DC) {
+        if (null == CC) return {};
+        var lC = {};
+        for (var oC in CC)
+          if ({}.hasOwnProperty.call(CC, oC)) {
+            if (DC.includes(oC)) continue;
+            lC[oC] = CC[oC]
+          } return lC
+      }(CC, DC);
       if (Object.getOwnPropertySymbols) {
-        var nX = Object.getOwnPropertySymbols(XX);
-        for (fX = 0; fX < nX.length; fX++) CX = nX[fX], RX.includes(CX) || {}.propertyIsEnumerable.call(XX, CX) && (aX[CX] = XX[CX])
+        var PC = Object.getOwnPropertySymbols(CC);
+        for (oC = 0; oC < PC.length; oC++) lC = PC[oC], DC.includes(lC) || {}.propertyIsEnumerable.call(CC, lC) && (aC[lC] = CC[lC])
       }
-      return aX
+      return aC
     }
 
-    function en(XX) {
+    function QP(CC) {
       const {
-        size: RX,
-        concurrency: CX
-      } = XX, fX = [];
-      let aX = 0;
-      const nX = () => {
-        if (aX < CX && fX.length) {
+        size: DC,
+        concurrency: lC
+      } = CC, oC = [];
+      let aC = 0;
+      const PC = () => {
+        if (aC < lC && oC.length) {
           const {
-            producer: XX,
-            resolve: RX,
-            reject: CX
-          } = fX.shift();
-          aX++, XX().then((XX => {
-            aX--, nX(), RX(XX)
-          }), (XX => {
-            aX--, nX(), CX(XX)
+            producer: CC,
+            resolve: DC,
+            reject: lC
+          } = oC.shift();
+          aC++, CC().then((CC => {
+            aC--, PC(), DC(CC)
+          }), (CC => {
+            aC--, PC(), lC(CC)
           }))
         }
       };
       return {
-        add: XX => {
-          if (fX.length + aX >= RX) throw new Error("Task buffer full");
-          return new Promise(((RX, CX) => {
-            fX.push({
-              producer: XX,
-              resolve: RX,
-              reject: CX
-            }), nX()
+        add: CC => {
+          if (oC.length + aC >= DC) throw new Error("Task buffer full");
+          return new Promise(((DC, lC) => {
+            oC.push({
+              producer: CC,
+              resolve: DC,
+              reject: lC
+            }), PC()
           }))
         }
       }
     }
-    const bn = ["headers"],
-      Qn = ["keepalive", "signal"],
-      Tn = new Set([408, 425, 429, 500, 502, 503, 504]),
-      un = new Set([429, 503]);
-    let jn = 0,
-      Sn = 0;
-    var zn = class extends Error {};
-    var Wn = class extends ra {
-      constructor(XX) {
-        var RX, CX, fX, aX, nX, AX, oX, iX, LX, cX, dX, hX, PX, GX, NX, eX, bX;
-        super(), this.options = XX, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = CC, this.pendingCustomSends = 0, this.getNow = null !== (RX = XX.getNow) && void 0 !== RX ? RX : Date.now, this.requestTimeoutMs = null !== (CX = XX.requestTimeoutMs) && void 0 !== CX ? CX : 1e4, this.compressionEnabled = null !== (fX = XX.requestCompression) && void 0 !== fX && fX && "undefined" !== typeof CompressionStream, XX.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new Gn({
-          bufferSize: null !== (aX = XX.bufferSize) && void 0 !== aX ? aX : 30,
-          concurrency: null !== (nX = XX.concurrency) && void 0 !== nX ? nX : 5,
+    const rP = ["headers"],
+      yP = ["keepalive", "signal"],
+      iP = new Set([408, 425, 429, 500, 502, 503, 504]),
+      XP = new Set([429, 503]);
+    let RP = 0,
+      EP = 0;
+    var xP = class extends Error {};
+    var nP = class extends pa {
+      constructor(CC) {
+        var DC, lC, oC, aC, PC, AC, KC, LC, vC, bC, cC, hC, kC, QC, rC, yC, iC;
+        super(), this.options = CC, this.name = "@grafana/faro-web-sdk:transport-fetch", this.version = ll, this.pendingCustomSends = 0, this.getNow = null !== (DC = CC.getNow) && void 0 !== DC ? DC : Date.now, this.requestTimeoutMs = null !== (lC = CC.requestTimeoutMs) && void 0 !== lC ? lC : 1e4, this.compressionEnabled = null !== (oC = CC.requestCompression) && void 0 !== oC && oC && "undefined" !== typeof CompressionStream, CC.requestCompression && !this.compressionEnabled && this.logWarn("requestCompression is enabled but CompressionStream is not available. Falling back to uncompressed."), this.requestTimeoutMs > 0 && "undefined" === typeof AbortController && this.logWarn("AbortController is unavailable. Requests will be sent without the configured timeout."), this.deliveryQueue = new hP({
+          bufferSize: null !== (aC = CC.bufferSize) && void 0 !== aC ? aC : 30,
+          concurrency: null !== (PC = CC.concurrency) && void 0 !== PC ? PC : 5,
           retry: {
-            maxAttempts: null !== (AX = null === (oX = XX.retry) || void 0 === oX ? void 0 : oX.maxAttempts) && void 0 !== AX ? AX : 3,
-            initialBackoffMs: null !== (iX = null !== (LX = null === (cX = XX.retry) || void 0 === cX ? void 0 : cX.initialBackoffMs) && void 0 !== LX ? LX : XX.defaultRateLimitBackoffMs) && void 0 !== iX ? iX : 1e3,
-            maxBackoffMs: null !== (dX = null === (hX = XX.retry) || void 0 === hX ? void 0 : hX.maxBackoffMs) && void 0 !== dX ? dX : 3e4,
-            backoffMultiplier: null !== (PX = null === (GX = XX.retry) || void 0 === GX ? void 0 : GX.backoffMultiplier) && void 0 !== PX ? PX : 2
+            maxAttempts: null !== (AC = null === (KC = CC.retry) || void 0 === KC ? void 0 : KC.maxAttempts) && void 0 !== AC ? AC : 3,
+            initialBackoffMs: null !== (LC = null !== (vC = null === (bC = CC.retry) || void 0 === bC ? void 0 : bC.initialBackoffMs) && void 0 !== vC ? vC : CC.defaultRateLimitBackoffMs) && void 0 !== LC ? LC : 1e3,
+            maxBackoffMs: null !== (cC = null === (hC = CC.retry) || void 0 === hC ? void 0 : hC.maxBackoffMs) && void 0 !== cC ? cC : 3e4,
+            backoffMultiplier: null !== (kC = null === (QC = CC.retry) || void 0 === QC ? void 0 : QC.backoffMultiplier) && void 0 !== kC ? kC : 2
           },
           getNow: this.getNow,
-          getRandom: null !== (NX = XX.getRandom) && void 0 !== NX ? NX : Math.random,
-          onRetry: (XX, RX) => {
-            this.logDebug(`Retrying failed request after ${XX}ms. Attempt ${RX}.`)
+          getRandom: null !== (rC = CC.getRandom) && void 0 !== rC ? rC : Math.random,
+          onRetry: (CC, DC) => {
+            this.logDebug(`Retrying failed request after ${CC}ms. Attempt ${DC}.`)
           }
-        }), this.customPromiseBuffer = en({
-          size: null !== (eX = XX.bufferSize) && void 0 !== eX ? eX : 30,
-          concurrency: null !== (bX = XX.concurrency) && void 0 !== bX ? bX : 5
+        }), this.customPromiseBuffer = QP({
+          size: null !== (yC = CC.bufferSize) && void 0 !== yC ? yC : 30,
+          concurrency: null !== (iC = CC.concurrency) && void 0 !== iC ? iC : 5
         }), this.defaultPromiseBuffer = {
-          add: XX => {
-            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(XX);
-            const RX = this.deliveryQueue.reserve();
-            if (!RX) throw new Error("Task buffer full");
-            return this.runBufferedTask(RX, XX)
+          add: CC => {
+            if (this.promiseBuffer !== this.defaultPromiseBuffer || this.promiseBuffer.add !== this.defaultBufferAdd || this.pendingCustomSends > 0) return this.customPromiseBuffer.add(CC);
+            const DC = this.deliveryQueue.reserve();
+            if (!DC) throw new Error("Task buffer full");
+            return this.runBufferedTask(DC, CC)
           }
-        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (XX => {
-          XX.persisted && this.deliveryQueue.resume()
+        }, this.defaultBufferAdd = this.defaultPromiseBuffer.add, this.promiseBuffer = this.defaultPromiseBuffer, "undefined" !== typeof window && (window.addEventListener("pagehide", (() => this.deliveryQueue.flush())), window.addEventListener("pageshow", (CC => {
+          CC.persisted && this.deliveryQueue.resume()
         })))
       }
-      send(XX) {
-        var RX = this;
-        return Hf((function*() {
-          const CX = RX.promiseBuffer;
-          if (CX !== RX.defaultPromiseBuffer || CX.add !== RX.defaultBufferAdd) {
-            RX.pendingCustomSends++;
+      send(CC) {
+        var DC = this;
+        return fo((function*() {
+          const lC = DC.promiseBuffer;
+          if (lC !== DC.defaultPromiseBuffer || lC.add !== DC.defaultBufferAdd) {
+            DC.pendingCustomSends++;
             try {
-              yield CX.add((() => RX.deliver(XX)))
-            } catch (fX) {
-              RX.logError("Permanent delivery failure", {
-                error: fX,
+              yield lC.add((() => DC.deliver(CC)))
+            } catch (oC) {
+              DC.logError("Permanent delivery failure", {
+                error: oC,
                 attempts: 0,
                 elapsedTimeMs: 0
               })
             } finally {
-              RX.pendingCustomSends--
+              DC.pendingCustomSends--
             }
-          } else yield RX.deliver(XX)
+          } else yield DC.deliver(CC)
         }))()
       }
-      runBufferedTask(XX, RX) {
-        return Hf((function*() {
-          let CX;
+      runBufferedTask(CC, DC) {
+        return fo((function*() {
+          let lC;
           try {
-            return yield XX.deliver(Hf((function*() {
-              return CX = yield RX(), {
+            return yield CC.deliver(fo((function*() {
+              return lC = yield DC(), {
                 kind: "success",
                 attemptsMade: 1
               }
-            }))), CX
+            }))), lC
           } finally {
-            XX.release()
+            CC.release()
           }
         }))()
       }
-      deliver(XX) {
-        var RX = this;
-        return Hf((function*() {
-          const CX = RX.deliveryQueue.reserve();
-          if (CX) try {
-            const fX = yield RX.prepareRequest(XX), aX = yield CX.deliver(((XX, CX) => RX.performAttempt(fX, XX, CX)));
-            "terminal" === aX.kind && RX.logError("retries-exhausted" === aX.reason ? "Delivery retries exhausted" : "Permanent delivery failure", cR(cR({}, aX.failure), {}, {
-              reason: aX.reason,
-              attempts: aX.attempts,
-              elapsedTimeMs: aX.elapsedTimeMs
+      deliver(CC) {
+        var DC = this;
+        return fo((function*() {
+          const lC = DC.deliveryQueue.reserve();
+          if (lC) try {
+            const oC = yield DC.prepareRequest(CC), aC = yield lC.deliver(((CC, lC) => DC.performAttempt(oC, CC, lC)));
+            "terminal" === aC.kind && DC.logError("retries-exhausted" === aC.reason ? "Delivery retries exhausted" : "Permanent delivery failure", bD(bD({}, aC.failure), {}, {
+              reason: aC.reason,
+              attempts: aC.attempts,
+              elapsedTimeMs: aC.elapsedTimeMs
             }))
-          } catch (fX) {
-            RX.logError("Permanent delivery failure", {
-              error: fX,
+          } catch (oC) {
+            DC.logError("Permanent delivery failure", {
+              error: oC,
               attempts: 0,
               elapsedTimeMs: 0
             })
           } finally {
-            CX.release()
-          } else RX.logError("Permanent delivery failure", {
+            lC.release()
+          } else DC.logError("Permanent delivery failure", {
             error: "Reliable delivery queue is full",
             attempts: 0,
             elapsedTimeMs: 0
@@ -3406,477 +3406,477 @@ export const modules = {
         }))()
       }
       getIgnoreUrls() {
-        var XX;
-        return [this.options.url].concat(null !== (XX = this.config.ignoreUrls) && void 0 !== XX ? XX : [])
+        var CC;
+        return [this.options.url].concat(null !== (CC = this.config.ignoreUrls) && void 0 !== CC ? CC : [])
       }
       isBatched() {
         return !0
       }
-      prepareRequest(XX) {
-        var RX = this;
-        return Hf((function*() {
-          var CX, fX;
-          const aX = fn(XX),
-            nX = null === (CX = aX.meta.session) || void 0 === CX ? void 0 : CX.id,
-            AX = JSON.stringify(aX),
-            oX = null !== (fX = RX.options.requestOptions) && void 0 !== fX ? fX : {},
+      prepareRequest(CC) {
+        var DC = this;
+        return fo((function*() {
+          var lC, oC;
+          const aC = oP(CC),
+            PC = null === (lC = aC.meta.session) || void 0 === lC ? void 0 : lC.id,
+            AC = JSON.stringify(aC),
+            KC = null !== (oC = DC.options.requestOptions) && void 0 !== oC ? oC : {},
             {
-              headers: iX = {}
-            } = oX,
-            LX = Nn(oX, bn),
+              headers: LC = {}
+            } = KC,
+            vC = kP(KC, rP),
             {
-              keepalive: cX,
-              signal: dX
-            } = LX,
-            hX = Nn(LX, Qn),
-            PX = {};
-          for (const [XX, RX] of Object.entries(iX)) PX[XX] = "function" === typeof RX ? yield RX(): RX;
-          let GX = AX,
-            NX = function(XX) {
-              return "undefined" === typeof TextEncoder ? XX.length : (new TextEncoder).encode(XX).byteLength
-            }(AX);
-          const eX = {};
-          return RX.compressionEnabled && (GX = yield RX.compress(AX), NX = GX.size, eX["Content-Encoding"] = "gzip"), {
-            bodySize: NX,
-            sessionId: nX,
-            requestInit: cR({
+              keepalive: bC,
+              signal: cC
+            } = vC,
+            hC = kP(vC, yP),
+            kC = {};
+          for (const [CC, DC] of Object.entries(LC)) kC[CC] = "function" === typeof DC ? yield DC(): DC;
+          let QC = AC,
+            rC = function(CC) {
+              return "undefined" === typeof TextEncoder ? CC.length : (new TextEncoder).encode(CC).byteLength
+            }(AC);
+          const yC = {};
+          return DC.compressionEnabled && (QC = yield DC.compress(AC), rC = QC.size, yC["Content-Encoding"] = "gzip"), {
+            bodySize: rC,
+            sessionId: PC,
+            requestInit: bD({
               method: "POST",
-              headers: cR(cR(cR(cR(cR({
+              headers: bD(bD(bD(bD(bD({
                 "Content-Type": "application/json"
-              }, eX), PX), RX.options.apiKey ? {
-                "x-api-key": RX.options.apiKey
-              } : {}), nX ? {
-                "x-faro-session-id": nX
+              }, yC), kC), DC.options.apiKey ? {
+                "x-api-key": DC.options.apiKey
+              } : {}), PC ? {
+                "x-faro-session-id": PC
               } : {}), {}, {
-                "Idempotency-Key": bR(20)
+                "Idempotency-Key": iD(20)
               }),
-              body: GX
-            }, hX)
+              body: QC
+            }, hC)
           }
         }))()
       }
-      performAttempt(XX, RX, CX) {
-        var fX = this;
-        return Hf((function*() {
-          var aX;
-          const nX = null === (aX = fX.options.requestOptions) || void 0 === aX ? void 0 : aX.signal;
-          if (null === nX || void 0 === nX ? void 0 : nX.aborted) return {
+      performAttempt(CC, DC, lC) {
+        var oC = this;
+        return fo((function*() {
+          var aC;
+          const PC = null === (aC = oC.options.requestOptions) || void 0 === aC ? void 0 : aC.signal;
+          if (null === PC || void 0 === PC ? void 0 : PC.aborted) return {
             kind: "terminal",
             failure: {
-              error: nX.reason
+              error: PC.reason
             },
             attemptsMade: 0
           };
-          let AX = 0;
+          let AC = 0;
           try {
-            var oX;
-            const aX = yield fX.fetchWithKeepaliveFallback(XX.requestInit, XX.bodySize, !!CX || (null === (oX = fX.options.requestOptions) || void 0 === oX ? void 0 : oX.keepalive), RX, (() => AX++));
-            if (fX.handleResponse(aX, XX.sessionId), aX.status >= 200 && aX.status < 300) return {
+            var KC;
+            const aC = yield oC.fetchWithKeepaliveFallback(CC.requestInit, CC.bodySize, !!lC || (null === (KC = oC.options.requestOptions) || void 0 === KC ? void 0 : KC.keepalive), DC, (() => AC++));
+            if (oC.handleResponse(aC, CC.sessionId), aC.status >= 200 && aC.status < 300) return {
               kind: "success",
-              attemptsMade: AX
+              attemptsMade: AC
             };
-            const nX = {
-              status: aX.status
+            const PC = {
+              status: aC.status
             };
-            return !Tn.has(aX.status) || CX ? {
+            return !iP.has(aC.status) || lC ? {
               kind: "terminal",
-              failure: nX,
-              attemptsMade: AX
+              failure: PC,
+              attemptsMade: AC
             } : {
               kind: "retry",
-              failure: nX,
-              attemptsMade: AX,
-              retryAfterMs: un.has(aX.status) ? fX.getRetryAfterDelayMs(aX) : void 0
+              failure: PC,
+              attemptsMade: AC,
+              retryAfterMs: XP.has(aC.status) ? oC.getRetryAfterDelayMs(aC) : void 0
             }
-          } catch (iX) {
-            const XX = {
-              error: iX
+          } catch (LC) {
+            const CC = {
+              error: LC
             };
-            return (null === nX || void 0 === nX ? void 0 : nX.aborted) || !fX.isFetchNetworkError(iX) || CX ? {
+            return (null === PC || void 0 === PC ? void 0 : PC.aborted) || !oC.isFetchNetworkError(LC) || lC ? {
               kind: "terminal",
-              failure: XX,
-              attemptsMade: AX
+              failure: CC,
+              attemptsMade: AC
             } : {
               kind: "retry",
-              failure: XX,
-              attemptsMade: AX
+              failure: CC,
+              attemptsMade: AC
             }
           }
         }))()
       }
-      fetchWithKeepaliveFallback(XX, RX, CX, fX, aX) {
-        var nX = this;
-        return Hf((function*() {
-          const AX = nX.getNow(),
-            oX = nX.reserveKeepalive(RX, CX);
+      fetchWithKeepaliveFallback(CC, DC, lC, oC, aC) {
+        var PC = this;
+        return fo((function*() {
+          const AC = PC.getNow(),
+            KC = PC.reserveKeepalive(DC, lC);
           try {
-            return yield nX.fetchWithTimeout(cR(cR({}, XX), {}, {
-              keepalive: oX.keepalive
-            }), nX.requestTimeoutMs, aX)
-          } catch (LX) {
-            var iX;
-            if (oX.keepalive && fX > 1 && nX.isFetchNetworkError(LX) && !(LX instanceof zn) && !(null === (iX = nX.options.requestOptions) || void 0 === iX || null === (iX = iX.signal) || void 0 === iX ? void 0 : iX.aborted)) {
-              nX.logDebug("Retrying failed keepalive request with keepalive disabled.");
-              const RX = nX.requestTimeoutMs - (nX.getNow() - AX);
-              return nX.fetchWithTimeout(cR(cR({}, XX), {}, {
+            return yield PC.fetchWithTimeout(bD(bD({}, CC), {}, {
+              keepalive: KC.keepalive
+            }), PC.requestTimeoutMs, aC)
+          } catch (vC) {
+            var LC;
+            if (KC.keepalive && oC > 1 && PC.isFetchNetworkError(vC) && !(vC instanceof xP) && !(null === (LC = PC.options.requestOptions) || void 0 === LC || null === (LC = LC.signal) || void 0 === LC ? void 0 : LC.aborted)) {
+              PC.logDebug("Retrying failed keepalive request with keepalive disabled.");
+              const DC = PC.requestTimeoutMs - (PC.getNow() - AC);
+              return PC.fetchWithTimeout(bD(bD({}, CC), {}, {
                 keepalive: !1
-              }), RX, aX)
+              }), DC, aC)
             }
-            throw LX
+            throw vC
           } finally {
-            oX.release()
+            KC.release()
           }
         }))()
       }
-      fetchWithTimeout(XX, RX, CX) {
-        var fX = this;
-        return Hf((function*() {
-          var aX;
-          const nX = null === (aX = fX.options.requestOptions) || void 0 === aX ? void 0 : aX.signal;
-          if (fX.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return CX(), fetch(fX.options.url, cR(cR({}, XX), {}, {
-            signal: nX
+      fetchWithTimeout(CC, DC, lC) {
+        var oC = this;
+        return fo((function*() {
+          var aC;
+          const PC = null === (aC = oC.options.requestOptions) || void 0 === aC ? void 0 : aC.signal;
+          if (oC.requestTimeoutMs <= 0 || "undefined" === typeof AbortController) return lC(), fetch(oC.options.url, bD(bD({}, CC), {}, {
+            signal: PC
           }));
-          if (RX <= 0) throw new zn("Request timed out");
-          const AX = new AbortController,
-            oX = () => AX.abort(null === nX || void 0 === nX ? void 0 : nX.reason);
-          null === nX || void 0 === nX || nX.addEventListener("abort", oX, {
+          if (DC <= 0) throw new xP("Request timed out");
+          const AC = new AbortController,
+            KC = () => AC.abort(null === PC || void 0 === PC ? void 0 : PC.reason);
+          null === PC || void 0 === PC || PC.addEventListener("abort", KC, {
             once: !0
           });
-          let iX = !1;
-          const LX = setTimeout((() => {
-            iX = !0, AX.abort()
-          }), RX);
+          let LC = !1;
+          const vC = setTimeout((() => {
+            LC = !0, AC.abort()
+          }), DC);
           try {
-            return CX(), yield fetch(fX.options.url, cR(cR({}, XX), {}, {
-              signal: AX.signal
+            return lC(), yield fetch(oC.options.url, bD(bD({}, CC), {}, {
+              signal: AC.signal
             }))
-          } catch (cX) {
-            if (iX && !(null === nX || void 0 === nX ? void 0 : nX.aborted)) throw new zn("Request timed out");
-            throw cX
+          } catch (bC) {
+            if (LC && !(null === PC || void 0 === PC ? void 0 : PC.aborted)) throw new xP("Request timed out");
+            throw bC
           } finally {
-            clearTimeout(LX), null === nX || void 0 === nX || nX.removeEventListener("abort", oX)
+            clearTimeout(vC), null === PC || void 0 === PC || PC.removeEventListener("abort", KC)
           }
         }))()
       }
-      getRetryAfterDelayMs(XX) {
-        const RX = XX.headers.get("Retry-After");
-        if (!RX) return;
-        if (/^\d+$/.test(RX)) {
-          const XX = 1e3 * Number(RX);
-          return Number.isFinite(XX) ? XX : Number.POSITIVE_INFINITY
+      getRetryAfterDelayMs(CC) {
+        const DC = CC.headers.get("Retry-After");
+        if (!DC) return;
+        if (/^\d+$/.test(DC)) {
+          const CC = 1e3 * Number(DC);
+          return Number.isFinite(CC) ? CC : Number.POSITIVE_INFINITY
         }
-        const CX = this.getNow(),
-          fX = function(XX, RX) {
-            const CX = nn.exec(XX);
-            if (CX) {
-              const [, XX, RX, fX, aX, nX, AX, oX] = CX;
-              return Pn({
-                weekday: cn.indexOf(XX),
-                day: Number(RX),
-                month: hn.indexOf(fX),
-                year: Number(aX),
-                hour: Number(nX),
-                minute: Number(AX),
-                second: Number(oX)
+        const lC = this.getNow(),
+          oC = function(CC, DC) {
+            const lC = PP.exec(CC);
+            if (lC) {
+              const [, CC, DC, oC, aC, PC, AC, KC] = lC;
+              return cP({
+                weekday: LP.indexOf(CC),
+                day: Number(DC),
+                month: bP.indexOf(oC),
+                year: Number(aC),
+                hour: Number(PC),
+                minute: Number(AC),
+                second: Number(KC)
               })
             }
-            const fX = An.exec(XX);
-            if (fX) {
-              const [, XX, CX, AX, oX, iX, LX, cX] = fX, dX = new Date(RX);
-              if (Number.isNaN(dX.getTime())) return;
-              const hX = dX.getUTCFullYear();
-              let PX = 100 * Math.floor(hX / 100) + Number(oX);
-              PX < hX && (PX += 100);
-              const GX = hn.indexOf(AX),
-                NX = {
-                  month: GX,
-                  day: Number(CX),
-                  hour: Number(iX),
-                  minute: Number(LX),
-                  second: Number(cX),
+            const oC = AP.exec(CC);
+            if (oC) {
+              const [, CC, lC, AC, KC, LC, vC, bC] = oC, cC = new Date(DC);
+              if (Number.isNaN(cC.getTime())) return;
+              const hC = cC.getUTCFullYear();
+              let kC = 100 * Math.floor(hC / 100) + Number(KC);
+              kC < hC && (kC += 100);
+              const QC = bP.indexOf(AC),
+                rC = {
+                  month: QC,
+                  day: Number(lC),
+                  hour: Number(LC),
+                  minute: Number(vC),
+                  second: Number(bC),
                   millisecond: 0
                 },
-                eX = {
-                  month: dX.getUTCMonth(),
-                  day: dX.getUTCDate(),
-                  hour: dX.getUTCHours(),
-                  minute: dX.getUTCMinutes(),
-                  second: dX.getUTCSeconds(),
-                  millisecond: dX.getUTCMilliseconds()
+                yC = {
+                  month: cC.getUTCMonth(),
+                  day: cC.getUTCDate(),
+                  hour: cC.getUTCHours(),
+                  minute: cC.getUTCMinutes(),
+                  second: cC.getUTCSeconds(),
+                  millisecond: cC.getUTCMilliseconds()
                 };
-              return (PX > hX + 50 || PX === hX + 50 && (nX = eX, ((aX = NX).month - nX.month || aX.day - nX.day || aX.hour - nX.hour || aX.minute - nX.minute || aX.second - nX.second || aX.millisecond - nX.millisecond) > 0)) && (PX -= 100), Pn({
-                weekday: dn.indexOf(XX),
-                day: Number(CX),
-                month: GX,
-                year: PX,
-                hour: Number(iX),
-                minute: Number(LX),
-                second: Number(cX)
+              return (kC > hC + 50 || kC === hC + 50 && (PC = yC, ((aC = rC).month - PC.month || aC.day - PC.day || aC.hour - PC.hour || aC.minute - PC.minute || aC.second - PC.second || aC.millisecond - PC.millisecond) > 0)) && (kC -= 100), cP({
+                weekday: vP.indexOf(CC),
+                day: Number(lC),
+                month: QC,
+                year: kC,
+                hour: Number(LC),
+                minute: Number(vC),
+                second: Number(bC)
               })
             }
-            var aX, nX;
-            const AX = Ln.exec(XX);
-            if (!AX) return;
-            const [, oX, iX, LX, cX, dX, hX, PX, GX] = AX;
-            return Pn({
-              weekday: cn.indexOf(oX),
-              day: Number(null !== LX && void 0 !== LX ? LX : cX),
-              month: hn.indexOf(iX),
-              year: Number(GX),
-              hour: Number(dX),
-              minute: Number(hX),
-              second: Number(PX)
+            var aC, PC;
+            const AC = KP.exec(CC);
+            if (!AC) return;
+            const [, KC, LC, vC, bC, cC, hC, kC, QC] = AC;
+            return cP({
+              weekday: LP.indexOf(KC),
+              day: Number(null !== vC && void 0 !== vC ? vC : bC),
+              month: bP.indexOf(LC),
+              year: Number(QC),
+              hour: Number(cC),
+              minute: Number(hC),
+              second: Number(kC)
             })
-          }(RX, CX);
-        return null == fX ? void 0 : Math.max(0, fX - CX)
+          }(DC, lC);
+        return null == oC ? void 0 : Math.max(0, oC - lC)
       }
-      reserveKeepalive(XX, RX) {
-        if (!1 === RX || XX > 6e4 || jn + XX > 6e4 || Sn >= 9) return {
+      reserveKeepalive(CC, DC) {
+        if (!1 === DC || CC > 6e4 || RP + CC > 6e4 || EP >= 9) return {
           keepalive: !1,
-          release: DR
+          release: HD
         };
-        jn += XX, Sn++;
-        let CX = !1;
+        RP += CC, EP++;
+        let lC = !1;
         return {
           keepalive: !0,
           release: () => {
-            CX || (CX = !0, jn -= XX, Sn--)
+            lC || (lC = !0, RP -= CC, EP--)
           }
         }
       }
-      handleResponse(XX, RX) {
-        202 === XX.status && "invalid" === XX.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), RX), XX.text().catch(DR)
+      handleResponse(CC, DC) {
+        202 === CC.status && "invalid" === CC.headers.get("X-Faro-Session-Status") && this.extendFaroSession(this.config, this.logDebug.bind(this), DC), CC.text().catch(HD)
       }
-      isFetchNetworkError(XX) {
-        return XX instanceof TypeError || XX instanceof zn || XX instanceof DOMException && "AbortError" === XX.name
+      isFetchNetworkError(CC) {
+        return CC instanceof TypeError || CC instanceof xP || CC instanceof DOMException && "AbortError" === CC.name
       }
-      compress(XX) {
-        return Hf((function*() {
-          const RX = [],
-            CX = new ReadableStream({
-              start(RX) {
-                RX.enqueue((new TextEncoder).encode(XX)), RX.close()
+      compress(CC) {
+        return fo((function*() {
+          const DC = [],
+            lC = new ReadableStream({
+              start(DC) {
+                DC.enqueue((new TextEncoder).encode(CC)), DC.close()
               }
             }).pipeThrough(new CompressionStream("gzip")).getReader();
           for (;;) {
             const {
-              done: XX,
-              value: fX
-            } = yield CX.read();
-            if (XX) return new Blob(RX);
-            RX.push(fX)
+              done: CC,
+              value: oC
+            } = yield lC.read();
+            if (CC) return new Blob(DC);
+            DC.push(oC)
           }
         }))()
       }
-      extendFaroSession(XX, RX, CX) {
-        var fX, aX;
-        const nX = XX.sessionTracking;
-        if (!(null === nX || void 0 === nX ? void 0 : nX.enabled)) return void RX("Session expired.");
+      extendFaroSession(CC, DC, lC) {
+        var oC, aC;
+        const PC = CC.sessionTracking;
+        if (!(null === PC || void 0 === PC ? void 0 : PC.enabled)) return void DC("Session expired.");
         const {
-          fetchUserSession: AX,
-          storeUserSession: oX
-        } = YR(nX), iX = null === (fX = this.metas.value.session) || void 0 === fX ? void 0 : fX.id, LX = null === (aX = AX()) || void 0 === aX ? void 0 : aX.sessionId;
-        CX && CX === iX && CX === LX ? (VR({
-          fetchUserSession: AX,
-          storeUserSession: oX
+          fetchUserSession: AC,
+          storeUserSession: KC
+        } = VD(PC), LC = null === (oC = this.metas.value.session) || void 0 === oC ? void 0 : oC.id, vC = null === (aC = AC()) || void 0 === aC ? void 0 : aC.sessionId;
+        lC && lC === LC && lC === vC ? (ZD({
+          fetchUserSession: AC,
+          storeUserSession: KC
         })({
           forceSessionExtend: !0
-        }), RX("Session expired; created new session.")) : RX("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
+        }), DC("Session expired; created new session.")) : DC("Ignoring stale or cross-tab session-invalid response; request session no longer current.")
       }
     };
-    const Zn = () => {
-      const XX = window.k6;
+    const wP = () => {
+      const CC = window.k6;
       return {
-        k6: cR({
+        k6: bD({
           isK6Browser: !0
-        }, (null === XX || void 0 === XX ? void 0 : XX.testRunId) && {
-          testRunId: null === XX || void 0 === XX ? void 0 : XX.testRunId
+        }, (null === CC || void 0 === CC ? void 0 : CC.testRunId) && {
+          testRunId: null === CC || void 0 === CC ? void 0 : CC.testRunId
         })
       }
     };
-    let Jn, pn;
+    let uP, jP;
 
-    function Bn() {
+    function SP() {
       let {
-        generatePageId: XX,
-        initialPageMeta: RX
+        generatePageId: CC,
+        initialPageMeta: DC
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
       return () => {
-        const CX = location.href;
-        return BX(XX) && Jn !== CX && (Jn = CX, pn = XX(location)), {
-          page: cR(cR({
-            url: CX
-          }, pn ? {
-            id: pn
-          } : {}), RX)
+        const lC = location.href;
+        return sC(CC) && uP !== lC && (uP = lC, jP = CC(location)), {
+          page: bD(bD({
+            url: lC
+          }, jP ? {
+            id: jP
+          } : {}), DC)
         }
       }
     }
 
-    function Vn() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rR,
-        RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const CX = wR;
-      return RX > 0 && (CX.error = RX >= 1 ? function() {
-        for (var RX = arguments.length, fX = new Array(RX), aX = 0; aX < RX; aX++) fX[aX] = arguments[aX];
-        XX.error(`${CX.prefix}\n`, ...fX)
-      } : DR, CX.warn = RX >= 2 ? function() {
-        for (var RX = arguments.length, fX = new Array(RX), aX = 0; aX < RX; aX++) fX[aX] = arguments[aX];
-        XX.warn(`${CX.prefix}\n`, ...fX)
-      } : DR, CX.info = RX >= 3 ? function() {
-        for (var RX = arguments.length, fX = new Array(RX), aX = 0; aX < RX; aX++) fX[aX] = arguments[aX];
-        XX.info(`${CX.prefix}\n`, ...fX)
-      } : DR, CX.debug = RX >= 4 ? function() {
-        for (var RX = arguments.length, fX = new Array(RX), aX = 0; aX < RX; aX++) fX[aX] = arguments[aX];
-        XX.debug(`${CX.prefix}\n`, ...fX)
-      } : DR), CX
+    function BP() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pD,
+        DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const lC = mD;
+      return DC > 0 && (lC.error = DC >= 1 ? function() {
+        for (var DC = arguments.length, oC = new Array(DC), aC = 0; aC < DC; aC++) oC[aC] = arguments[aC];
+        CC.error(`${lC.prefix}\n`, ...oC)
+      } : HD, lC.warn = DC >= 2 ? function() {
+        for (var DC = arguments.length, oC = new Array(DC), aC = 0; aC < DC; aC++) oC[aC] = arguments[aC];
+        CC.warn(`${lC.prefix}\n`, ...oC)
+      } : HD, lC.info = DC >= 3 ? function() {
+        for (var DC = arguments.length, oC = new Array(DC), aC = 0; aC < DC; aC++) oC[aC] = arguments[aC];
+        CC.info(`${lC.prefix}\n`, ...oC)
+      } : HD, lC.debug = DC >= 4 ? function() {
+        for (var DC = arguments.length, oC = new Array(DC), aC = 0; aC < DC; aC++) oC[aC] = arguments[aC];
+        CC.debug(`${lC.prefix}\n`, ...oC)
+      } : HD), lC
     }
-    const Mn = "faro",
-      Un = {
+    const sP = "faro",
+      ZP = {
         enabled: !0,
         sendTimeout: 250,
         itemLimit: 50
       },
-      Fn = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
+      UP = ["dedupe", "eventDomain", "globalObjectKey", "instrumentations", "internalLoggerLevel", "isolate", "logArgsSerializer", "metas", "paused", "preventGlobalExposure", "unpatchedConsole", "url", "experimental"];
 
-    function xn(XX) {
-      var RX, CX, aX, nX, AX, oX;
-      const iX = [],
-        cX = Vn(XX.unpatchedConsole, XX.internalLoggerLevel);
-      XX.transports ? ((XX.url || XX.apiKey) && cX.error('if "transports" is defined, "url" and "apiKey" should not be defined'), iX.push(...XX.transports)) : XX.url ? iX.push(new Wn({
-        url: XX.url,
-        apiKey: XX.apiKey,
-        requestCompression: XX.requestCompression
-      })) : cX.error('either "url" or "transports" must be defined');
+    function TP(CC) {
+      var DC, lC, aC, PC, AC, KC;
+      const LC = [],
+        bC = BP(CC.unpatchedConsole, CC.internalLoggerLevel);
+      CC.transports ? ((CC.url || CC.apiKey) && bC.error('if "transports" is defined, "url" and "apiKey" should not be defined'), LC.push(...CC.transports)) : CC.url ? LC.push(new nP({
+        url: CC.url,
+        apiKey: CC.apiKey,
+        requestCompression: CC.requestCompression
+      })) : bC.error('either "url" or "transports" must be defined');
       const {
-        dedupe: dX = !0,
-        eventDomain: hX = fX,
-        globalObjectKey: PX = Mn,
-        instrumentations: GX = Da(),
-        internalLoggerLevel: NX = HR,
-        isolate: eX = !1,
-        logArgsSerializer: bX = MC,
-        metas: QX = kn(XX),
-        paused: TX = !1,
-        preventGlobalExposure: uX = !1,
-        unpatchedConsole: jX = rR,
-        url: SX,
-        experimental: zX
-      } = XX, WX = Nn(XX, Fn), ZX = null !== (RX = null === zX || void 0 === zX ? void 0 : zX.trackNavigation) && void 0 !== RX && RX, JX = {
-        dataAttributeName: rf(null !== (CX = null === (aX = XX.userActionsInstrumentation) || void 0 === aX ? void 0 : aX.dataAttributeName) && void 0 !== CX ? CX : gf),
-        excludeItem: null === (nX = XX.userActionsInstrumentation) || void 0 === nX ? void 0 : nX.excludeItem,
-        initialActivityTimeout: Xa(null === (AX = XX.userActionsInstrumentation) || void 0 === AX ? void 0 : AX.initialActivityTimeout, 100, (XX => cX.warn(XX)))
+        dedupe: cC = !0,
+        eventDomain: hC = oC,
+        globalObjectKey: kC = sP,
+        instrumentations: QC = Ha(),
+        internalLoggerLevel: rC = fD,
+        isolate: yC = !1,
+        logArgsSerializer: iC = Ul,
+        metas: XC = MP(CC),
+        paused: RC = !1,
+        preventGlobalExposure: EC = !1,
+        unpatchedConsole: xC = pD,
+        url: nC,
+        experimental: wC
+      } = CC, uC = kP(CC, UP), jC = null !== (DC = null === wC || void 0 === wC ? void 0 : wC.trackNavigation) && void 0 !== DC && DC, SC = {
+        dataAttributeName: po(null !== (lC = null === (aC = CC.userActionsInstrumentation) || void 0 === aC ? void 0 : aC.dataAttributeName) && void 0 !== lC ? lC : zo),
+        excludeItem: null === (PC = CC.userActionsInstrumentation) || void 0 === PC ? void 0 : PC.excludeItem,
+        initialActivityTimeout: Ca(null === (AC = CC.userActionsInstrumentation) || void 0 === AC ? void 0 : AC.initialActivityTimeout, 100, (CC => bC.warn(CC)))
       };
-      return cR(cR({}, WX), {}, {
-        batching: cR(cR({}, Un), XX.batching),
-        dedupe: dX,
-        globalObjectKey: PX,
-        instrumentations: yn(GX, XX),
-        internalLoggerLevel: NX,
-        isolate: eX,
-        logArgsSerializer: bX,
-        metas: QX,
-        parseStacktrace: NC,
-        paused: TX,
-        preventGlobalExposure: uX,
-        transports: iX,
-        unpatchedConsole: jX,
-        eventDomain: hX,
-        ignoreUrls: [...null !== (oX = XX.ignoreUrls) && void 0 !== oX ? oX : [], ...SX ? [SX] : [], /\/collect(?:\/[\w]*)?$/],
-        sessionTracking: cR(cR(cR({}, LX), XX.sessionTracking), mn({
-          trackGeolocation: XX.trackGeolocation,
-          sessionTracking: XX.sessionTracking
+      return bD(bD({}, uC), {}, {
+        batching: bD(bD({}, ZP), CC.batching),
+        dedupe: cC,
+        globalObjectKey: kC,
+        instrumentations: dP(QC, CC),
+        internalLoggerLevel: rC,
+        isolate: yC,
+        logArgsSerializer: iC,
+        metas: XC,
+        parseStacktrace: rl,
+        paused: RC,
+        preventGlobalExposure: EC,
+        transports: LC,
+        unpatchedConsole: xC,
+        eventDomain: hC,
+        ignoreUrls: [...null !== (KC = CC.ignoreUrls) && void 0 !== KC ? KC : [], ...nC ? [nC] : [], /\/collect(?:\/[\w]*)?$/],
+        sessionTracking: bD(bD(bD({}, vC), CC.sessionTracking), IP({
+          trackGeolocation: CC.trackGeolocation,
+          sessionTracking: CC.sessionTracking
         })),
-        userActionsInstrumentation: JX,
+        userActionsInstrumentation: SC,
         experimental: {
-          trackNavigation: ZX
+          trackNavigation: jC
         }
       })
     }
 
-    function yn(XX, RX) {
+    function dP(CC, DC) {
       let {
-        experimental: CX
-      } = RX;
-      var fX;
-      const aX = null !== (fX = null === CX || void 0 === CX ? void 0 : CX.trackNavigation) && void 0 !== fX && fX;
-      return XX.filter((XX => !("@grafana/faro-web-sdk:instrumentation-navigation" === XX.name && !aX)))
+        experimental: lC
+      } = DC;
+      var oC;
+      const aC = null !== (oC = null === lC || void 0 === lC ? void 0 : lC.trackNavigation) && void 0 !== oC && oC;
+      return CC.filter((CC => !("@grafana/faro-web-sdk:instrumentation-navigation" === CC.name && !aC)))
     }
 
-    function kn(XX) {
-      var RX, CX, fX;
+    function MP(CC) {
+      var DC, lC, oC;
       const {
-        page: aX,
-        generatePageId: nX
-      } = null !== (RX = null === XX || void 0 === XX ? void 0 : XX.pageTracking) && void 0 !== RX ? RX : {}, AX = [Oa, ga, Bn({
-        generatePageId: nX,
-        initialPageMeta: aX
-      }), ...null !== (CX = XX.metas) && void 0 !== CX ? CX : [], ta];
-      return pX(null === (fX = window) || void 0 === fX ? void 0 : fX.k6) ? [...AX, Zn] : AX
+        page: aC,
+        generatePageId: PC
+      } = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.pageTracking) && void 0 !== DC ? DC : {}, AC = [ga, za, SP({
+        generatePageId: PC,
+        initialPageMeta: aC
+      }), ...null !== (lC = CC.metas) && void 0 !== lC ? lC : [], Na];
+      return BC(null === (oC = window) || void 0 === oC ? void 0 : oC.k6) ? [...AC, wP] : AC
     }
 
-    function mn(XX) {
+    function IP(CC) {
       let {
-        trackGeolocation: RX,
-        sessionTracking: CX
-      } = XX;
-      var fX;
-      const aX = {};
-      return ZX(RX) && (aX.geoLocationTrackingEnabled = RX), HX(aX) ? {} : {
-        session: cR(cR({}, null !== (fX = null === CX || void 0 === CX ? void 0 : CX.session) && void 0 !== fX ? fX : {}), {}, {
-          overrides: aX
+        trackGeolocation: DC,
+        sessionTracking: lC
+      } = CC;
+      var oC;
+      const aC = {};
+      return jC(DC) && (aC.geoLocationTrackingEnabled = DC), fC(aC) ? {} : {
+        session: bD(bD({}, null !== (oC = null === lC || void 0 === lC ? void 0 : lC.session) && void 0 !== oC ? oC : {}), {}, {
+          overrides: aC
         })
       }
     }
-    const vn = new WeakSet;
+    const eP = new WeakSet;
 
-    function Kn(XX) {
-      return vn.add(XX), XX
+    function qP(CC) {
+      return eP.add(CC), CC
     }
 
-    function qn(XX, RX) {
-      if (XX.capture) return Kn(XX.capture(RX));
-      const CX = Kn(XX.value);
-      return null === RX || void 0 === RX || RX(), CX
+    function tP(CC, DC) {
+      if (CC.capture) return qP(CC.capture(DC));
+      const lC = qP(CC.value);
+      return null === DC || void 0 === DC || DC(), lC
     }
 
-    function Yn(XX) {
-      const RX = `__faroBundleId_${XX}`,
-        CX = null === cX || void 0 === cX ? void 0 : cX[RX];
-      if ("string" === typeof CX && "" !== CX) return CX;
-      const fX = "undefined" !== typeof window ? window[RX] : void 0;
-      return "string" === typeof fX && "" !== fX ? fX : void 0
+    function FP(CC) {
+      const DC = `__faroBundleId_${CC}`,
+        lC = null === bC || void 0 === bC ? void 0 : bC[DC];
+      if ("string" === typeof lC && "" !== lC) return lC;
+      const oC = "undefined" !== typeof window ? window[DC] : void 0;
+      return "string" === typeof oC && "" !== oC ? oC : void 0
     }
 
-    function Dn(XX) {
-      var RX, CX;
-      const fX = XX.config.app.name,
-        aX = fX ? function(XX) {
-          return null === cX || void 0 === cX ? void 0 : cX[`__faroGitHash_${XX}`]
-        }(fX) : void 0,
-        nX = {
+    function JP(CC) {
+      var DC, lC;
+      const oC = CC.config.app.name,
+        aC = oC ? function(CC) {
+          return null === bC || void 0 === bC ? void 0 : bC[`__faroGitHash_${CC}`]
+        }(oC) : void 0,
+        PC = {
           sdk: {
-            version: CC,
+            version: ll,
             name: "faro"
           },
-          app: tR({
-            bundleId: fX && Yn(fX)
-          }, void 0 !== aX ? {
-            gitHash: aX
+          app: ND({
+            bundleId: oC && FP(oC)
+          }, void 0 !== aC ? {
+            gitHash: aC
           } : {})
         },
-        AX = null === (RX = XX.config.sessionTracking) || void 0 === RX ? void 0 : RX.session;
-      AX && XX.api.setSession(AX), XX.config.app && (nX.app = tR(tR({}, XX.config.app), nX.app)), XX.config.user && (nX.user = XX.config.user), XX.config.view && (nX.view = XX.config.view), XX.metas.add(nX, ...null !== (CX = XX.config.metas) && void 0 !== CX ? CX : [])
+        AC = null === (DC = CC.config.sessionTracking) || void 0 === DC ? void 0 : DC.session;
+      AC && CC.api.setSession(AC), CC.config.app && (PC.app = ND(ND({}, CC.config.app), PC.app)), CC.config.user && (PC.user = CC.config.user), CC.config.view && (PC.view = CC.config.view), CC.metas.add(PC, ...null !== (lC = CC.config.metas) && void 0 !== lC ? lC : [])
     }
-    var In = class {
-      constructor(XX, RX) {
-        var CX, fX;
-        this.signalBuffer = [], this.itemLimit = null !== (CX = null === RX || void 0 === RX ? void 0 : RX.itemLimit) && void 0 !== CX ? CX : 50, this.sendTimeout = null !== (fX = null === RX || void 0 === RX ? void 0 : RX.sendTimeout) && void 0 !== fX ? fX : 250, this.paused = (null === RX || void 0 === RX ? void 0 : RX.paused) || !1, this.sendFn = XX, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
+    var OP = class {
+      constructor(CC, DC) {
+        var lC, oC;
+        this.signalBuffer = [], this.itemLimit = null !== (lC = null === DC || void 0 === DC ? void 0 : DC.itemLimit) && void 0 !== lC ? lC : 50, this.sendTimeout = null !== (oC = null === DC || void 0 === DC ? void 0 : DC.sendTimeout) && void 0 !== oC ? oC : 250, this.paused = (null === DC || void 0 === DC ? void 0 : DC.paused) || !1, this.sendFn = CC, this.paused || this.start(), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.flush()
         }))
       }
-      addItem(XX) {
-        this.paused || (this.signalBuffer.push(XX), this.signalBuffer.length >= this.itemLimit && this.flush())
+      addItem(CC) {
+        this.paused || (this.signalBuffer.push(CC), this.signalBuffer.length >= this.itemLimit && this.flush())
       }
       start() {
         this.paused = !1, this.sendTimeout > 0 && (this.flushInterval = setInterval((() => this.flush()), this.sendTimeout))
@@ -3884,22 +3884,22 @@ export const modules = {
       pause() {
         this.paused = !0, clearInterval(this.flushInterval)
       }
-      groupItems(XX) {
-        const RX = new Map;
-        return XX.forEach((XX => {
-          const CX = JSON.stringify(XX.meta);
-          let fX = RX.get(CX);
-          fX = void 0 === fX ? [XX] : [...fX, XX], RX.set(CX, fX)
-        })), Array.from(RX.values())
+      groupItems(CC) {
+        const DC = new Map;
+        return CC.forEach((CC => {
+          const lC = JSON.stringify(CC.meta);
+          let oC = DC.get(lC);
+          oC = void 0 === oC ? [CC] : [...oC, CC], DC.set(lC, oC)
+        })), Array.from(DC.values())
       }
       flush() {
         if (this.paused || 0 === this.signalBuffer.length) return;
-        const XX = this.signalBuffer;
+        const CC = this.signalBuffer;
         this.signalBuffer = [];
         try {
-          this.groupItems(XX).forEach(this.sendFn)
-        } catch (RX) {
-          throw this.signalBuffer = [...XX, ...this.signalBuffer], this.trimBufferToLimit(), RX
+          this.groupItems(CC).forEach(this.sendFn)
+        } catch (DC) {
+          throw this.signalBuffer = [...CC, ...this.signalBuffer], this.trimBufferToLimit(), DC
         }
       }
       trimBufferToLimit() {
@@ -3907,710 +3907,710 @@ export const modules = {
       }
     };
 
-    function wn(XX, RX, CX, fX) {
-      var aX;
-      RX.debug("Initializing transports");
-      const nX = [];
-      let AX = [];
-      const oX = XX => {
-        let RX = XX;
-        for (const fX of AX) {
-          const XX = RX.map(fX).filter(Boolean);
-          if (0 === XX.length) return [];
-          RX = Hn(XX, CX)
+    function VP(CC, DC, lC, oC) {
+      var aC;
+      DC.debug("Initializing transports");
+      const PC = [];
+      let AC = [];
+      const KC = CC => {
+        let DC = CC;
+        for (const oC of AC) {
+          const CC = DC.map(oC).filter(Boolean);
+          if (0 === CC.length) return [];
+          DC = HP(CC, lC)
         }
-        return RX
+        return DC
       };
-      let iX;
-      (null === (aX = CX.batching) || void 0 === aX ? void 0 : aX.enabled) && (iX = new In((XX => {
-        const CX = oX(XX);
-        if (0 !== CX.length)
-          for (const fX of nX) RX.debug(`Transporting item using ${fX.name}\n`, CX), fX.isBatched() && fX.send(CX)
+      let LC;
+      (null === (aC = lC.batching) || void 0 === aC ? void 0 : aC.enabled) && (LC = new OP((CC => {
+        const lC = KC(CC);
+        if (0 !== lC.length)
+          for (const oC of PC) DC.debug(`Transporting item using ${oC.name}\n`, lC), oC.isBatched() && oC.send(lC)
       }), {
-        sendTimeout: CX.batching.sendTimeout,
-        itemLimit: CX.batching.itemLimit,
-        paused: CX.paused
+        sendTimeout: lC.batching.sendTimeout,
+        itemLimit: lC.batching.itemLimit,
+        paused: lC.paused
       }));
       return {
         add: function() {
-          RX.debug("Adding transports");
-          for (var aX = arguments.length, AX = new Array(aX), oX = 0; oX < aX; oX++) AX[oX] = arguments[oX];
-          AX.forEach((aX => {
-            RX.debug(`Adding "${aX.name}" transport`), nX.some((XX => XX === aX)) ? RX.warn(`Transport ${aX.name} is already added`) : (aX.unpatchedConsole = XX, aX.internalLogger = RX, aX.config = CX, aX.metas = fX, nX.push(aX))
+          DC.debug("Adding transports");
+          for (var aC = arguments.length, AC = new Array(aC), KC = 0; KC < aC; KC++) AC[KC] = arguments[KC];
+          AC.forEach((aC => {
+            DC.debug(`Adding "${aC.name}" transport`), PC.some((CC => CC === aC)) ? DC.warn(`Transport ${aC.name} is already added`) : (aC.unpatchedConsole = CC, aC.internalLogger = DC, aC.config = lC, aC.metas = oC, PC.push(aC))
           }))
         },
         addBeforeSendHooks: function() {
-          RX.debug("Adding beforeSendHooks\n", AX);
-          for (var XX = arguments.length, CX = new Array(XX), fX = 0; fX < XX; fX++) CX[fX] = arguments[fX];
-          CX.forEach((XX => {
-            XX && AX.push(XX)
+          DC.debug("Adding beforeSendHooks\n", AC);
+          for (var CC = arguments.length, lC = new Array(CC), oC = 0; oC < CC; oC++) lC[oC] = arguments[oC];
+          lC.forEach((CC => {
+            CC && AC.push(CC)
           }))
         },
-        getBeforeSendHooks: () => [...AX],
-        execute: XX => {
-          var aX;
-          if (!CX.paused && qR(fX).shouldCapture()) {
-            if (dX = XX.meta, !vn.has(dX)) {
-              var AX, LX, cX;
-              const RX = null === (AX = fX.value.session) || void 0 === AX ? void 0 : AX.id,
-                aX = qn(fX);
-              if (CX.paused) return;
-              const nX = tR({}, XX.meta);
-              (null === (LX = nX.session) || void 0 === LX ? void 0 : LX.id) === RX && (null === (cX = aX.session) || void 0 === cX ? void 0 : cX.id) !== RX && (void 0 === aX.session ? delete nX.session : nX.session = aX.session), XX = tR(tR({}, XX), {}, {
-                meta: Kn(nX)
+        getBeforeSendHooks: () => [...AC],
+        execute: CC => {
+          var aC;
+          if (!lC.paused && JD(oC).shouldCapture()) {
+            if (cC = CC.meta, !eP.has(cC)) {
+              var AC, vC, bC;
+              const DC = null === (AC = oC.value.session) || void 0 === AC ? void 0 : AC.id,
+                aC = tP(oC);
+              if (lC.paused) return;
+              const PC = ND({}, CC.meta);
+              (null === (vC = PC.session) || void 0 === vC ? void 0 : vC.id) === DC && (null === (bC = aC.session) || void 0 === bC ? void 0 : bC.id) !== DC && (void 0 === aC.session ? delete PC.session : PC.session = aC.session), CC = ND(ND({}, CC), {}, {
+                meta: qP(PC)
               })
             }
-            var dX;
-            (null === (aX = CX.batching) || void 0 === aX ? void 0 : aX.enabled) && (null === iX || void 0 === iX || iX.addItem(XX)), (XX => {
-              var fX;
-              if ((null === (fX = CX.batching) || void 0 === fX ? void 0 : fX.enabled) && nX.every((XX => XX.isBatched()))) return;
-              const [aX] = oX([XX]);
-              if (void 0 !== aX)
-                for (const oX of nX) {
-                  var AX;
-                  RX.debug(`Transporting item using ${oX.name}\n`, aX), oX.isBatched() ? (null === (AX = CX.batching) || void 0 === AX ? void 0 : AX.enabled) || oX.send([aX]) : oX.send(aX)
+            var cC;
+            (null === (aC = lC.batching) || void 0 === aC ? void 0 : aC.enabled) && (null === LC || void 0 === LC || LC.addItem(CC)), (CC => {
+              var oC;
+              if ((null === (oC = lC.batching) || void 0 === oC ? void 0 : oC.enabled) && PC.every((CC => CC.isBatched()))) return;
+              const [aC] = KC([CC]);
+              if (void 0 !== aC)
+                for (const KC of PC) {
+                  var AC;
+                  DC.debug(`Transporting item using ${KC.name}\n`, aC), KC.isBatched() ? (null === (AC = lC.batching) || void 0 === AC ? void 0 : AC.enabled) || KC.send([aC]) : KC.send(aC)
                 }
-            })(XX)
+            })(CC)
           }
         },
-        isPaused: () => CX.paused,
+        isPaused: () => lC.paused,
         pause: () => {
-          RX.debug("Pausing transports"), null === iX || void 0 === iX || iX.pause(), CX.paused = !0
+          DC.debug("Pausing transports"), null === LC || void 0 === LC || LC.pause(), lC.paused = !0
         },
         remove: function() {
-          RX.debug("Removing transports");
-          for (var XX = arguments.length, CX = new Array(XX), fX = 0; fX < XX; fX++) CX[fX] = arguments[fX];
-          CX.forEach((XX => {
-            RX.debug(`Removing "${XX.name}" transport`);
-            const CX = nX.indexOf(XX); - 1 !== CX ? nX.splice(CX, 1) : RX.warn(`Transport "${XX.name}" is not added`)
+          DC.debug("Removing transports");
+          for (var CC = arguments.length, lC = new Array(CC), oC = 0; oC < CC; oC++) lC[oC] = arguments[oC];
+          lC.forEach((CC => {
+            DC.debug(`Removing "${CC.name}" transport`);
+            const lC = PC.indexOf(CC); - 1 !== lC ? PC.splice(lC, 1) : DC.warn(`Transport "${CC.name}" is not added`)
           }))
         },
         removeBeforeSendHooks: function() {
-          for (var XX = arguments.length, CX = new Array(XX), fX = 0; fX < XX; fX++) CX[fX] = arguments[fX];
-          RX.debug("Removing beforeSendHooks"), AX = AX.filter((XX => !CX.includes(XX)))
+          for (var CC = arguments.length, lC = new Array(CC), oC = 0; oC < CC; oC++) lC[oC] = arguments[oC];
+          DC.debug("Removing beforeSendHooks"), AC = AC.filter((CC => !lC.includes(CC)))
         },
         get transports() {
-          return [...nX]
+          return [...PC]
         },
         unpause: () => {
-          RX.debug("Unpausing transports"), null === iX || void 0 === iX || iX.start(), CX.paused = !1
+          DC.debug("Unpausing transports"), null === LC || void 0 === LC || LC.start(), lC.paused = !1
         }
       }
     }
 
-    function Hn(XX, RX) {
-      if (RX.preserveOriginalError)
-        for (const CX of XX) "exception" === CX.type && delete CX.payload.originalError;
-      return XX
+    function HP(CC, DC) {
+      if (DC.preserveOriginalError)
+        for (const lC of CC) "exception" === lC.type && delete lC.payload.originalError;
+      return CC
     }
-    let sn = rR;
+    let WP = pD;
 
-    function On(XX) {
-      var RX;
-      return sn = null !== (RX = XX.unpatchedConsole) && void 0 !== RX ? RX : sn, sn
+    function mP(CC) {
+      var DC;
+      return WP = null !== (DC = CC.unpatchedConsole) && void 0 !== DC ? DC : WP, WP
     }
-    let gn, En = wR;
+    let fP, GP = mD;
 
-    function tn(XX, RX) {
-      return En = Vn(XX, RX.internalLoggerLevel), En
+    function gP(CC, DC) {
+      return GP = BP(CC, DC.internalLoggerLevel), GP
     }
 
-    function rn(XX) {
+    function zP(CC) {
       let {
-        internalLogger: RX,
-        config: CX,
-        metas: fX,
-        transports: aX,
-        tracesApi: nX,
-        userActionsApi: AX
-      } = XX;
-      var oX;
-      RX.debug("Initializing exceptions API");
-      let iX = null;
-      gn = null !== (oX = CX.parseStacktrace) && void 0 !== oX ? oX : gn;
-      const LX = XX => {
-          RX.debug("Changing stacktrace parser"), gn = null !== XX && void 0 !== XX ? XX : gn
+        internalLogger: DC,
+        config: lC,
+        metas: oC,
+        transports: aC,
+        tracesApi: PC,
+        userActionsApi: AC
+      } = CC;
+      var KC;
+      DC.debug("Initializing exceptions API");
+      let LC = null;
+      fP = null !== (KC = lC.parseStacktrace) && void 0 !== KC ? KC : fP;
+      const vC = CC => {
+          DC.debug("Changing stacktrace parser"), fP = null !== CC && void 0 !== CC ? CC : fP
         },
         {
-          ignoreErrors: cX = [],
-          preserveOriginalError: dX
-        } = CX;
-      return LX(CX.parseStacktrace), {
-        changeStacktraceParser: LX,
-        getStacktraceParser: () => gn,
-        pushError: function(XX) {
+          ignoreErrors: bC = [],
+          preserveOriginalError: cC
+        } = lC;
+      return vC(lC.parseStacktrace), {
+        changeStacktraceParser: vC,
+        getStacktraceParser: () => fP,
+        pushError: function(CC) {
           let {
-            skipDedupe: oX,
-            stackFrames: LX,
-            type: hX,
-            context: PX,
-            spanContext: GX,
-            timestampOverwriteMs: NX,
-            originalError: eX,
-            fingerprint: bX,
-            fatal: QX
+            skipDedupe: KC,
+            stackFrames: vC,
+            type: hC,
+            context: kC,
+            spanContext: QC,
+            timestampOverwriteMs: rC,
+            originalError: yC,
+            fingerprint: iC,
+            fatal: XC
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          if (! function(XX, RX) {
+          if (! function(CC, DC) {
               const {
-                message: CX,
-                name: fX,
-                stack: aX
-              } = RX;
-              return nX = XX, AX = CX + " " + fX + " " + aX, nX.some((XX => SX(XX) ? AX.includes(XX) : !!AX.match(XX)));
-              var nX, AX
-            }(cX, null !== eX && void 0 !== eX ? eX : XX)) try {
-            var TX, uX;
-            if (!qR(fX).shouldCapture()) return;
-            const cX = kR(tR(tR({}, function(XX) {
-                let RX = XX.cause;
-                mX(RX) ? RX = XX.cause.toString() : null !== RX && (pX(XX.cause) || VX(XX.cause)) ? RX = yR(XX.cause) : null != RX && (RX = XX.cause.toString());
-                return null == RX ? {} : {
-                  cause: RX
+                message: lC,
+                name: oC,
+                stack: aC
+              } = DC;
+              return PC = CC, AC = lC + " " + oC + " " + aC, PC.some((CC => nC(CC) ? AC.includes(CC) : !!AC.match(CC)));
+              var PC, AC
+            }(bC, null !== yC && void 0 !== yC ? yC : CC)) try {
+            var RC, EC;
+            if (!JD(oC).shouldCapture()) return;
+            const bC = eD(ND(ND({}, function(CC) {
+                let DC = CC.cause;
+                qC(DC) ? DC = CC.cause.toString() : null !== DC && (BC(CC.cause) || ZC(CC.cause)) ? DC = ID(CC.cause) : null != DC && (DC = CC.cause.toString());
+                return null == DC ? {} : {
+                  cause: DC
                 }
-              }(null !== eX && void 0 !== eX ? eX : XX)), null !== PX && void 0 !== PX ? PX : {})),
-              SX = tR(tR(tR(tR({
-                type: hX || XX.name || "Error",
-                value: XX.message,
-                timestamp: NX ? NR(NX) : GR(),
-                trace: GX ? {
-                  trace_id: GX.traceId,
-                  span_id: GX.spanId
-                } : nX.getTraceContext()
-              }, HX(cX) ? {} : {
-                context: cX
-              }), dX ? {
-                originalError: eX
-              } : {}), bX ? {
-                fingerprint: bX
-              } : {}), void 0 !== QX ? {
-                fatal: QX
+              }(null !== yC && void 0 !== yC ? yC : CC)), null !== kC && void 0 !== kC ? kC : {})),
+              nC = ND(ND(ND(ND({
+                type: hC || CC.name || "Error",
+                value: CC.message,
+                timestamp: rC ? rD(rC) : QD(),
+                trace: QC ? {
+                  trace_id: QC.traceId,
+                  span_id: QC.spanId
+                } : PC.getTraceContext()
+              }, fC(bC) ? {} : {
+                context: bC
+              }), cC ? {
+                originalError: yC
+              } : {}), iC ? {
+                fingerprint: iC
+              } : {}), void 0 !== XC ? {
+                fatal: XC
               } : {});
-            LX = null !== (TX = LX) && void 0 !== TX ? TX : XX.stack ? null === gn || void 0 === gn ? void 0 : gn(XX).frames : void 0, (null === LX || void 0 === LX ? void 0 : LX.length) && (SX.stacktrace = {
-              frames: LX
+            vC = null !== (RC = vC) && void 0 !== RC ? RC : CC.stack ? null === fP || void 0 === fP ? void 0 : fP(CC).frames : void 0, (null === vC || void 0 === vC ? void 0 : vC.length) && (nC.stacktrace = {
+              frames: vC
             });
-            const zX = {
-              type: SX.type,
-              value: SX.value,
-              stacktrace: SX.stacktrace,
-              context: SX.context,
-              fingerprint: SX.fingerprint,
-              fatal: null !== (uX = SX.fatal) && void 0 !== uX && uX
+            const wC = {
+              type: nC.type,
+              value: nC.value,
+              stacktrace: nC.stacktrace,
+              context: nC.context,
+              fingerprint: nC.fingerprint,
+              fatal: null !== (EC = nC.fatal) && void 0 !== EC && EC
             };
-            if (!oX && CX.dedupe && !jX(iX) && QR(zX, iX)) return void RX.debug("Skipping error push because it is the same as the last one\n", SX);
-            const WX = iX,
-              ZX = qn(fX);
-            if (iX !== WX && !oX && CX.dedupe && QR(zX, iX)) return;
-            iX = zX;
-            const JX = {
-              meta: ZX,
-              payload: SX,
+            if (!KC && lC.dedupe && !xC(LC) && XD(wC, LC)) return void DC.debug("Skipping error push because it is the same as the last one\n", nC);
+            const uC = LC,
+              jC = tP(oC);
+            if (LC !== uC && !KC && lC.dedupe && XD(wC, LC)) return;
+            LC = wC;
+            const SC = {
+              meta: jC,
+              payload: nC,
               type: "exception"
             };
-            RX.debug("Pushing exception\n", JX), Wa(AX.getActiveUserAction(), JX) || aX.execute(JX)
-          } catch (zX) {
-            RX.error("Error pushing event", zX)
+            DC.debug("Pushing exception\n", SC), ua(AC.getActiveUserAction(), SC) || aC.execute(SC)
+          } catch (wC) {
+            DC.error("Error pushing event", wC)
           }
         }
       }
     }
 
-    function XA(XX, RX, CX, fX, aX) {
-      RX.debug("Initializing API");
-      let nX = null;
-      const AX = function(XX) {
+    function YP(CC, DC, lC, oC, aC) {
+      DC.debug("Initializing API");
+      let PC = null;
+      const AC = function(CC) {
           let {
-            transports: RX,
-            internalLogger: CX,
-            config: fX,
-            pushEvent: aX
-          } = XX;
-          var nX;
-          const AX = null === (nX = fX.userActionsInstrumentation) || void 0 === nX ? void 0 : nX.excludeItem;
-          let oX;
-          const iX = () => oX;
+            transports: DC,
+            internalLogger: lC,
+            config: oC,
+            pushEvent: aC
+          } = CC;
+          var PC;
+          const AC = null === (PC = oC.userActionsInstrumentation) || void 0 === PC ? void 0 : PC.excludeItem;
+          let KC;
+          const LC = () => KC;
           return {
-            startUserAction: (XX, fX, nX) => {
-              if (void 0 === iX()) {
-                const CX = new Sa({
-                  name: XX,
-                  transports: RX,
-                  attributes: fX,
-                  trigger: (null === nX || void 0 === nX ? void 0 : nX.triggerName) || "faroApiCall",
-                  importance: (null === nX || void 0 === nX ? void 0 : nX.importance) || ua.Normal,
-                  trackUserActionsExcludeItem: AX,
-                  pushEvent: aX
+            startUserAction: (CC, oC, PC) => {
+              if (void 0 === LC()) {
+                const lC = new na({
+                  name: CC,
+                  transports: DC,
+                  attributes: oC,
+                  trigger: (null === PC || void 0 === PC ? void 0 : PC.triggerName) || "faroApiCall",
+                  importance: (null === PC || void 0 === PC ? void 0 : PC.importance) || Ea.Normal,
+                  trackUserActionsExcludeItem: AC,
+                  pushEvent: aC
                 });
-                return CX.filter((XX => [3, 2].includes(XX))).first().subscribe((() => {
-                  oX = void 0
-                })), za.notify({
-                  type: Ta,
-                  userAction: CX,
-                  initialActivityTimeout: null === nX || void 0 === nX ? void 0 : nX.initialActivityTimeout
-                }), oX = CX, oX
+                return lC.filter((CC => [3, 2].includes(CC))).first().subscribe((() => {
+                  KC = void 0
+                })), wa.notify({
+                  type: Ra,
+                  userAction: lC,
+                  initialActivityTimeout: null === PC || void 0 === PC ? void 0 : PC.initialActivityTimeout
+                }), KC = lC, KC
               }
-              CX.error("Attempted to create a new user action while one is already running. This is not possible.")
+              lC.error("Attempted to create a new user action while one is already running. This is not possible.")
             },
-            getActiveUserAction: iX
+            getActiveUserAction: LC
           }
         }({
-          transports: aX,
-          config: CX,
-          internalLogger: RX,
-          pushEvent: (XX, CX, fX, aX) => {
-            nX ? nX(XX, CX, fX, aX) : RX.warn("pushEventImpl is not initialized. Event dropped:", {
-              name: XX,
-              attributes: CX,
-              domain: fX,
-              options: aX
+          transports: aC,
+          config: lC,
+          internalLogger: DC,
+          pushEvent: (CC, lC, oC, aC) => {
+            PC ? PC(CC, lC, oC, aC) : DC.warn("pushEventImpl is not initialized. Event dropped:", {
+              name: CC,
+              attributes: lC,
+              domain: oC,
+              options: aC
             })
           }
         }),
-        oX = function(XX, RX, CX, fX, aX) {
-          let nX;
-          return RX.debug("Initializing traces API"), {
-            getOTEL: () => nX,
+        KC = function(CC, DC, lC, oC, aC) {
+          let PC;
+          return DC.debug("Initializing traces API"), {
+            getOTEL: () => PC,
             getTraceContext: () => {
-              const XX = null === nX || void 0 === nX ? void 0 : nX.trace.getSpanContext(nX.context.active());
-              return XX ? {
-                trace_id: XX.traceId,
-                span_id: XX.spanId
+              const CC = null === PC || void 0 === PC ? void 0 : PC.trace.getSpanContext(PC.context.active());
+              return CC ? {
+                trace_id: CC.traceId,
+                span_id: CC.spanId
               } : void 0
             },
-            initOTEL: (XX, CX) => {
-              RX.debug("Initializing OpenTelemetry"), nX = {
-                trace: XX,
-                context: CX
+            initOTEL: (CC, lC) => {
+              DC.debug("Initializing OpenTelemetry"), PC = {
+                trace: CC,
+                context: lC
               }
             },
-            isOTELInitialized: () => !!nX,
-            pushTraces: XX => {
+            isOTELInitialized: () => !!PC,
+            pushTraces: CC => {
               try {
-                if (!qR(fX).shouldCapture()) return;
-                const CX = {
+                if (!JD(oC).shouldCapture()) return;
+                const lC = {
                   type: "trace",
-                  payload: XX,
-                  meta: qn(fX)
+                  payload: CC,
+                  meta: tP(oC)
                 };
-                RX.debug("Pushing trace\n", CX), aX.execute(CX)
-              } catch (CX) {
-                RX.error("Error pushing trace\n", CX)
+                DC.debug("Pushing trace\n", lC), aC.execute(lC)
+              } catch (lC) {
+                DC.error("Error pushing trace\n", lC)
               }
             }
           }
-        }(0, RX, 0, fX, aX),
-        iX = {
-          unpatchedConsole: XX,
-          internalLogger: RX,
-          userActionsApi: AX,
-          config: CX,
-          metas: fX,
-          transports: aX,
-          tracesApi: oX
+        }(0, DC, 0, oC, aC),
+        LC = {
+          unpatchedConsole: CC,
+          internalLogger: DC,
+          userActionsApi: AC,
+          config: lC,
+          metas: oC,
+          transports: aC,
+          tracesApi: KC
         },
-        LX = function(XX) {
+        vC = function(CC) {
           let {
-            internalLogger: RX,
-            config: CX,
-            metas: fX,
-            transports: aX,
-            tracesApi: nX,
-            userActionsApi: AX
-          } = XX, oX = null;
+            internalLogger: DC,
+            config: lC,
+            metas: oC,
+            transports: aC,
+            tracesApi: PC,
+            userActionsApi: AC
+          } = CC, KC = null;
           return {
-            pushEvent: function(XX, iX, LX) {
+            pushEvent: function(CC, LC, vC) {
               let {
-                skipDedupe: cX,
-                spanContext: dX,
-                timestampOverwriteMs: hX,
-                customPayloadTransformer: PX = XX => XX
+                skipDedupe: bC,
+                spanContext: cC,
+                timestampOverwriteMs: hC,
+                customPayloadTransformer: kC = CC => CC
               } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
               try {
-                if (!qR(fX).shouldCapture()) return;
-                const GX = kR(iX),
-                  NX = PX({
-                    name: XX,
-                    domain: null !== LX && void 0 !== LX ? LX : CX.eventDomain,
-                    attributes: HX(GX) ? void 0 : GX,
-                    timestamp: hX ? NR(hX) : GR(),
-                    trace: dX ? {
-                      trace_id: dX.traceId,
-                      span_id: dX.spanId
-                    } : nX.getTraceContext()
+                if (!JD(oC).shouldCapture()) return;
+                const QC = eD(LC),
+                  rC = kC({
+                    name: CC,
+                    domain: null !== vC && void 0 !== vC ? vC : lC.eventDomain,
+                    attributes: fC(QC) ? void 0 : QC,
+                    timestamp: hC ? rD(hC) : QD(),
+                    trace: cC ? {
+                      trace_id: cC.traceId,
+                      span_id: cC.spanId
+                    } : PC.getTraceContext()
                   }),
-                  eX = {
-                    name: NX.name,
-                    attributes: NX.attributes,
-                    domain: NX.domain
+                  yC = {
+                    name: rC.name,
+                    attributes: rC.attributes,
+                    domain: rC.domain
                   };
-                if (!cX && CX.dedupe && !jX(oX) && QR(eX, oX)) return void RX.debug("Skipping event push because it is the same as the last one\n", NX);
-                const bX = oX,
-                  QX = qn(fX);
-                if (oX !== bX && !cX && CX.dedupe && QR(eX, oX)) return;
-                oX = eX;
-                const TX = {
-                  meta: QX,
-                  payload: NX,
+                if (!bC && lC.dedupe && !xC(KC) && XD(yC, KC)) return void DC.debug("Skipping event push because it is the same as the last one\n", rC);
+                const iC = KC,
+                  XC = tP(oC);
+                if (KC !== iC && !bC && lC.dedupe && XD(yC, KC)) return;
+                KC = yC;
+                const RC = {
+                  meta: XC,
+                  payload: rC,
                   type: "event"
                 };
-                RX.debug("Pushing event\n", TX), Wa(AX.getActiveUserAction(), TX) || aX.execute(TX)
-              } catch (GX) {
-                RX.error("Error pushing event", GX)
+                DC.debug("Pushing event\n", RC), ua(AC.getActiveUserAction(), RC) || aC.execute(RC)
+              } catch (QC) {
+                DC.error("Error pushing event", QC)
               }
             }
           }
-        }(iX);
-      return nX = LX.pushEvent, tR(tR(tR(tR(tR(tR(tR({}, oX), rn(iX)), function(XX) {
-        let RX, CX, fX, aX, {
-          internalLogger: nX,
-          metas: AX
-        } = XX;
-        nX.debug("Initializing meta API");
-        const oX = XX => {
-            CX && AX.remove(CX), CX = {
-              user: XX
-            }, AX.add(CX)
+        }(LC);
+      return PC = vC.pushEvent, ND(ND(ND(ND(ND(ND(ND({}, KC), zP(LC)), function(CC) {
+        let DC, lC, oC, aC, {
+          internalLogger: PC,
+          metas: AC
+        } = CC;
+        PC.debug("Initializing meta API");
+        const KC = CC => {
+            lC && AC.remove(lC), lC = {
+              user: CC
+            }, AC.add(lC)
           },
-          iX = (XX, CX) => {
-            var fX;
-            const aX = null === CX || void 0 === CX ? void 0 : CX.overrides,
-              nX = aX ? {
-                overrides: tR(tR({}, null === RX || void 0 === RX || null === (fX = RX.session) || void 0 === fX ? void 0 : fX.overrides), aX)
+          LC = (CC, lC) => {
+            var oC;
+            const aC = null === lC || void 0 === lC ? void 0 : lC.overrides,
+              PC = aC ? {
+                overrides: ND(ND({}, null === DC || void 0 === DC || null === (oC = DC.session) || void 0 === oC ? void 0 : oC.overrides), aC)
               } : {};
-            RX && AX.remove(RX), RX = {
-              session: tR(tR({}, HX(XX) ? void 0 : XX), nX)
-            }, AX.add(RX)
+            DC && AC.remove(DC), DC = {
+              session: ND(ND({}, fC(CC) ? void 0 : CC), PC)
+            }, AC.add(DC)
           },
-          LX = (XX, RX) => {
-            qR(AX).notifySessionUpdate({
+          vC = (CC, DC) => {
+            JD(AC).notifySessionUpdate({
               type: "replace",
-              session: XX,
-              overrides: null === RX || void 0 === RX ? void 0 : RX.overrides
-            }), iX(XX, RX)
+              session: CC,
+              overrides: null === DC || void 0 === DC ? void 0 : DC.overrides
+            }), LC(CC, DC)
           },
-          cX = () => AX.value.session,
-          dX = () => AX.value.page;
+          bC = () => AC.value.session,
+          cC = () => AC.value.page;
         return {
-          setUser: oX,
-          resetUser: oX,
-          setSession: LX,
-          resetSession: LX,
-          getSession: cX,
-          setView: (XX, RX) => {
-            var CX;
-            if ((null === RX || void 0 === RX ? void 0 : RX.overrides) && (qR(AX).notifySessionUpdate({
+          setUser: KC,
+          resetUser: KC,
+          setSession: vC,
+          resetSession: vC,
+          getSession: bC,
+          setView: (CC, DC) => {
+            var lC;
+            if ((null === DC || void 0 === DC ? void 0 : DC.overrides) && (JD(AC).notifySessionUpdate({
                 type: "overrides",
-                overrides: RX.overrides
-              }), iX(cX(), {
-                overrides: RX.overrides
-              })), (null === fX || void 0 === fX || null === (CX = fX.view) || void 0 === CX ? void 0 : CX.name) === (null === XX || void 0 === XX ? void 0 : XX.name)) return;
-            const aX = fX;
-            fX = {
-              view: XX
-            }, AX.add(fX), aX && AX.remove(aX)
+                overrides: DC.overrides
+              }), LC(bC(), {
+                overrides: DC.overrides
+              })), (null === oC || void 0 === oC || null === (lC = oC.view) || void 0 === lC ? void 0 : lC.name) === (null === CC || void 0 === CC ? void 0 : CC.name)) return;
+            const aC = oC;
+            oC = {
+              view: CC
+            }, AC.add(oC), aC && AC.remove(aC)
           },
-          getView: () => AX.value.view,
-          setPage: XX => {
-            var RX;
-            const CX = SX(XX) ? tR(tR({}, null !== (RX = null === aX || void 0 === aX ? void 0 : aX.page) && void 0 !== RX ? RX : dX()), {}, {
-              id: XX
-            }) : XX;
-            aX && AX.remove(aX), aX = {
-              page: CX
-            }, AX.add(aX)
+          getView: () => AC.value.view,
+          setPage: CC => {
+            var DC;
+            const lC = nC(CC) ? ND(ND({}, null !== (DC = null === aC || void 0 === aC ? void 0 : aC.page) && void 0 !== DC ? DC : cC()), {}, {
+              id: CC
+            }) : CC;
+            aC && AC.remove(aC), aC = {
+              page: lC
+            }, AC.add(aC)
           },
-          getPage: dX
+          getPage: cC
         }
-      }(iX)), function(XX) {
+      }(LC)), function(CC) {
         let {
-          internalLogger: RX,
-          config: CX,
-          metas: fX,
-          transports: aX,
-          tracesApi: nX,
-          userActionsApi: AX
-        } = XX;
-        var oX;
-        RX.debug("Initializing logs API");
-        let iX = null;
-        const LX = null !== (oX = CX.logArgsSerializer) && void 0 !== oX ? oX : MC;
+          internalLogger: DC,
+          config: lC,
+          metas: oC,
+          transports: aC,
+          tracesApi: PC,
+          userActionsApi: AC
+        } = CC;
+        var KC;
+        DC.debug("Initializing logs API");
+        let LC = null;
+        const vC = null !== (KC = lC.logArgsSerializer) && void 0 !== KC ? KC : Ul;
         return {
-          pushLog: function(XX) {
+          pushLog: function(CC) {
             let {
-              context: oX,
-              level: cX,
-              skipDedupe: dX,
-              spanContext: hX,
-              timestampOverwriteMs: PX
+              context: KC,
+              level: bC,
+              skipDedupe: cC,
+              spanContext: hC,
+              timestampOverwriteMs: kC
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!qR(fX).shouldCapture()) return;
-              const GX = kR(oX),
-                NX = {
-                  message: LX(XX),
-                  level: null !== cX && void 0 !== cX ? cX : "log",
-                  context: HX(GX) ? void 0 : GX,
-                  timestamp: PX ? NR(PX) : GR(),
-                  trace: hX ? {
-                    trace_id: hX.traceId,
-                    span_id: hX.spanId
-                  } : nX.getTraceContext()
+              if (!JD(oC).shouldCapture()) return;
+              const QC = eD(KC),
+                rC = {
+                  message: vC(CC),
+                  level: null !== bC && void 0 !== bC ? bC : "log",
+                  context: fC(QC) ? void 0 : QC,
+                  timestamp: kC ? rD(kC) : QD(),
+                  trace: hC ? {
+                    trace_id: hC.traceId,
+                    span_id: hC.spanId
+                  } : PC.getTraceContext()
                 },
-                eX = {
-                  message: NX.message,
-                  level: NX.level,
-                  context: NX.context
+                yC = {
+                  message: rC.message,
+                  level: rC.level,
+                  context: rC.context
                 };
-              if (!dX && CX.dedupe && !jX(iX) && QR(eX, iX)) return void RX.debug("Skipping log push because it is the same as the last one\n", NX);
-              const bX = iX,
-                QX = qn(fX);
-              if (iX !== bX && !dX && CX.dedupe && QR(eX, iX)) return;
-              iX = eX;
-              const TX = {
+              if (!cC && lC.dedupe && !xC(LC) && XD(yC, LC)) return void DC.debug("Skipping log push because it is the same as the last one\n", rC);
+              const iC = LC,
+                XC = tP(oC);
+              if (LC !== iC && !cC && lC.dedupe && XD(yC, LC)) return;
+              LC = yC;
+              const RC = {
                 type: "log",
-                payload: NX,
-                meta: QX
+                payload: rC,
+                meta: XC
               };
-              RX.debug("Pushing log\n", TX), Wa(AX.getActiveUserAction(), TX) || aX.execute(TX)
-            } catch (GX) {
-              RX.error("Error pushing log\n", GX)
+              DC.debug("Pushing log\n", RC), ua(AC.getActiveUserAction(), RC) || aC.execute(RC)
+            } catch (QC) {
+              DC.error("Error pushing log\n", QC)
             }
           }
         }
-      }(iX)), function(XX) {
+      }(LC)), function(CC) {
         let {
-          internalLogger: RX,
-          config: CX,
-          metas: fX,
-          transports: aX,
-          tracesApi: nX,
-          userActionsApi: AX
-        } = XX;
-        RX.debug("Initializing measurements API");
-        let oX = null;
+          internalLogger: DC,
+          config: lC,
+          metas: oC,
+          transports: aC,
+          tracesApi: PC,
+          userActionsApi: AC
+        } = CC;
+        DC.debug("Initializing measurements API");
+        let KC = null;
         return {
-          pushMeasurement: function(XX) {
+          pushMeasurement: function(CC) {
             let {
-              skipDedupe: iX,
-              context: LX,
-              spanContext: cX,
-              timestampOverwriteMs: dX
+              skipDedupe: LC,
+              context: vC,
+              spanContext: bC,
+              timestampOverwriteMs: cC
             } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
             try {
-              if (!qR(fX).shouldCapture()) return;
-              const hX = kR(LX),
-                PX = tR(tR({}, XX), {}, {
-                  trace: cX ? {
-                    trace_id: cX.traceId,
-                    span_id: cX.spanId
-                  } : nX.getTraceContext(),
-                  timestamp: dX ? NR(dX) : GR(),
-                  context: HX(hX) ? void 0 : hX
+              if (!JD(oC).shouldCapture()) return;
+              const hC = eD(vC),
+                kC = ND(ND({}, CC), {}, {
+                  trace: bC ? {
+                    trace_id: bC.traceId,
+                    span_id: bC.spanId
+                  } : PC.getTraceContext(),
+                  timestamp: cC ? rD(cC) : QD(),
+                  context: fC(hC) ? void 0 : hC
                 }),
-                GX = {
-                  type: PX.type,
-                  values: PX.values,
-                  context: PX.context
+                QC = {
+                  type: kC.type,
+                  values: kC.values,
+                  context: kC.context
                 };
-              if (!iX && CX.dedupe && !jX(oX) && QR(GX, oX)) return void RX.debug("Skipping measurement push because it is the same as the last one\n", PX);
-              const NX = oX,
-                eX = qn(fX);
-              if (oX !== NX && !iX && CX.dedupe && QR(GX, oX)) return;
-              oX = GX;
-              const bX = {
+              if (!LC && lC.dedupe && !xC(KC) && XD(QC, KC)) return void DC.debug("Skipping measurement push because it is the same as the last one\n", kC);
+              const rC = KC,
+                yC = tP(oC);
+              if (KC !== rC && !LC && lC.dedupe && XD(QC, KC)) return;
+              KC = QC;
+              const iC = {
                 type: "measurement",
-                payload: PX,
-                meta: eX
+                payload: kC,
+                meta: yC
               };
-              RX.debug("Pushing measurement\n", bX), Wa(AX.getActiveUserAction(), bX) || aX.execute(bX)
-            } catch (hX) {
-              RX.error("Error pushing measurement\n", hX)
+              DC.debug("Pushing measurement\n", iC), ua(AC.getActiveUserAction(), iC) || aC.execute(iC)
+            } catch (hC) {
+              DC.error("Error pushing measurement\n", hC)
             }
           }
         }
-      }(iX)), LX), AX)
+      }(LC)), vC), AC)
     }
 
-    function RA(XX) {
-      const RX = On(XX),
-        CX = tn(RX, XX);
-      if (GX() && !XX.isolate) return void CX.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
-      CX.debug("Initializing");
-      const fX = function(XX, RX) {
-          let CX, fX = [],
-            aX = [],
-            nX = [],
-            AX = 0,
-            oX = 0;
-          const iX = () => fX.reduce(((XX, RX) => Object.assign(XX, BX(RX) ? RX() : RX)), {}),
-            LX = () => {
-              if (aX.length) {
-                const XX = iX();
-                aX.forEach((RX => RX(XX)))
+    function NP(CC) {
+      const DC = mP(CC),
+        lC = gP(DC, CC);
+      if (QC() && !CC.isolate) return void lC.error('Faro is already registered. Either add instrumentations, transports etc. to the global faro instance or use the "isolate" property');
+      lC.debug("Initializing");
+      const oC = function(CC, DC) {
+          let lC, oC = [],
+            aC = [],
+            PC = [],
+            AC = 0,
+            KC = 0;
+          const LC = () => oC.reduce(((CC, DC) => Object.assign(CC, sC(DC) ? DC() : DC)), {}),
+            vC = () => {
+              if (aC.length) {
+                const CC = LC();
+                aC.forEach((DC => DC(CC)))
               }
             };
           return {
             add: function() {
-              for (var XX = arguments.length, CX = new Array(XX), aX = 0; aX < XX; aX++) CX[aX] = arguments[aX];
-              RX.debug("Adding metas\n", CX), fX.push(...CX), LX()
+              for (var CC = arguments.length, lC = new Array(CC), aC = 0; aC < CC; aC++) lC[aC] = arguments[aC];
+              DC.debug("Adding metas\n", lC), oC.push(...lC), vC()
             },
             remove: function() {
-              for (var XX = arguments.length, CX = new Array(XX), aX = 0; aX < XX; aX++) CX[aX] = arguments[aX];
-              RX.debug("Removing metas\n", CX), fX = fX.filter((XX => !CX.includes(XX))), LX()
+              for (var CC = arguments.length, lC = new Array(CC), aC = 0; aC < CC; aC++) lC[aC] = arguments[aC];
+              DC.debug("Removing metas\n", lC), oC = oC.filter((CC => !lC.includes(CC))), vC()
             },
-            addListener: XX => {
-              RX.debug("Adding metas listener\n", XX), aX.push(XX)
+            addListener: CC => {
+              DC.debug("Adding metas listener\n", CC), aC.push(CC)
             },
-            removeListener: XX => {
-              RX.debug("Removing metas listener\n", XX), aX = aX.filter((RX => RX !== XX))
+            removeListener: CC => {
+              DC.debug("Removing metas listener\n", CC), aC = aC.filter((DC => DC !== CC))
             },
-            capture: XX => {
-              var RX;
-              const fX = void 0 !== CX,
-                aX = null !== (RX = CX) && void 0 !== RX ? RX : nX;
-              fX || (CX = aX, AX = 0, oX = aX.length);
+            capture: CC => {
+              var DC;
+              const oC = void 0 !== lC,
+                aC = null !== (DC = lC) && void 0 !== DC ? DC : PC;
+              oC || (lC = aC, AC = 0, KC = aC.length);
               try {
-                for (; AX < oX;) {
-                  const XX = aX[AX++];
-                  null === XX || void 0 === XX || XX()
+                for (; AC < KC;) {
+                  const CC = aC[AC++];
+                  null === CC || void 0 === CC || CC()
                 }
-                const RX = Kn(iX());
-                return null === XX || void 0 === XX || XX(), RX
+                const DC = qP(LC());
+                return null === CC || void 0 === CC || CC(), DC
               } finally {
-                fX || (CX = void 0)
+                oC || (lC = void 0)
               }
             },
-            addCaptureListener: XX => {
-              nX.push(XX)
+            addCaptureListener: CC => {
+              PC.push(CC)
             },
-            removeCaptureListener: XX => {
-              nX = nX.filter((RX => RX !== XX))
+            removeCaptureListener: CC => {
+              PC = PC.filter((DC => DC !== CC))
             },
             get value() {
-              return iX()
+              return LC()
             }
           }
-        }(0, CX),
-        aX = wn(RX, CX, XX, fX),
-        nX = XA(RX, CX, XX, fX, aX),
-        AX = function(XX, RX, CX, fX, aX, nX) {
-          RX.debug("Initializing instrumentations");
-          const AX = [];
+        }(0, lC),
+        aC = VP(DC, lC, CC, oC),
+        PC = YP(DC, lC, CC, oC, aC),
+        AC = function(CC, DC, lC, oC, aC, PC) {
+          DC.debug("Initializing instrumentations");
+          const AC = [];
           return {
             add: function() {
-              RX.debug("Adding instrumentations");
-              for (var oX = arguments.length, iX = new Array(oX), LX = 0; LX < oX; LX++) iX[LX] = arguments[LX];
-              iX.forEach((oX => {
-                RX.debug(`Adding "${oX.name}" instrumentation`), AX.some((XX => XX.name === oX.name)) ? RX.warn(`Instrumentation ${oX.name} is already added`) : (oX.unpatchedConsole = XX, oX.internalLogger = RX, oX.config = CX, oX.metas = fX, oX.transports = aX, oX.api = nX, AX.push(oX), oX.initialize())
+              DC.debug("Adding instrumentations");
+              for (var KC = arguments.length, LC = new Array(KC), vC = 0; vC < KC; vC++) LC[vC] = arguments[vC];
+              LC.forEach((KC => {
+                DC.debug(`Adding "${KC.name}" instrumentation`), AC.some((CC => CC.name === KC.name)) ? DC.warn(`Instrumentation ${KC.name} is already added`) : (KC.unpatchedConsole = CC, KC.internalLogger = DC, KC.config = lC, KC.metas = oC, KC.transports = aC, KC.api = PC, AC.push(KC), KC.initialize())
               }))
             },
             get instrumentations() {
-              return [...AX]
+              return [...AC]
             },
             remove: function() {
-              RX.debug("Removing instrumentations");
-              for (var XX = arguments.length, CX = new Array(XX), fX = 0; fX < XX; fX++) CX[fX] = arguments[fX];
-              CX.forEach((XX => {
-                var CX, fX;
-                RX.debug(`Removing "${XX.name}" instrumentation`);
-                const aX = AX.reduce(((RX, CX, fX) => null === RX && CX.name === XX.name ? fX : null), null);
-                null !== aX ? (null === (CX = (fX = AX[aX]).destroy) || void 0 === CX || CX.call(fX), AX.splice(aX, 1)) : RX.warn(`Instrumentation "${XX.name}" is not added`)
+              DC.debug("Removing instrumentations");
+              for (var CC = arguments.length, lC = new Array(CC), oC = 0; oC < CC; oC++) lC[oC] = arguments[oC];
+              lC.forEach((CC => {
+                var lC, oC;
+                DC.debug(`Removing "${CC.name}" instrumentation`);
+                const aC = AC.reduce(((DC, lC, oC) => null === DC && lC.name === CC.name ? oC : null), null);
+                null !== aC ? (null === (lC = (oC = AC[aC]).destroy) || void 0 === lC || lC.call(oC), AC.splice(aC, 1)) : DC.warn(`Instrumentation "${CC.name}" is not added`)
               }))
             }
           }
-        }(RX, CX, XX, fX, aX, nX),
-        oX = eX(RX, CX, XX, fX, aX, nX, AX);
-      return Dn(oX),
-        function(XX) {
-          XX.transports.add(...XX.config.transports), XX.transports.addBeforeSendHooks(XX.config.beforeSend)
-        }(oX),
-        function(XX) {
-          XX.instrumentations.add(...XX.config.instrumentations)
-        }(oX), oX
+        }(DC, lC, CC, oC, aC, PC),
+        KC = yC(DC, lC, CC, oC, aC, PC, AC);
+      return JP(KC),
+        function(CC) {
+          CC.transports.add(...CC.config.transports), CC.transports.addBeforeSendHooks(CC.config.beforeSend)
+        }(KC),
+        function(CC) {
+          CC.instrumentations.add(...CC.config.instrumentations)
+        }(KC), KC
     }
 
-    function CA(XX) {
-      const RX = xn(XX);
-      if (RX) return RA(RX)
+    function pP(CC) {
+      const DC = TP(CC);
+      if (DC) return NP(DC)
     }
   },
-  7666: function(XX, RX, CX) {
-    var fX;
-    ! function(aX, nX) {
-      var AX = "function",
-        oX = "undefined",
-        iX = "object",
-        LX = "string",
-        cX = "major",
-        dX = "model",
-        hX = "name",
-        PX = "type",
-        GX = "vendor",
-        NX = "version",
-        eX = "architecture",
-        bX = "console",
-        QX = "mobile",
-        TX = "tablet",
-        uX = "smarttv",
-        jX = "wearable",
-        SX = "embedded",
-        zX = "Amazon",
-        WX = "Apple",
-        ZX = "ASUS",
-        JX = "BlackBerry",
-        pX = "Browser",
-        BX = "Chrome",
-        VX = "Firefox",
-        MX = "Google",
-        UX = "Honor",
-        FX = "Huawei",
-        xX = "LG",
-        yX = "Microsoft",
-        kX = "Motorola",
-        mX = "Nvidia",
-        vX = "OnePlus",
-        KX = "Opera",
-        qX = "OPPO",
-        lX = "Samsung",
-        YX = "Sharp",
-        DX = "Sony",
-        IX = "Xiaomi",
-        wX = "Zebra",
-        HX = "Facebook",
-        sX = "Chromium OS",
-        OX = "Mac OS",
-        gX = " Browser",
-        EX = function(XX) {
-          for (var RX = {}, CX = 0; CX < XX.length; CX++) RX[XX[CX].toUpperCase()] = XX[CX];
-          return RX
+  7934: function(CC, DC, lC) {
+    var oC;
+    ! function(aC, PC) {
+      var AC = "function",
+        KC = "undefined",
+        LC = "object",
+        vC = "string",
+        bC = "major",
+        cC = "model",
+        hC = "name",
+        kC = "type",
+        QC = "vendor",
+        rC = "version",
+        yC = "architecture",
+        iC = "console",
+        XC = "mobile",
+        RC = "tablet",
+        EC = "smarttv",
+        xC = "wearable",
+        nC = "embedded",
+        wC = "Amazon",
+        uC = "Apple",
+        jC = "ASUS",
+        SC = "BlackBerry",
+        BC = "Browser",
+        sC = "Chrome",
+        ZC = "Firefox",
+        UC = "Google",
+        TC = "Honor",
+        dC = "Huawei",
+        MC = "LG",
+        IC = "Microsoft",
+        eC = "Motorola",
+        qC = "Nvidia",
+        tC = "OnePlus",
+        FC = "Opera",
+        JC = "OPPO",
+        OC = "Samsung",
+        VC = "Sharp",
+        HC = "Sony",
+        WC = "Xiaomi",
+        mC = "Zebra",
+        fC = "Facebook",
+        GC = "Chromium OS",
+        gC = "Mac OS",
+        zC = " Browser",
+        YC = function(CC) {
+          for (var DC = {}, lC = 0; lC < CC.length; lC++) DC[CC[lC].toUpperCase()] = CC[lC];
+          return DC
         },
-        tX = function(XX, RX) {
-          return typeof XX === LX && -1 !== rX(RX).indexOf(rX(XX))
+        NC = function(CC, DC) {
+          return typeof CC === vC && -1 !== pC(DC).indexOf(pC(CC))
         },
-        rX = function(XX) {
-          return XX.toLowerCase()
+        pC = function(CC) {
+          return CC.toLowerCase()
         },
-        XR = function(XX, RX) {
-          if (typeof XX === LX) return XX = XX.replace(/^\s\s*/, ""), typeof RX === oX ? XX : XX.substring(0, 500)
+        CD = function(CC, DC) {
+          if (typeof CC === vC) return CC = CC.replace(/^\s\s*/, ""), typeof DC === KC ? CC : CC.substring(0, 500)
         },
-        RR = function(XX, RX) {
-          for (var CX, fX, aX, oX, LX, cX, dX = 0; dX < RX.length && !LX;) {
-            var hX = RX[dX],
-              PX = RX[dX + 1];
-            for (CX = fX = 0; CX < hX.length && !LX && hX[CX];)
-              if (LX = hX[CX++].exec(XX))
-                for (aX = 0; aX < PX.length; aX++) cX = LX[++fX], typeof(oX = PX[aX]) === iX && oX.length > 0 ? 2 === oX.length ? typeof oX[1] == AX ? this[oX[0]] = oX[1].call(this, cX) : this[oX[0]] = oX[1] : 3 === oX.length ? typeof oX[1] !== AX || oX[1].exec && oX[1].test ? this[oX[0]] = cX ? cX.replace(oX[1], oX[2]) : nX : this[oX[0]] = cX ? oX[1].call(this, cX, oX[2]) : nX : 4 === oX.length && (this[oX[0]] = cX ? oX[3].call(this, cX.replace(oX[1], oX[2])) : nX) : this[oX] = cX || nX;
-            dX += 2
+        DD = function(CC, DC) {
+          for (var lC, oC, aC, KC, vC, bC, cC = 0; cC < DC.length && !vC;) {
+            var hC = DC[cC],
+              kC = DC[cC + 1];
+            for (lC = oC = 0; lC < hC.length && !vC && hC[lC];)
+              if (vC = hC[lC++].exec(CC))
+                for (aC = 0; aC < kC.length; aC++) bC = vC[++oC], typeof(KC = kC[aC]) === LC && KC.length > 0 ? 2 === KC.length ? typeof KC[1] == AC ? this[KC[0]] = KC[1].call(this, bC) : this[KC[0]] = KC[1] : 3 === KC.length ? typeof KC[1] !== AC || KC[1].exec && KC[1].test ? this[KC[0]] = bC ? bC.replace(KC[1], KC[2]) : PC : this[KC[0]] = bC ? KC[1].call(this, bC, KC[2]) : PC : 4 === KC.length && (this[KC[0]] = bC ? KC[3].call(this, bC.replace(KC[1], KC[2])) : PC) : this[KC] = bC || PC;
+            cC += 2
           }
         },
-        CR = function(XX, RX) {
-          for (var CX in RX)
-            if (typeof RX[CX] === iX && RX[CX].length > 0) {
-              for (var fX = 0; fX < RX[CX].length; fX++)
-                if (tX(RX[CX][fX], XX)) return "?" === CX ? nX : CX
-            } else if (tX(RX[CX], XX)) return "?" === CX ? nX : CX;
-          return RX.hasOwnProperty("*") ? RX["*"] : XX
+        lD = function(CC, DC) {
+          for (var lC in DC)
+            if (typeof DC[lC] === LC && DC[lC].length > 0) {
+              for (var oC = 0; oC < DC[lC].length; oC++)
+                if (NC(DC[lC][oC], CC)) return "?" === lC ? PC : lC
+            } else if (NC(DC[lC], CC)) return "?" === lC ? PC : lC;
+          return DC.hasOwnProperty("*") ? DC["*"] : CC
         },
-        fR = {
+        oD = {
           ME: "4.90",
           "NT 3.11": "NT3.51",
           "NT 4.0": "NT4.0",
@@ -4623,110 +4623,110 @@ export const modules = {
           10: ["NT 6.4", "NT 10.0"],
           RT: "ARM"
         },
-        aR = {
+        aD = {
           browser: [
             [/\b(?:crmo|crios)\/([\w\.]+)/i],
-            [NX, [hX, "Chrome"]],
+            [rC, [hC, "Chrome"]],
             [/edg(?:e|ios|a)?\/([\w\.]+)/i],
-            [NX, [hX, "Edge"]],
+            [rC, [hC, "Edge"]],
             [/(opera mini)\/([-\w\.]+)/i, /(opera [mobiletab]{3,6})\b.+version\/([-\w\.]+)/i, /(opera)(?:.+version\/|[\/ ]+)([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/opios[\/ ]+([\w\.]+)/i],
-            [NX, [hX, KX + " Mini"]],
+            [rC, [hC, FC + " Mini"]],
             [/\bop(?:rg)?x\/([\w\.]+)/i],
-            [NX, [hX, KX + " GX"]],
+            [rC, [hC, FC + " GX"]],
             [/\bopr\/([\w\.]+)/i],
-            [NX, [hX, KX]],
+            [rC, [hC, FC]],
             [/\bb[ai]*d(?:uhd|[ub]*[aekoprswx]{5,6})[\/ ]?([\w\.]+)/i],
-            [NX, [hX, "Baidu"]],
+            [rC, [hC, "Baidu"]],
             [/\b(?:mxbrowser|mxios|myie2)\/?([-\w\.]*)\b/i],
-            [NX, [hX, "Maxthon"]],
+            [rC, [hC, "Maxthon"]],
             [/(kindle)\/([\w\.]+)/i, /(lunascape|maxthon|netfront|jasmine|blazer|sleipnir)[\/ ]?([\w\.]*)/i, /(avant|iemobile|slim(?:browser|boat|jet))[\/ ]?([\d\.]*)/i, /(?:ms|\()(ie) ([\w\.]+)/i, /(flock|rockmelt|midori|epiphany|silk|skyfire|ovibrowser|bolt|iron|vivaldi|iridium|phantomjs|bowser|qupzilla|falkon|rekonq|puffin|brave|whale(?!.+naver)|qqbrowserlite|duckduckgo|klar|helio|(?=comodo_)?dragon)\/([-\w\.]+)/i, /(heytap|ovi|115)browser\/([\d\.]+)/i, /(weibo)__([\d\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/quark(?:pc)?\/([-\w\.]+)/i],
-            [NX, [hX, "Quark"]],
+            [rC, [hC, "Quark"]],
             [/\bddg\/([\w\.]+)/i],
-            [NX, [hX, "DuckDuckGo"]],
+            [rC, [hC, "DuckDuckGo"]],
             [/(?:\buc? ?browser|(?:juc.+)ucweb)[\/ ]?([\w\.]+)/i],
-            [NX, [hX, "UC" + pX]],
+            [rC, [hC, "UC" + BC]],
             [/microm.+\bqbcore\/([\w\.]+)/i, /\bqbcore\/([\w\.]+).+microm/i, /micromessenger\/([\w\.]+)/i],
-            [NX, [hX, "WeChat"]],
+            [rC, [hC, "WeChat"]],
             [/konqueror\/([\w\.]+)/i],
-            [NX, [hX, "Konqueror"]],
+            [rC, [hC, "Konqueror"]],
             [/trident.+rv[: ]([\w\.]{1,9})\b.+like gecko/i],
-            [NX, [hX, "IE"]],
+            [rC, [hC, "IE"]],
             [/ya(?:search)?browser\/([\w\.]+)/i],
-            [NX, [hX, "Yandex"]],
+            [rC, [hC, "Yandex"]],
             [/slbrowser\/([\w\.]+)/i],
-            [NX, [hX, "Smart Lenovo " + pX]],
+            [rC, [hC, "Smart Lenovo " + BC]],
             [/(avast|avg)\/([\w\.]+)/i],
             [
-              [hX, /(.+)/, "$1 Secure " + pX], NX
+              [hC, /(.+)/, "$1 Secure " + BC], rC
             ],
             [/\bfocus\/([\w\.]+)/i],
-            [NX, [hX, VX + " Focus"]],
+            [rC, [hC, ZC + " Focus"]],
             [/\bopt\/([\w\.]+)/i],
-            [NX, [hX, KX + " Touch"]],
+            [rC, [hC, FC + " Touch"]],
             [/coc_coc\w+\/([\w\.]+)/i],
-            [NX, [hX, "Coc Coc"]],
+            [rC, [hC, "Coc Coc"]],
             [/dolfin\/([\w\.]+)/i],
-            [NX, [hX, "Dolphin"]],
+            [rC, [hC, "Dolphin"]],
             [/coast\/([\w\.]+)/i],
-            [NX, [hX, KX + " Coast"]],
+            [rC, [hC, FC + " Coast"]],
             [/miuibrowser\/([\w\.]+)/i],
-            [NX, [hX, "MIUI" + gX]],
+            [rC, [hC, "MIUI" + zC]],
             [/fxios\/([\w\.-]+)/i],
-            [NX, [hX, VX]],
+            [rC, [hC, ZC]],
             [/\bqihoobrowser\/?([\w\.]*)/i],
-            [NX, [hX, "360"]],
+            [rC, [hC, "360"]],
             [/\b(qq)\/([\w\.]+)/i],
             [
-              [hX, /(.+)/, "$1Browser"], NX
+              [hC, /(.+)/, "$1Browser"], rC
             ],
             [/(oculus|sailfish|huawei|vivo|pico)browser\/([\w\.]+)/i],
             [
-              [hX, /(.+)/, "$1" + gX], NX
+              [hC, /(.+)/, "$1" + zC], rC
             ],
             [/samsungbrowser\/([\w\.]+)/i],
-            [NX, [hX, lX + " Internet"]],
+            [rC, [hC, OC + " Internet"]],
             [/metasr[\/ ]?([\d\.]+)/i],
-            [NX, [hX, "Sogou Explorer"]],
+            [rC, [hC, "Sogou Explorer"]],
             [/(sogou)mo\w+\/([\d\.]+)/i],
             [
-              [hX, "Sogou Mobile"], NX
+              [hC, "Sogou Mobile"], rC
             ],
             [/(electron)\/([\w\.]+) safari/i, /(tesla)(?: qtcarbrowser|\/(20\d\d\.[-\w\.]+))/i, /m?(qqbrowser|2345(?=browser|chrome|explorer))\w*[\/ ]?v?([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/(lbbrowser|rekonq)/i, /\[(linkedin)app\]/i],
-            [hX],
+            [hC],
             [/ome\/([\w\.]+) \w* ?(iron) saf/i, /ome\/([\w\.]+).+qihu (360)[es]e/i],
-            [NX, hX],
+            [rC, hC],
             [/((?:fban\/fbios|fb_iab\/fb4a)(?!.+fbav)|;fbav\/([\w\.]+);)/i],
             [
-              [hX, HX], NX
+              [hC, fC], rC
             ],
             [/(Klarna)\/([\w\.]+)/i, /(kakao(?:talk|story))[\/ ]([\w\.]+)/i, /(naver)\(.*?(\d+\.[\w\.]+).*\)/i, /(daum)apps[\/ ]([\w\.]+)/i, /safari (line)\/([\w\.]+)/i, /\b(line)\/([\w\.]+)\/iab/i, /(alipay)client\/([\w\.]+)/i, /(twitter)(?:and| f.+e\/([\w\.]+))/i, /(chromium|instagram|snapchat)[\/ ]([-\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/\bgsa\/([\w\.]+) .*safari\//i],
-            [NX, [hX, "GSA"]],
+            [rC, [hC, "GSA"]],
             [/musical_ly(?:.+app_?version\/|_)([\w\.]+)/i],
-            [NX, [hX, "TikTok"]],
+            [rC, [hC, "TikTok"]],
             [/headlesschrome(?:\/([\w\.]+)| )/i],
-            [NX, [hX, BX + " Headless"]],
+            [rC, [hC, sC + " Headless"]],
             [/ wv\).+(chrome)\/([\w\.]+)/i],
             [
-              [hX, BX + " WebView"], NX
+              [hC, sC + " WebView"], rC
             ],
             [/droid.+ version\/([\w\.]+)\b.+(?:mobile safari|safari)/i],
-            [NX, [hX, "Android " + pX]],
+            [rC, [hC, "Android " + BC]],
             [/(chrome|omniweb|arora|[tizenoka]{5} ?browser)\/v?([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/version\/([\w\.\,]+) .*mobile\/\w+ (safari)/i],
-            [NX, [hX, "Mobile Safari"]],
+            [rC, [hC, "Mobile Safari"]],
             [/version\/([\w(\.|\,)]+) .*(mobile ?safari|safari)/i],
-            [NX, hX],
+            [rC, hC],
             [/webkit.+?(mobile ?safari|safari)(\/[\w\.]+)/i],
-            [hX, [NX, CR, {
+            [hC, [rC, lD, {
               "1.0": "/8",
               1.2: "/1",
               1.3: "/3",
@@ -4737,642 +4737,642 @@ export const modules = {
               "?": "/"
             }]],
             [/(webkit|khtml)\/([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/(navigator|netscape\d?)\/([-\w\.]+)/i],
             [
-              [hX, "Netscape"], NX
+              [hC, "Netscape"], rC
             ],
             [/(wolvic|librewolf)\/([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/mobile vr; rv:([\w\.]+)\).+firefox/i],
-            [NX, [hX, VX + " Reality"]],
+            [rC, [hC, ZC + " Reality"]],
             [/ekiohf.+(flow)\/([\w\.]+)/i, /(swiftfox)/i, /(icedragon|iceweasel|camino|chimera|fennec|maemo browser|minimo|conkeror)[\/ ]?([\w\.\+]+)/i, /(seamonkey|k-meleon|icecat|iceape|firebird|phoenix|palemoon|basilisk|waterfox)\/([-\w\.]+)$/i, /(firefox)\/([\w\.]+)/i, /(mozilla)\/([\w\.]+) .+rv\:.+gecko\/\d+/i, /(amaya|dillo|doris|icab|ladybird|lynx|mosaic|netsurf|obigo|polaris|w3m|(?:go|ice|up)[\. ]?browser)[-\/ ]?v?([\w\.]+)/i, /\b(links) \(([\w\.]+)/i],
-            [hX, [NX, /_/g, "."]],
+            [hC, [rC, /_/g, "."]],
             [/(cobalt)\/([\w\.]+)/i],
-            [hX, [NX, /master.|lts./, ""]]
+            [hC, [rC, /master.|lts./, ""]]
           ],
           cpu: [
             [/\b((amd|x|x86[-_]?|wow|win)64)\b/i],
             [
-              [eX, "amd64"]
+              [yC, "amd64"]
             ],
             [/(ia32(?=;))/i, /\b((i[346]|x)86)(pc)?\b/i],
             [
-              [eX, "ia32"]
+              [yC, "ia32"]
             ],
             [/\b(aarch64|arm(v?[89]e?l?|_?64))\b/i],
             [
-              [eX, "arm64"]
+              [yC, "arm64"]
             ],
             [/\b(arm(v[67])?ht?n?[fl]p?)\b/i],
             [
-              [eX, "armhf"]
+              [yC, "armhf"]
             ],
             [/( (ce|mobile); ppc;|\/[\w\.]+arm\b)/i],
             [
-              [eX, "arm"]
+              [yC, "arm"]
             ],
             [/((ppc|powerpc)(64)?)( mac|;|\))/i],
             [
-              [eX, /ower/, "", rX]
+              [yC, /ower/, "", pC]
             ],
             [/ sun4\w[;\)]/i],
             [
-              [eX, "sparc"]
+              [yC, "sparc"]
             ],
             [/\b(avr32|ia64(?=;)|68k(?=\))|\barm(?=v([1-7]|[5-7]1)l?|;|eabi)|(irix|mips|sparc)(64)?\b|pa-risc)/i],
             [
-              [eX, rX]
+              [yC, pC]
             ]
           ],
           device: [
             [/\b(sch-i[89]0\d|shw-m380s|sm-[ptx]\w{2,4}|gt-[pn]\d{2,4}|sgh-t8[56]9|nexus 10)/i],
-            [dX, [GX, lX],
-              [PX, TX]
+            [cC, [QC, OC],
+              [kC, RC]
             ],
             [/\b((?:s[cgp]h|gt|sm)-(?![lr])\w+|sc[g-]?[\d]+a?|galaxy nexus)/i, /samsung[- ]((?!sm-[lr])[-\w]+)/i, /sec-(sgh\w+)/i],
-            [dX, [GX, lX],
-              [PX, QX]
+            [cC, [QC, OC],
+              [kC, XC]
             ],
             [/(?:\/|\()(ip(?:hone|od)[\w, ]*)(?:\/|;)/i],
-            [dX, [GX, WX],
-              [PX, QX]
+            [cC, [QC, uC],
+              [kC, XC]
             ],
             [/\((ipad);[-\w\),; ]+apple/i, /applecoremedia\/[\w\.]+ \((ipad)/i, /\b(ipad)\d\d?,\d\d?[;\]].+ios/i],
-            [dX, [GX, WX],
-              [PX, TX]
+            [cC, [QC, uC],
+              [kC, RC]
             ],
             [/(macintosh);/i],
-            [dX, [GX, WX]],
+            [cC, [QC, uC]],
             [/\b(sh-?[altvz]?\d\d[a-ekm]?)/i],
-            [dX, [GX, YX],
-              [PX, QX]
+            [cC, [QC, VC],
+              [kC, XC]
             ],
             [/\b((?:brt|eln|hey2?|gdi|jdn)-a?[lnw]09|(?:ag[rm]3?|jdn2|kob2)-a?[lw]0[09]hn)(?: bui|\)|;)/i],
-            [dX, [GX, UX],
-              [PX, TX]
+            [cC, [QC, TC],
+              [kC, RC]
             ],
             [/honor([-\w ]+)[;\)]/i],
-            [dX, [GX, UX],
-              [PX, QX]
+            [cC, [QC, TC],
+              [kC, XC]
             ],
             [/\b((?:ag[rs][2356]?k?|bah[234]?|bg[2o]|bt[kv]|cmr|cpn|db[ry]2?|jdn2|got|kob2?k?|mon|pce|scm|sht?|[tw]gr|vrd)-[ad]?[lw][0125][09]b?|605hw|bg2-u03|(?:gem|fdr|m2|ple|t1)-[7a]0[1-4][lu]|t1-a2[13][lw]|mediapad[\w\. ]*(?= bui|\)))\b(?!.+d\/s)/i],
-            [dX, [GX, FX],
-              [PX, TX]
+            [cC, [QC, dC],
+              [kC, RC]
             ],
             [/(?:huawei)([-\w ]+)[;\)]/i, /\b(nexus 6p|\w{2,4}e?-[atu]?[ln][\dx][012359c][adn]?)\b(?!.+d\/s)/i],
-            [dX, [GX, FX],
-              [PX, QX]
+            [cC, [QC, dC],
+              [kC, XC]
             ],
             [/oid[^\)]+; (2[\dbc]{4}(182|283|rp\w{2})[cgl]|m2105k81a?c)(?: bui|\))/i, /\b((?:red)?mi[-_ ]?pad[\w- ]*)(?: bui|\))/i],
             [
-              [dX, /_/g, " "],
-              [GX, IX],
-              [PX, TX]
+              [cC, /_/g, " "],
+              [QC, WC],
+              [kC, RC]
             ],
             [/\b(poco[\w ]+|m2\d{3}j\d\d[a-z]{2})(?: bui|\))/i, /\b; (\w+) build\/hm\1/i, /\b(hm[-_ ]?note?[_ ]?(?:\d\w)?) bui/i, /\b(redmi[\-_ ]?(?:note|k)?[\w_ ]+)(?: bui|\))/i, /oid[^\)]+; (m?[12][0-389][01]\w{3,6}[c-y])( bui|; wv|\))/i, /\b(mi[-_ ]?(?:a\d|one|one[_ ]plus|note lte|max|cc)?[_ ]?(?:\d?\w?)[_ ]?(?:plus|se|lite|pro)?)(?: bui|\))/i, / ([\w ]+) miui\/v?\d/i],
             [
-              [dX, /_/g, " "],
-              [GX, IX],
-              [PX, QX]
+              [cC, /_/g, " "],
+              [QC, WC],
+              [kC, XC]
             ],
             [/; (\w+) bui.+ oppo/i, /\b(cph[12]\d{3}|p(?:af|c[al]|d\w|e[ar])[mt]\d0|x9007|a101op)\b/i],
-            [dX, [GX, qX],
-              [PX, QX]
+            [cC, [QC, JC],
+              [kC, XC]
             ],
             [/\b(opd2(\d{3}a?))(?: bui|\))/i],
-            [dX, [GX, CR, {
+            [cC, [QC, lD, {
                 OnePlus: ["304", "403", "203"],
-                "*": qX
+                "*": JC
               }],
-              [PX, TX]
+              [kC, RC]
             ],
             [/vivo (\w+)(?: bui|\))/i, /\b(v[12]\d{3}\w?[at])(?: bui|;)/i],
-            [dX, [GX, "Vivo"],
-              [PX, QX]
+            [cC, [QC, "Vivo"],
+              [kC, XC]
             ],
             [/\b(rmx[1-3]\d{3})(?: bui|;|\))/i],
-            [dX, [GX, "Realme"],
-              [PX, QX]
+            [cC, [QC, "Realme"],
+              [kC, XC]
             ],
             [/\b(milestone|droid(?:[2-4x]| (?:bionic|x2|pro|razr))?:?( 4g)?)\b[\w ]+build\//i, /\bmot(?:orola)?[- ](\w*)/i, /((?:moto(?! 360)[\w\(\) ]+|xt\d{3,4}|nexus 6)(?= bui|\)))/i],
-            [dX, [GX, kX],
-              [PX, QX]
+            [cC, [QC, eC],
+              [kC, XC]
             ],
             [/\b(mz60\d|xoom[2 ]{0,2}) build\//i],
-            [dX, [GX, kX],
-              [PX, TX]
+            [cC, [QC, eC],
+              [kC, RC]
             ],
             [/((?=lg)?[vl]k\-?\d{3}) bui| 3\.[-\w; ]{10}lg?-([06cv9]{3,4})/i],
-            [dX, [GX, xX],
-              [PX, TX]
+            [cC, [QC, MC],
+              [kC, RC]
             ],
             [/(lm(?:-?f100[nv]?|-[\w\.]+)(?= bui|\))|nexus [45])/i, /\blg[-e;\/ ]+((?!browser|netcast|android tv|watch)\w+)/i, /\blg-?([\d\w]+) bui/i],
-            [dX, [GX, xX],
-              [PX, QX]
+            [cC, [QC, MC],
+              [kC, XC]
             ],
             [/(ideatab[-\w ]+|602lv|d-42a|a101lv|a2109a|a3500-hv|s[56]000|pb-6505[my]|tb-?x?\d{3,4}(?:f[cu]|xu|[av])|yt\d?-[jx]?\d+[lfmx])( bui|;|\)|\/)/i, /lenovo ?(b[68]0[08]0-?[hf]?|tab(?:[\w- ]+?)|tb[\w-]{6,7})( bui|;|\)|\/)/i],
-            [dX, [GX, "Lenovo"],
-              [PX, TX]
+            [cC, [QC, "Lenovo"],
+              [kC, RC]
             ],
             [/(nokia) (t[12][01])/i],
-            [GX, dX, [PX, TX]],
+            [QC, cC, [kC, RC]],
             [/(?:maemo|nokia).*(n900|lumia \d+|rm-\d+)/i, /nokia[-_ ]?(([-\w\. ]*))/i],
             [
-              [dX, /_/g, " "],
-              [PX, QX],
-              [GX, "Nokia"]
+              [cC, /_/g, " "],
+              [kC, XC],
+              [QC, "Nokia"]
             ],
             [/(pixel (c|tablet))\b/i],
-            [dX, [GX, MX],
-              [PX, TX]
+            [cC, [QC, UC],
+              [kC, RC]
             ],
             [/droid.+; (pixel[\daxl ]{0,6})(?: bui|\))/i],
-            [dX, [GX, MX],
-              [PX, QX]
+            [cC, [QC, UC],
+              [kC, XC]
             ],
             [/droid.+; (a?\d[0-2]{2}so|[c-g]\d{4}|so[-gl]\w+|xq-a\w[4-7][12])(?= bui|\).+chrome\/(?![1-6]{0,1}\d\.))/i],
-            [dX, [GX, DX],
-              [PX, QX]
+            [cC, [QC, HC],
+              [kC, XC]
             ],
             [/sony tablet [ps]/i, /\b(?:sony)?sgp\w+(?: bui|\))/i],
             [
-              [dX, "Xperia Tablet"],
-              [GX, DX],
-              [PX, TX]
+              [cC, "Xperia Tablet"],
+              [QC, HC],
+              [kC, RC]
             ],
             [/ (kb2005|in20[12]5|be20[12][59])\b/i, /(?:one)?(?:plus)? (a\d0\d\d)(?: b|\))/i],
-            [dX, [GX, vX],
-              [PX, QX]
+            [cC, [QC, tC],
+              [kC, XC]
             ],
             [/(alexa)webm/i, /(kf[a-z]{2}wi|aeo(?!bc)\w\w)( bui|\))/i, /(kf[a-z]+)( bui|\)).+silk\//i],
-            [dX, [GX, zX],
-              [PX, TX]
+            [cC, [QC, wC],
+              [kC, RC]
             ],
             [/((?:sd|kf)[0349hijorstuw]+)( bui|\)).+silk\//i],
             [
-              [dX, /(.+)/g, "Fire Phone $1"],
-              [GX, zX],
-              [PX, QX]
+              [cC, /(.+)/g, "Fire Phone $1"],
+              [QC, wC],
+              [kC, XC]
             ],
             [/(playbook);[-\w\),; ]+(rim)/i],
-            [dX, GX, [PX, TX]],
+            [cC, QC, [kC, RC]],
             [/\b((?:bb[a-f]|st[hv])100-\d)/i, /\(bb10; (\w+)/i],
-            [dX, [GX, JX],
-              [PX, QX]
+            [cC, [QC, SC],
+              [kC, XC]
             ],
             [/(?:\b|asus_)(transfo[prime ]{4,10} \w+|eeepc|slider \w+|nexus 7|padfone|p00[cj])/i],
-            [dX, [GX, ZX],
-              [PX, TX]
+            [cC, [QC, jC],
+              [kC, RC]
             ],
             [/ (z[bes]6[027][012][km][ls]|zenfone \d\w?)\b/i],
-            [dX, [GX, ZX],
-              [PX, QX]
+            [cC, [QC, jC],
+              [kC, XC]
             ],
             [/(nexus 9)/i],
-            [dX, [GX, "HTC"],
-              [PX, TX]
+            [cC, [QC, "HTC"],
+              [kC, RC]
             ],
             [/(htc)[-;_ ]{1,2}([\w ]+(?=\)| bui)|\w+)/i, /(zte)[- ]([\w ]+?)(?: bui|\/|\))/i, /(alcatel|geeksphone|nexian|panasonic(?!(?:;|\.))|sony(?!-bra))[-_ ]?([-\w]*)/i],
-            [GX, [dX, /_/g, " "],
-              [PX, QX]
+            [QC, [cC, /_/g, " "],
+              [kC, XC]
             ],
             [/droid [\w\.]+; ((?:8[14]9[16]|9(?:0(?:48|60|8[01])|1(?:3[27]|66)|2(?:6[69]|9[56])|466))[gqswx])\w*(\)| bui)/i],
-            [dX, [GX, "TCL"],
-              [PX, TX]
+            [cC, [QC, "TCL"],
+              [kC, RC]
             ],
             [/(itel) ((\w+))/i],
             [
-              [GX, rX], dX, [PX, CR, {
+              [QC, pC], cC, [kC, lD, {
                 tablet: ["p10001l", "w7001"],
                 "*": "mobile"
               }]
             ],
             [/droid.+; ([ab][1-7]-?[0178a]\d\d?)/i],
-            [dX, [GX, "Acer"],
-              [PX, TX]
+            [cC, [QC, "Acer"],
+              [kC, RC]
             ],
             [/droid.+; (m[1-5] note) bui/i, /\bmz-([-\w]{2,})/i],
-            [dX, [GX, "Meizu"],
-              [PX, QX]
+            [cC, [QC, "Meizu"],
+              [kC, XC]
             ],
             [/; ((?:power )?armor(?:[\w ]{0,8}))(?: bui|\))/i],
-            [dX, [GX, "Ulefone"],
-              [PX, QX]
+            [cC, [QC, "Ulefone"],
+              [kC, XC]
             ],
             [/; (energy ?\w+)(?: bui|\))/i, /; energizer ([\w ]+)(?: bui|\))/i],
-            [dX, [GX, "Energizer"],
-              [PX, QX]
+            [cC, [QC, "Energizer"],
+              [kC, XC]
             ],
             [/; cat (b35);/i, /; (b15q?|s22 flip|s48c|s62 pro)(?: bui|\))/i],
-            [dX, [GX, "Cat"],
-              [PX, QX]
+            [cC, [QC, "Cat"],
+              [kC, XC]
             ],
             [/((?:new )?andromax[\w- ]+)(?: bui|\))/i],
-            [dX, [GX, "Smartfren"],
-              [PX, QX]
+            [cC, [QC, "Smartfren"],
+              [kC, XC]
             ],
             [/droid.+; (a(?:015|06[35]|142p?))/i],
-            [dX, [GX, "Nothing"],
-              [PX, QX]
+            [cC, [QC, "Nothing"],
+              [kC, XC]
             ],
             [/; (x67 5g|tikeasy \w+|ac[1789]\d\w+)( b|\))/i, /archos ?(5|gamepad2?|([\w ]*[t1789]|hello) ?\d+[\w ]*)( b|\))/i],
-            [dX, [GX, "Archos"],
-              [PX, TX]
+            [cC, [QC, "Archos"],
+              [kC, RC]
             ],
             [/archos ([\w ]+)( b|\))/i, /; (ac[3-6]\d\w{2,8})( b|\))/i],
-            [dX, [GX, "Archos"],
-              [PX, QX]
+            [cC, [QC, "Archos"],
+              [kC, XC]
             ],
             [/(imo) (tab \w+)/i, /(infinix) (x1101b?)/i],
-            [GX, dX, [PX, TX]],
+            [QC, cC, [kC, RC]],
             [/(blackberry|benq|palm(?=\-)|sonyericsson|acer|asus(?! zenw)|dell|jolla|meizu|motorola|polytron|infinix|tecno|micromax|advan)[-_ ]?([-\w]*)/i, /; (hmd|imo) ([\w ]+?)(?: bui|\))/i, /(hp) ([\w ]+\w)/i, /(microsoft); (lumia[\w ]+)/i, /(lenovo)[-_ ]?([-\w ]+?)(?: bui|\)|\/)/i, /(oppo) ?([\w ]+) bui/i],
-            [GX, dX, [PX, QX]],
+            [QC, cC, [kC, XC]],
             [/(kobo)\s(ereader|touch)/i, /(hp).+(touchpad(?!.+tablet)|tablet)/i, /(kindle)\/([\w\.]+)/i, /(nook)[\w ]+build\/(\w+)/i, /(dell) (strea[kpr\d ]*[\dko])/i, /(le[- ]+pan)[- ]+(\w{1,9}) bui/i, /(trinity)[- ]*(t\d{3}) bui/i, /(gigaset)[- ]+(q\w{1,9}) bui/i, /(vodafone) ([\w ]+)(?:\)| bui)/i],
-            [GX, dX, [PX, TX]],
+            [QC, cC, [kC, RC]],
             [/(surface duo)/i],
-            [dX, [GX, yX],
-              [PX, TX]
+            [cC, [QC, IC],
+              [kC, RC]
             ],
             [/droid [\d\.]+; (fp\du?)(?: b|\))/i],
-            [dX, [GX, "Fairphone"],
-              [PX, QX]
+            [cC, [QC, "Fairphone"],
+              [kC, XC]
             ],
             [/(u304aa)/i],
-            [dX, [GX, "AT&T"],
-              [PX, QX]
+            [cC, [QC, "AT&T"],
+              [kC, XC]
             ],
             [/\bsie-(\w*)/i],
-            [dX, [GX, "Siemens"],
-              [PX, QX]
+            [cC, [QC, "Siemens"],
+              [kC, XC]
             ],
             [/\b(rct\w+) b/i],
-            [dX, [GX, "RCA"],
-              [PX, TX]
+            [cC, [QC, "RCA"],
+              [kC, RC]
             ],
             [/\b(venue[\d ]{2,7}) b/i],
-            [dX, [GX, "Dell"],
-              [PX, TX]
+            [cC, [QC, "Dell"],
+              [kC, RC]
             ],
             [/\b(q(?:mv|ta)\w+) b/i],
-            [dX, [GX, "Verizon"],
-              [PX, TX]
+            [cC, [QC, "Verizon"],
+              [kC, RC]
             ],
             [/\b(?:barnes[& ]+noble |bn[rt])([\w\+ ]*) b/i],
-            [dX, [GX, "Barnes & Noble"],
-              [PX, TX]
+            [cC, [QC, "Barnes & Noble"],
+              [kC, RC]
             ],
             [/\b(tm\d{3}\w+) b/i],
-            [dX, [GX, "NuVision"],
-              [PX, TX]
+            [cC, [QC, "NuVision"],
+              [kC, RC]
             ],
             [/\b(k88) b/i],
-            [dX, [GX, "ZTE"],
-              [PX, TX]
+            [cC, [QC, "ZTE"],
+              [kC, RC]
             ],
             [/\b(nx\d{3}j) b/i],
-            [dX, [GX, "ZTE"],
-              [PX, QX]
+            [cC, [QC, "ZTE"],
+              [kC, XC]
             ],
             [/\b(gen\d{3}) b.+49h/i],
-            [dX, [GX, "Swiss"],
-              [PX, QX]
+            [cC, [QC, "Swiss"],
+              [kC, XC]
             ],
             [/\b(zur\d{3}) b/i],
-            [dX, [GX, "Swiss"],
-              [PX, TX]
+            [cC, [QC, "Swiss"],
+              [kC, RC]
             ],
             [/\b((zeki)?tb.*\b) b/i],
-            [dX, [GX, "Zeki"],
-              [PX, TX]
+            [cC, [QC, "Zeki"],
+              [kC, RC]
             ],
             [/\b([yr]\d{2}) b/i, /\b(dragon[- ]+touch |dt)(\w{5}) b/i],
             [
-              [GX, "Dragon Touch"], dX, [PX, TX]
+              [QC, "Dragon Touch"], cC, [kC, RC]
             ],
             [/\b(ns-?\w{0,9}) b/i],
-            [dX, [GX, "Insignia"],
-              [PX, TX]
+            [cC, [QC, "Insignia"],
+              [kC, RC]
             ],
             [/\b((nxa|next)-?\w{0,9}) b/i],
-            [dX, [GX, "NextBook"],
-              [PX, TX]
+            [cC, [QC, "NextBook"],
+              [kC, RC]
             ],
             [/\b(xtreme\_)?(v(1[045]|2[015]|[3469]0|7[05])) b/i],
             [
-              [GX, "Voice"], dX, [PX, QX]
+              [QC, "Voice"], cC, [kC, XC]
             ],
             [/\b(lvtel\-)?(v1[12]) b/i],
             [
-              [GX, "LvTel"], dX, [PX, QX]
+              [QC, "LvTel"], cC, [kC, XC]
             ],
             [/\b(ph-1) /i],
-            [dX, [GX, "Essential"],
-              [PX, QX]
+            [cC, [QC, "Essential"],
+              [kC, XC]
             ],
             [/\b(v(100md|700na|7011|917g).*\b) b/i],
-            [dX, [GX, "Envizen"],
-              [PX, TX]
+            [cC, [QC, "Envizen"],
+              [kC, RC]
             ],
             [/\b(trio[-\w\. ]+) b/i],
-            [dX, [GX, "MachSpeed"],
-              [PX, TX]
+            [cC, [QC, "MachSpeed"],
+              [kC, RC]
             ],
             [/\btu_(1491) b/i],
-            [dX, [GX, "Rotor"],
-              [PX, TX]
+            [cC, [QC, "Rotor"],
+              [kC, RC]
             ],
             [/((?:tegranote|shield t(?!.+d tv))[\w- ]*?)(?: b|\))/i],
-            [dX, [GX, mX],
-              [PX, TX]
+            [cC, [QC, qC],
+              [kC, RC]
             ],
             [/(sprint) (\w+)/i],
-            [GX, dX, [PX, QX]],
+            [QC, cC, [kC, XC]],
             [/(kin\.[onetw]{3})/i],
             [
-              [dX, /\./g, " "],
-              [GX, yX],
-              [PX, QX]
+              [cC, /\./g, " "],
+              [QC, IC],
+              [kC, XC]
             ],
             [/droid.+; (cc6666?|et5[16]|mc[239][23]x?|vc8[03]x?)\)/i],
-            [dX, [GX, wX],
-              [PX, TX]
+            [cC, [QC, mC],
+              [kC, RC]
             ],
             [/droid.+; (ec30|ps20|tc[2-8]\d[kx])\)/i],
-            [dX, [GX, wX],
-              [PX, QX]
+            [cC, [QC, mC],
+              [kC, XC]
             ],
             [/smart-tv.+(samsung)/i],
-            [GX, [PX, uX]],
+            [QC, [kC, EC]],
             [/hbbtv.+maple;(\d+)/i],
             [
-              [dX, /^/, "SmartTV"],
-              [GX, lX],
-              [PX, uX]
+              [cC, /^/, "SmartTV"],
+              [QC, OC],
+              [kC, EC]
             ],
             [/(nux; netcast.+smarttv|lg (netcast\.tv-201\d|android tv))/i],
             [
-              [GX, xX],
-              [PX, uX]
+              [QC, MC],
+              [kC, EC]
             ],
             [/(apple) ?tv/i],
-            [GX, [dX, WX + " TV"],
-              [PX, uX]
+            [QC, [cC, uC + " TV"],
+              [kC, EC]
             ],
             [/crkey/i],
             [
-              [dX, BX + "cast"],
-              [GX, MX],
-              [PX, uX]
+              [cC, sC + "cast"],
+              [QC, UC],
+              [kC, EC]
             ],
             [/droid.+aft(\w+)( bui|\))/i],
-            [dX, [GX, zX],
-              [PX, uX]
+            [cC, [QC, wC],
+              [kC, EC]
             ],
             [/(shield \w+ tv)/i],
-            [dX, [GX, mX],
-              [PX, uX]
+            [cC, [QC, qC],
+              [kC, EC]
             ],
             [/\(dtv[\);].+(aquos)/i, /(aquos-tv[\w ]+)\)/i],
-            [dX, [GX, YX],
-              [PX, uX]
+            [cC, [QC, VC],
+              [kC, EC]
             ],
             [/(bravia[\w ]+)( bui|\))/i],
-            [dX, [GX, DX],
-              [PX, uX]
+            [cC, [QC, HC],
+              [kC, EC]
             ],
             [/(mi(tv|box)-?\w+) bui/i],
-            [dX, [GX, IX],
-              [PX, uX]
+            [cC, [QC, WC],
+              [kC, EC]
             ],
             [/Hbbtv.*(technisat) (.*);/i],
-            [GX, dX, [PX, uX]],
+            [QC, cC, [kC, EC]],
             [/\b(roku)[\dx]*[\)\/]((?:dvp-)?[\d\.]*)/i, /hbbtv\/\d+\.\d+\.\d+ +\([\w\+ ]*; *([\w\d][^;]*);([^;]*)/i],
             [
-              [GX, XR],
-              [dX, XR],
-              [PX, uX]
+              [QC, CD],
+              [cC, CD],
+              [kC, EC]
             ],
             [/droid.+; ([\w- ]+) (?:android tv|smart[- ]?tv)/i],
-            [dX, [PX, uX]],
+            [cC, [kC, EC]],
             [/\b(android tv|smart[- ]?tv|opera tv|tv; rv:)\b/i],
             [
-              [PX, uX]
+              [kC, EC]
             ],
             [/(ouya)/i, /(nintendo) ([wids3utch]+)/i],
-            [GX, dX, [PX, bX]],
+            [QC, cC, [kC, iC]],
             [/droid.+; (shield)( bui|\))/i],
-            [dX, [GX, mX],
-              [PX, bX]
+            [cC, [QC, qC],
+              [kC, iC]
             ],
             [/(playstation \w+)/i],
-            [dX, [GX, DX],
-              [PX, bX]
+            [cC, [QC, HC],
+              [kC, iC]
             ],
             [/\b(xbox(?: one)?(?!; xbox))[\); ]/i],
-            [dX, [GX, yX],
-              [PX, bX]
+            [cC, [QC, IC],
+              [kC, iC]
             ],
             [/\b(sm-[lr]\d\d[0156][fnuw]?s?|gear live)\b/i],
-            [dX, [GX, lX],
-              [PX, jX]
+            [cC, [QC, OC],
+              [kC, xC]
             ],
             [/((pebble))app/i, /(asus|google|lg|oppo) ((pixel |zen)?watch[\w ]*)( bui|\))/i],
-            [GX, dX, [PX, jX]],
+            [QC, cC, [kC, xC]],
             [/(ow(?:19|20)?we?[1-3]{1,3})/i],
-            [dX, [GX, qX],
-              [PX, jX]
+            [cC, [QC, JC],
+              [kC, xC]
             ],
             [/(watch)(?: ?os[,\/]|\d,\d\/)[\d\.]+/i],
-            [dX, [GX, WX],
-              [PX, jX]
+            [cC, [QC, uC],
+              [kC, xC]
             ],
             [/(opwwe\d{3})/i],
-            [dX, [GX, vX],
-              [PX, jX]
+            [cC, [QC, tC],
+              [kC, xC]
             ],
             [/(moto 360)/i],
-            [dX, [GX, kX],
-              [PX, jX]
+            [cC, [QC, eC],
+              [kC, xC]
             ],
             [/(smartwatch 3)/i],
-            [dX, [GX, DX],
-              [PX, jX]
+            [cC, [QC, HC],
+              [kC, xC]
             ],
             [/(g watch r)/i],
-            [dX, [GX, xX],
-              [PX, jX]
+            [cC, [QC, MC],
+              [kC, xC]
             ],
             [/droid.+; (wt63?0{2,3})\)/i],
-            [dX, [GX, wX],
-              [PX, jX]
+            [cC, [QC, mC],
+              [kC, xC]
             ],
             [/droid.+; (glass) \d/i],
-            [dX, [GX, MX],
-              [PX, jX]
+            [cC, [QC, UC],
+              [kC, xC]
             ],
             [/(pico) (4|neo3(?: link|pro)?)/i],
-            [GX, dX, [PX, jX]],
+            [QC, cC, [kC, xC]],
             [/; (quest( \d| pro)?)/i],
-            [dX, [GX, HX],
-              [PX, jX]
+            [cC, [QC, fC],
+              [kC, xC]
             ],
             [/(tesla)(?: qtcarbrowser|\/[-\w\.]+)/i],
-            [GX, [PX, SX]],
+            [QC, [kC, nC]],
             [/(aeobc)\b/i],
-            [dX, [GX, zX],
-              [PX, SX]
+            [cC, [QC, wC],
+              [kC, nC]
             ],
             [/(homepod).+mac os/i],
-            [dX, [GX, WX],
-              [PX, SX]
+            [cC, [QC, uC],
+              [kC, nC]
             ],
             [/windows iot/i],
             [
-              [PX, SX]
+              [kC, nC]
             ],
             [/droid .+?; ([^;]+?)(?: bui|; wv\)|\) applew).+? mobile safari/i],
-            [dX, [PX, QX]],
+            [cC, [kC, XC]],
             [/droid .+?; ([^;]+?)(?: bui|\) applew).+?(?! mobile) safari/i],
-            [dX, [PX, TX]],
+            [cC, [kC, RC]],
             [/\b((tablet|tab)[;\/]|focus\/\d(?!.+mobile))/i],
             [
-              [PX, TX]
+              [kC, RC]
             ],
             [/(phone|mobile(?:[;\/]| [ \w\/\.]*safari)|pda(?=.+windows ce))/i],
             [
-              [PX, QX]
+              [kC, XC]
             ],
             [/droid .+?; ([\w\. -]+)( bui|\))/i],
-            [dX, [GX, "Generic"]]
+            [cC, [QC, "Generic"]]
           ],
           engine: [
             [/windows.+ edge\/([\w\.]+)/i],
-            [NX, [hX, "EdgeHTML"]],
+            [rC, [hC, "EdgeHTML"]],
             [/(arkweb)\/([\w\.]+)/i],
-            [hX, NX],
+            [hC, rC],
             [/webkit\/537\.36.+chrome\/(?!27)([\w\.]+)/i],
-            [NX, [hX, "Blink"]],
+            [rC, [hC, "Blink"]],
             [/(presto)\/([\w\.]+)/i, /(webkit|trident|netfront|netsurf|amaya|lynx|w3m|goanna|servo)\/([\w\.]+)/i, /ekioh(flow)\/([\w\.]+)/i, /(khtml|tasman|links)[\/ ]\(?([\w\.]+)/i, /(icab)[\/ ]([23]\.[\d\.]+)/i, /\b(libweb)/i],
-            [hX, NX],
+            [hC, rC],
             [/ladybird\//i],
             [
-              [hX, "LibWeb"]
+              [hC, "LibWeb"]
             ],
             [/rv\:([\w\.]{1,9})\b.+(gecko)/i],
-            [NX, hX]
+            [rC, hC]
           ],
           os: [
             [/microsoft (windows) (vista|xp)/i],
-            [hX, NX],
+            [hC, rC],
             [/(windows (?:phone(?: os)?|mobile|iot))[\/ ]?([\d\.\w ]*)/i],
-            [hX, [NX, CR, fR]],
+            [hC, [rC, lD, oD]],
             [/windows nt 6\.2; (arm)/i, /windows[\/ ]([ntce\d\. ]+\w)(?!.+xbox)/i, /(?:win(?=3|9|n)|win 9x )([nt\d\.]+)/i],
             [
-              [NX, CR, fR],
-              [hX, "Windows"]
+              [rC, lD, oD],
+              [hC, "Windows"]
             ],
             [/[adehimnop]{4,7}\b(?:.*os ([\w]+) like mac|; opera)/i, /(?:ios;fbsv\/|iphone.+ios[\/ ])([\d\.]+)/i, /cfnetwork\/.+darwin/i],
             [
-              [NX, /_/g, "."],
-              [hX, "iOS"]
+              [rC, /_/g, "."],
+              [hC, "iOS"]
             ],
             [/(mac os x) ?([\w\. ]*)/i, /(macintosh|mac_powerpc\b)(?!.+haiku)/i],
             [
-              [hX, OX],
-              [NX, /_/g, "."]
+              [hC, gC],
+              [rC, /_/g, "."]
             ],
             [/droid ([\w\.]+)\b.+(android[- ]x86|harmonyos)/i],
-            [NX, hX],
+            [rC, hC],
             [/(ubuntu) ([\w\.]+) like android/i],
             [
-              [hX, /(.+)/, "$1 Touch"], NX
+              [hC, /(.+)/, "$1 Touch"], rC
             ],
             [/(android|bada|blackberry|kaios|maemo|meego|openharmony|qnx|rim tablet os|sailfish|series40|symbian|tizen|webos)\w*[-\/; ]?([\d\.]*)/i],
-            [hX, NX],
+            [hC, rC],
             [/\(bb(10);/i],
-            [NX, [hX, JX]],
+            [rC, [hC, SC]],
             [/(?:symbian ?os|symbos|s60(?=;)|series ?60)[-\/ ]?([\w\.]*)/i],
-            [NX, [hX, "Symbian"]],
+            [rC, [hC, "Symbian"]],
             [/mozilla\/[\d\.]+ \((?:mobile|tablet|tv|mobile; [\w ]+); rv:.+ gecko\/([\w\.]+)/i],
-            [NX, [hX, VX + " OS"]],
+            [rC, [hC, ZC + " OS"]],
             [/web0s;.+rt(tv)/i, /\b(?:hp)?wos(?:browser)?\/([\w\.]+)/i],
-            [NX, [hX, "webOS"]],
+            [rC, [hC, "webOS"]],
             [/watch(?: ?os[,\/]|\d,\d\/)([\d\.]+)/i],
-            [NX, [hX, "watchOS"]],
+            [rC, [hC, "watchOS"]],
             [/crkey\/([\d\.]+)/i],
-            [NX, [hX, BX + "cast"]],
+            [rC, [hC, sC + "cast"]],
             [/(cros) [\w]+(?:\)| ([\w\.]+)\b)/i],
             [
-              [hX, sX], NX
+              [hC, GC], rC
             ],
             [/panasonic;(viera)/i, /(netrange)mmh/i, /(nettv)\/(\d+\.[\w\.]+)/i, /(nintendo|playstation) ([wids345portablevuch]+)/i, /(xbox); +xbox ([^\);]+)/i, /\b(joli|palm)\b ?(?:os)?\/?([\w\.]*)/i, /(mint)[\/\(\) ]?(\w*)/i, /(mageia|vectorlinux)[; ]/i, /([kxln]?ubuntu|debian|suse|opensuse|gentoo|arch(?= linux)|slackware|fedora|mandriva|centos|pclinuxos|red ?hat|zenwalk|linpus|raspbian|plan 9|minix|risc os|contiki|deepin|manjaro|elementary os|sabayon|linspire)(?: gnu\/linux)?(?: enterprise)?(?:[- ]linux)?(?:-gnu)?[-\/ ]?(?!chrom|package)([-\w\.]*)/i, /(hurd|linux)(?: arm\w*| x86\w*| ?)([\w\.]*)/i, /(gnu) ?([\w\.]*)/i, /\b([-frentopcghs]{0,5}bsd|dragonfly)[\/ ]?(?!amd|[ix346]{1,2}86)([\w\.]*)/i, /(haiku) (\w+)/i],
-            [hX, NX],
+            [hC, rC],
             [/(sunos) ?([\w\.\d]*)/i],
             [
-              [hX, "Solaris"], NX
+              [hC, "Solaris"], rC
             ],
             [/((?:open)?solaris)[-\/ ]?([\w\.]*)/i, /(aix) ((\d)(?=\.|\)| )[\w\.])*/i, /\b(beos|os\/2|amigaos|morphos|openvms|fuchsia|hp-ux|serenityos)/i, /(unix) ?([\w\.]*)/i],
-            [hX, NX]
+            [hC, rC]
           ]
         },
-        nR = function(XX, RX) {
-          if (typeof XX === iX && (RX = XX, XX = nX), !(this instanceof nR)) return new nR(XX, RX).getResult();
-          var CX = typeof aX !== oX && aX.navigator ? aX.navigator : nX,
-            fX = XX || (CX && CX.userAgent ? CX.userAgent : ""),
-            bX = CX && CX.userAgentData ? CX.userAgentData : nX,
-            uX = RX ? function(XX, RX) {
-              var CX = {};
-              for (var fX in XX) RX[fX] && RX[fX].length % 2 === 0 ? CX[fX] = RX[fX].concat(XX[fX]) : CX[fX] = XX[fX];
-              return CX
-            }(aR, RX) : aR,
-            jX = CX && CX.userAgent == fX;
+        PD = function(CC, DC) {
+          if (typeof CC === LC && (DC = CC, CC = PC), !(this instanceof PD)) return new PD(CC, DC).getResult();
+          var lC = typeof aC !== KC && aC.navigator ? aC.navigator : PC,
+            oC = CC || (lC && lC.userAgent ? lC.userAgent : ""),
+            iC = lC && lC.userAgentData ? lC.userAgentData : PC,
+            EC = DC ? function(CC, DC) {
+              var lC = {};
+              for (var oC in CC) DC[oC] && DC[oC].length % 2 === 0 ? lC[oC] = DC[oC].concat(CC[oC]) : lC[oC] = CC[oC];
+              return lC
+            }(aD, DC) : aD,
+            xC = lC && lC.userAgent == oC;
           return this.getBrowser = function() {
-            var XX, RX = {};
-            return RX[hX] = nX, RX[NX] = nX, RR.call(RX, fX, uX.browser), RX[cX] = typeof(XX = RX[NX]) === LX ? XX.replace(/[^\d\.]/g, "").split(".")[0] : nX, jX && CX && CX.brave && typeof CX.brave.isBrave == AX && (RX[hX] = "Brave"), RX
+            var CC, DC = {};
+            return DC[hC] = PC, DC[rC] = PC, DD.call(DC, oC, EC.browser), DC[bC] = typeof(CC = DC[rC]) === vC ? CC.replace(/[^\d\.]/g, "").split(".")[0] : PC, xC && lC && lC.brave && typeof lC.brave.isBrave == AC && (DC[hC] = "Brave"), DC
           }, this.getCPU = function() {
-            var XX = {};
-            return XX[eX] = nX, RR.call(XX, fX, uX.cpu), XX
+            var CC = {};
+            return CC[yC] = PC, DD.call(CC, oC, EC.cpu), CC
           }, this.getDevice = function() {
-            var XX = {};
-            return XX[GX] = nX, XX[dX] = nX, XX[PX] = nX, RR.call(XX, fX, uX.device), jX && !XX[PX] && bX && bX.mobile && (XX[PX] = QX), jX && "Macintosh" == XX[dX] && CX && typeof CX.standalone !== oX && CX.maxTouchPoints && CX.maxTouchPoints > 2 && (XX[dX] = "iPad", XX[PX] = TX), XX
-          }, this.gG = function() {
-            var XX = {};
-            return XX[hX] = nX, XX[NX] = nX, RR.call(XX, fX, uX.engine), XX
+            var CC = {};
+            return CC[QC] = PC, CC[cC] = PC, CC[kC] = PC, DD.call(CC, oC, EC.device), xC && !CC[kC] && iC && iC.mobile && (CC[kC] = XC), xC && "Macintosh" == CC[cC] && lC && typeof lC.standalone !== KC && lC.maxTouchPoints && lC.maxTouchPoints > 2 && (CC[cC] = "iPad", CC[kC] = RC), CC
+          }, this.eQ = function() {
+            var CC = {};
+            return CC[hC] = PC, CC[rC] = PC, DD.call(CC, oC, EC.engine), CC
           }, this.getOS = function() {
-            var XX = {};
-            return XX[hX] = nX, XX[NX] = nX, RR.call(XX, fX, uX.os), jX && !XX[hX] && bX && bX.platform && "Unknown" != bX.platform && (XX[hX] = bX.platform.replace(/chrome os/i, sX).replace(/macos/i, OX)), XX
+            var CC = {};
+            return CC[hC] = PC, CC[rC] = PC, DD.call(CC, oC, EC.os), xC && !CC[hC] && iC && iC.platform && "Unknown" != iC.platform && (CC[hC] = iC.platform.replace(/chrome os/i, GC).replace(/macos/i, gC)), CC
           }, this.getResult = function() {
             return {
               ua: this.getUA(),
               browser: this.getBrowser(),
-              engine: this.gG(),
+              engine: this.eQ(),
               os: this.getOS(),
               device: this.getDevice(),
               cpu: this.getCPU()
             }
           }, this.getUA = function() {
-            return fX
-          }, this.setUA = function(XX) {
-            return fX = typeof XX === LX && XX.length > 500 ? XR(XX, 500) : XX, this
-          }, this.setUA(fX), this
+            return oC
+          }, this.setUA = function(CC) {
+            return oC = typeof CC === vC && CC.length > 500 ? CD(CC, 500) : CC, this
+          }, this.setUA(oC), this
         };
-      nR.VERSION = "1.0.41", nR.BROWSER = EX([hX, NX, cX]), nR.CPU = EX([eX]), nR.DEVICE = EX([dX, GX, PX, bX, QX, uX, TX, jX, SX]), nR.ENGINE = nR.OS = EX([hX, NX]), typeof RX !== oX ? (XX.exports && (RX = XX.exports = nR), RX.UAParser = nR) : CX.amdO ? (fX = function() {
-        return nR
-      }.call(RX, CX, RX, XX)) === nX || (XX.exports = fX) : typeof aX !== oX && (aX.UAParser = nR);
-      var AR = typeof aX !== oX && (aX.jQuery || aX.Zepto);
-      if (AR && !AR.ua) {
-        var oR = new nR;
-        AR.ua = oR.getResult(), AR.ua.get = function() {
-          return oR.getUA()
-        }, AR.ua.set = function(XX) {
-          oR.setUA(XX);
-          var RX = oR.getResult();
-          for (var CX in RX) AR.ua[CX] = RX[CX]
+      PD.VERSION = "1.0.41", PD.BROWSER = YC([hC, rC, bC]), PD.CPU = YC([yC]), PD.DEVICE = YC([cC, QC, kC, iC, XC, EC, RC, xC, nC]), PD.ENGINE = PD.OS = YC([hC, rC]), typeof DC !== KC ? (CC.exports && (DC = CC.exports = PD), DC.UAParser = PD) : lC.amdO ? (oC = function() {
+        return PD
+      }.call(DC, lC, DC, CC)) === PC || (CC.exports = oC) : typeof aC !== KC && (aC.UAParser = PD);
+      var AD = typeof aC !== KC && (aC.jQuery || aC.Zepto);
+      if (AD && !AD.ua) {
+        var KD = new PD;
+        AD.ua = KD.getResult(), AD.ua.get = function() {
+          return KD.getUA()
+        }, AD.ua.set = function(CC) {
+          KD.setUA(CC);
+          var DC = KD.getResult();
+          for (var lC in DC) AD.ua[lC] = DC[lC]
         }
       }
     }("object" === typeof window ? window : this)
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

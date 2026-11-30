@@ -1,214 +1,109 @@
 export const id = 169;
 export const ids = [169];
 export const modules = {
-  7700: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      BloxdMsnAccountSdk: () => dX,
-      MsnSdkAdaptor: () => NX
+  7991: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      AdinPlaySdkAdaptor: () => bC
     });
-    var fX = CX(1451),
-      aX = CX(1262),
-      nX = CX(4724),
-      AX = CX(685),
-      oX = CX(1904);
-    const iX = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let LX = null;
+    var oC = lC(1532),
+      aC = lC(1290),
+      PC = lC(264),
+      AC = lC(4178),
+      KC = lC(4183);
 
-    function cX() {
-      return LX ??= async function() {
-        await (0, aX.c)(iX, {}, !1);
-        for (let XX = 0; XX < 50 && !window.$msstart; XX++) await (0, AX.L)(100)
-      }(), LX
+    function LC(CC) {
+      let DC = 0;
+      CC("addEventListener", 2, ((CC, lC) => {
+        if (!lC) return void console.warn("TCF CMP couldn't report a consent event, so our consent defaults stand");
+        !1 === CC.gdprApplies && (0, AC.noteNoGdprChoiceComing)();
+        const oC = function(CC) {
+          const DC = "useractioncomplete" === CC.eventStatus || "tcloaded" === CC.eventStatus && !!CC.tcString;
+          return CC.gdprApplies && DC ? KC.b.every((DC => !0 === CC.purpose.consents[DC])) : null
+        }(CC);
+        if (null === oC) return;
+        const aC = ++DC;
+        if (!oC) return void(0, AC.updateAnalyticsConsent)(!1);
+        const PC = window.__tcfapi;
+        PC ? PC("getNonIABVendorConsents", 2, ((CC, lC) => {
+          var oC;
+          aC === DC && (0, AC.updateAnalyticsConsent)(lC && !0 === (null === (oC = CC.nonIabVendorConsents) || void 0 === oC ? void 0 : oC[5]))
+        })) : console.warn("TCF CMP reported a choice but its __tcfapi is gone, so our consent defaults stand")
+      }))
     }
-    class dX {
-      constructor() {}
-      static async setup() {
-        if (null !== (0, oX.c)()) return new dX;
-        try {
-          await Promise.race([cX(), (0, AX.L)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (XX) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", XX), null
-        }
-        return window.$msstart ? new dX : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const XX = (0, oX.c)();
-        if (null !== XX) return XX;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, AX.L)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (RX) {
-          return "USER_NOT_CONSENTED" !== (null === RX || void 0 === RX ? void 0 : RX.code) && console.error("Failed to get the signed-in MSN Play player:", RX), null
-        }
-      }
-      async signIn() {
-        var XX;
-        return null !== (XX = (0, oX.c)()) && void 0 !== XX ? XX : await window.$msstart.signInAsync()
-      }
-    }
-    const hX = 20,
-      PX = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
-      },
-      GX = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
-        }
-      };
-    class NX extends fX.e {
+    const vC = ["CN", "VN", "IN", "PK", "ID", "EG", "BD", "SV", "DZ", "EC", "VE", "UA", "MA", "LK", "NG", "BO", "KE", "TN", "RU", "NP", "IQ", "MM", "HN", "UY", "JO", "PY", "PS", "ET", "GH", "JM", "CM", "AS", "SY", "BY", "AO", "MN", "GY", "LB", "MV", "BW", "UG"];
+    class bC extends oC.c {
       constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
+        super(), this.name = "adinplay", this.bannerAutoRefresh = "disableable", this.noAdCountries = vC
       }
       static async setup() {
-        return await cX(), new NX
+        return (0, PC.canonicaliseZonesWhenIdle)(vC), (0, AC.setUpGtag)({
+            tcfCmp: !0
+          }), await (0, aC.b)("https://api.adinplay.com/libs/aiptag/pub/RBN/bloxd.io/tag.min.js"),
+          function() {
+            if (window.__tcfapi) return void LC(window.__tcfapi);
+            let CC = 0;
+            const DC = window.setInterval((() => {
+              CC++;
+              const lC = window.__tcfapi;
+              lC ? (window.clearInterval(DC), LC(lC)) : CC >= 150 && window.clearInterval(DC)
+            }), 200)
+          }(), new bC
       }
-      playVideoAd(XX, RX) {
-        this.playVideoOrRewarded("video", XX, XX)
+      playRewarded(CC, DC) {
+        if ("undefined" !== typeof window.aiptag.adplayer) {
+          console.log("AD: Requesting AdInPlay preroll ad for rewarded placement");
+          const lC = "video_reward";
+          window.aiptag.cmd.player.push((function() {
+            window.aiptag.adplayer.startPreRoll({
+              alias: lC
+            })
+          })), window.adStartSoPause(CC, {
+            onFailCb: DC
+          })
+        } else console.log("AD: AIP ad lib not loaded, no rewarded ad playing"), DC()
       }
-      playRewarded(XX, RX) {
-        this.playVideoOrRewarded("rewarded", XX, RX)
+      playVideoAd(CC, DC) {
+        "undefined" !== typeof window.aiptag.adplayer ? (console.log("AD: Requesting AdInPlay video ad" + (DC ? ` (alias: ${DC})` : "")), window.aiptag.cmd.player.push((function() {
+          window.aiptag.adplayer.startPreRoll({
+            alias: DC
+          })
+        })), window.adStartSoPause(CC)) : (CC(), console.error("AIP ad lib not loaded, no ad playing"))
       }
-      canShowBloxdAd(XX) {
-        for (const RX in GX)
-          if (XX.adId in GX[RX]) return !1;
-        return !0
+      willRequestBanner() {
+        return "undefined" !== typeof window.aiptag.adplayer
       }
-      async renderBanner(XX) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,nX.e)(XX)}: msn placement is already showing so not requesting`);
-        const RX = GX[XX.adType][XX.adId];
-        if ((0, AX.E)(RX)) return void console.warn(`AD ${(0,nX.e)(XX)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const CX = [];
-        for (const fX of RX)
-          for (const XX of PX[fX])
-            if (XX.width <= window.innerWidth - 40 && XX.height <= window.innerHeight - 40) {
-              const RX = {
-                placement: fX,
-                width: XX.width,
-                height: XX.height
-              };
-              if (!CX.some((XX => bX(RX, XX)))) {
-                CX.push(RX);
-                break
-              }
-            } if (CX.length > 0) {
-          console.log(`AD ${(0,nX.e)(XX)}: Attempting to show msn units: `, CX);
-          const RX = CX.map((XX => `${XX.placement}:${XX.width}x${XX.height}`));
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, nX.e)(XX),
-            renderPromise: window.$msstart.showDisplayAdsAsync(RX).then((() => {
-              console.log(`AD ${(0,nX.e)(XX)}: Successfully request msn banner ad`)
-            })).catch((RX => {
-              console.log(`AD ${(0,nX.e)(XX)}: Error while requesting msn banner ad`, RX)
-            }))
-          }
-        } else console.warn(`AD ${(0,nX.e)(XX)}: couldn't find an msn unit that fit screen size`)
+      renderBanner(CC) {
+        if (!this.willRequestBanner()) return void console.log("AD: User has adblock, not requesting new banners");
+        const {
+          divId: DC,
+          alias: lC
+        } = CC;
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.display({
+            adUnitName: DC,
+            alias: lC
+          })
+        })), console.log("AD: Requested aip banner", document.getElementById(CC.divId), lC ? `(alias: ${lC})` : "")
       }
-      async clearBanner(XX) {
-        null !== this.currentlyShowingBannerPlacement && (0, nX.e)(XX) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,nX.e)(XX)}: Attempting to clear msn banner ads for banner`, XX), await this.clearAllBannerAds())
+      clearBanner(CC) {
+        "undefined" !== typeof window.aiptag.adplayer ? (window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.destroy(CC.divId)
+        })), console.log(`AD: Clearing aip banner ad ${CC.divId}`)) : console.log("AD: User has adblock, not requesting new banners")
       }
-      async clearAllBannerAds() {
-        try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (XX) {
-          console.log("AD: Error while clearing all msn banner ads", XX)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-        }
+      setBannerAutoRefreshEnabled(CC, DC) {
+        window.aiptag.cmd.display.push((function() {
+          window.aipDisplayTag.setAutoRefresh(CC.divId, DC)
+        }))
       }
-      playVideoOrRewarded(XX, RX, CX) {
-        const fX = RX => {
-          console.error(`AD: Error while playing MSN ${XX} ad: `, RX), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), CX()
-        };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${XX} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const CX = async () => {
-            try {
-              const CX = await window.$msstart.loadAdsAsync("rewarded" === XX),
-                fX = await window.$msstart.showAdsAsync(CX.instanceId);
-              this.clearAllBannerAds(), await fX.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${XX} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), RX()
-            } catch (CX) {
-              fX(CX)
-            }
-          };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), CX()
-        } else fX(`AD: Can't play MSN ${XX} ad because sdk is not loaded`)
+      newPageSession() {
+        console.log("AD: Requesting new page session"), window.aiptag.cmd.display.push((function() {
+          window.__VM.push((function(CC, DC) {
+            DC.Instances.pageManager.newPageSession(!1)
+          }))
+        }))
       }
-    }
-
-    function eX(XX) {
-      let RX, CX;
-      switch (XX.placement) {
-        case "top":
-          RX = (window.innerWidth - XX.width) / 2, CX = hX;
-          break;
-        case "right":
-          RX = window.innerWidth - XX.width - hX, CX = window.innerHeight / 2 - XX.height / 2 - 10;
-          break;
-        case "left":
-          RX = hX, CX = window.innerHeight / 2 - XX.height / 2 - 10
-      }
-      return {
-        x1: RX,
-        y1: CX,
-        x2: RX + XX.width,
-        y2: CX + XX.height
-      }
-    }
-
-    function bX(XX, RX) {
-      const CX = eX(XX),
-        fX = eX(RX);
-      return !(CX.x2 <= fX.x1 || fX.x2 <= CX.x1 || CX.y2 <= fX.y1 || fX.y2 <= CX.y1)
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

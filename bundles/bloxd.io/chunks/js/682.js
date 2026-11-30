@@ -1,19 +1,27 @@
 export const id = 682;
 export const ids = [682];
 export const modules = {
-  64915: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      postprocessVertexShaderWGSL: () => AX
-    });
-    var fX = CX(41826);
-    const aX = "postprocessVertexShader",
-      nX = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    fX.d.ShadersStoreWGSL[aX] || (fX.d.ShadersStoreWGSL[aX] = nX);
-    const AX = {
-      name: aX,
-      shader: nX
+  65148: (CC, DC, lC) => {
+    function oC(CC, DC, lC, oC, aC, PC, AC) {
+      const KC = DC,
+        LC = oC,
+        vC = lC;
+      CC[vC + 0] = KC[LC + 0], CC[vC + 1] = KC[LC + 1], CC[vC + 2] = KC[LC + 2], CC[vC + 3] = KC[LC + 3], CC[vC + 4] = KC[LC + 4], CC[vC + 5] = KC[LC + 5], CC[vC + 6] = KC[LC + 6], CC[vC + 7] = KC[LC + 7], CC[vC + 8] = KC[LC + 8], CC[vC + 9] = KC[LC + 9], CC[vC + 10] = KC[LC + 10], CC[vC + 11] = KC[LC + 11], CC[vC + 12] = KC[LC + 12] - aC, CC[vC + 13] = KC[LC + 13] - PC, CC[vC + 14] = KC[LC + 14] - AC, CC[vC + 15] = KC[LC + 15]
     }
+
+    function aC(CC) {
+      return (DC, lC, aC, PC) => {
+        const AC = CC.camera;
+        if (!AC) return void oC(DC, lC, aC, PC, 0, 0, 0);
+        const KC = AC.worldMatrix;
+        oC(DC, lC, aC, PC, KC[12], KC[13], KC[14])
+      }
+    }
+    lC.r(DC), lC.d(DC, {
+      makePackMeshWorld: () => aC,
+      packMat4IntoF32WithOffset: () => oC
+    })
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

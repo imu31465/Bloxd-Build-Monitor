@@ -1,1043 +1,369 @@
-/*! For license information please see rsoc6a.305.fee18ffc.chunk.js.LICENSE.txt */
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  42504: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      getAnalytics: () => HR,
-      getGoogleAnalyticsClientId: () => ER,
-      initializeAnalytics: () => sR,
-      isSupported: () => OR,
-      logEvent: () => CC,
-      setAnalyticsCollectionEnabled: () => XC,
-      setConsent: () => fC,
-      setCurrentScreen: () => gR,
-      setDefaultEventParameters: () => RC,
-      setUserId: () => tR,
-      setUserProperties: () => rR,
-      settings: () => IR
+  54434: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => oC
     });
-    var fX = CX(42486),
-      aX = CX(42502),
-      nX = CX(42497),
-      AX = CX(42491);
-    let oX, iX;
-    const LX = new WeakMap,
-      cX = new WeakMap,
-      dX = new WeakMap,
-      hX = new WeakMap,
-      PX = new WeakMap;
-    let GX = {
-      get(XX, RX, CX) {
-        if (XX instanceof IDBTransaction) {
-          if ("done" === RX) return cX.get(XX);
-          if ("objectStoreNames" === RX) return XX.objectStoreNames || dX.get(XX);
-          if ("store" === RX) return CX.objectStoreNames[1] ? void 0 : CX.objectStore(CX.objectStoreNames[0])
+    class oC {}
+    oC.AUTOSAMPLERSUFFIX = "Sampler", oC.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", oC.ALPHA_DISABLE = 0, oC.ALPHA_ADD = 1, oC.ALPHA_COMBINE = 2, oC.ALPHA_SUBTRACT = 3, oC.ALPHA_MULTIPLY = 4, oC.ALPHA_MAXIMIZED = 5, oC.ALPHA_ONEONE = 6, oC.ALPHA_PREMULTIPLIED = 7, oC.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, oC.ALPHA_INTERPOLATE = 9, oC.ALPHA_SCREENMODE = 10, oC.ALPHA_ONEONE_ONEONE = 11, oC.ALPHA_ALPHATOCOLOR = 12, oC.ALPHA_REVERSEONEMINUS = 13, oC.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, oC.ALPHA_ONEONE_ONEZERO = 15, oC.ALPHA_EXCLUSION = 16, oC.ALPHA_LAYER_ACCUMULATE = 17, oC.ALPHA_MIN = 18, oC.ALPHA_MAX = 19, oC.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, oC.ALPHA_REPLACE_COLOR = 21, oC.ALPHA_EQUATION_ADD = 0, oC.ALPHA_EQUATION_SUBSTRACT = 1, oC.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, oC.ALPHA_EQUATION_MAX = 3, oC.ALPHA_EQUATION_MIN = 4, oC.ALPHA_EQUATION_DARKEN = 5, oC.DELAYLOADSTATE_NONE = 0, oC.DELAYLOADSTATE_LOADED = 1, oC.DELAYLOADSTATE_LOADING = 2, oC.DELAYLOADSTATE_NOTLOADED = 4, oC.NEVER = 512, oC.ALWAYS = 519, oC.LESS = 513, oC.EQUAL = 514, oC.LEQUAL = 515, oC.GREATER = 516, oC.GEQUAL = 518, oC.NOTEQUAL = 517, oC.KEEP = 7680, oC.ZERO = 0, oC.REPLACE = 7681, oC.INCR = 7682, oC.DECR = 7683, oC.INVERT = 5386, oC.INCR_WRAP = 34055, oC.DECR_WRAP = 34056, oC.TEXTURE_CLAMP_ADDRESSMODE = 0, oC.TEXTURE_WRAP_ADDRESSMODE = 1, oC.TEXTURE_MIRROR_ADDRESSMODE = 2, oC.TEXTURE_REPETITION_NONE = 0, oC.TEXTURE_REPETITION_NOISE_BLEND = 1, oC.TEXTURE_REPETITION_HEX_TILING = 2, oC.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, oC.TEXTURE_REPETITION_VORONOI_BOMBING = 4, oC.TEXTURE_CREATIONFLAG_STORAGE = 1, oC.TEXTUREFORMAT_ALPHA = 0, oC.TEXTUREFORMAT_LUMINANCE = 1, oC.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, oC.TEXTUREFORMAT_RGB = 4, oC.TEXTUREFORMAT_RGBA = 5, oC.TEXTUREFORMAT_RED = 6, oC.TEXTUREFORMAT_R = 6, oC.TEXTUREFORMAT_R16_UNORM = 33322, oC.TEXTUREFORMAT_RG16_UNORM = 33324, oC.TEXTUREFORMAT_RGB16_UNORM = 32852, oC.TEXTUREFORMAT_RGBA16_UNORM = 32859, oC.TEXTUREFORMAT_R16_SNORM = 36760, oC.TEXTUREFORMAT_RG16_SNORM = 36761, oC.TEXTUREFORMAT_RGB16_SNORM = 36762, oC.TEXTUREFORMAT_RGBA16_SNORM = 36763, oC.TEXTUREFORMAT_RG = 7, oC.TEXTUREFORMAT_RED_INTEGER = 8, oC.TEXTUREFORMAT_R_INTEGER = 8, oC.TEXTUREFORMAT_RG_INTEGER = 9, oC.TEXTUREFORMAT_RGB_INTEGER = 10, oC.TEXTUREFORMAT_RGBA_INTEGER = 11, oC.TEXTUREFORMAT_BGRA = 12, oC.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, oC.TEXTUREFORMAT_DEPTH32_FLOAT = 14, oC.TEXTUREFORMAT_DEPTH16 = 15, oC.TEXTUREFORMAT_DEPTH24 = 16, oC.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, oC.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, oC.TEXTUREFORMAT_STENCIL8 = 19, oC.TEXTUREFORMAT_UNDEFINED = 4294967295, oC.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, oC.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, oC.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, oC.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, oC.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, oC.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, oC.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, oC.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, oC.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, oC.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, oC.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, oC.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, oC.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, oC.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, oC.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, oC.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, oC.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, oC.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, oC.TEXTURETYPE_UNSIGNED_BYTE = 0, oC.TEXTURETYPE_UNSIGNED_INT = 0, oC.TEXTURETYPE_FLOAT = 1, oC.TEXTURETYPE_HALF_FLOAT = 2, oC.TEXTURETYPE_BYTE = 3, oC.TEXTURETYPE_SHORT = 4, oC.TEXTURETYPE_UNSIGNED_SHORT = 5, oC.TEXTURETYPE_INT = 6, oC.TEXTURETYPE_UNSIGNED_INTEGER = 7, oC.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, oC.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, oC.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, oC.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, oC.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, oC.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, oC.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, oC.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, oC.TEXTURETYPE_UNDEFINED = 16, oC.TEXTURE_2D = 3553, oC.TEXTURE_2D_ARRAY = 35866, oC.TEXTURE_CUBE_MAP = 34067, oC.TEXTURE_CUBE_MAP_ARRAY = 3735928559, oC.TEXTURE_3D = 32879, oC.TEXTURE_NEAREST_SAMPLINGMODE = 1, oC.TEXTURE_NEAREST_NEAREST = 1, oC.TEXTURE_BILINEAR_SAMPLINGMODE = 2, oC.TEXTURE_LINEAR_LINEAR = 2, oC.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, oC.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, oC.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, oC.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, oC.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, oC.TEXTURE_NEAREST_LINEAR = 7, oC.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, oC.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, oC.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, oC.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, oC.TEXTURE_LINEAR_NEAREST = 12, oC.TEXTURE_EXPLICIT_MODE = 0, oC.TEXTURE_SPHERICAL_MODE = 1, oC.TEXTURE_PLANAR_MODE = 2, oC.TEXTURE_CUBIC_MODE = 3, oC.TEXTURE_PROJECTION_MODE = 4, oC.TEXTURE_SKYBOX_MODE = 5, oC.TEXTURE_INVCUBIC_MODE = 6, oC.TEXTURE_EQUIRECTANGULAR_MODE = 7, oC.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, oC.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, oC.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, oC.TEXTURE_FILTERING_QUALITY_HIGH = 64, oC.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, oC.TEXTURE_FILTERING_QUALITY_LOW = 8, oC.SCALEMODE_FLOOR = 1, oC.SCALEMODE_NEAREST = 2, oC.SCALEMODE_CEILING = 3, oC.MATERIAL_TextureDirtyFlag = 1, oC.MATERIAL_LightDirtyFlag = 2, oC.MATERIAL_FresnelDirtyFlag = 4, oC.MATERIAL_AttributesDirtyFlag = 8, oC.MATERIAL_MiscDirtyFlag = 16, oC.MATERIAL_PrePassDirtyFlag = 32, oC.MATERIAL_ImageProcessingDirtyFlag = 64, oC.MATERIAL_AllDirtyFlag = 127, oC.MATERIAL_TriangleFillMode = 0, oC.MATERIAL_WireFrameFillMode = 1, oC.MATERIAL_PointFillMode = 2, oC.MATERIAL_PointListDrawMode = 3, oC.MATERIAL_LineListDrawMode = 4, oC.MATERIAL_LineLoopDrawMode = 5, oC.MATERIAL_LineStripDrawMode = 6, oC.MATERIAL_TriangleStripDrawMode = 7, oC.MATERIAL_TriangleFanDrawMode = 8, oC.MATERIAL_ClockWiseSideOrientation = 0, oC.MATERIAL_CounterClockWiseSideOrientation = 1, oC.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, oC.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, oC.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, oC.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, oC.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, oC.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, oC.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, oC.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, oC.ACTION_NothingTrigger = 0, oC.ACTION_OnPickTrigger = 1, oC.ACTION_OnLeftPickTrigger = 2, oC.ACTION_OnRightPickTrigger = 3, oC.ACTION_OnCenterPickTrigger = 4, oC.ACTION_OnPickDownTrigger = 5, oC.ACTION_OnDoublePickTrigger = 6, oC.ACTION_OnPickUpTrigger = 7, oC.ACTION_OnPickOutTrigger = 16, oC.ACTION_OnLongPressTrigger = 8, oC.ACTION_OnPointerOverTrigger = 9, oC.ACTION_OnPointerOutTrigger = 10, oC.ACTION_OnEveryFrameTrigger = 11, oC.ACTION_OnIntersectionEnterTrigger = 12, oC.ACTION_OnIntersectionExitTrigger = 13, oC.ACTION_OnKeyDownTrigger = 14, oC.ACTION_OnKeyUpTrigger = 15, oC.PARTICLES_BILLBOARDMODE_Y = 2, oC.PARTICLES_BILLBOARDMODE_ALL = 7, oC.PARTICLES_BILLBOARDMODE_STRETCHED = 8, oC.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, oC.MESHES_CULLINGSTRATEGY_STANDARD = 0, oC.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, oC.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, oC.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, oC.SCENELOADER_NO_LOGGING = 0, oC.SCENELOADER_MINIMAL_LOGGING = 1, oC.SCENELOADER_SUMMARY_LOGGING = 2, oC.SCENELOADER_DETAILED_LOGGING = 3, oC.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, oC.PREPASS_POSITION_TEXTURE_TYPE = 1, oC.PREPASS_VELOCITY_TEXTURE_TYPE = 2, oC.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, oC.PREPASS_COLOR_TEXTURE_TYPE = 4, oC.PREPASS_DEPTH_TEXTURE_TYPE = 5, oC.PREPASS_NORMAL_TEXTURE_TYPE = 6, oC.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, oC.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, oC.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, oC.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, oC.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, oC.PREPASS_ALBEDO_TEXTURE_TYPE = 12, oC.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, oC.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, oC.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, oC.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, oC.BUFFER_CREATIONFLAG_READ = 1, oC.BUFFER_CREATIONFLAG_WRITE = 2, oC.BUFFER_CREATIONFLAG_READWRITE = 3, oC.BUFFER_CREATIONFLAG_UNIFORM = 4, oC.BUFFER_CREATIONFLAG_VERTEX = 8, oC.BUFFER_CREATIONFLAG_INDEX = 16, oC.BUFFER_CREATIONFLAG_STORAGE = 32, oC.BUFFER_CREATIONFLAG_INDIRECT = 64, oC.RENDERPASS_MAIN = 0, oC.INPUT_ALT_KEY = 18, oC.INPUT_CTRL_KEY = 17, oC.INPUT_META_KEY1 = 91, oC.INPUT_META_KEY2 = 92, oC.INPUT_META_KEY3 = 93, oC.INPUT_SHIFT_KEY = 16, oC.SNAPSHOTRENDERING_STANDARD = 0, oC.SNAPSHOTRENDERING_FAST = 1, oC.PERSPECTIVE_CAMERA = 0, oC.ORTHOGRAPHIC_CAMERA = 1, oC.FOVMODE_VERTICAL_FIXED = 0, oC.FOVMODE_HORIZONTAL_FIXED = 1, oC.RIG_MODE_NONE = 0, oC.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, oC.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, oC.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, oC.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, oC.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, oC.RIG_MODE_VR = 20, oC.RIG_MODE_CUSTOM = 22, oC.MAX_SUPPORTED_UV_SETS = 6, oC.GL_ALPHA_EQUATION_ADD = 32774, oC.GL_ALPHA_EQUATION_MIN = 32775, oC.GL_ALPHA_EQUATION_MAX = 32776, oC.GL_ALPHA_EQUATION_SUBTRACT = 32778, oC.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, oC.GL_ALPHA_FUNCTION_SRC = 768, oC.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, oC.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, oC.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, oC.GL_ALPHA_FUNCTION_DST_ALPHA = 772, oC.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, oC.GL_ALPHA_FUNCTION_DST_COLOR = 774, oC.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, oC.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, oC.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, oC.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, oC.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, oC.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, oC.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, oC.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, oC.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, oC.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, oC.SnippetUrl = "https://snippet.babylonjs.com", oC.FOGMODE_NONE = 0, oC.FOGMODE_EXP = 1, oC.FOGMODE_EXP2 = 2, oC.FOGMODE_LINEAR = 3, oC.BYTE = 5120, oC.UNSIGNED_BYTE = 5121, oC.SHORT = 5122, oC.UNSIGNED_SHORT = 5123, oC.INT = 5124, oC.UNSIGNED_INT = 5125, oC.FLOAT = 5126, oC.HALF_FLOAT = 5131, oC.PositionKind = "position", oC.NormalKind = "normal", oC.TangentKind = "tangent", oC.UVKind = "uv", oC.UV2Kind = "uv2", oC.UV3Kind = "uv3", oC.UV4Kind = "uv4", oC.UV5Kind = "uv5", oC.UV6Kind = "uv6", oC.ColorKind = "color", oC.ColorInstanceKind = "instanceColor", oC.MatricesIndicesKind = "matricesIndices", oC.MatricesWeightsKind = "matricesWeights", oC.MatricesIndicesExtraKind = "matricesIndicesExtra", oC.MatricesWeightsExtraKind = "matricesWeightsExtra", oC.ANIMATIONTYPE_FLOAT = 0, oC.ANIMATIONTYPE_VECTOR3 = 1, oC.ANIMATIONTYPE_QUATERNION = 2, oC.ANIMATIONTYPE_MATRIX = 3, oC.ANIMATIONTYPE_COLOR3 = 4, oC.ANIMATIONTYPE_COLOR4 = 7, oC.ANIMATIONTYPE_VECTOR2 = 5, oC.ANIMATIONTYPE_SIZE = 6, oC.ShadowMinZ = 0, oC.ShadowMaxZ = 1e4, oC.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, oC.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+  },
+  54413: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => LC
+    });
+    var oC = lC(42530),
+      aC = lC(42534),
+      PC = lC(39144),
+      AC = lC(42801),
+      KC = lC(42772);
+    let LC = (() => {
+      var CC;
+      let DC, lC, LC, vC, bC = AC.e,
+        cC = [];
+      return CC = class extends bC {
+        constructor() {
+          super(...arguments), this._position = (0, oC.k)(this, cC), this._needProjectionMatrixCompute = !0, this._viewMatrix = PC.d.Identity(), this._projectionMatrix = PC.d.Identity()
         }
-        return bX(XX[RX])
-      },
-      set: (XX, RX, CX) => (XX[RX] = CX, !0),
-      has: (XX, RX) => XX instanceof IDBTransaction && ("done" === RX || "store" === RX) || RX in XX
-    };
-
-    function NX(XX) {
-      return XX !== IDBDatabase.prototype.transaction || "objectStoreNames" in IDBTransaction.prototype ? (iX || (iX = [IDBCursor.prototype.advance, IDBCursor.prototype.continue, IDBCursor.prototype.continuePrimaryKey])).includes(XX) ? function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return XX.apply(QX(this), CX), bX(LX.get(this))
-      } : function() {
-        for (var RX = arguments.length, CX = new Array(RX), fX = 0; fX < RX; fX++) CX[fX] = arguments[fX];
-        return bX(XX.apply(QX(this), CX))
-      } : function(RX) {
-        for (var CX = arguments.length, fX = new Array(CX > 1 ? CX - 1 : 0), aX = 1; aX < CX; aX++) fX[aX - 1] = arguments[aX];
-        const nX = XX.call(QX(this), RX, ...fX);
-        return dX.set(nX, RX.sort ? RX.sort() : [RX]), bX(nX)
-      }
-    }
-
-    function eX(XX) {
-      return "function" === typeof XX ? NX(XX) : (XX instanceof IDBTransaction && function(XX) {
-        if (cX.has(XX)) return;
-        const RX = new Promise(((RX, CX) => {
-          const fX = () => {
-              XX.removeEventListener("complete", aX), XX.removeEventListener("error", nX), XX.removeEventListener("abort", nX)
-            },
-            aX = () => {
-              RX(), fX()
-            },
-            nX = () => {
-              CX(XX.error || new DOMException("AbortError", "AbortError")), fX()
-            };
-          XX.addEventListener("complete", aX), XX.addEventListener("error", nX), XX.addEventListener("abort", nX)
-        }));
-        cX.set(XX, RX)
-      }(XX), RX = XX, (oX || (oX = [IDBDatabase, IDBObjectStore, IDBIndex, IDBCursor, IDBTransaction])).some((XX => RX instanceof XX)) ? new Proxy(XX, GX) : XX);
-      var RX
-    }
-
-    function bX(XX) {
-      if (XX instanceof IDBRequest) return function(XX) {
-        const RX = new Promise(((RX, CX) => {
-          const fX = () => {
-              XX.removeEventListener("success", aX), XX.removeEventListener("error", nX)
-            },
-            aX = () => {
-              RX(bX(XX.result)), fX()
-            },
-            nX = () => {
-              CX(XX.error), fX()
-            };
-          XX.addEventListener("success", aX), XX.addEventListener("error", nX)
-        }));
-        return RX.then((RX => {
-          RX instanceof IDBCursor && LX.set(RX, XX)
-        })).catch((() => {})), PX.set(RX, XX), RX
-      }(XX);
-      if (hX.has(XX)) return hX.get(XX);
-      const RX = eX(XX);
-      return RX !== XX && (hX.set(XX, RX), PX.set(RX, XX)), RX
-    }
-    const QX = XX => PX.get(XX);
-    const TX = ["get", "getKey", "getAll", "getAllKeys", "count"],
-      uX = ["put", "add", "delete", "clear"],
-      jX = new Map;
-
-    function SX(XX, RX) {
-      if (!(XX instanceof IDBDatabase) || RX in XX || "string" !== typeof RX) return;
-      if (jX.get(RX)) return jX.get(RX);
-      const CX = RX.replace(/FromIndex$/, ""),
-        fX = RX !== CX,
-        aX = uX.includes(CX);
-      if (!(CX in (fX ? IDBIndex : IDBObjectStore).prototype) || !aX && !TX.includes(CX)) return;
-      const nX = async function(XX) {
-        const RX = this.transaction(XX, aX ? "readwrite" : "readonly");
-        let nX = RX.store;
-        for (var AX = arguments.length, oX = new Array(AX > 1 ? AX - 1 : 0), iX = 1; iX < AX; iX++) oX[iX - 1] = arguments[iX];
-        return fX && (nX = nX.index(oX.shift())), (await Promise.all([nX[CX](...oX), aX && RX.done]))[0]
-      };
-      return jX.set(RX, nX), nX
-    }
-    GX = (XX => ({
-      ...XX,
-      get: (RX, CX, fX) => SX(RX, CX) || XX.get(RX, CX, fX),
-      has: (RX, CX) => !!SX(RX, CX) || XX.has(RX, CX)
-    }))(GX);
-    const zX = "@firebase/installations",
-      WX = "0.6.4",
-      ZX = 1e4,
-      JX = `w:${WX}`,
-      pX = "FIS_v2",
-      BX = 36e5,
-      VX = {
-        "missing-app-config-values": 'Missing App configuration value: "{$valueName}"',
-        "not-registered": "Firebase Installation is not registered.",
-        "installation-not-found": "Firebase Installation not found.",
-        "request-failed": '{$requestName} request failed with error "{$serverCode} {$serverStatus}: {$serverMessage}"',
-        "app-offline": "Could not process request. Application offline.",
-        "delete-pending-registration": "Can't delete installation while there is a pending registration request."
-      },
-      MX = new nX.g("installations", "Installations", VX);
-
-    function UX(XX) {
-      return XX instanceof nX.i && XX.code.includes("request-failed")
-    }
-
-    function FX(XX) {
-      let {
-        projectId: RX
-      } = XX;
-      return `https://firebaseinstallations.googleapis.com/v1/projects/${RX}/installations`
-    }
-
-    function xX(XX) {
-      return {
-        token: XX.token,
-        requestStatus: 2,
-        expiresIn: (RX = XX.expiresIn, Number(RX.replace("s", "000"))),
-        creationTime: Date.now()
-      };
-      var RX
-    }
-    async function yX(XX, RX) {
-      const CX = (await RX.json()).error;
-      return MX.create("request-failed", {
-        requestName: XX,
-        serverCode: CX.code,
-        serverMessage: CX.message,
-        serverStatus: CX.status
-      })
-    }
-
-    function kX(XX) {
-      let {
-        apiKey: RX
-      } = XX;
-      return new Headers({
-        "Content-Type": "application/json",
-        Accept: "application/json",
-        "x-goog-api-key": RX
-      })
-    }
-
-    function mX(XX, RX) {
-      let {
-        refreshToken: CX
-      } = RX;
-      const fX = kX(XX);
-      return fX.append("Authorization", function(XX) {
-        return `${pX} ${XX}`
-      }(CX)), fX
-    }
-    async function vX(XX) {
-      const RX = await XX();
-      return RX.status >= 500 && RX.status < 600 ? XX() : RX
-    }
-
-    function KX(XX) {
-      return new Promise((RX => {
-        setTimeout(RX, XX)
-      }))
-    }
-    const qX = /^[cdef][\w-]{21}$/;
-
-    function lX() {
-      try {
-        const XX = new Uint8Array(17);
-        (self.crypto || self.msCrypto).getRandomValues(XX), XX[0] = 112 + XX[0] % 16;
-        const RX = function(XX) {
-          const RX = (CX = XX, btoa(String.fromCharCode(...CX)).replace(/\+/g, "-").replace(/\//g, "_"));
-          var CX;
-          return RX.substr(0, 22)
-        }(XX);
-        return qX.test(RX) ? RX : ""
-      } catch (XX) {
-        return ""
-      }
-    }
-
-    function YX(XX) {
-      return `${XX.appName}!${XX.appId}`
-    }
-    const DX = new Map;
-
-    function IX(XX, RX) {
-      const CX = YX(XX);
-      wX(CX, RX),
-        function(XX, RX) {
-          const CX = sX();
-          CX && CX.postMessage({
-            key: XX,
-            fid: RX
-          });
-          OX()
-        }(CX, RX)
-    }
-
-    function wX(XX, RX) {
-      const CX = DX.get(XX);
-      if (CX)
-        for (const fX of CX) fX(RX)
-    }
-    let HX = null;
-
-    function sX() {
-      return !HX && "BroadcastChannel" in self && (HX = new BroadcastChannel("[Firebase] FID Change"), HX.onmessage = XX => {
-        wX(XX.data.key, XX.data.fid)
-      }), HX
-    }
-
-    function OX() {
-      0 === DX.size && HX && (HX.close(), HX = null)
-    }
-    const gX = "firebase-installations-store";
-    let EX = null;
-
-    function tX() {
-      return EX || (EX = function(XX, RX) {
-        let {
-          blocked: CX,
-          upgrade: fX,
-          blocking: aX,
-          terminated: nX
-        } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const AX = indexedDB.open(XX, RX),
-          oX = bX(AX);
-        return fX && AX.addEventListener("upgradeneeded", (XX => {
-          fX(bX(AX.result), XX.oldVersion, XX.newVersion, bX(AX.transaction))
-        })), CX && AX.addEventListener("blocked", (() => CX())), oX.then((XX => {
-          nX && XX.addEventListener("close", (() => nX())), aX && XX.addEventListener("versionchange", (() => aX()))
-        })).catch((() => {})), oX
-      }("firebase-installations-database", 1, {
-        upgrade: (XX, RX) => {
-          if (0 === RX) XX.createObjectStore(gX)
+        _setPosition(CC) {
+          this._position = CC
         }
-      })), EX
-    }
-    async function rX(XX, RX) {
-      const CX = YX(XX),
-        fX = (await tX()).transaction(gX, "readwrite"),
-        aX = fX.objectStore(gX),
-        nX = await aX.get(CX);
-      return await aX.put(RX, CX), await fX.done, nX && nX.fid === RX.fid || IX(XX, RX.fid), RX
-    }
-    async function XR(XX) {
-      const RX = YX(XX),
-        CX = (await tX()).transaction(gX, "readwrite");
-      await CX.objectStore(gX).delete(RX), await CX.done
-    }
-    async function RR(XX, RX) {
-      const CX = YX(XX),
-        fX = (await tX()).transaction(gX, "readwrite"),
-        aX = fX.objectStore(gX),
-        nX = await aX.get(CX),
-        AX = RX(nX);
-      return void 0 === AX ? await aX.delete(CX) : await aX.put(AX, CX), await fX.done, !AX || nX && nX.fid === AX.fid || IX(XX, AX.fid), AX
-    }
-    async function CR(XX) {
-      let RX;
-      const CX = await RR(XX.appConfig, (CX => {
-        const fX = function(XX) {
-            const RX = XX || {
-              fid: lX(),
-              registrationStatus: 0
-            };
-            return nR(RX)
-          }(CX),
-          aX = function(XX, RX) {
-            if (0 === RX.registrationStatus) {
-              if (!navigator.onLine) {
-                return {
-                  installationEntry: RX,
-                  registrationPromise: Promise.reject(MX.create("app-offline"))
-                }
-              }
-              const CX = {
-                  fid: RX.fid,
-                  registrationStatus: 1,
-                  registrationTime: Date.now()
-                },
-                fX = async function(XX, RX) {
-                  try {
-                    const CX = await async function(XX, RX) {
-                      let {
-                        appConfig: CX,
-                        heartbeatServiceProvider: fX
-                      } = XX, {
-                        fid: aX
-                      } = RX;
-                      const nX = FX(CX),
-                        AX = kX(CX),
-                        oX = fX.getImmediate({
-                          optional: !0
-                        });
-                      if (oX) {
-                        const XX = await oX.getHeartbeatsHeader();
-                        XX && AX.append("x-firebase-client", XX)
-                      }
-                      const iX = {
-                          fid: aX,
-                          authVersion: pX,
-                          appId: CX.appId,
-                          sdkVersion: JX
-                        },
-                        LX = {
-                          method: "POST",
-                          headers: AX,
-                          body: JSON.stringify(iX)
-                        },
-                        cX = await vX((() => fetch(nX, LX)));
-                      if (cX.ok) {
-                        const XX = await cX.json();
-                        return {
-                          fid: XX.fid || aX,
-                          registrationStatus: 2,
-                          refreshToken: XX.refreshToken,
-                          authToken: xX(XX.authToken)
-                        }
-                      }
-                      throw await yX("Create Installation", cX)
-                    }(XX, RX);
-                    return rX(XX.appConfig, CX)
-                  } catch (CX) {
-                    throw UX(CX) && 409 === CX.customData.serverCode ? await XR(XX.appConfig) : await rX(XX.appConfig, {
-                      fid: RX.fid,
-                      registrationStatus: 0
-                    }), CX
-                  }
-                }(XX, CX);
-              return {
-                installationEntry: CX,
-                registrationPromise: fX
-              }
-            }
-            return 1 === RX.registrationStatus ? {
-              installationEntry: RX,
-              registrationPromise: fR(XX)
-            } : {
-              installationEntry: RX
-            }
-          }(XX, fX);
-        return RX = aX.registrationPromise, aX.installationEntry
-      }));
-      return "" === CX.fid ? {
-        installationEntry: await RX
-      } : {
-        installationEntry: CX,
-        registrationPromise: RX
-      }
-    }
-    async function fR(XX) {
-      let RX = await aR(XX.appConfig);
-      for (; 1 === RX.registrationStatus;) await KX(100), RX = await aR(XX.appConfig);
-      if (0 === RX.registrationStatus) {
-        const {
-          installationEntry: RX,
-          registrationPromise: CX
-        } = await CR(XX);
-        return CX || RX
-      }
-      return RX
-    }
-
-    function aR(XX) {
-      return RR(XX, (XX => {
-        if (!XX) throw MX.create("installation-not-found");
-        return nR(XX)
-      }))
-    }
-
-    function nR(XX) {
-      return 1 === (RX = XX).registrationStatus && RX.registrationTime + ZX < Date.now() ? {
-        fid: XX.fid,
-        registrationStatus: 0
-      } : XX;
-      var RX
-    }
-    async function AR(XX, RX) {
-      let {
-        appConfig: CX,
-        heartbeatServiceProvider: fX
-      } = XX;
-      const aX = function(XX, RX) {
-          let {
-            fid: CX
-          } = RX;
-          return `${FX(XX)}/${CX}/authTokens:generate`
-        }(CX, RX),
-        nX = mX(CX, RX),
-        AX = fX.getImmediate({
-          optional: !0
-        });
-      if (AX) {
-        const XX = await AX.getHeartbeatsHeader();
-        XX && nX.append("x-firebase-client", XX)
-      }
-      const oX = {
-          installation: {
-            sdkVersion: JX,
-            appId: CX.appId
-          }
-        },
-        iX = {
-          method: "POST",
-          headers: nX,
-          body: JSON.stringify(oX)
-        },
-        LX = await vX((() => fetch(aX, iX)));
-      if (LX.ok) {
-        return xX(await LX.json())
-      }
-      throw await yX("Generate Auth Token", LX)
-    }
-    async function oR(XX) {
-      let RX, CX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const fX = await RR(XX.appConfig, (fX => {
-        if (!LR(fX)) throw MX.create("not-registered");
-        const aX = fX.authToken;
-        if (!CX && function(XX) {
-            return 2 === XX.requestStatus && ! function(XX) {
-              const RX = Date.now();
-              return RX < XX.creationTime || XX.creationTime + XX.expiresIn < RX + BX
-            }(XX)
-          }(aX)) return fX;
-        if (1 === aX.requestStatus) return RX = async function(XX, RX) {
-          let CX = await iR(XX.appConfig);
-          for (; 1 === CX.authToken.requestStatus;) await KX(100), CX = await iR(XX.appConfig);
-          const fX = CX.authToken;
-          return 0 === fX.requestStatus ? oR(XX, RX) : fX
-        }(XX, CX), fX;
-        {
-          if (!navigator.onLine) throw MX.create("app-offline");
-          const CX = function(XX) {
-            const RX = {
-              requestStatus: 1,
-              requestTime: Date.now()
-            };
-            return Object.assign(Object.assign({}, XX), {
-              authToken: RX
-            })
-          }(fX);
-          return RX = async function(XX, RX) {
-            try {
-              const CX = await AR(XX, RX),
-                fX = Object.assign(Object.assign({}, RX), {
-                  authToken: CX
-                });
-              return await rX(XX.appConfig, fX), CX
-            } catch (CX) {
-              if (!UX(CX) || 401 !== CX.customData.serverCode && 404 !== CX.customData.serverCode) {
-                const CX = Object.assign(Object.assign({}, RX), {
-                  authToken: {
-                    requestStatus: 0
-                  }
-                });
-                await rX(XX.appConfig, CX)
-              } else await XR(XX.appConfig);
-              throw CX
-            }
-          }(XX, CX), CX
+        get position() {
+          return this._position
         }
-      }));
-      return RX ? await RX : fX.authToken
-    }
-
-    function iR(XX) {
-      return RR(XX, (XX => {
-        if (!LR(XX)) throw MX.create("not-registered");
-        const RX = XX.authToken;
-        return 1 === (CX = RX).requestStatus && CX.requestTime + ZX < Date.now() ? Object.assign(Object.assign({}, XX), {
-          authToken: {
-            requestStatus: 0
-          }
-        }) : XX;
-        var CX
-      }))
-    }
-
-    function LR(XX) {
-      return void 0 !== XX && 2 === XX.registrationStatus
-    }
-    async function cR(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const CX = XX;
-      await async function(XX) {
-        const {
-          registrationPromise: RX
-        } = await CR(XX);
-        RX && await RX
-      }(CX);
-      return (await oR(CX, RX)).token
-    }
-
-    function dR(XX) {
-      return MX.create("missing-app-config-values", {
-        valueName: XX
-      })
-    }
-    const hR = "installations",
-      PR = XX => {
-        const RX = XX.getProvider("app").getImmediate(),
-          CX = function(XX) {
-            if (!XX || !XX.options) throw dR("App Configuration");
-            if (!XX.name) throw dR("App Name");
-            const RX = ["projectId", "apiKey", "appId"];
-            for (const CX of RX)
-              if (!XX.options[CX]) throw dR(CX);
-            return {
-              appName: XX.name,
-              projectId: XX.options.projectId,
-              apiKey: XX.options.apiKey,
-              appId: XX.options.appId
-            }
-          }(RX);
-        return {
-          app: RX,
-          appConfig: CX,
-          heartbeatServiceProvider: (0, fX.x)(RX, "heartbeat"),
-          _delete: () => Promise.resolve()
+        set position(CC) {
+          this._setPosition(CC)
         }
-      },
-      GR = XX => {
-        const RX = XX.getProvider("app").getImmediate(),
-          CX = (0, fX.x)(RX, hR).getImmediate();
-        return {
-          getId: () => async function(XX) {
-            const RX = XX,
-              {
-                installationEntry: CX,
-                registrationPromise: fX
-              } = await CR(RX);
-            return fX ? fX.catch(console.error) : oR(RX).catch(console.error), CX.fid
-          }(CX),
-          getToken: XX => cR(CX, XX)
+        _setDirection(CC) {
+          this._direction = CC
         }
-      };
-    (0, fX.z)(new AX.h(hR, PR, "PUBLIC")), (0, fX.z)(new AX.h("installations-internal", GR, "PRIVATE")), (0, fX.X)(zX, WX), (0, fX.X)(zX, WX, "esm2017");
-    const NR = "analytics",
-      eR = "https://www.googletagmanager.com/gtag/js",
-      bR = new aX.g("@firebase/analytics"),
-      QR = {
-        "already-exists": "A Firebase Analytics instance with the appId {$id}  already exists. Only one Firebase Analytics instance can be created for each appId.",
-        "already-initialized": "initializeAnalytics() cannot be called again with different options than those it was initially called with. It can be called again with the same options to return the existing instance, or getAnalytics() can be used to get a reference to the already-intialized instance.",
-        "already-initialized-settings": "Firebase Analytics has already been initialized.settings() must be called before initializing any Analytics instanceor it will have no effect.",
-        "interop-component-reg-failed": "Firebase Analytics Interop Component failed to instantiate: {$reason}",
-        "invalid-analytics-context": "Firebase Analytics is not supported in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "indexeddb-unavailable": "IndexedDB unavailable or restricted in this environment. Wrap initialization of analytics in analytics.isSupported() to prevent initialization in unsupported environments. Details: {$errorInfo}",
-        "fetch-throttle": "The config fetch request timed out while in an exponential backoff state. Unix timestamp in milliseconds when fetch request throttling ends: {$throttleEndTimeMillis}.",
-        "config-fetch-failed": "Dynamic config fetch failed: [{$httpStatus}] {$responseMessage}",
-        "no-api-key": 'The "apiKey" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid API key.',
-        "no-app-id": 'The "appId" field is empty in the local Firebase config. Firebase Analytics requires this field tocontain a valid app ID.',
-        "no-client-id": 'The "client_id" field is empty.',
-        "invalid-gtag-resource": "Trusted Types detected an invalid gtag resource: {$gtagURL}."
-      },
-      TR = new nX.g("analytics", "Analytics", QR);
-
-    function uR(XX) {
-      if (!XX.startsWith(eR)) {
-        const RX = TR.create("invalid-gtag-resource", {
-          gtagURL: XX
-        });
-        return bR.warn(RX.message), ""
-      }
-      return XX
-    }
-
-    function jR(XX) {
-      return Promise.all(XX.map((XX => XX.catch((XX => XX)))))
-    }
-
-    function SR(XX, RX) {
-      const CX = function(XX, RX) {
-          let CX;
-          return window.trustedTypes && (CX = window.trustedTypes.createPolicy(XX, RX)), CX
-        }("firebase-js-sdk-policy", {
-          createScriptURL: uR
-        }),
-        fX = document.createElement("script"),
-        aX = `${eR}?l=${XX}&id=${RX}`;
-      fX.src = CX ? null === CX || void 0 === CX ? void 0 : CX.createScriptURL(aX) : aX, fX.async = !0, document.head.appendChild(fX)
-    }
-
-    function zR(XX, RX, CX, fX) {
-      return async function(aX) {
-        try {
-          for (var nX = arguments.length, AX = new Array(nX > 1 ? nX - 1 : 0), oX = 1; oX < nX; oX++) AX[oX - 1] = arguments[oX];
-          if ("event" === aX) {
-            const [fX, aX] = AX;
-            await async function(XX, RX, CX, fX, aX) {
-              try {
-                let nX = [];
-                if (aX && aX.send_to) {
-                  let XX = aX.send_to;
-                  Array.isArray(XX) || (XX = [XX]);
-                  const fX = await jR(CX);
-                  for (const CX of XX) {
-                    const XX = fX.find((XX => XX.measurementId === CX)),
-                      aX = XX && RX[XX.appId];
-                    if (!aX) {
-                      nX = [];
-                      break
-                    }
-                    nX.push(aX)
-                  }
-                }
-                0 === nX.length && (nX = Object.values(RX)), await Promise.all(nX), XX("event", fX, aX || {})
-              } catch (nX) {
-                bR.error(nX)
-              }
-            }(XX, RX, CX, fX, aX)
-          } else if ("config" === aX) {
-            const [aX, nX] = AX;
-            await async function(XX, RX, CX, fX, aX, nX) {
-              const AX = fX[aX];
-              try {
-                if (AX) await RX[AX];
-                else {
-                  const XX = (await jR(CX)).find((XX => XX.measurementId === aX));
-                  XX && await RX[XX.appId]
-                }
-              } catch (oX) {
-                bR.error(oX)
-              }
-              XX("config", aX, nX)
-            }(XX, RX, CX, fX, aX, nX)
-          } else if ("consent" === aX) {
-            const [RX] = AX;
-            XX("consent", "update", RX)
-          } else if ("get" === aX) {
-            const [RX, CX, fX] = AX;
-            XX("get", RX, CX, fX)
-          } else if ("set" === aX) {
-            const [RX] = AX;
-            XX("set", RX)
-          } else XX(aX, ...AX)
-        } catch (iX) {
-          bR.error(iX)
+        get direction() {
+          return this._direction
         }
+        set direction(CC) {
+          this._setDirection(CC)
+        }
+        get shadowMinZ() {
+          return this._shadowMinZ
+        }
+        set shadowMinZ(CC) {
+          this._shadowMinZ = CC, this.forceProjectionMatrixCompute()
+        }
+        get shadowMaxZ() {
+          return this._shadowMaxZ
+        }
+        set shadowMaxZ(CC) {
+          this._shadowMaxZ = CC, this.forceProjectionMatrixCompute()
+        }
+        computeTransformedInformation() {
+          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = PC.k.Zero()), PC.k.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = PC.k.Zero()), PC.k.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+        }
+        getDepthScale() {
+          return 50
+        }
+        getShadowDirection(CC) {
+          return this.transformedDirection ? this.transformedDirection : this.direction
+        }
+        getAbsolutePosition() {
+          return this.transformedPosition ? this.transformedPosition : this.position
+        }
+        setDirectionToTarget(CC) {
+          return this.direction = PC.k.Normalize(CC.subtract(this.position)), this.direction
+        }
+        getRotation() {
+          this.direction.normalize();
+          const CC = PC.k.Cross(this.direction, KC.c.Y),
+            DC = PC.k.Cross(CC, this.direction);
+          return PC.k.RotationFromAxis(CC, DC, this.direction)
+        }
+        needCube() {
+          return !1
+        }
+        needProjectionMatrixCompute() {
+          return this._needProjectionMatrixCompute
+        }
+        forceProjectionMatrixCompute() {
+          this._needProjectionMatrixCompute = !0
+        }
+        _initCache() {
+          super._initCache(), this._cache.position = PC.k.Zero()
+        }
+        _isSynchronized() {
+          return !!this._cache.position.equals(this.position)
+        }
+        computeWorldMatrix(CC) {
+          return !CC && this.isSynchronized() ? (this._currentRenderId = this.YV().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.mF(this.position), this._worldMatrix || (this._worldMatrix = PC.d.Identity()), PC.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        }
+        getDepthMinZ(CC) {
+          return void 0 !== this.shadowMinZ ? this.shadowMinZ : CC?.minZ || 0
+        }
+        getDepthMaxZ(CC) {
+          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : CC?.maxZ || 1e4
+        }
+        setShadowProjectionMatrix(CC, DC, lC) {
+          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(DC, lC, CC) : this._setDefaultShadowProjectionMatrix(CC, DC, lC), this
+        }
+        _syncParentEnabledState() {
+          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
+        }
+        getViewMatrix(CC) {
+          const DC = PC.g.tQ[0];
+          let lC = this.position;
+          this.computeTransformedInformation() && (lC = this.transformedPosition), PC.k.NormalizeToRef(this.getShadowDirection(CC), DC), 1 === Math.abs(PC.k.Dot(DC, PC.k.Up())) && (DC.z = 1e-13);
+          const oC = PC.g.tQ[1];
+          return lC.addToRef(DC, oC), PC.d.LookAtLHToRef(lC, oC, PC.k.Up(), this._viewMatrix), this._viewMatrix
+        }
+        getProjectionMatrix(CC, DC) {
+          return this.setShadowProjectionMatrix(this._projectionMatrix, CC ?? this._viewMatrix, DC ?? []), this._projectionMatrix
+        }
+      }, (() => {
+        const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(bC[Symbol.metadata] ?? null) : void 0;
+        DC = [(0, aC.F)()], lC = [(0, aC.F)()], LC = [(0, aC.J)()], vC = [(0, aC.J)()], (0, oC.g)(CC, null, DC, {
+          kind: "getter",
+          name: "position",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "position" in CC,
+            get: CC => CC.position
+          },
+          metadata: PC
+        }, null, cC), (0, oC.g)(CC, null, lC, {
+          kind: "getter",
+          name: "direction",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "direction" in CC,
+            get: CC => CC.direction
+          },
+          metadata: PC
+        }, null, cC), (0, oC.g)(CC, null, LC, {
+          kind: "getter",
+          name: "shadowMinZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "shadowMinZ" in CC,
+            get: CC => CC.shadowMinZ
+          },
+          metadata: PC
+        }, null, cC), (0, oC.g)(CC, null, vC, {
+          kind: "getter",
+          name: "shadowMaxZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "shadowMaxZ" in CC,
+            get: CC => CC.shadowMaxZ
+          },
+          metadata: PC
+        }, null, cC), PC && Object.defineProperty(CC, Symbol.metadata, {
+          enumerable: !0,
+          configurable: !0,
+          writable: !0,
+          value: PC
+        })
+      })(), CC
+    })()
+  },
+  54429: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC
+    });
+    var oC = lC(43006);
+    class aC extends oC.c {
+      constructor(CC, DC, lC, aC, PC) {
+        let AC = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          KC = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+          LC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
+          vC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
+          bC = arguments.length > 9 ? arguments[9] : void 0,
+          cC = arguments.length > 10 ? arguments[10] : void 0,
+          hC = arguments.length > 11 ? arguments[11] : void 0,
+          kC = arguments.length > 12 ? arguments[12] : void 0;
+        super(null, PC, !AC, KC, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, bC), this.format = aC, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== vC || (LC = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== vC || (LC = 1), this._texture = this._engine.createRawTexture(CC, DC, lC, aC, AC, KC, LC, null, vC, bC ?? 0, cC ?? !1, kC), this.wrapU = oC.c.CLAMP_ADDRESSMODE, this.wrapV = oC.c.CLAMP_ADDRESSMODE, this._waitingForData = !!hC && !CC)
+      }
+      update(CC) {
+        this.updateMipLevel(CC, 0)
+      }
+      updateMipLevel(CC, DC) {
+        this._getEngine().updateRawTexture(this._texture, CC, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, DC), this._waitingForData = !1
+      }
+      clone() {
+        if (!this._texture) return super.clone();
+        const CC = new aC(null, this.getSize().width, this.getSize().height, this.format, this.YV(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
+        return CC._texture = this._texture, this._texture.incrementReferences(), CC
+      }
+      isReady() {
+        return super.isReady() && !this._waitingForData
+      }
+      static CreateLuminanceTexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 1, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateLuminanceAlphaTexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 2, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateAlphaTexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 0, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      }
+      static CreateRGBTexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 4, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      }
+      static CreateRGBATexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 5, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      }
+      static CreateRGBAStorageTexture(CC, DC, lC, oC) {
+        return new aC(CC, DC, lC, 5, oC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
+      }
+      static CreateRTexture(CC, DC, lC, PC) {
+        let AC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          KC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          LC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : oC.c.TRILINEAR_SAMPLINGMODE;
+        return new aC(CC, DC, lC, 6, PC, AC, KC, LC, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
+      }
+      static CreateRStorageTexture(CC, DC, lC, PC) {
+        let AC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          KC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          LC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : oC.c.TRILINEAR_SAMPLINGMODE;
+        return new aC(CC, DC, lC, 6, PC, AC, KC, LC, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
       }
     }
-    const WR = new class {
-      constructor() {
-        let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
-        this.throttleMetadata = XX, this.intervalMillis = RX
+  },
+  54469: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC.c
+    });
+    var oC = lC(42968);
+    (0, oC.e)()
+  },
+  54419: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.c
+    });
+    var oC = lC(42991);
+    (0, oC.g)()
+  },
+  42991: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => hC,
+      g: () => rC
+    });
+    var oC, aC, PC = lC(39268),
+      AC = lC(42704),
+      KC = lC(42942),
+      LC = lC(42998),
+      vC = lC(42843),
+      bC = lC(43001),
+      cC = lC(42405);
+    class hC extends KC.b {
+      _isShaderMaterial(CC) {
+        return !!CC && "ShaderMaterial" === CC.getClassName()
       }
-      getThrottleMetadata(XX) {
-        return this.throttleMetadata[XX]
-      }
-      setThrottleMetadata(XX, RX) {
-        this.throttleMetadata[XX] = RX
-      }
-      deleteThrottleMetadata(XX) {
-        delete this.throttleMetadata[XX]
-      }
-    };
-
-    function ZR(XX) {
-      return new Headers({
-        Accept: "application/json",
-        "x-goog-api-key": XX
-      })
-    }
-    async function JR(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WR,
-        CX = arguments.length > 2 ? arguments[2] : void 0;
-      const {
-        appId: fX,
-        apiKey: aX,
-        measurementId: nX
-      } = XX.options;
-      if (!fX) throw TR.create("no-app-id");
-      if (!aX) {
-        if (nX) return {
-          measurementId: nX,
-          appId: fX
+      constructor(CC) {
+        let DC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          oC = arguments.length > 5 ? arguments[5] : void 0,
+          aC = arguments.length > 6 ? arguments[6] : void 0,
+          KC = arguments.length > 7 ? arguments[7] : void 0;
+        super(CC, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, DC, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = oC, this.useVertexAlpha = aC, this.color = new PC.e(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, DC && (this.color = DC.color.clone(), this.alpha = DC.alpha, this.useVertexColor = DC.useVertexColor, this.useVertexAlpha = DC.useVertexAlpha), this.intersectionThreshold = .1;
+        const LC = {
+          attributes: [AC.l.PositionKind],
+          uniforms: ["world", "viewProjection"],
+          needAlphaBlending: !0,
+          defines: [],
+          useClipPlane: null,
+          shaderLanguage: 0
         };
-        throw TR.create("no-api-key")
-      }
-      const AX = RX.getThrottleMetadata(fX) || {
-          backoffCount: 0,
-          throttleEndTimeMillis: Date.now()
-        },
-        oX = new BR;
-      return setTimeout((async () => {
-        oX.abort()
-      }), void 0 !== CX ? CX : 6e4), pR({
-        appId: fX,
-        apiKey: aX,
-        measurementId: nX
-      }, AX, oX, RX)
-    }
-    async function pR(XX, RX, CX) {
-      let {
-        throttleEndTimeMillis: fX,
-        backoffCount: aX
-      } = RX, AX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : WR;
-      var oX;
-      const {
-        appId: iX,
-        measurementId: LX
-      } = XX;
-      try {
-        await
-        function(XX, RX) {
-          return new Promise(((CX, fX) => {
-            const aX = Math.max(RX - Date.now(), 0),
-              nX = setTimeout(CX, aX);
-            XX.addEventListener((() => {
-              clearTimeout(nX), fX(TR.create("fetch-throttle", {
-                throttleEndTimeMillis: RX
-              }))
-            }))
-          }))
-        }(CX, fX)
-      } catch (cX) {
-        if (LX) return bR.warn(`Timed out fetching this Firebase app's measurement ID from the server. Falling back to the measurement ID ${LX} provided in the "measurementId" field in the local Firebase config. [${null===cX||void 0===cX?void 0:cX.message}]`), {
-          appId: iX,
-          measurementId: LX
-        };
-        throw cX
-      }
-      try {
-        const RX = await async function(XX) {
-          var RX;
-          const {
-            appId: CX,
-            apiKey: fX
-          } = XX, aX = {
-            method: "GET",
-            headers: ZR(fX)
-          }, nX = "https://firebase.googleapis.com/v1alpha/projects/-/apps/{app-id}/webConfig".replace("{app-id}", CX), AX = await fetch(nX, aX);
-          if (200 !== AX.status && 304 !== AX.status) {
-            let XX = "";
-            try {
-              const CX = await AX.json();
-              (null === (RX = CX.error) || void 0 === RX ? void 0 : RX.message) && (XX = CX.error.message)
-            } catch (oX) {}
-            throw TR.create("config-fetch-failed", {
-              httpStatus: AX.status,
-              responseMessage: XX
-            })
-          }
-          return AX.json()
-        }(XX);
-        return AX.deleteThrottleMetadata(iX), RX
-      } catch (cX) {
-        const RX = cX;
-        if (! function(XX) {
-            if (!(XX instanceof nX.i) || !XX.customData) return !1;
-            const RX = Number(XX.customData.httpStatus);
-            return 429 === RX || 500 === RX || 503 === RX || 504 === RX
-          }(RX)) {
-          if (AX.deleteThrottleMetadata(iX), LX) return bR.warn(`Failed to fetch this Firebase app's measurement ID from the server. Falling back to the measurement ID ${LX} provided in the "measurementId" field in the local Firebase config. [${null===RX||void 0===RX?void 0:RX.message}]`), {
-            appId: iX,
-            measurementId: LX
+        if (this.useVertexAlpha ? LC.defines.push("#define VERTEXALPHA") : LC.needAlphaBlending = !1, this.useVertexColor ? (LC.defines.push("#define VERTEXCOLOR"), LC.attributes.push(AC.l.ColorKind)) : (LC.uniforms.push("color"), this._color4 = new PC.f), KC) this.material = KC;
+        else {
+          this.YV().eQ().isWebGPU && !hC.ForceGLSL && (this._shaderLanguage = 1), LC.shaderLanguage = this._shaderLanguage, LC.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([lC.e(668).then((() => lC(55406))), lC.e(674).then((() => lC(55415)))]) : await Promise.all([lC.e(650).then((() => lC(55424))), lC.e(656).then((() => lC(55432)))])
           };
-          throw cX
+          const CC = new bC.o("colorShader", this.YV(), "color", LC, !1);
+          CC.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(CC)
         }
-        const fX = 503 === Number(null === (oX = null === RX || void 0 === RX ? void 0 : RX.customData) || void 0 === oX ? void 0 : oX.httpStatus) ? (0, nX.v)(aX, AX.intervalMillis, 30) : (0, nX.v)(aX, AX.intervalMillis),
-          dX = {
-            throttleEndTimeMillis: Date.now() + fX,
-            backoffCount: aX + 1
-          };
-        return AX.setThrottleMetadata(iX, dX), bR.debug(`Calling attemptFetch again in ${fX} millis`), pR(XX, dX, CX, AX)
       }
-    }
-    class BR {
-      constructor() {
-        this.listeners = []
+      getClassName() {
+        return "LinesMesh"
       }
-      addEventListener(XX) {
-        this.listeners.push(XX)
+      get material() {
+        return this._internalAbstractMeshDataInfo._material
       }
-      abort() {
-        this.listeners.forEach((XX => XX()))
+      set material(CC) {
+        const DC = this.material;
+        if (DC === CC) return;
+        const lC = DC && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(CC), lC && DC?.dispose()
       }
-    }
-    let VR, MR;
-
-    function UR(XX) {
-      MR = XX
-    }
-
-    function FR(XX) {
-      VR = XX
-    }
-    async function xR(XX, RX, CX, fX, aX, AX, oX) {
-      var iX;
-      const LX = JR(XX);
-      LX.then((RX => {
-        CX[RX.measurementId] = RX.appId, XX.options.measurementId && RX.measurementId !== XX.options.measurementId && bR.warn(`The measurement ID in the local Firebase config (${XX.options.measurementId}) does not match the measurement ID fetched from the server (${RX.measurementId}). To ensure analytics events are always sent to the correct Analytics property, update the measurement ID field in the local config or remove it from the local config.`)
-      })).catch((XX => bR.error(XX))), RX.push(LX);
-      const cX = async function() {
-        if (!(0, nX.db)()) return bR.warn(TR.create("indexeddb-unavailable", {
-          errorInfo: "IndexedDB is not available in this environment."
-        }).message), !1;
-        try {
-          await (0, nX.pb)()
-        } catch (XX) {
-          return bR.warn(TR.create("indexeddb-unavailable", {
-            errorInfo: null === XX || void 0 === XX ? void 0 : XX.toString()
-          }).message), !1
-        }
-        return !0
-      }().then((XX => XX ? fX.getId() : void 0)), [dX, hX] = await Promise.all([LX, cX]);
-      (function(XX) {
-        const RX = window.document.getElementsByTagName("script");
-        for (const CX of Object.values(RX))
-          if (CX.src && CX.src.includes(eR) && CX.src.includes(XX)) return CX;
-        return null
-      })(AX) || SR(AX, dX.measurementId), MR && (aX("consent", "default", MR), UR(void 0)), aX("js", new Date);
-      const PX = null !== (iX = null === oX || void 0 === oX ? void 0 : oX.config) && void 0 !== iX ? iX : {};
-      return PX.origin = "firebase", PX.update = !0, null != hX && (PX.firebase_id = hX), aX("config", dX.measurementId, PX), VR && (aX("set", VR), FR(void 0)), dX.measurementId
-    }
-    class yR {
-      constructor(XX) {
-        this.app = XX
+      _setInternalMaterial(CC) {
+        this._setMaterial(CC), this.material && (this.material.fillMode = vC.b.LineListDrawMode, this.material.disableLighting = !0)
       }
-      _delete() {
-        return delete kR[this.app.options.appId], Promise.resolve()
-      }
-    }
-    let kR = {},
-      mR = [];
-    const vR = {};
-    let KR, qR, lR = "dataLayer",
-      YR = "gtag",
-      DR = !1;
-
-    function IR(XX) {
-      if (DR) throw TR.create("already-initialized");
-      XX.dataLayerName && (lR = XX.dataLayerName), XX.gtagName && (YR = XX.gtagName)
-    }
-
-    function wR(XX, RX, CX) {
-      ! function() {
-        const XX = [];
-        if ((0, nX.W)() && XX.push("This is a browser extension environment."), (0, nX.l)() || XX.push("Cookies are not available."), XX.length > 0) {
-          const RX = XX.map(((XX, RX) => `(${RX+1}) ${XX}`)).join(" "),
-            CX = TR.create("invalid-analytics-context", {
-              errorInfo: RX
-            });
-          bR.warn(CX.message)
-        }
-      }();
-      const fX = XX.options.appId;
-      if (!fX) throw TR.create("no-app-id");
-      if (!XX.options.apiKey) {
-        if (!XX.options.measurementId) throw TR.create("no-api-key");
-        bR.warn(`The "apiKey" field is empty in the local Firebase config. This is needed to fetch the latest measurement ID for this Firebase app. Falling back to the measurement ID ${XX.options.measurementId} provided in the "measurementId" field in the local Firebase config.`)
-      }
-      if (null != kR[fX]) throw TR.create("already-exists", {
-        id: fX
-      });
-      if (!DR) {
-        ! function(XX) {
-          let RX = [];
-          Array.isArray(window[XX]) ? RX = window[XX] : window[XX] = RX
-        }(lR);
-        const {
-          wrappedGtag: XX,
-          gtagCore: RX
-        } = function(XX, RX, CX, fX, aX) {
-          let nX = function() {
-            for (var XX = arguments.length, RX = new Array(XX), CX = 0; CX < XX; CX++) RX[CX] = arguments[CX];
-            window[fX].push(arguments)
-          };
-          return window[aX] && "function" === typeof window[aX] && (nX = window[aX]), window[aX] = zR(nX, XX, RX, CX), {
-            gtagCore: nX,
-            wrappedGtag: window[aX]
-          }
-        }(kR, mR, vR, lR, YR);
-        qR = XX, KR = RX, DR = !0
-      }
-      kR[fX] = xR(XX, mR, vR, RX, KR, lR, CX);
-      return new yR(XX)
-    }
-
-    function HR() {
-      let XX = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, fX.M)();
-      XX = (0, nX.Q)(XX);
-      const RX = (0, fX.x)(XX, NR);
-      return RX.isInitialized() ? RX.getImmediate() : sR(XX)
-    }
-
-    function sR(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const CX = (0, fX.x)(XX, NR);
-      if (CX.isInitialized()) {
-        const XX = CX.getImmediate();
-        if ((0, nX.B)(RX, CX.getOptions())) return XX;
-        throw TR.create("already-initialized")
-      }
-      return CX.initialize({
-        options: RX
-      })
-    }
-    async function OR() {
-      if ((0, nX.W)()) return !1;
-      if (!(0, nX.l)()) return !1;
-      if (!(0, nX.db)()) return !1;
-      try {
-        return await (0, nX.pb)()
-      } catch (XX) {
+      get checkCollisions() {
         return !1
       }
-    }
-
-    function gR(XX, RX, CX) {
-      XX = (0, nX.Q)(XX), async function(XX, RX, CX, fX) {
-        if (fX && fX.global) return XX("set", {
-          screen_name: CX
-        }), Promise.resolve();
-        XX("config", await RX, {
-          update: !0,
-          screen_name: CX
-        })
-      }(qR, kR[XX.app.options.appId], RX, CX).catch((XX => bR.error(XX)))
-    }
-    async function ER(XX) {
-      return XX = (0, nX.Q)(XX), async function(XX, RX) {
-        const CX = await RX;
-        return new Promise(((RX, fX) => {
-          XX("get", CX, "client_id", (XX => {
-            XX || fX(TR.create("no-client-id")), RX(XX)
-          }))
-        }))
-      }(qR, kR[XX.app.options.appId])
-    }
-
-    function tR(XX, RX, CX) {
-      XX = (0, nX.Q)(XX), async function(XX, RX, CX, fX) {
-        if (fX && fX.global) return XX("set", {
-          user_id: CX
-        }), Promise.resolve();
-        XX("config", await RX, {
-          update: !0,
-          user_id: CX
-        })
-      }(qR, kR[XX.app.options.appId], RX, CX).catch((XX => bR.error(XX)))
-    }
-
-    function rR(XX, RX, CX) {
-      XX = (0, nX.Q)(XX), async function(XX, RX, CX, fX) {
-        if (fX && fX.global) {
-          const RX = {};
-          for (const XX of Object.keys(CX)) RX[`user_properties.${XX}`] = CX[XX];
-          return XX("set", RX), Promise.resolve()
+      set checkCollisions(CC) {}
+      _bind(CC, DC) {
+        if (!this._geometry) return this;
+        const lC = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(DC, lC) : this._geometry._bind(DC, lC, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+          const {
+            r: CC,
+            g: DC,
+            b: lC
+          } = this.color;
+          this._color4.set(CC, DC, lC, this.alpha), this.material.setColor4("color", this._color4)
         }
-        XX("config", await RX, {
-          update: !0,
-          user_properties: CX
-        })
-      }(qR, kR[XX.app.options.appId], RX, CX).catch((XX => bR.error(XX)))
-    }
-
-    function XC(XX, RX) {
-      XX = (0, nX.Q)(XX), async function(XX, RX) {
-        const CX = await XX;
-        window[`ga-disable-${CX}`] = !RX
-      }(kR[XX.app.options.appId], RX).catch((XX => bR.error(XX)))
-    }
-
-    function RC(XX) {
-      qR ? qR("set", XX) : FR(XX)
-    }
-
-    function CC(XX, RX, CX, fX) {
-      XX = (0, nX.Q)(XX), async function(XX, RX, CX, fX, aX) {
-        if (aX && aX.global) XX("event", CX, fX);
-        else {
-          const aX = await RX;
-          XX("event", CX, Object.assign(Object.assign({}, fX), {
-            send_to: aX
-          }))
-        }
-      }(qR, kR[XX.app.options.appId], RX, CX, fX).catch((XX => bR.error(XX)))
-    }
-
-    function fC(XX) {
-      qR ? qR("consent", "update", XX) : UR(XX)
-    }
-    const aC = "@firebase/analytics",
-      nC = "0.10.0";
-    (0, fX.z)(new AX.h(NR, ((XX, RX) => {
-      let {
-        options: CX
-      } = RX;
-      return wR(XX.getProvider("app").getImmediate(), XX.getProvider("installations-internal").getImmediate(), CX)
-    }), "PUBLIC")), (0, fX.z)(new AX.h("analytics-internal", (function(XX) {
-      try {
-        const RX = XX.getProvider(NR).getImmediate();
-        return {
-          logEvent: (XX, CX, fX) => CC(RX, XX, CX, fX)
-        }
-      } catch (RX) {
-        throw TR.create("interop-component-reg-failed", {
-          reason: RX
-        })
+        return this
       }
-    }), "PRIVATE")), (0, fX.X)(aC, nC), (0, fX.X)(aC, nC, "esm2017")
+      _draw(CC, DC, lC) {
+        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
+        const oC = this.YV().eQ();
+        return this._unIndexed ? oC.drawArraysType(vC.b.LineListDrawMode, CC.verticesStart, CC.verticesCount, lC) : oC.drawElementsType(vC.b.LineListDrawMode, CC.indexStart, CC.indexCount, lC), this
+      }
+      dispose(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || DC) && this.material?.dispose(!1, !1, !0), super.dispose(CC)
+      }
+      clone(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          lC = arguments.length > 2 ? arguments[2] : void 0;
+        if (DC && void 0 === DC._addToSceneRootNodes) {
+          const lC = DC;
+          return lC.source = this, new hC(CC, this.YV(), lC.parent, lC.source, lC.doNotCloneChildren)
+        }
+        return new hC(CC, this.YV(), DC, this, lC)
+      }
+      createInstance(CC) {
+        const DC = new kC(CC, this);
+        if (this.vW) {
+          DC.vW = {};
+          for (const CC in this.vW) DC.vW[CC] = this.vW[CC]
+        }
+        return DC
+      }
+      serialize(CC) {
+        super.serialize(CC), CC.color = this.color.OaC(), CC.alpha = this.alpha
+      }
+      static Parse(CC, DC) {
+        const lC = new hC(CC.name, DC);
+        return lC.color = PC.e.FromArray(CC.color), lC.alpha = CC.alpha, lC
+      }
+    }
+    hC.ForceGLSL = !1;
+    class kC extends LC.c {
+      constructor(CC, DC) {
+        super(CC, DC), this.intersectionThreshold = DC.intersectionThreshold
+      }
+      getClassName() {
+        return "InstancedLinesMesh"
+      }
+    }
+    let QC = !1;
+
+    function rC() {
+      QC || (QC = !0, KC.b._LinesMeshParser = (CC, DC) => hC.Parse(CC, DC))
+    }(oC = hC.prototype).enableEdgesRendering ?? (oC.enableEdgesRendering = (0, cC.i)("LinesMesh", "enableEdgesRendering")), (aC = kC.prototype).enableEdgesRendering ?? (aC.enableEdgesRendering = (0, cC.i)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

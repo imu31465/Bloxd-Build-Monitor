@@ -1,167 +1,167 @@
-export const id = 46;
-export const ids = [46];
+export const id = 47;
+export const ids = [47];
 export const modules = {
-  5450: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      LEAVE_POINTER_MARGIN_PX: () => AX,
-      RECHECK_MS: () => nX,
-      iframeHost: () => cX,
-      isNear: () => NX,
-      leaveCoverLine: () => hX,
-      overlaps: () => GX,
-      resetLeaveCoverDebugForTest: () => QX,
-      startLeaveCoverDebug: () => uX,
-      startLeaveCoverProbe: () => TX,
-      whereIs: () => dX
+  5815: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      LEAVE_POINTER_MARGIN_PX: () => AC,
+      RECHECK_MS: () => PC,
+      iframeHost: () => bC,
+      isNear: () => rC,
+      leaveCoverLine: () => hC,
+      overlaps: () => QC,
+      resetLeaveCoverDebugForTest: () => XC,
+      startLeaveCoverDebug: () => EC,
+      startLeaveCoverProbe: () => RC,
+      whereIs: () => cC
     });
-    var fX = CX(5453),
-      aX = CX(3947);
-    const nX = 2e3,
-      AX = 32,
-      oX = 80,
-      iX = ".EverythingMenuBannerDiv";
+    var oC = lC(5817),
+      aC = lC(4101);
+    const PC = 2e3,
+      AC = 32,
+      KC = 80,
+      LC = ".EverythingMenuBannerDiv";
 
-    function LX(XX) {
-      const RX = XX.trim().replace(/[\s=]+/g, ".").slice(0, oX);
-      return "" === RX ? "-" : RX
+    function vC(CC) {
+      const DC = CC.trim().replace(/[\s=]+/g, ".").slice(0, KC);
+      return "" === DC ? "-" : DC
     }
 
-    function cX(XX, RX) {
-      const CX = XX.getAttribute("src");
-      if (null === CX || "" === CX.trim()) return "none";
+    function bC(CC, DC) {
+      const lC = CC.getAttribute("src");
+      if (null === lC || "" === lC.trim()) return "none";
       try {
-        const XX = new URL(CX, RX);
-        return "http:" === XX.protocol || "https:" === XX.protocol ? XX.hostname : XX.protocol.replace(":", "")
+        const CC = new URL(lC, DC);
+        return "http:" === CC.protocol || "https:" === CC.protocol ? CC.hostname : CC.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function dX(XX, RX) {
-      return null !== XX.closest(iX) ? "banner" : null !== RX && RX.contains(XX) ? "app" : "body"
+    function cC(CC, DC) {
+      return null !== CC.closest(LC) ? "banner" : null !== DC && DC.contains(CC) ? "app" : "body"
     }
 
-    function hX(XX, RX, CX, fX) {
-      var aX, nX, AX, oX;
-      if (null === XX || XX === RX || RX.contains(XX)) return null;
-      const iX = null === (aX = XX.ownerDocument.defaultView) || void 0 === aX ? void 0 : aX.getComputedStyle(XX),
-        hX = XX.getBoundingClientRect();
-      return `leave covered ${[["trigger",fX],["where",dX(XX,CX)],["tag",XX.tagName.toLowerCase()],["id",LX(XX.id)],["class",LX(null!==(nX=XX.getAttribute("class"))&&void 0!==nX?nX:"")],["z",LX(null!==(AX=null===iX||void 0===iX?void 0:iX.zIndex)&&void 0!==AX?AX:"")],["position",LX(null!==(oX=null===iX||void 0===iX?void 0:iX.position)&&void 0!==oX?oX:"")],["size",`${Math.round(hX.width)}x${Math.round(hX.height)}`],["iframe","IFRAME"===XX.tagName?LX(cX(XX,XX.ownerDocument.baseURI)):"-"]].map((XX=>{let[RX,CX]=XX;return`${RX}=${CX}`})).join(" ")}`
+    function hC(CC, DC, lC, oC) {
+      var aC, PC, AC, KC;
+      if (null === CC || CC === DC || DC.contains(CC)) return null;
+      const LC = null === (aC = CC.ownerDocument.defaultView) || void 0 === aC ? void 0 : aC.getComputedStyle(CC),
+        hC = CC.getBoundingClientRect();
+      return `leave covered ${[["trigger",oC],["where",cC(CC,lC)],["tag",CC.tagName.toLowerCase()],["id",vC(CC.id)],["class",vC(null!==(PC=CC.getAttribute("class"))&&void 0!==PC?PC:"")],["z",vC(null!==(AC=null===LC||void 0===LC?void 0:LC.zIndex)&&void 0!==AC?AC:"")],["position",vC(null!==(KC=null===LC||void 0===LC?void 0:LC.position)&&void 0!==KC?KC:"")],["size",`${Math.round(hC.width)}x${Math.round(hC.height)}`],["iframe","IFRAME"===CC.tagName?vC(bC(CC,CC.ownerDocument.baseURI)):"-"]].map((CC=>{let[DC,lC]=CC;return`${DC}=${lC}`})).join(" ")}`
     }
 
-    function PX(XX) {
-      const RX = XX.getBoundingClientRect();
-      return 0 === RX.width || 0 === RX.height ? null : {
-        x: RX.left + RX.width / 2,
-        y: RX.top + RX.height / 2
+    function kC(CC) {
+      const DC = CC.getBoundingClientRect();
+      return 0 === DC.width || 0 === DC.height ? null : {
+        x: DC.left + DC.width / 2,
+        y: DC.top + DC.height / 2
       }
     }
 
-    function GX(XX, RX) {
-      const CX = XX.getBoundingClientRect(),
-        fX = RX.getBoundingClientRect();
-      return Math.max(CX.left, fX.left) < Math.min(CX.right, fX.right) && Math.max(CX.top, fX.top) < Math.min(CX.bottom, fX.bottom)
+    function QC(CC, DC) {
+      const lC = CC.getBoundingClientRect(),
+        oC = DC.getBoundingClientRect();
+      return Math.max(lC.left, oC.left) < Math.min(lC.right, oC.right) && Math.max(lC.top, oC.top) < Math.min(lC.bottom, oC.bottom)
     }
 
-    function NX(XX, RX, CX, fX) {
-      const aX = XX.getBoundingClientRect();
-      return RX >= aX.left - fX && RX <= aX.right + fX && CX >= aX.top - fX && CX <= aX.bottom + fX
+    function rC(CC, DC, lC, oC) {
+      const aC = CC.getBoundingClientRect();
+      return DC >= aC.left - oC && DC <= aC.right + oC && lC >= aC.top - oC && lC <= aC.bottom + oC
     }
 
-    function eX(XX) {
-      (0, aX.n)("leavecover", XX)
+    function yC(CC) {
+      (0, aC.m)("leavecover", CC)
     }
-    const bX = new Set;
+    const iC = new Set;
 
-    function QX() {
-      bX.clear()
+    function XC() {
+      iC.clear()
     }
 
-    function TX(XX) {
-      let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eX;
-      const CX = XX.ownerDocument,
-        fX = CX.defaultView;
-      if (null === fX) return () => {};
-      const aX = (XX, CX) => {
-          null === XX || bX.has(CX) || (bX.add(CX), RX(XX))
+    function RC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yC;
+      const lC = CC.ownerDocument,
+        oC = lC.defaultView;
+      if (null === oC) return () => {};
+      const aC = (CC, lC) => {
+          null === CC || iC.has(lC) || (iC.add(lC), DC(CC))
         },
-        oX = RX => {
-          const fX = XX.isConnected ? PX(XX) : null;
-          if (null === fX) return;
-          const nX = CX.elementFromPoint(fX.x, fX.y);
-          if (null !== nX) {
-            const fX = CX.getElementById("root");
-            aX(hX(nX, XX, fX, RX), dX(nX, fX))
+        KC = DC => {
+          const oC = CC.isConnected ? kC(CC) : null;
+          if (null === oC) return;
+          const PC = lC.elementFromPoint(oC.x, oC.y);
+          if (null !== PC) {
+            const oC = lC.getElementById("root");
+            aC(hC(PC, CC, oC, DC), cC(PC, oC))
           }
         };
-      let iX = null;
-      const LX = XX => {
-        iX = {
-          x: XX.clientX,
-          y: XX.clientY
+      let LC = null;
+      const vC = CC => {
+        LC = {
+          x: CC.clientX,
+          y: CC.clientY
         }
       };
-      let cX = null;
-      const QX = () => {
-          cX = setTimeout((() => {
-            cX = null;
-            const RX = CX.activeElement;
-            if ("IFRAME" !== (null === RX || void 0 === RX ? void 0 : RX.tagName) || !XX.isConnected) return;
-            const fX = PX(XX),
-              nX = null !== fX && NX(RX, fX.x, fX.y, 0),
-              oX = iX,
-              LX = null !== oX && NX(XX, oX.x, oX.y, AX);
-            if (GX(RX, XX) && (nX || LX)) {
-              const fX = CX.getElementById("root");
-              aX(hX(RX, XX, fX, "blurIframe"), dX(RX, fX))
+      let bC = null;
+      const XC = () => {
+          bC = setTimeout((() => {
+            bC = null;
+            const DC = lC.activeElement;
+            if ("IFRAME" !== (null === DC || void 0 === DC ? void 0 : DC.tagName) || !CC.isConnected) return;
+            const oC = kC(CC),
+              PC = null !== oC && rC(DC, oC.x, oC.y, 0),
+              KC = LC,
+              vC = null !== KC && rC(CC, KC.x, KC.y, AC);
+            if (QC(DC, CC) && (PC || vC)) {
+              const oC = lC.getElementById("root");
+              aC(hC(DC, CC, oC, "blurIframe"), cC(DC, oC))
             }
           }), 0)
         },
-        TX = fX.requestAnimationFrame((() => {
-          oX("open")
+        RC = oC.requestAnimationFrame((() => {
+          KC("open")
         })),
-        uX = setTimeout((() => {
-          oX("recheck")
-        }), nX);
-      return fX.addEventListener("pointermove", LX, {
+        EC = setTimeout((() => {
+          KC("recheck")
+        }), PC);
+      return oC.addEventListener("pointermove", vC, {
         capture: !0,
         passive: !0
-      }), fX.addEventListener("pointerdown", LX, {
+      }), oC.addEventListener("pointerdown", vC, {
         capture: !0,
         passive: !0
-      }), fX.addEventListener("blur", QX), () => {
-        fX.cancelAnimationFrame(TX), clearTimeout(uX), null !== cX && clearTimeout(cX), fX.removeEventListener("pointermove", LX, {
+      }), oC.addEventListener("blur", XC), () => {
+        oC.cancelAnimationFrame(RC), clearTimeout(EC), null !== bC && clearTimeout(bC), oC.removeEventListener("pointermove", vC, {
           capture: !0
-        }), fX.removeEventListener("pointerdown", LX, {
+        }), oC.removeEventListener("pointerdown", vC, {
           capture: !0
-        }), fX.removeEventListener("blur", QX)
+        }), oC.removeEventListener("blur", XC)
       }
     }
 
-    function uX() {
-      (0, fX.i)(TX)
+    function EC() {
+      (0, oC.g)(RC)
     }
   },
-  5453: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => AX,
-      e: () => nX,
-      i: () => aX
+  5817: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC,
+      f: () => PC,
+      g: () => aC
     });
-    let fX = null;
+    let oC = null;
 
-    function aX(XX) {
-      fX = XX
+    function aC(CC) {
+      oC = CC
     }
 
-    function nX() {
-      return fX
+    function PC() {
+      return oC
     }
 
-    function AX(XX) {
-      return "bloxd" === XX.site && !XX.isMobileApp && !XX.isTouchScreen
+    function AC(CC) {
+      return "bloxd" === CC.site && !CC.isMobileApp && !CC.isTouchScreen
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

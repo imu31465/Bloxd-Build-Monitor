@@ -1,874 +1,708 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  41400: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => fX,
-      f: () => aX
+  38388: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      CreateCustomLobby: () => ZC
     });
-    const fX = "The world isn't loaded, so no blocks can be seen.",
-      aX = "The world isn't loaded, so nothing in it can be seen."
-  },
-  40719: (XX, RX, CX) => {
-    function fX(XX) {
-      return !(!XX.lobbyLeaderboardInfo && !XX.lobbyManage)
-    }
-    CX.d(RX, {
-      b: () => fX
-    })
-  },
-  38262: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => aX,
-      e: () => fX
-    });
-    const fX = 3,
-      aX = {
-        recording: !1,
-        clipping: !1,
-        hasClipBuffer: !1,
-        seconds: 0
-      }
-  },
-  38264: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => nX,
-      f: () => aX
-    });
-    let fX = () => null;
+    lC(38397);
+    var oC = lC(5671),
+      aC = lC(81),
+      PC = lC(1929),
+      AC = lC(1214),
+      KC = lC.n(AC),
+      LC = lC(4563),
+      vC = lC(1237),
+      bC = lC(1321),
+      cC = lC(5641),
+      hC = lC(1700),
+      kC = lC(38404),
+      QC = lC(1312),
+      rC = lC(1557),
+      yC = lC(1763),
+      iC = lC(22),
+      XC = lC(1708),
+      RC = lC(702),
+      EC = lC(6083),
+      xC = lC(907),
+      nC = lC(1370),
+      wC = lC(1355),
+      uC = lC(6092),
+      jC = lC(1581),
+      SC = lC(38412),
+      BC = lC(38420),
+      sC = lC(1431);
 
-    function aX(XX) {
-      fX = XX
-    }
-
-    function nX(XX, RX) {
-      return fX(XX, RX)
-    }
-  },
-  42581: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => NX,
-      h: () => TX,
-      k: () => QX,
-      l: () => eX
-    });
-    var fX = CX(27),
-      aX = CX(42590),
-      nX = CX(42566),
-      AX = CX(42596),
-      oX = CX(42575),
-      iX = CX(42601),
-      LX = CX(42611);
-
-    function cX(XX) {
-      var RX, CX;
-      const fX = (0, nX.h)();
-      return fX ? null === (RX = (0, aX.b)(fX.api, XX[0], XX[1], XX[2])) || void 0 === RX || null === (CX = RX.persisted) || void 0 === CX ? void 0 : CX.shared : void 0
-    }
-
-    function dX(XX) {
-      return `${XX[0]},${XX[1]},${XX[2]}`
-    }
-    const hX = new Map;
-    let PX = null,
-      GX = 0;
-
-    function NX() {
-      return GX
-    }
-
-    function eX(XX) {
-      const RX = null !== PX && PX.key === dX(XX.pos) ? PX.type : null;
-      if (null === RX) return XX;
-      let CX = null;
-      if ("Iron" === RX) {
-        const {
-          cachedPasskey: RX,
-          ...fX
-        } = bX(XX.pos);
-        CX = {
-          Ni: null !== RX && void 0 !== RX ? RX : [0, 0, 0, 0],
-          ...fX
-        }
-      }
-      return {
-        ...XX,
-        type: RX,
-        ironChest: CX
-      }
-    }
-
-    function bX(XX) {
-      const RX = cX(XX),
-        CX = null === RX || void 0 === RX ? void 0 : RX.ownerDbId,
-        fX = function(XX) {
-          var RX;
-          let CX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cX(XX);
-          const fX = dX(XX),
-            aX = hX.get(fX);
-          return aX ? aX.lastOpened < (null !== (RX = null === CX || void 0 === CX ? void 0 : CX.passkeyLastUpdated) && void 0 !== RX ? RX : 0) ? (hX.delete(fX), null) : [...aX.Ni] : null
-        }(XX, RX);
-      return void 0 === CX ? {
-        cachedPasskey: fX
-      } : {
-        ownerDbId: CX,
-        cachedPasskey: fX
-      }
-    }(0, LX.n)(AX.e, (XX => {
-      const RX = (0, iX.f)(AX.e, XX);
-      if (!(0, iX.b)(RX) || RX.Ia) return;
-      if (GX++, !RX.Ka || null === RX.Ya) return void(PX = null);
-      const CX = dX(RX.Ya);
-      PX = {
-        key: CX,
-        type: RX.la
-      }, null !== RX.Da && hX.set(CX, {
-        Ni: [...RX.Da],
-        lastOpened: Date.now()
-      })
-    })), (0, LX.h)((() => {
-      hX.clear(), PX = null, GX++
-    })), (0, LX.l)((() => {
-      null !== PX && (PX = null, GX++, fX.j.ed("chestToggleFromServer", !1, !0))
-    }));
-    const QX = {
-        boardEditRequested: {
-          watch: XX => (0, fX.m)("EditBoard", (RX => {
-            let {
-              pos: CX
-            } = RX;
-            if (null === CX) return void XX(null);
-            const fX = (0, nX.h)(),
-              aX = (0, nX.t)();
-            fX && aX && XX(aX.readBoardToEdit(fX.api, fX.chunks, CX))
-          }))
-        },
-        ironChestOpenRequested: {
-          watch: XX => (0, fX.m)("OpenIronChest", (RX => {
-            let {
-              pos: CX
-            } = RX;
-            XX(function(XX) {
-              return {
-                pos: XX,
-                ...bX(XX)
-              }
-            }(CX))
-          }))
-        }
-      },
-      TX = {
-        writeOnBoard(XX) {
-          var RX;
-          let {
-            pos: CX,
-            text: fX,
-            ui: aX,
-            textSize: AX
-          } = XX;
-          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateBoard, (0, oX.W)({
-            Qi: CX,
-            Ti: fX,
-            ui: aX,
-            ji: AX
-          }))
-        },
-        writeBook(XX) {
-          var RX;
-          let {
-            pages: CX,
-            title: fX,
-            published: aX
-          } = XX;
-          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateBook, (0, oX._)({
-            xc: CX,
-            yc: fX,
-            kc: aX
-          }))
-        },
-        writeNameTag(XX) {
-          var RX;
-          null === (RX = (0, nX.h)()) || void 0 === RX || RX.send(oX.e.UpdateNameTag, XX)
-        },
-        setCustomLobbyBlock(XX) {
-          let {
-            pos: RX,
-            blockName: CX
-          } = XX;
-          const fX = (0, nX.t)(),
-            aX = (0, nX.h)();
-          fX && aX && aX.send(oX.e.SetCustomLobbyBlock, (0, oX.I)({
-            eo: fX.blockIdOf(CX),
-            Go: RX
-          }))
-        }
-      }
-  },
-  42630: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => iX,
-      e: () => AX,
-      h: () => oX
-    });
-    var fX = CX(42555),
-      aX = CX(5525),
-      nX = CX(42566);
-
-    function AX() {
-      var XX;
-      const RX = null === (XX = (0, nX.h)()) || void 0 === XX ? void 0 : XX.api.localId;
-      return void 0 === RX || RX === fX._c ? null : String(RX)
-    }
-
-    function oX(XX) {
-      const RX = (0, nX.h)();
-      if (null !== RX) return XX(RX);
-      let CX = null;
-      const fX = (0, aX.s)((() => {
-        const RX = (0, nX.h)();
-        null !== RX && null === CX && (fX(), CX = XX(RX))
-      }));
-      return () => {
-        var XX;
-        fX(), null === (XX = CX) || void 0 === XX || XX()
-      }
-    }
-
-    function iX(XX, RX, CX) {
-      return {
-        current: () => {
-          const CX = (0, nX.h)();
-          return null === CX ? RX : XX(CX)()
-        },
-        watch: RX => oX((fX => {
-          const aX = XX(fX);
-          let nX = aX();
-          return RX(nX), CX((() => {
-            const XX = aX();
-            XX !== nX && (nX = XX, RX(XX))
-          }))
-        }))
-      }
-    }
-  },
-  42624: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => LX
-    });
-    var fX = CX(42566),
-      aX = CX(42630),
-      nX = CX(42637);
-
-    function AX() {
-      var XX, RX;
-      return null !== (XX = null === (RX = (0, fX.h)()) || void 0 === RX ? void 0 : RX.itemBridgeSources) && void 0 !== XX ? XX : nX.e
-    }
-
-    function oX(XX) {
-      return {
-        current: () => AX().states[XX].current(),
-        watch: RX => (0, aX.h)((CX => {
-          const fX = CX.itemBridgeSources.states[XX];
-          return RX(fX.current()), fX.watch(RX)
-        }))
-      }
-    }
-
-    function iX(XX) {
-      return {
-        watch: RX => (0, aX.h)((CX => CX.itemBridgeSources.events[XX].watch(RX)))
-      }
-    }
-    const LX = {
-      states: {
-        inventory: oX("inventory"),
-        hotbar: oX("hotbar"),
-        crafting: oX("crafting"),
-        heldItemAim: oX("heldItemAim")
-      },
-      events: {
-        hotbarSlotRequested: iX("hotbarSlotRequested"),
-        hotbarScrolled: iX("hotbarScrolled"),
-        numberKeyPressed: iX("numberKeyPressed"),
-        inventoryDropRequested: iX("inventoryDropRequested"),
-        chestToggled: iX("chestToggled"),
-        chestRefreshed: iX("chestRefreshed"),
-        inventorySynced: iX("inventorySynced"),
-        enchantingTableOpened: iX("enchantingTableOpened")
-      },
-      commands: {
-        selectHotbarSlot: XX => AX().commands.selectHotbarSlot(XX),
-        removeInventoryItem: XX => AX().commands.removeInventoryItem(XX),
-        swapInventorySlots: XX => AX().commands.swapInventorySlots(XX),
-        moveInventoryItem: XX => AX().commands.moveInventoryItem(XX),
-        quickMoveInventoryItem: XX => AX().commands.quickMoveInventoryItem(XX),
-        closeChest: XX => AX().commands.closeChest(XX),
-        focusCrafting: XX => AX().commands.focusCrafting(XX),
-        craftRecipe: XX => AX().commands.craftRecipe(XX),
-        salvageItem: XX => AX().commands.salvageItem(XX),
-        enchantItem: XX => AX().commands.enchantItem(XX)
-      },
-      queries: {
-        enchantingOffer: XX => AX().queries.enchantingOffer(XX)
-      }
-    }
-  },
-  42637: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => iX
-    });
-    var fX = CX(41400),
-      aX = CX(38262);
-
-    function nX(XX) {
-      return {
-        current: () => XX,
-        watch: () => () => {}
-      }
-    }
-
-    function AX() {}
-    const oX = Object.freeze([0, 0, 0]),
-      iX = {
-        states: {
-          health: nX({
-            health: null,
-            maxHealth: null,
-            shield: null,
-            maxShield: null
-          }),
-          inventory: nX({
-            player: [],
-            chestOrCreative: [],
-            chest: null,
-            creative: !1,
-            selectedSlot: 0,
-            freeSlots: 0
-          }),
-          hotbar: nX({
-            items: [],
-            ammo: 0,
-            selectedSlot: null
-          }),
-          stationItems: nX({
-            enchantable: {},
-            salvageable: {}
-          }),
-          itemInfo: nX({}),
-          creativeVisibility: nX({
-            publicLobby: !1,
-            shownInGame: {}
-          }),
-          aura: nX(null),
-          heldItemAim: nX({
-            gun: !1,
-            aimable: !1,
-            chargeName: null
-          }),
-          crouching: nX(!1),
-          gliderBoostFuel: nX(0),
-          flight: nX({
-            canFly: !1,
-            flying: !1
-          }),
-          crafting: nX({
-            focus: null,
-            recipes: [],
-            detail: null
-          }),
-          players: nX({
-            ids: [],
-            byId: {},
-            localId: null
-          }),
-          lobbyLeaderboardRows: nX({}),
-          fullInventory: nX(!1),
-          crosshairTarget: nX({
-            interactPrompt: null,
-            blockText: null,
-            neededTool: null
-          }),
-          localPlayerAlive: nX(!0),
-          freeCamera: nX({
-            allowed: !1,
-            movesFly: !1
-          }),
-          replay: nX(null),
-          replayEdits: nX(null),
-          replayRecorder: nX(aX.c),
-          replayVideoExporting: nX(!1)
-        },
-        events: {
-          hotbarSlotRequested: {
-            watch: () => () => {}
-          },
-          hotbarScrolled: {
-            watch: () => () => {}
-          },
-          hotbarDropRequested: {
-            watch: () => () => {}
-          },
-          inventoryDropRequested: {
-            watch: () => () => {}
-          },
-          numberKeyPressed: {
-            watch: () => () => {}
-          },
-          chestToggled: {
-            watch: () => () => {}
-          },
-          chestRefreshed: {
-            watch: () => () => {}
-          },
-          inventorySynced: {
-            watch: () => () => {}
-          },
-          enchantingTableOpened: {
-            watch: () => () => {}
-          },
-          cosmeticsUpdated: {
-            watch: () => () => {}
-          },
-          shotDamageToShow: {
-            watch: () => () => {}
-          },
-          boardEditRequested: {
-            watch: () => () => {}
-          },
-          kill: {
-            watch: () => () => {}
-          },
-          chatReceived: {
-            watch: () => () => {}
-          },
-          chatRemoved: {
-            watch: () => () => {}
-          },
-          ironChestOpenRequested: {
-            watch: () => () => {}
-          },
-          localEffectUpdated: {
-            watch: () => () => {}
-          },
-          localPlayerAliveSet: {
-            watch: () => () => {}
-          },
-          replayUiActionRequested: {
-            watch: () => () => {}
-          },
-          replayViewerRequested: {
-            watch: () => () => {}
-          }
-        },
-        commands: {
-          selectHotbarSlot: AX,
-          removeInventoryItem: () => !1,
-          swapInventorySlots: () => !1,
-          moveInventoryItem: () => !1,
-          quickMoveInventoryItem: () => null,
-          closeChest: AX,
-          setInventoryOpen: AX,
-          changeIronChestPasskey: AX,
-          dragReplayCamera: AX,
-          applyTemporaryThirdPerson: AX,
-          holdEmoteWheel: AX,
-          recordFlyingMiddleText: AX,
-          focusCrafting: AX,
-          craftRecipe: () => ({
-            Jo: 0,
-            Nd: null,
-            amountAddedToSlot: 0
-          }),
-          salvageItem: () => !1,
-          enchantItem: AX,
-          setShopOpen: AX,
-          buyShopItem: AX,
-          lobbyManage: AX,
-          sendChatMessage: () => !1,
-          ignorePlayer: AX,
-          reportPlayer: AX,
-          reportWorldCodeChat: AX,
-          requestDiscordReportKey: AX,
-          reportLobbyOrGame: AX,
-          playEmote: AX,
-          updateMyCosmetic: AX,
-          writeOnBoard: AX,
-          writeBook: AX,
-          writeNameTag: AX,
-          setCustomLobbyBlock: AX,
-          openIronChest: AX,
-          sendCodeCollab: AX,
-          clickCodeBlock: AX,
-          bindCustomButtonKeys: AX,
-          pressCustomButton: AX,
-          moveReplayFreecam: AX,
-          holdReplayFreecamVertical: AX,
-          respawn: AX,
-          wakeUp: AX,
-          requestLeaderboard: AX,
-          completeTask: AX,
-          setServerCookie: AX,
-          answerUiRequest: AX,
-          chooseRewardedAd: AX,
-          setCameraZoom: AX,
-          setFreeCameraMovesFly: AX,
-          setBlockHighlight: AX,
-          setCrosshairInteractPrompt: AX,
-          setLookSensitivity: AX,
-          replayAction: AX,
-          setReplayPlaying: AX,
-          seekReplay: AX,
-          setReplayCameraMode: AX,
-          syncReplayCameraMode: AX,
-          setReplayCameraKeyframe: AX,
-          moveReplayCameraKeyframe: AX,
-          deleteReplayCameraKeyframes: AX,
-          setReplayPlaybackMark: AX,
-          cropReplay: () => !1,
-          holdReplayForShaderPackFailure: AX,
-          exportReplayVideo: AX,
-          toggleRecording: AX,
-          saveClip: AX,
-          setRecorderPrefs: AX,
-          setReplayViewerOpen: AX
-        },
-        queries: {
-          enchantingOffer: () => ({
-            perks: [],
-            options: []
-          }),
-          worldCodeAiChunk: () => fX.c,
-          worldCodeAiGameState: () => fX.f
-        },
-        lookups: {
-          localPos: () => oX,
-          targetedBlockPos: () => null,
-          blockAtViewPoint: () => null,
-          momentumFrac: () => 0,
-          screenPos: () => ({
-            x: 0,
-            y: 0
-          }),
-          cameraZoom: () => 0,
-          freeCameraPos: () => null,
-          blocksStandingOn: () => [],
-          dropAhead: () => !1,
-          replayCamera: () => null,
-          leaveGameReloadsPage: () => !1,
-          codeBlockClickable: () => !1
-        }
-      }
-  },
-  42561: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => ZX,
-      g: () => WX,
-      k: () => JX,
-      l: () => zX,
-      m: () => jX
-    });
-    var fX = CX(40894),
-      aX = CX(1314),
-      nX = CX(2165),
-      AX = CX(2183),
-      oX = CX(4511),
-      iX = CX(38264),
-      LX = CX(1459),
-      cX = CX(42566),
-      dX = CX(5555),
-      hX = CX(3440),
-      PX = CX(42575),
-      GX = CX(42581),
-      NX = CX(42624);
-    let eX = null;
-
-    function bX(XX) {
-      const RX = new Map,
-        CX = CX => {
-          if ("string" !== typeof CX) return;
-          let fX = RX.get(CX);
-          return void 0 === fX && (fX = XX(CX), void 0 !== fX && RX.set(CX, fX)), fX
-        };
-      return new Proxy({}, {
-        get: (XX, RX) => CX(RX),
-        has: (XX, RX) => void 0 !== CX(RX)
-      })
-    }
-
-    function QX(XX) {
-      const RX = (0, oX.e)(XX);
-      return void 0 !== RX && (0, oX.h)(RX) === XX
-    }
-
-    function TX(XX) {
-      var RX;
-      const CX = null === (RX = (0, cX.h)()) || void 0 === RX ? void 0 : RX.tables;
-      if (void 0 === CX || !QX(XX)) return;
-      const fX = {
-          displayName: CX.getDisplayName(XX)
-        },
-        aX = CX.getItemStat(XX, "description");
-      void 0 !== aX && null !== aX && (fX.description = aX);
+    function ZC(CC) {
+      var DC, lC, AC, ZC;
+      let {
+        gameNameWithVariation: UC,
+        close: TC,
+        initialDefaultGamemode: dC
+      } = CC;
       const {
-        rootName: nX
-      } = CX.getMetaInfo(XX);
-      nX !== XX && (fX.rootName = nX);
-      const AX = CX.getItemStat(XX, "armourReduction");
-      return void 0 !== AX && null !== AX && (fX.armourReduction = AX), fX
-    }(0, cX.u)((XX => {
-      eX = XX
-    }));
-    const uX = (0, AX.l)("DisplayName", "Description");
+        t: MC
+      } = (0, QC.E)(), IC = (0, yC.useNavigatePreserveSearch)(), [eC, qC] = (0, aC.useState)("Enter"), [tC, FC] = (0, aC.useState)(""), JC = aC.useRef(null), OC = null === (DC = xC.d[UC]) || void 0 === DC ? void 0 : DC.showWorldsInsteadOfCustomLobbies, VC = OC ? 1 : null === (lC = xC.d[UC]) || void 0 === lC ? void 0 : lC.customLobbyCustomSchematicLimit, [HC, WC] = (0, aC.useState)(!OC);
+      dC || (dC = "classic_creative" === UC || "classic_creativeFlat" === UC ? "creative" : "classic" === UC ? "peaceful" : "survival");
+      const mC = {
+        baseOptions: {
+          gameNameWithVariation: OC ? "classic" : UC,
+          name: "",
+          visibility: "unlisted"
+        },
+        listedOptions: {
+          description: "",
+          color: "",
+          emojis: ""
+        },
+        mapOptions: {
+          mapType: "classic_creativeFlat" === UC ? "flat" : "default",
+          schematicIdList: []
+        },
+        worldOptions: null
+      };
+      OC && (mC.worldOptions = {
+        defaultGamemode: dC,
+        disableProtectors: !1,
+        spawnProtection: !0,
+        disableTpRequests: !1,
+        disableTribeCreation: !1,
+        disableLobbySpawn: !1,
+        voidDeathHeight: -1e4,
+        worldBorder: null,
+        disableFallDamage: !0,
+        disableMobs: !1,
+        worldGenSeed: "",
+        enableSmpMarketplace: !1,
+        enableSurvivalGuns: !1,
+        enableSpawnReset: !1,
+        enableDayNight: !0
+      });
+      const [fC, GC] = (0, aC.useState)(mC), [gC, zC] = (0, aC.useState)(null);
 
-    function jX() {
-      return Boolean(nX.d.get("useInventory") && nX.d.get("useFullInventory"))
-    }
-    let SX = null;
-    const zX = {
-        inventory: function() {
-          const XX = NX.d.states.inventory;
-          let RX = null;
-          const CX = XX => {
-            var CX;
-            return null === XX.chest ? XX : ((null === (CX = RX) || void 0 === CX ? void 0 : CX.from) === XX && RX.chestVersion === (0, GX.d)() || (RX = {
-              from: XX,
-              chestVersion: (0, GX.d)(),
-              view: {
-                ...XX,
-                chest: (0, GX.l)(XX.chest)
-              }
-            }), RX.view)
-          };
-          return {
-            current: () => CX(XX.current()),
-            watch: RX => XX.watch((XX => {
-              RX(CX(XX))
-            }))
+      function YC(CC, DC) {
+        GC({
+          ...fC,
+          baseOptions: {
+            ...fC.baseOptions,
+            [CC]: DC
           }
-        }(),
-        crafting: NX.d.states.crafting,
-        stationItems: {
-          current() {
-            var XX;
-            return (null === (XX = SX) || void 0 === XX ? void 0 : XX.namesVersion) !== (0, oX.l)() && (SX = {
-              namesVersion: (0, oX.l)(),
-              items: {
-                enchantable: bX((XX => {
-                  const RX = (0, oX.e)(XX);
-                  return void 0 !== RX && null !== eX && eX.enchantmentPerksOf(RX).length > 0 || void 0
-                })),
-                salvageable: bX((XX => !(!QX(XX) || null === (0, iX.e)(XX)) || void 0))
-              }
-            }), SX.items
+        })
+      }
+
+      function NC(CC, DC) {
+        GC({
+          ...fC,
+          listedOptions: {
+            ...fC.listedOptions,
+            [CC]: DC
+          }
+        })
+      }
+
+      function pC(CC, DC) {
+        GC({
+          ...fC,
+          worldOptions: {
+            ...fC.worldOptions,
+            [CC]: DC
+          }
+        })
+      }
+
+      function CD(CC) {
+        GC({
+          ...fC,
+          mapOptions: {
+            ...fC.mapOptions,
+            ...CC
+          }
+        })
+      }(0, aC.useEffect)((() => {
+        cC.b.getNewStarterName().then((CC => {
+          GC((DC => "" !== DC.baseOptions.name ? DC : {
+            ...DC,
+            baseOptions: {
+              ...DC.baseOptions,
+              name: CC
+            }
+          }))
+        })).catch((CC => {
+          console.error("Error getting new starter name:", CC)
+        }))
+      }), []), (0, aC.useEffect)((() => {
+        "customSchematic" === fC.mapOptions.mapType && null === gC && (0, vC.postJsonWithMetricsCookiesAndJsonResponse)(`${bC.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+          retries: 0,
+          minTimeout: 3e3
+        }).then((CC => {
+          zC(CC)
+        }))
+      }), [fC.mapOptions.mapType, gC]);
+      const DD = {
+          tpRequests: {
+            isEnabled: () => !fC.worldOptions.disableTpRequests,
+            fn: CC => {
+              pC("disableTpRequests", !CC)
+            }
           },
-          watch: () => () => {}
-        },
-        itemInfo: function() {
-          let XX = null;
-          const RX = () => {
-            var RX;
-            return (null === (RX = XX) || void 0 === RX ? void 0 : RX.namesVersion) !== (0, oX.l)() && (XX = {
-              namesVersion: (0, oX.l)(),
-              infos: bX(TX)
-            }), XX.infos
-          };
-          return {
-            current: RX,
-            watch: CX => (0, AX.u)((fX => {
-              fX.some(uX) && (XX = null, CX(RX()))
-            }))
+          spawnProtection: {
+            isEnabled: () => fC.worldOptions.spawnProtection,
+            fn: CC => {
+              pC("spawnProtection", CC)
+            }
+          },
+          spawnReset: {
+            isEnabled: () => fC.worldOptions.enableSpawnReset,
+            fn: CC => {
+              pC("enableSpawnReset", CC)
+            }
+          },
+          smpMarketplace: {
+            isEnabled: () => fC.worldOptions.enableSmpMarketplace,
+            fn: CC => {
+              pC("enableSmpMarketplace", CC)
+            }
+          },
+          survivalGuns: {
+            isEnabled: () => fC.worldOptions.enableSurvivalGuns,
+            fn: CC => {
+              pC("enableSurvivalGuns", CC)
+            }
+          },
+          fallDamage: {
+            isEnabled: () => !fC.worldOptions.disableFallDamage,
+            fn: CC => {
+              pC("disableFallDamage", !CC)
+            }
+          },
+          dayNight: {
+            isEnabled: () => fC.worldOptions.enableDayNight,
+            fn: CC => {
+              pC("enableDayNight", CC)
+            }
           }
-        }(),
-        creativeVisibility: (0, AX.n)((function() {
-          const XX = {};
-          for (const aX of null !== (RX = null === (CX = eX) || void 0 === CX ? void 0 : CX.creativeItemIds()) && void 0 !== RX ? RX : []) {
-            var RX, CX, AX, iX;
-            const LX = (0, oX.h)(aX);
-            if (void 0 === LX) continue;
-            const cX = null !== (AX = nX.d.get((0, fX.g)(LX, "showInCreativeInven"))) && void 0 !== AX ? AX : null === (iX = eX) || void 0 === iX ? void 0 : iX.showInCreativeInvenOf(aX);
-            "boolean" === typeof cX && (XX[LX] = cX)
-          }
-          return {
-            publicLobby: (0, aX.E)((0, LX.b)().lobbyName),
-            shownInGame: XX
-          }
-        }), ["connectedGameChanged"], (0, AX.l)("ShowInCreativeInven")),
-        fullInventory: (0, AX.n)(jX, [], (0, AX.m)("useInventory", "useFullInventory"))
-      },
-      WX = {
-        inventoryDropRequested: NX.d.events.inventoryDropRequested,
-        chestToggled: NX.d.events.chestToggled,
-        chestRefreshed: NX.d.events.chestRefreshed,
-        inventorySynced: NX.d.events.inventorySynced,
-        enchantingTableOpened: NX.d.events.enchantingTableOpened
-      },
-      ZX = {
-        removeInventoryItem: NX.d.commands.removeInventoryItem,
-        swapInventorySlots: NX.d.commands.swapInventorySlots,
-        moveInventoryItem: NX.d.commands.moveInventoryItem,
-        quickMoveInventoryItem: NX.d.commands.quickMoveInventoryItem,
-        closeChest: NX.d.commands.closeChest,
-        setInventoryOpen(XX) {
-          (0, dX.l)(hX.v.InventoryOpen, XX ? hX.v.InventoryOpen : 0)
         },
-        focusCrafting: NX.d.commands.focusCrafting,
-        craftRecipe: NX.d.commands.craftRecipe,
-        salvageItem: NX.d.commands.salvageItem,
-        enchantItem: NX.d.commands.enchantItem,
-        changeIronChestPasskey(XX) {
-          var RX;
-          let {
-            pos: CX,
-            Ni: fX
-          } = XX;
-          null === (RX = (0, cX.h)()) || void 0 === RX || RX.send(PX.e.ChangeIronChestPasskey, (0, PX.i)({
-            Ya: CX,
-            Ni: fX
-          }))
-        },
-        openIronChest(XX) {
-          var RX;
-          let {
-            pos: CX,
-            Ni: fX
-          } = XX;
-          null === (RX = (0, cX.h)()) || void 0 === RX || RX.send(PX.e.OpenIronChest, (0, PX.C)({
-            Ya: CX,
-            Ni: fX
-          }))
-        }
-      },
-      JX = {
-        enchantingOffer: NX.d.queries.enchantingOffer
-      }
+        lD = "Enter" !== eC,
+        oD = (0, sC.jsx)(EC.g, {
+          className: "NameInput",
+          label: "general:name",
+          disabled: "Enter" !== eC,
+          children: (0, sC.jsx)(PC.c, {
+            domRef: JC,
+            onValueChange: (CC, DC) => {
+              const lC = (0, wC.lb)(CC);
+              YC("name", lC), JC.current.value = lC
+            },
+            maxLength: wC.F,
+            defaultValue: fC.baseOptions.name
+          })
+        });
+      return (0, sC.jsxs)("div", {
+        className: KC()("CreateCustomLobby", {
+          CreateCustomLobbySuccess: "Success" === eC,
+          AdvancedMode: HC
+        }),
+        children: ["Success" === eC && (0, sC.jsxs)("div", {
+          className: "CreateCustomLobbySuccessOverlay",
+          children: [(0, sC.jsxs)("div", {
+            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
+            children: [(0, sC.jsx)(jC.b, {
+              name: "check"
+            }), (0, sC.jsx)(XC.b, {})]
+          }), (0, sC.jsx)("div", {
+            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
+            children: (0, sC.jsx)(hC.k, {
+              padDefaultFocus: !0,
+              onClick: () => {
+                (0, iC.k)("worldCreation"), IC((0, rC.e)(UC, fC.baseOptions.name))
+              },
+              children: MC("homePage:joinLobbyName", {
+                lobbyName: fC.baseOptions.name
+              })
+            })
+          })]
+        }), (0, sC.jsx)("div", {
+          className: "CreateCustomLobbyTitleContainer",
+          children: (0, sC.jsx)("div", {
+            className: "CreateCustomLobbyTitle",
+            children: MC(OC ? "homePage:createWorld" : "homePage:createCustomLobby")
+          })
+        }), (0, sC.jsx)(BC.e, {
+          locked: lD,
+          children: (0, sC.jsxs)("div", {
+            className: "CreateCustomLobbyFields",
+            children: [!HC && oD, HC && (0, sC.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, sC.jsx)("div", {
+                className: "SectionTitle",
+                children: MC("customLobby:generalOptions")
+              }), (0, sC.jsxs)("div", {
+                className: "SectionBody",
+                children: [oD, (0, sC.jsx)(EC.g, {
+                  label: "customLobby:visibility",
+                  circleInfoText: MC("customLobby:visibilityDescription"),
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(LC.b, {
+                    options: oC.u.map((CC => ({
+                      value: CC,
+                      label: oC.e[CC]
+                    }))),
+                    value: fC.baseOptions.visibility,
+                    onChange: CC => {
+                      YC("visibility", CC.value)
+                    }
+                  })
+                })]
+              })]
+            }), OC && (0, sC.jsx)(SC.e, {
+              value: fC.worldOptions.defaultGamemode,
+              onChange: CC => {
+                pC("defaultGamemode", CC)
+              },
+              showAll: HC,
+              disabled: lD
+            }), (OC || !(0, RC.O)(VC) && VC > 0) && (0, sC.jsx)(SC.g, {
+              mapTypes: OC ? oC.I : oC.q,
+              value: fC.mapOptions.mapType,
+              onChange: CC => {
+                const DC = {
+                  mapType: CC
+                };
+                "customSchematic" !== CC && (DC.schematicIdList = []), CD(DC)
+              },
+              showAll: HC,
+              disabled: lD,
+              children: "customSchematic" === fC.mapOptions.mapType && (0, sC.jsxs)(sC.Fragment, {
+                children: [(0, sC.jsxs)("div", {
+                  className: "SchematicListTitle AnimFadeIn",
+                  children: [OC && MC("customLobby:selectWorldSchematic"), !OC && MC("customLobby:selectCustomLobbySchematics", {
+                    schematicLimit: VC
+                  })]
+                }), (0, sC.jsx)("div", {
+                  className: KC()("SchematicListContainer AnimFadeIn", {
+                    SchematicListContainerDisabled: "Enter" !== eC
+                  }),
+                  children: (0, sC.jsx)(kC.d, {
+                    loading: null === gC,
+                    schematics: null !== gC && void 0 !== gC ? gC : [],
+                    onSchematicPicked: function(CC) {
+                      const DC = fC.mapOptions.schematicIdList;
+                      if (DC.includes(CC.schematicId)) CD({
+                        schematicIdList: DC.filter((DC => DC !== CC.schematicId))
+                      });
+                      else {
+                        if (VC && fC.mapOptions.schematicIdList.length >= VC) return;
+                        CD({
+                          schematicIdList: [...fC.mapOptions.schematicIdList, CC.schematicId]
+                        })
+                      }
+                    },
+                    selectedSchematicIdList: fC.mapOptions.schematicIdList,
+                    disableAutoExport: !0
+                  })
+                })]
+              })
+            }), HC && (0, sC.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, sC.jsx)("div", {
+                className: "SectionTitle",
+                children: MC("customLobby:listedOptions")
+              }), (0, sC.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, sC.jsx)(EC.g, {
+                  label: "general:description",
+                  className: "CustomLobbyDescription",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(PC.c, {
+                    onValueChange: (CC, DC) => {
+                      NC("description", CC)
+                    },
+                    maxLength: 100,
+                    defaultValue: fC.listedOptions.description
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "general:color",
+                  circleInfoText: "customLobby:lobbyColorDescription",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)("div", {
+                    className: "OtherInput",
+                    children: (0, sC.jsx)("input", {
+                      type: "color",
+                      value: fC.listedOptions.color,
+                      onChange: CC => {
+                        NC("color", CC.target.value)
+                      }
+                    })
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "general:emojis",
+                  circleInfoText: "customLobby:lobbyEmojisDescription",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(PC.c, {
+                    onValueChange: (CC, DC) => {
+                      NC("emojis", CC)
+                    },
+                    maxLength: 6,
+                    defaultValue: fC.listedOptions.emojis
+                  })
+                })]
+              })]
+            }), HC && OC && (0, sC.jsxs)("div", {
+              className: "BloxdForm",
+              children: [(0, sC.jsx)("div", {
+                className: "SectionTitle",
+                children: MC("customLobby:advancedOptions")
+              }), (0, sC.jsxs)("div", {
+                className: "SectionBody",
+                children: [(0, sC.jsx)(EC.g, {
+                  label: "classic:worldGenSeed",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(PC.c, {
+                    onValueChange: (CC, DC) => {
+                      pC("worldGenSeed", CC)
+                    },
+                    maxLength: wC.F
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:disableProtectors",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(EC.c, {
+                    checked: fC.worldOptions.disableProtectors,
+                    setChecked: CC => {
+                      pC("disableProtectors", CC)
+                    }
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:disableTribeCreation",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(EC.c, {
+                    checked: fC.worldOptions.disableTribeCreation,
+                    setChecked: CC => {
+                      pC("disableTribeCreation", CC)
+                    }
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:voidDeathHeight",
+                  circleInfoText: "classic:voidDeathHeightDescription",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)("input", {
+                    type: "number",
+                    max: nC.H,
+                    value: null !== (AC = fC.worldOptions.voidDeathHeight) && void 0 !== AC ? AC : "",
+                    onChange: CC => {
+                      const DC = parseInt(CC.target.value);
+                      pC("voidDeathHeight", isNaN(DC) ? null : DC)
+                    }
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:disableLobbySpawn",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(EC.c, {
+                    checked: fC.worldOptions.disableLobbySpawn,
+                    setChecked: CC => {
+                      pC("disableLobbySpawn", CC)
+                    }
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:worldBorder",
+                  circleInfoText: "classic:worldBorderDescription",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)("input", {
+                    type: "number",
+                    min: nC.O,
+                    max: nC.I,
+                    value: null !== (ZC = fC.worldOptions.worldBorder) && void 0 !== ZC ? ZC : "",
+                    onChange: CC => {
+                      const DC = parseInt(CC.target.value);
+                      pC("worldBorder", isNaN(DC) ? null : DC)
+                    }
+                  })
+                }), (0, sC.jsx)(EC.g, {
+                  label: "classic:disableMobs",
+                  disabled: "Enter" !== eC,
+                  children: (0, sC.jsx)(EC.c, {
+                    checked: fC.worldOptions.disableMobs,
+                    setChecked: CC => {
+                      pC("disableMobs", CC)
+                    }
+                  })
+                })]
+              })]
+            }), OC && (0, sC.jsx)(uC.c, {
+              callbacks: DD,
+              disabled: "Enter" !== eC,
+              advancedMode: HC
+            })]
+          })
+        }), (0, sC.jsxs)("div", {
+          className: "CreateCustomLobbyFooter",
+          children: [(0, sC.jsx)(hC.k, {
+            className: "CreateCustomLobbyButton",
+            padDefaultFocus: !0,
+            loading: "Enter" !== eC,
+            onClick: () => {
+              !async function() {
+                if ("Enter" === eC) {
+                  qC("Loading"), FC("");
+                  try {
+                    await cC.b.createCustomLobby(fC), qC("Success")
+                  } catch (CC) {
+                    FC(CC.message), console.error(CC.message), qC("Enter")
+                  }
+                }
+              }()
+            },
+            children: MC("general:create")
+          }), OC && (0, sC.jsx)("div", {
+            className: "CreateCustomLobbyAdvancedToggle",
+            "data-pad-ignore": lD || void 0,
+            children: (0, sC.jsx)(EC.g, {
+              label: "customLobby:showAdvancedOptions",
+              disabled: lD,
+              onLabelClick: () => {
+                WC(!HC)
+              },
+              children: (0, sC.jsx)(EC.c, {
+                checked: HC,
+                setChecked: WC
+              })
+            })
+          }), tC && (0, sC.jsx)("div", {
+            className: "CreateCustomLobbyError AnimFadeInScaleUp",
+            children: tC
+          })]
+        })]
+      })
+    }
   },
-  42615: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => fX,
-      d: () => cX,
-      f: () => AX,
-      h: () => aX,
-      i: () => oX,
-      k: () => LX
+  38420: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => LC
     });
-    class fX extends Error {
-      constructor() {
-        super(...arguments), this.name = "CoreCorruption"
-      }
-    }
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(81),
+      AC = lC(5633),
+      KC = lC(1431);
 
-    function aX(XX) {
-      return XX instanceof RangeError && /call stack/i.test(XX.message) || XX instanceof Error && "InternalError" === XX.name && /recursion/i.test(XX.message)
-    }
-    const nX = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
-
-    function AX(XX) {
-      var RX;
-      return XX instanceof WebAssembly.RuntimeError || XX instanceof fX || aX(XX) && nX.test(null !== (RX = XX.stack) && void 0 !== RX ? RX : "")
-    }
-
-    function oX(XX, RX) {
-      if (AX(XX)) throw XX;
-      console.error(RX, XX)
-    }
-
-    function iX(XX, RX, CX, aX, nX) {
-      if (RX % aX !== 0 || RX + CX > XX.byteLength) throw new fX(`${nX}: ${CX} bytes at ${RX}, ${aX}-aligned, outside ${XX.byteLength} bytes of memory`)
-    }
-
-    function LX(XX, RX, CX, fX, aX) {
-      return 0 === CX ? null : (iX(RX, CX, fX * XX.BYTES_PER_ELEMENT, XX.BYTES_PER_ELEMENT, aX), new XX(RX, CX, fX))
-    }
-
-    function cX(XX, RX, CX, fX, aX) {
-      return 0 === RX ? null : (iX(XX, RX, CX, fX, aX), new DataView(XX, RX, CX))
+    function LC(CC) {
+      let {
+        locked: DC,
+        children: lC
+      } = CC;
+      const oC = (0, PC.useRef)(null),
+        LC = (0, AC.e)(oC, "y");
+      return (0, KC.jsx)("div", {
+        ref: oC,
+        className: aC()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: LC.before,
+          CreateCustomLobbyBodyMoreBelow: LC.after
+        }),
+        "data-pad-ignore": DC || void 0,
+        children: lC
+      })
     }
   },
-  42566: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => fX,
-      g: () => bX,
-      h: () => NX,
-      l: () => eX,
-      p: () => hX,
-      s: () => PX,
-      t: () => cX,
-      u: () => dX,
-      y: () => GX
+  38404: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => bC,
+      g: () => hC
     });
-    class fX extends Error {
-      constructor(XX) {
-        super(`the join's code did not load: ${XX instanceof Error?XX.message:String(XX)}`, {
-          cause: XX
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === XX || void 0 === XX ? void 0 : XX.request
-      }
-    }
-    let aX = null,
-      nX = null,
-      AX = null;
-    const oX = [];
-    let iX = null;
+    var oC = lC(81),
+      aC = lC(1607),
+      PC = lC(1312),
+      AC = lC(1572),
+      KC = lC(5018),
+      LC = lC(6075),
+      vC = lC(1431);
 
-    function LX(XX, RX) {
-      try {
-        XX(RX)
-      } catch (CX) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", CX)
-      }
-    }
-
-    function cX() {
-      return iX
-    }
-
-    function dX(XX) {
-      oX.push(XX), null !== iX && LX(XX, iX)
-    }
-
-    function hX(XX) {
-      return aX ??= Promise.all([CX.e(85), CX.e(113), CX.e(88), CX.e(177), CX.e(91), CX.e(225), CX.e(253), CX.e(112), CX.e(142), CX.e(246), CX.e(245), CX.e(307), CX.e(244), CX.e(223), CX.e(50), CX.e(224), CX.e(127), CX.e(214), CX.e(281), CX.e(143), CX.e(103), CX.e(69)]).then((() => CX(54975))).then((RX => {
-        RX.loadAudio(XX), iX = RX;
-        for (const XX of oX) LX(XX, RX);
-        return RX
-      })).catch((XX => {
-        throw aX = null, XX
-      })), aX
-    }
-    async function PX(XX, RX) {
-      try {
-        const CX = await hX(XX);
-        await CX.loadClientGame(RX)
-      } catch (CX) {
-        throw new fX(CX)
-      }
+    function bC(CC) {
+      let {
+        loading: DC,
+        schematics: lC,
+        onSchematicPicked: oC,
+        selectedSchematicIdList: aC = [],
+        disableAutoExport: LC
+      } = CC;
+      const {
+        t: bC
+      } = (0, PC.E)();
+      return (0, vC.jsxs)("div", {
+        className: "SchematicList",
+        children: [DC && (0, vC.jsx)(AC.e, {}), !DC && 0 === lC.length && (0, vC.jsx)("div", {
+          className: "NoSchematicsText",
+          children: bC("worldBuilder:noSavedSchematic")
+        }), !DC && lC.map((CC => (0, vC.jsx)(KC.i, {
+          source: {
+            type: "schematic",
+            schematic: CC
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            oC(CC)
+          },
+          isSelected: aC.includes(CC.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: CC.isAutoExported && LC,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, CC.schematicId)))]
+      })
     }
 
-    function GX(XX, RX) {
-      nX = {
-        running: XX,
-        shell: RX
-      }
+    function cC(CC) {
+      let {
+        ownedSchematics: DC,
+        currentWorldSchematicId: lC,
+        onClose: aC
+      } = CC;
+      const {
+        t: AC
+      } = (0, PC.E)(), [KC, cC] = (0, oC.useState)(null);
+      return (0, vC.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === KC && (0, vC.jsxs)(vC.Fragment, {
+          children: [(0, vC.jsx)("h1", {
+            className: "SchematicPopupTitle",
+            children: AC("worldBuilder:schematicList")
+          }), (0, vC.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: AC("worldBuilder:clickSchematicForOptions")
+          }), (0, vC.jsx)("div", {
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, vC.jsx)(bC, {
+              loading: !1,
+              schematics: DC,
+              onSchematicPicked: CC => {
+                cC(CC)
+              },
+              disableAutoExport: !1
+            })
+          })]
+        }), null !== KC && (0, vC.jsx)(LC.h, {
+          schematic: KC,
+          inSourceWorld: KC.schematicId === lC,
+          onSchematicUpdate: CC => {
+            cC(CC)
+          },
+          onClose: () => {
+            cC(null), aC()
+          }
+        })]
+      })
     }
 
-    function NX() {
-      return AX
+    function hC(CC) {
+      let {
+        ownedSchematics: DC,
+        currentWorldSchematicId: lC,
+        onClose: oC
+      } = CC;
+      aC.NotificationProvider.showCustomPopup({
+        body: CC => (0, vC.jsx)(cC, {
+          ownedSchematics: DC,
+          currentWorldSchematicId: lC,
+          onClose: CC
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: oC,
+        unlockPointerKey: "schematicListPopup"
+      })
     }
-    async function eX(XX) {
-      const RX = nX;
-      if ((null === RX || void 0 === RX ? void 0 : RX.running) !== XX) throw new Error("the core's session has ended");
-      const CX = await hX(RX.shell.audio).catch((XX => {
-        throw new fX(XX)
-      }));
-      if (null !== AX) return AX;
-      if (nX !== RX || XX.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (AX = CX.startGameHost(XX, RX.shell), null === AX) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return AX
+  },
+  38412: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => vC,
+      g: () => bC
+    });
+    lC(81);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(5671),
+      AC = lC(368),
+      KC = lC(1312),
+      LC = lC(1431);
+
+    function vC(CC) {
+      let {
+        value: DC,
+        onChange: lC,
+        showAll: oC,
+        disabled: vC = !1
+      } = CC;
+      const {
+        t: bC
+      } = (0, KC.E)();
+      return (0, LC.jsxs)("div", {
+        className: aC()("BloxdForm GamemodeForm", {
+          BasicOptions: !oC
+        }),
+        children: [(0, LC.jsx)("div", {
+          className: "SectionTitle",
+          children: bC("classic:defaultGamemode")
+        }), (0, LC.jsx)("div", {
+          className: "SectionBody",
+          children: PC.H.map((CC => oC || (0, PC.A)(CC) ? (0, LC.jsx)("button", {
+            type: "button",
+            className: aC()("WorldGamemode", {
+              Selected: DC === CC
+            }),
+            disabled: vC,
+            onClick: () => {
+              lC(CC)
+            },
+            style: {
+              "--background-image": `url(${AC.v[CC]})`
+            },
+            children: AC.s[CC]
+          }, CC) : null))
+        })]
+      })
     }
 
-    function bX() {
-      null !== AX && (null !== iX ? iX.endGameHost(AX) : AX.closeGame()), AX = null, nX = null
+    function bC(CC) {
+      let {
+        mapTypes: DC,
+        value: lC,
+        onChange: oC,
+        showAll: vC,
+        disabled: bC = !1,
+        children: cC
+      } = CC;
+      const {
+        t: hC
+      } = (0, KC.E)();
+      return (0, LC.jsxs)("div", {
+        className: aC()("BloxdForm MapTypeForm", {
+          BasicOptions: !vC
+        }),
+        children: [(0, LC.jsx)("div", {
+          className: "SectionTitle",
+          children: hC("customLobby:mapType")
+        }), (0, LC.jsx)("div", {
+          className: "SectionBody",
+          children: DC.map((CC => vC || (0, PC.D)(CC) ? (0, LC.jsx)("button", {
+            type: "button",
+            className: aC()("MapType", {
+              Selected: lC === CC
+            }),
+            disabled: bC,
+            onClick: () => {
+              oC(CC)
+            },
+            style: {
+              "--background-image": `url(${AC.m[CC]})`
+            },
+            children: AC.k[CC]
+          }, CC) : null))
+        }), cC]
+      })
     }
-  }
+  },
+  38397: () => {}
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

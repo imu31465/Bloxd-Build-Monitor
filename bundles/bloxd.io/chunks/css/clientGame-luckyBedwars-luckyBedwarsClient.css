@@ -14,7 +14,7 @@
   display: flex;
   gap: .4rem;
   height: 2.5rem;
-  left: var(--hotbar-keys-reach, 0);
+  left: min(var(--hotbar-keys-reach, 0px), max(0px, var(--hotbar-slots-width, 42rem) - 26.5rem - 4*1px));
   opacity: .9;
   overflow: hidden;
   padding: 0 .5rem;

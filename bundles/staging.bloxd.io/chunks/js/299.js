@@ -1,369 +1,624 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  53972: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => fX
+  42781: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC,
+      d: () => KC
     });
-    class fX {}
-    fX.AUTOSAMPLERSUFFIX = "Sampler", fX.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", fX.ALPHA_DISABLE = 0, fX.ALPHA_ADD = 1, fX.ALPHA_COMBINE = 2, fX.ALPHA_SUBTRACT = 3, fX.ALPHA_MULTIPLY = 4, fX.ALPHA_MAXIMIZED = 5, fX.ALPHA_ONEONE = 6, fX.ALPHA_PREMULTIPLIED = 7, fX.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, fX.ALPHA_INTERPOLATE = 9, fX.ALPHA_SCREENMODE = 10, fX.ALPHA_ONEONE_ONEONE = 11, fX.ALPHA_ALPHATOCOLOR = 12, fX.ALPHA_REVERSEONEMINUS = 13, fX.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, fX.ALPHA_ONEONE_ONEZERO = 15, fX.ALPHA_EXCLUSION = 16, fX.ALPHA_LAYER_ACCUMULATE = 17, fX.ALPHA_MIN = 18, fX.ALPHA_MAX = 19, fX.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, fX.ALPHA_REPLACE_COLOR = 21, fX.ALPHA_EQUATION_ADD = 0, fX.ALPHA_EQUATION_SUBSTRACT = 1, fX.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, fX.ALPHA_EQUATION_MAX = 3, fX.ALPHA_EQUATION_MIN = 4, fX.ALPHA_EQUATION_DARKEN = 5, fX.DELAYLOADSTATE_NONE = 0, fX.DELAYLOADSTATE_LOADED = 1, fX.DELAYLOADSTATE_LOADING = 2, fX.DELAYLOADSTATE_NOTLOADED = 4, fX.NEVER = 512, fX.ALWAYS = 519, fX.LESS = 513, fX.EQUAL = 514, fX.LEQUAL = 515, fX.GREATER = 516, fX.GEQUAL = 518, fX.NOTEQUAL = 517, fX.KEEP = 7680, fX.ZERO = 0, fX.REPLACE = 7681, fX.INCR = 7682, fX.DECR = 7683, fX.INVERT = 5386, fX.INCR_WRAP = 34055, fX.DECR_WRAP = 34056, fX.TEXTURE_CLAMP_ADDRESSMODE = 0, fX.TEXTURE_WRAP_ADDRESSMODE = 1, fX.TEXTURE_MIRROR_ADDRESSMODE = 2, fX.TEXTURE_REPETITION_NONE = 0, fX.TEXTURE_REPETITION_NOISE_BLEND = 1, fX.TEXTURE_REPETITION_HEX_TILING = 2, fX.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, fX.TEXTURE_REPETITION_VORONOI_BOMBING = 4, fX.TEXTURE_CREATIONFLAG_STORAGE = 1, fX.TEXTUREFORMAT_ALPHA = 0, fX.TEXTUREFORMAT_LUMINANCE = 1, fX.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, fX.TEXTUREFORMAT_RGB = 4, fX.TEXTUREFORMAT_RGBA = 5, fX.TEXTUREFORMAT_RED = 6, fX.TEXTUREFORMAT_R = 6, fX.TEXTUREFORMAT_R16_UNORM = 33322, fX.TEXTUREFORMAT_RG16_UNORM = 33324, fX.TEXTUREFORMAT_RGB16_UNORM = 32852, fX.TEXTUREFORMAT_RGBA16_UNORM = 32859, fX.TEXTUREFORMAT_R16_SNORM = 36760, fX.TEXTUREFORMAT_RG16_SNORM = 36761, fX.TEXTUREFORMAT_RGB16_SNORM = 36762, fX.TEXTUREFORMAT_RGBA16_SNORM = 36763, fX.TEXTUREFORMAT_RG = 7, fX.TEXTUREFORMAT_RED_INTEGER = 8, fX.TEXTUREFORMAT_R_INTEGER = 8, fX.TEXTUREFORMAT_RG_INTEGER = 9, fX.TEXTUREFORMAT_RGB_INTEGER = 10, fX.TEXTUREFORMAT_RGBA_INTEGER = 11, fX.TEXTUREFORMAT_BGRA = 12, fX.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, fX.TEXTUREFORMAT_DEPTH32_FLOAT = 14, fX.TEXTUREFORMAT_DEPTH16 = 15, fX.TEXTUREFORMAT_DEPTH24 = 16, fX.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, fX.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, fX.TEXTUREFORMAT_STENCIL8 = 19, fX.TEXTUREFORMAT_UNDEFINED = 4294967295, fX.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, fX.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, fX.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, fX.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, fX.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, fX.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, fX.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, fX.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, fX.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, fX.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, fX.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, fX.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, fX.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, fX.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, fX.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, fX.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, fX.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, fX.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, fX.TEXTURETYPE_UNSIGNED_BYTE = 0, fX.TEXTURETYPE_UNSIGNED_INT = 0, fX.TEXTURETYPE_FLOAT = 1, fX.TEXTURETYPE_HALF_FLOAT = 2, fX.TEXTURETYPE_BYTE = 3, fX.TEXTURETYPE_SHORT = 4, fX.TEXTURETYPE_UNSIGNED_SHORT = 5, fX.TEXTURETYPE_INT = 6, fX.TEXTURETYPE_UNSIGNED_INTEGER = 7, fX.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, fX.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, fX.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, fX.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, fX.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, fX.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, fX.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, fX.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, fX.TEXTURETYPE_UNDEFINED = 16, fX.TEXTURE_2D = 3553, fX.TEXTURE_2D_ARRAY = 35866, fX.TEXTURE_CUBE_MAP = 34067, fX.TEXTURE_CUBE_MAP_ARRAY = 3735928559, fX.TEXTURE_3D = 32879, fX.TEXTURE_NEAREST_SAMPLINGMODE = 1, fX.TEXTURE_NEAREST_NEAREST = 1, fX.TEXTURE_BILINEAR_SAMPLINGMODE = 2, fX.TEXTURE_LINEAR_LINEAR = 2, fX.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, fX.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, fX.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, fX.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, fX.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, fX.TEXTURE_NEAREST_LINEAR = 7, fX.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, fX.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, fX.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, fX.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, fX.TEXTURE_LINEAR_NEAREST = 12, fX.TEXTURE_EXPLICIT_MODE = 0, fX.TEXTURE_SPHERICAL_MODE = 1, fX.TEXTURE_PLANAR_MODE = 2, fX.TEXTURE_CUBIC_MODE = 3, fX.TEXTURE_PROJECTION_MODE = 4, fX.TEXTURE_SKYBOX_MODE = 5, fX.TEXTURE_INVCUBIC_MODE = 6, fX.TEXTURE_EQUIRECTANGULAR_MODE = 7, fX.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, fX.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, fX.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, fX.TEXTURE_FILTERING_QUALITY_HIGH = 64, fX.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, fX.TEXTURE_FILTERING_QUALITY_LOW = 8, fX.SCALEMODE_FLOOR = 1, fX.SCALEMODE_NEAREST = 2, fX.SCALEMODE_CEILING = 3, fX.MATERIAL_TextureDirtyFlag = 1, fX.MATERIAL_LightDirtyFlag = 2, fX.MATERIAL_FresnelDirtyFlag = 4, fX.MATERIAL_AttributesDirtyFlag = 8, fX.MATERIAL_MiscDirtyFlag = 16, fX.MATERIAL_PrePassDirtyFlag = 32, fX.MATERIAL_ImageProcessingDirtyFlag = 64, fX.MATERIAL_AllDirtyFlag = 127, fX.MATERIAL_TriangleFillMode = 0, fX.MATERIAL_WireFrameFillMode = 1, fX.MATERIAL_PointFillMode = 2, fX.MATERIAL_PointListDrawMode = 3, fX.MATERIAL_LineListDrawMode = 4, fX.MATERIAL_LineLoopDrawMode = 5, fX.MATERIAL_LineStripDrawMode = 6, fX.MATERIAL_TriangleStripDrawMode = 7, fX.MATERIAL_TriangleFanDrawMode = 8, fX.MATERIAL_ClockWiseSideOrientation = 0, fX.MATERIAL_CounterClockWiseSideOrientation = 1, fX.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, fX.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, fX.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, fX.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, fX.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, fX.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, fX.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, fX.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, fX.ACTION_NothingTrigger = 0, fX.ACTION_OnPickTrigger = 1, fX.ACTION_OnLeftPickTrigger = 2, fX.ACTION_OnRightPickTrigger = 3, fX.ACTION_OnCenterPickTrigger = 4, fX.ACTION_OnPickDownTrigger = 5, fX.ACTION_OnDoublePickTrigger = 6, fX.ACTION_OnPickUpTrigger = 7, fX.ACTION_OnPickOutTrigger = 16, fX.ACTION_OnLongPressTrigger = 8, fX.ACTION_OnPointerOverTrigger = 9, fX.ACTION_OnPointerOutTrigger = 10, fX.ACTION_OnEveryFrameTrigger = 11, fX.ACTION_OnIntersectionEnterTrigger = 12, fX.ACTION_OnIntersectionExitTrigger = 13, fX.ACTION_OnKeyDownTrigger = 14, fX.ACTION_OnKeyUpTrigger = 15, fX.PARTICLES_BILLBOARDMODE_Y = 2, fX.PARTICLES_BILLBOARDMODE_ALL = 7, fX.PARTICLES_BILLBOARDMODE_STRETCHED = 8, fX.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, fX.MESHES_CULLINGSTRATEGY_STANDARD = 0, fX.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, fX.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, fX.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, fX.SCENELOADER_NO_LOGGING = 0, fX.SCENELOADER_MINIMAL_LOGGING = 1, fX.SCENELOADER_SUMMARY_LOGGING = 2, fX.SCENELOADER_DETAILED_LOGGING = 3, fX.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, fX.PREPASS_POSITION_TEXTURE_TYPE = 1, fX.PREPASS_VELOCITY_TEXTURE_TYPE = 2, fX.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, fX.PREPASS_COLOR_TEXTURE_TYPE = 4, fX.PREPASS_DEPTH_TEXTURE_TYPE = 5, fX.PREPASS_NORMAL_TEXTURE_TYPE = 6, fX.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, fX.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, fX.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, fX.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, fX.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, fX.PREPASS_ALBEDO_TEXTURE_TYPE = 12, fX.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, fX.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, fX.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, fX.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, fX.BUFFER_CREATIONFLAG_READ = 1, fX.BUFFER_CREATIONFLAG_WRITE = 2, fX.BUFFER_CREATIONFLAG_READWRITE = 3, fX.BUFFER_CREATIONFLAG_UNIFORM = 4, fX.BUFFER_CREATIONFLAG_VERTEX = 8, fX.BUFFER_CREATIONFLAG_INDEX = 16, fX.BUFFER_CREATIONFLAG_STORAGE = 32, fX.BUFFER_CREATIONFLAG_INDIRECT = 64, fX.RENDERPASS_MAIN = 0, fX.INPUT_ALT_KEY = 18, fX.INPUT_CTRL_KEY = 17, fX.INPUT_META_KEY1 = 91, fX.INPUT_META_KEY2 = 92, fX.INPUT_META_KEY3 = 93, fX.INPUT_SHIFT_KEY = 16, fX.SNAPSHOTRENDERING_STANDARD = 0, fX.SNAPSHOTRENDERING_FAST = 1, fX.PERSPECTIVE_CAMERA = 0, fX.ORTHOGRAPHIC_CAMERA = 1, fX.FOVMODE_VERTICAL_FIXED = 0, fX.FOVMODE_HORIZONTAL_FIXED = 1, fX.RIG_MODE_NONE = 0, fX.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, fX.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, fX.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, fX.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, fX.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, fX.RIG_MODE_VR = 20, fX.RIG_MODE_CUSTOM = 22, fX.MAX_SUPPORTED_UV_SETS = 6, fX.GL_ALPHA_EQUATION_ADD = 32774, fX.GL_ALPHA_EQUATION_MIN = 32775, fX.GL_ALPHA_EQUATION_MAX = 32776, fX.GL_ALPHA_EQUATION_SUBTRACT = 32778, fX.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, fX.GL_ALPHA_FUNCTION_SRC = 768, fX.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, fX.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, fX.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, fX.GL_ALPHA_FUNCTION_DST_ALPHA = 772, fX.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, fX.GL_ALPHA_FUNCTION_DST_COLOR = 774, fX.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, fX.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, fX.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, fX.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, fX.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, fX.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, fX.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, fX.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, fX.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, fX.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, fX.SnippetUrl = "https://snippet.babylonjs.com", fX.FOGMODE_NONE = 0, fX.FOGMODE_EXP = 1, fX.FOGMODE_EXP2 = 2, fX.FOGMODE_LINEAR = 3, fX.BYTE = 5120, fX.UNSIGNED_BYTE = 5121, fX.SHORT = 5122, fX.UNSIGNED_SHORT = 5123, fX.INT = 5124, fX.UNSIGNED_INT = 5125, fX.FLOAT = 5126, fX.HALF_FLOAT = 5131, fX.PositionKind = "position", fX.NormalKind = "normal", fX.TangentKind = "tangent", fX.UVKind = "uv", fX.UV2Kind = "uv2", fX.UV3Kind = "uv3", fX.UV4Kind = "uv4", fX.UV5Kind = "uv5", fX.UV6Kind = "uv6", fX.ColorKind = "color", fX.ColorInstanceKind = "instanceColor", fX.MatricesIndicesKind = "matricesIndices", fX.MatricesWeightsKind = "matricesWeights", fX.MatricesIndicesExtraKind = "matricesIndicesExtra", fX.MatricesWeightsExtraKind = "matricesWeightsExtra", fX.ANIMATIONTYPE_FLOAT = 0, fX.ANIMATIONTYPE_VECTOR3 = 1, fX.ANIMATIONTYPE_QUATERNION = 2, fX.ANIMATIONTYPE_MATRIX = 3, fX.ANIMATIONTYPE_COLOR3 = 4, fX.ANIMATIONTYPE_COLOR4 = 7, fX.ANIMATIONTYPE_VECTOR2 = 5, fX.ANIMATIONTYPE_SIZE = 6, fX.ShadowMinZ = 0, fX.ShadowMaxZ = 1e4, fX.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, fX.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
-  },
-  53947: (XX, RX, CX) => {
-    CX.d(RX, {
-      c: () => iX
-    });
-    var fX = CX(41969),
-      aX = CX(41975),
-      nX = CX(38547),
-      AX = CX(42222),
-      oX = CX(42190);
-    let iX = (() => {
-      var XX;
-      let RX, CX, iX, LX, cX = AX.b,
-        dX = [];
-      return XX = class extends cX {
-        constructor() {
-          super(...arguments), this._position = (0, fX.k)(this, dX), this._needProjectionMatrixCompute = !0, this._viewMatrix = nX.b.Identity(), this._projectionMatrix = nX.b.Identity()
-        }
-        _setPosition(XX) {
-          this._position = XX
-        }
-        get position() {
-          return this._position
-        }
-        set position(XX) {
-          this._setPosition(XX)
-        }
-        _setDirection(XX) {
-          this._direction = XX
-        }
-        get direction() {
-          return this._direction
-        }
-        set direction(XX) {
-          this._setDirection(XX)
-        }
-        get shadowMinZ() {
-          return this._shadowMinZ
-        }
-        set shadowMinZ(XX) {
-          this._shadowMinZ = XX, this.forceProjectionMatrixCompute()
-        }
-        get shadowMaxZ() {
-          return this._shadowMaxZ
-        }
-        set shadowMaxZ(XX) {
-          this._shadowMaxZ = XX, this.forceProjectionMatrixCompute()
-        }
-        computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = nX.r.Zero()), nX.r.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = nX.r.Zero()), nX.r.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
-        }
-        getDepthScale() {
-          return 50
-        }
-        getShadowDirection(XX) {
-          return this.transformedDirection ? this.transformedDirection : this.direction
-        }
-        getAbsolutePosition() {
-          return this.transformedPosition ? this.transformedPosition : this.position
-        }
-        setDirectionToTarget(XX) {
-          return this.direction = nX.r.Normalize(XX.subtract(this.position)), this.direction
-        }
-        getRotation() {
-          this.direction.normalize();
-          const XX = nX.r.Cross(this.direction, oX.c.Y),
-            RX = nX.r.Cross(XX, this.direction);
-          return nX.r.RotationFromAxis(XX, RX, this.direction)
-        }
-        needCube() {
-          return !1
-        }
-        needProjectionMatrixCompute() {
-          return this._needProjectionMatrixCompute
-        }
-        forceProjectionMatrixCompute() {
-          this._needProjectionMatrixCompute = !0
-        }
-        _initCache() {
-          super._initCache(), this._cache.position = nX.r.Zero()
-        }
-        _isSynchronized() {
-          return !!this._cache.position.equals(this.position)
-        }
-        computeWorldMatrix(XX) {
-          return !XX && this.isSynchronized() ? (this._currentRenderId = this.Bx().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.YV(this.position), this._worldMatrix || (this._worldMatrix = nX.b.Identity()), nX.b.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
-        }
-        getDepthMinZ(XX) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : XX?.minZ || 0
-        }
-        getDepthMaxZ(XX) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : XX?.maxZ || 1e4
-        }
-        setShadowProjectionMatrix(XX, RX, CX) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(RX, CX, XX) : this._setDefaultShadowProjectionMatrix(XX, RX, CX), this
-        }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
-        }
-        getViewMatrix(XX) {
-          const RX = nX.m.tG[0];
-          let CX = this.position;
-          this.computeTransformedInformation() && (CX = this.transformedPosition), nX.r.NormalizeToRef(this.getShadowDirection(XX), RX), 1 === Math.abs(nX.r.Dot(RX, nX.r.Up())) && (RX.z = 1e-13);
-          const fX = nX.m.tG[1];
-          return CX.addToRef(RX, fX), nX.b.LookAtLHToRef(CX, fX, nX.r.Up(), this._viewMatrix), this._viewMatrix
-        }
-        getProjectionMatrix(XX, RX) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, XX ?? this._viewMatrix, RX ?? []), this._projectionMatrix
-        }
-      }, (() => {
-        const nX = "function" === typeof Symbol && Symbol.metadata ? Object.create(cX[Symbol.metadata] ?? null) : void 0;
-        RX = [(0, aX.G)()], CX = [(0, aX.G)()], iX = [(0, aX.H)()], LX = [(0, aX.H)()], (0, fX.j)(XX, null, RX, {
-          kind: "getter",
-          name: "position",
-          static: !1,
-          private: !1,
-          access: {
-            has: XX => "position" in XX,
-            get: XX => XX.position
-          },
-          metadata: nX
-        }, null, dX), (0, fX.j)(XX, null, CX, {
-          kind: "getter",
-          name: "direction",
-          static: !1,
-          private: !1,
-          access: {
-            has: XX => "direction" in XX,
-            get: XX => XX.direction
-          },
-          metadata: nX
-        }, null, dX), (0, fX.j)(XX, null, iX, {
-          kind: "getter",
-          name: "shadowMinZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: XX => "shadowMinZ" in XX,
-            get: XX => XX.shadowMinZ
-          },
-          metadata: nX
-        }, null, dX), (0, fX.j)(XX, null, LX, {
-          kind: "getter",
-          name: "shadowMaxZ",
-          static: !1,
-          private: !1,
-          access: {
-            has: XX => "shadowMaxZ" in XX,
-            get: XX => XX.shadowMaxZ
-          },
-          metadata: nX
-        }, null, dX), nX && Object.defineProperty(XX, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: nX
-        })
-      })(), XX
-    })()
-  },
-  53970: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => aX
-    });
-    var fX = CX(42447);
-    class aX extends fX.e {
-      constructor(XX, RX, CX, aX, nX) {
-        let AX = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          oX = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          iX = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          LX = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          cX = arguments.length > 9 ? arguments[9] : void 0,
-          dX = arguments.length > 10 ? arguments[10] : void 0,
-          hX = arguments.length > 11 ? arguments[11] : void 0,
-          PX = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, nX, !AX, oX, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, cX), this.format = aX, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== LX || (iX = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== LX || (iX = 1), this._texture = this._engine.createRawTexture(XX, RX, CX, aX, AX, oX, iX, null, LX, cX ?? 0, dX ?? !1, PX), this.wrapU = fX.e.CLAMP_ADDRESSMODE, this.wrapV = fX.e.CLAMP_ADDRESSMODE, this._waitingForData = !!hX && !XX)
+    var oC = lC(40814),
+      aC = lC(42557),
+      PC = lC(42756),
+      AC = {};
+    class KC {
+      constructor(CC) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = CC, this.checkInputs = () => {}
       }
-      update(XX) {
-        this.updateMipLevel(XX, 0)
+      add(CC) {
+        const DC = CC.getSimpleName();
+        this.attached[DC] ? oC.c.Warn("camera input of type " + DC + " already exists on camera") : (this.attached[DC] = CC, CC.camera = this.camera, CC.checkInputs && (this.checkInputs = this._addCheckInputs(CC.checkInputs.bind(CC))), this.attachedToElement && CC.attachControl(this.noPreventDefault))
       }
-      updateMipLevel(XX, RX) {
-        this._getEngine().updateRawTexture(this._texture, XX, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, RX), this._waitingForData = !1
+      remove(CC) {
+        for (const DC in this.attached) {
+          const lC = this.attached[DC];
+          if (lC === CC) return lC.detachControl(), lC.camera = null, delete this.attached[DC], void this.rebuildInputCheck()
+        }
+      }
+      removeByType(CC) {
+        for (const DC in this.attached) {
+          const lC = this.attached[DC];
+          lC.getClassName() === CC && (lC.detachControl(), lC.camera = null, delete this.attached[DC], this.rebuildInputCheck())
+        }
+      }
+      _addCheckInputs(CC) {
+        const DC = this.checkInputs;
+        return () => {
+          DC(), CC()
+        }
+      }
+      attachInput(CC) {
+        this.attachedToElement && CC.attachControl(this.noPreventDefault)
+      }
+      attachElement() {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!this.attachedToElement) {
+          CC = !PC.d.ForceAttachControlToAlwaysPreventDefault && CC, this.attachedToElement = !0, this.noPreventDefault = CC;
+          for (const DC in this.attached) this.attached[DC].attachControl(CC)
+        }
+      }
+      detachElement() {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const DC in this.attached) this.attached[DC].detachControl(), CC && (this.attached[DC].camera = null);
+        this.attachedToElement = !1
+      }
+      rebuildInputCheck() {
+        this.checkInputs = () => {};
+        for (const CC in this.attached) {
+          const DC = this.attached[CC];
+          DC.checkInputs && (this.checkInputs = this._addCheckInputs(DC.checkInputs.bind(DC)))
+        }
+      }
+      clear() {
+        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
+      }
+      serialize(CC) {
+        const DC = {};
+        for (const lC in this.attached) {
+          const CC = this.attached[lC],
+            oC = aC.e.Serialize(CC);
+          DC[CC.getClassName()] = oC
+        }
+        CC.inputsmgr = DC
+      }
+      parse(CC) {
+        const DC = CC.inputsmgr;
+        if (DC) {
+          this.clear();
+          for (const CC in DC) {
+            const lC = AC[CC];
+            if (lC) {
+              const oC = DC[CC],
+                PC = aC.e.Parse((() => new lC), oC, null);
+              this.add(PC)
+            }
+          }
+        } else
+          for (const lC in this.attached) {
+            const DC = AC[this.attached[lC].getClassName()];
+            if (DC) {
+              const oC = aC.e.Parse((() => new DC), CC, null);
+              this.remove(this.attached[lC]), this.add(oC)
+            }
+          }
+      }
+    }
+  },
+  43464: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => RC
+    });
+    var oC = lC(42530),
+      aC = lC(42534),
+      PC = lC(42417),
+      AC = lC(39144),
+      KC = lC(42521),
+      LC = lC(43006),
+      vC = lC(39182),
+      bC = lC(39174),
+      cC = lC(42557),
+      hC = lC(42360),
+      kC = lC(40814),
+      QC = lC(42585),
+      rC = lC(40003),
+      yC = lC(42633);
+    var iC = lC(42421);
+    let XC = !1;
+    let RC = (() => {
+        var CC;
+        let DC, lC, vC, RC, EC, xC, nC, wC, uC, jC = KC.b,
+          SC = [],
+          BC = [],
+          sC = [],
+          ZC = [],
+          UC = [],
+          TC = [],
+          dC = [],
+          MC = [],
+          IC = [],
+          eC = [],
+          qC = [],
+          tC = [],
+          FC = [],
+          JC = [],
+          OC = [];
+        return CC = class extends jC {
+          set boundingBoxSize(CC) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(CC)) return;
+            this._boundingBoxSize = CC;
+            const DC = this.YV();
+            DC && DC.markAllMaterialsAsDirty(1)
+          }
+          get boundingBoxSize() {
+            return this._boundingBoxSize
+          }
+          set rotationY(CC) {
+            this._rotationY = CC, this.setReflectionTextureMatrix(AC.d.RotationY(this._rotationY))
+          }
+          get rotationY() {
+            return this._rotationY
+          }
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get forcedExtension() {
+            return this._forcedExtension
+          }
+          constructor(CC, DC) {
+            let lC, aC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              PC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              KC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              vC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              cC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              RC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              EC = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              xC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              nC = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              wC = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              uC = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              jC = arguments.length > 13 ? arguments[13] : void 0,
+              VC = arguments.length > 14 ? arguments[14] : void 0;
+            super(DC), this._delayedOnLoad = (0, oC.k)(this, SC), this.onLoadObservable = new bC.c, this.url = (0, oC.k)(this, BC, void 0), this.boundingBoxPosition = ((0, oC.k)(this, sC), (0, oC.k)(this, ZC, AC.k.Zero())), this._boundingBoxSize = (0, oC.k)(this, UC), this._rotationY = 0, this._files = (0, oC.k)(this, TC, null), this._forcedExtension = ((0, oC.k)(this, dC), (0, oC.k)(this, MC, null)), this._extensions = ((0, oC.k)(this, IC), (0, oC.k)(this, eC, null)), this._textureMatrix = ((0, oC.k)(this, qC), (0, oC.k)(this, tC, void 0)), this._textureMatrixRefraction = ((0, oC.k)(this, FC), (0, oC.k)(this, JC, new AC.d)), this._format = (0, oC.k)(this, OC), this._buffer = null, XC || (XC = !0, iC.c.prototype._partialLoadFile = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(CC, (CC => {
+                lC[DC] = CC, lC._internalCount++, 6 === lC._internalCount && oC(lC)
+              }), void 0, void 0, !0, ((CC, DC) => {
+                aC && CC && aC(CC.status + " " + CC.statusText, DC)
+              }))
+            }, iC.c.prototype._cascadeLoadFiles = function(CC, DC, lC) {
+              let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const aC = [];
+              aC._internalCount = 0;
+              for (let PC = 0; PC < 6; PC++) this._partialLoadFile(lC[PC], PC, aC, DC, oC)
+            }, iC.c.prototype._cascadeLoadImgs = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                PC = arguments.length > 5 ? arguments[5] : void 0;
+              const AC = [];
+              AC._internalCount = 0;
+              for (let KC = 0; KC < 6; KC++) this._partialLoadImg(oC[KC], KC, AC, CC, DC, lC, aC, PC)
+            }, iC.c.prototype._partialLoadImg = function(CC, DC, lC, oC, aC, PC) {
+              let AC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                KC = arguments.length > 7 ? arguments[7] : void 0;
+              const LC = (0, rC.e)();
+              (0, QC.n)(CC, (CC => {
+                lC[DC] = CC, lC._internalCount++, oC && oC.removePendingData(LC), 6 === lC._internalCount && PC && PC(aC, lC)
+              }), ((CC, DC) => {
+                oC && oC.removePendingData(LC), AC && AC(CC, DC)
+              }), oC ? oC.offlineProvider : null, KC), oC && oC.addPendingData(LC)
+            }, iC.c.prototype.createCubeTextureBase = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                PC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                AC = arguments.length > 6 ? arguments[6] : void 0,
+                KC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                LC = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                vC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                bC = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                cC = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                QC = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                rC = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                iC = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                XC = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const RC = cC || new hC.c(this, 7);
+              RC.isCube = !0, RC.url = CC, RC.generateMipMaps = !oC, RC._lodGenerationScale = vC, RC._lodGenerationOffset = bC, RC._useSRGBBuffer = !!iC && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!oC), RC !== cC && (RC.label = CC.substring(0, 60)), this._doNotHandleContextLost || (RC._extension = KC, RC._files = lC, RC._buffer = XC);
+              const EC = CC;
+              this._transformTextureUrl && !cC && (CC = this._transformTextureUrl(CC));
+              const xC = KC ?? function(CC) {
+                  const DC = CC.split("?")[0],
+                    lC = DC.lastIndexOf(".");
+                  return lC > -1 ? DC.substring(lC).toLowerCase() : ""
+                }(CC),
+                nC = (0, yC.e)(xC),
+                wC = (CC, DC) => {
+                  RC.dispose(), PC ? PC(CC, DC) : CC && kC.c.Warn(CC)
+                },
+                uC = (PC, cC) => {
+                  CC === EC ? PC && wC(PC.status + " " + PC.statusText, cC) : (kC.c.Warn(`Failed to load ${CC}, falling back to the ${EC}`), this.createCubeTextureBase(EC, DC, lC, !!oC, aC, wC, AC, KC, LC, vC, bC, RC, QC, rC, iC, XC))
+                };
+              if (nC) nC.then((oC => {
+                const PC = CC => {
+                  QC && QC(RC, CC), oC.loadCubeData(CC, RC, LC, aC, ((CC, DC) => {
+                    wC(CC, DC)
+                  }))
+                };
+                XC ? PC(XC) : lC && 6 === lC.length ? oC.supportCascades ? this._cascadeLoadFiles(DC, (CC => PC(CC.map((CC => new Uint8Array(CC))))), lC, wC) : wC("Textures type does not support cascades.") : this._loadFile(CC, (CC => PC(new Uint8Array(CC))), void 0, DC ? DC.offlineProvider || null : void 0, !0, uC)
+              }));
+              else {
+                if (!lC || 0 === lC.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(DC, RC, ((CC, DC) => {
+                  rC && rC(CC, DC)
+                }), lC, wC)
+              }
+              return this._internalTexturesCache.push(RC), RC
+            }), this.name = CC, this.url = CC, this._noMipmap = PC, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = AC.d.Identity(), this.coordinatesMode = LC.c.CUBIC_MODE;
+            let HC = null;
+            null === aC || Array.isArray(aC) ? (this._noMipmap = PC, this._format = RC, this._createPolynomials = nC, lC = aC, this._loaderOptions = jC, this._useSRGBBuffer = VC, this._lodScale = wC, this._lodOffset = uC) : (lC = aC.extensions ?? null, this._noMipmap = aC.noMipmap ?? !1, KC = aC.files ?? null, HC = aC.buffer ?? null, this._format = aC.format ?? 5, EC = aC.prefiltered ?? !1, xC = aC.forcedExtension ?? null, this._createPolynomials = aC.createPolynomials ?? !1, this._lodScale = aC.lodScale ?? .8, this._lodOffset = aC.lodOffset ?? 0, this._loaderOptions = aC.loaderOptions, this._useSRGBBuffer = aC.useSRGBBuffer, this._sphericalPolynomialTargetSize = aC.sphericalPolynomialTargetSize ?? 0, vC = aC.onLoad ?? null, cC = aC.onError ?? null), (CC || KC) && this.updateURL(CC, xC, vC, EC, cC, lC, this.YV()?.useDelayedTextureLoading, KC, HC)
+          }
+          getClassName() {
+            return "CubeTexture"
+          }
+          updateURL(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              PC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              AC = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              KC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              LC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = CC), this.url = CC, DC && (this._forcedExtension = DC);
+            const vC = CC.lastIndexOf("."),
+              bC = DC || (vC > -1 ? CC.substring(vC).toLowerCase() : ""),
+              cC = 0 === bC.indexOf(".dds"),
+              hC = 0 === bC.indexOf(".env"),
+              kC = 0 === bC.indexOf(".basis");
+            if (hC ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = oC, oC && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), KC) this._files = KC;
+            else if (kC || hC || cC || PC || (PC = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, PC) {
+              for (let DC = 0; DC < PC.length; DC++) this._files.push(CC + PC[DC]);
+              this._extensions = PC
+            }
+            this._buffer = LC, AC ? (this.delayLoadState = 4, this._delayedOnLoad = lC, this._delayedOnError = aC) : this._loadTexture(lC, aC)
+          }
+          delayLoad(CC) {
+            4 === this.delayLoadState && (CC && (this._forcedExtension = CC), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          }
+          getReflectionTextureMatrix() {
+            return this._textureMatrix
+          }
+          setReflectionTextureMatrix(CC) {
+            if (CC.updateFlag === this._textureMatrix.updateFlag) return;
+            if (CC.isIdentity() !== this._textureMatrix.isIdentity() && this.YV()?.markAllMaterialsAsDirty(1, (CC => -1 !== CC.getActiveTextures().indexOf(this))), this._textureMatrix = CC, !this.YV()?.useRightHandedSystem) return;
+            const DC = AC.g.tQ[0],
+              lC = AC.g.Quaternion[0],
+              oC = AC.g.tQ[1];
+            this._textureMatrix.decompose(DC, lC, oC), lC.z *= -1, lC.w *= -1, AC.d.ComposeToRef(DC, lC, oC, this._textureMatrixRefraction)
+          }
+          getRefractionTextureMatrix() {
+            return this.YV()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+          }
+          _loadTexture() {
+            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const lC = this.YV(),
+              oC = this._texture;
+            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
+            const aC = () => {
+                this.onLoadObservable.notifyObservers(this), oC && (oC.dispose(), this.YV()?.markAllMaterialsAsDirty(1)), CC && CC()
+              },
+              AC = (CC, lC) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: CC,
+                  exception: lC
+                }, DC && DC(CC, lC), LC.c.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            this._texture ? this._texture.isReady ? PC.d.SetImmediate((() => aC())) : this._texture.onLoadedObservable.add((() => aC())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, lC, this._lodScale, this._lodOffset, CC, AC, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, lC, this._files, this._noMipmap, CC, AC, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+          }
+          clone() {
+            let DC = 0;
+            const lC = this.irradianceTexture,
+              oC = cC.e.Clone((() => {
+                const lC = new CC(this.url, this.YV() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return DC = lC.uniqueId, lC
+              }), this);
+            return oC.uniqueId = DC, lC && !this.irradianceTexture && (this.irradianceTexture = lC), oC
+          }
+        }, (() => {
+          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(jC[Symbol.metadata] ?? null) : void 0;
+          DC = [(0, aC.J)()], lC = [(0, aC.F)()], vC = [(0, aC.F)()], RC = [(0, aC.J)("rotationY")], EC = [(0, aC.J)("files")], xC = [(0, aC.J)("forcedExtension")], nC = [(0, aC.J)("extensions")], wC = [(0, aC.w)("textureMatrix")], uC = [(0, aC.w)("textureMatrixRefraction")], (0, oC.g)(CC, null, vC, {
+            kind: "getter",
+            name: "boundingBoxSize",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "boundingBoxSize" in CC,
+              get: CC => CC.boundingBoxSize
+            },
+            metadata: PC
+          }, null, SC), (0, oC.g)(CC, null, RC, {
+            kind: "setter",
+            name: "rotationY",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "rotationY" in CC,
+              set: (CC, DC) => {
+                CC.rotationY = DC
+              }
+            },
+            metadata: PC
+          }, null, SC), (0, oC.g)(null, null, DC, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "url" in CC,
+              get: CC => CC.url,
+              set: (CC, DC) => {
+                CC.url = DC
+              }
+            },
+            metadata: PC
+          }, BC, sC), (0, oC.g)(null, null, lC, {
+            kind: "field",
+            name: "boundingBoxPosition",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "boundingBoxPosition" in CC,
+              get: CC => CC.boundingBoxPosition,
+              set: (CC, DC) => {
+                CC.boundingBoxPosition = DC
+              }
+            },
+            metadata: PC
+          }, ZC, UC), (0, oC.g)(null, null, EC, {
+            kind: "field",
+            name: "_files",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_files" in CC,
+              get: CC => CC._files,
+              set: (CC, DC) => {
+                CC._files = DC
+              }
+            },
+            metadata: PC
+          }, TC, dC), (0, oC.g)(null, null, xC, {
+            kind: "field",
+            name: "_forcedExtension",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_forcedExtension" in CC,
+              get: CC => CC._forcedExtension,
+              set: (CC, DC) => {
+                CC._forcedExtension = DC
+              }
+            },
+            metadata: PC
+          }, MC, IC), (0, oC.g)(null, null, nC, {
+            kind: "field",
+            name: "_extensions",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_extensions" in CC,
+              get: CC => CC._extensions,
+              set: (CC, DC) => {
+                CC._extensions = DC
+              }
+            },
+            metadata: PC
+          }, eC, qC), (0, oC.g)(null, null, wC, {
+            kind: "field",
+            name: "_textureMatrix",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_textureMatrix" in CC,
+              get: CC => CC._textureMatrix,
+              set: (CC, DC) => {
+                CC._textureMatrix = DC
+              }
+            },
+            metadata: PC
+          }, tC, FC), (0, oC.g)(null, null, uC, {
+            kind: "field",
+            name: "_textureMatrixRefraction",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_textureMatrixRefraction" in CC,
+              get: CC => CC._textureMatrixRefraction,
+              set: (CC, DC) => {
+                CC._textureMatrixRefraction = DC
+              }
+            },
+            metadata: PC
+          }, JC, OC), PC && Object.defineProperty(CC, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: PC
+          })
+        })(), CC
+      })(),
+      EC = !1;
+
+    function xC(CC, DC, lC) {
+      let oC = "";
+      for (const aC of CC) oC += aC;
+      return new RC(oC, DC, null, lC, CC)
+    }
+
+    function nC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const aC = DC.useDelayedTextureLoading;
+      DC.useDelayedTextureLoading = !1;
+      const PC = new RC(CC, DC, null, !1, null, null, null, void 0, !0, lC, oC);
+      return DC.useDelayedTextureLoading = aC, PC
+    }
+
+    function wC(CC, DC, lC) {
+      const oC = cC.e.Parse((() => {
+        let oC = !1;
+        return CC.prefiltered && (oC = CC.prefiltered), new RC(lC + (CC.url ?? CC.name), DC, CC.extensions, !1, CC.files || null, null, null, void 0, oC, CC.forcedExtension)
+      }), CC, DC);
+      if (CC.boundingBoxPosition && (oC.boundingBoxPosition = AC.k.FromArray(CC.boundingBoxPosition)), CC.boundingBoxSize && (oC.boundingBoxSize = AC.k.FromArray(CC.boundingBoxSize)), CC.animations)
+        for (let aC = 0; aC < CC.animations.length; aC++) {
+          const DC = CC.animations[aC],
+            lC = (0, vC.e)("BABYLON.Animation");
+          lC && oC.animations.push(lC.Parse(DC))
+        }
+      return oC
+    }
+    EC || (EC = !0, RC.CreateFromImages = xC, RC.CreateFromPrefilteredData = nC, RC.Parse = wC, LC.c._CubeTextureParser = wC, (0, vC.f)("BABYLON.CubeTexture", RC))
+  },
+  43512: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => vC
+    });
+    var oC = lC(40814),
+      aC = lC(43006),
+      PC = lC(42459),
+      AC = lC(42366),
+      KC = lC(42360);
+    let LC = !1;
+    class vC extends aC.c {
+      constructor(CC, DC, lC) {
+        let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          vC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          bC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          cC = arguments.length > 6 ? arguments[6] : void 0;
+        const hC = !lC || lC._isScene;
+        super(null, hC ? lC : lC?.mr, hC ? !oC : lC, cC, vC, void 0, void 0, void 0, void 0, bC), LC || (LC = !0, AC.ThinEngine.prototype.createDynamicTexture = function(CC, DC, lC, oC) {
+          const aC = new KC.c(this, 4);
+          return aC.baseWidth = CC, aC.baseHeight = DC, lC && (CC = this.needPOTTextures ? (0, PC.i)(CC, this._caps.maxTextureSize) : CC, DC = this.needPOTTextures ? (0, PC.i)(DC, this._caps.maxTextureSize) : DC), aC.width = CC, aC.height = DC, aC.isReady = !1, aC.generateMipMaps = lC, aC.samplingMode = oC, this.updateTextureSamplingMode(oC, aC), this._internalTexturesCache.push(aC), aC
+        }, AC.ThinEngine.prototype.updateDynamicTexture = function(CC, DC, lC) {
+          let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            aC = arguments.length > 4 ? arguments[4] : void 0,
+            PC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!CC) return;
+          const AC = this._gl,
+            KC = AC.TEXTURE_2D,
+            LC = this._bindTextureDirectly(KC, CC, !0, PC);
+          this._unpackFlipY(void 0 === lC ? CC.invertY : lC), oC && AC.pixelStorei(AC.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const vC = this._getWebGLTextureType(CC.type),
+            bC = this._getInternalFormat(aC || CC.format),
+            cC = this._getRGBABufferInternalSizedFormat(CC.type, bC);
+          AC.texImage2D(KC, 0, cC, bC, vC, DC), CC.generateMipMaps && AC.generateMipmap(KC), LC || this._bindTextureDirectly(KC, null), oC && AC.pixelStorei(AC.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), aC && (CC.format = aC), CC._dynamicTextureSource = DC, CC._premulAlpha = oC, CC.invertY = lC || !1, CC.isReady = !0
+        }), this.name = CC, this.wrapU = aC.c.CLAMP_ADDRESSMODE, this.wrapV = aC.c.CLAMP_ADDRESSMODE, this._generateMipMaps = oC;
+        const kC = this._getEngine();
+        if (!kC) return;
+        if (DC.getContext) this._canvas = DC, this._ownCanvas = !1, this._texture = kC.createDynamicTexture(this._canvas.width, this._canvas.height, oC, vC);
+        else {
+          this._canvas = kC.createCanvas(1, 1), this._ownCanvas = !0;
+          const CC = DC;
+          CC.width || 0 === CC.width ? this._texture = kC.createDynamicTexture(CC.width, CC.height, oC, vC) : this._texture = kC.createDynamicTexture(DC, DC, oC, vC)
+        }
+        const QC = this.getSize();
+        this._canvas.width !== QC.width && (this._canvas.width = QC.width), this._canvas.height !== QC.height && (this._canvas.height = QC.height), this._context = this._canvas.getContext("2d")
+      }
+      getClassName() {
+        return "DynamicTexture"
+      }
+      get canRescale() {
+        return !0
+      }
+      _recreate(CC) {
+        this._canvas.width = CC.width, this._canvas.height = CC.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(CC.width, CC.height, this._generateMipMaps, this.samplingMode)
+      }
+      scale(CC) {
+        const DC = this.getSize();
+        DC.width *= CC, DC.height *= CC, this._recreate(DC)
+      }
+      scaleTo(CC, DC) {
+        const lC = this.getSize();
+        lC.width = CC, lC.height = DC, this._recreate(lC)
+      }
+      getContext() {
+        return this._context
+      }
+      clear(CC) {
+        const DC = this.getSize();
+        CC && (this._context.fillStyle = CC), this._context.clearRect(0, 0, DC.width, DC.height)
+      }
+      update(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === CC || CC, DC, this._format || void 0, void 0, lC)
+      }
+      drawText(CC, DC, lC, oC, aC, PC, AC) {
+        let KC = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const LC = this.getSize();
+        if (PC && (this._context.fillStyle = PC, this._context.fillRect(0, 0, LC.width, LC.height)), this._context.font = oC, null === DC || void 0 === DC) {
+          const lC = this._context.measureText(CC);
+          DC = (LC.width - lC.width) / 2
+        }
+        if (null === lC || void 0 === lC) {
+          const CC = parseInt(oC.replace(/\D/g, ""));
+          lC = LC.height / 2 + CC / 3.65
+        }
+        this._context.fillStyle = aC || "", this._context.fillText(CC, DC, lC), KC && this.update(AC)
+      }
+      dispose() {
+        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
       }
       clone() {
-        if (!this._texture) return super.clone();
-        const XX = new aX(null, this.getSize().width, this.getSize().height, this.format, this.Bx(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return XX._texture = this._texture, this._texture.incrementReferences(), XX
+        const CC = this.YV();
+        if (!CC) return this;
+        const DC = this.getSize(),
+          lC = new vC(this.name, DC, CC, this._generateMipMaps);
+        return lC.hasAlpha = this.hasAlpha, lC.level = this.level, lC.wrapU = this.wrapU, lC.wrapV = this.wrapV, lC
       }
-      isReady() {
-        return super.isReady() && !this._waitingForData
+      serialize() {
+        const CC = this.YV();
+        CC && !CC.isReady() && oC.c.Warn("The scene must be ready before serializing the dynamic texture");
+        const DC = super.serialize();
+        return vC._IsCanvasElement(this._canvas) && (DC.base64String = this._canvas.toDataURL()), DC.invertY = this._invertY, DC.samplingMode = this.samplingMode, DC
       }
-      static CreateLuminanceTexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 1, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static _IsCanvasElement(CC) {
+        return void 0 !== CC.toDataURL
       }
-      static CreateLuminanceAlphaTexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 2, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
-      }
-      static CreateAlphaTexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 0, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
-      }
-      static CreateRGBTexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 4, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
-      }
-      static CreateRGBATexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 5, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
-      }
-      static CreateRGBAStorageTexture(XX, RX, CX, fX) {
-        return new aX(XX, RX, CX, 5, fX, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }
-      static CreateRTexture(XX, RX, CX, nX) {
-        let AX = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          oX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          iX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : fX.e.TRILINEAR_SAMPLINGMODE;
-        return new aX(XX, RX, CX, 6, nX, AX, oX, iX, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
-      }
-      static CreateRStorageTexture(XX, RX, CX, nX) {
-        let AX = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          oX = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          iX = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : fX.e.TRILINEAR_SAMPLINGMODE;
-        return new aX(XX, RX, CX, 6, nX, AX, oX, iX, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      _rebuild() {
+        this.update()
       }
     }
   },
-  54006: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => fX.e
+  43485: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC
     });
-    var fX = CX(42414);
-    (0, fX.g)()
-  },
-  53956: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => fX.b
-    });
-    var fX = CX(42438);
-    (0, fX.e)()
-  },
-  42438: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => hX,
-      e: () => NX
-    });
-    var fX, aX, nX = CX(38664),
-      AX = CX(42111),
-      oX = CX(42381),
-      iX = CX(42441),
-      LX = CX(42258),
-      cX = CX(42445),
-      dX = CX(41861);
-    class hX extends oX.e {
-      _isShaderMaterial(XX) {
-        return !!XX && "ShaderMaterial" === XX.getClassName()
+    var oC = lC(43006);
+    class aC extends oC.c {
+      get depth() {
+        return this._depth
       }
-      constructor(XX) {
-        let RX = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          fX = arguments.length > 5 ? arguments[5] : void 0,
-          aX = arguments.length > 6 ? arguments[6] : void 0,
-          oX = arguments.length > 7 ? arguments[7] : void 0;
-        super(XX, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, RX, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = fX, this.useVertexAlpha = aX, this.color = new nX.b(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, RX && (this.color = RX.color.clone(), this.alpha = RX.alpha, this.useVertexColor = RX.useVertexColor, this.useVertexAlpha = RX.useVertexAlpha), this.intersectionThreshold = .1;
-        const iX = {
-          attributes: [AX.i.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
-          defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? iX.defines.push("#define VERTEXALPHA") : iX.needAlphaBlending = !1, this.useVertexColor ? (iX.defines.push("#define VERTEXCOLOR"), iX.attributes.push(AX.i.ColorKind)) : (iX.uniforms.push("color"), this._color4 = new nX.d), oX) this.material = oX;
-        else {
-          this.Bx().gG().isWebGPU && !hX.ForceGLSL && (this._shaderLanguage = 1), iX.shaderLanguage = this._shaderLanguage, iX.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([CX.e(663).then((() => CX(54955))), CX.e(669).then((() => CX(54959)))]) : await Promise.all([CX.e(645).then((() => CX(54965))), CX.e(651).then((() => CX(54967)))])
-          };
-          const XX = new cX.r("colorShader", this.Bx(), "color", iX, !1);
-          XX.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(XX)
-        }
+      constructor(CC, DC, lC, aC, PC, AC) {
+        let KC = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          LC = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          vC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : oC.c.TRILINEAR_SAMPLINGMODE,
+          bC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          cC = arguments.length > 10 ? arguments[10] : void 0,
+          hC = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, AC, !KC, LC), this.format = PC, this._texture = AC.eQ().createRawTexture2DArray(CC, DC, lC, aC, PC, KC, LC, vC, null, bC, cC ?? 0, hC), this._depth = aC, this.is2DArray = !0
       }
-      getClassName() {
-        return "LinesMesh"
+      update(CC) {
+        this.updateMipLevel(CC, 0)
       }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
+      updateMipLevel(CC, DC) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, CC, this._texture.format, this._texture.invertY, null, this._texture.type, DC)
       }
-      set material(XX) {
-        const RX = this.material;
-        if (RX === XX) return;
-        const CX = RX && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(XX), CX && RX?.dispose()
-      }
-      _setInternalMaterial(XX) {
-        this._setMaterial(XX), this.material && (this.material.fillMode = LX.e.LineListDrawMode, this.material.disableLighting = !0)
-      }
-      get checkCollisions() {
-        return !1
-      }
-      set checkCollisions(XX) {}
-      _bind(XX, RX) {
-        if (!this._geometry) return this;
-        const CX = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(RX, CX) : this._geometry._bind(RX, CX, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
-          const {
-            r: XX,
-            g: RX,
-            b: CX
-          } = this.color;
-          this._color4.set(XX, RX, CX, this.alpha), this.material.setColor4("color", this._color4)
-        }
-        return this
-      }
-      _draw(XX, RX, CX) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const fX = this.Bx().gG();
-        return this._unIndexed ? fX.drawArraysType(LX.e.LineListDrawMode, XX.verticesStart, XX.verticesCount, CX) : fX.drawElementsType(LX.e.LineListDrawMode, XX.indexStart, XX.indexCount, CX), this
-      }
-      dispose(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || RX) && this.material?.dispose(!1, !1, !0), super.dispose(XX)
-      }
-      clone(XX) {
-        let RX = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          CX = arguments.length > 2 ? arguments[2] : void 0;
-        if (RX && void 0 === RX._addToSceneRootNodes) {
-          const CX = RX;
-          return CX.source = this, new hX(XX, this.Bx(), CX.parent, CX.source, CX.doNotCloneChildren)
-        }
-        return new hX(XX, this.Bx(), RX, this, CX)
-      }
-      createInstance(XX) {
-        const RX = new PX(XX, this);
-        if (this.zk) {
-          RX.zk = {};
-          for (const XX in this.zk) RX.zk[XX] = this.zk[XX]
-        }
-        return RX
-      }
-      serialize(XX) {
-        super.serialize(XX), XX.color = this.color.CaX(), XX.alpha = this.alpha
-      }
-      static Parse(XX, RX) {
-        const CX = new hX(XX.name, RX);
-        return CX.color = nX.b.FromArray(XX.color), CX.alpha = XX.alpha, CX
+      static CreateRGBATexture(CC, DC, lC, oC, PC) {
+        return new aC(CC, DC, lC, oC, 5, PC, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
     }
-    hX.ForceGLSL = !1;
-    class PX extends iX.b {
-      constructor(XX, RX) {
-        super(XX, RX), this.intersectionThreshold = RX.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let GX = !1;
-
-    function NX() {
-      GX || (GX = !0, oX.e._LinesMeshParser = (XX, RX) => hX.Parse(XX, RX))
-    }(fX = hX.prototype).enableEdgesRendering ?? (fX.enableEdgesRendering = (0, dX.g)("LinesMesh", "enableEdgesRendering")), (aX = PX.prototype).enableEdgesRendering ?? (aX.enableEdgesRendering = (0, dX.g)("InstancedLinesMesh", "enableEdgesRendering"))
+  },
+  43476: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.e
+    });
+    var oC = lC(42899);
+    (0, oC.g)()
+  },
+  42639: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.e
+    });
+    var oC = lC(42644);
+    (0, oC.b)()
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

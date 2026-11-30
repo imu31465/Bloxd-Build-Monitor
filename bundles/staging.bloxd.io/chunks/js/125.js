@@ -1,717 +1,475 @@
 export const id = 125;
-export const ids = [125];
+export const ids = [125, 721];
 export const modules = {
-  37762: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      CreateCustomLobby: () => VX
-    });
-    CX(37766);
-    var fX = CX(5316),
-      aX = CX(58),
-      nX = CX(1860),
-      AX = CX(1189),
-      oX = CX.n(AX),
-      iX = CX(4354),
-      LX = CX(1216),
-      cX = CX(1288),
-      dX = CX(5280),
-      hX = CX(1590),
-      PX = CX(37772),
-      GX = CX(1275),
-      NX = CX(1466),
-      eX = CX(1665),
-      bX = CX(23),
-      QX = CX(1593),
-      TX = CX(685),
-      uX = CX(5670),
-      jX = CX(879),
-      SX = CX(1329),
-      zX = CX(1314),
-      WX = CX(5679),
-      ZX = CX(1482),
-      JX = CX(37780),
-      pX = CX(37782),
-      BX = CX(1373);
+  6131: (CC, DC, lC) => {
+    var oC = lC(6135);
 
-    function VX(XX) {
-      var RX, CX, AX, VX;
-      let {
-        gameNameWithVariation: MX,
-        close: UX,
-        initialDefaultGamemode: FX
-      } = XX;
-      const {
-        t: xX
-      } = (0, GX.E)(), yX = (0, eX.useNavigatePreserveSearch)(), [kX, mX] = (0, aX.useState)("Enter"), [vX, KX] = (0, aX.useState)(""), qX = aX.useRef(null), lX = null === (RX = jX.c[MX]) || void 0 === RX ? void 0 : RX.showWorldsInsteadOfCustomLobbies, YX = lX ? 1 : null === (CX = jX.c[MX]) || void 0 === CX ? void 0 : CX.customLobbyCustomSchematicLimit, [DX, IX] = (0, aX.useState)(!lX);
-      FX || (FX = "classic_creative" === MX || "classic_creativeFlat" === MX ? "creative" : "classic" === MX ? "peaceful" : "survival");
-      const wX = {
-        baseOptions: {
-          gameNameWithVariation: lX ? "classic" : MX,
-          name: "",
-          visibility: "unlisted"
-        },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
-        },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === MX ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
+    function aC() {}
+
+    function PC() {}
+    PC.resetWarningCache = aC, CC.exports = function() {
+      function CC(CC, DC, lC, aC, PC, AC) {
+        if (AC !== oC) {
+          var KC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw KC.name = "Invariant Violation", KC
+        }
+      }
+
+      function DC() {
+        return CC
+      }
+      CC.isRequired = CC;
+      var lC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: DC,
+        element: CC,
+        elementType: CC,
+        instanceOf: DC,
+        node: CC,
+        objectOf: DC,
+        oneOf: DC,
+        oneOfType: DC,
+        shape: DC,
+        exact: DC,
+        checkPropTypes: PC,
+        resetWarningCache: aC
       };
-      lX && (wX.worldOptions = {
-        defaultGamemode: FX,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [HX, sX] = (0, aX.useState)(wX), [OX, gX] = (0, aX.useState)(null);
+      return lC.PropTypes = lC, lC
+    }
+  },
+  6128: (CC, DC, lC) => {
+    CC.exports = lC(6131)()
+  },
+  6135: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  7824: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => bC
+    });
+    var oC = lC(1763),
+      aC = lC(1700),
+      PC = lC(1312),
+      AC = lC(7832),
+      KC = lC(7808),
+      LC = lC(7792),
+      vC = lC(1431);
 
-      function EX(XX, RX) {
-        sX({
-          ...HX,
-          baseOptions: {
-            ...HX.baseOptions,
-            [XX]: RX
+    function bC() {
+      const {
+        t: CC
+      } = (0, PC.E)(), DC = (0, oC.useNavigatePreserveSearch)();
+      return (0, KC.e)(), (0, vC.jsxs)("div", {
+        className: "ShaderPackPublishPage AnimFadeIn",
+        children: [(0, vC.jsx)("div", {
+          className: "ShaderPackPublishBack",
+          children: (0, vC.jsx)(aC.c, {
+            onClick: () => {
+              DC(LC.P)
+            },
+            children: CC("shaderPackListing:backToPacks")
+          })
+        }), (0, vC.jsx)("h1", {
+          className: "ShaderPackPublishTitle",
+          children: CC("shaderPackListing:publishTitle")
+        }), (0, vC.jsx)(AC.ShaderPackPublishForm, {
+          existing: null,
+          onPublished: CC => {
+            DC((0, LC.U)(CC.packId), {
+              replace: !0
+            })
           }
-        })
+        })]
+      })
+    }
+  },
+  7808: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => hC,
+      f: () => kC,
+      i: () => cC,
+      j: () => QC
+    });
+    var oC = lC(81),
+      aC = lC(7801),
+      PC = lC(1750),
+      AC = lC(7792),
+      KC = lC(7811),
+      LC = lC(1228);
+    const vC = "shaderPackListingView",
+      bC = "shaderPackListingFilterOpen";
+
+    function cC() {
+      var CC;
+      const [DC, lC] = (0, KC.e)(vC, aC.F[0]);
+      return [null !== (CC = aC.F.find((CC => CC === DC))) && void 0 !== CC ? CC : aC.F[0], lC]
+    }
+
+    function hC() {
+      (0, oC.useEffect)((() => () => {
+        window.location.pathname.startsWith(AC.P) || (0, AC.i)()
+      }), [])
+    }
+
+    function kC() {
+      return (0, KC.e)(bC, !1)
+    }
+
+    function QC() {
+      const {
+        userContext: CC,
+        isUserContextUpdating: DC
+      } = (0, LC.b)(), [lC, aC] = (0, oC.useState)(null), AC = (0, oC.useRef)(new Set);
+
+      function KC(CC, DC) {
+        aC((lC => {
+          const oC = new Set(lC);
+          return DC ? oC.add(CC) : oC.delete(CC), oC
+        }))
       }
-
-      function tX(XX, RX) {
-        sX({
-          ...HX,
-          listedOptions: {
-            ...HX.listedOptions,
-            [XX]: RX
-          }
-        })
-      }
-
-      function rX(XX, RX) {
-        sX({
-          ...HX,
-          worldOptions: {
-            ...HX.worldOptions,
-            [XX]: RX
-          }
-        })
-      }
-
-      function XR(XX) {
-        sX({
-          ...HX,
-          mapOptions: {
-            ...HX.mapOptions,
-            ...XX
-          }
-        })
-      }(0, aX.useEffect)((() => {
-        dX.d.getNewStarterName().then((XX => {
-          sX((RX => "" !== RX.baseOptions.name ? RX : {
-            ...RX,
-            baseOptions: {
-              ...RX.baseOptions,
-              name: XX
-            }
+      return (0, oC.useEffect)((() => {
+        if (DC) return;
+        let lC = !1;
+        return PC.e.getFavouriteShaderPacks(CC).then((CC => {
+          lC || aC(new Set(CC))
+        })).catch((CC => {
+          console.error("Failed to get favourite shader packs", CC), lC || aC(new Set)
+        })), () => {
+          lC = !0
+        }
+      }), [CC, DC]), {
+        isFavourite: CC => null === lC ? null : lC.has(CC),
+        toggle: function(DC) {
+          if (null === lC || AC.current.has(DC)) return;
+          AC.current.add(DC);
+          const oC = !lC.has(DC);
+          KC(DC, oC), (oC ? PC.e.favouriteShaderPack(CC, DC) : PC.e.unfavouriteShaderPack(CC, DC)).catch((CC => {
+            console.error("Failed to change a favourite shader pack", CC), KC(DC, !oC)
+          })).finally((() => {
+            AC.current.delete(DC)
           }))
-        })).catch((XX => {
-          console.error("Error getting new starter name:", XX)
-        }))
-      }), []), (0, aX.useEffect)((() => {
-        "customSchematic" === HX.mapOptions.mapType && null === OX && (0, LX.postJsonWithMetricsCookiesAndJsonResponse)(`${cX.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((XX => {
-          gX(XX)
-        }))
-      }), [HX.mapOptions.mapType, OX]);
-      const RR = {
-          tpRequests: {
-            isEnabled: () => !HX.worldOptions.disableTpRequests,
-            OW: XX => {
-              rX("disableTpRequests", !XX)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => HX.worldOptions.spawnProtection,
-            OW: XX => {
-              rX("spawnProtection", XX)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => HX.worldOptions.enableSpawnReset,
-            OW: XX => {
-              rX("enableSpawnReset", XX)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => HX.worldOptions.enableSmpMarketplace,
-            OW: XX => {
-              rX("enableSmpMarketplace", XX)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => HX.worldOptions.enableSurvivalGuns,
-            OW: XX => {
-              rX("enableSurvivalGuns", XX)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !HX.worldOptions.disableFallDamage,
-            OW: XX => {
-              rX("disableFallDamage", !XX)
-            }
-          },
-          dayNight: {
-            isEnabled: () => HX.worldOptions.enableDayNight,
-            OW: XX => {
-              rX("enableDayNight", XX)
-            }
-          }
+        }
+      }
+    }
+  },
+  7792: (CC, DC, lC) => {
+    lC.d(DC, {
+      A: () => QC,
+      B: () => iC,
+      D: () => BC,
+      E: () => bC,
+      H: () => ZC,
+      I: () => rC,
+      K: () => tC,
+      L: () => eC,
+      P: () => AC,
+      T: () => qC,
+      U: () => LC,
+      Y: () => KC,
+      ab: () => MC,
+      d: () => XC,
+      db: () => IC,
+      e: () => jC,
+      g: () => yC,
+      gb: () => RC,
+      i: () => hC,
+      ib: () => sC,
+      j: () => cC,
+      n: () => UC,
+      r: () => kC,
+      t: () => TC,
+      w: () => FC
+    });
+    var oC = lC(7801),
+      aC = lC(191),
+      PC = lC(5614);
+    const AC = "/shader-packs",
+      KC = `${AC}/publish`;
+
+    function LC(CC) {
+      return `${AC}/${encodeURIComponent(CC)}`
+    }
+    let vC = null;
+
+    function bC(CC) {
+      vC = CC
+    }
+
+    function cC() {
+      return vC
+    }
+
+    function hC() {
+      vC = null
+    }
+
+    function kC(CC) {
+      return CC.playerHasRank("developer") || CC.playerHasRank("admin")
+    }
+    const QC = ["terrain", "water", "models", "sunShadows", "strict"],
+      rC = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
+      };
+
+    function yC(CC, DC) {
+      return CC.withFeatures.includes(DC) ? "with" : CC.withoutFeatures.includes(DC) ? "without" : null
+    }
+
+    function iC(CC) {
+      return null === CC ? "with" : "with" === CC ? "without" : null
+    }
+
+    function XC(CC) {
+      return "with" === CC ? "only" : null === CC ? "include" : void 0
+    }
+
+    function RC(CC, DC) {
+      const lC = yC(CC, DC),
+        oC = CC => CC.filter((CC => CC !== DC));
+      return {
+        withFeatures: null === lC ? [...CC.withFeatures, DC] : oC(CC.withFeatures),
+        withoutFeatures: "with" === lC ? [...CC.withoutFeatures, DC] : oC(CC.withoutFeatures)
+      }
+    }
+    const EC = "section",
+      xC = "sort",
+      nC = "filters",
+      wC = "q",
+      uC = "banned",
+      jC = "popular",
+      SC = "strict";
+
+    function BC(CC) {
+      var DC, lC, aC;
+      const AC = CC.get(EC),
+        KC = (null !== (DC = CC.get(nC)) && void 0 !== DC ? DC : SC).split(","),
+        LC = CC.get(uC);
+      return {
+        section: "favourites" === AC || "mine" === AC ? AC : "explore",
+        sort: null !== (lC = oC.z.find((DC => DC === CC.get(xC)))) && void 0 !== lC ? lC : jC,
+        withFeatures: QC.filter((CC => KC.includes(CC) && !KC.includes(`-${CC}`))),
+        withoutFeatures: QC.filter((CC => KC.includes(`-${CC}`))),
+        searchQuery: (null === (aC = CC.get(wC)) || void 0 === aC ? void 0 : aC.slice(0, oC.J)) || null,
+        pageNumber: (0, PC.e)(CC.get(PC.c)),
+        banned: "only" === LC ? "with" : "include" === LC ? null : "without"
+      }
+    }
+
+    function sC(CC, DC) {
+      var lC;
+      const oC = dC(DC);
+      (0, PC.h)(CC, EC, "explore" === DC.section ? null : DC.section), (0, PC.h)(CC, xC, DC.sort === jC ? null : DC.sort), (0, PC.h)(CC, nC, oC === SC ? null : oC), (0, PC.h)(CC, wC, DC.searchQuery), (0, PC.h)(CC, uC, null !== (lC = XC(DC.banned)) && void 0 !== lC ? lC : null), (0, PC.l)(CC, DC.pageNumber)
+    }
+
+    function ZC(CC) {
+      const DC = new URLSearchParams;
+      return sC(DC, {
+        section: "explore",
+        sort: jC,
+        withFeatures: "strict" === CC ? [CC] : [CC, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${AC}?${DC.toString()}`
+    }
+
+    function UC(CC) {
+      return dC(CC) === SC
+    }
+
+    function TC(CC) {
+      return null !== CC.searchQuery || "with" === CC.banned || dC(CC) !== SC
+    }
+
+    function dC(CC) {
+      return QC.flatMap((DC => {
+        const lC = yC(CC, DC);
+        return "with" === lC ? [DC] : "without" === lC ? [`-${DC}`] : []
+      })).join(",")
+    }
+    const MC = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      IC = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function eC(CC) {
+      return Math.round(100 * Math.max(0, 1 - 1 / CC))
+    }
+
+    function qC(CC, DC, lC, aC) {
+      const PC = [];
+      CC.isBanned && PC.push({
+        tone: "warning",
+        text: aC("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: AC
+      } = CC;
+      if (null === CC.brokenError || AC && !AC.error || PC.push({
+          tone: "warning",
+          text: aC("shaderPackListing:ownerBroken"),
+          detail: CC.brokenError
+        }), null !== AC && void 0 !== AC && AC.error) PC.push({
+        tone: "warning",
+        text: aC(DC ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, oC.o)(AC.error) ? null : AC.error
+      });
+      else if (AC) {
+        const CC = null === AC.renderNotBefore ? 0 : AC.renderNotBefore - lC,
+          oC = String(Math.ceil(CC / 6e4)),
+          KC = aC(DC ? CC > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : CC > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: oC
+          });
+        PC.push({
+          tone: "info",
+          text: KC,
+          detail: null
+        })
+      }
+      return CC.listed || PC.push({
+        tone: "info",
+        text: aC("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), PC
+    }
+
+    function tC(CC) {
+      return Math.max(1, Math.round(CC / 1024))
+    }
+
+    function FC(CC, DC, lC) {
+      return CC instanceof aC.e && CC.errorMessageForUser ? CC.errorMessageForUser : DC(lC)
+    }
+  },
+  7811: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
+    });
+    var oC = lC(81),
+      aC = lC(46);
+
+    function PC(CC, DC) {
+      var lC;
+      const [PC, AC] = (0, oC.useState)(null !== (lC = aC.i.getItem(CC)) && void 0 !== lC ? lC : DC);
+      return [PC, DC => {
+        aC.i.setItem(CC, DC), AC(DC)
+      }]
+    }
+  },
+  7893: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC,
+      h: () => PC
+    });
+    var oC = lC(46);
+    const aC = "shaderPack";
+    async function PC() {
+      var CC;
+      let DC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (CC = await oC.h.getItem(aC, DC)) && void 0 !== CC ? CC : null
+    }
+  },
+  7801: (CC, DC, lC) => {
+    lC.d(DC, {
+      C: () => KC,
+      D: () => AC,
+      F: () => oC,
+      I: () => hC,
+      J: () => bC,
+      M: () => EC,
+      Q: () => cC,
+      R: () => vC,
+      b: () => QC,
+      f: () => yC,
+      g: () => rC,
+      k: () => kC,
+      o: () => RC,
+      q: () => nC,
+      s: () => LC,
+      t: () => aC,
+      v: () => xC,
+      z: () => PC
+    });
+    const oC = ["forest", "desert", "water", "night", "cave"];
+    const aC = {
+        full: {
+          width: 3840,
+          height: 2160
         },
-        CR = "Enter" !== kX,
-        fR = (0, BX.jsx)(uX.g, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== kX,
-          children: (0, BX.jsx)(nX.c, {
-            domRef: qX,
-            onValueChange: (XX, RX) => {
-              const CX = (0, zX.lb)(XX);
-              EX("name", CX), qX.current.value = CX
-            },
-            maxLength: zX.G,
-            defaultValue: HX.baseOptions.name
-          })
-        });
-      return (0, BX.jsxs)("div", {
-        className: oX()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === kX,
-          AdvancedMode: DX
-        }),
-        children: ["Success" === kX && (0, BX.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, BX.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, BX.jsx)(ZX.c, {
-              name: "check"
-            }), (0, BX.jsx)(QX.d, {})]
-          }), (0, BX.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, BX.jsx)(hX.n, {
-              padDefaultFocus: !0,
-              onClick: () => {
-                (0, bX.k)("worldCreation"), yX((0, NX.b)(MX, HX.baseOptions.name))
-              },
-              children: xX("homePage:joinLobbyName", {
-                lobbyName: HX.baseOptions.name
-              })
-            })
-          })]
-        }), (0, BX.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, BX.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: xX(lX ? "homePage:createWorld" : "homePage:createCustomLobby")
-          })
-        }), (0, BX.jsx)(pX.d, {
-          locked: CR,
-          children: (0, BX.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!DX && fR, DX && (0, BX.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, BX.jsx)("div", {
-                className: "SectionTitle",
-                children: xX("customLobby:generalOptions")
-              }), (0, BX.jsxs)("div", {
-                className: "SectionBody",
-                children: [fR, (0, BX.jsx)(uX.g, {
-                  label: "customLobby:visibility",
-                  circleInfoText: xX("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(iX.d, {
-                    options: fX.o.map((XX => ({
-                      value: XX,
-                      label: fX.d[XX]
-                    }))),
-                    value: HX.baseOptions.visibility,
-                    onChange: XX => {
-                      EX("visibility", XX.value)
-                    }
-                  })
-                })]
-              })]
-            }), lX && (0, BX.jsx)(JX.b, {
-              value: HX.worldOptions.defaultGamemode,
-              onChange: XX => {
-                rX("defaultGamemode", XX)
-              },
-              showAll: DX,
-              disabled: CR
-            }), (lX || !(0, TX.E)(YX) && YX > 0) && (0, BX.jsx)(JX.c, {
-              mapTypes: lX ? fX.D : fX.m,
-              value: HX.mapOptions.mapType,
-              onChange: XX => {
-                const RX = {
-                  mapType: XX
-                };
-                "customSchematic" !== XX && (RX.schematicIdList = []), XR(RX)
-              },
-              showAll: DX,
-              disabled: CR,
-              children: "customSchematic" === HX.mapOptions.mapType && (0, BX.jsxs)(BX.Fragment, {
-                children: [(0, BX.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [lX && xX("customLobby:selectWorldSchematic"), !lX && xX("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: YX
-                  })]
-                }), (0, BX.jsx)("div", {
-                  className: oX()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== kX
-                  }),
-                  children: (0, BX.jsx)(PX.e, {
-                    loading: null === OX,
-                    schematics: null !== OX && void 0 !== OX ? OX : [],
-                    onSchematicPicked: function(XX) {
-                      const RX = HX.mapOptions.schematicIdList;
-                      if (RX.includes(XX.schematicId)) XR({
-                        schematicIdList: RX.filter((RX => RX !== XX.schematicId))
-                      });
-                      else {
-                        if (YX && HX.mapOptions.schematicIdList.length >= YX) return;
-                        XR({
-                          schematicIdList: [...HX.mapOptions.schematicIdList, XX.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: HX.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), DX && (0, BX.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, BX.jsx)("div", {
-                className: "SectionTitle",
-                children: xX("customLobby:listedOptions")
-              }), (0, BX.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, BX.jsx)(uX.g, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(nX.c, {
-                    onValueChange: (XX, RX) => {
-                      tX("description", XX)
-                    },
-                    maxLength: 100,
-                    defaultValue: HX.listedOptions.description
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)("div", {
-                    className: "OtherInput",
-                    children: (0, BX.jsx)("input", {
-                      type: "color",
-                      value: HX.listedOptions.color,
-                      onChange: XX => {
-                        tX("color", XX.target.value)
-                      }
-                    })
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(nX.c, {
-                    onValueChange: (XX, RX) => {
-                      tX("emojis", XX)
-                    },
-                    maxLength: 6,
-                    defaultValue: HX.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), DX && lX && (0, BX.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, BX.jsx)("div", {
-                className: "SectionTitle",
-                children: xX("customLobby:advancedOptions")
-              }), (0, BX.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, BX.jsx)(uX.g, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(nX.c, {
-                    onValueChange: (XX, RX) => {
-                      rX("worldGenSeed", XX)
-                    },
-                    maxLength: zX.G
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(uX.d, {
-                    checked: HX.worldOptions.disableProtectors,
-                    setChecked: XX => {
-                      rX("disableProtectors", XX)
-                    }
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(uX.d, {
-                    checked: HX.worldOptions.disableTribeCreation,
-                    setChecked: XX => {
-                      rX("disableTribeCreation", XX)
-                    }
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)("input", {
-                    type: "number",
-                    max: SX.D,
-                    value: null !== (AX = HX.worldOptions.voidDeathHeight) && void 0 !== AX ? AX : "",
-                    onChange: XX => {
-                      const RX = parseInt(XX.target.value);
-                      rX("voidDeathHeight", isNaN(RX) ? null : RX)
-                    }
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(uX.d, {
-                    checked: HX.worldOptions.disableLobbySpawn,
-                    setChecked: XX => {
-                      rX("disableLobbySpawn", XX)
-                    }
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)("input", {
-                    type: "number",
-                    min: SX.I,
-                    max: SX.F,
-                    value: null !== (VX = HX.worldOptions.worldBorder) && void 0 !== VX ? VX : "",
-                    onChange: XX => {
-                      const RX = parseInt(XX.target.value);
-                      rX("worldBorder", isNaN(RX) ? null : RX)
-                    }
-                  })
-                }), (0, BX.jsx)(uX.g, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== kX,
-                  children: (0, BX.jsx)(uX.d, {
-                    checked: HX.worldOptions.disableMobs,
-                    setChecked: XX => {
-                      rX("disableMobs", XX)
-                    }
-                  })
-                })]
-              })]
-            }), lX && (0, BX.jsx)(WX.e, {
-              callbacks: RR,
-              disabled: "Enter" !== kX,
-              advancedMode: DX
-            })]
-          })
-        }), (0, BX.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, BX.jsx)(hX.n, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== kX,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === kX) {
-                  mX("Loading"), KX("");
-                  try {
-                    await dX.d.createCustomLobby(HX), mX("Success")
-                  } catch (XX) {
-                    KX(XX.message), console.error(XX.message), mX("Enter")
-                  }
-                }
-              }()
-            },
-            children: xX("general:create")
-          }), lX && (0, BX.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": CR || void 0,
-            children: (0, BX.jsx)(uX.g, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: CR,
-              onLabelClick: () => {
-                IX(!DX)
-              },
-              children: (0, BX.jsx)(uX.d, {
-                checked: DX,
-                setChecked: IX
-              })
-            })
-          }), vX && (0, BX.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: vX
-          })]
-        })]
-      })
-    }
-  },
-  37782: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => iX
-    });
-    var fX = CX(1189),
-      aX = CX.n(fX),
-      nX = CX(58),
-      AX = CX(5268),
-      oX = CX(1373);
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      PC = ["popular", "updated", "newest"],
+      AC = 3,
+      KC = 32,
+      LC = 300;
 
-    function iX(XX) {
-      let {
-        locked: RX,
-        children: CX
-      } = XX;
-      const fX = (0, nX.useRef)(null),
-        iX = (0, AX.c)(fX, "y");
-      return (0, oX.jsx)("div", {
-        ref: fX,
-        className: aX()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: iX.before,
-          CreateCustomLobbyBodyMoreBelow: iX.after
-        }),
-        "data-pad-ignore": RX || void 0,
-        children: CX
-      })
+    function vC(CC, DC) {
+      return CC.slice(0, DC).replace(/[\uD800-\uDBFF]$/, "")
     }
-  },
-  37772: (XX, RX, CX) => {
-    CX.d(RX, {
-      e: () => cX,
-      g: () => hX
-    });
-    var fX = CX(58),
-      aX = CX(1503),
-      nX = CX(1275),
-      AX = CX(1479),
-      oX = CX(4726),
-      iX = CX(5665),
-      LX = CX(1373);
+    const bC = 64,
+      cC = 512,
+      hC = 18e5;
 
-    function cX(XX) {
-      let {
-        loading: RX,
-        schematics: CX,
-        onSchematicPicked: fX,
-        selectedSchematicIdList: aX = [],
-        disableAutoExport: iX
-      } = XX;
-      const {
-        t: cX
-      } = (0, nX.E)();
-      return (0, LX.jsxs)("div", {
-        className: "SchematicList",
-        children: [RX && (0, LX.jsx)(AX.c, {}), !RX && 0 === CX.length && (0, LX.jsx)("div", {
-          className: "NoSchematicsText",
-          children: cX("worldBuilder:noSavedSchematic")
-        }), !RX && CX.map((XX => (0, LX.jsx)(oX.f, {
-          source: {
-            type: "schematic",
-            schematic: XX
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            fX(XX)
-          },
-          isSelected: aX.includes(XX.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: XX.isAutoExported && iX,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, XX.schematicId)))]
-      })
+    function kC(CC) {
+      const DC = CC,
+        lC = null === DC || void 0 === DC ? void 0 : DC.files;
+      return "number" === typeof(null === DC || void 0 === DC ? void 0 : DC.apiVersion) && "string" === typeof DC.name && (null === DC.author || "string" === typeof DC.author) && (void 0 === DC.keepCircleShadows || "boolean" === typeof DC.keepCircleShadows) && "object" === typeof lC && null !== lC && Object.values(lC).every((CC => "string" === typeof CC))
+    }
+    const QC = "Bloxdhub",
+      rC = "https://bloxdhub.com/shaders";
+
+    function yC(CC) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(CC)}`
+    }
+    const iC = "Screenshot generation failed.",
+      XC = "Its screenshots couldn't be generated:";
+
+    function RC(CC) {
+      var DC;
+      return CC === iC || null !== (DC = null === CC || void 0 === CC ? void 0 : CC.startsWith(XC)) && void 0 !== DC && DC
     }
 
-    function dX(XX) {
-      let {
-        ownedSchematics: RX,
-        currentWorldSchematicId: CX,
-        onClose: aX
-      } = XX;
-      const {
-        t: AX
-      } = (0, nX.E)(), [oX, dX] = (0, fX.useState)(null);
-      return (0, LX.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === oX && (0, LX.jsxs)(LX.Fragment, {
-          children: [(0, LX.jsx)("h1", {
-            className: "SchematicPopupTitle",
-            children: AX("worldBuilder:schematicList")
-          }), (0, LX.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: AX("worldBuilder:clickSchematicForOptions")
-          }), (0, LX.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, LX.jsx)(cX, {
-              loading: !1,
-              schematics: RX,
-              onSchematicPicked: XX => {
-                dX(XX)
-              },
-              disableAutoExport: !1
-            })
-          })]
-        }), null !== oX && (0, LX.jsx)(iX.l, {
-          schematic: oX,
-          inSourceWorld: oX.schematicId === CX,
-          onSchematicUpdate: XX => {
-            dX(XX)
-          },
-          onClose: () => {
-            dX(null), aX()
-          }
-        })]
-      })
+    function EC(CC, DC) {
+      return `shaderPacks/${CC}/${DC}.json`
     }
 
-    function hX(XX) {
-      let {
-        ownedSchematics: RX,
-        currentWorldSchematicId: CX,
-        onClose: fX
-      } = XX;
-      aX.NotificationProvider.showCustomPopup({
-        body: XX => (0, LX.jsx)(dX, {
-          ownedSchematics: RX,
-          currentWorldSchematicId: CX,
-          onClose: XX
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: fX,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  37780: (XX, RX, CX) => {
-    CX.d(RX, {
-      b: () => LX,
-      c: () => cX
-    });
-    CX(58);
-    var fX = CX(1189),
-      aX = CX.n(fX),
-      nX = CX(5316),
-      AX = CX(381),
-      oX = CX(1275),
-      iX = CX(1373);
-
-    function LX(XX) {
-      let {
-        value: RX,
-        onChange: CX,
-        showAll: fX,
-        disabled: LX = !1
-      } = XX;
-      const {
-        t: cX
-      } = (0, oX.E)();
-      return (0, iX.jsxs)("div", {
-        className: aX()("BloxdForm GamemodeForm", {
-          BasicOptions: !fX
-        }),
-        children: [(0, iX.jsx)("div", {
-          className: "SectionTitle",
-          children: cX("classic:defaultGamemode")
-        }), (0, iX.jsx)("div", {
-          className: "SectionBody",
-          children: nX.A.map((XX => fX || (0, nX.t)(XX) ? (0, iX.jsx)("button", {
-            type: "button",
-            className: aX()("WorldGamemode", {
-              Selected: RX === XX
-            }),
-            disabled: LX,
-            onClick: () => {
-              CX(XX)
-            },
-            style: {
-              "--background-image": `url(${AX.v[XX]})`
-            },
-            children: AX.s[XX]
-          }, XX) : null))
-        })]
-      })
+    function xC(CC, DC, lC, oC) {
+      return null === DC.renderId ? nC(CC, DC.baselineVersion, lC, oC) : `${CC}/${function(CC,DC,lC,oC){return`shaderPacks/${CC}/${DC}/${lC}-${oC}.webp`}(DC.packId,DC.renderId,lC,oC)}`
     }
 
-    function cX(XX) {
-      let {
-        mapTypes: RX,
-        value: CX,
-        onChange: fX,
-        showAll: LX,
-        disabled: cX = !1,
-        children: dX
-      } = XX;
-      const {
-        t: hX
-      } = (0, oX.E)();
-      return (0, iX.jsxs)("div", {
-        className: aX()("BloxdForm MapTypeForm", {
-          BasicOptions: !LX
-        }),
-        children: [(0, iX.jsx)("div", {
-          className: "SectionTitle",
-          children: hX("customLobby:mapType")
-        }), (0, iX.jsx)("div", {
-          className: "SectionBody",
-          children: RX.map((XX => LX || (0, nX.v)(XX) ? (0, iX.jsx)("button", {
-            type: "button",
-            className: aX()("MapType", {
-              Selected: CX === XX
-            }),
-            disabled: cX,
-            onClick: () => {
-              fX(XX)
-            },
-            style: {
-              "--background-image": `url(${AX.n[XX]})`
-            },
-            children: AX.k[XX]
-          }, XX) : null))
-        }), dX]
-      })
+    function nC(CC, DC, lC, oC) {
+      return `${CC}/${function(CC,DC,lC){return`shaderPacks/baseline/${CC}/${DC}-${lC}.webp`}(DC,lC,oC)}`
     }
-  },
-  5786: (XX, RX, CX) => {
-    CX.d(RX, {
-      d: () => aX,
-      e: () => nX
-    });
-    var fX = CX(5745);
-    const aX = "Air",
-      nX = Object.freeze(new fX.f(aX, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  37766: () => {}
+  }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);

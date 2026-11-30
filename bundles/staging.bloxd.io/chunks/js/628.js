@@ -1,105 +1,88 @@
 export const id = 628;
 export const ids = [628];
 export const modules = {
-  54165: (XX, RX, CX) => {
-    CX.r(RX), CX.d(RX, {
-      _IESTextureLoader: () => oX
+  54594: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      openRankBenefitPopup: () => yC
     });
-    var fX = CX(38584);
+    var oC = lC(81),
+      aC = lC(673),
+      PC = lC(3200),
+      AC = lC(1607),
+      KC = lC(1615),
+      LC = lC(1228),
+      vC = lC(35894),
+      bC = lC(35848),
+      cC = lC(3221),
+      hC = lC(3306),
+      kC = lC(1431);
+    let QC = !1;
 
-    function aX(XX) {
-      return XX.split(" ").filter((XX => "" !== XX)).map((XX => parseFloat(XX)))
+    function rC(CC) {
+      var DC;
+      let {
+        popup: lC,
+        closePopup: AC
+      } = CC;
+      const {
+        userContext: QC
+      } = (0, LC.b)(), rC = (0, bC.d)(), yC = QC.getPlayerRanks().includes(aC.e.rank), iC = (0, oC.useRef)(yC), [XC, RC] = (0, oC.useState)(PC.subscriptionsSold), EC = rC && (0, PC.subscriptionsSold)() && XC, xC = {
+        text: "rankBenefit:buyHyperRank",
+        onClick: () => {
+          AC(), (0, hC.m)(lC.benefit, "rankBenefitPopup")
+        }
+      };
+      return (0, oC.useEffect)((() => {
+        yC && !iC.current && AC(), iC.current = yC
+      }), [yC, AC]), (0, kC.jsxs)(KC.h, {
+        className: "RankBenefitPopup",
+        title: lC.titleKey,
+        subtitle: rC ? lC.textKey : null !== (DC = lC.textKeyNoPurchase) && void 0 !== DC ? DC : lC.textKey,
+        textOpts: {
+          title: lC.params,
+          subtitle: lC.params
+        },
+        secondary: EC ? xC : void 0,
+        confirm: rC ? EC ? void 0 : xC : {
+          text: "general:ok",
+          onClick: AC
+        },
+        padStartsOn: EC ? "cancel" : "confirm",
+        cancel: rC ? {
+          text: "rankBenefit:notNow",
+          onClick: AC
+        } : void 0,
+        children: [(0, kC.jsx)(cC.b, {
+          className: "RankBenefitPopupLogo"
+        }), lC.details && (0, kC.jsx)("ul", {
+          className: "RankBenefitPopupDetails",
+          children: lC.details.map((CC => (0, kC.jsx)("li", {
+            children: CC
+          }, CC)))
+        }), rC && (0, kC.jsx)("div", {
+          className: "RankBenefitPopupSubscribe",
+          children: (0, kC.jsx)(vC.e, {
+            onOfferedChange: RC,
+            labelKey: lC.lapsed ? "rankBenefit:resubscribe" : "payments:subscribeContinue"
+          })
+        })]
+      })
     }
 
-    function nX(XX, RX, CX) {
-      for (; CX.length !== RX;) {
-        const RX = aX(XX.lines[XX.index++]);
-        CX.push(...RX)
-      }
-    }
-
-    function AX(XX, RX, CX) {
-      let aX = 0,
-        nX = 0,
-        AX = 0,
-        oX = 0,
-        iX = 0,
-        LX = 0;
-      for (let fX = 0; fX < XX.numberOfHorizontalAngles - 1; fX++)
-        if (CX < XX.horizontalAngles[fX + 1] || fX === XX.numberOfHorizontalAngles - 2) {
-          nX = fX, AX = XX.horizontalAngles[fX], oX = XX.horizontalAngles[fX + 1];
-          break
-        } for (let fX = 0; fX < XX.numberOfVerticalAngles - 1; fX++)
-        if (RX < XX.verticalAngles[fX + 1] || fX === XX.numberOfVerticalAngles - 2) {
-          aX = fX, iX = XX.verticalAngles[fX], LX = XX.verticalAngles[fX + 1];
-          break
-        } const cX = oX - AX,
-        dX = LX - iX;
-      if (0 === dX) return 0;
-      const hX = 0 === cX ? 0 : (CX - AX) / cX,
-        PX = (RX - iX) / dX,
-        GX = 0 === cX ? nX : nX + 1,
-        NX = (0, fX.Lerp)(XX.candelaValues[nX][aX], XX.candelaValues[GX][aX], hX),
-        eX = (0, fX.Lerp)(XX.candelaValues[nX][aX + 1], XX.candelaValues[GX][aX + 1], hX);
-      return (0, fX.Lerp)(NX, eX, PX)
-    }
-    class oX {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".ies not supported in Cube."
-      }
-      loadData(XX, RX, CX) {
-        const fX = function(XX) {
-          const RX = {
-              lines: new TextDecoder("utf-8").decode(XX).split("\n"),
-              index: 0
-            },
-            CX = {
-              version: RX.lines[0],
-              candelaValues: [],
-              horizontalAngles: [],
-              verticalAngles: [],
-              numberOfHorizontalAngles: 0,
-              numberOfVerticalAngles: 0
-            };
-          for (RX.index = 1; RX.lines.length > 0 && !RX.lines[RX.index].includes("TILT=");) RX.index++;
-          RX.lines[RX.index].includes("INCLUDE"), RX.index++;
-          const fX = aX(RX.lines[RX.index++]);
-          CX.numberOfLights = fX[0], CX.lumensPerLamp = fX[1], CX.numberOfVerticalAngles = fX[3], CX.numberOfHorizontalAngles = fX[4], CX.photometricType = fX[5], CX.unitsType = fX[6], CX.width = fX[7], CX.length = fX[8], CX.height = fX[9], RX.index++;
-          for (let aX = 0; aX < CX.numberOfHorizontalAngles; aX++) CX.candelaValues[aX] = [];
-          nX(RX, CX.numberOfVerticalAngles, CX.verticalAngles), nX(RX, CX.numberOfHorizontalAngles, CX.horizontalAngles);
-          for (let aX = 0; aX < CX.numberOfHorizontalAngles; aX++) nX(RX, CX.numberOfVerticalAngles, CX.candelaValues[aX]);
-          let oX = -1;
-          for (let aX = 0; aX < CX.numberOfHorizontalAngles; aX++)
-            for (let XX = 0; XX < CX.numberOfVerticalAngles; XX++) oX = Math.max(oX, CX.candelaValues[aX][XX]);
-          if (oX > 0)
-            for (let aX = 0; aX < CX.numberOfHorizontalAngles; aX++)
-              for (let XX = 0; XX < CX.numberOfVerticalAngles; XX++) CX.candelaValues[aX][XX] /= oX;
-          const iX = 180,
-            LX = 360,
-            cX = new Float32Array(64800),
-            dX = CX.horizontalAngles[0],
-            hX = CX.horizontalAngles[CX.numberOfHorizontalAngles - 1];
-          for (let aX = 0; aX < 64800; aX++) {
-            let XX = aX % LX;
-            const RX = Math.floor(aX / LX);
-            hX - dX !== 0 && (XX < dX || XX >= hX) && (XX %= 2 * hX, XX > hX && (XX = 2 * hX - XX)), cX[RX + XX * iX] = AX(CX, RX, XX)
-          }
-          return {
-            width: 180,
-            height: 1,
-            data: cX
-          }
-        }(new Uint8Array(XX.buffer, XX.byteOffset, XX.byteLength));
-        CX(fX.width, fX.height, !!RX.useMipMaps, !1, (() => {
-          const XX = RX.gG();
-          RX.type = 1, RX.format = 6, RX._gammaSpace = !1, XX._uploadDataToTextureDirectly(RX, fX.data)
-        }))
-      }
+    function yC(CC) {
+      if (QC || CC.onlyWhereSold && !(0, bC.b)()) return;
+      QC = !0;
+      AC.NotificationProvider.showCustomPopup({
+        body: DC => (0, kC.jsx)(rC, {
+          popup: CC,
+          closePopup: DC
+        }),
+        unlockPointerKey: "rankBenefitPopup"
+      }).getResult().finally((() => {
+        QC = !1
+      }))
     }
   }
 };
 Object.freeze(modules);
-for (const XX in modules) Object.freeze(modules[XX]);
+for (const CC in modules) Object.freeze(modules[CC]);
